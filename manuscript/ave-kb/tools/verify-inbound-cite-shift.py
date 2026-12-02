@@ -1026,6 +1026,19 @@ GUESSES = re.compile(r"warning: (log for '.*' only goes back to |log for ref .* 
                      r"|log for ref .* unexpectedly ended on |refname '.*' is ambiguous\.$)")
 
 
+def _full_id_warning(line, rev, oid):
+    """Whether `line`, git's `refname '<x>' is ambiguous.`, is no guess: <x> is a full object ID (hex,
+    as long as the ID git printed) that also names a ref, and `rev` reads it as the ID -- bare or
+    with a suffix (`<x>~1`, `<x>^`, `<x>^0`, `<x>^{commit}`): git takes 40 (or 64) hex digits for
+    the object, and its own advice says such a ref is ignored. Not `<x>@{...}`, which reads the
+    ref's log (an object has none) and is refused with the guesses, git's warning being the same.
+    A 40-hex ref name in a repository of 64-hex IDs is a ref to git, and a guess."""
+    m = re.fullmatch(r"warning: refname '(.*)' is ambiguous\.", line)
+    x = m.group(1) if m else ''
+    return (len(x) == len(oid) and re.fullmatch(r'[0-9a-fA-F]+', x) is not None
+            and rev.startswith(x) and rev[len(x):len(x) + 2] != '@{')
+
+
 def resolve(repo, rev, which='rev'):
     """The one object `rev` names. scan() reads each rev name once, here (through revs(), which
     main() calls too when the self-gate failed and no scan runs, to name a bad rev), and hands
@@ -1062,16 +1075,21 @@ def resolve(repo, rev, which='rev'):
     And a reading git gives only as a guess is refused, quoting git (GUESSES): where git can only
     guess it still exits 0 with an object ID, and warns -- a reflog date before the ref's log (`log
     for '<ref>' only goes back to ...`, then the log's oldest entry, which the ref need not have
-    held at that date), a reflog with a gap or an early end where the date falls (`log for ref
-    <ref> has gap after ...`, `... unexpectedly ended on ...`), or a name that is both a ref and a
-    short object ID, or both a branch and a tag (`refname '<x>' is ambiguous.`, then the first
-    ref); 568cd4e90 and every head since e6f690dd7 scanned the guess. The readings pin
-    core.warnAmbiguousRefs on, so a user's config cannot silence the last. Every other warning is
-    git's, not a guess, and the reading stands: a config notice that git prints on every command
-    (`core.fsyncObjectFiles is deprecated`, an unknown `core.fsync` component), a dangling or broken
-    ref git skipped, and `refname '<x>' is ambiguous.` for a full object ID that also names a ref,
-    which git reads as the ID. 9b15eb208 refused a reading on any warning: with such a config
-    notice every run, and with one in ~/.gitconfig every self-gate fixture, ended at exit 2.
+    held at that date), a reflog with a gap or an early end (`log for ref <ref> has gap after
+    ...`, `... unexpectedly ended on ...`; git 2.53 warns of a gap on a numeric `@{N}` too, where
+    2.39 reads the entry without a word), or a name that is both a ref and a short object ID, or
+    both a branch and a tag (`refname '<x>' is ambiguous.`, then the first ref); 568cd4e90 and every
+    head since e6f690dd7 scanned the guess. The readings pin core.warnAmbiguousRefs on, so a user's
+    config cannot silence the last. Every other warning is git's, not a guess, and the reading
+    stands: a config notice that git prints on every command (`core.fsyncObjectFiles is
+    deprecated`, an unknown `core.fsync` component), a dangling or broken ref git skipped, and
+    `refname '<x>' is ambiguous.` where <x> is a full object ID that also names a ref and the name
+    reads it as the ID, bare or with a suffix (_full_id_warning(); f377d1524 let the bare ID alone
+    stand, and refused `<x>~1`). 9b15eb208 refused a reading on any warning: with such a config
+    notice every run, and with one in ~/.gitconfig every self-gate fixture, ended at exit 2. git's
+    stderr is read line by line at '\\n' alone: Python's splitlines() also breaks at U+0085, U+2028
+    and U+2029, which a ref name may hold, so f377d1524 read a guess warning for such a name as two
+    lines, matched neither, and scanned the guess (a clean).
     MUTATE rev-suffix asks for `<name>^{}` in one call again; MUTATE rev-warning-ok takes a reading
     git gives as a guess; MUTATE revs-as-typed hands every call the name, as the pre-fix tool did."""
     if _relative_path(rev):
@@ -1086,8 +1104,7 @@ def resolve(repo, rev, which='rev'):
         rc, out = repo.raw('-c', 'core.precomposeUnicode=' + recompose, '-c', 'core.warnAmbiguousRefs=true',
                            'rev-parse', '--verify', '--end-of-options', asked)
         oid = out.decode('ascii', 'replace').strip()
-        warned = [l for l in repo.err.splitlines() if GUESSES.match(l)
-                  and not (l.endswith(' is ambiguous.') and rev.lower() == oid)]   # a full ID: git reads it
+        warned = [l for l in repo.err.split('\n') if GUESSES.match(l) and not _full_id_warning(l, rev, oid)]
         if rc == 0 and warned and 'rev-warning-ok' not in MUTATE:
             raise GateError('%s rev `%s` is read by git only with a warning, as a guess (git: %s) -- name '
                             'the commit by its ID' % (which, _shown(rev), _shown(warned[0])))

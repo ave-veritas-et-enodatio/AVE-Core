@@ -121,6 +121,11 @@ Asserts:
     in ~/.gitconfig the self-gate itself, at exit 2); a full object ID that also names a ref runs
     as git reads it, the ID; a colon name pins the guess rule too; a `:/<text>` search runs whatever
     its text holds; and a path that reads as a tag of a tree says so;
+  * and their round-13 repairs (2026-12-01): git's warnings are read line by line at a newline alone (a ref
+    name holding U+2028 split a guess warning in two, and the guess was scanned: a clean); a full
+    object ID that also names a ref runs with a suffix too (`<id>~1`, `<id>^{commit}`), while
+    `<id>@{1}` of a branch so named stays refused; a reflog with a gap and one with an early end are
+    refused, each guess pinned; and a tag of a blob says so;
 
 And the 2026-11-01 rules. Re-pinning stale cites on #1037-#1039 showed the checker
 could not confirm a repair: it tested base[new] against tip[new], so a correct
@@ -1765,8 +1770,15 @@ def test_a_rev_git_reads_only_with_a_warning_is_refused():
     the reading standing, where 9b15eb208 refused any: a config notice git prints on every command
     (an unknown core.fsync component, in the repo's config), a full object ID that also names a ref
     (git reads the ID), and a dangling `refs/remotes/<x>/HEAD` beside a ref `<x>` (git reads the
-    ref; here a tag, as the fixture's objects are trees, which no branch may hold). The self-gate is stubbed. Fails at 568cd4e90 (since e6f690dd7) and at 9b15eb208 (the
-    warnings that are no guess)."""
+    ref; here a tag, as the fixture's objects are trees, which no branch may hold). A ref name may
+    hold U+2028 (or U+0085, U+2029), which Python's splitlines() takes for a line break: f377d1524
+    read a guess warning for such a name as two lines, matched neither, and scanned the guess -- here
+    the same two guesses for `refs/fixture/lo<U+2028>g` and `du<U+2028>al`, refused. And a full
+    object ID that names a ref is the ID to git with a suffix too (`<id>~1`, `<id>^`, `<id>^0`,
+    `<id>~0`, `<id>^{commit}`), each run as git reads it, where f377d1524 refused all five; but
+    `<id>@{1}` of a branch named so reads the branch's log, with the same warning, and stays refused.
+    The self-gate is stubbed. Fails at 568cd4e90 (since e6f690dd7), at 9b15eb208 (the warnings that
+    are no guess), and at f377d1524 (the U+2028 names, a clean; the five suffixed IDs)."""
     files = {"docs/vol/main.tex": _VOL, "docs/citers.md": ["see `docs/vol/main.tex:5`"]}
     ref = "refs/fixture/log"
     with _two_trees(files, _shifted(files, "docs/vol/main.tex")) as (mod, repo, b, t):
@@ -1781,16 +1793,25 @@ def test_a_rev_git_reads_only_with_a_warning_is_refused():
         mod.run_gate = lambda out=print: True
         assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/remotes/dual", t)[0] == 0, repo.err
         assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/tags/dual", b)[0] == 0, repo.err
+        sep = "refs/fixture/lo\u2028g"                     # U+2028: a line break to splitlines(), not to git
+        for to, when in ((b, "2000-01-01T00:00:00Z"), (t, "2000-01-10T00:00:00Z")):
+            repo.env.update(GIT_COMMITTER_DATE=when)
+            assert repo.raw("-c", "core.logAllRefUpdates=always", "-c", "core.hooksPath=/dev/null",
+                            "update-ref", sep, to)[0] == 0, repo.err
+        assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/remotes/du\u2028al", t)[0] == 0, repo.err
+        assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/tags/du\u2028al", b)[0] == 0, repo.err
         for name, warning in ((ref + "@{1999-12-01}", "warning: log for '%s' only goes back to" % ref),
                               (ref + "@{1999-12-01 10:00}", "warning: log for '%s' only goes back to" % ref),
                               (short, "warning: refname '%s' is ambiguous." % short),
-                              ("dual", "warning: refname 'dual' is ambiguous.")):
+                              ("dual", "warning: refname 'dual' is ambiguous."),
+                              (sep + "@{1999-12-01}", "warning: log for '%s' only goes back to" % sep),
+                              ("du\u2028al", "warning: refname 'du\u2028al' is ambiguous.")):
             rc, out = repo.raw("-c", "core.warnAmbiguousRefs=true", "rev-parse", "--verify", name)
             assert rc == 0 and out.decode().strip() == b and repo.err.startswith(warning), (name, rc, repo.err)
             for base, tip, which in ((b, name, "tip"), (name, t, "base")):
                 rc, out, _ = _run_seeing_texts(mod, repo, base, tip)
                 assert rc == 2 and ("%s rev `%s` is read by git only with a warning, as a guess (git: %s"
-                                    % (which, name, warning)) in out, (name, which, rc, out)
+                                    % (which, mod._shown(name), mod._shown(warning))) in out, (name, which, rc, out)
         # warnings that are no guess: the reading stands, and the run reaches its verdict
         assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/tags/" + t, b)[0] == 0, repo.err
         assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/tags/up", t)[0] == 0, repo.err
@@ -1806,6 +1827,71 @@ def test_a_rev_git_reads_only_with_a_warning_is_refused():
         assert rc == 0 and "warning: ignoring unknown core.fsync component 'everythin'" in repo.err, repo.err
         rc, out, _ = _run_seeing_texts(mod, repo, b, t)
         assert rc == 1 and "[SHIFTED]" in out, out
+        assert repo.raw("config", "--unset", "core.fsync")[0] == 0, repo.err
+        # a full object ID that names a ref, with a suffix: the ID to git, so it runs
+        ident = ("-c", "user.name=fixture", "-c", "user.email=fixture@invalid", "-c", "core.hooksPath=/dev/null")
+        alpha = repo.sh(*ident, "commit-tree", "--no-gpg-sign", "-m", "alpha", b).strip()
+        beta = repo.sh(*ident, "commit-tree", "--no-gpg-sign", "-p", alpha, "-m", "beta", t).strip()
+        gamma = repo.sh(*ident, "commit-tree", "--no-gpg-sign", "-m", "gamma", t).strip()
+        assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/tags/" + beta, gamma)[0] == 0, repo.err
+        for name, read, base_side in ((beta + "~1", alpha, True), (beta + "^", alpha, True), (beta + "^0", beta, False),
+                                      (beta + "~0", beta, False), (beta + "^{commit}", beta, False)):
+            rc, out = repo.raw("-c", "core.warnAmbiguousRefs=true", "rev-parse", "--verify", name)
+            assert rc == 0 and out.decode().strip() == read, (name, rc, repo.err)
+            assert repo.err.startswith("warning: refname '%s' is ambiguous." % beta), (name, repo.err)
+            rc, out, _ = _run_seeing_texts(mod, repo, *((name, t) if base_side else (b, name)))
+            assert rc == 1 and "[SHIFTED]" in out, (name, rc, out)
+        # ...but a branch so named, read by its log: the same warning, refused
+        for to, when in ((beta, "2000-01-01T00:00:00Z"), (gamma, "2000-01-10T00:00:00Z")):
+            repo.env.update(GIT_COMMITTER_DATE=when)
+            assert repo.raw("-c", "core.logAllRefUpdates=always", "-c", "core.hooksPath=/dev/null",
+                            "update-ref", "refs/heads/" + alpha, to)[0] == 0, repo.err
+        name, warning = alpha + "@{1}", "warning: refname '%s' is ambiguous." % alpha
+        rc, out = repo.raw("-c", "core.warnAmbiguousRefs=true", "rev-parse", "--verify", name)
+        assert rc == 0 and out.decode().strip() == beta and repo.err.startswith(warning), (rc, repo.err)
+        rc, out, _ = _run_seeing_texts(mod, repo, b, name)
+        assert rc == 2 and ("tip rev `%s` is read by git only with a warning, as a guess (git: %s" % (name, warning)
+                            ) in out, (rc, out)
+
+
+def test_a_reflog_with_a_gap_or_an_early_end_is_refused():
+    """git guesses, with a warning, where a ref's log does not hold together: an entry whose old ID
+    is not the entry before's new ID (`log for ref <ref> has gap after <date>`), or a log whose last
+    new ID is not what the ref holds (`log for ref <ref> unexpectedly ended on <date>`). Each such
+    reading is refused, as tip and as base, quoting git; nothing pinned either text before (a
+    GUESSES without it passed every test). The logs are written straight into the files backend's
+    log files (skipped where the fixture repo is reftable, as a user's init.defaultRefFormat may
+    make it). The dates are whole days, so no time zone moves them; the date form, as git 2.39
+    warns of a gap on `@{N}` not at all. The self-gate is stubbed. Fails on a GUESSES without
+    either text."""
+    import os
+    import unittest
+
+    files = {"docs/vol/main.tex": _VOL, "docs/citers.md": ["see `docs/vol/main.tex:5`"]}
+    zero, d1, d10 = "0" * 40, 946684800, 946684800 + 9 * 86400          # 2000-01-01 and 2000-01-10, UTC
+    with _two_trees(files, _shifted(files, "docs/vol/main.tex")) as (mod, repo, b, t):
+        if os.path.isdir(os.path.join(repo.cwd, ".git", "reftable")):
+            raise unittest.SkipTest("the fixture repo is reftable: its reflogs cannot be written as files")
+        other = mod._write_tree(repo, repo.cwd, {"x.md": ["other"]})
+        mod.run_gate = lambda out=print: True
+
+        def log(ref, entries):
+            assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", ref, t)[0] == 0, repo.err
+            path = os.path.join(repo.cwd, ".git", "logs", *ref.split("/"))
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            with open(path, "w") as fh:
+                fh.writelines("%s %s fixture <fixture@invalid> %d +0000\tupdate\n" % e for e in entries)
+
+        log("refs/fixture/gap", [(zero, b, d1), (other, t, d10)])         # b -> other was never logged
+        log("refs/fixture/ended", [(zero, b, d1)])                       # the ref moved to t unlogged
+        for ref, said in (("refs/fixture/gap", "has gap after"), ("refs/fixture/ended", "unexpectedly ended on")):
+            name, warning = ref + "@{2000-01-05}", "warning: log for ref %s %s" % (ref, said)
+            rc, out = repo.raw("-c", "core.warnAmbiguousRefs=true", "rev-parse", "--verify", name)
+            assert rc == 0 and out.decode().strip() in (b, t) and repo.err.startswith(warning), (name, rc, repo.err)
+            for base, tip, which in ((b, name, "tip"), (name, t, "base")):
+                rc, out, _ = _run_seeing_texts(mod, repo, base, tip)
+                assert rc == 2 and ("%s rev `%s` is read by git only with a warning, as a guess (git: %s"
+                                    % (which, name, warning)) in out, (name, which, rc, out)
 
 
 def test_a_config_notice_on_every_git_call_leaves_the_self_gate_alive():
@@ -1859,8 +1945,9 @@ def test_a_path_to_a_commit_git_cannot_peel_says_why():
 def test_a_path_that_reads_as_a_tag_of_a_tree_says_so():
     """A colon name git reads as an annotated tag of a tree -- a reflog date, with a time, on a tag
     ref whose entry is a tag of a tree -- is refused, exit 2, as a tag of a tree: 9b15eb208 said git
-    could not peel it, but git peels it, to the tree. The tag ref's reflog holds the tag from
-    2000-01-03. The self-gate is stubbed. Fails at 9b15eb208 (its message)."""
+    could not peel it, but git peels it, to the tree; and a tag of a blob as one. The tag refs'
+    reflogs hold the tags from 2000-01-03. The self-gate is stubbed. Fails at 9b15eb208 (its message),
+    and on a gate that calls every such tag a tag of a tree."""
     files = {"docs/vol/main.tex": _VOL, "docs/citers.md": ["see `docs/vol/main.tex:5`"]}
     with _two_trees(files, _shifted(files, "docs/vol/main.tex")) as (mod, repo, b, t):
         repo.env.update(mod.FIXTURE_IDENTITY, GIT_COMMITTER_DATE="2000-01-03T00:00:00Z")
@@ -1869,10 +1956,17 @@ def test_a_path_that_reads_as_a_tag_of_a_tree_says_so():
         tag = repo.sh("rev-parse", "--verify", "refs/tags/ttree").strip()
         name = "ttree@{2000-01-05 10:00}"
         assert repo.sh("rev-parse", "--verify", name).strip() == tag and repo.sh("cat-file", "-t", tag).strip() == "tag"
+        rc, out = repo.raw("hash-object", "-w", "--stdin", stdin=b"a blob, not a tree\n")
+        assert rc == 0, repo.err
+        assert repo.raw("-c", "core.logAllRefUpdates=always", "-c", "core.hooksPath=/dev/null", "-c",
+                        "tag.gpgSign=false", "tag", "-a", "-m", "a tag of a blob", "tblob",
+                        out.decode().strip())[0] == 0, repo.err
         mod.run_gate = lambda out=print: True
         rc, out, _ = _run_seeing_texts(mod, repo, b, name)
+        rc2, out2, _ = _run_seeing_texts(mod, repo, b, "tblob@{2000-01-05 10:00}")
     assert rc == 2 and "tip rev `%s` names a tag of a tree, not a commit" % name in out, out
     assert "cannot peel" not in out, out
+    assert rc2 == 2 and "tip rev `tblob@{2000-01-05 10:00}` names a tag of a blob, not a commit" in out2, out2
 
 
 def test_a_rev_name_is_read_as_typed_never_with_a_suffix_git_could_take_in():
