@@ -107,6 +107,14 @@ Asserts:
     patterns as well as re; the pin readers take INT_MIN and `0b` as the git that reads them
     does, and the test's reader no longer takes the Kelvin sign for `k`; the emulation rows are
     named by content; and the non-UTF-8 work-tree test skips where HFS+ renames the directory;
+  * and their round-11 repairs (2026-12-01): a name holding a `:` anywhere must read as a commit (git
+    2.49 and later split a colon after a bare `{`, and a brace counter written to git 2.39's split
+    let 2.53's subtree through: a clean), and a path relative to the current directory is
+    refused; a reading git gives with a warning -- a reflog date before the log, a name that is
+    both a ref and a short ID -- is refused, quoting it (each was scanned as git's guess: a clean);
+    a path to a commit git cannot peel gets git's reason; the cut-off check asks one pair, then
+    atomicity, then the long run (a `re` both loose and reversed in a repetition hung on the run),
+    and its LINK_ALT bound is pinned; and the moving-ref test asks both orders of a ref's two forms;
 
 And the 2026-11-01 rules. Re-pinning stale cites on #1037-#1039 showed the checker
 could not confirm a repair: it tested base[new] against tip[new], so a correct
@@ -194,11 +202,12 @@ def test_gate_can_fire_and_negative_controls_hold():
                                      "as 'replace' did") for l in lines)
     assert any(l.lstrip().startswith("[PASS] a tip named as a path in a tree") for l in lines)
     assert any(l.lstrip().startswith("[PASS] a tip named by an unclosed reflog date") for l in lines)
+    assert any(l.lstrip().startswith("[PASS] a tip named by a reflog date before the log") for l in lines)
     # and the whole gate: 10 original probes, one per REPINS row plus #1079's 7 re-pin
-    # checks, the damaged objects, the -U0 context-lines probe, the path-rev and reflog probes,
-    # the cut-off check, and the citer-grep cases -- so dropping ANY probe, from any of the merged
-    # branches, fails here
-    assert len(lines) == 10 + len(mod.REPINS) + 7 + len(damaged) + 1 + 2 + 1 + len(grep), len(lines)
+    # checks, the damaged objects, the -U0 context-lines probe, the path-rev probe and the two
+    # reflog probes, the cut-off check, and the citer-grep cases -- so dropping ANY probe, from any
+    # of the merged branches, fails here
+    assert len(lines) == 10 + len(mod.REPINS) + 7 + len(damaged) + 1 + 3 + 1 + len(grep), len(lines)
     assert sorted(mod.LOST) == sorted(damaged)
     assert sorted(mod.GREP) == sorted(grep)
 
@@ -215,7 +224,7 @@ def test_mutation_receipt_holds():
     # Every row present, under its own number. Merging #1079 interleaved #1081's rows
     # into M6-M39 without a conflict marker; a dropped or renumbered row must fail here.
     rows = re.findall(r"\[(OK|BROKEN)\] M(\d+) ", buf.getvalue())
-    assert {int(n) for _, n in rows} == set(range(1, 49 + len(mod.GREP))), sorted({int(n) for _, n in rows})
+    assert {int(n) for _, n in rows} == set(range(1, 50 + len(mod.GREP))), sorted({int(n) for _, n in rows})
     assert all(status == "OK" for status, _ in rows)
     # one row per citer-grep case, each with its rule off (grep-config-unpinned drops two flags,
     # one per case it serves; grep-no-z also brings back the pre-fix split)
@@ -238,6 +247,10 @@ def test_mutation_receipt_holds():
     # ...and the reflog row: the suffix asked with the name, the unclosed date read as the base
     assert ("ask for a rev name with `^{}` in one call (rev-suffix): `refs/fixture/log@{2000-01-05` must read "
             "as the base, a clean exit 0, SHIFTED=0 -- got exit 0, SHIFTED=0; `refs/fixture/log@{2000-01-11}` "
+            "must name the tip, exit 1, SHIFTED=1 -- got exit 1, SHIFTED=1") in buf.getvalue()
+    # ...and the warning row: a reading git warned about taken, the date before the log read as the base
+    assert ("take a rev git reads only with a warning (rev-warning-ok): `refs/fixture/log@{1999-12-01}` must "
+            "read as the base, a clean exit 0, SHIFTED=0 -- got exit 0, SHIFTED=0; `refs/fixture/log@{2000-01-11}` "
             "must name the tip, exit 1, SHIFTED=1 -- got exit 1, SHIFTED=1") in buf.getvalue()
 
 
@@ -901,7 +914,7 @@ def test_a_diff_with_context_lines_voids_the_run():
 
 def test_the_self_gate_runs_its_object_probes_rather_than_printing_them():
     """A probe's [PASS] line is only worth the probe behind it: if a damaged-object probe, the
-    context-lines probe, the path-rev probe or the reflog probe stops aborting, a GREP probe
+    context-lines probe, the path-rev probe or either reflog probe stops aborting, a GREP probe
     stops firing, or the cut-off check finds this Python's `re` misreading BAD_UNIT, run_gate()
     must fail, not print the same line. (6a236a5d4 passed with the cut-off check's verdict ignored, and with the GREP
     loop's.) Each probe of a loop must be asked, once, and print its own verdict: a loop that ran
@@ -913,7 +926,8 @@ def test_the_self_gate_runs_its_object_probes_rather_than_printing_them():
             ("lost_object_verdict", "exit 0, cites-found=0", ["a damaged %s aborts the run" % n for n in mod.LOST]),
             ("diff_context_verdict", "exit 0, cites-found=0", ["a `-U0` diff that comes back with context lines"]),
             ("path_rev_verdict", "exit 0, SHIFTED=0", ["a tip named as a path in a tree"]),
-            ("reflog_rev_verdict", "exit 0, SHIFTED=0", ["a tip named by an unclosed reflog date"]),
+            ("reflog_rev_verdict", "exit 0, SHIFTED=0", ["a tip named by an unclosed reflog date",
+                                                          "a tip named by a reflog date before the log"]),
             ("bad_unit_verdict", "a cite gap of 3 x 80 dropped",
              ["this Python's re and the gate's patterns read ill-formed bytes"]),
             ("grep_case_verdict", "exit 0, SHIFTED=0, AMBIGUOUS=0", ["a %s: every citer row read whole" % n for n in mod.GREP])):
@@ -929,7 +943,8 @@ def test_the_self_gate_runs_its_object_probes_rather_than_printing_them():
             assert not mod.run_gate(out=lines.append), name
             failed = [l.strip() for l in lines if "[FAIL]" in l]
             probes = list(mod.LOST) if name == "lost_object_verdict" else list(mod.GREP) if (
-                name == "grep_case_verdict") else [None]
+                name == "grep_case_verdict") else [mod.REFLOG_TYPO, mod.REFLOG_EARLY] if (
+                name == "reflog_rev_verdict") else [None]
             assert asked == probes, (name, asked)          # each probe of a loop asked, once
             for label, probe in zip(labels, probes):       # ...and each printing its own verdict
                 assert any(l.startswith("[FAIL] " + label) and l.endswith(": %s [asked about %s]" % (bad, probe))
@@ -1510,7 +1525,7 @@ def test_main_reads_each_rev_name_once():
     and on a scan that reads the base name a second time (6a236a5d4's version recorded the tip
     alone). And each rev's tree is read once, scan()'s check of the tip's feeding the citer grep:
     fails at 6a236a5d4, whose grep_rev() read the tip's tree again (that mutant of this head takes
-    1153 git processes per self-gate, where the head takes 1112)."""
+    1164 git processes per self-gate, where the head takes 1123)."""
     files = {"docs/vol/main.tex": _VOL, "docs/citers.md": ["see `docs/vol/main.tex:5`"]}
     refs = ("refs/fixture/counted-base", "refs/fixture/counted-tip")
     with _two_trees(files, _shifted(files, "docs/vol/main.tex")) as (mod, repo, b, t):
@@ -1530,7 +1545,8 @@ def test_main_reads_each_rev_name_once():
         mod.run_gate = lambda out=print: True
         rc, out, _ = _run_seeing_texts(mod, recording, *refs)
     assert rc == 1 and "[SHIFTED]" in out, out
-    assert named == [("-c", "core.precomposeUnicode=false", "rev-parse", "--verify", "--end-of-options", ref)
+    assert named == [("-c", "core.precomposeUnicode=false", "-c", "core.warnAmbiguousRefs=true", "rev-parse",
+                      "--verify", "--end-of-options", ref)
                      for ref in refs], named
     assert trees == [b + "^{tree}", t + "^{tree}"], trees
 
@@ -1562,27 +1578,30 @@ def test_a_rev_name_that_is_not_ascii_is_read_recomposed_and_as_typed():
         mod.run_gate = lambda out=print: True
         rc, out, _ = _run_seeing_texts(mod, recording, b, ref)
     assert rc == 1 and "[SHIFTED]" in out, out
-    assert named == [("-c", "core.precomposeUnicode=" + v, "rev-parse", "--verify", "--end-of-options", ref)
+    assert named == [("-c", "core.precomposeUnicode=" + v, "-c", "core.warnAmbiguousRefs=true", "rev-parse",
+                      "--verify", "--end-of-options", ref)
                      for v in ("true", "false")], named
 
 
 def test_a_rev_git_reads_as_a_path_must_read_as_a_commit():
-    """git reads a name whole first and, only where it cannot, takes the text after a leading
-    `:`, or after the first `:` outside braces, as a path in a tree or the index. Such a name must
-    read as a commit: a directory (`<rev>:<dir>`, as tip and as base), a file or an index entry
-    (`:<path>`, `:0:<path>`) is refused, saying what git read; a name git reads whole as a commit
-    runs as that commit -- a message search, `:/<text>`, and a search from one rev whose text holds
-    a `}` before a `:` (`<rev>^{/ti(p|})?:?}`), which 4d0bd75ff refused by its syntax, and one whose
-    text holds braces of its own before its colon (`<rev>^{/b{1}eta: the}`, which a flag in place of
-    the brace counter would refuse). And with a ref named `}` or `x}y`, legal names, `}:x` and
-    `x}y:x` are paths to the directory `x`, refused: a `}` that drove the brace count below zero
-    would let the colon through, and the run scanned `x` as the tip, a clean. Asked with `^{}`, as
-    resolve() asked until 4d0bd75ff, `<rev>:x` named a directory `x^{}` (round 9), and on macOS
-    `:/alpha|beta` named the newest commit matching `alpha` alone; as typed, git reads both
-    searches here as the beta commit. A failing name whose colon sits inside braces gets git's
-    reason alone. A describe-shaped `x:y-g<hex>`, which git 2.39 reads whole and 2.53 does not, is
-    left out. The self-gate is stubbed. Fails at 4d0bd75ff: the searches and the `^{/...}` names
-    are refused there."""
+    """git reads a name whole first and, only where it cannot, takes the text after a `:` as a
+    path in a tree or the index -- where it splits is git's own, and changed in 2.49. Any name
+    holding a `:` must read as a commit: a directory (`<rev>:<dir>`, as tip and as base), a file or
+    an index entry (`:<path>`, `:0:<path>`) is refused, saying what git read; a name git reads whole
+    as a commit runs as that commit -- a message search, `:/<text>`, and searches from one rev whose
+    text holds a `}` before a `:` (`<rev>^{/ti(p|})?:?}`, which 4d0bd75ff refused by its syntax) or
+    braces of its own (`<rev>^{/b{1}eta: the}`). With a ref named `}` or `x}y`, legal names, `}:x`
+    and `x}y:x` are paths to the directory `x`, refused. And with a ref named `foo{bar`,
+    `foo{bar:docs` is the directory `docs` to git 2.49 and later, which open a brace only at `@{`
+    and `^{` -- refused, naming the tree -- and no name git 2.39 can read (refused, with git's
+    reason): 568cd4e90, whose brace counter followed 2.39's split, scanned the directory as the tip
+    on git 2.53, a clean exit 0. Asked with `^{}`, as resolve() asked until 4d0bd75ff, `<rev>:x`
+    named a directory `x^{}` (round 9), and on macOS `:/alpha|beta` named the newest commit
+    matching `alpha` alone; as typed, git reads both searches here as the beta commit. A failing
+    name whose colon sits inside braces gets git's reason alone. A describe-shaped `x:y-g<hex>`,
+    which git 2.39 reads whole and 2.53 does not, is left out. The self-gate is stubbed. Fails at
+    4d0bd75ff (the searches and `<rev>^{/ti(p|})?:?}` are refused there; `<rev>^{/b{1}eta: the}`
+    runs) and, on git 2.49 and later, at 568cd4e90 (`foo{bar:docs`, a clean)."""
     files = {"docs/vol/main.tex": _VOL, "docs/citers.md": ["see `docs/vol/main.tex:5`"]}
     tip_files = dict(_shifted(files, "docs/vol/main.tex"), **{"x/note.md": ["a file of its own"]})
     with _two_trees(files, tip_files) as (mod, repo, b, t):
@@ -1600,7 +1619,7 @@ def test_a_rev_git_reads_as_a_path_must_read_as_a_commit():
         beta = commit("beta: the tip", t, 2, alpha)
         gamma = commit("gamma zzz", b, 3, alpha)
         _packed_refs(repo, {"refs/fixture/beta": beta, "refs/fixture/gamma": gamma, "refs/heads/}": beta,
-                            "refs/heads/x}y": beta})
+                            "refs/heads/x}y": beta, "refs/heads/foo{bar": beta})
         for search in (":/alpha|beta", ":/!-zzz"):                  # git's own reading: beta
             assert repo.sh("rev-parse", "--verify", search).strip() == beta, search
         mod.run_gate = lambda out=print: True
@@ -1617,30 +1636,143 @@ def test_a_rev_git_reads_as_a_path_must_read_as_a_commit():
         assert rc == 0 and "no changed files" in out, out
         rc, out, _ = _run_seeing_texts(mod, repo, alpha, beta + "^{/no such: text}")
         assert rc == 2 and "does not name one object" in out and "not a commit" not in out, out
+        # `foo{bar:docs`: the directory to git 2.49 and later, no name to git 2.39; refused by both
+        rc, out = repo.raw("rev-parse", "--verify", "--quiet", "foo{bar:docs")
+        assert rc != 0 or out.decode().strip() == repo.sh("rev-parse", beta + ":docs").strip(), (rc, out)
+        rc, out, _ = _run_seeing_texts(mod, repo, alpha, "foo{bar:docs")
+        assert rc == 2 and ("tip rev `foo{bar:docs` names a tree, not a commit" in out
+                            or "tip rev `foo{bar:docs` does not name one object git can read" in out), out
 
 
-def test_the_path_rule_reads_braces_as_git_does():
-    """_path_or_search() asks for a commit where git may read a name as a path: one that starts
-    with `:`, or holds a `:` outside braces -- every `{` counted, and a `}` only inside one. A
-    table, git-free, so that a flag in place of the counter (`HEAD^{/fix{1}: two}` refused) or a
-    stray `}` driving the count below zero (`}:x` let through) fails here on every platform. An
-    unclosed `{` keeps what follows inside it: `HEAD@{1:2` is no path (git refuses it as typed)."""
+def test_the_path_rule_flags_every_name_holding_a_colon():
+    """_path_or_search() asks for a commit wherever git may read a name as a path or a search: any
+    name holding a `:`, since no ref name can hold one. 568cd4e90 counted braces as git 2.39 splits
+    a name -- every `{`, and a `}` only inside one -- but git 2.49 and later count only the braces
+    of `@{` and `^{`, so `foo{bar:docs`, a path to them, was no path to the counter, and its subtree
+    was scanned. A table, git-free, so that a rule tied to either git's brace syntax fails here on
+    every platform: `foo{bar:docs`, `}:x` and every colon inside braces are flagged; a name with no
+    colon is not. And _relative_path() refuses a `:` followed by `./` or `../`, and nothing else.
+    Fails at 568cd4e90 (`foo{bar:docs` and the colons inside braces)."""
     mod = _load_module()
-    rows = {"}:x": True, "x}y:x": True, "HEAD^{/a{2}}:x": True, ":/x": True, "HEAD:x": True, ":0:x": True,
-            "HEAD^{/fix{1}: two}": False, "HEAD^{/fix: two}": False, "HEAD@{2026-01-01 10:00}": False,
-            "HEAD@{1:2": False, "HEAD": False, "a/b-c": False}
+    rows = {"foo{bar:docs": True, "}:x": True, "x}y:x": True, "HEAD^{/a{2}}:x": True, ":/x": True, "HEAD:x": True,
+            ":0:x": True, "HEAD^{/fix{1}: two}": True, "HEAD^{/fix: two}": True, "HEAD@{2026-01-01 10:00}": True,
+            "HEAD@{1:2": True, "HEAD": False, "a/b-c": False, "HEAD@{1": False, "foo{bar": False,
+            "HEAD~2^{/x}": False}
     got = {name: mod._path_or_search(name) for name in rows}
     assert got == rows, {name: v for name, v in got.items() if v != rows[name]}
+    relative = {"HEAD:./x": True, ":./x": True, ":0:../x": True, "HEAD:../a/b": True, "HEAD^{/a:./b}": True,
+                "HEAD:.x": False, ":/./x": False, "HEAD:x/./y": False, "HEAD:.": False, "./x": False, "HEAD": False}
+    got = {name: mod._relative_path(name) for name in relative}
+    assert got == relative, {name: v for name, v in got.items() if v != relative[name]}
+
+
+def test_a_path_relative_to_the_current_directory_is_refused():
+    """git reads `<rev>:./<path>` and `:./<path>` from the directory it runs in, and this gate runs
+    git at the top of the work tree. Run from a subdirectory `d`, `<rev>:./sub` named `d/sub` to the
+    user and the top's `sub` to the gate; where both are submodule commits this repository holds,
+    568cd4e90 scanned the top's -- here the base itself: `no changed files`, a clean exit 0, where
+    `d/sub`, the tip, fires. Such a name is refused now, before any reading, from the subdirectory
+    and from the top alike. The gate runs in a child from `d`, as a user would run it, with the
+    self-gate stubbed. Fails at 568cd4e90."""
+    import os
+
+    files = {"docs/vol/main.tex": _VOL, "docs/citers.md": ["see `docs/vol/main.tex:5`"]}
+    with _two_trees(files, _shifted(files, "docs/vol/main.tex")) as (mod, repo, b, t):
+        ident = ("-c", "user.name=fixture", "-c", "user.email=fixture@invalid", "-c", "core.hooksPath=/dev/null")
+
+        def commit(tree):
+            rc, out = repo.raw(*ident, "commit-tree", "--no-gpg-sign", "-m", "fixture", tree)
+            assert rc == 0, repo.err
+            return out.decode().strip()
+
+        c0, c1 = commit(b), commit(t)
+        for oid, path in ((c0, "sub"), (c1, "d/sub")):
+            assert repo.raw("update-index", "--add", "--cacheinfo", "160000,%s,%s" % (oid, path))[0] == 0, repo.err
+        held = commit(repo.sh("write-tree").strip())
+        os.makedirs(os.path.join(repo.cwd, "d"), exist_ok=True)
+        for name in (held + ":./sub", ":./sub"):          # git's own reading from d: d/sub, the tip's commit
+            assert repo.sh("-C", "d", "rev-parse", "--verify", name).strip() == c1, name
+            assert repo.sh("rev-parse", "--verify", name).strip() == c0, name      # ...and from the top: sub
+        child = ("import importlib.util, sys\n"
+                 "spec = importlib.util.spec_from_file_location('gate', sys.argv[1])\n"
+                 "mod = importlib.util.module_from_spec(spec)\n"
+                 "spec.loader.exec_module(mod)\n"
+                 "mod.run_gate = lambda out=print: True\n"
+                 "sys.exit(mod.main(sys.argv[2], sys.argv[3]))\n")
+        for name in (held + ":./sub", ":./sub"):
+            r = subprocess.run([sys.executable, "-c", child, str(_TOOL), c0, name], capture_output=True,
+                               timeout=300, cwd=os.path.join(repo.cwd, "d"), env=_git_free_env())
+            assert r.returncode == 2 and b"names a path relative to the current directory" in r.stdout, (
+                name, r.returncode, r.stdout[-600:], r.stderr[-400:])
+        mod.run_gate = lambda out=print: True
+        rc, out, _ = _run_seeing_texts(mod, repo, c0, held + ":./sub")
+        assert rc == 2 and "tip rev `%s:./sub` names a path relative to the current directory" % held in out, out
+
+
+def test_a_rev_git_reads_only_with_a_warning_is_refused():
+    """Where git can only guess at a name it still exits 0 with an object ID, and warns: a reflog
+    date before the ref's log (`log for '<ref>' only goes back to ...`), then the log's oldest
+    entry, which the ref need not have held at that date; and a name that is both a ref and a
+    short object ID (`refname '<x>' is ambiguous.`), then the ref. resolve() kept the ID and dropped
+    the warning: here each guess is the base -- the date a month before the log, and the tip's
+    short ID, also a tag of the base -- so as the tip each was a clean exit 0 of a tree nobody
+    named. Each is refused now, as tip and as base, quoting git's warning. The fixture repo sets
+    core.warnAmbiguousRefs off, as a user's config may, and resolve()'s readings pin it on: without
+    the pin git reads the short ID as the tag and says nothing. The self-gate is stubbed. Fails at
+    568cd4e90 (since e6f690dd7)."""
+    files = {"docs/vol/main.tex": _VOL, "docs/citers.md": ["see `docs/vol/main.tex:5`"]}
+    ref = "refs/fixture/log"
+    with _two_trees(files, _shifted(files, "docs/vol/main.tex")) as (mod, repo, b, t):
+        for to, when in ((b, "2000-01-01T00:00:00Z"), (t, "2000-01-10T00:00:00Z")):
+            repo.env.update(mod.FIXTURE_IDENTITY, GIT_COMMITTER_DATE=when)
+            assert repo.raw("-c", "core.logAllRefUpdates=always", "-c", "core.hooksPath=/dev/null",
+                            "update-ref", ref, to)[0] == 0, repo.err
+        short = t[:10]
+        assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/tags/" + short, b)[0] == 0, repo.err
+        assert repo.raw("config", "core.warnAmbiguousRefs", "false")[0] == 0, repo.err
+        assert repo.sh("rev-parse", "--verify", short).strip() == b and not repo.err, repo.err   # silent, unpinned
+        mod.run_gate = lambda out=print: True
+        for name, warning in ((ref + "@{1999-12-01}", "warning: log for '%s' only goes back to" % ref),
+                              (short, "warning: refname '%s' is ambiguous." % short)):
+            rc, out = repo.raw("-c", "core.warnAmbiguousRefs=true", "rev-parse", "--verify", name)
+            assert rc == 0 and out.decode().strip() == b and repo.err.startswith(warning), (name, rc, repo.err)
+            for base, tip, which in ((b, name, "tip"), (name, t, "base")):
+                rc, out, _ = _run_seeing_texts(mod, repo, base, tip)
+                assert rc == 2 and ("%s rev `%s` is read by git only with a warning, as a guess (git: %s"
+                                    % (which, name, warning)) in out, (name, which, rc, out)
+
+
+def test_a_path_to_a_commit_git_cannot_peel_says_why():
+    """A path that git reads as a submodule's commit this repository holds but cannot parse is
+    refused, exit 2, with git's own reason: 568cd4e90 said it `names a commit, not a commit`. The
+    self-gate is stubbed. Fails at 568cd4e90 (its message)."""
+    files = {"docs/vol/main.tex": _VOL, "docs/citers.md": ["see `docs/vol/main.tex:5`"]}
+    with _two_trees(files, _shifted(files, "docs/vol/main.tex")) as (mod, repo, b, t):
+        rc, out = repo.raw("hash-object", "-t", "commit", "--literally", "-w", "--stdin", stdin=b"garbage\n")
+        assert rc == 0, repo.err
+        bad = out.decode().strip()
+        assert repo.raw("update-index", "--add", "--cacheinfo", "160000,%s,sub" % bad)[0] == 0, repo.err
+        rc, out = repo.raw("-c", "user.name=fixture", "-c", "user.email=fixture@invalid", "commit-tree",
+                           "--no-gpg-sign", "-m", "fixture", repo.sh("write-tree").strip())
+        assert rc == 0, repo.err
+        name = out.decode().strip() + ":sub"
+        mod.run_gate = lambda out=print: True
+        rc, out, _ = _run_seeing_texts(mod, repo, b, name)
+    assert rc == 2 and ("tip rev `%s` reads as %s, which git cannot peel (git: error: bogus commit object %s)"
+                        % (name, bad, bad)) in out, out
+    assert "not a commit" not in out, out
 
 
 def test_a_rev_name_is_read_as_typed_never_with_a_suffix_git_could_take_in():
     """resolve() asked git for `<name>^{}`, and git took the suffix into the name's own text
     wherever the name left it open: an unclosed reflog selector (`<ref>@{2000-01-05`, `<ref>@{1:2`,
     `<ref>@{yesterday 12:00`) or one with junk after it (`<ref>@{2000-01-05}.`) -- names git refuses
-    as typed -- read `^{` as part of the date and named a reflog entry nobody named: as the tip, a
-    clean exit 0. Each is refused now, as tip and as base, with git's own reason; the closed
-    selectors run. The ref's reflog holds the base from 2000-01-01 and the tip from 2000-01-10. The
-    self-gate is stubbed. Fails at 4d0bd75ff (since e6f690dd7)."""
+    as typed -- read `^{` as part of the date and named whichever entry that date selected. The
+    ref's reflog holds the base from 2000-01-01 and the tip from 2000-01-10: the two 2000-01-05
+    names read as the base (as the tip, a clean exit 0), and `@{1:2` and `@{yesterday 12:00` as the
+    newest entry, the tip (as the base, a clean exit 0). Each is refused now, as tip and as base,
+    with git's own reason; the closed selectors run. The self-gate is stubbed. Fails at 4d0bd75ff
+    (since e6f690dd7)."""
     files = {"docs/vol/main.tex": _VOL, "docs/citers.md": ["see `docs/vol/main.tex:5`"]}
     ref = "refs/fixture/log"
     with _two_trees(files, _shifted(files, "docs/vol/main.tex")) as (mod, repo, b, t):
@@ -1783,13 +1915,16 @@ def test_the_moving_ref_probe_exempts_one_read_of_each_ref_and_only_before_the_m
     in either form, is noted; and, on a second probe, whose first call that is not rev-parse moves
     the tip at once, each ref's first read after the move is noted. Fails on a probe that exempts
     every read of a ref before the move (6a236a5d4's rule), on one that exempts a first read
-    after the move, of either ref, and on one that exempts one read in each form."""
+    after the move, of either ref, and on one that exempts one read in each form -- in either
+    order: one that keys its record on the ref but checks the name as asked let `<ref>` then
+    `<ref>^{}` through, and with it a resolve() that peels by name."""
     mod = _load_module()
     with mod.fixture_repo([], []) as (repo, base, tip):
         def probe():
             mover, b_ref, t_ref = mod.RefThatMoves.over(repo, base, tip)
             return mover, (b_ref, t_ref), lambda ref: mover.raw(
-                "-c", "core.precomposeUnicode=false", "rev-parse", "--verify", "--end-of-options", ref)
+                "-c", "core.precomposeUnicode=false", "-c", "core.warnAmbiguousRefs=true", "rev-parse", "--verify",
+                "--end-of-options", ref)
 
         mover, refs, read = probe()
         for ref in refs:
@@ -1801,6 +1936,11 @@ def test_the_moving_ref_probe_exempts_one_read_of_each_ref_and_only_before_the_m
             mover.read_by_name = False
             assert read(ref + "^{}")[0] == 0 and not mover.read_by_name, ref
             assert read(ref)[0] == 0 and mover.read_by_name, ("a second read, as typed", ref)
+        mover, refs, read = probe()
+        for ref in refs:
+            mover.read_by_name = False
+            assert read(ref)[0] == 0 and not mover.read_by_name, ref
+            assert read(ref + "^{}")[0] == 0 and mover.read_by_name, ("a second read, with ^{}", ref)
         mover, refs, read = probe()
         assert mover.raw("diff", "--name-only", "-z", base, tip, "--")[0] == 0 and not mover.read_by_name
         for ref in refs:
@@ -2447,8 +2587,14 @@ def test_the_self_gate_asks_this_python_to_read_a_cut_off_character_as_one():
     4d0bd75ff's check (asking beside a literal `x`) passed before it hung on the link; one that
     backtracks only in a repetition of more than three, named at the bound of 120 (without that
     bound the check hangs); and one that reads e2 80 as two only in a repetition, which 4d0bd75ff
-    called not atomic. A `re` that backtracked only inside LINK_TAIL's own pattern is beyond any
-    such probe (bad_unit_verdict()'s docstring). New in round 7."""
+    called not atomic. And for two more: one that, only in a repetition of more than three, both
+    backtracks into the group and tries its alternatives last-first, on whose 240-character run
+    568cd4e90's check hung (it asked that run before the group's atomicity; it now asks one pair,
+    then atomicity, and names it at once); and one that backtracks only beside a negated class with
+    no category in it (LINK_ALT's, not GAP_ALT's, which holds `\\s`), which pins the check's LINK_ALT
+    bound -- asked beside GAP_ALT at 120, it passes and hangs on the link. A `re` that backtracked
+    only inside LINK_TAIL's own pattern is beyond any such probe (bad_unit_verdict()'s docstring).
+    New in round 7."""
     mod = _load_module()
     assert mod.bad_unit_verdict() == "as replace"
     real = mod.PAT_TMPL, mod.LINK_TAIL
@@ -2522,6 +2668,15 @@ def test_the_self_gate_asks_this_python_to_read_a_cut_off_character_as_one():
             "        if op is C.SUBPATTERN and negated(av[3]):\n"
             "            return True\n"
             "    return False\n"
+            "def nocat(sub):\n"
+            "    for op, av in sub.data:\n"
+            "        if op is C.IN and av and av[0][0] is C.NEGATE and not any(o is C.CATEGORY for o, _ in av):\n"
+            "            return True\n"
+            "        if op is C.BRANCH and any(nocat(b) for b in av[1]):\n"
+            "            return True\n"
+            "        if op is C.SUBPATTERN and nocat(av[3]):\n"
+            "            return True\n"
+            "    return False\n"
             "def loosen(sub, inside):\n"
             "    for i, (op, av) in enumerate(sub.data):\n"
             "        if op is C.ATOMIC_GROUP:\n"
@@ -2551,7 +2706,12 @@ def test_the_self_gate_asks_this_python_to_read_a_cut_off_character_as_one():
             (plain, "inside or av[1] > 3",
              b"BAD_UNIT is not atomic in a repetition of up to 120 here: e2 80 was split to match a second 80"),
             ("(C.ATOMIC_GROUP, P.SubPattern(av.state, list(av.data[0][1][1][-1].data)))", "True",
-             b"BAD_UNIT does not read e2 80 as one character in a repetition of up to 3 here")):
+             b"BAD_UNIT does not read e2 80 as one character in a repetition of up to 3 here"),
+            ("(C.SUBPATTERN, (None, 0, 0, P.SubPattern(av.state, [(C.BRANCH, (av.data[0][1][0], "
+             "av.data[0][1][1][::-1]))])))", "inside or av[1] > 3",
+             b"BAD_UNIT does not read e2 80 as one character in a repetition of up to 120 here"),
+            (plain, "inside or nocat(av[2])",
+             b"BAD_UNIT is not atomic in a repetition of up to 120 here: e2 80 was split to match a second 80")):
         try:
             r = subprocess.run([sys.executable, "-c", tmpl % (how, inside), str(_TOOL)], capture_output=True,
                                timeout=30, env=_git_free_env())
@@ -2585,8 +2745,9 @@ def test_the_cut_off_check_catches_misreadings_of_bad_unit_at_every_edge():
     the third byte 80 of the four-byte shapes, and one of them passes. 6a236a5d4 asked
     about five shapes, which entered three of the seven alternatives (f0's only in its long
     form): 19 of the first 24 passed it. 903cbf151 asked about 18: none of the first 24 passed
-    it, and 24 of the next 30 did. A fault that drops a byte from inside a range other than the
-    catch-all's is not asked about (bad_unit_verdict()'s docstring)."""
+    it, and 24 of the next 30 did. Every lead and every lone byte is asked one by one; only a fault
+    that drops a byte from inside a continuation range (a second or a third byte's) is not asked
+    about (bad_unit_verdict()'s docstring)."""
     mod = _load_module()
     bad, pat, link = mod.BAD_UNIT, mod.PAT_TMPL, mod.LINK_TAIL.pattern
     assert bad.startswith("(?>") and bad.endswith(")") and bad in pat and bad in link, bad

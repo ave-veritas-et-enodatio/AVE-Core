@@ -953,27 +953,33 @@ def grep_rev(repo, tip, tree=None):
 
 
 def _path_or_search(rev):
-    """Whether git may read `rev` as a path in a tree or the index, or as a message search: a name
-    that starts with `:` (`:<path>`, `:<n>:<path>`, `:/<text>`) or holds a `:` outside every
-    `{...}` (`<rev>:<path>`), where get_oid_with_context_1() in object-name.c splits it -- counting
-    every `{`, and a `}` only inside one, so `<rev>^{/fix: typo}` and `<ref>@{2026-01-01 10:00}`
-    are revs. git splits there only when it cannot read the whole name: `<rev>^{/a}: b}` (a search
-    for `a}: b`) is read whole, as a commit, and so, on some gits, is a describe-shaped `x:y-g<hex>`.
-    So the syntax refuses nothing: resolve() asks git, and refuses such a name only when what git
-    read is not a commit. MUTATE rev-path-ok reads such a name as any other."""
+    """Whether git may read `rev` as a path in a tree or the index, or as a message search: any name
+    that holds a `:`. No ref name can hold one (check-ref-format), so only a path (`<rev>:<path>`,
+    `:<path>`, `:<n>:<path>`), a search (`:/<text>`, `<rev>^{/<text>}`) or a brace's own text
+    (`<ref>@{2026-01-01 10:00}`) can. Where git splits such a name into a rev and a path is git's
+    own, and it has changed: get_oid_with_context_1() in object-name.c counted every `{` before git
+    2.49, and since then (71e19a0031) counts only the braces of `@{` and `^{`. So with a ref named
+    `foo{bar`, git 2.53 reads `foo{bar:docs` as the directory `docs`, which git 2.39 cannot read,
+    and 568cd4e90's brace counter, written to 2.39's split, let 2.53's subtree through: scanned as
+    the repository, a clean. And git splits only where it cannot read the whole name: `<rev>^{/a}: b}`
+    (a search for `a}: b`) is read whole, as a commit, and so, on git 2.39, is a describe-shaped
+    `x:y-g<hex>`. So the syntax refuses nothing: resolve() asks git, and refuses such a name only
+    when what git read is not a commit. MUTATE rev-path-ok reads such a name as any other."""
     if 'rev-path-ok' in MUTATE:
         return False
-    if rev.startswith(':'):
-        return True
-    depth = 0
-    for c in rev:
-        if c == '{':
-            depth += 1
-        elif c == '}' and depth:
-            depth -= 1
-        elif c == ':' and not depth:
-            return True
-    return False
+    return ':' in rev
+
+
+def _relative_path(rev):
+    """Whether `rev` names a path relative to the current directory: a `:` followed by `./` or `../`
+    (`<rev>:./<path>`, `:./<path>`, `:<n>:../<path>`). git reads such a path from the directory it
+    runs in (resolve_relative_path() in object-name.c), and this gate runs git at the top of the
+    work tree: run from a subdirectory `d`, `<rev>:./sub` named `d/sub` to the user and the top's
+    `sub` to the gate, and where both were submodule commits this repository held, the gate scanned
+    the other one. Such a name is refused before any reading, as is a search whose text holds `:./`
+    (`<rev>^{/a:./b}`), which no other rule can tell from one. MUTATE rev-path-ok reads it as any
+    other."""
+    return 'rev-path-ok' not in MUTATE and re.search(r':\.\.?/', rev) is not None
 
 
 def _peel(repo, which, rev, oid, path):
@@ -982,19 +988,20 @@ def _peel(repo, which, rev, oid, path):
     (`path`), `<oid>^{commit}`, so that a directory, a file or an index entry it named is refused.
     The suffix follows an object ID, so git cannot take it into the name's own text."""
     rc, out = repo.raw('rev-parse', '--verify', oid + ('^{commit}' if path else '^{}'))
-    peeled = out.decode('ascii', 'replace').strip()
+    peeled, said = out.decode('ascii', 'replace').strip(), repo.err
     if rc == 0 and re.fullmatch(r'[0-9a-f]{40,64}', peeled):
         return peeled
     if path:
         rc, kind = repo.raw('cat-file', '-t', oid)
         kind = kind.decode('ascii', 'replace').strip() if rc == 0 else ''
-        raise GateError('%s rev `%s` names %s, not a commit: git reads the whole name first, and only '
-                        'where it cannot does it take the text after a leading `:`, or after the first '
-                        '`:` outside braces, as a path in a tree or the index -- name the commit by its ID'
-                        % (which, _shown(rev), 'a ' + kind if kind else
-                           "an object this repository does not hold (a submodule's commit, say)"))
+        if kind not in ('commit', 'tag'):                  # a commit git cannot peel says why below
+            raise GateError('%s rev `%s` names %s, not a commit: git reads the whole name first, and '
+                            'only where it cannot does it take the text after a `:` as a path in a tree '
+                            'or the index -- name the commit by its ID'
+                            % (which, _shown(rev), 'a ' + kind if kind else
+                               "an object this repository does not hold (a submodule's commit, say)"))
     raise GateError('%s rev `%s` reads as %s, which git cannot peel (git: %s)'
-                    % (which, _shown(rev), oid, _shown((repo.err.splitlines() or ['no output'])[0])))
+                    % (which, _shown(rev), oid, _shown((said.splitlines() or ['no output'])[0])))
 
 
 def resolve(repo, rev, which='rev'):
@@ -1014,29 +1021,45 @@ def resolve(repo, rev, which='rev'):
     the commit, as the pre-fix tool did; grep_rev() itself peels the tip to its tree). Asked for
     as `<name>^{}` in one call, as e6f690dd7 to 4d0bd75ff did, git took the suffix into the
     name's own text wherever the name left that text open: an unclosed or junk-tailed reflog
-    selector (`HEAD@{1`, `HEAD@{1}.`, `HEAD@{1:2`), which git refuses as typed, read it as part of
-    its date and named a reflog entry nobody named, a clean (as the base, a false SHIFTED);
+    selector (`HEAD@{1`, `HEAD@{1}.`, `HEAD@{1:2`), which git refuses as typed, read `^{` as part
+    of its date and named whichever entry that date selected -- the base or the tip, or another,
+    depending on the entries' dates: a clean or a false SHIFTED, as the tip or as the base;
     `<rev>:x` named a directory `x^{}` where the tree held one; and on macOS, whose regcomp
     accepts `^{}` mid-pattern, `:/alpha|beta` named the newest commit matching `alpha` alone --
     as the tip a clean, or a false SHIFTED, of a commit nobody named. A name git may read as a
-    path or a search (_path_or_search()) must read as a commit: a path to a directory, a file or
-    an index entry is refused (read as a tree, `<rev>:<dir>` would scan that subtree as the
-    repository, a clean), while one git reads whole as a commit runs as that commit -- a message
-    search, `:/<text>`, among them. A path to a submodule's entry names that submodule's commit,
-    which this repository seldom holds, and git cannot peel it then; where the repository does
-    hold it, it is scanned, as git names it. The readings are compared once peeled: an NFC tag
-    and an NFD tag on one commit name one commit. A name no reading resolves is refused with
-    git's own first line on it (an ambiguous short ID, say) -- or, where git exits 0 but prints
-    no one object ID (a negated `^<rev>` prints `^<oid>`), with what it printed. MUTATE
-    rev-suffix asks for `<name>^{}` in one call again; MUTATE revs-as-typed hands every call the
-    name, as the pre-fix tool did."""
+    path or a search (_path_or_search(): any name holding a `:`) must read as a commit: a path to
+    a directory, a file or an index entry is refused (read as a tree, `<rev>:<dir>` would scan
+    that subtree as the repository, a clean), while one git reads whole as a commit runs as that
+    commit -- a message search, `:/<text>`, among them. A path to a submodule's entry names that
+    submodule's commit, which this repository seldom holds, and git cannot peel it then; where the
+    repository does hold it, it is scanned, as git names it. A path relative to the current
+    directory (_relative_path()) is refused before any reading. The readings are compared once
+    peeled: an NFC tag and an NFD tag on one commit name one commit. A name no reading resolves is
+    refused with git's own first line on it (an ambiguous short ID, say) -- or, where git exits 0
+    but prints no one object ID (a negated `^<rev>` prints `^<oid>`), with what it printed.
+    And a reading git gives with a warning is refused, quoting it: where git can only guess it
+    still exits 0 with an object ID, and warns -- a reflog date before the ref's log (`log for
+    '<ref>' only goes back to ...`, then the log's oldest entry, which the ref need not have held
+    at that date), or a name that is both a ref and a short object ID (`refname '<x>' is
+    ambiguous.`, then the ref); 568cd4e90 and every head since e6f690dd7 scanned the guess. The
+    readings pin core.warnAmbiguousRefs on, so a user's config cannot silence the second. MUTATE
+    rev-suffix asks for `<name>^{}` in one call again; MUTATE rev-warning-ok takes a reading git
+    warned about; MUTATE revs-as-typed hands every call the name, as the pre-fix tool did."""
+    if _relative_path(rev):
+        raise GateError('%s rev `%s` names a path relative to the current directory, which git reads from '
+                        'where it runs and this gate from the top of the work tree -- name the commit by its '
+                        'ID' % (which, _shown(rev)))
     path = _path_or_search(rev)
     asked = rev + '^{}' if 'rev-suffix' in MUTATE else rev
     read, said = {}, ''
     for recompose in ('false',) if rev.isascii() else ('true', 'false'):
-        rc, out = repo.raw('-c', 'core.precomposeUnicode=' + recompose, 'rev-parse', '--verify',
-                           '--end-of-options', asked)
+        rc, out = repo.raw('-c', 'core.precomposeUnicode=' + recompose, '-c', 'core.warnAmbiguousRefs=true',
+                           'rev-parse', '--verify', '--end-of-options', asked)
         oid = out.decode('ascii', 'replace').strip()
+        warned = [l for l in repo.err.splitlines() if l.startswith('warning:')]
+        if rc == 0 and warned and 'rev-warning-ok' not in MUTATE:
+            raise GateError('%s rev `%s` is read by git only with a warning, as a guess (git: %s) -- name '
+                            'the commit by its ID' % (which, _shown(rev), _shown(warned[0])))
         if rc == 0 and re.fullmatch(r'[0-9a-f]{40,64}', oid):
             read[recompose] = oid
         elif not said:                                     # git's reason; or, exit 0, what it printed
@@ -2255,6 +2278,9 @@ def path_rev_verdict(named=True):
 #: as typed. Its date is a whole day between the ref's two entries, so no clock or time zone moves it.
 REFLOG = 'refs/fixture/log'
 REFLOG_TYPO = REFLOG + '@{2000-01-05'
+#: A reflog date a month before the ref's log: git reads it only with a warning ("log for ... only
+#: goes back to"), as the log's oldest entry -- here the base.
+REFLOG_EARLY = REFLOG + '@{1999-12-01}'
 
 
 def reflog_rev_verdict(name=REFLOG_TYPO):
@@ -2262,7 +2288,8 @@ def reflog_rev_verdict(name=REFLOG_TYPO):
     code and the SHIFTED count -- where REFLOG's reflog holds the base from 2000-01-01 and the tip
     from 2000-01-10 (docs/c.md cites VOL:5, and three lines go in at the top of VOL). git refuses
     REFLOG_TYPO as typed; asked for as `<name>^{}`, it reads `2000-01-05^{` as the date and names
-    the base: no changed files, a clean. `<ref>@{2000-01-11}` names the tip."""
+    the base: no changed files, a clean. It reads REFLOG_EARLY only with a warning, as the log's
+    oldest entry, the base: a clean too. `<ref>@{2000-01-11}` names the tip."""
     base_files, tip_files = _shift_trees(VOL)
     with two_trees(base_files, tip_files) as (repo, base, tip):
         for to, when in ((base, '2000-01-01T00:00:00Z'), (tip, '2000-01-10T00:00:00Z')):
@@ -2574,26 +2601,34 @@ def bad_unit_verdict():
     cites beside such bytes without a word, so every run asks.
     First it asks whether the group reads e2 80 as one character, and whether it holds at the top
     level; then, inside each pattern's own repetition -- BAD_UNIT beside GAP_ALT up to three times,
-    beside LINK_ALT up to 120 -- whether it still reads e2 80 as one character there, and still
-    holds: a `re` that backtracked into it would split e2 80 to match a second 80, and on the
-    121-character link below it would re-split every run of such bytes every way and never finish.
-    For such a `re` this returns at once. It cannot ask every context the patterns put the group
-    in: a `re` that backtracked into it only inside LINK_TAIL's own pattern, before its `]` --
-    where atomicity changes no answer, only the time -- would pass these and hang on the long link.
-    The shapes ask what CPython compiles BAD_UNIT's classes to, range tests and literals: a fault
-    in a range test shows at its ends, and CUT_OFF asks both sides of every end and every lead's
-    class. A `re` that dropped a byte from inside a range is not asked about."""
+    beside LINK_ALT up to 120 -- whether it reads one e2 80 as one character there (the group's
+    own match must be the pair), whether it holds there, and only then whether it reads e2 80 as
+    one character at every turn of the repetition, on a run of `bound` of them: a `re` that
+    backtracked into the group would split e2 80 to match a second 80, and on that run, or the
+    121-character link below, re-split every run of such bytes every way and never finish. Asked
+    first, as 568cd4e90 asked it, the long run hung on a `re` that in such a repetition both
+    backtracks into the group and tries its alternatives last-first; asked after the two short
+    probes it meets only a group they found atomic there, and returns at once. It cannot ask every
+    context the patterns put the group in: a `re` that backtracked into it only inside LINK_TAIL's
+    own pattern, before its `]` -- where atomicity changes no answer, only the time -- would pass
+    these and hang on the long link. The shapes ask what CPython compiles BAD_UNIT's classes to,
+    range tests and literals: a fault in a range test shows at its ends, and CUT_OFF asks both sides
+    of every end; every lead and every lone byte is asked one by one, so only a byte dropped from
+    inside a continuation range (a second or a third byte's) is not asked about."""
     if not re.fullmatch(BAD_UNIT, '\udce2\udc80'):
         return 'BAD_UNIT does not read e2 80 as one character here'
     if re.fullmatch(BAD_UNIT + r'\udc80', '\udce2\udc80'):
         return 'BAD_UNIT is not atomic here: e2 80 was split to match a second 80'
     for alt, bound in ((GAP_ALT, 3), (LINK_ALT, 120)):
         rep = r'(?:%s|%s){0,%d}' % (BAD_UNIT, alt, bound)
-        if not re.fullmatch(rep, '\udce2\udc80' * bound):
+        one = re.fullmatch(r'(?:(%s)|%s){0,%d}' % (BAD_UNIT, alt, bound), '\udce2\udc80')
+        if not one or one.group(1) != '\udce2\udc80':
             return 'BAD_UNIT does not read e2 80 as one character in a repetition of up to %d here' % bound
         if re.fullmatch(rep + r'\udc80', '\udce2\udc80'):
             return ('BAD_UNIT is not atomic in a repetition of up to %d here: e2 80 was split to match '
                     'a second 80' % bound)
+        if not re.fullmatch(rep, '\udce2\udc80' * bound):            # linear now: the group holds here
+            return 'BAD_UNIT does not read e2 80 as one character in a repetition of up to %d here' % bound
     for raw in CUT_OFF:
         u, units = raw.decode('utf-8', 'surrogateescape'), len(raw.decode('utf-8', 'replace'))
         for n, fits in ((3 // units, True), (3 // units + 1, False)):
@@ -2702,9 +2737,15 @@ def run_gate(out=print):
         'refused, not scanned as git reads it: that directory, a clean', v)
 
     # --- a rev name is read as typed: git would take a `^{}` asked with it into an open reflog date
-    v = reflog_rev_verdict()
+    v = reflog_rev_verdict(REFLOG_TYPO)
     say(v == 'ABORT', 'a tip named by an unclosed reflog date (`%s`, which git refuses as typed) is '
         'refused, not read with a `^{}` taken into the date: the base, a clean' % REFLOG_TYPO, v)
+
+    # --- a rev git reads only with a warning is refused: git guesses, and the guess is scanned
+    v = reflog_rev_verdict(REFLOG_EARLY)
+    say(v == 'ABORT', 'a tip named by a reflog date before the log (`%s`, which git reads only with a '
+        'warning, as the log\'s oldest entry) is refused, not read as git guesses: the base, a clean'
+        % REFLOG_EARLY, v)
 
     # --- this Python and the patterns read ill-formed bytes as 'replace' did (BAD_UNIT is atomic)
     v = bad_unit_verdict()
@@ -2914,12 +2955,21 @@ def mutation_receipt():
                     v == 'exit 0, SHIFTED=0' and whole == 'exit 1, SHIFTED=1'))
     MUTATE.add('rev-suffix')
     try:
-        v = reflog_rev_verdict()
+        v = reflog_rev_verdict(REFLOG_TYPO)
     finally:
         MUTATE.discard('rev-suffix')
     whole = reflog_rev_verdict(REFLOG + '@{2000-01-11}')
     results.append((f'M{42 + len(LOST) + len(GREP)} ask for a rev name with `^{{}}` in one call (rev-suffix): '
                     f'`{REFLOG_TYPO}` must read as the base, a clean exit 0, SHIFTED=0 -- got {v}; '
+                    f'`{REFLOG}@{{2000-01-11}}` must name the tip, exit 1, SHIFTED=1 -- got {whole}',
+                    v == 'exit 0, SHIFTED=0' and whole == 'exit 1, SHIFTED=1'))
+    MUTATE.add('rev-warning-ok')
+    try:
+        v = reflog_rev_verdict(REFLOG_EARLY)
+    finally:
+        MUTATE.discard('rev-warning-ok')
+    results.append((f'M{43 + len(LOST) + len(GREP)} take a rev git reads only with a warning (rev-warning-ok): '
+                    f'`{REFLOG_EARLY}` must read as the base, a clean exit 0, SHIFTED=0 -- got {v}; '
                     f'`{REFLOG}@{{2000-01-11}}` must name the tip, exit 1, SHIFTED=1 -- got {whole}',
                     v == 'exit 0, SHIFTED=0' and whole == 'exit 1, SHIFTED=1'))
 
