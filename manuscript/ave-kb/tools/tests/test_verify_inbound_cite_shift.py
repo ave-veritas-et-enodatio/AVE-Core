@@ -115,6 +115,12 @@ Asserts:
     a path to a commit git cannot peel gets git's reason; the cut-off check asks one pair, then
     atomicity, then the long run (a `re` both loose and reversed in a repetition hung on the run),
     and its LINK_ALT bound is pinned; and the moving-ref test asks both orders of a ref's two forms;
+  * and their round-12 repairs (2026-12-01): only git's guesses are refused -- a reflog date before or across
+    a gap in the log, a name that is two refs or a ref and a short ID -- and every other warning
+    leaves the reading standing (round 11 refused any warning: a config notice ended every run, and
+    in ~/.gitconfig the self-gate itself, at exit 2); a full object ID that also names a ref runs
+    as git reads it, the ID; a colon name pins the guess rule too; a `:/<text>` search runs whatever
+    its text holds; and a path that reads as a tag of a tree says so;
 
 And the 2026-11-01 rules. Re-pinning stale cites on #1037-#1039 showed the checker
 could not confirm a repair: it tested base[new] against tip[new], so a correct
@@ -1651,8 +1657,10 @@ def test_the_path_rule_flags_every_name_holding_a_colon():
     of `@{` and `^{`, so `foo{bar:docs`, a path to them, was no path to the counter, and its subtree
     was scanned. A table, git-free, so that a rule tied to either git's brace syntax fails here on
     every platform: `foo{bar:docs`, `}:x` and every colon inside braces are flagged; a name with no
-    colon is not. And _relative_path() refuses a `:` followed by `./` or `../`, and nothing else.
-    Fails at 568cd4e90 (`foo{bar:docs` and the colons inside braces)."""
+    colon is not. And _relative_path() refuses a `:` followed by `./` or `../`, and nothing else --
+    save in a `:/<text>` search, which git reads as a search whatever its text holds (9b15eb208
+    refused `:/path:./configure`). Fails at 568cd4e90 (`foo{bar:docs` and the colons inside braces),
+    and at 9b15eb208 (the searches)."""
     mod = _load_module()
     rows = {"foo{bar:docs": True, "}:x": True, "x}y:x": True, "HEAD^{/a{2}}:x": True, ":/x": True, "HEAD:x": True,
             ":0:x": True, "HEAD^{/fix{1}: two}": True, "HEAD^{/fix: two}": True, "HEAD@{2026-01-01 10:00}": True,
@@ -1661,7 +1669,8 @@ def test_the_path_rule_flags_every_name_holding_a_colon():
     got = {name: mod._path_or_search(name) for name in rows}
     assert got == rows, {name: v for name, v in got.items() if v != rows[name]}
     relative = {"HEAD:./x": True, ":./x": True, ":0:../x": True, "HEAD:../a/b": True, "HEAD^{/a:./b}": True,
-                "HEAD:.x": False, ":/./x": False, "HEAD:x/./y": False, "HEAD:.": False, "./x": False, "HEAD": False}
+                "HEAD:.x": False, ":/./x": False, "HEAD:x/./y": False, "HEAD:.": False, "./x": False, "HEAD": False,
+                ":/path:./configure": False, ":/a:../b": False}
     got = {name: mod._relative_path(name) for name in relative}
     assert got == relative, {name: v for name, v in got.items() if v != relative[name]}
 
@@ -1709,17 +1718,55 @@ def test_a_path_relative_to_the_current_directory_is_refused():
         assert rc == 2 and "tip rev `%s:./sub` names a path relative to the current directory" % held in out, out
 
 
+def test_a_message_search_holding_a_relative_path_runs():
+    """git reads a name that starts with `:/` as a message search before any path rule
+    (get_oid_with_context_1()), whatever its text holds: `:/path:./configure` is the newest commit
+    whose message matches `path:./configure`. 9b15eb208 refused it as a path relative to the current
+    directory, exit 2. It runs now, as git reads it. A search from one rev whose text holds `:./`
+    (`<rev>^{/path:./configure}`) is still refused -- telling it from a relative path needs git's own
+    brace split, which changed in git 2.49 -- and its refusal says it may be a search. The self-gate is
+    stubbed. Fails at 9b15eb208."""
+    files = {"docs/vol/main.tex": _VOL, "docs/citers.md": ["see `docs/vol/main.tex:5`"]}
+    with _two_trees(files, _shifted(files, "docs/vol/main.tex")) as (mod, repo, b, t):
+        ident = ("-c", "user.name=fixture", "-c", "user.email=fixture@invalid", "-c", "core.hooksPath=/dev/null")
+        rc, out = repo.raw(*ident, "commit-tree", "--no-gpg-sign", "-m", "alpha", b)
+        assert rc == 0, repo.err
+        alpha = out.decode().strip()
+        rc, out = repo.raw(*ident, "commit-tree", "--no-gpg-sign", "-p", alpha, "-m",
+                           "build: run configure as path:./configure", t)
+        assert rc == 0, repo.err
+        beta = out.decode().strip()
+        assert repo.raw(*ident, "update-ref", "refs/heads/main", beta)[0] == 0, repo.err
+        assert repo.sh("rev-parse", "--verify", ":/path:./configure").strip() == beta
+        mod.run_gate = lambda out=print: True
+        rc, out, _ = _run_seeing_texts(mod, repo, alpha, ":/path:./configure")
+        assert rc == 1 and "[SHIFTED]" in out, out
+        name = beta + "^{/path:./configure}"
+        assert repo.sh("rev-parse", "--verify", name).strip() == beta
+        rc, out, _ = _run_seeing_texts(mod, repo, alpha, name)
+        assert rc == 2 and ("tip rev `%s` names a path relative to the current directory, which git reads from "
+                            "where it runs and this gate from the top of the work tree, or is a search whose "
+                            "text holds `:./` or `:../`" % name) in out, out
+
+
 def test_a_rev_git_reads_only_with_a_warning_is_refused():
     """Where git can only guess at a name it still exits 0 with an object ID, and warns: a reflog
     date before the ref's log (`log for '<ref>' only goes back to ...`), then the log's oldest
     entry, which the ref need not have held at that date; and a name that is both a ref and a
-    short object ID (`refname '<x>' is ambiguous.`), then the ref. resolve() kept the ID and dropped
-    the warning: here each guess is the base -- the date a month before the log, and the tip's
-    short ID, also a tag of the base -- so as the tip each was a clean exit 0 of a tree nobody
-    named. Each is refused now, as tip and as base, quoting git's warning. The fixture repo sets
+    short object ID, or both a branch and a tag (`refname '<x>' is ambiguous.`), then the first ref.
+    resolve() kept the ID and dropped the warning: here each guess is the base -- the date a month
+    before the log, spelled with and without a time (with one, a colon name, read on resolve()'s
+    path branch), the tip's short ID, also a tag of the base, and a name that is two refs, a tag at
+    the base and a remote-tracking ref at the tip -- so as the tip each was a clean exit 0 of a tree
+    nobody named. Each is
+    refused now, as tip and as base, quoting git's warning. The fixture repo sets
     core.warnAmbiguousRefs off, as a user's config may, and resolve()'s readings pin it on: without
-    the pin git reads the short ID as the tag and says nothing. The self-gate is stubbed. Fails at
-    568cd4e90 (since e6f690dd7)."""
+    the pin git reads the short ID as the tag and says nothing. And a warning that is no guess leaves
+    the reading standing, where 9b15eb208 refused any: a config notice git prints on every command
+    (an unknown core.fsync component, in the repo's config), a full object ID that also names a ref
+    (git reads the ID), and a dangling `refs/remotes/<x>/HEAD` beside a ref `<x>` (git reads the
+    ref; here a tag, as the fixture's objects are trees, which no branch may hold). The self-gate is stubbed. Fails at 568cd4e90 (since e6f690dd7) and at 9b15eb208 (the
+    warnings that are no guess)."""
     files = {"docs/vol/main.tex": _VOL, "docs/citers.md": ["see `docs/vol/main.tex:5`"]}
     ref = "refs/fixture/log"
     with _two_trees(files, _shifted(files, "docs/vol/main.tex")) as (mod, repo, b, t):
@@ -1732,14 +1779,60 @@ def test_a_rev_git_reads_only_with_a_warning_is_refused():
         assert repo.raw("config", "core.warnAmbiguousRefs", "false")[0] == 0, repo.err
         assert repo.sh("rev-parse", "--verify", short).strip() == b and not repo.err, repo.err   # silent, unpinned
         mod.run_gate = lambda out=print: True
+        assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/remotes/dual", t)[0] == 0, repo.err
+        assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/tags/dual", b)[0] == 0, repo.err
         for name, warning in ((ref + "@{1999-12-01}", "warning: log for '%s' only goes back to" % ref),
-                              (short, "warning: refname '%s' is ambiguous." % short)):
+                              (ref + "@{1999-12-01 10:00}", "warning: log for '%s' only goes back to" % ref),
+                              (short, "warning: refname '%s' is ambiguous." % short),
+                              ("dual", "warning: refname 'dual' is ambiguous.")):
             rc, out = repo.raw("-c", "core.warnAmbiguousRefs=true", "rev-parse", "--verify", name)
             assert rc == 0 and out.decode().strip() == b and repo.err.startswith(warning), (name, rc, repo.err)
             for base, tip, which in ((b, name, "tip"), (name, t, "base")):
                 rc, out, _ = _run_seeing_texts(mod, repo, base, tip)
                 assert rc == 2 and ("%s rev `%s` is read by git only with a warning, as a guess (git: %s"
                                     % (which, name, warning)) in out, (name, which, rc, out)
+        # warnings that are no guess: the reading stands, and the run reaches its verdict
+        assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/tags/" + t, b)[0] == 0, repo.err
+        assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/tags/up", t)[0] == 0, repo.err
+        assert repo.raw("symbolic-ref", "refs/remotes/up/HEAD", "refs/remotes/up/master")[0] == 0, repo.err
+        for name, warning in ((t, "warning: refname '%s' is ambiguous." % t),
+                              ("up", "warning: ignoring dangling symref refs/remotes/up/HEAD")):
+            rc, out = repo.raw("-c", "core.warnAmbiguousRefs=true", "rev-parse", "--verify", name)
+            assert rc == 0 and out.decode().strip() == t and warning in repo.err, (name, rc, repo.err)
+            rc, out, _ = _run_seeing_texts(mod, repo, b, name)
+            assert rc == 1 and "[SHIFTED]" in out, (name, out)
+        assert repo.raw("config", "core.fsync", "objects,everythin")[0] == 0, repo.err
+        rc, out = repo.raw("rev-parse", "--verify", t)
+        assert rc == 0 and "warning: ignoring unknown core.fsync component 'everythin'" in repo.err, repo.err
+        rc, out, _ = _run_seeing_texts(mod, repo, b, t)
+        assert rc == 1 and "[SHIFTED]" in out, out
+
+
+def test_a_config_notice_on_every_git_call_leaves_the_self_gate_alive():
+    """git prints some config notices on every command -- `core.fsyncObjectFiles is deprecated;
+    use core.fsync instead`, from a key once documented and still common in old dotfiles. With it
+    in ~/.gitconfig 9b15eb208 refused every reading in every self-gate fixture, and the self-gate's
+    GateError ended --selftest at exit 2, "the gate crashed". The notice is no guess of git's, and
+    --selftest now passes. Run in a child with HOME and XDG_CONFIG_HOME at a directory of the test's
+    own. Fails at 9b15eb208."""
+    import os
+    import shutil
+    import tempfile
+
+    home = tempfile.mkdtemp(prefix="cite-shift-home-")
+    try:
+        with open(os.path.join(home, ".gitconfig"), "w") as fh:
+            fh.write("[core]\n\tfsyncObjectFiles = true\n")
+        env = dict(_git_free_env(), HOME=home, XDG_CONFIG_HOME=home)
+        subprocess.run(["git", "init", "-q", "--template=", os.path.join(home, "r")], check=True, env=env)
+        probe = subprocess.run(["git", "rev-parse", "--git-dir"], capture_output=True, cwd=os.path.join(home, "r"),
+                               env=env)
+        assert b"core.fsyncObjectFiles is deprecated" in probe.stderr, probe.stderr      # the notice is live
+        r = subprocess.run([sys.executable, str(_TOOL), "--selftest"], capture_output=True, timeout=600,
+                           cwd=home, env=env)
+    finally:
+        shutil.rmtree(home, ignore_errors=True)
+    assert r.returncode == 0 and b"SELF-TEST OK" in r.stdout, (r.returncode, r.stdout[-800:], r.stderr[-400:])
 
 
 def test_a_path_to_a_commit_git_cannot_peel_says_why():
@@ -1761,6 +1854,25 @@ def test_a_path_to_a_commit_git_cannot_peel_says_why():
     assert rc == 2 and ("tip rev `%s` reads as %s, which git cannot peel (git: error: bogus commit object %s)"
                         % (name, bad, bad)) in out, out
     assert "not a commit" not in out, out
+
+
+def test_a_path_that_reads_as_a_tag_of_a_tree_says_so():
+    """A colon name git reads as an annotated tag of a tree -- a reflog date, with a time, on a tag
+    ref whose entry is a tag of a tree -- is refused, exit 2, as a tag of a tree: 9b15eb208 said git
+    could not peel it, but git peels it, to the tree. The tag ref's reflog holds the tag from
+    2000-01-03. The self-gate is stubbed. Fails at 9b15eb208 (its message)."""
+    files = {"docs/vol/main.tex": _VOL, "docs/citers.md": ["see `docs/vol/main.tex:5`"]}
+    with _two_trees(files, _shifted(files, "docs/vol/main.tex")) as (mod, repo, b, t):
+        repo.env.update(mod.FIXTURE_IDENTITY, GIT_COMMITTER_DATE="2000-01-03T00:00:00Z")
+        assert repo.raw("-c", "core.logAllRefUpdates=always", "-c", "core.hooksPath=/dev/null", "-c",
+                        "tag.gpgSign=false", "tag", "-a", "-m", "a tag of a tree", "ttree", t)[0] == 0, repo.err
+        tag = repo.sh("rev-parse", "--verify", "refs/tags/ttree").strip()
+        name = "ttree@{2000-01-05 10:00}"
+        assert repo.sh("rev-parse", "--verify", name).strip() == tag and repo.sh("cat-file", "-t", tag).strip() == "tag"
+        mod.run_gate = lambda out=print: True
+        rc, out, _ = _run_seeing_texts(mod, repo, b, name)
+    assert rc == 2 and "tip rev `%s` names a tag of a tree, not a commit" % name in out, out
+    assert "cannot peel" not in out, out
 
 
 def test_a_rev_name_is_read_as_typed_never_with_a_suffix_git_could_take_in():

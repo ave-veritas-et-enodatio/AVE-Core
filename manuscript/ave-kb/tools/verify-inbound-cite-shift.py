@@ -963,8 +963,9 @@ def _path_or_search(rev):
     and 568cd4e90's brace counter, written to 2.39's split, let 2.53's subtree through: scanned as
     the repository, a clean. And git splits only where it cannot read the whole name: `<rev>^{/a}: b}`
     (a search for `a}: b`) is read whole, as a commit, and so, on git 2.39, is a describe-shaped
-    `x:y-g<hex>`. So the syntax refuses nothing: resolve() asks git, and refuses such a name only
-    when what git read is not a commit. MUTATE rev-path-ok reads such a name as any other."""
+    `x:y-g<hex>`. So this rule refuses nothing by itself: resolve() asks git, and refuses such a
+    name when what git read is not a commit -- or, before any reading, when it names a path relative
+    to the current directory (_relative_path()). MUTATE rev-path-ok reads such a name as any other."""
     if 'rev-path-ok' in MUTATE:
         return False
     return ':' in rev
@@ -976,17 +977,23 @@ def _relative_path(rev):
     runs in (resolve_relative_path() in object-name.c), and this gate runs git at the top of the
     work tree: run from a subdirectory `d`, `<rev>:./sub` named `d/sub` to the user and the top's
     `sub` to the gate, and where both were submodule commits this repository held, the gate scanned
-    the other one. Such a name is refused before any reading, as is a search whose text holds `:./`
-    (`<rev>^{/a:./b}`), which no other rule can tell from one. MUTATE rev-path-ok reads it as any
-    other."""
-    return 'rev-path-ok' not in MUTATE and re.search(r':\.\.?/', rev) is not None
+    the other one. Such a name is refused before any reading, and so is a search from one rev whose
+    text holds `:./` or `:../` (`<rev>^{/a:./b}`): telling the two apart needs git's own split of the
+    name at its braces, which changed in git 2.49 (_path_or_search()). A message search, `:/<text>`,
+    is not refused whatever its text holds: git reads a name that starts with `:/` as a search before
+    any path rule (get_oid_with_context_1()), and 9b15eb208 refused one holding `:./`. MUTATE
+    rev-path-ok reads such a name as any other."""
+    if 'rev-path-ok' in MUTATE or (rev.startswith(':/') and len(rev) > 2):
+        return False
+    return re.search(r':\.\.?/', rev) is not None
 
 
 def _peel(repo, which, rev, oid, path):
     """The object `oid`, which git read `rev` as, peeled in a call of its own: `<oid>^{}`, a tag
     to what it tags, anything else kept; or, for a name git may read as a path or a search
-    (`path`), `<oid>^{commit}`, so that a directory, a file or an index entry it named is refused.
-    The suffix follows an object ID, so git cannot take it into the name's own text."""
+    (`path`), `<oid>^{commit}`, so that a directory, a file or an index entry it named is refused,
+    or a tag of one (9b15eb208 said git could not peel such a tag; it peels, to what it tags). The
+    suffix follows an object ID, so git cannot take it into the name's own text."""
     rc, out = repo.raw('rev-parse', '--verify', oid + ('^{commit}' if path else '^{}'))
     peeled, said = out.decode('ascii', 'replace').strip(), repo.err
     if rc == 0 and re.fullmatch(r'[0-9a-f]{40,64}', peeled):
@@ -994,6 +1001,14 @@ def _peel(repo, which, rev, oid, path):
     if path:
         rc, kind = repo.raw('cat-file', '-t', oid)
         kind = kind.decode('ascii', 'replace').strip() if rc == 0 else ''
+        if kind == 'tag':                                  # a tag of a tree or a blob says so
+            rc, out = repo.raw('rev-parse', '--verify', oid + '^{}')
+            target = out.decode('ascii', 'replace').strip()
+            if rc == 0 and re.fullmatch(r'[0-9a-f]{40,64}', target):
+                rc, inner = repo.raw('cat-file', '-t', target)
+                inner = inner.decode('ascii', 'replace').strip() if rc == 0 else ''
+                if inner and inner != 'commit':
+                    kind = 'tag of a ' + inner
         if kind not in ('commit', 'tag'):                  # a commit git cannot peel says why below
             raise GateError('%s rev `%s` names %s, not a commit: git reads the whole name first, and '
                             'only where it cannot does it take the text after a `:` as a path in a tree '
@@ -1002,6 +1017,13 @@ def _peel(repo, which, rev, oid, path):
                                "an object this repository does not hold (a submodule's commit, say)"))
     raise GateError('%s rev `%s` reads as %s, which git cannot peel (git: %s)'
                     % (which, _shown(rev), oid, _shown((said.splitlines() or ['no output'])[0])))
+
+
+#: The warnings git gives when it can only guess what a name means, as LC_ALL=C (QUIET) prints them:
+#: object-name.c's get_oid_basic() and refs.c's read_ref_at_ent(), the same text at git 2.39.5 and
+#: 2.56.1. resolve() refuses a reading with one of these, and no other warning.
+GUESSES = re.compile(r"warning: (log for '.*' only goes back to |log for ref .* has gap after "
+                     r"|log for ref .* unexpectedly ended on |refname '.*' is ambiguous\.$)")
 
 
 def resolve(repo, rev, which='rev'):
@@ -1037,17 +1059,25 @@ def resolve(repo, rev, which='rev'):
     peeled: an NFC tag and an NFD tag on one commit name one commit. A name no reading resolves is
     refused with git's own first line on it (an ambiguous short ID, say) -- or, where git exits 0
     but prints no one object ID (a negated `^<rev>` prints `^<oid>`), with what it printed.
-    And a reading git gives with a warning is refused, quoting it: where git can only guess it
-    still exits 0 with an object ID, and warns -- a reflog date before the ref's log (`log for
-    '<ref>' only goes back to ...`, then the log's oldest entry, which the ref need not have held
-    at that date), or a name that is both a ref and a short object ID (`refname '<x>' is
-    ambiguous.`, then the ref); 568cd4e90 and every head since e6f690dd7 scanned the guess. The
-    readings pin core.warnAmbiguousRefs on, so a user's config cannot silence the second. MUTATE
-    rev-suffix asks for `<name>^{}` in one call again; MUTATE rev-warning-ok takes a reading git
-    warned about; MUTATE revs-as-typed hands every call the name, as the pre-fix tool did."""
+    And a reading git gives only as a guess is refused, quoting git (GUESSES): where git can only
+    guess it still exits 0 with an object ID, and warns -- a reflog date before the ref's log (`log
+    for '<ref>' only goes back to ...`, then the log's oldest entry, which the ref need not have
+    held at that date), a reflog with a gap or an early end where the date falls (`log for ref
+    <ref> has gap after ...`, `... unexpectedly ended on ...`), or a name that is both a ref and a
+    short object ID, or both a branch and a tag (`refname '<x>' is ambiguous.`, then the first
+    ref); 568cd4e90 and every head since e6f690dd7 scanned the guess. The readings pin
+    core.warnAmbiguousRefs on, so a user's config cannot silence the last. Every other warning is
+    git's, not a guess, and the reading stands: a config notice that git prints on every command
+    (`core.fsyncObjectFiles is deprecated`, an unknown `core.fsync` component), a dangling or broken
+    ref git skipped, and `refname '<x>' is ambiguous.` for a full object ID that also names a ref,
+    which git reads as the ID. 9b15eb208 refused a reading on any warning: with such a config
+    notice every run, and with one in ~/.gitconfig every self-gate fixture, ended at exit 2.
+    MUTATE rev-suffix asks for `<name>^{}` in one call again; MUTATE rev-warning-ok takes a reading
+    git gives as a guess; MUTATE revs-as-typed hands every call the name, as the pre-fix tool did."""
     if _relative_path(rev):
         raise GateError('%s rev `%s` names a path relative to the current directory, which git reads from '
-                        'where it runs and this gate from the top of the work tree -- name the commit by its '
+                        'where it runs and this gate from the top of the work tree, or is a search whose text '
+                        'holds `:./` or `:../`, which this gate cannot tell from one -- name the commit by its '
                         'ID' % (which, _shown(rev)))
     path = _path_or_search(rev)
     asked = rev + '^{}' if 'rev-suffix' in MUTATE else rev
@@ -1056,7 +1086,8 @@ def resolve(repo, rev, which='rev'):
         rc, out = repo.raw('-c', 'core.precomposeUnicode=' + recompose, '-c', 'core.warnAmbiguousRefs=true',
                            'rev-parse', '--verify', '--end-of-options', asked)
         oid = out.decode('ascii', 'replace').strip()
-        warned = [l for l in repo.err.splitlines() if l.startswith('warning:')]
+        warned = [l for l in repo.err.splitlines() if GUESSES.match(l)
+                  and not (l.endswith(' is ambiguous.') and rev.lower() == oid)]   # a full ID: git reads it
         if rc == 0 and warned and 'rev-warning-ok' not in MUTATE:
             raise GateError('%s rev `%s` is read by git only with a warning, as a guess (git: %s) -- name '
                             'the commit by its ID' % (which, _shown(rev), _shown(warned[0])))
@@ -2608,10 +2639,13 @@ def bad_unit_verdict():
     121-character link below, re-split every run of such bytes every way and never finish. Asked
     first, as 568cd4e90 asked it, the long run hung on a `re` that in such a repetition both
     backtracks into the group and tries its alternatives last-first; asked after the two short
-    probes it meets only a group they found atomic there, and returns at once. It cannot ask every
-    context the patterns put the group in: a `re` that backtracked into it only inside LINK_TAIL's
-    own pattern, before its `]` -- where atomicity changes no answer, only the time -- would pass
-    these and hang on the long link. The shapes ask what CPython compiles BAD_UNIT's classes to,
+    probes it meets only a group they found atomic on the repetition's first turn, and returns at
+    once for every `re` that treats the group alike on every turn. It cannot ask every context the
+    patterns put the group in: a `re` that backtracked into it only inside LINK_TAIL's own pattern,
+    before its `]` -- where atomicity changes no answer, only the time -- would pass these and hang
+    on the long link, and so would one that kept the group atomic on a repetition's first turn and
+    backtracked into it, alternatives last-first, on a later one (568cd4e90's order hung on that one
+    too). The shapes ask what CPython compiles BAD_UNIT's classes to,
     range tests and literals: a fault in a range test shows at its ends, and CUT_OFF asks both sides
     of every end; every lead and every lone byte is asked one by one, so only a byte dropped from
     inside a continuation range (a second or a third byte's) is not asked about."""
