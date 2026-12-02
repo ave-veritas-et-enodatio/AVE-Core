@@ -129,6 +129,9 @@ Asserts:
   * and their round-14 repairs (2026-12-01): a guess warning is known by its head, as git cuts a warning at
     4096 bytes (a ref name of about 4063 bytes lost the tail, and the guess was scanned: a clean); and a
     name that is not hex, or not as long as an object ID, is no full ID: both refused where ambiguous;
+  * and their round-15 repairs (2026-12-02): the full-ID rule takes the repository's own ID length (a
+    repository of SHA-256 IDs: a 40-hex guess refused, a 64-hex full ID read); the 64-hex row is
+    derived from the fixture's object format; and the cut-short test runs on a fixture already reftable;
 
 And the 2026-11-01 rules. Re-pinning stale cites on #1037-#1039 showed the checker
 could not confirm a repair: it tested base[new] against tip[new], so a correct
@@ -1781,8 +1784,9 @@ def test_a_rev_git_reads_only_with_a_warning_is_refused():
     `<id>~0`, `<id>^{commit}`), each run as git reads it, where f377d1524 refused all five; but
     `<id>@{1}` of a branch named so reads the branch's log, with the same warning, and stays refused;
     so do a name that is not hex but as long as an ID, and one of 64 hex digits in this repository of
-    40-hex IDs, each a tag and a remote-tracking ref (b7554923b's hex and length checks, which no test
-    held). The self-gate is stubbed. Fails at 568cd4e90 (since e6f690dd7), at 9b15eb208 (the warnings that
+    40-hex IDs, each a tag and a remote-tracking ref: b7554923b's hex check was held by no test, and its
+    length check only against removal (the short-ID row), not against a length fixed at 40 or 64. The
+    self-gate is stubbed. Fails at 568cd4e90 (since e6f690dd7), at 9b15eb208 (the warnings that
     are no guess), and at f377d1524 (the U+2028 names, a clean; the five suffixed IDs)."""
     files = {"docs/vol/main.tex": _VOL, "docs/citers.md": ["see `docs/vol/main.tex:5`"]}
     ref = "refs/fixture/log"
@@ -1805,7 +1809,8 @@ def test_a_rev_git_reads_only_with_a_warning_is_refused():
                             "update-ref", sep, to)[0] == 0, repo.err
         assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/remotes/du\u2028al", t)[0] == 0, repo.err
         assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/tags/du\u2028al", b)[0] == 0, repo.err
-        unhex, long_hex = "z" * len(t), "ab" * 32           # no full ID: not hex; 64 hex digits in a 40-hex repo
+        unhex = "z" * len(t)                                # no full ID: as long as one, not hex
+        long_hex = "ab" * (32 if len(t) == 40 else 20)      # ...and hex, of the other object format's length
         for two in (unhex, long_hex):
             assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/remotes/" + two, t)[0] == 0, repo.err
             assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/tags/" + two, b)[0] == 0, repo.err
@@ -1871,7 +1876,8 @@ def test_a_guess_warning_git_cut_short_is_refused():
     matched GUESSES on the whole text, matched nothing, and scanned the guess -- a clean. GUESSES now
     knows each guess by its head. Git-free, on every platform: cut-off guesses match, and the warnings
     that are no guess do not. And through git, where it can move the fixture repo to reftable (`git
-    refs migrate`, git 2.46 and later) with a block size that takes such a name: a name of 4230 bytes,
+    refs migrate`, git 2.46 and later), or finds it reftable already (as a user's init.defaultRefFormat may
+    make it), with a block size that takes such a name: a name of 4220 bytes,
     a tag at the base and a remote-tracking ref at the tip, which git reads as the base with its
     warning cut short, is refused as the tip. (The files backend on macOS cannot resolve a name so
     long.) The self-gate is stubbed. Fails at b7554923b."""
@@ -1885,7 +1891,11 @@ def test_a_guess_warning_git_cut_short_is_refused():
                      "warning: core.fsyncObjectFiles is deprecated; use core.fsync instead",
                      "warning: ignoring unknown core.fsync component 'everythin'", "warning: ignoring broken ref x"):
             assert not mod.GUESSES.match(line), line
-        if repo.raw("refs", "migrate", "--ref-format=reftable")[0] != 0:
+        rc, fmt = repo.raw("rev-parse", "--show-ref-format")
+        fmt = fmt.decode().strip() if rc == 0 else ""
+        if fmt not in ("files", "reftable"):                 # git before 2.45 echoes the option back
+            raise unittest.SkipTest("this git has no reftable backend (no `rev-parse --show-ref-format`)")
+        if fmt == "files" and repo.raw("refs", "migrate", "--ref-format=reftable")[0] != 0:
             raise unittest.SkipTest("this git cannot move the fixture repo to reftable: %s" % repo.err[:120])
         assert repo.raw("config", "reftable.blockSize", "65536")[0] == 0, repo.err
         for ref, to in (("refs/tags/" + long, b), ("refs/remotes/" + long, t)):
@@ -1897,6 +1907,49 @@ def test_a_guess_warning_git_cut_short_is_refused():
         mod.run_gate = lambda out=print: True
         rc, out, _ = _run_seeing_texts(mod, repo, b, long)
     assert rc == 2 and "is read by git only with a warning, as a guess" in out, (rc, out[-400:])
+
+
+def test_the_full_id_rule_takes_the_repository_s_own_id_length():
+    """_full_id_warning() takes an ambiguous name for the object only where it is hex as long as this
+    repository's IDs. In a repository of SHA-256 IDs: a 40-hex name that is a tag and a remote-tracking
+    ref is git's guess (it reads the tag), refused; and a full 64-hex ID that also names a ref is the
+    object to git, read. A length fixed at 40, or at 40 or 64, passes the warning test's 40-hex fixture;
+    here it fails one way or the other. resolve() is called directly. Skipped where git cannot make a
+    repository of SHA-256 IDs. Round 15."""
+    import shutil
+    import tempfile
+
+    mod = _load_module()
+    tmp = tempfile.mkdtemp(prefix="cite-shift-sha256-")
+    try:
+        repo = mod.Repo(cwd=tmp, scrub_env=True)
+        if repo.raw("init", "-q", "--template=", "--object-format=sha256")[0] != 0:
+            raise unittest.SkipTest("this git cannot make a repository of SHA-256 IDs: %s" % repo.err[:120])
+        ident = ("-c", "user.name=fixture", "-c", "user.email=fixture@invalid", "-c", "core.hooksPath=/dev/null")
+        rc, tree = repo.raw("mktree", stdin=b"")
+        assert rc == 0, repo.err
+        tree = tree.decode().strip()
+        a = repo.sh(*ident, "commit-tree", "--no-gpg-sign", "-m", "a", tree).strip()
+        b = repo.sh(*ident, "commit-tree", "--no-gpg-sign", "-p", a, "-m", "b", tree).strip()
+        assert len(a) == len(b) == 64, (a, b)
+        forty = "ab" * 20
+        for ref, to in (("refs/tags/" + forty, a), ("refs/remotes/" + forty, b), ("refs/tags/" + b, a)):
+            assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", ref, to)[0] == 0, repo.err
+        rc, out = repo.raw("-c", "core.warnAmbiguousRefs=true", "rev-parse", "--verify", forty)
+        assert rc == 0 and out.decode().strip() == a, (rc, repo.err)
+        assert repo.err.startswith("warning: refname '%s' is ambiguous." % forty), repo.err
+        try:
+            got = mod.resolve(repo, forty, "tip")
+        except mod.GateError as exc:
+            assert "is read by git only with a warning, as a guess" in str(exc), str(exc)
+        else:
+            raise AssertionError("a 40-hex guess in a repository of 64-hex IDs was read, as %s" % got)
+        rc, out = repo.raw("-c", "core.warnAmbiguousRefs=true", "rev-parse", "--verify", b)
+        assert rc == 0 and out.decode().strip() == b, (rc, repo.err)
+        assert repo.err.startswith("warning: refname '%s' is ambiguous." % b), repo.err
+        assert mod.resolve(repo, b, "tip") == b
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 def test_a_reflog_with_a_gap_or_an_early_end_is_refused():
