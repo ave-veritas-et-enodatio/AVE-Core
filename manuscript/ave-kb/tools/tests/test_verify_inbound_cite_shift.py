@@ -126,6 +126,9 @@ Asserts:
     object ID that also names a ref runs with a suffix too (`<id>~1`, `<id>^{commit}`), while
     `<id>@{1}` of a branch so named stays refused; a reflog with a gap and one with an early end are
     refused, each guess pinned; and a tag of a blob says so;
+  * and their round-14 repairs (2026-12-01): a guess warning is known by its head, as git cuts a warning at
+    4096 bytes (a ref name of about 4063 bytes lost the tail, and the guess was scanned: a clean); and a
+    name that is not hex, or not as long as an object ID, is no full ID: both refused where ambiguous;
 
 And the 2026-11-01 rules. Re-pinning stale cites on #1037-#1039 showed the checker
 could not confirm a repair: it tested base[new] against tip[new], so a correct
@@ -1776,8 +1779,10 @@ def test_a_rev_git_reads_only_with_a_warning_is_refused():
     the same two guesses for `refs/fixture/lo<U+2028>g` and `du<U+2028>al`, refused. And a full
     object ID that names a ref is the ID to git with a suffix too (`<id>~1`, `<id>^`, `<id>^0`,
     `<id>~0`, `<id>^{commit}`), each run as git reads it, where f377d1524 refused all five; but
-    `<id>@{1}` of a branch named so reads the branch's log, with the same warning, and stays refused.
-    The self-gate is stubbed. Fails at 568cd4e90 (since e6f690dd7), at 9b15eb208 (the warnings that
+    `<id>@{1}` of a branch named so reads the branch's log, with the same warning, and stays refused;
+    so do a name that is not hex but as long as an ID, and one of 64 hex digits in this repository of
+    40-hex IDs, each a tag and a remote-tracking ref (b7554923b's hex and length checks, which no test
+    held). The self-gate is stubbed. Fails at 568cd4e90 (since e6f690dd7), at 9b15eb208 (the warnings that
     are no guess), and at f377d1524 (the U+2028 names, a clean; the five suffixed IDs)."""
     files = {"docs/vol/main.tex": _VOL, "docs/citers.md": ["see `docs/vol/main.tex:5`"]}
     ref = "refs/fixture/log"
@@ -1800,12 +1805,18 @@ def test_a_rev_git_reads_only_with_a_warning_is_refused():
                             "update-ref", sep, to)[0] == 0, repo.err
         assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/remotes/du\u2028al", t)[0] == 0, repo.err
         assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/tags/du\u2028al", b)[0] == 0, repo.err
+        unhex, long_hex = "z" * len(t), "ab" * 32           # no full ID: not hex; 64 hex digits in a 40-hex repo
+        for two in (unhex, long_hex):
+            assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/remotes/" + two, t)[0] == 0, repo.err
+            assert repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", "refs/tags/" + two, b)[0] == 0, repo.err
         for name, warning in ((ref + "@{1999-12-01}", "warning: log for '%s' only goes back to" % ref),
                               (ref + "@{1999-12-01 10:00}", "warning: log for '%s' only goes back to" % ref),
                               (short, "warning: refname '%s' is ambiguous." % short),
                               ("dual", "warning: refname 'dual' is ambiguous."),
                               (sep + "@{1999-12-01}", "warning: log for '%s' only goes back to" % sep),
-                              ("du\u2028al", "warning: refname 'du\u2028al' is ambiguous.")):
+                              ("du\u2028al", "warning: refname 'du\u2028al' is ambiguous."),
+                              (unhex, "warning: refname '%s' is ambiguous." % unhex),
+                              (long_hex, "warning: refname '%s' is ambiguous." % long_hex)):
             rc, out = repo.raw("-c", "core.warnAmbiguousRefs=true", "rev-parse", "--verify", name)
             assert rc == 0 and out.decode().strip() == b and repo.err.startswith(warning), (name, rc, repo.err)
             for base, tip, which in ((b, name, "tip"), (name, t, "base")):
@@ -1852,6 +1863,40 @@ def test_a_rev_git_reads_only_with_a_warning_is_refused():
         rc, out, _ = _run_seeing_texts(mod, repo, b, name)
         assert rc == 2 and ("tip rev `%s` is read by git only with a warning, as a guess (git: %s" % (name, warning)
                             ) in out, (rc, out)
+
+
+def test_a_guess_warning_git_cut_short_is_refused():
+    """git's vreportf() cuts a warning at 4096 bytes, so for a ref name of about 4063 bytes or more a
+    guess warning loses its tail (`' is ambiguous.`, `only goes back to ...`): f377d1524 and b7554923b
+    matched GUESSES on the whole text, matched nothing, and scanned the guess -- a clean. GUESSES now
+    knows each guess by its head. Git-free, on every platform: cut-off guesses match, and the warnings
+    that are no guess do not. And through git, where it can move the fixture repo to reftable (`git
+    refs migrate`, git 2.46 and later) with a block size that takes such a name: a name of 4230 bytes,
+    a tag at the base and a remote-tracking ref at the tip, which git reads as the base with its
+    warning cut short, is refused as the tip. (The files backend on macOS cannot resolve a name so
+    long.) The self-gate is stubbed. Fails at b7554923b."""
+    long = "/".join(["a" * 200] * 21)
+    files = {"docs/vol/main.tex": _VOL, "docs/citers.md": ["see `docs/vol/main.tex:5`"]}
+    with _two_trees(files, _shifted(files, "docs/vol/main.tex")) as (mod, repo, b, t):
+        for line in ("warning: refname '%s" % long[:4078], "warning: log for 'refs/x/%s" % long[:4070],
+                     "warning: log for ref refs/x/%s" % long[:4060]):
+            assert mod.GUESSES.match(line), line[:48]
+        for line in ("warning: ignoring dangling symref refs/remotes/up/HEAD",
+                     "warning: core.fsyncObjectFiles is deprecated; use core.fsync instead",
+                     "warning: ignoring unknown core.fsync component 'everythin'", "warning: ignoring broken ref x"):
+            assert not mod.GUESSES.match(line), line
+        if repo.raw("refs", "migrate", "--ref-format=reftable")[0] != 0:
+            raise unittest.SkipTest("this git cannot move the fixture repo to reftable: %s" % repo.err[:120])
+        assert repo.raw("config", "reftable.blockSize", "65536")[0] == 0, repo.err
+        for ref, to in (("refs/tags/" + long, b), ("refs/remotes/" + long, t)):
+            if repo.raw("-c", "core.hooksPath=/dev/null", "update-ref", ref, to)[0] != 0:
+                raise unittest.SkipTest("this git refuses a ref name of %d bytes: %s" % (len(long), repo.err[:120]))
+        rc, out = repo.raw("-c", "core.warnAmbiguousRefs=true", "rev-parse", "--verify", long)
+        assert rc == 0 and out.decode().strip() == b, (rc, repo.err[:200])
+        assert repo.err.startswith("warning: refname '") and "is ambiguous" not in repo.err, repo.err[-120:]
+        mod.run_gate = lambda out=print: True
+        rc, out, _ = _run_seeing_texts(mod, repo, b, long)
+    assert rc == 2 and "is read by git only with a warning, as a guess" in out, (rc, out[-400:])
 
 
 def test_a_reflog_with_a_gap_or_an_early_end_is_refused():

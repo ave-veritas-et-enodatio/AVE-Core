@@ -1020,10 +1020,15 @@ def _peel(repo, which, rev, oid, path):
 
 
 #: The warnings git gives when it can only guess what a name means, as LC_ALL=C (QUIET) prints them:
-#: object-name.c's get_oid_basic() and refs.c's read_ref_at_ent(), the same text at git 2.39.5 and
-#: 2.56.1. resolve() refuses a reading with one of these, and no other warning.
-GUESSES = re.compile(r"warning: (log for '.*' only goes back to |log for ref .* has gap after "
-                     r"|log for ref .* unexpectedly ended on |refname '.*' is ambiguous\.$)")
+#: object-name.c's get_oid_basic() (`log for '<ref>' only goes back to ...`, `refname '<x>' is
+#: ambiguous.`) and refs.c's read_ref_at_ent() (`log for ref <ref> has gap after ...`, `... unexpectedly
+#: ended on ...`), the same text at git 2.39.5 and 2.56.1. Each is matched by its head, before the name:
+#: git's vreportf() cuts a warning at 4096 bytes, so for a ref name of about 4063 bytes or more the
+#: tail is gone, and f377d1524 and b7554923b, which matched the whole text, scanned the guess. No other
+#: warning git gives in a rev-parse starts so (in object-name.c, refs.c and refs/*.c at both versions
+#: the rest are a dangling or broken ref skipped, and the like). resolve() refuses a reading with one
+#: of these, and no other warning.
+GUESSES = re.compile(r"warning: (log for '|log for ref |refname ')")
 
 
 def _full_id_warning(line, rev, oid):
