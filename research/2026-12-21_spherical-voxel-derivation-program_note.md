@@ -100,7 +100,7 @@ be taken as far as paper allows and then put to him.
 | # | Derivation | Frozen note | Result note | Outcome |
 |---|---|---|---|---|
 | 1 | Small-signal wave equation | `research/2026-12-21_derivation-01-small-signal-wave-equation_prereg.md` (frozen 2026-12-21, before computing) | `research/2026-12-21_derivation-01-small-signal-wave-equation_result.md` | **FAIL** (attempt 1). Centres free: always three waves. Near miss: rotation only on srs gives two sideways waves, the same in every direction, then fails on handedness, on any grip of twist or roll, and on needing the centres held |
-| 2 | First nonlinearity: sign and 7 to 4 | `research/2026-12-21_derivation-02-first-nonlinearity_prereg.md` (frozen 2026-12-21, before computing; on the provisional medium, see the dated line below) | | |
+| 2 | First nonlinearity: sign and 7 to 4 | `research/2026-12-21_derivation-02-first-nonlinearity_prereg.md` (frozen 2026-12-21, before computing; on the provisional medium, see the dated line below) | `research/2026-12-21_derivation-02-first-nonlinearity_result.md` | **Not passed.** Rolling contact: exactly linear, no bend. Marked points, full spring: a bend that depends on the absolute angle, not on strain. Marked points, slide only: no fourth-order cost for a uniform turn; left open |
 | 3 | Far field of a winding | | | |
 | 4 | Turning lock | | | |
 | 5 | Inertia and contraction | | | |
@@ -131,3 +131,10 @@ of derivation 1 has been put to Grant; going on to derivations 2 and 3 with the 
 srs gear model as the provisional medium, its three failures carried as open debts, is the
 option recommended to him. Derivation 2 was frozen on that option while the choice is with him.
 If he chooses otherwise it stays as a side result.
+
+**2026-12-21, derivation 2: not passed (two readings fail, one open).** Result in the note named
+in the register. With centres held, a rolling contact is exactly linear and has no bend; marked
+points with a full spring give a preferred orientation, not a strain response; marked points
+with a slide-only spring are undecided at fourth order and would need their own frozen step.
+The 7 comes from a term that mixes turning rate with strain; springs that soften alone give 3
+to 1, which is the corpus's ratio. Derivation 3 has not been started.
