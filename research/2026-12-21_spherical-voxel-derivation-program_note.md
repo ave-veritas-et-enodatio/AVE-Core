@@ -101,7 +101,7 @@ be taken as far as paper allows and then put to him.
 |---|---|---|---|---|
 | 1 | Small-signal wave equation | `research/2026-12-21_derivation-01-small-signal-wave-equation_prereg.md` (frozen 2026-12-21, before computing) | `research/2026-12-21_derivation-01-small-signal-wave-equation_result.md` | **FAIL** (attempt 1). Centres free: always three waves. Near miss: rotation only on srs gives two sideways waves, the same in every direction, then fails on handedness, on any grip of twist or roll, and on needing the centres held |
 | 2 | First nonlinearity: sign and 7 to 4 | `research/2026-12-21_derivation-02-first-nonlinearity_prereg.md` (frozen 2026-12-21, before computing; on the provisional medium, see the dated line below) | `research/2026-12-21_derivation-02-first-nonlinearity_result.md` | **Not passed.** Rolling contact: exactly linear, no bend. Marked points, full spring: a bend that depends on the absolute angle, not on strain. Marked points, slide only: no fourth-order cost for a uniform turn; left open |
-| 3 | Far field of a winding | | | |
+| 3 | Far field of a winding | `research/2026-12-21_derivation-03-far-field-of-a-winding_prereg.md` (frozen 2026-12-21, before computing; on the provisional medium) | | |
 | 4 | Turning lock | | | |
 | 5 | Inertia and contraction | | | |
 | 6 | Spin one-half and $g$ | | | |
@@ -138,3 +138,6 @@ points with a full spring give a preferred orientation, not a strain response; m
 with a slide-only spring are undecided at fourth order and would need their own frozen step.
 The 7 comes from a term that mixes turning rate with strain; springs that soften alone give 3
 to 1, which is the corpus's ratio. Derivation 3 has not been started.
+
+**2026-12-21, derivation 3 frozen on the same provisional medium**, under the same standing as
+derivation 2: the option recommended to Grant, started while the choice is with him.
