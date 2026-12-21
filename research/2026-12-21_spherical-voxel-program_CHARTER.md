@@ -233,6 +233,7 @@ limit on muon decay to electron plus photon; Koide's relation (Y. Koide, Lett. N
 | `research/2026-12-21_calibration-inputs-minimality-audit_note.md` | Audit of the calibration constants: are they justified, are they the minimum, what else is used |
 | `research/2026-12-21_vacuum-voxel-hardware-requirements_note.md` | What a sphere-like vacuum cell must do, requirement by requirement, with a kill test for each |
 | `research/2026-12-21_spherical-voxel-rulings-and-open-questions_note.md` | Grant's rulings of 2026-12-21 in his words, his three questions back, and the srs-versus-lock open question |
+| `research/2026-12-21_voxel-size-signal-regimes-planck-length_note.md` | Hypotheses on voxel size, small and large signal, and the Planck length (not rulings) |
 | `research/2026-12-21_voxel-pitch-node-locked-matter-kill-tests_note.md` | The fast-electron test that removed $\ell_{node}$ as the grain |
 | `research/2026-12-21_voxel-pitch-ruling-site-map_note.md` | The canon lines the ruling touches (list only) |
 
