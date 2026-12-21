@@ -216,3 +216,50 @@ Barbieri 1998; the symmetry of half-strength and negative points.
 *Mine:* the bookkeeping of §3.2 (strength $1 - k/2$ at a $k$-fold gap, the lowest strength that
 symmetry allows there) and the last column of the table in §2. Arcs of the three-point state:
 twice the triangle's angles of 66°, 66° and 48°.
+
+## 6. Added 2026-12-21, 18:10 UTC: Grant's lean, and the view he was given
+
+**Question put to him (§4, question 1).** By "surface", a real surface carrying a field, or the
+phase space of the voxel's own spin?
+
+> **Grant, 2026-12-21:** "I think the latter, but what do you think?"
+
+This is recorded as his lean toward the spin-phase-space reading. It is not a ruling: he asked
+for a view in the same sentence. The view given follows. It is a suggestion (*mine*).
+
+**For the reading.**
+1. It makes "lock the surface phase spaces together" exact. *Standard:* a spinning body with a
+   fixed amount of spin has, as its state, the direction of its spin axis. That direction is a
+   point on a sphere, and that sphere is the body's phase space (Euler's equations for a
+   spinning body, in their reduced form). Locking is then a coupling between those directions.
+2. It meets three requirements of the hardware note together. Light as a pure rotation wave
+   with no longitudinal partner (A5): a medium of spinning flywheels held in a frame resists
+   rotation and nothing else, which is Kelvin's gyrostatic model of the 1880s (his 1884 address
+   describes the flywheel-and-link model, retrieved today; the rotation-only property is from
+   memory). Spin one-half (B4): the smallest allowed sphere. And $h$ enters at exactly one
+   place, the area of the sphere (D1).
+3. A pattern across voxels is then a field of headed arrows free in space, which is the one
+   option in §2 with a signed whole-number count.
+
+**Against, or to be paid.**
+- $h$ is put in, not derived: each voxel's spin is exactly $\hbar/2$. That is a
+  characterization and belongs on the audit note's list.
+- What the spin is has to be said. A classical flywheel has no reason for its sphere to have a
+  whole number of $h$ as area. A true quantum spin makes the hardware quantum at the bottom, so
+  quantum mechanics is assumed and not explained. This is the hardware-against-software
+  question of the hardware note §6, now in its sharpest form.
+- *Paper test.* Spin reverses under time reversal and charge does not. The wrapping count of a
+  field of spin directions changes sign when every spin is reversed. So that count has to be
+  shown to behave as charge does, or charge has to be something else.
+
+**The nearest published hardware (a pointer, not a proposal).** Spins of one-half on a net of
+corner-sharing tetrahedra, with the rule that the four spins on each tetrahedron cancel
+("quantum spin ice"; lattice and rule from memory). It has a wave that behaves as light, has
+charges sitting on the tetrahedra where the rule is broken, and has a fine-structure constant
+that can be computed. The computed value is more than an order of magnitude larger than 1/137
+(Pace, Morampudi, Moessner and Laumann, Phys. Rev. Lett. 127, 117205, 2021; arXiv:2009.04499,
+abstract retrieved today). It is useful as a map of what the spin reading can and cannot do.
+It is not offered as the vacuum. Note two points of contact with this branch: the unit is a
+tetrahedron of four, as in the lock counts, and its rule is the zero-total rule of §1.2, not
+the rolling rule.
+
