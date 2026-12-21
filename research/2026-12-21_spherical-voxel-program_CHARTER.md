@@ -6,6 +6,12 @@ any model or calculation exists · **Lane:** paper only. No driver, no engine ru
 manuscript edit, no claim minted, no status changed · **Status:** DRAFT. The criterion in §0 is
 Grant's. Every term in §2 is a proposal that needs his confirmation. None of them is a ruling.
 
+**Status update, 2026-12-21 (later the same day).** Grant accepted T4 (freeze first), T5 (the
+0.23% and 1% limits) and T6.2 (the same model gives the tau), in his words: *"Yes, but let's
+evaluate each time we use the limits"*. The limits are therefore defaults that are examined
+again, with reasons written down, each time they are applied. All other terms in §2 remain
+proposals. Record: `research/2026-12-21_spherical-voxel-rulings-and-open-questions_note.md` §1.1.
+
 **What this is.** The top-of-effort statement for the work on this branch: what would count as
 success, what may be used to get there, and what would count as not getting there. It is written
 first so that the result cannot shape the test.
@@ -226,6 +232,7 @@ limit on muon decay to electron plus photon; Koide's relation (Y. Koide, Lett. N
 | `research/2026-12-21_spherical-voxel-program_CHARTER.md` | This charter |
 | `research/2026-12-21_calibration-inputs-minimality-audit_note.md` | Audit of the calibration constants: are they justified, are they the minimum, what else is used |
 | `research/2026-12-21_vacuum-voxel-hardware-requirements_note.md` | What a sphere-like vacuum cell must do, requirement by requirement, with a kill test for each |
+| `research/2026-12-21_spherical-voxel-rulings-and-open-questions_note.md` | Grant's rulings of 2026-12-21 in his words, his three questions back, and the srs-versus-lock open question |
 | `research/2026-12-21_voxel-pitch-node-locked-matter-kill-tests_note.md` | The fast-electron test that removed $\ell_{node}$ as the grain |
 | `research/2026-12-21_voxel-pitch-ruling-site-map_note.md` | The canon lines the ruling touches (list only) |
 

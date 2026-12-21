@@ -529,6 +529,9 @@ Simulation tests (grid refinement, pinning scan) stay on hold. They need Grant's
    stiffness against relative displacement (A5)? This fixes the contact law.
 3. **The sign.** Slower in strained vacuum, or faster? Asked before; A1 now gives three
    independent reasons for slower.
+   *Answered 2026-12-21, later the same day.* Grant: *"Yes, but uniformly?"* to "do all waves
+   slow under strain". Slower is ruled. Record and the answer to "uniformly?":
+   `research/2026-12-21_spherical-voxel-rulings-and-open-questions_note.md` §1.3 and §2.1.
 4. **Twist.** Free or gripped (S4)? Asked before.
 5. **Quaternion magnitude.** Did you mean the scalar part carries the common-mode level (§6c)?
 
