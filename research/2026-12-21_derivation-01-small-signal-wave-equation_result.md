@@ -247,6 +247,11 @@ digits over $kd$ = 0.08 to 0.01:
 
 There is nothing to tune: $g$ is a number of the net.
 
+*Added 2026-12-21, after attempt 2.* The values of $g$ in this table are magnitudes. The sign
+depends on direction: it is opposite along [100] and [111], and $g$ is zero on a cone of
+directions. See §5.1 of
+`research/2026-12-21_derivation-01-attempt-2-non-handed-nets_result.md`.
+
 **(b) Any grip gives a rest frequency.** At the alternating state, to four digits for small
 grips:
 

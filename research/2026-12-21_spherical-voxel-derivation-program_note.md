@@ -115,3 +115,13 @@ The register is updated by dated lines as results land.
 **2026-12-21, derivation 1, attempt 1: FAIL.** Result in the note named in the register. A second
 attempt changes a frozen assumption, which is Grant's choice; the candidates are listed in §11 of
 the result note. Derivations 2 and 3 have not been started.
+
+**2026-12-21, derivation 1, follow-up on nets that are not handed: FAIL on all three
+arrangements.** Frozen in
+`research/2026-12-21_derivation-01-attempt-2-non-handed-nets_prereg.md` before computing; result
+in `research/2026-12-21_derivation-01-attempt-2-non-handed-nets_result.md`. It was the option
+recommended to Grant after attempt 1, done while the choice was with him; he has not ruled on
+it. The net without a hand (ths) loses the two-wave result. The mirror image of srs gives the
+same two waves with the handedness reversed. Both hands in one cell give four waves. The
+candidates for what comes next are in §7 of that result note. Derivations 2 and 3 have not been
+started.
