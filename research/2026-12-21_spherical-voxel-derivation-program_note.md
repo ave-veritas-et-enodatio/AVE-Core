@@ -99,7 +99,7 @@ be taken as far as paper allows and then put to him.
 
 | # | Derivation | Frozen note | Result note | Outcome |
 |---|---|---|---|---|
-| 1 | Small-signal wave equation | (next) | | |
+| 1 | Small-signal wave equation | `research/2026-12-21_derivation-01-small-signal-wave-equation_prereg.md` (frozen 2026-12-21, before computing) | | |
 | 2 | First nonlinearity: sign and 7 to 4 | | | |
 | 3 | Far field of a winding | | | |
 | 4 | Turning lock | | | |
