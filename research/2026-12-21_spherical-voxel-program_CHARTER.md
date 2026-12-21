@@ -247,6 +247,7 @@ limit on muon decay to electron plus photon; Koide's relation (Y. Koide, Lett. N
 | `research/2026-12-21_derivation-02-first-nonlinearity_result.md` | Derivation 2, result: not passed. Rolling contact is exactly linear; marked points give a preferred orientation or are left open; where the 7 and the 4 come from; the corpus's 3 to 1 ratio (its §8). Scripts in its appendix |
 | `research/2026-12-21_derivation-03-far-field-of-a-winding_prereg.md` | Derivation 3, frozen part: the far field of a hedgehog of the turn field and of a centre of twist in the provisional gear medium, committed before computing |
 | `research/2026-12-21_derivation-03-far-field-of-a-winding_result.md` | Derivation 3, result: FAIL. No Coulomb field for either candidate; the balanced gear medium cancels the field of a re-seated contact with its lengthwise turn; a whole turn of one sphere carries no flux; what would have to be true (its §9). Scripts in its appendix |
+| `research/2026-12-21_derivation-04-turning-lock_prereg.md` | Derivation 4, frozen part (paper part only): whether the provisional gear medium can hold a time-periodic pattern that does not leak; a swinging and a turning sphere; committed before computing |
 | `research/2026-12-21_voxel-pitch-node-locked-matter-kill-tests_note.md` | The fast-electron test that removed $\ell_{node}$ as the grain |
 | `research/2026-12-21_voxel-pitch-ruling-site-map_note.md` | The canon lines the ruling touches (list only) |
 

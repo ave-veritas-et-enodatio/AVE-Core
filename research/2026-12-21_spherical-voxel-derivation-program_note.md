@@ -102,7 +102,7 @@ be taken as far as paper allows and then put to him.
 | 1 | Small-signal wave equation | `research/2026-12-21_derivation-01-small-signal-wave-equation_prereg.md` (frozen 2026-12-21, before computing) | `research/2026-12-21_derivation-01-small-signal-wave-equation_result.md` | **FAIL** (attempt 1). Centres free: always three waves. Near miss: rotation only on srs gives two sideways waves, the same in every direction, then fails on handedness, on any grip of twist or roll, and on needing the centres held |
 | 2 | First nonlinearity: sign and 7 to 4 | `research/2026-12-21_derivation-02-first-nonlinearity_prereg.md` (frozen 2026-12-21, before computing; on the provisional medium, see the dated line below) | `research/2026-12-21_derivation-02-first-nonlinearity_result.md` | **Not passed.** Rolling contact: exactly linear, no bend. Marked points, full spring: a bend that depends on the absolute angle, not on strain. Marked points, slide only: no fourth-order cost for a uniform turn; left open |
 | 3 | Far field of a winding | `research/2026-12-21_derivation-03-far-field-of-a-winding_prereg.md` (frozen 2026-12-21, before computing; on the provisional medium) | `research/2026-12-21_derivation-03-far-field-of-a-winding_result.md` | **FAIL.** A hedgehog of the turn field has no first-order strain and no fixed count. A centre of twist would be Coulomb's for an energy that depends on the curl alone, but it needs re-seated contacts, and the gear medium then cancels its field with its lengthwise turn. A whole turn of one sphere carries no flux |
-| 4 | Turning lock | | | |
+| 4 | Turning lock | `research/2026-12-21_derivation-04-turning-lock_prereg.md` (frozen 2026-12-21, before computing; paper part only, on the provisional medium) | | |
 | 5 | Inertia and contraction | | | |
 | 6 | Spin one-half and $g$ | | | |
 | 7 | α as the layer ratio | | preliminary corpus check only: `research/2026-12-21_two-layer-reading-and-alpha-as-layer-ratio_note.md` (relabelling as it stands) | not yet attempted |
@@ -156,3 +156,10 @@ contact. One of my frozen expectations (E3) was wrong on this. Second, a whole t
 sphere re-seats its three contacts together and leaves no field. Third, what would have to be
 true: the lengthwise turn must cost exactly nothing at every wavelength, or be forbidden, and
 a contact must re-seat by fixed steps. Derivation 4 has not been started.
+
+**2026-12-21, derivation 4 frozen, paper part only.** Derivations 1 to 3 did not pass, and §2
+said nothing after them is meaningful until they do. Derivation 4 is therefore limited to
+whether the provisional medium can hold a lock at all: the medium's frequencies, one sphere
+swinging or turning with its neighbours held, and the first-order condition for not leaking.
+Whether a lock survives with every sphere free needs the full equations integrated in time,
+which needs Grant's GO and is not part of this step.
