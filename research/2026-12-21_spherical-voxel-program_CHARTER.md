@@ -243,6 +243,7 @@ limit on muon decay to electron plus photon; Koide's relation (Y. Koide, Lett. N
 | `research/2026-12-21_derivation-01-small-signal-wave-equation_result.md` | Derivation 1, result: FAIL, with one near miss (rotation-only waves on srs). Scripts in its appendix |
 | `research/2026-12-21_derivation-01-attempt-2-non-handed-nets_prereg.md` | Derivation 1, follow-up, frozen part: the rotation-only gear model on a net that is not handed, on the mirror image of srs, and on both hands together |
 | `research/2026-12-21_derivation-01-attempt-2-non-handed-nets_result.md` | Derivation 1, follow-up, result: FAIL on all three arrangements; sign of the handedness against direction; a corpus comparison that runs the wrong way (its §8). Scripts in its appendix |
+| `research/2026-12-21_derivation-02-first-nonlinearity_prereg.md` | Derivation 2, frozen part: the first nonlinearity of the provisional gear medium from contact geometry (rolling and marked points), sign, size and the 7 to 4 ratio, committed before computing |
 | `research/2026-12-21_voxel-pitch-node-locked-matter-kill-tests_note.md` | The fast-electron test that removed $\ell_{node}$ as the grain |
 | `research/2026-12-21_voxel-pitch-ruling-site-map_note.md` | The canon lines the ruling touches (list only) |
 
