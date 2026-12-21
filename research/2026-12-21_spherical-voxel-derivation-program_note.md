@@ -102,7 +102,7 @@ be taken as far as paper allows and then put to him.
 | 1 | Small-signal wave equation | `research/2026-12-21_derivation-01-small-signal-wave-equation_prereg.md` (frozen 2026-12-21, before computing) | `research/2026-12-21_derivation-01-small-signal-wave-equation_result.md` | **FAIL** (attempt 1). Centres free: always three waves. Near miss: rotation only on srs gives two sideways waves, the same in every direction, then fails on handedness, on any grip of twist or roll, and on needing the centres held |
 | 2 | First nonlinearity: sign and 7 to 4 | `research/2026-12-21_derivation-02-first-nonlinearity_prereg.md` (frozen 2026-12-21, before computing; on the provisional medium, see the dated line below) | `research/2026-12-21_derivation-02-first-nonlinearity_result.md` | **Not passed.** Rolling contact: exactly linear, no bend. Marked points, full spring: a bend that depends on the absolute angle, not on strain. Marked points, slide only: no fourth-order cost for a uniform turn; left open |
 | 3 | Far field of a winding | `research/2026-12-21_derivation-03-far-field-of-a-winding_prereg.md` (frozen 2026-12-21, before computing; on the provisional medium) | `research/2026-12-21_derivation-03-far-field-of-a-winding_result.md` | **FAIL.** A hedgehog of the turn field has no first-order strain and no fixed count. A centre of twist would be Coulomb's for an energy that depends on the curl alone, but it needs re-seated contacts, and the gear medium then cancels its field with its lengthwise turn. A whole turn of one sphere carries no flux |
-| 4 | Turning lock | `research/2026-12-21_derivation-04-turning-lock_prereg.md` (frozen 2026-12-21, before computing; paper part only, on the provisional medium) | `research/2026-12-21_derivation-04-turning-lock_result.md` | **Open, needs a run** (paper part). Found on paper: an exact confined vibration on every ten-sphere ring, at $2c/d$ and $2\sqrt2\,c/d$; it rocks and does not turn, and its amplitude is free. A swinging sphere leaks; a sphere turning faster than the band top does not, at first order |
+| 4 | Turning lock | `research/2026-12-21_derivation-04-turning-lock_prereg.md` (frozen 2026-12-21, before computing; paper part only, on the provisional medium); run part `research/2026-12-21_derivation-04-turning-lock-run_prereg.md` (frozen before running) | `research/2026-12-21_derivation-04-turning-lock_result.md`; run part `research/2026-12-21_derivation-04-turning-lock-run_result.md` | **Paper part: open, needs a run.** Found on paper: an exact confined vibration on every ten-sphere ring, at $2c/d$ and $2\sqrt2\,c/d$; it rocks and does not turn, and its amplitude is free. A swinging sphere leaks; a sphere turning faster than the band top does not, at first order. **Run part: LOCK CANDIDATE STANDS by the letter of the frozen rule, not earned in my judgment.** A fast-turning sphere keeps its energy with every sphere free, but its axis tips over, quickly with the full spring and slowly with the slide-only spring; the two cases that passed were still upright at turn 300 only because they started exactly on axis. The ring vibration is lost at every amplitude run with marked points. No lock found on this medium |
 | 5 | Inertia and contraction | | | |
 | 6 | Spin one-half and $g$ | | | |
 | 7 | α as the layer ratio | | preliminary corpus check only: `research/2026-12-21_two-layer-reading-and-alpha-as-layer-ratio_note.md` (relabelling as it stands) | not yet attempted |
@@ -180,3 +180,19 @@ few hundred spheres, not the engine, with its pass tests frozen first. The froze
 `research/2026-12-21_derivation-04-turning-lock-run_prereg.md` (512 spheres, marked-point
 springs, a turning sphere, a swinging control and the ring vibration). The GO covers that one
 run. It is not a GO for the engine, for existing-file edits, a pull request or a merge.
+
+**2026-12-21, derivation 4, result of the run.**
+`research/2026-12-21_derivation-04-turning-lock-run_result.md`. The run was made once, as
+frozen, on at most 512 spheres with a standalone script; the engine was not touched. By the
+letter of the frozen rule the outcome is LOCK CANDIDATE STANDS: with the slide-only spring a
+sphere started at 3 and at 6 $k_t d^2$ completed 300 turns, kept its energy and stayed on its
+axis. The note says plainly why that label is not earned: the tip angle grows by a steady
+factor in every turning case, from rounding error, and the 300 turns ended before it showed
+(the fitted lines reach 0.1 rad near turns 360 and 1,300; not run). With the full spring the
+sphere tipped over at every energy. What does stand: a sphere turning faster than about twice
+the top of the band does not leak, to the accuracy of the run. The ring vibration failed at
+every frozen amplitude, against my expectation; it is exact in the rolling reading only. One
+validation (energy steadiness) missed its own mark by a factor of 1.9 and is reported there.
+Checks added after the freeze are listed in the note's §1. For derivation 5: nothing found so
+far on this medium can be set moving. A second run with changed assumptions would need
+Grant's word again.
