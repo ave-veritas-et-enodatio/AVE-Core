@@ -196,3 +196,15 @@ validation (energy steadiness) missed its own mark by a factor of 1.9 and is rep
 Checks added after the freeze are listed in the note's §1. For derivation 5: nothing found so
 far on this medium can be set moving. A second run with changed assumptions would need
 Grant's word again.
+
+**2026-12-21, Grant's choice to take stock, and the discussion that followed.** On the choice
+put to him after the run, Grant chose "Take stock on one page". The page is
+`research/2026-12-21_what-derivations-1-to-4-require-of-the-medium_note.md`: what each of the
+four results requires, sorted into what the bulk must do and what the pattern must do, as he
+asked aloud; where the requirements meet and pull apart; and why the approved order cannot go
+on to derivation 5 on this medium, which has no pattern that can move. It names three ways on
+(a pattern at each contact as the variable; free centres; another net or both hands). Each
+changes the medium and is his to choose. None has been started. The points he raised aloud
+the same day, the answers he was given and my checks of them are in
+`research/2026-12-21_spoken-discussion-after-the-turning-lock-run_note.md`. He asked for the
+cosmology points among them to be noted for later; they are parked there.
