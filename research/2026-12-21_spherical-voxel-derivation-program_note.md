@@ -99,7 +99,7 @@ be taken as far as paper allows and then put to him.
 
 | # | Derivation | Frozen note | Result note | Outcome |
 |---|---|---|---|---|
-| 1 | Small-signal wave equation | `research/2026-12-21_derivation-01-small-signal-wave-equation_prereg.md` (frozen 2026-12-21, before computing) | | |
+| 1 | Small-signal wave equation | `research/2026-12-21_derivation-01-small-signal-wave-equation_prereg.md` (frozen 2026-12-21, before computing) | `research/2026-12-21_derivation-01-small-signal-wave-equation_result.md` | **FAIL** (attempt 1). Centres free: always three waves. Near miss: rotation only on srs gives two sideways waves, the same in every direction, then fails on handedness, on any grip of twist or roll, and on needing the centres held |
 | 2 | First nonlinearity: sign and 7 to 4 | | | |
 | 3 | Far field of a winding | | | |
 | 4 | Turning lock | | | |
@@ -111,3 +111,7 @@ be taken as far as paper allows and then put to him.
 | 10 | Whole turns and $h$ | | | |
 
 The register is updated by dated lines as results land.
+
+**2026-12-21, derivation 1, attempt 1: FAIL.** Result in the note named in the register. A second
+attempt changes a frozen assumption, which is Grant's choice; the candidates are listed in §11 of
+the result note. Derivations 2 and 3 have not been started.

@@ -239,6 +239,8 @@ limit on muon decay to electron plus photon; Koide's relation (Y. Koide, Lett. N
 | `research/2026-12-21_what-lives-on-a-voxel-surface_note.md` | Hypotheses on what a voxel's surface can carry: spin phase space, surface fields, which whole numbers each allows (not rulings) |
 | `research/2026-12-21_two-layer-reading-and-alpha-as-layer-ratio_note.md` | Grant's view that both surface readings hold and are coupled; check of the two-layer suggestion and of α as a layer ratio against the corpus's Cosserat equations (not rulings) |
 | `research/2026-12-21_spherical-voxel-derivation-program_note.md` | The ten derivations Grant approved on 2026-12-21, in order, with the format, the freeze rule and the register of results |
+| `research/2026-12-21_derivation-01-small-signal-wave-equation_prereg.md` | Derivation 1, frozen part: claim, model, method and pass tests, committed before computing |
+| `research/2026-12-21_derivation-01-small-signal-wave-equation_result.md` | Derivation 1, result: FAIL, with one near miss (rotation-only waves on srs). Scripts in its appendix |
 | `research/2026-12-21_voxel-pitch-node-locked-matter-kill-tests_note.md` | The fast-electron test that removed $\ell_{node}$ as the grain |
 | `research/2026-12-21_voxel-pitch-ruling-site-map_note.md` | The canon lines the ruling touches (list only) |
 
