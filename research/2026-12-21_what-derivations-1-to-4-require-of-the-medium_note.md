@@ -118,6 +118,12 @@ Three ways on, none started. Each changes the medium, so each is *Grant's* to ch
   requirements, and it is the reading nearest to *Grant's* ruling that the electron is a
   "Pattern, which can only exists on surfaces of voxels". A first step would be on paper:
   redo the counts of derivations 1 and 3 with one variable per contact.
+  The corpus already holds the bookkeeping for this net with one number per contact and the
+  ten-sphere rings as faces, built for another purpose. In it the divergence of a curl is
+  exactly zero. *Standard:* in a medium of that kind a charge at a node cannot be cancelled
+  by the medium. Not checked on this net, and not started.
+  - `src/ave/topological/srs_dec.py`:33: "1-cochains  scalars on oriented edges (n_edges)"
+  - `src/ave/topological/srs_dec.py`:40: "Then ∂₁∂₂ = 0 is a COMBINATORIAL identity"
 - **B. Free the centres**, with something other than holding them to remove the push-pull
   wave. It bears on R1 and on motion. Derivation 1 found that srs with three point contacts
   and free centres is floppy, so this needs a pre-load or more contacts.
