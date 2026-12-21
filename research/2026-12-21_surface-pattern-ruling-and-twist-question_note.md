@@ -78,6 +78,14 @@ floppy gear-train motions need an interpretation. Free twist was proposed as the
 choice with gripped as the control. That proposal is waiting for his yes and is not adopted
 here.
 
+*Added 2026-12-21, 17:48 UTC.* His reply to that proposal and to the ring idea of §3:
+
+> **Grant, 2026-12-21:** "Ah live it, both suggestions seem logical"
+
+He wrote it before the checks in §2 and §3 of this note had been put to him. It is recorded as
+approval of the direction. It is not taken as a ruling for free twist: §2.3 finds the choice is
+a number, and §3.2 finds the ring idea needs contacts of finite area.
+
 ### 2.1 The counts (*mine*; method as in the rulings note §3.2)
 
 Free spin motions left, out of 3 per sphere.

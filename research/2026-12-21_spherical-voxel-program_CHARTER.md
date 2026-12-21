@@ -236,6 +236,7 @@ limit on muon decay to electron plus photon; Koide's relation (Y. Koide, Lett. N
 | `research/2026-12-21_voxel-size-signal-regimes-planck-length_note.md` | Hypotheses on voxel size, small and large signal, and the Planck length (not rulings) |
 | `research/2026-12-21_boundary-backreaction-and-whole-turns_note.md` | Hypotheses on boundary back-reaction, a minimum energy per voxel, partial handoffs; open target "only whole turns detach" (not rulings) |
 | `research/2026-12-21_surface-pattern-ruling-and-twist-question_note.md` | Ruling: the electron is a pattern on voxel surfaces. Checks on the twist question and on a (2,3) on a ring of spheres |
+| `research/2026-12-21_what-lives-on-a-voxel-surface_note.md` | Hypotheses on what a voxel's surface can carry: spin phase space, surface fields, which whole numbers each allows (not rulings) |
 | `research/2026-12-21_voxel-pitch-node-locked-matter-kill-tests_note.md` | The fast-electron test that removed $\ell_{node}$ as the grain |
 | `research/2026-12-21_voxel-pitch-ruling-site-map_note.md` | The canon lines the ruling touches (list only) |
 
