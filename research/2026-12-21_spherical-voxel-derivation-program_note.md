@@ -101,7 +101,7 @@ be taken as far as paper allows and then put to him.
 |---|---|---|---|---|
 | 1 | Small-signal wave equation | `research/2026-12-21_derivation-01-small-signal-wave-equation_prereg.md` (frozen 2026-12-21, before computing) | `research/2026-12-21_derivation-01-small-signal-wave-equation_result.md` | **FAIL** (attempt 1). Centres free: always three waves. Near miss: rotation only on srs gives two sideways waves, the same in every direction, then fails on handedness, on any grip of twist or roll, and on needing the centres held |
 | 2 | First nonlinearity: sign and 7 to 4 | `research/2026-12-21_derivation-02-first-nonlinearity_prereg.md` (frozen 2026-12-21, before computing; on the provisional medium, see the dated line below) | `research/2026-12-21_derivation-02-first-nonlinearity_result.md` | **Not passed.** Rolling contact: exactly linear, no bend. Marked points, full spring: a bend that depends on the absolute angle, not on strain. Marked points, slide only: no fourth-order cost for a uniform turn; left open |
-| 3 | Far field of a winding | `research/2026-12-21_derivation-03-far-field-of-a-winding_prereg.md` (frozen 2026-12-21, before computing; on the provisional medium) | | |
+| 3 | Far field of a winding | `research/2026-12-21_derivation-03-far-field-of-a-winding_prereg.md` (frozen 2026-12-21, before computing; on the provisional medium) | `research/2026-12-21_derivation-03-far-field-of-a-winding_result.md` | **FAIL.** A hedgehog of the turn field has no first-order strain and no fixed count. A centre of twist would be Coulomb's for an energy that depends on the curl alone, but it needs re-seated contacts, and the gear medium then cancels its field with its lengthwise turn. A whole turn of one sphere carries no flux |
 | 4 | Turning lock | | | |
 | 5 | Inertia and contraction | | | |
 | 6 | Spin one-half and $g$ | | | |
@@ -141,3 +141,18 @@ to 1, which is the corpus's ratio. Derivation 3 has not been started.
 
 **2026-12-21, derivation 3 frozen on the same provisional medium**, under the same standing as
 derivation 2: the option recommended to Grant, started while the choice is with him.
+
+**2026-12-21, Grant's choice on the medium.** On the choice put to him after the follow-up to
+derivation 1, Grant chose the option "Go on to derivations 2 and 3": go on with the
+single-handed srs gear model as a provisional medium that carries its three open debts.
+Derivations 2 and 3 were frozen before he chose and now stand under that choice.
+
+**2026-12-21, derivation 3: FAIL, and not rescued by letting a contact re-seat.** Result in the
+note named in the register. Three things. First, the gear medium is exactly balanced (three
+slide conditions per sphere, three turning freedoms), so away from zero wave vector and four
+special planes it holds no locked-in strain; its lengthwise turn makes a lengthwise strain at
+second order, $a = (d/2\sqrt2)(2\sum n_i^4 - 1)$, and cancels the field of any re-seated
+contact. One of my frozen expectations (E3) was wrong on this. Second, a whole turn of one
+sphere re-seats its three contacts together and leaves no field. Third, what would have to be
+true: the lengthwise turn must cost exactly nothing at every wavelength, or be forbidden, and
+a contact must re-seat by fixed steps. Derivation 4 has not been started.
