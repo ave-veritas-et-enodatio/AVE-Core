@@ -1,0 +1,233 @@
+# Spherical-voxel program — CHARTER (success criterion and the terms it will be judged on)
+
+**Date:** 2026-12-21 · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Class:** charter. It records a success criterion and proposes the terms for judging it, before
+any model or calculation exists · **Lane:** paper only. No driver, no engine run, no KB or
+manuscript edit, no claim minted, no status changed · **Status:** DRAFT. The criterion in §0 is
+Grant's. Every term in §2 is a proposal that needs his confirmation. None of them is a ruling.
+
+**What this is.** The top-of-effort statement for the work on this branch: what would count as
+success, what may be used to get there, and what would count as not getting there. It is written
+first so that the result cannot shape the test.
+
+**What this is NOT.** Not a model. Not a prereg (a frozen prereg is written per attempt, §2 T4).
+Not a claim that the criterion can be met. Not an edit to any existing file.
+
+**Labels used.** *Grant*: his words. *Measured*: an outside measurement, source in §6. *Corpus*: a
+quote with path and line, read at `73e324b5ab`. *Mine*: arithmetic or argument made here,
+un-audited. *Proposal*: a term offered for Grant to accept, change or reject.
+
+---
+
+## 0. The criterion, in Grant's words
+
+Spoken by Grant on 2026-12-21 and taken down by speech recognition, so the wording may be off by
+a word. His typed confirmation of the wording is asked for in §5.
+
+> "If we can prove the muon mass ratio from a model where we treat vacuum voxels as spheres and we
+> do it on this branch, we will treat that as a success criteria for this program."
+
+Two further statements of his from the same day set the frame.
+
+On inputs, when asked whether the ratio must come out with no fitted parameter:
+
+> "Correct, no fitted, but what about characterized? This is where we get into the form versus
+> value. We need the bare minimum set of characterizations that the vacuum is a material. There's
+> no material we have that was made that perfectly subsumes its intrinsic characteristics. You
+> always have to characterize why would the vacuum of space be any different if it was a
+> material."
+
+On how the branch's notes are to be written:
+
+> "Make sure the framing is there, it's academically honest, scientifically rigorous, and based
+> on hard fundamental principles of proper electrical and mechanical engineering."
+
+## 1. Plain reading
+
+- **The number.** The muon's mass divided by the electron's mass. Measured: 206.768 2827(46).
+- **The model class.** The vacuum is made of sphere-like cells ("voxels"). The muon and the
+  electron are states of that medium.
+- **The standard of proof.** "Prove", not "match". A formula that lands near the number is not
+  enough (§3 shows such formulas have existed since 1952).
+- **The inputs.** Not fitted. Characterized constants of the vacuum as a material are allowed,
+  and the set of them is to be the bare minimum. The audit of that set is the companion note
+  `research/2026-12-21_calibration-inputs-minimality-audit_note.md`.
+- **Where.** On this branch.
+
+## 2. Proposed terms (each one needs Grant's yes, or his own wording)
+
+**T1. Target (proposal).** $m_\mu/m_e = 206.768\,2827(46)$, CODATA 2022 (measured). The
+measurement is good to 2.2 parts in $10^8$, so the model's own error, not the experiment's, sets
+the tolerance.
+
+**T2. Allowed inputs (proposal).**
+
+1. The characterized set: $m_e$, $\alpha$, $G$, with $\hbar$ and $c$. In a ratio of two masses
+   $m_e$ cancels, so the ratio can depend only on pure numbers: $\alpha$, the gravitational
+   number $\alpha_G = Gm_e^2/\hbar c = 1.75\times10^{-45}$, and numbers that come from geometry
+   (mine; dimensional analysis, worked in the audit note §5).
+2. Pure numbers that follow from the stated geometry of the spheres: coordination numbers,
+   packing fractions, contact angles, winding numbers.
+3. Structural choices (which packing, which contact rule, which degrees of freedom each sphere
+   has, which state is called the muon), provided each is written down before the calculation
+   and the alternatives are listed (T4).
+
+**T3. Forbidden inputs (proposal).**
+
+1. The muon mass, in any form. Corpus already holds this line in code:
+   - `src/ave/core/constants.py`:127: "probe mass, NOT a substrate calibration input (the three imported inputs remain"
+2. Anything measured from the muon or the tau: lifetime, magnetic anomaly, the Fermi constant
+   (it is extracted from the muon lifetime), muonic-atom spectra, the tau mass.
+3. Any other measured mass (proton, neutron, W, Z).
+4. Any continuous number of the sphere model that is neither derived from the characterized set
+   nor fixed by an independent measurement that does not involve the muon or tau. Examples: a
+   grain-to-electron size ratio, a pre-compression, a ratio of contact stiffnesses. If the model
+   needs one of these and cannot derive it, it is a fitted parameter, and the attempt does not
+   meet the criterion. If Grant rules that such a number is a legitimate new characterization,
+   it joins the characterized set for every later use, and the audit note's count goes up by
+   one.
+
+**T4. Order of work (proposal). This is the guard against numerology.**
+
+1. Each attempt gets its own frozen note on this branch, committed BEFORE the number is
+   computed. It states the model, every posit, every structural choice with the alternatives
+   that were available, the derivation, and the model's own error estimate (T5).
+2. Only then is the number computed, by a script that takes the characterized inputs and nothing
+   else.
+3. The result is logged in the attempt register (§4) whatever it is. Attempts are never deleted.
+
+Why this matters (mine). Short expressions built from $\alpha$, $\pi$, small integers and roots
+are dense near any target. §3 lists four that land within 0.6% with no accepted mechanism, and a
+fifth that turned up by accident while this note was being written. With a window of
+$\pm0.23\%$ and no prior idea where a lepton mass ratio should fall between 20 and 2000, one
+blind attempt lands inside by chance about once in a thousand ($2\times0.0023/\ln 100$). Fifty
+unrecorded tries make a chance hit a 5% event. The register is what keeps the count honest.
+
+**T5. Tolerance (proposal).** The frozen note states the model's own truncation error $\delta$
+before the number is computed. Then:
+
+| Outcome | Condition | Window for $m_\mu/m_e$ |
+|---|---|---|
+| **Met** | within $\delta$ of the measured value, and $\delta \le 0.23\%$ | 206.29 to 207.24 at the widest |
+| **Not met** | more than 1% from the measured value | below 204.70 or above 208.84 |
+| **Open** | anything between | the model computes its next correction and is re-frozen as a new attempt |
+
+Why 0.23% (mine). In measured physics the electromagnetic self-interaction corrects lepton
+properties at relative order $\alpha/\pi = 0.232\%$; the electron's magnetic moment differs from
+2 by $\alpha/2\pi = 0.116\%$ (measured, §6). A model worked to leading order in $\alpha$ cannot
+honestly claim better than that until it computes the correction. Why 1%: the corpus's present
+closed form sits at $+1.24\%$ (§3), so anything worse is not progress.
+
+**T6. The same frozen model must also (proposal):**
+
+1. Give the electron as its lowest charged state, and say what makes it the lowest.
+2. Say what it predicts for a third state. Measured $m_\tau/m_e \approx 3477.23$ (value from
+   memory, not retrieved today; to be retrieved before any freeze). Proposal: a model that gets
+   the muon and is wrong about the tau by more than the same tolerance has not met the criterion.
+3. Predict no further charged lepton below the measured exclusion, 100.8 GeV (measured), which is
+   a mass ratio of 197,261, or give a reason such a state could not have been produced.
+4. Give the muon the same charge as the electron exactly, and the same spin.
+5. Not contradict the tests already banked on this branch: no vacuum grain at $\ell_{node}$ for
+   matter in motion, and any grain it uses is below $6\times10^{-18}$ m
+   (`research/2026-12-21_voxel-pitch-node-locked-matter-kill-tests_note.md`).
+6. Not make the muon stable, and not let it decay quickly into an electron and a photon. Measured:
+   the muon lives 2.197 microseconds and the photon decay has never been seen (branching limits
+   from memory, to be retrieved before any freeze).
+
+**T7. "From a model where we treat vacuum voxels as spheres" (proposal).** The ratio must
+actually depend on the sphere properties. A derivation that would go through unchanged in a
+continuum with no spheres in it does not meet this clause, even if the number is right. The
+frozen note says which sphere property the result depends on and what the ratio would be if that
+property were different.
+
+**T8. "Prove" (proposal).** A derivation in which every step is a theorem of the stated model or
+a posit listed in advance; a script that reproduces the number from the characterized inputs
+alone; and a review by someone other than the author that finds no fitted step. A simulation may
+support a derivation but does not replace one, and any simulation needs Grant's GO first.
+
+**T9. When is the criterion declared not met? (open; needs Grant).** One failed model does not
+fail the program. A program that may try forever cannot fail at all, which makes the criterion
+empty. Proposal: Grant sets either a number of frozen attempts or a date, after which "not met"
+is recorded here.
+
+## 3. Where things stand: known closed forms for the ratio
+
+All values are my arithmetic from CODATA 2022 $\alpha$ and $G$. "Mechanism" means a derivation
+accepted outside the paper that proposed the form.
+
+| Form | Value | Off by | Source and status |
+|---|---|---|---|
+| $1/(\alpha\sqrt{3/7})$ | 209.326 | $+1.237\%$ | Corpus (below). Tier: closed-form match, no solver; one factor carries an open flag |
+| $3/(2\alpha)$ | 205.554 | $-0.587\%$ | Attributed to Nambu 1952 (paper located, content not read today). Empirical |
+| $1 + 3/(2\alpha)$ | 206.554 | $-0.104\%$ | Barut 1979 (retrieved). Model-based, not accepted as a derivation |
+| $3^{1/4}(4\pi)^2$ | 207.826 | $+0.512\%$ | Empirical form in hep-ph/0608150 (retrieved) |
+| Koide relation, given the measured tau mass | 206.754 | $-0.007\%$ | Koide 1982 (from memory). Empirical; uses the tau mass, so it is not a prediction from the characterized set |
+| $2\ln(1/\alpha_G)$ | 206.111 | $-0.318\%$ | **Mine, and offered as a warning, not as physics.** No mechanism. It appeared the first time a logarithm of $\alpha_G$ was taken for the audit note |
+
+The last row is the point of the table. A form with no physical content landed within a third
+of a percent on the first try. Closeness alone proves nothing at this level. What would carry
+weight is a mechanism fixed in advance.
+
+Corpus position, quoted:
+
+- `manuscript/ave-kb/vol2/particle-physics/ch06-electroweak-higgs/lepton-spectrum.md`:45: "\approx 107.0 \text{ MeV} \quad (\text{Exp: } 105.66 \text{ MeV, } +1.24\%)"
+- `manuscript/ave-kb/vol2/particle-physics/ch06-electroweak-higgs/lepton-spectrum.md`:84: "matched closed-form CONSISTENCY — NO solver." / "the muon factor \"is asserted\" and the tau factor is \"identified rather than derived\""
+- `manuscript/ave-kb/vol2/particle-physics/ch06-electroweak-higgs/lepton-spectrum.md`:29: "Grant's physics adjudication pending."
+- `manuscript/ave-kb/vol2/particle-physics/ch06-electroweak-higgs/lepton-spectrum.md`:17: "The nodes themselves remain fixed at $l_{node}$ spacing (Axiom 1)."
+
+The last quote matters for this branch. The corpus muon is a pattern on nodes fixed at
+$\ell_{node}$ spacing. The 2026-12-21 ruling took $\ell_{node}$ away from the vacuum's grain
+(site map, `research/2026-12-21_voxel-pitch-ruling-site-map_note.md`). So the corpus form above
+is not a candidate for this criterion as it stands: its stated footing is the thing the ruling
+removed. The corpus tau form, $8\pi/\alpha = 3444.09$, is $-0.953\%$ from the measured ratio.
+
+## 4. Attempt register
+
+| # | Frozen note (commit) | Model in one line | Stated $\delta$ | Result | Outcome |
+|---|---|---|---|---|---|
+| | | *no attempt yet* | | | |
+
+## 5. For Grant
+
+1. **Wording.** Is §0 what you said? It was spoken, so please confirm or correct it in writing.
+2. **Tolerance (T5).** Accept the three outcomes and the 0.23% and 1% lines, or name your own.
+3. **Tau (T6.2).** Must the same model also get the tau for the criterion to be met?
+4. **New characterizations (T3.4).** If a sphere model needs one more measured number (for
+   example the ratio of a grain size to the electron's size), is that allowed as a
+   characterization, or does it count as fitted?
+5. **Stopping rule (T9).** How many frozen attempts, or what date?
+
+## 6. Outside numbers and where they came from
+
+Retrieved 2026-12-21:
+
+- CODATA 2022 (NIST wall chart, physics.nist.gov/cuu/pdf/wall_2022.pdf; Mohr, Newell, Taylor,
+  Tiesinga, arXiv:2409.03787): $m_\mu/m_e = 206.768\,2827(46)$;
+  $\alpha^{-1} = 137.035\,999\,177(21)$; $G = 6.674\,30(15)\times10^{-11}$ m³ kg⁻¹ s⁻²;
+  $m_e = 9.109\,383\,7139(28)\times10^{-31}$ kg; $m_\mu c^2 = 105.658\,3755(23)$ MeV.
+- Heavy charged lepton exclusion: $m > 100.8$ GeV at 95% CL (L3; PDG listing S025MS).
+- A. O. Barut, "Lepton Mass Formula", Phys. Rev. Lett. 42, 1251 (1979): mass steps of
+  $(3/2)\alpha^{-1}n^4 m_e$; predicts a tau at 1786.08 MeV.
+- Electron magnetic moment: Fan, Myers, Sukra, Gabrielse, Phys. Rev. Lett. 130, 071801 (2023),
+  $g/2 = 1.001\,159\,652\,180\,59(13)$.
+- hep-ph/0608150 for the form $3^{n/4}(4\pi)^{1+n}$.
+
+Located but content not read today: Y. Nambu, Prog. Theor. Phys. 7, 595 (1952).
+
+From memory, not retrieved today, and to be retrieved before any attempt is frozen: the tau to
+electron mass ratio 3477.23(23) and tau mass 1776.86(12) MeV; the muon lifetime 2.197 µs; the
+limit on muon decay to electron plus photon; Koide's relation (Y. Koide, Lett. Nuovo Cimento 34,
+201 (1982)).
+
+## 7. Notes on this branch
+
+| Note | What it is |
+|---|---|
+| `research/2026-12-21_spherical-voxel-program_CHARTER.md` | This charter |
+| `research/2026-12-21_calibration-inputs-minimality-audit_note.md` | Audit of the calibration constants: are they justified, are they the minimum, what else is used |
+| `research/2026-12-21_vacuum-voxel-hardware-requirements_note.md` | What a sphere-like vacuum cell must do, requirement by requirement, with a kill test for each |
+| `research/2026-12-21_voxel-pitch-node-locked-matter-kill-tests_note.md` | The fast-electron test that removed $\ell_{node}$ as the grain |
+| `research/2026-12-21_voxel-pitch-ruling-site-map_note.md` | The canon lines the ruling touches (list only) |
+
+Scope that still holds: new notes only on this branch. No existing file edited, no PR, no merge,
+no engine or simulation run without Grant's GO.
