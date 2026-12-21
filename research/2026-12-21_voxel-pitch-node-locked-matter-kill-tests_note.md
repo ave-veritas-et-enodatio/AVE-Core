@@ -187,6 +187,22 @@ sub-pitch language. What exists:
 
 No rebuttal found. The nearest thing to one is W1, and as written it does not escape.
 
+> **Addendum, 2026-12-21 (after the site sweep; the text above is left as written).** The search
+> above missed one corpus line that belongs here. The corpus exempts the *interior* of a bounded
+> soliton from the Nyquist edge: *"Interior eigenmodes are not lattice-Nyquist-constrained"*
+> (`manuscript/ave-kb/common/boundary-observables-m-q-j.md`:100; claim `clm-sjjvhf`, Grant
+> 2026-05-14, confidence 0.60). Its example is the electron's interior at
+> $k \approx 6.36/\ell_{node}$, past the measured edge. Its scope line keeps the edge for anything
+> that moves through the lattice: *"modes that do propagate through the K4 lattice remain
+> Nyquist-constrained"* (`manuscript/ave-kb/common/claim-quality.md`:714). An electron in flight
+> is carried from cell to cell, so by that scope line the exemption does not reach it, and C3 and
+> C4 say so directly. **The verdict stands.** What changes is the sentence "No rebuttal found": the
+> accurate statement is that the nearest corpus defence covers the electron at rest and, by its
+> own wording, not the electron in motion. Whether the exemption could be extended to a moving
+> wall is not argued anywhere in the corpus that I found, and I am not proposing it. The list of
+> canon lines the 2026-12-21 ruling touches is in
+> `research/2026-12-21_voxel-pitch-ruling-site-map_note.md`.
+
 ---
 
 ## 3. Task (b): the loop geometry behind $\ell_{node}$
