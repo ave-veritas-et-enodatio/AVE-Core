@@ -249,6 +249,7 @@ limit on muon decay to electron plus photon; Koide's relation (Y. Koide, Lett. N
 | `research/2026-12-21_derivation-03-far-field-of-a-winding_result.md` | Derivation 3, result: FAIL. No Coulomb field for either candidate; the balanced gear medium cancels the field of a re-seated contact with its lengthwise turn; a whole turn of one sphere carries no flux; what would have to be true (its §9). Scripts in its appendix |
 | `research/2026-12-21_derivation-04-turning-lock_prereg.md` | Derivation 4, frozen part (paper part only): whether the provisional gear medium can hold a time-periodic pattern that does not leak; a swinging and a turning sphere; committed before computing |
 | `research/2026-12-21_derivation-04-turning-lock_result.md` | Derivation 4, result of the paper part: open, needs a run. Flat branches and the exact ten-sphere ring vibration; a swinging sphere leaks, a fast-turning sphere does not at first order; what a run would decide (its §6). Scripts in its appendix |
+| `research/2026-12-21_derivation-04-turning-lock-run_prereg.md` | Derivation 4, run part, frozen: one standalone time-stepped run on 512 spheres with marked-point springs (turning sphere, swinging control, ring vibration), its validation and pass tests, committed before anything is run |
 | `research/2026-12-21_voxel-pitch-node-locked-matter-kill-tests_note.md` | The fast-electron test that removed $\ell_{node}$ as the grain |
 | `research/2026-12-21_voxel-pitch-ruling-site-map_note.md` | The canon lines the ruling touches (list only) |
 

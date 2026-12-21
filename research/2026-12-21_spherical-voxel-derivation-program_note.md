@@ -173,3 +173,10 @@ frozen expectation E1 (no flat branch) was wrong. With marked points, a sphere t
 than the top of the band does not leak at first order, with a least energy of 12.5 to 26
 $Ic^2/d^2$; whether it survives with every sphere free needs the full equations integrated
 in time, which needs Grant's GO.
+
+**2026-12-21, Grant's GO for one run, and the run frozen.** On the choice put to him after the
+paper part of derivation 4, Grant chose "Run it once, off the engine": a standalone script of a
+few hundred spheres, not the engine, with its pass tests frozen first. The frozen note is
+`research/2026-12-21_derivation-04-turning-lock-run_prereg.md` (512 spheres, marked-point
+springs, a turning sphere, a swinging control and the ring vibration). The GO covers that one
+run. It is not a GO for the engine, for existing-file edits, a pull request or a merge.
