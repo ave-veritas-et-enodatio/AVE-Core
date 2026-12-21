@@ -1,0 +1,113 @@
+# Spherical-voxel derivation program — ten derivations, in order
+
+**Date:** 2026-12-21 · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** program record. No driver, no engine run, no KB or manuscript edit, no claim
+minted, no status changed.
+
+**What this is.** The list of derivations Grant approved on 2026-12-21 (18:17 UTC), in the
+order he approved, with the format each one follows and a register of results. It sits under
+the charter (`research/2026-12-21_spherical-voxel-program_CHARTER.md`), whose success criterion
+is item 8 of this list.
+
+**Labels.** *Grant*, *Answer given*, *Mine*, *Measured*, *Standard*: as in the other notes on
+this branch.
+
+---
+
+## 1. Grant's words
+
+- *Grant, typed, 18:16 UTC:* "What derivations should be attempted and documented?"
+- He was given the list in §2, which ended: "Tell me if you'd like a different order."
+- *Grant, typed, 18:17 UTC:* "Nope proceed as ordered"
+
+**Reading (mine).** He approved the list and its order, to be attempted and documented. This
+is not a GO to edit any file that exists on `main`, to open a pull request, to merge, or to run
+the engine or any simulation. Those holds stand. Each derivation is a new note on this branch.
+
+## 2. The list as it was given to him
+
+> **First: the small-signal foundation.** These freeze the structure.
+> 1. **Wave equation of the two-layer sphere medium.** Get c and the impedance from contact
+>    stiffness and voxel inertia. Pass means exactly two sideways polarizations, no push-pull
+>    light wave, and the same speed in every direction.
+> 2. **The first bend of the curve.** From the contact geometry alone, find the sign and size
+>    of the nonlinearity. Pass means waves slow under strain, and the two polarizations slow in
+>    the ratio 7 to 4 with no input.
+> 3. **Far field of a winding.** Show that a headed-arrow count gives a 1/r² field with
+>    Coulomb's energy, and that it behaves like charge, not like spin, when time is reversed.
+>
+> **Second: the lock itself.**
+> 4. **Existence of a turning lock.** Find a time-periodic, non-leaking solution, which the
+>    static theorem doesn't forbid. Its energy sets the electron mass as a calibration.
+> 5. **Inertia and contraction.** Show that a moving lock's inertia equals its trapped energy
+>    over c², and that it contracts with speed by the right factor.
+> 6. **Spin-½ and g = 2.** Get these from the phase-space sphere and the layer coupling, then
+>    the α/2π correction.
+>
+> **Third: the targets.**
+> 7. **Alpha as the layer ratio.** Either derive the ratio between the elastic layer's
+>    impedance and the spin layer's, or show that it is only a relabelling.
+> 8. **The muon.** Find a second large-signal state at 206.768. The same model must give the
+>    tau, the lifetime falling as the fifth power of mass, and no decay to an electron plus
+>    light. This is your success criterion.
+> 9. **Gravity as common mode.** Light bending must come out at twice the Newtonian value, and
+>    G must follow from the voxel count.
+> 10. **Why only whole turns detach.** This is the origin of h, and it is the hardest. I'd
+>     attempt it last.
+>
+> Derivations 1 to 3 need no runs, and nothing after them is meaningful until they pass.
+
+## 3. Format of each derivation
+
+One new note per derivation, with these parts in this order:
+
+1. **Claim.** One sentence, with the pass test as approved in §2.
+2. **Assumptions.** Every choice the result depends on. Where the structure is still open
+   (pre-load and contact patch, the srs net against other packings, free or gripped twist,
+   which layer carries light), the note either states the choice and why, or does both.
+3. **Derivation.** Standard methods only, each step checkable.
+4. **Kill test.** The measured fact the result is held against, with its number and source.
+5. **Result.** Pass, fail or open, stated plainly. A failure is reported the same way as a
+   pass.
+
+**Freeze rule (charter T4, accepted by Grant "but let's evaluate each time we use the
+limits").** The claim, the assumptions and the pass tests are committed to this branch
+**before** the computation. The result is added in a later commit. If an assumption has to
+change after the result is seen, that is a new attempt with its own frozen note, and the first
+result stays on record.
+
+**What counts as a run.** Linear algebra and arithmetic on a small matrix are paper work. The
+engine, and any time-stepped simulation, need Grant's GO. Item 4 may reach that point. It will
+be taken as far as paper allows and then put to him.
+
+## 4. Measured facts each item is held against (mine)
+
+| # | Held against | Source of the number |
+|---|---|---|
+| 1 | Two polarizations, no longitudinal light; speed the same in all directions to about $10^{-18}$; no dependence on colour; no dependence on handedness | hardware note §2, A3 to A5 |
+| 2 | Light slows in a strained vacuum; the two polarizations in the ratio 7 to 4 (prediction of quantum electrodynamics; photon-photon scattering observed) | hardware note §2, A1 |
+| 3 | Coulomb's law; charge does not change sign when time is reversed, spin does | standard |
+| 4 | The electron does not radiate at rest and lives longer than $10^{28}$ years (from memory, to be retrieved) | to be retrieved at freeze |
+| 5 | Inertia equals energy over $c^2$; contraction by $\sqrt{1 - v^2/c^2}$ | standard |
+| 6 | Spin one-half; $g = 2(1 + \alpha/2\pi + \dots)$ | to be retrieved at freeze |
+| 7 | $\alpha$ with no use of $e$ or $\alpha$ on the way in | this branch, two-layer note §5.3 |
+| 8 | $m_\mu/m_e = 206.768$; the tau; lifetime as mass to the minus fifth; no decay to electron plus light | charter §2, §6 |
+| 9 | Light bends by twice the Newtonian angle | to be retrieved at freeze |
+| 10 | Acceptance facts W1 to W6 | `research/2026-12-21_boundary-backreaction-and-whole-turns_note.md` §4 |
+
+## 5. Register
+
+| # | Derivation | Frozen note | Result note | Outcome |
+|---|---|---|---|---|
+| 1 | Small-signal wave equation | (next) | | |
+| 2 | First nonlinearity: sign and 7 to 4 | | | |
+| 3 | Far field of a winding | | | |
+| 4 | Turning lock | | | |
+| 5 | Inertia and contraction | | | |
+| 6 | Spin one-half and $g$ | | | |
+| 7 | α as the layer ratio | | preliminary corpus check only: `research/2026-12-21_two-layer-reading-and-alpha-as-layer-ratio_note.md` (relabelling as it stands) | not yet attempted |
+| 8 | The muon | | | |
+| 9 | Gravity as common mode | | | |
+| 10 | Whole turns and $h$ | | | |
+
+The register is updated by dated lines as results land.
