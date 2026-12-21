@@ -248,6 +248,16 @@ ledger lists as open.
 - **Hardware note.** Two additions for its lists: the Coulomb energy of a small lock (§1), and
   the size of the first curvature, not only its ratio (§2, item 5).
 
+*Added 2026-12-21, later the same day.* Two corpus items this note should have cited. The
+corpus has its own leaf on small and large signal
+(`manuscript/ave-kb/vol4/circuit-theory/ch1-vacuum-circuit-analysis/node-up-small-large-signal.md`).
+And the corpus has already excluded its saturation law for static fields at atomic scales
+(`manuscript/ave-kb/vol4/falsification/ch12-falsifiable-predictions/vacuum-birefringence-e4.md`:167–177).
+The second bears on §2 item 4: the knee cannot be a ceiling on a static field. Both are quoted
+and used in `research/2026-12-21_boundary-backreaction-and-whole-turns_note.md` §1. Question 1
+below was answered by Grant the same day: "Pattern, which can only exists on surfaces of
+voxels" (`research/2026-12-21_surface-pattern-ruling-and-twist-question_note.md`).
+
 ## 5. For Grant
 
 1. Does "the smallest lock" mean four cells in space, or is the count allowed to be much larger

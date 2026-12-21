@@ -319,6 +319,15 @@ If it depends on the pattern, the derivation fails.
 **$c$.** Its value is a choice of units. Its content is structural: one limiting speed, the same
 for light and for every pattern. That is requirement B1 of the hardware note.
 
+*Added 2026-12-21, later the same day.* An open target is entered beside "derive $h$" and
+"derive $\alpha$": **"only whole turns detach"** (a suggestion put to Grant, not a ruling).
+Checked in `research/2026-12-21_boundary-backreaction-and-whole-turns_note.md` §4. Two things
+are separated there. That exchange comes in units at all, the same for everything, is one
+target. The size of the unit against $e^2Z_0$ is another, and that one is $\alpha$. "Whole
+turns" speaks to the first only. The corpus's own derivation of whole units
+(`manuscript/vol_3_macroscopic/chapters/11_thermodynamics_and_entropy.tex`:196–204) does not
+hold as written (same note, §2.4).
+
 ## 6. Everything else the corpus uses as an input
 
 ### 6.1 Measured numbers in the engine code, beyond the three

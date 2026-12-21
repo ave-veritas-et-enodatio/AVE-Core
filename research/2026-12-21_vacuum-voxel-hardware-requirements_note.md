@@ -342,6 +342,14 @@ say why its common mode does not respond to this.
 gives the form $E \propto f$ under slow change and gives no universal value. Corpus: used as
 given, not derived.
 
+*Added 2026-12-21, later the same day.* Open target entered beside deriving $h$ and $\alpha$:
+**"only whole turns detach."** It is a suggestion put to Grant, not a ruling, and no mechanism
+is on record. Its statement, what standard physics does and does not supply, and the six
+measured facts it must reproduce are in
+`research/2026-12-21_boundary-backreaction-and-whole-turns_note.md` §4. The same note adds to
+B2 (a pattern glides only if it is many cells wide, §2.2) and to group C (one shift is local,
+the other spreads as $1/r$, §1.6).
+
 **D2. Correlations no local medium can make.**
 - *Measured.* Entangled pairs violate Bell's inequality with all loopholes closed (from memory).
 - *Standard.* No medium in which influences travel cell to cell at finite speed can reproduce

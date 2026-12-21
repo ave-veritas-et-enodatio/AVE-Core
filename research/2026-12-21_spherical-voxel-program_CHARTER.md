@@ -234,6 +234,8 @@ limit on muon decay to electron plus photon; Koide's relation (Y. Koide, Lett. N
 | `research/2026-12-21_vacuum-voxel-hardware-requirements_note.md` | What a sphere-like vacuum cell must do, requirement by requirement, with a kill test for each |
 | `research/2026-12-21_spherical-voxel-rulings-and-open-questions_note.md` | Grant's rulings of 2026-12-21 in his words, his three questions back, and the srs-versus-lock open question |
 | `research/2026-12-21_voxel-size-signal-regimes-planck-length_note.md` | Hypotheses on voxel size, small and large signal, and the Planck length (not rulings) |
+| `research/2026-12-21_boundary-backreaction-and-whole-turns_note.md` | Hypotheses on boundary back-reaction, a minimum energy per voxel, partial handoffs; open target "only whole turns detach" (not rulings) |
+| `research/2026-12-21_surface-pattern-ruling-and-twist-question_note.md` | Ruling: the electron is a pattern on voxel surfaces. Checks on the twist question and on a (2,3) on a ring of spheres |
 | `research/2026-12-21_voxel-pitch-node-locked-matter-kill-tests_note.md` | The fast-electron test that removed $\ell_{node}$ as the grain |
 | `research/2026-12-21_voxel-pitch-ruling-site-map_note.md` | The canon lines the ruling touches (list only) |
 

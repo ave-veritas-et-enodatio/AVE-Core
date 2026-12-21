@@ -283,3 +283,21 @@ No way out is chosen here. Point 3 is reported as arithmetic. It is not offered 
 4. GO or no-GO to edit the six lines in §1.3 and the lines in the site map.
 5. From the audit note: the structural register, the neutron mass, what $m_e$ now measures,
    $\mathcal{A}_g$, and whether the universality of $\hbar$ is listed as an import.
+
+## 6. Added later the same day: a fourth ruling (17:33 UTC)
+
+**Question put to him (summary).** Does "smallest lock" mean four cells sitting together, or a
+pattern spread over many cells?
+
+> **Grant, 2026-12-21:** "2. Pattern, which can only exists on surfaces of voxels"
+
+In the same message he asked a question back on the twist rule, which is item 2 of §5 above:
+
+> **Grant, 2026-12-21:** "The locks seems like it's interdependent on other voxels, what does that imply for 1?"
+
+So item 2 of §5 stays open. The ruling, its reading, what it settles, and the check of the
+answers he was given are in
+`research/2026-12-21_surface-pattern-ruling-and-twist-question_note.md`. Two results from that
+check bear on §3 of this note. Under both contact rules no single contact locks, and a lock is
+a property of rings. And the free motions of srs with free twist number $4L^2-6L+5$ on the four
+block sizes of §3.2, which grows as the square of the block size, not the cube.
