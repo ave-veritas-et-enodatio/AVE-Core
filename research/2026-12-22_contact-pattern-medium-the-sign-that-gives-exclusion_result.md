@@ -270,3 +270,17 @@ frozen note. The choice is Grant's and none is started:
 - Sources are those listed in §7 of the frozen note. Nothing further was retrieved for the
   result.
 - Every figure in §1 and §3 was read from the stored output after the note was drafted.
+
+## 9. Dated addition, 2026-12-22 (21:20Z): two corrections from the step that followed
+
+*Mine.* Found while freezing and working the next step
+(`research/2026-12-22_contact-pattern-medium-ring-signs-other-than-rest_prereg.md` and its
+result). Nothing above is altered.
+
+- §7, item 1, described the ring-sign problems as 4-by-4. They are not. No pattern of hop
+  signs that repeats with the net gives any ring a half turn, so the least problems are
+  8-by-8; the largest on the list worked there is 32-by-32.
+- The two sea tests here (Y2 and Y3) fill one unit's levels with units. A sea of charged
+  units needs a fixed background count for its field to stay finite, and M2 as it stands
+  has none. That was not stated here. It does not change either outcome.
+

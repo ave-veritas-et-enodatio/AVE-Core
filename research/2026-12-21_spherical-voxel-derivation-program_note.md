@@ -443,3 +443,11 @@ the sign of the last step and lets chosen rings rest at half a turn, which is th
 fixed pattern of signs on the hops. It asks whether any such pattern leaves only two-part
 waves at the top of a filled sea of units. It bears on item 6. A further changed assumption;
 nothing from it is carried into the other notes unless he rules on it.
+
+**2026-12-22, ring signs other than rest, result.** In
+`research/2026-12-22_contact-pattern-medium-ring-signs-other-than-rest_result.md`: the claim
+fails, as expected. Thirty-two patterns of six kinds were worked. In every one, every
+filling of the sea but one half ends on a surface, and at one half the filled and empty
+levels meet on a surface or on lines, never at isolated points. Item 6 stands where the
+last step left it: exclusion has a known way to be met, and the two-part waves are still
+not the low states.
