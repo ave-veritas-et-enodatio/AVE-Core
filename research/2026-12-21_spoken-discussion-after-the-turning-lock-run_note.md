@@ -443,3 +443,109 @@ On this branch: the result notes of derivations 1 (both attempts), 2, 3 and 4 (p
 run), `research/2026-12-21_what-lives-on-a-voxel-surface_note.md` and
 `research/2026-12-21_vacuum-voxel-hardware-requirements_note.md`. Not on this branch: the
 standalone toy with inertia of the same day, kept with the project's working files.
+
+---
+
+## 14. Addition of 2026-12-22: the last exchange of that evening
+
+Added after *Grant* asked on 2026-12-22 whether everything was documented on the branch. The
+exchange below followed item 11 by a minute or two and was missing from this record. It was
+captured in the same way: spoken, transcribed by machine, so the wording is approximate.
+These are his views as he gave them. None is a ruling, and none is taken as approval of
+anything.
+
+### 14.1 The program's hypothesis, in his words
+
+*Grant:* "I think we've done an extraordinary job answering the psychological behavior
+question of how physics behaves, but not what physics is or what it operates on. Which is
+why I'm trying to pursue a research program with the hypothesis that modern physics is the
+software layer, and that I think treating the vacuum as a physical medium is the only way to
+understand the hardware layer." And straight after: "Or is a way that could lead to
+understanding the hardware layer."
+
+("psychological" may be a mishearing of another word, perhaps "phenomenological". It is
+quoted as transcribed.)
+
+*Answer given aloud:* this is in the tradition that treats particles as excitations of a
+deeper medium (Volovik and Wen were named); the price is that the medium must hide its own
+rest frame to extraordinary precision, which is what the old aether could not do.
+
+*Check.* This states the program's hypothesis, and there is nothing in it to check. Two
+things are worth keeping. He narrowed "the only way" to "a way that could lead" himself. And
+the condition named in the answer is the right one, and is the one this branch has been
+testing from derivation 1 on (§14.2).
+
+### 14.2 "That was before" modern materials
+
+*Grant:* "Right, but that was before we had the new modern material properties and sciences
+that we have and the new materials categorizations."
+
+*Answer given aloud:* fair, and his strongest point; electrons in graphene and the
+excitations of superfluid helium-3 obey a relativity of their own, and dislocations in a
+crystal even shorten as they move, so a medium can hide its frame from its own excitations;
+the catch is that everything in it must share one limiting speed, which real materials
+manage only roughly.
+
+*Check.* **Right, and the catch is the whole test.** *Standard, from memory, not retrieved
+today:* a dislocation in the simplest crystal model shortens by $\sqrt{1 - v^2/c_s^2}$, with
+the speed of sound $c_s$ in the place of $c$ (Frenkel and Kontorova; Frank and van der
+Merwe); electrons in graphene obey the massless Dirac equation at about $c/300$; Volovik's
+book on helium-3 collects such cases. In each of them only one family of excitation is
+fooled. In graphene the electrons' limit is near $10^6$ m/s, sound's is near $2\times10^4$
+m/s, and light crosses at $3\times10^8$ m/s. *Measured:* in the vacuum the two limits agree
+far better than that. The energy that the electrons of the LEP collider lost to radiation
+bounds an isotropic deviation of the speed of light at $5\times10^{-15}$ (Altschul 2009;
+that the test compares light's speed with the electrons' own limit is from memory).
+
+Where this branch stands on the three things a medium would have to deliver:
+
+| what must be hidden | gear medium | one number per contact |
+|---|---|---|
+| direction and handedness in light | handed; needs $d$ below about $10^{-50}$ m | none at any wavelength; the grain shows only at second order in $d$ over the wavelength, which needs $d$ below about $5\times10^{-28}$ m |
+| the same limit for matter as for light | no object that moves | the one lock found cannot move (`research/2026-12-21_contact-pattern-medium-lock-and-mass_result.md`) |
+| shortening with speed | not testable | not testable |
+
+So for light the second medium does hide its frame, as far as the measurements can see. For
+matter the question cannot yet be put on either. That is derivation 5.
+
+### 14.3 A relative limiting speed, and two speeds in one material
+
+*Grant:* "Right, and that's a relative limiting speed. You can still have two different
+speeds in a material based on local strain patterns."
+
+*Answer given aloud:* yes, and useful: a speed that changes from place to place with strain
+is how the laboratory models of gravity work, since it acts as a refractive index that bends
+light and slows clocks; the dangerous case is two speeds at the same spot, such as shear and
+compression waves, because different particles would then disagree on the limit.
+
+*Check.* Three points.
+
+1. **From place to place: right, and it is how gravity is measured to act on light.**
+   *Standard, from memory:* near a mass, light behaves as in a medium of index
+   $1 + 2GM/rc^2$, which gives the bending of 1.75 arcseconds at the Sun's edge and the
+   radar delay. It agrees with his ruling of 2026-12-21 that waves slow under strain. For
+   it to pass as gravity, the strain must change every speed in the same proportion at a
+   given place, for light and for every kind of matter.
+2. **The answer's "dangerous case" was too broad, and his sentence is right as it stands.**
+   Standard physics itself has two speeds at one spot in a strained vacuum: in a strong
+   field the two polarizations of light are predicted to slow by amounts in the ratio 7 to
+   4. That is the target of derivation 2 on this branch (not yet measured in the
+   laboratory; `research/2026-12-21_derivation-02-first-nonlinearity_prereg.md` gives the
+   state of the measurements). Both speeds stay below $c$. What must not happen is
+   narrower: two different limits in unstrained space, or different limits for different
+   particles.
+3. **Neither medium on this branch does it yet.** The rolling contact of the gear medium is
+   exactly linear, and so is the medium with one number per contact for the ring energy of
+   its frozen note. In both, a wave crosses a strained region at exactly $c$. A speed that
+   depends on local strain is requirement R3 of the stock-take, and it is still unmet.
+
+### 14.4 What this adds
+
+Nothing new for *Grant* to rule on. It restates, in his terms, three tests the program
+already carries: one speed for everything (derivations 1 and 5), a speed that falls with
+strain (derivation 2), and the same fall for everything (derivation 9).
+
+*Retrieved 2026-12-22 (stored copy of 2026-10-07):* B. Altschul, "Bounding isotropic Lorentz
+violation using synchrotron losses at LEP", Phys. Rev. D 80, 091901 (2009), arXiv:0905.4346.
+*From memory, not retrieved today:* everything else marked so above, and the two speeds
+quoted for graphene.
