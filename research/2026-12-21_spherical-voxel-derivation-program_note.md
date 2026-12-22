@@ -208,3 +208,10 @@ changes the medium and is his to choose. None has been started. The points he ra
 the same day, the answers he was given and my checks of them are in
 `research/2026-12-21_spoken-discussion-after-the-turning-lock-run_note.md`. He asked for the
 cosmology points among them to be noted for later; they are parked there.
+
+**2026-12-21, Grant's choice of what to change in the medium.** On the choice put to him
+after the stock-take, Grant chose "Pattern at each contact": on paper, the wave count and the
+charge count again with one number per contact, starting from the corpus's own operators for
+this net, frozen note first, no runs. This is a new attempt at derivations 1 and 3 on a
+changed medium; the earlier results stand. Frozen part:
+`research/2026-12-21_contact-pattern-medium-wave-and-charge-count_prereg.md`.
