@@ -228,3 +228,80 @@ Asked, not assumed:
 Sources. Retrieved 2026-12-22 (titles and authors only, through a summarising tool): U. Vool and M. H. Devoret, "Introduction to Quantum Electromagnetic Circuits", arXiv:1610.03438; G.-L. Ingold and Yu. V. Nazarov, "Charge Tunneling Rates in Ultrasmall Junctions", arXiv:cond-mat/0508728; R. Fazio and H. van der Zant, arXiv:cond-mat/0011152 (retrieved earlier the same day for the definitions page). From memory, not retrieved today: the fluxoid and London relations and Ginzburg–Landau theory (Tinkham's textbook); Foster's reactance theorem (1924); Chu's limit (1948); the non-radiating condition (Schott 1933; Goedecke 1964); the lump held by its own charge (Coleman 1985); the exponent one half at a continuous edge in four dimensions; the screening length of an array, $\sqrt{C/C_0}$ in steps; the photon's rest-energy bound (about $10^{-18}$ eV); the scattering limit (the corpus's own figure, quoted in the centre-of-energy note). Kron's paper is cited through the corpus line of §6.
 
 Checks: the ten corpus quotes of §6 against their lines; the element values recomputed from CODATA constants ($C = \rho e^2/\hbar^2$ and $L = \hbar^2/e^2\kappa$ against $\sqrt{32}\,\varepsilon_0 d$ and $\sqrt{32}\,\mu_0 d$ to rounding); the ring's area from the net's coordinates.
+
+## 9. Dated addition, 2026-12-22 (17:30Z): is the 377 Ω between the voxels, and is it the calibration?
+
+**Grant's words.** *Grant* (typed, 17:29Z): "Would 376.73ohms be the impedance BETWEEN voxels?"
+At 17:30Z: "It’s a calibration right? So our input characteristic isn’t alpha, it’s the impedance
+of free space, the space between voxels? Which by definition is only seen by transverse em
+waves?" At 17:31Z: "Transverse means free, not capture right". Questions, not rulings.
+
+What follows is mine, as a check of the answer he was given. The third question is taken up
+on the definitions page, in its own dated addition.
+
+### 9.1 Between the voxels: yes, in this medium
+
+The two elements of §2.1 both sit on what joins the spheres. The capacitor
+$\sqrt{32}\,\varepsilon_0 d$ is on a contact, the point where two spheres touch. The inductor
+$\sqrt{32}\,\mu_0 d$ is through a ring of ten contacts, the hole that ten spheres enclose. Their
+ratio gives $\sqrt{L/C} = 376.73$ Ω and nothing inside a sphere enters it. So in the medium
+of this branch the impedance of free space is a property of the contacts and of the rings of
+contacts. The answer he was given said this and it is right. Its own caveat is also right:
+the two constants of the medium were set by matching $c$ and the 377 Ω, so this places the
+number and does not derive it.
+
+### 9.2 One correction: 4,108 Ω is not the voxel's own impedance
+
+He was told that $\hbar/e^2 = 4{,}108$ Ω is "the voxel's own number" and that $\alpha$ is the
+mismatch between a voxel and the line. That is not right as worded.
+
+- $\hbar/e^2$ is the yardstick the quantum rule supplies: one unit of flux, $\hbar/e$, over
+  one unit of charge, $e$. It is the same for every object and belongs to none.
+- On that yardstick the medium's contact-and-ring pair reads $4\pi\alpha = 0.0917$. That is
+  §2.3.
+- A sphere's own element exists only with an angle on each sphere (assumption A). The
+  contact with its coupling $J$ then reads $\sqrt{(\hbar^2/\rho)/J}$ on the yardstick:
+  $0.31$ (1,280 Ω) at $J = 1/6$ and $1.27$ (5,230 Ω) at $J = 0.01$, in units of $\hbar c/d$.
+  It equals the yardstick only at $J = 0.0162$. $J$ is open, so the sphere's figure is open.
+- The 4,108 Ω that is on record is the corpus's electron tank (§2.4), where it holds by
+  identity for any mass.
+- "Mismatch" should not be leaned on. A 377 Ω line meeting a 4,108 Ω line reflects 83 per
+  cent of the amplitude; nothing measured corresponds to that figure. What the ratio does
+  control is how strongly one unit of charge couples to the line.
+
+### 9.3 The calibration: the impedance and $\alpha$ are one measured number
+
+*Standard.* $\alpha = Z_0/2R_K$, with $R_K = h/e^2$ the quantum Hall resistance. Since the
+2019 revision of the units, $h$ and $e$ are fixed by definition, so $R_K = 25{,}812.807\ldots$
+Ω is exact and $Z_0$ is measured: $376.730\,313\,412(59)$ Ω, with the same relative
+uncertainty as $\alpha$, $1.6\times10^{-10}$ (CODATA 2022; retrieved, see below). Measuring
+one is measuring the other.
+
+*Mine.* So his restatement is fair. With the charge quantum and $\hbar$ given by the quantum
+rule, the medium of §2.1 has two constants, and they can be named two ways:
+
+| named as | first constant | second constant |
+|---|---|---|
+| the branch so far | $\alpha$ | $c$ |
+| circuit terms | the impedance of a link, 377 Ω | the delay of a link, $\sqrt{LC} = \sqrt{32}\,d/c$ |
+
+The count of inputs is the same either way. It would drop by one only if geometry fixed the
+link's impedance on the rule's yardstick, which nothing here does. The grain size $d$ is in
+neither list as a known: a long wave reads the impedance and the speed, and cannot read $d$
+or the delay of one link separately.
+
+### 9.4 "Only seen by transverse waves": the bare ratio, yes; the number, no
+
+*Standard.* $Z_0$ is defined as the ratio of the electric to the magnetic field in a free
+plane wave. A free transverse wave is the one thing that reads it bare, as a pure ratio
+with no length or time attached. But the same number is in every electromagnetic effect
+once $c$ is known: a still charge reads the capacitance alone (Coulomb's constant is
+$Z_0c/4\pi$), a steady current reads the inductance alone ($Z_0/4\pi c$), and every atom
+reads it through $\alpha$. In the medium this is exact: the still field of a unit uses $C$
+only, the field of a steady current uses $L$ only, a wave uses both. The answer he was
+given said the same and is right.
+
+Retrieved 2026-12-22, through a summarising tool, from an encyclopedia table of the CODATA
+2022 values (a stored copy dated 2026-09-14): $Z_0$, $R_K$, $\alpha^{-1} = 137.035\,999\,177(21)$
+and the relations $Z_0 = 4\pi\alpha\hbar/e^2$, $R_K = h/e^2$. The figures for $J$ in §9.2 are
+arithmetic on this branch's constants.

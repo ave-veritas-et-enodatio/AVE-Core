@@ -403,3 +403,11 @@ of order $\alpha$ in the grain's units, leaves inertia unrelated to rest energy,
 no length other than the grain. The failed test is the one on width: a little over a tenth
 of the added inertia comes from waves longer than ten grains, following a plain power of the
 wavelength. Item 5 stays where it was: there is still no light, wide object to move.
+
+**2026-12-22, the 377 Ω, and free against captured.** Three questions of Grant's are
+answered as dated additions: §9 of
+`research/2026-12-22_electrical-review-of-the-contact-pattern-medium_note.md` (the impedance
+sits on the contacts and rings between the spheres; it and $\alpha$ are one measured number)
+and §14 of
+`research/2026-12-22_electron-bulk-and-local-definitions-problem-and-solution-space_note.md`
+(free means transverse and at its own frequency; captured is everything else).

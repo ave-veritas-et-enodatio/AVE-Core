@@ -424,3 +424,60 @@ The next-step choice already with him is unaffected by this page. No run is appr
 - Retrieved 2026-12-22, read in part through a summarising tool: R. Fazio and H. van der Zant, "Quantum phase transitions and vortex dynamics in superconducting networks", arXiv:cond-mat/0011152 (the two energies and the two states). The sources of the centre-of-energy note §8. For the scale note earlier today: $\alpha^{-1}(M_Z) = 127.955 \pm 0.010$. For the spin step: the exclusion limit.
 - From memory, not retrieved today: the standard facts on quaternions and on the rest state as a jitter (§6.7); sampling runs (§11.3); the count of states of a sphere-shaped phase space (§6.6), checked here only for one unit against the spin step's own levels; the scattering of light by electrons below and above $\omega_C$; the 200 GeV reach of electron scattering; the loophole-free Bell tests of 2015; the dark-energy density; the $Z$ mass used in §4.1.
 - This page proposes words and sortings. It derives no new result.
+
+## 14. Dated addition, 2026-12-22 (17:31Z): free and captured
+
+**Grant's words.** *Grant* (typed, 17:31Z): "Transverse means free, not capture right". At
+17:30Z, of the impedance of free space: "Which by definition is only seen by transverse em
+waves?" Questions, not rulings.
+
+**The answer he was given**, in short: free implies transverse at 377 Ω; captured shows as
+lengthwise or reactive; a still magnet's field is transverse and not free. It proposed as a
+working definition: the free part is what is transverse at 377 Ω, the captured part is
+everything else.
+
+**My check (mine).** The direction is right and the caveat is right. The definition needs
+one more condition to be safe, and with it the 377 Ω becomes a consequence and not the test.
+
+*Standard.* Any electric field splits into a lengthwise part (it has sources, no curl) and
+a transverse part (no sources). The lengthwise part is fixed at once by where the charges
+are: it is never free. The transverse part holds the field's own freedoms, but only some of
+it is free:
+
+| field | transverse? | at its own frequency ($\omega = ck$)? | $E/H$ | free or captured |
+|---|---|---|---|---|
+| a free wave | yes | yes | 377 Ω, in phase | free |
+| the still field of a charge | no | no | no $H$ at all | captured |
+| a still magnet's field | yes | no | no $E$ at all | captured |
+| the field moving with a charge at speed $v$ | part of it | no | $377\ \Omega\times c/v$ or more | captured |
+| the near field of a vibrating charge | part of it | no | far from 377 Ω, a quarter turn out of phase | captured |
+| a wave in a guide or a cavity | yes | no (it has a cut-off) | above or below 377 Ω | held by the walls |
+| a wave in an in-step region | yes, with a third lengthwise one | no (it has a rest frequency) | above 377 Ω, or reactive below the rest frequency | captured by the medium |
+
+So free implies transverse, and transverse does not imply free.
+
+**Proposed wording (mine, to add to §2's words):**
+
+- **Free:** a transverse wave vibrating at its own natural frequency, $c$ times its wave
+  number. It then carries energy away for good, falls off as one over distance, and reads
+  377 Ω.
+- **Captured:** everything else. That is the still field, which is lengthwise and set at
+  once by the count, and also every transverse wave that a charge drives off its natural
+  frequency, which stays with the charge.
+
+Taken wave by wave this is exact on the medium of this branch: a free wave is one of the
+medium's two waves at its own frequency.
+
+**A number for the captured transverse part.** The back-reaction result of the same day
+measures it. A unit at rest drives no wave at all. A moving unit drives transverse waves off
+their natural frequencies; they return to it, and they add an inertia of 1.3 to 1.4 $\alpha$
+in the grain's units. In circuit terms that is the magnetic energy of the moving charge.
+It is transverse and it is captured.
+
+**Where this sits in §3.** Free and captured is the split of the SURROUND by how fast: the
+captured part follows the source, the free part has left it. It is not the split by where.
+Near a source both are present; far from it the free part wins only because it falls off
+more slowly.
+
+From memory, not retrieved today: the field ratios in the table (a moving charge, the near
+field of a short vibrating dipole, guides, a medium with a rest frequency).
