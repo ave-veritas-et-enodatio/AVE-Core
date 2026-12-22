@@ -306,3 +306,9 @@ one pure number, 10.9, is the one the whole-turns step found; and it holds on th
 when the whole number on a contact is read as the slip and the angle as its partner, which
 also gives the angle the reversal with time that the whole-turns step required. That reading
 is mine and Grant's to rule on.
+
+2026-12-22, later still. The frozen part of the spin step is
+`research/2026-12-22_contact-pattern-medium-spin-one-half-two-places_prereg.md`: the claim,
+what "half a unit" can mean on a net with no continuous turns, the method, the pass tests
+for the two counts together (P1, P2) and for the two-part waves (W1 to W4), the kill tests
+(K1 to K3, E1 to E4), and what is expected, all committed before anything is computed.
