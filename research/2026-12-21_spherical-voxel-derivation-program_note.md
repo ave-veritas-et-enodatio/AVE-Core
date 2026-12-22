@@ -463,3 +463,11 @@ edge of universe, machian boundary?". The checked answer is
 `research/2026-12-22_fixed-background-and-a-machian-boundary_note.md`: an edge cannot do it,
 a closed whole demands a background without supplying one, and on this medium it would be a
 whole number on every sphere. It bears on every sea test. No assumption is changed by it.
+
+**2026-12-22, a spin on each sphere, result.**
+`research/2026-12-22_contact-pattern-medium-a-spin-on-each-sphere_result.md`. A spin on each
+sphere gives the sign rule exactly and adds only idle states. A two-state unit that turns at
+each contact does not leave only points at the top of a filled sea: the nearest miss is at
+half filling near a turning of 109.47 degrees, where isolated two-level points appear at two
+opposite levels with two unequal speeds. Three steps on the sea have now failed. The weight
+is untouched by all of them. Bears on item 6. Nothing is carried into the other notes.
