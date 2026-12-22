@@ -236,3 +236,15 @@ energy, its stability and how it moves, with the two assumptions kept as provisi
 note first, no runs. This is a new attempt at derivation 4, with the parts of derivation 5
 that can be read off at rest. Frozen part:
 `research/2026-12-21_contact-pattern-medium-lock-and-mass_prereg.md`.
+
+**2026-12-22, result of the lock and its mass.**
+`research/2026-12-21_contact-pattern-medium-lock-and-mass_result.md`: LOCK STANDS; NOT YET A
+PARTICLE. One unit of count in one cell is a stable state with one energy,
+$15.44\,\kappa = 0.869\,\alpha\hbar c/d$, and a Coulomb tail. It cannot pass to the next cell
+without a step of $\pi^2\kappa/6$, 10.7 per cent of its energy. It weighs $4.9\times10^{12}$
+electrons at the grain that the arrival times of light allow. It does not turn. It has no
+motions of its own, so no heavier copy. With the ring energy as frozen the medium is exactly
+linear below half a turn, so it has no bend. The medium is, in standard terms, compact
+lattice electrodynamics, and the unit is that literature's lattice monopole; what would
+follow from the standard quantum rule for an angle is recorded there as a hypothesis of
+mine. The next step is Grant's to choose.

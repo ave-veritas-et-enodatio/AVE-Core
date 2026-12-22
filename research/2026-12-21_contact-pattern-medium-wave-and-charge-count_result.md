@@ -431,6 +431,14 @@ Debts, all of them *Grant's* to rule on:
 Not attempted: a lock, inertia, the bend, 7 to 4, why one unit, what it costs to make a
 pair.
 
+**2026-12-22, correction and addition.** The entry under R3 above, that P supplies a bend in
+the ring energy, was loose. With the ring energy of the frozen note the medium is exactly
+linear until a ring reaches half a turn, so it has no bend
+(`research/2026-12-21_contact-pattern-medium-lock-and-mass_result.md`, §5). For that ring
+energy the caution in §6.2 does not apply either: the figure 0.87 is exact. That note also
+records that this medium is, in standard terms, compact lattice electrodynamics, and that
+the count of reading S is what that literature names a magnetic monopole of the lattice.
+
 ## 8. Corpus points (nothing edited)
 
 The operators and counts used, and reproduced:
