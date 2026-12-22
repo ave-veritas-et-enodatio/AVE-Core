@@ -478,3 +478,14 @@ kinds of law that could put the electron's rest energy at $1.3\times10^{-15}$ of
 level or below, states what each needs from the medium, and fixes sixteen tests before
 anything is computed. A match of numbers is not a pass; a kind stands only if the medium as
 it stands holds what the kind needs. Bears on items 5 and 8. It changes no assumption.
+
+**2026-12-22, what law gives the big ratio, result.**
+`research/2026-12-22_what-law-gives-the-big-ratio_result.md`. No kind of law on the list
+can act in the medium as it stands. A leak through a barrier is the only kind whose reach
+comes from the fine-structure constant alone: the exponent needed is 0.2501 of $1/\alpha$.
+A ring of ten taken alone leaks at 2.35 times the ceiling, but inside the medium a ring
+cannot slip alone, and the one slip that costs nothing joins no two states. Every kind also
+needs a state of zero weight first, which the branch still lacks. A near miss is recorded
+and logged in the charter's register as not met: the net's two shortest closed loops, 10 and
+14, give 211.53 by the lone-ring formula against the muon's 206.768, while the tau misses by
+a factor of 2.48. Bears on items 5 and 8. Nothing is carried into the other notes.
