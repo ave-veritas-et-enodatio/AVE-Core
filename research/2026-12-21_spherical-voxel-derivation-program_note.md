@@ -372,3 +372,14 @@ is next.
 any search: `research/2026-12-22_published-results-for-media-of-this-kind_prereg.md`. Six
 questions, three possible outcomes for each, and what I expect, written from memory. Reading
 only.
+
+**2026-12-22, ten spheres and the tetrahedron.** While the survey was being read Grant asked
+seven questions in a burst, on the most compact ten spheres, a trapped sphere inside the
+ring, whether equal spheres force ten, how a wave on a tetrahedron has the (2,3) relation, a
+spinning tetrahedron as the electron, and whether the moment and the weight are back
+reactions of a carrier wave. They are checked in
+`research/2026-12-22_ten-spheres-trapped-sphere-tetrahedron-and-23_note.md`. One finding
+bears on item 6: the net's repeating unit is the frame of a tetrahedron, and the paired waves
+of the spin step are waves on it with a quarter turn of phase through each face. No item of
+the ten is passed or failed by this. A paper test of the weight from back reaction is queued
+after the survey, with its frozen note first.
