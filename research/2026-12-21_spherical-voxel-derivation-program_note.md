@@ -312,3 +312,16 @@ is mine and Grant's to rule on.
 what "half a unit" can mean on a net with no continuous turns, the method, the pass tests
 for the two counts together (P1, P2) and for the two-part waves (W1 to W4), the kill tests
 (K1 to K3, E1 to E4), and what is expected, all committed before anything is computed.
+
+2026-12-22, result of the spin step:
+`research/2026-12-22_contact-pattern-medium-spin-one-half-two-places_result.md`. A HALF UNIT
+IS FOUND IN BOTH PLACES; THE ELECTRON'S SPIN NOT YET IN EITHER. A sphere unit near a cell
+unit has a twofold lowest level and levels in groups of 2, 4, 6, on all three blocks, as a
+charge near a pole should; but the pair carries a whole pole, weighs at least
+$29.8\,\hbar c/d$ and does not hold together. The moving unit's waves at the zone corner P are
+two-part, of one speed and one hand, the net's two half-turns give them opposite signs in the
+two orders, and their own circulating flow gives $g=2$; but they are not the charge's lowest
+states, both crossings at a level have one hand, their speed is set by the hop, and nothing
+excludes two units from one state. What has to be true is listed there with a published model
+of the same kind of medium in which a sign in the ring term gives the charge exclusion (Levin
+and Wen). Item 6 of the program stays open. The next step is Grant's to choose.
