@@ -325,3 +325,24 @@ states, both crossings at a level have one hand, their speed is set by the hop, 
 excludes two units from one state. What has to be true is listed there with a published model
 of the same kind of medium in which a sign in the ring term gives the charge exclusion (Levin
 and Wen). Item 6 of the program stays open. The next step is Grant's to choose.
+
+**2026-12-22, later.** Grant said aloud that a property given to the wave pattern may belong
+to the centre of its energy or of its ring of stability, as with a centre of gravity or a
+virtual neutral, and asked whether that would be a bulk property. The check is in
+`research/2026-12-22_centre-of-energy-and-virtual-neutral_note.md`: the count already belongs
+to a centre where nothing sits, and one unit's rest energy is all in the medium around its
+seat, but that energy is within a few grains, so the idea does not by itself spread it. A
+standard result gives the idea an edge: a pattern that carries the half unit as moving energy
+is at least $\ell_{node}$ across, while the charge's seat is far narrower. He then asked, typed,
+for the words to be made exact: what part of the electron is bulk and what part local, at
+what lengths, times and frequencies, with the problem space and the solution space; which
+framework to start from; the quantum rule walked and pictured; whether it is tied to
+biquaternions, to the voxel's reactance or to stored energy; and what all of it means for the
+derivations and simulations. That page is
+`research/2026-12-22_electron-bulk-and-local-definitions-problem-and-solution-space_note.md`.
+It proposes separate words for the four uses of "bulk", keeps the electron's three sizes
+apart, tags every result on the branch (each is one grain wide, static or at the grain's
+frequency, and at full strength), lists twelve unstated assumptions, and sets out two forks
+that are his to rule on. He agreed, typed, to two ways of extending the work on paper: the
+levels of one small cluster under the quantum rule, and published results for media of this
+kind. Each is to have its frozen note first. No run stepped in time is approved.
