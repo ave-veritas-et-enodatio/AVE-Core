@@ -292,3 +292,17 @@ its inertia $\hbar^2/t d^2$ does not know its rest energy, and all its energies 
 six hops, less than twice its rest energy. These are the marks of a moving charge one grain
 wide; see `research/2026-12-22_grain-sized-locks-and-the-missing-second-length_note.md`. The
 next step is Grant's to choose.
+
+2026-12-22, later. Grant chose "Spin one-half, brought forward" (decision card, 14:01Z): on
+paper, two places where this medium may carry half a unit of turning are to be tested, the
+two counts together and the moving count's two-part waves, item 6 before items 5 and 8, with
+the frozen note first and no runs. Before that step he asked two questions (14:08Z):
+"Anything we should analyze scale wise? And what does the TKI tell us? Is that valid to use
+here?" The check is in
+`research/2026-12-22_topo-kinematic-isomorphism-and-scale_note.md`. In short: Axiom 2's
+dictionary has no length of its own, so it cannot supply the missing second length; it puts
+the electron and a grain-sized lock at one impedance and fifteen orders apart in level; its
+one pure number, 10.9, is the one the whole-turns step found; and it holds on this medium
+when the whole number on a contact is read as the slip and the angle as its partner, which
+also gives the angle the reversal with time that the whole-turns step required. That reading
+is mine and Grant's to rule on.
