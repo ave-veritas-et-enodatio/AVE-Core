@@ -471,3 +471,10 @@ each contact does not leave only points at the top of a filled sea: the nearest 
 half filling near a turning of 109.47 degrees, where isolated two-level points appear at two
 opposite levels with two unequal speeds. Three steps on the sea have now failed. The weight
 is untouched by all of them. Bears on item 6. Nothing is carried into the other notes.
+
+**2026-12-22, what law gives the big ratio.** Grant chose this step by card (23:04Z). The
+frozen note is `research/2026-12-22_what-law-gives-the-big-ratio_prereg.md`. It lists six
+kinds of law that could put the electron's rest energy at $1.3\times10^{-15}$ of the grain's
+level or below, states what each needs from the medium, and fixes sixteen tests before
+anything is computed. A match of numbers is not a pass; a kind stands only if the medium as
+it stands holds what the kind needs. Bears on items 5 and 8. It changes no assumption.
