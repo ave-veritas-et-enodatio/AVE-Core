@@ -395,3 +395,11 @@ the spin and the heavier partner are each named by the record as not supplied.
 `research/2026-12-22_contact-pattern-medium-back-reaction-of-light-on-the-moving-unit_prereg.md`:
 what the medium's own light adds to one moving unit's rest energy, inertia and width. It
 bears on item 5. No assumption is changed.
+
+**2026-12-22, the light's back reaction, result.** In
+`research/2026-12-22_contact-pattern-medium-back-reaction-of-light-on-the-moving-unit_result.md`:
+eight frozen tests hold and one fails. The medium's own light adds rest energy and inertia
+of order $\alpha$ in the grain's units, leaves inertia unrelated to rest energy, and brings
+no length other than the grain. The failed test is the one on width: a little over a tenth
+of the added inertia comes from waves longer than ten grains, following a plain power of the
+wavelength. Item 5 stays where it was: there is still no light, wide object to move.
