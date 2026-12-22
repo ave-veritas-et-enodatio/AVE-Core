@@ -435,3 +435,11 @@ surfaces and not at the two-part points, and the weight and speed are untouched.
 its first requirement met as a rule of hardware, not as a consequence; the other three
 stand. Nothing is carried into the other notes unless Grant rules that the medium has the
 sign.
+
+**2026-12-22, ring signs other than rest.** Grant chose this step on a card (20:30Z). Its
+frozen part is
+`research/2026-12-22_contact-pattern-medium-ring-signs-other-than-rest_prereg.md`. It keeps
+the sign of the last step and lets chosen rings rest at half a turn, which is the same as a
+fixed pattern of signs on the hops. It asks whether any such pattern leaves only two-part
+waves at the top of a filled sea of units. It bears on item 6. A further changed assumption;
+nothing from it is carried into the other notes unless he rules on it.
