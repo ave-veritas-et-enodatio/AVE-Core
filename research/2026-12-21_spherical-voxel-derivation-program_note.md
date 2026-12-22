@@ -411,3 +411,10 @@ sits on the contacts and rings between the spheres; it and $\alpha$ are one meas
 and §14 of
 `research/2026-12-22_electron-bulk-and-local-definitions-problem-and-solution-space_note.md`
 (free means transverse and at its own frequency; captured is everything else).
+
+**2026-12-22, geometry, identification or coincidence.** In
+`research/2026-12-22_impedance-ratios-geometry-identification-or-coincidence_note.md`: the
+numbers in the impedance relations sorted by kind, the packing fraction against
+$8\pi\alpha$ tested and left as a coincidence, and what a materials lens says the
+fine-structure constant could be. It bears on item 7. For $\alpha$ to be geometry the
+contact's stiffness and inertia could not be two separate constants.
