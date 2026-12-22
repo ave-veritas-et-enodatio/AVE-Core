@@ -215,3 +215,17 @@ charge count again with one number per contact, starting from the corpus's own o
 this net, frozen note first, no runs. This is a new attempt at derivations 1 and 3 on a
 changed medium; the earlier results stand. Frozen part:
 `research/2026-12-21_contact-pattern-medium-wave-and-charge-count_prereg.md`.
+
+**2026-12-21, result on the changed medium.**
+`research/2026-12-21_contact-pattern-medium-wave-and-charge-count_result.md`. Waves: PASS.
+Exactly two waves at every wavelength and nothing else, sideways, one speed
+$c = 4\sqrt2\,d\sqrt{\kappa/\rho}$ in every direction, no rest frequency, and no handedness
+at any wavelength although the net has one hand. Charge: PASS ONLY WITH THE ANGLE. If the
+number is an angle, each cell between spheres holds a whole number of turns that is kept,
+has Coulomb's energy, keeps its sign under time reversal and leaves no line behind. Both
+results rest on two assumptions of mine that are Grant's to rule on: no sphere has a
+preferred zero for its pattern, and the number is an angle. Structure: the ten-rings close
+into one cell per sphere and the cells form the mirror-image net; this resolves a surplus
+the corpus recorded among its rings. One frozen expectation of mine was wrong. Open: the
+bend, the lock, inertia, and above all the mass, since the field of one unit holds
+$0.87\,\alpha\hbar c/d$.
