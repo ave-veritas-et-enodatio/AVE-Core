@@ -256,3 +256,18 @@ can move, with item 10 taken before items 5 to 9, frozen note first, no runs. Th
 rule goes in as an assumption with $\hbar$ as an input, so this is not a derivation of
 $\hbar$, and item 10 in its own terms (why only whole turns detach) stays open. Frozen part:
 `research/2026-12-22_contact-pattern-medium-whole-turns-and-h_prereg.md`.
+
+**2026-12-22, result of whole turns and h.**
+`research/2026-12-22_contact-pattern-medium-whole-turns-and-h_result.md`: WHOLE AND TIED;
+CELL COUNT RULED OUT, SPHERE COUNT ADMITTED; NOT YET THE ELECTRON'S CHARGE. With the quantum
+rule on the contact number the count on a sphere is a whole multiple of $\hbar$ and is kept;
+one unit of each count multiplied together is one full turn times $\hbar$, which is $h$, and
+their strengths multiply to one quarter (Dirac's relation). With the cell count as the
+charge each ring sum swings through 3.1 turns at rest and light gains a rest energy of
+$380\,\hbar c/d$, so that reading is ruled out. With the sphere count as the charge the swing
+is 0.046 of a turn and light is free; then $\alpha = \hbar/4\pi\sqrt{\kappa\rho}$, a
+relabelling until something fixes $\sqrt{\kappa\rho}$. The sphere count is not yet the
+electron's charge: it is kept at every sphere separately and so cannot move, one unit weighs
+the same $0.869\,\alpha\hbar c/d$, and its sign under time reversal is that of an electric
+charge only if the contact number itself reverses with time. The quantum of action was put
+in, not derived; item 10 in its own terms stays open. The next step is Grant's to choose.
