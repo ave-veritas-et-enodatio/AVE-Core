@@ -425,3 +425,13 @@ frozen part is
 changes an assumption (a sign on the hop and on the ring term together) and bears on item 6.
 Nothing from it is carried into the other notes unless he rules that the medium has the
 sign.
+
+**2026-12-22, the sign that gives exclusion, result.** In
+`research/2026-12-22_contact-pattern-medium-the-sign-that-gives-exclusion_result.md`: all
+eleven tests of the claim hold, and the two tests of whether exclusion is enough fail, as
+expected. The sign can be laid on this net, costs nothing in symmetry or in light, and gives
+exclusion. A lone unit's lowest state is still single and not two-part, a filled sea ends on
+surfaces and not at the two-part points, and the weight and speed are untouched. Item 6 has
+its first requirement met as a rule of hardware, not as a consequence; the other three
+stand. Nothing is carried into the other notes unless Grant rules that the medium has the
+sign.

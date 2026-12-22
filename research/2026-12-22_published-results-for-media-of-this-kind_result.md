@@ -285,3 +285,23 @@ Limits:
   output): the four-by-four hop matrix at three wave vectors, the slip formula against the
   exact ring's stored numbers, and the arithmetic of 2.3. Mine, un-audited.
 - The six frozen questions above were copied by script from the frozen note.
+
+## 8. Dated addition, 2026-12-22 (20:30Z): the sign, and the spin model on this net
+
+*Mine.* A qualification of §2.4 and of point 2 of §5, found while freezing the step that
+followed (`research/2026-12-22_contact-pattern-medium-the-sign-that-gives-exclusion_prereg.md`,
+§1) and borne out by its result
+(`research/2026-12-22_contact-pattern-medium-the-sign-that-gives-exclusion_result.md`).
+
+- The survey said the exclusion sign was not found in print for this net. That stands for a
+  medium with light and charge. It should have added that the spin model of Hermanns and
+  Trebst, already quoted in §2.4, carries the same pattern on this very net: in it the
+  variables of two contacts change sign under reordering exactly when the contacts share a
+  sphere, and its loop variables commute with all of them. That is the pattern the sign
+  step lays by hand. (The first statement is standard for spin models of that family and
+  is from memory, not retrieved today; the second is in the text quoted in the sign step's
+  frozen note.)
+- So the sign step is new work only in joining that pattern to an angle on each contact,
+  which is what brings light and charge. The two-valued relative is in print.
+- Nothing else in this note changes. The outcome recorded for S4 in §1 is left as frozen
+  and as first written.
