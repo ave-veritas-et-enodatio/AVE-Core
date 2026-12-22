@@ -353,3 +353,8 @@ typed: "Let's do what we can on paper, but give it an EE review first. How would
 electrodynamics as we know it, and what tools could be applied here". The review is
 `research/2026-12-22_electrical-review-of-the-contact-pattern-medium_note.md`. The paper work
 on a ring of ten follows it, with its claim and pass tests committed first.
+
+The same hour he put a candidate for the second fork of the definitions page: "Bulk back
+reaction of the rest of the waves on the surfaces of the rest of the voxels?" It is checked,
+with what it would have to pass, in
+`research/2026-12-22_back-reaction-of-the-rest-as-origin-of-the-quantum-rule_note.md`.
