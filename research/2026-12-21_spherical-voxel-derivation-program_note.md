@@ -367,3 +367,8 @@ numbers stand. A lone ring of ten does not lock at the bulk's edge. One test fai
 that is in step holds its windings from a coupling five times lower than expected. No item
 of the ten is passed or failed by this; it is a check. The second way (published results)
 is next.
+
+**2026-12-22, the published record.** The second way starts with its questions fixed before
+any search: `research/2026-12-22_published-results-for-media-of-this-kind_prereg.md`. Six
+questions, three possible outcomes for each, and what I expect, written from memory. Reading
+only.
