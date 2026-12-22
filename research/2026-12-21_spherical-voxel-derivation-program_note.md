@@ -358,3 +358,12 @@ The same hour he put a candidate for the second fork of the definitions page: "B
 reaction of the rest of the waves on the surfaces of the rest of the voxels?" It is checked,
 with what it would have to pass, in
 `research/2026-12-22_back-reaction-of-the-rest-as-origin-of-the-quantum-rule_note.md`.
+
+**2026-12-22, the small clusters.** The first of the two ways was done: exact levels of a
+ring of ten, a star of four and one cell, with the locking of a lone ring added. Frozen in
+`research/2026-12-22_contact-pattern-medium-small-cluster-exact-levels_prereg.md`, result in
+`research/2026-12-22_contact-pattern-medium-small-cluster-exact-levels_result.md`. The earlier
+numbers stand. A lone ring of ten does not lock at the bulk's edge. One test failed: a ring
+that is in step holds its windings from a coupling five times lower than expected. No item
+of the ten is passed or failed by this; it is a check. The second way (published results)
+is next.
