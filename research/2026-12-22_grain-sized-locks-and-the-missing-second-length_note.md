@@ -183,3 +183,12 @@ On this branch: the lock result, the whole-turns result, the stock-take, the not
 boundary's back-reaction, and the frozen note of the step under way. From memory, not
 retrieved today: the items so marked above, including Derrick's theorem (J. Math. Phys. 5,
 1252, 1964) and Weisskopf's result (Phys. Rev. 56, 72, 1939).
+
+## 9. Addition of 2026-12-22: Grant's reply
+
+*Grant* (2026-12-22, after the answer and this check): "That was my intuition as well, let’s
+keep pushing forward"
+
+Read as his view that the electron is a wide pattern and not one grain wide, and as his word
+to carry on with the paper step under way. It is not a ruling on what sets a second length,
+nor on taking spin before the mass.

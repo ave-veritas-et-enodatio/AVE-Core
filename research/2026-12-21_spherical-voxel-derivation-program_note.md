@@ -278,3 +278,17 @@ angle of its own that can hand its count to a neighbour, then tests of motion, m
 speed and free light, frozen note first, no runs. The angle, its inertia and its coupling
 are a new assumption of mine with two new constants, none of them derived. Frozen part:
 `research/2026-12-22_contact-pattern-medium-one-angle-on-each-sphere_prereg.md`.
+
+**2026-12-22, result of one angle on each sphere.**
+`research/2026-12-22_contact-pattern-medium-one-angle-on-each-sphere_result.md`: MOVES WITH
+LIGHT FREE; NOT YET THE ELECTRON'S CHARGE. The sphere's own whole count is the charge and it
+passes from sphere to sphere with its line of flux. With the angles in step light gets a
+rest frequency $\sqrt{J/\rho}$ for every $J$ above zero (a superconductor; a boundary that
+turns waves back with the sign reversed; a second length $c\sqrt{\rho/J}$). With the angles
+spread light stays free, is slowed a little, and is slowed more in a strong field, which is
+a bend with the sign Grant ruled, though its knee is still at the grain's full scale. Where
+light is free the moving unit weighs more than the $0.869\,\alpha\hbar c/d$ of its field,
+its inertia $\hbar^2/t d^2$ does not know its rest energy, and all its energies lie within
+six hops, less than twice its rest energy. These are the marks of a moving charge one grain
+wide; see `research/2026-12-22_grain-sized-locks-and-the-missing-second-length_note.md`. The
+next step is Grant's to choose.
