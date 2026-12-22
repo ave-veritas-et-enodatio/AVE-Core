@@ -390,3 +390,8 @@ one way to a light unit on a medium of this kind, closeness to its locking edge 
 places, and one way to exclusion, a sign on the ring term, shown only on the cubic lattice.
 No item of the ten is passed or failed by this. It bears on items 5, 6 and 8: the weight,
 the spin and the heavier partner are each named by the record as not supplied.
+
+**2026-12-22, the light's back reaction.** The test queued after the survey is frozen in
+`research/2026-12-22_contact-pattern-medium-back-reaction-of-light-on-the-moving-unit_prereg.md`:
+what the medium's own light adds to one moving unit's rest energy, inertia and width. It
+bears on item 5. No assumption is changed.
