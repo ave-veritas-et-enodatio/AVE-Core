@@ -271,3 +271,10 @@ electron's charge: it is kept at every sphere separately and so cannot move, one
 the same $0.869\,\alpha\hbar c/d$, and its sign under time reversal is that of an electric
 charge only if the contact number itself reverses with time. The quantum of action was put
 in, not derived; item 10 in its own terms stays open. The next step is Grant's to choose.
+
+**2026-12-22, Grant's choice of the next step.** On the choice put to him after the result
+on whole turns, Grant chose "One angle on each sphere": on paper, each sphere given one
+angle of its own that can hand its count to a neighbour, then tests of motion, mass, top
+speed and free light, frozen note first, no runs. The angle, its inertia and its coupling
+are a new assumption of mine with two new constants, none of them derived. Frozen part:
+`research/2026-12-22_contact-pattern-medium-one-angle-on-each-sphere_prereg.md`.
