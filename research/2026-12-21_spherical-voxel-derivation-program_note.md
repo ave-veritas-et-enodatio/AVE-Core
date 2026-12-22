@@ -383,3 +383,10 @@ bears on item 6: the net's repeating unit is the frame of a tetrahedron, and the
 of the spin step are waves on it with a quarter turn of phase through each face. No item of
 the ten is passed or failed by this. A paper test of the weight from back reaction is queued
 after the survey, with its frozen note first.
+
+**2026-12-22, the published record, result.** The survey is in
+`research/2026-12-22_published-results-for-media-of-this-kind_result.md`. The record gives
+one way to a light unit on a medium of this kind, closeness to its locking edge to 30
+places, and one way to exclusion, a sign on the ring term, shown only on the cubic lattice.
+No item of the ten is passed or failed by this. It bears on items 5, 6 and 8: the weight,
+the spin and the heavier partner are each named by the record as not supplied.
