@@ -229,3 +229,10 @@ into one cell per sphere and the cells form the mirror-image net; this resolves 
 the corpus recorded among its rings. One frozen expectation of mine was wrong. Open: the
 bend, the lock, inertia, and above all the mass, since the field of one unit holds
 $0.87\,\alpha\hbar c/d$.
+
+**2026-12-21, Grant's choice of the next step.** On the choice put to him after that result,
+Grant chose "The lock and its mass": on paper, one unit of count taken as the lock, its
+energy, its stability and how it moves, with the two assumptions kept as provisional, frozen
+note first, no runs. This is a new attempt at derivation 4, with the parts of derivation 5
+that can be read off at rest. Frozen part:
+`research/2026-12-21_contact-pattern-medium-lock-and-mass_prereg.md`.
