@@ -248,3 +248,11 @@ linear below half a turn, so it has no bend. The medium is, in standard terms, c
 lattice electrodynamics, and the unit is that literature's lattice monopole; what would
 follow from the standard quantum rule for an angle is recorded there as a hypothesis of
 mine. The next step is Grant's to choose.
+
+**2026-12-22, Grant's choice of the next step.** On the choice put to him after the lock
+result, Grant chose "Whole turns and h, brought forward": on paper, the standard quantum
+rule put on the angle, a test of which count can be the electron's charge and of whether it
+can move, with item 10 taken before items 5 to 9, frozen note first, no runs. The quantum
+rule goes in as an assumption with $\hbar$ as an input, so this is not a derivation of
+$\hbar$, and item 10 in its own terms (why only whole turns detach) stays open. Frozen part:
+`research/2026-12-22_contact-pattern-medium-whole-turns-and-h_prereg.md`.
