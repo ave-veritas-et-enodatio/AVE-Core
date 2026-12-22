@@ -457,3 +457,9 @@ part is `research/2026-12-22_contact-pattern-medium-a-spin-on-each-sphere_prereg
 changes the medium, in two readings that are both worked: a spin on every sphere as the
 source of the sign, and two states carried by the unit and turned at each contact. It bears
 on item 6. Nothing from it is carried into the other notes unless he rules on it.
+
+**2026-12-22, a fixed background and a Machian boundary.** Grant asked (21:31Z) "Fixed, like
+edge of universe, machian boundary?". The checked answer is
+`research/2026-12-22_fixed-background-and-a-machian-boundary_note.md`: an edge cannot do it,
+a closed whole demands a background without supplying one, and on this medium it would be a
+whole number on every sphere. It bears on every sea test. No assumption is changed by it.
