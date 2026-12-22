@@ -418,3 +418,10 @@ numbers in the impedance relations sorted by kind, the packing fraction against
 $8\pi\alpha$ tested and left as a coincidence, and what a materials lens says the
 fine-structure constant could be. It bears on item 7. For $\alpha$ to be geometry the
 contact's stiffness and inertia could not be two separate constants.
+
+**2026-12-22, the sign that gives exclusion.** Grant chose this step on a card (17:23Z). Its
+frozen part is
+`research/2026-12-22_contact-pattern-medium-the-sign-that-gives-exclusion_prereg.md`. It
+changes an assumption (a sign on the hop and on the ring term together) and bears on item 6.
+Nothing from it is carried into the other notes unless he rules that the medium has the
+sign.
