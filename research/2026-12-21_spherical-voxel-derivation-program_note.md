@@ -451,3 +451,9 @@ filling of the sea but one half ends on a surface, and at one half the filled an
 levels meet on a surface or on lines, never at isolated points. Item 6 stands where the
 last step left it: exclusion has a known way to be met, and the two-part waves are still
 not the low states.
+
+**2026-12-22, a spin on each sphere.** Grant chose this step on a card (21:06Z). Its frozen
+part is `research/2026-12-22_contact-pattern-medium-a-spin-on-each-sphere_prereg.md`. It
+changes the medium, in two readings that are both worked: a spin on every sphere as the
+source of the sign, and two states carried by the unit and turned at each contact. It bears
+on item 6. Nothing from it is carried into the other notes unless he rules on it.
