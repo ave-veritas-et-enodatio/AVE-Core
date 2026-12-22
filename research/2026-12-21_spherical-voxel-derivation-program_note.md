@@ -346,3 +346,10 @@ frequency, and at full strength), lists twelve unstated assumptions, and sets ou
 that are his to rule on. He agreed, typed, to two ways of extending the work on paper: the
 levels of one small cluster under the quantum rule, and published results for media of this
 kind. Each is to have its frozen note first. No run stepped in time is approved.
+
+**2026-12-22, later still.** Grant asked what happens when the spheres' angles in a ring
+lock, and whether a phase transition or something like the Meissner effect follows; he then
+typed: "Let's do what we can on paper, but give it an EE review first. How would this map to
+electrodynamics as we know it, and what tools could be applied here". The review is
+`research/2026-12-22_electrical-review-of-the-contact-pattern-medium_note.md`. The paper work
+on a ring of ten follows it, with its claim and pass tests committed first.
