@@ -1,0 +1,322 @@
+# Both hands at one level — found on arrangements that are their own mirror image (simple cubic, diamond, face-centred; ths without one speed), with half a turn through their rings; not on our net, whose cells cannot carry that pattern and whose hand sets the two hands at different levels
+
+Date: 2026-12-23. Branch `analysis/voxel-pitch-kill-tests`. A result note. Hypothesis
+level. Nothing here is a ruling, and nothing here proposes a change of net. Paper only:
+static geometry and the eigenvalues of small fixed matrices. No run, no engine, no time
+stepping, no edit to any existing file.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<PRECOMMIT>>` (the tests were committed before any was worked)
+
+**Tags.** Kind: a search by the eigenvalues of fixed matrices, with the pass conditions
+fixed first. Where: the bulk. How fast: at the moving unit's own levels, of the order of
+the hop, the grain's own rate. How strong: small signal, one unit at a time; a filled sea
+is assumed where said. Depends on our net: that is the result; every line names its net.
+
+**Inputs, named as his ruling asks.** Planck's constant, in the hop and in every speed
+(units of $t\,d/\hbar$). No measured number enters a test. The electron's weight, the
+speed of light and the fine-structure constant enter only §7.
+
+**Labels.** *Grant*: his words. *Carried*: from a finished note on this branch.
+*Standard*: textbook. *From memory*: not retrieved today. *By head*: reasoned before the
+tests were fixed. *Computed*: from the saved output. *Added after*: worked after the
+fixed tests, and not a test. *Mine*: my reading, un-audited.
+
+**FOUND, BUT NOT ON OUR NET.** Two-part waves of both hands at one level, as the only
+states at the top of a filled sea, exist on simple cubic (half a turn through every
+square), on diamond (half a turn through every six-ring) and on the face-centred net
+(half a turn through the faces of every second tetrahedron), and on ths without one
+speed. They do not exist on our net under any rule tried.
+
+## 1. In short
+
+1. **Four of the eight arrangements pass, and all four are their own mirror image.** In
+   each the rule that passes is of one kind: a unit carried round a ring comes back with
+   its sign reversed.
+
+   | arrangement | rule that passes | sea filled to | hands at the meeting | one speed | nothing faster | light |
+   |---|---|---|---|---|---|---|
+   | simple cubic | half a turn through every square | one half | two of each | yes, $2$ | yes | two waves, one speed |
+   | diamond | half a turn through every six-ring | a quarter or three quarters | two of each | yes, $2/\sqrt3$ | **no**, a wave at $\sqrt2$ times it | two waves, one speed |
+   | face-centred | half a turn through the faces of every second tetrahedron | one half | two of each | yes, $2\sqrt2$ | yes | two waves, one speed, and three more at the grain's rate |
+   | ths | half a turn through every ten-ring | 1, 3, 5 or 7 eighths | eight levels, turning number 0 | **no** | at two fillings of the four | two waves, **speed varies with direction** |
+
+   Simple cubic was known beforehand. Diamond, face-centred and ths were not: I did not
+   know how those lines would fall.
+2. **Our net does not pass**, under the plain hop, under any ring pattern that repeats
+   with the net, or under the turning two-state unit. The body-centred net does not pass
+   either.
+3. **Why our net cannot carry the pattern that works** (*mine*, seen after). On simple
+   cubic, diamond and ths the pattern that passes is every shortest ring at half a turn.
+   A pattern of hop signs always gives an even number of half-turn rings round any
+   closed cell. Our net's rings close three to a cell (*carried*, Sources 5), so every
+   ring at half a turn cannot be laid on it at all.
+4. **A hand splits the two hands' levels.** On simple cubic, give the rule a hand by
+   turning the unit's label through an angle other than half a turn. The eight points
+   stay, and their levels move apart by hand: $2\cos(\varphi/2)\,(3-2m)$ hops, which is
+   <<SC_PERDEG>> hops for each degree between neighbouring hands. On our own net, where the
+   two-state unit comes nearest, eight points of one hand sit at one level and eight of
+   the other hand sit <<SRS_SPLIT>> hops away. The electron's link is about $10^{-15}$
+   of the hop. So a hand that the moving unit can feel must be absent to that fineness.
+5. **What the pattern that works has going for it:** it has no dial. Half a turn is a
+   sign, exact, and it is the one ring value besides rest that reads the same run
+   backwards.
+6. **What is still missing on the arrangements that pass:** the link itself; the unit's
+   speed set equal to light's (one number, the hop); exclusion (assumed here); a fixed
+   background of half a unit to a sphere; and every case holds **two** pairs, not one.
+   None of the branch's other results has been redone on those arrangements.
+7. **Three corrections to the branch's own earlier work** came out of this step (§8):
+   two earlier steps used mirror-image copies of our net without saying so; one carried
+   level was a grid figure; and one thing I reasoned by head was wrong.
+
+## 2. The fixed lines and how each fell
+
+<<FROZEN>>
+
+Fourteen lines. H1, H2, H3, H8 hold as expected. H4 fails to find, as expected. H5, H6,
+H7 and H9, the open lines, all find a case. H0 fails in one clause on a tolerance and in
+one on the sign of an angle, both traced to earlier notes. H10 fails as written for the
+same reason of sign and holds once it is set right. H11 holds on three of the four
+arrangements that pass.
+
+## 3. The cases that pass (*computed*)
+
+All levels are eigenvalues of the neighbour matrix; the unit's energies are $-t$ times
+them. Speeds in $t\,d/\hbar$. "Doubled cell" means two of the net's cells each way,
+which is the cell the sign patterns repeat with.
+
+| | simple cubic | diamond | face-centred | ths |
+|---|---|---|---|---|
+| kinds of shortest ring | 3 (squares) | 4 (six-rings) | 8 (triangles) | 4 (ten-rings) |
+| patterns that can be laid | <<N_SC>> | <<N_DI>> | <<N_FCC>> | <<N_THS>> |
+| patterns that pass | 1 | 1 | 2 (one, and its reverse in the hop's sign) | 1 |
+| levels in the doubled cell | 8 | 16 | 8 | 32 |
+| filled levels at a pass | 4 | 4 or 12 | 4 | 4, 12, 20 or 28 |
+| level of the meeting | <<LV_SC>> | $\mp$<<LV_DI>> | <<LV_FCC>> | $\mp$<<LV_THS1>>, $\mp$<<LV_THS2>> |
+| levels meeting, turning number | 8, 0 | 8, 0 | 8, 0 | 8, 0 |
+| speed, least to greatest | <<SP_SC>> | <<SP_DI>> | <<SP_FCC>> | <<SP_THS1>>; <<SP_THS2>> |
+| largest slope of any level | <<SL_SC>> | <<SL_DI>> | <<SL_FCC>> | <<SL_THS>> |
+| largest level | <<TOP_SC>> | <<TOP_DI>> | <<TOP_FCC>> | <<TOP_THS>> |
+
+- **Eight levels with turning number 0** is, by the count fixed in the test note (D5),
+  two two-part waves of each hand wherever all eight leave at one speed: simple cubic,
+  diamond, face-centred. On ths the eight leave at different speeds and the count is
+  not that simple; the turning number is still 0.
+- **Simple cubic.** The largest slope found on 4,000 wave vectors is <<SL_SC>> (*added
+  after*; <<SLG_SC>> on the grid), below the cone's 2. With the hop set so that the cone's
+  speed is light's, no wave of the unit outruns light. On our net the fastest wave went
+  at twice light's speed (*carried*, Sources 1).
+- **Diamond.** The cone's speed is $2/\sqrt3 = 1.1547$. A wave of the unit elsewhere in
+  the zone has slope <<SL_DI>> at the largest found, close under $2\sqrt{2/3}=1.6330$,
+  which is $\sqrt2$ times the cone's. With the cone at light's speed that wave goes at
+  1.41 times light's.
+- **Face-centred.** The pattern, identified *after*: of the eight kinds of triangle, the
+  four that are faces of the tetrahedra pointing one way carry half a turn and the four
+  that are faces of the tetrahedra pointing the other way carry none. The square of the
+  neighbour matrix is a multiple of the unit matrix to <<FCC_SQ>>, so the levels are
+  $\pm X$, each four times. Half a turn through all eight kinds can also be laid, and is
+  only the plain hop with $t$ reversed, because a triangle has three sides.
+- **The two-state unit sees the same two cases again.** On simple cubic at half a turn
+  (H8) and on diamond at a third of a turn (H9) the unit carried once round any shortest
+  ring comes back as itself with a minus sign, to <<HOLO>> (*added after*). So these are
+  two copies of the sign patterns, not new cases. A third of a turn about a contact is
+  the diamond net's own symmetry about that contact; half a turn is simple cubic's.
+
+## 4. Our net (*computed*; *carried*)
+
+- **Plain hop.** A surface at every filling; nearest, the two-part level, where the
+  filled levels stand <<SRS_OV>> hops above the empty ones ($\sqrt3-1$).
+- **Ring patterns that repeat with the net.** Eight can be laid, as the earlier step
+  found: rest, four with three kinds of ring at half a turn, three with four kinds.
+  None has all six. In every one the half-filled sea's levels meet along lines or a
+  surface; at every other filling the sea ends on a surface (least overlap <<SRS_R1OV>>
+  hops).
+- **Two-state unit.** Not searched again over its 240 angles; the earlier step found
+  points at 28 of them, at two levels (*carried*, Sources 3). At the angle that step
+  looked at closely there are sixteen two-level points on the cube's body diagonals:
+  eight at <<X2_LO>> with turning number <<X2_TLO>> and eight at <<X2_HI>> with turning
+  number <<X2_THI>> (*added after*). On the mirror-image net every turning number is
+  reversed and the levels are the same. So on a net with a hand the two hands exist, in
+  equal number, and sit at two different levels, <<SRS_SPLIT>> hops apart here.
+- **The two mirror forms in one cell.** Both hands at one level and one wave vector, at
+  P, one from each net. It is not the sea's top (overlap <<SRS_OV>> hops), nothing joins
+  the two nets, and light is doubled (*carried*, Sources 4).
+
+## 5. What a hand does (*computed*; the reading is *mine*)
+
+Simple cubic with the two-state unit shows it in closed form. The neighbour matrix is
+$2\cos(\varphi/2)\sum_i\cos k_id + 2\sin(\varphi/2)\sum_i\sigma_i\sin k_id$. The second
+term makes eight two-part points, four of each hand, wherever every component of the
+wave vector is 0 or $\pi/d$. The first term is the same for both parts and lifts each
+point by $2\cos(\varphi/2)(3-2m)$, $m$ being the number of components at $\pi/d$; and
+the hand of a point is set by whether $m$ is even or odd. At half a turn the first term
+vanishes and all eight sit at one level. At any other angle the rule has a hand (its
+mirror image is the opposite angle), and the two hands part.
+
+| degrees off the angle that passes | simple cubic (off 180°) | diamond (off 120°) |
+|---|---|---|
+| 0 | <<X3_SC0>> | <<X3_DI0>> |
+| 0.1 | <<X3_SC01>> | <<X3_DI01>> |
+| 1 | <<X3_SC1>> | <<X3_DI1>> |
+| 7.5 | <<X3_SC75>> | <<X3_DI75>> |
+
+The table gives the overlap of the filled levels over the empty ones, in hops (*added
+after*). It grows in proportion: <<SC_OVDEG>> and <<DI_OVDEG>> hops for each degree.
+
+Set against the electron: the link that would give its rest rate is about
+$2.6\times10^{-15}$ of the hop (§7). If the two partners' levels differ by more than the
+link, the sea's top no longer sits at the points and the link no longer sets the rest
+rate (*mine*; the textbook result for two levels joined by a link). So on these
+arrangements the turning angle would have to sit within about $10^{-13}$ of a degree of
+the angle that passes. A sign has no such dial.
+
+*Mine*: this is the sharpest thing the step says about his question of a preferred
+curl. A hand in the medium that the moving unit's hop can feel parts the two
+hands by a share of the hop, where the electron needs them level to fifteen places. If
+the medium has a hand, it has to be where the unit's levels do not feel it. In the
+standard theory that is how it is: the two hands have one level, and the hand shows only
+in which of them the weak force acts on (*standard*, *from memory*).
+
+## 6. Why every ring at half a turn, and why not on our net (*mine*, seen after)
+
+- A hop sign is a choice of plus or minus on each contact. The rings round any closed
+  cell use each of its contacts twice, so the half-turn rings round a cell are even in
+  number, whatever the signs.
+- Simple cubic: a cube has six faces. Diamond: its cage has four six-rings. On ths the
+  pattern can be laid, so its cells pass the count too. On all three, every ring at half
+  a turn passes.
+- Our net: a cell is bounded by exactly three ten-rings (*carried*, Sources 5). Three
+  half turns do not close. The patterns that can be laid have none or two to a cell, and
+  those are the eight the earlier step listed.
+- Body-centred: its shortest rings are of twelve kinds; no pattern with all twelve can
+  be laid (the sixteen that can have none, six or eight), and none passes.
+- Face-centred: every triangle at half a turn can be laid and is the plain hop with
+  the other sign. The pattern that passes is the alternating one of §3.
+
+This is a pattern seen in six arrangements, not a theorem.
+
+## 7. Reported, not tests (R1)
+
+| | simple cubic | diamond | face-centred |
+|---|---|---|---|
+| (a) hop that makes the cone's speed light's, in $\hbar c/d$ | <<T_SC>> | <<T_DI>> | <<T_FCC>> |
+| (b) units to a sphere in the filled sea, one-state unit | 1/2 | 1/4 or 3/4 | 1/2 |
+| (b) the same, two-state unit | 1 | 1/2 or 3/2 | not found |
+| (c) contacts less spheres in a cell | 2 | 2 | 5 |
+| (d) link of the electron's weight over that hop, $d=5\times10^{-28}$ m | <<LK_SC>> | <<LK_DI>> | <<LK_FCC>> |
+| (d) the same at the Planck length | <<LP_SC>> | <<LP_DI>> | <<LP_FCC>> |
+
+(e) The nearest miss for each arrangement and rule that does not pass:
+
+| arrangement | plain hop | ring patterns | two-state unit |
+|---|---|---|---|
+| srs | surface; least overlap <<SRS_OV>> | lines or a surface at half filling; elsewhere least overlap <<SRS_R1OV>> | carried: points at two levels |
+| ths | lines at half filling | passes (§3) | surface; least overlap <<THS_R2OV>>, at 120° |
+| diamond | lines at half filling | passes (§3) | passes at 120° only |
+| simple cubic | one level | passes (§3) | passes at 180° only |
+| body-centred | one level | lines or a surface at half filling in all <<N_BCC>> | lines at 180°; elsewhere least overlap <<BCC_R2OV>> |
+| face-centred | one level | passes (§3) | lines at 180°; elsewhere least overlap <<FCC_R2OV>> |
+
+On (b): a sea of charged units needs a fixed background of a whole number to a sphere
+(*carried*, Sources 3). Only the two-state unit on simple cubic fills to a whole number.
+Nothing here supplies a background.
+
+## 8. Corrections to the branch's own earlier work
+
+1. **Two earlier steps used mirror-image copies of our net.** The spin step built the
+   net from the carried positions; the step on a spin on each sphere built its own, and
+   it is the mirror image (*computed*: the one is a translate of the other reversed
+   through a point, and not of the other). Nothing in either step is wrong by it. But an
+   angle of the turning unit has a sense only against the net's hand, so that step's
+   "$120^\circ$" and "$109.47^\circ$" are $-120^\circ$ and $-109.47^\circ$ on the spin
+   step's net. Line H0(d) and line H10 were written on the wrong sense and fail as
+   written. A dated line is added to that earlier result.
+2. **One carried level was a grid figure.** The lowest level of a lone unit for the kind
+   of ring pattern with four alike was carried as $-2.7913\,t$. That is the lowest on a
+   grid (<<X1_12>> on grids of 12 and of 24 each way). Between grid points it reaches
+   $-$<<TOP_SRSD>>$\,t$. Line H0(c) fixed the carried figure to $2\times10^{-4}$ and
+   misses by $2.6\times10^{-4}$. A dated line is added to that earlier result. No
+   conclusion there turns on it.
+3. **One thing reasoned by head was wrong.** The test note said that on the body-centred
+   net the two-state unit at half a turn has straight meetings at the zone centre, H and
+   N and a meeting that is not straight at P. In fact the two levels meet along whole
+   lines there (<<X5_BCC>> distinct places from 120 starts; and along a line I then
+   reasoned out, the gap is <<X5_LINE>>). It was not in a fixed line.
+4. **A check in the script was made exact during the work.** The test note fixes "the
+   least gap" on a small sphere. The script's first pass only sampled 200 directions,
+   which cannot see a line piercing the sphere between samples. It was stopped after
+   <<FIRST_PASS>> seconds, before any case had passed, the least gap was made a search
+   over the sphere, and the pass was begun again from the start. The stopped pass's log
+   is kept beside the script. No fixed line was changed.
+
+## 9. What this changes, and what would have to be true (*mine*)
+
+- **The partner the last step found missing is not missing everywhere.** It is missing
+  on our net, and present on arrangements with no hand. So the requirement "both hands
+  at one level" can be met by hardware of the branch's own kind: spheres, contacts, a
+  count that hops, and one sign.
+- **It asks for a net that is its own mirror image**, or for something that hides our
+  net's hand from the moving unit. Nothing tried hides it.
+- **It asks for the sign.** Every shortest ring at half a turn is put in here by hand.
+  The published model of the same kind has exclusion and this half turn arrive together,
+  from one sign in the ring term (*carried*, Sources 1; *from memory*; not checked
+  here). That is a lead and no more.
+- **Two pairs, not one.** Every case that passes holds two two-part waves of each hand,
+  which is two of the four-part waves the electron is one of. They are alike in level
+  and speed. The standard lattice theory knows this as doubling (*from memory*). It
+  gives no ratio and is not a value for the muon. Whether a second copy is a count
+  against, or the place a heavier partner could sit, is not worked.
+- **Speed.** The unit's speed and light's are still two numbers. On simple cubic and
+  face-centred nothing of the unit outruns the cone; on diamond something does.
+- **Not touched:** the link; the weight; the charge, the cells, the lock and whole turns
+  on any arrangement but ours. On simple cubic the medium with one number on each
+  contact is the textbook lattice form of electrodynamics (*standard*, *from memory*),
+  and light there is checked in H11 only.
+
+## 10. For Grant
+
+- **Question 24.** The pattern that gives both hands at one level cannot be laid on our
+  net, and can on arrangements that are their own mirror image. May the search move to
+  such an arrangement, simple cubic or diamond, with our net kept as the record of what
+  was tried? It would put back in question everything marked "depends on our net".
+- **Question 25.** Every case that passes holds two pairs where the electron is one. Is
+  a second copy a count against, or a lead to follow?
+- His question 14, on a preferred curl, now has a sharper form (§5): a hand that the
+  moving unit can feel parts the two hands' levels.
+
+## 11. Limits
+
+- Exclusion is assumed wherever a sea is filled; it was laid and checked on our net
+  only.
+- Ring patterns were tried only where every ring of a kind is alike and the hop signs
+  repeat with the doubled cell. On our net the earlier step also tried patterns
+  repeating with the cube, and found none.
+- The two-state unit was tried on a grid of angles; diamond's pass is at exactly a third
+  of a turn and would have been missed between grid angles.
+- "Lines or a surface" is the script's verdict from the first place that is not alone;
+  it does not say which.
+- The reading in §6 is a pattern over six arrangements.
+- Mine, un-audited.
+
+## Added after the tests were worked
+
+Not tests; each is marked where used. (X1) The largest level of the four-alike ring
+pattern on our net on grids of 8, 12 and 24 each way. (X2) The two-state unit at
+$\pm120^\circ$ on our net and its mirror image: the meeting places, their levels and
+turning numbers. (X3) The overlap a little off the angle that passes, on diamond and
+simple cubic. (X4) Which triangles carry the half turn in the face-centred pattern that
+passes, and the square of its matrix. (X5) Body-centred and face-centred at half a turn:
+the number of distinct meeting places, and the gap along a reasoned line. (X6) The
+largest slope on 4,000 wave vectors for the three cases that pass with one speed. (X7)
+The two-state unit carried round each kind of shortest ring.
+
+## Sources
+
+<<SOURCES>>
+
+## Files
+
+Scripts and saved output: `research/2026-12-23_spherical-voxel-working-scripts/hands/`.
+The tests: the script named hands_tests, its output and its log (<<SECONDS>> seconds), with
+the log of the first pass that was stopped. The figures added after: the script named
+hands_extra, its output and its log. The generator of this note and its template.

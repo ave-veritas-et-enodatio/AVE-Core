@@ -1,0 +1,669 @@
+{
+ "X1": {
+  "largest level on a centred grid of 8 each way": 2.789038631398973,
+  "largest level on a centred grid of 12 each way": 2.791287847477922,
+  "largest level on a centred grid of 24 each way": 2.791287847477922
+ },
+ "X2": {
+  "carried net of the spin step, -120 degrees": {
+   "places": 16,
+   "two_level_places": 16,
+   "other_places": [],
+   "levels": [
+    -0.01452,
+    0.01452
+   ],
+   "turning_by_level": {
+    "-0.01452": [
+     1
+    ],
+    "0.01452": [
+     -1
+    ]
+   },
+   "count_by_level": {
+    "-0.01452": 8,
+    "0.01452": 8
+   },
+   "distance_by_level": {
+    "-0.01452": [
+     0.3287
+    ],
+    "0.01452": [
+     0.4429
+    ]
+   },
+   "all_on_body_diagonals": false,
+   "points": [
+    {
+     "k_in_2pi_over_a": [
+      0.3287112511945811,
+      0.3287112511945811,
+      -0.3287112511945805
+     ],
+     "level": -0.014520571720907042,
+     "levels_meeting": 2,
+     "turning": 0.9999999999999994,
+     "on_body_diagonal": true,
+     "distance_along": 0.3287112511945809
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.3287112511945805,
+      -0.3287112511945806,
+      -0.6712887488054181
+     ],
+     "level": 0.014520571720907887,
+     "levels_meeting": 2,
+     "turning": -1.0000000000000018,
+     "on_body_diagonal": false,
+     "distance_along": 0.442903750398193
+    },
+    {
+     "k_in_2pi_over_a": [
+      -0.6712887488054188,
+      0.32871125119458094,
+      -0.32871125119458033
+     ],
+     "level": 0.014520571720907836,
+     "levels_meeting": 2,
+     "turning": -0.9999999999999993,
+     "on_body_diagonal": false,
+     "distance_along": 0.44290375039819335
+    },
+    {
+     "k_in_2pi_over_a": [
+      -0.32871125119458094,
+      0.3287112511945806,
+      -0.3287112511945815
+     ],
+     "level": -0.014520571720908013,
+     "levels_meeting": 2,
+     "turning": 1.0,
+     "on_body_diagonal": true,
+     "distance_along": 0.32871125119458106
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.6712887488054189,
+      0.3287112511945805,
+      -0.328711251194581
+     ],
+     "level": 0.014520571720907403,
+     "levels_meeting": 2,
+     "turning": -1.000000000000001,
+     "on_body_diagonal": false,
+     "distance_along": 0.44290375039819346
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.6712887488054183,
+      0.32871125119457895,
+      0.3287112511945815
+     ],
+     "level": 0.014520571720907278,
+     "levels_meeting": 2,
+     "turning": -0.9999999999999994,
+     "on_body_diagonal": false,
+     "distance_along": 0.44290375039819296
+    },
+    {
+     "k_in_2pi_over_a": [
+      -0.3287112511945807,
+      0.32871125119458133,
+      0.3287112511945807
+     ],
+     "level": -0.014520571720907443,
+     "levels_meeting": 2,
+     "turning": 0.999999999999999,
+     "on_body_diagonal": true,
+     "distance_along": 0.3287112511945809
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.3287112511945814,
+      -0.32871125119458094,
+      -0.3287112511945805
+     ],
+     "level": -0.014520571720907958,
+     "levels_meeting": 2,
+     "turning": 0.9999999999999997,
+     "on_body_diagonal": true,
+     "distance_along": 0.32871125119458094
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.6712887488054188,
+      -0.3287112511945805,
+      -0.3287112511945811
+     ],
+     "level": 0.014520571720907096,
+     "levels_meeting": 2,
+     "turning": -0.9999999999999997,
+     "on_body_diagonal": false,
+     "distance_along": 0.44290375039819346
+    },
+    {
+     "k_in_2pi_over_a": [
+      -0.32871125119458,
+      -0.32871125119458133,
+      -0.6712887488054188
+     ],
+     "level": 0.014520571720907193,
+     "levels_meeting": 2,
+     "turning": -0.9999999999999984,
+     "on_body_diagonal": false,
+     "distance_along": 0.44290375039819335
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.32871125119458133,
+      0.3287112511945797,
+      -0.6712887488054186
+     ],
+     "level": 0.01452057172090655,
+     "levels_meeting": 2,
+     "turning": -1.0000000000000004,
+     "on_body_diagonal": false,
+     "distance_along": 0.4429037503981932
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.32871125119458083,
+      0.32871125119458156,
+      0.32871125119458056
+     ],
+     "level": -0.01452057172090669,
+     "levels_meeting": 2,
+     "turning": 1.0,
+     "on_body_diagonal": true,
+     "distance_along": 0.328711251194581
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.32871125119458094,
+      -0.32871125119458094,
+      0.3287112511945815
+     ],
+     "level": -0.01452057172090789,
+     "levels_meeting": 2,
+     "turning": 0.9999999999999996,
+     "on_body_diagonal": true,
+     "distance_along": 0.3287112511945811
+    },
+    {
+     "k_in_2pi_over_a": [
+      -0.3287112511945811,
+      -0.3287112511945811,
+      0.32871125119458094
+     ],
+     "level": -0.014520571720907462,
+     "levels_meeting": 2,
+     "turning": 1.0000000000000004,
+     "on_body_diagonal": true,
+     "distance_along": 0.32871125119458106
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.3287112511945797,
+      -0.32871125119458044,
+      0.6712887488054171
+     ],
+     "level": 0.014520571720907444,
+     "levels_meeting": 2,
+     "turning": -0.9999999999999994,
+     "on_body_diagonal": false,
+     "distance_along": 0.44290375039819246
+    },
+    {
+     "k_in_2pi_over_a": [
+      -0.3287112511945807,
+      -0.3287112511945811,
+      -0.3287112511945815
+     ],
+     "level": -0.014520571720906728,
+     "levels_meeting": 2,
+     "turning": 1.0000000000000009,
+     "on_body_diagonal": true,
+     "distance_along": 0.3287112511945811
+    }
+   ]
+  },
+  "its mirror image, +120 degrees": {
+   "places": 16,
+   "two_level_places": 16,
+   "other_places": [],
+   "levels": [
+    -0.01452,
+    0.01452
+   ],
+   "turning_by_level": {
+    "-0.01452": [
+     -1
+    ],
+    "0.01452": [
+     1
+    ]
+   },
+   "count_by_level": {
+    "-0.01452": 8,
+    "0.01452": 8
+   },
+   "distance_by_level": {
+    "-0.01452": [
+     0.3287
+    ],
+    "0.01452": [
+     0.4429
+    ]
+   },
+   "all_on_body_diagonals": false,
+   "points": [
+    {
+     "k_in_2pi_over_a": [
+      0.3287112511945819,
+      0.3287112511945807,
+      -0.32871125119458017
+     ],
+     "level": -0.01452057172090743,
+     "levels_meeting": 2,
+     "turning": -1.0000000000000002,
+     "on_body_diagonal": true,
+     "distance_along": 0.32871125119458094
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.32871125119458033,
+      -0.328711251194581,
+      -0.6712887488054181
+     ],
+     "level": 0.014520571720907847,
+     "levels_meeting": 2,
+     "turning": 1.0000000000000007,
+     "on_body_diagonal": false,
+     "distance_along": 0.4429037503981932
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.3287112511945811,
+      0.3287112511945805,
+      0.6712887488054188
+     ],
+     "level": 0.01452057172090741,
+     "levels_meeting": 2,
+     "turning": 0.999999999999999,
+     "on_body_diagonal": false,
+     "distance_along": 0.44290375039819346
+    },
+    {
+     "k_in_2pi_over_a": [
+      -0.3287112511945817,
+      0.32871125119457995,
+      -0.3287112511945815
+     ],
+     "level": -0.014520571720907904,
+     "levels_meeting": 2,
+     "turning": -1.0000000000000018,
+     "on_body_diagonal": true,
+     "distance_along": 0.32871125119458106
+    },
+    {
+     "k_in_2pi_over_a": [
+      -0.32871125119458133,
+      0.32871125119458033,
+      0.6712887488054187
+     ],
+     "level": 0.014520571720907776,
+     "levels_meeting": 2,
+     "turning": 0.9999999999999996,
+     "on_body_diagonal": false,
+     "distance_along": 0.44290375039819346
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.6712887488054191,
+      0.32871125119458094,
+      0.3287112511945807
+     ],
+     "level": 0.01452057172090786,
+     "levels_meeting": 2,
+     "turning": 1.0,
+     "on_body_diagonal": false,
+     "distance_along": 0.4429037503981936
+    },
+    {
+     "k_in_2pi_over_a": [
+      -0.32871125119458094,
+      0.3287112511945811,
+      0.3287112511945807
+     ],
+     "level": -0.014520571720907014,
+     "levels_meeting": 2,
+     "turning": -1.0000000000000002,
+     "on_body_diagonal": true,
+     "distance_along": 0.3287112511945809
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.32871125119458056,
+      -0.3287112511945807,
+      -0.3287112511945817
+     ],
+     "level": -0.014520571720907498,
+     "levels_meeting": 2,
+     "turning": -0.9999999999999988,
+     "on_body_diagonal": true,
+     "distance_along": 0.32871125119458106
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.6712887488054189,
+      -0.328711251194581,
+      -0.32871125119458094
+     ],
+     "level": 0.01452057172090683,
+     "levels_meeting": 2,
+     "turning": 1.0000000000000013,
+     "on_body_diagonal": false,
+     "distance_along": 0.44290375039819363
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.6712887488054188,
+      -0.3287112511945812,
+      0.32871125119458033
+     ],
+     "level": 0.014520571720907654,
+     "levels_meeting": 2,
+     "turning": 1.0000000000000009,
+     "on_body_diagonal": false,
+     "distance_along": 0.44290375039819346
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.32871125119458094,
+      -0.6712887488054189,
+      0.3287112511945805
+     ],
+     "level": 0.014520571720907406,
+     "levels_meeting": 2,
+     "turning": 1.0,
+     "on_body_diagonal": false,
+     "distance_along": 0.4429037503981934
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.328711251194581,
+      0.328711251194581,
+      0.32871125119458106
+     ],
+     "level": -0.014520571720906135,
+     "levels_meeting": 2,
+     "turning": -1.0000000000000004,
+     "on_body_diagonal": true,
+     "distance_along": 0.32871125119458106
+    },
+    {
+     "k_in_2pi_over_a": [
+      0.3287112511945815,
+      -0.32871125119458094,
+      0.32871125119458033
+     ],
+     "level": -0.014520571720908124,
+     "levels_meeting": 2,
+     "turning": -1.0000000000000002,
+     "on_body_diagonal": true,
+     "distance_along": 0.32871125119458094
+    },
+    {
+     "k_in_2pi_over_a": [
+      -0.32871125119458133,
+      -0.328711251194581,
+      0.3287112511945808
+     ],
+     "level": -0.014520571720907273,
+     "levels_meeting": 2,
+     "turning": -0.9999999999999994,
+     "on_body_diagonal": true,
+     "distance_along": 0.32871125119458106
+    },
+    {
+     "k_in_2pi_over_a": [
+      -0.6712887488054189,
+      -0.3287112511945807,
+      -0.32871125119458094
+     ],
+     "level": 0.014520571720907557,
+     "levels_meeting": 2,
+     "turning": 0.9999999999999983,
+     "on_body_diagonal": false,
+     "distance_along": 0.44290375039819346
+    },
+    {
+     "k_in_2pi_over_a": [
+      -0.3287112511945811,
+      -0.32871125119458133,
+      -0.3287112511945807
+     ],
+     "level": -0.014520571720906476,
+     "levels_meeting": 2,
+     "turning": -1.0000000000000004,
+     "on_body_diagonal": true,
+     "distance_along": 0.32871125119458106
+    }
+   ]
+  },
+  "carried net of the spin step, +120 degrees": {
+   "places": 2,
+   "two_level_places": 0,
+   "other_places": [
+    [
+     4,
+     0.724745,
+     4
+    ],
+    [
+     4,
+     -0.724745,
+     -4
+    ]
+   ],
+   "levels": [],
+   "turning_by_level": {},
+   "count_by_level": {},
+   "distance_by_level": {},
+   "all_on_body_diagonals": true,
+   "points": [
+    {
+     "k_in_2pi_over_a": [
+      2.2204460492503136e-16,
+      2.2204460492503136e-16,
+      4.440892098500627e-16
+     ],
+     "level": 0.7247448713915892,
+     "levels_meeting": 4,
+     "turning": 3.9999999999999916,
+     "on_body_diagonal": true,
+     "distance_along": 2.9605947323337516e-16
+    },
+    {
+     "k_in_2pi_over_a": [
+      -0.9999999999999989,
+      -1.1994622843719854e-15,
+      9.99551903643321e-16
+     ],
+     "level": -0.7247448713915887,
+     "levels_meeting": 4,
+     "turning": -3.9999999999999964,
+     "on_body_diagonal": false,
+     "distance_along": 0.3333333333333337
+    }
+   ]
+  }
+ },
+ "X3": {
+  "diamond, first of four levels filled": {
+   "112.5": 0.30208411413493597,
+   "119.0": 0.040306140952631964,
+   "119.9": 0.004030664742265877,
+   "120.0": 4.440892098500626e-16,
+   "120.1": 0.004030664742266321,
+   "121.0": 0.040306140952633074,
+   "127.5": 0.30208411413493685
+  },
+  "simple cubic, first of two levels filled": {
+   "172.5": 0.784837550761716,
+   "179.0": 0.10471842598048636,
+   "179.9": 0.010471974182821472,
+   "180.0": 2.573146820895673e-16
+  }
+ },
+ "X4": {
+  "triangles": [
+   {
+    "plane_normal": [
+     1,
+     -1,
+     1
+    ],
+    "tetrahedron": "one way"
+   },
+   {
+    "plane_normal": [
+     1,
+     1,
+     -1
+    ],
+    "tetrahedron": "one way"
+   },
+   {
+    "plane_normal": [
+     1,
+     1,
+     -1
+    ],
+    "tetrahedron": "the other way"
+   },
+   {
+    "plane_normal": [
+     1,
+     -1,
+     1
+    ],
+    "tetrahedron": "the other way"
+   },
+   {
+    "plane_normal": [
+     1,
+     1,
+     1
+    ],
+    "tetrahedron": "one way"
+   },
+   {
+    "plane_normal": [
+     1,
+     1,
+     1
+    ],
+    "tetrahedron": "the other way"
+   },
+   {
+    "plane_normal": [
+     1,
+     -1,
+     -1
+    ],
+    "tetrahedron": "one way"
+   },
+   {
+    "plane_normal": [
+     1,
+     -1,
+     -1
+    ],
+    "tetrahedron": "the other way"
+   }
+  ],
+  "patterns": {
+   "(0, 0, 1, 1, 0, 1, 0, 1)": {
+    "half_turn_triangles_are_faces_of_tetrahedra": [
+     "the other way"
+    ],
+    "count": 4,
+    "square_of_matrix_off_a_multiple_of_unity": 3.552713678800501e-15
+   },
+   "(1, 1, 0, 0, 1, 0, 1, 0)": {
+    "half_turn_triangles_are_faces_of_tetrahedra": [
+     "one way"
+    ],
+    "count": 4,
+    "square_of_matrix_off_a_multiple_of_unity": 3.552713678800501e-15
+   }
+  }
+ },
+ "X5": {
+  "body-centred": {
+   "starts": 120,
+   "distinct_places_found": 89
+  },
+  "face-centred": {
+   "starts": 120,
+   "distinct_places_found": 81
+  },
+  "body-centred, greatest gap along the reasoned line": 1.6107036667387342e-14
+ },
+ "X6": {
+  "diamond": {
+   "largest_slope_found": 1.6307232479351406,
+   "level_index": 7,
+   "level_there": -0.08791102555066228,
+   "levels_in_all": 16
+  },
+  "simple cubic": {
+   "largest_slope_found": 1.999634492973962,
+   "level_index": 1,
+   "level_there": -0.042288822780979674,
+   "levels_in_all": 8
+  },
+  "face-centred": {
+   "largest_slope_found": 2.8279385527768324,
+   "level_index": 7,
+   "level_there": 0.06665575531162682,
+   "levels_in_all": 8
+  }
+ },
+ "X7": {
+  "simple cubic at 180.0000 degrees": {
+   "half_traces": [
+    -1.0
+   ],
+   "worst_off_a_signed_unit": 1.7319121124709868e-16
+  },
+  "diamond at 120.0000 degrees": {
+   "half_traces": [
+    -1.0
+   ],
+   "worst_off_a_signed_unit": 4.965068306494546e-16
+  },
+  "ths at 120.0000 degrees": {
+   "half_traces": [
+    -0.226074219
+   ],
+   "worst_off_a_signed_unit": 0.9568439561401092
+  },
+  "srs at 109.4712 degrees": {
+   "half_traces": [
+    0.736625514
+   ],
+   "worst_off_a_signed_unit": 0.6559624311167499
+  },
+  "srs at -120.0000 degrees": {
+   "half_traces": [
+    0.807972438
+   ],
+   "worst_off_a_signed_unit": 0.5579972109844458
+  }
+ },
+ "seconds": 64.47808718681335
+}

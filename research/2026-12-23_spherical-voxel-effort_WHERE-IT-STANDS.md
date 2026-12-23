@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 21:10Z by the clock as read now (the times of the last few log entries ran ahead of it by about three hours; their order is right), with the search for both hands at one level defined and its tests fixed (section 9H), after the result on the pattern's own wave and its rest rate (section 9G, row 19, questions 22 and 23), the result on his ring (section 9F) and his ruling that Planck's constant is an input (section 4).
+**Last updated:** 2026-12-23, 21:50Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result of the search for both hands at one level (section 9H, row 20, questions 24 and 25), after the result on the pattern's own wave and its rest rate (section 9G), the result on his ring (section 9F) and his ruling that Planck's constant is an input (section 4).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -61,6 +61,12 @@ and light is its wave. Gravity and light are small signals. A particle is a larg
    their sum and difference modes is the energy of a pair. Our net has one hand at each
    level, so the partner is missing; and the link is put in, $1.06\times10^{-15}$ of
    the hop.
+   The search for that partner (section 9H): two-part waves of both hands at one level
+   exist on arrangements of spheres that are their own mirror image, with half a turn
+   through their rings (simple cubic, diamond, face-centred), and not on our net under
+   any rule tried. Our net's cells cannot carry that pattern, and a hand in the net or
+   the rule sets the two hands at different levels (*tested*; three of the four finds
+   were not known beforehand).
 3. **Gravity is half there.** What gravity is measured to do to light and clocks is now
    written as three requirements on the net. A regular net with one scale gives half the
    measured slowing of light, however the spheres are shifted (*by head*). Spheres joined
@@ -237,6 +243,7 @@ The reasoning is in sections 8 and 9 of
 | What links the count's side and the wave's side | any; one machine without loss | one constant both ways (torque constant equals back-EMF constant). For this hardware it is $\hbar/e$: volts for each radian a second (Josephson's relation) and newton-metres for each ampere | section 9G | $\hbar$ is an input; 510,999 volts at the electron's rest rate |
 | Where a rest rate comes from | small; at the rate; bulk | two partner waves with a link: their sum and difference (common and differential) modes sit at plus and minus the link's rate, and the gap is the energy to make a pair. Coupled-mode theory | section 9G | our net lacks the partner |
 | Whether a held pattern has unseen overtones | small; all rates; one seat | Foster's theorem: resonances and anti-resonances of a lossless one-port alternate, and stored energy is the slope of reactance with frequency. A cavity with size has a ladder; one store of each kind has one resonance; a free wave has none | the ladder of the step on a wide pattern (section 9E) | a guide, not a result |
+| Whether a filled sea's lowest states are two-part waves of both hands | small; at the hop's rate; bulk | the unit's levels over the whole zone of wave vectors, from a fixed matrix: the sea's top must touch the empty levels at points only; each point's hand is its turning number (the flux of the levels' curvature out of a small sphere round the point), and the hands over the zone add to zero (standard). A ring pattern is laid as plus and minus signs on the hops | section 9H: eight arrangements of spheres, three hop rules | *tested*: found on simple cubic, diamond and face-centred; not on our net |
 | Gravity's waves; the dragging of frames; the second half of light's bending | small; waves and one instant; bulk | neither: a strain with two directions in it, five numbers that one quaternion or biquaternion does not hold | not worked | open (question 1) |
 
 ## 5. What stands
@@ -262,6 +269,7 @@ The reasoning is in sections 8 and 9 of
 | 17 | What holds a wide pattern open. A pattern of the electron's weight and width is at $3.6\times10^{-31}$ of the medium's full scale, so only a kept action can brace it. With one, the width is the electron's own length times a pure number for every law of pull, and the weight fixes one number of the medium. The lattice's own correction is $\beta$ from 0.2916 to 0.3472, positive in all 21 directions: it softens and braces nothing | *Tested* 2026-12-23: seven lines, all hold. Six could hardly fail; the lattice's correction was a real test. Needs $\hbar$ as an input. Two by-head figures were wrong and are reported. Mine, un-audited | Only the lattice's correction, worked on srs | `research/2026-12-23_what-holds-a-wide-pattern-open-nothing-in-the-medium-as-it-stands-the-pattern-is-a-small-signal-only-a-kept-action-braces-it-and-the-weight-fixes-one-number_result.md` |
 | 18 | His ring, worked. A ring holding whole units of magnetic flux and weighing one electron is 11,607 ($h/e$) or 2,902 ($h/2e$) of the electron's own lengths wide and has at least 71 or 9.6 Bohr magnetons. Holding the electric unit it is 2.47 of those lengths, smaller by exactly $1/(4\alpha^2)$. Kept flux resists shrinking and nothing in it resists growing. Six lower windings would be lighter than (2,3), and no winding up to 10 gives more than 16.7 times its weight. One pierced voxel has a torus for its surface, with exactly two ways round, and as the whole electron weighs $1.9\times10^{15}$ electrons or more. Schwinger's field is $1.7\times10^{-30}$ of a voxel's full scale. A mirror ball of the electron's length matches the Thomson value at 41.3 keV and exceeds it 7,042 times at short waves | arithmetic on a definition, eight of nine fixed lines; one clause of the ninth failed on a tolerance (section 9F) | no | The sizes rest on an estimate of the order for how two fluxes link; the electric figure is reach. Mine, un-audited |
 | 19 | The pattern's own wave. A wave gets a rest rate by a spring to ground or by a link between two partners. The medium has the first, for light with the spheres' angles in step, needing a coupling of $5.36\times10^{-29}$ of the contact's stiffness for the electron's rate. For the second, two waves of opposite hand with a link, the net lacks the partner: one hand at each level. The link would be $1.06\times10^{-15}$ of the hop. The machine constant of the hardware is $\hbar/e$, 510,999 volts at the electron's rest rate. At each sphere the part common to its three contacts is its count | identities, the net's geometry and arithmetic on carried results; six fixed lines, none of which could have surprised (section 9G) | the geometry and the figures of the first way do; the rest do not | A sorting by textbook forms. Mine, un-audited |
+| 20 | Both hands at one level. Two-part waves of both hands, as the only states at the top of a filled sea, exist on simple cubic (half a turn through every square), on diamond (through every six-ring), on the face-centred net (through the faces of every second tetrahedron) and on ths (through every ten-ring, without one speed). All four are their own mirror image. They do not exist on our net under the plain hop, the eight ring patterns or the two-state unit, nor on the body-centred net. A pattern of hop signs gives an even number of half-turn rings round a cell, and our net's cells have three rings, so every ring at half a turn cannot be laid on it. A hand in the net or the rule parts the two hands' levels: 0.035 hops for each degree on simple cubic, 0.029 hops on our net. Each case that passes holds two pairs | *Tested* 2026-12-23: fourteen lines fixed first. Simple cubic and our net came out as known beforehand; diamond, face-centred and ths were open and each found a case. Two lines fail as written, on a sign and on a tolerance carried wrongly from earlier notes of mine, both traced (section 9H). Exclusion is assumed. Mine, un-audited | Which nets is the result | `research/2026-12-23_both-hands-at-one-level-found-on-simple-cubic-diamond-and-face-centred-with-half-a-turn-through-their-rings-not-on-our-net-whose-hand-sets-the-two-hands-apart_result.md` |
 
 ## 6. What failed or is closed
 
@@ -290,6 +298,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | A bend of the medium as what holds a pattern of the electron's size; a kept charge as the brace; a ladder of kept action as what gives the muon | **No** to each. The pattern is thirty places below full scale. A charge-braced width is 7,000 to 10,000 times the measured limit on the electron's size. A ladder leaves 205 to 42,752 unseen states below the muon, and its second rung is ruled out about four to five million times over | row 17 above |
 | A ring of whole units of magnetic flux as the electron; one pierced voxel as the whole electron; another winding of the ring as the muon; a voxel reaching its own limit as how a pair is made; a mirror for outside light at the electron's length | **No** to each. Too wide and too magnetic; too heavy by fifteen places; no winding up to 10 exceeds 16.7 times; pairs are made thirty places below a voxel's full scale; excluded by hard X-rays and gamma rays | row 18 above; section 9F |
 | Light with a rest rate, from the spheres' angles in step, as the pattern's own wave; a wave linked to its own time-reverse | **No** to each. The first carries no count, has three parts, and is light itself; the second gives up the sharp count | row 19 above; section 9G |
+| Our net as the carrier of both hands at one level, under the plain hop, any ring pattern that repeats with the net or its cube, or the two-state unit | **No** to each. A surface, lines, or the two hands at levels 0.029 hops apart. Every ring at half a turn, the pattern that works elsewhere, cannot be laid on cells of three rings. The two mirror forms of our net in one cell have both hands at one level, but not at the sea's top, and light is doubled | row 20 above; section 9H |
 
 ## 7. How the steps fit together
 
@@ -363,6 +372,11 @@ branch has no pattern of the electron's size and so no second state of one.
 - His cage round a trapped sphere: worked in five steps. It gives whole numbers and no
   scale.
 
+**What the search for both hands adds (section 9H).** No value. Every arrangement that
+passes holds two pairs of partners where the electron is one, alike in level and speed
+(the doubling of lattice theory, *from memory*). A second copy is not a ratio. Whether
+it is a count against, or the place a heavier partner could sit, is question 25.
+
 **What the step on the pattern's own wave adds (section 9G).** No value. If the
 electron is two partners with a link, the ratio is the ratio of two links between
 partners of the same kind, and nothing yet gives a reason for a second value.
@@ -413,7 +427,10 @@ reach. And it shows the same missing second scale from the side of gravity.
     between neighbours with no preferred amount (end of section 9C). Which quantity is
     the free one?
 14. **Is a squeeze tied to a twist at each contact** what he means by a preferred curl in
-    the exchange between boundary and core?
+    the exchange between boundary and core? Sharper since section 9H: a hand that the
+    moving unit's hop can feel sets the two hands at different levels, by a share of the
+    hop, where the electron needs them level to about fifteen places. So a preferred
+    curl has to sit where the unit's levels do not feel it.
 15. **If the hand was chosen at the start, what copies it?** Does a new voxel take the
     hand of those it forms against (end of section 9C)?
 16. **Is the exchange between boundary and core a steady pull**, with nothing flowing
@@ -440,7 +457,15 @@ reach. And it shows the same missing second scale from the side of gravity.
    its wall.
 23. **Must the medium carry both hands at one level?** (section 9G) A one-handed net
    cannot give its charged wave a rest rate this way. A preferred hand could then live
-   only in what tells the two partners apart. This bears on question 14.
+   only in what tells the two partners apart. This bears on question 14. Answered in
+   part by section 9H: a medium of this kind can, on arrangements with no hand; ours
+   does not.
+24. **May the search move to an arrangement that is its own mirror image**, simple cubic
+   or diamond, with our net kept as the record of what was tried? (section 9H) The
+   pattern that gives both hands at one level cannot be laid on our net. A move would
+   put back in question everything marked as depending on our net.
+25. **Is a second copy a count against, or a lead?** (section 9H) Every case that passes
+   holds two pairs where the electron is one.
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -1012,20 +1037,26 @@ review of EE fundamental tools and math" and "Torque constant? FoC motor drivers
 
 **For Grant:** questions 22 and 23 of section 9.
 
-## 9H. Both hands at one level: his choice, and the search
+## 9H. Both hands at one level: his choice, and the step's result
 
-**Status, 2026-12-23, about 21:10Z: defined, fourteen lines fixed, none worked yet.** Definition and test note:
+**Status, 2026-12-23, about 21:50Z: worked. FOUND, BUT NOT ON OUR NET.** Test note,
+committed before any line was worked:
 `research/2026-12-23_both-hands-at-one-level-a-search-of-the-nets-and-hop-rules-the-branch-has-for-two-part-waves-of-both-hands-above-a-filled-sea-the-list-and-tests_prereg.md`.
+Result:
+`research/2026-12-23_both-hands-at-one-level-found-on-simple-cubic-diamond-and-face-centred-with-half-a-turn-through-their-rings-not-on-our-net-whose-hand-sets-the-two-hands-apart_result.md`.
+Scripts and saved output: `research/2026-12-23_spherical-voxel-working-scripts/hands/`.
+Mine, un-audited. Nothing here proposes a change of net; that is his to decide
+(question 24).
 
 **His words.** Card, 20:49Z: he chose "Find both hands at one level" on the question
 "Choose the next paper step now that the missing partner is named".
 
-**What is looked for.** The last step found that the electron's rest rate needs two
+**What was looked for.** The last step found that the electron's rest rate needs two
 two-part waves of opposite hand at one level, so that a small link can join them, and
 that our net has one hand at each level. A two-part wave is a place where two of the
 moving unit's levels cross in straight lines. It can only be the lowest state above a
 filled sea whose top touches the empty levels at such points and nowhere else. The
-search asks whether any arrangement of spheres and hop rule already on the branch has
+search asked whether any arrangement of spheres and hop rule already on the branch has
 that.
 
 **The list.** Eight arrangements (srs, its mirror image, the two together, ths, diamond,
@@ -1035,8 +1066,65 @@ plain hop, half-turn rings alike by kind, and a two-state unit that turns as it 
 **Said beforehand.** Points only at the top of a sea already means both hands at one
 level (the count of hands, standard). Simple cubic with half a turn through every square
 is known to pass, and is the published construction. Our net is known from three earlier
-steps not to. The open lines are diamond, ths, body-centred and face-centred, and the
+steps not to. The open lines were diamond, ths, body-centred and face-centred, and the
 hands of the sixteen points our net shows with the two-state unit.
+
+**Result** (*tested*; every figure from the saved output).
+
+1. **Four of the eight arrangements pass, and all four are their own mirror image.**
+
+   | arrangement | rule that passes | sea filled to | one speed | nothing of the unit faster | light on the same net |
+   |---|---|---|---|---|---|
+   | simple cubic | half a turn through every square | one half | yes | yes | two waves, one speed |
+   | diamond | half a turn through every six-ring | a quarter or three quarters | yes | **no**: a wave at 1.41 times it | two waves, one speed |
+   | face-centred | half a turn through the faces of every second tetrahedron | one half | yes | yes | two waves at one speed, and three more at the grain's rate |
+   | ths | half a turn through every ten-ring | 1, 3, 5 or 7 eighths | **no** | at two fillings of the four | two waves, **speed varies with direction** |
+
+   Simple cubic was known beforehand. The other three were open lines.
+2. **Our net does not pass** under any of the three rules, and the body-centred net does
+   not either. Plain hop: a surface. The eight ring patterns: lines or a surface. The
+   two-state unit: points, at two levels.
+3. **Why not on our net** (*mine*, seen after; a pattern over six arrangements, not a
+   theorem). On simple cubic, diamond and ths the pattern that passes is every shortest
+   ring at half a turn. A pattern of hop signs always gives an even number of half-turn
+   rings round a closed cell. Our net's rings close three to a cell, so that pattern
+   cannot be laid on it.
+4. **A hand parts the two hands' levels.** On simple cubic, turning the unit's label
+   through an angle other than half a turn gives the rule a hand; the eight points stay
+   and their levels move apart by hand, 0.035 hops for each degree. On our net, with the
+   two-state unit, eight points of one hand sit at one level and eight of the other
+   0.029 hops away. The link that would give the electron's rest rate is about
+   $2.6\times10^{-15}$ of the hop. So a hand that the moving unit can feel has to be
+   absent to that fineness (question 14).
+5. **Half a turn has no dial.** It is a sign, exact, and the one ring value besides rest
+   that reads the same run backwards.
+6. **Still missing on the arrangements that pass:** the link itself; the hop set so that
+   the unit's speed is light's (0.500, 0.866 and 0.354 of $\hbar c/d$ on simple cubic,
+   diamond and face-centred); exclusion, which is assumed; a fixed background of half a
+   unit to a sphere; and each holds **two** pairs, not one (question 25). The charge,
+   the cells, the lock and whole turns are worked on our net only.
+
+**Lines that failed, and why.** Twelve of the fourteen lines came out as fixed or found
+a case where the line was open. Two fail as written, both on figures carried wrongly
+from earlier notes of mine. (a) The step on a spin on each sphere built its net as the
+mirror image of the spin step's net, so its angles are minus the same angles on that
+net; the two lines that named "$+120^\circ$" on the spin step's net find no sixteen
+points there, and find them at $-120^\circ$. (b) One carried level was a grid figure
+($2.7913$ carried, $2.79156$ between grid points), and misses a tolerance of
+$2\times10^{-4}$. Dated lines are added to both earlier results; no conclusion in them
+changes. One thing reasoned by head beforehand was wrong (on the body-centred net at
+half a turn the levels meet along lines, not at points); it was not in a fixed line.
+One check in the script, the least gap on a small sphere, was made exact during the
+work, before any case had passed, and the pass was begun again; no fixed line was
+changed.
+
+**What it changes.** The partner that section 9G found missing is not missing
+everywhere. The requirement can be met by hardware of the branch's own kind (spheres,
+contacts, a count that hops, one sign) on a net with no hand. It is not met on ours.
+
+**Limits.** Exclusion is assumed. Ring patterns were tried alike by kind and repeating
+with the doubled cell. The two-state unit was tried on a grid of angles. "Lines or a
+surface" are not told apart.
 
 ## 10. How far to trust it
 
@@ -1175,3 +1263,9 @@ document doesn't have to be one page."
   his card choice "Find both hands at one level", the search defined over eight
   arrangements and three hop rules with fourteen lines fixed and none worked, and what
   was known beforehand declared.
+- **2026-12-23, 21:50Z by the clock as read now.** Section 9H rewritten as a result:
+  both hands at one level are found on simple cubic, diamond, face-centred and ths with
+  half a turn through their rings, and not on our net. Row 20 in section 5, a row in
+  section 6, a paragraph in section 8, questions 24 and 25 with additions to questions
+  14 and 23, a sentence in finding 2 of section 1, and a new row in the language map
+  (section 4A).

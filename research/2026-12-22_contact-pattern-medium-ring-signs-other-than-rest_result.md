@@ -217,3 +217,12 @@ note. The choice is Grant's and none is started:
   files for this step); they are not part of the repository.
 - Sources are those listed in the frozen note. Nothing further was retrieved for the
   result.
+
+## Added 2026-12-23: one level here is a grid figure
+
+Found in the search for both hands at one level
+(`research/2026-12-23_both-hands-at-one-level-found-on-simple-cubic-diamond-and-face-centred-with-half-a-turn-through-their-rings-not-on-our-net-whose-hand-sets-the-two-hands-apart_result.md`,
+its §8). The lowest level of a lone unit for the pattern kind D, given in this note as
+$-2.7913\,t$, is the lowest on the grid of wave vectors used (2.791288 on grids of 12
+and of 24 each way). Between grid points it reaches $-2.79156\,t$. No conclusion in
+this note turns on the difference.

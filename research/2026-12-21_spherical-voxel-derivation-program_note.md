@@ -1194,3 +1194,16 @@ committed before any of its tests was worked: eight arrangements of spheres, thr
 conditions, fourteen fixed lines, and a declaration of which lines were known beforehand (simple cubic with
 half a turn through every square, known to pass; our own net, known from three earlier steps not to) and
 which are open (diamond, ths, body-centred, face-centred).
+
+**2026-12-23, 21:50Z, the search for both hands at one level: result.**
+`research/2026-12-23_both-hands-at-one-level-found-on-simple-cubic-diamond-and-face-centred-with-half-a-turn-through-their-rings-not-on-our-net-whose-hand-sets-the-two-hands-apart_result.md`.
+FOUND, BUT NOT ON OUR NET. Of the fourteen fixed lines, simple cubic (known beforehand) and our net (known not
+to) came out as declared; the open lines found a case on diamond (half a turn through every six-ring), on the
+face-centred net (half a turn through the faces of every second tetrahedron) and on ths (every ten-ring,
+without one speed), and none on body-centred. All four arrangements that pass are their own mirror image. Two
+lines fail as written, on a sign and a tolerance carried wrongly from two earlier results of mine; both are
+traced there, and dated lines are added to those results. Seen after the tests: a pattern of hop signs gives
+an even number of half-turn rings round a cell and our net's cells have three, so the pattern that works
+cannot be laid on it; and a hand in the net or the rule sets the two hands at different levels. Every case
+that passes holds two pairs. No value for the muon ratio. Nothing here proposes a change of net. Scripts and
+saved output: `research/2026-12-23_spherical-voxel-working-scripts/hands/`.

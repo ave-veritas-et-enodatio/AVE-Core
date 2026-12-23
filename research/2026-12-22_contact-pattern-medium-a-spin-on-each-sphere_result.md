@@ -421,3 +421,18 @@ one unit on each sphere.
   files for this step); they are not part of the repository.
 - Sources are those listed in the frozen note. Nothing further was retrieved for the
   result.
+
+## Added 2026-12-23: the hand of this step's net
+
+Found in the search for both hands at one level
+(`research/2026-12-23_both-hands-at-one-level-found-on-simple-cubic-diamond-and-face-centred-with-half-a-turn-through-their-rings-not-on-our-net-whose-hand-sets-the-two-hands-apart_result.md`,
+its §8). This step built its own copy of the net, and that copy is the mirror image of
+the net the spin step used. Nothing in this note's results changes by it. But a turning
+angle has a sense only against the net's hand, so the angles named here ($120^\circ$,
+$109.47^\circ$ and the rest) are minus the same angles on the spin step's net. At this
+note's $120^\circ$, on this note's net, the eight points at this note's level
+$+0.01452$ have turning number $-1$ and the eight at $-0.01452$ have $+1$; on the
+mirror-image net the levels are the same and every turning number is reversed. (The
+turning number is counted as that search fixes it, on the levels of the neighbour
+matrix, which are minus this note's levels.) So the sixteen points are eight of each
+hand, and the two hands sit at two levels 0.029 hops apart.
