@@ -729,3 +729,12 @@ you here?" The first is a view of his that bears on the trapped wave: an untouch
 pattern on the inner sphere is, in the small-signal model, exactly a thing that cannot
 be seen from outside. The second led to the wider reading of Volume 9. Neither is a
 ruling.
+
+**2026-12-23, roll and agree together, result.** In
+`research/2026-12-23_roll-and-agree-together-on-the-cage-kept-by-rolling-weighed-by-agreement-and-nothing-picked_result.md`.
+Verdict by the rule fixed beforehand: KEPT BY ROLLING, WEIGHED BY AGREEMENT, WHICH
+AGREEMENT ALONE LETS GO. A pattern on the cage of seven can have both a hold and a
+weight when the two rules act together. The hold does not choose: every pattern is kept
+under exact rolling, the no-load patterns form a long list with continuous families, and
+their weights lie within a factor of five. This closes the record gap named in the
+record check above.

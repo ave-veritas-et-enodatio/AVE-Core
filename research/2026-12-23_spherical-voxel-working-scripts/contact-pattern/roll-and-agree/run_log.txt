@@ -1,0 +1,8 @@
+T1_holds True
+T2_holds True
+T3_holds True
+S1 KEPT BY ROLLING, WEIGHED BY AGREEMENT, WHICH AGREEMENT ALONE LETS GO
+
+real	5m15.823s
+user	5m14.742s
+sys	0m0.298s
