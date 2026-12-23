@@ -661,3 +661,15 @@ seats; a contact may let go and take hold again a step away; what is asked is wh
 strain patterns the cage then keeps, alone and with its centres held, and whether a single
 step stays where it is put. The length of the step is assumed and is a new length. Most of
 the answer follows by head from the counts of the rolling-contact result and is declared.
+
+**2026-12-23, what a locked cage can store, result.** In
+`research/2026-12-23_what-a-locked-cage-can-store-a-contact-that-re-seats-and-what-is-kept_result.md`.
+A chain of seven round one, locked by rolling contact, keeps no strain by itself: it has
+exactly as many conditions as freedoms, so whatever contact re-seats, the spheres take it
+up. With its centres held it keeps four states, and each presses on whatever holds it, so
+what is kept is kept jointly with the surroundings. A single step stays where it is put.
+Eight round one keeps one state alone, a mismatch wound into a ring of gears, and it is
+the cage that is not locked. A cage stores alone only with more touches than a chain
+round one has, or with its twist gripped. The energies are fractions of the energy of one
+step, they vary continuously, and the step is a new length that is not derived. Nothing
+is added to the attempt register: no figure was aimed at.

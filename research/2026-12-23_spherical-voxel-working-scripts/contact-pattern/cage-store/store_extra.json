@@ -1,0 +1,87 @@
+{
+ "X1_small_clusters": {
+  "four all touching": {
+   "contacts": 6,
+   "held": {
+    "free": 0,
+    "kept": 0
+   },
+   "alone": {
+    "free_beyond_six": 0,
+    "kept": 0
+   }
+  },
+  "five, two fours sharing a face": {
+   "contacts": 9,
+   "held": {
+    "free": 0,
+    "kept": 3
+   },
+   "alone": {
+    "free_beyond_six": 0,
+    "kept": 3
+   }
+  }
+ },
+ "X2_seven_with_one_more_touch_alone": {
+  "spheres two apart also touching": {
+   "arrangements": 20,
+   "greatest_kept_fraction_of_a_unit_slide_re_seat_min_max": [
+    0.11689939719726958,
+    0.18197430226560074
+   ],
+   "share_of_the_kept_states_in_slide_min_max": [
+    0.3250174976516514,
+    0.4549418256883128
+   ],
+   "whole_steps_one_contact_holds_min_max": [
+    2,
+    8559
+   ],
+   "one_step_always_holds": true
+  },
+  "spheres three apart also touching": {
+   "arrangements": 20,
+   "greatest_kept_fraction_of_a_unit_slide_re_seat_min_max": [
+    0.1341600528516479,
+    0.16376479491111143
+   ],
+   "share_of_the_kept_states_in_slide_min_max": [
+    0.43307975729334686,
+    0.4933537198198052
+   ],
+   "whole_steps_one_contact_holds_min_max": [
+    3,
+    306
+   ],
+   "one_step_always_holds": true
+  }
+ },
+ "X3_eight_alone_one_sideways_step_at_a_chain_contact": {
+  "kept_fraction_min_max": [
+   2.5296736136605453e-07,
+   0.13666587473481062
+  ],
+  "kept_fraction_zigzag": 0.04943455804923939,
+  "whole_steps_held_min_max": [
+   3,
+   3240
+  ],
+  "whole_steps_held_zigzag": 10
+ },
+ "X4_seven_held_spread_inside_one_arrangement": {
+  "stored": {
+   "least": 0.0022718478191578674,
+   "greatest": 0.3884962947959269
+  },
+  "least_min_max": [
+   7.789500152538542e-09,
+   0.05304895078334405
+  ],
+  "greatest_over_least_min_max": [
+   5.755083134045071,
+   50383755.011207044
+  ],
+  "mean_kept_fraction_over_the_21_storing_directions": 0.19047619047619047
+ }
+}
