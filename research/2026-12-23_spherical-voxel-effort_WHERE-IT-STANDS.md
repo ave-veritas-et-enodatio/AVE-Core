@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, after the step on which nets let the sizes vary (section 9D), with his question on what completes the circuit (end of section 9C).
+**Last updated:** 2026-12-23, 19:35Z, with his view on what sets a voxel's size (end of section 9C), after the step on which nets let the sizes vary (section 9D).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -322,6 +322,10 @@ reach. And it shows the same missing second scale from the side of gravity.
     neighbouring surfaces, summed round a ring, is felt? Light needs that (section 3.1).
 13. **Does a voxel have a size of its own?** If gravity is the closing of the spacing it
     cannot, and then no balance of stored energy sets it (section 9C). Which gives way?
+    His view, 19:25Z: a ground-state size set by local stored energy and the surrounding
+    voxels. That stands if the amount of stored energy is the free quantity, shared
+    between neighbours with no preferred amount (end of section 9C). Which quantity is
+    the free one?
 14. **Is a squeeze tied to a twist at each contact** what he means by a preferred curl in
     the exchange between boundary and core?
 15. **If the hand was chosen at the start, what copies it?** Does a new voxel take the
@@ -559,6 +563,38 @@ it. What the core step supports (*mine*; the fuller record is in the log):
   state in the step on one angle on each sphere, where spheres in step turn light back
   with its sign reversed. Whether that is what he means is his to say.
 
+**His view on what sets a voxel's size.** *Grant*, 2026-12-23, typed, after the result
+of section 9D:
+
+- 19:25Z: "The size should be determined by local reactance/stored energy and surrounding bulk medium/voxels right?"
+- 19:25Z: "With a “ground state size”"
+
+Put as a question, so it is recorded as his view and not as a ruling on question 13.
+What the tested screening result allows (*mine*):
+
+- **In circuit terms.** A voxel with a resting size of its own is a tuned tank. A
+  network of coupled tanks passes a band and blocks zero frequency: a steady influence
+  dies off exponentially, within about a grain for the balance worked in the core step
+  (*tested*, row 15). Gravity is a steady influence that reaches as one over distance.
+  That needs a network that passes zero frequency, a line: a quantity held only against
+  differences between neighbours, with no resting value of its own (*standard* for the
+  two kinds of ladder network).
+- **Both halves of his sentence can stand, in one order.** The surrounding voxels set
+  how much energy a voxel holds, by sharing it with no preferred amount. The size is
+  then the ground state for that amount. Near a mass the amount differs, and so does
+  the ground-state size.
+- **What cannot stand** is a resting size that ignores the neighbours, unless its own
+  stiffness is under $4\times10^{-88}$ of the contact's.
+- **Where the question moves.** From whether a voxel has a size, to which quantity is
+  the free one and why it has no preferred amount. A plain resonator has one such
+  quantity, its amplitude: its parts fix its rate and never how much it holds
+  (*standard*). His spoken remark of 15:18Z, that a filling point sets the stored
+  energy, would pin that amount, and the reach is lost again.
+- **The other way out is unchanged.** The spheres keep one size, the net stays regular,
+  and gravity is carried by a second scale in a pattern (question 1).
+- **For the step of section 9D nothing changes.** It asks only that sizes differ from
+  place to place with every contact kept, whatever sets them.
+
 ## 9D. Which nets let the spheres' sizes vary: his go-ahead, and the step's result
 
 His word, typed, 2026-12-23 18:50Z: "Proceed". It was his reply to a recommendation to
@@ -705,3 +741,6 @@ document doesn't have to be one page."
   reply naming local and global circuits: a part added at the end of section 9C, and
   question 16. A doubled dollar sign that broke one formula in the core step's result
   note is mended; no figure changed.
+- **2026-12-23, 19:35Z.** His typed view that a voxel's size is set by local stored
+  energy and the surrounding voxels, with a ground-state size: a part added at the end
+  of section 9C and three sentences to question 13.

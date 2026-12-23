@@ -1054,3 +1054,18 @@ the three as a return.
 (4) Eddy currents (*standard*) die away as heat in an ordinary conductor; with no loss they are a
 superconductor's standing currents, the state met in the step on one angle on each sphere.
 A global circuit through the whole net belongs to formation, which stays set aside.
+
+**2026-12-23, 19:25Z, his view on what sets a voxel's size.** Grant, typed, after the result on which
+nets let the sizes vary:
+"The size should be determined by local reactance/stored energy and surrounding bulk medium/voxels right?"
+"With a “ground state size”"
+Put as a question; recorded as his view, not a ruling. He was answered from the core step's tested
+screening result, mine: a voxel with a resting size of its own is a tuned tank, and a network of coupled
+tanks blocks zero frequency, so a steady influence dies off within about a grain; gravity needs a network
+that passes zero frequency, a quantity held only against differences between neighbours. Both halves of
+his sentence can stand in one order: the surrounding voxels set how much energy a voxel holds, by sharing
+it with no preferred amount, and the size is the ground state for that amount. A resting size that
+ignores the neighbours cannot stand unless its stiffness is under 4e-88 of the contact's. The question
+moves from whether a voxel has a size to which quantity is the free one. His spoken remark of 15:18Z,
+that a filling point sets the stored energy, would pin that amount and lose the reach again. The step on
+which nets let the sizes vary is untouched by this: it asks only that sizes differ from place to place.
