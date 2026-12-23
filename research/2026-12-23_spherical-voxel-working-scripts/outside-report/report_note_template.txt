@@ -222,6 +222,9 @@ The report says it did not check current bounds. Four were looked up.
    day (machine-transcribed; may be misheard) puts light in the space between the
    voxels, and the branch carries that as reading 4 of the delay-law step (Sources 3).
    His to confirm.
+   *Added 2026-12-23 after 18:20Z.* He answered in typed words: "I meant that photons on such ride the surface of the voxels, or add constructive interference losslessly to the surface waves of the voxels, so it rights the boundaries, not some interstitial space."
+   So he does not hold that reading: light rides the surfaces. The hour the report gives
+   is not confirmed.
 2. The report's earlier reports and its scripts are not available here. Its figures
    were recomputed from the formulas it prints.
 3. Its statements on how fast a moving wide pattern radiates and on the barrier to
@@ -245,7 +248,8 @@ and each is recorded in the living document:
 ## 9. For Grant
 
 1. Did you drop the reading that light travels in the space between the voxels? The
-   report says so and the branch has no record of it.
+   report says so and the branch has no record of it. *Answered 2026-12-23 18:20Z; see
+   section 7.*
 2. Is it acceptable to treat the bend near the electron's scale as the electron's own,
    with the bare medium's bend at the grain's level?
 

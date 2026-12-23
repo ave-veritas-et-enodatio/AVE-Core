@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, after the comparison with an outside report (section 9B).
+**Last updated:** 2026-12-23, 18:30Z, before the step on a voxel's core (sections 3.1 and 9C).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -89,6 +89,31 @@ observed properties and how that's done, right?"
 | The coupling | How the spheres' state sets the delay and the impedance on each contact | Defined; its law is not found |
 | Patterns, which are matter | "Pattern, which can only exists on surfaces of voxels" (*Grant*, 2026-12-21) | Nothing found yet matches the electron |
 
+**Light rides the surfaces.** *Grant*, 2026-12-23 18:20Z (typed): "I meant that photons on such ride the surface of the voxels, or add constructive interference losslessly to the surface waves of the voxels, so it rights the boundaries, not some interstitial space."
+("rights" is read as "rides".) This corrects his spoken framing of 15:16Z the same day,
+in which light travelled in the space between the voxels. He was asked because an
+outside report said he had dropped that reading (section 9B).
+
+What it changes (*mine*):
+
+- **It fits the working medium as to place.** The numbers that carry light sit on the
+  contacts, and a contact is a point of two surfaces at once. Nothing that has survived
+  on the branch lives in the gaps: the count in the cells was ruled out as the charge on
+  other grounds (row 3 of section 5).
+- **It needs one precision in order to be light.** A pattern on one sphere's surface
+  alone has a least frequency of $2\sqrt2$ times the surface's wave speed over the
+  sphere's diameter. With light's speed and the largest grain allowed that is about
+  $10^{12}$ GeV, the grain's own level. So light of any observed frequency is carried
+  from surface to surface through the contacts, with each surface acting as one lumped
+  element. What is carried has to be the step between two neighbouring surfaces' waves,
+  with each surface's own wave free to be reset. A quantity simply handed on from sphere
+  to sphere gives one wave with no polarisation (*standard*). Surfaces held in step give
+  light a rest frequency (*tested* 2026-12-22, the step "one angle on each sphere").
+  Whether each surface's own wave is free in that sense is his to rule (question 12).
+- **No result changes.** In the delay-law table his picture moves from row 4, a field
+  in the gaps, to row 3, a wave on each sphere's surface. The two rows have the same
+  figures, and both fail the measured slowing of light near a mass.
+
 ### 3.2 Small signal and large signal
 
 Light and gravity are small signals: effects add, and gravity is at most two parts in a
@@ -128,6 +153,8 @@ Rulings:
 - **The electron is a pattern on the surfaces of voxels**, not a set of cells
   (2026-12-21).
 - **The electron's weight is a calibration** (2026-12-23).
+- **Light rides the surfaces of the voxels**, "not some interstitial space" (2026-12-23,
+  typed; his clarification of a spoken framing of the same day; section 3.1).
 
 Standing rules for the work:
 
@@ -264,9 +291,11 @@ reach. And it shows the same missing second scale from the side of gravity.
 9. **The charter's terms.**
 10. **Go-aheads not asked for here**: any run, edits to corpus lines that the rulings
     touch, a pull request.
-11. **From the outside report** (section 9B): did he drop the reading that light
-    travels in the space between the voxels? And may a bend near the electron's scale
-    be treated as the electron's own, with the bare medium's bend at the grain's level?
+11. **From the outside report** (section 9B): may a bend near the electron's scale be
+    treated as the electron's own, with the bare medium's bend at the grain's level?
+    (Its other question is answered: light rides the surfaces, section 3.1.)
+12. **Is each surface's own wave free to be reset**, so that only the mismatch between
+    neighbouring surfaces, summed round a ring, is felt? Light needs that (section 3.1).
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -365,8 +394,35 @@ In short:
   measurement by about 130 million in field strength, if it holds at every frequency.
   A bend at that level is then the electron's own loop, and the bare medium's bend
   sits at the grain's level. The 7 to 4 split has not yet been seen in a laboratory.
-- **Not confirmed:** its statement that Grant dropped the reading that light travels in
-  the space between the voxels. The branch has no record of that.
+- **Its statement that Grant dropped the reading that light travels in the space
+  between the voxels** had no record on the branch. He has since answered, at 18:20Z:
+  he meant the surfaces (section 3.1). The hour the report gives is not confirmed.
+
+## 9C. The exchange between a voxel's boundary and its core: his questions, and the step now starting
+
+His words, 2026-12-23, typed:
+
+- 18:20Z: "And is the transconduction of energy from the boundary to the core, but the missing level/force?"
+- 18:21Z: "And this is also where we are saying chirality might’ve? That the transconduction has a preferred curl?"
+- 18:22Z, to the offer of a paper step on the core with the curl in its definition: "Yes let’s proceed with that, let’s update the tracker/one pager first and commit then dig in"
+
+("Transconduction" is read as transduction. "Might've" is read as "might live".)
+
+**The step.** On paper, define a voxel's core and its exchange of energy with the
+boundary, with the tests fixed first. Four questions: can it hold the missing level, a
+force equal on every contact at any spacing; is the exchange lossless; does its level
+follow from anything else or only move the input; and can the exchange carry a hand, a
+preferred sense of circulation, that surface waves do not show. Paper only. No run and
+no edits to existing files.
+
+**What he was answered is not yet checked.** The checks go into the step's test note.
+One correction is known now. It was said that every step so far treated a voxel as a
+ball with nothing inside. No step has given a voxel an interior store, but two steps
+gave each sphere one number of its own (an angle, and a spin, both 2026-12-22). The
+first showed that a sphere's own number, tied to the numbers on its contacts, gives
+light a rest frequency whenever the spheres are in step. Any core has to avoid that.
+
+**Status:** the tests are being fixed. Nothing is worked yet.
 
 ## 10. How far to trust it
 
@@ -436,3 +492,8 @@ document doesn't have to be one page."
   3.4, a paragraph to section 7, and question 4 of section 9 extended.
 - **2026-12-23, after the comparison with an outside report.** Section 9B added, with
   question 11 in section 9, one bullet in section 10 and one row in section 12.
+- **2026-12-23, 18:30Z, before the step on a voxel's core.** His typed clarification
+  that light rides the surfaces: a paragraph in section 3.1, a line in section 4,
+  question 11 shortened and question 12 added in section 9, the last point of section 9B
+  amended. Section 9C added with his two questions on the exchange between boundary and
+  core, his yes, and the step's scope.

@@ -748,6 +748,9 @@ machine-transcribed, may be misheard:
   really a virtual lattice created from an exclusionary zone. Or a zone of non-influence
   to the local voxel, right? And that zone or that virtual lattice or that interstitial
   space is where electromagnetic radiation propagates at."
+  (Added 2026-12-23 after 18:20Z: he has since corrected this in typed words. Light rides
+  the surfaces of the voxels, not the space between. See the paragraph "2026-12-23, light
+  rides the surfaces" at the end of this log.)
 - 15:17Z: "Another way to say this is that the shadow, the voxels, is our virtual is our
   reality. But the shadow of our reality is the voxel or the material." He was given this
   reading to confirm: everything we observe lives in the space between the voxels, so our
@@ -937,3 +940,16 @@ unless it fades above the electron's rest energy, which makes it the electron's 
 fixed beforehand; nothing passes or fails. Note in
 `research/2026-12-23_an-outside-report-on-equations-of-motion-compared-with-the-branch-where-it-agrees-what-it-adds-and-what-measurement-already-decides_note.md`;
 script and output in `research/2026-12-23_spherical-voxel-working-scripts/outside-report/`.
+
+**2026-12-23, light rides the surfaces; and the step on a voxel's core.** Asked whether he had dropped
+the reading that light travels in the space between the voxels, Grant typed at 18:20Z:
+"I meant that photons on such ride the surface of the voxels, or add constructive interference losslessly to the surface waves of the voxels, so it rights the boundaries, not some interstitial space."
+("rights" is read as "rides".) This corrects the spoken framing of 15:16Z recorded above. It fits the
+working medium as to place, since the numbers that carry light sit on the contacts, which are points of
+the surfaces. No result changes: in the delay-law table his picture moves from the row for a field in
+the gaps to the row for a wave on each surface, and the two rows have the same figures. He then asked,
+typed, 18:21Z: "And is the transconduction of energy from the boundary to the core, but the missing level/force?" and "And this is also where we are saying chirality might’ve? That the transconduction has a preferred curl?"
+Offered a paper step on the core with the curl in its definition, he typed at 18:22Z:
+"Yes let’s proceed with that, let’s update the tracker/one pager first and commit then dig in"
+The single living document was brought up to date first, as he asked (its sections 3.1 and 9C). The
+step's test note follows in the next commit.
