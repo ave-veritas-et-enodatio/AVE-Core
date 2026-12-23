@@ -57,7 +57,7 @@ was confirmed here by search before being listed.
   whole-number minors picks its minors at random; the independent check's rerun reached
   the same verdicts with different counts.
 - **Nine more scripts name the checkout or the working store** and so run only with those
-  paths in place: the four copies of corpus_loader.py, mknote.py, mknote_ring.py,
+  paths in place: the copies of corpus_loader.py (one in each folder that has it), mknote.py, mknote_ring.py,
   cl_cell.py, ee_numbers.py, sv_checks.py.
 - **One script saves nothing.** level_identities_check.py (holder) prints its figures;
   they are in the note it belongs to.
@@ -119,6 +119,7 @@ Belongs to `research/2026-12-21_contact-pattern-medium-wave-and-charge-count_res
 | ring-alone | `research/2026-12-23_a-ring-that-can-slip-alone_result.md` | ring_tests.py with ring_tests.json (the frozen tests); ring_extra.py with ring_extra.json and ring_extra2.py (cross-checks beside the frozen list); run_log.txt (what the tests printed); mknote_ring.py and ring_note_tpl.md (generator and template). The three ring scripts do not run as saved |
 | holder | `research/2026-12-23_what-could-hold-a-pattern-of-the-electrons-size_result.md` | holder_tests.py with holder_tests.json (the frozen tests, on paper: identities at random field values, quadratures, roots, one exact rank); run_log.txt; mknote_holder.py, holder_note_tpl.md and holder_tests_filled.json (generator, template, and the derived figures the generator wrote). level_identities_check.py belongs to `research/2026-12-23_where-the-43-kv-level-comes-from-and-what-the-vacuum-data-sheet-gives_note.md` (the identities for the 43.65 kV level and the one-cell arithmetic) |
 | three-questions | `research/2026-12-23_coupling-between-rings-toroids-and-the-short-circuit_note.md` | toroid_check.py with toroid_L3.json and toroid_L4.json (a static count of the closed loops of flux on the net, and of two forms of coupling between rings); tq_arith.py with tq_arith.json (ratios of figures already on the branch); mknote_threeq.py, threeq_note_tpl.md and tq_arith_filled.json (generator, template and the figures it wrote); helper corpus_loader.py. Added after the first copy, with its note |
+| electron-object | `research/2026-12-23_the-electrons-object-defined-from-first-principles_result.md` | eobj_tests.py with eobj_tests.json (the tests fixed beforehand: products of frames round a loop, the shortest closed chain on the net, first and second differences of two neighbour laws on rings of 7 to 14, and counts and searches on cages of four, seven, eight and twelve round one sphere); eobj_extra.py with eobj_extra.json (three checks added after the tests were run); eobj_mknote.py, eobj_note_tpl.md and eobj_tests_filled.json (generator, template and the figures it wrote); helper corpus_loader.py. This step is not on the contact-pattern medium: it puts a full frame on each sphere. Added after the first copy, with its note |
 
 ## 5. Derivations 1 to 4 on the first medium
 

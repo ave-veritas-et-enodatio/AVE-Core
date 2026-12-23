@@ -594,3 +594,14 @@ or a reach of about a grain. The net has a toroid's form (the ten rings round on
 and, as written, gives it no substance. The −1 has to be what the pattern's own wave sees.
 A caveat on handedness is added to the wave result. Grant then wrote (02:45Z) "Yes we need
 to understand the fundamentals first": the next paper step defines the electron's object.
+
+**2026-12-23, the electron's object defined.** Definition and tests in
+`research/2026-12-23_the-electrons-object-defined-from-first-principles_prereg.md`, result in
+`research/2026-12-23_the-electrons-object-defined-from-first-principles_result.md`. Verdict by
+the rule fixed beforehand: a count without a hold. A (2,3) is not forced; it is the first
+knotted pair whose frames return reversed once round the chain. Seven spheres are the
+fewest that can carry it and ten on the net. A closed chain of touching spheres locks the
+sphere inside it only from seven up, so Grant's two candidates meet at seven round one.
+Neither simple law for neighbours holds the pattern there, no other pair on the same ring
+weighs more than 2.5 times it, and the object is a few grains wide. Nothing is added to the
+attempt register: no figure near the criterion was produced.
