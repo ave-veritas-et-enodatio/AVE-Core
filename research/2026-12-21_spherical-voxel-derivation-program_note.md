@@ -809,3 +809,21 @@ and is not a wound pattern. The search is shown to miss patterns that exist. The
 step is the one Grant named the same hour: which packing and contact stiffness give the
 bulk twice the shear, as the top priority, in his words "So we don't have a chosen
 lattice, we have a derived lattice from observed material properties."
+
+**2026-12-23, which packing gives the bulk twice the shear, result.** Grant named this
+step himself and made it the top priority (typed, 15:22Z and 15:27Z): "So we don't have a
+chosen lattice, we have a derived lattice from observed material properties." Test note
+`research/2026-12-23_which-packing-gives-bulk-twice-shear-the-moduli-of-touching-spheres-on-five-nets_prereg.md`
+(committed before its tests were worked), result
+`research/2026-12-23_which-packing-gives-bulk-twice-shear-not-by-packing-fraction-and-on-none-of-five-nets-while-direction-free_result.md`.
+No packing fraction does it: wherever spheres move with the average strain the ratio
+depends only on how stiffly a contact resists sliding compared with pushing, and its
+greatest value is 5/3, below the corpus's 2. On the face-centred, body-centred, simple
+cubic, diamond and srs nets no stiffnesses give the bulk twice the shear while the net is
+the same in every direction; evenness in direction forces Poisson's ratio to zero or
+below. What the ratio does say is that the medium must be loosely braced. As an average
+over directions srs can reach 2 with a weak grip on turning, but that grip is set by the
+target, so it is a lead and not a derived lattice. Three questions are with Grant: whether
+the net itself or only the medium on average must be the same in every direction, whether
+the medium may be an uneven packing, and whether the figure 2 should itself be checked
+against general relativity first.
