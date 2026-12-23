@@ -673,3 +673,12 @@ the cage that is not locked. A cage stores alone only with more touches than a c
 round one has, or with its twist gripped. The energies are fractions of the energy of one
 step, they vary continuously, and the step is a new length that is not derived. Nothing
 is added to the attempt register: no figure was aimed at.
+
+**2026-12-23, roll and agree together on the cage, the test.** In
+`research/2026-12-23_roll-and-agree-together-on-the-cage-is-a-wound-pattern-kept-and-what-does-it-weigh_prereg.md`,
+committed before its tests were run. The frame law of agreement and the rolling rule are
+put on the same cage, the frame being the sphere's own orientation. Under exact rolling
+the cage of seven cannot turn, so every pattern is kept and the bare question is trivial;
+what is asked is which wound patterns are kept with no force in any contact, what they
+weigh, and how stiff rolling must be to hold them where agreement alone lets them go. A
+family of such patterns is constructed by head and declared.
