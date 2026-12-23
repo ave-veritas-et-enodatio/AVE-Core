@@ -1264,3 +1264,11 @@ His choice by card at 23:28Z, and his words on a differentially coupled phase of
 worked: where changes with a phase reach on simple cubic and diamond, whether with the real links they part the two
 copies, a rule of sum and difference reasoned beforehand, the one-sided case on the full matrix, and his ripple with
 a phase offset. Third neighbours are in the families.
+
+**2026-12-23, 23:53Z, a phase in the link: result.**
+`research/2026-12-23_a-phase-in-the-link-a-phase-with-a-real-link-parts-the-two-copies-on-simple-cubic-and-diamond-by-a-rule-of-sum-and-difference-the-phase-must-sit-off-the-contacts-and-the-ratio-is-a-dial_result.md`.
+On simple cubic and diamond a real link and a link with a phase together part the two copies, by a rule of sum and
+difference checked to rounding, and can leave one with no rest rate. A link with a phase alone holds them equal, and a
+phase on the contacts gives no rest rate at all; his ripple of contacts with a phase offset is relabelled away. The
+measured ratio would be a dial (the two kinds matched to 0.9626 per cent). One line, a relabelling check, is not met as
+written on simple cubic for a reason of wording. No value for the muon.

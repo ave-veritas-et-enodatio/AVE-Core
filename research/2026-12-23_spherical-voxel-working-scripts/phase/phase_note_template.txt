@@ -1,0 +1,293 @@
+# A phase in the link — on simple cubic and on diamond a phase together with a real link parts the two copies, by a rule of sum and difference, and can leave one with no rest rate; a phase alone does not, nor does a phase on the contacts; the ratio is a dial
+
+Date: 2026-12-23, <<CLOCK>> by the clock as read. Branch `analysis/voxel-pitch-kill-tests`. A
+result note. Hypothesis level. Nothing here is a ruling. Paper only: the eigenvalues and
+null spaces of small fixed matrices and searches for least values of fixed functions. No
+run, no engine, no time stepping, no edit to any existing file. Simple cubic and diamond
+only, as the card he chose says.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<PRECOMMIT>>` (the tests were committed before any was worked)
+
+**Tags.** Kind: a search of stated families of link against definitions fixed first.
+Where: the bulk. How fast: at the moving unit's own levels, of the order of the hop; the
+electron's link is about $10^{-15}$ of that. How strong: small signal, one unit at a
+time, the link taken to first order and checked against the full matrix (N6, N7).
+Depends on our net: no line here is on our net.
+
+**Inputs, named as his ruling asks.** Planck's constant, in the hop and in every speed.
+The measured ratio of the muon's weight to the electron's enters §6 only, as arithmetic.
+
+**Labels.** *Grant*: his words. *Carried*: from a finished note on this branch, in
+Sources. *Standard*: textbook. *From memory*: not retrieved today. *By head*: reasoned
+before the tests were fixed. *Computed*: from the saved output. *Mine*: my reading,
+un-audited. *Added after*: worked after the fixed lines, as a description.
+
+**SIMPLE CUBIC: A PHASE WITH A REAL LINK PARTS THE COPIES AND CAN LEAVE ONE WITH NO REST
+RATE. DIAMOND: A PHASE WITH A REAL LINK PARTS THE COPIES AND CAN LEAVE ONE WITH NO REST
+RATE.** The measured ratio is not derived on either: it is a dial. Every line with a
+pass condition holds as fixed, except N2 on simple cubic, which is not met as written
+for a reason of my wording and not of the physics (§3). What I had reasoned by head
+beforehand came out as reasoned, so N4 and N5 could hardly have surprised once N3 found
+a link with a phase. The lines that were open were N3, N7, N8 and N9.
+
+## 1. In short
+
+1. **The two copies can be given different rest rates, by a phase together with a real
+   link.** Neither kind does it alone. A real link alone holds them equal (the last
+   step). A link with a phase alone holds them equal too (largest miss <<SC_ALONE>> on
+   simple cubic, <<D_ALONE>> on diamond). The two kinds together part them.
+2. **The rule is sum and difference.** For a real part of size $|A|$ and a part with a
+   phase of size $|B|$ the two squared rest rates are $|A|^2+|B|^2\pm2|A||B|\sin\Theta$.
+   At a right angle that is $|A|+|B|$ for one copy and $\big||A|-|B|\big|$ for the
+   other. Checked on 200 random mixtures on each net, to <<SC_N5>> and <<D_N5>>. This is
+   his "differentially coupled".
+3. **With no phase the link is four real numbers with one size; with a phase it is
+   eight with two sizes.** Running time backwards splits the eight dimensions of rest
+   rate into 4 that read the same and 4 that reverse, on both nets (*computed*). The
+   first is a quaternion. The second is a quaternion with complex numbers in it, the
+   thing he has asked about more than once.
+4. **The two copies are each other's reverse in time** (*added after*). With such a
+   link in place, running time backwards carries the heavier copy's states wholly into
+   the lighter copy's (share <<SC_TB>> on simple cubic, <<D_TB>> on diamond). That is
+   his conjugate pair.
+5. **The phase must sit off the contacts.** A phase on the contacts themselves has no
+   rest-rate part at all (largest <<SC_PC_REST>> of a contact's size on simple cubic,
+   <<D_PC_REST>> on diamond). It shifts levels or moves the meeting. The links with a
+   phase that do give a rest rate sit on joins between spheres that do not touch: on
+   simple cubic three kinds across the diagonals of the squares and one along the body
+   diagonals of the cubes; on diamond four kinds, found on the joins of the second
+   separation or of the third alike.
+6. **His ripple of contacts with a phase offset does not do it.** The part of that
+   ripple that carries the phase has no action at all. The ripple's rest rate falls as
+   the cosine of the offset and the copies stay equal at every angle. It is a phase of
+   the kind that can be relabelled away.
+7. **One copy can be left with no rest rate.** With the two kinds equal and at a right
+   angle, the lighter copy's levels meet again. On simple cubic that happens at exact
+   equality only. On diamond it holds over a narrow band next to equality (*added
+   after*).
+8. **The measured ratio would be a dial.** 206.768 needs the two kinds matched to
+   <<R_SHORT>> per cent at a right angle, or equal sizes at an angle <<R_ANG>> degrees
+   short of a right angle. Nothing here fixes either. Two copies give two states and
+   not three.
+
+## 2. The lines as fixed, and how each fell
+
+<<FROZEN>>
+
+## 3. What was wrong, and what was added after the lines were worked
+
+- **N2 on simple cubic is not met as written.** The line asked that a relabelling's
+  action be below $10^{-9}$ of "its size at the meeting". On simple cubic the whole
+  neighbour matrix is nought at the meeting (<<SC_MSIZE>>), so a relabelling's change
+  is nought there too (<<SC_RSIZE>>), and the quotient is one rounding error over
+  another (<<SC_N2Q>>). Measured against the relabelling's strength, the root of the
+  summed squares of its hops, the action is <<SC_N2S>>. The identity holds; my wording
+  of the test did not. It is the slip of line J5 of the last step, a tolerance set
+  against a size without saying how the size is measured, and I made it again. On
+  diamond the line holds as written (<<D_N2Q>>).
+- **The scan of plain patterns (R2a) at first counted patterns with no action as
+  clean**, by the same comparison with a size that is nought. It was corrected before
+  this note was written. It is a reported item and not a line.
+- **The listed settings of N7 were too coarse** to see what diamond does next to the
+  one-sided setting. A closer look was added (§5).
+- **What I reasoned beforehand came out** (items 1 to 5 of the test note's section 4):
+  4 and 4; the links with a phase anticommute among themselves; the rule of sum and
+  difference; on simple cubic none on contacts, three on the second separation and one
+  on the third. For diamond I had no expectation of where they would sit.
+- **Still not looked up:** published work on such terms on these nets.
+
+## 4. Simple cubic, half a turn through every square (not our net)
+
+At the meeting the imaginary part of the neighbour matrix is <<SC_IMAG>>, so $-k_0$ and
+$k_0$ are one place and running time backwards acts inside the meeting space. Done
+twice it is the identity (to <<SC_TT>>). The slopes reverse (<<SC_SLOPE>>) and the hand
+$X$ does not (<<SC_XEVEN>>). The rest-rate space is 4 even and 4 odd; the level space
+is <<SC_LE>> even and <<SC_LO>> odd (*computed*).
+
+| Family with a phase | Numbers | Independent first-order actions | Rest-rate parts | Level parts | Clean links |
+|---|---|---|---|---|---|
+<<SC_FAM>>
+
+**Where the clean links with a phase sit** (*computed*). Of the four, one lies wholly on
+the joins of the third separation and three wholly on the joins of the second.
+
+**As plain patterns** (R2a). A hop a quarter turn out of step on every join of one
+direction, alternating from join to join: <<SC_NSECOND>> such patterns on the second
+separation are clean, two for each plane of squares, and <<SC_NTHIRD>> on the third, one
+for each body diagonal; none on the contacts. Together they hold <<SC_NAMED>> independent
+ones and span every clean link with a phase found (to <<SC_SPAN>>).
+
+**What that is as flux** (*mine*, by algebra, not computed). Every square of this
+arrangement carries half a turn. A join across a square's diagonal makes two triangles
+of it. With a real hop on the diagonal one triangle carries nought and the other half a
+turn, which reads the same both ways round. With a hop a quarter turn out of step each
+triangle carries a quarter turn, both turning the same way, and that tells one way round
+from the other. So a link with a phase is a pattern of small circulations, alternating
+from place to place with no net flux, and not a steady flux.
+
+**The copies** (N4). With the four real clean links and the four with a phase taken
+together, the largest miss of an anticommutator from a multiple of the unit matrix is
+<<SC_N4_MISS>> and the largest contrast found is <<SC_N4_CON>>: parted, and one-sided.
+
+**Against the full matrix** (N6). With the rates set to $1.3\times10^{-3}$ and
+$0.7\times10^{-3}$ the eight levels at the meeting are at plus and minus those, to
+<<SC_N6_AT>> of $10^{-3}$, and a little away they follow $\pm\sqrt{v^2q^2+m^2}$ to
+<<SC_N6_AWAY>>. The real link used has strength <<SC_SA>> and the link with a phase
+<<SC_SB>>, each for a rest rate of 1.
+
+**The one-sided setting** (N7; $x$ is the ratio of the part with a phase to the real
+part; the heavier copy's rate is 0.02).
+
+| $x$ | Least gap over the zone | First-order value |
+|---|---|---|
+<<SC_N7>>
+
+The search over $x$ finds a least gap of <<SC_N7_MIN>> at $x=$ <<SC_N7_X>>. *Added
+after*: at $x-1=\pm10^{-5}$ the gap is already <<SC_CL_1>>, the first-order value. So on
+simple cubic the lighter copy is without a rest rate at exact equality and nowhere else.
+On this net the neighbour matrix is nought at the meeting, so there the first-order
+reading is the whole of it.
+
+**His ripple of contacts with a phase offset** (N8). For each axis:
+
+| Offset, degrees | Rest-rate part | Level part | Remainder | Contrast of the two copies |
+|---|---|---|---|---|
+<<SC_N8>>
+
+The three axes give the same figures. The rest-rate part is the cosine of the offset
+times its value at nought. At 90 degrees nothing is left: the part of the ripple that
+carries the phase has no first-order action. Its phases add to nought round every
+square, so it is a relabelling.
+
+**Real third neighbours** (R2c). They add no clean link to the four of the last step.
+Alone they have no rest-rate part (<<SC_T_REST>>) and they do have a part along $X$:
+they set the two hands' levels apart. Noted and not followed.
+
+## 5. Diamond, half a turn through every six-ring (not our net)
+
+The imaginary part of the neighbour matrix at the meeting is <<D_IMAG>>. Running time
+backwards twice is the identity (<<D_TT>>). The rest-rate space is 4 even and 4 odd; the
+level space <<D_LE>> even and <<D_LO>> odd (*computed*).
+
+| Family with a phase | Numbers | Independent first-order actions | Rest-rate parts | Level parts | Clean links |
+|---|---|---|---|---|---|
+<<D_FAM>>
+
+A phase on the contacts has no rest-rate part (<<D_PC_REST>>). The second separation
+alone holds four clean links with a phase and the third alone holds four; together
+there are still four, so they are the same four reached two ways. As plain patterns
+(*added after*): a hop a quarter turn out of step on every join of one direction,
+alternating by cell. <<D_NSECOND>> such patterns on the second separation and
+<<D_NTHIRD>> on the third are clean, four independent in each, and they span every
+clean link with a phase found (to <<D_SPAN>>).
+
+**The copies** (N4 for diamond). Largest miss of an anticommutator <<D_N4_MISS>>;
+largest contrast <<D_N4_CON>>: parted, and one-sided. The links with a phase alone hold
+the copies equal (<<D_ALONE>>).
+
+**Against the full matrix** (N6). At the meeting to <<D_N6_AT>> of $10^{-3}$; away to
+<<D_N6_AWAY>>. Strengths <<D_SA>> and <<D_SB>> for a rest rate of 1.
+
+**The one-sided setting** (N7).
+
+| $x$ | Least gap over the zone | First-order value |
+|---|---|---|
+<<D_N7>>
+
+The search finds a least gap of <<D_N7_MIN>> at $x=$ <<D_N7_X>>. At $x=1$ the four
+middle levels at the meeting place itself sit below the meeting's level by between
+<<D_LEV_LO>> and <<D_LEV_HI>> of the hop: shifts of second order.
+
+*Added after, a closer look:*
+
+| $x-1$ | Least gap over the zone | First-order value |
+|---|---|---|
+<<D_CLOSER>>
+
+So on diamond the gap between the fourth and fifth levels is closed over a narrow band
+about equality, roughly $|x-1|<5\times10^{-5}$ at this strength, and outside it the gap
+is the first-order value less about $9\times10^{-7}$. Inside the band the two levels
+touch at a point <<D_NODE>> from the meeting place. The band looks like a second-order
+effect: the offset is of the order of the square of the link's strength used here,
+$10^{-4}$, times a small number. I have not checked that by changing the strength. If
+it is, the band's width in $x$ falls in proportion to the link's strength, and at the
+electron's link it would be far too narrow to matter. I have not examined what kind of
+touching it is.
+
+## 6. The arithmetic of the ratio (R2b; not a prediction)
+
+With $R=206.768\,2827$: at a right angle the lighter copy over the heavier is $1/R$ when
+the smaller kind is $(R-1)/(R+1)=$ <<R_RATIO>> of the larger, which is <<R_SHORT>> per
+cent short of equal. At equal sizes it needs $\sin\Theta=(R^2-1)/(R^2+1)=$ <<R_SIN>>,
+which is <<R_ANG>> degrees short of a right angle. Both are dials. Nothing in the two
+nets sets the ratio of the two kinds or the angle. The parallel step on a second state
+takes up what could.
+
+## 7. What it means, against his words
+
+- **"a differentially coupled phase offset"** (*Grant*, 23:28Z). Differential: yes, and
+  exactly (§1, item 2). Phase offset: yes, with a caution. An offset put on the ripple
+  of contacts is relabelled away and does nothing (N8). The phase that counts is a
+  circulation round the triangles made by joins beyond the contacts.
+- **"maybe a conjugate polar pair"**. The two copies are each other's reverse in time
+  (§1, item 4), which is what a conjugate pair is. And the two rest rates are the two
+  sizes of one two-by-two matrix of complex numbers, which is what its polar form
+  gives. He did not take it too far.
+- **A picture from his own tools** (*mine*; the algebra is the same, the picture is
+  borrowed). A real link is a single-phase winding: a field that swells and shrinks in
+  place, which is two equal fields turning opposite ways. Both copies get the same. A
+  link with a phase is the second winding, a quarter turn on in space and in time. With
+  both, the field turns: one sense grows as $|A|+|B|$, the other shrinks as
+  $|A|-|B|$, and balanced two-phase leaves one sense only. The angle $\Theta$ is the
+  angle between the windings. The measured ratio would be a field that is round to an
+  axial ratio of 1.0097.
+- **Quaternions** (*Grant*, 2026-12-23, 00:22Z and 19:52Z onward). Here is one concrete
+  place for them. The link between the two hands of two copies is a quaternion when
+  the medium reads the same forwards and backwards, and its one size is the rest rate
+  of both. It is a quaternion with complex numbers in it when the medium does not, and
+  it then has two sizes.
+
+## 8. What would have to be true, and what is not shown
+
+- **Something in the medium must tell forwards from backwards in time**, and it must
+  act on joins beyond the contacts. A hand does not do this: an arrangement and its
+  mirror image both read the same forwards and backwards. A steady circulation does.
+  Nothing on the branch says the medium has one.
+- **A join beyond the contacts** moves a unit between spheres that do not touch. In a
+  medium whose only hop is across a contact that is two hops through a sphere between,
+  taken as one. Whether such a path can carry a quarter turn is not worked.
+- **Light.** A medium that tells forwards from backwards generally turns the plane of
+  light passing through it, and the measured limits on that are tight (*from memory*,
+  not retrieved). No line here tests whether light would be blind to these
+  circulations.
+- **At the meeting the wave cannot tell.** A link with a phase can be brought to two
+  real sizes by turning the two hands' labels separately (*by head*, standard algebra).
+  So what the phase buys, on these nets, is only a way past the rule that held the
+  copies equal. It does not by itself make the charge's wave tell forwards from
+  backwards at low energy.
+- **Not shown:** which copy is the electron; why either link is $10^{-15}$ of the hop;
+  any third state; anything on our own net, which has one pair and no second copy.
+
+## 9. How far to trust it
+
+Small fixed matrices, one script, one author, un-audited. The definitions are those of
+the last step with five added, fixed before the work. The first-order reading was
+checked against the full matrix on both nets. The families stop at the third
+separation and at changes that repeat with the doubled cell. Several lines could hardly
+fail once the first open one fell as it did, and I say so above. One line was badly
+worded by me and is reported as not met as written.
+
+## 10. Questions for him
+
+32. **May the medium hold a steady circulation, something that tells forwards from
+    backwards in time?** On these two nets the second copy gets a different weight only
+    with one. A hand alone does not give it. It would have to act between spheres that
+    do not touch.
+33. **Two weights from one dial: a lead or a count against?** The step gives two states
+    with their own kept numbers and a ratio set by how nearly two kinds of link match.
+    It gives no value for the ratio and no third state.
+
+## Sources
+
+<<SOURCES>>
