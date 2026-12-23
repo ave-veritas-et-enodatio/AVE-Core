@@ -699,3 +699,33 @@ A dated section added the same day, before any test was worked, sets out what ea
 kind of wave on the surface predicts (twisting; squeezing mixed with in-and-out; one
 number at each point) and fixes three more tests, so that the kind is chosen by test and
 not beforehand.
+
+**2026-12-23, a trapped wave on the inner voxel's surface, result.** In
+`research/2026-12-23_a-trapped-wave-on-the-inner-voxels-surface-what-the-cage-picks-and-what-it-does-not_result.md`.
+Verdict by the rule fixed beforehand: THE CAGE PICKS A WHOLE NUMBER AND NO SCALE, AND THE
+CAGE ALONE DOES NOT PUSH BACK. The cage sets the lowest level at which each kind of wave
+has patterns it does not touch, and nothing else. Seven round one alone gives way to a
+swelling of the trapped sphere with no force; eight round one resists it. Neighbouring
+patterns weigh nearly alike. One count fails by its letter in one arrangement of 201 and
+the cause is given. The test of a moving pattern is not yet applicable.
+
+**2026-12-23, record check.** Asked by Grant in spoken words (machine-transcribed; may be
+misheard): "Fair enough. Let's also make sure we've been documenting appropriately."
+Checked by searching the notes of this branch for his words of the day. Recorded, with
+the checks of what he was answered: the review of Volume 9 (transducers, memristors,
+ports, network equations; his "before and after" and the stability criterion); what a
+locked cage can store; the choice of rolling and agreement together, whose test is fixed
+and **not yet worked**; the trapped wave on the inner voxel, its balance of pushes, the
+calibration, the moving-pattern test, the kinds of entrained wave, his question on
+inductance and capacitance, and his questions on the whole surface, the reflection of
+$-1$ and exclusion (the last three in the result named above). Two spoken remarks of the
+day were not on the branch until this line: "The electron is effectively um, forever
+lasting as far as the time frame or horizon of the universe, observable universe goes.
+And I think we can't necessarily say what's happening on the inside if we can't see it.
+So really, it's only the boundary conditions we should be focusing on, right?" and "Now,
+well, that turns stepping back, looking at this from just fundamental first principles
+of hardware, electrical engineering. What are we missing and what makes most sense to
+you here?" The first is a view of his that bears on the trapped wave: an untouched
+pattern on the inner sphere is, in the small-signal model, exactly a thing that cannot
+be seen from outside. The second led to the wider reading of Volume 9. Neither is a
+ruling.

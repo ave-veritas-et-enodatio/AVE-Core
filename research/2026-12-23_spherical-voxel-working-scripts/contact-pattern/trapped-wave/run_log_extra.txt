@@ -1,0 +1,5 @@
+{"X1": {"arrangements_off_with_zero_at_1e_9": [{"arrangement": 124, "count_with_zero_at_1e_9": [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 3, 5, 7, 9], "count_with_zero_at_1e_12": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 4, 6, 8], "least_cosine_between_two_contacts": -0.9999997287054212, "angle_short_of_opposite_in_degrees": 0.04220444541239384, "weakest_condition_over_strongest": {"10": 1.13232862942806e-10, "11": 2.6621424061134977e-10, "12": 2.808860915905353e-10, "13": 4.5202534372046733e-10, "14": 6.116172783961966e-10}, "next_weakest_over_strongest_at_l_10": 3.8573747893700954e-05}], "arrangements_as_expected_with_zero_at_1e_12": 201, "of": 201, "least_cosine_between_contacts_lowest_three_arrangements": [-0.9999997287054212, -0.999989920892591, -0.9999820744696798], "angle_short_of_opposite_next_nearest_in_degrees": 0.2572462376301915}, "X2": {"greatest_move_per_unit_swelling": {"least": 2.5059560769888214, "quarter": 5.120463384292804, "median": 9.989471049578283, "three_quarters": 23.132313522282576, "greatest": 6565.892874937328, "above_100": 20, "of": 201}}}
+
+real	1m45.372s
+user	1m45.750s
+sys	0m0.163s

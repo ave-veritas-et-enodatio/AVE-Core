@@ -1,0 +1,14 @@
+P1_holds True
+P2_holds True
+P3_holds True
+P6_holds True
+P7_holds True
+P9_holds True
+S1 THE CAGE PICKS A WHOLE NUMBER AND NO SCALE, AND THE CAGE ALONE DOES NOT PUSH BACK
+Q1_holds True
+Q2_holds False
+S2 SEE Q1 AND Q2
+
+real	2m51.067s
+user	2m53.778s
+sys	0m0.265s

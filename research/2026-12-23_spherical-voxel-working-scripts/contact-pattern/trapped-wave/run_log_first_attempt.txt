@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/home/user/ave-core/research/2026-12-23_spherical-voxel-working-scripts/contact-pattern/trapped-wave/wave_tests.py", line 84, in <module>
+    got = [untouched(Q, rd) for Q in sevens]; P1[rd] = dict(expected=exp7[rd], stored_arrangement=got[0], arrangements_as_expected=sum(g == exp7[rd] for g in got), of=len(got),
+           ~~~~~~~~~^^^^^^^
+  File "/home/user/ave-core/research/2026-12-23_spherical-voxel-working-scripts/contact-pattern/trapped-wave/wave_tests.py", line 77, in untouched
+    return [null(tableV(l, q) if reading == "V" else tableS(l, q))[0].shape[1] for l in range(1, LMAX+1)]
+                                                     ~~~~~~^^^^^^
+  File "/home/user/ave-core/research/2026-12-23_spherical-voxel-working-scripts/contact-pattern/trapped-wave/wave_tests.py", line 68, in tableS
+    def tableS(l, pts): return harmonics(l, pts)[0]
+                               ~~~~~~~~~^^^^^^^^
+  File "/home/user/ave-core/research/2026-12-23_spherical-voxel-working-scripts/contact-pattern/trapped-wave/wave_tests.py", line 33, in harmonics
+    pts = np.asarray(pts, float); x = pts[:, 2]; s = np.sqrt(1 - x*x); assert s.min() > 0.02, "a contact too near the pole of the frame"
+                                                                              ^^^^^^^^^^^^^^
+AssertionError: a contact too near the pole of the frame
+
+real	1m45.162s
+user	1m44.811s
+sys	0m0.276s

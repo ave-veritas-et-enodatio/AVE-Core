@@ -1,0 +1,104 @@
+{
+ "note": "Published membrane-theory table (cycles a second, Poisson's ratio 1/3) against the formula of Q1, scaled to the published breathing rate 445.0; ratios do not depend on the radius",
+ "rows": [
+  {
+   "n": 0,
+   "published_lower": null,
+   "mine_lower": null,
+   "published_upper": 445.0,
+   "mine_upper": 445.0,
+   "lower_off": null,
+   "upper_off": 0.0
+  },
+  {
+   "n": 1,
+   "published_lower": 0.0,
+   "mine_lower": 0.0,
+   "published_upper": 545.18,
+   "mine_upper": 545.0114677692571,
+   "lower_off": null,
+   "upper_off": -0.00030913135247589985
+  },
+  {
+   "n": 2,
+   "published_lower": 187.34,
+   "mine_lower": 187.28333698761676,
+   "published_upper": 748.02,
+   "mine_upper": 747.6629933912624,
+   "lower_off": -0.0003024608326210876,
+   "upper_off": -0.0004772688012855131
+  },
+  {
+   "n": 3,
+   "published_lower": 222.57,
+   "mine_lower": 222.50000000000006,
+   "published_upper": 995.37,
+   "mine_upper": 995.0502499874066,
+   "lower_off": -0.00031450779530006745,
+   "upper_off": -0.0003212373414844816
+  },
+  {
+   "n": 4,
+   "published_lower": 236.56,
+   "mine_lower": 236.47614142671762,
+   "published_upper": 1256.58,
+   "mine_upper": 1256.0992335543922,
+   "lower_off": -0.0003544917707236639,
+   "upper_off": -0.00038259915453675575
+  },
+  {
+   "n": 5,
+   "published_lower": 239.56,
+   "mine_lower": 243.37996471303072,
+   "published_upper": 1522.62,
+   "mine_upper": 1522.191247109339,
+   "lower_off": 0.015945753519079675,
+   "upper_off": -0.00028158889983120883
+  },
+  {
+   "n": 6,
+   "published_lower": 247.37,
+   "mine_lower": 247.28947206711254,
+   "published_upper": 1791.24,
+   "mine_upper": 1790.6033667467425,
+   "lower_off": -0.00032553637420651427,
+   "upper_off": -0.00035541482618606235
+  },
+  {
+   "n": 7,
+   "published_lower": 249.8,
+   "mine_lower": 249.71761714820678,
+   "published_upper": 2060.92,
+   "mine_upper": 2060.2632991163587,
+   "lower_off": -0.00032979524336762545,
+   "upper_off": -0.0003186445294535156
+  },
+  {
+   "n": 8,
+   "published_lower": 251.41,
+   "mine_lower": 251.32927279821217,
+   "published_upper": 2331.42,
+   "mine_upper": 2330.671007807563,
+   "lower_off": -0.00032109781547207117,
+   "upper_off": -0.00032126008717303645
+  },
+  {
+   "n": 9,
+   "published_lower": 252.54,
+   "mine_lower": 252.45387036642953,
+   "published_upper": 2602.36,
+   "mine_upper": 2601.5629039746495,
+   "lower_off": -0.0003410534314186586,
+   "upper_off": -0.00030629737059839623
+  },
+  {
+   "n": 10,
+   "published_lower": 253.35,
+   "mine_lower": 253.26985371536193,
+   "published_upper": 2873.62,
+   "mine_upper": 2872.786866650396,
+   "lower_off": -0.0003163461008015567,
+   "upper_off": -0.00028992467675059697
+  }
+ ]
+}
