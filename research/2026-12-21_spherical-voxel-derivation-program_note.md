@@ -880,3 +880,14 @@ kept pressure two thirds of the slowing of light, and balls and springs shift th
 fine-structure constant. A pattern's rest energy is then that force times its length. No
 mechanism for a fixed force is given, and why the spacing closes near a mass is still not
 attempted. Bookkeeping; not a ruling.
+
+**2026-12-23, a review after three remarks.** Grant asked (16:50Z, spoken) whether the dynamics of
+settling, by reflection and matching, is missing; (16:51Z, spoken) that the day's discussion be
+fed back to see whether anything is to be redone or restarted; and (16:56Z, typed) which
+basics of electrical engineering would shorten the search. The record, the check of what he
+was answered and the review are in
+`research/2026-12-23_settling-the-far-boundary-and-four-circuit-basics-a-review-of-todays-steps-what-stands-and-what-is-redone_note.md`.
+Every tested result of the day stands and nothing restarts. One thing is redone: the closing
+near a mass was written as spheres sitting closer in a flat space, and a count of sections
+shows that shifting the spheres of a regular net cannot give more than half the measured
+slowing of light. By head; the testable parts go into the next test note. Not a ruling.
