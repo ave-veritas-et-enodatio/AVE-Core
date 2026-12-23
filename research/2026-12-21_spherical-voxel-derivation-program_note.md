@@ -827,3 +827,15 @@ target, so it is a lead and not a derived lattice. Three questions are with Gran
 the net itself or only the medium on average must be the same in every direction, whether
 the medium may be an uneven packing, and whether the figure 2 should itself be checked
 against general relativity first.
+
+**2026-12-23, do the spheres move (Grant, spoken; not a ruling).** At 16:02Z he asked "Do
+the spheres move?" and said "Sounds like this might be somewhere where we're making an
+assumption." It is one, and it has differed between steps: every step on light, charge,
+the lock and the cage held the sphere centres or left their positions out of the model,
+and the bulk-to-shear step freed them, since a strain is the centres shifting. The steps
+are tabled in
+`research/2026-12-23_do-the-spheres-move-where-each-step-holds-the-sphere-centres-and-where-it-frees-them_note.md`,
+with three ways one model could answer (the centres never move, move freely, or are heavy
+to shift and light to turn) and what each costs. At 16:04Z he chose "Where uneven
+packings give 2" on the next-step question; that reading is
+`research/2026-12-23_bulk-twice-shear-in-uneven-packings-what-published-simulations-give_note.md`.
