@@ -912,3 +912,9 @@ effort. The dictionary and its check are in
 document was started: `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`.
 It says where the effort stands and is brought up to date with every result note. This log
 stays the step-by-step record.
+
+**2026-12-23, what sets the level: tests fixed.** Grant asked whether the level could belong to the
+whole net, with the background radiation and the growth of the universe taken in, offered new voxels
+appearing between the others as what keeps the system going, and typed yes to one step on it. The
+tests are fixed in `research/2026-12-23_what-sets-the-level-a-net-that-takes-in-spheres-as-it-stretches-the-pull-who-sets-it-and-what-stays-steady_prereg.md`
+before any is worked and before any measured figure is looked up.
