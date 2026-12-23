@@ -868,3 +868,15 @@ and slows light as seen from far off, but by half of what is measured near a mas
 with no slowing of clocks. The other half needs the delay on a contact to lengthen as the
 spacing closes, which no law on the branch gives. Why the spacing should close near a
 mass is not attempted. Not a ruling.
+
+**2026-12-23, a law for the contact's delay.** Grant chose it on a card (16:37Z). Test note
+`research/2026-12-23_a-law-for-the-contacts-delay-what-the-number-on-a-contact-could-be-and-what-each-reading-keeps-fixed_prereg.md`
+(committed before its table was worked), result
+`research/2026-12-23_a-law-for-the-contacts-delay-only-a-fixed-force-on-each-contact-with-a-fixed-action-gives-the-measured-slowing_result.md`.
+Eight readings of what the number on a contact could be, each with what it keeps fixed as
+the spheres close up. One passes, by construction: a fixed force on each contact with a
+fixed action. A kept speed gives nothing seen from far off, a kept energy no weight, a
+kept pressure two thirds of the slowing of light, and balls and springs shift the
+fine-structure constant. A pattern's rest energy is then that force times its length. No
+mechanism for a fixed force is given, and why the spacing closes near a mass is still not
+attempted. Bookkeeping; not a ruling.
