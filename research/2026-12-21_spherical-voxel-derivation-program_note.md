@@ -1161,3 +1161,15 @@ Bohr magnetons; with the electric unit it is 2.47 lengths, smaller by exactly on
 One pierced voxel has a torus for its surface and can only be the seat. The making of a pair is a gap crossed,
 at 1.7e-30 of a voxel's full scale. No value for the muon ratio; no winding up to 10 exceeds 16.7 times the
 (2,3). Mine, un-audited; not a ruling.
+
+**2026-12-23, 20:34Z and 20:36Z, the step on the pattern's own wave.** Grant chose "The pattern's own wave and
+its rest rate" on the card asking "Choose the next paper step now that the ring is worked". The card's text
+for it: "I define a wave that cannot travel outside the ring, test what in our medium gives it a rest rate,
+and say whether that rate can be the electron's weight without tuning." Read as his go-ahead for that paper
+step and nothing more. Two minutes later, typed:
+"Anything common mode vs differential mode we could apply here? Do a quick review of EE fundamental tools and math"
+"Torque constant? FoC motor drivers, ect"
+Questions; the review he was given is checked point by point in the step's note. Definition and test note
+`research/2026-12-23_the-patterns-own-wave-and-its-rest-rate-the-ways-a-wave-gets-one-which-the-medium-has-what-sets-the-rate-and-his-electrical-tools-applied_prereg.md`,
+committed before any of its tests was worked: six fixed lines, all identities, geometry or arithmetic on
+carried results.

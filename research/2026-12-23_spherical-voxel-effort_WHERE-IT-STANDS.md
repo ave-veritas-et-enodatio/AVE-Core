@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 23:00Z, with the result on his proposal that the pattern is a spinning superconducting ring (section 9F, row 18, questions 19 to 21), after his ruling that Planck's constant is an input (section 4), the map of which language fits which question (section 4A) and the result on what holds a wide pattern open (section 9E).
+**Last updated:** 2026-12-23, 23:50Z, with the step on the pattern's own wave defined and his electrical tools checked into the language map (sections 9G and 4A), after the result on his ring (section 9F) and his ruling that Planck's constant is an input (section 4).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -226,6 +226,12 @@ The reasoning is in sections 8 and 9 of
 | What a surface can carry: can one voxel hold two winding numbers | whole numbers; no rate; one voxel | counting the independent closed loops of a surface (none on a sphere, two on a torus); twisting, hollowing or turning inside out change nothing, piercing does | the ranks of the boundary matrices of two small meshes (section 9F) | used |
 | How something is made: a threshold | ask first whether the threshold is on the drive at one place, or on the energy available in the frame where momenta cancel | the first is a yield, the language of a material giving way; the second is a gap, the language of a semiconductor (a quantum above the gap, tunnelling in a steady field, an avalanche), in which no cell is broken | the making of a pair is of the second kind: 1.022 MeV, at $1.7\times10^{-30}$ of a voxel's full scale (section 9F) | a comparison; the medium is not shown to have that gap |
 | What an outside wave sees of a fast pattern | small; slow against the pattern's own rate; from outside | the time average: a charge and a weight, then moments (circulation times area) | the Thomson value from charge and weight alone; a mirror ball against the measured law (section 9F) | the measured fall near the rest rate is a requirement, not shown |
+| A change to a contact: does it delay or reflect | small; any rate; one contact | sum and difference of the fractional changes of its two stores (his "common mode vs differential mode", used by the same algebra): the sum changes the delay and not the impedance, the difference changes the impedance and reflects | a contact as a delay and an impedance (the coupling step); section 9G | used; fixed line Q1 |
+| What is charge and what is light at one sphere | small; one sphere with three contacts | the three-phase split: the part common to the three contacts is the count on the sphere (the star-point current); the two rotating parts are what is left for light. The Clarke step | Gauss's law at a sphere; six contacts less four spheres leaves two waves | used; the rotating parts are light's two hands only along that sphere's axis; fixed line Q2 |
+| A pattern with a fast rate of its own, seen slowly | small; slow against the pattern's rate; bulk | the frame turning at the pattern's rate (the Park step of field-oriented control): what is left is a slow envelope with inertia $\hbar\Omega/v^2$, and that is Schrödinger's equation. In-step drive shifts the rate; drive a quarter turn ahead does work | section 9G | fixed line Q3 |
+| What links the count's side and the wave's side | any; one machine without loss | one constant both ways (torque constant equals back-EMF constant). For this hardware it is $\hbar/e$: volts for each radian a second (Josephson's relation) and newton-metres for each ampere | section 9G | $\hbar$ is an input; fixed line Q4 |
+| Where a rest rate comes from | small; at the rate; bulk | two partner waves with a link: their sum and difference (common and differential) modes sit at plus and minus the link's rate, and the gap is the energy to make a pair. Coupled-mode theory | section 9G | our net lacks the partner |
+| Whether a held pattern has unseen overtones | small; all rates; one seat | Foster's theorem: resonances and anti-resonances of a lossless one-port alternate, and stored energy is the slope of reactance with frequency. A cavity with size has a ladder; one store of each kind has one resonance; a free wave has none | the ladder of the step on a wide pattern (section 9E) | a guide, not a result |
 | Gravity's waves; the dragging of frames; the second half of light's bending | small; waves and one instant; bulk | neither: a strain with two directions in it, five numbers that one quaternion or biquaternion does not hold | not worked | open (question 1) |
 
 ## 5. What stands
@@ -936,6 +942,41 @@ its defined value the identity holds to $6\times10^{-12}$. Nothing rests on it.
 
 **For Grant:** questions 19 to 21 of section 9.
 
+## 9G. The pattern's own wave and its rest rate: his choice, his electrical tools, and the step
+
+**Status, 2026-12-23, about 23:50Z: defined, six lines fixed, none worked yet.**
+Definition and test note:
+`research/2026-12-23_the-patterns-own-wave-and-its-rest-rate-the-ways-a-wave-gets-one-which-the-medium-has-what-sets-the-rate-and-his-electrical-tools-applied_prereg.md`.
+
+**His words.** Card, 20:34Z: he chose "The pattern's own wave and its rest rate". Typed,
+20:36Z: "Anything common mode vs differential mode we could apply here? Do a quick
+review of EE fundamental tools and math" and "Torque constant? FoC motor drivers, ect".
+
+**The review he was given, checked** (test note, section 2; the surviving tools are in
+the map of section 4A):
+
+- Common and differential parts of a contact: holds, as the sum and difference of the
+  fractional changes of its two stores.
+- The three-phase split at a sphere: the common part is the count; the two rotating parts
+  are light's hands only along that sphere's axis.
+- Field-oriented control: holds, and is more than a likeness. The frame turning at the
+  rest rate is the textbook step to Schrödinger's equation.
+- Torque constant equals back-EMF constant: holds, and the machine constant of this
+  hardware is $\hbar/e$, which is 511 kilovolts at the electron's rest rate.
+- Two modes weakly coupled: holds, and is the centre of the step.
+- Foster's theorem: gives alternation and stored energy; a ladder only for a cavity.
+
+**The definition.** The pattern's own wave is a wave of the bulk with the rest rate
+$mc^2/\hbar$, light's top speed, the sharp count, and two parts with both hands. Below
+its rest rate it cannot travel, and dies off over the electron's own length at most. The
+wall is the bulk itself, everywhere. At rest the pattern is the sum mode of two partners;
+the difference mode is the opposite count; the gap between them is the energy of a pair.
+
+**The sorting.** A wave gets a rest rate by a spring to ground, by a level at each site
+with hops, by two partners of opposite hand linked, or by a link to its own
+time-reverse. Six lines are fixed, all identities, geometry or arithmetic on results the
+branch already has.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -1059,3 +1100,8 @@ document doesn't have to be one page."
   in section 6, a paragraph in section 8, questions 19 to 21, three rows in the language
   map of section 4A (what a surface can carry; a threshold as a yield or as a gap; what
   an outside wave sees of a fast pattern), and a sentence in finding 2 of section 1.
+- **2026-12-23, 23:50Z.** New section 9G: his card choice "The pattern's own wave and
+  its rest rate", the step defined with six lines fixed and none worked, and the review
+  of electrical tools he was given, checked. Six rows added to the language map of
+  section 4A for those tools (common and differential parts of a contact, the
+  three-phase split, the turning frame, the machine constant, linked partners, Foster).
