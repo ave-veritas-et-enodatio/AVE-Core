@@ -280,3 +280,10 @@ Script and output of the count in section 5, as new files:
 is filled from them by
 `research/2026-12-23_spherical-voxel-working-scripts/graphs/graphs_mknote.py` and its
 template in the same folder.
+
+**Correction, 2026-12-23, 23:21Z.** Section 5 says that after its two nearest places of the
+other net each sphere has six at 1.5811 $d$. That count is wrong. There are twelve, four
+of each of the other three kinds, which is 48 joins to a cell. Counted by the script of
+the step on linking the two hands (`research/2026-12-23_spherical-voxel-working-scripts/link/link_tests.py`),
+with translations taken three cells each way. The two nearest places, and everything
+else in this note, stand.

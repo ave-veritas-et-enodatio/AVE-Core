@@ -1,0 +1,1477 @@
+{
+ "simple cubic": {
+  "J0": {
+   "spheres": 8,
+   "contacts": 24,
+   "ring_length": 4,
+   "kinds_of_ring": 3,
+   "k0": [
+    1.5707963267948966,
+    1.5707963267948966,
+    1.5707963267948966
+   ],
+   "distance_from_the_named_place": 0.0,
+   "levels_at_k0": [
+    -2.1211504774498146e-16,
+    -2.1211504774498138e-16,
+    -2.1211504774498133e-16,
+    -2.1211504774498124e-16,
+    2.1211504774498126e-16,
+    2.1211504774498133e-16,
+    2.1211504774498136e-16,
+    2.1211504774498138e-16
+   ],
+   "meeting_level": -1.232595164407831e-32,
+   "spread_of_the_meeting_levels": 4.2423009548996286e-16,
+   "clifford_miss": 2.3286031672242944e-14,
+   "X_eigenvalues": [
+    -1.0000000000000018,
+    -1.0000000000000009,
+    -1.0000000000000007,
+    -1.0,
+    1.0000000000000002,
+    1.0000000000000004,
+    1.0000000000000009,
+    1.0000000000000022
+   ],
+   "rest_rate_space": 8,
+   "level_space": 8,
+   "overlap_of_the_two_spaces": 6.598097411336991e-15
+  },
+  "families": {
+   "levels": {
+    "numbers": 8,
+    "actions": 8,
+    "rest": 1,
+    "level": 1,
+    "alongX": false,
+    "clean": 1,
+    "largest_rest_part_of_one_element_over_its_size": 0.3535533905932742
+   },
+   "contacts": {
+    "numbers": 24,
+    "actions": 12,
+    "rest": 3,
+    "level": 0,
+    "alongX": false,
+    "clean": 3,
+    "largest_rest_part_of_one_element_over_its_size": 0.5000000000000006
+   },
+   "second neighbours": {
+    "numbers": 48,
+    "actions": 12,
+    "rest": 0,
+    "level": 0,
+    "alongX": false,
+    "clean": 0,
+    "largest_rest_part_of_one_element_over_its_size": 5.595357665640207e-16
+   },
+   "levels and contacts": {
+    "numbers": 32,
+    "actions": 20,
+    "rest": 4,
+    "level": 1,
+    "alongX": false,
+    "clean": 4,
+    "largest_rest_part_of_one_element_over_its_size": 0.5000000000000006
+   },
+   "levels, contacts and second neighbours": {
+    "numbers": 80,
+    "actions": 32,
+    "rest": 4,
+    "level": 1,
+    "alongX": false,
+    "clean": 4,
+    "largest_rest_part_of_one_element_over_its_size": 0.5000000000000006
+   }
+  },
+  "two_colour_level": {
+   "size": 2.8284271247461903,
+   "action": 2.8284271247461907,
+   "rest": 2.828427124746191,
+   "level": 4.875628603678003e-15,
+   "remainder": 5.635779267471256e-15,
+   "alongX": 7.12761201721332e-17,
+   "rates": [
+    1.0000000000000009,
+    0.9999999999999998
+   ],
+   "square_minus_unit": 3.1487179990324124e-15
+  },
+  "J1": {
+   "patterns": {
+    "000": {
+     "size": 2.8284271247461903,
+     "action": 2.8284271247461907,
+     "rest": 9.719898592253061e-16,
+     "level": 2.8284271247461907,
+     "remainder": 1.613295192087215e-14,
+     "alongX": 2.7476618026966064e-16,
+     "rates": [
+      4.772839406985416e-16,
+      9.160301065182588e-17
+     ]
+    },
+    "001": {
+     "size": 2.8284271247461903,
+     "action": 2.8284271247461907,
+     "rest": 1.350095910713446e-15,
+     "level": 1.5707547496725506e-15,
+     "remainder": 2.8284271247461907,
+     "alongX": 2.1249423603355915e-17,
+     "rates": [
+      6.081381236957609e-16,
+      2.930149561696327e-16
+     ]
+    },
+    "010": {
+     "size": 2.8284271247461903,
+     "action": 2.8284271247461907,
+     "rest": 6.977353745765116e-16,
+     "level": 9.373544232326222e-16,
+     "remainder": 2.8284271247461907,
+     "alongX": 7.359808400080195e-18,
+     "rates": [
+      3.1207218761924053e-16,
+      1.5594746855399024e-16
+     ]
+    },
+    "011": {
+     "size": 2.8284271247461903,
+     "action": 2.8284271247461907,
+     "rest": 7.34990688606643e-16,
+     "level": 5.931029458216581e-16,
+     "remainder": 2.8284271247461907,
+     "alongX": 4.3177542613803813e-16,
+     "rates": [
+      3.652447018679972e-16,
+      4.0609553580095405e-17
+     ]
+    },
+    "100": {
+     "size": 2.8284271247461903,
+     "action": 2.8284271247461907,
+     "rest": 9.519159733417221e-16,
+     "level": 1.7761298200637912e-15,
+     "remainder": 2.8284271247461903,
+     "alongX": 6.133173666733495e-17,
+     "rates": [
+      4.737478047338351e-16,
+      4.581509124351523e-17
+     ]
+    },
+    "101": {
+     "size": 2.8284271247461903,
+     "action": 2.8284271247461907,
+     "rest": 5.437010891257614e-16,
+     "level": 6.299912876819311e-16,
+     "remainder": 2.8284271247461903,
+     "alongX": 9.813077866773593e-17,
+     "rates": [
+      2.615647613363191e-16,
+      7.407154788587285e-17
+     ]
+    },
+    "110": {
+     "size": 2.8284271247461903,
+     "action": 2.8284271247461907,
+     "rest": 8.425422630104397e-16,
+     "level": 1.2477621898009546e-15,
+     "remainder": 2.8284271247461907,
+     "alongX": 1.226634733346699e-16,
+     "rates": [
+      4.0679574677257445e-16,
+      1.0948327108481785e-16
+     ]
+    },
+    "111": {
+     "size": 2.8284271247461903,
+     "action": 2.8284271247461907,
+     "rest": 2.828427124746191,
+     "level": 4.875628603678003e-15,
+     "remainder": 5.635779267471256e-15,
+     "alongX": 7.12761201721332e-17,
+     "rates": [
+      1.0000000000000009,
+      0.9999999999999998
+     ]
+    }
+   },
+   "full_matrix_worst_miss": {
+    "0.3": 3.1086244689504383e-15,
+    "0.001": 3.552713678800501e-15
+   }
+  },
+  "J2": {
+   "clean": 4,
+   "largest_miss_of_an_anticommutator": 9.132123501637452e-15,
+   "equal": true,
+   "differ": false,
+   "largest_contrast": 5.9126676925753835e-15,
+   "one_copy_left_with_none": false
+  },
+  "J3": {
+   "clean": 4,
+   "largest_miss_of_an_anticommutator": 1.5199572188175634e-15,
+   "equal": true,
+   "differ": false,
+   "largest_contrast": 1.1978232072292085e-15,
+   "one_copy_left_with_none": false
+  },
+  "J3_second_neighbours_alone": {
+   "clean": 0
+  },
+  "R1_least_gap_over_the_zone_two_colour_level_0.05": 0.0999999999999999,
+  "J8": {
+   "link": "the level alternating between the two colours",
+   "rates_read_from_the_meeting": [
+    0.001,
+    0.000999999999999999
+   ],
+   "miss_at_the_meeting_over_the_rate": 8.673617379884035e-16,
+   "away": [
+    2.0833449657065195e-08,
+    1.0416892800826395e-08,
+    8.487730469907531e-09
+   ],
+   "holds": true
+  },
+  "X1_added_after": {
+   "contacts along axis 0, pattern 000": {
+    "action": 3.4638242249419736e-16,
+    "rest": 1.0016983633107118e-31,
+    "level": 1.5231731741233078e-31,
+    "remainder": 3.4638242249419736e-16
+   },
+   "contacts along axis 0, pattern 001": {
+    "action": 3.463824224941974e-16,
+    "rest": 2.28879577260515e-31,
+    "level": 2.9972822700191395e-31,
+    "remainder": 3.4638242249419736e-16
+   },
+   "contacts along axis 0, pattern 010": {
+    "action": 3.463824224941974e-16,
+    "rest": 1.1898397690344373e-31,
+    "level": 2.9583256063643455e-31,
+    "remainder": 3.4638242249419736e-16
+   },
+   "contacts along axis 0, pattern 011": {
+    "action": 3.463824224941974e-16,
+    "rest": 5.450740881052416e-32,
+    "level": 3.4638242249419727e-16,
+    "remainder": 5.366015866348881e-31
+   },
+   "contacts along axis 0, pattern 100": {
+    "action": 5.6568542494923815,
+    "rest": 5.656854249492385,
+    "level": 1.1040103854873887e-14,
+    "remainder": 1.2803240758764622e-14
+   },
+   "contacts along axis 0, pattern 101": {
+    "action": 5.6568542494923815,
+    "rest": 1.5455763137619383e-15,
+    "level": 1.7856709588951868e-15,
+    "remainder": 5.6568542494923815
+   },
+   "contacts along axis 0, pattern 110": {
+    "action": 5.6568542494923815,
+    "rest": 1.991695243634563e-15,
+    "level": 2.1492950846185326e-15,
+    "remainder": 5.656854249492381
+   },
+   "contacts along axis 0, pattern 111": {
+    "action": 5.6568542494923815,
+    "rest": 3.3766418081918354e-15,
+    "level": 3.947591872151557e-15,
+    "remainder": 5.656854249492381
+   },
+   "contacts along axis 1, pattern 000": {
+    "action": 3.4638242249419746e-16,
+    "rest": 3.8092172780018586e-32,
+    "level": 1.3611270586293742e-31,
+    "remainder": 3.463824224941974e-16
+   },
+   "contacts along axis 1, pattern 001": {
+    "action": 3.4638242249419746e-16,
+    "rest": 1.2109287636304683e-31,
+    "level": 2.572097286704728e-31,
+    "remainder": 3.4638242249419736e-16
+   },
+   "contacts along axis 1, pattern 010": {
+    "action": 5.6568542494923815,
+    "rest": 5.656854249492381,
+    "level": 2.710526117666756e-14,
+    "remainder": 2.843440685984475e-14
+   },
+   "contacts along axis 1, pattern 011": {
+    "action": 5.6568542494923815,
+    "rest": 2.0229702268764206e-15,
+    "level": 2.6303099011873906e-15,
+    "remainder": 5.6568542494923815
+   },
+   "contacts along axis 1, pattern 100": {
+    "action": 3.4638242249419746e-16,
+    "rest": 7.698999803250113e-32,
+    "level": 2.5418078817929895e-31,
+    "remainder": 3.4638242249419736e-16
+   },
+   "contacts along axis 1, pattern 101": {
+    "action": 3.4638242249419746e-16,
+    "rest": 1.1632553790176323e-31,
+    "level": 3.4638242249419746e-16,
+    "remainder": 8.648243123028657e-31
+   },
+   "contacts along axis 1, pattern 110": {
+    "action": 5.6568542494923815,
+    "rest": 1.74974360531587e-15,
+    "level": 3.5780058392582174e-15,
+    "remainder": 5.6568542494923815
+   },
+   "contacts along axis 1, pattern 111": {
+    "action": 5.6568542494923815,
+    "rest": 1.3839788708661228e-15,
+    "level": 5.664722976321483e-15,
+    "remainder": 5.656854249492381
+   },
+   "contacts along axis 2, pattern 000": {
+    "action": 3.463824224941974e-16,
+    "rest": 8.195097827700203e-32,
+    "level": 1.790821793029364e-31,
+    "remainder": 3.4638242249419736e-16
+   },
+   "contacts along axis 2, pattern 001": {
+    "action": 5.6568542494923815,
+    "rest": 5.656854249492382,
+    "level": 3.765010976574612e-15,
+    "remainder": 7.881213926707144e-15
+   },
+   "contacts along axis 2, pattern 010": {
+    "action": 3.4638242249419746e-16,
+    "rest": 1.3555892923691392e-31,
+    "level": 1.2174193019938024e-31,
+    "remainder": 3.4638242249419736e-16
+   },
+   "contacts along axis 2, pattern 011": {
+    "action": 5.6568542494923815,
+    "rest": 1.7328185710711077e-15,
+    "level": 1.6940425206832355e-15,
+    "remainder": 5.6568542494923815
+   },
+   "contacts along axis 2, pattern 100": {
+    "action": 3.463824224941974e-16,
+    "rest": 1.365076214872564e-31,
+    "level": 3.3216782645178125e-31,
+    "remainder": 3.4638242249419736e-16
+   },
+   "contacts along axis 2, pattern 101": {
+    "action": 5.656854249492382,
+    "rest": 1.7029860853088375e-15,
+    "level": 2.387758488557898e-15,
+    "remainder": 5.656854249492381
+   },
+   "contacts along axis 2, pattern 110": {
+    "action": 3.463824224941974e-16,
+    "rest": 5.189238118183646e-32,
+    "level": 3.4638242249419736e-16,
+    "remainder": 7.778855941387792e-31
+   },
+   "contacts along axis 2, pattern 111": {
+    "action": 5.6568542494923815,
+    "rest": 1.4102480349248237e-15,
+    "level": 6.039278776300921e-15,
+    "remainder": 5.6568542494923815
+   },
+   "clean among them": [
+    "the level alternating between the two colours",
+    "contacts along axis 0, pattern 100",
+    "contacts along axis 1, pattern 010",
+    "contacts along axis 2, pattern 001"
+   ],
+   "largest anticommutator among the clean patterns, over the product of their norms": 3.2079735138832823e-16,
+   "largest part of a clean link outside the span of these patterns": 7.55612464405747e-15
+  },
+  "clean_links": {
+   "levels": {
+    "found": true,
+    "rest_over_size": 1.0000000000000007,
+    "level_over_size": 1.6062283050806638e-15,
+    "remainder_over_size": 1.991887911447846e-15,
+    "rates_over_size": [
+     0.3535533905932741,
+     0.3535533905932737
+    ]
+   },
+   "contacts": {
+    "found": true,
+    "rest_over_size": 1.0000000000000002,
+    "level_over_size": 4.678362451557792e-15,
+    "remainder_over_size": 4.837633458940902e-15,
+    "rates_over_size": [
+     0.35355339059327406,
+     0.3535533905932737
+    ]
+   },
+   "second neighbours": {
+    "found": false,
+    "rest_over_size": 0.026338349297709115,
+    "level_over_size": 0.03162939726452857,
+    "remainder_over_size": 0.9991525772298016,
+    "rates_over_size": [
+     0.009312012696835218,
+     0.00931201269683484
+    ]
+   },
+   "levels and contacts": {
+    "found": true,
+    "rest_over_size": 1.0000000000000004,
+    "level_over_size": 2.0247453791245948e-15,
+    "remainder_over_size": 2.8097941715549307e-15,
+    "rates_over_size": [
+     0.3535533905932741,
+     0.3535533905932738
+    ]
+   },
+   "levels, contacts and second neighbours": {
+    "found": true,
+    "rest_over_size": 1.0000000000000002,
+    "level_over_size": 3.4276185189581464e-15,
+    "remainder_over_size": 3.4600492389162345e-15,
+    "rates_over_size": [
+     0.35355339059327406,
+     0.3535533905932735
+    ]
+   }
+  }
+ },
+ "diamond": {
+  "J0": {
+   "spheres": 16,
+   "contacts": 32,
+   "ring_length": 6,
+   "kinds_of_ring": 4,
+   "k0": [
+    0.6801747615878314,
+    0.6801747615878316,
+    0.6801747615878316
+   ],
+   "distance_from_the_named_place": 1.9229626863835638e-16,
+   "levels_at_k0": [
+    -2.000000000000001,
+    -2.0000000000000004,
+    -2.0,
+    -1.9999999999999996,
+    -1.9999999999999996,
+    -1.9999999999999993,
+    -1.9999999999999987,
+    -1.9999999999999973,
+    1.9999999999999984,
+    1.9999999999999987,
+    1.9999999999999991,
+    1.9999999999999996,
+    1.9999999999999996,
+    2.0,
+    2.0000000000000004,
+    2.0000000000000013
+   ],
+   "meeting_level": -1.9999999999999996,
+   "spread_of_the_meeting_levels": 3.552713678800501e-15,
+   "clifford_miss": 1.0470761083597583e-14,
+   "X_eigenvalues": [
+    -1.0000000000000007,
+    -0.9999999999999999,
+    -0.9999999999999994,
+    -0.9999999999999989,
+    0.9999999999999989,
+    1.0,
+    1.0000000000000004,
+    1.0000000000000018
+   ],
+   "rest_rate_space": 8,
+   "level_space": 8,
+   "overlap_of_the_two_spaces": 8.267268965787944e-16
+  },
+  "families": {
+   "levels": {
+    "numbers": 16,
+    "actions": 15,
+    "rest": 4,
+    "level": 1,
+    "alongX": false,
+    "clean": 4,
+    "largest_rest_part_of_one_element_over_its_size": 0.17677669529663717
+   },
+   "contacts": {
+    "numbers": 32,
+    "actions": 29,
+    "rest": 4,
+    "level": 1,
+    "alongX": false,
+    "clean": 4,
+    "largest_rest_part_of_one_element_over_its_size": 0.2500000000000004
+   },
+   "second neighbours": {
+    "numbers": 96,
+    "actions": 34,
+    "rest": 4,
+    "level": 0,
+    "alongX": false,
+    "clean": 4,
+    "largest_rest_part_of_one_element_over_its_size": 0.17677669529663723
+   },
+   "levels and contacts": {
+    "numbers": 48,
+    "actions": 29,
+    "rest": 4,
+    "level": 1,
+    "alongX": false,
+    "clean": 4,
+    "largest_rest_part_of_one_element_over_its_size": 0.2500000000000004
+   },
+   "levels, contacts and second neighbours": {
+    "numbers": 144,
+    "actions": 35,
+    "rest": 4,
+    "level": 1,
+    "alongX": false,
+    "clean": 4,
+    "largest_rest_part_of_one_element_over_its_size": 0.2500000000000004
+   }
+  },
+  "two_colour_level": {
+   "size": 4.0,
+   "action": 1.4347404767047275e-15,
+   "rest": 3.805466922368859e-16,
+   "level": 6.006227574252139e-16,
+   "remainder": 1.2461608057491642e-15,
+   "alongX": 2.0980659157820304e-16,
+   "rates": [
+    1.894627629602431e-16,
+    1.7544449110175614e-17
+   ],
+   "square_minus_unit": 2.8284271247461903
+  },
+  "J4a_two_colour_action": 1.4347404767047275e-15,
+  "J4b": {
+   "levels": {
+    "found": true,
+    "rest_over_size": 0.353553390593274,
+    "level_over_size": 1.7277095006657387e-16,
+    "remainder_over_size": 4.499243626584541e-16,
+    "rates_over_size": [
+     0.12500000000000014,
+     0.12499999999999996
+    ]
+   },
+   "contacts": {
+    "found": true,
+    "rest_over_size": 0.7071067811865481,
+    "level_over_size": 1.727786976895316e-16,
+    "remainder_over_size": 8.569810504259885e-16,
+    "rates_over_size": [
+     0.2500000000000003,
+     0.25
+    ]
+   },
+   "second neighbours": {
+    "found": true,
+    "rest_over_size": 0.6123724356957951,
+    "level_over_size": 2.6465763670246377e-16,
+    "remainder_over_size": 1.0827883183458826e-15,
+    "rates_over_size": [
+     0.21650635094611,
+     0.21650635094610965
+    ]
+   },
+   "levels and contacts": {
+    "found": true,
+    "rest_over_size": 0.7905694150420958,
+    "level_over_size": 2.961437057360045e-16,
+    "remainder_over_size": 1.3281837005710573e-15,
+    "rates_over_size": [
+     0.2795084971874742,
+     0.2795084971874738
+    ]
+   },
+   "levels, contacts and second neighbours": {
+    "found": true,
+    "rest_over_size": 0.9432422182837992,
+    "level_over_size": 2.5621613396049945e-16,
+    "remainder_over_size": 1.5698268931991279e-15,
+    "rates_over_size": [
+     0.33348648442495843,
+     0.3334864844249577
+    ]
+   }
+  },
+  "J4c_without_second_neighbours": {
+   "clean": 4,
+   "largest_miss_of_an_anticommutator": 1.7242544749057474e-15,
+   "equal": true,
+   "differ": false,
+   "largest_contrast": 1.648612582542119e-15,
+   "one_copy_left_with_none": false
+  },
+  "J4c_with_second_neighbours": {
+   "clean": 4,
+   "largest_miss_of_an_anticommutator": 1.6497080312920983e-15,
+   "equal": true,
+   "differ": false,
+   "largest_contrast": 1.5358126399211154e-15,
+   "one_copy_left_with_none": false
+  },
+  "J8": {
+   "link": "the clean mixture of largest action among levels and contacts",
+   "rates_read_from_the_meeting": [
+    0.001,
+    0.0009999999999999985
+   ],
+   "miss_at_the_meeting_over_the_rate": 6.732524615343967e-05,
+   "away": [
+    0.0001701625010270622,
+    0.00016831367947474303,
+    0.00017201732692696185
+   ],
+   "holds": true
+  },
+  "R1_least_gap_over_the_zone_clean_link_larger_rate_0.05": {
+   "family": "levels and contacts",
+   "rates": [
+    0.05,
+    0.049999999999999926
+   ],
+   "least_gap": 0.0998506346986614
+  },
+  "X2_added_after": {
+   "cells 000, the two colours alike": {
+    "action": 2.8284271247461903,
+    "rest": 1.100882292846711e-15,
+    "level": 2.8284271247461894,
+    "remainder": 3.0761214843243222e-15
+   },
+   "cells 000, the two colours opposite": {
+    "action": 1.4347404767047275e-15,
+    "rest": 3.805466922368859e-16,
+    "level": 6.006227574252139e-16,
+    "remainder": 1.2461608057491642e-15
+   },
+   "cells 001, the two colours alike": {
+    "action": 2.4494897427831783,
+    "rest": 8.893166320597514e-16,
+    "level": 9.671667517391536e-16,
+    "remainder": 2.449489742783178
+   },
+   "cells 001, the two colours opposite": {
+    "action": 1.4142135623730951,
+    "rest": 1.4142135623730954,
+    "level": 3.567968179846848e-16,
+    "remainder": 2.0158830335686598e-15
+   },
+   "cells 010, the two colours alike": {
+    "action": 2.449489742783178,
+    "rest": 6.843632519021288e-16,
+    "level": 9.812464530239555e-16,
+    "remainder": 2.449489742783178
+   },
+   "cells 010, the two colours opposite": {
+    "action": 1.4142135623730951,
+    "rest": 1.4142135623730956,
+    "level": 7.735767836968755e-16,
+    "remainder": 2.9946530411152084e-15
+   },
+   "cells 011, the two colours alike": {
+    "action": 2.0,
+    "rest": 1.1044091839734294e-15,
+    "level": 4.212041577558901e-16,
+    "remainder": 2.0
+   },
+   "cells 011, the two colours opposite": {
+    "action": 2.0,
+    "rest": 2.4554776803623083e-15,
+    "level": 4.1846338751506437e-16,
+    "remainder": 1.9999999999999998
+   },
+   "cells 100, the two colours alike": {
+    "action": 2.449489742783178,
+    "rest": 8.486295790064181e-16,
+    "level": 7.129191150755996e-16,
+    "remainder": 2.449489742783178
+   },
+   "cells 100, the two colours opposite": {
+    "action": 1.4142135623730951,
+    "rest": 1.4142135623730967,
+    "level": 4.361076791658805e-16,
+    "remainder": 2.2337772498131692e-15
+   },
+   "cells 101, the two colours alike": {
+    "action": 2.0,
+    "rest": 2.844711040489985e-15,
+    "level": 8.366581002197105e-16,
+    "remainder": 1.9999999999999998
+   },
+   "cells 101, the two colours opposite": {
+    "action": 2.0,
+    "rest": 9.333381590295096e-16,
+    "level": 4.0738127294792074e-16,
+    "remainder": 2.0
+   },
+   "cells 110, the two colours alike": {
+    "action": 1.9999999999999998,
+    "rest": 1.3498617833997194e-15,
+    "level": 7.909463437409089e-16,
+    "remainder": 1.9999999999999998
+   },
+   "cells 110, the two colours opposite": {
+    "action": 2.0,
+    "rest": 1.2699192057880179e-15,
+    "level": 6.604300751549859e-16,
+    "remainder": 1.9999999999999998
+   },
+   "cells 111, the two colours alike": {
+    "action": 1.4142135623730951,
+    "rest": 1.4142135623730958,
+    "level": 3.1908745943693775e-16,
+    "remainder": 3.132603902270066e-15
+   },
+   "cells 111, the two colours opposite": {
+    "action": 2.4494897427831783,
+    "rest": 9.918212259175265e-16,
+    "level": 1.2065721957236491e-15,
+    "remainder": 2.449489742783178
+   }
+  }
+ },
+ "our two nets": {
+  "plain_hop_is_even_handed_miss": 0.0,
+  "theta_matches_the_matrix_form_miss": 0.0,
+  "J0": {
+   "levels_at_P": [
+    -1.732050807568878,
+    -1.732050807568878,
+    -1.732050807568876,
+    -1.732050807568876,
+    1.7320508075688759,
+    1.7320508075688759,
+    1.7320508075688776,
+    1.7320508075688776
+   ],
+   "upper_four_miss_from_root3": 1.3322676295501878e-15,
+   "clifford_miss": 1.1276076220407759e-15,
+   "X_eigenvalues": [
+    -0.9999999999999998,
+    -0.9999999999999996,
+    0.9999999999999993,
+    0.9999999999999998
+   ],
+   "rest_rate_space": 2,
+   "level_space": 2,
+   "X_on_our_net": -0.9999999999999994,
+   "share_of_each_X_space_on_our_net": "see X_on_our_net: +1 or -1 means our net holds that hand wholly"
+  },
+  "joins": {
+   "nearest": 8,
+   "nearest_join_like_kinds_only": true,
+   "second": 48,
+   "second_join_unlike_kinds_only": true,
+   "note": "the test note counted 24 joins of the second separation; the count here is of every join at 1.5811 d in one cell, and the lines are worked on all of them"
+  },
+  "families": {
+   "levels": {
+    "numbers": 8,
+    "actions": 8,
+    "rest": 0,
+    "level": 2,
+    "alongX": true,
+    "clean": 0,
+    "largest_rest_part_of_one_element_over_its_size": 7.499852858378898e-17
+   },
+   "contacts": {
+    "numbers": 12,
+    "actions": 8,
+    "rest": 0,
+    "level": 2,
+    "alongX": true,
+    "clean": 0,
+    "largest_rest_part_of_one_element_over_its_size": 8.591208649500353e-17
+   },
+   "nearest joins, real": {
+    "numbers": 8,
+    "actions": 6,
+    "rest": 0,
+    "level": 0,
+    "alongX": false,
+    "clean": 0,
+    "largest_rest_part_of_one_element_over_its_size": 1.0443948425170442e-15
+   },
+   "nearest joins, real and with a phase": {
+    "numbers": 16,
+    "actions": 6,
+    "rest": 0,
+    "level": 0,
+    "alongX": false,
+    "clean": 0,
+    "largest_rest_part_of_one_element_over_its_size": 1.0443948425170442e-15
+   },
+   "second joins": {
+    "numbers": 48,
+    "actions": 8,
+    "rest": 2,
+    "level": 0,
+    "alongX": false,
+    "clean": 2,
+    "largest_rest_part_of_one_element_over_its_size": 0.2886751345948136
+   },
+   "all together": {
+    "numbers": 84,
+    "actions": 16,
+    "rest": 2,
+    "level": 2,
+    "alongX": true,
+    "clean": 2,
+    "largest_rest_part_of_one_element_over_its_size": 0.2886751345948136
+   }
+  },
+  "J5": {
+   "a_nearest_real": 1.232248165311378e-15,
+   "b_nearest_with_phases": 1.2893007491503967e-15,
+   "c_second_one_strength": 2.0825905412096332e-17,
+   "c_second_one_strength_by_the_measure_first_coded": 0.05105364774025776,
+   "c_second_one_strength_norm_of_its_matrix_at_P": 3.9968028886505635e-15,
+   "c_second_one_strength_its_strength": 9.797958971132712,
+   "c_second_one_strength_rest_rate_part_and_part_along_X_absolute": 2.0405136676441053e-16,
+   "c_second_one_strength_is_even_handed_miss": 1.9357399876532506e-15,
+   "c_second_random_made_even": 1.4890128005577732e-15,
+   "d_levels_and_contacts_made_even": 8.304529941552249e-17,
+   "action_over_size_of_the_draws_made_even": {
+    "nearest": 0.6002165819054281,
+    "second": 0.5355744983608162,
+    "levels_and_contacts": 0.488967192947646
+   },
+   "nearest_joins_are_even_handed_whatever_the_phase_miss": 0.0,
+   "holds": true,
+   "largest_over_all_draws_by_the_measure_first_coded_leaving_out_the_equal_joins": 1.590130735485386e-15,
+   "number_of_links_worked": 161
+  },
+  "J6": {
+   "draws": [
+    [
+     0.06184827602054406,
+     0.06184827602054378
+    ],
+    [
+     0.12538706595575475,
+     0.12538706595575452
+    ],
+    [
+     0.1302423665529259,
+     0.13024236655292634
+    ],
+    [
+     0.1980664249382754,
+     0.1980664249382755
+    ],
+    [
+     0.08201815797953547,
+     0.08201815797953559
+    ],
+    [
+     0.23588380833642783,
+     0.23588380833642775
+    ],
+    [
+     0.1430790056752141,
+     0.14307900567521406
+    ],
+    [
+     0.13053563124483766,
+     0.1305356312448378
+    ],
+    [
+     0.2510533465232599,
+     0.25105334652326006
+    ],
+    [
+     0.16475250712932557,
+     0.16475250712932557
+    ],
+    [
+     0.10600318462788318,
+     0.10600318462788355
+    ],
+    [
+     0.285989884580612,
+     0.2859898845806121
+    ],
+    [
+     0.15807312782271063,
+     0.15807312782271077
+    ],
+    [
+     0.13442230855199205,
+     0.134422308551992
+    ],
+    [
+     0.05295070886774448,
+     0.05295070886774453
+    ],
+    [
+     0.08501107406349094,
+     0.08501107406349138
+    ],
+    [
+     0.023506633112590287,
+     0.023506633112590478
+    ],
+    [
+     0.1587208221856882,
+     0.15872082218568812
+    ],
+    [
+     0.10640077045391151,
+     0.10640077045391161
+    ],
+    [
+     0.11412184332563356,
+     0.11412184332563348
+    ],
+    [
+     0.1129153593957643,
+     0.11291535939576394
+    ],
+    [
+     0.06954201786763878,
+     0.06954201786763833
+    ],
+    [
+     0.019235665907606125,
+     0.019235665907606128
+    ],
+    [
+     0.16209194483757786,
+     0.16209194483757786
+    ],
+    [
+     0.06707974059815794,
+     0.06707974059815801
+    ],
+    [
+     0.1185417666441645,
+     0.11854176664416473
+    ],
+    [
+     0.2610827906621112,
+     0.2610827906621112
+    ],
+    [
+     0.08768542157690928,
+     0.08768542157690927
+    ],
+    [
+     0.06778057571667301,
+     0.06778057571667322
+    ],
+    [
+     0.19779891818273043,
+     0.19779891818273046
+    ],
+    [
+     0.07726237493957988,
+     0.07726237493958009
+    ],
+    [
+     0.02598937129783305,
+     0.02598937129783292
+    ],
+    [
+     0.09362893368558532,
+     0.09362893368558535
+    ],
+    [
+     0.11536069846097602,
+     0.11536069846097584
+    ],
+    [
+     0.04744519784824672,
+     0.04744519784824634
+    ],
+    [
+     0.10589694745906983,
+     0.10589694745906965
+    ],
+    [
+     0.10290103778112433,
+     0.10290103778112439
+    ],
+    [
+     0.21767499382311928,
+     0.21767499382311922
+    ],
+    [
+     0.12102220422931112,
+     0.12102220422931102
+    ],
+    [
+     0.23910662210931544,
+     0.2391066221093153
+    ]
+   ],
+   "largest_rest_rate_over_40_draws_of_unit_size": 0.285989884580612,
+   "worst_miss_between_the_draw_and_its_uneven_part": 1.002080937504692e-15,
+   "largest_difference_of_rest_rate_between_P_and_minus_P": 4.440892098500626e-16,
+   "holds": true,
+   "fails": false,
+   "clean_links_among_the_second_joins": 2,
+   "clean_link": {
+    "rest_over_size": 0.9999999999999993,
+    "level_over_size": 1.7051653012338034e-17,
+    "remainder_over_size": 2.2930853009570405e-15,
+    "rate_over_size": 0.49999999999999967,
+    "even_part_action": 4.369968993858588e-15,
+    "uneven_share_of_the_link": 1.0,
+    "found": true,
+    "strengths": [
+     -0.9189515182862315,
+     0.4083292806356754,
+     0.9189515182862337,
+     -0.40832928063567475,
+     0.8130992892826384,
+     0.5916707193643181,
+     -0.8130992892826389,
+     -0.5916707193643185,
+     0.10585222900359638,
+     -0.9999999999999981,
+     -0.10585222900359595,
+     0.9999999999999982,
+     0.9189515182862301,
+     -0.40832928063568463,
+     -0.9189515182862303,
+     0.4083292806356834,
+     0.9999999999999925,
+     0.10585222900358945,
+     -0.9999999999999927,
+     -0.1058522290035889,
+     0.5916707193643178,
+     -0.8130992892826397,
+     -0.5916707193643186,
+     0.81309928928264,
+     -0.8130992892826404,
+     -0.5916707193643148,
+     0.8130992892826404,
+     0.5916707193643159,
+     -1.0,
+     -0.10585222900359408,
+     0.9999999999999998,
+     0.10585222900359319,
+     -0.4083292806356759,
+     -0.9189515182862308,
+     0.4083292806356756,
+     0.9189515182862306,
+     -0.10585222900358701,
+     0.9999999999999942,
+     0.10585222900358704,
+     -0.9999999999999948,
+     -0.5916707193643148,
+     0.813099289282639,
+     0.5916707193643155,
+     -0.8130992892826387,
+     0.40832928063568363,
+     0.9189515182862311,
+     -0.4083292806356833,
+     -0.9189515182862301
+    ]
+   }
+  },
+  "J8": {
+   "link": "the clean uneven mixture of second joins",
+   "rates_read_from_the_meeting": [
+    0.001
+   ],
+   "miss_at_the_meeting_over_the_rate": 7.762887554996212e-13,
+   "away": [
+    0.00020456356138429316,
+    0.0002045293088752515,
+    0.00042594966766091365
+   ],
+   "holds": true
+  },
+  "R1_least_gap_over_the_zone_clean_uneven_link_0.05": 2.220446049250313e-16,
+  "R1_where_the_middle_levels_still_meet_fractions_of_the_reciprocal_vectors_then_upper_four_levels": [
+   [
+    0.5,
+    0.5,
+    0.5,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   [
+    0.5,
+    0.5,
+    0.5,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   [
+    0.5,
+    0.5,
+    0.5,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   [
+    0.5,
+    0.5,
+    0.5,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   [
+    0.5,
+    0.5,
+    0.5,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "R1_levels_at_H_plain": [
+   -3.000000000000001,
+   -3.000000000000001,
+   0.9999999999999992,
+   0.9999999999999992,
+   0.9999999999999998,
+   0.9999999999999998,
+   1.0000000000000007,
+   1.0000000000000007
+  ],
+  "R1_levels_at_H_with_the_clean_uneven_link": [
+   -3.0000000000000013,
+   -3.000000000000001,
+   0.9999999999999991,
+   0.9999999999999992,
+   0.9999999999999996,
+   1.0,
+   1.0000000000000004,
+   1.0000000000000016
+  ],
+  "R1_H_in_fractions": [
+   0.5,
+   0.5,
+   0.5
+  ],
+  "R1_overlap_with_the_clean_uneven_link_0.05": 0.6820508075688789,
+  "J7": {
+   "a_levels_at_P": [
+    1.7334935823359714,
+    1.7334935823359716,
+    1.7334935823359718,
+    1.733493582335972
+   ],
+   "a_parting_of_the_four": 6.661338147750939e-16,
+   "a_action_parts": {
+    "size": 0.20000000000000007,
+    "action": 9.201979554908519e-17,
+    "rest": 2.267322095311793e-32,
+    "level": 1.339415779057211e-33,
+    "remainder": 9.19583078463333e-17,
+    "alongX": 0.0,
+    "rates": [
+     1.1336610476558963e-32
+    ]
+   },
+   "b_least_gap_of_the_middle_two": 0.0,
+   "b_where_from_P": 4.965068306494546e-16,
+   "b_holds": true,
+   "c": [
+    {
+     "least_gap": 0.0,
+     "where_from_P": 0.09130428549866229,
+     "parting_of_the_four_at_P": 0.13893078485862875,
+     "even_handed_miss": 4.2571471319696836e-17
+    },
+    {
+     "least_gap": 0.0,
+     "where_from_P": 0.04725617992663506,
+     "parting_of_the_four_at_P": 0.10947837171867403,
+     "even_handed_miss": 1.2174002125499814e-17
+    },
+    {
+     "least_gap": 0.0,
+     "where_from_P": 0.03957359738377988,
+     "parting_of_the_four_at_P": 0.14106935143286647,
+     "even_handed_miss": 9.0373307726968e-18
+    },
+    {
+     "least_gap": 0.0,
+     "where_from_P": 0.0408808599871176,
+     "parting_of_the_four_at_P": 0.12610351356778704,
+     "even_handed_miss": 1.6952429291668876e-17
+    },
+    {
+     "least_gap": 0.0,
+     "where_from_P": 0.036505243189057235,
+     "parting_of_the_four_at_P": 0.11614790888261095,
+     "even_handed_miss": 9.290195583153748e-18
+    },
+    {
+     "least_gap": 0.0,
+     "where_from_P": 0.06385310062514109,
+     "parting_of_the_four_at_P": 0.12678559145003887,
+     "even_handed_miss": 1.6920502477357946e-17
+    },
+    {
+     "least_gap": 0.0,
+     "where_from_P": 0.08367969060309276,
+     "parting_of_the_four_at_P": 0.1638291762244617,
+     "even_handed_miss": 1.8276445899836795e-17
+    },
+    {
+     "least_gap": 0.0,
+     "where_from_P": 0.04991622781205949,
+     "parting_of_the_four_at_P": 0.11418105673011891,
+     "even_handed_miss": 1.5899003276961254e-17
+    },
+    {
+     "least_gap": 0.0,
+     "where_from_P": 0.08355784405345212,
+     "parting_of_the_four_at_P": 0.13487326518465315,
+     "even_handed_miss": 2.2215299868541707e-17
+    },
+    {
+     "least_gap": 0.0,
+     "where_from_P": 0.027058101860058796,
+     "parting_of_the_four_at_P": 0.107544280140901,
+     "even_handed_miss": 2.096074351170154e-17
+    }
+   ],
+   "c_holds": true,
+   "d": {
+    "least_gap": 0.09999999999999587,
+    "where_from_P": 1.9446514537908425e-09,
+    "levels_at_P": [
+     1.6820508075688767,
+     1.6820508075688771,
+     1.7820508075688766,
+     1.782050807568877
+    ],
+    "holds": true,
+    "size_of_the_link": 0.10000000000000006
+   }
+  },
+  "R1_overlap_of_filled_over_empty_at_filling_6_with_nearest_joins": {
+   "+0.00": 0.7320508075688767,
+   "+0.25": 0.7677669529663689,
+   "+0.50": 0.9129693632626001,
+   "+1.00": 1.3333333333333348,
+   "-0.00": 0.7320508075688767,
+   "-0.25": 0.7677669529663689,
+   "-0.50": 0.9129693632626001,
+   "-1.00": 1.3333333333333348
+  }
+ },
+ "J9": {
+  "a_worst_miss": 2.6645352591003757e-15,
+  "a_lowest_squared_frequency": 0.0008693186714553093,
+  "a_cut_off": 0.02500065104675295,
+  "a_impedance_ratio_end_to_end": 22026.465794806718,
+  "b_lowest": 0.0002442861186940856,
+  "b_want": 0.0002442861186939895,
+  "b_miss": 9.611452259083997e-17,
+  "c_lowest_200": 0.0002442861186935914,
+  "c_lowest_400": 6.13774411858613e-05,
+  "c_ratio": 3.9800635864543716,
+  "d_worst_miss": 7.105427357601002e-15,
+  "d_band_edges_found": [
+   1.9801980198019793,
+   2.0202020202020226
+  ],
+  "d_band_edges_wanted": [
+   1.9801980198019802,
+   2.0202020202020203
+  ],
+  "holds": true
+ },
+ "J10": {
+  "a_share_of_the_arriving_hand": {
+   "0.0": 0.0,
+   "30.0": 0.0,
+   "60.0": 3.081487911019578e-33,
+   "85.0": 3.081487911019578e-33,
+   "89.9": 3.081487911019578e-33
+  },
+  "b": {
+   "0.0000": {
+    "share_of_the_arriving_hand": 0.0,
+    "share_turned_back": 0.039999999999999966,
+    "energy_check": 0.9999999999999999
+   },
+   "30.0000": {
+    "share_of_the_arriving_hand": 0.04000000000000014,
+    "share_turned_back": 0.041522625975821535,
+    "energy_check": 0.9999999999999996
+   },
+   "50.0000": {
+    "share_of_the_arriving_hand": 0.33383122641419855,
+    "share_turned_back": 0.057662944703919215,
+    "energy_check": 1.0
+   },
+   "56.3099": {
+    "share_of_the_arriving_hand": 0.4999999999999999,
+    "share_turned_back": 0.07396449704142014,
+    "energy_check": 0.9999999999999998
+   },
+   "60.0000": {
+    "share_of_the_arriving_hand": 0.5999999999999998,
+    "share_turned_back": 0.0891867128022127,
+    "energy_check": 0.9999999999999999
+   },
+   "85.0000": {
+    "share_of_the_arriving_hand": 0.9903935241662088,
+    "share_turned_back": 0.6127996452648273,
+    "energy_check": 0.9999999999999998
+   },
+   "89.9000": {
+    "share_of_the_arriving_hand": 0.9999961922681404,
+    "share_turned_back": 0.9899118769194297,
+    "energy_check": 0.9999999999999998
+   }
+  },
+  "c_step_of_height_2E": {
+   "0.0": {
+    "turned_back": 0.0,
+    "sine_squared": 0.0,
+    "passed": 1.0,
+    "miss": 0.0
+   },
+   "30.0": {
+    "turned_back": 0.24999999999999975,
+    "sine_squared": 0.24999999999999994,
+    "passed": 0.7500000000000001,
+    "miss": 1.942890293094024e-16
+   },
+   "60.0": {
+    "turned_back": 0.7500000000000007,
+    "sine_squared": 0.7499999999999999,
+    "passed": 0.2500000000000001,
+    "miss": 7.771561172376096e-16
+   },
+   "85.0": {
+    "turned_back": 0.9924038765061024,
+    "sine_squared": 0.9924038765061041,
+    "passed": 0.007596123493895927,
+    "miss": 1.6653345369377348e-15
+   },
+   "89.9": {
+    "turned_back": 0.9999969538287223,
+    "sine_squared": 0.9999969538288952,
+    "passed": 3.0461711048063105e-06,
+    "miss": 1.7286172493413687e-13
+   }
+  },
+  "c_step_of_height_E": {
+   "30.0": {
+    "turned_back": 0.9999999999999999,
+    "miss_from_one": 1.1102230246251565e-16
+   },
+   "60.0": {
+    "turned_back": 1.0000000000000009,
+    "miss_from_one": 8.881784197001252e-16
+   },
+   "85.0": {
+    "turned_back": 0.9999999999999981,
+    "miss_from_one": 1.887379141862766e-15
+   }
+  },
+  "a_holds": true,
+  "b_holds": true,
+  "c_holds": true
+ },
+ "J11": {
+  "worst_miss_of_the_paired_levels": 2.3092638912203256e-14,
+  "levels_without_a_partner": {
+   "p=0.0 hand=+1 flux=+1": {
+    "levels_at_zero": 2,
+    "weight_of_them_in_the_lowest_and_highest_states": 1.9999999999999998
+   },
+   "p=0.0 hand=+1 flux=-1": {
+    "levels_at_zero": 2,
+    "weight_of_them_in_the_lowest_and_highest_states": 2.0
+   },
+   "p=0.0 hand=-1 flux=+1": {
+    "levels_at_zero": 2,
+    "weight_of_them_in_the_lowest_and_highest_states": 1.9999999999999998
+   },
+   "p=0.0 hand=-1 flux=-1": {
+    "levels_at_zero": 2,
+    "weight_of_them_in_the_lowest_and_highest_states": 2.0
+   },
+   "p=0.5 hand=+1 flux=+1": {
+    "true_level": -0.5000000000000183,
+    "weight_in_the_lowest_circling_state": 0.9999999999999982,
+    "false_level": 0.49999999999999634,
+    "weight_in_the_highest_circling_state": 0.9999999999999996
+   },
+   "p=0.5 hand=+1 flux=-1": {
+    "true_level": 0.5,
+    "weight_in_the_lowest_circling_state": 1.0,
+    "false_level": -0.5,
+    "weight_in_the_highest_circling_state": 1.0
+   },
+   "p=0.5 hand=-1 flux=+1": {
+    "true_level": 0.4999999999999877,
+    "weight_in_the_lowest_circling_state": 0.9999999999999991,
+    "false_level": -0.5000000000000066,
+    "weight_in_the_highest_circling_state": 0.9999999999999987
+   },
+   "p=0.5 hand=-1 flux=-1": {
+    "true_level": -0.5,
+    "weight_in_the_lowest_circling_state": 1.0,
+    "false_level": 0.5,
+    "weight_in_the_highest_circling_state": 1.0
+   },
+   "p=2.0 hand=+1 flux=+1": {
+    "true_level": -2.0000000000000147,
+    "weight_in_the_lowest_circling_state": 1.0000000000000022,
+    "false_level": 1.9999999999999982,
+    "weight_in_the_highest_circling_state": 1.0000000000000009
+   },
+   "p=2.0 hand=+1 flux=-1": {
+    "true_level": 2.0,
+    "weight_in_the_lowest_circling_state": 1.0,
+    "false_level": -2.0,
+    "weight_in_the_highest_circling_state": 1.0
+   },
+   "p=2.0 hand=-1 flux=+1": {
+    "true_level": 1.9999999999999971,
+    "weight_in_the_lowest_circling_state": 1.0,
+    "false_level": -1.999999999999989,
+    "weight_in_the_highest_circling_state": 1.0000000000000013
+   },
+   "p=2.0 hand=-1 flux=-1": {
+    "true_level": -2.0,
+    "weight_in_the_lowest_circling_state": 1.0,
+    "false_level": 2.0,
+    "weight_in_the_highest_circling_state": 1.0
+   }
+  },
+  "sign_rule": "the level without a partner is minus (hand) times (sense of the flux) times p in this script's convention",
+  "holds": true
+ },
+ "R1_arithmetic": {
+  "lambda_bar": 3.8615926796089057e-13,
+  "rise_of_impedance_for_each_grain_at_the_grain_bound": 2.5896050748192274e-15,
+  "flux_density_tesla": 2207002609.3474364,
+  "area_of_one_unit_over_lambda_bar_squared": 12.566370614359169,
+  "field_energy_for_each_lambda_bar_over_electron": 17.12949988546197,
+  "one_over_8_alpha": 17.129499885461975,
+  "constants": "h, e, c exact by definition; electron mass and alpha from memory (2018 adjustment), not retrieved today"
+ },
+ "seconds": 31.715885400772095
+}

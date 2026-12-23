@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 23:01Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the step on linking the two hands defined and its fourteen lines fixed, none worked, and with his questions of 22:42Z to 22:52Z on electrical first principles, impedance, the angle of the strike, collimated flux and the two counts recorded with the answers he was given and my checks (section 9K), after his question on the medium's graph and the graph of energy transfer (section 9J, questions 27 and 28).
+**Last updated:** 2026-12-23, 23:21Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result of the step on linking the two hands (section 9K, row 22, questions 29 and 30): on simple cubic and diamond a ripple gives both copies a rest rate and every real link tried holds the two copies equal; on our own two nets an even-handed link gives none and one that tells the nets apart does; and his questions of 22:42Z to 22:52Z on impedance, the angle of the strike, collimated flux and the two counts, with the checks now worked on textbook objects.
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -250,9 +250,10 @@ The reasoning is in sections 8 and 9 of
 | Whether a filled sea's lowest states are two-part waves of both hands | small; at the hop's rate; bulk | the unit's levels over the whole zone of wave vectors, from a fixed matrix: the sea's top must touch the empty levels at points only; each point's hand is its turning number (the flux of the levels' curvature out of a small sphere round the point), and the hands over the zone add to zero (standard). A ring pattern is laid as plus and minus signs on the hops | section 9H: eight arrangements of spheres, three hop rules | *tested*: found on simple cubic, diamond and face-centred; not on our net |
 | Whether a wave and the same wave run backwards (prograde and retrograde) can be the two partners | small; at the hop's rate; bulk | reciprocity: with no rotation and no magnet in the medium a wave and its reverse sit at one level, and a hand in the medium splits the two hands, not the two directions (a ring gyro is split by rotation). Hands are whole numbers that add, so two waves of one hand cannot be joined by a link that keeps the count; only a link that breaks the count joins them. Set apart three meanings of hand: of a shape, of a screw about a named axis, of a wave | section 9I | *tested* on our net; every line expected to hold |
 | Which graph a thing moves on | any; bulk | name the graph before the equations: our net (spheres and contacts), its net of cells (the same net in mirror image, each contact of one through a ten-ring of the other), or the contacts taken as points (four neighbours each). Light uses the first two together, its two fields changing places between them (the pairing of a net with its dual, as in Yee's two interleaved grids); the charge uses the first only; the other count the second only | section 9J | what uses both nets evenly is blind to the hand; what uses one feels it. Nothing on the branch carries the charge from one net to the other |
-| What ties a forward wave to its backward partner | small; at the wave's own rate; along a path | line theory: the tie is half the fractional change of impedance for each unit of length, times the speed. A uniform impedance ties nothing; one step reflects and gives no cut-off; a steady fractional rise gives a cut-off (the horn); a ripple matched to the wave gives a stop band | section 9K, line J9 (fixed, not yet worked) | a rest rate is a stop band. Light's own impedance, 376.73 ohms, is not the electron's tie: a change in it scatters light |
-| A link's action at a meeting of levels | small; at the hop's rate; bulk | split the action into a rest-rate part (anticommutes with all three slopes), a level part (commutes with them, the part along the hand included) and a remainder; a clean link has the first only; two clean links give the copies equal rates exactly when their anticommutator is a multiple of the unit matrix | section 9K, definitions D1 to D8 (fixed, not yet worked) | defined; lines J1 to J8 |
-| A one-handed wave at a wall, and in a steady flux | small; at the wave's own rate; a wall or a tube | for a one-handed two-part wave, match both parts at the wall: a wall blind to the hand turns nothing back head-on. In a steady flux use the circling states: levels plus and minus the root of the squared wave number along the flux plus a whole number times twice the flux density, and one level without a partner | section 9K, lines J10 and J11 (fixed, not yet worked; plain textbook objects, not our net) | two known ways to a rest rate without the other hand: glancing guidance (no state at rest) and circling a flux (the flux density is put in) |
+| What ties a forward wave to its backward partner | small; at the wave's own rate; along a path | line theory: the tie is half the fractional change of impedance for each unit of length, times the speed. A uniform impedance ties nothing; one step reflects and gives no cut-off; a steady fractional rise gives a cut-off (the horn); a ripple matched to the wave gives a stop band | section 9K, line J9 (worked: holds on ladders of coils and capacitors) | a rest rate is a stop band. Light's own impedance, 376.73 ohms, is not the electron's tie: a change in it scatters light |
+| A link's action at a meeting of levels | small; at the hop's rate; bulk | split the action into a rest-rate part (anticommutes with all three slopes), a level part (commutes with them, the part along the hand included) and a remainder; a clean link has the first only; two clean links give the copies equal rates exactly when their anticommutator is a multiple of the unit matrix | section 9K, definitions D1 to D8 | used: a ripple is a clean link on simple cubic and diamond, and every real link tried holds the two copies to one rest rate |
+| A one-handed wave at a wall, and in a steady flux | small; at the wave's own rate; a wall or a tube | for a one-handed two-part wave, match both parts at the wall: a wall blind to the hand turns nothing back head-on. In a steady flux use the circling states: levels plus and minus the root of the squared wave number along the flux plus a whole number times twice the flux density, and one level without a partner | section 9K, lines J10 and J11 (worked: hold; plain textbook objects, not our net) | two known ways to a rest rate without the other hand: glancing guidance (no state at rest) and circling a flux (the flux density is put in) |
+| A link between a net and its mirror image: even-handed or uneven | small; at the hop's rate; bulk | exchange the two nets through the point between them and run time backwards. A link left unchanged is even-handed and can be written with real numbers; four real matrices that all anticommute need eight levels, so with one pair it gives no rest rate. The part that changes sign is the uneven part | section 9K, lines J5 to J7 | used: only the uneven part gives a rest rate, and an uneven real link is one that tells our net from its mirror image |
 | Gravity's waves; the dragging of frames; the second half of light's bending | small; waves and one instant; bulk | neither: a strain with two directions in it, five numbers that one quaternion or biquaternion does not hold | not worked | open (question 1) |
 
 ## 5. What stands
@@ -280,6 +281,7 @@ The reasoning is in sections 8 and 9 of
 | 19 | The pattern's own wave. A wave gets a rest rate by a spring to ground or by a link between two partners. The medium has the first, for light with the spheres' angles in step, needing a coupling of $5.36\times10^{-29}$ of the contact's stiffness for the electron's rate. For the second, two waves of opposite hand with a link, the net lacks the partner: one hand at each level. The link would be $1.06\times10^{-15}$ of the hop. The machine constant of the hardware is $\hbar/e$, 510,999 volts at the electron's rest rate. At each sphere the part common to its three contacts is its count | identities, the net's geometry and arithmetic on carried results; six fixed lines, none of which could have surprised (section 9G) | the geometry and the figures of the first way do; the rest do not | A sorting by textbook forms. Mine, un-audited |
 | 20 | Both hands at one level. Two-part waves of both hands, as the only states at the top of a filled sea, exist on simple cubic (half a turn through every square), on diamond (through every six-ring), on the face-centred net (through the faces of every second tetrahedron) and on ths (through every ten-ring, without one speed). All four are their own mirror image. They do not exist on our net under the plain hop, the eight ring patterns or the two-state unit, nor on the body-centred net. A pattern of hop signs gives an even number of half-turn rings round a cell, and our net's cells have three rings, so every ring at half a turn cannot be laid on it. A hand in the net or the rule parts the two hands' levels: 0.035 hops for each degree on simple cubic, 0.029 hops on our net. Each case that passes holds two pairs | *Tested* 2026-12-23: fourteen lines fixed first. Simple cubic and our net came out as known beforehand; diamond, face-centred and ths were open and each found a case. Two lines fail as written, on a sign and on a tolerance carried wrongly from earlier notes of mine, both traced (section 9H). Exclusion is assumed. Mine, un-audited | Which nets is the result | `research/2026-12-23_both-hands-at-one-level-found-on-simple-cubic-diamond-and-face-centred-with-half-a-turn-through-their-rings-not-on-our-net-whose-hand-sets-the-two-hands-apart_result.md` |
 | 21 | The ring as the source of the partner. Seen from the ring's own axis a (2,3) winding rises on the outer half and falls on the inner, so about that axis the halves are opposite screws; the wave's own hand is the same on both. A wave and the same wave run backwards, prograde and retrograde, sit at one level on our net to $5.8\times10^{-15}$ under every rule tried, and have the same turning number. Forty links that keep the count, joining the two, leave the levels meeting. The sign reversed after one lap belongs to any two-part wave. A held standing wave of the two shows de Broglie's wavelength in motion | *Tested* 2026-12-23: nine lines fixed first, all hold, and every one was expected to; the plain geometry was worked before the step was chosen and is declared. A check of reasoning on our net's matrices. Mine, un-audited | Worked on our net; the first three would hold on any net with no rotation and no magnet in it | `research/2026-12-23_the-ring-as-the-source-of-the-missing-partner-prograde-and-retrograde-sit-at-one-level-and-are-of-one-hand-no-count-keeping-link-gives-them-a-rest-rate_result.md` |
+| 22 | Linking the two hands. On simple cubic and on diamond, with half a turn through their rings, a ripple is a clean link: two kinds of sphere by turns or the contacts along one axis strong and weak by turns on simple cubic, a ripple of level along a body diagonal on diamond. It gives both copies a rest rate and nothing else at first order. Four independent kinds on each net, and every two anticommute, so every real link tried holds the two copies to one rest rate. On our own net with its net of cells, joined evenly, the four levels at P stay together exactly, and no even-handed link gives a rest rate; a link that tells the two nets apart does, and a clean one | *Tested* 2026-12-23: fourteen lines fixed first, all hold. Four were open (the copies on simple cubic, a clean link on diamond, the copies there, the four levels at P). One I expected to fail and it held. A count carried into the test note was wrong (48 joins, not 24) and one measure was chosen after the output was seen; both set out in the note. Three lines are textbook checks on plain objects. First order in a small link. Mine, un-audited | The first half is not on our net. The second half is on our net with its net of cells, and is conditional on the gaps seating the same count as the spheres | `research/2026-12-23_linking-the-two-hands-a-ripple-gives-a-rest-rate-on-simple-cubic-and-diamond-and-holds-the-two-copies-equal-on-our-two-nets-only-an-uneven-link-does_result.md` |
 
 ## 6. What failed or is closed
 
@@ -310,6 +312,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | Light with a rest rate, from the spheres' angles in step, as the pattern's own wave; a wave linked to its own time-reverse | **No** to each. The first carries no count, has three parts, and is light itself; the second gives up the sharp count | row 19 above; section 9G |
 | Our net as the carrier of both hands at one level, under the plain hop, any ring pattern that repeats with the net or its cube, or the two-state unit | **No** to each. A surface, lines, or the two hands at levels 0.029 hops apart. Every ring at half a turn, the pattern that works elsewhere, cannot be laid on cells of three rings. The two mirror forms of our net in one cell have both hands at one level, but not at the sea's top, and light is doubled | row 20 above; section 9H |
 | The ring itself, a voxel twisted into a toroid with a (2,3), as the source of the partner of opposite hand: by travel reversing on its two halves, by the sign after one lap, by the inner and outer legs as opposite screws, or by the retrograde wave | **No** to each as put. The first three do not change the wave's hand. The retrograde wave is at one level and of the same hand, and only a link that blurs the charge joins it | row 21 above; section 9I |
+| A real link that gives the second copy a different rest rate from the first, on simple cubic or diamond; an even-handed link between our net and its net of cells as the electron's link | **No** to each, within the families tried (levels, real changes to hops, real second-neighbour hops; joins between the nets as far as the second separation). The copies are held equal. An even-handed link moves or spreads the meeting and does not open it | row 22 above; section 9K |
 
 ## 7. How the steps fit together
 
@@ -403,6 +406,13 @@ and the ratio would need a product of the two numbers of 1,241 or more.
 on the large-signal side, outside anything diagrams or small-signal network theory can
 reach. And it shows the same missing second scale from the side of gravity.
 
+**What the step on linking the two hands adds (section 9K).** No value. On the two nets
+that hold both hands there are two copies, and every real link tried gives them the same
+rest rate: the second copy is a second electron of equal weight, and no dial among those
+links makes it heavier. What could part the copies, by head and not tested, is a link
+with a phase, one that tells forwards from backwards in time; a steady flux is such a
+thing. On our own two nets there is one pair and no second copy at all.
+
 ## 9. Open questions for Grant, most impact first
 
 1. **Gravity's second half.** May the net near a mass be graded, with more and smaller
@@ -494,6 +504,13 @@ reach. And it shows the same missing second scale from the side of gravity.
    net of the gaps is our net in mirror image, and a wave on it has the opposite hand at
    the same level. On the branch the gaps hold the other count, so as things stand the
    partner there is geometry only.
+29. **Is the coupling between the spheres and the gaps uneven?** (section 9K) On our own
+   net with its net of cells, only a link that tells our net from its mirror image gives
+   the charge's wave a rest rate; an even one gives none, however strong. Is that where
+   his preferred curl of the transconduction lives? It bears on questions 14 and 28.
+30. **The second copy weighs the same under every real link. A count against those nets,
+   or test the one thing left, a link with a phase?** (section 9K) A steady flux is such
+   a link, which is where his question on collimated flux meets this step.
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -1299,25 +1316,60 @@ pairs seen on every arrangement that passed are forced, and are no accident.
 One case is added on my reading of his words: our own net with its net of cells, joined
 across their nearest places. Questions 27 and 28 are his.
 
-## 9K. Linking the two hands: defined, fourteen lines fixed, none worked; and his questions of 22:42Z to 22:52Z
+## 9K. Linking the two hands: his choice, his questions of 22:42Z to 22:52Z, and the step's result
 
-**Status, 2026-12-23, 23:01Z: the step is defined and its lines are fixed. Nothing has been
-computed.** Test note: `research/2026-12-23_linking-the-two-hands-on-simple-cubic-diamond-and-our-own-two-nets-what-counts-as-a-link-and-as-a-rest-rate-and-the-tests_prereg.md`.
+**Status, 2026-12-23, 23:21Z: worked. All fourteen fixed lines hold.** Test note: `research/2026-12-23_linking-the-two-hands-on-simple-cubic-diamond-and-our-own-two-nets-what-counts-as-a-link-and-as-a-rest-rate-and-the-tests_prereg.md`.
+Result: `research/2026-12-23_linking-the-two-hands-a-ripple-gives-a-rest-rate-on-simple-cubic-and-diamond-and-holds-the-two-copies-equal-on-our-two-nets-only-an-uneven-link-does_result.md`.
+
+**SIMPLE CUBIC: LINK FOUND AND THE COPIES ARE HELD EQUAL. DIAMOND: LINK FOUND AND THE
+COPIES ARE HELD EQUAL. OUR NET WITH ITS NET OF CELLS: NO EVEN-HANDED LINK, AN UNEVEN ONE
+EXISTS.**
 
 **His choice.** By a tap on a card at 22:13Z he chose "Link the two hands on those nets":
 on simple cubic and diamond, list what could join the two hands and whether the two
-copies found can get different links. Paper only; our net stays on record. One case is
+copies found can get different links. Paper only; our net stays on record. One case was
 added on my reading of his words of 22:16Z: our own net with its net of cells.
 
-**What is fixed.** A link's action at a meeting of levels is split into a rest-rate part,
-a level part and a remainder (definitions D1 to D8). Lines J0 to J8 ask, from fixed
-matrices: on simple cubic, whether a level alternating between the two colours of sphere
-is a clean link (expected), and whether the two copies must then have equal rest rates
-(open); on diamond, whether any clean link exists among levels, hop changes and
-second-neighbour hops (open); on our own two nets, whether an even-handed link gives no
-rest rate (expected) and an uneven one does (expected), and whether the four levels at P
-stay together (open). Lines J9 to J11 check, on plain textbook objects, the circuit and
-wall statements made to him in the last hour.
+**What was found.**
+
+- **The link is a ripple.** On simple cubic: two kinds of sphere by turns, or the
+  contacts along one axis made strong and weak by turns. On diamond: a ripple of level
+  along one of the four body diagonals, with a period of two cells; the plain two
+  colours do nothing there at first order. Each gives the charge's wave a rest rate and
+  nothing else. This is his impedance tie in the one form that survives in a uniform
+  medium, now on the nets and not only on a ladder.
+- **The two copies are held equal.** There are four independent kinds of such link on
+  each net, every two anticommute, and so they add in squares for both copies alike.
+  This was open on simple cubic and on diamond, and I had expected real second-neighbour
+  hops to part the copies; they do not. The second copy is a second electron of the same
+  weight. What could part them, by head and not tested: a link with a phase.
+- **Our own two nets, joined evenly, keep all four levels at P together**, exactly: both
+  hands at one level and place, in one pair, with no second copy. No even-handed link
+  gives them a rest rate, whatever its strength, and on the nearest joins whatever its
+  phase.
+- **A link that tells the two nets apart gives a rest rate, and a clean one.** The join
+  from a sphere of one kind to a gap of another is then not the same as the join the
+  other way about. This is the first place on the branch where a preferred hand in the
+  coupling is needed and does something. It does not show that the medium has it.
+- **Still missing on our two nets.** The gaps would have to seat the same count as the
+  spheres (question 28). The level at P is not the top of a filled sea: the overlap is
+  0.73 hops and grows when the nets are joined. Light would be doubled. The size of the
+  link, about $10^{-15}$ of the hop, is put in.
+- **The circuit, wall and flux statements hold as checked**, on plain textbook objects:
+  a uniform impedance ties nothing, one step gives no cut-off, a steady rise gives one,
+  a ripple gives a stop band; a perfect minus-one wall flips the hand at every angle, a
+  plain surface keeps it past Brewster's angle, and a one-handed wave is not turned back
+  head-on by a wall blind to its hand; a one-handed wave circling a steady flux has a
+  rest rate, with one level left over that has none. The flux that would give the
+  electron's rate, if it were light's own, weighs 17.1 electrons for each of the
+  electron's lengths of tube.
+
+**What went wrong, said plainly.** One expectation of mine was wrong (above). The count
+of joins at the second separation between the two nets, carried from the review of
+section 9J into the test note as 24 to a cell, is 48: twelve for each sphere, not six.
+The lines were worked on all 48 and a correction is added to the review note. The
+measure of a link's size in one line was chosen after the output was seen, because the
+measure first coded is nought for one of the links.
 
 **His later words** (spoken, machine-transcribed; none a ruling). 22:42Z: "can you take
 a step back and apply some good fundamental first principles of electrical engineering
@@ -1330,7 +1382,7 @@ would the toroidal to poloidal phase space be of that? ... And what would the ti
 average to of it mean?" His words in full, the answers he was given and the check of
 each are in the test note, sections 2A and 2B.
 
-**The checks, by head, each to be tested** (*mine*; standard theory held from memory).
+**The checks of what he was told** (*mine*; made by head from standard theory held from memory when he asked, and since worked on textbook objects in lines J9 to J11 wherever a line could be written).
 
 - A rest rate is a stop band, and the electron's kind is a mirror spread through the
   medium. His minus one is the right picture. A reflection reverses the hand of a
@@ -1526,3 +1578,10 @@ document doesn't have to be one page."
   our own two nets, and textbook checks of the circuit, wall and flux statements). His
   spoken questions of 22:42Z to 22:52Z recorded with the answers he was given and my
   checks by head. Three new rows in the language map (section 4A).
+- **2026-12-23, 23:21Z by the clock as read now.** Section 9K rewritten as the result of the
+  step on linking the two hands: all fourteen lines hold; a ripple is a clean link on
+  simple cubic and diamond and every real link tried holds the two copies equal; on our
+  own two nets only a link that tells the nets apart gives a rest rate. Row 22, a row in
+  section 6, a paragraph in section 8, questions 29 and 30, one new row in the language
+  map and three brought up to date. One count carried from section 9J's review was wrong
+  (48 joins at the second separation, not 24) and is corrected in that note.

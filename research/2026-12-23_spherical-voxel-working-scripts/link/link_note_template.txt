@@ -1,0 +1,358 @@
+# Linking the two hands — on simple cubic and diamond a ripple gives both copies a rest rate and every real link holds the two copies equal; on our own two nets an even-handed link gives none and one that tells the nets apart does; the circuit, wall and flux statements hold as checked
+
+Date: 2026-12-23, <<CLOCK>> by the clock as read. Branch `analysis/voxel-pitch-kill-tests`. A
+result note. Hypothesis level. Nothing here is a ruling. Paper only: the eigenvalues and
+null spaces of small fixed matrices, static solves, and searches for least values of
+fixed functions. No run, no engine, no time stepping, no edit to any existing file.
+Simple cubic and diamond were worked as he chose; our net stays on record.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<PRECOMMIT>>` (the tests were committed before any was worked)
+
+**Tags.** Kind: a search of stated families of link against definitions fixed first.
+Where: the bulk. How fast: at the moving unit's own levels, of the order of the hop; the
+electron's link is about $10^{-15}$ of that. How strong: small signal, one unit at a
+time, the link taken to first order and checked against the full matrix (J8). Depends on
+our net: lines J1 to J4 are not on our net; lines J5 to J7 are on our net with its net of
+cells; lines J9 to J11 are on plain textbook objects.
+
+**Inputs, named as his ruling asks.** Planck's constant, in the hop and in every speed.
+The electron's weight and the speed of light enter §8 only.
+
+**Labels.** *Grant*: his words. *Given*: what he was told in the project's discussion,
+unchecked when given. *Carried*: from a finished note on this branch, in Sources.
+*Standard*: textbook. *From memory*: not retrieved today. *By head*: reasoned before the
+tests were fixed. *Computed*: from the saved output. *Mine*: my reading, un-audited.
+*Added after*: worked after the fixed lines, as a description.
+
+**SIMPLE CUBIC: LINK FOUND AND THE COPIES ARE HELD EQUAL. DIAMOND: LINK FOUND AND THE
+COPIES ARE HELD EQUAL. OUR NET WITH ITS NET OF CELLS: NO EVEN-HANDED LINK, AN UNEVEN ONE
+EXISTS.** All fourteen lines hold as fixed. Four were open and are now answered. One I
+expected to fail and it held, so my expectation was wrong (§3). One count carried into
+the test note was wrong and one measure had to be chosen after the output was seen; both
+are set out in §3.
+
+## 1. In short
+
+1. **A link exists on both nets that hold the two hands, and it is a ripple.** On simple
+   cubic it is two kinds of sphere alternating, or the contacts along one axis made
+   strong and weak by turns: four independent kinds. On diamond it is a ripple of level
+   along one of the four body diagonals, and the same four can be made from contacts or
+   from second-neighbour hops. Each gives a clean rest rate, with nothing else (J1, J4).
+   This is his impedance tie in the form that survives: two kinds of place, slightly
+   mismatched, by turns (J9d shows the same thing on a ladder of coils and capacitors).
+2. **Every real link tried holds the two copies to one rest rate** (J2, J3, J4c; three of
+   these were open or expected otherwise). The four kinds of link on each net add in
+   squares for both copies alike. So on these nets the second copy is a second electron
+   of the same weight, and no dial among the links tried makes it heavier. This is not
+   the muon, and question 25 sharpens.
+3. **On our own net with its net of cells, joined evenly, the four levels at P stay
+   together exactly** (J7a): both hands at one level and one place, in one pair with no
+   second copy. And no even-handed link gives them a rest rate (J5).
+4. **A link that tells the two nets apart does give a rest rate, and a clean one** (J6,
+   J7d). It is a link that is not the same when our net and its mirror image are
+   exchanged: the join itself carries a hand. That is where his preferred curl of the
+   transconduction would have to sit (*mine*; question 29).
+5. **None of this makes our two nets the electron's home yet.** The gaps would have to
+   seat the same count as the spheres (question 28). The level at P is still not the top
+   of a filled sea: the overlap is <<OV0>> hops and grows when the nets are joined (§8).
+   Light would be doubled. The size of the link is put in.
+6. **The circuit, wall and flux statements made to him in the last hour hold as checked**
+   (J9 to J11), on plain textbook objects. They could hardly have failed.
+
+## 2. The lines as fixed, and how each fell
+
+<<FROZEN>>
+
+## 3. What was wrong, and what was changed after the output was seen
+
+- **My expectation for J3 was wrong.** I expected real second-neighbour hops to let the
+  two copies differ, from memory of a textbook term. On simple cubic those hops have no
+  rest-rate part at all (largest <<SC_SN_REST>> of a hop's size). The term I had in mind
+  is a second-neighbour hop *with a phase*, which tells forwards from backwards in time.
+  Hops with a phase were listed as not tried, and are not tried here.
+- **A count carried into the test note was wrong.** The review note of the same day says
+  each sphere has six places of the other net at the second separation, 1.5811 $d$, and
+  the test note counted 24 such joins to a cell. The script counts twelve for each
+  sphere, four of each of the other three kinds: <<NFAR>> joins to a cell (Sources 2).
+  Lines J5c, J6 and J7 were worked on all <<NFAR>>. A dated correction is added to the
+  review note. Nothing else used the figure.
+- **The measure of a link's size in J5 was chosen after the output was seen.** The test
+  note did not say how a link's size is measured. I first coded the norm of the link's
+  matrix at P. For the <<NFAR>> second joins at one strength that matrix is nought
+  (<<ONE_ATP>>): the equal joins cancel at P, so the link has no first-order action
+  there and the quotient was one rounding error over another (<<ONE_FIRST>>). The size
+  is now the link's strength, the root of the summed squares of its hops and levels,
+  which does not depend on the place. By that measure the line holds for all
+  <<NLINKS>> links worked. By the first measure it holds for every link but that one
+  (<<J5_FIRST>> at most).
+- **J7a was open and the answer is that the four levels stay together.** The equal
+  nearest joins have no first-order action at P at all (<<J7A_ACT>>); at second order
+  all four move up by <<J7A_SHIFT>> hops, together to <<J7A_PART>>.
+- No other line was changed, and no tolerance.
+
+## 4. Simple cubic, half a turn through every square (not our net)
+
+Doubled cell: <<SC_N>> spheres, <<SC_E>> contacts. At $k_0=(\pi/2,\pi/2,\pi/2)/d$ all
+eight levels are within <<SC_SPREAD>> of nought. The slopes satisfy the relation of D2
+with $v=2$ to <<SC_CLIFF>>, and the hand $X$ is $\pm1$, four and four. The space of
+rest-rate parts has <<SC_DR>> dimensions and the space of level parts <<SC_DS>>
+(*computed*).
+
+| Family | Numbers | Independent first-order actions | Rest-rate parts | Level parts | Clean links |
+|---|---|---|---|---|---|
+<<SC_FAM>>
+
+**The four clean links** (*added after*, as a description). The level alternating between
+the two colours of sphere, and for each of the three axes the contacts along that axis
+made strong and weak by turns along it. Each is a clean link. Every two anticommute (to
+<<SC_X1_ANTI>>), and together they span every clean link found (to <<SC_X1_SPAN>>). So a
+mixture has one rest rate for both copies, the root of the sum of the four squares.
+
+**The two-colour level** (J1). Its action has no level part (<<SC_TC_LEVEL>>) and no
+remainder (<<SC_TC_REM>>), and its square is the unit matrix to <<SC_TC_SQ>>. With it in
+the full matrix the levels are $\pm\sqrt{E_0^2+m^2}$ at 50 random wave vectors to
+<<SC_J1_A>> at $m=0.3$ and <<SC_J1_B>> at $m=10^{-3}$. This is exact on any net of two
+colours, since the level changes sign under the exchange of colours and the hop does
+not. Of the other seven patterns of level, the even one is a level part alone and the
+six with a period along one or two axes are remainder alone.
+
+**The copies** (J2, J3). The largest miss of an anticommutator from a multiple of the
+unit matrix is <<SC_J2_MISS>> without second neighbours and <<SC_J3_MISS>> with them. A
+search for the largest contrast $(m_1-m_2)/(m_1+m_2)$ over mixtures finds
+<<SC_J2_CON>> and <<SC_J3_CON>>: none.
+
+**Against the full matrix** (J8). With the two-colour level at $10^{-3}$ the levels at
+the meeting are at $\pm10^{-3}$ to <<SC_J8_A>> of it, and a little away they follow
+$\pm\sqrt{v^2q^2+m^2}$ to <<SC_J8_B>>.
+
+## 5. Diamond, half a turn through every six-ring (not our net)
+
+Doubled cell: <<D_N>> spheres, <<D_E>> contacts. The search from $(\pi/2a)(1,1,1)$ ends
+<<D_DIST>> from it; the lowest eight levels are within <<D_SPREAD>> of each other at
+<<D_LEVEL>>. The slopes satisfy D2 with $v=2/\sqrt3$ to <<D_CLIFF>>; $X$ is $\pm1$, four
+and four.
+
+| Family | Numbers | Independent first-order actions | Rest-rate parts | Level parts | Clean links |
+|---|---|---|---|---|---|
+<<D_FAM>>
+
+**The two-colour level does nothing here at first order** (J4a): its action on the
+meeting is <<D_TC_ACT>>, against a size of 4. It joins the meeting at $-2$ to the one at
+$+2$, and that is all.
+
+**Clean links exist** (J4b, open beforehand). Each family alone holds four. The clean
+mixture of largest action has a rest-rate part of <<D_B_LEV>> of its size among levels,
+<<D_B_CON>> among contacts, <<D_B_SEC>> among second neighbours and <<D_B_ALL>> among
+all three, with level part and remainder below <<D_B_OTHER>> of the size in every case.
+
+**Which patterns of level** (*added after*, as a description). Of the sixteen plain
+patterns that alternate by cell, four are clean links, each with a rest-rate part of
+<<D_X2_REST>> for a size of 4: one for each of the four ways the cells can alternate
+along a body diagonal of the cube, wave vector $(\pi/a)(\pm1,\pm1,\pm1)$. One more is a
+level part alone (all alike), one does nothing (the two colours), and ten are remainder
+alone.
+
+**The copies** (J4c, open beforehand). Held equal. The largest miss of an anticommutator
+is <<D_C_MISS0>> without second neighbours and <<D_C_MISS1>> with them; the largest
+contrast found is <<D_C_CON0>> and <<D_C_CON1>>.
+
+**Against the full matrix** (J8). With a clean mixture at a rest rate of $10^{-3}$ the
+levels at the meeting are right to <<D_J8_A>> of it and a little away to <<D_J8_B>>.
+
+## 6. Our net with its net of cells, in one cell
+
+Eight places: four spheres of our net and four of its net of cells, which is our net in
+mirror image (*carried*). With the plain hop on each and nothing between, the upper four
+levels at P are within <<P_MISS>> of $\sqrt3$. The slopes satisfy D2 with
+$v=\sqrt{2/3}$ to <<P_CLIFF>>. $X$ is $\pm1$, two and two, and our net holds the hand
+$X=<<P_XOURS>>$ wholly: the other hand is the wave on the net of cells (*computed*). The
+space of rest-rate parts has <<P_DR>> dimensions and the space of level parts <<P_DS>>.
+The plain hop is even-handed (miss <<P_EVEN>>).
+
+Joins between the nets: <<P_NEAR>> at 1.2247 $d$, every one between a sphere and the
+place of its own kind; <<NFAR>> at 1.5811 $d$, every one between unlike kinds.
+
+| Family | Numbers | Independent first-order actions | Rest-rate parts | Level parts | Part along the hand | Clean links |
+|---|---|---|---|---|---|---|
+<<P_FAM>>
+
+**Even-handed links** (J5). The largest rest-rate part or part along $X$, over the
+link's strength:
+
+| Links | Worked | Largest |
+|---|---|---|
+| (a) the eight nearest joins, real strengths | 40 draws | <<J5A>> |
+| (b) the same with strengths and phases | 40 draws | <<J5B>> |
+| (c) the <<NFAR>> second joins at one strength | 1 | <<J5C1>> |
+| (c) the <<NFAR>> second joins, random, made even-handed | 40 draws | <<J5C2>> |
+| (d) levels and contacts, random, made even-handed | 40 draws | <<J5D>> |
+
+The draws are not empty: their first-order action is about <<J5_ACT>> of their size. A
+nearest join is even-handed whatever its strength or phase (miss <<J5_NEARMISS>>), because
+it joins a sphere to the place of its own kind and the exchange hands it back to itself.
+
+**Why** (*by head*, as said beforehand). Exchanging the nets through the point between
+them and running time backwards leaves an even-handed link alone and lets every matrix
+be written with real numbers. The three slopes and a rest-rate part are four matrices
+that all anticommute, and four such real matrices need eight levels. Here there are
+four.
+
+**Uneven links** (J6). Real hops on the <<NFAR>> second joins with free strengths: over
+40 draws of unit size the rest rate runs from <<J6_MIN>> to <<J6_MAX>> hops (middle
+<<J6_MED>>), and it equals that of the draw's uneven part to <<J6_MISS>>. One second
+join alone has a rest-rate part, <<P_SINGLE>> of its size. Among the second joins there
+are <<J6_CLEAN>> independent clean links, the whole space of rest-rate parts. The clean
+one worked is wholly uneven (its even part acts as <<J6_EVENACT>>), and its rest rate is
+<<J6_RATE>> of its size at P. The rest rates at P and at minus P agree to <<J6_PM>> for
+every draw.
+
+**What "uneven" is, physically** (*mine*). The hops are real, so nothing in them tells
+forwards from backwards in time. What the uneven part changes sign under is the
+exchange of the two nets through the point between them. So an uneven link is one that
+tells our net from its mirror image: the join from a sphere of kind $i$ to a gap of kind
+$j$ is not the same as the join from a sphere of kind $j$ to a gap of kind $i$. The
+joined pair then has a hand again, though each net alone already had one.
+
+**What a link does to the meeting at P** (J7).
+
+- (a) Nearest joins at 0.05: the four levels are at <<J7A_LEV>>, together to
+  <<J7A_PART>>.
+- (b) The middle two meet at P itself.
+- (c) Ten random even-handed links, largest entry of the action 0.05: the four levels at
+  P part by <<J7C_PLO>> to <<J7C_PHI>> hops, and the middle two still meet,
+  <<J7C_DLO>> to <<J7C_DHI>> per $d$ from P (least gap <<J7C_GAP>>). An
+  even-handed link moves or spreads the meeting and does not open it.
+- (d) The clean uneven link at a rest rate of 0.05: the levels at P are
+  <<J7D_LEV>>, that is $\sqrt3\mp0.05$ twice each, and the least gap over the ball is
+  <<J7D_GAP>>.
+
+**Against the full matrix** (J8). At a rest rate of $10^{-3}$: right at the meeting to
+<<P_J8_A>> of it, and a little away to <<P_J8_B>>.
+
+## 7. The circuit, wall and flux statements, on plain textbook objects
+
+**Ladders of coils and capacitors** (J9).
+
+| Ladder | What was found | Against the formula |
+|---|---|---|
+| (a) 200 sections, impedance rising by $e^{0.05}$ a section (<<J9_ZR>> times end to end), delay fixed | lowest squared frequency <<J9A_LOW>>; cut-off <<J9A_CUT>> | all 200 to <<J9A_MISS>> |
+| (b) the same, uniform | lowest squared frequency <<J9B_LOW>>: no cut-off | <<J9B_MISS>> |
+| (c) one step, impedance doubled half way | lowest squared frequency <<J9C_200>> at 200 sections and <<J9C_400>> at 400: ratio <<J9C_RATIO>> | falls as one over the length squared: no cut-off |
+| (d) ring of 400, capacitors $1\pm0.01$ by turns | stop band from <<J9D_LO>> to <<J9D_HI>> | all 400 to <<J9D_MISS>> |
+
+So a uniform impedance ties nothing, one step reflects and gives no cut-off, a steady
+rise gives one, and a ripple gives a stop band, with lossless parts throughout.
+
+**Walls and the angle of the strike** (J10).
+
+| Angle from the normal | Perfect minus-one wall: share of the arriving hand in the leaving wave | Lossless surface, index 1.5: the same share | and the share turned back | One-handed wave at a step of height $2E$: share turned back | at a step of height $E$ |
+|---|---|---|---|---|---|
+<<J10_ROWS>>
+
+At a perfect minus-one wall the hand flips at every angle. Off a plain surface it flips
+inside Brewster's angle (<<BREW>> degrees here) and is kept beyond it. A one-handed
+two-part wave meeting a wall that is blind to its hand is not turned back at all
+head-on; the share turned back is the square of the sine of the angle, and where the far
+side has no wave to pass into all of it is turned back, with its hand kept, there being
+no other at that level.
+
+**A one-handed wave circling a steady flux** (J11). The paired levels are
+$\pm\sqrt{p^2+2n}$ to <<J11_MISS>> for $n=1$ to 20 at the three values of $p$, for both
+hands and both senses of the flux. One level has no partner: it is minus the hand times
+the sense of the flux times $p$, and it lies wholly in the lowest circling state. The
+cut-off's false level lies wholly in the highest and is set aside. So the circling gives
+a rest rate, $\sqrt{2n}$ in these units, with no wall and no second hand, and leaves one
+level that runs one way along the flux with none.
+
+## 8. Reported, not tests (R1)
+
+- **Counts of actions**: the tables of §4 to §6.
+- **One contact alone**: a change to one contact's hop has a rest-rate part of
+  <<SC_SINGLE>> of its size on simple cubic and <<D_SINGLE>> on diamond. On our two nets
+  it has none; one second join has <<P_SINGLE>>.
+- **Least gap over the whole zone, clean link at 0.05**: simple cubic <<SC_GAP>>;
+  diamond <<D_GAP>>; both a full gap of twice the rest rate, to the second order on
+  diamond. Our two nets: <<P_GAP>>. The middle levels there still meet at the zone's
+  point H, at level <<P_HLEV>>, where three levels of each net meet and the link does
+  nothing (*added after*: found by search, <<P_HWHERE>> in fractions of the reciprocal
+  vectors). That is another meeting, <<P_HBELOW>> hops below the one at P.
+- **Is the level at P the top of a filled sea once the nets are joined?** No. The
+  overlap of filled over empty levels at that filling, with the nearest joins at
+  strengths 0, 0.25, 0.5 and 1: <<OV0>>, <<OV25>>, <<OV50>>, <<OV100>> hops, the same for
+  either sign. With the clean uneven link at 0.05: <<OVU>>.
+- **P and minus P**: equal rest rates for every real link tried (<<J6_PM>>).
+- **The link over the hop at the electron's weight** (*carried*, Sources 1):
+  $2.59\times10^{-15}$ on simple cubic and $1.50\times10^{-15}$ on diamond at a grain of
+  $5\times10^{-28}$ m. The same number as the ripple each grain would need.
+- **The steady rise of impedance that would give the electron's rate**: twice the grain
+  over the electron's length, <<RISE>> for each grain at that grain.
+- **The flux that would give it**: the first circling level at light's speed is the
+  electron's rest energy at <<BFLUX>> tesla. One unit $h/e$ of flux at that density
+  fills <<AREA>> of the electron's lengths squared, and the energy of light's own
+  magnetic field in such a tube is <<UFLUX>> electrons for each of the electron's
+  lengths, which is $1/(8\alpha)$. I had said about 17 beforehand. The electron's mass
+  and $\alpha$ are *from memory*.
+- **How many numbers each reading puts in.** The ripple: one, its size. The uneven link
+  on our two nets: one, its size, and besides it what seats the count in the gaps. The
+  flux: one, its density. None gives a second, heavier state.
+
+## 9. What it means, against his words
+
+**"Isn't the tie just impedance?"** In the form of a ripple, yes, and now on the nets
+themselves and not only on a ladder: on simple cubic and diamond a slight alternation of
+the places, or of the contacts, is exactly a rest rate for the charge's wave, with no
+other effect at first order. On diamond the plain two colours do not do it; the ripple
+has to run along a body diagonal with a period of two cells. The size, about
+$10^{-15}$, is put in.
+
+**"What's the thing coupling them? Is it the actual voxels themselves and the
+transconduction going on?"** For the charge on our own two nets, the coupling that
+gives a rest rate has to tell the two nets apart. An even coupling, however strong and
+with whatever phase on the nearest joins, gives none. This is the first place on the
+branch where a preferred hand in the coupling is needed and does something (question 14
+asked whether it exists). It does not show that the medium has such a coupling.
+
+**The two copies.** On every arrangement that passed the earlier search there are two
+copies of the pair, and question 25 asked whether the second is a count against or a
+lead. With the links tried it is a second electron of equal weight. What could part the
+copies (*by head*, not tested): a link with a phase, one that tells forwards from
+backwards in time. A steady flux through the medium is such a thing, which is where his
+question on collimated flux meets this step.
+
+**Collimated flux and the angle of the strike.** Checked on textbook objects only (§7).
+Two known ways for a one-handed wave to get a rest rate without the other hand: glancing
+guidance in a tube, which gives no state at rest, and circling a steady flux, which
+gives one, leaves a lowest level with none, and takes the flux density as an input.
+Neither is shown on our net. If the flux is light's own the tube is too heavy (§8).
+
+**What would have to be true** (none shown).
+
+- For simple cubic or diamond: that the medium is one of them (questions 24 and 27 are
+  his), that it carries the ripple, and that a second copy of equal weight is not a
+  count against.
+- For our two nets: that the gaps seat the same count as the spheres, that the join
+  between them is uneven, that the level at P is the top of the filled levels, which it
+  is not, and that light is not doubled.
+- For the flux: a flux that only the charge's wave sees.
+
+## 10. How far to trust it
+
+All of it is first order in a small link on a fixed arrangement, for one unit, checked
+against the full matrix at one size (J8). The families are those of the test note:
+nothing reaching further than second neighbours, nothing that does not repeat with the
+cell, nothing that breaks the count, and no hop with a phase on simple cubic or diamond.
+"Held equal" is a statement about those families. Lines J9 to J11 are textbook and say
+nothing about our net. Un-audited. The script runs in under a minute.
+
+## 11. Questions for him
+
+29. **Is the coupling between the spheres and the gaps uneven?** On our own two nets only
+    a link that tells our net from its mirror image gives the charge's wave a rest rate.
+    Is that where his preferred curl of the transconduction lives?
+30. **The second copy weighs the same under every real link. A count against those nets,
+    or test the one thing left, a link with a phase?** A steady flux is such a link.
+
+## Sources
+
+<<SOURCES>>

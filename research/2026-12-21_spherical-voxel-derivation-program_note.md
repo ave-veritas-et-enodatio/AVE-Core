@@ -1249,3 +1249,11 @@ Fourteen lines: a link's action split into a rest-rate part, a level part and a 
 and, added on my reading of his words, our own net with its net of cells; and textbook checks of what he was
 told, and what I told him, in answer to his spoken questions of 22:42Z to 22:52Z on impedance, the angle of the
 strike and collimated flux. Nothing has been computed.
+
+**2026-12-23, 23:21Z, linking the two hands: result.**
+`research/2026-12-23_linking-the-two-hands-a-ripple-gives-a-rest-rate-on-simple-cubic-and-diamond-and-holds-the-two-copies-equal-on-our-two-nets-only-an-uneven-link-does_result.md`.
+All fourteen fixed lines hold. On simple cubic and diamond a ripple is a clean link and every real link tried holds
+the two copies to one rest rate (open beforehand; one expectation of mine was wrong). On our own net with its net
+of cells, joined evenly, the four levels at P stay together and no even-handed link gives a rest rate; a link that
+tells the two nets apart does. The textbook checks of the circuit, wall and flux statements hold. No value for the
+muon. A count carried from the review note was wrong and is corrected there.
