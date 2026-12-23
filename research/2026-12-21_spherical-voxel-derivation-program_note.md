@@ -839,3 +839,16 @@ with three ways one model could answer (the centres never move, move freely, or 
 to shift and light to turn) and what each costs. At 16:04Z he chose "Where uneven
 packings give 2" on the next-step question; that reading is
 `research/2026-12-23_bulk-twice-shear-in-uneven-packings-what-published-simulations-give_note.md`.
+
+**2026-12-23, a turn on the push-pull wave, result.** Grant, spoken, 16:07Z: "Maybe it's a
+preferred direction of circulation on the push-pull. Curl, so to speak." Test note
+`research/2026-12-23_does-the-push-pull-wave-carry-a-turn-of-one-sense-the-hand-of-the-net-on-the-wave-light-does-not-use_prereg.md`
+(committed before its tests were worked), result
+`research/2026-12-23_the-push-pull-wave-carries-a-turn-of-one-sense-on-the-loose-net-and-it-fades-once-gripped_result.md`.
+His guess holds on srs with the centres free and no grip on turning: the one wave that
+travels is the push-pull wave and it is a screw of one sense, the same in every
+direction, reversed on the mirror net and absent on nets with no hand. With a grip the
+turning motions have a rest frequency; above it the full screw remains and below it only
+a trace that fades for long waves. Nothing on the branch feels this wave, and it is found
+on the medium that light was moved off, so it shows the shape he asked after and is not
+the weak force.
