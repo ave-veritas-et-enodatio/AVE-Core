@@ -1,0 +1,184 @@
+{
+ "signed_cage": {
+  "7": {
+   "energy": 1.9347674794840195,
+   "axes_differ_by_seen_from_the_sphere": 4.708297094654901e-15,
+   "axes_differ_by_seen_from_outside": 5.483289408175251e-15,
+   "axes_of_turns_to_trapped_differ_by": 3.799578653813678e-15,
+   "signed_turns_round_chain_deg": [
+    43.1312,
+    16.9653,
+    8.4594,
+    8.4594,
+    16.9653,
+    43.1312,
+    222.8881
+   ],
+   "their_sum_deg": 360.0,
+   "turn_between_the_frames_at_each_contact_deg": [
+    43.1312,
+    16.9653,
+    8.4594,
+    8.4594,
+    16.9653,
+    43.1312,
+    137.1119
+   ],
+   "energy_of_the_signed_contact": 1.3655926003946122,
+   "energy_of_the_other_contacts": 0.5691748790894073
+  },
+  "8": {
+   "energy": 1.9332565785540006,
+   "axes_differ_by_seen_from_the_sphere": 6.8708926034975744e-15,
+   "axes_differ_by_seen_from_outside": 5.8223894477357085e-15,
+   "axes_of_turns_to_trapped_differ_by": 8.309260986050724e-15,
+   "signed_turns_round_chain_deg": [
+    43.0873,
+    16.4809,
+    7.0458,
+    4.6952,
+    7.0458,
+    16.4809,
+    43.0873,
+    222.0768
+   ],
+   "their_sum_deg": 360.0,
+   "turn_between_the_frames_at_each_contact_deg": [
+    43.0873,
+    16.4809,
+    7.0458,
+    4.6952,
+    7.0458,
+    16.4809,
+    43.0873,
+    137.9232
+   ],
+   "energy_of_the_signed_contact": 1.3589935305526584,
+   "energy_of_the_other_contacts": 0.5742630480013422
+  }
+ },
+ "chain_of_seven_alone": {
+  "every turn allowed, F": [
+   {
+    "energy": 8.881784197001252e-16,
+    "starts": 200,
+    "turns_round_chain_deg": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "motions_that_cost_nothing": 3
+   },
+   {
+    "energy": 2.635571386988861,
+    "starts": 100,
+    "turns_round_chain_deg": [
+     51.4286,
+     51.4286,
+     51.4286,
+     51.4286,
+     51.4286,
+     51.4286,
+     51.4286
+    ],
+    "motions_that_cost_nothing": 5
+   }
+  ],
+  "every turn allowed, T+": [
+   {
+    "energy": -4.440892098500626e-16,
+    "starts": 300,
+    "turns_round_chain_deg": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "motions_that_cost_nothing": 3
+   }
+  ],
+  "tilt held, F": [
+   {
+    "energy": 3.1086244689504383e-15,
+    "counts_two_phases": [
+     0.0,
+     0.0
+    ],
+    "counts_direction_twist": [
+     0.0,
+     0.0
+    ],
+    "starts": 522
+   },
+   {
+    "energy": 2.635571386988869,
+    "counts_two_phases": [
+     0.5,
+     0.5
+    ],
+    "counts_direction_twist": [
+     0.0,
+     1.0
+    ],
+    "starts": 78
+   }
+  ],
+  "tilt held, T+": [
+   {
+    "energy": 8.881784197001252e-16,
+    "counts_two_phases": [
+     0.0,
+     0.0
+    ],
+    "counts_direction_twist": [
+     0.0,
+     0.0
+    ],
+    "starts": 374
+   },
+   {
+    "energy": 1.3177856934944332,
+    "counts_two_phases": [
+     1.0,
+     0.0
+    ],
+    "counts_direction_twist": [
+     1.0,
+     1.0
+    ],
+    "starts": 108
+   },
+   {
+    "energy": 1.3177856934944336,
+    "counts_two_phases": [
+     0.0,
+     1.0
+    ],
+    "counts_direction_twist": [
+     1.0,
+     1.0
+    ],
+    "starts": 96
+   },
+   {
+    "energy": 2.6355713869888664,
+    "counts_two_phases": [
+     1.0,
+     1.0
+    ],
+    "counts_direction_twist": [
+     0.0,
+     2.0
+    ],
+    "starts": 22
+   }
+  ]
+ }
+}

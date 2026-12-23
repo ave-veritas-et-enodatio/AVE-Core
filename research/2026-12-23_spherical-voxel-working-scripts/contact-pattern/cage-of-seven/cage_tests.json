@@ -1,0 +1,604 @@
+{
+ "closed_form_check_max_difference": {
+  "F": {
+   "first": 2.976841884105852e-09,
+   "second": 1.4304979480961322e-06
+  },
+  "T+": {
+   "first": 3.6453673413205934e-10,
+   "second": 6.178669537115766e-07
+  },
+  "T-": {
+   "first": 3.8230030252606184e-10,
+   "second": 6.178669537115766e-07
+  }
+ },
+ "K1": {
+  "E under F": {
+   "min": 10.499999999999996,
+   "max": 10.500000000000004,
+   "spread": 7.105427357601002e-15
+  },
+  "E under T-": {
+   "min": 3.730005981985064,
+   "max": 10.245540374702014,
+   "spread": 6.515534392716949
+  },
+  "K under F": {
+   "min": 10.499999999999996,
+   "max": 10.500000000000004,
+   "spread": 7.105427357601002e-15
+  },
+  "K under T+": {
+   "min": 6.999999999999998,
+   "max": 7.000000000000002,
+   "spread": 3.552713678800501e-15
+  }
+ },
+ "K1_holds": true,
+ "K2": {
+  "E under F": {
+   "every turn allowed": {
+    "least_largest_first_difference": 0.5209526640980755,
+    "chain_alone": 0.42300536790752347
+   },
+   "tilt held": {
+    "least_largest_first_difference": 0.48494351111098927,
+    "chain_alone": 4.284033533214678e-16
+   }
+  },
+  "E under T-": {
+   "every turn allowed": {
+    "least_largest_first_difference": 0.6435685228873629,
+    "chain_alone": 0.7622293348805764
+   },
+   "tilt held": {
+    "least_largest_first_difference": 0.3568412119792673,
+    "chain_alone": 1.1303481276067424e-16
+   }
+  },
+  "K under F": {
+   "every turn allowed": {
+    "least_largest_first_difference": 0.6548041414463047,
+    "chain_alone": 0.7622293348805762
+   },
+   "tilt held": {
+    "least_largest_first_difference": 0.6681458230124208,
+    "chain_alone": 6.280369834735101e-16
+   }
+  },
+  "K under T+": {
+   "every turn allowed": {
+    "least_largest_first_difference": 0.4797697683638329,
+    "chain_alone": 0.3392239669730523
+   },
+   "tilt held": {
+    "least_largest_first_difference": 0.4895027013609698,
+    "chain_alone": 3.532708032038494e-16
+   }
+  }
+ },
+ "K2_holds": true,
+ "K3": {
+  "F": {
+   "E 10": 7.05317286445727,
+   "K 10": 7.05317286445727,
+   "E 20": 7.21107582724932,
+   "K 20": 7.211075827249321,
+   "E 30": 7.4689110867544635,
+   "K 30": 7.468911086754464,
+   "E 40": 7.818844449083576,
+   "K 40": 7.818844449083576,
+   "E 50": 8.250243366097113,
+   "K 50": 8.250243366097113,
+   "E 60": 8.75,
+   "K 60": 8.749999999999996,
+   "E 70": 9.30292949836016,
+   "K 70": 9.30292949836016,
+   "E 80": 9.892231378165743,
+   "K 80": 9.892231378165743,
+   "E 90": 10.499999999999998,
+   "K 90": 10.5,
+   "E 100": 9.892231378165743,
+   "K 100": 9.892231378165743,
+   "E 110": 9.302929498360157,
+   "K 110": 9.302929498360157,
+   "E 120": 8.749999999999996,
+   "K 120": 8.749999999999998,
+   "E 130": 8.25024336609711,
+   "K 130": 8.25024336609711,
+   "E 140": 7.818844449083573,
+   "K 140": 7.81884444908358,
+   "E 150": 7.468911086754461,
+   "K 150": 7.4689110867544635,
+   "E 160": 7.211075827249319,
+   "K 160": 7.211075827249321,
+   "E 170": 7.05317286445727,
+   "K 170": 7.053172864457272
+  },
+  "T+ reading K": {
+   "10": [
+    6.999999999999998,
+    7.000000000000001
+   ],
+   "20": [
+    6.999999999999998,
+    7.000000000000001
+   ],
+   "30": [
+    6.999999999999998,
+    7.000000000000002
+   ],
+   "40": [
+    6.999999999999999,
+    7.000000000000002
+   ],
+   "50": [
+    6.999999999999998,
+    7.000000000000001
+   ],
+   "60": [
+    6.999999999999999,
+    7.000000000000002
+   ],
+   "70": [
+    6.999999999999999,
+    7.000000000000002
+   ],
+   "80": [
+    6.999999999999998,
+    7.000000000000002
+   ],
+   "90": [
+    6.999999999999998,
+    7.000000000000002
+   ],
+   "100": [
+    6.999999999999998,
+    7.000000000000002
+   ],
+   "110": [
+    6.999999999999998,
+    7.000000000000002
+   ],
+   "120": [
+    6.999999999999999,
+    7.000000000000002
+   ],
+   "130": [
+    6.999999999999999,
+    7.000000000000002
+   ],
+   "140": [
+    6.999999999999998,
+    7.000000000000002
+   ],
+   "150": [
+    6.999999999999998,
+    7.000000000000002
+   ],
+   "160": [
+    6.999999999999998,
+    7.000000000000002
+   ],
+   "170": [
+    6.999999999999998,
+    7.000000000000002
+   ]
+  }
+ },
+ "K3_worst_F": 4.440892098500626e-15,
+ "K3_worst_T": 1.7763568394002505e-15,
+ "K3_holds": true,
+ "K4": {
+  "F": {
+   "starts": 600,
+   "resting_states": [
+    {
+     "energy": 0.0,
+     "starts": 600,
+     "turns_round_chain_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "turns_to_trapped_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "motions_that_cost_nothing": 3,
+     "least_second_difference": -1.5707012702162384e-15,
+     "largest_first_difference": 1.3322676295501878e-15,
+     "turns_unequal_by": 2.226951262285226e-16
+    }
+   ],
+   "ended_not_at_rest": 0,
+   "their_energies": []
+  },
+  "T+": {
+   "starts": 600,
+   "resting_states": [
+    {
+     "energy": -2.220446049250313e-16,
+     "starts": 600,
+     "turns_round_chain_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "turns_to_trapped_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "motions_that_cost_nothing": 3,
+     "least_second_difference": -4.679627332948272e-16,
+     "largest_first_difference": 2.220446049250313e-16,
+     "turns_unequal_by": 2.220446049250313e-16
+    }
+   ],
+   "ended_not_at_rest": 0,
+   "their_energies": []
+  },
+  "T-": {
+   "starts": 600,
+   "resting_states": [
+    {
+     "energy": 1.934767479484019,
+     "starts": 600,
+     "turns_round_chain_deg": [
+      8.4594,
+      8.4594,
+      16.9653,
+      16.9653,
+      43.1312,
+      43.1312,
+      222.8881
+     ],
+     "turns_to_trapped_deg": [
+      0.0,
+      8.4594,
+      8.4594,
+      25.4247,
+      25.4247,
+      68.5559,
+      68.5559
+     ],
+     "motions_that_cost_nothing": 5,
+     "least_second_difference": -3.9234677840250326e-16,
+     "largest_first_difference": 2.220446049250313e-16,
+     "turns_unequal_by": 1.2635504519207243
+    }
+   ],
+   "ended_not_at_rest": 0,
+   "their_energies": []
+  }
+ },
+ "K5_largest_inequality_of_turns": 1.2635504519207243,
+ "K5_holds": false,
+ "K7": {
+  "eight round one, F": {
+   "starts": 300,
+   "resting_states": [
+    {
+     "energy": -7.993605777301127e-15,
+     "starts": 300,
+     "turns_round_chain_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "turns_to_trapped_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "motions_that_cost_nothing": 3,
+     "least_second_difference": -3.284082497271332e-15,
+     "largest_first_difference": 8.881784197001252e-16,
+     "turns_unequal_by": 2.220446049250313e-16
+    }
+   ],
+   "ended_not_at_rest": 0,
+   "their_energies": []
+  },
+  "eight round one, T+": {
+   "starts": 300,
+   "resting_states": [
+    {
+     "energy": -3.3306690738754696e-15,
+     "starts": 300,
+     "turns_round_chain_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "turns_to_trapped_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "motions_that_cost_nothing": 3,
+     "least_second_difference": -1.1185166302743342e-16,
+     "largest_first_difference": 6.661338147750939e-16,
+     "turns_unequal_by": 2.220446049250313e-16
+    }
+   ],
+   "ended_not_at_rest": 0,
+   "their_energies": []
+  },
+  "eight round one, T-": {
+   "starts": 300,
+   "resting_states": [
+    {
+     "energy": 1.9332565785539995,
+     "starts": 300,
+     "turns_round_chain_deg": [
+      4.6952,
+      7.0458,
+      7.0458,
+      16.4809,
+      16.4809,
+      43.0873,
+      43.0873,
+      222.0768
+     ],
+     "turns_to_trapped_deg": [
+      2.3476,
+      2.3476,
+      9.3934,
+      9.3934,
+      25.8743,
+      25.8743,
+      68.9616,
+      68.9616
+     ],
+     "motions_that_cost_nothing": 5,
+     "least_second_difference": -1.4115671153788136e-16,
+     "largest_first_difference": 2.220446049250313e-16,
+     "turns_unequal_by": 1.051357219652744
+    }
+   ],
+   "ended_not_at_rest": 0,
+   "their_energies": []
+  },
+  "twelve round one, F": {
+   "starts": 300,
+   "resting_states": [
+    {
+     "energy": -5.773159728050814e-15,
+     "starts": 300,
+     "turns_round_chain_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "turns_to_trapped_deg": [],
+     "motions_that_cost_nothing": 3,
+     "least_second_difference": -3.5465637800047595e-15,
+     "largest_first_difference": 3.552713678800501e-15,
+     "turns_unequal_by": null
+    }
+   ],
+   "ended_not_at_rest": 0,
+   "their_energies": []
+  },
+  "twelve round one, T+": {
+   "starts": 300,
+   "resting_states": [
+    {
+     "energy": -4.773959005888173e-15,
+     "starts": 300,
+     "turns_round_chain_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "turns_to_trapped_deg": [],
+     "motions_that_cost_nothing": 3,
+     "least_second_difference": -3.542685046392886e-16,
+     "largest_first_difference": 8.881784197001252e-16,
+     "turns_unequal_by": null
+    }
+   ],
+   "ended_not_at_rest": 0,
+   "their_energies": []
+  }
+ },
+ "K6": {
+  "F": {
+   "starts": 800,
+   "resting_states": [
+    {
+     "energy": 6.217248937900877e-15,
+     "counts_two_phases": [
+      -0.0,
+      -0.0
+     ],
+     "counts_direction_twist": [
+      0.0,
+      0.0
+     ],
+     "from_random": 600,
+     "from_near_23": 200,
+     "motions_that_cost_nothing": 2,
+     "least_second_difference": 5.005773164344014e-12
+    }
+   ],
+   "ended_not_at_rest": 0,
+   "any_with_counts_of_a_23": false,
+   "counts_of_the_start_reading_E": [
+    -2.5,
+    -0.5,
+    2.0,
+    3.0
+   ],
+   "counts_of_the_start_reading_K": [
+    -1.5,
+    -0.5,
+    1.0,
+    2.0
+   ]
+  },
+  "T+": {
+   "starts": 700,
+   "resting_states": [
+    {
+     "energy": 7.771561172376096e-16,
+     "counts_two_phases": [
+      0.0,
+      0.0
+     ],
+     "counts_direction_twist": [
+      0.0,
+      -0.0
+     ],
+     "from_random": 600,
+     "from_near_23": 100,
+     "motions_that_cost_nothing": 2,
+     "least_second_difference": -1.6340459697260988e-11
+    }
+   ],
+   "ended_not_at_rest": 0,
+   "any_with_counts_of_a_23": false,
+   "counts_of_the_start_reading_K": [
+    2.0,
+    3.0,
+    1.0,
+    -5.0
+   ]
+  },
+  "T-": {
+   "starts": 700,
+   "resting_states": [
+    {
+     "energy": 1.9347674794840222,
+     "counts_two_phases": [
+      0.5,
+      0.5
+     ],
+     "counts_direction_twist": [
+      0.0,
+      -1.0
+     ],
+     "from_random": 600,
+     "from_near_23": 100,
+     "motions_that_cost_nothing": 2,
+     "least_second_difference": -3.787248369924844e-12
+    }
+   ],
+   "ended_not_at_rest": 0,
+   "any_with_counts_of_a_23": false,
+   "counts_of_the_start_reading_E": [
+    -2.5,
+    -0.5,
+    2.0,
+    3.0
+   ]
+  }
+ },
+ "K6_any_23": false
+}

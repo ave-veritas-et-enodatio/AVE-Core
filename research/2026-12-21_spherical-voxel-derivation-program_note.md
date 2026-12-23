@@ -613,3 +613,12 @@ from here each note says whether its result depends on our net. He then chose by
 (03:13Z) "Test the cage of seven round one"; the test is in
 `research/2026-12-23_the-cage-of-seven-round-one-does-the-trapped-sphere-hold-a-23_prereg.md`,
 committed before it is worked.
+
+**2026-12-23, the cage of seven round one.** Result in
+`research/2026-12-23_the-cage-of-seven-round-one-does-the-trapped-sphere-hold-a-23_result.md`.
+With one law of agreement on all fourteen contacts, the trapped sphere does not hold a
+(2,3): it cannot feel the evenly spaced pattern, pushes it off, and ties all eight frames to
+one. The bare chain of seven holds one whole turn; with the eighth sphere in, that is gone
+too. One of my tests fails as worded, so by the letter the rule reads held in one case; that
+is not earned, and the note says why. The law of rolling contact was not used and is the
+open question for this candidate. Nothing is added to the attempt register.

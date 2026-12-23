@@ -169,6 +169,13 @@ smallest way it could lock a single voxel inside"
    $e$ cm (JILA, trapped molecular ions; the page read gives no confidence level).
    Requirement R3's "about $10^{-18}$ m or less" was loose by about 50; it changes nothing
    here.
+8. **A limit on "seven" in reading K (added 2026-12-23, after the cage test).** Under the
+   frame law, which does not see the sign of the form, a (2,3) of reading K on seven
+   spheres is the same set of frames as a pattern of direction 1 and twist 2. As frames it
+   is direction 1 and twist 5, and a twist of 5 steps by under a half turn only on eleven
+   or more. C1 holds as worded, for the two phases. The count of seven stands for reading
+   E under either law and for reading K under the two-valued law. Found and recorded in
+   `research/2026-12-23_the-cage-of-seven-round-one-does-the-trapped-sphere-hold-a-23_result.md`, §3.4.
 
 ## 4. The answers he was first given, checked
 
