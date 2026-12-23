@@ -1,0 +1,360 @@
+# The spherical-voxel effort: where it stands
+
+**The single living document for this effort.** Started 2026-12-23 at Grant's request
+(his words are in section 12). It is as long as it needs to be. From now on it is
+brought up to date in the same commit as every result note, and the log at the end says
+what changed.
+
+**Last updated:** 2026-12-23, after the step "why the spacing closes near a mass" and
+Grant's remarks on what sets the level (section 9A). The step on that question is
+open: its tests are being fixed first.
+Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
+new notes, scripts and stored outputs only. No file on `main` is edited, there is no
+pull request, and no engine run has been made.
+
+**Tags.** Kind: a summary. Nothing is computed here; every statement is taken from a
+note named beside it. Where, how fast and how strong: as stated in each note. Depends on
+our net: said row by row in section 5.
+
+**Labels used below.** *Grant*: his words or his ruling. *Tested*: tests were fixed in
+a committed note before they were worked. *Bookkeeping*: true by counting or by
+identity; it could not have failed. *By head*: my argument, not tested. *Put in*: an
+input or an assumption, not a result.
+
+**Trust.** Everything here is my work unless marked *Grant*. One independent check was
+made early on 2026-12-23 and covered the notes up to that hour (section 10). Nothing
+written since has had a second reader. Nothing here is a ruling.
+
+## 1. In one minute
+
+**The aim.** *Grant*, 2026-12-21: "If we can prove the muon mass ratio from a model
+where we treat vacuum voxels as spheres and we do it on this branch, we will treat that
+as a success criteria for this program." The ratio is 206.768.
+
+**Status: not met.** No model on the branch gives a number for the ratio yet.
+
+**The picture today.** One material with two parts. The part we do not observe is the
+spheres themselves. The part we do observe is a pattern on the contacts between them,
+and light is its wave. Gravity and light are small signals. A particle is a large one.
+
+**Three findings carry most of the weight.**
+
+1. **Light works.** A pattern on the contacts carries exactly two waves at one speed,
+   and each contact acts on light as a delay and an impedance and nothing else.
+   *Tested.*
+2. **Matter does not work yet.** Everything found in the medium is one grain wide and
+   weighs at the grain's own level. The electron is at least $7.7\times10^{14}$ grains
+   wide and weighs at most $1.3\times10^{-15}$ of that level. The medium has one length
+   and the electron needs a second. Its weight now enters as a measured level (*Grant*,
+   2026-12-23). No second, heavier state of anything has been found.
+3. **Gravity is half there.** What gravity is measured to do to light and clocks is now
+   written as three requirements on the net. A regular net with one scale gives half the
+   measured slowing of light, however the spheres are shifted (*by head*). Spheres joined
+   by fixed pulls do not close up round a mass (*tested*). The one-over-distance law is
+   Gauss's law on the net (*tested*). The full amount needs a net that is graded near a
+   mass, or a second scale.
+
+**The same gap shows twice.** The electron needs a second length and gravity on a
+regular net needs a second scale. Both say the medium as it stands has one scale too
+few. That is a lead (*by head*), not a result.
+
+**Waiting on Grant, the top three** (section 9 has the rest): whether the net may be
+graded near a mass or must stay regular; whether the spheres are hard; whether $\hbar$
+is hardware.
+
+## 2. The aim and its terms
+
+- *Grant*, 2026-12-21, on constants: "Correct, no fitted, but what about characterized?"
+  and "We need the bare minimum set of characterizations that the vacuum is a material."
+- The terms of the criterion (its wording, a tolerance, the tau, a stopping rule) are
+  proposed in the charter and are **not yet confirmed** by him. He accepted the
+  charter's limits on 2026-12-21 with "let's evaluate each time we use the limits".
+- The charter keeps a register of attempts at the ratio. It has one entry: an arithmetic
+  family, not a model, that came to 211.53. Not met.
+- Charter: `research/2026-12-21_spherical-voxel-program_CHARTER.md`.
+
+## 3. The picture
+
+### 3.1 One material, two parts
+
+*Grant*, 2026-12-23 (spoken; machine-transcribed): "I think the material has both of
+these things, and what we're talking about is the observed properties and the unobserved
+properties. And so what we need is a way to show that the spheres are coupled to the
+observed properties and how that's done, right?"
+
+| Part | What it is on the branch | Status |
+|---|---|---|
+| Unobserved: the spheres | Equal spheres, the voxels, touching on a net. The working net is srs, three contacts to a sphere. It is a working choice and is not defended. | Open: whether they move, whether they are hard, what joins them |
+| Observed: the pattern on the contacts | One number on each contact, with an inertia on each contact and a stiffness on each ring of ten contacts | Light: tested |
+| The coupling | How the spheres' state sets the delay and the impedance on each contact | Defined; its law is not found |
+| Patterns, which are matter | "Pattern, which can only exists on surfaces of voxels" (*Grant*, 2026-12-21) | Nothing found yet matches the electron |
+
+### 3.2 Small signal and large signal
+
+Light and gravity are small signals: effects add, and gravity is at most two parts in a
+million in the solar system. A particle is a large signal: a full-scale event in the
+medium. Feynman diagrams are the small-signal series and say nothing about what a
+particle weighs. The muon's ratio is a large-signal question.
+
+### 3.3 Three sizes
+
+| Size | Value | Status |
+|---|---|---|
+| The grain $d$, the spacing of the spheres | below about $5\times10^{-28}$ m if light is on the net | A bound from measurement; the grain itself is open |
+| The electron's own length | $3.86\times10^{-13}$ m | *Grant*, 2026-12-21: it is the electron's length and not the grain |
+| Their ratio | at least $7.7\times10^{14}$ | Not explained by anything on the branch |
+
+### 3.4 What is put in
+
+| Input | How it enters | Status |
+|---|---|---|
+| Light's speed and the impedance of free space | As the inertia and stiffness on a contact | Characterised, not derived |
+| The fine-structure constant | As a ratio of two impedances | Bookkeeping, not derived |
+| The action $\hbar$ | As the usual quantum rule on the contact's number | Open ruling: hardware, or must it emerge |
+| The electron's weight | As a measured level | *Grant*, 2026-12-23: "I think we can treat the electron as a calibration." |
+| That the contact's number is an angle | Needed for charge to be whole | Assumption, his to rule |
+| The exclusion sign | Laid on the net by hand | Assumption |
+| The strength of gravity | Would be the level of the pull on a contact, set at the far boundary | Not ruled; counting dimensions only |
+
+## 4. Grant's rulings and standing rules
+
+Rulings:
+
+- **The electron's length is its own and is not the vacuum's grain.** Whether a finer
+  grain exists is open (2026-12-21).
+- **Waves slow under strain** (2026-12-21). This reverses the corpus's sign. No corpus
+  file has been edited for it.
+- **The electron is a pattern on the surfaces of voxels**, not a set of cells
+  (2026-12-21).
+- **The electron's weight is a calibration** (2026-12-23).
+
+Standing rules for the work:
+
+- "We need to make sure that we are specifically being intentional with our mathematic
+  descriptions." Say what is bulk and what is local, at what times and frequencies, and
+  define the problem space and the solution space (2026-12-22).
+- "we are attached to the search, not the present object/net" (2026-12-23). Every note
+  says whether its result depends on our net.
+- "So we don't have a chosen lattice, we have a derived lattice from observed material
+  properties." (2026-12-23).
+- "I don't want us to venture into numerology, but I also don't want us to not look at
+  ratios that could geometrically justify different things." (2026-12-22).
+- Formation and cosmology are set aside: "Let's keep going with our basics and note the
+  others for later." (2026-12-21).
+- Scope: new notes on the branch only. No edits to existing files, no pull request, no
+  merge and no simulation run without his word.
+
+Rulings and open questions in full:
+`research/2026-12-21_spherical-voxel-rulings-and-open-questions_note.md`.
+
+## 5. What stands
+
+| # | Finding | How it is known | Depends on our net? | Note |
+|---|---|---|---|---|
+| 1 | Light on the contact pattern is exactly two waves at one speed for long waves | *Tested.* The independent check found this a real test. Its claim of no handedness at any wavelength is too strong as worded | The speed's number is our net's | `research/2026-12-21_contact-pattern-medium-wave-and-charge-count_result.md` |
+| 2 | Charge is a whole number in each cell, with Coulomb's law at long range | *Tested*, but mostly identity once the number is taken to be an angle | No | same note |
+| 3 | With the quantum rule, charge is whole and the two counts are tied as in Dirac's relation | *Bookkeeping* on any net of the kind | No | `research/2026-12-22_contact-pattern-medium-whole-turns-and-h_result.md` |
+| 4 | The exclusion sign fits the net, by a rule or by a spin on each sphere | *Tested*, with the sign *put in* | Partly | `research/2026-12-22_contact-pattern-medium-the-sign-that-gives-exclusion_result.md` |
+| 5 | A contact acts on light as a delay and an impedance and nothing else | *Tested* 2026-12-23 | Tested on ours; expected on any | `research/2026-12-23_how-the-spheres-couple-to-what-light-travels-on-light-sees-a-delay-and-an-impedance-and-spacing-alone-gives-half_result.md` |
+| 6 | Gravity's measured facts as three requirements: rest energy lower by $U$; light's slowness higher by $2U$ in every direction; impedance unchanged | *Bookkeeping* | No | `research/2026-12-23_settling-the-far-boundary-and-four-circuit-basics-a-review-of-todays-steps-what-stands-and-what-is-redone_note.md` |
+| 7 | A regular net with one scale gives half the measured slowing of light, however the spheres are shifted | *By head* | Only on its being regular | same note |
+| 8 | Of eight readings of what the contact's number is, only a fixed pull with a fixed action meets the requirements | *Bookkeeping*; the one pass is by construction and holds only if the net really crowds near a mass | No | `research/2026-12-23_a-law-for-the-contacts-delay-only-a-fixed-force-on-each-contact-with-a-fixed-action-gives-the-measured-slowing_result.md` |
+| 9 | One over distance is Gauss's law on the net; the constant on ours is $B/(4\sqrt2\,d)$ | *Tested* 2026-12-23 | The constant is ours; the law is any net's | `research/2026-12-23_why-the-spacing-closes-near-a-mass-a-net-of-fixed-pulls-does-not-hold-its-shape-and-one-over-distance-is-gausss-law_result.md` |
+| 10 | A net of points joined by fixed pulls resists only turning: two sideways long waves at one speed with the centres free, and no push-pull long wave. It is handed | Computed after the tests of that step, not fixed beforehand | Yes | same note |
+| 11 | On the loose net the one travelling push-pull wave carries a turn of one sense; with a grip it fades with wavelength | *Tested* 2026-12-23 | Yes | `research/2026-12-23_the-push-pull-wave-carries-a-turn-of-one-sense-on-the-loose-net-and-it-fades-once-gripped_result.md` |
+| 12 | For touching spheres that follow the average strain, bulk over shear is $(10/3)/(2+3r)$, free of the packing fraction, at most 5/3 | *Tested* arithmetic | The formula, no | `research/2026-12-23_which-packing-gives-bulk-twice-shear-not-by-packing-fraction-and-on-none-of-five-nets-while-direction-free_result.md` |
+| 13 | A (2,3) count is not forced; seven spheres in a closed chain is the fewest that can carry one | *Tested* counts | The count of ten on the net is ours | `research/2026-12-23_the-electrons-object-defined-from-first-principles_result.md` |
+
+## 6. What failed or is closed
+
+Listed so that nobody repeats it. Each line is a result note's own verdict.
+
+| Tried | Outcome | Note |
+|---|---|---|
+| Light as waves of touching spheres with free centres (derivation 1) | **Fail.** Three long waves, one of them push-pull. One near miss with the centres held, and it is handed | `research/2026-12-21_derivation-01-small-signal-wave-equation_result.md` |
+| The same on nets that are not handed | **Fail** on all three | `research/2026-12-21_derivation-01-attempt-2-non-handed-nets_result.md` |
+| The first bend of the medium (derivation 2) | **Not passed.** Rolling contact is exactly linear | `research/2026-12-21_derivation-02-first-nonlinearity_result.md` |
+| The far field of a winding (derivation 3) | **Fail.** No Coulomb field | `research/2026-12-21_derivation-03-far-field-of-a-winding_result.md` |
+| A turning lock (derivation 4, paper and one run) | **Not earned.** A fast-turning sphere does not leak but tips over | `research/2026-12-21_derivation-04-turning-lock-run_result.md` |
+| The lock on the contact pattern as a particle | Stands, but stuck in its cell, about $5\times10^{12}$ electron weights, no spin | `research/2026-12-21_contact-pattern-medium-lock-and-mass_result.md` |
+| A count on each sphere as the electron's charge | Moves with light free, but too heavy, and its inertia is not its rest energy over $c^2$ | `research/2026-12-22_contact-pattern-medium-one-angle-on-each-sphere_result.md` |
+| Spin one-half | A half unit in two places; neither is the electron's spin | `research/2026-12-22_contact-pattern-medium-spin-one-half-two-places_result.md` |
+| Other patterns of ring signs; a spin on each sphere | None gives the electron's kind of wave; the spin adds idle states only | `research/2026-12-22_contact-pattern-medium-ring-signs-other-than-rest_result.md`, `research/2026-12-22_contact-pattern-medium-a-spin-on-each-sphere_result.md` |
+| A law for the big ratio between grain and electron | None on the list can act in the medium; only a leak through a barrier reaches | `research/2026-12-22_what-law-gives-the-big-ratio_result.md` |
+| A ring that slips alone | No cut gives two states | `research/2026-12-23_a-ring-that-can-slip-alone_result.md` |
+| Something to hold a pattern of the electron's size | Not found in a law with no length | `research/2026-12-23_what-could-hold-a-pattern-of-the-electrons-size_result.md` |
+| The cage of seven spheres round one, five steps | Locks with rolling contact; stores nothing alone; picks a whole number and no scale; nothing picks one pattern without rules put in by hand | `research/2026-12-23_what-picks-one-pattern-on-the-cage-the-sign-and-least-weight-pick-one-on-an-incomplete-list_result.md` and the four before it |
+| A packing whose bulk stiffness is twice its shear | Not by packing fraction; not on any of five regular nets | row 12 above |
+| Fixed pulls as the reason the spacing closes near a mass | **No.** The net does not hold its shape and there is no steady closing | row 9 above |
+
+## 7. How the steps fit together
+
+**2026-12-21.** The branch began as a test of whether the lattice pitch can be the
+electron's length. It cannot, and Grant ruled the electron's length its own. He set the
+muon criterion and approved ten derivations in order. The first four, on spheres that
+turn against each other, failed or stayed open. He then chose a changed medium: a
+pattern on each contact. On it light passed and a lock was found.
+
+**2026-12-22.** Ten steps on that medium: whole turns and $\hbar$, a count on each
+sphere, spin, the exclusion sign, ring signs, a spin on each sphere, and what law could
+give the big ratio. Each closed one way of making the lock into an electron. The common
+cause: one length.
+
+**2026-12-23, morning.** A stock-take. Grant ruled the electron's weight a calibration.
+The electron's object was defined from first principles and tried as a cage of seven
+spheres round one, in five steps. The cage locks, but holds and weighs nothing with a
+scale.
+
+**2026-12-23, afternoon.** Grant made the derived lattice the top priority and asked
+which packing gives bulk twice shear. None of five regular nets does. He asked whether
+the spheres move at all, then stepped back: one material, observed and unobserved
+parts, and a coupling between them. That gave the coupling's definition, the eight
+readings of the contact's number, the review with four circuit basics, and the step on
+why the spacing closes near a mass. His question on Feynman diagrams placed all of that
+on the small-signal side.
+
+The full log, step by step: `research/2026-12-21_spherical-voxel-derivation-program_note.md`.
+
+## 8. The muon criterion: where it stands
+
+**Not met, and not close.** A ratio of two weights needs two states of one pattern. The
+branch has no pattern of the electron's size and so no second state of one.
+
+- Deriving the electron's weight from the grain: the routes tried are closed
+  (section 6), and my estimate of the rest is low.
+- Taking the electron's weight as a calibration, which is his ruling: this moves the
+  question to what holds a pattern of that size, and what its second state is. A law
+  with no length cannot hold one.
+- His cage round a trapped sphere: worked in five steps. It gives whole numbers and no
+  scale.
+
+**What the afternoon's work adds.** Nothing directly. It does say where the test lives:
+on the large-signal side, outside anything diagrams or small-signal network theory can
+reach. And it shows the same missing second scale from the side of gravity.
+
+## 9. Open questions for Grant, most impact first
+
+1. **Gravity's second half.** May the net near a mass be graded, with more and smaller
+   spheres as in a mesh refined round a point? Or is it to stay regular, with a second
+   scale in a pattern, as the corpus's two speeds have it?
+2. **Are the spheres hard**, so that a contact's length is the sphere's own size?
+3. **Is $\hbar$ hardware**, or must it emerge?
+4. **Is a fixed pull on each contact acceptable as hardware**, and is its level the same
+   input as the strength of gravity?
+5. **Bulk twice shear.** I would retire it as the way to derive the lattice and put the
+   three requirements of row 6 in its place. His to rule.
+6. **Do the sphere centres move**: never, freely, or only heavily? May the medium be an
+   uneven packing? Working one needs a run.
+7. **The assumptions under the contact pattern**: that the number is an angle, and that
+   it has no zero mark. Which count is the charge. The exclusion sign.
+8. **The electron's object**: is the reversed sign what he asks of it; is "what cannot
+   leak" the rule for what picks a pattern; must the pattern look the same from every
+   place on its chain.
+9. **The charter's terms.**
+10. **Go-aheads not asked for here**: any run, edits to corpus lines that the rulings
+    touch, a pull request.
+
+## 9A. The open boundary condition: what sets the level
+
+*Grant, spoken 2026-12-23 after the fixed-pull result (machine-transcribed; may be
+misheard), and one typed line.* His words:
+
+- 17:27Z: "Feels like we're not physically thinking through the full picture enough.
+  Could we be describing an eigenmode between the amount of energy that needs to be
+  distributed throughout the total number of voxels? So somewhat of a Machian boundary,
+  but also taking into account CMB. And or the expansion of the universe."
+- 17:27Z: "Yeah, the expansion of the universe, especially if new nodes or voxels are
+  being created in between all the others voxels, that would mean that a consistent,
+  constant expansion is always present, which could be the driving, sustaining force for
+  a dynamic system that is stable."
+- 17:28Z: "What makes the most fundamental sense that we should probably work this out
+  first before we continue?"
+- 17:29Z, typed, to the step proposed to him (on paper, tests first, a net that takes in
+  voxels as it stretches): "Yes start it in parallel".
+
+These are his question and his hypothesis. Neither is a ruling. His yes reopens the
+cosmology side he set aside on 2026-12-21, for this one step.
+
+**Why it is the open boundary condition.** Every step so far fixes rates and shapes and
+leaves a level free: the size of a pattern, the level of the pull on a contact, the
+spacing. The last two results put that level at the far boundary: a taut regular net
+balances at any level (review note, section 2), and the strength of gravity is the
+level of the pull (row 9 of section 5). His two remarks name what could be at that
+boundary: the whole net as one body, the background radiation, and a steady growth by
+new voxels.
+
+**What he was answered, not yet checked.** That the level would be the whole net's
+uniform motion, set by the total energy shared over the total count; that expansion
+would be that motion changing slowly and the background radiation the bath every voxel
+sits in; that new voxels entering as the net stretches are how a soap film keeps the
+same pull at any size, so they are a candidate reason for the fixed pull and for more
+spheres near a mass; that a steady drive can hold a pattern at a fixed size where a
+lossless medium cannot, but then needs somewhere for the energy to go; and that the
+bounds to meet are a strength of gravity steady to about 1 part in $10^{13}$ a year and
+a fine-structure constant steady to about 1 part in $10^{18}$ a year, while the
+universe grows by about 7 parts in $10^{11}$ a year. Those three figures are from
+memory and were not retrieved. They are checked in the step's result note, after its
+tests are fixed, and this section is then rewritten from that note.
+
+**Where it is worked.** A test note and then a result note, named "what sets the level",
+listed in the charter's index when they exist. Paper only.
+
+## 10. How far to trust it
+
+- **Method.** For each tested step the claim, assumptions and pass tests were committed
+  before the tests were worked. Figures are filled into notes by script from stored
+  output, and the scripts are kept beside them.
+- **The tests can fail, and do.** Figures I gave in advance that turned out wrong are
+  recorded as wrong. The latest is in the step on why the spacing closes: I expected a
+  ratio of about 1/36 and found 0.31.
+- **The independent check of 2026-12-23** re-derived the tested results up to that
+  morning from separate code. It found no sign of invention: citations and quoted lines
+  are real and every tested verdict reproduced. It also found that most of the passes
+  could not have failed, since they hold on any net of the kind, and it listed
+  statements that are wrong or too strong as worded. **Those statements have not yet
+  been corrected on the branch.** That is owed.
+- **Not checked by anyone else:** everything written after that morning's stock-take,
+  which includes all of rows 5 to 13 in section 5; and five earlier results the check
+  did not reach (derivation 1's second attempt, derivation 2, the paper part of
+  derivation 4, the ring signs and the big ratio).
+- **Conflicts with the corpus** are recorded where found and no corpus file is edited.
+  The largest: the sign of light's speed under strain; the lattice pitch as the
+  electron's length; bulk twice shear, which the corpus's own register lists as taken
+  from general relativity.
+
+## 11. Set aside, with his words where he said so
+
+- Formation and cosmology: how the material formed, the dark sector, a growing vacuum,
+  what the far boundary is. Set aside by him on 2026-12-21. Reopened by him on
+  2026-12-23 for the one step of section 9A, and for nothing else.
+- Runs that need his word: a net that is not regular; a second run of derivation 4; the
+  grid-refinement run on the engine.
+- Not started: what, if anything, feels the push-pull wave's turn; shear and gravity's
+  own waves.
+
+## 12. Where things are
+
+| What | Where |
+|---|---|
+| Charter: the criterion, proposed terms, the attempt register, and an index of every note with its one-line result | `research/2026-12-21_spherical-voxel-program_CHARTER.md` |
+| The log, step by step | `research/2026-12-21_spherical-voxel-derivation-program_note.md` |
+| Scripts and stored outputs, matched to their notes | `research/2026-12-23_spherical-voxel-working-scripts/INDEX.md` |
+| Stock-take after derivations 1 to 4 | `research/2026-12-21_what-derivations-1-to-4-require-of-the-medium_note.md` |
+| Stock-take after ten steps on the contact pattern | `research/2026-12-23_stock-take-after-ten-steps-on-the-contact-pattern-medium_note.md` |
+| Bulk and local, defined | `research/2026-12-22_electron-bulk-and-local-definitions-problem-and-solution-space_note.md` |
+| Equations of motion and every input | `research/2026-12-23_equations-of-motion-inputs-and-map-to-known-physics_note.md` |
+| Do the spheres move | `research/2026-12-23_do-the-spheres-move-where-each-step-holds-the-sphere-centres-and-where-it-frees-them_note.md` |
+| Review of 2026-12-23 and the four circuit basics | `research/2026-12-23_settling-the-far-boundary-and-four-circuit-basics-a-review-of-todays-steps-what-stands-and-what-is-redone_note.md` |
+| Feynman diagrams on the net | `research/2026-12-23_feynman-diagrams-on-the-net-what-each-part-is-in-circuit-terms-and-what-the-branch-has-of-each_note.md` |
+
+His words asking for this document, 2026-12-23 (spoken; machine-transcribed): "Okay,
+let's make sure this is properly documented. And contextualized within the rest of our
+effort. Do we have a one page we're keeping on this effort?" and then "Or rather, single
+document doesn't have to be one page."
+
+## Update log
+
+- **2026-12-23.** Started. Covers the branch from 2026-12-21 to the step "why the
+  spacing closes near a mass" and the note on Feynman diagrams.
+- **2026-12-23, later.** Section 9A added: his remarks on the whole net as one mode, on
+  new voxels and on expansion, and his yes to the step "what sets the level".

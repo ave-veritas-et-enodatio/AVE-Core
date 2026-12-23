@@ -908,3 +908,7 @@ here, and (17:19Z) that it be documented in context and that one document be kep
 effort. The dictionary and its check are in
 `research/2026-12-23_feynman-diagrams-on-the-net-what-each-part-is-in-circuit-terms-and-what-the-branch-has-of-each_note.md`.
 
+**2026-12-23, one document for the whole effort.** At Grant's ask of 17:19Z a single living
+document was started: `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`.
+It says where the effort stands and is brought up to date with every result note. This log
+stays the step-by-step record.
