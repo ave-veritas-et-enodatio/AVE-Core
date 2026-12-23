@@ -972,3 +972,30 @@ tied to twist, is total and shows in no frequency while the spheres slide freely
 of grain over wavelength once they grip, with one sign in every direction; it has no range. Result in
 `research/2026-12-23_a-voxel-with-a-core-the-exchange-carries-the-level-only-as-an-input-the-voxel-can-have-no-size-of-its-own-and-a-hand-in-the-contact-is-hidden-or-fades_result.md`;
 scripts and outputs in `research/2026-12-23_spherical-voxel-working-scripts/core/`.
+
+**2026-12-23, 18:49Z, was the hand chosen at the start.** Grant, typed:
+"Is the chirality just the direction the first voxel chose as energy started moving through it to the surface?"
+Recorded as his question; not a step, nothing worked. He was answered before any of it was checked. The
+checks, mine:
+(1) It fits the core step: with a handed contact the two hands give identical frequencies (line H3 of
+`research/2026-12-23_a-voxel-with-a-core-the-exchange-carries-the-level-only-as-an-input-the-voxel-can-have-no-size-of-its-own-and-a-hand-in-the-contact-is-hidden-or-fades_result.md`),
+so the law prefers neither and a hand could only have been chosen.
+(2) A turning alone is not a hand; a turning with a direction along its axis is (*standard*). Energy
+moving outward while circulating is that pair, and it is the pseudoscalar the core step used. His spoken
+remark of 16:04Z on forming under spin needs the outward direction added.
+(3) An even outward flow drives no turn (line H1), so the choice is made where the flow is uneven.
+(4) *Published*, read through a tool on 2026-12-23 and not checked by eye: C. Viedma, "Total Chiral
+Symmetry Breaking during Crystallization: Who needs a 'Mother Crystal'?" (arXiv cond-mat/0407479),
+reports that in the experiment of Kondepudi, Kaufman and Singh (1990) stirred crystallisation of sodium
+chlorate gave a distribution with peaks "close to 100% of one or the other enantiomer", that Kondepudi
+suggested one "mother" crystal seeding the rest, and that this "has been disputed recently"; Viedma's own
+mixed batches, ground while regrowing, also ended all of one hand. So he was told too much when told that
+the whole visible universe must descend from one seed: one ancestor is one way, and like outgrowing
+unlike is another. Both need a rule the branch does not have.
+(5) *Standard, from memory, not retrieved today*: a choice made independently in separate places leaves
+walls between regions, and such walls across the visible universe are ruled out by their weight
+(Zel'dovich, Kobzarev and Okun, 1974). In the standard theory the weak force's hand is written into the
+law; theories that start even-handed and choose (Pati and Salam; Mohapatra and Senjanović) predict a
+heavier carrier for the other hand, not seen so far.
+(6) Not explained by it: why only the weak force shows the hand, and its range.
+Formation stays set aside. The single document's section 9C carries the short form.

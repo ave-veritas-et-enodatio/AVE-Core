@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, after the step on a voxel's core (section 9C).
+**Last updated:** 2026-12-23, 19:00Z, with his question on where the hand came from (end of section 9C).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -309,6 +309,8 @@ reach. And it shows the same missing second scale from the side of gravity.
     cannot, and then no balance of stored energy sets it (section 9C). Which gives way?
 14. **Is a squeeze tied to a twist at each contact** what he means by a preferred curl in
     the exchange between boundary and core?
+15. **If the hand was chosen at the start, what copies it?** Does a new voxel take the
+    hand of those it forms against (end of section 9C)?
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -467,6 +469,37 @@ shown; and it does not have the shape of a force that acts only up close.
 Limits: every line came out as expected; the level half is mostly bookkeeping; the
 hand's reading is mine; nothing here is light or a pattern; not checked by anyone else.
 
+**A further question: was the hand chosen at the start?** *Grant*, 2026-12-23 18:49Z
+(typed): "Is the chirality just the direction the first voxel chose as energy started moving through it to the surface?"
+Recorded as his question. It is not a step and nothing was worked for it. What can be
+said from the core step and from standard physics (*mine*; the fuller record, with the
+published source, is in the log's paragraph of the same hour):
+
+- **It fits what the core step found.** With a handed contact the two hands give the
+  same frequencies exactly, so the law as written prefers neither. A hand could then
+  only have been chosen.
+- **His sentence names the right pair.** A turning alone is not a hand. A hand is a
+  turning together with a direction along its axis (*standard*). Energy moving outward
+  while it circulates is that pair. His earlier remark on forming under spin needs the
+  outward direction added before it makes a hand.
+- **The choice needs something uneven.** An outward flow that is even over a sphere's
+  surface drives no turn (line H1 of the core step). The choice is made at a contact or
+  by the first neighbour.
+- **Chosen and then copied has a published example**, the stirred crystallisation of
+  sodium chlorate, where each batch comes out nearly all of one hand. He was told this
+  needs the whole visible universe to descend from one seed. That is too strong: a
+  mixed start also ends one-handed where like outgrows unlike. Either way a rule is
+  needed that the branch does not have: a new voxel takes the hand of those it forms
+  against, or the larger share wins. With no rule a mixture stays mixed.
+- **Regions of the other hand** would be bounded by walls, and walls of that kind
+  across the visible universe are ruled out by their weight (*standard, from memory*).
+  So the visible universe has to be one region. That belongs to formation, which he
+  has set aside.
+- **Against the standard theory.** There the hand is written into the weak force's
+  law. Theories in which it is chosen exist and predict a heavier carrier for the other
+  hand, not seen so far (*from memory*). His idea is of that family.
+- **Not explained by it:** why only the weak force shows the hand, and its range.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -544,3 +577,5 @@ document doesn't have to be one page."
 - **2026-12-23, after the step on a voxel's core.** Section 9C rewritten from the result
   note. Row 15 added to section 5, one row to section 6, a paragraph to section 7, and
   questions 13 and 14 to section 9.
+- **2026-12-23, 19:00Z.** His typed question on whether the hand was chosen by the first
+  voxel: a part added at the end of section 9C, and question 15 in section 9.
