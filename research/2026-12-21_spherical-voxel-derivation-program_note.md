@@ -1011,3 +1011,46 @@ head (the count of freedoms by contacts, the rule for slow waves, the exact maps
 two parts can hardly fail and are labelled so; and the review's finding stands that a net with the same
 neighbours everywhere gives half the bending of light however the spheres shift, so the step can settle a
 necessary condition and no more. It supposes a voxel has no size of its own, which is his to rule.
+
+**2026-12-23, which nets let the sizes vary: result.** All six tests hold as written beforehand, in
+`research/2026-12-23_which-nets-let-the-spheres-sizes-vary-six-contacts-or-fewer-can-follow-one-over-distance-every-net-carries-an-even-gradient-and-light-still-bends-by-half_result.md`.
+SIX CONTACTS OR FEWER LET THE SIZES FOLLOW ONE OVER DISTANCE WITH EVERY SPHERE TOUCHING; EIGHT AND TWELVE
+DO NOT; EVERY NET CARRIES AN EVEN GRADIENT; AND THE SAME NEIGHBOURS EVERYWHERE STILL BENDS LIGHT BY HALF.
+A sphere with z contacts has 4 - z/2 freedoms left. Found: size patterns at a general wave vector 0, 0, 1,
+2 and 4 on fcc, bcc, sc, diamond and srs; motions with no size changing 0, 0, 0, 2 and 6; free changes of
+shape 0, 2, 3, 5 and 5; a slow size wave keeps every contact in 0, 5, 13, 21 and 21 of 21 directions; a
+closing as one over distance is left 0.30 and 0.10 unmet on fcc and bcc and is met on the other three, on
+sc with lines of spheres that slide past each other by 2 ln(rho_B/rho_A) however far out. Turning a piece
+inside out carries an even gradient on all five with every contact kept to 2e-14. Four nets take two
+colours; fcc does not. Reported: a patch free of ended rows is about 3 cm across at the Earth's surface
+for a grain of 5e-28 m and 0.1 mm for the Planck length (an estimate); against Nagel and others (2015,
+arXiv 1412.6954) any dependence of light's speed on the angles between contacts is below about 1.3e-10 of
+full strength. Every expected answer had been reasoned by head beforehand, so the pass shows reasoning and
+script agree and is not an independent check. Nothing here is carried into other notes as settled.
+
+**2026-12-23, 19:16Z and 19:18Z, what completes the circuit.** Grant, typed:
+"What completes the circuit? If energy is flowing from voxel to waves, what completes that? Black holes/phase transition? Matter formation? New voxel genesis?"
+He was answered, before any of it was checked, that it has first to be settled whether the exchange goes
+back and forth with no net flow, closing inside each voxel, or is a steady one-way flow needing a source
+and a return; that for a one-way flow only new voxels are spread widely enough; and that the level step
+already bounds growth as a drive. He replied, typed:
+"Right, local and global circuits/circulation/eddy currents"
+That was read for him as two scales of circulation, one inside each voxel and one through the whole net;
+the reading is not his words. Recorded as his question and summary; not a step, nothing worked. The
+checks, mine:
+(1) The core step's fixed rate is energy per unit of spacing, not per unit of time
+(`research/2026-12-23_a-voxel-with-a-core-the-exchange-carries-the-level-only-as-an-input-the-voxel-can-have-no-size-of-its-own-and-a-hand-in-the-contact-is-hidden-or-fades_result.md`,
+section 3.2). It is a pull. Nothing flows while a voxel is at rest; energy passes from links to core
+only while the size changes and passes back when it changes back. So on the reading that was worked the
+circuit closes inside each voxel and needs no return. At rest it does not swing back and forth either,
+which is plainer than he was told. It carries the level and does not set it; the level stays an input.
+(2) A steady one-way flow into waves is a different model. Energy put into waves everywhere has to show
+up; the pull's level cannot follow anything that changes as the net grows; and the same result note puts
+the exchange's quality factor above 1.6e57.
+(3) On the three candidates: waves carry energy, so a return need not sit at every voxel, and the
+stricter test is whether the energy shows up at all. The level step found new voxels about 2e23 times
+too slow to drive a pattern and the net's growth to set no level. Nothing on the branch supports any of
+the three as a return.
+(4) Eddy currents (*standard*) die away as heat in an ordinary conductor; with no loss they are a
+superconductor's standing currents, the state met in the step on one angle on each sphere.
+A global circuit through the whole net belongs to formation, which stays set aside.

@@ -168,7 +168,7 @@ no larger than $1.2\times10^{-4}$; of the background radiation's energy, $8.8\ti
 ### 3.5 The size of the input, and of the loss allowed (R1 a, b; reported)
 
 - By dimension counting the level is a pure number $N$ times $\hbar c/a^2$ for some
-  length $a$. At gravity's level, $c^4/(4\pi G) = $9.63\times10^{42}$$ N, that length is
+  length $a$. At gravity's level, $c^4/(4\pi G)$, which is $9.63\times10^{42}$ N, that length is
   $5.73\times10^{-35}\times\sqrt N$ m, which is $\sqrt{4\pi N}$ Planck lengths. Reach, not a test.
   With the size left free (3.3) the spacing cannot be that length, so $a$ would be a
   second length of the hardware.

@@ -1,0 +1,43 @@
+contacts a sphere: {'fcc': 12, 'bcc': 8, 'sc': 6, 'diamond': 4, 'srs': 3}  spheres a cell: {'fcc': 1, 'bcc': 1, 'sc': 1, 'diamond': 2, 'srs': 4}
+K1 fcc size patterns 0 motions at fixed size 0 want (0, 0) least kept sv 0.1941046125034914 greatest dropped 0.0
+K1 bcc size patterns 0 motions at fixed size 0 want (0, 0) least kept sv 0.0899067424224776 greatest dropped 0.0
+K1 sc size patterns 1 motions at fixed size 0 want (1, 0) least kept sv 0.221383450901178 greatest dropped 0.0
+K1 diamond size patterns 2 motions at fixed size 2 want (2, 2) least kept sv 0.8756941106020066 greatest dropped 0.0
+K1 srs size patterns 4 motions at fixed size 6 want (4, 6) least kept sv 0.7298693896061613 greatest dropped 0.0
+K2a fcc grid: {'points': 511, 'with_size_pattern': 0, 'ok': True}
+K2b sc grid: {'points': 511, 'one': 343, 'none': 168, 'ok': True}
+K2c bcc: all as expected
+R1a bcc grid: {'points': 511, 'with_size_pattern': 127, 'of_those_off_the_cube_planes': 0, 'points_in_a_cube_plane': 169}
+K3 fcc {'two_colours': False}
+K3 bcc {'two_colours': True, 'worst_contact_mismatch': 6.661338147750939e-16, 'unlike_on_every_contact': True, 'least_gap_between_others': 0.05470053837925137, 'least_distance_like_colours': 1.1547005383792515, 'largest_x': 0.15470053837925146, 'ok': True}
+K3 sc {'two_colours': True, 'worst_contact_mismatch': 0.0, 'unlike_on_every_contact': True, 'least_gap_between_others': 0.31421356237309506, 'least_distance_like_colours': 1.4142135623730951, 'largest_x': 0.41421356237309515, 'ok': True}
+K3 diamond {'two_colours': True, 'worst_contact_mismatch': 6.661338147750939e-16, 'unlike_on_every_contact': True, 'least_gap_between_others': 0.5329931618554522, 'least_distance_like_colours': 1.632993161855452, 'largest_x': 0.6329931618554521, 'ok': True}
+K3 srs {'two_colours': True, 'worst_contact_mismatch': 4.440892098500626e-16, 'unlike_on_every_contact': True, 'least_gap_between_others': 0.6320508075688764, 'least_distance_like_colours': 1.7320508075688765, 'largest_x': 0.7320508075688765, 'ok': True}
+K4 fcc {'spheres': 381, 'contacts': 1872, 'worst_contact_mismatch': 2.238986129366314e-14, 'least_gap_others': 0.8384024820056877, 'largest_over_smallest': 1.655137548305474, 'greatest_angle_change_deg': 4.320581584707975, 'departure_at_3000': 4.658097488092951e-06, 'bound': 1.125e-05, 'ok': True}
+K4 bcc {'spheres': 339, 'contacts': 1112, 'worst_contact_mismatch': 1.960266990542377e-14, 'least_gap_others': 0.3124189600159187, 'largest_over_smallest': 1.660789537566126, 'greatest_angle_change_deg': 4.366320408140441, 'departure_at_3000': 4.740985559848181e-06, 'bound': 1.125e-05, 'ok': True}
+K4 sc {'spheres': 257, 'contacts': 624, 'worst_contact_mismatch': 1.3638830805480968e-14, 'least_gap_others': 0.8287692763126949, 'largest_over_smallest': 1.646441242487872, 'greatest_angle_change_deg': 3.9833282247519994, 'departure_at_3000': 4.6303094265831395e-06, 'bound': 1.125e-05, 'ok': True}
+K4 diamond {'spheres': 167, 'contacts': 272, 'worst_contact_mismatch': 1.9253141439426762e-14, 'least_gap_others': 1.2661829983115847, 'largest_over_smallest': 1.660789537566126, 'greatest_angle_change_deg': 2.9541830168226997, 'departure_at_3000': 4.740985559848181e-06, 'bound': 1.125e-05, 'ok': True}
+K4 srs {'spheres': 90, 'contacts': 108, 'worst_contact_mismatch': 1.647732594553794e-14, 'least_gap_others': 1.4644777769914687, 'largest_over_smallest': 1.5785795296400198, 'greatest_angle_change_deg': 3.3119317368002488, 'departure_at_3000': 4.759318216391618e-06, 'bound': 1.125e-05, 'ok': True}
+K5 fcc free changes of shape 0 want 0 | met in 0 of 21 | all as expected: True | least misfit where not met: 1.414213562373095 | size patterns at 200 d: [0]
+K5 bcc free changes of shape 2 want 2 | met in 5 of 21 | all as expected: True | least misfit where not met: 0.28822615214131037 | size patterns at 200 d: [0, 1]
+K5 sc free changes of shape 3 want 3 | met in 13 of 21 | all as expected: True | least misfit where not met: 1.0 | size patterns at 200 d: [0, 1]
+K5 diamond free changes of shape 5 want 5 | met in 21 of 21 | all as expected: True | least misfit where not met: None | size patterns at 200 d: [2]
+K5 srs free changes of shape 5 want 5 | met in 21 of 21 | all as expected: True | least misfit where not met: None | size patterns at 200 d: [4]
+K6 fcc {'spheres': 1289, 'contacts': 6744, 'one_over_distance': 0.3024986571221481, 'even_gradient': 1.0170475391215755e-14}
+K6 bcc {'spheres': 1243, 'contacts': 4368, 'one_over_distance': 0.10301935315847441, 'even_gradient': 1.347998299084543e-14}
+K6 sc {'spheres': 925, 'contacts': 2436, 'one_over_distance': 1.3542802416761439e-14, 'even_gradient': 9.30782761601484e-15}
+K6 diamond {'spheres': 633, 'contacts': 1116, 'one_over_distance': 5.9607959517015565e-15, 'even_gradient': 1.4039184098133876e-14}
+K6 srs {'spheres': 314, 'contacts': 411, 'one_over_distance': 4.935115985660653e-15, 'even_gradient': 4.6512064710443966e-15}
+K6 lines on sc: {50: {'shortening_A': 7.275233750113501, 'shortening_B': 6.633143258057613, 'difference': 0.6420904920558881}, 100: {'shortening_A': 8.6605522945464, 'shortening_B': 8.017526039606995, 'difference': 0.6430262549394055}, 200: {'shortening_A': 10.046602509670425, 'shortening_B': 9.40334170750679, 'difference': 0.6432608021636348}, 400: {'shortening_A': 11.43283582229131, 'shortening_B': 10.789516345308304, 'difference': 0.643319476983006}} target 0.6433390188140445
+R1b {'bcc': {'least_distance_like_colours': 1.1547005383792515, 'largest_x': 0.15470053837925146}, 'sc': {'least_distance_like_colours': 1.4142135623730951, 'largest_x': 0.41421356237309515}, 'diamond': {'least_distance_like_colours': 1.632993161855452, 'largest_x': 0.6329931618554521}, 'srs': {'least_distance_like_colours': 1.7320508075688765, 'largest_x': 0.7320508075688765}}
+R1c {'tide_per_m2': 1.7126620110183984e-23, 'L_m_for_5e_28': 0.030791637116491, 'L_m_for_planck': 9.808729070208828e-05, 'U_earth_surface': 6.951633618157484e-10, 'U_sun_at_earth': 9.870629355634436e-09, 'root6': 2.449489742783178}
+K1 HOLDS
+K2 HOLDS
+K3 HOLDS
+K4 HOLDS
+K5 HOLDS
+K6 HOLDS
+
+real	0m39.578s
+user	2m26.557s
+sys	0m0.512s

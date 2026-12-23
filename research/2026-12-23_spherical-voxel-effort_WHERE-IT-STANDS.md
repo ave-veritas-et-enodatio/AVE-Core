@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, tests fixed for the step on which nets let the sizes vary (section 9D).
+**Last updated:** 2026-12-23, after the step on which nets let the sizes vary (section 9D), with his question on what completes the circuit (end of section 9C).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -52,7 +52,10 @@ and light is its wave. Gravity and light are small signals. A particle is a larg
    Gauss's law on the net (*tested*). The full amount needs a net that is graded near a
    mass, or a second scale. The level of the pull is not set by the whole net or by its
    growth: it is an input, the same one as gravity's strength (*tested* against measured
-   rates; section 9A).
+   rates; section 9A). Letting the spheres' sizes vary does not supply the missing half:
+   nets with six contacts or fewer can close up round a mass with every sphere touching,
+   but a net with the same neighbours everywhere still gives half (*tested* and
+   *carried*; section 9D).
 
 **The same gap shows twice.** The electron needs a second length and gravity on a
 regular net needs a second scale. Both say the medium as it stands has one scale too
@@ -194,6 +197,7 @@ Rulings and open questions in full:
 | 13 | A (2,3) count is not forced; seven spheres in a closed chain is the fewest that can carry one | *Tested* counts | The count of ten on the net is ours | `research/2026-12-23_the-electrons-object-defined-from-first-principles_result.md` |
 | 14 | The level of the pull cannot follow anything that changes as the net grows: gravity's strength is steady about 1,400 times more tightly than the growth. A pull that ignores the spacing means a bulk stiffness below zero on any net, so such a net cannot rest when open to new spheres or under an outside pull; it must be held as if between walls. Growth, with an action and a force as hardware, can only be new spheres | *Tested* 2026-12-23 against published rates and on two nets; every item came out as written beforehand, and the part on the bending rests on four assumptions | The formula for the bulk stiffness, no. Which nets hold between walls, yes: ours sits on the edge, a well-braced one does not | `research/2026-12-23_what-sets-the-level-not-the-whole-net-an-open-net-cannot-rest-at-the-law-the-bending-needs-and-growth-is-new-spheres_result.md` |
 | 15 | A voxel with a core. The exchange of energy between boundary and core can carry the pull only as a fixed rate per length, which is the level itself. A core that gives the voxel a size of its own screens the closing near a mass within about a grain, so the voxel can have none. A contact whose squeeze is tied to its twist in one sense gives every shift a turn, the same on five nets, and shows in no frequency while the spheres slide freely; with grip the turn fades as the square of grain over wavelength, with one sign in every direction, and the sideways waves split | *Tested* 2026-12-23; the level half is mostly *bookkeeping*, and every line came out as written beforehand | The level half no. The hand half holds alike on the nets tested | `research/2026-12-23_a-voxel-with-a-core-the-exchange-carries-the-level-only-as-an-input-the-voxel-can-have-no-size-of-its-own-and-a-hand-in-the-contact-is-hidden-or-fades_result.md` |
+| 16 | Which nets let the spheres' sizes vary with every contact kept. A sphere with $z$ contacts has $4 - z/2$ freedoms left. Every net carries an even gradient of size with every angle kept. Twelve contacts take nothing else; eight take a changing gradient only for waves in a cube plane; six or fewer can follow a closing that falls off as one over distance. On every net but the twelve-contact one the spheres take two colours, and one colour can grow as the other shrinks with nothing moving | *Tested* 2026-12-23: six lines, all as written beforehand. Every expected answer had been reasoned by head, so this shows reasoning and script agree | The rule goes with the number of contacts | `research/2026-12-23_which-nets-let-the-spheres-sizes-vary-six-contacts-or-fewer-can-follow-one-over-distance-every-net-carries-an-even-gradient-and-light-still-bends-by-half_result.md` |
 
 ## 6. What failed or is closed
 
@@ -218,6 +222,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | Fixed pulls as the reason the spacing closes near a mass | **No.** The net does not hold its shape and there is no steady closing | row 9 above |
 | The whole net, the background radiation or the growth as what sets the level of the pull; new spheres entering, as in a soap film, as the reason for the fixed pull; growth as a drive that sustains a pattern | **No** to each. A soap film keeps its pull per area, which gives light two thirds of its slowing. New spheres made at the rate of growth are 250,000 times too slow to crowd the net round a moving mass, and a drive at that rate is $10^{23}$ times too slow to set a pattern's size | row 14 above |
 | A core that sets the voxel's size by a balance of stored energy, with gravity as the closing of the spacing | **The two cannot both hold.** The closing is then screened within about a grain; gravity is measured unscreened to $1.83\times10^{13}$ km | row 15 above |
+| A regular net of twelve or of eight contacts a sphere as what closes up round a mass with every sphere touching | **No.** About a third and a tenth of a one-over-distance closing is left unmet | row 16 above |
 
 ## 7. How the steps fit together
 
@@ -258,6 +263,14 @@ level and does not set it; that the core may not give the voxel a size of its ow
 that a hand seated in the contact is total and unseen while the spheres slide freely and
 fades once they grip (section 9C).
 
+**2026-12-23, later.** At his "Proceed" the step on which nets let the spheres' sizes
+vary was worked. A voxel with no size of its own has to be able to shrink near a mass and
+still touch its neighbours. Whether a net allows that goes with the number of contacts a
+sphere has: six or fewer can follow a closing that falls off as one over distance, eight
+and twelve cannot, and every net carries an even gradient. None of it supplies gravity's
+second half: with the same neighbours everywhere the number of spheres between two
+points is fixed, so rows have to end or there have to be no rows (section 9D).
+
 The full log, step by step: `research/2026-12-21_spherical-voxel-derivation-program_note.md`.
 
 ## 8. The muon criterion: where it stands
@@ -281,7 +294,9 @@ reach. And it shows the same missing second scale from the side of gravity.
 
 1. **Gravity's second half.** May the net near a mass be graded, with more and smaller
    spheres as in a mesh refined round a point? Or is it to stay regular, with a second
-   scale in a pattern, as the corpus's two speeds have it?
+   scale in a pattern, as the corpus's two speeds have it? Sharper since section 9D: a
+   net with the same neighbours everywhere gives half however its sizes vary, so graded
+   has to mean rows that end, or a packing with no rows.
 2. **Are the spheres hard**, so that a contact's length is the sphere's own size?
 3. **Is $\hbar$ hardware**, or must it emerge?
 4. **Is a fixed pull on each contact acceptable as hardware**, and is its level the same
@@ -311,6 +326,11 @@ reach. And it shows the same missing second scale from the side of gravity.
     the exchange between boundary and core?
 15. **If the hand was chosen at the start, what copies it?** Does a new voxel take the
     hand of those it forms against (end of section 9C)?
+16. **Is the exchange between boundary and core a steady pull**, with nothing flowing
+    while a voxel is at rest, as the core step worked it? Or does he mean a steady
+    one-way flow, which needs a source and a return (end of section 9C)?
+17. **On a net of two colours, are the two colours' sizes equal by rule, or free**
+    (section 9D)?
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -500,28 +520,102 @@ published source, is in the log's paragraph of the same hour):
   hand, not seen so far (*from memory*). His idea is of that family.
 - **Not explained by it:** why only the weak force shows the hand, and its range.
 
-## 9D. Which nets let the spheres' sizes vary: his go-ahead, and the step
+**A further question: what completes the circuit?** *Grant*, 2026-12-23, typed.
+
+- 19:16Z: "What completes the circuit? If energy is flowing from voxel to waves, what completes that? Black holes/phase transition? Matter formation? New voxel genesis?"
+- 19:18Z, after he was answered that it has first to be settled whether the exchange
+  goes back and forth with no net flow or is a steady one-way flow: "Right, local and global circuits/circulation/eddy currents"
+
+Recorded as his question and his summary. It is not a step and nothing was worked for
+it. What the core step supports (*mine*; the fuller record is in the log):
+
+- **As the core step worked it, nothing flows while a voxel is at rest.** The fixed rate
+  there is energy for each unit of spacing, not for each unit of time. It is a pull. A
+  weight hanging on a line is the plain case (*standard*): the line pulls steadily and
+  no energy is spent. Energy passes from the links to the core only while a voxel's size
+  changes, by the same amount on each side, and passes back when the size changes back.
+- **So on that reading the circuit closes inside each voxel** and needs no return path.
+  That is the local circuit of his second message. It is plainer than he was told: at
+  rest it does not even swing back and forth. And it carries the level without
+  setting it: the level is still an input (row 15).
+- **A steady one-way flow from voxels into waves is a different model from the one
+  worked**, and measurements already press on it. Energy put into waves everywhere has
+  to show up somewhere. The pull's level cannot follow anything that changes as the net
+  grows (row 14). And if an electron's energy passes through the exchange once a
+  cycle, the exchange may lose no more than one part in $1.6\times10^{57}$ of it in each
+  radian (the core step's result note).
+- **His three candidates as the return.** He was told that only new voxels are spread
+  widely enough. That is too quick in one way: waves carry energy from place to place,
+  so a return need not sit at every voxel, and the stricter test is whether the energy
+  shows up at all. And the step of section 9A found that new voxels come about
+  $2\times10^{23}$ times too slowly to drive a pattern and that the net's growth sets no
+  level. So nothing on the branch supports any of the three as a return, and the
+  reading that was worked needs none.
+- **A global circuit through the whole net** is in nothing that has been worked. It
+  belongs to formation, which he has set aside.
+- **Eddy currents** (*standard*) are loops of current raised in a conductor by a change;
+  in an ordinary conductor they die away as heat. In a medium with no loss they would
+  not die: they are the standing currents of a superconductor. The branch met that
+  state in the step on one angle on each sphere, where spheres in step turn light back
+  with its sign reversed. Whether that is what he means is his to say.
+
+## 9D. Which nets let the spheres' sizes vary: his go-ahead, and the step's result
 
 His word, typed, 2026-12-23 18:50Z: "Proceed". It was his reply to a recommendation to
 take this step first of the four then on offer, with the step on what holds a wide
 pattern open to follow it. A paper step. No ruling.
 
-**Status: tests fixed, not yet worked.** Test note:
+**Result: all six tests hold as written beforehand.** Every expected answer had been
+reasoned by head, and two of the six could hardly fail; both were declared. Test note:
 `research/2026-12-23_which-nets-let-the-spheres-sizes-vary-from-place-to-place-with-every-contact-kept_prereg.md`.
+Result note:
+`research/2026-12-23_which-nets-let-the-spheres-sizes-vary-six-contacts-or-fewer-can-follow-one-over-distance-every-net-carries-an-even-gradient-and-light-still-bends-by-half_result.md`.
 
-- **Why it is asked.** The core step found that a voxel can have no size of its own if
-  gravity is the closing of the spacing (section 9C). The spheres near a mass then have
-  to be smaller than those far off and all still touch.
-- **What is tested.** Six tests on five nets, by counting and exact geometry: how many
-  ways a net can change its spheres' sizes with every contact kept; in which directions;
-  whether it can follow a closing that falls off as one over distance; and what change
-  of shape that costs.
-- **What it cannot settle, known beforehand** (section 7, the review of this afternoon):
-  a net with the same neighbours everywhere gives half the bending of light however its
-  spheres shift. This step sorts the nets on a necessary condition. The other half needs
-  rows that end, or a packing with no rows.
-- **Where it leans on his open questions.** It supposes a voxel has no size of its own
-  (question 13). It does not use the preferred curl (question 14).
+**SIX CONTACTS OR FEWER LET THE SIZES FOLLOW ONE OVER DISTANCE WITH EVERY SPHERE
+TOUCHING; EIGHT AND TWELVE DO NOT; EVERY NET CARRIES AN EVEN GRADIENT; AND THE SAME
+NEIGHBOURS EVERYWHERE STILL BENDS LIGHT BY HALF.** The last clause is carried from the
+review, not tested here.
+
+| Net | Contacts a sphere | Freedoms left a sphere | An even gradient of size | A gradient that changes from place to place | A closing that falls off as one over distance |
+|---|---|---|---|---|---|
+| fcc | 12 | -2 | carried | never | not carried: 0.30 of it left unmet |
+| bcc | 8 | 0 | carried | only for waves in a cube plane | not carried: 0.10 left unmet |
+| sc | 6 | 1 | carried | all but waves in a cube plane | carried, but lines of spheres slide past each other by a fixed amount however far out |
+| diamond | 4 | 2 | carried | every direction | carried; the net closes round the mass and not toward it |
+| srs | 3 | 2.5 | carried | every direction | carried; the same |
+
+- **The rule is a count** (*standard*, Maxwell's way). A sphere has three freedoms of
+  place and one of size. Each contact is one condition shared by two spheres. Six
+  contacts use up the three of place and leave the size.
+- **An even gradient is free on every net.** Turning a net inside out through a far
+  point keeps spheres as spheres and touching spheres touching (*standard*). An even
+  gradient is what a uniform field of gravity asks. The nets differ only in how they
+  take the tide.
+- **Below six, touching does not hold the net's shape.** srs has six motions in a cell
+  that keep every contact with no size changing. Something else has to hold it.
+- **Two colours.** On every net but fcc each contact joins a sphere of one colour to one
+  of the other, and one colour can grow while the other shrinks with nothing moving, by
+  up to 73 per cent of the diameter on srs. Touching fixes only the sum of two
+  neighbours' sizes.
+- **What it does not give.** With the same neighbours everywhere the number of spheres
+  between two points is fixed, so the closing bends no light; the bending stays at half.
+  The other half needs rows that end, about one for each patch 3 cm across at the
+  Earth's surface at the largest grain allowed (an estimate, good to a factor of order
+  one), or a packing with no rows.
+- **Light and rulers must not see the angles between contacts.** Set against a published
+  bound (Nagel and others, 2015), any such dependence is below about
+  $1.3\times10^{-10}$ of full strength. A comparison of sizes only.
+- **What he was told, corrected.** Counting which nets allow the sizes to vary does sort
+  the nets, but it does not derive one. Two requirements come out: six contacts or
+  fewer, and neighbours that are not the same everywhere.
+- **A lead, not a finding** (*mine*). The step on bulk and shear pointed to a loosely
+  braced uneven packing. This one asks for few contacts and neighbours that differ from
+  place to place. A jammed uneven packing of smooth spheres has six contacts on average
+  (*standard*). None was made: that is a run and needs his GO.
+- **Asked of him.** Questions 1, 13 and 17 of section 9.
+- **Limits.** First order in the change of size, except the inside-out map and the two
+  colours. Five nets. Nothing on which nets let rows end with every sphere touching.
+  Mine, un-audited.
 
 ## 10. How far to trust it
 
@@ -604,3 +698,10 @@ document doesn't have to be one page."
   voxel: a part added at the end of section 9C, and question 15 in section 9.
 - **2026-12-23, tests fixed for the step on which nets let the sizes vary.** New section
   9D with his go-ahead and the status line.
+- **2026-12-23, after the step on which nets let the sizes vary.** Section 9D rewritten
+  from the result note. Row 16 added to section 5, one row to section 6, a paragraph to
+  section 7, a sentence to finding 3 of section 1 and to question 1, and question 17.
+- **2026-12-23, 19:20Z.** His typed question on what completes the circuit, and his
+  reply naming local and global circuits: a part added at the end of section 9C, and
+  question 16. A doubled dollar sign that broke one formula in the core step's result
+  note is mended; no figure changed.
