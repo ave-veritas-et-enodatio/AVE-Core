@@ -622,3 +622,9 @@ one. The bare chain of seven holds one whole turn; with the eighth sphere in, th
 too. One of my tests fails as worded, so by the letter the rule reads held in one case; that
 is not earned, and the note says why. The law of rolling contact was not used and is the
 open question for this candidate. Nothing is added to the attempt register.
+
+**2026-12-23, the cage with rolling contact.** Grant chose by card (11:41Z) "Same cage, with
+rolling contact". The test is in
+`research/2026-12-23_the-cage-with-rolling-contact-what-can-still-turn-seven-against-eight_prereg.md`,
+committed before it is worked: the first medium's no-slide rule on every contact of seven
+and of eight round one, and an exact count of what can still turn.
