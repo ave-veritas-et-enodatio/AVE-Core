@@ -1082,3 +1082,12 @@ sources, like the Coulomb field, and not a third travelling wave (binary pulsar,
 0.0016). The corpus's ratified Axiom 5 already makes the bulk slot a bound response with no travelling
 branch, so his line agrees with it, and the branch's hard spheres sit the same way. One limit: a single
 quaternion holds no change of shape at fixed size, and gravity's measured waves are changes of shape.
+
+**2026-12-23, about 20:10Z, what holds a wide pattern open: tests fixed.** Under his "Proceed" of
+18:50Z, read as covering this step as well (he was told so). Test note
+`research/2026-12-23_what-holds-a-wide-pattern-open-braces-pulls-and-what-the-electrons-weight-fixes_prereg.md`,
+committed before any of its tests was worked. Seven lines: six are bookkeeping or arithmetic that can
+hardly fail (the ledger of scaling, how small a signal the electron's pattern is, the balance and the one
+number the weight fixes, a kept charge as the brace, a ladder of kept action and the muon, no drop by
+light); one is a real test (the sign of the lattice's own correction to light's frequency on srs). Paper
+only.

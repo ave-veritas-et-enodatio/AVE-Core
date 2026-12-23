@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 19:45Z, with his line on the scalar part of quaternions (end of section 9C), after his view on what sets a voxel's size (same place) and the step on which nets let the sizes vary (section 9D).
+**Last updated:** 2026-12-23, 20:10Z, with the tests fixed for the step on what holds a wide pattern open (section 9E), after his line on the scalar part of quaternions and his view on what sets a voxel's size (end of section 9C).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -683,6 +683,28 @@ review, not tested here.
   colours. Five nets. Nothing on which nets let rows end with every sphere touching.
   Mine, un-audited.
 
+## 9E. What holds a wide pattern open: the tests, fixed
+
+**Status, 2026-12-23, about 20:10Z: tests fixed, none worked yet.** His "Proceed" of
+18:50Z is read as covering this step too, and he was told so. Test note:
+`research/2026-12-23_what-holds-a-wide-pattern-open-braces-pulls-and-what-the-electrons-weight-fixes_prereg.md`.
+
+The step as it was put to him: "I list what could stop a wide pattern shrinking, check
+which our medium has, and say what the electron's weight would then fix in each."
+
+- **Seven lines are fixed. Six can hardly fail** and are fixed so the figures cannot
+  drift: the ledger of how each kind of energy goes with width; how small a signal a
+  pattern of the electron's weight and width is; the balance of a brace against a pull
+  and the one number the weight then fixes; a kept charge as the brace against the
+  measured sharpness of the electron; what a ladder of kept action does to the muon; and
+  that a second state must not be able to drop to the first by giving off light.
+- **One line is a real test**, with the answer not known beforehand: whether the
+  lattice's own correction to light's frequency softens a narrow pattern or braces it.
+- **The sorting the step is for**: three kinds of answer. A lump held by a bend (needs
+  the pattern at full scale). A kept action in a hollow (needs $\hbar$ and something to
+  push against). Nothing holds it: a wave with a rest rate. In each the weight stands
+  for one number of the medium.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -778,3 +800,5 @@ document doesn't have to be one page."
   longitudinal part of a quaternion: a part added at the end of section 9C, with a new
   reading note. Right as to place; the part must be bound to its sources, as the corpus's
   ratified law already has it; gravity's waves lie outside it.
+- **2026-12-23, 20:10Z.** Section 9E added: the tests for the step on what holds a wide
+  pattern open are fixed, none worked yet.
