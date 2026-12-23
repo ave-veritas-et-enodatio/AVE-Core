@@ -639,3 +639,17 @@ one sphere fewer. It holds any pattern, chooses none and gives it no energy, so 
 hold without a weight, where the law of agreement gave a weight without a hold. The srs
 net has only even closed chains and cannot show it. Nothing is added to the attempt
 register: no figure was aimed at.
+
+**2026-12-23, Volume 9 on transducers, memristors, ports and network equations, a review.**
+In
+`research/2026-12-23_volume-9-on-transducers-memristors-ports-and-network-equations-a-review_note.md`.
+Asked for before the next paper step. Volume 9's transducer is a dictionary between
+lengths and charges, ratified as exact at long wavelength and as not a mechanism. Its
+memristor is a lag that forgets within $10^{-21}$ s; what the corpus has for "before and
+after" is its ratified split between what persists, which is lossless, and what crosses,
+which carries the arrow. Its ports are four a node in the text and three on the srs net,
+and its electron is one port open to light and two closed. The network equations are
+printed as forms; by Volume 9's own lines they do not yet close on an electron. The review
+poses the next step: the crossing is one contact re-seating by one step, and what persists
+is the strain the lock then keeps. Nothing is added to the attempt register: no figure was
+aimed at.
