@@ -738,3 +738,63 @@ weight when the two rules act together. The hold does not choose: every pattern 
 under exact rolling, the no-load patterns form a long list with continuous families, and
 their weights lie within a factor of five. This closes the record gap named in the
 record check above.
+
+**2026-12-23, a framing in Grant's words (spoken; not a ruling).** Spoken,
+machine-transcribed, may be misheard:
+
+- 15:16Z: "Additionally, one framing concept I want to try to put out there is that what
+  we're doing is essentially creating a material where the voxels themselves are the
+  actual building blocks, and the lattice or connections and nodes around each voxel is
+  really a virtual lattice created from an exclusionary zone. Or a zone of non-influence
+  to the local voxel, right? And that zone or that virtual lattice or that interstitial
+  space is where electromagnetic radiation propagates at."
+- 15:17Z: "Another way to say this is that the shadow, the voxels, is our virtual is our
+  reality. But the shadow of our reality is the voxel or the material." He was given this
+  reading to confirm: everything we observe lives in the space between the voxels, so our
+  reality is the shadow the material casts, and the material is the part never seen
+  directly. 15:18Z: "I think so." A tentative yes to that reading.
+- 15:18Z: "I'd imagine what sets the size is the saturation point for the stored energy,
+  both the interior and exterior wave of each voxel, right? And so we're going to end up
+  finding probably eigenmodes or eigenvalues here. We're going to have to think through
+  -3 dB points regions of influence and how we can actually properly model this. But I
+  think this helps us frame our material properties questions and pursuits around this
+  material."
+
+He was answered, with the warning that it was unchecked: that the framing fits the
+branch's medium, where light lives on the contacts and rings between spheres; that it
+makes the lattice the shape of each voxel's zone, so its geometry should follow from
+packing and not be chosen; that it must say what sets the zone's size and why light in
+the gaps sees no grain and no handedness; that the size becomes an eigenvalue problem
+with a half-power radius as the region of influence; and that a store which fills needs a
+bend that the branch's medium does not have below half a turn.
+
+Checked against the branch (*mine*):
+
+- **Fits, with one precision.** In the changed medium of 12-21 the numbers that carry
+  light sit on the contacts, which are where spheres touch and not empty space. Their
+  second count sits in the cells, which are the gaps, and the net of gaps is the same net
+  of the other hand threaded through the net of spheres (the wave-and-charge-count
+  result). So half of light's bookkeeping is in the gaps and half on the touching points.
+  Also consistent: the first derivation, in which light as a wave of the spheres' own
+  turning failed.
+- **Not derived here.** On this branch the net was put in and not got from packing. His
+  framing asks for it to follow from how voxels keep each other out. No step has tried
+  that.
+- **A size from a level** (*standard*). A problem of eigenmodes that is linear fixes
+  rates and shapes and never a size or a level. A size comes only from a bend, a store
+  that fills, or from an amount that is kept. The trapped-wave step of this morning used
+  the second, the amount of wave kept and balanced against the bulk, and left the size to
+  calibration. His remark names the first. Both stay open.
+- The answer's "linear below half a turn" is right for the rolling rule, which is exactly
+  linear, and not for the agreement law, which is a cosine and levels off at a half turn.
+- A half-power radius needs a reference level. Where an outside field dies off
+  exponentially its decay length is the natural measure; where it falls as a power of the
+  distance there is none. To be fixed when a model is written.
+- **A question his framing raises** against his ruling of 12-21 that the electron is a
+  "Pattern, which can only exists on surfaces of voxels". A surface is the border between
+  a voxel and its gap. On which side does the electron's pattern count, the material or
+  what is observed? His to say.
+
+His question of 15:13Z, on why a (2,3) could be required for a lock, is recorded with its
+check in section 8 of
+`research/2026-12-23_what-picks-one-pattern-on-the-cage-whole-turns-the-sign-and-other-candidate-rules_prereg.md`.
