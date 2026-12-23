@@ -1,0 +1,41 @@
+{
+ "eps_times_d_bound_m": {
+  "rings sharing 1 or 2 contacts": 7.53650494583137e-52,
+  "rings sharing 3 contacts": 2.2630834512022632e-51
+ },
+ "eps_bound_at_largest_grain": {
+  "rings sharing 1 or 2 contacts": 1.5073009891662739e-24,
+  "rings sharing 3 contacts": 4.526166902404526e-24
+ },
+ "eps_bound_at_Planck_length": {
+  "rings sharing 1 or 2 contacts": 4.662943004557678e-17,
+  "rings sharing 3 contacts": 1.4002019800107428e-16
+ },
+ "reach_over_d": {
+  "0.0001": 0.05659684799706785,
+  "0.01": 0.5962847939999439,
+  "0.05": 1.7888543819998317,
+  "0.09": 5.366563145999493,
+  "0.099": 17.798876369029582
+ },
+ "reach_small_eps_coefficient_sqrt32": 5.656854249492381,
+ "reach_bound_from_arrival_times_m": 2.7031093205479455e-28,
+ "lnode_over_largest_grain": 772318534880000.0,
+ "one_minus_10eps_needed_for_reach_lnode": 5.3648435692968804e-30,
+ "reach_needed_over_reach_allowed": 1428574362511250.2,
+ "grain_level_field_over_E_S": 9.672893880954285e+27,
+ "grain_level_over_needed_90": 1.0784807538136119e+26,
+ "grain_level_over_LHC_limit": 8.338701621512315e+17,
+ "linear_reach_for_whole_rest_energy_m": 1.4089701602468141e-15,
+ "linear_reach_for_whole_rest_energy_over_lnode": 0.0036486762821657122,
+ "thomson_m2_from_alpha_lnode": 6.65245870520759e-29,
+ "thomson_m2_CODATA_2022": 6.6524587051e-29,
+ "geometric_over_thomson": 7042.07440141453,
+ "extinction_over_thomson": 14084.14880282906,
+ "kR_where_long_wave_formula_equals_thomson": 0.08078954484245464,
+ "photon_energy_there_keV": 41.28337264121702,
+ "long_wave_ratio_at_2eV": 5.508321795983025e-18,
+ "long_wave_ratio_at_10keV": 0.0034427011224893917,
+ "radius_whose_geometric_area_is_thomson_m": 4.601677273882855e-15,
+ "that_radius_over_lnode": 0.011916526837201563
+}

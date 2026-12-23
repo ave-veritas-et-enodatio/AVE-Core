@@ -586,3 +586,11 @@ added as new files in `research/2026-12-23_spherical-voxel-working-scripts/`, wi
 index, `research/2026-12-23_spherical-voxel-working-scripts/INDEX.md`, that matches each
 file to its note. They are as-run records: nothing was run again and no script was
 changed. From here on each step's script and output are committed with its notes.
+
+**2026-12-23, three questions: coupling between rings, toroids, the short circuit.** Checked
+in `research/2026-12-23_coupling-between-rings-toroids-and-the-short-circuit_note.md`. A
+coupling between rings at the grain is not the missing piece: it is handed, or a rescaling,
+or a reach of about a grain. The net has a toroid's form (the ten rings round one contact)
+and, as written, gives it no substance. The −1 has to be what the pattern's own wave sees.
+A caveat on handedness is added to the wave result. Grant then wrote (02:45Z) "Yes we need
+to understand the fundamentals first": the next paper step defines the electron's object.

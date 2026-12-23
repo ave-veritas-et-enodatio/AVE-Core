@@ -1452,3 +1452,14 @@ long_waves (named directions; the 20 random ones enter the spreads above):
   [210]: {"speeds_kd=0.001": [5.6568533491098085, 5.65685334910981], "third_largest_frequency_kd=0.001": 6.634335607614416e-17, "speeds_kd=0.002": [5.656850647962843, 5.656850647962843], "third_largest_frequency_kd=0.002": 4.4170724834303844e-17, "speeds_leading_order": [5.65685424949213, 5.656854249492132], "g=(w+-w-)/(w_mean k d) at kd=1e-3": 3.14018541718036e-13, "along_k_fraction_of_fitted_vector": [2.777778800947248e-18, 3.472224595410304e-18], "fit_residual_fraction": [2.23611119575184e-08, 2.0138893472269246e-08], "(w/(c k)-1)/(kd)^2 for the two waves": {"kd=0.02": [-0.15916224452600103, -0.15916224452544592], "kd=0.05": [-0.1591390306715734, -0.1591390306715734], "kd=0.1": [-0.15905614726494652, -0.1590561472649243], "kd=0.2": [-0.1587249807973534, -0.15872498079735062]}}
   [321]: {"speeds_kd=0.001": [5.656853306683407, 5.656853306683409], "third_largest_frequency_kd=0.001": 3.778826251744186e-17, "speeds_kd=0.002": [5.656850478257286, 5.656850478257286], "third_largest_frequency_kd=0.002": 3.920510130180679e-17, "speeds_leading_order": [5.656854249492113, 5.656854249492117], "g=(w+-w-)/(w_mean k d) at kd=1e-3": 4.710278161097628e-13, "along_k_fraction_of_fitted_vector": [9.771515951127683e-25, 4.270680521616193e-18], "fit_residual_fraction": [2.0833339041790383e-08, 1.0416666612151359e-08], "(w/(c k)-1)/(kd)^2 for the two waves": {"kd=0.02": [-0.16666193384473615, -0.16666193384473615], "kd=0.05": [-0.16663708871940128, -0.16663708871931246], "kd=0.1": [-0.1665483760678987, -0.1665483760678765], "kd=0.2": [-0.16619384179498983, -0.16619384179498428]}}
 ```
+
+**2026-12-23, a caveat that the one-screen summary left out.** Item 2 of §0 ("No
+handedness at all") and the table of grain bounds in §3.5 hold for the energy as written
+only, as §3.4 says. An independent re-derivation made today added the kind of term the
+model left out, a coupling between two different rings, and found handedness back at first
+order: $g$ about 4.2 times the coupling's relative size for rings sharing one or two
+contacts, 1.4 times for three, and none for rings of one cell or for a coupling in
+proportion to the number of contacts shared. With such a term present, the polarization
+bound of derivation 1 applies to the coupling's size times the grain. The figures and what
+follows from them are in
+`research/2026-12-23_coupling-between-rings-toroids-and-the-short-circuit_note.md`, §3.

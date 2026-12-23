@@ -1,0 +1,40 @@
+{
+ "L": 4,
+ "spheres": 512,
+ "contacts": 768,
+ "rings": 768,
+ "cells": 512,
+ "max_abs_D2D3": 0.0,
+ "contacts_whose_rings_make_one_closed_chain": 768,
+ "rings_in_the_chain_min_max": [
+  10,
+  10
+ ],
+ "contacts_shared_by_consecutive_rings_of_the_chain": [
+  5
+ ],
+ "cells_on_the_loop_min_max": [
+  10,
+  10
+ ],
+ "distinct_loops": 768,
+ "max_net_flux_out_of_a_cell_for_one_contact_turned": 0.0,
+ "rings_changed_by_one_contact_turned_min_max": [
+  10,
+  10
+ ],
+ "energy_of_one_contact_turned_by_Phi_others_fixed_over_kappa_Phi2": 5.0,
+ "shortest_closed_chain_of_cells": 10,
+ "joins_per_cell_min_max": [
+  3,
+  3
+ ],
+ "diagonal_of_rings_x_rings_min_max": [
+  10.0,
+  10.0
+ ],
+ "max_abs_of_abs_overlap_minus_shared_count": 0.0,
+ "max_abs_A5_minus_(2_minus_cells_table)": 0.0,
+ "max_abs_of_shared_contact_coupling_minus_function_of_K": 2.1316282072803006e-14,
+ "max_abs_of_cell_mate_coupling_minus_(1+2eps)K": 1.7763568394002505e-15
+}
