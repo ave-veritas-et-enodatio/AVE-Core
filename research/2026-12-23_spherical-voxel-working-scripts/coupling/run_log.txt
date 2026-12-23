@@ -1,0 +1,13 @@
+Q1 {'M': 400, 'nonzero': 798, 'expected': 798, 'worst_relative': 1.685310105175936e-11, 'zero_patterns': 1602, 'holds': True}
+matched (2 rho, kappa/2) 400 {'misfit': 0.0003933530117645169, 'misfit_ratio_1': 0.0003933530117645169, 'polarisation_split': 4.557278514018201e-12, 'zero_patterns': 1602, 'spread_lowest_four': 0.0005431013285334726} 1s
+matched (2 rho, kappa/2) 800 {'misfit': 0.00021218048047087898, 'misfit_ratio_1': 0.00021218048047087898, 'polarisation_split': 1.1058004972423944e-11, 'zero_patterns': 3202, 'spread_lowest_four': 0.00027211448063379904} 7s
+rho x4 400 {'misfit': 0.0003961739735272238, 'misfit_ratio_1': 0.0966022946903055, 'polarisation_split': 0.0008356832852417462, 'zero_patterns': 1602, 'spread_lowest_four': 0.17158190621232436} 7s
+rho x4 800 {'misfit': 0.00020381476885379896, 'misfit_ratio_1': 0.09666612533672628, 'polarisation_split': 0.0004184595378580611, 'zero_patterns': 3202, 'spread_lowest_four': 0.17115526718569943} 13s
+kappa x4 400 {'misfit': 0.0007195279099388419, 'misfit_ratio_1': 0.06713748980603403, 'polarisation_split': 0.0014912961595189202, 'zero_patterns': 1602, 'spread_lowest_four': 0.1269276098574981} 13s
+kappa x4 800 {'misfit': 0.00036713726729401805, 'misfit_ratio_1': 0.06676171092361527, 'polarisation_split': 0.0007473235540605028, 'zero_patterns': 3202, 'spread_lowest_four': 0.12616536769381922} 18s
+both x2 400 {'misfit': 0.00027073639456432283, 'misfit_ratio_1': 0.10675994253971349, 'polarisation_split': 0.00011425554225728445, 'zero_patterns': 1602, 'spread_lowest_four': 0.21325834300750668} 19s
+both x2 800 {'misfit': 0.00015333745098609233, 'misfit_ratio_1': 0.10668531265176037, 'polarisation_split': 5.711225663747329e-05, 'zero_patterns': 3202, 'spread_lowest_four': 0.21322999754912525} 24s
+Q2 {'misfit_400': 0.0003933530117645169, 'misfit_800': 0.00021218048047087898, 'spread_400': 0.0005431013285334726, 'spread_800': 0.00027211448063379904, 'holds': True}
+Q3 {'misfit_400': [0.0003961739735272238, 0.0007195279099388419, 0.00027073639456432283], 'misfit_800': [0.00020381476885379896, 0.00036713726729401805, 0.00015333745098609233], 'holds': True}
+Q4 {'misfit_ratio_1_at_800': [0.09666612533672628, 0.06676171092361527, 0.10668531265176037], 'holds': True}
+VERDICT ON OUR NET LIGHT SEES A DELAY AND AN IMPEDANCE ON EACH CONTACT AND NOTHING ELSE; THE SPACING ALONE GIVES EQUAL CHANGE AND HALF THE SLOWING; THE OTHER HALF NEEDS A LAW THE BRANCH DOES NOT HAVE

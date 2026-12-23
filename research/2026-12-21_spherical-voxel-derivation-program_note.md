@@ -852,3 +852,19 @@ turning motions have a rest frequency; above it the full screw remains and below
 a trace that fades for long waves. Nothing on the branch feels this wave, and it is found
 on the medium that light was moved off, so it shows the shape he asked after and is not
 the weak force.
+
+**2026-12-23, how the spheres couple to what light travels on (item 9 brought forward).**
+Grant, spoken, 16:19Z: "I think the material has both of these things, and what we're
+talking about is the observed properties and the unobserved properties. And so what we
+need is a way to show that the spheres are coupled to the observed properties and how
+that's done, right?" He said yes to a one-page definition with its test first and asked
+that Volume 9's ports and network equations be mapped onto it. Test note
+`research/2026-12-23_how-the-spheres-couple-to-what-light-travels-on-a-definition-of-the-coupling-and-its-tests_prereg.md`
+(committed before its tests were worked), result
+`research/2026-12-23_how-the-spheres-couple-to-what-light-travels-on-light-sees-a-delay-and-an-impedance-and-spacing-alone-gives-half_result.md`.
+On our net light sees a delay and an impedance on each contact and nothing else. Closing
+the spacing with the contacts left alone changes both of light's lab constants equally
+and slows light as seen from far off, but by half of what is measured near a mass and
+with no slowing of clocks. The other half needs the delay on a contact to lengthen as the
+spacing closes, which no law on the branch gives. Why the spacing should close near a
+mass is not attempted. Not a ruling.
