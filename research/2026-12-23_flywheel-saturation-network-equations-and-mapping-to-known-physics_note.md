@@ -518,6 +518,24 @@ Nothing here is carried into the other notes.
   one at 511 kV, or the inductor.
 - The order: the note of equations and inputs next, then the ring step he chose by card.
 
+## Added later on 2026-12-23: the word saturation in this note
+
+Grant asked aloud (00:34Z) whether the naming is right. It was not: this note uses the one
+word in three senses. The names are set out in §9 of
+`research/2026-12-23_equations-of-motion-inputs-and-map-to-known-physics_note.md`. Read
+with them, this note says:
+
+- "the slowing sign" (§3.1, §4, §7) is a store that **gives way**: the drive has a ceiling,
+  the store takes more for a small added signal, and waves slow.
+- "the speeding sign" (§3.1, §4.2) is a store that **fills**: the stored amount has a
+  ceiling, the store takes less, and waves speed up.
+- "a bend that saturates" (§2.3) is a bend that **levels off**, which says nothing of its
+  sign.
+- "the saturation level" (§3.2, §0) is the level of the knee of whichever store is meant.
+  For the corpus's 43.65 kV it is the knee of a store that fills.
+
+Nothing else in this note is changed.
+
 ## Sources
 
 Corpus lines (none edited):

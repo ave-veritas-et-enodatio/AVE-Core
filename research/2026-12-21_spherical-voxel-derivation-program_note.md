@@ -504,3 +504,16 @@ the pattern does not yet. He asked whether a note with every equation of motion 
 input should come before the ring step and was advised yes; it is written next, and the
 ring step follows with the flywheel reading added to its list. Bears on items 5, 8 and 9.
 It changes no assumption.
+
+**2026-12-23, the equations of motion in one place, every input, and names.**
+`research/2026-12-23_equations-of-motion-inputs-and-map-to-known-physics_note.md`. The
+medium of this branch is written out in four layers with the equations each obeys: the bulk
+(Maxwell's equations exactly at long wavelength), whole turns with the quantum rule
+(compact electrodynamics on a lattice), one angle on each sphere (an array of
+superconducting islands with its own light), and the options tested for exclusion and spin.
+Every input is listed. The grain stands where quantum electrodynamics has the electron's
+weight, so the weight must come out as a pure number of $1.3\times10^{-15}$ or less. Eight
+things separate the last layer from the electron's own equation. Grant asked aloud whether
+the naming is right: the word saturation has stood for four things in these notes, two of
+them opposite, and §9 proposes a rule (a store that fills, a store that gives way, a bend
+that levels off). The ring step he chose by card follows. It changes no assumption.

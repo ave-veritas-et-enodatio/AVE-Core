@@ -481,3 +481,11 @@ more slowly.
 
 From memory, not retrieved today: the field ratios in the table (a moving charge, the near
 field of a short vibrating dipole, guides, a medium with a rest frequency).
+
+**Added 2026-12-23, names for a nonlinear store.** This page did not define the word
+saturation, and the notes of this branch have used it in four senses, two of them opposite.
+The senses, a table of every nonlinear element, and a proposed naming rule (a store that
+fills, a store that gives way, a bend that levels off, and the corpus's kernel named as
+such) are in §9 of
+`research/2026-12-23_equations-of-motion-inputs-and-map-to-known-physics_note.md`. The rule
+is proposed and not ruled.
