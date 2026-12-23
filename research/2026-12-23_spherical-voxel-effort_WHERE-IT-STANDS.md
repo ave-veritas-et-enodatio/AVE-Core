@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, after the step "what sets the level" (section 9A).
+**Last updated:** 2026-12-23, after the comparison with an outside report (section 9B).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -264,6 +264,9 @@ reach. And it shows the same missing second scale from the side of gravity.
 9. **The charter's terms.**
 10. **Go-aheads not asked for here**: any run, edits to corpus lines that the rulings
     touch, a pull request.
+11. **From the outside report** (section 9B): did he drop the reading that light
+    travels in the space between the voxels? And may a bend near the electron's scale
+    be treated as the electron's own, with the bare medium's bend at the grain's level?
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -334,6 +337,37 @@ Limits: every item came out as expected, so the step put numbers on arguments an
 discovered nothing; and the part on the bending rests on four assumptions carried from
 the delay-law note.
 
+## 9B. An outside report on equations of motion, compared
+
+Grant supplied a report written outside the project on 2026-12-23 at 17:46Z. It sets
+out equations of motion for a vacuum of spherical voxels and read this branch as it
+stood at 15:01Z that day. The comparison is in
+`research/2026-12-23_an-outside-report-on-equations-of-motion-compared-with-the-branch-where-it-agrees-what-it-adds-and-what-measurement-already-decides_note.md`.
+In short:
+
+- **Nothing it says about the branch was found wrong** in about twenty citations
+  opened, and its main figures recompute.
+- **It agrees on the main structure**: rows 1, 2, 6 and 7 of section 5, the one length,
+  nothing that picks one electron, the muon ratio open. It took most of that from the
+  branch, so this is not an independent confirmation.
+- **It was 18 commits behind.** What it lists as assumed about the slowing near a mass
+  is rows 8 to 10 and 14 of section 5.
+- **Three requirements taken from it, none settled.** A slowing with no direction in it
+  cannot give gravity's waves or frame dragging, so the step on shear has to deliver a
+  strain with direction in it. A wide pattern held by slope energy alone always
+  shrinks, so a second scale has to come with a term that grows when the pattern
+  shrinks. And the ratio in which a strong field slows the two sideways waves is a
+  fingerprint of the law: one invariant alone slows one wave only; one store alone
+  gives 3 to 1; one index on both stores set by the field energy gives 2 to 1; the
+  electron's loop gives 7 to 4; the law of Born and Infeld gives 1 to 1.
+- **Against measurement, which the report did not check.** A bend that belongs to the
+  medium and levels off at 70 to 90 Schwinger fields is contradicted by a collider
+  measurement by about 130 million in field strength, if it holds at every frequency.
+  A bend at that level is then the electron's own loop, and the bare medium's bend
+  sits at the grain's level. The 7 to 4 split has not yet been seen in a laboratory.
+- **Not confirmed:** its statement that Grant dropped the reading that light travels in
+  the space between the voxels. The branch has no record of that.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -352,6 +386,9 @@ the delay-law note.
   which includes all of rows 5 to 13 in section 5; and five earlier results the check
   did not reach (derivation 1's second attempt, derivation 2, the paper part of
   derivation 4, the ring signs and the big ratio).
+- **An outside report** read the branch on 2026-12-23 and cites it line by line
+  (section 9B). The citations opened are accurate. It re-derived nothing on the
+  branch, so it is not a second check of any result.
 - **Conflicts with the corpus** are recorded where found and no corpus file is edited.
   The largest: the sign of light's speed under strain; the lattice pitch as the
   electron's length; bulk twice shear, which the corpus's own register lists as taken
@@ -381,6 +418,7 @@ the delay-law note.
 | Do the spheres move | `research/2026-12-23_do-the-spheres-move-where-each-step-holds-the-sphere-centres-and-where-it-frees-them_note.md` |
 | Review of 2026-12-23 and the four circuit basics | `research/2026-12-23_settling-the-far-boundary-and-four-circuit-basics-a-review-of-todays-steps-what-stands-and-what-is-redone_note.md` |
 | Feynman diagrams on the net | `research/2026-12-23_feynman-diagrams-on-the-net-what-each-part-is-in-circuit-terms-and-what-the-branch-has-of-each_note.md` |
+| An outside report on equations of motion, compared | `research/2026-12-23_an-outside-report-on-equations-of-motion-compared-with-the-branch-where-it-agrees-what-it-adds-and-what-measurement-already-decides_note.md` |
 
 His words asking for this document, 2026-12-23 (spoken; machine-transcribed): "Okay,
 let's make sure this is properly documented. And contextualized within the rest of our
@@ -396,3 +434,5 @@ document doesn't have to be one page."
 - **2026-12-23, after the step "what sets the level".** Section 9A rewritten from the
   result note. Row 14 added to section 5, one row to section 6, one input to section
   3.4, a paragraph to section 7, and question 4 of section 9 extended.
+- **2026-12-23, after the comparison with an outside report.** Section 9B added, with
+  question 11 in section 9, one bullet in section 10 and one row in section 12.

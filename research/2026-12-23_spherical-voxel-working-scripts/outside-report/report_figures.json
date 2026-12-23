@@ -1,0 +1,94 @@
+{
+ "sizes": {
+  "alpha_inv": 137.03599900014376,
+  "r_e": 2.8179403262049284e-15,
+  "E_S": 1.323285474948166e+18,
+  "I_bi": 1.236049784867581,
+  "r0": 3.483114533975283e-15,
+  "b_bion": 1.1869059007244706e+20,
+  "b_bion_in_ES": 89.69386600204031,
+  "b_EH": 9.209203675263302e+19,
+  "b_EH_in_ES": 69.59347661262612,
+  "GeV2_in_V_per_m": 1.534620964860197e+24,
+  "b_collider": 1.5346209648601972e+28,
+  "b_collider_in_ES": 11597051383.94502,
+  "collider_over_bion": 129295925.13808265,
+  "collider_over_EH": 166639920.1249418,
+  "scale_bion_MeV": 8.794427662462047,
+  "scale_EH_MeV": 7.746588300696272,
+  "b_atoms": 1.7e+22,
+  "atoms_over_bion": 143.22955164030645,
+  "atoms_over_EH": 184.59793701450468,
+  "quartic_at_atoms_over_loop": 2.9345824336499344e-05,
+  "quartic_bion_over_loop": 0.602020913488839,
+  "E_grain": 2.3901989883829894e+47,
+  "grain_over_collider": 1.557517486802179e+19,
+  "corpus_yield_in_ES": 0.08539351647037938,
+  "pvlas_dn": 1.2e-22,
+  "pvlas_err": 1.7e-22,
+  "pvlas_qed": 2.5e-23,
+  "pvlas_err_over_qed": 6.799999999999999
+ },
+ "split": {
+  "a": 0.001,
+  "F0": 0.3,
+  "note": "shifts of the index above 1, in units of a F0^2; 'along' = the wave whose own field of the background's kind lies along the background",
+  "rows": [
+   {
+    "law": "one invariant alone",
+    "magnet": {
+     "along": 1.000225171265967,
+     "across": 9.86864910777917e-12
+    },
+    "electric": {
+     "along": 0.9998648415566871,
+     "across": 9.86864910777917e-12
+    }
+   },
+   {
+    "law": "electric store alone",
+    "magnet": {
+     "along": 1.4864652718592376e-07,
+     "across": 4.934324553889585e-12
+    },
+    "electric": {
+     "along": 1.4998985849630961,
+     "across": 0.4999887505130474
+    }
+   },
+   {
+    "law": "one index for both stores, set by the field energy",
+    "magnet": {
+     "along": 1.000033926068511,
+     "across": 0.5000000000057429
+    },
+    "electric": {
+     "along": 0.999988664434564,
+     "across": 0.5000000000057429
+    }
+   },
+   {
+    "law": "the electron's loop (first term)",
+    "magnet": {
+     "along": 4.003603401203648,
+     "across": 7.000315708670534
+    },
+    "electric": {
+     "along": 3.997841180451249,
+     "across": 7.004098092597586
+    }
+   },
+   {
+    "law": "Born-Infeld",
+    "magnet": {
+     "along": 0.9999551673652481,
+     "across": 0.9999550040613099
+    },
+    "electric": {
+     "along": 1.0001349634889165,
+     "across": 1.000135020265722
+    }
+   }
+  ]
+ }
+}

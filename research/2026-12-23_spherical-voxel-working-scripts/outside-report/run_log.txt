@@ -1,0 +1,16 @@
+Born-Infeld integral 1.2360498 ; r_e 2.8179e-15 m ; r0 3.4831e-15 m
+ceiling, point charge weighing one electron: 1.1869e+20 V/m = 89.7 Schwinger fields ; scale 8.79 MeV
+ceiling, first term equal to the loop's:     9.2092e+19 V/m = 69.6 Schwinger fields ; scale 7.75 MeV
+1 GeV^2 = 1.5346e+24 V/m ; collider floor (100 GeV)^2 = 1.535e+28 V/m = 1.16e+10 Schwinger fields
+collider floor over the two ceilings: 1.29e+08 , 1.67e+08
+heavy-atom floor 1.7e22 V/m over the two ceilings: 143 , 185 ; its first term over the loop's: 2.9e-05
+first term at the point-charge ceiling over the loop's: 0.602
+field at the grain's own level (d = 5e-28 m): 2.39e+47 V/m = 1.6e+19 times the collider floor
+corpus yield field 1.13e17 V/m = 0.0854 Schwinger fields ; PVLAS uncertainty over the loop's prediction: 6.8
+
+law                                                  in a magnet (along, across) in an electric field (along, across)
+one invariant alone                                  +1.0002 +0.0000        +0.9999 +0.0000
+electric store alone                                 +0.0000 +0.0000        +1.4999 +0.5000
+one index for both stores, set by the field energy   +1.0000 +0.5000        +1.0000 +0.5000
+the electron's loop (first term)                     +4.0036 +7.0003        +3.9978 +7.0041
+Born-Infeld                                          +1.0000 +1.0000        +1.0001 +1.0001

@@ -926,3 +926,14 @@ of the pull cannot follow anything that changes as the net grows, by about 1,400
 of gravity's strength. Growth can only be new spheres. The level is an input. Result in
 `research/2026-12-23_what-sets-the-level-not-the-whole-net-an-open-net-cannot-rest-at-the-law-the-bending-needs-and-growth-is-new-spheres_result.md`;
 scripts and outputs in `research/2026-12-23_spherical-voxel-working-scripts/level/`.
+
+**2026-12-23, an outside report compared.** Grant supplied a report on equations of motion written
+outside the project. It read the branch at 15:01Z, 18 commits back. Its citations of the branch are
+accurate where opened and its figures recompute. It agrees on the main structure and adds three
+requirements: a strain with direction in it for gravity's waves, a term that grows when a wide pattern
+shrinks, and the split of the two sideways waves as a fingerprint of the law. Held against published
+bounds, a bend that belongs to the medium and levels off near the electron's scale is contradicted
+unless it fades above the electron's rest energy, which makes it the electron's own loop. No test was
+fixed beforehand; nothing passes or fails. Note in
+`research/2026-12-23_an-outside-report-on-equations-of-motion-compared-with-the-branch-where-it-agrees-what-it-adds-and-what-measurement-already-decides_note.md`;
+script and output in `research/2026-12-23_spherical-voxel-working-scripts/outside-report/`.
