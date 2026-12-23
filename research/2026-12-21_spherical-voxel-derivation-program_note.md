@@ -526,3 +526,16 @@ and what is the exponent of the leak. The flywheel reading of his question of th
 night is on the list as a ring biased at half a turn. Reach is reported as a word and is
 never a pass. Bears on items 5, 6 and 8. It changes the medium, and nothing from it is
 carried into the other notes unless he rules.
+
+**2026-12-23, a ring that can slip alone: result.** Worked as frozen, in
+`research/2026-12-23_a-ring-that-can-slip-alone_result.md`. All eleven tests hold. No cut on
+the list gives two states: a ring is freed only when every other ring through one of its
+contacts is dead, or all fifty neighbours are, and then its slip joins a state to itself. A
+hole of one contact or one sphere frees nothing. A ring biased at half a turn, which is the
+flywheel reading, gives two different states of equal energy joined by its own slip, in
+form. It fails in size three ways: the exponent of the leak is 6.6 to 6.9 where 34.3 is
+needed, each state stands 6.4 $\hbar c/d$ above the medium at rest, and nothing in the
+medium supplies the half turn. Nothing in the family lands in the band round the needed
+exponent. Three figures I had written in advance were wrong and are set out in the note.
+Bears on items 5, 6 and 8: the leak route at one ring of this medium is not there without
+hardware put in by hand. Nothing from it is carried into the other notes unless he rules.
