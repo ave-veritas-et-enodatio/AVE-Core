@@ -1102,3 +1102,13 @@ the medium. A kept charge as the brace, and a ladder as the way to the muon, bot
 second state needs a kept number. Three kinds of answer were sorted; only a wave with a rest rate, with
 nothing holding it open, is not already counted against. Two by-head figures were wrong and are
 reported. No value for the muon ratio was produced. Mine, un-audited.
+
+**2026-12-23, 19:52Z, his follow-up on one voxel, the coupling and biquaternions.** Grant, typed:
+"The quarternion is specific to a single voxel right? What about the intervoxel dependency/coupling? Is that where we might need complex biquarternions?"
+Questions, not rulings. Checked in section 8 of the reading note on the scalar part of a quaternion
+(mine, nothing computed). Half right on the first: the four numbers sit at one voxel but are made from
+differences between neighbours; a plain quaternion holds one voxel's own orientation. Yes on the second:
+a contact is a delay and an impedance, a delay is a phase, and as a two-port a contact has a complex
+transfer matrix of determinant one, which is a unit biquaternion; the corpus files the biquaternion as
+coupling-layer notation. The division is by time, not by place. It is a language and adds no physics by
+itself; gravity's waves still lie outside it.

@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 20:45Z, with the result of the step on what holds a wide pattern open (section 9E), after his line on the scalar part of quaternions and his view on what sets a voxel's size (end of section 9C).
+**Last updated:** 2026-12-23, 21:00Z, with his follow-up on one voxel, the coupling and biquaternions (end of section 9C), after the result of the step on what holds a wide pattern open (section 9E).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -647,6 +647,27 @@ Read as "makes sense to me". A view, not a ruling. Checked in the note
 - **Open questions are unchanged**: are the spheres hard, which quantity is the free one
   (question 13), may the net's rows end (question 1).
 
+**His follow-up on one voxel, the coupling and biquaternions.** *Grant*, 2026-12-23,
+typed, 19:52Z:
+
+"The quarternion is specific to a single voxel right? What about the intervoxel dependency/coupling? Is that where we might need complex biquarternions?"
+
+Questions, not rulings. Checked in section 8 of the same note (mine, nothing computed):
+
+- **Half right on the first.** The four numbers sit at one voxel but are made from
+  differences between it and the voxels it touches. One voxel alone has neither a
+  squeeze nor a turn. What a plain quaternion holds for a single voxel is its own
+  orientation (*standard*).
+- **Yes on the second.** Each contact acts on light as a delay and an impedance (row 5 of
+  section 5; *tested* earlier). A delay is a phase, and a phase needs the
+  complex unit. As a two-port a contact has a two-by-two complex transfer matrix of
+  determinant one, and those are the unit biquaternions (*standard*). The corpus files
+  the biquaternion as "coupling-layer notation".
+- **The division is by time, not by place**: a plain quaternion for one instant, the
+  complex kind as soon as there is a delay, a wave or a reflection.
+- **Cautions.** A language, adding no physics by itself. A lossless contact uses half of
+  the group. Gravity's waves still lie outside one biquaternion.
+
 ## 9D. Which nets let the spheres' sizes vary: his go-ahead, and the step's result
 
 His word, typed, 2026-12-23 18:50Z: "Proceed". It was his reply to a recommendation to
@@ -857,3 +878,7 @@ document doesn't have to be one page."
   finding 2 of section 1; row 17 in section 5; a row in section 6; a paragraph in
   section 7; question 18. Two by-head figures in the test note were wrong and are
   reported in the result note.
+- **2026-12-23, 21:00Z.** His typed follow-up on whether the quaternion belongs to one
+  voxel and whether the coupling between voxels is where biquaternions are needed: a
+  part added at the end of section 9C, and section 8 added to the reading note on the
+  scalar part of a quaternion.

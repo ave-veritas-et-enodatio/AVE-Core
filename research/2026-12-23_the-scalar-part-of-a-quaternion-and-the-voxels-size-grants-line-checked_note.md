@@ -140,6 +140,54 @@ No test was fixed and nothing was computed. The published figures were read thro
 tool. The estimate that a third wave would add a loss of the same order is by head and
 depends on how strongly the free part would couple, which no step has worked.
 
+## 8. A follow-up of the same hour: one voxel, the coupling, and biquaternions
+
+*Added 2026-12-23, about 21:00Z, after the note was first committed.*
+
+*Grant*, typed, 2026-12-23, 19:52Z, in reply to the answer above:
+
+"The quarternion is specific to a single voxel right? What about the intervoxel dependency/coupling? Is that where we might need complex biquarternions?"
+
+Two questions, not rulings. Checked (*mine*, nothing computed):
+
+1. **One voxel, or its neighbours.** Half right. The four numbers of section 2 sit at
+   one voxel, but they are made from differences between that voxel and the ones it
+   touches: a slope is a difference between neighbours. One voxel alone has neither a
+   squeeze nor a turn in this sense. What a plain quaternion does hold for a single
+   voxel is its own orientation: the quaternions of unit size are the rotations of a
+   rigid body, each rotation counted twice (*standard*).
+2. **The coupling.** Yes, and for a plain reason. On this branch each contact acts on
+   light as a delay and an impedance (*Branch*, Sources 12). A delay $\tau$ at a rate
+   $\omega$ is a phase $\omega\tau$, and a phase needs the complex unit. In circuit
+   terms a contact is a two-port, a short length of line, with the transfer matrix
+   whose rows are $(\cos\omega\tau,\ iZ\sin\omega\tau)$ and
+   $((i/Z)\sin\omega\tau,\ \cos\omega\tau)$ (*standard*). Its determinant is one.
+   Two-by-two complex matrices of determinant one are the same thing as biquaternions of
+   unit size (*standard*; the corpus says so, Sources 11). So each contact is one unit
+   biquaternion, a chain of contacts is their product taken in order, and the
+   reflection seen along the chain changes by the map that the Smith chart draws
+   (*Corpus*, Sources 11).
+3. **So the division is by time, not by place.** A plain quaternion is enough for one
+   instant: where things are squeezed and turned. The complex kind is needed as soon as
+   there is a delay, a phase, a wave or a reflection. In electromagnetism the same step
+   is the electric and magnetic fields taken as one complex vector (*standard*). The
+   same group is the one that carries a change of moving observer (*standard*; *Corpus*,
+   Sources 11), which is why this language holds space and time together.
+4. **A lossless contact uses half of it** (*by head*). The matrix above has real
+   corner-to-corner entries and imaginary off entries: three real numbers at most for
+   any lossless two-port that works the same both ways, and two for a plain length of
+   line, its delay and its impedance. The whole complex group, six numbers, is needed
+   only where there is loss or a wave below its cut-off. The medium is lossless to the
+   bounds the branch has, so the smaller set is what is in use.
+5. **Two cautions.** It is a language. The corpus files it as "coupling-layer notation"
+   and says it adds no new algebra (*Corpus*, Sources 11); the content is what each
+   contact does, and that is the delay and the impedance already found. And the limit
+   of section 5 stands: one biquaternion is a complex scalar and a complex vector, eight
+   numbers, with no change of shape at fixed size among them. Gravity's waves stay
+   outside it.
+
+Nothing new is asked of him.
+
 ## Sources
 
 1. Corpus, the leaf on the coupled network equations in biquaternion form:
@@ -163,3 +211,10 @@ depends on how strongly the free part would couple, which no step has worked.
 10. Takeda, H., Morisaki, S. and Nishizawa, A., "Pure polarization test of GW170814 and
    GW170817 using waveforms consistent with modified theories of gravity", arXiv
    2010.14538 (2021). Read through a tool, 2026-12-23.
+11. Corpus, the same leaf on the reflection map, on unit biquaternions and on the
+   standing of the notation:
+- `manuscript/ave-kb/vol4/circuit-theory/ch1-vacuum-circuit-analysis/biquaternion-complex-coupled-network-equations.md`:79: "is PSL(2,$\mathbb C$) on the reflection sphere (Smith chart = spinor geometry of impedance)"
+- same file :84: "unit biquaternions are isomorphic to $SL(2,\mathbb C)$"
+- same file :84: "the biquaternion is coupling-layer notation"
+12. Branch, the result on how the spheres couple to what light travels on:
+- `research/2026-12-23_how-the-spheres-couple-to-what-light-travels-on-light-sees-a-delay-and-an-impedance-and-spacing-alone-gives-half_result.md`:24: "delay and an impedance. That is Volume 9's bond, a line with a delay and an impedance,"
