@@ -605,3 +605,11 @@ sphere inside it only from seven up, so Grant's two candidates meet at seven rou
 Neither simple law for neighbours holds the pattern there, no other pair on the same ring
 weighs more than 2.5 times it, and the object is a few grains wide. Nothing is added to the
 attempt register: no figure near the criterion was produced.
+
+**2026-12-23, a working rule, and the next step.** Grant wrote (03:12Z): "we are attached to
+the search, not the present object/net". Recorded, with how it is applied, in
+`research/2026-12-23_working-rule-attached-to-the-search-not-the-present-object-or-net_note.md`:
+from here each note says whether its result depends on our net. He then chose by card
+(03:13Z) "Test the cage of seven round one"; the test is in
+`research/2026-12-23_the-cage-of-seven-round-one-does-the-trapped-sphere-hold-a-23_prereg.md`,
+committed before it is worked.

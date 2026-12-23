@@ -236,6 +236,28 @@ accordingly.
    sphere, which the net as built does not contain.
 4. What keeps the tilt in the middle.
 
+## 9. Which of these depend on our net (added 2026-12-23, after Grant's words of 03:12Z)
+
+*Grant* (typed, 03:12Z): "The second to last paragraph is perfect, we are attached to the
+search, not the present object/net". Recorded, with how it is applied, in
+`research/2026-12-23_working-rule-attached-to-the-search-not-the-present-object-or-net_note.md`.
+Sorted by that rule (*mine*):
+
+| Finding | Depends on our net? |
+|---|---|
+| The sign once round a chain; (2,3) as the first knotted pair with an odd sum (W1, W2) | No. Frames on any closed chain. Bookkeeping. |
+| Seven as the fewest that can carry it (C1) | No. Arithmetic on any closed chain. |
+| Ten as the fewest on the net (C2); a ring of ten touches only along itself | Yes: the net's shortest closed chain is ten. |
+| Not held with the tilt free; held only on longer rings with the tilt held (H1, H2, §3.6) | No. Any evenly spaced closed chain under these two laws. |
+| Four lock a sphere; a chain locks one only from seven; eight and twelve work (B1 to B4, §3) | No. Any equal spheres. |
+| No sphere is locked by its contacts | Yes: each sphere of the net has three contacts. |
+| Ratios 0.355 to 2.468 (M1) | No. Any evenly spaced closed chain under these laws. |
+| Width of 4 grains | Yes for the ring of ten; the cages are 3 grains on any packing. |
+| The cage of seven round one | Not on the net: the net as built does not contain it. |
+
+So nothing in this result is evidence for the present net. What is special to the net is
+that its smallest chain is ten and that it locks no sphere.
+
 ## Sources
 
 - `src/ave/topological/srs_dec.py`:132: "SRS_GIRTH: int = 10"
