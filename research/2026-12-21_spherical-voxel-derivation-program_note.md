@@ -1207,3 +1207,15 @@ an even number of half-turn rings round a cell and our net's cells have three, s
 cannot be laid on it; and a hand in the net or the rule sets the two hands at different levels. Every case
 that passes holds two pairs. No value for the muon ratio. Nothing here proposes a change of net. Scripts and
 saved output: `research/2026-12-23_spherical-voxel-working-scripts/hands/`.
+
+**2026-12-23, 22:05Z, the ring as the source of the missing partner: his question, his direction, the tests.**
+His question (spoken, 21:49Z): "What would happen to the handedness of a voxel if it was twisted around? Into a
+toroid? With 2, 3, wouldn't each half of this object now have a different direction of handedness?" His choice
+(typed, 21:51Z), to the proposal that the next step stay on our net with this as the thing to test: "Yes but
+make sure the lane is fully updated and understands this direction". He chose in words; the open card is
+closed on its nearest option, "Stay on our net". His word for the wave going the other way round the ring is
+retrograde (typed, 21:54Z), with the question "could this explain superposition?". Definition and tests:
+`research/2026-12-23_the-ring-as-the-source-of-the-missing-partner-a-voxel-twisted-into-a-toroid-prograde-and-retrograde-his-question-the-answers-given-and-the-tests_prereg.md`,
+committed before any of its tests was worked: his words, the answers he was given marked unchecked, three
+meanings of "hand" set apart, nine fixed lines, and a declaration that the plain geometry of the winding was
+worked before the step was chosen and that every line is expected to hold.

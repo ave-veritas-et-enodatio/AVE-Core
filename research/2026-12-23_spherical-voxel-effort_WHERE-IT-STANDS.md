@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 21:50Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result of the search for both hands at one level (section 9H, row 20, questions 24 and 25), after the result on the pattern's own wave and its rest rate (section 9G), the result on his ring (section 9F) and his ruling that Planck's constant is an input (section 4).
+**Last updated:** 2026-12-23, 22:05Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with his question on a voxel twisted into a toroid, his choice to stay on our net and test whether the ring itself supplies the partner, his word retrograde, and the tests for that step fixed (section 9I), after the result of the search for both hands at one level (section 9H, row 20, questions 24 and 25).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -1126,6 +1126,54 @@ contacts, a count that hops, one sign) on a net with no hand. It is not met on o
 with the doubled cell. The two-state unit was tried on a grid of angles. "Lines or a
 surface" are not told apart.
 
+## 9I. The ring as the source of the missing partner: his question, his direction, and the tests
+
+**Status, 2026-12-23, about 22:05Z: defined, nine lines fixed, none worked yet.**
+Definition and test note:
+`research/2026-12-23_the-ring-as-the-source-of-the-missing-partner-a-voxel-twisted-into-a-toroid-prograde-and-retrograde-his-question-the-answers-given-and-the-tests_prereg.md`.
+
+**His words.** Spoken, machine-transcribed, 21:49Z: "What would happen to the handedness
+of a voxel if it was twisted around? Into a toroid? With 2, 3, wouldn't each half of
+this object now have a different direction of handedness?" Typed, 21:51Z, to the
+proposal that the next step stay on our net with this as the thing to test: "Yes but
+make sure the lane is fully updated and understands this direction". Typed, 21:54Z:
+"Yeah, retrograde seems fitting here. And could this explain superposition?" Typed,
+21:56Z and 21:57Z: "Anything to follow up on or analyze here?" and "Make sure this has
+been documented".
+
+**His direction, as I read it.** Stay on our net. Test whether the ring itself, a voxel
+or pattern twisted round into a toroid carrying a (2,3), supplies the partner of
+opposite hand at one level that section 9H found missing. This is his choice in words on
+the card of section 9H; the card's nearest option was "Stay on our net". Retrograde is
+his word for the wave going the other way round the ring.
+
+**The answers he was given, all unchecked when given** (recorded in full in the test
+note, section 2). Twisting cannot reverse a hand. The direction of travel reverses
+between the ring's two halves, so one circulating wave looks from outside like two
+partners. A (2,3) returns with its sign reversed after one lap, so two laps are two
+copies at one level. So the ring could supply the partner. About the ring's own axis the
+inner and outer legs are opposite screws. On superposition: sums and differences of two
+linked partners are ordinary superposition of waves, and the quantum rule stays an
+input. Three leads: whether our net's hand splits prograde from retrograde as rotation
+splits a ring gyro; whether equal parts are the object at rest and an imbalance the
+object moving; whether the ring gives the form of Dirac's equation.
+
+**What the step fixes.** Three things are named "hand" and are set apart: the hand of a
+shape, a screw sense about a named axis, and the hand of a two-part wave (its turning
+number), which is the one the rest rate needs. Nine lines: soundness; prograde and
+retrograde at one level on our net; whether they are of one hand; whether a link that
+keeps the count can give two waves of one hand a rest rate; whether a turn of travel
+keeps the hand, and whose the sign after one lap is; a one-sided band; a held standing
+wave in motion; reported figures; the rule for the headline.
+
+**Said beforehand.** The plain geometry was worked before the step was chosen, as a
+check of the answers above, and is declared: about the ring's own axis the (2,3) winding
+rises on the outer half and falls on the inner half, so in that sense his picture is
+right; about the tube it turns one way; its mirror image is the (2,-3). I expect every
+fixed line to hold, which would mean prograde and retrograde sit at one level and are of
+one hand, and the ring does not supply the partner as put. That expectation is reasoning
+until the lines are worked.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -1269,3 +1317,8 @@ document doesn't have to be one page."
   section 6, a paragraph in section 8, questions 24 and 25 with additions to questions
   14 and 23, a sentence in finding 2 of section 1, and a new row in the language map
   (section 4A).
+- **2026-12-23, 22:05Z by the clock as read now.** New section 9I: his question on a
+  voxel twisted into a toroid with a (2,3), his choice in words to stay on our net and
+  test whether the ring itself supplies the partner, his word retrograde, his question
+  on superposition, the answers he was given marked unchecked, and nine lines fixed with
+  none worked.
