@@ -653,3 +653,11 @@ printed as forms; by Volume 9's own lines they do not yet close on an electron. 
 poses the next step: the crossing is one contact re-seating by one step, and what persists
 is the strain the lock then keeps. Nothing is added to the attempt register: no figure was
 aimed at.
+
+**2026-12-23, what a locked cage can store, the test.** In
+`research/2026-12-23_what-a-locked-cage-can-store-a-contact-that-re-seats-and-what-is-kept_prereg.md`,
+committed before its tests were run. Each rolling contact becomes a spring between two
+seats; a contact may let go and take hold again a step away; what is asked is which
+strain patterns the cage then keeps, alone and with its centres held, and whether a single
+step stays where it is put. The length of the step is assumed and is a new length. Most of
+the answer follows by head from the counts of the rolling-contact result and is declared.
