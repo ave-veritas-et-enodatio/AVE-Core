@@ -1122,3 +1122,31 @@ Small or large signal is about adding or multiplying: small changes are vectors 
 change is a quaternion of unit size and those multiply; the vector part is the small-signal limit. Charge
 as a count lives where the number is of the multiplying kind (an angle). A map by question is now section
 4A of the single document, to be asked in the order of his own three axes: how strong, how fast, where.
+
+**2026-12-23, 20:03Z to 20:08Z, his proposal for what the pattern is.** Grant, spoken (machine-transcribed;
+may be misheard). 20:03Z:
+"I think what we're missing is what this pattern actually is. If it is an O and a knot, that's a superconducting ring. Or in real space, it could act like that. But it's also spinning itself because it's not just static, it's dynamic. And that the phase space, the 2-3 toroidal to colloidal winding is causing a topological bracing. Just like a toroid has a saturated core that ends up acting like a short short circuit. Condition is what creates the -1 coefficient of reflection if the rest of the bulk acts as a 376.73 ohm impedance in every direction."
+20:05Z, asked whether to define it as the next paper step with tests fixed first:
+"Yes, but let's also talk about Planck's constant. What does that describe within our hardware right now?"
+20:08Z:
+"Yeah, let's document whatever we need to from this, but give me a concept or an idea.
+We are trying to entrain a single voxel to make an electron. But if a voxel is a sphere and the electron's real space could be imitated as a torus with a toroidal spin, so it would look like an O1 unknot in real space. But have a 2-3 phase space spin. Could an electron actually be a cavitated or inverse out or torsion voxel?"
+Read: "O and a knot" as the unknot; "colloidal" as poloidal. His "Yes" is taken as the go-ahead for a paper
+step and nothing more; the step on offer before it is set aside. Definition and test note
+`research/2026-12-23_the-pattern-as-a-spinning-superconducting-ring-one-pierced-voxel-or-a-ring-of-many-definition-plancks-constant-in-the-hardware-and-tests_prereg.md`,
+committed before any of its tests was worked: the ring defined in five elements and two forms (one pierced
+voxel, or a ring of many voxels), a checked statement of what Planck's constant is in the hardware, the
+check of what he was told, and nine fixed lines.
+
+**2026-12-23, 20:12Z and 20:18Z, typed, before that note was committed.** 20:12Z:
+"If the voxel is the medium, it would have a dielectric yield or a saturation point. Would the voxel get “inverted” when an avalanche energy threshold was achieved?"
+A question; taken into the definition as the candidate rule for how the pattern is made. 20:18Z, in answer to
+three defaults put to him (Planck's constant "it's an input, like the electron's weight, and we don't try to
+derive it"; the pierced voxel as the seat with the weight and width in the pattern round it; the minus one as
+what the pattern's own wave sees and not a mirror for outside light):
+"1. Ok with this, but let’s make sure we say that
+2. Seat and surround makes sense, but is there a better wording, like circulation vs moment?
+3. What? What does failed measured scattering mean? The -1 would only be for the wave looking out right? Not for something looking in? Something looking in could see a time averaged “reflection” variance/envelope"
+**Point 1 is recorded as his ruling: Planck's constant is an input, to be named as one wherever it is used.**
+Points 2 and 3 are his views and questions, taken as the definition's working reading and checked in the
+test note (section 2, points 12 to 14).

@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 21:20Z, with a map of which language and which equations fit which question (new section 4A, at his word), after the result of the step on what holds a wide pattern open (section 9E).
+**Last updated:** 2026-12-23, 22:20Z, with his ruling that Planck's constant is an input (section 4) and his proposal for what the pattern is, defined and with its tests fixed (new section 9F), after the map of which language fits which question (section 4A) and the result on what holds a wide pattern open (section 9E).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -67,8 +67,8 @@ regular net needs a second scale. Both say the medium as it stands has one scale
 few. That is a lead (*by head*), not a result.
 
 **Waiting on Grant, the top three** (section 9 has the rest): whether the net may be
-graded near a mass or must stay regular; whether the spheres are hard; whether $\hbar$
-is hardware.
+graded near a mass or must stay regular; whether the spheres are hard; whether a voxel
+has a size of its own. ($\hbar$ was ruled an input on 2026-12-23, section 4.)
 
 ## 2. The aim and its terms
 
@@ -143,7 +143,7 @@ particle weighs. The muon's ratio is a large-signal question.
 |---|---|---|
 | Light's speed and the impedance of free space | As the inertia and stiffness on a contact | Characterised, not derived |
 | The fine-structure constant | As a ratio of two impedances | Bookkeeping, not derived |
-| The action $\hbar$ | As the usual quantum rule on the contact's number | Open ruling: hardware, or must it emerge |
+| The action $\hbar$ | As the usual quantum rule on the contact's number | **An input, by his ruling of 2026-12-23**; to be named as one wherever it is used |
 | The electron's weight | As a measured level | *Grant*, 2026-12-23: "I think we can treat the electron as a calibration." |
 | The level of the pull on a contact | As a force, the same input as gravity's strength | *Mine*, from the step of section 9A; his to rule. The corpus enters gravity's strength as an input too |
 | That the contact's number is an angle | Needed for charge to be whole | Assumption, his to rule |
@@ -163,6 +163,11 @@ Rulings:
 - **The electron's weight is a calibration** (2026-12-23).
 - **Light rides the surfaces of the voxels**, "not some interstitial space" (2026-12-23,
   typed; his clarification of a spoken framing of the same day; section 3.1).
+- **Planck's constant is an input, and is to be named as one wherever it is used**
+  (2026-12-23, 20:18Z, typed). Put to him as a default: "it's an input, like the
+  electron's weight, and we don't try to derive it". His words: "1. Ok with this, but
+  let’s make sure we say that". So whole units of flux, kept turnings and the quantum
+  rule on a contact are put in with it and are not earned.
 
 Standing rules for the work:
 
@@ -346,7 +351,8 @@ reach. And it shows the same missing second scale from the side of gravity.
    net with the same neighbours everywhere gives half however its sizes vary, so graded
    has to mean rows that end, or a packing with no rows.
 2. **Are the spheres hard**, so that a contact's length is the sphere's own size?
-3. **Is $\hbar$ hardware**, or must it emerge?
+3. ~~Is $\hbar$ hardware, or must it emerge?~~ **Ruled 2026-12-23, 20:18Z: an input**
+   (section 4).
 4. **Is a fixed pull on each contact acceptable as hardware**, and is its level the same
    input as the strength of gravity? The step of section 9A says the level cannot come
    from the whole net, so it is an input or it is nothing. May a link then be read as a
@@ -809,8 +815,77 @@ NAMED.**
   in a fixed line.
 - **The muon criterion.** No value for the ratio was produced. Nothing is added to the
   attempt register.
-- **For Grant:** is $\hbar$ hardware (asked before); may the electron be a wave with a
+- **For Grant:** is $\hbar$ hardware (asked before; ruled an input since, section 4); may the electron be a wave with a
   rest rate and nothing holding it open (question 18); the next step.
+
+## 9F. His proposal for what the pattern is: a spinning superconducting ring, as one pierced voxel or a ring of many
+
+**Status, 2026-12-23, about 22:20Z: defined, nine lines fixed, none worked yet.**
+Definition and test note:
+`research/2026-12-23_the-pattern-as-a-spinning-superconducting-ring-one-pierced-voxel-or-a-ring-of-many-definition-plancks-constant-in-the-hardware-and-tests_prereg.md`.
+
+**His words** (in full in the test note, section 1).
+
+- Spoken (machine-transcribed; may be misheard), 20:03Z: "I think what we're missing is
+  what this pattern actually is. If it is an O and a knot, that's a superconducting ring.
+  Or in real space, it could act like that. But it's also spinning itself because it's
+  not just static, it's dynamic. And that the phase space, the 2-3 toroidal to colloidal
+  winding is causing a topological bracing. Just like a toroid has a saturated core that
+  ends up acting like a short short circuit. Condition is what creates the -1 coefficient
+  of reflection if the rest of the bulk acts as a 376.73 ohm impedance in every
+  direction." ("O and a knot" read as the unknot; "colloidal" as poloidal.)
+- Spoken, 20:05Z, asked whether to define it as the next paper step: "Yes, but let's also
+  talk about Planck's constant. What does that describe within our hardware right now?"
+  Read as his go-ahead for this paper step. The step offered before it is set aside.
+- Spoken, 20:08Z: "Could an electron actually be a cavitated or inverse out or torsion
+  voxel?" An idea, not a ruling.
+- Typed, 20:12Z: "If the voxel is the medium, it would have a dielectric yield or a
+  saturation point. Would the voxel get “inverted” when an avalanche energy threshold was
+  achieved?" A question.
+- Typed, 20:18Z, to three defaults put to him: "1. Ok with this, but let’s make sure we
+  say that 2. Seat and surround makes sense, but is there a better wording, like
+  circulation vs moment? 3. What? What does failed measured scattering mean? The -1 would
+  only be for the wave looking out right? Not for something looking in? Something looking
+  in could see a time averaged “reflection” variance/envelope". Point 1 is his ruling on
+  Planck's constant (section 4). Points 2 and 3 are views and questions.
+
+**The definition.** A closed loop, not knotted; superconducting on its surface, so the
+pattern's own wave is turned back with minus one and the phase keeps whole turns; the
+phase winds 2 times the long way and 3 times the short way, which is two kept whole
+numbers of flux; it turns with a kept angular momentum; the bulk round it is 376.73 ohms.
+Two forms: one pierced voxel, or a ring of many voxels at the electron's width. How it is
+made is a candidate only (a voxel pierced past a threshold). What looks in sees the time
+average, which has to scatter light as a point charge does.
+
+**Words, with his.** Seat and surround say where. Circulation is the kept whole number,
+the same on every loop round the seat, with no length in it. Moment is circulation times
+the area it runs round, and is where the width shows (the Bohr magneton is exactly the
+charge times the speed of light times half the electron's own length).
+
+**Planck's constant in the hardware** (test note, section 3): an input, by his ruling;
+the unit of the push that goes with a contact's angle, with $h$ the action of one whole
+turn; $1/(4\pi\alpha)$, about 10.9, of the medium's own action for each contact; in
+circuit terms the resistance $h/e^2$ = 25,812.807 ohms, of which the medium's 376.73 ohms
+is $2\alpha$; in the ring, the unit of kept flux.
+
+**Checked answers so far** (*mine*; test note, section 2; none of the lines is worked):
+
+- Of "cavitated", "inverse out" and "torsion", only piercing changes what a voxel's
+  surface can carry. A pierced sphere is a torus, the simplest surface with two ways
+  round.
+- The proposal names no tension. A pull must be supplied, and the weight then fixes its
+  level.
+- A closed winding carries no net charge. Reversing a kept flux reverses the moment and
+  the sense of turning, not the charge. The charge stays a separate sharp count.
+- On the avalanche: the making of a pair is set by 1.022 MeV in the frame where momenta
+  cancel, and not by how hard any one place is driven. The nearest thing in electrical
+  engineering is a semiconductor, where a quantum above the gap makes a pair and no cell
+  of the material is broken. Piercing a voxel would be the other kind of breakdown, a
+  puncture at the material's own full scale, about thirty places higher.
+- On the minus one: for one and the same wave a wall turns back equally from both sides,
+  so the wave turned back inside has to be of a kind that cannot run outside. Outside
+  light sees the time average. A mirror for outside light at the electron's length is
+  excluded by hard X-rays and gamma rays.
 
 ## 10. How far to trust it
 
@@ -922,3 +997,11 @@ document doesn't have to be one page."
   question, made at his typed word that the language matters for knowing which analysis
   to use. His two questions are recorded there and at the end of section 9C; section 9
   added to the reading note on the scalar part of a quaternion.
+- **2026-12-23, 22:20Z.** New section 9F: his spoken proposal that the pattern is a
+  spinning superconducting ring braced by its (2,3) winding, his idea of one pierced
+  voxel, and his question on a voxel inverting at an avalanche threshold, defined with
+  nine lines fixed and none worked; a checked statement of what Planck's constant is in
+  the hardware. **His ruling that Planck's constant is an input** entered in section 4,
+  in the table of section 3 and at question 3 of section 9. His words "circulation" and
+  "moment" taken into the definition. The step on offer before it was set aside at his
+  word.
