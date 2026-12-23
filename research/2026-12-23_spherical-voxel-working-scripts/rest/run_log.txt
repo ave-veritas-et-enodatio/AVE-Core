@@ -1,0 +1,11 @@
+Q1 HOLD
+Q2 HOLD
+Q3 HOLD
+Q4 HOLD
+Q5 HOLD
+Q6 HOLD
+all True
+
+real	0m0.715s
+user	0m1.197s
+sys	0m0.056s

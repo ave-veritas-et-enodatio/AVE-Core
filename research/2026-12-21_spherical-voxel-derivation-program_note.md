@@ -1173,3 +1173,13 @@ Questions; the review he was given is checked point by point in the step's note.
 `research/2026-12-23_the-patterns-own-wave-and-its-rest-rate-the-ways-a-wave-gets-one-which-the-medium-has-what-sets-the-rate-and-his-electrical-tools-applied_prereg.md`,
 committed before any of its tests was worked: six fixed lines, all identities, geometry or arithmetic on
 carried results.
+
+**The step on the pattern's own wave, result.** Result note
+`research/2026-12-23_the-patterns-own-wave-and-its-rest-rate-a-spring-to-ground-or-a-link-between-two-partners-the-medium-lacks-the-partner-and-the-rate-is-put-in_result.md`,
+with its scripts in `research/2026-12-23_spherical-voxel-working-scripts/rest/`. All six fixed lines hold; they
+are identities, geometry and arithmetic on carried results and none could have surprised. A wave gets a rest
+rate by a spring to ground or by a link between two partners. The medium has the first, for light with the
+spheres' angles in step, where it is ruled out. For the second, two waves of opposite hand with a link, which
+is the only way that fits the electron, the net lacks the partner. The rate is put in either way: a coupling
+of 5.36e-29 of the contact's stiffness, or a link of 1.06e-15 of the hop. His electrical tools, checked, are
+in the language map of the living document. No value for the muon ratio. Mine, un-audited; not a ruling.

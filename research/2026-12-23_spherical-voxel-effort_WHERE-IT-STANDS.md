@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 23:50Z, with the step on the pattern's own wave defined and his electrical tools checked into the language map (sections 9G and 4A), after the result on his ring (section 9F) and his ruling that Planck's constant is an input (section 4).
+**Last updated:** 2026-12-24, 00:30Z by the container clock, with the result on the pattern's own wave and its rest rate (section 9G, row 19, questions 22 and 23) and his electrical tools in the language map (section 4A), after the result on his ring (section 9F) and his ruling that Planck's constant is an input (section 4).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -56,6 +56,11 @@ and light is its wave. Gravity and light are small signals. A particle is a larg
    2.5 of the electron's own lengths; one pierced voxel has the right surface and can
    only be the seat; and the making of a pair is a gap crossed, thirty places below a
    voxel's own limit.
+   The wave with a rest rate, made exact (section 9G): two matched waves of opposite hand
+   with a small link between them. The link's rate is the rest rate and the gap between
+   their sum and difference modes is the energy of a pair. Our net has one hand at each
+   level, so the partner is missing; and the link is put in, $1.06\times10^{-15}$ of
+   the hop.
 3. **Gravity is half there.** What gravity is measured to do to light and clocks is now
    written as three requirements on the net. A regular net with one scale gives half the
    measured slowing of light, however the spheres are shifted (*by head*). Spheres joined
@@ -226,10 +231,10 @@ The reasoning is in sections 8 and 9 of
 | What a surface can carry: can one voxel hold two winding numbers | whole numbers; no rate; one voxel | counting the independent closed loops of a surface (none on a sphere, two on a torus); twisting, hollowing or turning inside out change nothing, piercing does | the ranks of the boundary matrices of two small meshes (section 9F) | used |
 | How something is made: a threshold | ask first whether the threshold is on the drive at one place, or on the energy available in the frame where momenta cancel | the first is a yield, the language of a material giving way; the second is a gap, the language of a semiconductor (a quantum above the gap, tunnelling in a steady field, an avalanche), in which no cell is broken | the making of a pair is of the second kind: 1.022 MeV, at $1.7\times10^{-30}$ of a voxel's full scale (section 9F) | a comparison; the medium is not shown to have that gap |
 | What an outside wave sees of a fast pattern | small; slow against the pattern's own rate; from outside | the time average: a charge and a weight, then moments (circulation times area) | the Thomson value from charge and weight alone; a mirror ball against the measured law (section 9F) | the measured fall near the rest rate is a requirement, not shown |
-| A change to a contact: does it delay or reflect | small; any rate; one contact | sum and difference of the fractional changes of its two stores (his "common mode vs differential mode", used by the same algebra): the sum changes the delay and not the impedance, the difference changes the impedance and reflects | a contact as a delay and an impedance (the coupling step); section 9G | used; fixed line Q1 |
-| What is charge and what is light at one sphere | small; one sphere with three contacts | the three-phase split: the part common to the three contacts is the count on the sphere (the star-point current); the two rotating parts are what is left for light. The Clarke step | Gauss's law at a sphere; six contacts less four spheres leaves two waves | used; the rotating parts are light's two hands only along that sphere's axis; fixed line Q2 |
-| A pattern with a fast rate of its own, seen slowly | small; slow against the pattern's rate; bulk | the frame turning at the pattern's rate (the Park step of field-oriented control): what is left is a slow envelope with inertia $\hbar\Omega/v^2$, and that is Schrödinger's equation. In-step drive shifts the rate; drive a quarter turn ahead does work | section 9G | fixed line Q3 |
-| What links the count's side and the wave's side | any; one machine without loss | one constant both ways (torque constant equals back-EMF constant). For this hardware it is $\hbar/e$: volts for each radian a second (Josephson's relation) and newton-metres for each ampere | section 9G | $\hbar$ is an input; fixed line Q4 |
+| A change to a contact: does it delay or reflect | small; any rate; one contact | sum and difference of the fractional changes of its two stores (his "common mode vs differential mode", used by the same algebra): the sum changes the delay and not the impedance, the difference changes the impedance and reflects | a contact as a delay and an impedance (the coupling step); section 9G | used; checked |
+| What is charge and what is light at one sphere | small; one sphere with three contacts | the three-phase split: the part common to the three contacts is the count on the sphere (the star-point current); the two rotating parts are what is left for light. The Clarke step | Gauss's law at a sphere; six contacts less four spheres leaves two waves | used; checked on the net; the rotating parts are light's two hands only along that sphere's axis |
+| A pattern with a fast rate of its own, seen slowly | small; slow against the pattern's rate; bulk | the frame turning at the pattern's rate (the Park step of field-oriented control): what is left is a slow envelope with inertia $\hbar\Omega/v^2$, and that is Schrödinger's equation. In-step drive shifts the rate; drive a quarter turn ahead does work | section 9G | checked as an identity |
+| What links the count's side and the wave's side | any; one machine without loss | one constant both ways (torque constant equals back-EMF constant). For this hardware it is $\hbar/e$: volts for each radian a second (Josephson's relation) and newton-metres for each ampere | section 9G | $\hbar$ is an input; 510,999 volts at the electron's rest rate |
 | Where a rest rate comes from | small; at the rate; bulk | two partner waves with a link: their sum and difference (common and differential) modes sit at plus and minus the link's rate, and the gap is the energy to make a pair. Coupled-mode theory | section 9G | our net lacks the partner |
 | Whether a held pattern has unseen overtones | small; all rates; one seat | Foster's theorem: resonances and anti-resonances of a lossless one-port alternate, and stored energy is the slope of reactance with frequency. A cavity with size has a ladder; one store of each kind has one resonance; a free wave has none | the ladder of the step on a wide pattern (section 9E) | a guide, not a result |
 | Gravity's waves; the dragging of frames; the second half of light's bending | small; waves and one instant; bulk | neither: a strain with two directions in it, five numbers that one quaternion or biquaternion does not hold | not worked | open (question 1) |
@@ -256,6 +261,7 @@ The reasoning is in sections 8 and 9 of
 | 16 | Which nets let the spheres' sizes vary with every contact kept. A sphere with $z$ contacts has $4 - z/2$ freedoms left. Every net carries an even gradient of size with every angle kept. Twelve contacts take nothing else; eight take a changing gradient only for waves in a cube plane; six or fewer can follow a closing that falls off as one over distance. On every net but the twelve-contact one the spheres take two colours, and one colour can grow as the other shrinks with nothing moving | *Tested* 2026-12-23: six lines, all as written beforehand. Every expected answer had been reasoned by head, so this shows reasoning and script agree | The rule goes with the number of contacts | `research/2026-12-23_which-nets-let-the-spheres-sizes-vary-six-contacts-or-fewer-can-follow-one-over-distance-every-net-carries-an-even-gradient-and-light-still-bends-by-half_result.md` |
 | 17 | What holds a wide pattern open. A pattern of the electron's weight and width is at $3.6\times10^{-31}$ of the medium's full scale, so only a kept action can brace it. With one, the width is the electron's own length times a pure number for every law of pull, and the weight fixes one number of the medium. The lattice's own correction is $\beta$ from 0.2916 to 0.3472, positive in all 21 directions: it softens and braces nothing | *Tested* 2026-12-23: seven lines, all hold. Six could hardly fail; the lattice's correction was a real test. Needs $\hbar$ as an input. Two by-head figures were wrong and are reported. Mine, un-audited | Only the lattice's correction, worked on srs | `research/2026-12-23_what-holds-a-wide-pattern-open-nothing-in-the-medium-as-it-stands-the-pattern-is-a-small-signal-only-a-kept-action-braces-it-and-the-weight-fixes-one-number_result.md` |
 | 18 | His ring, worked. A ring holding whole units of magnetic flux and weighing one electron is 11,607 ($h/e$) or 2,902 ($h/2e$) of the electron's own lengths wide and has at least 71 or 9.6 Bohr magnetons. Holding the electric unit it is 2.47 of those lengths, smaller by exactly $1/(4\alpha^2)$. Kept flux resists shrinking and nothing in it resists growing. Six lower windings would be lighter than (2,3), and no winding up to 10 gives more than 16.7 times its weight. One pierced voxel has a torus for its surface, with exactly two ways round, and as the whole electron weighs $1.9\times10^{15}$ electrons or more. Schwinger's field is $1.7\times10^{-30}$ of a voxel's full scale. A mirror ball of the electron's length matches the Thomson value at 41.3 keV and exceeds it 7,042 times at short waves | arithmetic on a definition, eight of nine fixed lines; one clause of the ninth failed on a tolerance (section 9F) | no | The sizes rest on an estimate of the order for how two fluxes link; the electric figure is reach. Mine, un-audited |
+| 19 | The pattern's own wave. A wave gets a rest rate by a spring to ground or by a link between two partners. The medium has the first, for light with the spheres' angles in step, needing a coupling of $5.36\times10^{-29}$ of the contact's stiffness for the electron's rate. For the second, two waves of opposite hand with a link, the net lacks the partner: one hand at each level. The link would be $1.06\times10^{-15}$ of the hop. The machine constant of the hardware is $\hbar/e$, 510,999 volts at the electron's rest rate. At each sphere the part common to its three contacts is its count | identities, the net's geometry and arithmetic on carried results; six fixed lines, none of which could have surprised (section 9G) | the geometry and the figures of the first way do; the rest do not | A sorting by textbook forms. Mine, un-audited |
 
 ## 6. What failed or is closed
 
@@ -283,6 +289,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | A regular net of twelve or of eight contacts a sphere as what closes up round a mass with every sphere touching | **No.** About a third and a tenth of a one-over-distance closing is left unmet | row 16 above |
 | A bend of the medium as what holds a pattern of the electron's size; a kept charge as the brace; a ladder of kept action as what gives the muon | **No** to each. The pattern is thirty places below full scale. A charge-braced width is 7,000 to 10,000 times the measured limit on the electron's size. A ladder leaves 205 to 42,752 unseen states below the muon, and its second rung is ruled out about four to five million times over | row 17 above |
 | A ring of whole units of magnetic flux as the electron; one pierced voxel as the whole electron; another winding of the ring as the muon; a voxel reaching its own limit as how a pair is made; a mirror for outside light at the electron's length | **No** to each. Too wide and too magnetic; too heavy by fifteen places; no winding up to 10 exceeds 16.7 times; pairs are made thirty places below a voxel's full scale; excluded by hard X-rays and gamma rays | row 18 above; section 9F |
+| Light with a rest rate, from the spheres' angles in step, as the pattern's own wave; a wave linked to its own time-reverse | **No** to each. The first carries no count, has three parts, and is light itself; the second gives up the sharp count | row 19 above; section 9G |
 
 ## 7. How the steps fit together
 
@@ -356,6 +363,10 @@ branch has no pattern of the electron's size and so no second state of one.
 - His cage round a trapped sphere: worked in five steps. It gives whole numbers and no
   scale.
 
+**What the step on the pattern's own wave adds (section 9G).** No value. If the
+electron is two partners with a link, the ratio is the ratio of two links between
+partners of the same kind, and nothing yet gives a reason for a second value.
+
 **What the ring step adds (section 9F).** No value for the ratio. The muon is not another
 winding of a ring: with winding numbers up to 10 the heaviest is 16.7 times the (2,3),
 and the ratio would need a product of the two numbers of 1,241 or more.
@@ -423,6 +434,13 @@ reach. And it shows the same missing second scale from the side of gravity.
    (section 9F) The other reading, a voxel pierced at a threshold, needs the cost of
    piercing to cancel to about fifteen places.
 21. **What forbids the lower windings**, if (2,3) is the electron? Six would be lighter.
+22. **May the electron be two matched waves of opposite hand with a small link, and
+   nothing held open?** (section 9G) This is question 18 made exact. The link is then
+   the electron's weight in another unit, and his ring keeps its circulation and loses
+   its wall.
+23. **Must the medium carry both hands at one level?** (section 9G) A one-handed net
+   cannot give its charged wave a rest rate this way. A preferred hand could then live
+   only in what tells the two partners apart. This bears on question 14.
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -944,38 +962,55 @@ its defined value the identity holds to $6\times10^{-12}$. Nothing rests on it.
 
 ## 9G. The pattern's own wave and its rest rate: his choice, his electrical tools, and the step
 
-**Status, 2026-12-23, about 23:50Z: defined, six lines fixed, none worked yet.**
-Definition and test note:
+**Status, 2026-12-24, about 00:30Z by the container clock: worked. All six fixed lines
+hold, and none could have failed in a way that mattered.** Definition and tests:
 `research/2026-12-23_the-patterns-own-wave-and-its-rest-rate-the-ways-a-wave-gets-one-which-the-medium-has-what-sets-the-rate-and-his-electrical-tools-applied_prereg.md`.
+Result:
+`research/2026-12-23_the-patterns-own-wave-and-its-rest-rate-a-spring-to-ground-or-a-link-between-two-partners-the-medium-lacks-the-partner-and-the-rate-is-put-in_result.md`.
+Scripts: `research/2026-12-23_spherical-voxel-working-scripts/rest/`.
 
 **His words.** Card, 20:34Z: he chose "The pattern's own wave and its rest rate". Typed,
 20:36Z: "Anything common mode vs differential mode we could apply here? Do a quick
 review of EE fundamental tools and math" and "Torque constant? FoC motor drivers, ect".
 
-**The review he was given, checked** (test note, section 2; the surviving tools are in
-the map of section 4A):
+**His tools, checked** (the surviving forms are rows of the map in section 4A):
 
-- Common and differential parts of a contact: holds, as the sum and difference of the
-  fractional changes of its two stores.
-- The three-phase split at a sphere: the common part is the count; the two rotating parts
-  are light's hands only along that sphere's axis.
-- Field-oriented control: holds, and is more than a likeness. The frame turning at the
-  rest rate is the textbook step to Schrödinger's equation.
-- Torque constant equals back-EMF constant: holds, and the machine constant of this
-  hardware is $\hbar/e$, which is 511 kilovolts at the electron's rest rate.
-- Two modes weakly coupled: holds, and is the centre of the step.
-- Foster's theorem: gives alternation and stored energy; a ladder only for a cavity.
+- **Common and differential.** For a contact: raising both stores together delays and
+  does not reflect; raising one and lowering the other reflects by half the change. For
+  two partner waves with a link: the sum and difference modes sit at plus and minus the
+  link's rate, and the gap between them is the energy of a pair, 1.022 MeV.
+- **The three-phase split.** Each sphere has three contacts in one plane, a third of a
+  turn apart. The part common to them is the count on the sphere. A field turning in
+  that plane lies wholly in one rotating part for each hand. Six contacts less four
+  common parts leaves light's two waves.
+- **Field-oriented control.** The frame turning at the rest rate leaves a slow envelope
+  with inertia $\hbar\Omega/v^2$. That is the textbook step to Schrödinger's equation,
+  and it is his time-averaged view from outside.
+- **Torque constant equals back-EMF constant.** The machine constant of the hardware is
+  $\hbar/e$ = $6.582\times10^{-16}$ volt-seconds: volts for each radian a second, and
+  newton-metres for each ampere. At the electron's rest rate, 510,999 volts.
+- **Foster's theorem.** Alternating resonances, and stored energy from the slope of
+  reactance. A ladder only for a cavity with size; a free wave has none.
 
-**The definition.** The pattern's own wave is a wave of the bulk with the rest rate
-$mc^2/\hbar$, light's top speed, the sharp count, and two parts with both hands. Below
-its rest rate it cannot travel, and dies off over the electron's own length at most. The
-wall is the bulk itself, everywhere. At rest the pattern is the sum mode of two partners;
-the difference mode is the opposite count; the gap between them is the energy of a pair.
+**The result** (*mine*, un-audited).
 
-**The sorting.** A wave gets a rest rate by a spring to ground, by a level at each site
-with hops, by two partners of opposite hand linked, or by a link to its own
-time-reverse. Six lines are fixed, all identities, geometry or arithmetic on results the
-branch already has.
+1. **A wave gets a rest rate four ways**: a spring to ground; a level at each site with
+   hops; two partners of opposite hand with a link; a link to its own time-reverse.
+2. **Only two partners with a link fits the electron**: it keeps the sharp count, has two
+   parts with both hands, leaves light free, and ties the inertia to the rest rate by
+   construction. It is how the standard theory has the electron.
+3. **Our medium has the first way, for light**, with the spheres' angles in step. For the
+   electron's rate the coupling would be $5.36\times10^{-29}$ of the contact's
+   stiffness. It is the wrong kind: no count, three parts, and light itself.
+4. **For the link way our net lacks the partner**: one hand at each level.
+5. **The rate is put in whichever way is taken.** The link would be
+   $1.06\times10^{-15}$ of the hop. What this way offers is that a small link stays
+   small (the standard argument, not shown on the medium).
+6. **His ring in this picture** keeps its circulation, the turning of the phase at the
+   rest rate, one turn in $8.09\times10^{-21}$ seconds. It loses its wall: each partner
+   is turned into the other at every point, and nothing is held open.
+
+**For Grant:** questions 22 and 23 of section 9.
 
 ## 10. How far to trust it
 
@@ -1105,3 +1140,7 @@ document doesn't have to be one page."
   of electrical tools he was given, checked. Six rows added to the language map of
   section 4A for those tools (common and differential parts of a contact, the
   three-phase split, the turning frame, the machine constant, linked partners, Foster).
+- **2026-12-24, 00:30Z by the container clock.** Section 9G rewritten as a result: all
+  six fixed lines hold, none of which could have surprised. Row 19 in section 5, a row
+  in section 6, a paragraph in section 8, questions 22 and 23, a sentence in finding 2
+  of section 1, and the standing of four rows of the language map brought up to date.
