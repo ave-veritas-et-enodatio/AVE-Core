@@ -1257,3 +1257,10 @@ the two copies to one rest rate (open beforehand; one expectation of mine was wr
 of cells, joined evenly, the four levels at P stay together and no even-handed link gives a rest rate; a link that
 tells the two nets apart does. The textbook checks of the circuit, wall and flux statements hold. No value for the
 muon. A count carried from the review note was wrong and is corrected there.
+
+**2026-12-23, 23:38Z, a phase in the link: test note.**
+`research/2026-12-23_a-phase-in-the-link-on-simple-cubic-and-diamond-can-a-link-that-tells-forwards-from-backwards-in-time-give-the-two-copies-different-rest-rates-definitions-and-tests_prereg.md`.
+His choice by card at 23:28Z, and his words on a differentially coupled phase offset. Twelve lines fixed, none
+worked: where changes with a phase reach on simple cubic and diamond, whether with the real links they part the two
+copies, a rule of sum and difference reasoned beforehand, the one-sided case on the full matrix, and his ripple with
+a phase offset. Third neighbours are in the families.

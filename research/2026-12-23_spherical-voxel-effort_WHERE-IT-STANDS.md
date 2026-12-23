@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 23:21Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result of the step on linking the two hands (section 9K, row 22, questions 29 and 30): on simple cubic and diamond a ripple gives both copies a rest rate and every real link tried holds the two copies equal; on our own two nets an even-handed link gives none and one that tells the nets apart does; and his questions of 22:42Z to 22:52Z on impedance, the angle of the strike, collimated flux and the two counts, with the checks now worked on textbook objects.
+**Last updated:** 2026-12-23, 23:38Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the test note of the step he chose by card at 23:28Z, a phase in the link (section 9M: defined, twelve lines fixed, none worked), and his words of 23:28Z on a differentially coupled phase offset. Section 9L is kept for the parallel step on a second state.
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -254,6 +254,8 @@ The reasoning is in sections 8 and 9 of
 | A link's action at a meeting of levels | small; at the hop's rate; bulk | split the action into a rest-rate part (anticommutes with all three slopes), a level part (commutes with them, the part along the hand included) and a remainder; a clean link has the first only; two clean links give the copies equal rates exactly when their anticommutator is a multiple of the unit matrix | section 9K, definitions D1 to D8 | used: a ripple is a clean link on simple cubic and diamond, and every real link tried holds the two copies to one rest rate |
 | A one-handed wave at a wall, and in a steady flux | small; at the wave's own rate; a wall or a tube | for a one-handed two-part wave, match both parts at the wall: a wall blind to the hand turns nothing back head-on. In a steady flux use the circling states: levels plus and minus the root of the squared wave number along the flux plus a whole number times twice the flux density, and one level without a partner | section 9K, lines J10 and J11 (worked: hold; plain textbook objects, not our net) | two known ways to a rest rate without the other hand: glancing guidance (no state at rest) and circling a flux (the flux density is put in) |
 | A link between a net and its mirror image: even-handed or uneven | small; at the hop's rate; bulk | exchange the two nets through the point between them and run time backwards. A link left unchanged is even-handed and can be written with real numbers; four real matrices that all anticommute need eight levels, so with one pair it gives no rest rate. The part that changes sign is the uneven part | section 9K, lines J5 to J7 | used: only the uneven part gives a rest rate, and an uneven real link is one that tells our net from its mirror image |
+| Even and odd in time: a link with a phase | small; at the hop's rate; bulk | a change with a phase adds $i\,c$ to a hop one way and $-i\,c$ the other. What is physical is the sum of phases round a closed loop (the flux). Running time backwards reverses it. A hand is not this: a mirror image reads the same forwards and backwards | section 9M, definitions E1 to E3 (fixed, not yet worked) | defined; lines N1 to N4 |
+| The link as a quaternion, and as a quaternion with complex numbers in it | small; at the hop's rate; bulk | by head: with no phase the link between the two hands of two copies is four real numbers with one size, the same for both copies; with a phase it is eight real numbers with two sizes, $\lvert A\rvert^2+\lvert B\rvert^2\pm2\lvert A\rvert\lvert B\rvert\sin\Theta$ | section 9M, line N5 (fixed, not yet worked) | by head only |
 | Gravity's waves; the dragging of frames; the second half of light's bending | small; waves and one instant; bulk | neither: a strain with two directions in it, five numbers that one quaternion or biquaternion does not hold | not worked | open (question 1) |
 
 ## 5. What stands
@@ -1414,6 +1416,40 @@ mismatch has to be reactive; that the voxel is a gyrator with 376.73 ohms as its
 that collimated flux is a one-way line like our net; that the ring would have to be of
 electric flux; that needing two laps is the spin one-half behaviour.
 
+## 9M. A phase in the link: his choice, his words of 23:28Z, and the lines fixed (none worked)
+
+**Status, 2026-12-23, 23:38Z: defined; twelve lines fixed; none worked.** Test note: `research/2026-12-23_a-phase-in-the-link-on-simple-cubic-and-diamond-can-a-link-that-tells-forwards-from-backwards-in-time-give-the-two-copies-different-rest-rates-definitions-and-tests_prereg.md`.
+(Section 9L is kept for the parallel step on a second state, begun at his word of 23:10Z.)
+
+**His choice.** By a tap on a card at 23:28Z he chose "Let a phase into the link": on
+simple cubic and diamond, test whether a link that tells forwards from backwards in
+time, such as a steady flux, gives the two copies different rest rates. Paper only.
+
+**His words** (typed, 23:28Z): "So what you’re saying is that a differentially coupled
+phase offset is what we need to look for, maybe a conjugate polar pair or something like
+that, or did I take it too far? Regardless, I think phase differences make sense". A
+question and a view, not a ruling.
+
+**What he was told** (*mine*, by head; each point is tested or marked in the test note).
+Not too far. A phase that can be relabelled away does nothing; what counts is the phase
+added up round a closed loop when it is neither nought nor half a turn. Every link tried
+so far was of the reciprocal kind; the untried kind is the gyrator kind. If the medium
+lets that kind act on the rest rate, one copy sees the sum of the two kinds and the
+other their difference. It is not shown that the two copies are each other's conjugates.
+
+**What is fixed.** A change with a phase adds $i\,c$ to a hop one way and $-i\,c$ the
+other, on contacts and on joins of the second and third separations. The lines ask:
+where such changes reach (rest rate, level, or neither); whether, with the real links of
+section 9K, they part the copies; a rule of sum and difference reasoned beforehand (the
+link as a quaternion with no phase and as a quaternion with complex numbers in it with
+one); the one-sided case on the full matrix; his ripple with a phase offset; and the
+same on diamond. What was reasoned by head beforehand is set out in the note so that it
+can be discounted.
+
+**What it would not show, whichever way it falls.** A value for the muon: a ratio of two
+kinds of link is a dial. A third state. That the medium has anything that tells forwards
+from backwards; a hand is not that. That light would be blind to it.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -1585,3 +1621,7 @@ document doesn't have to be one page."
   section 6, a paragraph in section 8, questions 29 and 30, one new row in the language
   map and three brought up to date. One count carried from section 9J's review was wrong
   (48 joins at the second separation, not 24) and is corrected in that note.
+- **2026-12-23, 23:38Z by the clock as read now.** Section 9M added: the step he chose by
+  card at 23:28Z, a phase in the link, with his words of 23:28Z, what he was told, and
+  twelve lines fixed and none worked. Two rows in the language map. Section 9L is kept
+  for the parallel step on a second state.
