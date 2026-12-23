@@ -682,3 +682,16 @@ the cage of seven cannot turn, so every pattern is kept and the bare question is
 what is asked is which wound patterns are kept with no force in any contact, what they
 weigh, and how stiff rolling must be to hold them where agreement alone lets them go. A
 family of such patterns is constructed by head and declared.
+
+**2026-12-23, a trapped wave on the inner voxel's surface, defined.** In
+`research/2026-12-23_a-trapped-wave-on-the-inner-voxels-surface-the-object-defined-before-any-test_prereg.md`.
+Asked for by Grant in typed words, to be defined before it is tested. The object is a
+wave on the surface of the trapped sphere of a locked cage, the contacts being points
+that the rolling rule holds still. Two readings are kept: the surface shearing within
+itself, of which the rigid turning used so far is the lowest pattern, and one number at
+each point. The first tests are counts of the patterns the cage does not touch. At his
+spoken word the note also carries the balance of the wave's outward push against the
+bulk's, the absolute value as the calibration, and the test a moving pattern must pass.
+Nothing is computed in the note. It declares what the object does not supply: a scale
+beyond the calibration, a contact size, what the bulk pushes with, a large ratio between
+low patterns, a way to move, and a charge.
