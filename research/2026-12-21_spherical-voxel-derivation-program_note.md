@@ -918,3 +918,11 @@ whole net, with the background radiation and the growth of the universe taken in
 appearing between the others as what keeps the system going, and typed yes to one step on it. The
 tests are fixed in `research/2026-12-23_what-sets-the-level-a-net-that-takes-in-spheres-as-it-stretches-the-pull-who-sets-it-and-what-stays-steady_prereg.md`
 before any is worked and before any measured figure is looked up.
+
+**2026-12-23, what sets the level: result.** Every item came out as written beforehand. A net that takes
+in spheres keeps a pull per area and a spacing, not a pull on a link; it can rest only if the pull rises
+faster than the spacing squared, and the bending of light needs a pull that ignores the spacing. The level
+of the pull cannot follow anything that changes as the net grows, by about 1,400 times on the steadiness
+of gravity's strength. Growth can only be new spheres. The level is an input. Result in
+`research/2026-12-23_what-sets-the-level-not-the-whole-net-an-open-net-cannot-rest-at-the-law-the-bending-needs-and-growth-is-new-spheres_result.md`;
+scripts and outputs in `research/2026-12-23_spherical-voxel-working-scripts/level/`.

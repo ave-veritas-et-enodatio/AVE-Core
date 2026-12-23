@@ -5,9 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, after the step "why the spacing closes near a mass" and
-Grant's remarks on what sets the level (section 9A). The step on that question is
-open: its tests are being fixed first.
+**Last updated:** 2026-12-23, after the step "what sets the level" (section 9A).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -52,7 +50,9 @@ and light is its wave. Gravity and light are small signals. A particle is a larg
    measured slowing of light, however the spheres are shifted (*by head*). Spheres joined
    by fixed pulls do not close up round a mass (*tested*). The one-over-distance law is
    Gauss's law on the net (*tested*). The full amount needs a net that is graded near a
-   mass, or a second scale.
+   mass, or a second scale. The level of the pull is not set by the whole net or by its
+   growth: it is an input, the same one as gravity's strength (*tested* against measured
+   rates; section 9A).
 
 **The same gap shows twice.** The electron needs a second length and gravity on a
 regular net needs a second scale. Both say the medium as it stands has one scale too
@@ -112,6 +112,7 @@ particle weighs. The muon's ratio is a large-signal question.
 | The fine-structure constant | As a ratio of two impedances | Bookkeeping, not derived |
 | The action $\hbar$ | As the usual quantum rule on the contact's number | Open ruling: hardware, or must it emerge |
 | The electron's weight | As a measured level | *Grant*, 2026-12-23: "I think we can treat the electron as a calibration." |
+| The level of the pull on a contact | As a force, the same input as gravity's strength | *Mine*, from the step of section 9A; his to rule. The corpus enters gravity's strength as an input too |
 | That the contact's number is an angle | Needed for charge to be whole | Assumption, his to rule |
 | The exclusion sign | Laid on the net by hand | Assumption |
 | The strength of gravity | Would be the level of the pull on a contact, set at the far boundary | Not ruled; counting dimensions only |
@@ -164,6 +165,7 @@ Rulings and open questions in full:
 | 11 | On the loose net the one travelling push-pull wave carries a turn of one sense; with a grip it fades with wavelength | *Tested* 2026-12-23 | Yes | `research/2026-12-23_the-push-pull-wave-carries-a-turn-of-one-sense-on-the-loose-net-and-it-fades-once-gripped_result.md` |
 | 12 | For touching spheres that follow the average strain, bulk over shear is $(10/3)/(2+3r)$, free of the packing fraction, at most 5/3 | *Tested* arithmetic | The formula, no | `research/2026-12-23_which-packing-gives-bulk-twice-shear-not-by-packing-fraction-and-on-none-of-five-nets-while-direction-free_result.md` |
 | 13 | A (2,3) count is not forced; seven spheres in a closed chain is the fewest that can carry one | *Tested* counts | The count of ten on the net is ours | `research/2026-12-23_the-electrons-object-defined-from-first-principles_result.md` |
+| 14 | The level of the pull cannot follow anything that changes as the net grows: gravity's strength is steady about 1,400 times more tightly than the growth. A pull that ignores the spacing means a bulk stiffness below zero on any net, so such a net cannot rest when open to new spheres or under an outside pull; it must be held as if between walls. Growth, with an action and a force as hardware, can only be new spheres | *Tested* 2026-12-23 against published rates and on two nets; every item came out as written beforehand, and the part on the bending rests on four assumptions | The formula for the bulk stiffness, no. Which nets hold between walls, yes: ours sits on the edge, a well-braced one does not | `research/2026-12-23_what-sets-the-level-not-the-whole-net-an-open-net-cannot-rest-at-the-law-the-bending-needs-and-growth-is-new-spheres_result.md` |
 
 ## 6. What failed or is closed
 
@@ -186,6 +188,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | The cage of seven spheres round one, five steps | Locks with rolling contact; stores nothing alone; picks a whole number and no scale; nothing picks one pattern without rules put in by hand | `research/2026-12-23_what-picks-one-pattern-on-the-cage-the-sign-and-least-weight-pick-one-on-an-incomplete-list_result.md` and the four before it |
 | A packing whose bulk stiffness is twice its shear | Not by packing fraction; not on any of five regular nets | row 12 above |
 | Fixed pulls as the reason the spacing closes near a mass | **No.** The net does not hold its shape and there is no steady closing | row 9 above |
+| The whole net, the background radiation or the growth as what sets the level of the pull; new spheres entering, as in a soap film, as the reason for the fixed pull; growth as a drive that sustains a pattern | **No** to each. A soap film keeps its pull per area, which gives light two thirds of its slowing. New spheres made at the rate of growth are 250,000 times too slow to crowd the net round a moving mass, and a drive at that rate is $10^{23}$ times too slow to set a pattern's size | row 14 above |
 
 ## 7. How the steps fit together
 
@@ -212,6 +215,12 @@ parts, and a coupling between them. That gave the coupling's definition, the eig
 readings of the contact's number, the review with four circuit basics, and the step on
 why the spacing closes near a mass. His question on Feynman diagrams placed all of that
 on the small-signal side.
+
+**2026-12-23, later.** He asked whether the missing level belongs to the whole net, with
+the background radiation and the growth taken in, and offered new voxels between the
+others as what keeps it going. One step on it, tests first: the level of the pull is the
+link's own and is an input; growth can only be new spheres; the growth is the whole
+net's uniform motion but neither sets the level nor drives a pattern.
 
 The full log, step by step: `research/2026-12-21_spherical-voxel-derivation-program_note.md`.
 
@@ -240,7 +249,9 @@ reach. And it shows the same missing second scale from the side of gravity.
 2. **Are the spheres hard**, so that a contact's length is the sphere's own size?
 3. **Is $\hbar$ hardware**, or must it emerge?
 4. **Is a fixed pull on each contact acceptable as hardware**, and is its level the same
-   input as the strength of gravity?
+   input as the strength of gravity? The step of section 9A says the level cannot come
+   from the whole net, so it is an input or it is nothing. May a link then be read as a
+   line whose energy goes as its length, and growth as new spheres at a fixed spacing?
 5. **Bulk twice shear.** I would retire it as the way to derive the lattice and put the
    three requirements of row 6 in its place. His to rule.
 6. **Do the sphere centres move**: never, freely, or only heavily? May the medium be an
@@ -283,21 +294,45 @@ level of the pull (row 9 of section 5). His two remarks name what could be at th
 boundary: the whole net as one body, the background radiation, and a steady growth by
 new voxels.
 
-**What he was answered, not yet checked.** That the level would be the whole net's
-uniform motion, set by the total energy shared over the total count; that expansion
-would be that motion changing slowly and the background radiation the bath every voxel
-sits in; that new voxels entering as the net stretches are how a soap film keeps the
-same pull at any size, so they are a candidate reason for the fixed pull and for more
-spheres near a mass; that a steady drive can hold a pattern at a fixed size where a
-lossless medium cannot, but then needs somewhere for the energy to go; and that the
-bounds to meet are a strength of gravity steady to about 1 part in $10^{13}$ a year and
-a fine-structure constant steady to about 1 part in $10^{18}$ a year, while the
-universe grows by about 7 parts in $10^{11}$ a year. Those three figures are from
-memory and were not retrieved. They are checked in the step's result note, after its
-tests are fixed, and this section is then rewritten from that note.
+**Worked, tests first** (row 14 of section 5). Test note
+`research/2026-12-23_what-sets-the-level-a-net-that-takes-in-spheres-as-it-stretches-the-pull-who-sets-it-and-what-stays-steady_prereg.md`,
+result note
+`research/2026-12-23_what-sets-the-level-not-the-whole-net-an-open-net-cannot-rest-at-the-law-the-bending-needs-and-growth-is-new-spheres_result.md`.
 
-**Where it is worked.** A test note and then a result note, named "what sets the level",
-listed in the charter's index when they exist. Paper only.
+His three questions, as the result note answers them:
+
+- *Does a net that takes in spheres give a pull that ignores the spacing?* No. It gives
+  a fixed pull per area and a fixed spacing. It can rest only if the pull on a link
+  rises faster than the spacing squared, and the bending of light needs a pull that
+  does not change with the spacing to within 7 parts in 100,000. A net with that law has
+  a bulk stiffness below zero and can be held only as if between walls.
+- *Is the level set by the whole net?* Not the level of the pull. The whole net reaches
+  a link only through the spacing, and anything else that changes as the universe grows
+  is ruled out by the steadiness of gravity's strength (2.4 parts in $10^{14}$ a year
+  against a growth of 7 parts in $10^{11}$). The level is the link's own, an input.
+- *Do gravity's strength and the fine-structure constant stay steady as it grows?* Yes,
+  by construction, once growth is new spheres; and with an action and a force as the
+  only hardware a stretch of the spacing could not be seen, so growth can be nothing
+  else.
+
+What is right in his remarks: the growth is the whole net's own uniform motion, and it
+is new voxels between the others, which is also the corpus's account. What is not: that
+motion does not ring, it sets no level, and it neither drives nor sustains a pattern.
+The background radiation is a small signal on the net; it marks a frame of rest and a
+temperature and sets no level.
+
+What he was answered, checked: the soap film keeps a pull per area, not a pull on a
+link; new voxels are 250,000 times too slow to put more spheres near a moving mass; and
+the three figures he was given are right or too loose (gravity's strength is steady to
+2.4 parts in $10^{14}$ a year and the fine-structure constant to 7 parts in $10^{19}$).
+
+Against the corpus, with nothing edited: its 69.32 km/s/Mpc is named as the rate the
+making tends to, but is compared with today's rate; the steady part of the measured
+growth is 55.8 or 60.4.
+
+Limits: every item came out as expected, so the step put numbers on arguments and
+discovered nothing; and the part on the bending rests on four assumptions carried from
+the delay-law note.
 
 ## 10. How far to trust it
 
@@ -358,3 +393,6 @@ document doesn't have to be one page."
   spacing closes near a mass" and the note on Feynman diagrams.
 - **2026-12-23, later.** Section 9A added: his remarks on the whole net as one mode, on
   new voxels and on expansion, and his yes to the step "what sets the level".
+- **2026-12-23, after the step "what sets the level".** Section 9A rewritten from the
+  result note. Row 14 added to section 5, one row to section 6, one input to section
+  3.4, a paragraph to section 7, and question 4 of section 9 extended.

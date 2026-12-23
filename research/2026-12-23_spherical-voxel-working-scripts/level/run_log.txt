@@ -1,0 +1,24 @@
+A1 holds: True
+   spring d = ['1.3675444680', '1.3675444680', '1.3675444680'] spread 0.0e+00 (minimiser 4.9e-09) gap 4.4e-16 x = 3.721
+   12-6 d = ['1.1460171316', '1.1460171316', '1.1460171316'] spread 0.0e+00 (minimiser 4.0e-13) gap 5.7e-15 x = 38.213
+   cube d = ['1.0000000000', '1.0000000000', '1.0000000000'] spread 0.0e+00 (minimiser 4.9e-09) gap 1.1e-16 x = 3.000
+A2 holds: True max diff 3.53e-09
+   srs x=0 B11 -0.000000 B44 0.088388 B12 -0.176777 K_waves -0.117851 K_energy -0.117851  T100 ['0.088378', '0.088399'] T110 ['0.088378', '0.088399'] L110 0.000000
+   srs x=1 B11 0.176777 B44 0.176777 B12 -0.176777 K_waves -0.058926 K_energy -0.058926  T100 ['0.176777', '0.176777'] T110 ['0.176777', '0.176777'] L110 0.176777
+   srs x=3 B11 0.318198 B44 0.220971 B12 -0.070711 K_waves 0.058926 K_energy 0.058926  T100 ['0.220968', '0.220973'] T110 ['0.194454', '0.220971'] L110 0.344715
+   srs x=6 B11 0.502418 B44 0.239911 B12 0.102344 K_waves 0.235702 K_energy 0.235702  T100 ['0.239906', '0.239917'] T110 ['0.200037', '0.239911'] L110 0.542292
+   fcc x=0 B11 1.414214 B44 2.121320 B12 -3.535534 K_waves -1.885618 K_energy -1.885618  T100 ['2.121320', '2.121320'] T110 ['2.121320', '2.474874'] L110 1.060660
+   fcc x=1 B11 2.828427 B44 2.828427 B12 -2.828427 K_waves -0.942809 K_energy -0.942809  T100 ['2.828427', '2.828427'] T110 ['2.828427', '2.828427'] L110 2.828427
+   fcc x=3 B11 5.656854 B44 4.242641 B12 -1.414214 K_waves 0.942809 K_energy 0.942809  T100 ['4.242641', '4.242641'] T110 ['3.535534', '4.242641'] L110 6.363961
+   fcc x=6 B11 9.899495 B44 6.363961 B12 0.707107 K_waves 3.771236 K_energy 3.771236  T100 ['6.363961', '6.363961'] T110 ['4.596194', '6.363961'] L110 11.667262
+A3 srs x=-0.05 failing 1562 of 1728 smallest -7.617e-02
+A3 srs x=+0.00 failing 506 of 1728 smallest -2.553e-15
+A3 srs x=+0.05 failing 0 of 1728 smallest 3.134e-03
+A3 fcc x=-0.05 failing 0 of 1727 smallest 2.412e-01
+A3 fcc x=+0.00 failing 0 of 1727 smallest 2.679e-01
+A3 fcc x=+0.05 failing 0 of 1727 smallest 2.947e-01
+A4 holds: False largest gamma for x > 2: 0.333279 slope allowed [-6.699551130073811e-05, 2.5000625015758615e-05] scan {'-0.5': {'least_at': 0.01, 'least_inside': False, 'turning_points': [0.7499978182030024], 'kinds': ['greatest']}, '0.5': {'least_at': 100.0, 'least_inside': False, 'turning_points': [], 'kinds': []}}
+H0_fit H 6.8931e-11 /yr 1+q 0.4725 | B1 3.257e-11 vs 2.420e-14 over 1346 | B2 over 2848 | B3 need 1.627e-12 avail 6.553e-18 over 2.483e+05 | B4 over 2.084e+23 | C1 3.51e-04 9.86e-09 | steady 55.78 corpus/steady 1.243 | u_dark 5.253e-10
+H0_ladder H 7.4699e-11 /yr 1+q 0.4725 | B1 3.530e-11 vs 2.420e-14 over 1458 | B2 over 3087 | B3 need 1.627e-12 avail 7.101e-18 over 2.291e+05 | B4 over 1.923e+23 | C1 3.24e-04 9.10e-09 | steady 60.45 corpus/steady 1.147 | u_dark 6.169e-10
+B5 ratio 23243.9 passes False
+R1b {'pull_N': '9.631e+42', 'planck_length': '1.616e-35', 'stress_at_largest_grain': '3.852e+97', 'stress_at_planck': '3.687e+112', 'u_cmb': '4.175e-14', 'grain_that_would_match_dark': '1.354e+26', 'horizon_c_over_H': '1.372e+26'}
