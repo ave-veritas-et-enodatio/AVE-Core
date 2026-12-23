@@ -1,0 +1,50 @@
+{
+ "hbar_typed_over_exact_minus_1": -6.127193197258407e-10,
+ "G3_ratio_minus_1_with_typed_hbar": -1.2194177889668367e-09,
+ "G3_ratio_minus_1_with_hbar_from_h": 6.021183551752074e-12,
+ "alpha_from_constants_minus_1_typed": 6.097087279499647e-10,
+ "alpha_from_constants_minus_1_from_h": -3.010369731271112e-12,
+ "bohr_magneton_over_e_c_lambda_half_minus_1": 0.0,
+ "weisskopf_share_at_grain": 0.1194408340075478,
+ "weisskopf_share_at_planck": 0.17953480471000294,
+ "mirror_ball_of_radius_lambda_bar": [
+  {
+   "keV": 10.0,
+   "k_lambda": 0.019569511835738733,
+   "mirror_over_thomson": 0.003442701136499341,
+   "measured_law_over_thomson": 0.9627573026380036,
+   "mirror_over_measured_law": 0.003575876419806078
+  },
+  {
+   "keV": 41.3,
+   "k_lambda": 0.08082208388160096,
+   "mirror_over_thomson": 1.0016120241906075,
+   "measured_law_over_thomson": 0.8664707187969433,
+   "mirror_over_measured_law": 1.15596753873149
+  },
+  {
+   "keV": 60.0,
+   "k_lambda": 0.1174170710144324,
+   "mirror_over_thomson": 4.4617406729031455,
+   "measured_law_over_thomson": 0.8201776977253641,
+   "mirror_over_measured_law": 5.439968296232746
+  },
+  {
+   "keV": 100.0,
+   "k_lambda": 0.19569511835738732,
+   "mirror_over_thomson": 34.4270113649934,
+   "measured_law_over_thomson": 0.7407013095712881,
+   "mirror_over_measured_law": 46.47893951330999
+  }
+ ],
+ "kn_at_511_keV": 0.43072784191504315,
+ "kn_small_x_check": 0.9980051852387674,
+ "electric_ring_as_mirror_equal_keV": 10.619926481990566,
+ "rest_rate_per_s": 7.7634407062933e+20,
+ "schwinger_exponent_at_corpus_yield_field": 36.776230090428264,
+ "suppression_at_corpus_yield_field": 1.0672992555997978e-16,
+ "moment_ratio_to_measured": {
+  "h/e": 70.85313620020507,
+  "h/2e": 9.556297376263885
+ }
+}

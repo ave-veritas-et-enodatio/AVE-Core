@@ -1,0 +1,14 @@
+G1 HOLD
+G2 HOLD
+G3 FAIL
+G4 HOLD
+G5 HOLD
+G6 HOLD
+G7 HOLD
+G8 HOLD
+G9 HOLD
+all False
+
+real	0m0.892s
+user	0m1.251s
+sys	0m0.125s

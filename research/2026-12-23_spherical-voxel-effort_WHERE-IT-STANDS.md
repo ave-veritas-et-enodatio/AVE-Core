@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 22:20Z, with his ruling that Planck's constant is an input (section 4) and his proposal for what the pattern is, defined and with its tests fixed (new section 9F), after the map of which language fits which question (section 4A) and the result on what holds a wide pattern open (section 9E).
+**Last updated:** 2026-12-23, 23:00Z, with the result on his proposal that the pattern is a spinning superconducting ring (section 9F, row 18, questions 19 to 21), after his ruling that Planck's constant is an input (section 4), the map of which language fits which question (section 4A) and the result on what holds a wide pattern open (section 9E).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -50,6 +50,12 @@ and light is its wave. Gravity and light are small signals. A particle is a larg
    it, and the lattice's own correction softens narrow patterns in every direction
    (*tested*; section 9E). What is left is a kept action, which needs $\hbar$ as an
    input, or nothing holding it at all: a wave with a rest rate.
+   His proposal of a spinning superconducting ring is that kept action (section 9F;
+   $\hbar$ is now an input by his ruling). Worked: a ring of magnetic flux is nanometres
+   wide and at least ten times too magnetic; a ring of electric flux comes out at about
+   2.5 of the electron's own lengths; one pierced voxel has the right surface and can
+   only be the seat; and the making of a pair is a gap crossed, thirty places below a
+   voxel's own limit.
 3. **Gravity is half there.** What gravity is measured to do to light and clocks is now
    written as three requirements on the net. A regular net with one scale gives half the
    measured slowing of light, however the spheres are shifted (*by head*). Spheres joined
@@ -216,7 +222,10 @@ The reasoning is in sections 8 and 9 of
 | A moving source or observer | any; uniform motion | complex, multiply: the same group | not worked on this branch | open |
 | One voxel's own orientation; spin; the sign after one turn | whole-sized; one instant; one voxel | plain, multiply: a unit quaternion | the steps on a spin on each sphere and on spin one-half | used there; not yet the electron's spin |
 | A lock, a slip, a whole turn; charge as a count | full scale; one grain | multiply, and whole numbers. The law of the element that gives way has to be put in | the ring: a straight line to half a turn, then a slip; counts in each cell and on each sphere | used. Every lock is one grain wide |
-| The electron across its own width | small by thirty places (section 9E); at its own rate; its own length | complex, add, with the quantum rule | the step on what holds a wide pattern open | $\hbar$'s standing is open |
+| The electron across its own width | small by thirty places (section 9E); at its own rate; its own length | complex, add, with the quantum rule | the step on what holds a wide pattern open | $\hbar$ is an input by his ruling (section 4) |
+| What a surface can carry: can one voxel hold two winding numbers | whole numbers; no rate; one voxel | counting the independent closed loops of a surface (none on a sphere, two on a torus); twisting, hollowing or turning inside out change nothing, piercing does | the ranks of the boundary matrices of two small meshes (section 9F) | used |
+| How something is made: a threshold | ask first whether the threshold is on the drive at one place, or on the energy available in the frame where momenta cancel | the first is a yield, the language of a material giving way; the second is a gap, the language of a semiconductor (a quantum above the gap, tunnelling in a steady field, an avalanche), in which no cell is broken | the making of a pair is of the second kind: 1.022 MeV, at $1.7\times10^{-30}$ of a voxel's full scale (section 9F) | a comparison; the medium is not shown to have that gap |
+| What an outside wave sees of a fast pattern | small; slow against the pattern's own rate; from outside | the time average: a charge and a weight, then moments (circulation times area) | the Thomson value from charge and weight alone; a mirror ball against the measured law (section 9F) | the measured fall near the rest rate is a requirement, not shown |
 | Gravity's waves; the dragging of frames; the second half of light's bending | small; waves and one instant; bulk | neither: a strain with two directions in it, five numbers that one quaternion or biquaternion does not hold | not worked | open (question 1) |
 
 ## 5. What stands
@@ -240,6 +249,7 @@ The reasoning is in sections 8 and 9 of
 | 15 | A voxel with a core. The exchange of energy between boundary and core can carry the pull only as a fixed rate per length, which is the level itself. A core that gives the voxel a size of its own screens the closing near a mass within about a grain, so the voxel can have none. A contact whose squeeze is tied to its twist in one sense gives every shift a turn, the same on five nets, and shows in no frequency while the spheres slide freely; with grip the turn fades as the square of grain over wavelength, with one sign in every direction, and the sideways waves split | *Tested* 2026-12-23; the level half is mostly *bookkeeping*, and every line came out as written beforehand | The level half no. The hand half holds alike on the nets tested | `research/2026-12-23_a-voxel-with-a-core-the-exchange-carries-the-level-only-as-an-input-the-voxel-can-have-no-size-of-its-own-and-a-hand-in-the-contact-is-hidden-or-fades_result.md` |
 | 16 | Which nets let the spheres' sizes vary with every contact kept. A sphere with $z$ contacts has $4 - z/2$ freedoms left. Every net carries an even gradient of size with every angle kept. Twelve contacts take nothing else; eight take a changing gradient only for waves in a cube plane; six or fewer can follow a closing that falls off as one over distance. On every net but the twelve-contact one the spheres take two colours, and one colour can grow as the other shrinks with nothing moving | *Tested* 2026-12-23: six lines, all as written beforehand. Every expected answer had been reasoned by head, so this shows reasoning and script agree | The rule goes with the number of contacts | `research/2026-12-23_which-nets-let-the-spheres-sizes-vary-six-contacts-or-fewer-can-follow-one-over-distance-every-net-carries-an-even-gradient-and-light-still-bends-by-half_result.md` |
 | 17 | What holds a wide pattern open. A pattern of the electron's weight and width is at $3.6\times10^{-31}$ of the medium's full scale, so only a kept action can brace it. With one, the width is the electron's own length times a pure number for every law of pull, and the weight fixes one number of the medium. The lattice's own correction is $\beta$ from 0.2916 to 0.3472, positive in all 21 directions: it softens and braces nothing | *Tested* 2026-12-23: seven lines, all hold. Six could hardly fail; the lattice's correction was a real test. Needs $\hbar$ as an input. Two by-head figures were wrong and are reported. Mine, un-audited | Only the lattice's correction, worked on srs | `research/2026-12-23_what-holds-a-wide-pattern-open-nothing-in-the-medium-as-it-stands-the-pattern-is-a-small-signal-only-a-kept-action-braces-it-and-the-weight-fixes-one-number_result.md` |
+| 18 | His ring, worked. A ring holding whole units of magnetic flux and weighing one electron is 11,607 ($h/e$) or 2,902 ($h/2e$) of the electron's own lengths wide and has at least 71 or 9.6 Bohr magnetons. Holding the electric unit it is 2.47 of those lengths, smaller by exactly $1/(4\alpha^2)$. Kept flux resists shrinking and nothing in it resists growing. Six lower windings would be lighter than (2,3), and no winding up to 10 gives more than 16.7 times its weight. One pierced voxel has a torus for its surface, with exactly two ways round, and as the whole electron weighs $1.9\times10^{15}$ electrons or more. Schwinger's field is $1.7\times10^{-30}$ of a voxel's full scale. A mirror ball of the electron's length matches the Thomson value at 41.3 keV and exceeds it 7,042 times at short waves | arithmetic on a definition, eight of nine fixed lines; one clause of the ninth failed on a tolerance (section 9F) | no | The sizes rest on an estimate of the order for how two fluxes link; the electric figure is reach. Mine, un-audited |
 
 ## 6. What failed or is closed
 
@@ -266,6 +276,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | A core that sets the voxel's size by a balance of stored energy, with gravity as the closing of the spacing | **The two cannot both hold.** The closing is then screened within about a grain; gravity is measured unscreened to $1.83\times10^{13}$ km | row 15 above |
 | A regular net of twelve or of eight contacts a sphere as what closes up round a mass with every sphere touching | **No.** About a third and a tenth of a one-over-distance closing is left unmet | row 16 above |
 | A bend of the medium as what holds a pattern of the electron's size; a kept charge as the brace; a ladder of kept action as what gives the muon | **No** to each. The pattern is thirty places below full scale. A charge-braced width is 7,000 to 10,000 times the measured limit on the electron's size. A ladder leaves 205 to 42,752 unseen states below the muon, and its second rung is ruled out about four to five million times over | row 17 above |
+| A ring of whole units of magnetic flux as the electron; one pierced voxel as the whole electron; another winding of the ring as the muon; a voxel reaching its own limit as how a pair is made; a mirror for outside light at the electron's length | **No** to each. Too wide and too magnetic; too heavy by fifteen places; no winding up to 10 exceeds 16.7 times; pairs are made thirty places below a voxel's full scale; excluded by hard X-rays and gamma rays | row 18 above; section 9F |
 
 ## 7. How the steps fit together
 
@@ -339,6 +350,10 @@ branch has no pattern of the electron's size and so no second state of one.
 - His cage round a trapped sphere: worked in five steps. It gives whole numbers and no
   scale.
 
+**What the ring step adds (section 9F).** No value for the ratio. The muon is not another
+winding of a ring: with winding numbers up to 10 the heaviest is 16.7 times the (2,3),
+and the ratio would need a product of the two numbers of 1,241 or more.
+
 **What the afternoon's work adds.** Nothing directly. It does say where the test lives:
 on the large-signal side, outside anything diagrams or small-signal network theory can
 reach. And it shows the same missing second scale from the side of gravity.
@@ -394,6 +409,14 @@ reach. And it shows the same missing second scale from the side of gravity.
     and that its weight is a calibration. It gives up a cage or a lock as what sets the
     electron's width. The question then becomes why the rest rate is
     $1.3\times10^{-15}$ of the grain's rate (section 9E).
+19. **Which unit does the ring keep?** (section 9F) With the magnetic unit it is ruled
+   out on size and on moment. With the electric unit it comes out at the electron's own
+   length, and then it needs carriers of the other count in step on the ring alone,
+   since at 1/137 light is free everywhere else.
+20. **May the making of a pair be the crossing of a gap, with no voxel giving way?**
+   (section 9F) The other reading, a voxel pierced at a threshold, needs the cost of
+   piercing to cancel to about fifteen places.
+21. **What forbids the lower windings**, if (2,3) is the electron? Six would be lighter.
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -820,9 +843,12 @@ NAMED.**
 
 ## 9F. His proposal for what the pattern is: a spinning superconducting ring, as one pierced voxel or a ring of many
 
-**Status, 2026-12-23, about 22:20Z: defined, nine lines fixed, none worked yet.**
-Definition and test note:
+**Status, 2026-12-23, about 23:00Z: worked. Eight of nine fixed lines hold; one clause of
+the ninth failed on a tolerance.** Definition and tests:
 `research/2026-12-23_the-pattern-as-a-spinning-superconducting-ring-one-pierced-voxel-or-a-ring-of-many-definition-plancks-constant-in-the-hardware-and-tests_prereg.md`.
+Result:
+`research/2026-12-23_the-pattern-as-a-spinning-superconducting-ring-magnetic-flux-too-large-and-too-magnetic-electric-flux-at-the-electrons-length-a-pierced-voxel-only-the-seat-pair-making-a-gap_result.md`.
+Scripts: `research/2026-12-23_spherical-voxel-working-scripts/ring/`.
 
 **His words** (in full in the test note, section 1).
 
@@ -848,6 +874,8 @@ Definition and test note:
   only be for the wave looking out right? Not for something looking in? Something looking
   in could see a time averaged “reflection” variance/envelope". Point 1 is his ruling on
   Planck's constant (section 4). Points 2 and 3 are views and questions.
+- Typed, 20:20Z: "Ok, let’s fully document and what’s our current status/in progress step
+  and next steps?"
 
 **The definition.** A closed loop, not knotted; superconducting on its surface, so the
 pattern's own wave is turned back with minus one and the phase keeps whole turns; the
@@ -862,30 +890,51 @@ the same on every loop round the seat, with no length in it. Moment is circulati
 the area it runs round, and is where the width shows (the Bohr magneton is exactly the
 charge times the speed of light times half the electron's own length).
 
-**Planck's constant in the hardware** (test note, section 3): an input, by his ruling;
-the unit of the push that goes with a contact's angle, with $h$ the action of one whole
-turn; $1/(4\pi\alpha)$, about 10.9, of the medium's own action for each contact; in
-circuit terms the resistance $h/e^2$ = 25,812.807 ohms, of which the medium's 376.73 ohms
-is $2\alpha$; in the ring, the unit of kept flux.
+**Planck's constant in the hardware:** an input, by his ruling; the unit of the push that
+goes with a contact's angle, with $h$ the action of one whole turn; $1/(4\pi\alpha)$ =
+10.905 of the medium's own action for each contact; in circuit terms the resistance
+$h/e^2$ = 25,812.807 ohms, of which the medium's 376.730 ohms is $2\alpha$; in the ring,
+the unit of kept flux.
 
-**Checked answers so far** (*mine*; test note, section 2; none of the lines is worked):
+**The result** (*mine*, un-audited; arithmetic on the definition).
 
-- Of "cavitated", "inverse out" and "torsion", only piercing changes what a voxel's
-  surface can carry. A pierced sphere is a torus, the simplest surface with two ways
-  round.
-- The proposal names no tension. A pull must be supplied, and the weight then fixes its
-  level.
-- A closed winding carries no net charge. Reversing a kept flux reverses the moment and
-  the sense of turning, not the charge. The charge stays a separate sharp count.
-- On the avalanche: the making of a pair is set by 1.022 MeV in the frame where momenta
-  cancel, and not by how hard any one place is driven. The nearest thing in electrical
-  engineering is a semiconductor, where a quantum above the gap makes a pair and no cell
-  of the material is broken. Piercing a voxel would be the other kind of breakdown, a
-  puncture at the material's own full scale, about thirty places higher.
-- On the minus one: for one and the same wave a wall turns back equally from both sides,
-  so the wave turned back inside has to be of a kind that cannot run outside. Outside
-  light sees the time average. A mirror for outside light at the electron's length is
-  excluded by hard X-rays and gamma rays.
+1. **The ring is the right kind of thing**: the kept action the last step left standing.
+2. **The unit decides.** Magnetic, $h/e$: 11,607 of the electron's own lengths (4.5
+   nanometres) and at least 71 Bohr magnetons. Magnetic, $h/2e$: 2,902 and at least 9.6.
+   Electric, the flux of one charge: 2.47 lengths. The magnetic and electric sizes differ
+   by exactly $1/(4\alpha^2)$ = 4,694.7, the square of $h/e^2$ over the medium's
+   impedance. The electric figure is reach: it rests on an estimate of the order and on
+   putting the weight in.
+3. **It holds itself open and nothing holds it shut.** A pull must be supplied, and the
+   weight fixes its level. The winding sets the shape (the tube fattens toward a closed
+   hole) and not the size.
+4. **(2,3) is not earned.** Six lower windings would be lighter. No winding up to 10
+   exceeds 16.7 times its weight, so the muon is not another winding.
+5. **The charge is not in the winding.** A closed winding has no net charge; reversing
+   the flux reverses the moment and the sense of turning.
+6. **One pierced voxel** has a torus for its surface, with exactly two ways round (none
+   on a sphere). As the whole electron it weighs $1.9\times10^{15}$ electrons or more.
+   It can only be the seat.
+7. **A pair is made by crossing a gap.** Schwinger's field is $1.7\times10^{-30}$ of a
+   voxel's full scale, and a pair is $2.6\times10^{-15}$ of a grain's own energy. The
+   comparison is a semiconductor, where pairs are made and no cell is broken. Piercing a
+   voxel would be the other kind of breakdown.
+8. **The minus one only looking out** stands if the wave turned back inside cannot run
+   outside. A mirror ball of the electron's length equals the Thomson value at 41.3 keV
+   and exceeds it 7,042 times at short waves; visible light could not tell.
+
+**The ring that survives needs:** the electric unit, with carriers of the other count in
+step on the ring alone; a wall only its own wave sees, so that wave has a rest rate;
+something that forbids the lower windings; a pull, whose level is the weight; a separate
+sharp charge; $\hbar$ as an input (ruled); a pierced voxel as seat at most; and pairs
+made across a gap. Two of these, the wall and the gap, point to the same thing as the
+last two steps: a wave with a rest rate.
+
+**The one failure.** A clause of the third line fixed an exact identity to one part in a
+billion and it came out at 1.2, because Planck's constant was typed to ten figures. With
+its defined value the identity holds to $6\times10^{-12}$. Nothing rests on it.
+
+**For Grant:** questions 19 to 21 of section 9.
 
 ## 10. How far to trust it
 
@@ -1005,3 +1054,8 @@ document doesn't have to be one page."
   in the table of section 3 and at question 3 of section 9. His words "circulation" and
   "moment" taken into the definition. The step on offer before it was set aside at his
   word.
+- **2026-12-23, 23:00Z.** Section 9F rewritten as a result: the ring worked on nine fixed
+  lines, eight holding and one clause failing on a tolerance. Row 18 in section 5, a row
+  in section 6, a paragraph in section 8, questions 19 to 21, three rows in the language
+  map of section 4A (what a surface can carry; a threshold as a yield or as a gap; what
+  an outside wave sees of a fast pattern), and a sentence in finding 2 of section 1.

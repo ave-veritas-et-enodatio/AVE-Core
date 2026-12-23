@@ -1150,3 +1150,14 @@ what the pattern's own wave sees and not a mirror for outside light):
 **Point 1 is recorded as his ruling: Planck's constant is an input, to be named as one wherever it is used.**
 Points 2 and 3 are his views and questions, taken as the definition's working reading and checked in the
 test note (section 2, points 12 to 14).
+
+**2026-12-23, the ring step, result.** Result note
+`research/2026-12-23_the-pattern-as-a-spinning-superconducting-ring-magnetic-flux-too-large-and-too-magnetic-electric-flux-at-the-electrons-length-a-pierced-voxel-only-the-seat-pair-making-a-gap_result.md`,
+with its scripts and stored output in `research/2026-12-23_spherical-voxel-working-scripts/ring/`. Eight of the
+nine fixed lines hold; one clause of the third failed on a tolerance (an exact identity fixed to one part in a
+billion, missed at 1.2 because Planck's constant was typed to ten figures). A ring of whole units of magnetic
+flux weighing one electron is 11,607 or 2,902 of the electron's own lengths wide and has at least 71 or 9.6
+Bohr magnetons; with the electric unit it is 2.47 lengths, smaller by exactly one over four alpha squared.
+One pierced voxel has a torus for its surface and can only be the seat. The making of a pair is a gap crossed,
+at 1.7e-30 of a voxel's full scale. No value for the muon ratio; no winding up to 10 exceeds 16.7 times the
+(2,3). Mine, un-audited; not a ruling.
