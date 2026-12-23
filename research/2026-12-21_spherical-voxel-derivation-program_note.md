@@ -798,3 +798,14 @@ Checked against the branch (*mine*):
 His question of 15:13Z, on why a (2,3) could be required for a lock, is recorded with its
 check in section 8 of
 `research/2026-12-23_what-picks-one-pattern-on-the-cage-whole-turns-the-sign-and-other-candidate-rules_prereg.md`.
+
+**2026-12-23, what picks one pattern, result.** In
+`research/2026-12-23_what-picks-one-pattern-on-the-cage-the-sign-and-least-weight-pick-one-on-an-incomplete-list_result.md`.
+Verdict by the rule fixed beforehand: THE SIGN AND LEAST WEIGHT PICK ONE, ON AN
+INCOMPLETE LIST; WITHOUT THE SIGN THE LIGHTEST IS ONE SPHERE TURNED HALF ROUND. Whole
+turns of a frame count only as odd or even, so "whole turns" and "the sign" are one rule
+on the cage, and it leaves eighteen separate patterns. The lightest of them is lopsided
+and is not a wound pattern. The search is shown to miss patterns that exist. The next
+step is the one Grant named the same hour: which packing and contact stiffness give the
+bulk twice the shear, as the top priority, in his words "So we don't have a chosen
+lattice, we have a derived lattice from observed material properties."

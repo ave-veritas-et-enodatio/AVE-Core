@@ -1,0 +1,2033 @@
+{
+ "self_check": {
+  "fast_energy": 0.0,
+  "energy_change_under_the_six_common_turns": 3.552713678800501e-15
+ },
+ "V1": {
+  "paths": 200,
+  "steps_taken": 376649,
+  "steps_refused": 23351,
+  "sign_changes": 0,
+  "product_mismatches": 0,
+  "kinds_met_at_the_starts": 83,
+  "sets_of_signs": 128,
+  "up_to_stepping_or_reversing": 18,
+  "of_those_with_the_chain_sign_reversed": 9,
+  "holds": true
+ },
+ "V2": {
+  "starts": 200,
+  "starts_that_kept_the_conditions": 200,
+  "least_energy": 5.449075046808488,
+  "starts_within_1e_6_of_it": 186,
+  "chain_turns": [
+   20.536,
+   59.3622,
+   180.0,
+   59.3622,
+   20.536,
+   10.1018,
+   10.1018
+  ],
+  "hub_turns": [
+   10.1018,
+   30.6378,
+   90.0,
+   90.0,
+   30.6378,
+   10.1018,
+   0.0
+  ],
+  "cos_half_turn_on_the_chain": [
+   0.9839847279044879,
+   0.8687950427048654,
+   9.43689570931383e-16,
+   0.8687950551822363,
+   0.9839847265594337,
+   0.9961168611316366,
+   0.9961168623462916
+  ],
+  "chain_contacts_at_a_half_turn": 1,
+  "greatest_first_difference": 1.694416441269309,
+  "no_load": false,
+  "other_values_reached": [
+   5.4491,
+   5.4492,
+   13.1681,
+   17.0908
+  ],
+  "frames": [
+   [
+    0.708823536075,
+    -0.064940192466,
+    0.617033224493,
+    0.335591963522
+   ],
+   [
+    0.780705348705,
+    -0.106871246865,
+    0.588896145275,
+    0.179663644561
+   ],
+   [
+    0.843221924433,
+    -0.204575669592,
+    0.407268018842,
+    -0.285058489426
+   ],
+   [
+    -0.097174985138,
+    -0.143108073422,
+    -0.474711375627,
+    -0.86297520905
+   ],
+   [
+    -0.501964904887,
+    -0.023031474214,
+    -0.614094541294,
+    -0.608595662003
+   ],
+   [
+    -0.615934257395,
+    0.021650551428,
+    -0.62543051658,
+    -0.478532039806
+   ],
+   [
+    -0.664961035239,
+    0.043464157218,
+    -0.62365360281,
+    -0.408648837455
+   ],
+   [
+    -0.664961033176,
+    0.043464143298,
+    -0.623653600016,
+    -0.408648846556
+   ]
+  ],
+  "holds": true
+ },
+ "V3": {
+  "arrangements": 201,
+  "neighbour_cosines_min_max": [
+   0.49999999999999656,
+   0.5000000000000071
+  ],
+  "misfit_seven_least": 0.19794724781463074,
+  "misfit_seven_greatest": 0.7699326649180228,
+  "misfit_seven_median": 0.6415528793908951,
+  "zigzag_of_eight": {
+   "misfit": 3.8181976024206473e-16,
+   "neighbour_cosines_min_max": [
+    0.5000000000000001,
+    0.5000000000000003
+   ],
+   "least_angle_between_others_deg": 83.03169052399244
+  },
+  "by_head": {
+   "sin_rho": [
+    1.1523824354812433,
+    0.6395240038449663,
+    0.512858431636277
+   ],
+   "angle_between_centres_next_on_the_circle_deg": [
+    null,
+    32.219609894395454,
+    25.71428571428572
+   ]
+  },
+  "holds": true
+ },
+ "V4": {
+  "expected_energies": {
+   "(a) all agree": 0.0,
+   "(b) every chain frame the same half turn": 14.0,
+   "(c) wound, m = 1": 16.635571386988865,
+   "(c) wound, m = 2": 22.5576465376942,
+   "(c) wound, m = 3": 27.30678207531693,
+   "(d) the hill": 22.333206642033293,
+   "(e) all fourteen at a half turn, step 4 pi/7": 28.0,
+   "(e) all fourteen at a half turn, step 6 pi/7": 28.0
+  },
+  "theta0_deg": 109.19723667021556,
+  "u": -0.32882109983639723,
+  "g": -0.2630237709004218,
+  "built": {
+   "(a) all agree": {
+    "energy": 0.0,
+    "greatest_first_difference": 0.0,
+    "chain_turns": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "hub_turns": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "each_contact_at_rest": true,
+    "sign_round_the_chain": 1,
+    "triangle_signs": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "even": true,
+    "even_misfit": 0.0,
+    "below_zero": 0,
+    "flat": 3,
+    "common_turns": 3,
+    "single": true,
+    "frames": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "expected_energy": 0.0,
+    "energy_as_expected": true,
+    "no_load": true
+   },
+   "(b) every chain frame the same half turn": {
+    "energy": 14.0,
+    "greatest_first_difference": 0.0,
+    "chain_turns": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "hub_turns": [
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0
+    ],
+    "each_contact_at_rest": true,
+    "sign_round_the_chain": 1,
+    "triangle_signs": null,
+    "even": true,
+    "even_misfit": 0.0,
+    "below_zero": 3,
+    "flat": 5,
+    "common_turns": 5,
+    "single": true,
+    "frames": [
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "expected_energy": 14.0,
+    "energy_as_expected": true,
+    "no_load": true
+   },
+   "(c) wound, m = 1": {
+    "energy": 16.635571386988865,
+    "greatest_first_difference": 2.220446049250313e-16,
+    "chain_turns": [
+     51.4286,
+     51.4286,
+     51.4286,
+     51.4286,
+     51.4286,
+     51.4286,
+     51.4286
+    ],
+    "hub_turns": [
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0
+    ],
+    "each_contact_at_rest": false,
+    "sign_round_the_chain": -1,
+    "triangle_signs": null,
+    "even": true,
+    "even_misfit": 3.022506096192311e-16,
+    "below_zero": 2,
+    "flat": 6,
+    "common_turns": 6,
+    "single": true,
+    "frames": [
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.900968867902,
+      0.433883739118,
+      0.0
+     ],
+     [
+      0.0,
+      0.623489801859,
+      0.781831482468,
+      0.0
+     ],
+     [
+      0.0,
+      0.222520933956,
+      0.974927912182,
+      0.0
+     ],
+     [
+      0.0,
+      -0.222520933956,
+      0.974927912182,
+      0.0
+     ],
+     [
+      0.0,
+      -0.623489801859,
+      0.781831482468,
+      0.0
+     ],
+     [
+      0.0,
+      -0.900968867902,
+      0.433883739118,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "expected_energy": 16.635571386988865,
+    "energy_as_expected": true,
+    "no_load": true
+   },
+   "(c) wound, m = 2": {
+    "energy": 22.5576465376942,
+    "greatest_first_difference": 2.220446049250313e-16,
+    "chain_turns": [
+     102.8571,
+     102.8571,
+     102.8571,
+     102.8571,
+     102.8571,
+     102.8571,
+     102.8571
+    ],
+    "hub_turns": [
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0
+    ],
+    "each_contact_at_rest": false,
+    "sign_round_the_chain": 1,
+    "triangle_signs": null,
+    "even": true,
+    "even_misfit": 3.4607518062539076e-16,
+    "below_zero": 10,
+    "flat": 6,
+    "common_turns": 6,
+    "single": true,
+    "frames": [
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.623489801859,
+      0.781831482468,
+      0.0
+     ],
+     [
+      0.0,
+      -0.222520933956,
+      0.974927912182,
+      0.0
+     ],
+     [
+      0.0,
+      -0.900968867902,
+      0.433883739118,
+      0.0
+     ],
+     [
+      0.0,
+      -0.900968867902,
+      -0.433883739118,
+      0.0
+     ],
+     [
+      0.0,
+      -0.222520933956,
+      -0.974927912182,
+      0.0
+     ],
+     [
+      0.0,
+      0.623489801859,
+      -0.781831482468,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "expected_energy": 22.5576465376942,
+    "energy_as_expected": true,
+    "no_load": true
+   },
+   "(c) wound, m = 3": {
+    "energy": 27.30678207531693,
+    "greatest_first_difference": 3.1502578323738817e-15,
+    "chain_turns": [
+     154.2857,
+     154.2857,
+     154.2857,
+     154.2857,
+     154.2857,
+     154.2857,
+     154.2857
+    ],
+    "hub_turns": [
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0
+    ],
+    "each_contact_at_rest": false,
+    "sign_round_the_chain": -1,
+    "triangle_signs": null,
+    "even": true,
+    "even_misfit": 4.961437515861765e-16,
+    "below_zero": 15,
+    "flat": 6,
+    "common_turns": 6,
+    "single": true,
+    "frames": [
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.222520933956,
+      0.974927912182,
+      0.0
+     ],
+     [
+      0.0,
+      -0.900968867902,
+      0.433883739118,
+      0.0
+     ],
+     [
+      0.0,
+      -0.623489801859,
+      -0.781831482468,
+      0.0
+     ],
+     [
+      0.0,
+      0.623489801859,
+      -0.781831482468,
+      0.0
+     ],
+     [
+      0.0,
+      0.900968867902,
+      0.433883739118,
+      0.0
+     ],
+     [
+      0.0,
+      -0.222520933956,
+      0.974927912182,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "expected_energy": 27.30678207531693,
+    "energy_as_expected": true,
+    "no_load": true
+   },
+   "(d) the hill": {
+    "energy": 22.33320664203329,
+    "greatest_first_difference": 1.7770856260885427e-15,
+    "chain_turns": [
+     149.5009,
+     149.5009,
+     149.5009,
+     149.5009,
+     149.5009,
+     149.5009,
+     149.5009
+    ],
+    "hub_turns": [
+     109.1972,
+     109.1972,
+     109.1972,
+     109.1972,
+     109.1972,
+     109.1972,
+     109.1972
+    ],
+    "each_contact_at_rest": false,
+    "sign_round_the_chain": -1,
+    "triangle_signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "even": true,
+    "even_misfit": 1.077334446854454e-15,
+    "below_zero": 7,
+    "flat": 6,
+    "common_turns": 6,
+    "single": true,
+    "frames": [
+     [
+      0.579300828656,
+      0.815113826357,
+      0.0,
+      0.0
+     ],
+     [
+      0.579300828656,
+      -0.734392181344,
+      0.353664634786,
+      0.0
+     ],
+     [
+      0.579300828656,
+      0.508215158088,
+      -0.637281651241,
+      0.0
+     ],
+     [
+      0.579300828656,
+      -0.181379889922,
+      0.794677220921,
+      0.0
+     ],
+     [
+      0.579300828656,
+      -0.181379889922,
+      -0.794677220921,
+      0.0
+     ],
+     [
+      0.579300828656,
+      0.508215158088,
+      0.637281651241,
+      0.0
+     ],
+     [
+      0.579300828656,
+      -0.734392181344,
+      -0.353664634786,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "expected_energy": 22.333206642033293,
+    "energy_as_expected": true,
+    "no_load": true
+   },
+   "(e) all fourteen at a half turn, step 4 pi/7": {
+    "energy": 28.0,
+    "greatest_first_difference": 6.640299883973221e-16,
+    "chain_turns": [
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0
+    ],
+    "hub_turns": [
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0
+    ],
+    "each_contact_at_rest": true,
+    "sign_round_the_chain": null,
+    "triangle_signs": null,
+    "even": true,
+    "even_misfit": 2.5112390307906385e-16,
+    "below_zero": 14,
+    "flat": 10,
+    "common_turns": 6,
+    "single": false,
+    "frames": [
+     [
+      0.0,
+      0.904423519701,
+      0.0,
+      0.426635789652
+     ],
+     [
+      0.0,
+      -0.201253166296,
+      0.88174773379,
+      0.426635789652
+     ],
+     [
+      0.0,
+      -0.814857434649,
+      -0.392414658474,
+      0.426635789652
+     ],
+     [
+      0.0,
+      0.563898841095,
+      -0.707106781187,
+      0.426635789652
+     ],
+     [
+      0.0,
+      0.563898841095,
+      0.707106781187,
+      0.426635789652
+     ],
+     [
+      0.0,
+      -0.814857434649,
+      0.392414658474,
+      0.426635789652
+     ],
+     [
+      0.0,
+      -0.201253166296,
+      -0.88174773379,
+      0.426635789652
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "expected_energy": 28.0,
+    "energy_as_expected": true,
+    "no_load": true
+   },
+   "(e) all fourteen at a half turn, step 6 pi/7": {
+    "energy": 28.0,
+    "greatest_first_difference": 2.484213556246912e-16,
+    "chain_turns": [
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0
+    ],
+    "hub_turns": [
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0
+    ],
+    "each_contact_at_rest": true,
+    "sign_round_the_chain": null,
+    "triangle_signs": null,
+    "even": true,
+    "even_misfit": 2.768603762229198e-16,
+    "below_zero": 14,
+    "flat": 10,
+    "common_turns": 6,
+    "single": false,
+    "frames": [
+     [
+      0.0,
+      0.725291349597,
+      0.0,
+      0.688442051446
+     ],
+     [
+      0.0,
+      -0.653464926146,
+      0.314692122713,
+      0.688442051446
+     ],
+     [
+      0.0,
+      0.45221175985,
+      -0.567055611077,
+      0.688442051446
+     ],
+     [
+      0.0,
+      -0.161392508503,
+      0.707106781187,
+      0.688442051446
+     ],
+     [
+      0.0,
+      -0.161392508503,
+      -0.707106781187,
+      0.688442051446
+     ],
+     [
+      0.0,
+      0.45221175985,
+      0.567055611077,
+      0.688442051446
+     ],
+     [
+      0.0,
+      -0.653464926146,
+      -0.314692122713,
+      0.688442051446
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "expected_energy": 28.0,
+    "energy_as_expected": true,
+    "no_load": true
+   }
+  },
+  "starts": 2000,
+  "points_found": 1927,
+  "points_not_even_by_the_test": 0,
+  "levels_found": {
+   "0.000000": 878,
+   "14.000000": 205,
+   "16.635571": 98,
+   "22.333207": 142,
+   "22.557647": 281,
+   "27.306782": 180,
+   "28.000000": 143
+  },
+  "points_off_the_expected_energies": 0,
+  "off_energies": [],
+  "expected_levels_the_search_found": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "holds": true
+ },
+ "V5": {
+  "starts": 12000,
+  "per_search": [
+   {
+    "search": 1,
+    "points": 2919,
+    "starts_that_did_not_reach_a_point": 81,
+    "levels": 78,
+    "levels_new_to_these_searches": 78,
+    "levels_not_in_the_stored_list": 1
+   },
+   {
+    "search": 2,
+    "points": 2895,
+    "starts_that_did_not_reach_a_point": 105,
+    "levels": 81,
+    "levels_new_to_these_searches": 3,
+    "levels_not_in_the_stored_list": 0
+   },
+   {
+    "search": 3,
+    "points": 2913,
+    "starts_that_did_not_reach_a_point": 87,
+    "levels": 80,
+    "levels_new_to_these_searches": 1,
+    "levels_not_in_the_stored_list": 0
+   },
+   {
+    "search": 4,
+    "points": 2926,
+    "starts_that_did_not_reach_a_point": 74,
+    "levels": 83,
+    "levels_new_to_these_searches": 3,
+    "levels_not_in_the_stored_list": 0
+   }
+  ],
+  "groups": 4517,
+  "groups_by_the_grouping_of_the_last_result": 4432,
+  "levels": 85,
+  "lightest_level": 6.0,
+  "heaviest_level": 28.0,
+  "stored_levels": 84,
+  "stored_levels_found_again": 84,
+  "levels_not_in_the_stored_list": 1,
+  "stored_levels_not_found_again": [],
+  "patterns_of_B7_found": {
+   "(a) all agree": false,
+   "(b) every chain frame the same half turn": true,
+   "(c) wound, m = 1": false,
+   "(c) wound, m = 2": true,
+   "(c) wound, m = 3": true,
+   "(d) the hill": true,
+   "(e) all fourteen at a half turn, step 4 pi/7": false,
+   "(e) all fourteen at a half turn, step 6 pi/7": false
+  },
+  "single_patterns": 93,
+  "family_members": 4424,
+  "level_list": [
+   6.0,
+   8.0,
+   10.0,
+   12.0,
+   12.147268,
+   12.224448,
+   14.0,
+   14.14585,
+   14.336823,
+   16.0,
+   16.135484,
+   16.143094,
+   16.14585,
+   16.5,
+   16.617002,
+   16.756132,
+   16.822579,
+   16.828271,
+   16.954915,
+   16.95593,
+   17.0,
+   17.102396,
+   17.15951,
+   17.409718,
+   17.412925,
+   17.413089,
+   18.0,
+   18.111848,
+   18.135484,
+   18.406584,
+   18.5,
+   18.530783,
+   18.600379,
+   18.619806,
+   18.635484,
+   19.0,
+   19.192804,
+   19.5,
+   20.0,
+   20.111848,
+   20.135484,
+   20.316779,
+   20.329178,
+   20.5,
+   20.510605,
+   20.530783,
+   20.664962,
+   20.854164,
+   20.864516,
+   21.0,
+   21.009407,
+   21.350056,
+   21.5,
+   22.0,
+   22.1162,
+   22.189482,
+   22.316779,
+   22.333207,
+   22.478861,
+   22.5,
+   22.510605,
+   22.545085,
+   22.545883,
+   22.557647,
+   22.624781,
+   22.790296,
+   22.864516,
+   22.934491,
+   23.0,
+   23.081604,
+   23.15981,
+   23.364516,
+   23.5,
+   24.0,
+   24.080704,
+   24.113858,
+   24.1162,
+   24.320786,
+   24.5,
+   24.864516,
+   25.0,
+   26.0,
+   26.5,
+   27.306782,
+   28.0
+  ]
+ },
+ "V6": {
+  "no load": {
+   "levels": 85,
+   "groups": 4517,
+   "single_patterns": 93,
+   "lightest_level": 6.0,
+   "groups_at_it": 1,
+   "single_at_it": 1,
+   "family_members_at_it": 0,
+   "lightest_level_holds": "one single pattern",
+   "lightest_level_example": {
+    "chain_turns": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     180.0,
+     180.0
+    ],
+    "hub_turns": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     180.0
+    ],
+    "below_zero": 1,
+    "flat": 5,
+    "common_turns": 5,
+    "even": false,
+    "sign": null,
+    "times_found": 1
+   },
+   "lightest_single": 6.0,
+   "single_patterns_at_that_level": 1,
+   "family_members_at_that_level": 0,
+   "lightest_single_alone_at_its_level": true,
+   "lightest_single_example": {
+    "chain_turns": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     180.0,
+     180.0
+    ],
+    "hub_turns": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     180.0
+    ],
+    "below_zero": 1,
+    "flat": 5,
+    "even": false,
+    "sign": null,
+    "each_contact_at_rest": true,
+    "times_found": 1
+   },
+   "next_single_levels": [
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    12.147268,
+    12.224448,
+    14.0,
+    14.14585
+   ]
+  },
+  "no load + rest": {
+   "levels": 12,
+   "groups": 66,
+   "single_patterns": 15,
+   "lightest_level": 6.0,
+   "groups_at_it": 1,
+   "single_at_it": 1,
+   "family_members_at_it": 0,
+   "lightest_level_holds": "one single pattern",
+   "lightest_level_example": {
+    "chain_turns": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     180.0,
+     180.0
+    ],
+    "hub_turns": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     180.0
+    ],
+    "below_zero": 1,
+    "flat": 5,
+    "common_turns": 5,
+    "even": false,
+    "sign": null,
+    "times_found": 1
+   },
+   "lightest_single": 6.0,
+   "single_patterns_at_that_level": 1,
+   "family_members_at_that_level": 0,
+   "lightest_single_alone_at_its_level": true,
+   "lightest_single_example": {
+    "chain_turns": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     180.0,
+     180.0
+    ],
+    "hub_turns": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     180.0
+    ],
+    "below_zero": 1,
+    "flat": 5,
+    "even": false,
+    "sign": null,
+    "each_contact_at_rest": true,
+    "times_found": 1
+   },
+   "next_single_levels": [
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0,
+    18.0,
+    20.0
+   ]
+  },
+  "no load + sign": {
+   "levels": 18,
+   "groups": 18,
+   "single_patterns": 18,
+   "lightest_level": 14.336823,
+   "groups_at_it": 1,
+   "single_at_it": 1,
+   "family_members_at_it": 0,
+   "lightest_level_holds": "one single pattern",
+   "lightest_level_example": {
+    "chain_turns": [
+     142.2155,
+     17.7605,
+     17.7605,
+     142.2155,
+     107.8177,
+     177.2539,
+     107.8177
+    ],
+    "hub_turns": [
+     160.1627,
+     17.9722,
+     1.9406,
+     17.9722,
+     160.1627,
+     92.0214,
+     92.0214
+    ],
+    "below_zero": 5,
+    "flat": 6,
+    "common_turns": 6,
+    "even": false,
+    "sign": -1,
+    "times_found": 14
+   },
+   "lightest_single": 14.336823148035105,
+   "single_patterns_at_that_level": 1,
+   "family_members_at_that_level": 0,
+   "lightest_single_alone_at_its_level": true,
+   "lightest_single_example": {
+    "chain_turns": [
+     142.2155,
+     17.7605,
+     17.7605,
+     142.2155,
+     107.8177,
+     177.2539,
+     107.8177
+    ],
+    "hub_turns": [
+     160.1627,
+     17.9722,
+     1.9406,
+     17.9722,
+     160.1627,
+     92.0214,
+     92.0214
+    ],
+    "below_zero": 5,
+    "flat": 6,
+    "even": false,
+    "sign": -1,
+    "each_contact_at_rest": false,
+    "times_found": 14
+   },
+   "next_single_levels": [
+    14.336823,
+    16.822579,
+    16.828271,
+    16.954915,
+    16.95593,
+    17.102396,
+    17.15951,
+    17.409718
+   ]
+  },
+  "no load + even": {
+   "levels": 4,
+   "groups": 4,
+   "single_patterns": 4,
+   "lightest_level": 14.0,
+   "groups_at_it": 1,
+   "single_at_it": 1,
+   "family_members_at_it": 0,
+   "lightest_level_holds": "one single pattern",
+   "lightest_level_example": {
+    "chain_turns": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "hub_turns": [
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0
+    ],
+    "below_zero": 3,
+    "flat": 5,
+    "common_turns": 5,
+    "even": true,
+    "sign": 1,
+    "times_found": 6
+   },
+   "lightest_single": 14.0,
+   "single_patterns_at_that_level": 1,
+   "family_members_at_that_level": 0,
+   "lightest_single_alone_at_its_level": true,
+   "lightest_single_example": {
+    "chain_turns": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "hub_turns": [
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0
+    ],
+    "below_zero": 3,
+    "flat": 5,
+    "even": true,
+    "sign": 1,
+    "each_contact_at_rest": true,
+    "times_found": 6
+   },
+   "next_single_levels": [
+    14.0,
+    22.333207,
+    22.557647,
+    27.306782
+   ]
+  },
+  "no load + rest + sign": null,
+  "no load + rest + even": {
+   "levels": 1,
+   "groups": 1,
+   "single_patterns": 1,
+   "lightest_level": 14.0,
+   "groups_at_it": 1,
+   "single_at_it": 1,
+   "family_members_at_it": 0,
+   "lightest_level_holds": "one single pattern",
+   "lightest_level_example": {
+    "chain_turns": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "hub_turns": [
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0
+    ],
+    "below_zero": 3,
+    "flat": 5,
+    "common_turns": 5,
+    "even": true,
+    "sign": 1,
+    "times_found": 6
+   },
+   "lightest_single": 14.0,
+   "single_patterns_at_that_level": 1,
+   "family_members_at_that_level": 0,
+   "lightest_single_alone_at_its_level": true,
+   "lightest_single_example": {
+    "chain_turns": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "hub_turns": [
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0
+    ],
+    "below_zero": 3,
+    "flat": 5,
+    "even": true,
+    "sign": 1,
+    "each_contact_at_rest": true,
+    "times_found": 6
+   },
+   "next_single_levels": [
+    14.0
+   ]
+  },
+  "no load + sign + even": {
+   "levels": 2,
+   "groups": 2,
+   "single_patterns": 2,
+   "lightest_level": 22.333207,
+   "groups_at_it": 1,
+   "single_at_it": 1,
+   "family_members_at_it": 0,
+   "lightest_level_holds": "one single pattern",
+   "lightest_level_example": {
+    "chain_turns": [
+     149.5009,
+     149.5009,
+     149.5009,
+     149.5009,
+     149.5009,
+     149.5009,
+     149.5009
+    ],
+    "hub_turns": [
+     109.1972,
+     109.1972,
+     109.1972,
+     109.1972,
+     109.1972,
+     109.1972,
+     109.1972
+    ],
+    "below_zero": 7,
+    "flat": 6,
+    "common_turns": 6,
+    "even": true,
+    "sign": -1,
+    "times_found": 8
+   },
+   "lightest_single": 22.333206642033296,
+   "single_patterns_at_that_level": 1,
+   "family_members_at_that_level": 0,
+   "lightest_single_alone_at_its_level": true,
+   "lightest_single_example": {
+    "chain_turns": [
+     149.5009,
+     149.5009,
+     149.5009,
+     149.5009,
+     149.5009,
+     149.5009,
+     149.5009
+    ],
+    "hub_turns": [
+     109.1972,
+     109.1972,
+     109.1972,
+     109.1972,
+     109.1972,
+     109.1972,
+     109.1972
+    ],
+    "below_zero": 7,
+    "flat": 6,
+    "even": true,
+    "sign": -1,
+    "each_contact_at_rest": false,
+    "times_found": 8
+   },
+   "next_single_levels": [
+    22.333207,
+    27.306782
+   ]
+  },
+  "no load + rest + sign + even": null
+ },
+ "V6_with_the_patterns_of_B7_added": {
+  "added": [
+   "(a) all agree",
+   "(c) wound, m = 1",
+   "(e) all fourteen at a half turn, step 4 pi/7",
+   "(e) all fourteen at a half turn, step 6 pi/7"
+  ],
+  "table": {
+   "no load": {
+    "levels": 87,
+    "groups": 4521,
+    "single_patterns": 94,
+    "lightest_level": 6.0,
+    "groups_at_it": 1,
+    "single_at_it": 1,
+    "family_members_at_it": 0,
+    "lightest_level_holds": "one single pattern",
+    "lightest_level_example": {
+     "chain_turns": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      180.0,
+      180.0
+     ],
+     "hub_turns": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      180.0
+     ],
+     "below_zero": 1,
+     "flat": 5,
+     "common_turns": 5,
+     "even": false,
+     "sign": null,
+     "times_found": 1
+    },
+    "lightest_single": 6.0,
+    "single_patterns_at_that_level": 1,
+    "family_members_at_that_level": 0,
+    "lightest_single_alone_at_its_level": true,
+    "lightest_single_example": {
+     "chain_turns": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      180.0,
+      180.0
+     ],
+     "hub_turns": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      180.0
+     ],
+     "below_zero": 1,
+     "flat": 5,
+     "even": false,
+     "sign": null,
+     "each_contact_at_rest": true,
+     "times_found": 1
+    },
+    "next_single_levels": [
+     6.0,
+     8.0,
+     10.0,
+     12.0,
+     12.147268,
+     12.224448,
+     14.0,
+     14.14585
+    ]
+   },
+   "no load + rest": {
+    "levels": 13,
+    "groups": 69,
+    "single_patterns": 15,
+    "lightest_level": 6.0,
+    "groups_at_it": 1,
+    "single_at_it": 1,
+    "family_members_at_it": 0,
+    "lightest_level_holds": "one single pattern",
+    "lightest_level_example": {
+     "chain_turns": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      180.0,
+      180.0
+     ],
+     "hub_turns": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      180.0
+     ],
+     "below_zero": 1,
+     "flat": 5,
+     "common_turns": 5,
+     "even": false,
+     "sign": null,
+     "times_found": 1
+    },
+    "lightest_single": 6.0,
+    "single_patterns_at_that_level": 1,
+    "family_members_at_that_level": 0,
+    "lightest_single_alone_at_its_level": true,
+    "lightest_single_example": {
+     "chain_turns": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      180.0,
+      180.0
+     ],
+     "hub_turns": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      180.0
+     ],
+     "below_zero": 1,
+     "flat": 5,
+     "even": false,
+     "sign": null,
+     "each_contact_at_rest": true,
+     "times_found": 1
+    },
+    "next_single_levels": [
+     6.0,
+     8.0,
+     10.0,
+     12.0,
+     14.0,
+     16.0,
+     18.0,
+     20.0
+    ]
+   },
+   "no load + sign": {
+    "levels": 19,
+    "groups": 19,
+    "single_patterns": 19,
+    "lightest_level": 14.336823,
+    "groups_at_it": 1,
+    "single_at_it": 1,
+    "family_members_at_it": 0,
+    "lightest_level_holds": "one single pattern",
+    "lightest_level_example": {
+     "chain_turns": [
+      142.2155,
+      17.7605,
+      17.7605,
+      142.2155,
+      107.8177,
+      177.2539,
+      107.8177
+     ],
+     "hub_turns": [
+      160.1627,
+      17.9722,
+      1.9406,
+      17.9722,
+      160.1627,
+      92.0214,
+      92.0214
+     ],
+     "below_zero": 5,
+     "flat": 6,
+     "common_turns": 6,
+     "even": false,
+     "sign": -1,
+     "times_found": 14
+    },
+    "lightest_single": 14.336823148035105,
+    "single_patterns_at_that_level": 1,
+    "family_members_at_that_level": 0,
+    "lightest_single_alone_at_its_level": true,
+    "lightest_single_example": {
+     "chain_turns": [
+      142.2155,
+      17.7605,
+      17.7605,
+      142.2155,
+      107.8177,
+      177.2539,
+      107.8177
+     ],
+     "hub_turns": [
+      160.1627,
+      17.9722,
+      1.9406,
+      17.9722,
+      160.1627,
+      92.0214,
+      92.0214
+     ],
+     "below_zero": 5,
+     "flat": 6,
+     "even": false,
+     "sign": -1,
+     "each_contact_at_rest": false,
+     "times_found": 14
+    },
+    "next_single_levels": [
+     14.336823,
+     16.635571,
+     16.822579,
+     16.828271,
+     16.954915,
+     16.95593,
+     17.102396,
+     17.15951
+    ]
+   },
+   "no load + even": {
+    "levels": 7,
+    "groups": 8,
+    "single_patterns": 5,
+    "lightest_level": 14.0,
+    "groups_at_it": 1,
+    "single_at_it": 1,
+    "family_members_at_it": 0,
+    "lightest_level_holds": "one single pattern",
+    "lightest_level_example": {
+     "chain_turns": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "hub_turns": [
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0
+     ],
+     "below_zero": 3,
+     "flat": 5,
+     "common_turns": 5,
+     "even": true,
+     "sign": 1,
+     "times_found": 6
+    },
+    "lightest_single": 14.0,
+    "single_patterns_at_that_level": 1,
+    "family_members_at_that_level": 0,
+    "lightest_single_alone_at_its_level": true,
+    "lightest_single_example": {
+     "chain_turns": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "hub_turns": [
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0
+     ],
+     "below_zero": 3,
+     "flat": 5,
+     "even": true,
+     "sign": 1,
+     "each_contact_at_rest": true,
+     "times_found": 6
+    },
+    "next_single_levels": [
+     14.0,
+     16.635571,
+     22.333207,
+     22.557647,
+     27.306782
+    ]
+   },
+   "no load + rest + sign": null,
+   "no load + rest + even": {
+    "levels": 3,
+    "groups": 4,
+    "single_patterns": 1,
+    "lightest_level": 14.0,
+    "groups_at_it": 1,
+    "single_at_it": 1,
+    "family_members_at_it": 0,
+    "lightest_level_holds": "one single pattern",
+    "lightest_level_example": {
+     "chain_turns": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "hub_turns": [
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0
+     ],
+     "below_zero": 3,
+     "flat": 5,
+     "common_turns": 5,
+     "even": true,
+     "sign": 1,
+     "times_found": 6
+    },
+    "lightest_single": 14.0,
+    "single_patterns_at_that_level": 1,
+    "family_members_at_that_level": 0,
+    "lightest_single_alone_at_its_level": true,
+    "lightest_single_example": {
+     "chain_turns": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "hub_turns": [
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0
+     ],
+     "below_zero": 3,
+     "flat": 5,
+     "even": true,
+     "sign": 1,
+     "each_contact_at_rest": true,
+     "times_found": 6
+    },
+    "next_single_levels": [
+     14.0
+    ]
+   },
+   "no load + sign + even": {
+    "levels": 3,
+    "groups": 3,
+    "single_patterns": 3,
+    "lightest_level": 16.635571,
+    "groups_at_it": 1,
+    "single_at_it": 1,
+    "family_members_at_it": 0,
+    "lightest_level_holds": "one single pattern",
+    "lightest_level_example": {
+     "chain_turns": [
+      51.4286,
+      51.4286,
+      51.4286,
+      51.4286,
+      51.4286,
+      51.4286,
+      51.4286
+     ],
+     "hub_turns": [
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0
+     ],
+     "below_zero": 2,
+     "flat": 6,
+     "common_turns": 6,
+     "even": true,
+     "sign": -1,
+     "times_found": 0
+    },
+    "lightest_single": 16.635571386988865,
+    "single_patterns_at_that_level": 1,
+    "family_members_at_that_level": 0,
+    "lightest_single_alone_at_its_level": true,
+    "lightest_single_example": {
+     "chain_turns": [
+      51.4286,
+      51.4286,
+      51.4286,
+      51.4286,
+      51.4286,
+      51.4286,
+      51.4286
+     ],
+     "hub_turns": [
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0,
+      180.0
+     ],
+     "below_zero": 2,
+     "flat": 6,
+     "even": true,
+     "sign": -1,
+     "each_contact_at_rest": false,
+     "times_found": 0
+    },
+    "next_single_levels": [
+     16.635571,
+     22.333207,
+     27.306782
+    ]
+   },
+   "no load + rest + sign + even": null
+  }
+ },
+ "sign_reversed_levels": [
+  {
+   "level": 14.336823,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 0
+  },
+  {
+   "level": 16.822579,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 0
+  },
+  {
+   "level": 16.828271,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 0
+  },
+  {
+   "level": 16.954915,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 1
+  },
+  {
+   "level": 16.95593,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 0
+  },
+  {
+   "level": 17.102396,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 0
+  },
+  {
+   "level": 17.15951,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 0
+  },
+  {
+   "level": 17.409718,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 0
+  },
+  {
+   "level": 17.412925,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 0
+  },
+  {
+   "level": 17.413089,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 0
+  },
+  {
+   "level": 18.619806,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 0
+  },
+  {
+   "level": 19.192804,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 0
+  },
+  {
+   "level": 20.664962,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 0
+  },
+  {
+   "level": 20.854164,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 0
+  },
+  {
+   "level": 22.333207,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 0
+  },
+  {
+   "level": 22.478861,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 0
+  },
+  {
+   "level": 22.624781,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 0
+  },
+  {
+   "level": 27.306782,
+   "groups": 1,
+   "single": 1,
+   "every_hub_turn_a_half_turn": 1
+  }
+ ],
+ "counts": {
+  "sign_reversed": 18,
+  "sign_unchanged": 119,
+  "sign_not_defined": 4380,
+  "each_contact_at_rest": 66,
+  "even": 4,
+  "inside_a_kind": 25,
+  "kinds_met_inside": 11
+ },
+ "seconds": 276
+}
