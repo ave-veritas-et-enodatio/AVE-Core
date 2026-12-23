@@ -1241,3 +1241,11 @@ four-way diamond net without one for the wave engine, as two on purpose from 7 J
 ruling joined them. The branch has the three-way net and its net of cells; light uses both and the charge one.
 The link step that he chose by card takes one more case from this: our own two nets joined across their nearest
 places. No test was worked for this note.
+
+**2026-12-23, 23:01Z, linking the two hands: defined, lines fixed, none worked.**
+His choice by card (22:13Z): "Link the two hands on those nets". Test note:
+`research/2026-12-23_linking-the-two-hands-on-simple-cubic-diamond-and-our-own-two-nets-what-counts-as-a-link-and-as-a-rest-rate-and-the-tests_prereg.md`.
+Fourteen lines: a link's action split into a rest-rate part, a level part and a remainder; simple cubic, diamond
+and, added on my reading of his words, our own net with its net of cells; and textbook checks of what he was
+told, and what I told him, in answer to his spoken questions of 22:42Z to 22:52Z on impedance, the angle of the
+strike and collimated flux. Nothing has been computed.

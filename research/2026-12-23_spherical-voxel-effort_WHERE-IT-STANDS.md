@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 22:35Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with his question on the medium's graph and the graph of energy transfer and a read-only review of how the older work used srs, Laves and K4 (section 9J, questions 27 and 28), after the result of the step on the ring as the source of the missing partner (section 9I, row 21, question 26).
+**Last updated:** 2026-12-23, 23:01Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the step on linking the two hands defined and its fourteen lines fixed, none worked, and with his questions of 22:42Z to 22:52Z on electrical first principles, impedance, the angle of the strike, collimated flux and the two counts recorded with the answers he was given and my checks (section 9K), after his question on the medium's graph and the graph of energy transfer (section 9J, questions 27 and 28).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -250,6 +250,9 @@ The reasoning is in sections 8 and 9 of
 | Whether a filled sea's lowest states are two-part waves of both hands | small; at the hop's rate; bulk | the unit's levels over the whole zone of wave vectors, from a fixed matrix: the sea's top must touch the empty levels at points only; each point's hand is its turning number (the flux of the levels' curvature out of a small sphere round the point), and the hands over the zone add to zero (standard). A ring pattern is laid as plus and minus signs on the hops | section 9H: eight arrangements of spheres, three hop rules | *tested*: found on simple cubic, diamond and face-centred; not on our net |
 | Whether a wave and the same wave run backwards (prograde and retrograde) can be the two partners | small; at the hop's rate; bulk | reciprocity: with no rotation and no magnet in the medium a wave and its reverse sit at one level, and a hand in the medium splits the two hands, not the two directions (a ring gyro is split by rotation). Hands are whole numbers that add, so two waves of one hand cannot be joined by a link that keeps the count; only a link that breaks the count joins them. Set apart three meanings of hand: of a shape, of a screw about a named axis, of a wave | section 9I | *tested* on our net; every line expected to hold |
 | Which graph a thing moves on | any; bulk | name the graph before the equations: our net (spheres and contacts), its net of cells (the same net in mirror image, each contact of one through a ten-ring of the other), or the contacts taken as points (four neighbours each). Light uses the first two together, its two fields changing places between them (the pairing of a net with its dual, as in Yee's two interleaved grids); the charge uses the first only; the other count the second only | section 9J | what uses both nets evenly is blind to the hand; what uses one feels it. Nothing on the branch carries the charge from one net to the other |
+| What ties a forward wave to its backward partner | small; at the wave's own rate; along a path | line theory: the tie is half the fractional change of impedance for each unit of length, times the speed. A uniform impedance ties nothing; one step reflects and gives no cut-off; a steady fractional rise gives a cut-off (the horn); a ripple matched to the wave gives a stop band | section 9K, line J9 (fixed, not yet worked) | a rest rate is a stop band. Light's own impedance, 376.73 ohms, is not the electron's tie: a change in it scatters light |
+| A link's action at a meeting of levels | small; at the hop's rate; bulk | split the action into a rest-rate part (anticommutes with all three slopes), a level part (commutes with them, the part along the hand included) and a remainder; a clean link has the first only; two clean links give the copies equal rates exactly when their anticommutator is a multiple of the unit matrix | section 9K, definitions D1 to D8 (fixed, not yet worked) | defined; lines J1 to J8 |
+| A one-handed wave at a wall, and in a steady flux | small; at the wave's own rate; a wall or a tube | for a one-handed two-part wave, match both parts at the wall: a wall blind to the hand turns nothing back head-on. In a steady flux use the circling states: levels plus and minus the root of the squared wave number along the flux plus a whole number times twice the flux density, and one level without a partner | section 9K, lines J10 and J11 (fixed, not yet worked; plain textbook objects, not our net) | two known ways to a rest rate without the other hand: glancing guidance (no state at rest) and circling a flux (the flux density is put in) |
 | Gravity's waves; the dragging of frames; the second half of light's bending | small; waves and one instant; bulk | neither: a strain with two directions in it, five numbers that one quaternion or biquaternion does not hold | not worked | open (question 1) |
 
 ## 5. What stands
@@ -1296,6 +1299,69 @@ pairs seen on every arrangement that passed are forced, and are no accident.
 One case is added on my reading of his words: our own net with its net of cells, joined
 across their nearest places. Questions 27 and 28 are his.
 
+## 9K. Linking the two hands: defined, fourteen lines fixed, none worked; and his questions of 22:42Z to 22:52Z
+
+**Status, 2026-12-23, 23:01Z: the step is defined and its lines are fixed. Nothing has been
+computed.** Test note: `research/2026-12-23_linking-the-two-hands-on-simple-cubic-diamond-and-our-own-two-nets-what-counts-as-a-link-and-as-a-rest-rate-and-the-tests_prereg.md`.
+
+**His choice.** By a tap on a card at 22:13Z he chose "Link the two hands on those nets":
+on simple cubic and diamond, list what could join the two hands and whether the two
+copies found can get different links. Paper only; our net stays on record. One case is
+added on my reading of his words of 22:16Z: our own net with its net of cells.
+
+**What is fixed.** A link's action at a meeting of levels is split into a rest-rate part,
+a level part and a remainder (definitions D1 to D8). Lines J0 to J8 ask, from fixed
+matrices: on simple cubic, whether a level alternating between the two colours of sphere
+is a clean link (expected), and whether the two copies must then have equal rest rates
+(open); on diamond, whether any clean link exists among levels, hop changes and
+second-neighbour hops (open); on our own two nets, whether an even-handed link gives no
+rest rate (expected) and an uneven one does (expected), and whether the four levels at P
+stay together (open). Lines J9 to J11 check, on plain textbook objects, the circuit and
+wall statements made to him in the last hour.
+
+**His later words** (spoken, machine-transcribed; none a ruling). 22:42Z: "can you take
+a step back and apply some good fundamental first principles of electrical engineering
+to this problem." 22:43Z: "Isn't the tie just impedance?" 22:44Z: "What's the thing
+that's setting the relationship between them? ... Is it the actual voxels themselves and
+the transconduction going on?" 22:48Z: "I would imagine that in a superconducting tube,
+you would always be parallel. You would actually have an incident angle". 22:49Z: "does
+it, or are we talking about collimated flex lines?" (read: flux lines). 22:51Z: "what
+would the toroidal to poloidal phase space be of that? ... And what would the time
+average to of it mean?" His words in full, the answers he was given and the check of
+each are in the test note, sections 2A and 2B.
+
+**The checks, by head, each to be tested** (*mine*; standard theory held from memory).
+
+- A rest rate is a stop band, and the electron's kind is a mirror spread through the
+  medium. His minus one is the right picture. A reflection reverses the hand of a
+  circular wave, so the short needs the other hand at the same level. For the charge our
+  net carries one hand at each level: a line that is one-way in hand.
+- The tie between a forward wave and its backward partner is the change of impedance
+  along the path. A uniform impedance ties nothing; one step gives no cut-off; a steady
+  rise gives one but cannot go on without end; a ripple between two kinds of place gives
+  a stop band. At the electron's rate the mismatch is about $2.6\times10^{-15}$ for each
+  grain. The 376.73 ohms is light's, and a change in it scatters light.
+- What couples light's two stores is the threading of each contact through a ring, with
+  no number in it. His word transconduction fits it. Whether the body of a voxel does
+  the converting is not shown.
+- At a perfect minus-one wall the hand flips at every angle. But for a one-handed wave a
+  wall blind to the hand turns nothing back head-on; it turns the wave only at a
+  glancing angle, with the hand kept. That is his picture of the wave always running
+  nearly along the wall. Such a wave is held only while it moves.
+- A one-handed charged wave circling a steady flux has a rest rate with no wall and no
+  second hand, except in its lowest level. The rate is set by the flux density, which is
+  put in. On our medium the flux a charge sees is light's own magnetic flux, and by head
+  such a tube weighs about 17 electrons for each of the electron's lengths. A tube of
+  electric flux does not turn a charge round it.
+- On a ring-shaped tube both counts belong to the wave. Any pair is allowed; nothing
+  picks two and three. The time average is steady, as he was told.
+
+**Where he was told otherwise** (each recorded in the test note): that a direct tie
+between the two nets is the missing link (it would give light a cut-off); that the
+mismatch has to be reactive; that the voxel is a gyrator with 376.73 ohms as its ratio;
+that collimated flux is a one-way line like our net; that the ring would have to be of
+electric flux; that needing two laps is the spin one-half behaviour.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -1455,3 +1521,8 @@ document doesn't have to be one page."
   June, joined by his July ruling), set against the branch's own two nets, with static
   counts made today. Questions 27 and 28, and a new row in the language map (section
   4A). No test was worked.
+- **2026-12-23, 23:01Z by the clock as read now.** New section 9K: the step on linking the
+  two hands, defined, with fourteen lines fixed and none worked (simple cubic, diamond,
+  our own two nets, and textbook checks of the circuit, wall and flux statements). His
+  spoken questions of 22:42Z to 22:52Z recorded with the answers he was given and my
+  checks by head. Three new rows in the language map (section 4A).
