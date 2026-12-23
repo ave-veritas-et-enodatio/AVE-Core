@@ -1,0 +1,8 @@
+{
+ "electron_size_upper_limit_m": 2.8e-19,
+ "electron_size_source": "Bourilkov, D., 'Search for TeV Strings and New Phenomena in Bhabha Scattering at LEP2', arXiv hep-ph/0002172 (2000): 'an upper limit on the electron size of 2.8 x 10^{-19} m at 95 % confidence level' (read through a tool, 2026-12-23, after the tests were fixed)",
+ "mu_to_e_gamma_share_upper_limit": 1.5e-13,
+ "mu_to_e_gamma_source": "MEG II collaboration, 'New limit on the mu+ -> e+ gamma decay with the MEG II experiment', arXiv 2504.15711 (2025): 'B(mu+ -> e+ gamma) < 1.5 x 10-13 (90 % C.L.)' (read through a tool, 2026-12-23, after the tests were fixed)",
+ "muon_lifetime_s": 2.1969811e-6,
+ "muon_lifetime_source": "from memory (the standard tabulated value), not retrieved today"
+}

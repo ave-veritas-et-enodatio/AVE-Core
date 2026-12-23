@@ -1,0 +1,288 @@
+# What holds a wide pattern open: nothing in the medium as it stands; the pattern is a small signal, only a kept action braces it, and the weight fixes one number
+
+Date: 2026-12-23. Branch `analysis/voxel-pitch-kill-tests`. A result note. Hypothesis
+level. Nothing here is a ruling. Paper only: quadrature, least values and roots of fixed
+functions, arithmetic, and the singular values of fixed six-by-six matrices at fixed wave
+vectors. No run, no engine, no edit to any existing file.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<PRECOMMIT>>` (committed before its tests were worked)
+
+**Tags.** Kind: scaling bookkeeping (W1, W4), arithmetic against measured figures (W2,
+W5, W6, W7), static frequencies of fixed matrices (W3). Where: the pattern's own width,
+between one grain and the electron's own length. How fast: static, except W3 (long waves)
+and W7 (a rate). How strong: W2 is the statement of how strong. Depends on our net: W3
+only, worked on srs.
+
+**Labels.** *Grant*: his words. *Script*: worked by the scripts kept with this note.
+*Carried*: taken from a finished note on this branch, in the Sources list. *By head*:
+reasoned and not computed. *Published*: looked up through a reading tool after the test
+note was committed; quoted words are as the tool gave them and were not checked by eye
+against the papers' pages. *From memory*: not retrieved today. *Added after*: not in the
+test note; worked after the seven lines. *Mine*: my reading, un-audited.
+
+## 0. In plain words
+
+**<<HEADLINE>>**
+
+1. **All seven lines hold as written beforehand.** Six could hardly fail and say so in
+   their own text. The one real test, whose answer I did not know, found that the
+   lattice's own correction softens a narrow pattern in every direction. It braces
+   nothing.
+2. **A pattern with the electron's weight, spread over the electron's width, is a small
+   signal by thirty places.** Its amplitude is <<A0>> of the medium's full scale at the
+   largest grain the branch allows. Every bend the medium has acts at full scale. So no
+   bend of the medium can hold such a pattern. With item 1 this is the reason, in two
+   lines, that every lock built on this branch is one grain wide.
+3. **What can brace a small signal is a kept action, and that needs $\hbar$ as an
+   input.** Then, whatever does the pulling, the width comes out as the electron's own
+   length times a pure number, and the measured weight stands for exactly one number of
+   the medium, the level of the pull. One number goes in and one comes out. Nothing is
+   predicted until a second state is named.
+4. **A second state cannot be the next rung.** A ladder of kept action would put between
+   205 and 42,752 unseen charged states below the muon, and its second rung is ruled out
+   by a published search by a factor of about four to five million.
+5. **Three kinds of answer were sorted** (section 7). A lump held by a bend is out by
+   thirty places. A kept action in a hollow can hold one state and is counted against
+   by its ladder. The third kind is that nothing holds it: the electron is a wave of the
+   medium with a rest rate, and its length is not a held size. Then the weight stands
+   for that rest rate, which is <<ESHARE>> of the grain's own rate.
+6. **Two figures I gave by head beforehand were wrong** (section 8). Neither was in a
+   fixed line.
+
+## 1. His words
+
+They are in the test note, section 1. In short: his typed "Proceed" of 18:50Z, read as
+covering this step, and he was told so; the step as it was put to him, "I list what could
+stop a wide pattern shrinking, check which our medium has, and say what the electron's
+weight would then fix in each."; and his word that the electron's weight is a
+calibration.
+
+## 2. The fixed lines and what was found
+
+<<FROZEN>>
+
+| Line | Kind | Outcome |
+|---|---|---|
+| W1 | bookkeeping | **holds**: all seven exponents exact (worst error <<W1ERR>>). The quadrature points scale with the width, so this confirms the counting and nothing more |
+| W2 | arithmetic | **holds**: $A$ = <<A0>> at $d = 5\times10^{-28}$ m; closed form agrees to <<W2REL>> |
+| W3 | **real test** | **holds**: $\beta$ from <<BMIN>> to <<BMAX>> in the 21 directions, above zero everywhere; the two values of $k$ agree to <<BAGREE>>; the two waves agree to <<BSPLIT>> |
+| W4 | bookkeeping | **holds**: $R^*E^*/a$ = 2, 1.5, 1.3333 (errors below 1e-12); the root form falls at every width; the three closed forms agree with the balance to <<W4CHK>> |
+| W5 | arithmetic | **holds**: <<W5A>>, <<W5B>>, <<W5C>> fm, which are <<W5RA>>, <<W5RB>> and <<W5RC>> times the published limit |
+| W6 | arithmetic | **holds**: <<W6A>>, <<W6B>>, <<W6C>> and <<W6D>> whole numbers between |
+| W7 | arithmetic | **holds**: the limit is <<W7RATIO>> of the natural rate |
+
+Run once, after the test note's commit, in about one second (*script*).
+
+## 3. The ledger and the balance (W1, W4)
+
+How each kind of energy goes with the width $R$ of a pattern of fixed shape, in three
+dimensions:
+
+| Term | Goes as | Brace or pull |
+|---|---|---|
+| Slope energy (square of the slope) | $R^{+1}$ | pull |
+| Energy per length, per area, per volume | $R^{+1}$, $R^{+2}$, $R^{+3}$ | pull |
+| Fourth power of the slope | $R^{-1}$ | brace |
+| Square of the second slope (the lattice's own kind) | $R^{-1}$ | brace if its sign is positive |
+| Field of a kept charge spread over the width | $R^{-1}$ | brace |
+| A wave of kept action | $R^{-1}$ | brace |
+| A kept count turning in phase | $R^{-3}$ | brace |
+
+A brace $a/R$ against a pull $bR^q$ balances at $R^{*\,1+q} = a/(qb)$ with
+$E^* = (1 + 1/q)\,a/R^*$, and the balance is stable for every $q$ above zero
+(*script*). With a kept action $a = \xi\hbar c$ and the measured weight put in for $E^*$:
+
+| What pulls | Width $R^*$ | The one number the weight fixes | At $\xi = 1$ | At $\xi$ = <<XI>> (*added after*) |
+|---|---|---|---|---|
+| A pull per length $T$ | $2\,\xi\bar\lambda$ | $T = m^2c^3/(4\xi\hbar)$ | <<T1>> N | <<TX>> N |
+| An energy per area, $bR^2$ | $1.5\,\xi\bar\lambda$ | $b = 4m^3c^4/(27\xi^2\hbar^2)$ | <<B1>> J/m² | <<BX>> J/m² |
+| An energy per volume, $(4\pi/3)BR^3$ | $(4/3)\,\xi\bar\lambda$ | $B = 81m^4c^5/(1024\pi\xi^3\hbar^3)$ | <<P1>> Pa | <<PX>> Pa |
+| A wall at a fixed place | the wall's | the wall's place, $\xi\bar\lambda$ | | |
+
+- The value <<XI>> is the lowest root for light in a ball whose wall reflects with minus
+  one (R1 d; the next root is <<XI2>>).
+- The pull per length at $\xi = 1$ is <<TG>> of gravity's level $c^4/(4\pi G)$ and
+  exactly one quarter of $mc^2/\bar\lambda$. The corpus's 0.212 N is this row at
+  $\xi = 1/4$, and the corpus's energy density at its yield level is the third row at
+  $\xi$ = <<XIY>>. Both are this bookkeeping read backwards: the weight goes in and comes
+  out (*carried*, Sources 7). Neither is a test and neither is support.
+- A wave with a rest rate, $E = \sqrt{(a/R)^2 + M^2}$, has no width at which its energy
+  is least. It is not held (*script*).
+
+## 4. How small a signal (W2)
+
+- **The figure** (*script*). One electron's weight spread through a ball of its own
+  length is a mean energy density of <<UW>> J/m³. The medium with every ring at half a
+  turn holds <<UFS>> J/m³ at $d = 5\times10^{-28}$ m. The amplitude, as a share of half
+  a turn, is $A = (8/\pi)\sqrt\alpha\,(d/\bar\lambda)^2$ = <<A0>>. At the Planck length
+  it is <<AP>>.
+- **By another measure** (*added after*): the pattern's own field, <<EW>> V/m, against
+  the field of one charge at one grain, <<EG>> V/m, is <<EWG>>. The two measures differ
+  by a factor of about 270, a pure number near two divided by $\alpha$. Either way the
+  pattern is far below full scale.
+- **What it rules out.** A bend is a term that grows faster than the square of the
+  amplitude. Next to the straight-line terms it is smaller by $A^2$, about $10^{-61}$.
+  The medium's bends are the ring's corner at half a turn and the cosine of the sphere
+  angles, and both act at full scale (*carried*, Sources 6). None can hold this pattern.
+- **Where the amplitude would be of order one** (*added after*). If the grain were the
+  electron's own length, $A$ would be <<AL>>, and it reaches one at a grain of <<D1>>
+  times that length. That is the corpus's first picture, in which the electron is a
+  full-scale event at the grain. His ruling that the grain is not that length is what
+  moves the electron thirty places down.
+- **The one thing that is at full scale** is the charge's own field close in. Outside
+  the electron's own length it holds <<SHARE>> of the weight ($\alpha/2$). Taken in to
+  one grain it would weigh <<FIELDW>> electrons. That is the branch's known difficulty
+  (*carried*, Sources 3), and it is a brace that is far too strong, not a missing one.
+
+## 5. The lattice's own correction (W3)
+
+- **The test.** For light on the contact pattern on srs, $\omega^2 = c^2k^2\,(1 -
+  \beta\,(kd)^2)$. A positive $\beta$ lowers the energy of a narrow pattern: the lattice
+  helps it narrow. A negative $\beta$ would be a brace, of the kind that goes as one
+  over the width.
+- **Found** (*script*): $\beta$ lies between <<BMIN>> and <<BMAX>> in all 21 directions,
+  for both waves. It is positive everywhere. The values at $kd$ = 0.02 and 0.01 agree to
+  <<BAGREE>>, so the correction is of fourth order and there is no third-order term. The
+  two waves have the same $\beta$ to <<BSPLIT>>.
+- **A closed form, seen after the tests** (*added after*): the long-wave values fit
+  $\beta = 3/8 - (n_x^4 + n_y^4 + n_z^4)/12$ for a direction $n$, to <<BDEV>> over the
+  21 directions. That is 7/24 along a cube axis and 25/72 along a body diagonal. It was
+  not fixed beforehand and is not proved.
+- **What it means.** The lattice braces nothing. Left to the slope energy and the
+  lattice's own correction, a pattern narrows all the way to the grain. At the
+  electron's own width the correction is <<BCORR>> of the leading term, so it could not
+  matter there with either sign.
+
+## 6. A kept charge, a ladder, and no drop by light (W5, W6, W7)
+
+- **A kept charge as the brace** (*script*, *published*). Balanced against the three
+  pulls, the field of one charge gives widths of <<W5A>>, <<W5B>> and <<W5C>> fm. The
+  published upper limit on the electron's size is $2.8\times10^{-19}$ m (Bourilkov
+  2000, from scattering at LEP, 95 per cent). The widths are <<W5RA>>, <<W5RB>> and
+  <<W5RC>> times too large. This is the classical radius, and its failure is old.
+- **A ladder of kept action** (*script*). With rungs at whole multiples of the first,
+  the weights go as $n^{q/(1+q)}$. The measured 206.768 needs $n$ = <<N1>>, <<N2>>,
+  <<N3>> and <<N4>> for the three pulls and for a wall. None is near a whole number
+  (they are off by <<F1>>, <<F2>>, <<F3>> and <<F4>>), and a near one would have been
+  reach, not a result. Each ladder puts <<W6A>>, <<W6B>>, <<W6C>> and <<W6D>> charged
+  states below the muon. None is known (*from memory*).
+- **The next rung against a published search** (*added after*, *published*). The second
+  rung would weigh <<R2A>>, <<R2B>>, <<R2C>> and <<R2D>> MeV. A search at the LHC rules
+  out an excited electron below 3.9 TeV (CMS 2018, under its assumption that the mass
+  equals the scale of the binding). That is <<RL1>> to <<RL2>> times heavier. In a real
+  hollow the rungs are not whole multiples: the second root is <<XIR>> of the first.
+  The conclusion does not change.
+- **No drop by light** (*script*, *published*). A charged pattern with a state
+  <<DMEV>> MeV higher would drop by giving off one photon at a natural rate of
+  <<RNAT>> per second. Measurement: fewer than $1.5\times10^{-13}$ of muons turn into an
+  electron and a photon (MEG II 2025, 90 per cent), and the muon's own rate is <<RMU>>
+  per second (*from memory*). So the rate is below <<RLIM>> per second, which is
+  <<W7RATIO>> of the natural one. The muon is not a state of the electron's pattern that
+  is free to drop. A number that is kept has to separate them (*standard*; the old
+  argument against the muon as an excited electron, *from memory*).
+
+## 7. The three kinds, after the tests (*mine*)
+
+| Kind | Needs | What the weight stands for | After the tests |
+|---|---|---|---|
+| A. A lump held by a bend | the pattern at full scale | the level of the bend | **out by thirty places** (W2), unless the grain is about the electron's own length, which his ruling excludes. The lattice has no brace of its own either (W3) |
+| B. A kept action in a hollow | $\hbar$ as an input; a wall, or a pull, for the wave to push against | the level of the pull, or the wall's place | **can hold one state; counted against by its ladder** (W6 and the next rung). Nothing in the medium is yet a wall or a pull for a small wave |
+| C. Nothing holds it: a wave with a rest rate | $\hbar$ as an input; a rest rate | the rest rate $mc^2/\hbar$ = <<RREST>> per second, <<ESHARE>> of the grain's rate | **not counted against by any line here.** There is no ladder. A second state is a second rest rate, which nothing here gives |
+
+- **In kind C the question has no object.** A wave with a rest rate spreads freely. The
+  electron's own length is then the width below which pinning it down costs more than
+  its weight (*standard*), and nothing holds it open because nothing needs to.
+- **This is where the earlier step also ended** (*carried*, Sources 2): "the measured
+  level has to be a rate, or come with one", and it read his spoken remark on a tuning
+  fork the same way: the calibration is a frequency.
+- **The one place a rest rate has appeared on the branch** (*carried*, Sources 9): with
+  one angle on each sphere and the angles in step, light "gets a rest frequency
+  $\sqrt{J/\rho}$, at every wave vector". That state has no free light, so it cannot be
+  the whole medium. It shows that the medium's own terms can give a wave a rest rate,
+  with $J$ as one more input. Whether a wave other than light can have one while light
+  stays free is not worked (*by head*; a lead, not a finding).
+- **For all three, W7 stands**: a second state needs a kept number.
+
+## 8. What I expected and what was found
+
+| Item | Expected (test note, section 5) | Found |
+|---|---|---|
+| W1 | whole-number exponents | exact |
+| W2 | about $3.6\times10^{-31}$ | <<A0>> |
+| W3 | positive, not derived; "not known to me" | positive everywhere, <<BMIN>> to <<BMAX>> |
+| W4 | 2, 1.5, 1.3333; about $0.053/\xi$ N and $3.6\times10^{22}/\xi^3$ Pa | as expected |
+| W4, the energy per area | "about $0.081/\xi^2$ joules per square metre" | **<<B1>> J/m²: my figure was wrong by twelve places** (a dropped power of ten). The fixed line holds the formula, not the figure, and the formula is right |
+| W2, the grain at which the amplitude reaches one | "about $0.47\,\bar\lambda$", and in section 6 "about half the electron's own length" | **<<D1>> $\bar\lambda$: my figure was the reciprocal.** The reading in section 6 stands in kind: the amplitude is of order one only when the grain is about the electron's own length |
+| W5 | 2.818, 2.113, 1.879 fm; more than 1000 times | as expected; about 7,000 to 10,000 times |
+| W6 | about 42,753, 2,973, 1,223, 207 | <<N1>>, <<N2>>, <<N3>>, <<N4>> |
+| W7 | near $10^{-28}$ | <<W7RATIO>> (the published limit is tighter than the one I remembered) |
+| R1 d | 2.744 and 4.493 | <<XI>> and <<XI2>> |
+
+## 9. What has to be true (*mine*)
+
+1. **$\hbar$ has to be hardware, or be derived.** Without it a small signal has no brace
+   of any kind: its amplitude, and so its weight, is free. This was asked of him before
+   and is unanswered.
+2. **The weight stands for one number of the medium, and the number is small.** As a
+   pull per length it is <<TG>> of gravity's level. As a rest rate it is <<ESHARE>> of
+   the grain's rate. As an amplitude it is <<A0>> of full scale. The medium as it stands
+   has no number of that size: its own rates are the grain's or zero.
+3. **The question changes.** It is no longer what holds a wide pattern open. It is why a
+   sharp charge weighs so little: why the rest rate is $10^{-15}$ of the grain's and
+   neither zero nor one. The known answer in standard physics is that the charge's own
+   field adds only a logarithm, 0.119 at this grain, and that needs spin one-half and the
+   antiparticle (*carried*, Sources 3). The medium has neither yet.
+4. **The muon is not a rung and not a state free to drop.** It needs a kept number, and
+   a second small number of the medium, unless one law gives both. That is the question
+   of the earlier step on what law gives the big ratio, and it is still open.
+
+**The muon criterion.** No value for the ratio was produced. The whole numbers of W6 are
+what a ladder would need and are not an attempt. Nothing is added to the attempt
+register.
+
+## 10. For Grant
+
+1. Is $\hbar$ hardware? (Asked before.)
+2. May the electron be taken as a wave of the medium with a rest rate, with nothing
+   holding it open? It keeps his words that the electron is a pattern on the surfaces
+   and that its weight is a calibration. It gives up a cage or a lock as what sets the
+   electron's width.
+3. The next step is his to choose. A recommendation is put to him with this note.
+
+## 11. Limits
+
+- One fixed shape in the ledger. Derrick's argument covers all shapes for the slope
+  energy; the other rows are for the one shape.
+- W2 compares mean energy densities, and a pattern can be far above its mean at its
+  centre. The charge's field is.
+- W3 is the srs net and the contact pattern only. The closed form is a fit to 21
+  directions.
+- The ladder with whole multiples is the simplest ladder. A real hollow's rungs differ,
+  and the count of unseen states changes with them, not the conclusion.
+- The published search for an excited electron rests on its own model of how such a
+  state is made and decays.
+- Three kinds are my sorting. A fourth kind is not excluded by having been left out.
+- Nothing moves in time. No kind is shown to exist in the medium.
+- Every expected answer but W3's was reasoned beforehand, so six passes show that the
+  reasoning and the script agree. Mine, un-audited. Not a ruling.
+
+## Sources
+
+<<SOURCES>>
+
+Published, read through a tool on 2026-12-23 after the test note was committed:
+
+- Bourilkov, D., "Search for TeV Strings and New Phenomena in Bhabha Scattering at
+  LEP2", arXiv hep-ph/0002172 (2000): "an upper limit on the electron size of 2.8 x
+  10^{-19} m at 95 % confidence level".
+- MEG II collaboration, "New limit on the mu+ -> e+ gamma decay with the MEG II
+  experiment", arXiv 2504.15711 (2025): "B(mu+ -> e+ gamma) < 1.5 x 10-13 (90 % C.L.)".
+- CMS collaboration, "Search for excited leptons in l l gamma final states in
+  proton-proton collisions at sqrt(s) = 13 TeV", arXiv 1811.03052 (2018): "Excited
+  electrons and muons are excluded for masses below 3.9 and 3.8 TeV", "under the
+  assumption that the excited lepton mass equals the compositeness scale". Looked up
+  after the seven lines were worked.
+
+Scripts and stored outputs: folder
+`research/2026-12-23_spherical-voxel-working-scripts/wide/`.

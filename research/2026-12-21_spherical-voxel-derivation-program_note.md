@@ -1091,3 +1091,14 @@ hardly fail (the ledger of scaling, how small a signal the electron's pattern is
 number the weight fixes, a kept charge as the brace, a ladder of kept action and the muon, no drop by
 light); one is a real test (the sign of the lattice's own correction to light's frequency on srs). Paper
 only.
+
+**2026-12-23, about 20:45Z, what holds a wide pattern open: result.** Result note
+`research/2026-12-23_what-holds-a-wide-pattern-open-nothing-in-the-medium-as-it-stands-the-pattern-is-a-small-signal-only-a-kept-action-braces-it-and-the-weight-fixes-one-number_result.md`.
+All seven fixed lines hold; six could hardly fail, and the real test found that the lattice's own
+correction softens a narrow pattern in all 21 directions (beta from 0.2916 to 0.3472). A pattern of the
+electron's weight and width is at 3.6e-31 of the medium's full scale, so no bend of the medium can hold
+it; only a kept action can brace it, which needs hbar as an input; the weight then fixes one number of
+the medium. A kept charge as the brace, and a ladder as the way to the muon, both fail on measurement. A
+second state needs a kept number. Three kinds of answer were sorted; only a wave with a rest rate, with
+nothing holding it open, is not already counted against. Two by-head figures were wrong and are
+reported. No value for the muon ratio was produced. Mine, un-audited.

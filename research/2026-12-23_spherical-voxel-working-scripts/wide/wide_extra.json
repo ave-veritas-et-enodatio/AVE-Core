@@ -1,0 +1,224 @@
+{
+ "beta_closed_form": {
+  "form": "3/8 - (nx^4 + ny^4 + nz^4)/12",
+  "rows": {
+   "cube axis [100]": {
+    "sum_of_fourth_powers": 1.0,
+    "beta_long_wave_limit": [
+     0.2916666663955551,
+     0.2916666663955551
+    ],
+    "closed_form": 0.2916666666666667
+   },
+   "face diagonal [110]": {
+    "sum_of_fourth_powers": 0.49999999999999983,
+    "beta_long_wave_limit": [
+     0.33333333320913666,
+     0.3333333331987746
+    ],
+    "closed_form": 0.33333333333333337
+   },
+   "body diagonal [111]": {
+    "sum_of_fourth_powers": 0.33333333333333354,
+    "beta_long_wave_limit": [
+     0.3472222219694232,
+     0.3472222219703484
+    ],
+    "closed_form": 0.3472222222222222
+   },
+   "(2,1,0)": {
+    "sum_of_fourth_powers": 0.6799999999999999,
+    "beta_long_wave_limit": [
+     0.3183333331632787,
+     0.31833333315337925
+    ],
+    "closed_form": 0.31833333333333336
+   },
+   "(3,2,1)": {
+    "sum_of_fourth_powers": 0.5000000000000001,
+    "beta_long_wave_limit": [
+     0.3333333331578814,
+     0.3333333331519602
+    ],
+    "closed_form": 0.3333333333333333
+   },
+   "drawn 1": {
+    "sum_of_fourth_powers": 0.5050768695004543,
+    "beta_long_wave_limit": [
+     0.3329102607484609,
+     0.332910260734028
+    ],
+    "closed_form": 0.3329102608749621
+   },
+   "drawn 2": {
+    "sum_of_fourth_powers": 0.3889156692569258,
+    "beta_long_wave_limit": [
+     0.3425903606792587,
+     0.3425903606718572
+    ],
+    "closed_form": 0.3425903608952562
+   },
+   "drawn 3": {
+    "sum_of_fourth_powers": 0.5311566226916038,
+    "beta_long_wave_limit": [
+     0.33073694796714737,
+     0.33073694796751746
+    ],
+    "closed_form": 0.33073694810903304
+   },
+   "drawn 4": {
+    "sum_of_fourth_powers": 0.5117264598771489,
+    "beta_long_wave_limit": [
+     0.33235612821175264,
+     0.33235612820832944
+    ],
+    "closed_form": 0.3323561283435709
+   },
+   "drawn 5": {
+    "sum_of_fourth_powers": 0.6018068913789486,
+    "beta_long_wave_limit": [
+     0.3248494255542189,
+     0.32484942555125834
+    ],
+    "closed_form": 0.32484942571842096
+   },
+   "drawn 6": {
+    "sum_of_fourth_powers": 0.5828007986404055,
+    "beta_long_wave_limit": [
+     0.326433266604013,
+     0.3264332665985544
+    ],
+    "closed_form": 0.3264332667799662
+   },
+   "drawn 7": {
+    "sum_of_fourth_powers": 0.5082346755177739,
+    "beta_long_wave_limit": [
+     0.33264711022070365,
+     0.3326471102209812
+    ],
+    "closed_form": 0.33264711037351885
+   },
+   "drawn 8": {
+    "sum_of_fourth_powers": 0.6527592119179676,
+    "beta_long_wave_limit": [
+     0.32060339882548455,
+     0.32060339882317157
+    ],
+    "closed_form": 0.32060339900683604
+   },
+   "drawn 9": {
+    "sum_of_fourth_powers": 0.6747493767397512,
+    "beta_long_wave_limit": [
+     0.318770885079737,
+     0.318770885079737
+    ],
+    "closed_form": 0.3187708852716874
+   },
+   "drawn 10": {
+    "sum_of_fourth_powers": 0.5238424082532971,
+    "beta_long_wave_limit": [
+     0.3313464658458165,
+     0.3313464658462791
+    ],
+    "closed_form": 0.3313464659788919
+   },
+   "drawn 11": {
+    "sum_of_fourth_powers": 0.47967219813124456,
+    "beta_long_wave_limit": [
+     0.33502731665829844,
+     0.33502731665848345
+    ],
+    "closed_form": 0.3350273168223963
+   },
+   "drawn 12": {
+    "sum_of_fourth_powers": 0.520233203754706,
+    "beta_long_wave_limit": [
+     0.3316472328185327,
+     0.33164723281927283
+    ],
+    "closed_form": 0.3316472330204412
+   },
+   "drawn 13": {
+    "sum_of_fourth_powers": 0.6249212969669384,
+    "beta_long_wave_limit": [
+     0.3229232250754703,
+     0.3229232250754703
+    ],
+    "closed_form": 0.32292322525275513
+   },
+   "drawn 14": {
+    "sum_of_fourth_powers": 0.6407209594974228,
+    "beta_long_wave_limit": [
+     0.321606586517383,
+     0.321606586514885
+    ],
+    "closed_form": 0.3216065867085481
+   },
+   "drawn 15": {
+    "sum_of_fourth_powers": 0.40265840977147876,
+    "beta_long_wave_limit": [
+     0.3414451323105472,
+     0.3414451323016654
+    ],
+    "closed_form": 0.34144513251904346
+   },
+   "drawn 16": {
+    "sum_of_fourth_powers": 0.68703671143699,
+    "beta_long_wave_limit": [
+     0.31774694054400215,
+     0.3177469405410416
+    ],
+    "closed_form": 0.31774694071358417
+   }
+  },
+  "worst_difference_over_21_directions": 2.711115776321549e-10,
+  "least": 0.2916666666666667,
+  "greatest": 0.3472222222222222
+ },
+ "amplitude_if_grain_equals_lambda_bar": 0.21753181281303102,
+ "lattice_correction_at_the_electrons_width": {
+  "least": 4.889831371065778e-31,
+  "greatest": 5.821227822697354e-31
+ },
+ "hollow_at_first_root": {
+  "xi": 2.7437072699922695,
+  "widths_in_lambda_bar": {
+   "1": 5.487414539984539,
+   "2": 4.1155609049884045,
+   "3": 3.6582763599896926
+  },
+  "T_N": 0.01931817846660731,
+  "b_J_per_m2": 10804835421.022198,
+  "B_Pa": 1.733216768993577e+21,
+  "second_root_over_first": 1.6377146013545838
+ },
+ "next_rung": {
+  "published_limit_TeV": 3.9,
+  "source": "CMS collaboration, 'Search for excited leptons in l l gamma final states in proton-proton collisions at sqrt(s) = 13 TeV', arXiv 1811.03052 (2018): 'Excited electrons and muons are excluded for masses below 3.9 and 3.8 TeV', 'under the assumption that the excited lepton mass equals the compositeness scale' (read through a tool, 2026-12-23, after the tests were worked)",
+  "electron_MeV": 0.5109989499961641,
+  "rows": {
+   "q = 1": {
+    "second_rung_MeV": 0.7226616454429864,
+    "limit_over_it": 5396716.464188891
+   },
+   "q = 2": {
+    "second_rung_MeV": 0.8111602707785562,
+    "limit_over_it": 4807927.780112749
+   },
+   "q = 3": {
+    "second_rung_MeV": 0.859394370500373,
+    "limit_over_it": 4538079.528877141
+   },
+   "wall at a fixed place": {
+    "second_rung_MeV": 1.0219978999923283,
+    "limit_over_it": 3816054.8079690533
+   }
+  }
+ },
+ "by_head_slips": {
+  "b_J_per_m2_by_head": 0.081,
+  "b_J_per_m2_found": 81338040209.77231,
+  "grain_for_amplitude_one_over_lambda_bar_by_head": 0.47,
+  "found": 2.144068273470678
+ }
+}

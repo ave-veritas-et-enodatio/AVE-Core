@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 20:10Z, with the tests fixed for the step on what holds a wide pattern open (section 9E), after his line on the scalar part of quaternions and his view on what sets a voxel's size (end of section 9C).
+**Last updated:** 2026-12-23, 20:45Z, with the result of the step on what holds a wide pattern open (section 9E), after his line on the scalar part of quaternions and his view on what sets a voxel's size (end of section 9C).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -45,6 +45,11 @@ and light is its wave. Gravity and light are small signals. A particle is a larg
    wide and weighs at most $1.3\times10^{-15}$ of that level. The medium has one length
    and the electron needs a second. Its weight now enters as a measured level (*Grant*,
    2026-12-23). No second, heavier state of anything has been found.
+   A pattern with the electron's weight and width is a small signal by thirty places
+   ($3.6\times10^{-31}$ of the medium's full scale), so no bend of the medium can hold
+   it, and the lattice's own correction softens narrow patterns in every direction
+   (*tested*; section 9E). What is left is a kept action, which needs $\hbar$ as an
+   input, or nothing holding it at all: a wave with a rest rate.
 3. **Gravity is half there.** What gravity is measured to do to light and clocks is now
    written as three requirements on the net. A regular net with one scale gives half the
    measured slowing of light, however the spheres are shifted (*by head*). Spheres joined
@@ -198,6 +203,7 @@ Rulings and open questions in full:
 | 14 | The level of the pull cannot follow anything that changes as the net grows: gravity's strength is steady about 1,400 times more tightly than the growth. A pull that ignores the spacing means a bulk stiffness below zero on any net, so such a net cannot rest when open to new spheres or under an outside pull; it must be held as if between walls. Growth, with an action and a force as hardware, can only be new spheres | *Tested* 2026-12-23 against published rates and on two nets; every item came out as written beforehand, and the part on the bending rests on four assumptions | The formula for the bulk stiffness, no. Which nets hold between walls, yes: ours sits on the edge, a well-braced one does not | `research/2026-12-23_what-sets-the-level-not-the-whole-net-an-open-net-cannot-rest-at-the-law-the-bending-needs-and-growth-is-new-spheres_result.md` |
 | 15 | A voxel with a core. The exchange of energy between boundary and core can carry the pull only as a fixed rate per length, which is the level itself. A core that gives the voxel a size of its own screens the closing near a mass within about a grain, so the voxel can have none. A contact whose squeeze is tied to its twist in one sense gives every shift a turn, the same on five nets, and shows in no frequency while the spheres slide freely; with grip the turn fades as the square of grain over wavelength, with one sign in every direction, and the sideways waves split | *Tested* 2026-12-23; the level half is mostly *bookkeeping*, and every line came out as written beforehand | The level half no. The hand half holds alike on the nets tested | `research/2026-12-23_a-voxel-with-a-core-the-exchange-carries-the-level-only-as-an-input-the-voxel-can-have-no-size-of-its-own-and-a-hand-in-the-contact-is-hidden-or-fades_result.md` |
 | 16 | Which nets let the spheres' sizes vary with every contact kept. A sphere with $z$ contacts has $4 - z/2$ freedoms left. Every net carries an even gradient of size with every angle kept. Twelve contacts take nothing else; eight take a changing gradient only for waves in a cube plane; six or fewer can follow a closing that falls off as one over distance. On every net but the twelve-contact one the spheres take two colours, and one colour can grow as the other shrinks with nothing moving | *Tested* 2026-12-23: six lines, all as written beforehand. Every expected answer had been reasoned by head, so this shows reasoning and script agree | The rule goes with the number of contacts | `research/2026-12-23_which-nets-let-the-spheres-sizes-vary-six-contacts-or-fewer-can-follow-one-over-distance-every-net-carries-an-even-gradient-and-light-still-bends-by-half_result.md` |
+| 17 | What holds a wide pattern open. A pattern of the electron's weight and width is at $3.6\times10^{-31}$ of the medium's full scale, so only a kept action can brace it. With one, the width is the electron's own length times a pure number for every law of pull, and the weight fixes one number of the medium. The lattice's own correction is $\beta$ from 0.2916 to 0.3472, positive in all 21 directions: it softens and braces nothing | *Tested* 2026-12-23: seven lines, all hold. Six could hardly fail; the lattice's correction was a real test. Needs $\hbar$ as an input. Two by-head figures were wrong and are reported. Mine, un-audited | Only the lattice's correction, worked on srs | `research/2026-12-23_what-holds-a-wide-pattern-open-nothing-in-the-medium-as-it-stands-the-pattern-is-a-small-signal-only-a-kept-action-braces-it-and-the-weight-fixes-one-number_result.md` |
 
 ## 6. What failed or is closed
 
@@ -223,6 +229,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | The whole net, the background radiation or the growth as what sets the level of the pull; new spheres entering, as in a soap film, as the reason for the fixed pull; growth as a drive that sustains a pattern | **No** to each. A soap film keeps its pull per area, which gives light two thirds of its slowing. New spheres made at the rate of growth are 250,000 times too slow to crowd the net round a moving mass, and a drive at that rate is $10^{23}$ times too slow to set a pattern's size | row 14 above |
 | A core that sets the voxel's size by a balance of stored energy, with gravity as the closing of the spacing | **The two cannot both hold.** The closing is then screened within about a grain; gravity is measured unscreened to $1.83\times10^{13}$ km | row 15 above |
 | A regular net of twelve or of eight contacts a sphere as what closes up round a mass with every sphere touching | **No.** About a third and a tenth of a one-over-distance closing is left unmet | row 16 above |
+| A bend of the medium as what holds a pattern of the electron's size; a kept charge as the brace; a ladder of kept action as what gives the muon | **No** to each. The pattern is thirty places below full scale. A charge-braced width is 7,000 to 10,000 times the measured limit on the electron's size. A ladder leaves 205 to 42,752 unseen states below the muon, and its second rung is ruled out about four to five million times over | row 17 above |
 
 ## 7. How the steps fit together
 
@@ -272,6 +279,16 @@ second half: with the same neighbours everywhere the number of spheres between t
 points is fixed, so rows have to end or there have to be no rows (section 9D).
 
 The full log, step by step: `research/2026-12-21_spherical-voxel-derivation-program_note.md`.
+
+**2026-12-23, later still.** Under the same "Proceed" the step on what holds a wide
+pattern open was worked (section 9E). It turns the electron's missing second length into
+a statement of amplitude: at the grain his ruling allows, the electron's pattern is a
+small signal by thirty places, so the medium's bends, which made every lock so far, cannot
+reach it. A small signal can be braced only by a kept action, and then one measured
+weight stands for one number of the medium. The step sorts the answers into three kinds
+and finds that only the third, a wave with a rest rate and nothing holding it open, is
+not already counted against. That is the same place the earlier step on a holder ended:
+the calibration is a rate.
 
 ## 8. The muon criterion: where it stands
 
@@ -335,6 +352,11 @@ reach. And it shows the same missing second scale from the side of gravity.
     one-way flow, which needs a source and a return (end of section 9C)?
 17. **On a net of two colours, are the two colours' sizes equal by rule, or free**
     (section 9D)?
+18. **May the electron be taken as a wave of the medium with a rest rate, with nothing
+    holding it open?** It keeps his words that the electron is a pattern on the surfaces
+    and that its weight is a calibration. It gives up a cage or a lock as what sets the
+    electron's width. The question then becomes why the rest rate is
+    $1.3\times10^{-15}$ of the grain's rate (section 9E).
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -683,27 +705,55 @@ review, not tested here.
   colours. Five nets. Nothing on which nets let rows end with every sphere touching.
   Mine, un-audited.
 
-## 9E. What holds a wide pattern open: the tests, fixed
+## 9E. What holds a wide pattern open: his go-ahead, and the step's result
 
-**Status, 2026-12-23, about 20:10Z: tests fixed, none worked yet.** His "Proceed" of
-18:50Z is read as covering this step too, and he was told so. Test note:
-`research/2026-12-23_what-holds-a-wide-pattern-open-braces-pulls-and-what-the-electrons-weight-fixes_prereg.md`.
+**Status, 2026-12-23, about 20:45Z: worked. All seven fixed lines hold.** His "Proceed"
+of 18:50Z is read as covering this step, and he was told so. Test note
+`research/2026-12-23_what-holds-a-wide-pattern-open-braces-pulls-and-what-the-electrons-weight-fixes_prereg.md`
+(committed before any test was worked). Result note
+`research/2026-12-23_what-holds-a-wide-pattern-open-nothing-in-the-medium-as-it-stands-the-pattern-is-a-small-signal-only-a-kept-action-braces-it-and-the-weight-fixes-one-number_result.md`.
+Scripts and stored outputs: `research/2026-12-23_spherical-voxel-working-scripts/wide/`.
+Mine, un-audited.
 
-The step as it was put to him: "I list what could stop a wide pattern shrinking, check
-which our medium has, and say what the electron's weight would then fix in each."
+**NOTHING IN THE MEDIUM AS IT STANDS HOLDS A WIDE PATTERN OPEN: AT THE ELECTRON'S WEIGHT
+AND WIDTH THE PATTERN IS A SMALL SIGNAL, SO ONLY A KEPT ACTION CAN BRACE IT, AND THE
+WEIGHT THEN FIXES ONE NUMBER OF THE MEDIUM AND PREDICTS NOTHING UNTIL A SECOND STATE IS
+NAMED.**
 
-- **Seven lines are fixed. Six can hardly fail** and are fixed so the figures cannot
-  drift: the ledger of how each kind of energy goes with width; how small a signal a
-  pattern of the electron's weight and width is; the balance of a brace against a pull
-  and the one number the weight then fixes; a kept charge as the brace against the
-  measured sharpness of the electron; what a ladder of kept action does to the muon; and
-  that a second state must not be able to drop to the first by giving off light.
-- **One line is a real test**, with the answer not known beforehand: whether the
-  lattice's own correction to light's frequency softens a narrow pattern or braces it.
-- **The sorting the step is for**: three kinds of answer. A lump held by a bend (needs
-  the pattern at full scale). A kept action in a hollow (needs $\hbar$ and something to
-  push against). Nothing holds it: a wave with a rest rate. In each the weight stands
-  for one number of the medium.
+- **How much of it was a test.** Six of the seven lines could hardly fail and were fixed
+  so the figures could not drift. One was a real test, with the answer not known
+  beforehand: the lattice's own correction to light's frequency. It softens a narrow
+  pattern in every one of 21 directions ($\beta$ from 0.2916 to 0.3472, the same for
+  both waves). The lattice braces nothing.
+- **A small signal by thirty places.** One electron's weight spread over the electron's
+  width is $3.6\times10^{-31}$ of the medium's full scale at $d = 5\times10^{-28}$ m.
+  The medium's bends act at full scale and cannot reach it. With the line above, this is
+  why every lock so far is one grain wide. The amplitude would be of order one only if
+  the grain were about the electron's own length, which his ruling excludes.
+- **What a kept action gives.** With $\hbar$ as an input, a brace of kept action against
+  any pull gives a width of the electron's own length times a pure number between 1.33
+  and 2, and the weight fixes one number: a pull per length of $0.053/\xi$ N, or its
+  like per area or per volume. The corpus's 0.212 N and its energy density at its yield
+  level are this bookkeeping read backwards.
+- **What fails.** A kept charge as the brace gives 1.9 to 2.8 femtometres, 7,000 to
+  10,000 times the measured limit. A ladder of kept action leaves 205 to 42,752 unseen
+  states below the muon, and its second rung is ruled out by a published search about
+  four to five million times over. A second state may not drop to the first by giving
+  off light: measurement holds that below $5.9\times10^{-29}$ of the natural rate, so a
+  kept number has to separate the muon from the electron.
+- **Three kinds of answer.** A lump held by a bend: out by thirty places. A kept action
+  in a hollow: can hold one state, counted against by its ladder, and nothing in the
+  medium is yet a wall for a small wave. Nothing holds it: a wave with a rest rate,
+  whose own length is not a held size. Only the third is not already counted against.
+  The weight then stands for the rest rate, $1.3\times10^{-15}$ of the grain's rate.
+- **Two of my by-head figures were wrong** and are reported in the result note: an
+  energy per area off by twelve places, and the grain at which the amplitude reaches
+  one, given as about half the electron's length where it is about twice. Neither was
+  in a fixed line.
+- **The muon criterion.** No value for the ratio was produced. Nothing is added to the
+  attempt register.
+- **For Grant:** is $\hbar$ hardware (asked before); may the electron be a wave with a
+  rest rate and nothing holding it open (question 18); the next step.
 
 ## 10. How far to trust it
 
@@ -802,3 +852,8 @@ document doesn't have to be one page."
   ratified law already has it; gravity's waves lie outside it.
 - **2026-12-23, 20:10Z.** Section 9E added: the tests for the step on what holds a wide
   pattern open are fixed, none worked yet.
+- **2026-12-23, 20:45Z.** The step on what holds a wide pattern open is worked: all
+  seven fixed lines hold. Section 9E rewritten with the result; a sentence added to
+  finding 2 of section 1; row 17 in section 5; a row in section 6; a paragraph in
+  section 7; question 18. Two by-head figures in the test note were wrong and are
+  reported in the result note.

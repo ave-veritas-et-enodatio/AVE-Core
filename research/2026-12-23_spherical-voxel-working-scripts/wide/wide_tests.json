@@ -1,0 +1,548 @@
+{
+ "published": {
+  "electron_size_upper_limit_m": 2.8e-19,
+  "electron_size_source": "Bourilkov, D., 'Search for TeV Strings and New Phenomena in Bhabha Scattering at LEP2', arXiv hep-ph/0002172 (2000): 'an upper limit on the electron size of 2.8 x 10^{-19} m at 95 % confidence level' (read through a tool, 2026-12-23, after the tests were fixed)",
+  "mu_to_e_gamma_share_upper_limit": 1.5e-13,
+  "mu_to_e_gamma_source": "MEG II collaboration, 'New limit on the mu+ -> e+ gamma decay with the MEG II experiment', arXiv 2504.15711 (2025): 'B(mu+ -> e+ gamma) < 1.5 x 10-13 (90 % C.L.)' (read through a tool, 2026-12-23, after the tests were fixed)",
+  "muon_lifetime_s": 2.1969811e-06,
+  "muon_lifetime_source": "from memory (the standard tabulated value), not retrieved today"
+ },
+ "constants": {
+  "hbar": 1.054571817e-34,
+  "c": 299792458.0,
+  "m_e": 9.1093837015e-31,
+  "alpha": 0.0072973525693,
+  "G": 6.6743e-11,
+  "muon_ratio": 206.768283,
+  "lambda_bar_m": 3.8615926772428334e-13,
+  "mc2_J": 8.187105776823886e-14,
+  "planck_length_m": 1.61625502392855e-35
+ },
+ "W1": {
+  "rows": {
+   "slope energy": {
+    "exponent": 1.0,
+    "expected": 1,
+    "error": 0.0
+   },
+   "energy per volume": {
+    "exponent": 3.0,
+    "expected": 3,
+    "error": 0.0
+   },
+   "fourth-power slope term": {
+    "exponent": -1.0,
+    "expected": -1,
+    "error": 0.0
+   },
+   "second-slope term": {
+    "exponent": -1.0,
+    "expected": -1,
+    "error": 0.0
+   },
+   "field of a kept charge": {
+    "exponent": -1.0,
+    "expected": -1,
+    "error": 0.0
+   },
+   "kept action": {
+    "exponent": -1.0,
+    "expected": -1,
+    "error": 0.0
+   },
+   "kept count turning in phase": {
+    "exponent": -3.0,
+    "expected": -3,
+    "error": 0.0
+   }
+  },
+  "worst_error": 0.0,
+  "holds": true
+ },
+ "W2": {
+  "d_m": 5e-28,
+  "u_w_J_per_m3": 3.394238892036897e+23,
+  "u_fs_J_per_m3": 2.5520118046245063e+84,
+  "A": 3.646950454278747e-31,
+  "closed_form": 3.6469504542787465e-31,
+  "relative_difference": 1.2007450487509009e-16,
+  "holds": true
+ },
+ "W3": {
+  "rows": {
+   "cube axis [100]": {
+    "direction": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "beta_at_kd_0.02": [
+     0.2916455566190357,
+     0.2916455566190357
+    ],
+    "beta_at_kd_0.01": [
+     0.29166138895142524,
+     0.29166138895142524
+    ],
+    "relative_change_between_the_two": 5.4283264735431e-05
+   },
+   "face diagonal [110]": {
+    "direction": [
+     0.7071067811865475,
+     0.7071067811865475,
+     0.0
+    ],
+    "beta_at_kd_0.02": [
+     0.3333155560641954,
+     0.3333155560641954
+    ],
+    "beta_at_kd_0.01": [
+     0.33332888892290136,
+     0.3333288889151298
+    ],
+    "relative_change_between_the_two": 3.999910943529442e-05
+   },
+   "body diagonal [111]": {
+    "direction": [
+     0.5773502691896258,
+     0.5773502691896258,
+     0.5773502691896258
+    ],
+    "beta_at_kd_0.02": [
+     0.3471976553218181,
+     0.34719765531904256
+    ],
+    "beta_at_kd_0.01": [
+     0.34721608030752193,
+     0.34721608030752193
+    ],
+    "relative_change_between_the_two": 5.306490547054207e-05
+   },
+   "(2,1,0)": {
+    "direction": [
+     0.8944271909999159,
+     0.4472135954999579,
+     0.0
+    ],
+    "beta_at_kd_0.02": [
+     0.31831435622436954,
+     0.31831435622298176
+    ],
+    "beta_at_kd_0.01": [
+     0.3183285889285514,
+     0.31832858892077986
+    ],
+    "relative_change_between_the_two": 4.471073185662536e-05
+   },
+   "(3,2,1)": {
+    "direction": [
+     0.8017837257372732,
+     0.5345224838248488,
+     0.2672612419124244
+    ],
+    "beta_at_kd_0.02": [
+     0.3333127574434158,
+     0.3333127574434158
+    ],
+    "beta_at_kd_0.01": [
+     0.333328189229265,
+     0.3333281892248241
+    ],
+    "relative_change_between_the_two": 4.629607200295814e-05
+   },
+   "drawn 1": {
+    "direction": [
+     0.018681436816318283,
+     0.742906754880426,
+     0.669134184952101
+    ],
+    "beta_at_kd_0.02": [
+     0.3328924313664161,
+     0.3328924313653059
+    ],
+    "beta_at_kd_0.01": [
+     0.33290580340294973,
+     0.3329058033918475
+    ],
+    "relative_change_between_the_two": 4.0167628190715026e-05
+   },
+   "drawn 2": {
+    "direction": [
+     -0.6442915638816851,
+     -0.3762033705437209,
+     -0.6658523895747738
+    ],
+    "beta_at_kd_0.02": [
+     0.34256776773322617,
+     0.34256776773322617
+    ],
+    "beta_at_kd_0.01": [
+     0.34258471244275057,
+     0.34258471243719946
+    ],
+    "relative_change_between_the_two": 4.946137089299934e-05
+   },
+   "drawn 3": {
+    "direction": [
+     0.6054175337735679,
+     -0.05957666161708024,
+     0.7936751421016629
+    ],
+    "beta_at_kd_0.02": [
+     0.330718788340012,
+     0.3307187883389018
+    ],
+    "beta_at_kd_0.01": [
+     0.3307324080603635,
+     0.3307324080603635
+    ],
+    "relative_change_between_the_two": 4.118048648942244e-05
+   },
+   "drawn 4": {
+    "direction": [
+     -0.7620842566379824,
+     0.6462546051008533,
+     -0.03978154308814695
+    ],
+    "beta_at_kd_0.02": [
+     0.3323381910233514,
+     0.33233819102029827
+    ],
+    "beta_at_kd_0.01": [
+     0.33235164391465233,
+     0.33235164391132166
+    ],
+    "relative_change_between_the_two": 4.0477884034181395e-05
+   },
+   "drawn 5": {
+    "direction": [
+     0.8604248818876323,
+     -0.17270545711195887,
+     -0.4794182388190954
+    ],
+    "beta_at_kd_0.02": [
+     0.32482988715887284,
+     0.32482988715887284
+    ],
+    "beta_at_kd_0.01": [
+     0.3248445409553824,
+     0.32484454095316195
+    ],
+    "relative_change_between_the_two": 4.511018244745207e-05
+   },
+   "drawn 6": {
+    "direction": [
+     0.4788572553133039,
+     0.8525493933395604,
+     -0.2094164772651781
+    ],
+    "beta_at_kd_0.02": [
+     0.32641337838479334,
+     0.32641337838340556
+    ],
+    "beta_at_kd_0.01": [
+     0.3264282945492081,
+     0.3264282945447672
+    ],
+    "relative_change_between_the_two": 4.569507197693908e-05
+   },
+   "drawn 7": {
+    "direction": [
+     -0.13660044365312388,
+     0.6130576425526639,
+     -0.7781392199995704
+    ],
+    "beta_at_kd_0.02": [
+     0.3326283723820156,
+     0.3326283723811829
+    ],
+    "beta_at_kd_0.01": [
+     0.33264242576103165,
+     0.33264242576103165
+    ],
+    "relative_change_between_the_two": 4.224770732888344e-05
+   },
+   "drawn 8": {
+    "direction": [
+     -0.8894258974204567,
+     0.23198027241791414,
+     -0.3938359127945612
+    ],
+    "beta_at_kd_0.02": [
+     0.3205831949076865,
+     0.3205831949057436
+    ],
+    "beta_at_kd_0.01": [
+     0.320598347846035,
+     0.3205983478438146
+    ],
+    "relative_change_between_the_two": 4.726455532392623e-05
+   },
+   "drawn 9": {
+    "direction": [
+     -0.8983919201214413,
+     -0.3808382939970124,
+     -0.2187559180592721
+    ],
+    "beta_at_kd_0.02": [
+     0.31875074818610294,
+     0.31875074818610294
+    ],
+    "beta_at_kd_0.01": [
+     0.31876585085632847,
+     0.31876585085632847
+    ],
+    "relative_change_between_the_two": 4.737857014783479e-05
+   },
+   "drawn 10": {
+    "direction": [
+     -0.6243349842015175,
+     -0.780921455579804,
+     0.019170490792130793
+    ],
+    "beta_at_kd_0.02": [
+     0.3313285111425368,
+     0.33132851114114903
+    ],
+    "beta_at_kd_0.01": [
+     0.3313419771699966,
+     0.3313419771699966
+    ],
+    "relative_change_between_the_two": 4.064087793091239e-05
+   },
+   "drawn 11": {
+    "direction": [
+     0.7549934662249241,
+     -0.19616978705505048,
+     -0.6257014308793376
+    ],
+    "beta_at_kd_0.02": [
+     0.3350078431188508,
+     0.3350078431182957
+    ],
+    "beta_at_kd_0.01": [
+     0.3350224482734365,
+     0.3350224482734365
+    ],
+    "relative_change_between_the_two": 4.359455677108878e-05
+   },
+   "drawn 12": {
+    "direction": [
+     0.44376813837648554,
+     0.8267312141219905,
+     -0.3458111319177681
+    ],
+    "beta_at_kd_0.02": [
+     0.3316258873198308,
+     0.33162588731761034
+    ],
+    "beta_at_kd_0.01": [
+     0.3316418964438572,
+     0.3316418964438572
+    ],
+    "relative_change_between_the_two": 4.8272327527217216e-05
+   },
+   "drawn 13": {
+    "direction": [
+     0.4559393266627619,
+     0.8729870494850291,
+     -0.17324243658448926
+    ],
+    "beta_at_kd_0.02": [
+     0.32290360098718995,
+     0.32290360098718995
+    ],
+    "beta_at_kd_0.01": [
+     0.3229183190534002,
+     0.3229183190534002
+    ],
+    "relative_change_between_the_two": 4.557829439151377e-05
+   },
+   "drawn 14": {
+    "direction": [
+     -0.8855399782758943,
+     0.37842977493354335,
+     0.2694621537783672
+    ],
+    "beta_at_kd_0.02": [
+     0.3215861319863511,
+     0.32158613198496333
+    ],
+    "beta_at_kd_0.01": [
+     0.32160147288462504,
+     0.3216014728824046
+    ],
+    "relative_change_between_the_two": 4.770157964865293e-05
+   },
+   "drawn 15": {
+    "direction": [
+     0.6053105794662879,
+     -0.7076458864888838,
+     -0.3644672848439881
+    ],
+    "beta_at_kd_0.02": [
+     0.34142280498722366,
+     0.34142280498722366
+    ],
+    "beta_at_kd_0.01": [
+     0.3414395504797163,
+     0.34143955047305496
+    ],
+    "relative_change_between_the_two": 4.9043798438450804e-05
+   },
+   "drawn 16": {
+    "direction": [
+     -0.4342590903114206,
+     -0.8984029972603691,
+     0.06550646529528599
+    ],
+    "beta_at_kd_0.02": [
+     0.31772777737332225,
+     0.31772777737332225
+    ],
+    "beta_at_kd_0.01": [
+     0.3177421497513322,
+     0.31774214974911175
+    ],
+    "relative_change_between_the_two": 4.5232834300357535e-05
+   }
+  },
+  "least_beta": 0.2916455566190357,
+  "greatest_beta": 0.34721608030752193,
+  "worst_relative_change_between_k": 5.4283264735431e-05,
+  "largest_still_frequency": 1.5760155209361187e-16,
+  "greatest_difference_of_beta_between_the_two_waves_at_kd_0.01": 1.1102230246251565e-11,
+  "omega2_over_k2_at_kd_0.01_min_max": [
+   31.998888908543016,
+   31.999066683555355
+  ],
+  "all_above_zero": true,
+  "agree_within_5_per_cent": true,
+  "below_100": true,
+  "holds": true
+ },
+ "W4": {
+  "powers": {
+   "1": {
+    "R_star": 1.0,
+    "E_star": 2.0,
+    "least_value_by_search": 2.0,
+    "R_star_times_E_star": 2.0,
+    "expected": 2.0,
+    "error": 0.0,
+    "search_agrees": 0.0,
+    "second_slope": 2.0
+   },
+   "2": {
+    "R_star": 0.7937005259840998,
+    "E_star": 1.8898815748423097,
+    "least_value_by_search": 1.8898815748423097,
+    "R_star_times_E_star": 1.5,
+    "expected": 1.5,
+    "error": 0.0,
+    "search_agrees": 0.0,
+    "second_slope": 5.999999999999999
+   },
+   "3": {
+    "R_star": 0.7598356856515925,
+    "E_star": 1.7547653506033232,
+    "least_value_by_search": 1.7547653506033232,
+    "R_star_times_E_star": 1.3333333333333333,
+    "expected": 1.3333333333333333,
+    "error": 0.0,
+    "search_agrees": 0.0,
+    "second_slope": 9.11802822781911
+   }
+  },
+  "root_form_falls_everywhere": true,
+  "T_N_at_xi_1": 0.053003426701838594,
+  "b_J_per_m2_at_xi_1": 81338040209.77231,
+  "B_Pa_at_xi_1": 3.5798613314451657e+22,
+  "closed_forms_worst_relative_error": 3.75194411449976e-16,
+  "holds": true
+ },
+ "W5": {
+  "rows": {
+   "1": {
+    "width_fm": 2.817940324486806,
+    "frozen_fm": 2.818,
+    "difference_fm": 5.96755131940796e-05,
+    "times_the_published_limit": 10064.072587452878
+   },
+   "2": {
+    "width_fm": 2.113455243365104,
+    "frozen_fm": 2.113,
+    "difference_fm": 0.0004552433651041632,
+    "times_the_published_limit": 7548.054440589658
+   },
+   "3": {
+    "width_fm": 1.8786268829912036,
+    "frozen_fm": 1.879,
+    "difference_fm": 0.00037311700879638643,
+    "times_the_published_limit": 6709.381724968584
+   }
+  },
+  "published_limit_m": 2.8e-19,
+  "holds": true
+ },
+ "W6": {
+  "rows": {
+   "q = 1": {
+    "n_needed": 42753.12285476809,
+    "whole_numbers_between_1_and_n": 42752,
+    "distance_to_nearest_whole_number": 0.12285476808756357
+   },
+   "q = 2": {
+    "n_needed": 2973.212035084019,
+    "whole_numbers_between_1_and_n": 2972,
+    "distance_to_nearest_whole_number": 0.21203508401913496
+   },
+   "q = 3": {
+    "n_needed": 1222.6774293342967,
+    "whole_numbers_between_1_and_n": 1221,
+    "distance_to_nearest_whole_number": 0.32257066570332427
+   },
+   "wall at a fixed place": {
+    "n_needed": 206.768283,
+    "whole_numbers_between_1_and_n": 205,
+    "distance_to_nearest_whole_number": 0.23171700000000328
+   }
+  },
+  "holds": true
+ },
+ "W7": {
+  "Delta_J": 1.684646698436432e-11,
+  "Delta_MeV": 105.14737655551353,
+  "natural_rate_per_s": 1.1657300825817405e+21,
+  "muon_decay_rate_per_s": 455170.05130358203,
+  "limit_on_the_rate_per_s": 6.82755076955373e-08,
+  "ratio": 5.85688820385656e-29,
+  "holds": true
+ },
+ "R1": {
+  "a_amplitude_at_the_planck_length": 3.810742734178916e-46,
+  "a_grain_at_which_the_amplitude_is_one_m": 8.279518344343054e-13,
+  "a_that_grain_over_lambda_bar": 2.144068273470678,
+  "a_added_field_of_the_pattern_V_per_m": 5.667038201681126e+17,
+  "a_added_field_of_one_charge_at_one_grain_V_per_m": 5.759858191370267e+45,
+  "a_added_ratio_of_the_two": 9.838850217131717e-29,
+  "b_share_outside_own_length": 0.00364867628465,
+  "b_weight_of_the_field_in_to_one_grain_in_electrons": 2817940324486.8057,
+  "c_T_N": 0.053003426701838594,
+  "c_T_over_gravitys_level": 5.5034715261197005e-45,
+  "c_T_over_mc2_per_lambda_bar": 0.25000000000000006,
+  "c_b_J_per_m2": 81338040209.77231,
+  "c_B_Pa": 3.5798613314451657e+22,
+  "c_gravitys_level_N": 9.630907773444846e+42,
+  "c_corpus_yield_density_J_per_m3": 5.657064820061495e+22,
+  "c_xi_at_which_B_equals_it": 0.858535681914999,
+  "d_first_root_of_d_dx_x_j1": 2.7437072699922695,
+  "d_first_root_of_j1": 4.493409457909063,
+  "e_rest_rate_per_s": 7.76344071105011e+20,
+  "e_grain_rate_per_s": 5.9958491599999996e+35,
+  "e_share": 1.294802538202964e-15,
+  "f_voxel_width_at_xi_1_m": 5.729474882415091e-35,
+  "f_in_planck_lengths": 3.5449077018110318
+ },
+ "all_hold": true
+}
