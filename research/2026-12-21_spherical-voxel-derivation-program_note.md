@@ -568,3 +568,14 @@ questions he asked aloud while the frozen test was being written are answered in
 The level is stated in the corpus and not derived, and this branch had leaned on it in a
 way the corpus does not. The data sheet's own reading of its $C_0/S$ law (charge over
 voltage, level 511 kV) went into the frozen test before it was committed.
+
+**2026-12-23, what could hold a pattern of the electron's size: result.** Worked as frozen,
+in `research/2026-12-23_what-could-hold-a-pattern-of-the-electrons-size_result.md`. Rule
+S1: NOT FOUND. Ten of eleven tests hold. A field cannot hold itself at rest. A store that
+fills cannot hold a pattern in motion, and a store that gives way is not forbidden, so his
+sign of 12-21 is the one that could hold. But a law with no length in it needs its level
+between about 0.3 and 90 Schwinger fields to make something weighing one electron, and the
+published limit on such a law, from light scattering off light at several GeV, is above
+$10^{10}$. Nothing in the class has a second state. My reading is that the measured level
+has to be a rate, or come with one; that is his to rule. Items 5, 6 and 8 of the program
+still have nothing to stand on.
