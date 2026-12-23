@@ -695,3 +695,7 @@ bulk's, the absolute value as the calibration, and the test a moving pattern mus
 Nothing is computed in the note. It declares what the object does not supply: a scale
 beyond the calibration, a contact size, what the bulk pushes with, a large ratio between
 low patterns, a way to move, and a charge.
+A dated section added the same day, before any test was worked, sets out what each
+kind of wave on the surface predicts (twisting; squeezing mixed with in-and-out; one
+number at each point) and fixes three more tests, so that the kind is chosen by test and
+not beforehand.

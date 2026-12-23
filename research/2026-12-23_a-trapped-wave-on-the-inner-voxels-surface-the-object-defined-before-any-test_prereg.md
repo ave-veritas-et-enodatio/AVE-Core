@@ -314,6 +314,84 @@ No figure is aimed at, and the muon's ratio is not tested.
    electron's size and not the grain's (§5 item 12), and "the inner voxel" is then a
    sphere some $10^{15}$ grains across.
 
+## 9. Added 2026-12-23, after the tests above were fixed and before any was worked: what should be true for each kind of wave
+
+*Grant* (spoken, machine-transcribed; may be misheard; 14:26Z to 14:27Z): "It wouldn't make
+sense that the waves on the surface, or the entrained waves, maybe we'll call it, would be
+transverse, right? Would we call it longitudinal?"; "Are we ready to pin it down, or do we
+just need to define what should be true for each of them?" He was answered that a surface
+has three kinds of wave and that pinning one down now would be a guess, and was asked
+whether what each kind predicts should be added to this definition. He said: "Yes."
+
+**State of the work when this was added.** The tests of §2 were fixed in the commit before
+this one. One attempt to work them had been started; it stopped on a check of its own
+frame (a contact too near the pole of the frame it had drawn) before giving any figure.
+Nothing is known from it. The lines of §2 are unchanged. The tests added here (Q1 to Q3)
+are fixed by this commit, before they are worked.
+
+**The names.** "Transverse" and "longitudinal" say how the motion lies to the direction
+the wave travels. A surface has three kinds of motion:
+- **T, twisting:** in the surface, across the travel. Transverse. This is reading V.
+- **L, squeezing:** in the surface, along the travel. Longitudinal.
+- **N, in-and-out:** out of the surface.
+
+So his question, checked: a wave kept on a surface can be of either name; nothing rules
+transverse out, and nothing makes a kept wave longitudinal. On record from him (typed,
+2026-12-22): "Transverse means free, not capture right". The medium of this branch has
+exactly two waves, both transverse, and no squeezing wave; so a kept wave of another kind
+is a fair thought, and it would then be a new freedom of the sphere and not a wave the
+medium already has. That is as true of T as of L and N: none of the three is in the
+medium yet. His name for them, **entrained waves**, is used from here on for all kinds.
+
+**On a sphere T stands alone and L and N are mixed** (*standard* for thin shells, from
+memory; the rates below I derived by head, which Q1 checks). Every pattern of level $l$
+that moves in-and-out also squeezes. Name the mixed kind **M**. It has two families at
+each level: a lower one, mostly in-and-out at high $l$, and an upper one, mostly
+squeezing. Reading S, one number at each point, stays as a fourth kind, for something
+that is not a motion of the surface.
+
+**What each kind predicts.** For a thin skin with a stiffness against shear and one
+against change of area, and none against bending; $v$ is the shear speed of the skin,
+$y = (\omega R/v)^2$, and $\kappa$ is the area stiffness over the shear stiffness, a pure
+number that is new and not derived.
+
+| Kind | Squared rate $y$ at level $l$ | Free pure number | Held at a contact | Lowest untouched, seven round one | Lowest untouched, antiprism | To the cage |
+|---|---|---|---|---|---|---|
+| T twisting | $(l-1)(l+2)$ | none | two parts (no slide) | one at $l = 7$ | one at $l = 3$ | loads the slides only; does not change the sphere's size or shape |
+| M mixed, two families | roots of $y^2 - y\,[(\kappa+1)\,l(l+1) + 4\kappa - 2] + 4\kappa\,(l-1)(l+2) = 0$ | $\kappa$ | three parts (no slide, and the push) | two at $l = 11$ in each family | two at $l = 5$ in each family | loads the pushes and the slides; changes the shape; its $l = 0$ member is the change of size in the balance of O8 |
+| S one number | $l(l+1)$ | none | one | two at $l = 4$ | two at $l = 2$ | nothing mechanical, unless tied to the surface |
+
+- By head, for M: at $l = 0$ only the in-and-out part exists and $y = 4\kappa$, the sphere
+  breathing; at $l = 1$ the roots are 0, the sphere shifting as a whole, and $6\kappa$;
+  as $l$ grows the lower family **levels off** at $y = 4\kappa/(\kappa+1)$ and the upper
+  goes as $(\kappa+1)\,l(l+1)$. The first two agree with what I recall of the standard
+  thin-shell results.
+- **So the lower family of M offers no spread of ratios at all** (by head): its untouched
+  patterns on seven round one begin at $l = 11$, where for $\kappa = 1$ the rate is
+  already within about one part in a hundred of the ceiling. A stiffness against bending
+  would spread them (*standard*, from memory), and would be one more constant.
+- The counts for M assume a contact holds all three parts of the surface's motion; on the
+  antiprism opposite contacts repeat, as in P2, leaving nine conditions.
+- A check of the answer he was given, that twisting "is the one rolling contacts would
+  grip": rolling grips every motion in the surface, squeezing as much as twisting. What
+  is particular to twisting is that its lowest pattern is the rigid turning which the
+  rolling lock holds.
+- For every kind the rate goes as $v/R$, so the outward push $E/R$ and the three cases
+  of the balance (O8) apply to each alike; and each owes the same answers (§7).
+
+**Tests added.**
+
+- Q1: "Q1 the rates of each kind: for a thin skin on a sphere with shear and area stiffness and no bending stiffness, the squared rates of level l in units of (v/R)^2 are (l-1)(l+2) for twisting and, for the mixed kind, the two roots of y^2 - y[(kappa+1) l(l+1) + 4 kappa - 2] + 4 kappa (l-1)(l+2) = 0, with 4 kappa alone at l = 0; checked against the skin's energy built from its strain and summed over the sphere by quadrature, for kappa = 1/2, 1 and 3 and l = 0 to 8, to one part in 10^9"
+- Q2: "Q2 the mixed kind, the count: with a contact holding all three parts of the surface's motion, the number of untouched patterns of level l in each family is max(0, 2l + 1 - 21) on seven round one, in every one of the 201 arrangements, and max(0, 2l + 1 - 9) on the antiprism, for l = 1 to 14; so the lowest are two at l = 11 and two at l = 5"
+- Q3: "Q3 report, the ratios each kind offers: for each kind and family, the rates of the five lowest untouched levels over the lowest, on seven round one and on the antiprism, for kappa = 1/2, 1 and 3 where the kind has it; and for the lower mixed family its lowest untouched rate as a share of its ceiling"
+- S2: "S2 verdict on the kinds: if Q1 and Q2 hold the verdict is EACH KIND HAS ITS OWN LOWEST WHOLE NUMBER AND ITS OWN RATIOS, AND NONE IS CHOSEN HERE, and the kinds are set side by side in one table for him, or a later test of the contact, to choose from; if Q1 fails the rates found by quadrature are reported and used in place of mine; if Q2 fails the counts found are reported"
+
+Q1 checks my algebra and Q2 is a count I expect; Q3's figures I know only as far as the
+by-head lines above. Method for Q1: patterns with no waves round the axis, built from
+Legendre polynomials, whose strains are polynomials and are summed exactly by
+Gauss-Legendre quadrature; the rates are the roots of the stiffness against the inertia
+on those patterns. No published result was looked up for this addition.
+
 ## Sources
 
 - `research/2026-12-21_what-lives-on-a-voxel-surface_note.md`:67: "- *Standard; already on record.* One sphere's surface cannot hold a (2,3): every closed path on"
