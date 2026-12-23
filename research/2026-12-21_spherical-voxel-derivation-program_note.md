@@ -517,3 +517,12 @@ things separate the last layer from the electron's own equation. Grant asked alo
 the naming is right: the word saturation has stood for four things in these notes, two of
 them opposite, and §9 proposes a rule (a store that fills, a store that gives way, a bend
 that levels off). The ring step he chose by card follows. It changes no assumption.
+
+**2026-12-23, a ring that can slip alone.** Grant chose this step by card (00:08Z). The
+frozen note is `research/2026-12-23_a-ring-that-can-slip-alone_prereg.md`. It fixes a list
+of cuts and additions at one ring of ten, and for each asks four things: is the ring's slip
+free, does it join two different states of equal energy, are those two hands at one place,
+and what is the exponent of the leak. The flywheel reading of his question of the same
+night is on the list as a ring biased at half a turn. Reach is reported as a word and is
+never a pass. Bears on items 5, 6 and 8. It changes the medium, and nothing from it is
+carried into the other notes unless he rules.
