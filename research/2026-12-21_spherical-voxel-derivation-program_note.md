@@ -550,3 +550,21 @@ of it. The routes left to the electron's weight are a leak in two untested forms
 electron's size put in as a characterised level, and his cage round a trapped sphere. The
 first ruling asked of him is whether the weight is to be derived or characterised. Items
 5, 6 and 8 wait on that.
+
+**2026-12-23, the electron's weight as a measured level.** Grant chose by card (01:18Z)
+"Put it in as a measured level". Spoken the same minute (machine-transcribed; may be
+misheard): "I think we can treat the electron as a calibration." On this branch the
+electron's weight is now an input. The program's number, 206.768, becomes a ratio of two
+states of one object at the electron's scale. The frozen test for the step that follows is
+`research/2026-12-23_what-could-hold-a-pattern-of-the-electrons-size_prereg.md`, committed
+before any of its tests was run; what was worked beforehand is declared in its §6. It asks what could hold a pattern of that
+size where the stores give way at one measured level, by exact identities only, and it
+reopens on paper the route the corpus closed on 2026-07-08. Items 5, 6 and 8 of the
+program wait on its outcome.
+
+**2026-12-23, where the 43.65 kV level comes from, and the vacuum data sheet.** Two
+questions he asked aloud while the frozen test was being written are answered in
+`research/2026-12-23_where-the-43-kv-level-comes-from-and-what-the-vacuum-data-sheet-gives_note.md`.
+The level is stated in the corpus and not derived, and this branch had leaned on it in a
+way the corpus does not. The data sheet's own reading of its $C_0/S$ law (charge over
+voltage, level 511 kV) went into the frozen test before it was committed.
