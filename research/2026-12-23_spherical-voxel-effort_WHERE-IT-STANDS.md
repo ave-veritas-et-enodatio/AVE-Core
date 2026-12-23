@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 21:00Z, with his follow-up on one voxel, the coupling and biquaternions (end of section 9C), after the result of the step on what holds a wide pattern open (section 9E).
+**Last updated:** 2026-12-23, 21:20Z, with a map of which language and which equations fit which question (new section 4A, at his word), after the result of the step on what holds a wide pattern open (section 9E).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -182,6 +182,37 @@ Standing rules for the work:
 
 Rulings and open questions in full:
 `research/2026-12-21_spherical-voxel-rulings-and-open-questions_note.md`.
+
+## 4A. Which language and which equations, by question
+
+Added 2026-12-23 at his word. *Grant*, typed, 19:54Z: "But the language matters to
+contextualize right. We need to know how to do different analysis and when to use what
+equations right?" And 19:55Z: "So is the quarternions large signal and complex
+biquarternions small signal or vice versa? How should we logically think about this".
+The map below is mine and un-audited. It is a guide to which tool fits, not a result.
+The reasoning is in sections 8 and 9 of
+`research/2026-12-23_the-scalar-part-of-a-quaternion-and-the-voxels-size-grants-line-checked_note.md`.
+
+**Ask in this order: how strong, how fast, where.** These are his own three axes.
+
+- **How strong picks add or multiply.** A small change is a vector, and small changes
+  add. A whole-sized change, such as a full turn, is a quaternion of unit size, and
+  those multiply in order. The unit quaternion is the large-signal object; its vector
+  part is its small-signal limit.
+- **How fast picks plain or complex.** One instant: a plain quaternion. A delay, a phase
+  or a wave: the complex kind, the biquaternion.
+- **Where** picks one voxel, one contact, or the bulk.
+
+| Question | How strong, how fast, where | Language | Equations on this branch | Standing |
+|---|---|---|---|---|
+| The level and the pull near a mass; a charge's far field | small; one instant; bulk and far field | plain, add: the scalar part (squeeze) and the vector part (turn) of a field's slope | Gauss's law on the net; the conditions that keep every contact (section 9D) | used. The scalar part is bound to its sources and has no wave of its own |
+| Light, and any small wave between voxels | small; at a rate; bulk | complex, add | the network equations of the medium; frequencies from fixed matrices (rows 1 and 5 of section 5) | used |
+| A chain of contacts: delay, reflection, matching | the wave small, the delay of any size; at a rate; contact by contact | complex, multiply: each contact a two-port, which is a unit biquaternion; transfer matrices; the Smith chart | a contact as a delay and an impedance (row 5) | used in part. The corpus files the biquaternion as "coupling-layer notation" |
+| A moving source or observer | any; uniform motion | complex, multiply: the same group | not worked on this branch | open |
+| One voxel's own orientation; spin; the sign after one turn | whole-sized; one instant; one voxel | plain, multiply: a unit quaternion | the steps on a spin on each sphere and on spin one-half | used there; not yet the electron's spin |
+| A lock, a slip, a whole turn; charge as a count | full scale; one grain | multiply, and whole numbers. The law of the element that gives way has to be put in | the ring: a straight line to half a turn, then a slip; counts in each cell and on each sphere | used. Every lock is one grain wide |
+| The electron across its own width | small by thirty places (section 9E); at its own rate; its own length | complex, add, with the quantum rule | the step on what holds a wide pattern open | $\hbar$'s standing is open |
+| Gravity's waves; the dragging of frames; the second half of light's bending | small; waves and one instant; bulk | neither: a strain with two directions in it, five numbers that one quaternion or biquaternion does not hold | not worked | open (question 1) |
 
 ## 5. What stands
 
@@ -668,6 +699,11 @@ Questions, not rulings. Checked in section 8 of the same note (mine, nothing com
 - **Cautions.** A language, adding no physics by itself. A lossless contact uses half of
   the group. Gravity's waves still lie outside one biquaternion.
 
+**His two further questions, on language and on small and large signal.** *Grant*,
+typed, 19:54Z and 19:55Z; his words and the map made from the answers are in section 4A.
+In short: the language adds no physics and is what says which analysis fits; plain or
+complex is about time, and small or large signal is about adding or multiplying.
+
 ## 9D. Which nets let the spheres' sizes vary: his go-ahead, and the step's result
 
 His word, typed, 2026-12-23 18:50Z: "Proceed". It was his reply to a recommendation to
@@ -882,3 +918,7 @@ document doesn't have to be one page."
   voxel and whether the coupling between voxels is where biquaternions are needed: a
   part added at the end of section 9C, and section 8 added to the reading note on the
   scalar part of a quaternion.
+- **2026-12-23, 21:20Z.** New section 4A: which language and which equations, by
+  question, made at his typed word that the language matters for knowing which analysis
+  to use. His two questions are recorded there and at the end of section 9C; section 9
+  added to the reading note on the scalar part of a quaternion.

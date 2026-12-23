@@ -1112,3 +1112,13 @@ a contact is a delay and an impedance, a delay is a phase, and as a two-port a c
 transfer matrix of determinant one, which is a unit biquaternion; the corpus files the biquaternion as
 coupling-layer notation. The division is by time, not by place. It is a language and adds no physics by
 itself; gravity's waves still lie outside it.
+
+**2026-12-23, 19:54Z and 19:55Z, the language matters, and which is small signal.** Grant, typed:
+"But the language matters to contextualize right. We need to know how to do different analysis and when to use what equations right?"
+"So is the quarternions large signal and complex biquarternions small signal or vice versa? How should we logically think about this"
+Questions, not rulings. Answered (mine): he is right that the language is what says which analysis fits;
+there are two switches, not one. Plain or complex is about time (one instant, or a delay and a wave).
+Small or large signal is about adding or multiplying: small changes are vectors and add; a whole-sized
+change is a quaternion of unit size and those multiply; the vector part is the small-signal limit. Charge
+as a count lives where the number is of the multiplying kind (an angle). A map by question is now section
+4A of the single document, to be asked in the order of his own three axes: how strong, how fast, where.

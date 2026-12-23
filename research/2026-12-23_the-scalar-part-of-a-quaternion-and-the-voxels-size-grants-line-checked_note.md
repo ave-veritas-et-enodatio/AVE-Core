@@ -188,6 +188,54 @@ Two questions, not rulings. Checked (*mine*, nothing computed):
 
 Nothing new is asked of him.
 
+## 9. Two more of his questions: does the language matter, and which is small signal
+
+*Added 2026-12-23, about 21:20Z.*
+
+*Grant*, typed, 2026-12-23, 19:54Z, on the caution in section 8 that it is a language:
+
+"But the language matters to contextualize right. We need to know how to do different analysis and when to use what equations right?"
+
+*Grant*, typed, 19:55Z:
+
+"So is the quarternions large signal and complex biquarternions small signal or vice versa? How should we logically think about this"
+
+Questions, not rulings. Answered (*mine*, nothing computed):
+
+1. **He is right that the language matters.** It adds no physics of its own, and it is
+   what says which analysis fits which question. The caution in section 8 was put too
+   weakly. The map is now section 4A of the single document.
+2. **Neither way round: there are two switches, not one.**
+   - **Plain or complex is about time.** A plain quaternion serves one instant. The
+     complex kind serves a delay, a phase or a wave (section 8).
+   - **Small or large signal is about adding or multiplying.** A small change is a
+     vector, and small changes add: that is small signal, and superposition holds. A
+     whole-sized change is a quaternion of unit size, and those combine by multiplying
+     in order: for a turn through the angle $\theta$ about the axis $n$ it is
+     $\cos(\theta/2) + n\sin(\theta/2)$, a turn of any size, exact, with one full
+     turn giving minus one (*standard*). For a small angle it is one plus the vector
+     $(\theta/2)\,n$, and that vector is what adds. So the unit quaternion is the
+     large-signal object and its vector part is its small-signal limit.
+3. **Four boxes.**
+
+| | Add (small signal) | Multiply (whole-sized) |
+|---|---|---|
+| **Plain (one instant)** | the squeeze and the turn of a field; Gauss's law; the level and the pull near a mass | one voxel's own orientation; whole turns; the sign after one turn; locks and whole-number counts |
+| **Complex (with time)** | waves and light; the wave and network equations | a chain of contacts with real delays; reflections; a moving observer; transfer matrices and the Smith chart |
+
+4. **Where the branch already used the difference** (*Branch*, Sources 13). Charge
+   passed only when the number on a contact is an angle. In these words: the number is
+   of the multiplying kind, a turn, and not of the adding kind. Whole-number counts
+   exist only there.
+5. **Two cautions.** In the lower right box the delay may be of any size, but the wave
+   passing through is still a small signal: the size is in the contact, not in the
+   wave. And multiplying handles a turn of any size exactly without supplying the law of
+   an element that gives way, such as the ring's slip at half a turn. That law is put
+   in.
+6. **His own three axes are the order to ask in** (*Branch*, Sources 14): how strong,
+   how fast, where. The first picks add or multiply, the second plain or complex, the
+   third one voxel, one contact or the bulk.
+
 ## Sources
 
 1. Corpus, the leaf on the coupled network equations in biquaternion form:
@@ -218,3 +266,7 @@ Nothing new is asked of him.
 - same file :84: "the biquaternion is coupling-layer notation"
 12. Branch, the result on how the spheres couple to what light travels on:
 - `research/2026-12-23_how-the-spheres-couple-to-what-light-travels-on-light-sees-a-delay-and-an-impedance-and-spacing-alone-gives-half_result.md`:24: "delay and an impedance. That is Volume 9's bond, a line with a delay and an impedance,"
+13. Branch, the result on the wave and the count of charge:
+- `research/2026-12-21_contact-pattern-medium-wave-and-charge-count_result.md`:39: "3. Charge: PASS ONLY WITH THE ANGLE. If the number is an angle, each cell between the"
+14. Branch, the page of definitions:
+- `research/2026-12-22_electron-bulk-and-local-definitions-problem-and-solution-space_note.md`:98: "4. How strong: small signal or large signal."
