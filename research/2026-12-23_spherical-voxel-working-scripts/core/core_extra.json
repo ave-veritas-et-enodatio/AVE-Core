@@ -1,0 +1,50 @@
+{
+ "Q_electron": 1.6169706734480307e+57,
+ "Q_light": 1.459521115004746e+30,
+ "k0_over_B_bound": 3.732568903221954e-88,
+ "range_in_grains": 3.66e+43,
+ "electron_rest_rad_per_s": 7.76344071105011e+20,
+ "H4_coeff": {
+  "fcc": {
+   "lo": 0.3744694415753559,
+   "hi": 0.49914022732247587
+  },
+  "bcc": {
+   "lo": 0.2497225127425072,
+   "hi": 0.5821194660820135
+  },
+  "sc": {
+   "lo": 0.2497225127425212,
+   "hi": 0.7482535950836784
+  },
+  "diamond": {
+   "lo": 0.24972251274251778,
+   "hi": 0.486708351009541
+  }
+ },
+ "H5_coeff": {
+  "100": 0.6013210077604281,
+  "111": 0.428499393779438
+ },
+ "slow_push_ratio": -0.6666666666666667,
+ "weak_range_grains": 5000000000.0,
+ "fade_at_weak_range": 3.999999999999999e-20,
+ "MEAS": {
+  "electron_lifetime_yr": {
+   "value": 6.6e+28,
+   "where": "Borexino collaboration, arXiv 1509.01223, abstract: 'tau > 6.6 10**28 yr at 90 % C.L.' for decay to a neutrino and one photon (read through a tool)"
+  },
+  "gravity_range_m": {
+   "value": 1.83e+16,
+   "where": "Bernus et al., arXiv 1901.04307: a range for the Newtonian potential below 1.83e13 km degrades the Cassini residuals at 90 % C.L. (read through a tool)"
+  },
+  "cmb_peak_GHz": {
+   "value": 160.2,
+   "where": "from memory, not retrieved today"
+  },
+  "cmb_conformal_time_s": {
+   "value": 1.45e+18,
+   "where": "from memory, not retrieved today: comoving distance to last scattering about 46 billion light years"
+  }
+ }
+}

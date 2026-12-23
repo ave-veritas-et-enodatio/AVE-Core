@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 18:30Z, before the step on a voxel's core (sections 3.1 and 9C).
+**Last updated:** 2026-12-23, after the step on a voxel's core (section 9C).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -193,6 +193,7 @@ Rulings and open questions in full:
 | 12 | For touching spheres that follow the average strain, bulk over shear is $(10/3)/(2+3r)$, free of the packing fraction, at most 5/3 | *Tested* arithmetic | The formula, no | `research/2026-12-23_which-packing-gives-bulk-twice-shear-not-by-packing-fraction-and-on-none-of-five-nets-while-direction-free_result.md` |
 | 13 | A (2,3) count is not forced; seven spheres in a closed chain is the fewest that can carry one | *Tested* counts | The count of ten on the net is ours | `research/2026-12-23_the-electrons-object-defined-from-first-principles_result.md` |
 | 14 | The level of the pull cannot follow anything that changes as the net grows: gravity's strength is steady about 1,400 times more tightly than the growth. A pull that ignores the spacing means a bulk stiffness below zero on any net, so such a net cannot rest when open to new spheres or under an outside pull; it must be held as if between walls. Growth, with an action and a force as hardware, can only be new spheres | *Tested* 2026-12-23 against published rates and on two nets; every item came out as written beforehand, and the part on the bending rests on four assumptions | The formula for the bulk stiffness, no. Which nets hold between walls, yes: ours sits on the edge, a well-braced one does not | `research/2026-12-23_what-sets-the-level-not-the-whole-net-an-open-net-cannot-rest-at-the-law-the-bending-needs-and-growth-is-new-spheres_result.md` |
+| 15 | A voxel with a core. The exchange of energy between boundary and core can carry the pull only as a fixed rate per length, which is the level itself. A core that gives the voxel a size of its own screens the closing near a mass within about a grain, so the voxel can have none. A contact whose squeeze is tied to its twist in one sense gives every shift a turn, the same on five nets, and shows in no frequency while the spheres slide freely; with grip the turn fades as the square of grain over wavelength, with one sign in every direction, and the sideways waves split | *Tested* 2026-12-23; the level half is mostly *bookkeeping*, and every line came out as written beforehand | The level half no. The hand half holds alike on the nets tested | `research/2026-12-23_a-voxel-with-a-core-the-exchange-carries-the-level-only-as-an-input-the-voxel-can-have-no-size-of-its-own-and-a-hand-in-the-contact-is-hidden-or-fades_result.md` |
 
 ## 6. What failed or is closed
 
@@ -216,6 +217,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | A packing whose bulk stiffness is twice its shear | Not by packing fraction; not on any of five regular nets | row 12 above |
 | Fixed pulls as the reason the spacing closes near a mass | **No.** The net does not hold its shape and there is no steady closing | row 9 above |
 | The whole net, the background radiation or the growth as what sets the level of the pull; new spheres entering, as in a soap film, as the reason for the fixed pull; growth as a drive that sustains a pattern | **No** to each. A soap film keeps its pull per area, which gives light two thirds of its slowing. New spheres made at the rate of growth are 250,000 times too slow to crowd the net round a moving mass, and a drive at that rate is $10^{23}$ times too slow to set a pattern's size | row 14 above |
+| A core that sets the voxel's size by a balance of stored energy, with gravity as the closing of the spacing | **The two cannot both hold.** The closing is then screened within about a grain; gravity is measured unscreened to $1.83\times10^{13}$ km | row 15 above |
 
 ## 7. How the steps fit together
 
@@ -248,6 +250,13 @@ the background radiation and the growth taken in, and offered new voxels between
 others as what keeps it going. One step on it, tests first: the level of the pull is the
 link's own and is an input; growth can only be new spheres; the growth is the whole
 net's uniform motion but neither sets the level nor drives a pattern.
+
+**2026-12-23, evening.** Grant clarified that light rides the surfaces of the voxels, and asked
+whether the exchange of energy between a voxel's boundary and its core is the missing
+level and the seat of the handedness. The step found that his sentence describes the
+level and does not set it; that the core may not give the voxel a size of its own; and
+that a hand seated in the contact is total and unseen while the spheres slide freely and
+fades once they grip (section 9C).
 
 The full log, step by step: `research/2026-12-21_spherical-voxel-derivation-program_note.md`.
 
@@ -296,6 +305,10 @@ reach. And it shows the same missing second scale from the side of gravity.
     (Its other question is answered: light rides the surfaces, section 3.1.)
 12. **Is each surface's own wave free to be reset**, so that only the mismatch between
     neighbouring surfaces, summed round a ring, is felt? Light needs that (section 3.1).
+13. **Does a voxel have a size of its own?** If gravity is the closing of the spacing it
+    cannot, and then no balance of stored energy sets it (section 9C). Which gives way?
+14. **Is a squeeze tied to a twist at each contact** what he means by a preferred curl in
+    the exchange between boundary and core?
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -398,7 +411,7 @@ In short:
   between the voxels** had no record on the branch. He has since answered, at 18:20Z:
   he meant the surfaces (section 3.1). The hour the report gives is not confirmed.
 
-## 9C. The exchange between a voxel's boundary and its core: his questions, and the step now starting
+## 9C. The exchange between a voxel's boundary and its core: his questions, and the step's result
 
 His words, 2026-12-23, typed:
 
@@ -408,23 +421,51 @@ His words, 2026-12-23, typed:
 
 ("Transconduction" is read as transduction. "Might've" is read as "might live".)
 
-**The step.** On paper, define a voxel's core and its exchange of energy with the
-boundary, with the tests fixed first. Four questions: can it hold the missing level, a
-force equal on every contact at any spacing; is the exchange lossless; does its level
-follow from anything else or only move the input; and can the exchange carry a hand, a
-preferred sense of circulation, that surface waves do not show. Paper only. No run and
-no edits to existing files.
+**The step, and its result** (tests in
+`research/2026-12-23_a-voxel-with-a-core-can-the-exchange-between-boundary-and-core-hold-the-missing-level-and-carry-the-hand_prereg.md`,
+result in
+`research/2026-12-23_a-voxel-with-a-core-the-exchange-carries-the-level-only-as-an-input-the-voxel-can-have-no-size-of-its-own-and-a-hand-in-the-contact-is-hidden-or-fades_result.md`).
+All nine tests came out as written beforehand. Headline, by the rule fixed first: the
+exchange can carry the level but only moves the input; a hand seated in the voxel is
+total and hidden from every frequency while the spheres slide freely, and fades with
+wavelength once they grip.
 
-**What he was answered is not yet checked.** The checks go into the step's test note.
-One correction is known now. It was said that every step so far treated a voxel as a
-ball with nothing inside. No step has given a voxel an interior store, but two steps
-gave each sphere one number of its own (an angle, and a spin, both 2026-12-22). The
-first showed that a sphere's own number, tied to the numbers on its contacts, gives
-light a rest frequency whenever the spheres are in step. Any core has to avoid that.
+The level:
 
-**Status:** the tests are fixed, in
-`research/2026-12-23_a-voxel-with-a-core-can-the-exchange-between-boundary-and-core-hold-the-missing-level-and-carry-the-hand_prereg.md`.
-None is worked yet.
+- **His sentence describes the level and does not set it.** A pull that is the same at
+  any spacing, in a voxel at rest at any size, is exactly an exchange of energy between
+  boundary and core at a fixed rate per length. The rate is the level. It is the same
+  input as before.
+- **The core may not give the voxel a size of its own.** A core that holds a preferred
+  size, as a trapped wave pressing out against the pull would, screens the closing near
+  a mass: 0.24 per cent is left at 6 grains and 6 parts in a million at 12. Gravity is
+  measured unscreened to $1.83\times10^{13}$ km, so a voxel's stiffness against an
+  even change of size has to be under $4\times10^{-88}$ of its contact's. That is zero
+  by the form of the law. It conflicts with his spoken remark of 15:18Z that the stored
+  energy of the interior and exterior waves sets the size. Which gives way is his to
+  rule (question 13).
+- **Sealed and lossless.** The core's level may follow thinning matter or radiation by
+  no more than about one part in ten thousand of their rate, and the exchange has to
+  return what it takes to about one part in $10^{57}$ a cycle.
+
+The hand, read as a squeeze tied to a twist at each contact (my reading; question 14):
+
+- **Sliding freely:** every shift carries a turn about its own line, in one proportion,
+  in every direction and at every wavelength, on five nets. No frequency shows it.
+- **Gripping:** the turn fades as the square of grain over wavelength, with one sign in
+  every direction on four nets. The net's own hand, by contrast, changes sign with
+  direction. The sideways waves split in proportion to grain over wavelength, so with
+  grip the hand is not hidden from wave speeds.
+- **Not a range.** A power-law fade is not the weak force's reach. That needs a second
+  scale.
+
+Corrections to what he was answered: the transducer of Volume 9 was read as a dictionary
+by this branch and was not ruled one by him; a hand in the voxel is the same in every
+direction in sign but not in size once the spheres grip; that it hides from light is not
+shown; and it does not have the shape of a force that acts only up close.
+
+Limits: every line came out as expected; the level half is mostly bookkeeping; the
+hand's reading is mine; nothing here is light or a pattern; not checked by anyone else.
 
 ## 10. How far to trust it
 
@@ -500,3 +541,6 @@ document doesn't have to be one page."
   amended. Section 9C added with his two questions on the exchange between boundary and
   core, his yes, and the step's scope.
 - **2026-12-23, tests fixed for the step on a voxel's core.** Status line of section 9C.
+- **2026-12-23, after the step on a voxel's core.** Section 9C rewritten from the result
+  note. Row 15 added to section 5, one row to section 6, a paragraph to section 7, and
+  questions 13 and 14 to section 9.

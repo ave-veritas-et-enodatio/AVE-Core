@@ -962,3 +962,13 @@ The hand half reads "a preferred curl in the exchange" as a contact whose squeez
 one sense, and asks what waves of touching spheres then show, on five nets. Declared beforehand: the level
 half is mostly bookkeeping and I expect the exchange to carry the level only as a fixed rate that is
 itself the input; on the hand, what diamond does and the size of the sideways split are not known to me.
+
+**2026-12-23, a voxel with a core: result.** All nine tests hold, as written beforehand. The exchange can
+carry the level but only moves the input: a pull that is the same at any spacing, in a voxel at rest at
+any size, is an exchange of energy between boundary and core at a fixed rate per length, and that rate is
+the level. The one new constraint is that the core may not give the voxel a size of its own, since a
+preferred size screens the closing near a mass within about a grain. A hand seated in the contact, squeeze
+tied to twist, is total and shows in no frequency while the spheres slide freely, and fades as the square
+of grain over wavelength once they grip, with one sign in every direction; it has no range. Result in
+`research/2026-12-23_a-voxel-with-a-core-the-exchange-carries-the-level-only-as-an-input-the-voxel-can-have-no-size-of-its-own-and-a-hand-in-the-contact-is-hidden-or-fades_result.md`;
+scripts and outputs in `research/2026-12-23_spherical-voxel-working-scripts/core/`.
