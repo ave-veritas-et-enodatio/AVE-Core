@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 19:35Z, with his view on what sets a voxel's size (end of section 9C), after the step on which nets let the sizes vary (section 9D).
+**Last updated:** 2026-12-23, 19:45Z, with his line on the scalar part of quaternions (end of section 9C), after his view on what sets a voxel's size (same place) and the step on which nets let the sizes vary (section 9D).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -595,6 +595,36 @@ What the tested screening result allows (*mine*):
 - **For the step of section 9D nothing changes.** It asks only that sizes differ from
   place to place with every contact kept, whatever sets them.
 
+**His line on the scalar part of quaternions.** *Grant*, 2026-12-23, typed, 19:29Z, in
+reply to the answer above:
+
+"Makes sense to be, seems like the scalar longitudinal portion of quarternions"
+
+Read as "makes sense to me". A view, not a ruling. Checked in the note
+`research/2026-12-23_the-scalar-part-of-a-quaternion-and-the-voxels-size-grants-line-checked_note.md`
+(mine, un-audited, nothing computed):
+
+- **Right as to place.** In quaternion arithmetic the slope of a field of shifts splits
+  into a scalar part, the squeeze, and a vector part, the turn (*standard*). A voxel's
+  size is a number with no direction, so it sits in the scalar part, and its slope
+  points along the line to the mass, which is what longitudinal means. Light is the
+  turning part.
+- **One condition from measurement.** The scalar part has to be bound to its sources, as
+  the Coulomb field is bound to a charge, and not a third wave travelling on its own.
+  The binary pulsar's orbit shrinks at 0.9983, give or take 0.0016, of what sideways
+  waves alone predict (*published*, read through a tool), which leaves a push-pull wave
+  about two parts in a thousand.
+- **The corpus already holds this.** Its ratified Axiom 5 makes the bulk slot "a bound
+  response" with "no independent propagating branch". His line agrees with it. The
+  branch's hard spheres sit the same way: the sizes obey conditions and have no
+  equation of motion of their own.
+- **One limit.** A single quaternion holds a squeeze (one number) and a turn (three) and
+  no change of shape at fixed size (five). Gravity's measured waves are changes of
+  shape. So the scalar part can hold the level and the pull and cannot be the whole of
+  gravity. The second half of the bending of light is not added by it either.
+- **Open questions are unchanged**: are the spheres hard, which quantity is the free one
+  (question 13), may the net's rows end (question 1).
+
 ## 9D. Which nets let the spheres' sizes vary: his go-ahead, and the step's result
 
 His word, typed, 2026-12-23 18:50Z: "Proceed". It was his reply to a recommendation to
@@ -744,3 +774,7 @@ document doesn't have to be one page."
 - **2026-12-23, 19:35Z.** His typed view that a voxel's size is set by local stored
   energy and the surrounding voxels, with a ground-state size: a part added at the end
   of section 9C and three sentences to question 13.
+- **2026-12-23, 19:45Z.** His typed line that the voxel's size is the scalar,
+  longitudinal part of a quaternion: a part added at the end of section 9C, with a new
+  reading note. Right as to place; the part must be bound to its sources, as the corpus's
+  ratified law already has it; gravity's waves lie outside it.

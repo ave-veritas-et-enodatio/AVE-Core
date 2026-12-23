@@ -1069,3 +1069,16 @@ ignores the neighbours cannot stand unless its stiffness is under 4e-88 of the c
 moves from whether a voxel has a size to which quantity is the free one. His spoken remark of 15:18Z,
 that a filling point sets the stored energy, would pin that amount and lose the reach again. The step on
 which nets let the sizes vary is untouched by this: it asks only that sizes differ from place to place.
+
+**2026-12-23, 19:29Z, his line on the scalar part of quaternions.** Grant, typed, in reply to the answer
+on what sets a voxel's size:
+"Makes sense to be, seems like the scalar longitudinal portion of quarternions"
+Read as "makes sense to me"; a view, not a ruling. Checked in the reading note
+`research/2026-12-23_the-scalar-part-of-a-quaternion-and-the-voxels-size-grants-line-checked_note.md`
+(mine, nothing computed). Right as to place: the slope of a field of shifts splits into a scalar part
+(the squeeze) and a vector part (the turn), the size is a number with no direction, and its slope points
+along the line to the mass. One condition from measurement: the scalar part must be bound to its
+sources, like the Coulomb field, and not a third travelling wave (binary pulsar, 0.9983 give or take
+0.0016). The corpus's ratified Axiom 5 already makes the bulk slot a bound response with no travelling
+branch, so his line agrees with it, and the branch's hard spheres sit the same way. One limit: a single
+quaternion holds no change of shape at fixed size, and gravity's measured waves are changes of shape.
