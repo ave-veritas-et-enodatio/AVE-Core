@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 22:10Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result of the step on the ring as the source of the missing partner (section 9I, row 21, question 26), after the result of the search for both hands at one level (section 9H, row 20, questions 24 and 25).
+**Last updated:** 2026-12-23, 22:35Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with his question on the medium's graph and the graph of energy transfer and a read-only review of how the older work used srs, Laves and K4 (section 9J, questions 27 and 28), after the result of the step on the ring as the source of the missing partner (section 9I, row 21, question 26).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -249,6 +249,7 @@ The reasoning is in sections 8 and 9 of
 | Whether a held pattern has unseen overtones | small; all rates; one seat | Foster's theorem: resonances and anti-resonances of a lossless one-port alternate, and stored energy is the slope of reactance with frequency. A cavity with size has a ladder; one store of each kind has one resonance; a free wave has none | the ladder of the step on a wide pattern (section 9E) | a guide, not a result |
 | Whether a filled sea's lowest states are two-part waves of both hands | small; at the hop's rate; bulk | the unit's levels over the whole zone of wave vectors, from a fixed matrix: the sea's top must touch the empty levels at points only; each point's hand is its turning number (the flux of the levels' curvature out of a small sphere round the point), and the hands over the zone add to zero (standard). A ring pattern is laid as plus and minus signs on the hops | section 9H: eight arrangements of spheres, three hop rules | *tested*: found on simple cubic, diamond and face-centred; not on our net |
 | Whether a wave and the same wave run backwards (prograde and retrograde) can be the two partners | small; at the hop's rate; bulk | reciprocity: with no rotation and no magnet in the medium a wave and its reverse sit at one level, and a hand in the medium splits the two hands, not the two directions (a ring gyro is split by rotation). Hands are whole numbers that add, so two waves of one hand cannot be joined by a link that keeps the count; only a link that breaks the count joins them. Set apart three meanings of hand: of a shape, of a screw about a named axis, of a wave | section 9I | *tested* on our net; every line expected to hold |
+| Which graph a thing moves on | any; bulk | name the graph before the equations: our net (spheres and contacts), its net of cells (the same net in mirror image, each contact of one through a ten-ring of the other), or the contacts taken as points (four neighbours each). Light uses the first two together, its two fields changing places between them (the pairing of a net with its dual, as in Yee's two interleaved grids); the charge uses the first only; the other count the second only | section 9J | what uses both nets evenly is blind to the hand; what uses one feels it. Nothing on the branch carries the charge from one net to the other |
 | Gravity's waves; the dragging of frames; the second half of light's bending | small; waves and one instant; bulk | neither: a strain with two directions in it, five numbers that one quaternion or biquaternion does not hold | not worked | open (question 1) |
 
 ## 5. What stands
@@ -480,6 +481,16 @@ reach. And it shows the same missing second scale from the side of gravity.
    ring's own pair, prograde and retrograde, can only be joined by a link that blurs
    the charge. On our net the one ring-shaped thing left to try is a closed tube of
    half-turn rings.
+27. **Should the medium's graph and the graph that energy moves on be held as two, or
+   as one?** (section 9J) The older work held two for four weeks in June 2026, a
+   three-way net with a hand as the medium and a four-way net without one for passing
+   energy, and his ruling of 3 July joined them. That ruling stands here until he says
+   otherwise. Today's finding, both hands at one level on the four-way net and not on
+   ours, is the same split met from the other side.
+28. **May the gaps of our medium seat the same count as the spheres?** (section 9J) The
+   net of the gaps is our net in mirror image, and a wave on it has the opposite hand at
+   the same level. On the branch the gaps hold the other count, so as things stand the
+   partner there is geometry only.
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -1218,6 +1229,73 @@ holds a unit is not worked (question 26).
 **Limits.** No ring was built in the net; nothing in the medium bends a wave into one.
 Every line was expected to hold.
 
+## 9J. The medium's graph and the graph of energy transfer: his question, and a review of the older work
+
+**Status, 2026-12-23, 22:35Z: a read-only review, with static counts. Not a tested step.**
+Note: `research/2026-12-23_the-mediums-graph-and-the-graph-of-energy-transfer-how-the-older-work-used-srs-laves-and-k4-and-how-that-sits-against-the-branch_note.md`.
+
+**His words.** Spoken, machine-transcribed, 22:14Z: "Have you fully reviewed what we've
+looked at in the past as far as graphs go? Because we had the SRS, but we also had the
+LOPS K4. And each one of them meant a slightly different thing. So do we have the actual
+medium graph itself plus then the graph of the energy transfer, or is there like a
+difference there?" ("LOPS K4" is read as "Laves K4".) And 22:16Z: "Exactly. It feels
+like the current thing that the thread is working through. Is this exact tension. And
+that we need to understand how to transfer from one to the other." Neither is a ruling.
+
+**What the older work used** (read today; file and line in the note's Sources). Six
+different things went under these names. The two that matter: the three-way net with a
+hand (srs, "chiral Laves K4"), which the first axiom names as the medium; and the
+four-way diamond net without a hand, split into halves A and B, on which the wave
+engine (K4-TLM) stepped pulses of energy from port to port. "K4" named both, and a
+group of rotations besides. From 7 June to 3 July 2026 the record held them as two on
+purpose: diamond as the net that energy moves on, the hand as a pattern added to it.
+His ruling of 3 July made the three-way net both. The older work also gave the two
+halves a meaning, matter and antimatter, put the electron on a pair of them, and set the
+medium's rate there at twice the electron's.
+
+**The answers he was given, checked.** That srs and the Laves graph are one net, and
+that K4 is the unit of four which srs unfolds: right as mathematics, but not how the
+record used the name. That the branch holds two threaded nets of opposite hand: right,
+on record since 21 December, counted again today. That the missing partner sits in the
+second net: half right (below).
+
+**Set against the branch.** The branch's medium is the three-way net alone. What carries
+energy on it is three different things that had not been set side by side. Light: its
+rates sit on our contacts and its ring sums on the joins of the net of cells, so a wave
+of light is a trade between the two nets. The charge: on the spheres, our net only. The
+other count: in the cells, that net only. *Counted today:* each contact of either net
+passes through the middle of exactly one ten-ring of the other; each sphere has two
+nearest places of the other net, at 1.2247 $d$, along the line square to its three
+contacts; our net takes two colours; and with contacts read as points our own medium is
+a four-way graph that keeps its hand. What uses both nets evenly is blind to the hand,
+which is why light did not feel it; what uses one net feels it, which is why the charge
+does (*mine*; the first half is the argument of 21 December).
+
+**What the branch dropped.** The split itself, and the meaning of the two colours.
+Today's result that both hands at one level exist on diamond and simple cubic and not on
+our net is the old split met again from the other side: the partner exists on the old
+engine's graph, and the hand lives on the axiom's. The older picture of the electron on
+a pair of halves with the medium at twice its rate is, in the branch's words, a link
+between two partners with the gap the energy of a pair (section 9G); it does not say
+that the halves hold opposite hands at one level, which that kind of rest rate needs.
+
+**How to pass from one to the other.** For the older pair, three-way and four-way, I
+know of no map and found none in the record. For the branch's pair: light passes between
+our two nets by being a wave, and nothing has to be added. Nothing carries the charge
+across: the gaps hold the other count, and a step from a sphere to a gap would keep
+neither count. If the gaps could seat the same count as the spheres, the partner would
+be there (the step of section 9H found one two-part wave of each hand at one level, one
+from each net), but that level is not the top of a filled sea, nothing joins the nets,
+and light would be doubled. And *by head, to be tested in the link step*: a link that
+treats the two nets evenly should give no rest rate with one pair, because the three
+slopes and a rest-rate term are four matrices that must all anticommute and, written
+with real numbers, four such need eight levels and not four. If that holds, the two
+pairs seen on every arrangement that passed are forced, and are no accident.
+
+**What it changes.** His choice by card stands, the link on simple cubic and diamond.
+One case is added on my reading of his words: our own net with its net of cells, joined
+across their nearest places. Questions 27 and 28 are his.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -1371,3 +1449,9 @@ document doesn't have to be one page."
   keeps the count gives them a rest rate, and the ring does not supply the partner as
   put. Row 21 in section 5, a row in section 6, a paragraph in section 8, question 26,
   a sentence in finding 2 of section 1, and a new row in the language map (section 4A).
+- **2026-12-23, 22:35Z by the clock as read now.** New section 9J: his question on the
+  medium's graph and the graph of energy transfer, and a read-only review of how the
+  older work used srs, Laves and K4 (two different nets held as two for four weeks in
+  June, joined by his July ruling), set against the branch's own two nets, with static
+  counts made today. Questions 27 and 28, and a new row in the language map (section
+  4A). No test was worked.

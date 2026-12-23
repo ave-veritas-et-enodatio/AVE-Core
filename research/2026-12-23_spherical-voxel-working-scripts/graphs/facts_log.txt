@@ -1,0 +1,111 @@
+{
+ "two colours possible on blocks of 1, 2, 4 cells a side: srs": [
+  false,
+  true,
+  true
+ ],
+ "contacts to a sphere: srs": [
+  3
+ ],
+ "two colours possible on blocks of 1, 2, 4 cells a side: diamond": [
+  true,
+  true,
+  true
+ ],
+ "contacts to a sphere: diamond": [
+  4
+ ],
+ "two colours possible on blocks of 1, 2, 4 cells a side: simple cubic": [
+  false,
+  true,
+  true
+ ],
+ "contacts to a sphere: simple cubic": [
+  6
+ ],
+ "two colours possible on blocks of 1, 2, 4 cells a side: body-centred": [
+  false,
+  true,
+  true
+ ],
+ "contacts to a sphere: body-centred": [
+  8
+ ],
+ "two colours possible on blocks of 1, 2, 4 cells a side: face-centred": [
+  false,
+  false,
+  false
+ ],
+ "contacts to a sphere: face-centred": [
+  12
+ ],
+ "two colours possible on blocks of 1, 2, 4 cells a side: ths": [
+  true,
+  true,
+  true
+ ],
+ "contacts to a sphere: ths": [
+  3
+ ],
+ "pair: nearest places of the other net, by sphere": [
+  {
+   "distance": 1.2247448713915892,
+   "how_many": 2,
+   "along_the_axis_square_to_its_three_contacts": [
+    1.0,
+    1.0
+   ],
+   "which_places_of_the_other_net": [
+    4
+   ]
+  },
+  {
+   "distance": 1.2247448713915892,
+   "how_many": 2,
+   "along_the_axis_square_to_its_three_contacts": [
+    1.0,
+    1.0
+   ],
+   "which_places_of_the_other_net": [
+    5
+   ]
+  },
+  {
+   "distance": 1.224744871391589,
+   "how_many": 2,
+   "along_the_axis_square_to_its_three_contacts": [
+    1.0000000000000002,
+    1.0000000000000002
+   ],
+   "which_places_of_the_other_net": [
+    6
+   ]
+  },
+  {
+   "distance": 1.2247448713915892,
+   "how_many": 2,
+   "along_the_axis_square_to_its_three_contacts": [
+    0.9999999999999999,
+    1.0
+   ],
+   "which_places_of_the_other_net": [
+    7
+   ]
+  }
+ ],
+ "pair: first four separations between the nets": [
+  1.224745,
+  1.581139,
+  2.345208,
+  2.54951
+ ],
+ "ten-rings of our net in one repeating cell": 6,
+ "contacts of the mirror net in one repeating cell": 6,
+ "each mirror-net contact's middle against the nearest ten-ring's middle: largest distance": 1.2560739669470201e-15,
+ "distinct ten-rings matched": 6,
+ "each of our contacts' middles against the nearest mirror-net ten-ring's middle: largest distance": 2.719479911021037e-16,
+ "distinct mirror-net ten-rings matched": 6,
+ "other contacts sharing a sphere with one contact (our net)": [
+  4
+ ]
+}

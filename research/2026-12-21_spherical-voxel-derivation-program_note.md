@@ -1230,3 +1230,14 @@ every rule tried and have one turning number; forty links that keep the count le
 pair is the fourth way of the rest-rate step, joined only by a link that blurs the charge. The answers he was
 given are judged one by one in the note's section 5. No value for the muon ratio. Scripts and saved output:
 `research/2026-12-23_spherical-voxel-working-scripts/twist/`.
+
+**2026-12-23, 22:35Z, the medium's graph and the graph of energy transfer: his question and a read-only review.**
+His question (spoken, 22:14Z): "do we have the actual medium graph itself plus then the graph of the energy
+transfer, or is there like a difference there?" and (22:16Z) "we need to understand how to transfer from one to
+the other." Review note:
+`research/2026-12-23_the-mediums-graph-and-the-graph-of-energy-transfer-how-the-older-work-used-srs-laves-and-k4-and-how-that-sits-against-the-branch_note.md`.
+The older work held two different nets under these names, a three-way net with a hand as the medium and a
+four-way diamond net without one for the wave engine, as two on purpose from 7 June to 3 July 2026, when his
+ruling joined them. The branch has the three-way net and its net of cells; light uses both and the charge one.
+The link step that he chose by card takes one more case from this: our own two nets joined across their nearest
+places. No test was worked for this note.
