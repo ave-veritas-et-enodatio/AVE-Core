@@ -1,0 +1,14 @@
+arrangements {"seven": 201, "eight": 201, "searches_for_seven": 891, "searches_for_eight": 542}
+L1 {"free_turning_motions_by_number_of_arrangements": {"0": 201}, "stored_arrangement": 0, "least_singular_value_over_largest_min_max": [0.0933095816268974, 0.11044393256190357]}
+L1_holds true
+L2 {"free_turning_motions_by_number_of_arrangements": {"1": 201}, "zigzag": 1, "worst_difference_from_the_stated_motion": 5.551115123125783e-16, "largest_turn_of_the_trapped_sphere_in_it": 2.5674405372944713e-16}
+L2_holds true
+L3 {"seven": {"0": 201}, "eight": {"0": 201}}
+L3_holds true
+L4 {"seven, twist free": {"extra_free_motions_by_number_of_arrangements": {"0": 201}}, "seven, twist gripped": {"extra_free_motions_by_number_of_arrangements": {"0": 201}}, "seven, first arrangement, twist free": 0, "eight, twist free": {"extra_free_motions_by_number_of_arrangements": {"1": 201}}, "eight, twist gripped": {"extra_free_motions_by_number_of_arrangements": {"0": 201}}, "eight, first arrangement, twist free": 1}
+L5 {"bare chain of seven": {"7": 201}, "bare chain of eight": {"8": 201}, "four round one": 7, "flat six round one": 3, "flat six round one, twist gripped": 0, "shell of twelve round one": 0, "shell of twelve, contacts": 36}
+L6 {"seven_least_min_max": [0.07096999576659355, 0.08515080277986499], "seven_greatest_min_max": [6.851318824223108, 8.237913618681418], "seven_stored": [0.0785, 0.0797, 0.2492, 0.4924, 0.5329, 0.7838, 0.9315, 1.0634, 1.3222, 1.4981, 1.5732, 1.8282, 2.1411, 2.3125, 2.7006, 2.7549, 2.9076, 3.1738, 3.25, 3.625, 3.7815, 5.3634, 5.6032, 7.9534], "seven_ratio_greatest_to_least_min_max": [81.9815784393927, 114.85436779836503], "eight_zigzag": [-0.0, 0.2829, 0.2829, 0.8391, 0.8913, 0.8913, 0.9557, 0.9557, 1.1831, 1.1831, 1.2366, 1.2366, 1.4247, 1.4247, 1.5858, 1.9573, 2.6569, 3.1148, 3.1148, 3.5351, 3.5351, 3.5751, 3.8077, 3.8077, 6.0535, 6.0535, 8.4153], "eight_zigzag_least_nonzero": 0.28286551997020354, "eight_zigzag_greatest": 8.415319761829497}
+
+real	1m16.582s
+user	1m13.630s
+sys	0m0.227s

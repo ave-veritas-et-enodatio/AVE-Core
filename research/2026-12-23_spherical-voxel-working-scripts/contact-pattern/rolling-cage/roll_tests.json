@@ -1,0 +1,145 @@
+{
+ "arrangements": {
+  "seven": 201,
+  "eight": 201,
+  "searches_for_seven": 891,
+  "searches_for_eight": 542
+ },
+ "L1": {
+  "free_turning_motions_by_number_of_arrangements": {
+   "0": 201
+  },
+  "stored_arrangement": 0,
+  "least_singular_value_over_largest_min_max": [
+   0.0933095816268974,
+   0.11044393256190357
+  ]
+ },
+ "L1_holds": true,
+ "L2": {
+  "free_turning_motions_by_number_of_arrangements": {
+   "1": 201
+  },
+  "zigzag": 1,
+  "worst_difference_from_the_stated_motion": 5.551115123125783e-16,
+  "largest_turn_of_the_trapped_sphere_in_it": 2.5674405372944713e-16
+ },
+ "L2_holds": true,
+ "L3": {
+  "seven": {
+   "0": 201
+  },
+  "eight": {
+   "0": 201
+  }
+ },
+ "L3_holds": true,
+ "L4": {
+  "seven, twist free": {
+   "extra_free_motions_by_number_of_arrangements": {
+    "0": 201
+   }
+  },
+  "seven, twist gripped": {
+   "extra_free_motions_by_number_of_arrangements": {
+    "0": 201
+   }
+  },
+  "seven, first arrangement, twist free": 0,
+  "eight, twist free": {
+   "extra_free_motions_by_number_of_arrangements": {
+    "1": 201
+   }
+  },
+  "eight, twist gripped": {
+   "extra_free_motions_by_number_of_arrangements": {
+    "0": 201
+   }
+  },
+  "eight, first arrangement, twist free": 1
+ },
+ "L5": {
+  "bare chain of seven": {
+   "7": 201
+  },
+  "bare chain of eight": {
+   "8": 201
+  },
+  "four round one": 7,
+  "flat six round one": 3,
+  "flat six round one, twist gripped": 0,
+  "shell of twelve round one": 0,
+  "shell of twelve, contacts": 36
+ },
+ "L6": {
+  "seven_least_min_max": [
+   0.07096999576659355,
+   0.08515080277986499
+  ],
+  "seven_greatest_min_max": [
+   6.851318824223108,
+   8.237913618681418
+  ],
+  "seven_stored": [
+   0.07852265084822933,
+   0.07969770249923215,
+   0.2491794479224386,
+   0.492375839773123,
+   0.5328906703846902,
+   0.7838376774696665,
+   0.9314998281520777,
+   1.0633570750136485,
+   1.3222120814218854,
+   1.498096065569453,
+   1.5732469842165193,
+   1.828163405635301,
+   2.1410532417667536,
+   2.3125471148677614,
+   2.7005698249672356,
+   2.754866797973701,
+   2.9075801746729852,
+   3.1738363684613047,
+   3.2500060657659895,
+   3.624959499029843,
+   3.781466259598494,
+   5.363432683944331,
+   5.603231248086316,
+   7.953371291959046
+  ],
+  "seven_ratio_greatest_to_least_min_max": [
+   81.9815784393927,
+   114.85436779836503
+  ],
+  "eight_zigzag": [
+   -3.3306690738754696e-16,
+   0.28286551997020354,
+   0.28286551997020426,
+   0.8391446678370426,
+   0.8912686291585897,
+   0.8912686291585906,
+   0.9556890496479601,
+   0.9556890496479604,
+   1.1831039575438855,
+   1.183103957543886,
+   1.2366113383575852,
+   1.236611338357586,
+   1.4246852425337693,
+   1.4246852425337695,
+   1.5857864376269026,
+   1.9572632402009797,
+   2.6568542494923792,
+   3.1147940937011245,
+   3.1147940937011263,
+   3.5350899246153147,
+   3.535089924615316,
+   3.5750688945360536,
+   3.807699611994454,
+   3.8076996119944555,
+   6.053474006715678,
+   6.053474006715684,
+   8.415319761829497
+  ],
+  "eight_zigzag_least_nonzero": 0.28286551997020354,
+  "eight_zigzag_greatest": 8.415319761829497
+ }
+}

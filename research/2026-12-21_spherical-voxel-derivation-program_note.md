@@ -628,3 +628,14 @@ rolling contact". The test is in
 `research/2026-12-23_the-cage-with-rolling-contact-what-can-still-turn-seven-against-eight_prereg.md`,
 committed before it is worked: the first medium's no-slide rule on every contact of seven
 and of eight round one, and an exact count of what can still turn.
+
+**2026-12-23, the cage with rolling contact, result.** In
+`research/2026-12-23_the-cage-with-rolling-contact-what-can-still-turn-seven-against-eight_result.md`.
+With the first medium's no-slide rule on every contact, no sphere of seven round one can
+turn, and eight round one keeps exactly one motion. The trapped sphere is what locks: a
+bare chain of seven has seven free motions. The lock goes by odd and even, survives with
+the centres free, and is not special to seven: six round one in two triangles locks with
+one sphere fewer. It holds any pattern, chooses none and gives it no energy, so it is a
+hold without a weight, where the law of agreement gave a weight without a hold. The srs
+net has only even closed chains and cannot show it. Nothing is added to the attempt
+register: no figure was aimed at.

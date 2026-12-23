@@ -176,6 +176,12 @@ smallest way it could lock a single voxel inside"
    or more. C1 holds as worded, for the two phases. The count of seven stands for reading
    E under either law and for reading K under the two-valued law. Found and recorded in
    `research/2026-12-23_the-cage-of-seven-round-one-does-the-trapped-sphere-hold-a-23_result.md`, §3.4.
+9. **A limit on "the two candidates meet at seven round one" (added 2026-12-23, after the
+   rolling-contact test).** That sentence holds for cages that are one closed chain. With
+   rolling contact, six round one in two triangles of three, on opposite sides, pins the
+   trapped sphere's place and stops all turning with one sphere fewer; it is not one closed
+   chain. Found and recorded in
+   `research/2026-12-23_the-cage-with-rolling-contact-what-can-still-turn-seven-against-eight_result.md`, §3.8.
 
 ## 4. The answers he was first given, checked
 
