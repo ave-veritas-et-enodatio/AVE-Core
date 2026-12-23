@@ -1,0 +1,91 @@
+
+==============================================================================
+K1. Does a relaxing excited lock SHED a knot? Block radius 8 (1088 nodes), bond-level strain law.
+    Start: all arrows one way, the four core arrows outward, everything at rest. Then let go, with
+    inertia and no loss inside; the outer layer soaks up the waves (nothing held). 150 time units.
+    For comparison: what the slow, lossy relaxation of toy3 left from the same start.
+==============================================================================
+    form    yield | left by slow relaxation (toy3): gaps, dead contacts, energy | left with inertia: gaps, dead contacts, energy, arrows off | energy radiated | share of outgoing energy in each eighth of space (even = 12.5%) | energy check
+    linear    30  | tet +1, oct -1       42    2.813                    | tet +1, oct -1       42    2.814    4            |    0.011 of  2.824 | 11.0% to 15.0% | 1.8e-05
+    linear    60  | none                 23    5.750                    | none                 23    5.751    2            |    4.644 of 10.405 |  4.7% to 21.9% | 1.0e-03
+    linear    90  | none                 23   11.500                    | none                 23   11.501    2            |    6.501 of 18.021 |  5.4% to 24.1% | 1.0e-03
+    sharp     30  | tet +1, oct -1       42    5.627                    | tet +1, oct -1       42    5.627    4            |    0.011 of  5.638 | 10.5% to 14.6% | 9.5e-06
+    sharp     60  | none                 23   11.500                    | none                 23   11.505    2            |    8.038 of 19.600 |  5.3% to 25.5% | 2.5e-03
+    sharp     90  | none                 23   23.000                    | tet -1, oct +1       23   23.008    2            |    8.616 of 31.610 |  5.3% to 25.6% | 8.6e-04
+
+==============================================================================
+K2. Does the knot TRAVEL? The knot left by slow relaxation (linear law) is knocked: its own arrows
+    are given a turning speed w0 in random directions (3 runs each), or a wave is sent across the block
+    from one side. 120 time units, outer layer soaks up waves. 'Stranded' = an arrow with at least 9 of
+    its 12 contacts dead. 'farthest' = the largest distance from the knot's starting place at which any
+    arrow was ever stranded during the run, in spacings (the knot's own arrows sit at 0.61).
+==============================================================================
+    yield  knock                        | outcome of each run: stranded arrows before -> after; dead contacts after; farthest; energy left in the block
+      30   the knot at rest: gaps tet +1, oct -1; 42 dead contacts; 4 stranded arrows; energy 2.813
+           own arrows, w0 = 0.02        | 4->3, 33 dead, farthest 0.61, 2.224 J; 4->3, 33 dead, farthest 0.61, 2.211 J; 4->2, 23 dead, farthest 0.61, 1.556 J
+           own arrows, w0 = 0.05        | 4->1, 12 dead, farthest 0.61, 0.942 J; 4->2, 23 dead, farthest 0.61, 1.607 J; 4->1, 12 dead, farthest 0.61, 0.811 J
+           own arrows, w0 = 0.20        | 4->1, 12 dead, farthest 0.61, 0.948 J; 4->0, 0 dead, farthest 0.61, 0.021 J; 4->1, 12 dead, farthest 0.61, 0.833 J
+           own arrows, w0 = 0.50        | 4->2, 23 dead, farthest 0.61, 1.772 J; 4->4, 42 dead, farthest 0.61, 3.313 J; 4->3, 33 dead, farthest 0.61, 2.586 J
+           own arrows, w0 = 1.00        | 4->3, 32 dead, farthest 0.61, 3.842 J; 4->2, 23 dead, farthest 0.61, 2.062 J; 4->3, 33 dead, farthest 0.61, 3.718 J
+           own arrows, w0 = 2.00        | 4->4, 42 dead, farthest 0.61, 10.551 J; 4->4, 42 dead, farthest 0.61, 10.813 J; 4->4, 41 dead, farthest 0.61, 10.422 J
+           wave from one side, w0 = 0.2 | 4->4, 42 dead, farthest 0.61, 2.822 J
+           wave from one side, w0 = 0.5 | 4->4, 42 dead, farthest 0.61, 2.861 J
+      60   the knot at rest: gaps none; 23 dead contacts; 2 stranded arrows; energy 5.750
+           own arrows, w0 = 0.02        | 2->0, 0 dead, farthest 0.61, 0.549 J; 2->0, 0 dead, farthest 0.61, 0.408 J; 2->1, 12 dead, farthest 0.61, 3.056 J
+           own arrows, w0 = 0.05        | 2->0, 0 dead, farthest 0.61, 0.102 J; 2->0, 0 dead, farthest 0.61, 0.110 J; 2->0, 0 dead, farthest 0.61, 0.103 J
+           own arrows, w0 = 0.20        | 2->0, 0 dead, farthest 0.61, 0.063 J; 2->0, 0 dead, farthest 0.61, 0.055 J; 2->0, 0 dead, farthest 0.61, 0.072 J
+           own arrows, w0 = 0.50        | 2->0, 0 dead, farthest 0.61, 0.050 J; 2->0, 0 dead, farthest 0.61, 0.073 J; 2->0, 0 dead, farthest 0.61, 0.078 J
+           own arrows, w0 = 1.00        | 2->0, 0 dead, farthest 0.61, 0.081 J; 2->0, 0 dead, farthest 0.61, 0.085 J; 2->0, 0 dead, farthest 0.61, 0.072 J
+           own arrows, w0 = 2.00        | 2->0, 0 dead, farthest 0.61, 3.338 J; 2->0, 0 dead, farthest 0.61, 0.253 J; 2->0, 0 dead, farthest 0.61, 0.128 J
+           wave from one side, w0 = 0.2 | 2->2, 23 dead, farthest 0.61, 5.759 J
+           wave from one side, w0 = 0.5 | 2->2, 23 dead, farthest 0.61, 5.804 J
+
+==============================================================================
+K3. Energy of the knot against the lock's (same strain law, linear, bond level)
+==============================================================================
+    yield | knot in a uniform block | four arrows alone, outward, on dead contacts | held hedgehog in this block
+      30  |    2.813 J (42 dead)    |    0.402 J                                   |  109.266 J
+      60  |    5.750 J (23 dead)    |    1.500 J                                   |  151.318 J
+      90  |   11.500 J (23 dead)    |    3.000 J                                   |  163.980 J
+
+==============================================================================
+K4. A wave TRAPPED behind its own wall? Rolling contact, spin only, block radius 6, outer layer soaks
+    up waves. In this medium small spin waves exist only between the frequencies 1.938 and 4.000
+    (W1). The strain law (linear fall-off) acts on the slip; slip is measured in units of the yield slip.
+    One sphere is set spinning at rate w0 and let go. (With its neighbours held still its slip would
+    reach the yield slip at w0 = 2.83; they give a little, and the table shows where it breaks free.)
+    'kept near' = share of the starting energy still within 1.5 spacings of that sphere.
+==============================================================================
+     w0   law       | kept near at t = 20, 50, 100, 200 | soaked up by 200 | the sphere at the end                      | energy check
+     0.3  falls with slip |   5.09%    0.40%    0.10%    0.01% |           99.96% | swinging, frequency 3.903, speed up to 0.002 | 2.2e-06
+     2.6  fixed (control) |   5.10%    0.40%    0.11%    0.01% |           99.96% | swinging, frequency 3.903, speed up to 0.015 | 4.2e-07
+     1.5  falls with slip |   5.00%    0.42%    0.06%    0.00% |           99.99% | swinging, frequency 3.903, speed up to 0.006 | 5.3e-05
+     2.2  falls with slip |   7.23%    0.67%    0.04%    0.00% |          100.01% | swinging, frequency 2.015, speed up to 0.005 | 1.5e-04
+     2.3  falls with slip |   9.94%    1.08%    0.06%    0.00% |          100.01% | swinging, frequency 3.274, speed up to 0.007 | 1.7e-04
+     2.4  falls with slip |   8.23%    0.69%    0.05%    0.00% |          100.00% | swinging, frequency 3.903, speed up to 0.006 | 1.3e-04
+     2.5  falls with slip |  94.36%   93.70%   93.28%   92.54% |            7.35% | spinning freely, rate 0.501                | 5.3e-04
+     2.6  falls with slip |  95.21%   94.19%   93.42%   91.95% |            7.49% | spinning freely, rate 0.777                | 4.5e-04
+     3.0  falls with slip |  97.23%   97.12%   97.11%   97.11% |            2.95% | spinning freely, rate 1.574                | 5.7e-04
+     4.0  falls with slip |  99.32%   99.29%   99.29%   99.29% |            0.77% | spinning freely, rate 3.138                | 5.5e-04
+     8.0  falls with slip | 100.02%  100.02%  100.02%  100.02% |            0.04% | spinning freely, rate 7.616                | 5.7e-04
+
+==============================================================================
+B1. A flat ring of N touching spheres, centres fixed, rolling contacts (no slip).
+    Count of the ways the spheres can turn without any slip ('free motions'), and, for each, how many
+    times its pattern goes round as you go once round the ring (measured in the frame that turns with
+    the ring). 'twist free': the two spheres may twist about the line through the contact;
+    'twist gripped': they may not. This is counting only: no energy, no time.
+==============================================================================
+     N | twist free: free motions, turns of the pattern round the ring | twist gripped: free motions, turns
+     7 |  7  [-3, -2, -1, 0, 1, 2, 3] |  1  [0]
+     8 |  9  [-3, -2, -1, 0, 1, 2, 3, 4, 4] |  3  [0, 4, 4]
+     9 |  9  [-4, -3, -2, -1, 0, 1, 2, 3, 4] |  1  [0]
+    10 | 11  [-4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 5] |  3  [0, 5, 5]
+    11 | 11  [-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5] |  1  [0]
+    12 | 13  [-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 6] |  3  [0, 6, 6]
+
+run time 219 s
+
+real	3m38.866s
+user	3m25.308s
+sys	0m13.479s

@@ -1,0 +1,44 @@
+{
+ "4": {
+  "spheres": 256,
+  "contacts": 384,
+  "rings": 384,
+  "max_abs_D_KT": 0.0,
+  "rank_D": 255,
+  "rank_K": 126,
+  "contacts_minus_ranks": 3,
+  "ring_len": [
+   10
+  ],
+  "rings_per_contact": [
+   10
+  ]
+ },
+ "5": {
+  "spheres": 500,
+  "contacts": 750,
+  "rings": 750,
+  "max_abs_D_KT": 0.0,
+  "rank_D": 499,
+  "rank_K": 248,
+  "contacts_minus_ranks": 3,
+  "ring_len": [
+   10
+  ],
+  "rings_per_contact": [
+   10
+  ]
+ },
+ "units": {
+  "kappa": 1.9277460306241387,
+  "hbar2_over_rho": 0.016210641600897142,
+  "product": 0.03125,
+  "one_over_32": 0.03125,
+  "g2": 0.09170123682703296,
+  "four_pi_alpha": 0.09170123682703296,
+  "C_over_eps0_d": 5.656854249492381,
+  "L_over_mu0_d": 5.65685424949238,
+  "sqrt32": 5.656854249492381,
+  "Z0_from_alpha_ohm": 376.7303131806683
+ }
+}

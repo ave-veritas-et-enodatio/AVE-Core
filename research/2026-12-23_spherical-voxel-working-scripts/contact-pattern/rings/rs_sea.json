@@ -1,0 +1,3590 @@
+[
+ {
+  "kind": 0,
+  "pattern": 0,
+  "patterns_in_kind": 1,
+  "block_32_against_block_256": 1.9095836023552692e-14,
+  "grid_points_where_the_two_meet": 20,
+  "grid_points": 216,
+  "levels_at_zero_over_the_grid": 76,
+  "levels_over_the_grid": 55296,
+  "highest_filled_on_grid": 3.8888376833348295e-16,
+  "lowest_empty_on_grid": -3.300804421626348e-16,
+  "least_difference_found": 6.3618476414572004e-18,
+  "meeting_points_from_the_twenty_starts": 20,
+  "meeting_points": [
+   {
+    "grid_start": 71,
+    "start_on_grid": [
+     1,
+     5,
+     5
+    ],
+    "moved": 2.38418573772492e-09,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 3.089758626336393e-14,
+     "0.02": 8.863450531784534e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.9023141410317994,
+     "0.02": 1.8931678651149482
+    },
+    "ratio_of_differences_two_radii": [
+     0.2167495846772051,
+     59.760639779041306
+    ],
+    "speeds_least_and_greatest": [
+     0.000509811484452185,
+     0.9511570705159406
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 67,
+    "start_on_grid": [
+     1,
+     5,
+     1
+    ],
+    "moved": 1.19209286886246e-09,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 2.3372059927027325e-14,
+     "0.02": 7.449226271399483e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8893622168596698,
+     "0.02": 1.89742418997711
+    },
+    "ratio_of_differences_two_radii": [
+     0.05308874844422199,
+     18.436959623722444
+    ],
+    "speeds_least_and_greatest": [
+     0.001740709430437722,
+     0.9446811084299104
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 211,
+    "start_on_grid": [
+     5,
+     5,
+     1
+    ],
+    "moved": 0.0,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 1.1175105949784412e-14,
+     "0.02": 2.1511780852286864e-14
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8514614108169336,
+     "0.02": 1.8596403519605085
+    },
+    "ratio_of_differences_two_radii": [
+     0.2870951824774908,
+     10.669484270062688
+    ],
+    "speeds_least_and_greatest": [
+     0.0007565575877141328,
+     0.9257307054085367
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 187,
+    "start_on_grid": [
+     5,
+     1,
+     1
+    ],
+    "moved": 1.1920928910669204e-08,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 2.2772537664478456e-14,
+     "0.02": 1.684665876983655e-14
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.9193735471444018,
+     "0.02": 1.9273119851263885
+    },
+    "ratio_of_differences_two_radii": [
+     0.37511210377050574,
+     100.00573262968831
+    ],
+    "speeds_least_and_greatest": [
+     0.000239039175651005,
+     0.9596867735722208
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 47,
+    "start_on_grid": [
+     1,
+     1,
+     5
+    ],
+    "moved": 3.5762786065873797e-09,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 4.002532395497968e-14,
+     "0.02": 1.8562841328347734e-14
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.868792363187529,
+     "0.02": 1.876930858919916
+    },
+    "ratio_of_differences_two_radii": [
+     0.1880219931728008,
+     258.9936608989055
+    ],
+    "speeds_least_and_greatest": [
+     8.334342879394244e-05,
+     0.9343961815938338
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 191,
+    "start_on_grid": [
+     5,
+     1,
+     5
+    ],
+    "moved": 9.527429956079914e-09,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 2.6704597425828068e-14,
+     "0.02": 8.209060424862577e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8720623706610162,
+     "0.02": 1.862792219473737
+    },
+    "ratio_of_differences_two_radii": [
+     0.1894871367684514,
+     36.83640166644299
+    ],
+    "speeds_least_and_greatest": [
+     0.0005329102638195622,
+     0.9360311853305164
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 86,
+    "start_on_grid": [
+     2,
+     2,
+     2
+    ],
+    "moved": 5.47710305796566e-08,
+    "levels_meeting": 2,
+    "least_difference_over_radius": {
+     "0.01": 3.903205748998193e-14,
+     "0.02": 1.3347568452270986e-14
+    },
+    "largest_difference_over_radius": {
+     "0.01": 3.2604562911266632,
+     "0.02": 3.26029292319142
+    },
+    "ratio_of_differences_two_radii": [
+     0.25931380436465645,
+     19.649840297564726
+    ],
+    "speeds_least_and_greatest": [
+     0.0007023305618643617,
+     1.6302281455634142
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 74,
+    "start_on_grid": [
+     2,
+     0,
+     2
+    ],
+    "moved": 2.4761154866997936e-08,
+    "levels_meeting": 2,
+    "least_difference_over_radius": {
+     "0.01": 2.271983140331592e-14,
+     "0.02": 1.5193617702446098e-14
+    },
+    "largest_difference_over_radius": {
+     "0.01": 3.2642039422171774,
+     "0.02": 3.2640777699495382
+    },
+    "ratio_of_differences_two_radii": [
+     1.0851025843628532,
+     11.801022064911757
+    ],
+    "speeds_least_and_greatest": [
+     0.0011245942294411282,
+     1.632101971108667
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 172,
+    "start_on_grid": [
+     4,
+     4,
+     4
+    ],
+    "moved": 9.751143679492347e-09,
+    "levels_meeting": 2,
+    "least_difference_over_radius": {
+     "0.01": 2.479070620569171e-14,
+     "0.02": 2.215121655200358e-14
+    },
+    "largest_difference_over_radius": {
+     "0.01": 3.2605588542637425,
+     "0.02": 3.260498241249922
+    },
+    "ratio_of_differences_two_radii": [
+     1.2536136778369187,
+     9.543812319969646
+    ],
+    "speeds_least_and_greatest": [
+     0.0015717477384863668,
+     1.6302794271319143
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 168,
+    "start_on_grid": [
+     4,
+     4,
+     0
+    ],
+    "moved": 1.2026240061584204e-08,
+    "levels_meeting": 2,
+    "least_difference_over_radius": {
+     "0.01": 2.528790136267364e-14,
+     "0.02": 1.61048914355025e-14
+    },
+    "largest_difference_over_radius": {
+     "0.01": 3.2611392527626832,
+     "0.02": 3.2609827461671137
+    },
+    "ratio_of_differences_two_radii": [
+     0.7985680417517012,
+     6.2726502849656995
+    ],
+    "speeds_least_and_greatest": [
+     0.0018256460789370182,
+     1.6305696263813834
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 98,
+    "start_on_grid": [
+     2,
+     4,
+     2
+    ],
+    "moved": 1.0364066443415927e-08,
+    "levels_meeting": 2,
+    "least_difference_over_radius": {
+     "0.01": 1.9307462173175572e-14,
+     "0.02": 3.590896490170109e-14
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.441045188315494,
+     "0.02": 2.445502352691013
+    },
+    "ratio_of_differences_two_radii": [
+     0.03594771252023632,
+     11.591936779062573
+    ],
+    "speeds_least_and_greatest": [
+     0.004163347850221135,
+     1.2205225941577607
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 84,
+    "start_on_grid": [
+     2,
+     2,
+     0
+    ],
+    "moved": 2.5938221269941524e-08,
+    "levels_meeting": 2,
+    "least_difference_over_radius": {
+     "0.01": 3.349149472291453e-14,
+     "0.02": 9.893567567465305e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 3.2612290694160557,
+     "0.02": 3.2611625439211167
+    },
+    "ratio_of_differences_two_radii": [
+     1.004873942622045,
+     4.2183055436491665
+    ],
+    "speeds_least_and_greatest": [
+     0.007051403143216251,
+     1.6306145347080638
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 14,
+    "start_on_grid": [
+     0,
+     2,
+     2
+    ],
+    "moved": 1.5116788542446885e-08,
+    "levels_meeting": 2,
+    "least_difference_over_radius": {
+     "0.01": 1.983718361315498e-14,
+     "0.02": 2.048595834556173e-14
+    },
+    "largest_difference_over_radius": {
+     "0.01": 3.2654245706034777,
+     "0.02": 3.2653204151183877
+    },
+    "ratio_of_differences_two_radii": [
+     0.9386520244586166,
+     7.670228246931153
+    ],
+    "speeds_least_and_greatest": [
+     0.0027022917461958446,
+     1.6327122853018066
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 148,
+    "start_on_grid": [
+     4,
+     0,
+     4
+    ],
+    "moved": 1.5582672497101656e-08,
+    "levels_meeting": 2,
+    "least_difference_over_radius": {
+     "0.01": 1.1827665567902931e-14,
+     "0.02": 1.3768108139801104e-14
+    },
+    "largest_difference_over_radius": {
+     "0.01": 3.2642365589624034,
+     "0.02": 3.2641430615403935
+    },
+    "ratio_of_differences_two_radii": [
+     0.574500768523061,
+     7.886152826153587
+    ],
+    "speeds_least_and_greatest": [
+     0.002662563898983095,
+     1.632118279481207
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 158,
+    "start_on_grid": [
+     4,
+     2,
+     2
+    ],
+    "moved": 8.02192641295125e-09,
+    "levels_meeting": 2,
+    "least_difference_over_radius": {
+     "0.01": 4.731491778716926e-14,
+     "0.02": 2.224885256927194e-14
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.4502495399725746,
+     "0.02": 2.45503654088454
+    },
+    "ratio_of_differences_two_radii": [
+     0.0757348113424701,
+     29.674843892893094
+    ],
+    "speeds_least_and_greatest": [
+     0.0014429702601630335,
+     1.2251247699863563
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 28,
+    "start_on_grid": [
+     0,
+     4,
+     4
+    ],
+    "moved": 5.745667154941304e-09,
+    "levels_meeting": 2,
+    "least_difference_over_radius": {
+     "0.01": 1.5649583933270998e-14,
+     "0.02": 1.5088897333055908e-14
+    },
+    "largest_difference_over_radius": {
+     "0.01": 3.2654145682794504,
+     "0.02": 3.2653003902075795
+    },
+    "ratio_of_differences_two_radii": [
+     0.4048653128221945,
+     5.883827985227937
+    ],
+    "speeds_least_and_greatest": [
+     0.004019120994818563,
+     1.6327072841397603
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 100,
+    "start_on_grid": [
+     2,
+     4,
+     4
+    ],
+    "moved": 1.4598699530629599e-08,
+    "levels_meeting": 2,
+    "least_difference_over_radius": {
+     "0.01": 1.7764495234714518e-14,
+     "0.02": 1.7372691464876742e-14
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.4517139622020907,
+     "0.02": 2.456553551356418
+    },
+    "ratio_of_differences_two_radii": [
+     0.3344974146685037,
+     137.3440798688848
+    ],
+    "speeds_least_and_greatest": [
+     0.00029504308944568126,
+     1.2258569811010793
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 170,
+    "start_on_grid": [
+     4,
+     4,
+     2
+    ],
+    "moved": 6.186508386543372e-09,
+    "levels_meeting": 2,
+    "least_difference_over_radius": {
+     "0.01": 4.849803700981767e-15,
+     "0.02": 1.6638148972657665e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.4481197783707596,
+     "0.02": 2.452830352781948
+    },
+    "ratio_of_differences_two_radii": [
+     0.01280536983996404,
+     25.66707166584738
+    ],
+    "speeds_least_and_greatest": [
+     0.0014430568714313605,
+     1.2240598891854355
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 88,
+    "start_on_grid": [
+     2,
+     2,
+     4
+    ],
+    "moved": 3.6517750655562767e-07,
+    "levels_meeting": 2,
+    "least_difference_over_radius": {
+     "0.01": 1.7388694658729193e-14,
+     "0.02": 6.0707851865329944e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.4481198505289536,
+     "0.02": 2.4528304254960918
+    },
+    "ratio_of_differences_two_radii": [
+     0.012579066426285476,
+     25.647861751550625
+    ],
+    "speeds_least_and_greatest": [
+     0.0014441813120077127,
+     1.2240599252645115
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 160,
+    "start_on_grid": [
+     4,
+     2,
+     4
+    ],
+    "moved": 1.1394868549656244e-08,
+    "levels_meeting": 2,
+    "least_difference_over_radius": {
+     "0.01": 2.129627137836048e-14,
+     "0.02": 1.3606186725964024e-14
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.4495192485777535,
+     "0.02": 2.4542800357628107
+    },
+    "ratio_of_differences_two_radii": [
+     0.29482608972589863,
+     28.071375845793163
+    ],
+    "speeds_least_and_greatest": [
+     0.0013279683433851932,
+     1.224759624288915
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   }
+  ],
+  "isolated_points_only": false,
+  "seconds": 113.70575380325317
+ },
+ {
+  "kind": 1,
+  "pattern": 1,
+  "patterns_in_kind": 6,
+  "block_32_against_block_256": 1.7763568394002505e-14,
+  "grid_points_where_the_two_meet": 4,
+  "grid_points": 216,
+  "levels_at_zero_over_the_grid": 16,
+  "levels_over_the_grid": 55296,
+  "highest_filled_on_grid": -5.649880457442213e-18,
+  "lowest_empty_on_grid": 2.1035819819974373e-17,
+  "least_difference_found": 3.599504971772027e-17,
+  "meeting_points_from_the_twenty_starts": 20,
+  "meeting_points": [
+   {
+    "grid_start": 47,
+    "start_on_grid": [
+     1,
+     1,
+     5
+    ],
+    "moved": 0.0,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 1.1618477800125813e-11,
+     "0.02": 4.777493158316539e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.883631416716117,
+     "0.02": 1.884820304388924
+    },
+    "ratio_of_differences_two_radii": [
+     0.6752828560235943,
+     2.7580912939448052
+    ],
+    "speeds_least_and_greatest": [
+     0.020705350053411724,
+     0.9418157083581161
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 211,
+    "start_on_grid": [
+     5,
+     5,
+     1
+    ],
+    "moved": 8.957456998359703e-11,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 7.740976723062628e-12,
+     "0.02": 2.599802321953989e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8821295021495408,
+     "0.02": 1.8821573049609996
+    },
+    "ratio_of_differences_two_radii": [
+     1.6938936026492408,
+     2.7186031959955654
+    ],
+    "speeds_least_and_greatest": [
+     0.03565394804564548,
+     0.9410647510748004
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 71,
+    "start_on_grid": [
+     1,
+     5,
+     5
+    ],
+    "moved": 2.0403702505333976e-08,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 1.0852947749729448e-11,
+     "0.02": 3.803070490567699e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8827083481112539,
+     "0.02": 1.8834208590227726
+    },
+    "ratio_of_differences_two_radii": [
+     1.5510196591745355,
+     2.469302702718401
+    ],
+    "speeds_least_and_greatest": [
+     0.04310586009020906,
+     0.9413541740556509
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 187,
+    "start_on_grid": [
+     5,
+     1,
+     1
+    ],
+    "moved": 1.028656937407445e-09,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 7.426616921978264e-12,
+     "0.02": 3.5716224061084144e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8842439814962502,
+     "0.02": 1.8845352180627404
+    },
+    "ratio_of_differences_two_radii": [
+     1.564002406067949,
+     2.5827073389613098
+    ],
+    "speeds_least_and_greatest": [
+     0.062319897710970885,
+     0.9421219907481564
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 152,
+    "start_on_grid": [
+     4,
+     1,
+     2
+    ],
+    "moved": 0.08421265432562759,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 6.397281447604909e-12,
+     "0.02": 4.328920615739256e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8470599748619303,
+     "0.02": 1.8478646648928265
+    },
+    "ratio_of_differences_two_radii": [
+     1.5364388314912039,
+     2.742359406735374
+    ],
+    "speeds_least_and_greatest": [
+     0.046458934973093245,
+     0.9235299874310146
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 65,
+    "start_on_grid": [
+     1,
+     4,
+     5
+    ],
+    "moved": 0.058283821805347594,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 1.1651289445890345e-11,
+     "0.02": 6.5973294338720595e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.10885962798179,
+     "0.02": 2.115953875366118
+    },
+    "ratio_of_differences_two_radii": [
+     1.8437155182747742,
+     2.251155739566038
+    ],
+    "speeds_least_and_greatest": [
+     0.07388867110407915,
+     1.0544298139908992
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 106,
+    "start_on_grid": [
+     2,
+     5,
+     4
+    ],
+    "moved": 0.05853751137835808,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 5.815359217619734e-12,
+     "0.02": 5.296144356671385e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.003998348652135,
+     "0.02": 2.0079302213220966
+    },
+    "ratio_of_differences_two_radii": [
+     1.817816823310112,
+     2.6354176833937752
+    ],
+    "speeds_least_and_greatest": [
+     0.037800448209661705,
+     1.0019991743261287
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 193,
+    "start_on_grid": [
+     5,
+     2,
+     1
+    ],
+    "moved": 0.05691078770728986,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 6.6923173744676035e-12,
+     "0.02": 4.518004715566941e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.0806071013225256,
+     "0.02": 2.088638406613822
+    },
+    "ratio_of_differences_two_radii": [
+     1.7562921187531624,
+     2.147268543735466
+    ],
+    "speeds_least_and_greatest": [
+     0.06897463306297962,
+     1.0403035506612854
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 82,
+    "start_on_grid": [
+     2,
+     1,
+     4
+    ],
+    "moved": 0.0842126543256276,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 5.3738273355607005e-12,
+     "0.02": 5.111748585961196e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8461417354698801,
+     "0.02": 1.8464560468459768
+    },
+    "ratio_of_differences_two_radii": [
+     0.8561956518621558,
+     2.7860842087916313
+    ],
+    "speeds_least_and_greatest": [
+     0.03011893408650839,
+     0.9230708677349531
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 176,
+    "start_on_grid": [
+     4,
+     5,
+     2
+    ],
+    "moved": 0.05853751137835808,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 8.894463387718433e-12,
+     "0.02": 2.4730350924348946e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.003770005797134,
+     "0.02": 2.0089483511405595
+    },
+    "ratio_of_differences_two_radii": [
+     1.7107132750125456,
+     2.194730534880925
+    ],
+    "speeds_least_and_greatest": [
+     0.08632222999545314,
+     1.0018850028986188
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 53,
+    "start_on_grid": [
+     1,
+     2,
+     5
+    ],
+    "moved": 0.056910787707289516,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 9.945934667180917e-12,
+     "0.02": 3.442173576182802e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.0806068575993404,
+     "0.02": 2.0871765004457075
+    },
+    "ratio_of_differences_two_radii": [
+     1.801848104718313,
+     2.238191757156687
+    ],
+    "speeds_least_and_greatest": [
+     0.05423113259190789,
+     1.040303428799687
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 205,
+    "start_on_grid": [
+     5,
+     4,
+     1
+    ],
+    "moved": 0.05828382180534755,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 8.50203377436531e-12,
+     "0.02": 4.319694203525345e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.1089401138597244,
+     "0.02": 2.117270698757149
+    },
+    "ratio_of_differences_two_radii": [
+     1.7463071378336403,
+     2.148386654876813
+    ],
+    "speeds_least_and_greatest": [
+     0.04762694676127609,
+     1.0544700569298944
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 59,
+    "start_on_grid": [
+     1,
+     3,
+     5
+    ],
+    "moved": 0.0681503445898656,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 9.266632088245079e-12,
+     "0.02": 3.3950108741321908e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.3146633570834267,
+     "0.02": 2.325706606188199
+    },
+    "ratio_of_differences_two_radii": [
+     1.903333425039971,
+     2.1377497740875273
+    ],
+    "speeds_least_and_greatest": [
+     0.08385797139970512,
+     1.1573316785417425
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 199,
+    "start_on_grid": [
+     5,
+     3,
+     1
+    ],
+    "moved": 0.0681503445898656,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 8.584567792999142e-12,
+     "0.02": 4.474884804729216e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.3191152852503913,
+     "0.02": 2.3299955492184408
+    },
+    "ratio_of_differences_two_radii": [
+     1.7754314866565823,
+     2.099015212156723
+    ],
+    "speeds_least_and_greatest": [
+     0.05359526946209565,
+     1.1595576426252134
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 117,
+    "start_on_grid": [
+     3,
+     1,
+     3
+    ],
+    "moved": 0.12902207555413242,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 7.946070426111217e-12,
+     "0.02": 4.5558945493306155e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.1512361848500867,
+     "0.02": 2.16230182822097
+    },
+    "ratio_of_differences_two_radii": [
+     1.877073988038747,
+     2.1687274338753406
+    ],
+    "speeds_least_and_greatest": [
+     0.05918998235127348,
+     1.0756180924251137
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 141,
+    "start_on_grid": [
+     3,
+     5,
+     3
+    ],
+    "moved": 0.07083970474372835,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 1.2044456593741492e-11,
+     "0.02": 3.8709659315663985e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.310408796897378,
+     "0.02": 2.321074673903068
+    },
+    "ratio_of_differences_two_radii": [
+     1.836687697436541,
+     2.1107108878830214
+    ],
+    "speeds_least_and_greatest": [
+     0.054804514880378574,
+     1.1552043984486924
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 111,
+    "start_on_grid": [
+     3,
+     0,
+     3
+    ],
+    "moved": 0.06317661730902882,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 4.78659304055016e-12,
+     "0.02": 4.061194115393335e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.3167729211941883,
+     "0.02": 2.327707702809845
+    },
+    "ratio_of_differences_two_radii": [
+     1.8241424101186847,
+     2.178167556410072
+    ],
+    "speeds_least_and_greatest": [
+     0.04566570957824821,
+     1.1583864605971235
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 18,
+    "start_on_grid": [
+     0,
+     3,
+     0
+    ],
+    "moved": 0.0631703478217201,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 7.353203533382929e-12,
+     "0.02": 4.11853567571092e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.316534283926651,
+     "0.02": 2.3274511711116634
+    },
+    "ratio_of_differences_two_radii": [
+     1.893546724408408,
+     2.1560816974223136
+    ],
+    "speeds_least_and_greatest": [
+     0.07445483865446895,
+     1.1582671419633352
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 112,
+    "start_on_grid": [
+     3,
+     0,
+     4
+    ],
+    "moved": 0.1001294068032803,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 7.73985756931598e-12,
+     "0.02": 4.883888859880728e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.182757247755873,
+     "0.02": 2.193665323955671
+    },
+    "ratio_of_differences_two_radii": [
+     1.8817825541401103,
+     2.1988685777372505
+    ],
+    "speeds_least_and_greatest": [
+     0.06887062628766247,
+     1.0913786238779906
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 110,
+    "start_on_grid": [
+     3,
+     0,
+     2
+    ],
+    "moved": 0.09748189589645452,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 6.727305544721086e-12,
+     "0.02": 1.6956105917692353e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.2997704059315596,
+     "0.02": 2.3099646257968707
+    },
+    "ratio_of_differences_two_radii": [
+     1.9079969129355085,
+     2.307698260707309
+    ],
+    "speeds_least_and_greatest": [
+     0.03733908976051559,
+     1.1498852029658249
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   }
+  ],
+  "isolated_points_only": false,
+  "seconds": 124.06384444236755
+ },
+ {
+  "kind": 2,
+  "pattern": 2,
+  "patterns_in_kind": 12,
+  "block_32_against_block_256": 1.9539925233402755e-14,
+  "grid_points_where_the_two_meet": 4,
+  "grid_points": 216,
+  "levels_at_zero_over_the_grid": 16,
+  "levels_over_the_grid": 55296,
+  "highest_filled_on_grid": 3.5712316329042566e-16,
+  "lowest_empty_on_grid": -4.746674342825703e-16,
+  "least_difference_found": 2.9812943543523495e-17,
+  "meeting_points_from_the_twenty_starts": 20,
+  "meeting_points": [
+   {
+    "grid_start": 148,
+    "start_on_grid": [
+     4,
+     0,
+     4
+    ],
+    "moved": 1.8377513537571276e-09,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 7.336282329805689e-12,
+     "0.02": 4.36033639076899e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.2230271418232985,
+     "0.02": 2.2319807253624586
+    },
+    "ratio_of_differences_two_radii": [
+     1.8597486288895688,
+     2.1076309702792577
+    ],
+    "speeds_least_and_greatest": [
+     0.06851668669385921,
+     1.1115135709116521
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 74,
+    "start_on_grid": [
+     2,
+     0,
+     2
+    ],
+    "moved": 1.7487986342948916e-08,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 6.713966425494951e-12,
+     "0.02": 2.2817708273881435e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.229895681993777,
+     "0.02": 2.2379363890184516
+    },
+    "ratio_of_differences_two_radii": [
+     1.8422147371129483,
+     2.097853343340183
+    ],
+    "speeds_least_and_greatest": [
+     0.06269602217196303,
+     1.1149478409969251
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 172,
+    "start_on_grid": [
+     4,
+     4,
+     4
+    ],
+    "moved": 1.5656177789147928e-08,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 7.798415479348104e-12,
+     "0.02": 4.104578620489363e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.228529529098491,
+     "0.02": 2.236299481364213
+    },
+    "ratio_of_differences_two_radii": [
+     1.911140603751435,
+     2.1040089924538057
+    ],
+    "speeds_least_and_greatest": [
+     0.07398747145054183,
+     1.114264764549254
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 86,
+    "start_on_grid": [
+     2,
+     2,
+     2
+    ],
+    "moved": 3.81713558391634e-08,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 7.005807020145122e-12,
+     "0.02": 4.294702838242479e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.2262778224949407,
+     "0.02": 2.234484511391145
+    },
+    "ratio_of_differences_two_radii": [
+     1.8625795550158444,
+     2.0642195739347016
+    ],
+    "speeds_least_and_greatest": [
+     0.06720130535724066,
+     1.1131389112474803
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 18,
+    "start_on_grid": [
+     0,
+     3,
+     0
+    ],
+    "moved": 0.04661854686000013,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 1.0122781564594186e-11,
+     "0.02": 3.953063811966721e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.1871679849098413,
+     "0.02": 2.1893024085777952
+    },
+    "ratio_of_differences_two_radii": [
+     1.3877293352435371,
+     2.265339496005582
+    ],
+    "speeds_least_and_greatest": [
+     0.03378514569035438,
+     1.0935839924549278
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 117,
+    "start_on_grid": [
+     3,
+     1,
+     3
+    ],
+    "moved": 0.03820031665988083,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 4.63159781818615e-12,
+     "0.02": 3.932663702928431e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.995098118526052,
+     "0.02": 2.012151594267191
+    },
+    "ratio_of_differences_two_radii": [
+     1.3154265167524428,
+     2.24855395393151
+    ],
+    "speeds_least_and_greatest": [
+     0.03593424783747192,
+     0.9975490592630852
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 141,
+    "start_on_grid": [
+     3,
+     5,
+     3
+    ],
+    "moved": 0.053638173850789755,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 1.0344168602215307e-11,
+     "0.02": 2.708883940582329e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.0129622252681165,
+     "0.02": 2.02935720791236
+    },
+    "ratio_of_differences_two_radii": [
+     1.1141903242948639,
+     2.6958336792761077
+    ],
+    "speeds_least_and_greatest": [
+     0.024035909915806918,
+     1.0064811126341249
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 23,
+    "start_on_grid": [
+     0,
+     3,
+     5
+    ],
+    "moved": 0.07263983733541321,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 6.644085883877697e-12,
+     "0.02": 2.465532067714427e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.23921840784822,
+     "0.02": 2.240075800575922
+    },
+    "ratio_of_differences_two_radii": [
+     1.75957805689616,
+     2.2111862005088043
+    ],
+    "speeds_least_and_greatest": [
+     0.01719113623154741,
+     1.1196092039241172
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 48,
+    "start_on_grid": [
+     1,
+     2,
+     0
+    ],
+    "moved": 0.07126209424391272,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 7.812066015470544e-12,
+     "0.02": 2.995566718555712e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.2359691244577315,
+     "0.02": 2.236242611857138
+    },
+    "ratio_of_differences_two_radii": [
+     1.779355666081583,
+     2.195605351808069
+    ],
+    "speeds_least_and_greatest": [
+     0.0742182157841331,
+     1.1179845622288942
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 204,
+    "start_on_grid": [
+     5,
+     4,
+     0
+    ],
+    "moved": 0.07195704543738438,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 6.887794758588993e-12,
+     "0.02": 6.8774922528074975e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.220198851875801,
+     "0.02": 2.2217510024583267
+    },
+    "ratio_of_differences_two_radii": [
+     1.7744119195379588,
+     2.293318278889244
+    ],
+    "speeds_least_and_greatest": [
+     0.06556493490020447,
+     1.1100994259379284
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 29,
+    "start_on_grid": [
+     0,
+     4,
+     5
+    ],
+    "moved": 0.07195704543738443,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 9.369832475916159e-12,
+     "0.02": 3.5491839024648e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.220198851871815,
+     "0.02": 2.2217510024564047
+    },
+    "ratio_of_differences_two_radii": [
+     1.7744119206881108,
+     2.2933182784981168
+    ],
+    "speeds_least_and_greatest": [
+     0.06556493491835656,
+     1.110099425936071
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 198,
+    "start_on_grid": [
+     5,
+     3,
+     0
+    ],
+    "moved": 0.07263983733541321,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 5.855938871485039e-12,
+     "0.02": 4.462238504205374e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.239218407847259,
+     "0.02": 2.240075800575476
+    },
+    "ratio_of_differences_two_radii": [
+     1.7595780580255898,
+     2.2111862006528282
+    ],
+    "speeds_least_and_greatest": [
+     0.01719113620018999,
+     1.1196092039236627
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 13,
+    "start_on_grid": [
+     0,
+     2,
+     1
+    ],
+    "moved": 0.07126209424391274,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 7.322270050502896e-12,
+     "0.02": 3.3909783518219594e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.2359691244633577,
+     "0.02": 2.2362426118599563
+    },
+    "ratio_of_differences_two_radii": [
+     1.7793556662020436,
+     2.195605351379337
+    ],
+    "speeds_least_and_greatest": [
+     0.07421821577072314,
+     1.1179845622317477
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 54,
+    "start_on_grid": [
+     1,
+     3,
+     0
+    ],
+    "moved": 0.07542550480434429,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 8.681751745630747e-12,
+     "0.02": 3.1563634288697674e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.2473481053233226,
+     "0.02": 2.247522535588847
+    },
+    "ratio_of_differences_two_radii": [
+     1.7163655507730127,
+     2.64096311285643
+    ],
+    "speeds_least_and_greatest": [
+     0.01798148581082649,
+     1.1236740526616626
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 19,
+    "start_on_grid": [
+     0,
+     3,
+     1
+    ],
+    "moved": 0.07542550480434429,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 9.429717481661207e-12,
+     "0.02": 2.6895386602067422e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.2473481053216102,
+     "0.02": 2.2475225355879096
+    },
+    "ratio_of_differences_two_radii": [
+     1.7163655508819406,
+     2.6409631150791486
+    ],
+    "speeds_least_and_greatest": [
+     0.01798148578958078,
+     1.1236740526608204
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 44,
+    "start_on_grid": [
+     1,
+     1,
+     2
+    ],
+    "moved": 0.07817267312749188,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 7.191519688260309e-12,
+     "0.02": 2.4063702920259895e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.305217985317156,
+     "0.02": 2.3102969306713637
+    },
+    "ratio_of_differences_two_radii": [
+     1.985981289683686,
+     2.0153754455844264
+    ],
+    "speeds_least_and_greatest": [
+     0.09304310288756727,
+     1.1526089926586303
+    ],
+    "isolated": false,
+    "straight": true,
+    "one_speed": false
+   },
+   {
+    "grid_start": 179,
+    "start_on_grid": [
+     4,
+     5,
+     5
+    ],
+    "moved": 0.0720242483287045,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 7.563298596224588e-12,
+     "0.02": 4.9245866576183e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.313736188084244,
+     "0.02": 2.317342914513728
+    },
+    "ratio_of_differences_two_radii": [
+     1.9434952554517222,
+     2.0381986765906084
+    ],
+    "speeds_least_and_greatest": [
+     0.08981161349238902,
+     1.15686809404217
+    ],
+    "isolated": false,
+    "straight": true,
+    "one_speed": false
+   },
+   {
+    "grid_start": 50,
+    "start_on_grid": [
+     1,
+     2,
+     2
+    ],
+    "moved": 0.07377678143436381,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 8.892458123091482e-12,
+     "0.02": 3.822931931569491e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.3139435142225637,
+     "0.02": 2.3172336394070263
+    },
+    "ratio_of_differences_two_radii": [
+     1.957642247083467,
+     2.091941541496809
+    ],
+    "speeds_least_and_greatest": [
+     0.05847625148583231,
+     1.1569717571113236
+    ],
+    "isolated": false,
+    "straight": true,
+    "one_speed": false
+   },
+   {
+    "grid_start": 208,
+    "start_on_grid": [
+     5,
+     4,
+     4
+    ],
+    "moved": 0.0735891488941082,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 1.0636436869309659e-11,
+     "0.02": 3.075102886407192e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.318191550690541,
+     "0.02": 2.3215300473743383
+    },
+    "ratio_of_differences_two_radii": [
+     1.9327942010941848,
+     2.037299947223898
+    ],
+    "speeds_least_and_greatest": [
+     0.053641200096063435,
+     1.1590957753453086
+    ],
+    "isolated": false,
+    "straight": true,
+    "one_speed": false
+   },
+   {
+    "grid_start": 173,
+    "start_on_grid": [
+     4,
+     4,
+     5
+    ],
+    "moved": 0.07358914889410853,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 9.9993967697706e-12,
+     "0.02": 3.959656518980201e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.318191550685838,
+     "0.02": 2.3215300473720317
+    },
+    "ratio_of_differences_two_radii": [
+     1.9327942003110237,
+     2.0372999474097937
+    ],
+    "speeds_least_and_greatest": [
+     0.05364120014310265,
+     1.1590957753429694
+    ],
+    "isolated": false,
+    "straight": true,
+    "one_speed": false
+   }
+  ],
+  "isolated_points_only": false,
+  "seconds": 119.91174364089966
+ },
+ {
+  "kind": 3,
+  "pattern": 3,
+  "patterns_in_kind": 4,
+  "block_32_against_block_256": 1.554312234475219e-14,
+  "grid_points_where_the_two_meet": 14,
+  "grid_points": 216,
+  "levels_at_zero_over_the_grid": 112,
+  "levels_over_the_grid": 55296,
+  "highest_filled_on_grid": 2.1075456651176356e-16,
+  "lowest_empty_on_grid": -3.4741178061878583e-16,
+  "least_difference_found": 2.6371453587279215e-18,
+  "meeting_points_from_the_twenty_starts": 20,
+  "meeting_points": [
+   {
+    "grid_start": 28,
+    "start_on_grid": [
+     0,
+     4,
+     4
+    ],
+    "moved": 0.0,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 7.468545969840454e-16,
+     "0.02": 5.798746305248903e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.136332714792737,
+     "0.02": 1.1415254035882723
+    },
+    "ratio_of_differences_two_radii": [
+     0.07290701655492694,
+     12.712132191188347
+    ],
+    "speeds_least_and_greatest": [
+     0.0009775789635454951,
+     0.5681663573964397
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 14,
+    "start_on_grid": [
+     0,
+     2,
+     2
+    ],
+    "moved": 4.824082548043107e-09,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 4.154509464128912e-16,
+     "0.02": 2.4848162027942316e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.1326070251297282,
+     "0.02": 1.1378239625039674
+    },
+    "ratio_of_differences_two_radii": [
+     0.19536644361936603,
+     13.475607687231074
+    ],
+    "speeds_least_and_greatest": [
+     0.0006648134239398011,
+     0.5663035125648769
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 187,
+    "start_on_grid": [
+     5,
+     1,
+     1
+    ],
+    "moved": 3.431645288302924e-09,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 1.8865375349311547e-16,
+     "0.02": 6.347216322922058e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 0.7109893464362129,
+     "0.02": 0.7248629933665913
+    },
+    "ratio_of_differences_two_radii": [
+     0.08490967842784158,
+     111.9117453268179
+    ],
+    "speeds_least_and_greatest": [
+     0.0002085436838057229,
+     0.3554946732181637
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 84,
+    "start_on_grid": [
+     2,
+     2,
+     0
+    ],
+    "moved": 2.3039625998400077e-08,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 2.1443226177840767e-15,
+     "0.02": 7.0328025944729665e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.4005357973628527,
+     "0.02": 1.4080132143357722
+    },
+    "ratio_of_differences_two_radii": [
+     1.0443986519670498,
+     7.116471811085652
+    ],
+    "speeds_least_and_greatest": [
+     0.002200026894501078,
+     0.7002678986814828
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 172,
+    "start_on_grid": [
+     4,
+     4,
+     4
+    ],
+    "moved": 6.9180467698561574e-09,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 1.8275636058151984e-15,
+     "0.02": 4.3925301853742727e-17
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.4022111945258624,
+     "0.02": 1.411299268342859
+    },
+    "ratio_of_differences_two_radii": [
+     0.7249688392774803,
+     26.273659683764564
+    ],
+    "speeds_least_and_greatest": [
+     0.0005036640939505503,
+     0.7011055972629487
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 71,
+    "start_on_grid": [
+     1,
+     5,
+     5
+    ],
+    "moved": 3.001324741314794e-09,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 6.891064071437553e-16,
+     "0.02": 1.0003487207534383e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 0.7114047452620296,
+     "0.02": 0.725286247490192
+    },
+    "ratio_of_differences_two_radii": [
+     0.3127551912291749,
+     30.025155879392564
+    ],
+    "speeds_least_and_greatest": [
+     0.0008196646978783193,
+     0.3557023726310485
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 86,
+    "start_on_grid": [
+     2,
+     2,
+     2
+    ],
+    "moved": 5.026595592766083e-09,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 6.886168460021238e-16,
+     "0.02": 1.836680169550785e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.404414003320884,
+     "0.02": 1.4113379375083324
+    },
+    "ratio_of_differences_two_radii": [
+     0.09018272197641428,
+     6.903893254613806
+    ],
+    "speeds_least_and_greatest": [
+     0.0025519279409853698,
+     0.7022070016605252
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 191,
+    "start_on_grid": [
+     5,
+     1,
+     5
+    ],
+    "moved": 1.0034550481080403e-08,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 7.558127245661985e-16,
+     "0.02": 1.5793161293768497e-17
+    },
+    "largest_difference_over_radius": {
+     "0.01": 0.7108766653224035,
+     "0.02": 0.7248554011391064
+    },
+    "ratio_of_differences_two_radii": [
+     0.06187552859249058,
+     33.13925909599174
+    ],
+    "speeds_least_and_greatest": [
+     0.0007323609814144231,
+     0.35543833266121666
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 148,
+    "start_on_grid": [
+     4,
+     0,
+     4
+    ],
+    "moved": 1.0275618677216178e-08,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 1.4764273587750825e-15,
+     "0.02": 6.074695139814771e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.4019195155645205,
+     "0.02": 1.4114156625898304
+    },
+    "ratio_of_differences_two_radii": [
+     0.8323883620132324,
+     13.199889321545266
+    ],
+    "speeds_least_and_greatest": [
+     0.0011448954357851828,
+     0.7009597577823543
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 168,
+    "start_on_grid": [
+     4,
+     4,
+     0
+    ],
+    "moved": 5.90343325756106e-10,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 3.586857308001192e-15,
+     "0.02": 8.049082121211849e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.405826984396128,
+     "0.02": 1.413848124145432
+    },
+    "ratio_of_differences_two_radii": [
+     0.918790541669952,
+     4.17278363454559
+    ],
+    "speeds_least_and_greatest": [
+     0.00339256340987105,
+     0.7029134921980659
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 67,
+    "start_on_grid": [
+     1,
+     5,
+     1
+    ],
+    "moved": 1.2803667291354115e-08,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 7.76036136068506e-16,
+     "0.02": 3.3474622711272516e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 0.7082179575536933,
+     "0.02": 0.7218571594339772
+    },
+    "ratio_of_differences_two_radii": [
+     0.20165996186518048,
+     215.25997249093288
+    ],
+    "speeds_least_and_greatest": [
+     0.00010366235590142627,
+     0.35410897877692404
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 47,
+    "start_on_grid": [
+     1,
+     1,
+     5
+    ],
+    "moved": 1.62742148127412e-08,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 2.4632401947047164e-16,
+     "0.02": 1.3067757720034697e-17
+    },
+    "largest_difference_over_radius": {
+     "0.01": 0.7102422956813358,
+     "0.02": 0.7239396774414967
+    },
+    "ratio_of_differences_two_radii": [
+     0.15311846580133537,
+     633.7409663530178
+    ],
+    "speeds_least_and_greatest": [
+     3.592013017009013e-05,
+     0.35512114784069737
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 211,
+    "start_on_grid": [
+     5,
+     5,
+     1
+    ],
+    "moved": 1.0121341069362394e-08,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 2.9893225780571076e-16,
+     "0.02": 1.3268001086206968e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 0.710224500774909,
+     "0.02": 0.7239013530610353
+    },
+    "ratio_of_differences_two_radii": [
+     0.1524146728432632,
+     629.5941721446702
+    ],
+    "speeds_least_and_greatest": [
+     3.624576429434512e-05,
+     0.35511225038748606
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 74,
+    "start_on_grid": [
+     2,
+     0,
+     2
+    ],
+    "moved": 1.9173269514632525e-08,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 8.259503512696367e-16,
+     "0.02": 1.270426264070024e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.4070657457789748,
+     "0.02": 1.4150289091092387
+    },
+    "ratio_of_differences_two_radii": [
+     0.11726746854407664,
+     20.015944915207236
+    ],
+    "speeds_least_and_greatest": [
+     0.0007401565628993051,
+     0.7035328728895828
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 15,
+    "start_on_grid": [
+     0,
+     2,
+     3
+    ],
+    "moved": 0.02948818589277909,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 2.1434211244442047e-15,
+     "0.02": 1.2986766502489432e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.0673978338198962,
+     "0.02": 1.069310461827916
+    },
+    "ratio_of_differences_two_radii": [
+     0.3397862458037196,
+     10888.915342547585
+    ],
+    "speeds_least_and_greatest": [
+     1.5732678592218085e-06,
+     0.5336989169099858
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 19,
+    "start_on_grid": [
+     0,
+     3,
+     1
+    ],
+    "moved": 0.022426220828353605,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 5.995416451927374e-16,
+     "0.02": 3.769806523782231e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.066756337689999,
+     "0.02": 1.0693189567845558
+    },
+    "ratio_of_differences_two_radii": [
+     0.306228548092999,
+     117.16292514090024
+    ],
+    "speeds_least_and_greatest": [
+     0.00015109924303709636,
+     0.5333781688450613
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 8,
+    "start_on_grid": [
+     0,
+     1,
+     2
+    ],
+    "moved": 0.02004091610568717,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 7.381923902347069e-17,
+     "0.02": 3.3093420237098147e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.0693816658720292,
+     "0.02": 1.071811986017529
+    },
+    "ratio_of_differences_two_radii": [
+     0.00011438680690122086,
+     7.56857163718798
+    ],
+    "speeds_least_and_greatest": [
+     0.003149613053537979,
+     0.5346908329360626
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 33,
+    "start_on_grid": [
+     0,
+     5,
+     3
+    ],
+    "moved": 0.01805663278769055,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 2.6040925936820008e-15,
+     "0.02": 4.2615273854783904e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.0594423862349478,
+     "0.02": 1.062100353782463
+    },
+    "ratio_of_differences_two_radii": [
+     0.169608775096678,
+     8.333048712746525
+    ],
+    "speeds_least_and_greatest": [
+     0.0010650286288865335,
+     0.529721193117506
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 9,
+    "start_on_grid": [
+     0,
+     1,
+     3
+    ],
+    "moved": 0.022426220828353605,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 2.2386293893878695e-15,
+     "0.02": 8.480640941081083e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.0675134892703282,
+     "0.02": 1.0701824135842686
+    },
+    "ratio_of_differences_two_radii": [
+     0.5139659230201581,
+     20.083028067293817
+    ],
+    "speeds_least_and_greatest": [
+     0.000833111461713423,
+     0.5337567446351779
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 13,
+    "start_on_grid": [
+     0,
+     2,
+     1
+    ],
+    "moved": 0.02004091610568717,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 2.143331575688288e-17,
+     "0.02": 1.0401416590928177e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.0664504450775796,
+     "0.02": 1.068392082510753
+    },
+    "ratio_of_differences_two_radii": [
+     0.5117963194558789,
+     30.33034156628417
+    ],
+    "speeds_least_and_greatest": [
+     0.0005473038973658593,
+     0.5332252225388227
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   }
+  ],
+  "isolated_points_only": false,
+  "seconds": 108.17171430587769
+ },
+ {
+  "kind": 4,
+  "pattern": 11,
+  "patterns_in_kind": 6,
+  "block_32_against_block_256": 1.8207657603852567e-14,
+  "grid_points_where_the_two_meet": 32,
+  "grid_points": 216,
+  "levels_at_zero_over_the_grid": 296,
+  "levels_over_the_grid": 55296,
+  "highest_filled_on_grid": 4.818093605184779e-16,
+  "lowest_empty_on_grid": -7.034082802949625e-16,
+  "least_difference_found": 6.204874394293065e-18,
+  "meeting_points_from_the_twenty_starts": 20,
+  "meeting_points": [
+   {
+    "grid_start": 86,
+    "start_on_grid": [
+     2,
+     2,
+     2
+    ],
+    "moved": 0.0,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 5.493125680994181e-16,
+     "0.02": 1.9167531570696796e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.575576752937733,
+     "0.02": 1.5874914383631737
+    },
+    "ratio_of_differences_two_radii": [
+     0.8879948300895126,
+     1252.9758256012437
+    ],
+    "speeds_least_and_greatest": [
+     7.075430906970096e-06,
+     0.7877883764688965
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 200,
+    "start_on_grid": [
+     5,
+     3,
+     2
+    ],
+    "moved": 0.0,
+    "levels_meeting": 16,
+    "least_difference_over_radius": {
+     "0.01": 8.464018465379882e-16,
+     "0.02": 3.9851161466665415e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.10156594360823,
+     "0.02": 1.1135093466224253
+    },
+    "ratio_of_differences_two_radii": [
+     0.08242510540489961,
+     22.21943716576377
+    ],
+    "speeds_least_and_greatest": [
+     0.0007768125940559058,
+     0.5507829718041354
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 160,
+    "start_on_grid": [
+     4,
+     2,
+     4
+    ],
+    "moved": 0.0,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 5.669571307824658e-15,
+     "0.02": 1.1996054359089532e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.633832658336854,
+     "0.02": 1.6373906320358982
+    },
+    "ratio_of_differences_two_radii": [
+     0.190974091408909,
+     26.487108227519006
+    ],
+    "speeds_least_and_greatest": [
+     0.0016304054018289125,
+     0.8169163291684348
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 71,
+    "start_on_grid": [
+     1,
+     5,
+     5
+    ],
+    "moved": 2.38418573772492e-09,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 7.013669815739565e-15,
+     "0.02": 6.274872900384096e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 0.8948401297271708,
+     "0.02": 0.914718039932102
+    },
+    "ratio_of_differences_two_radii": [
+     0.6637243899717296,
+     14.937217672716933
+    ],
+    "speeds_least_and_greatest": [
+     0.0015274194719659328,
+     0.44742006486360225
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 140,
+    "start_on_grid": [
+     3,
+     5,
+     2
+    ],
+    "moved": 0.0,
+    "levels_meeting": 16,
+    "least_difference_over_radius": {
+     "0.01": 1.9733579215053643e-16,
+     "0.02": 2.3889678034338597e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.1089139459763715,
+     "0.02": 1.1202130791872524
+    },
+    "ratio_of_differences_two_radii": [
+     0.06021378675316692,
+     242.40049250725122
+    ],
+    "speeds_least_and_greatest": [
+     6.552378950054932e-05,
+     0.554456972988187
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 191,
+    "start_on_grid": [
+     5,
+     1,
+     5
+    ],
+    "moved": 9.536743172944284e-09,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 2.3651979407425227e-15,
+     "0.02": 4.2767768913195906e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 0.8890512980487347,
+     "0.02": 0.9088007913577479
+    },
+    "ratio_of_differences_two_radii": [
+     0.08919523982525121,
+     107.8820635790114
+    ],
+    "speeds_least_and_greatest": [
+     8.015002645436379e-05,
+     0.44452564902438296
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 170,
+    "start_on_grid": [
+     4,
+     4,
+     2
+    ],
+    "moved": 1.6514020633620142e-09,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 4.390029270816835e-16,
+     "0.02": 8.883214656697223e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.6408641853529082,
+     "0.02": 1.652599167401696
+    },
+    "ratio_of_differences_two_radii": [
+     0.08589987574854209,
+     25.552510997518944
+    ],
+    "speeds_least_and_greatest": [
+     0.0006899380120614193,
+     0.820432092676506
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 14,
+    "start_on_grid": [
+     0,
+     2,
+     2
+    ],
+    "moved": 0.0,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 2.972923391039177e-15,
+     "0.02": 3.531638600934458e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.6082462026322601,
+     "0.02": 1.620224497714927
+    },
+    "ratio_of_differences_two_radii": [
+     0.26370489016983567,
+     4.90018108132227
+    ],
+    "speeds_least_and_greatest": [
+     0.0011857820883452868,
+     0.8041231013161367
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 171,
+    "start_on_grid": [
+     4,
+     4,
+     3
+    ],
+    "moved": 0.0,
+    "levels_meeting": 16,
+    "least_difference_over_radius": {
+     "0.01": 2.460217236235368e-15,
+     "0.02": 2.546887948297588e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.1144733752673404,
+     "0.02": 1.1260970273051212
+    },
+    "ratio_of_differences_two_radii": [
+     0.1292794068316688,
+     87.07164804127244
+    ],
+    "speeds_least_and_greatest": [
+     0.0003107397773715195,
+     0.5572366876337068
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 58,
+    "start_on_grid": [
+     1,
+     3,
+     4
+    ],
+    "moved": 0.0,
+    "levels_meeting": 16,
+    "least_difference_over_radius": {
+     "0.01": 7.142651090541796e-16,
+     "0.02": 1.2754167693646646e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.095575233581087,
+     "0.02": 1.107294380375641
+    },
+    "ratio_of_differences_two_radii": [
+     0.13271082868513728,
+     510.653055472606
+    ],
+    "speeds_least_and_greatest": [
+     3.7593653131472826e-05,
+     0.5477876167905482
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 74,
+    "start_on_grid": [
+     2,
+     0,
+     2
+    ],
+    "moved": 0.0,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 7.819632270253643e-16,
+     "0.02": 7.303921431008509e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.6081483040998434,
+     "0.02": 1.6200292417732354
+    },
+    "ratio_of_differences_two_radii": [
+     0.8680134514698242,
+     116.08165665566749
+    ],
+    "speeds_least_and_greatest": [
+     6.82094394932982e-05,
+     0.8040741520499295
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 169,
+    "start_on_grid": [
+     4,
+     4,
+     1
+    ],
+    "moved": 0.0,
+    "levels_meeting": 16,
+    "least_difference_over_radius": {
+     "0.01": 9.461761352373028e-15,
+     "0.02": 2.153360070549943e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.0834034660866967,
+     "0.02": 1.0954768295629354
+    },
+    "ratio_of_differences_two_radii": [
+     0.11480898718379148,
+     96.26189626619465
+    ],
+    "speeds_least_and_greatest": [
+     0.0001920554370285433,
+     0.5417017330434364
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 118,
+    "start_on_grid": [
+     3,
+     1,
+     4
+    ],
+    "moved": 0.0,
+    "levels_meeting": 16,
+    "least_difference_over_radius": {
+     "0.01": 4.978746928709509e-16,
+     "0.02": 1.1250393346007433e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.089552651895725,
+     "0.02": 1.0994522541926397
+    },
+    "ratio_of_differences_two_radii": [
+     0.009592077588889062,
+     124.60357525985778
+    ],
+    "speeds_least_and_greatest": [
+     0.00010957978764374752,
+     0.5447763259478818
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 173,
+    "start_on_grid": [
+     4,
+     4,
+     5
+    ],
+    "moved": 0.0,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 1.2367518674491905e-15,
+     "0.02": 1.1578189425920515e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.559762666005897,
+     "0.02": 1.5708599927177973
+    },
+    "ratio_of_differences_two_radii": [
+     1.59013318534596,
+     3.120732429669973
+    ],
+    "speeds_least_and_greatest": [
+     0.0005572297342054504,
+     0.7798813330029942
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 84,
+    "start_on_grid": [
+     2,
+     2,
+     0
+    ],
+    "moved": 0.0,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 7.734336609175975e-16,
+     "0.02": 1.3963174244686568e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.5752332823122082,
+     "0.02": 1.5868063313087661
+    },
+    "ratio_of_differences_two_radii": [
+     0.6062748083202368,
+     4.357747307091182
+    ],
+    "speeds_least_and_greatest": [
+     0.0013974833015025546,
+     0.7876166411561494
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 148,
+    "start_on_grid": [
+     4,
+     0,
+     4
+    ],
+    "moved": 0.0,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 6.245847610490852e-15,
+     "0.02": 4.891132857986579e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.6259085029107625,
+     "0.02": 1.6377611764922078
+    },
+    "ratio_of_differences_two_radii": [
+     0.585781774825277,
+     27.24289008194683
+    ],
+    "speeds_least_and_greatest": [
+     0.00036422736432022157,
+     0.8129542514554661
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 47,
+    "start_on_grid": [
+     1,
+     1,
+     5
+    ],
+    "moved": 6.634599189132476e-06,
+    "levels_meeting": 4,
+    "least_difference_over_radius": {
+     "0.01": 6.864144809057168e-17,
+     "0.02": 7.369635943522048e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 0.032673943914544853,
+     "0.02": 0.06526871473320757
+    },
+    "ratio_of_differences_two_radii": [
+     1.310118926505013,
+     26.163018795852107
+    ],
+    "speeds_least_and_greatest": [
+     1.6419335642960724e-05,
+     0.016336971957339907
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 214,
+    "start_on_grid": [
+     5,
+     5,
+     4
+    ],
+    "moved": 1.945715864320172e-08,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 1.79929715527787e-15,
+     "0.02": 3.053898462482649e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.623604032877967,
+     "0.02": 1.6354885628252873
+    },
+    "ratio_of_differences_two_radii": [
+     1.4411994580993206,
+     4.327599130318639
+    ],
+    "speeds_least_and_greatest": [
+     0.001025064008736116,
+     0.8118020164390048
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 187,
+    "start_on_grid": [
+     5,
+     1,
+     1
+    ],
+    "moved": 1.4305114759416426e-08,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 7.157289134347821e-16,
+     "0.02": 1.0888181790170998e-15
+    },
+    "largest_difference_over_radius": {
+     "0.01": 0.9208223757396737,
+     "0.02": 0.9022748926808815
+    },
+    "ratio_of_differences_two_radii": [
+     0.9055761900356314,
+     7.161213067690469
+    ],
+    "speeds_least_and_greatest": [
+     0.0011421728431029333,
+     0.4604111878698528
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 87,
+    "start_on_grid": [
+     2,
+     2,
+     3
+    ],
+    "moved": 0.0,
+    "levels_meeting": 16,
+    "least_difference_over_radius": {
+     "0.01": 1.836462794014664e-16,
+     "0.02": 2.1885548423688891e-16
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.090862771917029,
+     "0.02": 1.101864396336605
+    },
+    "ratio_of_differences_two_radii": [
+     0.00824205562659124,
+     1101.2328329387656
+    ],
+    "speeds_least_and_greatest": [
+     1.7670454731593863e-05,
+     0.5454313859585653
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   }
+  ],
+  "isolated_points_only": false,
+  "seconds": 117.39073371887207
+ },
+ {
+  "kind": 5,
+  "pattern": 15,
+  "patterns_in_kind": 3,
+  "block_32_against_block_256": 1.9095836023552692e-14,
+  "grid_points_where_the_two_meet": 22,
+  "grid_points": 216,
+  "levels_at_zero_over_the_grid": 184,
+  "levels_over_the_grid": 55296,
+  "highest_filled_on_grid": 4.078506892035167e-16,
+  "lowest_empty_on_grid": -3.4875398629080217e-16,
+  "least_difference_found": 6.220293228694363e-20,
+  "meeting_points_from_the_twenty_starts": 20,
+  "meeting_points": [
+   {
+    "grid_start": 84,
+    "start_on_grid": [
+     2,
+     2,
+     0
+    ],
+    "moved": 1.424465205571511e-07,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 7.111729461413181e-12,
+     "0.02": 2.9848198916599294e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8254510483960178,
+     "0.02": 1.822065354659888
+    },
+    "ratio_of_differences_two_radii": [
+     1.9409670707332827,
+     2.0562455644827633
+    ],
+    "speeds_least_and_greatest": [
+     0.03293099597018042,
+     0.9127255241980164
+    ],
+    "isolated": false,
+    "straight": true,
+    "one_speed": false
+   },
+   {
+    "grid_start": 86,
+    "start_on_grid": [
+     2,
+     2,
+     2
+    ],
+    "moved": 4.439795685279169e-07,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 8.768356241693286e-12,
+     "0.02": 3.2484588222021935e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8276697131330624,
+     "0.02": 1.8274848251975888
+    },
+    "ratio_of_differences_two_radii": [
+     1.9355798128111774,
+     2.0555200473078425
+    ],
+    "speeds_least_and_greatest": [
+     0.07323687255103965,
+     0.91383485656656
+    ],
+    "isolated": false,
+    "straight": true,
+    "one_speed": false
+   },
+   {
+    "grid_start": 136,
+    "start_on_grid": [
+     3,
+     4,
+     4
+    ],
+    "moved": 1.1252967739163837e-08,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 4.36243232677627e-12,
+     "0.02": 5.61350015838946e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8336355435417797,
+     "0.02": 1.8395686402778082
+    },
+    "ratio_of_differences_two_radii": [
+     1.851320515841401,
+     2.1283081342920727
+    ],
+    "speeds_least_and_greatest": [
+     0.05322386401809243,
+     0.9168177717709115
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 95,
+    "start_on_grid": [
+     2,
+     3,
+     5
+    ],
+    "moved": 1.2203157222804819e-06,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 4.990196652705004e-12,
+     "0.02": 2.577625798988314e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8178112029984344,
+     "0.02": 1.8114028867442906
+    },
+    "ratio_of_differences_two_radii": [
+     1.8619668102174578,
+     2.1265185242422393
+    ],
+    "speeds_least_and_greatest": [
+     0.02553173295192851,
+     0.9089056014993407
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 148,
+    "start_on_grid": [
+     4,
+     0,
+     4
+    ],
+    "moved": 1.1289765649127576e-06,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 7.160076632918009e-12,
+     "0.02": 2.961104329608244e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8347614118584585,
+     "0.02": 1.8391113145369526
+    },
+    "ratio_of_differences_two_radii": [
+     1.9392443082913138,
+     2.056171990040494
+    ],
+    "speeds_least_and_greatest": [
+     0.03294087654696546,
+     0.9173807059292747
+    ],
+    "isolated": false,
+    "straight": true,
+    "one_speed": false
+   },
+   {
+    "grid_start": 74,
+    "start_on_grid": [
+     2,
+     0,
+     2
+    ],
+    "moved": 8.575474947173776e-07,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 7.695268687519579e-12,
+     "0.02": 3.2241968480812473e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8255039466923535,
+     "0.02": 1.822773434143362
+    },
+    "ratio_of_differences_two_radii": [
+     1.9362858192424597,
+     2.0539728060478617
+    ],
+    "speeds_least_and_greatest": [
+     0.03408542951493556,
+     0.9127519733461849
+    ],
+    "isolated": false,
+    "straight": true,
+    "one_speed": false
+   },
+   {
+    "grid_start": 122,
+    "start_on_grid": [
+     3,
+     2,
+     2
+    ],
+    "moved": 1.0524977538126378e-06,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 7.907953532588759e-12,
+     "0.02": 2.7186621030357618e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8257042013197533,
+     "0.02": 1.8256594479490684
+    },
+    "ratio_of_differences_two_radii": [
+     1.8473482225095148,
+     2.1255769536085967
+    ],
+    "speeds_least_and_greatest": [
+     0.05565480120608337,
+     0.9128521006599136
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 163,
+    "start_on_grid": [
+     4,
+     3,
+     1
+    ],
+    "moved": 1.3741185835801655e-06,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 8.839642688017687e-12,
+     "0.02": 4.939078214681892e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8301562797689623,
+     "0.02": 1.8360761903061282
+    },
+    "ratio_of_differences_two_radii": [
+     1.850318384111717,
+     2.117166575668871
+    ],
+    "speeds_least_and_greatest": [
+     0.026554747209441336,
+     0.9150781398845172
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 153,
+    "start_on_grid": [
+     4,
+     1,
+     3
+    ],
+    "moved": 6.065974892566499e-07,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 4.983943091604115e-12,
+     "0.02": 2.4945798461636554e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8301342877303246,
+     "0.02": 1.836046938829934
+    },
+    "ratio_of_differences_two_radii": [
+     1.8617055516026904,
+     2.1258004597045264
+    ],
+    "speeds_least_and_greatest": [
+     0.025538191377544348,
+     0.9150671438651703
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 168,
+    "start_on_grid": [
+     4,
+     4,
+     0
+    ],
+    "moved": 1.4161327638315691e-06,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 7.884438135574262e-12,
+     "0.02": 3.138560549183233e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8347933062076736,
+     "0.02": 1.839153498443987
+    },
+    "ratio_of_differences_two_radii": [
+     1.9361346427799635,
+     2.0522711966616636
+    ],
+    "speeds_least_and_greatest": [
+     0.03409566939060966,
+     0.9173966531039253
+    ],
+    "isolated": false,
+    "straight": true,
+    "one_speed": false
+   },
+   {
+    "grid_start": 79,
+    "start_on_grid": [
+     2,
+     1,
+     1
+    ],
+    "moved": 1.0386124572179364e-06,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 1.4162517878583619e-11,
+     "0.02": 3.506747881713274e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.0609679413121884,
+     "0.02": 2.058760911688128
+    },
+    "ratio_of_differences_two_radii": [
+     1.966525621152845,
+     2.0063564067824555
+    ],
+    "speeds_least_and_greatest": [
+     0.0398707042897144,
+     1.0304839706561315
+    ],
+    "isolated": false,
+    "straight": true,
+    "one_speed": false
+   },
+   {
+    "grid_start": 64,
+    "start_on_grid": [
+     1,
+     4,
+     4
+    ],
+    "moved": 9.83803381558237e-07,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 8.071518500369246e-12,
+     "0.02": 2.79368625184562e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.833633460625869,
+     "0.02": 1.8395664719378189
+    },
+    "ratio_of_differences_two_radii": [
+     1.8469737930251873,
+     2.124811898140631
+    ],
+    "speeds_least_and_greatest": [
+     0.05562316925782373,
+     0.916816730312956
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 179,
+    "start_on_grid": [
+     4,
+     5,
+     5
+    ],
+    "moved": 1.6251221006180518e-06,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 1.4166667735259611e-11,
+     "0.02": 3.3828728009903417e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 2.064397919847891,
+     "0.02": 2.065616229530424
+    },
+    "ratio_of_differences_two_radii": [
+     1.9666338546542594,
+     2.006324502754705
+    ],
+    "speeds_least_and_greatest": [
+     0.03988175835243901,
+     1.0321989599240111
+    ],
+    "isolated": false,
+    "straight": true,
+    "one_speed": false
+   },
+   {
+    "grid_start": 100,
+    "start_on_grid": [
+     2,
+     4,
+     4
+    ],
+    "moved": 7.921400086453471e-08,
+    "levels_meeting": 12,
+    "least_difference_over_radius": {
+     "0.01": 7.806457774291056e-12,
+     "0.02": 2.8040176338051218e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.6984364838650987,
+     "0.02": 1.698417068907651
+    },
+    "ratio_of_differences_two_radii": [
+     1.993102175451659,
+     3.989191944379999
+    ],
+    "speeds_least_and_greatest": [
+     0.00991324615191418,
+     0.8492182419326086
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 14,
+    "start_on_grid": [
+     0,
+     2,
+     2
+    ],
+    "moved": 9.318319875588957e-07,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 1.1374372191716913e-11,
+     "0.02": 4.408934018501954e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.827675575105136,
+     "0.02": 1.8275619911224075
+    },
+    "ratio_of_differences_two_radii": [
+     1.9376658027266027,
+     2.056947012882818
+    ],
+    "speeds_least_and_greatest": [
+     0.07057793151277471,
+     0.9138377875526472
+    ],
+    "isolated": false,
+    "straight": true,
+    "one_speed": false
+   },
+   {
+    "grid_start": 158,
+    "start_on_grid": [
+     4,
+     2,
+     2
+    ],
+    "moved": 3.860985567423251e-08,
+    "levels_meeting": 12,
+    "least_difference_over_radius": {
+     "0.01": 4.638949230402493e-12,
+     "0.02": 3.5537500047368367e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.6978906800356655,
+     "0.02": 1.6973266288604134
+    },
+    "ratio_of_differences_two_radii": [
+     1.9933857892473263,
+     3.989067375599467
+    ],
+    "speeds_least_and_greatest": [
+     0.009914259420816373,
+     0.8489453400178556
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 172,
+    "start_on_grid": [
+     4,
+     4,
+     4
+    ],
+    "moved": 6.905009143623341e-07,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 1.1242564689235114e-11,
+     "0.02": 4.475924115027826e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8369574231892143,
+     "0.02": 1.841301529212907
+    },
+    "ratio_of_differences_two_radii": [
+     1.93702224327645,
+     2.0566043709486728
+    ],
+    "speeds_least_and_greatest": [
+     0.07053249271547934,
+     0.9184787115946955
+    ],
+    "isolated": false,
+    "straight": true,
+    "one_speed": false
+   },
+   {
+    "grid_start": 28,
+    "start_on_grid": [
+     0,
+     4,
+     4
+    ],
+    "moved": 2.3846816929618143e-08,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 8.794156315953984e-12,
+     "0.02": 4.8677036684852516e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8369544101818083,
+     "0.02": 1.8412984051883865
+    },
+    "ratio_of_differences_two_radii": [
+     1.9352300753422502,
+     2.0548893086170748
+    ],
+    "speeds_least_and_greatest": [
+     0.07318994766528229,
+     0.9184772050909433
+    ],
+    "isolated": false,
+    "straight": true,
+    "one_speed": false
+   },
+   {
+    "grid_start": 105,
+    "start_on_grid": [
+     2,
+     5,
+     3
+    ],
+    "moved": 2.511329723033469e-06,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 8.633103693445844e-12,
+     "0.02": 4.926241030956386e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8178473089229241,
+     "0.02": 1.8114887196423124
+    },
+    "ratio_of_differences_two_radii": [
+     1.8509616397797624,
+     2.117453072222862
+    ],
+    "speeds_least_and_greatest": [
+     0.026547631633878188,
+     0.9089236544615554
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   },
+   {
+    "grid_start": 194,
+    "start_on_grid": [
+     5,
+     2,
+     2
+    ],
+    "moved": 9.36384247159814e-07,
+    "levels_meeting": 8,
+    "least_difference_over_radius": {
+     "0.01": 4.4146007809696436e-12,
+     "0.02": 5.597530029758324e-12
+    },
+    "largest_difference_over_radius": {
+     "0.01": 1.8257139807637695,
+     "0.02": 1.8256983887719784
+    },
+    "ratio_of_differences_two_radii": [
+     1.8520129722079532,
+     2.1287233131305423
+    ],
+    "speeds_least_and_greatest": [
+     0.05325258002240843,
+     0.9128569903819005
+    ],
+    "isolated": false,
+    "straight": false,
+    "one_speed": false
+   }
+  ],
+  "isolated_points_only": false,
+  "seconds": 111.85425996780396
+ }
+]

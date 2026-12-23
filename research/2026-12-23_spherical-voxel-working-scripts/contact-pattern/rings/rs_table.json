@@ -1,0 +1,256 @@
+[
+ {
+  "kind": 0,
+  "patterns": [
+   0
+  ],
+  "how_many": 1,
+  "in_the_eight": 1,
+  "share": [
+   0.0
+  ],
+  "overlap_at_half": 2.5987204941200064e-15,
+  "three_smallest_overlaps_other_fillings": [
+   [
+    84,
+    0.033221
+   ],
+   [
+    172,
+    0.033221
+   ],
+   [
+    250,
+    0.064265
+   ]
+  ],
+  "least_overlap_other_fillings": [
+   0.03322148370969202,
+   0.03322148370969202
+  ],
+  "lowest_level": [
+   -3.0000000000000013,
+   -3.0000000000000013
+  ],
+  "states_at_lowest": [
+   1
+  ],
+  "highest_level": 3.0000000000000004
+ },
+ {
+  "kind": 1,
+  "patterns": [
+   1,
+   4,
+   6,
+   9,
+   18,
+   24
+  ],
+  "how_many": 6,
+  "in_the_eight": 0,
+  "share": [
+   0.333333
+  ],
+  "overlap_at_half": 1.0179039918282166e-15,
+  "three_smallest_overlaps_other_fillings": [
+   [
+    160,
+    0.012713
+   ],
+   [
+    96,
+    0.012713
+   ],
+   [
+    8,
+    0.02192
+   ]
+  ],
+  "least_overlap_other_fillings": [
+   0.012713010436111283,
+   0.01271301043611417
+  ],
+  "lowest_level": [
+   -2.8477590650225766,
+   -2.8477590650225735
+  ],
+  "states_at_lowest": [
+   2
+  ],
+  "highest_level": 2.8477590650225824
+ },
+ {
+  "kind": 2,
+  "patterns": [
+   2,
+   5,
+   7,
+   8,
+   10,
+   13,
+   17,
+   20,
+   22,
+   25,
+   27,
+   30
+  ],
+  "how_many": 12,
+  "in_the_eight": 0,
+  "share": [
+   0.5
+  ],
+  "overlap_at_half": 7.370597844992282e-16,
+  "three_smallest_overlaps_other_fillings": [
+   [
+    12,
+    0.021395
+   ],
+   [
+    244,
+    0.021395
+   ],
+   [
+    16,
+    0.026451
+   ]
+  ],
+  "least_overlap_other_fillings": [
+   0.021395079971841646,
+   0.0213950799718452
+  ],
+  "lowest_level": [
+   -2.8051266917527675,
+   -2.8051266917527617
+  ],
+  "states_at_lowest": [
+   2
+  ],
+  "highest_level": 2.805126691752766
+ },
+ {
+  "kind": 3,
+  "patterns": [
+   3,
+   12,
+   16,
+   31
+  ],
+  "how_many": 4,
+  "in_the_eight": 4,
+  "share": [
+   0.5
+  ],
+  "overlap_at_half": 2.215082217749084e-15,
+  "three_smallest_overlaps_other_fillings": [
+   [
+    250,
+    0.044815
+   ],
+   [
+    6,
+    0.044815
+   ],
+   [
+    2,
+    0.046552
+   ]
+  ],
+  "least_overlap_other_fillings": [
+   0.04481500062466193,
+   0.04481500062466859
+  ],
+  "lowest_level": [
+   -2.7912878474779226,
+   -2.7912878474779204
+  ],
+  "states_at_lowest": [
+   4
+  ],
+  "highest_level": 2.7912878474779292
+ },
+ {
+  "kind": 4,
+  "patterns": [
+   11,
+   14,
+   21,
+   23,
+   26,
+   29
+  ],
+  "how_many": 6,
+  "in_the_eight": 0,
+  "share": [
+   0.666667
+  ],
+  "overlap_at_half": 2.5571340349316766e-15,
+  "three_smallest_overlaps_other_fillings": [
+   [
+    240,
+    0.00726
+   ],
+   [
+    16,
+    0.00726
+   ],
+   [
+    2,
+    0.015545
+   ]
+  ],
+  "least_overlap_other_fillings": [
+   0.007259781507901852,
+   0.007259781507905849
+  ],
+  "lowest_level": [
+   -2.749117547746524,
+   -2.749117547746522
+  ],
+  "states_at_lowest": [
+   2
+  ],
+  "highest_level": 2.7491175477465246
+ },
+ {
+  "kind": 5,
+  "patterns": [
+   15,
+   19,
+   28
+  ],
+  "how_many": 3,
+  "in_the_eight": 3,
+  "share": [
+   0.666667
+  ],
+  "overlap_at_half": 3.8087575595482584e-15,
+  "three_smallest_overlaps_other_fillings": [
+   [
+    4,
+    0.027318
+   ],
+   [
+    252,
+    0.027318
+   ],
+   [
+    116,
+    0.05102
+   ]
+  ],
+  "least_overlap_other_fillings": [
+   0.027317640039755897,
+   0.027317640039756785
+  ],
+  "lowest_level": [
+   -2.797932651931814,
+   -2.7979326519318133
+  ],
+  "states_at_lowest": [
+   2
+  ],
+  "highest_level": 2.7979326519318146
+ }
+]

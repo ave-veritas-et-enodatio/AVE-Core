@@ -1,0 +1,848 @@
+{
+ "knot": {
+  "shed": [
+   {
+    "form": "linear",
+    "yield_deg": 30,
+    "static": {
+     "gaps": "tet +1, oct -1",
+     "dead": 42,
+     "energy": 2.813466520526787,
+     "off": 4
+    },
+    "with_inertia": {
+     "gaps": "tet +1, oct -1",
+     "dead": 42,
+     "energy": 2.8135926307105104,
+     "off": 4,
+     "kinetic_left": 9.248714455231222e-05
+    },
+    "radiated": 0.010681859900051516,
+    "E0": 2.824418203122372,
+    "spread": [
+     0.10997213323812308,
+     0.1503024900672872
+    ],
+    "energy_error": 1.8136608523899866e-05
+   },
+   {
+    "form": "linear",
+    "yield_deg": 60,
+    "static": {
+     "gaps": "none",
+     "dead": 23,
+     "energy": 5.749999999999999,
+     "off": 2
+    },
+    "with_inertia": {
+     "gaps": "none",
+     "dead": 23,
+     "energy": 5.750841534361384,
+     "off": 2,
+     "kinetic_left": 0.0007082326279560168
+    },
+    "radiated": 4.643543041924474,
+    "E0": 10.405499922350064,
+    "spread": [
+     0.046901895288156484,
+     0.2192594890117198
+    ],
+    "energy_error": 0.001000155063563657
+   },
+   {
+    "form": "linear",
+    "yield_deg": 90,
+    "static": {
+     "gaps": "none",
+     "dead": 23,
+     "energy": 11.499999999999998,
+     "off": 2
+    },
+    "with_inertia": {
+     "gaps": "none",
+     "dead": 23,
+     "energy": 11.50076923960699,
+     "off": 2,
+     "kinetic_left": 0.0004982979837512574
+    },
+    "radiated": 6.501129665491577,
+    "E0": 18.02064507296511,
+    "spread": [
+     0.05412616829840421,
+     0.24118982865176528
+    ],
+    "energy_error": 0.0010126091385134206
+   },
+   {
+    "form": "sharp",
+    "yield_deg": 30,
+    "static": {
+     "gaps": "tet +1, oct -1",
+     "dead": 42,
+     "energy": 5.626933041053574,
+     "off": 4
+    },
+    "with_inertia": {
+     "gaps": "tet +1, oct -1",
+     "dead": 42,
+     "energy": 5.627122776931001,
+     "off": 4,
+     "kinetic_left": 8.222043213768541e-05
+    },
+    "radiated": 0.011173987284892262,
+    "E0": 5.63843253141539,
+    "spread": [
+     0.10457107349995036,
+     0.14609826775336146
+    ],
+    "energy_error": 9.49674702332981e-06
+   },
+   {
+    "form": "sharp",
+    "yield_deg": 60,
+    "static": {
+     "gaps": "none",
+     "dead": 23,
+     "energy": 11.499999999999998,
+     "off": 2
+    },
+    "with_inertia": {
+     "gaps": "none",
+     "dead": 23,
+     "energy": 11.505233754604625,
+     "off": 2,
+     "kinetic_left": 0.008013854707435035
+    },
+    "radiated": 8.03826351376143,
+    "E0": 19.600492692968743,
+    "spread": [
+     0.05324209868825196,
+     0.2545880868795427
+    ],
+    "energy_error": 0.002498996870258563
+   },
+   {
+    "form": "sharp",
+    "yield_deg": 90,
+    "static": {
+     "gaps": "none",
+     "dead": 23,
+     "energy": 22.999999999999996,
+     "off": 2
+    },
+    "with_inertia": {
+     "gaps": "tet -1, oct +1",
+     "dead": 23,
+     "energy": 23.00846086925729,
+     "off": 2,
+     "kinetic_left": 0.012290372283436818
+    },
+    "radiated": 8.616119516263707,
+    "E0": 31.60957036467569,
+    "spread": [
+     0.05252469818053124,
+     0.25632582381117097
+    ],
+    "energy_error": 0.0008636749191395232
+   }
+  ],
+  "travel": [
+   {
+    "yield_deg": 30,
+    "knock": "own arrows, w0 = 0.02",
+    "outcomes": [
+     {
+      "stranded": 3,
+      "dead": 33,
+      "farthest": 0.6123724356957945,
+      "energy": 2.2238226277904096,
+      "gaps": "none"
+     },
+     {
+      "stranded": 3,
+      "dead": 33,
+      "farthest": 0.6123724356957945,
+      "energy": 2.211367463827602,
+      "gaps": "tet +1, oct -1"
+     },
+     {
+      "stranded": 2,
+      "dead": 23,
+      "farthest": 0.6123724356957945,
+      "energy": 1.5558005322335169,
+      "gaps": "none"
+     }
+    ]
+   },
+   {
+    "yield_deg": 30,
+    "knock": "own arrows, w0 = 0.05",
+    "outcomes": [
+     {
+      "stranded": 1,
+      "dead": 12,
+      "farthest": 0.6123724356957945,
+      "energy": 0.9423120177341366,
+      "gaps": "none"
+     },
+     {
+      "stranded": 2,
+      "dead": 23,
+      "farthest": 0.6123724356957945,
+      "energy": 1.6067674033610837,
+      "gaps": "none"
+     },
+     {
+      "stranded": 1,
+      "dead": 12,
+      "farthest": 0.6123724356957945,
+      "energy": 0.8109026488019773,
+      "gaps": "none"
+     }
+    ]
+   },
+   {
+    "yield_deg": 30,
+    "knock": "own arrows, w0 = 0.20",
+    "outcomes": [
+     {
+      "stranded": 1,
+      "dead": 12,
+      "farthest": 0.6123724356957945,
+      "energy": 0.9479018924959535,
+      "gaps": "none"
+     },
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 0.021395687325535005,
+      "gaps": "none"
+     },
+     {
+      "stranded": 1,
+      "dead": 12,
+      "farthest": 0.6123724356957945,
+      "energy": 0.8325466057669979,
+      "gaps": "none"
+     }
+    ]
+   },
+   {
+    "yield_deg": 30,
+    "knock": "own arrows, w0 = 0.50",
+    "outcomes": [
+     {
+      "stranded": 2,
+      "dead": 23,
+      "farthest": 0.6123724356957945,
+      "energy": 1.7720278078585447,
+      "gaps": "none"
+     },
+     {
+      "stranded": 4,
+      "dead": 42,
+      "farthest": 0.6123724356957945,
+      "energy": 3.3134665205267035,
+      "gaps": "tet -1, oct +1"
+     },
+     {
+      "stranded": 3,
+      "dead": 33,
+      "farthest": 0.6123724356957945,
+      "energy": 2.5857284173985566,
+      "gaps": "none"
+     }
+    ]
+   },
+   {
+    "yield_deg": 30,
+    "knock": "own arrows, w0 = 1.00",
+    "outcomes": [
+     {
+      "stranded": 3,
+      "dead": 32,
+      "farthest": 0.6123724356957945,
+      "energy": 3.8419396593761674,
+      "gaps": "none"
+     },
+     {
+      "stranded": 2,
+      "dead": 23,
+      "farthest": 0.6123724356957945,
+      "energy": 2.0618274723708536,
+      "gaps": "none"
+     },
+     {
+      "stranded": 3,
+      "dead": 33,
+      "farthest": 0.6123724356957945,
+      "energy": 3.718217464167882,
+      "gaps": "none"
+     }
+    ]
+   },
+   {
+    "yield_deg": 30,
+    "knock": "own arrows, w0 = 2.00",
+    "outcomes": [
+     {
+      "stranded": 4,
+      "dead": 42,
+      "farthest": 0.6123724356957945,
+      "energy": 10.55128813438754,
+      "gaps": "none"
+     },
+     {
+      "stranded": 4,
+      "dead": 42,
+      "farthest": 0.6123724356957945,
+      "energy": 10.813466520526795,
+      "gaps": "none"
+     },
+     {
+      "stranded": 4,
+      "dead": 41,
+      "farthest": 0.6123724356957945,
+      "energy": 10.422402781863257,
+      "gaps": "none"
+     }
+    ]
+   },
+   {
+    "yield_deg": 30,
+    "knock": "wave from one side, w0 = 0.2",
+    "outcomes": [
+     {
+      "stranded": 4,
+      "dead": 42,
+      "farthest": 0.6123724356957945,
+      "energy": 2.821511844141228,
+      "gaps": "tet +1, oct -1"
+     }
+    ]
+   },
+   {
+    "yield_deg": 30,
+    "knock": "wave from one side, w0 = 0.5",
+    "outcomes": [
+     {
+      "stranded": 4,
+      "dead": 42,
+      "farthest": 0.6123724356957945,
+      "energy": 2.86057867411024,
+      "gaps": "tet +1, oct -1"
+     }
+    ]
+   },
+   {
+    "yield_deg": 60,
+    "knock": "own arrows, w0 = 0.02",
+    "outcomes": [
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 0.5494351182084715,
+      "gaps": "none"
+     },
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 0.40803423785451426,
+      "gaps": "none"
+     },
+     {
+      "stranded": 1,
+      "dead": 12,
+      "farthest": 0.6123724356957945,
+      "energy": 3.0564986662553264,
+      "gaps": "none"
+     }
+    ]
+   },
+   {
+    "yield_deg": 60,
+    "knock": "own arrows, w0 = 0.05",
+    "outcomes": [
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 0.10200991255110436,
+      "gaps": "none"
+     },
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 0.10988605999888093,
+      "gaps": "none"
+     },
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 0.10313849511011883,
+      "gaps": "none"
+     }
+    ]
+   },
+   {
+    "yield_deg": 60,
+    "knock": "own arrows, w0 = 0.20",
+    "outcomes": [
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 0.0629893388776753,
+      "gaps": "none"
+     },
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 0.055187080171653954,
+      "gaps": "none"
+     },
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 0.07170350172247464,
+      "gaps": "none"
+     }
+    ]
+   },
+   {
+    "yield_deg": 60,
+    "knock": "own arrows, w0 = 0.50",
+    "outcomes": [
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 0.04995299489865231,
+      "gaps": "none"
+     },
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 0.07317401874293607,
+      "gaps": "none"
+     },
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 0.07772185762029664,
+      "gaps": "none"
+     }
+    ]
+   },
+   {
+    "yield_deg": 60,
+    "knock": "own arrows, w0 = 1.00",
+    "outcomes": [
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 0.08069966476881829,
+      "gaps": "none"
+     },
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 0.08478029114045933,
+      "gaps": "none"
+     },
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 0.07188566902378649,
+      "gaps": "none"
+     }
+    ]
+   },
+   {
+    "yield_deg": 60,
+    "knock": "own arrows, w0 = 2.00",
+    "outcomes": [
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 3.3382161802083026,
+      "gaps": "none"
+     },
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 0.253458540572539,
+      "gaps": "none"
+     },
+     {
+      "stranded": 0,
+      "dead": 0,
+      "farthest": 0.6123724356957945,
+      "energy": 0.12774620150397326,
+      "gaps": "none"
+     }
+    ]
+   },
+   {
+    "yield_deg": 60,
+    "knock": "wave from one side, w0 = 0.2",
+    "outcomes": [
+     {
+      "stranded": 2,
+      "dead": 23,
+      "farthest": 0.6123724356957945,
+      "energy": 5.758659023095692,
+      "gaps": "none"
+     }
+    ]
+   },
+   {
+    "yield_deg": 60,
+    "knock": "wave from one side, w0 = 0.5",
+    "outcomes": [
+     {
+      "stranded": 2,
+      "dead": 23,
+      "farthest": 0.6123724356957945,
+      "energy": 5.803642601629618,
+      "gaps": "none"
+     }
+    ]
+   }
+  ],
+  "energies": [
+   {
+    "yield_deg": 30,
+    "knot": 2.8134665205267884,
+    "knot_dead": 42,
+    "four_alone": 0.4019237886466839,
+    "held_hedgehog": 109.26577222044682
+   },
+   {
+    "yield_deg": 60,
+    "knot": 5.750000000000002,
+    "knot_dead": 23,
+    "four_alone": 1.4999999999999996,
+    "held_hedgehog": 151.3184278729367
+   },
+   {
+    "yield_deg": 90,
+    "knot": 11.499999999999998,
+    "knot_dead": 23,
+    "four_alone": 2.9999999999999996,
+    "held_hedgehog": 163.98032545845058
+   }
+  ]
+ },
+ "trap": [
+  {
+   "w0": 0.3,
+   "softening": true,
+   "kept": {
+    "20": 0.05094034920941138,
+    "50": 0.003984097296949905,
+    "100": 0.0010391767864392258,
+    "200": 8.93394502166955e-05
+   },
+   "soaked": 0.999600625854526,
+   "end": "swinging, frequency 3.903, speed up to 0.002",
+   "energy_error": 2.2388792777494615e-06
+  },
+  {
+   "w0": 2.6,
+   "softening": false,
+   "kept": {
+    "20": 0.05104531471749466,
+    "50": 0.003984803033289009,
+    "100": 0.0010598540359431094,
+    "200": 9.219772070216552e-05
+   },
+   "soaked": 0.999586038692079,
+   "end": "swinging, frequency 3.903, speed up to 0.015",
+   "energy_error": 4.2022240354100404e-07
+  },
+  {
+   "w0": 1.5,
+   "softening": true,
+   "kept": {
+    "20": 0.05001673288575751,
+    "50": 0.0041864309152636805,
+    "100": 0.0005647001756280292,
+    "200": 2.842803629653481e-05
+   },
+   "soaked": 0.9999274304870589,
+   "end": "swinging, frequency 3.903, speed up to 0.006",
+   "energy_error": 5.32270346060848e-05
+  },
+  {
+   "w0": 2.2,
+   "softening": true,
+   "kept": {
+    "20": 0.07232489696045824,
+    "50": 0.006744794787175984,
+    "100": 0.0003657959984128315,
+    "200": 2.0226018533425657e-06
+   },
+   "soaked": 1.000142220241734,
+   "end": "swinging, frequency 2.015, speed up to 0.005",
+   "energy_error": 0.00015044352104687242
+  },
+  {
+   "w0": 2.3,
+   "softening": true,
+   "kept": {
+    "20": 0.09937179111913785,
+    "50": 0.010832627765952365,
+    "100": 0.0006341053590160372,
+    "200": 9.27703214683998e-06
+   },
+   "soaked": 1.0001288654692175,
+   "end": "swinging, frequency 3.274, speed up to 0.007",
+   "energy_error": 0.00017085522066295766
+  },
+  {
+   "w0": 2.4,
+   "softening": true,
+   "kept": {
+    "20": 0.08232487372296518,
+    "50": 0.00685630367425418,
+    "100": 0.00045167425704409965,
+    "200": 2.0763360860449657e-05
+   },
+   "soaked": 1.0000418384388987,
+   "end": "swinging, frequency 3.903, speed up to 0.006",
+   "energy_error": 0.00013299487500750828
+  },
+  {
+   "w0": 2.5,
+   "softening": true,
+   "kept": {
+    "20": 0.943636810750126,
+    "50": 0.9369739319357216,
+    "100": 0.9327800570984145,
+    "200": 0.9253753848759051
+   },
+   "soaked": 0.07352987868709221,
+   "end": "spinning freely, rate 0.501",
+   "energy_error": 0.0005294808043885268
+  },
+  {
+   "w0": 2.6,
+   "softening": true,
+   "kept": {
+    "20": 0.9520756187738805,
+    "50": 0.9418603068513809,
+    "100": 0.9341589330928993,
+    "200": 0.9195247378846888
+   },
+   "soaked": 0.07487059019482667,
+   "end": "spinning freely, rate 0.777",
+   "energy_error": 0.0004453687244450055
+  },
+  {
+   "w0": 3.0,
+   "softening": true,
+   "kept": {
+    "20": 0.9723151237616082,
+    "50": 0.9711539233337015,
+    "100": 0.9710775945923689,
+    "200": 0.9710682247030087
+   },
+   "soaked": 0.02950308372993094,
+   "end": "spinning freely, rate 1.574",
+   "energy_error": 0.0005743065263106306
+  },
+  {
+   "w0": 4.0,
+   "softening": true,
+   "kept": {
+    "20": 0.993185401483328,
+    "50": 0.992901205598414,
+    "100": 0.9928880572403412,
+    "200": 0.9928851615865124
+   },
+   "soaked": 0.007661719404589262,
+   "end": "spinning freely, rate 3.138",
+   "energy_error": 0.0005480319704602721
+  },
+  {
+   "w0": 8.0,
+   "softening": true,
+   "kept": {
+    "20": 1.000193150189564,
+    "50": 1.0001780550884973,
+    "100": 1.0001774109354464,
+    "200": 1.0001772518786107
+   },
+   "soaked": 0.00039238576809375036,
+   "end": "spinning freely, rate 7.616",
+   "energy_error": 0.0005697063327030349
+  }
+ ],
+ "beads": [
+  {
+   "N": 7,
+   "free": {
+    "count": 7,
+    "turns": [
+     -3,
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   "gripped": {
+    "count": 1,
+    "turns": [
+     0
+    ]
+   }
+  },
+  {
+   "N": 8,
+   "free": {
+    "count": 9,
+    "turns": [
+     -3,
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     4
+    ]
+   },
+   "gripped": {
+    "count": 3,
+    "turns": [
+     0,
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "N": 9,
+   "free": {
+    "count": 9,
+    "turns": [
+     -4,
+     -3,
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "gripped": {
+    "count": 1,
+    "turns": [
+     0
+    ]
+   }
+  },
+  {
+   "N": 10,
+   "free": {
+    "count": 11,
+    "turns": [
+     -4,
+     -3,
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     5
+    ]
+   },
+   "gripped": {
+    "count": 3,
+    "turns": [
+     0,
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "N": 11,
+   "free": {
+    "count": 11,
+    "turns": [
+     -5,
+     -4,
+     -3,
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "gripped": {
+    "count": 1,
+    "turns": [
+     0
+    ]
+   }
+  },
+  {
+   "N": 12,
+   "free": {
+    "count": 13,
+    "turns": [
+     -5,
+     -4,
+     -3,
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     6
+    ]
+   },
+   "gripped": {
+    "count": 3,
+    "turns": [
+     0,
+     6,
+     6
+    ]
+   }
+  }
+ ]
+}

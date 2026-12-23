@@ -1,0 +1,674 @@
+{
+ "seconds_for_levels": 194.63605260849,
+ "kinds": [
+  {
+   "kind": 0,
+   "patterns": [
+    0
+   ],
+   "how_many": 1,
+   "in_the_eight": [
+    true
+   ],
+   "share_of_rings_at_half_turn": [
+    0.0
+   ]
+  },
+  {
+   "kind": 1,
+   "patterns": [
+    1,
+    4,
+    6,
+    9,
+    18,
+    24
+   ],
+   "how_many": 6,
+   "in_the_eight": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "share_of_rings_at_half_turn": [
+    0.333333
+   ]
+  },
+  {
+   "kind": 2,
+   "patterns": [
+    2,
+    5,
+    7,
+    8,
+    10,
+    13,
+    17,
+    20,
+    22,
+    25,
+    27,
+    30
+   ],
+   "how_many": 12,
+   "in_the_eight": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "share_of_rings_at_half_turn": [
+    0.5
+   ]
+  },
+  {
+   "kind": 3,
+   "patterns": [
+    3,
+    12,
+    16,
+    31
+   ],
+   "how_many": 4,
+   "in_the_eight": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "share_of_rings_at_half_turn": [
+    0.5
+   ]
+  },
+  {
+   "kind": 4,
+   "patterns": [
+    11,
+    14,
+    21,
+    23,
+    26,
+    29
+   ],
+   "how_many": 6,
+   "in_the_eight": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "share_of_rings_at_half_turn": [
+    0.666667
+   ]
+  },
+  {
+   "kind": 5,
+   "patterns": [
+    15,
+    19,
+    28
+   ],
+   "how_many": 3,
+   "in_the_eight": [
+    true,
+    true,
+    true
+   ],
+   "share_of_rings_at_half_turn": [
+    0.666667
+   ]
+  }
+ ],
+ "L4_kinds_among_the_eight": [
+  1,
+  3,
+  4
+ ],
+ "least_difference_between_kinds": 0.11365173432564289,
+ "largest_difference_within_a_kind": 1.7763568394002505e-14,
+ "C1": {
+  "lowest_level": -3.0000000000000013,
+  "largest_difference_from_plain": 2.353672812205332e-14
+ },
+ "C2": [
+  {
+   "kind": 0,
+   "pattern": 0,
+   "signs_differ_on_contacts": [
+    0,
+    192
+   ],
+   "largest_difference": [
+    0.0,
+    1.199040866595169e-14
+   ]
+  },
+  {
+   "kind": 1,
+   "pattern": 1,
+   "signs_differ_on_contacts": [
+    92,
+    187
+   ],
+   "largest_difference": [
+    0.0,
+    1.3766765505351941e-14
+   ]
+  },
+  {
+   "kind": 2,
+   "pattern": 2,
+   "signs_differ_on_contacts": [
+    68,
+    177
+   ],
+   "largest_difference": [
+    1.7319479184152442e-14,
+    1.6431300764452317e-14
+   ]
+  },
+  {
+   "kind": 3,
+   "pattern": 3,
+   "signs_differ_on_contacts": [
+    96,
+    189
+   ],
+   "largest_difference": [
+    1.2434497875801753e-14,
+    1.3322676295501878e-14
+   ]
+  },
+  {
+   "kind": 4,
+   "pattern": 11,
+   "signs_differ_on_contacts": [
+    84,
+    205
+   ],
+   "largest_difference": [
+    1.3766765505351941e-14,
+    1.3988810110276972e-14
+   ]
+  },
+  {
+   "kind": 5,
+   "pattern": 15,
+   "signs_differ_on_contacts": [
+    32,
+    182
+   ],
+   "largest_difference": [
+    0.0,
+    1.0436096431476471e-14
+   ]
+  }
+ ],
+ "C3": {
+  "largest_sum_of_levels": 7.105427357601002e-13,
+  "largest_departure_of_squares_per_sphere_from_3": 0.0
+ },
+ "sea_on_grid": [
+  {
+   "pattern": 0,
+   "kind": 0,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -2.5987204941200064e-15
+    ]
+   ],
+   "lowest_level": -3.0000000000000013,
+   "states_at_lowest_level_in_block_grid": 1,
+   "least_overlap_on_grid": 2.5987204941200064e-15,
+   "highest_level": 3.0000000000000004
+  },
+  {
+   "pattern": 1,
+   "kind": 1,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -7.065004133648345e-16
+    ]
+   ],
+   "lowest_level": -2.8477590650225735,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 7.065004133648345e-16,
+   "highest_level": 2.847759065022575
+  },
+  {
+   "pattern": 2,
+   "kind": 2,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -4.798235555585211e-16
+    ]
+   ],
+   "lowest_level": -2.8051266917527635,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 4.798235555585211e-16,
+   "highest_level": 2.805126691752764
+  },
+  {
+   "pattern": 3,
+   "kind": 3,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -2.3968299049138362e-15
+    ]
+   ],
+   "lowest_level": -2.7912878474779226,
+   "states_at_lowest_level_in_block_grid": 4,
+   "least_overlap_on_grid": 2.3968299049138362e-15,
+   "highest_level": 2.7912878474779292
+  },
+  {
+   "pattern": 4,
+   "kind": 1,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -8.538508635092573e-16
+    ]
+   ],
+   "lowest_level": -2.8477590650225766,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 8.538508635092573e-16,
+   "highest_level": 2.8477590650225766
+  },
+  {
+   "pattern": 5,
+   "kind": 2,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -1.9221304899021973e-15
+    ]
+   ],
+   "lowest_level": -2.805126691752764,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 1.9221304899021973e-15,
+   "highest_level": 2.805126691752763
+  },
+  {
+   "pattern": 6,
+   "kind": 1,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -6.689043510207679e-16
+    ]
+   ],
+   "lowest_level": -2.847759065022574,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 6.689043510207679e-16,
+   "highest_level": 2.8477590650225704
+  },
+  {
+   "pattern": 7,
+   "kind": 2,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -1.5659957503065314e-15
+    ]
+   ],
+   "lowest_level": -2.8051266917527635,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 1.5659957503065314e-15,
+   "highest_level": 2.805126691752762
+  },
+  {
+   "pattern": 8,
+   "kind": 2,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -1.854428913765636e-15
+    ]
+   ],
+   "lowest_level": -2.8051266917527635,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 1.854428913765636e-15,
+   "highest_level": 2.805126691752764
+  },
+  {
+   "pattern": 9,
+   "kind": 1,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -8.731599371075924e-16
+    ]
+   ],
+   "lowest_level": -2.8477590650225753,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 8.731599371075924e-16,
+   "highest_level": 2.8477590650225824
+  },
+  {
+   "pattern": 10,
+   "kind": 2,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -1.6605057581739448e-15
+    ]
+   ],
+   "lowest_level": -2.8051266917527635,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 1.6605057581739448e-15,
+   "highest_level": 2.8051266917527644
+  },
+  {
+   "pattern": 11,
+   "kind": 4,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -2.2107064193742426e-15
+    ]
+   ],
+   "lowest_level": -2.749117547746522,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 2.2107064193742426e-15,
+   "highest_level": 2.749117547746524
+  },
+  {
+   "pattern": 12,
+   "kind": 3,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -2.098808745897475e-15
+    ]
+   ],
+   "lowest_level": -2.791287847477922,
+   "states_at_lowest_level_in_block_grid": 4,
+   "least_overlap_on_grid": 2.098808745897475e-15,
+   "highest_level": 2.7912878474779212
+  },
+  {
+   "pattern": 13,
+   "kind": 2,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -6.609053672697613e-17
+    ]
+   ],
+   "lowest_level": -2.8051266917527617,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 6.609053672697613e-17,
+   "highest_level": 2.805126691752762
+  },
+  {
+   "pattern": 14,
+   "kind": 4,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -2.699660492308032e-15
+    ]
+   ],
+   "lowest_level": -2.749117547746522,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 2.699660492308032e-15,
+   "highest_level": 2.749117547746522
+  },
+  {
+   "pattern": 15,
+   "kind": 5,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -3.2306224375708054e-15
+    ]
+   ],
+   "lowest_level": -2.797932651931814,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 3.2306224375708054e-15,
+   "highest_level": 2.797932651931812
+  },
+  {
+   "pattern": 16,
+   "kind": 3,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -2.8230208890550595e-15
+    ]
+   ],
+   "lowest_level": -2.7912878474779204,
+   "states_at_lowest_level_in_block_grid": 4,
+   "least_overlap_on_grid": 2.8230208890550595e-15,
+   "highest_level": 2.7912878474779244
+  },
+  {
+   "pattern": 17,
+   "kind": 2,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -2.522914772091886e-15
+    ]
+   ],
+   "lowest_level": -2.8051266917527635,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 2.522914772091886e-15,
+   "highest_level": 2.805126691752765
+  },
+  {
+   "pattern": 18,
+   "kind": 1,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -1.7200653879458232e-15
+    ]
+   ],
+   "lowest_level": -2.847759065022576,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 1.7200653879458232e-15,
+   "highest_level": 2.847759065022573
+  },
+  {
+   "pattern": 19,
+   "kind": 5,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -2.4872022858808135e-15
+    ]
+   ],
+   "lowest_level": -2.7979326519318133,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 2.4872022858808135e-15,
+   "highest_level": 2.7979326519318137
+  },
+  {
+   "pattern": 20,
+   "kind": 2,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -2.3255707136906198e-15
+    ]
+   ],
+   "lowest_level": -2.8051266917527675,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 2.3255707136906198e-15,
+   "highest_level": 2.805126691752766
+  },
+  {
+   "pattern": 21,
+   "kind": 4,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -2.5552430051833395e-15
+    ]
+   ],
+   "lowest_level": -2.7491175477465224,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 2.5552430051833395e-15,
+   "highest_level": 2.7491175477465206
+  },
+  {
+   "pattern": 22,
+   "kind": 2,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -2.297730619744203e-15
+    ]
+   ],
+   "lowest_level": -2.8051266917527666,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 2.297730619744203e-15,
+   "highest_level": 2.805126691752766
+  },
+  {
+   "pattern": 23,
+   "kind": 4,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -2.2302347497904776e-15
+    ]
+   ],
+   "lowest_level": -2.749117547746523,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 2.2302347497904776e-15,
+   "highest_level": 2.7491175477465237
+  },
+  {
+   "pattern": 24,
+   "kind": 1,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -1.0179039918282166e-15
+    ]
+   ],
+   "lowest_level": -2.8477590650225735,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 1.0179039918282166e-15,
+   "highest_level": 2.8477590650225757
+  },
+  {
+   "pattern": 25,
+   "kind": 2,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -5.276603721953581e-16
+    ]
+   ],
+   "lowest_level": -2.805126691752762,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 5.276603721953581e-16,
+   "highest_level": 2.8051266917527644
+  },
+  {
+   "pattern": 26,
+   "kind": 4,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -3.4816701518177813e-15
+    ]
+   ],
+   "lowest_level": -2.7491175477465224,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 3.4816701518177813e-15,
+   "highest_level": 2.7491175477465237
+  },
+  {
+   "pattern": 27,
+   "kind": 2,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -3.3259075107314124e-16
+    ]
+   ],
+   "lowest_level": -2.8051266917527635,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 3.3259075107314124e-16,
+   "highest_level": 2.8051266917527653
+  },
+  {
+   "pattern": 28,
+   "kind": 5,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -3.8087575595482584e-15
+    ]
+   ],
+   "lowest_level": -2.7979326519318137,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 3.8087575595482584e-15,
+   "highest_level": 2.7979326519318146
+  },
+  {
+   "pattern": 29,
+   "kind": 4,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -2.5571340349316766e-15
+    ]
+   ],
+   "lowest_level": -2.749117547746524,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 2.5571340349316766e-15,
+   "highest_level": 2.7491175477465246
+  },
+  {
+   "pattern": 30,
+   "kind": 2,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -7.370597844992282e-16
+    ]
+   ],
+   "lowest_level": -2.805126691752765,
+   "states_at_lowest_level_in_block_grid": 2,
+   "least_overlap_on_grid": 7.370597844992282e-16,
+   "highest_level": 2.805126691752765
+  },
+  {
+   "pattern": 31,
+   "kind": 3,
+   "fillings_without_a_surface_on_the_grid": [
+    [
+     128,
+     -2.215082217749084e-15
+    ]
+   ],
+   "lowest_level": -2.7912878474779217,
+   "states_at_lowest_level_in_block_grid": 4,
+   "least_overlap_on_grid": 2.215082217749084e-15,
+   "highest_level": 2.791287847477919
+  }
+ ]
+}

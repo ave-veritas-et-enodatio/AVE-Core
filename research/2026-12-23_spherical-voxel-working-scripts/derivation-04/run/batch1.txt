@@ -1,0 +1,12 @@
+T full=True param=1.7
+T full=True param=2.0
+T full=True param=3.0
+T full=True param=5.0
+T full=True param=10.0
+T full=False param=0.5
+T full=False param=0.8
+T full=False param=1.5
+T full=False param=3.0
+T full=False param=6.0
+S full=True param=0.75 period=8.564 periods=100
+T full=True param=3.0 wall=False turns=50 dt=0.005

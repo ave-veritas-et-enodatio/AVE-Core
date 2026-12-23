@@ -1,0 +1,109 @@
+
+============================================================================
+TEST 2a with backreaction. Four nodes alone (tetrahedron), arrows outward
+(every contact at 109.5 deg). Then a kick test on whatever is left.
+============================================================================
+  law            yield | after relaxing from hedgehog + tiny noise    | after a 15 deg kick (10 runs): still a hedgehog shape
+  bond linear     30 | still outward, all 6 contacts dead          E= 0.402 | 0/10
+  bond linear     60 | still outward, all 6 contacts dead          E= 1.500 | 0/10
+  bond linear     90 | still outward, all 6 contacts dead          E= 3.000 | 0/10
+  bond linear    120 | other                                       E= 3.000 | -
+  bond linear    150 | collapsed to parallel                       E=-0.000 | -
+  bond sqrt       30 | still outward, all 6 contacts dead          E= 0.536 | 0/10
+  bond sqrt       60 | still outward, all 6 contacts dead          E= 2.000 | 0/10
+  bond sqrt       90 | still outward, all 6 contacts dead          E= 4.000 | 0/10
+  bond sqrt      120 | collapsed to parallel                       E= 0.000 | -
+  bond sqrt      150 | collapsed to parallel                       E= 0.000 | -
+  bond sharp      30 | still outward, all 6 contacts dead          E= 0.804 | 0/10
+  bond sharp      60 | still outward, all 6 contacts dead          E= 3.000 | 0/10
+  bond sharp      90 | still outward, all 6 contacts dead          E= 6.000 | 0/10
+  bond sharp     120 | collapsed to parallel                       E= 0.000 | -
+  bond sharp     150 | collapsed to parallel                       E=-0.000 | -
+  node linear     30 | still outward, all 6 contacts dead          E= 0.402 | 0/10
+  node linear     60 | still outward, all 6 contacts dead          E= 1.500 | 0/10
+  node linear     90 | still outward, all 6 contacts dead          E= 3.000 | 0/10
+  node linear    120 | collapsed to parallel                       E=-0.000 | -
+  node linear    150 | collapsed to parallel                       E= 0.000 | -
+  node sqrt       30 | still outward, all 6 contacts dead          E= 0.536 | 0/10
+  node sqrt       60 | still outward, all 6 contacts dead          E= 2.000 | 0/10
+  node sqrt       90 | still outward, all 6 contacts dead          E= 4.000 | 0/10
+  node sqrt      120 | collapsed to parallel                       E= 0.000 | -
+  node sqrt      150 | collapsed to parallel                       E= 0.000 | -
+
+============================================================================
+TEST 2b with backreaction. Four outward arrows set into a block (radius 6)
+whose other arrows all point one way. Skin held pointing that way.
+============================================================================
+  law            yield | gaps with winding after relaxing | dead contacts | energy | arrows still off the common direction | same after a 15 deg kick (5 runs)
+  bond linear     30 | tet +1, oct -1                   |            42 |   2.81 |   4 | 0/5
+  bond linear     60 | none                             |            23 |   5.75 |   2 | 5/5
+  bond linear     90 | none                             |            23 |  11.50 |   2 | 5/5
+  bond linear    120 | none                             |             0 |   0.00 |   0 | -
+  bond linear    150 | none                             |             0 |   0.00 |   0 | -
+  bond sqrt       30 | tet +1, oct -1                   |            42 |   3.75 |   4 | 0/5
+  bond sqrt       60 | none                             |            23 |   7.67 |   2 | 5/5
+  bond sqrt       90 | none                             |            23 |  15.33 |   2 | 4/5
+  bond sqrt      120 | none                             |             0 |   0.00 |   0 | -
+  bond sqrt      150 | none                             |             0 |   0.00 |   0 | -
+  bond sharp      30 | tet +1, oct -1                   |            42 |   5.63 |   4 | 2/5
+  bond sharp      60 | none                             |            23 |  11.50 |   2 | 5/5
+  bond sharp      90 | none                             |            23 |  23.00 |   2 | 5/5
+  bond sharp     120 | none                             |             0 |   0.00 |   0 | -
+  bond sharp     150 | none                             |             0 |   0.00 |   0 | -
+  node linear     30 | none                             |             0 |   0.00 |   0 | -
+  node linear     60 | none                             |             0 |   0.00 |   0 | -
+  node linear     90 | none                             |             0 |   0.00 |   0 | -
+  node linear    120 | none                             |             0 |   0.00 |   0 | -
+  node linear    150 | none                             |             0 |   0.00 |   0 | -
+  node sqrt       30 | none                             |             0 |   0.00 |   0 | -
+  node sqrt       60 | none                             |             0 |   0.00 |   0 | -
+  node sqrt       90 | none                             |             0 |   0.00 |   0 | -
+  node sqrt      120 | none                             |             0 |   0.00 |   0 | -
+  node sqrt      150 | none                             |             0 |   0.00 |   0 | -
+
+  Does the leftover's energy depend on the size of the block?
+    block radius  6 (456 nodes): yield 30: 2.813 J, yield 60: 5.750 J
+    block radius  8 (1088 nodes): yield 30: 2.813 J, yield 60: 5.750 J
+    block radius 10 (2112 nodes): yield 30: 2.813 J, yield 60: 5.750 J
+
+============================================================================
+TEST 2c with backreaction. Whole block (radius 6) starts as a hedgehog.
+Skin FREE: does the winding still leave?  Skin HELD: what is the core?
+============================================================================
+  law            yield | skin free: gaps with winding at the end, dead contacts, energy | skin held: energy, dead contacts, where
+  bond linear     60 | none           dead    0  E=   0.000 (sweeps  331) | E= 102.407 dead  55  tet +1
+  bond linear     90 | none           dead    0  E=   0.000 (sweeps  519) | E= 113.714 dead   6  tet +1
+  bond linear    120 | none           dead    0  E=   0.000 (sweeps  436) | E= 117.786 dead   0  tet +1
+  bond sqrt       60 | none           dead    0  E=   0.000 (sweeps  327) | E= 110.157 dead  34  tet +1
+  bond sqrt       90 | none           dead    0  E=   0.000 (sweeps  677) | E= 118.434 dead   6  tet +1
+  bond sqrt      120 | none           dead    0  E=   0.000 (sweeps  376) | E= 121.652 dead   0  tet +1
+  bond sharp      60 | none           dead    0  E=   0.000 (sweeps  794) | E= 121.590 dead   6  tet +1
+  bond sharp      90 | none           dead    0  E=   0.000 (sweeps 1017) | E= 124.590 dead   6  tet +1
+  bond sharp     120 | none           dead    0  E=   0.000 (sweeps  467) | E= 126.590 dead   0  tet +1
+  node linear     60 | none           dead    0  E=  -0.000 (sweeps  508) | E= 108.474 dead   6  tet +1
+  node linear     90 | none           dead    0  E=   0.000 (sweeps  421) | E= 117.443 dead   0  tet +1
+  node linear    120 | none           dead    0  E=  -0.000 (sweeps  473) | E= 120.493 dead   0  tet +1
+  node sqrt       60 | none           dead    0  E=   0.000 (sweeps  631) | E= 115.147 dead   6  tet +1
+  node sqrt       90 | none           dead    0  E=   0.000 (sweeps  452) | E= 121.679 dead   0  tet +1
+  node sqrt      120 | none           dead    0  E=   0.000 (sweeps  442) | E= 123.405 dead   0  tet +1
+
+============================================================================
+TEST 2d with backreaction. Skin held: energy against block radius
+(bond-level 'linear', yield 90 deg, against the plain law)
+============================================================================
+  R= 6: plain  126.590 J, with backreaction  113.714 J, dead contacts 6
+  R= 8: plain  177.306 J, with backreaction  163.980 J, dead contacts 6
+  R=10: plain  227.464 J, with backreaction  213.875 J, dead contacts 6
+  growth per unit of radius: plain 25.22 J, with backreaction 25.04 J
+[17.6 s so far]
+
+============================================================================
+TEST 2e with backreaction. Push along the direction with nothing special,
+block radius 7, skin held, out and back
+============================================================================
+  bond-level 'linear', yield 90: total winding min 1 max 1; gaps holding it min 1 max 1; hops out 6; share in four-node gaps 28%; legs disagree on 41% of steps; largest energy gap between legs 0.960 J
+  bond-level 'sharp', yield 90: total winding min 1 max 1; gaps holding it min 1 max 1; hops out 3; share in four-node gaps 38%; legs disagree on 74% of steps; largest energy gap between legs 1.301 J
+  node-level 'linear', yield 90: total winding min 1 max 1; gaps holding it min 1 max 1; hops out 6; share in four-node gaps 44%; legs disagree on 0% of steps; largest energy gap between legs 0.000 J
+
+Total run time: 229.2 s
+saved toy3_lattice_results.json

@@ -1,0 +1,25 @@
+78c78
+< def run(kind, full, param, L=4, dt=0.01, wall=True, hold_others=False, turns=300, tmax=4000.0, periods=None, which=0.25, period=None):
+---
+> def run(kind, full, param, L=4, dt=0.01, wall=True, hold_others=False, turns=300, tmax=4000.0, periods=None, which=0.25, period=None, every=None):
+100c100
+<     nper = periods if periods is not None else None
+---
+>     nper = periods if periods is not None else None; drift = []
+116,117c116,119
+<                 if nturn in (1, 2, 3, 5, 10, 20, 50, 100, 150, 200, 250, 300) or hold_others:
+<                     rec.append(dict(turn=nturn, t=round(tc, 4), E_obj=e_obj(), E_near=0.5*np.sum(w[near]**2) + Vc[near_c].sum(), absorbed=absorbed, tilt_max=tilt_max, rate_last=2*pi/(tc - last_t) if nturn > 1 else None))
+---
+>                 if nturn in (1, 2, 3, 5, 10, 20, 50, 100, 150, 200, 250, 300) or hold_others or (every and nturn % every == 0):
+>                     bm = R[i0] @ m                                    # finer print of the same tip angle (arccos cannot resolve below 1.5e-8)
+>                     rec.append(dict(turn=nturn, t=round(tc, 4), E_obj=e_obj(), E_near=0.5*np.sum(w[near]**2) + Vc[near_c].sum(), absorbed=absorbed, tilt_max=tilt_max, rate_last=2*pi/(tc - last_t) if nturn > 1 else None,
+>                                     tilt_now=float(np.arctan2(np.linalg.norm(np.cross(bm, m)), bm @ m))))
+129c131
+<                 per_idx += 1; per_mean.append(per_sum/per_n); per_sum = 0.0; per_n = 0
+---
+>                 per_idx += 1; per_mean.append(per_sum/per_n); per_sum = 0.0; per_n = 0; drift.append((off_axis, out_turn))
+136c138,139
+<         if kind == 'R': out.update(off_axis_max=off_axis, outside_turn_max=out_turn, which=which)
+---
+>         if kind == 'R': out.update(off_axis_max=off_axis, outside_turn_max=out_turn, which=which, period_means_all=[float(f'{x:.6e}') for x in per_mean],
+>                                    drift_by_period={k: drift[k - 1] for k in sel if k <= per_idx})   # print only: every period's mean, and the two largest turns so far

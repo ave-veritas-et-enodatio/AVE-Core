@@ -579,3 +579,10 @@ published limit on such a law, from light scattering off light at several GeV, i
 $10^{10}$. Nothing in the class has a second state. My reading is that the measured level
 has to be a rate, or come with one; that is his to rule. Items 5, 6 and 8 of the program
 still have nothing to stand on.
+
+**2026-12-23, the working scripts and saved outputs are on the branch.** On Grant's word
+(typed, 01:23Z: "Go"), the scripts behind the notes above and the outputs they saved are
+added as new files in `research/2026-12-23_spherical-voxel-working-scripts/`, with an
+index, `research/2026-12-23_spherical-voxel-working-scripts/INDEX.md`, that matches each
+file to its note. They are as-run records: nothing was run again and no script was
+changed. From here on each step's script and output are committed with its notes.

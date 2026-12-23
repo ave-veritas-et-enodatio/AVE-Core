@@ -1,0 +1,58 @@
+[
+ {
+  "phi_deg": 1.5,
+  "lowest_level_at_centre": -2.9997429827220214,
+  "states_there": 2,
+  "lowest_by_search_near_centre": -2.9998286605860662,
+  "below_centre_by": 8.567786404478639e-05,
+  "distance_from_centre": 0.013090840121709895
+ },
+ {
+  "phi_deg": 3.0,
+  "lowest_level_at_centre": -2.9989719749266732,
+  "states_there": 2,
+  "lowest_by_search_near_centre": -2.9993147359199472,
+  "below_centre_by": 0.0003427609932740161,
+  "distance_from_centre": 0.026187200564222562
+ },
+ {
+  "phi_deg": 6.0,
+  "lowest_level_at_centre": -2.9958886042637216,
+  "states_there": 2,
+  "lowest_by_search_near_centre": -2.9972604131247724,
+  "below_centre_by": 0.0013718088610508161,
+  "distance_from_centre": 0.052416263085361944
+ },
+ {
+  "phi_deg": -3.0,
+  "lowest_level_at_centre": -2.9989719749266714,
+  "states_there": 2,
+  "lowest_by_search_near_centre": -2.9993147402726303,
+  "below_centre_by": 0.0003427653459588953,
+  "distance_from_centre": 0.026187630641525884
+ },
+ {
+  "phi_deg": -6.0,
+  "lowest_level_at_centre": -2.995888604263722,
+  "states_there": 2,
+  "lowest_by_search_near_centre": -2.9972605528542786,
+  "below_centre_by": 0.0013719485905565598,
+  "distance_from_centre": 0.05242361458270084
+ },
+ {
+  "phi_deg": -141.0,
+  "lowest_level_at_centre": -1.0014205777013123,
+  "states_there": 2,
+  "lowest_by_search_near_centre": -2.99999974770007,
+  "below_centre_by": 1.9985791699987578,
+  "distance_from_centre": 2.2209475363646325
+ },
+ {
+  "phi_deg": -135.0,
+  "lowest_level_at_centre": -1.1480502970952695,
+  "states_there": 2,
+  "lowest_by_search_near_centre": -2.9972077832879176,
+  "below_centre_by": 1.849157486192648,
+  "distance_from_centre": 2.22207162690347
+ }
+]

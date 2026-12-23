@@ -1,0 +1,28 @@
+spheres 8, contacts 12, tangential slip components 24, turn components 24
+rank of the rolling conditions at zero wave vector: 21 ; turns that slip nothing: 3 ; states of self-stress: 3
+the uniform alternating turns are among the zero-slip turns: residual 0.0e+00
+wave along [0, 1, 0], turn along [0, 0, 1]: S/(iq) = [1. 0. 0.]; part of the slip pattern outside the self-stress space: 1.5e-04; imaginary/real mismatch 1.8e-04
+wave along [0, 0, 1], turn along [1, 0, 0]: S/(iq) = [0. 1. 0.]; part of the slip pattern outside the self-stress space: 1.5e-04; imaginary/real mismatch 1.8e-04
+wave along [1, 0, 0], turn along [0, 1, 0]: S/(iq) = [0. 0. 1.]; part of the slip pattern outside the self-stress space: 1.5e-04; imaginary/real mismatch 1.8e-04
+tau^T tau (should be (kappa V / k_t) * identity = 0.500000 * identity if the energy is (1/2) kappa |S|^2 per volume):
+[[ 0.5 -0.   0. ]
+ [-0.   0.5 -0. ]
+ [ 0.  -0.   0.5]]
+do the three tau columns span the self-stress space? residual: 6.6e-08 ; dimension of self-stress space 3
+   wave along [1, 1, 0], turn along [0, 0, 1]: |slip/(iq) - tau S| / |tau S| = 3.3e-04
+   wave along [1, 1, 0], turn along [1, -1, 0]: |slip/(iq) - tau S| / |tau S| = 3.1e-04
+   wave along [1, 1, 1], turn along [1, -1, 0]: |slip/(iq) - tau S| / |tau S| = 3.1e-04
+   wave along [1, 1, 1], turn along [1, 1, -2]: |slip/(iq) - tau S| / |tau S| = 3.1e-04
+   wave along [1, 0, 0], turn along [0, 0, 1]: |slip/(iq) - tau S| / |tau S| = 1.8e-04
+form of tau at each contact: compare with g * (1 - n n^T) and with g * [n]x
+   contact 0 (spheres 0,5, colours 1,-1), n = [-0.7071  0.7071  0.    ]: best g for projector form +0.250000 (misfit 1.9e-08); best g for cross form -0.000000 (misfit 3.5e-01)
+   contact 1 (spheres 0,6, colours 1,-1), n = [ 0.7071  0.     -0.7071]: best g for projector form +0.250000 (misfit 1.9e-08); best g for cross form -0.000000 (misfit 3.5e-01)
+   contact 2 (spheres 0,7, colours 1,-1), n = [ 0.     -0.7071  0.7071]: best g for projector form +0.250000 (misfit 1.9e-08); best g for cross form -0.000000 (misfit 3.5e-01)
+   contact 3 (spheres 1,4, colours 1,-1), n = [ 0.7071 -0.7071  0.    ]: best g for projector form +0.250000 (misfit 1.9e-08); best g for cross form -0.000000 (misfit 3.5e-01)
+uniform strain field left by re-seating one contact per cell by a unit tangential slip p (S times cell volume, in units d * |p|):
+   magnitude for the 24 unit re-seats: min 11.313708, max 11.313709   (8 sqrt 2 = 11.313708)
+   S = -(1/2) p / d^3-per-cell normalisation, i.e. S left behind is minus one half of the re-seat direction: largest |S + p/2| = 3.2e-08
+   direct least-squares check: largest |residual - tau S| = 3.1e-08; largest ||residual|^2 - |self-stress part of p|^2| = 1.7e-16; energy left per re-seat (1/2) k_t |residual|^2 = 0.062500 to 0.062500 k_t |p|^2
+whole turn of sphere 0 about [1. 0. 0.]: equivalent re-seat of its three contacts has size 4.4429; its part in the self-stress space: 2.3e-16
+whole turn of sphere 0 about [0.577 0.577 0.577]: equivalent re-seat of its three contacts has size 5.4414; its part in the self-stress space: 1.1e-15
+whole turn of sphere 0 about [ 0.241 -0.843  0.482]: equivalent re-seat of its three contacts has size 3.8569; its part in the self-stress space: 1.5e-15

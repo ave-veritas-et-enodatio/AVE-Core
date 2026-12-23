@@ -1,0 +1,56 @@
+{
+ "l_node_m": 3.861592671986303e-13,
+ "R_fly_m": 1.9307963359931515e-13,
+ "E_fly_at_R_fly_over_mec2": 1.0,
+ "moment_if_charge_rides_loop_over_muB": 0.49999999999999983,
+ "radius_for_full_moment_over_lnode": 1.0000000000000002,
+ "bag": {
+  "R_star_over_lnode": 0.6666666666666666,
+  "R_star_m": 2.574395114657535e-13,
+  "E_star_over_mec2": 1.0,
+  "u_s_J_m3": 2.863889080749823e+23,
+  "field_V_m": 2.5434237922759098e+17,
+  "schwinger_V_m": 1.323285478550767e+18,
+  "field_over_schwinger": 0.1922052220403273,
+  "u_in_grain_units_at_ceiling": 5.6851270327581775e-61,
+  "field_in_grain_units_at_ceiling": 7.539978138402112e-31,
+  "d_over_Rstar": 1.9442182177841226e-15,
+  "u_schwinger_over_mec2_per_l3": 5.452489159297076,
+  "one_over_8pi_alpha": 5.452489162639114
+ },
+ "corpus": {
+  "V_snap_V": 510998.9506917532,
+  "V_yield_V": 43651.85188888102,
+  "E_yield_V_m": 1.130410573998413e+17,
+  "E_yield_over_schwinger": 0.08542454310285438,
+  "r_where_charge_e_reaches_V_yield_m": 3.298747898559531e-14,
+  "that_over_lnode": 0.08542454315521426,
+  "sqrt_alpha": 0.08542454310285437,
+  "energy_per_length_N": 0.21201370725460364,
+  "mec2_over_lnode_N": 0.21201370738455477,
+  "half_C_V2_at_lnode_over_mec2": 0.4999999996935313,
+  "charge_on_sphere_lnode_at_Vy_over_e": 11.706237611163164,
+  "potential_of_e_at_lnode_over_Vy": 0.08542454315521425,
+  "field_energy_of_e_outside_lnode_over_mec2": 0.003648676284402121
+ },
+ "fixed_voltage_balance": {
+  "R_over_lnode": 1.0000000003064689,
+  "E_over_mec2": 0.9999999996935314
+ },
+ "c_eff_over_c0": {
+  "0.0854": 1.0018316466970263,
+  "0.5": 1.074569931823542,
+  "0.9": 1.5146475955500731,
+  "0.99": 2.6624823098160397
+ },
+ "toy_push_test": "M c^2/E = 0.48 to 0.65 for the held pattern; control 1.0008 (project memory of the 2026-12-21 toy)",
+ "grain": {
+  "u_grain_J_m3": 5.037511148383941e+83,
+  "field_grain_V_m": 3.373250884272348e+47,
+  "E_yield_over_grain_field": 3.3511013938183745e-31,
+  "u_yield_over_u_grain": 1.1229880551651452e-61,
+  "alpha_R2": 1.2259501967253377e-32,
+  "lnode_over_d": 771518333836821.2
+ },
+ "identity_4pi_eps0_Vy2_times_lnode_over_mec2": 0.9999999993870625
+}

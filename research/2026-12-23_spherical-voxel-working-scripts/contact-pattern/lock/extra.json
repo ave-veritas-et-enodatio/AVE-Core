@@ -1,0 +1,42 @@
+{
+ "grid": 48,
+ "energy_of_one_unit_on_this_grid": 15.201721683646603,
+ "arrangements_tried": 1260,
+ "arrangements_held": 1206,
+ "lowest_five": [
+  {
+   "energy_over_one_unit": 2.254513397303236,
+   "largest_ring_turns": 0.3989781059431371,
+   "steps_A_to_B": 3,
+   "steps_B_to_C": 3
+  },
+  {
+   "energy_over_one_unit": 2.254513397303236,
+   "largest_ring_turns": 0.3989781059431371,
+   "steps_A_to_B": 3,
+   "steps_B_to_C": 3
+  },
+  {
+   "energy_over_one_unit": 2.2545133973032363,
+   "largest_ring_turns": 0.3989781059431371,
+   "steps_A_to_B": 3,
+   "steps_B_to_C": 3
+  },
+  {
+   "energy_over_one_unit": 2.2545133973032363,
+   "largest_ring_turns": 0.3989781059431371,
+   "steps_A_to_B": 3,
+   "steps_B_to_C": 3
+  },
+  {
+   "energy_over_one_unit": 2.2545133973032363,
+   "largest_ring_turns": 0.3989781059431371,
+   "steps_A_to_B": 3,
+   "steps_B_to_C": 3
+  }
+ ],
+ "highest": {
+  "energy_over_one_unit": 2.963038188294066
+ },
+ "distinct_energies_to_6_digits": 82
+}

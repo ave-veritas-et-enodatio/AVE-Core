@@ -1,0 +1,36 @@
+{
+ "twice_phi0": {
+  "deg": 218.94244126898138,
+  "once_round_a_ring": [
+   {
+    "cos_half_angle": 1.0,
+    "sin_half_angle": 0.0,
+    "rings": 384
+   }
+  ]
+ },
+ "three_times_phi0": {
+  "deg": 328.41366190347213,
+  "once_round_a_ring": [
+   {
+    "cos_half_angle": 0.7366255144,
+    "sin_half_angle": 0.6763008587,
+    "rings": 384
+   }
+  ]
+ },
+ "phi0_plus_half_turn_is_phi1": {
+  "deg": -70.52877936550931,
+  "once_round_a_ring": [
+   {
+    "cos_half_angle": -0.5,
+    "sin_half_angle": 0.8660254038,
+    "rings": 384
+   }
+  ]
+ },
+ "twice_phi0_levels_against_plain_levels_moved_by_H": 2.000000000000001,
+ "twice_phi0_levels_against_minus_plain_levels": 2.000000000000001,
+ "angle_on_the_list_side_deg": -141.05755873101862,
+ "levels_there_against_plain_levels_moved_by_H_each_twice": 6.661338147750939e-15
+}

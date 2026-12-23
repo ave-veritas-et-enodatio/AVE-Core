@@ -1,0 +1,44 @@
+{
+ "overlaps_of_one_ring_with_all_rings": {
+  "-3": 2,
+  "-2": 12,
+  "-1": 20,
+  "0": 1245,
+  "1": 6,
+  "2": 4,
+  "3": 2,
+  "5": 4,
+  "10": 1
+ },
+ "loops_of_10_through_contact": 10,
+ "loops_of_14_through_contact": 14,
+ "each_loop_of_14_is_two_rings_sharing": [
+  3
+ ],
+ "all_decomposed": true,
+ "pair_loop_contacts": 14,
+ "pair_loop_entries": [
+  0,
+  1
+ ],
+ "S_two_rings_alone": 81.35898610186686,
+ "S_lone_ring_10": 34.03490573538671,
+ "S_lone_ring_14_formula": 28.764745391546068,
+ "cost_one_ring_kappa": 13.18993427676448,
+ "cost_pair_of_14_kappa": 29.746354865605284,
+ "least_cost_two_rings_kappa": 19.830594028114728,
+ "least_cost_two_rings_overlap_sign": [
+  -5,
+  -1
+ ],
+ "ratio_exp_only": 194.44713834685814,
+ "ratio_times_omega": 230.0729568110843,
+ "ratio_times_sqrtS": 178.75967119274898,
+ "ratio_full": 211.51129535539144,
+ "ratio_18_full": 6725.970172080932,
+ "loops_of_14_per_repeat": 6.0,
+ "rings_per_repeat": 6.0,
+ "overlap_for_bound": 0.4255104749658609,
+ "exp_minus_S_c": 8.87416072521805e-85,
+ "d_alpha_sensitivity_of_ratio": -5.27016034384064
+}

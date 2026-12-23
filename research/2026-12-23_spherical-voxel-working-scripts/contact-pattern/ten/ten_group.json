@@ -1,0 +1,170 @@
+{
+ "i_squared_is_minus1": true,
+ "w_cubed_is_minus1": true,
+ "order_generated_by_i_and_w": 24,
+ "trace_census": {
+  "-2.0": 1,
+  "-1.0": 8,
+  "0.0": 6,
+  "1.0": 8,
+  "2.0": 1
+ },
+ "hurwitz_census": {
+  "(np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))": 8,
+  "(np.float64(0.5), np.float64(0.5), np.float64(0.5), np.float64(0.5))": 16
+ },
+ "any_half_turn_squared_minus1": true,
+ "any_third_turn_cubed_minus1": true,
+ "order_generated_by_generic_axes": "more than 400",
+ "order_with_fourfold_added": 48,
+ "each_site_touches_the_other_three_once": true,
+ "tetrahedron_with_phase": {
+  "zone centre": {
+   "levels": [
+    -1.0,
+    -1.0,
+    -1.0,
+    3.0
+   ],
+   "turns_through_each_face": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sum_of_turns": 0.0
+  },
+  "H": {
+   "levels": [
+    -3.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "turns_through_each_face": [
+    -0.5,
+    -0.5,
+    0.5,
+    0.5
+   ],
+   "sum_of_turns": 0.0
+  },
+  "P": {
+   "levels": [
+    -1.732051,
+    -1.732051,
+    1.732051,
+    1.732051
+   ],
+   "turns_through_each_face": [
+    -0.25,
+    -0.25,
+    -0.25,
+    -0.25
+   ],
+   "sum_of_turns": -1.0
+  },
+  "minus P": {
+   "levels": [
+    -1.732051,
+    -1.732051,
+    1.732051,
+    1.732051
+   ],
+   "turns_through_each_face": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "sum_of_turns": 1.0
+  }
+ },
+ "K4 quarter turn per face": {
+  "levels": [
+   -2.236068,
+   -1.0,
+   1.0,
+   2.236068
+  ],
+  "face_turns": [
+   0.25,
+   0.0,
+   0.5,
+   0.25
+  ]
+ },
+ "K4 no phase": {
+  "levels": [
+   -1.0,
+   -1.0,
+   -1.0,
+   3.0
+  ],
+  "face_turns": [
+   0.0,
+   0.0,
+   0.0,
+   -0.0
+  ]
+ },
+ "K4 half turn per face": {
+  "levels": [
+   -2.236068,
+   -1.0,
+   1.0,
+   2.236068
+  ],
+  "face_turns": [
+   0.5,
+   0.0,
+   -0.0,
+   -0.5
+  ]
+ },
+ "proper_turns_of_the_net": 24,
+ "turns_that_keep_P": 12,
+ "turn_angles_keeping_P": [
+  0,
+  120,
+  120,
+  120,
+  120,
+  120,
+  120,
+  120,
+  120,
+  180,
+  180,
+  180
+ ],
+ "pair_at_P": {
+  "upper pair": {
+   "half_turn_squared": -1.0,
+   "third_turn_cubed": -1.0,
+   "two_half_turns_in_either_order": -1.0,
+   "order_generated": 24,
+   "trace_census": {
+    "-2.0": 1,
+    "-1.0": 8,
+    "0.0": 6,
+    "1.0": 8,
+    "2.0": 1
+   }
+  },
+  "lower pair": {
+   "half_turn_squared": -1.0,
+   "third_turn_cubed": -1.0,
+   "two_half_turns_in_either_order": -1.0,
+   "order_generated": 24,
+   "trace_census": {
+    "-2.0": 1,
+    "-1.0": 8,
+    "-0.0": 6,
+    "1.0": 8,
+    "2.0": 1
+   }
+  }
+ },
+ "zone_centre_half_turns_commutator_is_identity": true
+}

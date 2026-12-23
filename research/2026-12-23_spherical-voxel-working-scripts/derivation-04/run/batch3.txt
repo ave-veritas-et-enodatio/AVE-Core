@@ -1,0 +1,12 @@
+R full=False param=0.1 which=0.5 periods=200
+R full=False param=0.5 which=0.5 periods=200
+R full=False param=1.0 which=0.5 periods=200
+R full=False param=2.0 which=0.5 periods=200
+R full=True param=0.1 which=0.5 periods=200
+R full=True param=0.5 which=0.5 periods=200
+R full=True param=1.0 which=0.5 periods=200
+R full=True param=2.0 which=0.5 periods=200
+R full=False param=0.001 which=0.25 periods=200
+R full=True param=0.001 which=0.25 periods=200
+R full=False param=0.001 which=0.5 periods=200
+R full=True param=0.001 which=0.5 periods=200

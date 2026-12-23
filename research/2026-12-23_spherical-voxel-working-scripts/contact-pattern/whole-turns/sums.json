@@ -1,0 +1,197 @@
+{
+ "net_of_spheres": {
+  "G0_grid_48": 0.7701282171942336,
+  "G0_grid_96": 0.77616323743536,
+  "G0_extrapolated": 0.7821982576764865,
+  "pairs_between_8_and_16": 5288,
+  "R_times_G_times_pi_over_sqrt2_min_max_mean": [
+   0.9914433483519716,
+   1.0081985328954832,
+   0.9971212340573283
+  ],
+  "three_directions": [
+   {
+    "direction": "[100]",
+    "R": 8.485281374238571,
+    "R_times_G_times_pi_over_sqrt2": 0.9962834291788618
+   },
+   {
+    "direction": "[100]",
+    "R": 11.313708498984761,
+    "R_times_G_times_pi_over_sqrt2": 0.9964168035118293
+   },
+   {
+    "direction": "[100]",
+    "R": 14.142135623730951,
+    "R_times_G_times_pi_over_sqrt2": 0.9953339712615437
+   },
+   {
+    "direction": "[110]",
+    "R": 8.0,
+    "R_times_G_times_pi_over_sqrt2": 0.9940533391336251
+   },
+   {
+    "direction": "[110]",
+    "R": 12.000000000000002,
+    "R_times_G_times_pi_over_sqrt2": 0.9955975793997257
+   },
+   {
+    "direction": "[110]",
+    "R": 16.0,
+    "R_times_G_times_pi_over_sqrt2": 0.9936428892307062
+   },
+   {
+    "direction": "[111]",
+    "R": 9.797958971132713,
+    "R_times_G_times_pi_over_sqrt2": 0.9927436471598008
+   },
+   {
+    "direction": "[111]",
+    "R": 12.247448713915892,
+    "R_times_G_times_pi_over_sqrt2": 0.9938248884911299
+   },
+   {
+    "direction": "[111]",
+    "R": 14.69693845669907,
+    "R_times_G_times_pi_over_sqrt2": 0.9933281355682533
+   }
+  ],
+  "three_directions_min_max": [
+   0.9927436471598008,
+   0.9964168035118293
+  ]
+ },
+ "net_of_cells": {
+  "G0_grid_48": 0.7701282171942334,
+  "G0_grid_96": 0.776163237435362,
+  "G0_extrapolated": 0.7821982576764905,
+  "pairs_between_8_and_16": 5286,
+  "R_times_G_times_pi_over_sqrt2_min_max_mean": [
+   0.9914433483520486,
+   1.0081985328955574,
+   0.997120902735617
+  ],
+  "three_directions": [
+   {
+    "direction": "[100]",
+    "R": 8.485281374238571,
+    "R_times_G_times_pi_over_sqrt2": 0.9962834291789382
+   },
+   {
+    "direction": "[100]",
+    "R": 11.313708498984761,
+    "R_times_G_times_pi_over_sqrt2": 0.9964168035119293
+   },
+   {
+    "direction": "[100]",
+    "R": 14.142135623730951,
+    "R_times_G_times_pi_over_sqrt2": 0.9953339712616653
+   },
+   {
+    "direction": "[110]",
+    "R": 8.0,
+    "R_times_G_times_pi_over_sqrt2": 1.0053668243802107
+   },
+   {
+    "direction": "[110]",
+    "R": 12.000000000000002,
+    "R_times_G_times_pi_over_sqrt2": 1.000721701697676
+   },
+   {
+    "direction": "[110]",
+    "R": 16.0,
+    "R_times_G_times_pi_over_sqrt2": 0.9965455748364503
+   },
+   {
+    "direction": "[111]",
+    "R": 9.797958971132713,
+    "R_times_G_times_pi_over_sqrt2": 1.0040283282384448
+   },
+   {
+    "direction": "[111]",
+    "R": 12.247448713915892,
+    "R_times_G_times_pi_over_sqrt2": 1.0008034442377718
+   },
+   {
+    "direction": "[111]",
+    "R": 14.69693845669907,
+    "R_times_G_times_pi_over_sqrt2": 0.9980975197755322
+   }
+  ],
+  "three_directions_min_max": [
+   0.9953339712616653,
+   1.0053668243802107
+  ]
+ },
+ "H2_product_of_strengths": {
+  "lowest": 0.24573997824786134,
+  "highest": 0.2541160704331699,
+  "from_means": 0.24856260626002397,
+  "exact_long_distance_value": 0.25
+ },
+ "H2_product_three_directions": {
+  "lowest": 0.24702786919308858,
+  "highest": 0.2504410993764421
+ },
+ "S_grids": [
+  1.7985351637807165,
+  1.7985354038647232
+ ],
+ "T_grids": [
+  0.06530861118647761,
+  0.06532840657956857
+ ],
+ "wave_vectors_with_lambda_zero": [
+  1,
+  1
+ ],
+ "T_extrapolated_in_1_over_N2": 0.0653350050439322,
+ "S": 1.7985354038647232,
+ "T": 0.0653350050439322,
+ "closed_form_vs_matrix_max_dev": 4.263256414560601e-14,
+ "S_T_midpoint_grid_160": [
+  1.7985354230541808,
+  0.06533334300163499
+ ],
+ "S_T_midpoint_grid_240": [
+  1.7985354204981578,
+  0.0653342662027878
+ ],
+ "block": {
+  "rings": 768,
+  "nonzero_modes": 254,
+  "S": 1.7963523324950443,
+  "T": 0.06296441303436202,
+  "largest_lambda": 48.00000000000001,
+  "shortest_closed_path_of_contacts": 10
+ },
+ "cell_unit_as_the_charge": {
+  "g2": 430.5112877357383,
+  "rms_swing_rad": 19.675997976673486,
+  "rms_swing_turns": 3.1315323382537166,
+  "chance_beyond_half_turn": 0.8731439947034219,
+  "lowest_excitation_opposite_limit_in_hbar_c_over_d": 380.52181366911685,
+  "that_over_top_of_wave_band": 310.69475982925115,
+  "opposite_limit_parameter_2_over_5g4": 2.158196110873057e-06,
+  "cell_unit_passage_exponent": 0.001497825194591893,
+  "cell_unit_passage_factor": 0.9985032959857176,
+  "cell_unit_energy_in_hbar_c_over_d": 0.006339967816208759,
+  "sphere_unit_energy_in_hbar_c_over_d": 29.764349965987986
+ },
+ "sphere_unit_as_the_charge": {
+  "g2": 0.09170123694547716,
+  "rms_swing_rad": 0.28716538895262816,
+  "rms_swing_turns": 0.04570379113671753,
+  "chance_beyond_half_turn": 7.419050869882513e-28,
+  "lowest_excitation_opposite_limit_in_hbar_c_over_d": 0.08105320810917657,
+  "that_over_top_of_wave_band": 0.06617966729436611,
+  "opposite_limit_parameter_2_over_5g4": 47.56742078703602,
+  "cell_unit_passage_exponent": 7.031864288921052,
+  "cell_unit_passage_factor": 0.0008832835489487417,
+  "cell_unit_energy_in_hbar_c_over_d": 29.764349965987986,
+  "sphere_unit_energy_in_hbar_c_over_d": 0.006339967816208759
+ },
+ "sphere_unit_energy_over_alpha_hbar_c_over_d": 0.8688038233220157,
+ "g2_at_which_swing_is_one_tenth_turn": 0.43900628833355787,
+ "cubic_grid_change_over_swing_turns_by_equal_sharing": 0.14034587332957493
+}

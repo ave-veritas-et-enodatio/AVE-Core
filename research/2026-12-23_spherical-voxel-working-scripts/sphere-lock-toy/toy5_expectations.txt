@@ -1,0 +1,58 @@
+WAVE TOY (toy5): EXPECTATIONS WRITTEN DOWN BEFORE ANY RUN
+Thread "Run toy model of sphere lock". Grant's card tap 2026-12-22 17:48Z: "Run the wave toy once"
+(card text: one classical run of the wave part: frequency relation, push test on a packet, contraction;
+standalone, under five minutes a part, no engine and no AVE-Core change).
+Written by Claude before the script was written or run. Hypothesis level. Not reviewed by anyone else.
+
+THE TOY
+A line of sites one grain apart. Each site carries one complex number psi_n (a classical wave, no quantum rule).
+  i d(psi_n)/dt = -(1/2)(psi_{n+1} + psi_{n-1}) + mu (-1)^n psi_n - F n psi_n
+Hop 1/2, so the wave speed c is 1 grain per unit time. mu = rest frequency (the alternating mismatch).
+F = a steady uniform push. The wave's own length is L = c/mu grains. "Energy" means energy per unit of norm,
+which equals frequency for a classical wave of this kind. Wave number q is measured from the quarter-zone point.
+Three-dimensional form (algebra only): cubic net, hops 1/2 with the standard staggered signs (1, (-1)^x,
+(-1)^(x+y)), rest term mu (-1)^(x+y+z).
+Held pattern for the contraction test: the real second-order form of the same kind of wave (a line of angles
+with neighbour stiffness 1, inertia 1 and a restoring term w0^2 sin(theta)), whose large pattern is the kink.
+
+WHAT IS ALGEBRA AND NOT A TEST
+- Frequency relation on the line: w^2 = mu^2 + sin^2(q). Against w^2 = mu^2 + c^2 q^2 the q term is short by
+  sin^2(q)/q^2, about 1 - q^2/3.
+- The grain therefore shows in two places. (i) Speed falls below c by about q^2/2 at wave number q.
+  (ii) The inertia along the motion departs from gamma^3 x rest inertia when q^4 is no longer small against mu^2,
+  that is near gamma = sqrt(L/d).
+
+FROZEN EXPECTATIONS (pass = inside the stated limit)
+T1 Time-stepped frequency and group speed of free packets agree with the algebra to 0.1 per cent.
+T2 Three dimensions: one meeting point in the reduced zone, eightfold (4 up, 4 down); eigenvalues equal
+   +-sqrt(mu^2 + sin^2 qx + sin^2 qy + sin^2 qz) to 1e-9; speeds along (100), (110), (111) at |q| = 0.05 equal
+   within 0.1 per cent.
+T3 Stop band. Incoming side mu1 = 0.02, wall mu2 = 0.1. Packets at frequency 0.03, 0.06, 0.09: reflected share
+   at least 99.9 per cent, and the depth of the tail inside the wall within 5 per cent of 1/asinh(sqrt(mu2^2 - w^2)).
+   Packets at 0.12, 0.2, 0.4: reflected share within 0.02 of 0.225, 0.049, 0.010 (continuum formula
+   R = ((r2 - r1)/(1 - r1 r2))^2, r_i = (w - sqrt(w^2 - mu_i^2))/mu_i).
+T4 Push from rest. Ratio = (F/a) c^2 / E, a = measured acceleration of the packet's centre, E = its energy.
+   Expected ratio = 1 + L^2/(4 w^2) for a packet of width w: 1.0156 at w = 4L, 1.0039 at 8L, 1.0010 at 16L, each
+   within 0.003, for L = 20 and L = 80. For w = L/2, L, 2L the ratio is above 1 and within 1 per cent of the sum
+   over the packet's own wave numbers. (L = 5 is reported, not judged.)
+T5 Push at speed (mu = 0.01, w = 1600). gamma = E/mu. (F/a) / (gamma^3 mu / c^2) within 2 per cent of 1 at
+   gamma = 1.5 and 3; 1.21 +- 0.04 at gamma = 6; more than 10, of either sign, at gamma = 10.
+T6 Long push from rest (mu = 0.05, F = mu^2/20). Speed never exceeds c. Peak speed 0.9513 within 0.5 per cent.
+   Speed returns to zero at t = pi/(2F) and then reverses. Share on the lower branch stays below 1 per cent.
+T7 Free moving packet (mu = 0.01, w = 800), v = its measured speed. Carrier rate along its path
+   = mu sqrt(1 - v^2/c^2) within 1 per cent, and ripple wave number = mu v / (c^2 sqrt(1 - v^2/c^2)) within
+   1 per cent, at gamma = 1.5, 2, 3. At rest the rate is mu within 0.1 per cent.
+T8 Held pattern (kink, rest width 20 grains, pushed by a steady uniform torque f = 5e-5).
+   Width / rest width = sqrt(1 - v^2/c^2) within 3 per cent up to v = 0.9 c.
+   Inertia read from the push, 2 pi f t sqrt(1 - v^2)/v, within 2 per cent of rest energy/c^2 = 8 w0 = 0.4
+   at v = 0.2, 0.4, 0.6, 0.8.
+T9 Free packet pushed from rest to gamma = 3 (mu = 0.01, w = 400, F = 2.5e-6): its spread in the lab does not
+   shrink. Spread at the end over spread at the start between 1.4 and 1.7 (a length contraction would give 0.33).
+   Reason expected: a free packet is not held together, so it has no length to contract.
+
+CHECKS ON THE ARITHMETIC
+Norm kept to 1e-9 in every run. Energy kept to 1e-4 (relative) in the runs with no push.
+
+WHAT THIS RUN CANNOT SHOW
+Exclusion, spin, whole charge, the empty state, anything on the srs net, equal speeds of this wave and of light
+(the speed here is put in by hand as the hop).

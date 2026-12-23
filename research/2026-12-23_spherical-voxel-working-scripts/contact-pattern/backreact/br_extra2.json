@@ -1,0 +1,212 @@
+{
+ "L": 10,
+ "shells": [
+  {
+   "t": 0.005,
+   "rows": [
+    {
+     "wave_number": 0.3141592653589793,
+     "length_by_wave_number": 20.0,
+     "waves_up_to_here": 24,
+     "top_frequency": 0.30901699437494856,
+     "length_by_frequency": 20.332814769260963,
+     "share_up_to_here": 0.03736733604107996
+    },
+    {
+     "wave_number": 0.4442882938158366,
+     "length_by_wave_number": 14.14213562373095,
+     "waves_up_to_here": 36,
+     "top_frequency": 0.4317680998757961,
+     "length_by_frequency": 14.552222151166399,
+     "share_up_to_here": 0.05041588692166726
+    },
+    {
+     "wave_number": 0.5441398092702652,
+     "length_by_wave_number": 11.547005383792518,
+     "waves_up_to_here": 84,
+     "top_frequency": 0.5179162617825304,
+     "length_by_frequency": 12.131662530839503,
+     "share_up_to_here": 0.09347454912418987
+    },
+    {
+     "wave_number": 0.6283185307179585,
+     "length_by_wave_number": 10.000000000000002,
+     "waves_up_to_here": 108,
+     "top_frequency": 0.5877852522924742,
+     "length_by_frequency": 10.68959332115593,
+     "share_up_to_here": 0.11232495199577439
+    },
+    {
+     "wave_number": 0.7024814731040725,
+     "length_by_wave_number": 8.944271909999161,
+     "waves_up_to_here": 156,
+     "top_frequency": 0.6515268637736974,
+     "length_by_frequency": 9.643785477680625,
+     "share_up_to_here": 0.14617966902917642
+    },
+    {
+     "wave_number": 0.7695298980971184,
+     "length_by_wave_number": 8.16496580927726,
+     "waves_up_to_here": 172,
+     "top_frequency": 0.6945703280907504,
+     "length_by_frequency": 9.046147025098149,
+     "share_up_to_here": 0.15673735457870233
+    },
+    {
+     "wave_number": 0.8311872882066081,
+     "length_by_wave_number": 7.559289460184544,
+     "waves_up_to_here": 268,
+     "top_frequency": 0.7400984741277772,
+     "length_by_frequency": 8.489661209725453,
+     "share_up_to_here": 0.21603857517894573
+    },
+    {
+     "wave_number": 0.8885765876316731,
+     "length_by_wave_number": 7.0710678118654755,
+     "waves_up_to_here": 280,
+     "top_frequency": 0.7945444080523278,
+     "length_by_frequency": 7.907909543510099,
+     "share_up_to_here": 0.22292511005390264
+    }
+   ]
+  },
+  {
+   "t": 0.025,
+   "rows": [
+    {
+     "wave_number": 0.3141592653589793,
+     "length_by_wave_number": 20.0,
+     "waves_up_to_here": 24,
+     "top_frequency": 0.30901699437494856,
+     "length_by_frequency": 20.332814769260963,
+     "share_up_to_here": 0.043532976415193284
+    },
+    {
+     "wave_number": 0.4442882938158366,
+     "length_by_wave_number": 14.14213562373095,
+     "waves_up_to_here": 36,
+     "top_frequency": 0.4317680998757961,
+     "length_by_frequency": 14.552222151166399,
+     "share_up_to_here": 0.057819264028991915
+    },
+    {
+     "wave_number": 0.5441398092702652,
+     "length_by_wave_number": 11.547005383792518,
+     "waves_up_to_here": 84,
+     "top_frequency": 0.5179162617825304,
+     "length_by_frequency": 12.131662530839503,
+     "share_up_to_here": 0.10363316042783802
+    },
+    {
+     "wave_number": 0.6283185307179585,
+     "length_by_wave_number": 10.000000000000002,
+     "waves_up_to_here": 108,
+     "top_frequency": 0.5877852522924742,
+     "length_by_frequency": 10.68959332115593,
+     "share_up_to_here": 0.12332712510028901
+    },
+    {
+     "wave_number": 0.7024814731040725,
+     "length_by_wave_number": 8.944271909999161,
+     "waves_up_to_here": 156,
+     "top_frequency": 0.6515268637736974,
+     "length_by_frequency": 9.643785477680625,
+     "share_up_to_here": 0.15820316941462817
+    },
+    {
+     "wave_number": 0.7695298980971184,
+     "length_by_wave_number": 8.16496580927726,
+     "waves_up_to_here": 172,
+     "top_frequency": 0.6945703280907504,
+     "length_by_frequency": 9.046147025098149,
+     "share_up_to_here": 0.16899643651197627
+    },
+    {
+     "wave_number": 0.8311872882066081,
+     "length_by_wave_number": 7.559289460184544,
+     "waves_up_to_here": 268,
+     "top_frequency": 0.7400984741277772,
+     "length_by_frequency": 8.489661209725453,
+     "share_up_to_here": 0.2291502038667264
+    },
+    {
+     "wave_number": 0.8885765876316731,
+     "length_by_wave_number": 7.0710678118654755,
+     "waves_up_to_here": 280,
+     "top_frequency": 0.7945444080523278,
+     "length_by_frequency": 7.907909543510099,
+     "share_up_to_here": 0.2360755222402494
+    }
+   ]
+  },
+  {
+   "t": 0.08333333333333333,
+   "rows": [
+    {
+     "wave_number": 0.3141592653589793,
+     "length_by_wave_number": 20.0,
+     "waves_up_to_here": 24,
+     "top_frequency": 0.30901699437494856,
+     "length_by_frequency": 20.332814769260963,
+     "share_up_to_here": 0.053652144982646956
+    },
+    {
+     "wave_number": 0.4442882938158366,
+     "length_by_wave_number": 14.14213562373095,
+     "waves_up_to_here": 36,
+     "top_frequency": 0.4317680998757961,
+     "length_by_frequency": 14.552222151166399,
+     "share_up_to_here": 0.06997632503677989
+    },
+    {
+     "wave_number": 0.5441398092702652,
+     "length_by_wave_number": 11.547005383792518,
+     "waves_up_to_here": 84,
+     "top_frequency": 0.5179162617825304,
+     "length_by_frequency": 12.131662530839503,
+     "share_up_to_here": 0.12041661426706243
+    },
+    {
+     "wave_number": 0.6283185307179585,
+     "length_by_wave_number": 10.000000000000002,
+     "waves_up_to_here": 108,
+     "top_frequency": 0.5877852522924742,
+     "length_by_frequency": 10.68959332115593,
+     "share_up_to_here": 0.14154517845258902
+    },
+    {
+     "wave_number": 0.7024814731040725,
+     "length_by_wave_number": 8.944271909999161,
+     "waves_up_to_here": 156,
+     "top_frequency": 0.6515268637736974,
+     "length_by_frequency": 9.643785477680625,
+     "share_up_to_here": 0.17813971851956403
+    },
+    {
+     "wave_number": 0.7695298980971184,
+     "length_by_wave_number": 8.16496580927726,
+     "waves_up_to_here": 172,
+     "top_frequency": 0.6945703280907504,
+     "length_by_frequency": 9.046147025098149,
+     "share_up_to_here": 0.18934950707508802
+    },
+    {
+     "wave_number": 0.8311872882066081,
+     "length_by_wave_number": 7.559289460184544,
+     "waves_up_to_here": 268,
+     "top_frequency": 0.7400984741277772,
+     "length_by_frequency": 8.489661209725453,
+     "share_up_to_here": 0.25102828780347197
+    },
+    {
+     "wave_number": 0.8885765876316731,
+     "length_by_wave_number": 7.0710678118654755,
+     "waves_up_to_here": 280,
+     "top_frequency": 0.7945444080523278,
+     "length_by_frequency": 7.907909543510099,
+     "share_up_to_here": 0.2580142082732145
+    }
+   ]
+  }
+ ]
+}

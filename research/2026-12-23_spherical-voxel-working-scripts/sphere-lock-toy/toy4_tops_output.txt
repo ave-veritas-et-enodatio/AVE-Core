@@ -1,0 +1,47 @@
+
+==============================================================================
+T4/T5. Four touching arrows, outward (the four-node hedgehog), each also SPINNING about its own
+       arrow with spin S (S = 0: no spin, started at rest). The agree rule acts on the arrows only,
+       so the spin is kept. Noise 0.001. 2000 time units. |M| = length of the sum of the four
+       arrows: 0 for the hedgehog, 4 when all point one way. Estimate of where it should start to
+       hold: S^2 > (8/3) I J, that is S > 1.63 (the spin pairs each of the three falling directions
+       with a neutral one; the stiffness of a falling direction is -(8/3) J).
+==============================================================================
+       S   | largest |M| reached | share of the time the four still wrap once | energy check
+       0.0 |              3.9557 |    1.3%                                    | 2.5e-04
+       1.0 |              3.4202 |    2.1%                                    | 1.7e-04
+       1.5 |              2.6020 |    2.3%                                    | 9.3e-05
+       2.0 |              0.0142 |  100.0%                                    | 2.4e-09
+       3.0 |              0.0040 |  100.0%                                    | 3.2e-10
+       4.0 |              0.0024 |  100.0%                                    | 1.4e-10
+       6.0 |              0.0029 |  100.0%                                    | 2.5e-10
+      10.0 |              0.0013 |  100.0%                                    | 5.3e-11
+      20.0 |              0.0028 |  100.0%                                    | 2.5e-10
+
+    Knocks (every arrow turned by a random angle of the given r.m.s. size; 3 runs; entry = runs that
+    stayed wrapped once for all 1000 time units, and the largest |M| seen)
+       S   |   5 deg          15 deg         30 deg
+       2.0 | 1/3 (|M| 1.67)   0/3 (|M| 2.34)   0/3 (|M| 3.04)
+       4.0 | 3/3 (|M| 0.31)   2/3 (|M| 1.06)   0/3 (|M| 2.36)
+      10.0 | 3/3 (|M| 0.21)   3/3 (|M| 0.91)   1/3 (|M| 1.28)
+      20.0 | 3/3 (|M| 0.26)   3/3 (|M| 0.84)   2/3 (|M| 1.43)
+
+==============================================================================
+T6. LEAK in three dimensions. Block of radius 7; all arrows point one way except the four core
+    arrows, which point outward and spin about themselves with spin S. Nothing is held: the outer
+    layer soaks up waves. (Without spin this start lost its winding in one sweep in toy2.)
+==============================================================================
+    block: 736 nodes
+       S   | core stopped wrapping at time | energy at start | soaked up by the end | left at the end | energy check
+       0.0 | 1.0                           |          44.016 |               43.722 |           0.162 | 3.0e-03
+       2.0 | 1.0                           |          43.995 |               34.980 |           8.925 | 2.0e-03
+       4.0 | 2.0                           |          44.027 |               35.683 |           8.276 | 1.6e-03
+       8.0 | 6.0                           |          43.989 |               41.264 |           2.675 | 1.1e-03
+      16.0 | 14.4                          |          43.996 |               42.790 |           1.193 | 2.8e-04
+      32.0 | 31.2                          |          44.003 |               17.105 |          26.891 | 1.5e-04
+
+run time 239 s
+
+real	3m59.540s
+user	3m58.640s
+sys	0m0.447s

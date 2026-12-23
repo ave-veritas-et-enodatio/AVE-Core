@@ -1,0 +1,454 @@
+{
+ "constants": {
+  "alpha_inv": 137.035999177,
+  "d_max_m": 5.005185881691625e-28,
+  "R_max": 1.2961454777125897e-15,
+  "S_min": 34.27938155195887,
+  "widths_at_least": 771518334319060.4,
+  "R_planck": 4.1854621558477236e-23,
+  "S_planck": 51.52784000951389,
+  "mu": 206.7682827,
+  "tau": 3477.3652619063464,
+  "tau_err": 0.17612560628250473,
+  "ln_mu": 5.331598759014741,
+  "ln_tau": 8.154030177369423,
+  "step_ratio": 1.529378061989844,
+  "grain_level_GeV_at_bound": 394245059153.14484
+ },
+ "K1": {
+  "reach": {
+   "alpha": {
+    "x": 0.0072973525643314245,
+    "least_n": 7,
+    "x_to_n": 1.1019383679627868e-15,
+    "x_to_n_minus_1": 1.510052252852532e-13,
+    "n_on_net_list": false,
+    "least_n_planck": 11,
+    "nearest_to_mu": [
+     1,
+     137.035999177
+    ]
+   },
+   "alpha/pi": {
+    "x": 0.0023228194641953287,
+    "least_n": 6,
+    "x_to_n": 1.5706981760808106e-16,
+    "x_to_n_minus_1": 6.762032953021306e-14,
+    "n_on_net_list": true,
+    "least_n_planck": 9,
+    "nearest_to_mu": [
+     1,
+     430.5112882918002
+    ]
+   },
+   "alpha/(2 pi)": {
+    "x": 0.0011614097320976644,
+    "least_n": 6,
+    "x_to_n": 2.4542159001262665e-18,
+    "x_to_n_minus_1": 2.113135297819158e-15,
+    "n_on_net_list": true,
+    "least_n_planck": 8,
+    "nearest_to_mu": [
+     1,
+     861.0225765836004
+    ]
+   },
+   "4 pi alpha": {
+    "x": 0.09170123682703296,
+    "least_n": 15,
+    "x_to_n": 2.72664061378176e-16,
+    "x_to_n_minus_1": 2.9733956794113415e-15,
+    "n_on_net_list": true,
+    "least_n_planck": 22,
+    "nearest_to_mu": [
+     2,
+     118.91855227478793
+    ]
+   }
+  },
+  "K1b_tried": 60,
+  "K1b_hits": [],
+  "chance_hits_expected": 0.2605766891419511,
+  "first_order_term": "0.869 alpha hbar c/d (whole-turns result, H6)",
+  "first_order_in_grain_units": 0.006340669643147574,
+  "first_order_over_R_max": 4891942881548.647
+ },
+ "K2": {
+  "reach": {
+   "2": {
+    "least_N": 50,
+    "least_N_planck": 75,
+    "k_for_mu": 7.691871089640319,
+    "nearest_powers": [
+     128,
+     256
+    ]
+   },
+   "3": {
+    "least_N": 32,
+    "least_N_planck": 47,
+    "k_for_mu": 4.853030331090184,
+    "nearest_powers": [
+     81,
+     243
+    ]
+   },
+   "4": {
+    "least_N": 25,
+    "least_N_planck": 38,
+    "k_for_mu": 3.8459355448201595,
+    "nearest_powers": [
+     64,
+     256
+    ]
+   }
+  },
+  "K2b_tried": 45,
+  "K2b_hits": []
+ },
+ "loops_through_one_contact_by_length": {
+  "sphere 0 contact 0": {
+   "10": 10,
+   "14": 14,
+   "16": 112,
+   "18": 282
+  },
+  "sphere 0 contact 1": {
+   "10": 10,
+   "14": 14,
+   "16": 112,
+   "18": 282
+  },
+  "sphere 0 contact 2": {
+   "10": 10,
+   "14": 14,
+   "16": 112,
+   "18": 282
+  },
+  "sphere 1 contact 0": {
+   "10": 10,
+   "14": 14,
+   "16": 112,
+   "18": 282
+  },
+  "sphere 1 contact 1": {
+   "10": 10,
+   "14": 14,
+   "16": 112,
+   "18": 282
+  },
+  "sphere 1 contact 2": {
+   "10": 10,
+   "14": 14,
+   "16": 112,
+   "18": 282
+  },
+  "sphere 2 contact 0": {
+   "10": 10,
+   "14": 14,
+   "16": 112,
+   "18": 282
+  },
+  "sphere 2 contact 1": {
+   "10": 10,
+   "14": 14,
+   "16": 112,
+   "18": 282
+  },
+  "sphere 2 contact 2": {
+   "10": 10,
+   "14": 14,
+   "16": 112,
+   "18": 282
+  },
+  "sphere 3 contact 0": {
+   "10": 10,
+   "14": 14,
+   "16": 112,
+   "18": 282
+  },
+  "sphere 3 contact 1": {
+   "10": 10,
+   "14": 14,
+   "16": 112,
+   "18": 282
+  },
+  "sphere 3 contact 2": {
+   "10": 10,
+   "14": 14,
+   "16": 112,
+   "18": 282
+  }
+ },
+ "loops_same_for_all_contacts": true,
+ "loop_lengths": [
+  10,
+  14,
+  16,
+  18
+ ],
+ "K2a_counts": [
+  {
+   "L": 5,
+   "spheres": 500,
+   "rings_through_sphere": 15,
+   "contacts_on_them": 63,
+   "spheres_on_them": 51,
+   "rings_through_contact": 10,
+   "contacts_on_those": 51,
+   "spheres_on_those": 42
+  },
+  {
+   "L": 6,
+   "spheres": 864,
+   "rings_through_sphere": 15,
+   "contacts_on_them": 63,
+   "spheres_on_them": 51,
+   "rings_through_contact": 10,
+   "contacts_on_those": 51,
+   "spheres_on_those": 42
+  }
+ ],
+ "K3a": [
+  {
+   "S": 8,
+   "exact": 0.0005385813212088615,
+   "formula": 0.0005353209030595414,
+   "formula_over_exact": 0.9939462843939667,
+   "one_minus_ratio_times_2S": -0.09685944969653282,
+   "nuD": 0.0009930818791092544,
+   "nuN": -0.0011612434057261917,
+   "asym": -0.07805763029410943
+  },
+  {
+   "S": 12,
+   "exact": 1.2036551715593624e-05,
+   "formula": 1.2008310358004457e-05,
+   "formula_over_exact": 0.9976537003074909,
+   "one_minus_ratio_times_2S": -0.05631119262021835,
+   "nuD": 2.2906951726874993e-05,
+   "nuN": -2.5239255135499502e-05,
+   "asym": -0.048442100855242434
+  },
+  {
+   "S": 16,
+   "exact": 2.54272307476505e-07,
+   "formula": 2.5396469343733117e-07,
+   "formula_over_exact": 0.9987902180845931,
+   "one_minus_ratio_times_2S": -0.038713021293021746,
+   "nuD": 4.908564305276171e-07,
+   "nuN": -5.26232799378403e-07,
+   "asym": -0.03478197173915083
+  },
+  {
+   "S": 20,
+   "exact": 5.2044038459106394e-09,
+   "formula": 5.200563737654387e-09,
+   "formula_over_exact": 0.9992621425296829,
+   "one_minus_ratio_times_2S": -0.029514298812681465,
+   "nuD": 1.0126067702380266e-08,
+   "nuN": -1.069154768126229e-08,
+   "asym": -0.02716353282837327
+  },
+  {
+   "S": 34,
+   "exact": 5.639690290953814e-15,
+   "formula": 5.638351380142067e-15,
+   "formula_over_exact": 0.999762591429197,
+   "one_minus_ratio_times_2S": -0.01614378281460627,
+   "nuD": 1.1105587114763853e-14,
+   "nuN": -1.1453174049051403e-14,
+   "asym": -0.01540806836702931
+  }
+ ],
+ "K3b": {
+  "ring": {
+   "n": 10,
+   "S": 34.034905735386715,
+   "hbar_omega": 0.5590169943749475,
+   "hop_formula": 3.0453737332374305e-15,
+   "hop_exact": 3.0460953465753824e-15,
+   "exp_only": 1.6551152759146142e-15
+  },
+  "hop_over_R_max": 2.35011840796688,
+  "word": "AT THE BOUND",
+  "grain_if_weight_were_the_hop_m": 1.1762779475859425e-27,
+  "grain_over_bound": 2.35011840796688,
+  "E_QG_predicted_GeV": 310622646725.0785,
+  "exponent_short_of_S_min": 0.24447581657215522
+ },
+ "K3_reach": {
+  "c_min": 0.2501487328718824,
+  "c_planck": 0.37601681542788556,
+  "quarter": 0.25,
+  "exp_minus_quarter_over_alpha": 1.3228342590259669e-15
+ },
+ "K3g": {
+  "lengths": [
+   10,
+   14,
+   16
+  ],
+  "rings": {
+   "10": {
+    "n": 10,
+    "S": 34.034905735386715,
+    "hbar_omega": 0.5590169943749475,
+    "hop_formula": 3.0453737332374305e-15,
+    "hop_exact": 3.0460953465753824e-15,
+    "exp_only": 1.6551152759146142e-15
+   },
+   "14": {
+    "n": 14,
+    "S": 28.76474539154607,
+    "hbar_omega": 0.6614378277661477,
+    "hop_formula": 6.441309431583338e-13,
+    "hop_exact": 6.443485978978828e-13,
+    "exp_only": 3.2183242903576755e-13
+   },
+   "16": {
+    "n": 16,
+    "S": 26.906955518237513,
+    "hbar_omega": 0.7071067811865476,
+    "hop_formula": 4.268743304331041e-12,
+    "hop_exact": 4.270405645778879e-12,
+    "exp_only": 2.062802711544894e-12
+   }
+  },
+  "ratio_21": 211.53264247696686,
+  "ratio_31": 1401.9277665027607,
+  "mu": 206.7682827,
+  "tau": 3477.3652619063464,
+  "holds_mu": false,
+  "holds_tau": false,
+  "exp_only_ratio_21": 194.4471383468583,
+  "exp_only_ratio_31": 1246.3196621788125,
+  "n_needed_for_mu_exp_only": 14.059997153669835,
+  "n_needed_for_tau_exp_only": 17.293829584812382
+ },
+ "K3cd": [
+  {
+   "L": 4,
+   "spheres": 256,
+   "contacts": 384,
+   "rings": 384,
+   "rank": 126,
+   "share": 0.328125,
+   "E_one_ring_min": 13.26228091396382,
+   "E_one_ring_max": 13.262280913963835,
+   "E_one_ring_direct": 13.262280913963822,
+   "unbounded_value": 13.159472534785811,
+   "block_formula": 13.262280913963824,
+   "E_closed_max": 7.525050896346589e-28,
+   "rings_in_closed_slip": 10,
+   "closed_is_whole_turn_resid": 0.0
+  },
+  {
+   "L": 5,
+   "spheres": 500,
+   "contacts": 750,
+   "rings": 750,
+   "rank": 248,
+   "share": 0.33066666666666666,
+   "E_one_ring_min": 13.212110424924948,
+   "E_one_ring_max": 13.212110424924958,
+   "E_one_ring_direct": 13.212110424924951,
+   "unbounded_value": 13.159472534785811,
+   "block_formula": 13.212110424924955,
+   "E_closed_max": 9.152360094096954e-28,
+   "rings_in_closed_slip": 10,
+   "closed_is_whole_turn_resid": 0.0
+  }
+ ],
+ "K3c_in_grain_units": 25.368120541043208,
+ "K3c_in_electron_weights_at_bound": 1.9571970104630796e+16,
+ "K3e": {
+  "blocks": [
+   {
+    "L": 6,
+    "contacts": 1296,
+    "nonzero": 430,
+    "nonzero_over_contacts": 0.3317901234567901,
+    "trace_sqrt": 2329.5320567065605,
+    "mean_sqrt_per_contact": 1.7974784388167906,
+    "mean_sqrt_over_nonzero": 5.417516410945489,
+    "diag": 10.0,
+    "lam_max": 48.00000000000007,
+    "S_c": 193.45868959293753
+   },
+   {
+    "L": 8,
+    "contacts": 3072,
+    "nonzero": 1022,
+    "nonzero_over_contacts": 0.3326822916666667,
+    "trace_sqrt": 5524.077235665071,
+    "mean_sqrt_per_contact": 1.7982022251513905,
+    "mean_sqrt_over_nonzero": 5.405163635680109,
+    "diag": 10.0,
+    "lam_max": 48.000000000000135,
+    "S_c": 193.53658913977668
+   }
+  ],
+  "agree": 0.0004025055271739131,
+  "S_min": 34.27938155195887,
+  "holds": true,
+  "lone_ring_check": 34.034905735386715
+ },
+ "K3f": {
+  "J_over_U_needed": 36.72112498702432,
+  "edge": 0.16666666666666666,
+  "ratio": 220.3267499221459,
+  "exponent_at_edge": 2.309401076758503,
+  "exp_at_edge": 0.09932071923669414,
+  "dlnR_dln_JU": -17.139690775979435
+ },
+ "K4": {
+  "closeness": {
+   "0.5": 1.6799930993947975e-30,
+   "0.67": 6.026709003349158e-23,
+   "1.0": 1.2961454777125897e-15
+  },
+  "alpha_c": 0.07870128229997383,
+  "alpha_c_inv": 12.706273275045895,
+  "alpha_over_alpha_c": 0.092722155866752,
+  "within_10_per_cent": false,
+  "edge_continuous": false
+ },
+ "K5": {
+  "67.4": {
+   "H_per_year": 6.893079992407985e-11,
+   "R_H_m": 1.3724968349418282e+26,
+   "R_H_over_d_max": 2.7421495772260098e+53,
+   "R_H_over_lnode": 3.554224773732982e+38,
+   "p_min": 0.2785905322078279,
+   "p_at_planck": 0.36728415106998497,
+   "drift_per_year": -1.5362774589088568e-11,
+   "range": [
+    -2.42e-14,
+    1.42e-14
+   ],
+   "inside": false,
+   "times_outside": 634.8253962433292
+  },
+  "73.0": {
+   "H_per_year": 7.465798804833572e-11,
+   "R_H_m": 1.2672094065079347e+26,
+   "R_H_over_d_max": 2.5317928973292205e+53,
+   "R_H_over_lnode": 3.2815719143781238e+38,
+   "p_min": 0.27877135905364475,
+   "p_at_planck": 0.36749322070545776,
+   "drift_per_year": -1.6650007033956255e-11,
+   "range": [
+    -2.42e-14,
+    1.42e-14
+   ],
+   "inside": false,
+   "times_outside": 688.0168195849692
+  }
+ },
+ "K6": {
+  "R_planck": 4.1854621558477236e-23,
+  "under_R_max": true,
+  "R_max_over_R_planck": 30967798.284872282
+ }
+}

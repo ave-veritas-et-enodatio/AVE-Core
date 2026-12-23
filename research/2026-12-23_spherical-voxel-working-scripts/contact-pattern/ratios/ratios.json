@@ -1,0 +1,72 @@
+{
+ "packing_fraction_srs": 0.18512012242326525,
+ "8pi_alpha": 0.18340247365327614,
+ "ratio": 1.0093654613036265,
+ "alpha_if_equal": 0.007365695637359871,
+ "inv_alpha_if_equal": 135.7645019878171,
+ "needed_shift_of_inv_alpha": 1.2714971897730152,
+ "ln_lnode_over_dbound": 34.28042008784073,
+ "shift_spinless_at_bound": 1.818632769415519,
+ "shift_spinhalf_at_bound": 7.274531077662076,
+ "ln_needed_spinless": 23.967157382705828,
+ "d_needed_spinless_m": 1.5064790191365027e-23,
+ "ln_needed_spinhalf": 5.991789345676457,
+ "d_needed_spinhalf_m": 9.650864903784885e-16,
+ "8pi_alpha_grain_spinless_at_bound": 0.18586918157281118,
+ "ratio_at_bound": 0.9959699658479827,
+ "expressions_tried": 1575,
+ "within_one_per_cent_of_8pi_alpha": [
+  [
+   -3,
+   5,
+   0,
+   0.1824422296110944,
+   -0.005235720233507157
+  ],
+  [
+   -1,
+   0,
+   -1,
+   0.18377629847393068,
+   0.0020382757833532494
+  ],
+  [
+   1,
+   -5,
+   -2,
+   0.18512012242326525,
+   0.009365461303626477
+  ]
+ ],
+ "expressions_between_1e-3_and_1e3": 1485,
+ "expected_hits_per_target_at_1pc": 2.1497576854210965,
+ "within_one_per_cent_of_inv_alpha": [
+  [
+   0,
+   11,
+   2,
+   135.76450198781714,
+   -0.00927856327829013
+  ],
+  [
+   2,
+   6,
+   1,
+   136.75725018633733,
+   -0.0020341296661146036
+  ]
+ ],
+ "wyler_like_4pi3_pi2_pi": 137.0363037758784,
+ "its_miss": 2.222761100068027e-06,
+ "hbar_over_e2": 4108.235899710466,
+ "RK": 25812.80744348851,
+ "Z0": 376.730313179046,
+ "inv_4pi_alpha": 10.904978325325187,
+ "sqrt_kappa_rho_over_hbar": 10.904978325325187,
+ "still_coeff": 0.8688835090082863,
+ "dirac_coeff": 0.2122065907891938,
+ "scalar_coeff": 0.05305164769729845,
+ "ln_planck": 51.527841906553185,
+ "inv_alpha_from_one_dirac_planck": 10.934547661714204,
+ "inv_alpha_from_sumQ2_8_planck": 87.47638129371363
+}

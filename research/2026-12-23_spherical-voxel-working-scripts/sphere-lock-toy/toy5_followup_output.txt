@@ -1,0 +1,50 @@
+
+====================================================================================================
+F1. Tail depth in the wall at frequency 0.09 (frozen test T3 expected 22.95 grains; the run gave 26.72).
+    Explanation tested: the packet holds a spread of frequencies, and those nearer the wall's rest
+    frequency (0.1) reach deeper. Here the tail is rebuilt by algebra from the packet's own wave numbers
+    (exact matching at the step, no time stepping) and fitted over the same range as in the run.
+====================================================================================================
+   packet width | spread of its frequencies | tail depth rebuilt from its own wave numbers | single-frequency figure
+         200    |        0.00243            |            26.71                             |       22.95
+         800    |        0.00061            |            23.09                             |       22.95
+        3200    |        0.00015            |            22.96                             |       22.95
+   The run's packet was 200 wide and gave 26.72.
+
+====================================================================================================
+F2. Push from rest at own length L = 80 (frozen test T4; the run's ratios were off by up to 1.5 per cent).
+    Explanation tested: after a push that starts suddenly the centre trembles at twice the rest frequency
+    (acceleration = (F/m)(1 - cos 2 mu t)), and the run's 2,000-long window held only 8 of those cycles.
+    Here the window is 8,000, the same number of cycles as the L = 20 rows had. Nothing else is changed.
+====================================================================================================
+      L     w/L     w   | ratio: measured, own wave numbers, leading | inside the frozen limit?
+      80    0.5      40 |     1.30705     1.30721     2.00000         | yes
+      80    1.0      80 |     1.14883     1.14899     1.25000         | yes
+      80    2.0     160 |     1.05208     1.05224     1.06250         | yes
+      80    4.0     320 |     1.01468     1.01484     1.01562         | yes
+      80    8.0     640 |     1.00373     1.00386     1.00391         | yes
+      80   16.0    1280 |     1.00088     1.00097     1.00098         | yes
+   widest packet, window 2,000: displacement at the end 19.9684 grains; steady-acceleration law 19.9708; with the tremble term 19.9702
+   largest gap over the whole window: to the steady law 0.0335 grains, to the law with the tremble 0.00189 grains (tremble size F/(4 mu^3) = 0.0160)
+
+====================================================================================================
+F3. Carrier rate of a packet at rest (frozen test T7 expected mu within 0.1 per cent; the run gave 1.00385 mu).
+    Explanation tested: a packet of width w is not a wave of one frequency. At its centre the carrier
+    runs fast by the factor 1 + L^2/(4 w^2), the same factor as in the push ratio.
+====================================================================================================
+   width (L = 100) | carrier rate / mu at the centre | 1 + L^2/(4 w^2)
+         800       |        1.003850               |   1.003906
+        1600       |        1.000974               |   1.000977
+        3200       |        1.000244               |   1.000244
+
+====================================================================================================
+F4. Push at gamma = 6 (frozen test T5 expected 1.21 +- 0.04; the run gave 1.1485).
+    My frozen figure was a slip in hand arithmetic. From the frequency relation itself:
+====================================================================================================
+   (smooth-medium inertia along the motion) / (the line's own) at gamma = 6: 0.8705; so the ratio is 1.1488
+
+run time 109 s
+
+real	1m49.645s
+user	1m49.248s
+sys	0m0.371s

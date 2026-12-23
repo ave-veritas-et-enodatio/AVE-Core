@@ -1,0 +1,65 @@
+
+====================================================================================================
+R0. The frequency relation on the line (algebra): w^2 = mu^2 + sin^2(q)
+    against the smooth-medium form w^2 = mu^2 + c^2 q^2.  q in radians per grain.
+====================================================================================================
+       q    wavelength (grains) | q term kept (sin^2 q / q^2) | speed of the rest-free wave, cos q | below c by
+    0.010        628.3        |     0.999967               |     0.999950                     | 5.00e-05
+    0.020        314.2        |     0.999867               |     0.999800                     | 2.00e-04
+    0.050        125.7        |     0.999167               |     0.998750                     | 1.25e-03
+    0.100         62.8        |     0.996671               |     0.995004                     | 5.00e-03
+    0.200         31.4        |     0.986738               |     0.980067                     | 1.99e-02
+    0.500         12.6        |     0.919395               |     0.877583                     | 1.22e-01
+    1.000          6.3        |     0.708073               |     0.540302                     | 4.60e-01
+    1.571          4.0        |     0.405285               |     0.000000                     | 1.00e+00
+
+====================================================================================================
+R1. Time-stepped free packets (real-space stepper) against the algebra.
+    mu = 0.05, packet width 400 grains, 16384 sites, step 0.05, run 600.
+    Frequency = rate of the phase of <start|now>; group speed = slope of the centre's position.
+    'algebra' = the same quantity summed over the packet's own wave numbers.
+====================================================================================================
+       q0   | frequency: stepped, algebra, differ by | group speed: stepped, algebra, differ by | norm kept | energy kept
+     0.00   |  0.050016  0.050016  9.8e-10        |  -0.000000  +0.000000  3.4e-10        | 2.2e-13  | 1.2e-15
+     0.05   |  0.070701  0.070701  7.2e-07        |  +0.705908  +0.705909  1.6e-06        | 1.3e-12  | 3.8e-12
+     0.10   |  0.111656  0.111656  8.8e-07        |  +0.889626  +0.889627  1.3e-06        | 6.6e-13  | 1.7e-11
+     0.30   |  0.299720  0.299720  1.0e-06        |  +0.941947  +0.941948  1.1e-06        | 2.0e-13  | 1.5e-10
+     0.80   |  0.719095  0.719096  1.0e-06        |  +0.695019  +0.695020  1.0e-06        | 1.8e-13  | 1.2e-09
+   T1 (agree to 0.1 per cent): as expected
+
+====================================================================================================
+R2. Three-dimensional form (algebra only): cubic net, hops 1/2 with staggered signs, rest term
+    mu (-1)^(x+y+z).  Eigenvalues of the 8-site repeating unit at wave vector k.
+====================================================================================================
+   at the meeting point k = (pi/2, pi/2, pi/2): eigenvalues [-0.05, -0.05, -0.05, -0.05, 0.05, 0.05, 0.05, 0.05]
+   (expected: four at -mu = -0.05, four at +mu = 0.05)
+   2,000 random wave vectors: largest gap between |eigenvalue| and sqrt(mu^2 + sin^2 qx + sin^2 qy + sin^2 qz): 3.3e-15
+   with mu = 0, points of a 24^3 grid over the reduced zone where the two sets of levels meet: 1
+     |q|   | speed sqrt(w^2 - mu^2)/|q| along (100), (110), (111) | largest difference
+     0.02  |   0.999933   0.999967   0.999978                 | 0.0044 per cent
+     0.05  |   0.999583   0.999792   0.999861                 | 0.0278 per cent
+     0.10  |   0.998334   0.999167   0.999445                 | 0.1112 per cent
+     0.20  |   0.993347   0.996670   0.997779                 | 0.4451 per cent
+     0.50  |   0.958851   0.979296   0.986169                 | 2.8025 per cent
+   T2: as expected
+
+====================================================================================================
+R3. Stop band. Incoming side has rest frequency mu1 = 0.02 (own length 50 grains); beyond site 8192 the
+    rest frequency is mu2 = 0.1 (own length 10). A packet 200 grains wide is sent at the wall.
+    'exact matching' = the reflected share from matching the waves on the two sites at the step,
+    averaged over the packet's own wave numbers. 16384 sites, step 0.05.
+====================================================================================================
+   frequency | reflected share: stepped, exact matching, smooth-medium formula | tail depth in the wall (grains): measured, expected | norm kept
+      0.03   |   100.0000%   100.0000%   100.0000%                  |     10.52     10.50                        | 4.6e-11
+      0.06   |   100.0000%   100.0000%   100.0000%                  |     12.57     12.51                        | 3.4e-11
+      0.09   |    99.9996%    99.9996%   100.0000%                  |     26.72     22.95                        | 3.3e-11
+      0.12   |    22.8346%    22.8345%    22.4778%                  |      -         -                           | 2.1e-11
+      0.20   |     5.0613%     5.0613%     4.8748%                  |      -         -                           | 1.7e-11
+      0.40   |     1.2417%     1.2417%     1.0471%                  |      -         -                           | 1.2e-11
+   T3: NOT as expected
+
+run time 247 s
+
+real	4m6.998s
+user	5m28.985s
+sys	0m16.296s

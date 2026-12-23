@@ -1,0 +1,346 @@
+$ python3 d4r_static.py
+spheres 512 contacts 768 contact length 0.9999999999999999 1.0000000000000002
+full spring : largest difference between the torque and minus the energy gradient, random orientations up to 1 rad: 3.8e-09
+slide-only : largest difference between the torque and minus the energy gradient, random orientations up to 1 rad: 4.9e-09
+ring through sphere 0: [0, 389, 386, 388, 387, 397, 8, 6, 97, 103]
+sign patterns: [-1.  1.  1. -1.  1.  1. -1. -1.  1. -1.] [-1. -1.  1.  1.  1. -1. -1.  1.  1.  1.]
+distance of ring spheres from the ring centre: [1.5    1.5    1.3229 1.5    1.3229 1.5    1.5    1.3229 1.5    1.3229]
+w^2 0.25, slide-only, turn 0.0001: |torque + w^2 turn| on ring spheres / (w^2 A) = 5.00e-05; torque on outside spheres / (w^2 A) = 4.79e-17; energy 1.250000e-08 against 5 w^2 A^2 = 1.250000e-08
+w^2 0.25, slide-only, turn 0.01: |torque + w^2 turn| on ring spheres / (w^2 A) = 5.04e-03; torque on outside spheres / (w^2 A) = 0.00e+00; energy 1.249969e-04 against 5 w^2 A^2 = 1.250000e-04
+w^2 0.25, slide-only, turn 0.1: |torque + w^2 turn| on ring spheres / (w^2 A) = 5.37e-02; torque on outside spheres / (w^2 A) = 4.91e-17; energy 1.246931e-02 against 5 w^2 A^2 = 1.250000e-02
+w^2 0.25, full spring, turn 0.0001: |torque + w^2 turn| on ring spheres / (w^2 A) = 5.00e-05; torque on outside spheres / (w^2 A) = 4.79e-17; energy 1.250000e-08 against 5 w^2 A^2 = 1.250000e-08
+w^2 0.25, full spring, turn 0.01: |torque + w^2 turn| on ring spheres / (w^2 A) = 5.05e-03; torque on outside spheres / (w^2 A) = 0.00e+00; energy 1.250040e-04 against 5 w^2 A^2 = 1.250000e-04
+w^2 0.25, full spring, turn 0.1: |torque + w^2 turn| on ring spheres / (w^2 A) = 5.48e-02; torque on outside spheres / (w^2 A) = 4.91e-17; energy 1.253950e-02 against 5 w^2 A^2 = 1.250000e-02
+w^2 0.5, slide-only, turn 0.0001: |torque + w^2 turn| on ring spheres / (w^2 A) = 3.75e-05; torque on outside spheres / (w^2 A) = 2.40e-17; energy 2.499982e-08 against 5 w^2 A^2 = 2.500000e-08
+w^2 0.5, slide-only, turn 0.01: |torque + w^2 turn| on ring spheres / (w^2 A) = 3.79e-03; torque on outside spheres / (w^2 A) = 0.00e+00; energy 2.498160e-04 against 5 w^2 A^2 = 2.500000e-04
+w^2 0.5, slide-only, turn 0.1: |torque + w^2 turn| on ring spheres / (w^2 A) = 4.16e-02; torque on outside spheres / (w^2 A) = 2.45e-17; energy 2.475136e-02 against 5 w^2 A^2 = 2.500000e-02
+w^2 0.5, full spring, turn 0.0001: |torque + w^2 turn| on ring spheres / (w^2 A) = 3.75e-05; torque on outside spheres / (w^2 A) = 2.40e-17; energy 2.499982e-08 against 5 w^2 A^2 = 2.500000e-08
+w^2 0.5, full spring, turn 0.01: |torque + w^2 turn| on ring spheres / (w^2 A) = 3.75e-03; torque on outside spheres / (w^2 A) = 0.00e+00; energy 2.498230e-04 against 5 w^2 A^2 = 2.500000e-04
+w^2 0.5, full spring, turn 0.1: |torque + w^2 turn| on ring spheres / (w^2 A) = 3.76e-02; torque on outside spheres / (w^2 A) = 2.45e-17; energy 2.482156e-02 against 5 w^2 A^2 = 2.500000e-02
+
+$ python3 d4r.py T full=True param=2.0 hold_others=True turns=20 wall=False > v1.json
+$ python3 d4r.py T full=True param=3.0 wall=False turns=50 > v2.json
+$ python3 d4r_valid.py
+V1: turns 20 ; mean rate 1.45681071406948 ; target 1.456791; relative difference 1.3532531076831944e-05 ; largest total-energy error (relative) 1.6276439718465596e-05
+V2 (step 0.01): turns 50 ; stopped None ; largest total-energy error (relative) 1.8729262685350065e-05 ; orthogonality error of the rotation matrices 7.80486786311485e-14 ; steps 15479
+V2 at half step (added): turns 50 ; stopped None ; largest total-energy error (relative) 4.682213346670259e-06 ; orthogonality error of the rotation matrices 2.0528023725319144e-13 ; steps 30957
+
+--- batch 1: one line per case, run as  python3 d4r.py <line> > runs/b1_<line number>.json
+     1	T full=True param=1.7
+     2	T full=True param=2.0
+     3	T full=True param=3.0
+     4	T full=True param=5.0
+     5	T full=True param=10.0
+     6	T full=False param=0.5
+     7	T full=False param=0.8
+     8	T full=False param=1.5
+     9	T full=False param=3.0
+    10	T full=False param=6.0
+    11	S full=True param=0.75 period=8.564 periods=100
+    12	T full=True param=3.0 wall=False turns=50 dt=0.005
+--- batch 2: one line per case, run as  python3 d4r.py <line> > runs/b2_<line number>.json
+     1	R full=False param=0.1 which=0.25 periods=200
+     2	R full=False param=0.5 which=0.25 periods=200
+     3	R full=False param=1.0 which=0.25 periods=200
+     4	R full=False param=2.0 which=0.25 periods=200
+     5	R full=True param=0.1 which=0.25 periods=200
+     6	R full=True param=0.5 which=0.25 periods=200
+     7	R full=True param=1.0 which=0.25 periods=200
+     8	R full=True param=2.0 which=0.25 periods=200
+--- batch 3: one line per case, run as  python3 d4r.py <line> > runs/b3_<line number>.json
+     1	R full=False param=0.1 which=0.5 periods=200
+     2	R full=False param=0.5 which=0.5 periods=200
+     3	R full=False param=1.0 which=0.5 periods=200
+     4	R full=False param=2.0 which=0.5 periods=200
+     5	R full=True param=0.1 which=0.5 periods=200
+     6	R full=True param=0.5 which=0.5 periods=200
+     7	R full=True param=1.0 which=0.5 periods=200
+     8	R full=True param=2.0 which=0.5 periods=200
+     9	R full=False param=0.001 which=0.25 periods=200
+    10	R full=True param=0.001 which=0.25 periods=200
+    11	R full=False param=0.001 which=0.5 periods=200
+    12	R full=True param=0.001 which=0.5 periods=200
+--- batch 4: one line per case, run as  python3 d4r.py <line> > runs/b4_<line number>.json
+     1	T full=False param=6.0 dt=0.005 every=10
+     2	T full=False param=6.0 L=3 every=10
+     3	T full=True param=10.0 dt=0.005 every=10
+     4	T full=True param=10.0 L=3 every=10
+     5	R full=False param=0.5 which=0.25 periods=200 dt=0.005
+     6	R full=False param=0.5 which=0.25 periods=200 L=3
+     7	T full=False param=3.0 every=10
+     8	T full=False param=6.0 every=10
+     9	T full=True param=10.0 every=10
+    10	T full=False param=1.5 every=10
+    11	T full=False param=3.0 dt=0.005 every=10
+    12	T full=True param=5.0 every=10
+    13	T full=True param=3.0 every=10
+    14	T full=False param=3.0 L=3 every=10
+
+$ python3 d4r_show.py runs/b1_*.json runs/b2_*.json runs/b3_*.json runs/b4_5.json runs/b4_6.json
+b1_1.json: case T, full spring, start 1.7, block 4^3 (512 spheres, 57 undamped), step 0.01, wall on; ended t = 3.79 after 379 steps; absorbed by wall 0.00000; largest total-energy error 1.4e-05; 0.2 s
+   turns 0; stopped: {'t': 3.79, 'turns_completed': 0}; largest tip angle 0.0000 rad; mean rate None
+b1_2.json: case T, full spring, start 2.0, block 4^3 (512 spheres, 57 undamped), step 0.01, wall on; ended t = 6.81 after 681 steps; absorbed by wall 0.00000; largest total-energy error 1.7e-05; 0.6 s
+   turns 1; stopped: {'t': 6.81, 'turns_completed': 1}; largest tip angle 0.0000 rad; mean rate 1.2965
+      turn   1: t     4.846  E in sphere and its contacts 1.54599  E within 2.5 d 1.99850  absorbed 0.00000  tip so far 0.0000  rate over last turn None
+b1_3.json: case T, full spring, start 3.0, block 4^3 (512 spheres, 57 undamped), step 0.01, wall on; ended t = 189.25 after 18925 steps; absorbed by wall 0.03097; largest total-energy error 1.9e-05; 9.0 s
+   turns 59; stopped: {'t': 189.25, 'turns_completed': 59}; largest tip angle 2.9003 rad; mean rate 2.0229
+      turn   1: t     3.099  E in sphere and its contacts 2.88620  E within 2.5 d 2.99997  absorbed 0.00000  tip so far 0.0000  rate over last turn None
+      turn   2: t     6.165  E in sphere and its contacts 2.97797  E within 2.5 d 2.99858  absorbed 0.00000  tip so far 0.0000  rate over last turn 2.04926
+      turn   3: t     9.261  E in sphere and its contacts 2.93776  E within 2.5 d 2.99551  absorbed 0.00001  tip so far 0.0000  rate over last turn 2.02961
+      turn   5: t    15.425  E in sphere and its contacts 2.94274  E within 2.5 d 2.99331  absorbed 0.00032  tip so far 0.0000  rate over last turn 2.03511
+      turn  10: t    30.896  E in sphere and its contacts 2.95738  E within 2.5 d 2.98093  absorbed 0.00460  tip so far 0.0000  rate over last turn 2.02663
+      turn  20: t    61.812  E in sphere and its contacts 2.90960  E within 2.5 d 2.97383  absorbed 0.01663  tip so far 0.0000  rate over last turn 2.03604
+      turn  50: t   154.842  E in sphere and its contacts 2.92774  E within 2.5 d 2.96748  absorbed 0.02991  tip so far 0.0055  rate over last turn 2.02962
+b1_4.json: case T, full spring, start 5.0, block 4^3 (512 spheres, 57 undamped), step 0.01, wall on; ended t = 277.05 after 27705 steps; absorbed by wall 0.01220; largest total-energy error 2.1e-05; 13.2 s
+   turns 124; stopped: {'t': 277.05, 'turns_completed': 124}; largest tip angle 2.8104 rad; mean rate 2.87216
+      turn   1: t     2.181  E in sphere and its contacts 4.97725  E within 2.5 d 4.99999  absorbed 0.00000  tip so far 0.0000  rate over last turn None
+      turn   2: t     4.351  E in sphere and its contacts 4.95399  E within 2.5 d 4.99976  absorbed 0.00000  tip so far 0.0000  rate over last turn 2.89468
+      turn   3: t     6.527  E in sphere and its contacts 4.99040  E within 2.5 d 4.99926  absorbed 0.00000  tip so far 0.0000  rate over last turn 2.88788
+      turn   5: t    10.883  E in sphere and its contacts 4.96642  E within 2.5 d 4.99780  absorbed 0.00003  tip so far 0.0000  rate over last turn 2.88791
+      turn  10: t    21.761  E in sphere and its contacts 4.97303  E within 2.5 d 4.99372  absorbed 0.00071  tip so far 0.0000  rate over last turn 2.89092
+      turn  20: t    43.527  E in sphere and its contacts 4.96553  E within 2.5 d 4.99105  absorbed 0.00538  tip so far 0.0000  rate over last turn 2.8884
+      turn  50: t   108.816  E in sphere and its contacts 4.97470  E within 2.5 d 4.98863  absorbed 0.01070  tip so far 0.0000  rate over last turn 2.88609
+      turn 100: t   217.630  E in sphere and its contacts 4.97278  E within 2.5 d 4.98812  absorbed 0.01167  tip so far 0.0015  rate over last turn 2.88707
+b1_5.json: case T, full spring, start 10.0, block 4^3 (512 spheres, 57 undamped), step 0.01, wall on; ended t = 414.76 after 41476 steps; absorbed by wall 0.00571; largest total-energy error 2.3e-05; 18.4 s
+   turns 278; stopped: {'t': 414.76, 'turns_completed': 278}; largest tip angle 2.9560 rad; mean rate 4.24135
+      turn   1: t     1.464  E in sphere and its contacts 9.99665  E within 2.5 d 10.00000  absorbed 0.00000  tip so far 0.0000  rate over last turn None
+      turn   2: t     2.928  E in sphere and its contacts 9.98384  E within 2.5 d 9.99999  absorbed 0.00000  tip so far 0.0000  rate over last turn 4.29316
+      turn   3: t     4.391  E in sphere and its contacts 9.98115  E within 2.5 d 9.99988  absorbed 0.00000  tip so far 0.0000  rate over last turn 4.29496
+      turn   5: t     7.318  E in sphere and its contacts 9.99618  E within 2.5 d 9.99969  absorbed 0.00000  tip so far 0.0000  rate over last turn 4.29162
+      turn  10: t    14.637  E in sphere and its contacts 9.99176  E within 2.5 d 9.99867  absorbed 0.00006  tip so far 0.0000  rate over last turn 4.29269
+      turn  20: t    29.273  E in sphere and its contacts 9.98569  E within 2.5 d 9.99675  absorbed 0.00090  tip so far 0.0000  rate over last turn 4.29389
+      turn  50: t    73.184  E in sphere and its contacts 9.99124  E within 2.5 d 9.99562  absorbed 0.00381  tip so far 0.0000  rate over last turn 4.29243
+      turn 100: t   146.368  E in sphere and its contacts 9.98796  E within 2.5 d 9.99512  absorbed 0.00471  tip so far 0.0000  rate over last turn 4.29315
+      turn 150: t   219.552  E in sphere and its contacts 9.98811  E within 2.5 d 9.99494  absorbed 0.00498  tip so far 0.0000  rate over last turn 4.2929
+      turn 200: t   292.736  E in sphere and its contacts 9.98918  E within 2.5 d 9.99488  absorbed 0.00507  tip so far 0.0001  rate over last turn 4.29262
+      turn 250: t   365.922  E in sphere and its contacts 9.98957  E within 2.5 d 9.99485  absorbed 0.00511  tip so far 0.0515  rate over last turn 4.2914
+b1_6.json: case T, slide-only, start 0.5, block 4^3 (512 spheres, 57 undamped), step 0.01, wall on; ended t = 5.17 after 517 steps; absorbed by wall 0.00000; largest total-energy error 1.7e-05; 0.3 s
+   turns 0; stopped: {'t': 5.17, 'turns_completed': 0}; largest tip angle 0.0000 rad; mean rate None
+b1_7.json: case T, slide-only, start 0.8, block 4^3 (512 spheres, 57 undamped), step 0.01, wall on; ended t = 4.44 after 444 steps; absorbed by wall 0.00000; largest total-energy error 1.9e-05; 0.2 s
+   turns 0; stopped: {'t': 4.44, 'turns_completed': 0}; largest tip angle 0.0000 rad; mean rate None
+b1_8.json: case T, slide-only, start 1.5, block 4^3 (512 spheres, 57 undamped), step 0.01, wall on; ended t = 1327.8 after 132780 steps; absorbed by wall 0.39611; largest total-energy error 2.2e-05; 61.4 s
+   turns 300; stopped: None; largest tip angle 1.8105 rad; mean rate 1.41961
+      turn   1: t     4.210  E in sphere and its contacts 1.29332  E within 2.5 d 1.49943  absorbed 0.00000  tip so far 0.0000  rate over last turn None
+      turn   2: t     8.326  E in sphere and its contacts 1.40017  E within 2.5 d 1.49127  absorbed 0.00001  tip so far 0.0000  rate over last turn 1.52637
+      turn   3: t    12.524  E in sphere and its contacts 1.41157  E within 2.5 d 1.47891  absorbed 0.00057  tip so far 0.0000  rate over last turn 1.49663
+      turn   5: t    20.863  E in sphere and its contacts 1.40739  E within 2.5 d 1.46205  absorbed 0.00599  tip so far 0.0000  rate over last turn 1.48503
+      turn  10: t    41.688  E in sphere and its contacts 1.38846  E within 2.5 d 1.44991  absorbed 0.03114  tip so far 0.0000  rate over last turn 1.47614
+      turn  20: t    83.284  E in sphere and its contacts 1.33842  E within 2.5 d 1.43937  absorbed 0.05187  tip so far 0.0000  rate over last turn 1.51535
+      turn  50: t   209.532  E in sphere and its contacts 1.33806  E within 2.5 d 1.40156  absorbed 0.08134  tip so far 0.0000  rate over last turn 1.48819
+      turn 100: t   427.361  E in sphere and its contacts 1.22864  E within 2.5 d 1.31160  absorbed 0.16507  tip so far 0.0041  rate over last turn 1.41012
+      turn 150: t   648.690  E in sphere and its contacts 1.15438  E within 2.5 d 1.17894  absorbed 0.31154  tip so far 1.8105  rate over last turn 1.4123
+      turn 200: t   872.242  E in sphere and its contacts 1.10355  E within 2.5 d 1.14083  absorbed 0.35079  tip so far 1.8105  rate over last turn 1.39048
+      turn 250: t  1098.767  E in sphere and its contacts 1.07517  E within 2.5 d 1.11643  absorbed 0.37724  tip so far 1.8105  rate over last turn 1.37818
+      turn 300: t  1327.799  E in sphere and its contacts 1.06428  E within 2.5 d 1.09943  absorbed 0.39611  tip so far 1.8105  rate over last turn 1.36801
+   E(turn 300)/E(turn 100) = 0.86622; within 2.5 d: 0.83823
+b1_9.json: case T, slide-only, start 3.0, block 4^3 (512 spheres, 57 undamped), step 0.01, wall on; ended t = 802.72 after 80272 steps; absorbed by wall 0.02069; largest total-energy error 2.5e-05; 36.3 s
+   turns 300; stopped: None; largest tip angle 0.0006 rad; mean rate 2.34822
+      turn   1: t     2.689  E in sphere and its contacts 2.96717  E within 2.5 d 2.99999  absorbed 0.00000  tip so far 0.0000  rate over last turn None
+      turn   2: t     5.352  E in sphere and its contacts 2.93348  E within 2.5 d 2.99833  absorbed 0.00000  tip so far 0.0000  rate over last turn 2.35967
+      turn   3: t     8.023  E in sphere and its contacts 2.96687  E within 2.5 d 2.99706  absorbed 0.00000  tip so far 0.0000  rate over last turn 2.35268
+      turn   5: t    13.385  E in sphere and its contacts 2.96746  E within 2.5 d 2.99297  absorbed 0.00033  tip so far 0.0000  rate over last turn 2.34249
+      turn  10: t    26.755  E in sphere and its contacts 2.95838  E within 2.5 d 2.98608  absorbed 0.00468  tip so far 0.0000  rate over last turn 2.35262
+      turn  20: t    53.517  E in sphere and its contacts 2.95965  E within 2.5 d 2.98266  absorbed 0.01402  tip so far 0.0000  rate over last turn 2.34765
+      turn  50: t   133.787  E in sphere and its contacts 2.95711  E within 2.5 d 2.97975  absorbed 0.01971  tip so far 0.0000  rate over last turn 2.35017
+      turn 100: t   267.575  E in sphere and its contacts 2.95817  E within 2.5 d 2.97936  absorbed 0.02055  tip so far 0.0000  rate over last turn 2.34814
+      turn 150: t   401.361  E in sphere and its contacts 2.95912  E within 2.5 d 2.97931  absorbed 0.02065  tip so far 0.0000  rate over last turn 2.3481
+      turn 200: t   535.147  E in sphere and its contacts 2.95895  E within 2.5 d 2.97930  absorbed 0.02067  tip so far 0.0000  rate over last turn 2.34822
+      turn 250: t   668.933  E in sphere and its contacts 2.95886  E within 2.5 d 2.97930  absorbed 0.02068  tip so far 0.0000  rate over last turn 2.34825
+      turn 300: t   802.718  E in sphere and its contacts 2.95889  E within 2.5 d 2.97929  absorbed 0.02069  tip so far 0.0006  rate over last turn 2.34822
+   E(turn 300)/E(turn 100) = 1.00024; within 2.5 d: 0.99998
+b1_10.json: case T, slide-only, start 6.0, block 4^3 (512 spheres, 57 undamped), step 0.01, wall on; ended t = 554.0 after 55400 steps; absorbed by wall 0.00882; largest total-energy error 2.5e-05; 25.6 s
+   turns 300; stopped: None; largest tip angle 0.0000 rad; mean rate 3.40246
+      turn   1: t     1.849  E in sphere and its contacts 5.99368  E within 2.5 d 6.00000  absorbed 0.00000  tip so far 0.0000  rate over last turn None
+      turn   2: t     3.695  E in sphere and its contacts 5.97642  E within 2.5 d 5.99992  absorbed 0.00000  tip so far 0.0000  rate over last turn 3.40319
+      turn   3: t     5.540  E in sphere and its contacts 5.97182  E within 2.5 d 5.99912  absorbed 0.00000  tip so far 0.0000  rate over last turn 3.40609
+      turn   5: t     9.232  E in sphere and its contacts 5.98703  E within 2.5 d 5.99804  absorbed 0.00001  tip so far 0.0000  rate over last turn 3.40209
+      turn  10: t    18.466  E in sphere and its contacts 5.98272  E within 2.5 d 5.99572  absorbed 0.00070  tip so far 0.0000  rate over last turn 3.40377
+      turn  20: t    36.932  E in sphere and its contacts 5.97922  E within 2.5 d 5.99304  absorbed 0.00425  tip so far 0.0000  rate over last turn 3.40419
+      turn  50: t    92.333  E in sphere and its contacts 5.98104  E within 2.5 d 5.99150  absorbed 0.00809  tip so far 0.0000  rate over last turn 3.40276
+      turn 100: t   184.666  E in sphere and its contacts 5.98241  E within 2.5 d 5.99123  absorbed 0.00870  tip so far 0.0000  rate over last turn 3.40256
+      turn 150: t   276.999  E in sphere and its contacts 5.98235  E within 2.5 d 5.99118  absorbed 0.00879  tip so far 0.0000  rate over last turn 3.40241
+      turn 200: t   369.332  E in sphere and its contacts 5.98229  E within 2.5 d 5.99117  absorbed 0.00882  tip so far 0.0000  rate over last turn 3.40249
+      turn 250: t   461.665  E in sphere and its contacts 5.98238  E within 2.5 d 5.99117  absorbed 0.00882  tip so far 0.0000  rate over last turn 3.40245
+      turn 300: t   553.998  E in sphere and its contacts 5.98232  E within 2.5 d 5.99117  absorbed 0.00882  tip so far 0.0000  rate over last turn 3.40247
+   E(turn 300)/E(turn 100) = 0.99999; within 2.5 d: 0.99999
+b1_11.json: case S, full spring, start 0.75, block 4^3 (512 spheres, 57 undamped), step 0.01, wall on; ended t = 856.41 after 85641 steps; absorbed by wall 0.73584; largest total-energy error 1.8e-05; 35.0 s
+   start energy 0.750000; periods 100; mean energy held, by period: 1: 0.541504, 2: 0.326594, 5: 0.134055, 10: 0.015108, 20: 0.009476, 50: 0.003064, 100: 0.000220
+   held after 100 periods / start = 0.0003
+b1_12.json: case T, full spring, start 3.0, block 4^3 (512 spheres, 512 undamped), step 0.005, wall off; ended t = 154.785 after 30957 steps; absorbed by wall 0.00000; largest total-energy error 4.7e-06; 12.4 s
+   turns 50; stopped: None; largest tip angle 0.0024 rad; mean rate 2.02968
+      turn   1: t     3.099  E in sphere and its contacts 2.88620  E within 2.5 d 2.99998  absorbed 0.00000  tip so far 0.0000  rate over last turn None
+      turn   2: t     6.165  E in sphere and its contacts 2.97797  E within 2.5 d 2.99858  absorbed 0.00000  tip so far 0.0000  rate over last turn 2.04925
+      turn   3: t     9.261  E in sphere and its contacts 2.93775  E within 2.5 d 2.99552  absorbed 0.00000  tip so far 0.0000  rate over last turn 2.02959
+      turn   5: t    15.425  E in sphere and its contacts 2.94275  E within 2.5 d 2.99328  absorbed 0.00000  tip so far 0.0000  rate over last turn 2.03509
+      turn  10: t    30.896  E in sphere and its contacts 2.95727  E within 2.5 d 2.98099  absorbed 0.00000  tip so far 0.0000  rate over last turn 2.02655
+      turn  20: t    61.813  E in sphere and its contacts 2.90773  E within 2.5 d 2.97372  absorbed 0.00000  tip so far 0.0000  rate over last turn 2.03573
+      turn  50: t   154.782  E in sphere and its contacts 2.92559  E within 2.5 d 2.97076  absorbed 0.00000  tip so far 0.0024  rate over last turn 2.03509
+b2_1.json: case R, slide-only, start 0.1, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 2513.28 after 251328 steps; absorbed by wall 0.01244; largest total-energy error 6.4e-06; 99.4 s
+   start energy 0.012469; periods 200; mean energy held, by period: 1: 0.012450, 2: 0.012350, 5: 0.011408, 10: 0.007447, 20: 0.004310, 50: 0.001406, 100: 0.000169, 150: 0.000057, 200: 0.000014
+   mean over period 200 / mean over period 50 = 0.01015; mean over period 200 / start = 0.00114
+   frequency squared 0.25; largest turn of a ring sphere off its outward axis 1.55e-01 rad; largest turn of a sphere outside the ring 1.36e-01 rad
+b2_2.json: case R, slide-only, start 0.5, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 2513.28 after 251328 steps; absorbed by wall 0.29278; largest total-energy error 5.7e-06; 99.3 s
+   start energy 0.293867; periods 200; mean energy held, by period: 1: 0.281380, 2: 0.186919, 5: 0.051453, 10: 0.009668, 20: 0.001903, 50: 0.000412, 100: 0.000314, 150: 0.000261, 200: 0.000183
+   mean over period 200 / mean over period 50 = 0.44463; mean over period 200 / start = 0.00062
+   frequency squared 0.25; largest turn of a ring sphere off its outward axis 2.93e+00 rad; largest turn of a sphere outside the ring 3.02e+00 rad
+b2_3.json: case R, slide-only, start 1.0, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 2513.28 after 251328 steps; absorbed by wall 0.97699; largest total-energy error 6.3e-06; 100.3 s
+   start energy 0.977545; periods 200; mean energy held, by period: 1: 0.837793, 2: 0.544171, 5: 0.181687, 10: 0.072556, 20: 0.006566, 50: 0.000502, 100: 0.000162, 150: 0.000083, 200: 0.000051
+   mean over period 200 / mean over period 50 = 0.10085; mean over period 200 / start = 0.00005
+   frequency squared 0.25; largest turn of a ring sphere off its outward axis 3.08e+00 rad; largest turn of a sphere outside the ring 3.14e+00 rad
+b2_4.json: case R, slide-only, start 2.0, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 2513.28 after 251328 steps; absorbed by wall 1.91022; largest total-energy error 6.8e-06; 100.8 s
+   start energy 1.910921; periods 200; mean energy held, by period: 1: 1.686883, 2: 1.033202, 5: 0.280882, 10: 0.069648, 20: 0.003800, 50: 0.000138, 100: 0.000044, 150: 0.000031, 200: 0.000024
+   mean over period 200 / mean over period 50 = 0.17184; mean over period 200 / start = 0.00001
+   frequency squared 0.25; largest turn of a ring sphere off its outward axis 2.65e+00 rad; largest turn of a sphere outside the ring 3.14e+00 rad
+b2_5.json: case R, full spring, start 0.1, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 2513.28 after 251328 steps; absorbed by wall 0.01182; largest total-energy error 7.5e-06; 93.4 s
+   start energy 0.012540; periods 200; mean energy held, by period: 1: 0.012521, 2: 0.012430, 5: 0.011739, 10: 0.009859, 20: 0.005645, 50: 0.003481, 100: 0.001778, 150: 0.000936, 200: 0.000583
+   mean over period 200 / mean over period 50 = 0.16738; mean over period 200 / start = 0.04646
+   frequency squared 0.25; largest turn of a ring sphere off its outward axis 9.56e-02 rad; largest turn of a sphere outside the ring 8.05e-02 rad
+b2_6.json: case R, full spring, start 0.5, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 2513.28 after 251328 steps; absorbed by wall 0.33455; largest total-energy error 1.3e-05; 93.6 s
+   start energy 0.336016; periods 200; mean energy held, by period: 1: 0.330190, 2: 0.303657, 5: 0.146878, 10: 0.095232, 20: 0.046220, 50: 0.016080, 100: 0.003835, 150: 0.001497, 200: 0.000679
+   mean over period 200 / mean over period 50 = 0.04221; mean over period 200 / start = 0.00202
+   frequency squared 0.25; largest turn of a ring sphere off its outward axis 3.64e-01 rad; largest turn of a sphere outside the ring 2.85e-01 rad
+b2_7.json: case R, full spring, start 1.0, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 2513.28 after 251328 steps; absorbed by wall 1.56618; largest total-energy error 1.7e-05; 93.9 s
+   start energy 1.571888; periods 200; mean energy held, by period: 1: 1.545285, 2: 1.425454, 5: 0.960001, 10: 0.633689, 20: 0.272762, 50: 0.051109, 100: 0.008614, 150: 0.003988, 200: 0.002083
+   mean over period 200 / mean over period 50 = 0.04075; mean over period 200 / start = 0.00132
+   frequency squared 0.25; largest turn of a ring sphere off its outward axis 5.85e-01 rad; largest turn of a sphere outside the ring 5.10e-01 rad
+b2_8.json: case R, full spring, start 2.0, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 2513.28 after 251328 steps; absorbed by wall 7.53070; largest total-energy error 1.1e-05; 94.3 s
+   start energy 7.551311; periods 200; mean energy held, by period: 1: 7.437411, 2: 6.161241, 5: 3.055161, 10: 1.355670, 20: 0.453498, 50: 0.052672, 100: 0.015870, 150: 0.007779, 200: 0.002763
+   mean over period 200 / mean over period 50 = 0.05245; mean over period 200 / start = 0.00037
+   frequency squared 0.25; largest turn of a ring sphere off its outward axis 2.69e+00 rad; largest turn of a sphere outside the ring 1.41e+00 rad
+b3_1.json: case R, slide-only, start 0.1, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 1777.16 after 177716 steps; absorbed by wall 0.02458; largest total-energy error 1.2e-05; 66.6 s
+   start energy 0.024751; periods 200; mean energy held, by period: 1: 0.024741, 2: 0.024675, 5: 0.024326, 10: 0.021525, 20: 0.013480, 50: 0.007033, 100: 0.001784, 150: 0.000486, 200: 0.000122
+   mean over period 200 / mean over period 50 = 0.01732; mean over period 200 / start = 0.00492
+   largest turn so far (ring sphere off its axis, outside sphere), by period: 1: (1.1e-02, 7.1e-03), 2: (2.3e-02, 2.0e-02), 5: (8.7e-02, 8.0e-02), 10: (1.9e-01, 1.6e-01), 20: (2.1e-01, 1.9e-01), 50: (2.1e-01, 1.9e-01), 100: (2.1e-01, 1.9e-01), 150: (2.1e-01, 1.9e-01), 200: (2.1e-01, 1.9e-01)
+   mean energy held / start, periods 1 to 30: 1.000 0.997 0.994 0.990 0.983 0.973 0.957 0.936 0.906 0.870 0.828 0.781 0.735 0.690 0.652 0.618 0.592 0.571 0.557 0.545 0.535 0.526 0.518 0.509 0.500 0.491 0.483 0.476 0.470 0.465
+   frequency squared 0.5; largest turn of a ring sphere off its outward axis 2.11e-01 rad; largest turn of a sphere outside the ring 1.89e-01 rad
+b3_2.json: case R, slide-only, start 0.5, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 1777.16 after 177716 steps; absorbed by wall 0.56029; largest total-energy error 1.1e-05; 67.4 s
+   start energy 0.560428; periods 200; mean energy held, by period: 1: 0.553412, 2: 0.421229, 5: 0.143238, 10: 0.046161, 20: 0.011325, 50: 0.000512, 100: 0.000214, 150: 0.000137, 200: 0.000095
+   mean over period 200 / mean over period 50 = 0.18566; mean over period 200 / start = 0.00017
+   largest turn so far (ring sphere off its axis, outside sphere), by period: 1: (3.5e-01, 1.9e-01), 2: (9.6e-01, 8.3e-01), 5: (2.3e+00, 2.5e+00), 10: (2.3e+00, 2.5e+00), 20: (2.3e+00, 2.8e+00), 50: (2.3e+00, 2.9e+00), 100: (2.3e+00, 2.9e+00), 150: (2.3e+00, 3.0e+00), 200: (2.3e+00, 3.0e+00)
+   mean energy held / start, periods 1 to 30: 0.987 0.752 0.283 0.231 0.256 0.240 0.163 0.101 0.104 0.082 0.078 0.061 0.051 0.041 0.043 0.034 0.032 0.034 0.031 0.020 0.018 0.018 0.016 0.013 0.011 0.010 0.010 0.009 0.007 0.005
+   frequency squared 0.5; largest turn of a ring sphere off its outward axis 2.26e+00 rad; largest turn of a sphere outside the ring 2.98e+00 rad
+b3_3.json: case R, slide-only, start 1.0, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 1777.16 after 177716 steps; absorbed by wall 1.72318; largest total-energy error 6.0e-06; 69.0 s
+   start energy 1.725875; periods 200; mean energy held, by period: 1: 1.642683, 2: 1.083190, 5: 0.298778, 10: 0.163104, 20: 0.048074, 50: 0.003533, 100: 0.000395, 150: 0.000207, 200: 0.000110
+   mean over period 200 / mean over period 50 = 0.03119; mean over period 200 / start = 0.00006
+   largest turn so far (ring sphere off its axis, outside sphere), by period: 1: (6.4e-01, 7.0e-01), 2: (2.1e+00, 2.0e+00), 5: (2.4e+00, 3.1e+00), 10: (2.6e+00, 3.1e+00), 20: (2.6e+00, 3.1e+00), 50: (2.6e+00, 3.1e+00), 100: (2.6e+00, 3.1e+00), 150: (2.6e+00, 3.1e+00), 200: (2.6e+00, 3.1e+00)
+   mean energy held / start, periods 1 to 30: 0.952 0.628 0.309 0.241 0.173 0.177 0.116 0.103 0.111 0.095 0.093 0.088 0.076 0.054 0.041 0.043 0.044 0.033 0.032 0.028 0.031 0.032 0.025 0.022 0.021 0.020 0.019 0.016 0.016 0.012
+   frequency squared 0.5; largest turn of a ring sphere off its outward axis 2.59e+00 rad; largest turn of a sphere outside the ring 3.14e+00 rad
+b3_4.json: case R, slide-only, start 2.0, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 1777.16 after 177716 steps; absorbed by wall 2.48646; largest total-energy error 7.8e-06; 65.7 s
+   start energy 2.489178; periods 200; mean energy held, by period: 1: 2.221697, 2: 1.738918, 5: 0.536841, 10: 0.235639, 20: 0.057893, 50: 0.002397, 100: 0.000196, 150: 0.000029, 200: 0.000011
+   mean over period 200 / mean over period 50 = 0.00470; mean over period 200 / start = 0.00000
+   largest turn so far (ring sphere off its axis, outside sphere), by period: 1: (2.2e+00, 1.0e+00), 2: (2.8e+00, 1.3e+00), 5: (2.8e+00, 3.1e+00), 10: (2.8e+00, 3.1e+00), 20: (2.8e+00, 3.1e+00), 50: (2.8e+00, 3.1e+00), 100: (2.8e+00, 3.1e+00), 150: (2.8e+00, 3.1e+00), 200: (2.8e+00, 3.1e+00)
+   mean energy held / start, periods 1 to 30: 0.893 0.699 0.281 0.185 0.216 0.202 0.162 0.146 0.124 0.095 0.102 0.078 0.076 0.052 0.039 0.027 0.032 0.023 0.021 0.023 0.020 0.020 0.019 0.016 0.016 0.014 0.014 0.011 0.010 0.008
+   frequency squared 0.5; largest turn of a ring sphere off its outward axis 2.83e+00 rad; largest turn of a sphere outside the ring 3.14e+00 rad
+b3_5.json: case R, full spring, start 0.1, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 1777.16 after 177716 steps; absorbed by wall 0.02096; largest total-energy error 1.2e-05; 65.2 s
+   start energy 0.024822; periods 200; mean energy held, by period: 1: 0.024811, 2: 0.024748, 5: 0.024484, 10: 0.023339, 20: 0.018762, 50: 0.011852, 100: 0.007377, 150: 0.004058, 200: 0.003186
+   mean over period 200 / mean over period 50 = 0.26877; mean over period 200 / start = 0.12834
+   largest turn so far (ring sphere off its axis, outside sphere), by period: 1: (1.0e-02, 7.0e-03), 2: (2.2e-02, 1.9e-02), 5: (7.3e-02, 6.6e-02), 10: (8.7e-02, 7.8e-02), 20: (1.0e-01, 8.5e-02), 50: (1.0e-01, 8.6e-02), 100: (1.0e-01, 8.6e-02), 150: (1.0e-01, 8.6e-02), 200: (1.0e-01, 8.6e-02)
+   mean energy held / start, periods 1 to 30: 1.000 0.997 0.995 0.991 0.986 0.980 0.972 0.963 0.952 0.940 0.928 0.915 0.900 0.883 0.865 0.843 0.822 0.800 0.778 0.756 0.735 0.715 0.694 0.674 0.655 0.635 0.617 0.601 0.586 0.572
+   frequency squared 0.5; largest turn of a ring sphere off its outward axis 1.01e-01 rad; largest turn of a sphere outside the ring 8.60e-02 rad
+b3_6.json: case R, full spring, start 0.5, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 1777.16 after 177716 steps; absorbed by wall 0.58591; largest total-energy error 1.2e-05; 68.5 s
+   start energy 0.602577; periods 200; mean energy held, by period: 1: 0.598313, 2: 0.578103, 5: 0.522518, 10: 0.426178, 20: 0.372247, 50: 0.242444, 100: 0.100047, 150: 0.036347, 200: 0.013206
+   mean over period 200 / mean over period 50 = 0.05447; mean over period 200 / start = 0.02192
+   largest turn so far (ring sphere off its axis, outside sphere), by period: 1: (2.1e-01, 1.5e-01), 2: (2.6e-01, 2.6e-01), 5: (3.8e-01, 3.1e-01), 10: (4.3e-01, 3.1e-01), 20: (4.3e-01, 3.1e-01), 50: (4.3e-01, 3.1e-01), 100: (4.3e-01, 3.1e-01), 150: (4.3e-01, 3.1e-01), 200: (4.3e-01, 3.1e-01)
+   mean energy held / start, periods 1 to 30: 0.993 0.959 0.941 0.912 0.867 0.809 0.769 0.744 0.725 0.707 0.713 0.713 0.710 0.706 0.692 0.680 0.653 0.647 0.627 0.618 0.609 0.613 0.616 0.614 0.608 0.594 0.579 0.563 0.548 0.526
+   frequency squared 0.5; largest turn of a ring sphere off its outward axis 4.28e-01 rad; largest turn of a sphere outside the ring 3.14e-01 rad
+b3_7.json: case R, full spring, start 1.0, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 1777.16 after 177716 steps; absorbed by wall 2.20671; largest total-energy error 1.3e-05; 65.6 s
+   start energy 2.320218; periods 200; mean energy held, by period: 1: 2.290714, 2: 2.180442, 5: 1.789080, 10: 1.249777, 20: 0.906812, 50: 0.581101, 100: 0.296128, 150: 0.133438, 200: 0.071765
+   mean over period 200 / mean over period 50 = 0.12350; mean over period 200 / start = 0.03093
+   largest turn so far (ring sphere off its axis, outside sphere), by period: 1: (4.1e-01, 3.0e-01), 2: (4.1e-01, 3.0e-01), 5: (4.6e-01, 4.1e-01), 10: (6.1e-01, 7.0e-01), 20: (6.1e-01, 7.0e-01), 50: (6.1e-01, 7.0e-01), 100: (6.1e-01, 7.0e-01), 150: (6.1e-01, 7.0e-01), 200: (6.1e-01, 7.0e-01)
+   mean energy held / start, periods 1 to 30: 0.987 0.940 0.900 0.824 0.771 0.728 0.639 0.599 0.581 0.539 0.528 0.502 0.483 0.450 0.423 0.404 0.399 0.405 0.394 0.391 0.365 0.368 0.350 0.360 0.353 0.351 0.353 0.350 0.336 0.331
+   frequency squared 0.5; largest turn of a ring sphere off its outward axis 6.10e-01 rad; largest turn of a sphere outside the ring 6.95e-01 rad
+b3_8.json: case R, full spring, start 2.0, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 1777.16 after 177716 steps; absorbed by wall 8.11043; largest total-energy error 1.1e-05; 65.6 s
+   start energy 8.129568; periods 200; mean energy held, by period: 1: 8.015262, 2: 7.076024, 5: 3.555705, 10: 2.267669, 20: 0.649403, 50: 0.075793, 100: 0.022270, 150: 0.010041, 200: 0.007218
+   mean over period 200 / mean over period 50 = 0.09523; mean over period 200 / start = 0.00089
+   largest turn so far (ring sphere off its axis, outside sphere), by period: 1: (1.3e+00, 5.4e-01), 2: (1.4e+00, 6.4e-01), 5: (2.3e+00, 1.7e+00), 10: (2.3e+00, 1.7e+00), 20: (2.3e+00, 1.7e+00), 50: (2.3e+00, 1.7e+00), 100: (2.3e+00, 1.7e+00), 150: (2.3e+00, 1.7e+00), 200: (2.3e+00, 1.7e+00)
+   mean energy held / start, periods 1 to 30: 0.986 0.870 0.759 0.561 0.437 0.384 0.341 0.287 0.279 0.279 0.228 0.193 0.155 0.138 0.108 0.113 0.073 0.091 0.095 0.080 0.054 0.055 0.056 0.045 0.030 0.029 0.029 0.022 0.019 0.021
+   frequency squared 0.5; largest turn of a ring sphere off its outward axis 2.28e+00 rad; largest turn of a sphere outside the ring 1.71e+00 rad
+b3_9.json: case R, slide-only, start 0.001, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 2513.28 after 251328 steps; absorbed by wall 0.00000; largest total-energy error 6.3e-06; 101.4 s
+   start energy 0.000001; periods 200; mean energy held, by period: 1: 0.000001, 2: 0.000001, 5: 0.000001, 10: 0.000001, 20: 0.000001, 50: 0.000001, 100: 0.000001, 150: 0.000001, 200: 0.000001
+   mean over period 200 / mean over period 50 = 0.99976; mean over period 200 / start = 0.99969
+   largest turn so far (ring sphere off its axis, outside sphere), by period: 1: (1.3e-06, 1.2e-06), 2: (3.4e-06, 3.5e-06), 5: (1.0e-05, 1.1e-05), 10: (1.3e-05, 1.3e-05), 20: (1.6e-05, 1.7e-05), 50: (2.5e-05, 2.5e-05), 100: (3.8e-05, 3.8e-05), 150: (5.1e-05, 5.0e-05), 200: (6.5e-05, 6.3e-05)
+   mean energy held / start, periods 1 to 30: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+   frequency squared 0.25; largest turn of a ring sphere off its outward axis 6.47e-05 rad; largest turn of a sphere outside the ring 6.33e-05 rad
+b3_10.json: case R, full spring, start 0.001, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 2513.28 after 251328 steps; absorbed by wall 0.00000; largest total-energy error 6.3e-06; 94.7 s
+   start energy 0.000001; periods 200; mean energy held, by period: 1: 0.000001, 2: 0.000001, 5: 0.000001, 10: 0.000001, 20: 0.000001, 50: 0.000001, 100: 0.000001, 150: 0.000001, 200: 0.000001
+   mean over period 200 / mean over period 50 = 0.99976; mean over period 200 / start = 0.99969
+   largest turn so far (ring sphere off its axis, outside sphere), by period: 1: (1.3e-06, 1.2e-06), 2: (3.4e-06, 3.5e-06), 5: (1.0e-05, 1.1e-05), 10: (1.3e-05, 1.3e-05), 20: (1.6e-05, 1.7e-05), 50: (2.5e-05, 2.5e-05), 100: (3.8e-05, 3.8e-05), 150: (5.1e-05, 5.0e-05), 200: (6.5e-05, 6.3e-05)
+   mean energy held / start, periods 1 to 30: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+   frequency squared 0.25; largest turn of a ring sphere off its outward axis 6.47e-05 rad; largest turn of a sphere outside the ring 6.33e-05 rad
+b3_11.json: case R, slide-only, start 0.001, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 1777.16 after 177716 steps; absorbed by wall 0.00000; largest total-energy error 1.2e-05; 74.8 s
+   start energy 0.000002; periods 200; mean energy held, by period: 1: 0.000002, 2: 0.000002, 5: 0.000002, 10: 0.000002, 20: 0.000002, 50: 0.000002, 100: 0.000002, 150: 0.000002, 200: 0.000002
+   mean over period 200 / mean over period 50 = 0.99999; mean over period 200 / start = 0.99998
+   largest turn so far (ring sphere off its axis, outside sphere), by period: 1: (1.1e-06, 7.1e-07), 2: (2.2e-06, 1.9e-06), 5: (7.7e-06, 7.4e-06), 10: (1.3e-05, 1.3e-05), 20: (1.4e-05, 1.4e-05), 50: (2.1e-05, 2.0e-05), 100: (3.0e-05, 3.0e-05), 150: (3.9e-05, 3.9e-05), 200: (4.8e-05, 4.8e-05)
+   mean energy held / start, periods 1 to 30: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+   frequency squared 0.5; largest turn of a ring sphere off its outward axis 4.84e-05 rad; largest turn of a sphere outside the ring 4.79e-05 rad
+b3_12.json: case R, full spring, start 0.001, block 4^3 (512 spheres, 64 undamped), step 0.01, wall on; ended t = 1777.16 after 177716 steps; absorbed by wall 0.00000; largest total-energy error 1.2e-05; 67.9 s
+   start energy 0.000002; periods 200; mean energy held, by period: 1: 0.000002, 2: 0.000002, 5: 0.000002, 10: 0.000002, 20: 0.000002, 50: 0.000002, 100: 0.000002, 150: 0.000002, 200: 0.000002
+   mean over period 200 / mean over period 50 = 0.99999; mean over period 200 / start = 0.99998
+   largest turn so far (ring sphere off its axis, outside sphere), by period: 1: (1.1e-06, 7.1e-07), 2: (2.2e-06, 1.9e-06), 5: (7.7e-06, 7.4e-06), 10: (1.3e-05, 1.3e-05), 20: (1.4e-05, 1.4e-05), 50: (2.1e-05, 2.0e-05), 100: (3.0e-05, 3.0e-05), 150: (3.9e-05, 3.9e-05), 200: (4.8e-05, 4.8e-05)
+   mean energy held / start, periods 1 to 30: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+   frequency squared 0.5; largest turn of a ring sphere off its outward axis 4.84e-05 rad; largest turn of a sphere outside the ring 4.79e-05 rad
+b4_5.json: case R, slide-only, start 0.5, block 4^3 (512 spheres, 64 undamped), step 0.005, wall on; ended t = 2513.275 after 502655 steps; absorbed by wall 0.29278; largest total-energy error 1.4e-06; 191.7 s
+   start energy 0.293867; periods 200; mean energy held, by period: 1: 0.281392, 2: 0.186951, 5: 0.051459, 10: 0.009674, 20: 0.001907, 50: 0.000412, 100: 0.000314, 150: 0.000261, 200: 0.000183
+   mean over period 200 / mean over period 50 = 0.44437; mean over period 200 / start = 0.00062
+   largest turn so far (ring sphere off its axis, outside sphere), by period: 1: (5.6e-01, 3.5e-01), 2: (7.8e-01, 8.4e-01), 5: (2.3e+00, 2.6e+00), 10: (2.8e+00, 3.0e+00), 20: (2.9e+00, 3.0e+00), 50: (2.9e+00, 3.0e+00), 100: (2.9e+00, 3.0e+00), 150: (2.9e+00, 3.0e+00), 200: (2.9e+00, 3.0e+00)
+   mean energy held / start, periods 1 to 30: 0.958 0.636 0.366 0.212 0.175 0.133 0.086 0.068 0.046 0.033 0.021 0.019 0.015 0.015 0.017 0.015 0.012 0.011 0.008 0.006 0.005 0.006 0.006 0.006 0.005 0.004 0.003 0.003 0.002 0.003
+   frequency squared 0.25; largest turn of a ring sphere off its outward axis 2.93e+00 rad; largest turn of a sphere outside the ring 3.02e+00 rad
+b4_6.json: case R, slide-only, start 0.5, block 3^3 (216 spheres, 24 undamped), step 0.01, wall on; ended t = 2513.28 after 251328 steps; absorbed by wall 0.29380; largest total-energy error 5.8e-06; 58.6 s
+   start energy 0.293867; periods 200; mean energy held, by period: 1: 0.281458, 2: 0.187960, 5: 0.054260, 10: 0.010138, 20: 0.003495, 50: 0.000545, 100: 0.000070, 150: 0.000027, 200: 0.000022
+   mean over period 200 / mean over period 50 = 0.04125; mean over period 200 / start = 0.00008
+   largest turn so far (ring sphere off its axis, outside sphere), by period: 1: (5.5e-01, 3.4e-01), 2: (7.4e-01, 7.5e-01), 5: (1.5e+00, 1.2e+00), 10: (1.5e+00, 1.2e+00), 20: (1.5e+00, 1.2e+00), 50: (1.5e+00, 1.2e+00), 100: (1.5e+00, 1.2e+00), 150: (1.5e+00, 1.2e+00), 200: (1.5e+00, 1.2e+00)
+   mean energy held / start, periods 1 to 30: 0.958 0.640 0.416 0.255 0.185 0.094 0.066 0.055 0.042 0.034 0.033 0.029 0.022 0.019 0.018 0.015 0.014 0.014 0.013 0.012 0.011 0.010 0.010 0.008 0.008 0.008 0.007 0.006 0.006 0.006
+   frequency squared 0.25; largest turn of a ring sphere off its outward axis 1.46e+00 rad; largest turn of a sphere outside the ring 1.16e+00 rad
+
+$ python3 d4r_tip.py
+V1 (every other sphere held, full spring, energy 2.0, 20 turns): largest tip angle 7.601052966628763e-07
+b4_7 reproduces b1_9 of the first batch exactly: True
+b4_8 reproduces b1_10 of the first batch exactly: True
+b4_9 reproduces b1_5 of the first batch exactly: True
+b4_10 reproduces b1_8 of the first batch exactly: True
+b4_12 reproduces b1_4 of the first batch exactly: True
+b4_13 reproduces b1_3 of the first batch exactly: True
+b4_13: full spring start 3.0 block 4^3 (512 spheres) step 0.01: turns 59, stopped {'t': 189.25, 'turns_completed': 59}, largest tip 2.9003, absorbed 0.03097, energy error 1.9e-05
+     tip now by turn: 10:2.7e-13 20:9.5e-11 30:3.5e-08 40:1.3e-05 50:4.6e-03
+b4_12: full spring start 5.0 block 4^3 (512 spheres) step 0.01: turns 124, stopped {'t': 277.05, 'turns_completed': 124}, largest tip 2.8104, absorbed 0.01220, energy error 2.1e-05
+     tip now by turn: 10:1.0e-14 20:1.5e-13 30:2.5e-12 40:4.3e-11 50:7.6e-10 60:1.3e-08 70:2.3e-07 80:4.0e-06 90:6.9e-05 100:1.2e-03 110:2.1e-02 120:3.1e-01
+b4_9: full spring start 10.0 block 4^3 (512 spheres) step 0.01: turns 278, stopped {'t': 414.76, 'turns_completed': 278}, largest tip 2.9560, absorbed 0.00571, energy error 2.3e-05
+     tip now by turn: 10:1.5e-15 20:6.6e-15 30:2.7e-14 40:1.0e-13 50:3.8e-13 60:1.3e-12 70:4.8e-12 80:1.7e-11 90:6.0e-11 100:2.2e-10 110:7.7e-10 120:2.7e-09 130:9.8e-09 140:3.5e-08 150:1.2e-07 160:4.5e-07 170:1.6e-06 180:5.6e-06 190:2.0e-05 200:7.1e-05 210:2.5e-04 220:9.1e-04 230:3.2e-03 240:1.1e-02 250:4.1e-02 260:1.4e-01 270:1.0e-01
+b4_3: full spring start 10.0 block 4^3 (512 spheres) step 0.005: turns 276, stopped {'t': 411.84, 'turns_completed': 276}, largest tip 2.9422, absorbed 0.00572, energy error 5.7e-06
+     tip now by turn: 10:6.8e-16 20:1.1e-14 30:4.1e-14 40:1.4e-13 50:5.0e-13 60:1.7e-12 70:6.2e-12 80:2.2e-11 90:7.8e-11 100:2.8e-10 110:9.9e-10 120:3.5e-09 130:1.3e-08 140:4.5e-08 150:1.6e-07 160:5.7e-07 170:2.0e-06 180:7.3e-06 190:2.6e-05 200:9.2e-05 210:3.3e-04 220:1.2e-03 230:4.2e-03 240:1.5e-02 250:5.2e-02 260:1.7e-01 270:3.0e-01
+b4_4: full spring start 10.0 block 3^3 (216 spheres) step 0.01: turns 280, stopped {'t': 417.69, 'turns_completed': 280}, largest tip 2.9673, absorbed 0.00642, energy error 2.3e-05
+     tip now by turn: 10:4.1e-16 20:7.3e-15 30:2.3e-14 40:8.3e-14 50:2.9e-13 60:1.0e-12 70:3.8e-12 80:1.3e-11 90:4.7e-11 100:1.7e-10 110:6.1e-10 120:2.2e-09 130:7.8e-09 140:2.7e-08 150:9.7e-08 160:3.5e-07 170:1.2e-06 180:4.4e-06 190:1.6e-05 200:5.6e-05 210:2.0e-04 220:7.2e-04 230:2.5e-03 240:9.0e-03 250:3.2e-02 260:1.1e-01 270:2.2e-01 280:2.0e+00
+b4_10: slide-only start 1.5 block 4^3 (512 spheres) step 0.01: turns 300, stopped None, largest tip 1.8105, absorbed 0.39611, energy error 2.2e-05
+     E(turn 300)/E(turn 100) = 0.86622; E(turn 300) = 1.06428; absorbed at turns 100, 200, 300: 0.16507, 0.35079, 0.39611; rate over turn 300: 1.36801
+     tip now by turn: 10:9.8e-15 20:1.1e-13 30:2.0e-12 40:3.9e-11 50:7.2e-10 60:1.5e-08 70:3.2e-07 80:7.6e-06 90:1.8e-04 100:4.1e-03 110:1.0e-01 120:1.4e+00 130:1.5e+00 140:1.5e+00 150:1.6e+00 160:1.6e+00 170:1.6e+00 180:1.6e+00 190:1.6e+00 200:1.7e+00 210:1.6e+00 220:1.6e+00 230:1.6e+00 240:1.6e+00 250:1.7e+00 260:1.6e+00 270:1.6e+00 280:1.6e+00 290:1.6e+00 300:1.6e+00
+b4_7: slide-only start 3.0 block 4^3 (512 spheres) step 0.01: turns 300, stopped None, largest tip 0.0006, absorbed 0.02069, energy error 2.5e-05
+     E(turn 300)/E(turn 100) = 1.00024; E(turn 300) = 2.95889; absorbed at turns 100, 200, 300: 0.02055, 0.02067, 0.02069; rate over turn 300: 2.34822
+     tip now by turn: 10:5.6e-15 20:6.3e-15 30:9.3e-15 40:3.7e-14 50:8.1e-14 60:1.7e-13 70:4.4e-13 80:1.1e-12 90:2.6e-12 100:6.5e-12 110:1.6e-11 120:4.0e-11 130:1.0e-10 140:2.5e-10 150:6.3e-10 160:1.6e-09 170:3.9e-09 180:9.8e-09 190:2.4e-08 200:6.1e-08 210:1.5e-07 220:3.8e-07 230:9.4e-07 240:2.4e-06 250:5.9e-06 260:1.5e-05 270:3.7e-05 280:9.2e-05 290:2.3e-04 300:5.7e-04
+b4_11: slide-only start 3.0 block 4^3 (512 spheres) step 0.005: turns 300, stopped None, largest tip 0.0009, absorbed 0.02069, energy error 6.3e-06
+     E(turn 300)/E(turn 100) = 1.00024; E(turn 300) = 2.95889; absorbed at turns 100, 200, 300: 0.02055, 0.02068, 0.02069; rate over turn 300: 2.34821
+     tip now by turn: 10:7.6e-15 20:6.9e-15 30:2.3e-14 40:5.9e-14 50:9.8e-14 60:2.5e-13 70:6.9e-13 80:1.6e-12 90:4.2e-12 100:1.0e-11 110:2.6e-11 120:6.5e-11 130:1.6e-10 140:4.0e-10 150:1.0e-09 160:2.5e-09 170:6.3e-09 180:1.6e-08 190:3.9e-08 200:9.7e-08 210:2.4e-07 220:6.1e-07 230:1.5e-06 240:3.8e-06 250:9.4e-06 260:2.4e-05 270:5.9e-05 280:1.5e-04 290:3.7e-04 300:9.1e-04
+b4_14: slide-only start 3.0 block 3^3 (216 spheres) step 0.01: turns 300, stopped None, largest tip 0.0000, absorbed 0.02070, energy error 2.5e-05
+     E(turn 300)/E(turn 100) = 0.99943; E(turn 300) = 2.95891; absorbed at turns 100, 200, 300: 0.02056, 0.02069, 0.02070; rate over turn 300: 2.34823
+     tip now by turn: 10:2.8e-15 20:1.1e-14 30:2.9e-14 40:8.1e-14 50:1.3e-13 60:2.5e-13 70:5.3e-13 80:1.0e-12 90:2.0e-12 100:3.8e-12 110:7.4e-12 120:1.5e-11 130:2.9e-11 140:5.6e-11 150:1.1e-10 160:2.2e-10 170:4.2e-10 180:8.3e-10 190:1.6e-09 200:3.2e-09 210:6.3e-09 220:1.2e-08 230:2.4e-08 240:4.7e-08 250:9.3e-08 260:1.8e-07 270:3.6e-07 280:7.1e-07 290:1.4e-06 300:2.7e-06
+b4_8: slide-only start 6.0 block 4^3 (512 spheres) step 0.01: turns 300, stopped None, largest tip 0.0000, absorbed 0.00882, energy error 2.5e-05
+     E(turn 300)/E(turn 100) = 0.99999; E(turn 300) = 5.98232; absorbed at turns 100, 200, 300: 0.00870, 0.00882, 0.00882; rate over turn 300: 3.40247
+     tip now by turn: 10:1.4e-15 20:1.1e-15 30:4.1e-15 40:7.8e-15 50:1.8e-14 60:2.5e-14 70:2.7e-14 80:2.4e-14 90:2.7e-14 100:3.9e-14 110:5.9e-14 120:9.0e-14 130:1.1e-13 140:1.3e-13 150:1.5e-13 160:1.9e-13 170:2.5e-13 180:3.3e-13 190:4.3e-13 200:5.4e-13 210:6.8e-13 220:8.4e-13 230:1.1e-12 240:1.3e-12 250:1.7e-12 260:2.1e-12 270:2.6e-12 280:3.2e-12 290:4.0e-12 300:5.0e-12
+b4_1: slide-only start 6.0 block 4^3 (512 spheres) step 0.005: turns 300, stopped None, largest tip 0.0000, absorbed 0.00882, energy error 6.4e-06
+     E(turn 300)/E(turn 100) = 0.99999; E(turn 300) = 5.98232; absorbed at turns 100, 200, 300: 0.00870, 0.00882, 0.00882; rate over turn 300: 3.40245
+     tip now by turn: 10:1.7e-15 20:3.2e-15 30:1.1e-14 40:1.6e-14 50:1.2e-14 60:5.2e-15 70:1.0e-15 80:1.1e-14 90:2.8e-14 100:3.9e-14 110:4.8e-14 120:4.9e-14 130:3.9e-14 140:5.1e-14 150:8.4e-14 160:1.1e-13 170:1.4e-13 180:1.6e-13 190:2.0e-13 200:2.6e-13 210:3.4e-13 220:4.3e-13 230:5.3e-13 240:6.4e-13 250:8.0e-13 260:1.0e-12 270:1.3e-12 280:1.6e-12 290:2.0e-12 300:2.5e-12
+b4_2: slide-only start 6.0 block 3^3 (216 spheres) step 0.01: turns 300, stopped None, largest tip 0.0000, absorbed 0.00883, energy error 2.5e-05
+     E(turn 300)/E(turn 100) = 1.00024; E(turn 300) = 5.98231; absorbed at turns 100, 200, 300: 0.00866, 0.00882, 0.00883; rate over turn 300: 3.40247
+     tip now by turn: 10:4.4e-16 20:1.2e-15 30:4.7e-15 40:4.1e-15 50:1.5e-15 60:3.1e-15 70:2.1e-15 80:5.5e-15 90:6.9e-15 100:1.3e-14 110:1.9e-14 120:3.2e-14 130:3.9e-14 140:3.3e-14 150:2.1e-14 160:7.9e-15 170:2.8e-14 180:5.4e-14 190:7.7e-14 200:9.1e-14 210:1.0e-13 220:1.0e-13 230:1.0e-13 240:1.2e-13 250:1.7e-13 260:2.2e-13 270:2.7e-13 280:3.2e-13 290:3.8e-13 300:4.4e-13
+
+b4_13: full spring start  3.0  block 4^3  step 0.01: turns 10 to 50: mean rate 2.0277; tip grows by e every    1.7 turns (0.1902 per unit time; times rate 0.386; times rate squared 0.782); tip at turn 50 = 4.6e-03; line reaches 0.1 rad at turn     55
+b4_12: full spring start  5.0  block 4^3  step 0.01: turns 20 to 110: mean rate 2.8871; tip grows by e every    3.5 turns (0.1311 per unit time; times rate 0.379; times rate squared 1.093); tip at turn 110 = 2.1e-02; line reaches 0.1 rad at turn    116
+b4_9: full spring start 10.0  block 4^3  step 0.01: turns 30 to 250: mean rate 4.2927; tip grows by e every    7.9 turns (0.0869 per unit time; times rate 0.373; times rate squared 1.601); tip at turn 250 = 4.1e-02; line reaches 0.1 rad at turn    257
+b4_3: full spring start 10.0  block 4^3  step 0.005: turns 30 to 250: mean rate 4.2927; tip grows by e every    7.9 turns (0.0867 per unit time; times rate 0.372; times rate squared 1.597); tip at turn 250 = 5.2e-02; line reaches 0.1 rad at turn    255
+b4_4: full spring start 10.0  block 3^3  step 0.01: turns 30 to 250: mean rate 4.2927; tip grows by e every    7.9 turns (0.0868 per unit time; times rate 0.373; times rate squared 1.600); tip at turn 250 = 3.2e-02; line reaches 0.1 rad at turn    259
+b4_10: slide-only  start  1.5  block 4^3  step 0.01: turns 20 to 100: mean rate 1.4609; tip grows by e every    3.3 turns (0.0709 per unit time; times rate 0.104; times rate squared 0.151); tip at turn 100 = 4.1e-03; line reaches 0.1 rad at turn    111
+b4_7: slide-only  start  3.0  block 4^3  step 0.01: turns 50 to 300: mean rate 2.3482; tip grows by e every   11.0 turns (0.0341 per unit time; times rate 0.080; times rate squared 0.188); tip at turn 300 = 5.7e-04; line reaches 0.1 rad at turn    357
+b4_11: slide-only  start  3.0  block 4^3  step 0.005: turns 50 to 300: mean rate 2.3482; tip grows by e every   10.9 turns (0.0342 per unit time; times rate 0.080; times rate squared 0.189); tip at turn 300 = 9.1e-04; line reaches 0.1 rad at turn    351
+b4_14: slide-only  start  3.0  block 3^3  step 0.01: turns 50 to 300: mean rate 2.3482; tip grows by e every   14.8 turns (0.0252 per unit time; times rate 0.059; times rate squared 0.139); tip at turn 300 = 2.7e-06; line reaches 0.1 rad at turn    456
+b4_8: slide-only  start  6.0  block 4^3  step 0.01: turns 110 to 300: mean rate 3.4025; tip grows by e every   43.5 turns (0.0124 per unit time; times rate 0.042; times rate squared 0.144); tip at turn 300 = 5.0e-12; line reaches 0.1 rad at turn   1330
+b4_1: slide-only  start  6.0  block 4^3  step 0.005: turns 150 to 300: mean rate 3.4024; tip grows by e every   44.4 turns (0.0122 per unit time; times rate 0.042; times rate squared 0.141); tip at turn 300 = 2.5e-12; line reaches 0.1 rad at turn   1383
+b4_2: slide-only  start  6.0  block 3^3  step 0.01: turns 200 to 300: mean rate 3.4025; tip grows by e every   57.5 turns (0.0094 per unit time; times rate 0.032; times rate squared 0.109); tip at turn 300 = 4.4e-13; line reaches 0.1 rad at turn   1804

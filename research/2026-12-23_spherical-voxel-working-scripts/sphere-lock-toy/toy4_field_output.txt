@@ -1,0 +1,86 @@
+
+==============================================================================
+F1. The far field of the hedgehog, HELD (static; block radius 10, plain cosine law)
+    Three things are measured against distance r from the core (in spacings):
+      the angle between neighbouring arrows (the strain of the toy's energy);
+      the patch of the sphere of directions covered by the three arrows on one wall
+        (the 'flux' of the winding: it must add up to the whole sphere on every closed shell);
+      what each shell of thickness half a spacing holds: pair energy, and flux squared.
+==============================================================================
+      r (spacings)        :    1.25    1.75    2.25    2.75    3.25    3.75    4.25    4.75    5.25
+      neighbour angle, deg:   35.78   25.41   19.59   16.45   13.88   11.89   10.59    9.48    8.56
+      flux per wall       :  0.1480  0.0786  0.0437  0.0276  0.0214  0.0153  0.0121  0.0096  0.0079
+      pair energy in shell:   20.33   15.35   18.21   16.91   16.81   17.91   19.34   15.68   18.80
+      flux^2 in shell     :  2.8813  1.5810  0.9179  0.4956  0.4694  0.3033  0.2597  0.1901  0.1594
+
+    fitted powers of r:  neighbour angle -1.01   flux per wall -2.07   pair energy per shell +0.10   flux^2 per shell -2.05
+    (Coulomb's field falls as r^-2 and its energy per shell as r^-2, so that the energy outside r falls as 1/r.)
+
+==============================================================================
+F1b. The same hedgehog with the far field LET GO (block radius 8; nothing held, the outer layer
+     soaks up waves; inertia on). Does it settle into another profile, or leave?
+==============================================================================
+      time | gaps holding a winding | their distance from the centre (spacings) | stored energy | power of r in the neighbour angle (inner part)
+         1 |                      1 |                                      0.00 |       176.903 | -0.95
+         5 |                      1 |                                      0.00 |       176.828 | -0.95
+        10 |                      1 |                                      0.00 |       176.789 | -0.94
+        20 |                      1 |                                      0.00 |       176.771 | -0.95
+        40 |                      1 |                                      0.61 |       176.491 | -0.95
+        60 |                      0 |                                      0.00 |        16.048 | -0.07
+        80 |                      0 |                                      0.00 |         3.241 | +0.36
+       100 |                      0 |                                      0.00 |         1.330 | -0.05
+       150 |                      0 |                                      0.00 |         0.501 | -0.24
+       200 |                      0 |                                      0.00 |         0.272 | -0.28
+       300 |                      0 |                                      0.00 |         0.115 | -0.51
+    winding gone from the block at time 54.0; crossing time of the block = radius / c = 4.0; energy at start 177.31, left at the end 0.220; energy check 7.4e-04
+
+==============================================================================
+F2. PUSH TEST for emergent inertia. Held hedgehog (plain cosine law).
+    (i) Slow-motion inertia M: move the holding pattern by a tiny step either way, let the inside settle,
+        and add up I * (change of each arrow per unit move)^2 over all nodes. Then the kinetic energy at
+        speed v is (1/2) M v^2. Compare M with (stored energy E) / c^2.
+==============================================================================
+     block radius  direction   offset | stored energy E |     M    | M c^2 / E | share of M carried by the held skin
+          6       cube edge   0.00  |         126.590 |   18.555 |    0.5863 | 0.300
+          6       cube edge   0.08  |         126.583 |   18.818 |    0.5947 | 0.295
+          6       generic     0.00  |         126.590 |   18.557 |    0.5864 | 0.300
+          6       generic     0.08  |         126.583 |   20.675 |    0.6533 | 0.269
+          8       cube edge   0.00  |         177.306 |   23.119 |    0.5216 | 0.236
+          8       cube edge   0.08  |         177.302 |   23.430 |    0.5286 | 0.233
+          8       generic     0.00  |         177.306 |   23.123 |    0.5216 | 0.236
+          8       generic     0.08  |         177.302 |   26.357 |    0.5946 | 0.207
+         10       cube edge   0.00  |         227.464 |   27.170 |    0.4778 | 0.202
+         10       cube edge   0.08  |         227.461 |   27.496 |    0.4835 | 0.200
+         10       generic     0.00  |         227.464 |   27.175 |    0.4779 | 0.202
+         10       generic     0.08  |         227.461 |   31.245 |    0.5495 | 0.176
+
+==============================================================================
+    (ii) The same in time: the holding pattern is driven along the generic direction, ramping up to a
+         steady speed v, and the kinetic energy of the inside is compared with (1/2) M_inside v^2
+         before the core's first hop. Then the push goes on for two lattice units.
+==============================================================================
+     speed v = 0.01 (0.5% of c): kinetic energy / ((1/2) M_inside v^2) before the first hop = [0.921 0.91  0.911 0.95 ];
+         first hop after 0.26 lattice units; 5 hops in 2 units; resting energy changed by -6.097 J (the pattern is now off-centre in the block);
+         energy left behind as waves 0.027 J, that is a drag of 0.014 J per lattice unit; winding always 1 in one gap: True
+     speed v = 0.02 (1.0% of c): kinetic energy / ((1/2) M_inside v^2) before the first hop = [0.777 0.732 0.717 0.782];
+         first hop after 0.27 lattice units; 5 hops in 2 units; resting energy changed by -6.097 J (the pattern is now off-centre in the block);
+         energy left behind as waves 0.068 J, that is a drag of 0.034 J per lattice unit; winding always 1 in one gap: True
+     speed v = 0.05 (2.5% of c): kinetic energy / ((1/2) M_inside v^2) before the first hop = [0.72  0.615 0.528 0.576];
+         first hop after 0.30 lattice units; 5 hops in 2 units; resting energy changed by -6.097 J (the pattern is now off-centre in the block);
+         energy left behind as waves 0.169 J, that is a drag of 0.084 J per lattice unit; winding always 1 in one gap: True
+     speed v = 0.20 (10.0% of c): kinetic energy / ((1/2) M_inside v^2) before the first hop = [0.695 0.534 0.359 0.445];
+         first hop after 0.35 lattice units; 3 hops in 2 units; resting energy changed by -6.856 J (the pattern is now off-centre in the block);
+         energy left behind as waves 1.735 J, that is a drag of 0.868 J per lattice unit; winding always 1 in one gap: True
+
+==============================================================================
+    (iii) CONTROL of the method on a pattern that holds itself: the textbook kink on a line of nodes that
+          also feel a weak pull toward whole turns (an extra term that is NOT in the lock toy). A small
+          steady torque on every node pushes the kink; force / acceleration is compared with E / c^2.
+==============================================================================
+     kink energy E = 0.7999, c = 1: E / c^2 = 0.7999; slow-motion M = 0.7994; force / acceleration = 0.8005; ratio to E / c^2 = 1.0008
+
+run time 11 s
+
+real	0m11.772s
+user	0m11.795s
+sys	0m0.032s

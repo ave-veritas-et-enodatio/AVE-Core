@@ -1,0 +1,150 @@
+========================================================================
+2a. Four nodes alone (one tetrahedron, 6 contacts), arrows outward
+========================================================================
+neighbour angle 109.47 deg; energy at the hedgehog 8.0000 J
+largest energy change over 2000 small random nudges: -2.28e-08 J  (never positive = top of the hill)
+after relaxing from hedgehog + tiny noise: energy 1.11e-16 J, all arrows parallel: True
+
+========================================================================
+2b. Hedgehog held by the skin of the block: energy against block size
+========================================================================
+   R | nodes | energy (J) | gaps with winding | where
+   4 |   140 |     77.563 |  1                | [('tet', (0.5, 0.5, 0.5), 1)]
+   6 |   456 |    126.590 |  1                | [('tet', (0.5, 0.5, 0.5), 1)]
+   8 |  1088 |    177.306 |  1                | [('tet', (0.5, 0.5, 0.5), 1)]
+  10 |  2112 |    227.464 |  1                | [('tet', (0.5, 0.5, 0.5), 1)]
+  12 |  3604 |    276.479 |  1                | [('tet', (0.5, 0.5, 0.5), 1)]
+straight-line fit: energy = 24.935 * R + (-22.403); smooth-medium value of the slope is 8*pi = 25.133
+
+========================================================================
+2c. What keeps it: release the skin, or give it a uniform far field
+========================================================================
+(i) skin released. Start: [('tet', (0.5, 0.5, 0.5), 1)], energy 177.35 J.
+    winding gone from every gap after about 625 sweeps; final energy 5.26e-11 J (all arrows parallel)
+(ii) four outward arrows in a uniform block. Start: [('tet', (0.5, 0.5, 0.5), 1), ('oct', (0.0, 1.0, 0.0), -1)] (total 0), energy 44.02 J.
+    winding gone after 1 sweep(s); final energy 3.12e-03 J
+
+========================================================================
+2d. Which gap the core prefers (law 'cos')
+========================================================================
+   R | E(core in 6-node gap) - E(core in 4-node gap) | where the core sat in the four runs
+   8 |    -0.3062 J                                   | tet, oct, oct, tet
+  10 |    -0.3077 J                                   | tet, oct, oct, tet
+  12 |    -0.3110 J                                   | tet, oct, oct, tet
+  14 |    -0.3113 J                                   | tet, oct, oct, tet
+
+========================================================================
+2d. Which gap the core prefers (law 'geo')
+========================================================================
+   R | E(core in 6-node gap) - E(core in 4-node gap) | where the core sat in the four runs
+   8 |    -0.9691 J                                   | tet, oct, oct, tet
+  10 |    -0.9706 J                                   | tet, oct, oct, tet
+[5.0 s so far]
+
+========================================================================
+2e. Pushing (law 'cos'): block of radius 10, skin held as a hedgehog
+    about a moving point; inside relaxed after every step
+========================================================================
+block: 2112 nodes, 724 on the held skin, 11340 contacts, 3443 tetrahedral and 1628 octahedral gaps
+
+--- push along the body diagonal (line runs through nodes)
+    241 steps of 0.0289 out and the same back; steps that hit the relaxation limit: 1
+    total winding in the block: min 1, max 1; gaps holding it at any one step: min 1, max 1
+    hops on the way out: 10; share of the way spent in a tetrahedral gap: 42%
+    gaps visited on the way out (kind, centre, entered at s):
+        [('tet', (-0.5, -0.5, -0.5))] s = 0.000
+        [('oct', (-1.0, 0.0, 0.0))] s = 0.751
+        [('oct', (0.0, 1.0, 0.0))] s = 1.068
+        [('tet', (0.5, 0.5, 0.5))] s = 1.386
+        [('oct', (1.0, 1.0, 1.0))] s = 1.876
+        [('tet', (1.5, 1.5, 1.5))] s = 3.349
+        [('oct', (1.0, 2.0, 2.0))] s = 4.244
+        [('oct', (2.0, 3.0, 2.0))] s = 4.503
+        [('tet', (2.5, 2.5, 2.5))] s = 4.763
+        [('oct', (3.0, 3.0, 3.0))] s = 5.369
+        [('tet', (3.5, 3.5, 3.5))] s = 6.755
+    out and back legs disagree about the gap on 27% of the steps (mean lag per hop 0.188); largest energy gap between the legs 0.2037 J
+    energy 202.384 to 227.464 J; ripple left after removing the smooth effect of the skin: about 0.676 J peak to peak
+    largest angle between two touching arrows at any step: 125.1 deg
+
+--- push along a cube axis (line runs through contact points)
+    241 steps of 0.0167 out and the same back; steps that hit the relaxation limit: 0
+    total winding in the block: min 1, max 1; gaps holding it at any one step: min 1, max 1
+    hops on the way out: 8; share of the way spent in a tetrahedral gap: 53%
+    gaps visited on the way out (kind, centre, entered at s):
+        [('tet', (-1.5, 0.5, 0.5))] s = 0.000
+        [('oct', (-1.0, 1.0, 1.0))] s = 0.317
+        [('tet', (-0.5, 0.5, 0.5))] s = 0.783
+        [('oct', (0.0, 1.0, 0.0))] s = 1.317
+        [('tet', (0.5, 0.5, 0.5))] s = 1.800
+        [('oct', (1.0, 1.0, 1.0))] s = 2.317
+        [('tet', (1.5, 0.5, 0.5))] s = 2.783
+        [('oct', (2.0, 1.0, 0.0))] s = 3.317
+        [('tet', (2.5, 0.5, 0.5))] s = 3.783
+    out and back legs disagree about the gap on 17% of the steps (mean lag per hop 0.087); largest energy gap between the legs 0.0193 J
+    energy 223.916 to 227.464 J; ripple left after removing the smooth effect of the skin: about 0.026 J peak to peak
+    largest angle between two touching arrows at any step: 135.3 deg
+
+--- push along a direction with nothing special
+    301 steps of 0.0167 out and the same back; steps that hit the relaxation limit: 0
+    total winding in the block: min 1, max 1; gaps holding it at any one step: min 1, max 1
+    hops on the way out: 6; share of the way spent in a tetrahedral gap: 7%
+    gaps visited on the way out (kind, centre, entered at s):
+        [('oct', (-2.0, -1.0, 0.0))] s = 0.000
+        [('oct', (-1.0, 0.0, 0.0))] s = 0.233
+        [('oct', (0.0, 0.0, 1.0))] s = 1.667
+        [('tet', (0.5, 0.5, 0.5))] s = 2.317
+        [('oct', (1.0, 1.0, 1.0))] s = 2.683
+        [('oct', (2.0, 1.0, 0.0))] s = 4.150
+        [('oct', (3.0, 1.0, 1.0))] s = 4.433
+    out and back legs disagree about the gap on 25% of the steps (mean lag per hop 0.208); largest energy gap between the legs 0.2783 J
+    energy 221.697 to 227.464 J; ripple left after removing the smooth effect of the skin: about 0.448 J peak to peak
+    largest angle between two touching arrows at any step: 136.1 deg
+[173.7 s so far]
+
+========================================================================
+2f. Checks on the push: other block sizes, and the other energy law
+========================================================================
+
+--- push generic direction, law 'cos', block radius 7
+    181 steps of 0.0167 out and the same back; steps that hit the relaxation limit: 0
+    total winding in the block: min 1, max 1; gaps holding it at any one step: min 1, max 1
+    hops on the way out: 5; share of the way spent in a tetrahedral gap: 21%
+    gaps visited on the way out (kind, centre, entered at s):
+        [('oct', (-1.0, 0.0, 0.0))] s = 0.000
+        [('tet', (-0.5, 0.5, 0.5))] s = 0.567
+        [('oct', (0.0, 0.0, 1.0))] s = 0.650
+        [('tet', (0.5, 0.5, 0.5))] s = 1.183
+        [('oct', (1.0, 1.0, 1.0))] s = 1.733
+        [('oct', (2.0, 1.0, 0.0))] s = 2.900
+    out and back legs disagree about the gap on 3% of the steps (mean lag per hop 0.017); largest energy gap between the legs 0.0392 J
+    energy 149.741 to 152.885 J; ripple left after removing the smooth effect of the skin: about 0.456 J peak to peak
+    largest angle between two touching arrows at any step: 149.5 deg
+
+--- push generic direction, law 'cos', block radius 13
+    181 steps of 0.0167 out and the same back; steps that hit the relaxation limit: 0
+    total winding in the block: min 1, max 1; gaps holding it at any one step: min 1, max 1
+    hops on the way out: 3; share of the way spent in a tetrahedral gap: 6%
+    gaps visited on the way out (kind, centre, entered at s):
+        [('oct', (-1.0, 0.0, 0.0))] s = 0.000
+        [('oct', (0.0, 0.0, 1.0))] s = 0.800
+        [('tet', (0.5, 0.5, 0.5))] s = 1.483
+        [('oct', (1.0, 1.0, 1.0))] s = 1.667
+    out and back legs disagree about the gap on 29% of the steps (mean lag per hop 0.289); largest energy gap between the legs 0.3283 J
+    energy 301.853 to 303.634 J; ripple left after removing the smooth effect of the skin: about 0.404 J peak to peak
+    largest angle between two touching arrows at any step: 132.1 deg
+
+--- push generic direction, law 'geo', block radius 8
+    181 steps of 0.0167 out and the same back; steps that hit the relaxation limit: 0
+    total winding in the block: min 1, max 1; gaps holding it at any one step: min 1, max 1
+    hops on the way out: 2; share of the way spent in a tetrahedral gap: 0%
+    gaps visited on the way out (kind, centre, entered at s):
+        [('oct', (-1.0, 0.0, 0.0))] s = 0.000
+        [('oct', (0.0, 0.0, 1.0))] s = 1.400
+        [('oct', (1.0, 1.0, 1.0))] s = 2.267
+    out and back legs disagree about the gap on 75% of the steps (mean lag per hop 1.133); largest energy gap between the legs 1.9731 J
+    energy 179.829 to 183.693 J; ripple left after removing the smooth effect of the skin: about 1.396 J peak to peak
+    largest angle between two touching arrows at any step: 120.8 deg
+
+Total run time: 297.4 s
+saved toy2_results.json

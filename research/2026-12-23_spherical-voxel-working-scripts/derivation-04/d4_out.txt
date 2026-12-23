@@ -1,0 +1,73 @@
+(a) frequency branches, omega^2 in units k_t d^2 / I
+   at zero wave vector: [0.       0.       0.       0.109612 0.109612 0.109612 0.25     0.25     0.25     0.25     0.25     0.5      0.5      0.5      0.5      0.5      0.5      1.       1.       1.       1.       1.140388 1.140388 1.140388]
+   wave vectors sampled: 5299 (a 16^3 grid, 600 random, 603 on the lines [100], [110], [111])
+   highest omega^2 found: 1.142857133  (3/2 = 1.5); omega_max = 1.069045 sqrt(k_t d^2/I) = 4.276180 c/d
+   it is reached at sample 4518 (0 is zero wave vector), branch 23; number of branches equal to it at zero wave vector: 0
+   range of each branch (sorted by size at each wave vector):
+      branch  0: -0.000000 to 0.018824
+      branch  1: -0.000000 to 0.028382
+      branch  2: 0.000000 to 0.075624
+      branch  3: 0.018824 to 0.109612
+      branch  4: 0.065862 to 0.205289
+      branch  5: 0.076792 to 0.205289
+      branch  6: 0.188955 to 0.250000
+      branch  7: 0.205289 to 0.250000
+      branch  8: 0.250000 to 0.250000   <-- flat
+      branch  9: 0.250000 to 0.250000   <-- flat
+      branch 10: 0.250000 to 0.333064
+      branch 11: 0.250000 to 0.500000
+      branch 12: 0.500000 to 0.500000   <-- flat
+      branch 13: 0.500000 to 0.500000   <-- flat
+      branch 14: 0.500000 to 0.500000   <-- flat
+      branch 15: 0.500000 to 0.500000   <-- flat
+      branch 16: 0.500000 to 0.889670
+      branch 17: 0.738604 to 1.000000
+      branch 18: 0.889670 to 1.063137
+      branch 19: 0.889670 to 1.077297
+      branch 20: 1.000000 to 1.136217
+      branch 21: 1.093712 to 1.140388
+      branch 22: 1.110960 to 1.142857
+      branch 23: 1.121024 to 1.142857
+   gaps between branches (none means the band is continuous from 0 to the top): none
+   values that are a frequency at every sampled wave vector (flat branches): [0.25 0.25 0.25 0.25 0.5  0.5  0.5  0.5 ]
+   share of the grid's frequencies in 30 equal bins of omega^2 from 0 to 1.5 (per cent):
+      [11.8  6.8  5.1  1.   7.9 13.3  1.9  1.   0.6  5.4 11.7  0.3  0.4  0.7  1.2  2.3  2.5  0.5  0.5  2.4  4.5  4.4 13.7  0.   0.   0.   0.   0.   0.   0. ]
+(b) one sphere, its three neighbours held
+   contact directions of sphere 0: [[-0.7071, 0.7071, 0.0], [0.7071, 0.0, -0.7071], [0.0, -0.7071, 0.7071]] ; axis normal to their plane: [-0.5774 -0.5774 -0.5774] ; n.m = [-0.  0. -0.] ; angles between them (deg): [120. 120. 120.]
+   angle   V slide-only   (3/8) sin^2   V full spring   (3/4)(1-cos)   torque off the axis (slide-only, full)   torque along the axis (slide-only, full)   -(3/8) sin 2a, -(3/4) sin a
+      0.0   0.000000       0.000000      0.000000        0.000000        1.6e-17, 1.6e-17                         +0.000000, +0.000000                    -0.000000, -0.000000
+     60.0   0.281250       0.281250      0.375000        0.375000        2.3e-11, 2.3e-11                         -0.324760, -0.649519                    -0.324760, -0.649519
+     90.0   0.375000       0.375000      0.750000        0.750000        2.3e-11, 4.5e-11                         -0.000000, -0.750000                    -0.000000, -0.750000
+    120.0   0.281250       0.281250      1.125000        1.125000        2.3e-11, 9.1e-11                         +0.324760, -0.649519                    +0.324760, -0.649519
+    180.0   0.000000       0.000000      1.500000        1.500000        5.6e-17, 0.0e+00                         +0.000000, +0.000000                    +0.000000, -0.000000
+    240.0   0.281250       0.281250      1.125000        1.125000        4.5e-11, 9.6e-17                         -0.324760, +0.649519                    -0.324760, +0.649519
+    300.0   0.281250       0.281250      0.375000        0.375000        4.8e-17, 2.3e-11                         +0.324760, +0.649519                    +0.324760, +0.649519
+   over 24 angles: largest difference from the closed forms: slide-only 4.4e-16, full 1.8e-15; largest torque off the axis 1.2e-10; largest difference of the axial torque from the closed forms 1.5e-10
+   stiffness against tilting the axis (two values; negative means the turning sphere would tip over at that angle if left alone), by angle:
+      angle   0.0: slide-only [0.375 0.375], full [0.375 0.375]
+      angle  45.0: slide-only [0.1875 0.1875], full [0.2652 0.2652]
+      angle  90.0: slide-only [-0. -0.], full [-0.  0.]
+      angle 135.0: slide-only [0.1875 0.1875], full [-0.2652 -0.2652]
+      angle 180.0: slide-only [0.375 0.375], full [-0.375 -0.375]
+   torque on each held neighbour: -(1/4) k_t d^2 sin(angle) along the axis, in both readings; largest difference 1.9e-16
+   small swings: omega_0^2 = 3/4 in both readings; omega_0 = 0.866025
+   swinging (full spring; the slide-only reading is the same pendulum in twice the angle, barrier 3/8): energy, frequency
+      E = 0.0100: omega = 0.864579
+      E = 0.3000: omega = 0.819674
+      E = 0.7500: omega = 0.733708
+      E = 1.2000: omega = 0.602670
+      E = 1.4500: omega = 0.438174
+      E = 1.4999: omega = 0.219614
+   turning: energy, mean rate (full spring, barrier 3/2; slide-only, barrier 3/8)
+      E =  1.51: full 0.699983   | E = 0.3775: slide-only 0.349991
+      E =  1.60: full 1.003113   | E = 0.4000: slide-only 0.501556
+      E =  2.00: full 1.456791   | E = 0.5000: slide-only 0.728396
+      E =  3.00: full 2.075240   | E = 0.7500: slide-only 1.037620
+      E =  5.00: full 2.898258   | E = 1.2500: slide-only 1.449129
+(c) leak condition at first order: the push on the neighbours is sin(angle(t)), with frequencies at multiples of the rate of whole turns
+   band top omega_max = 1.069045; small-swing frequency 0.866025 is inside the band: True
+   full spring: least energy with the rate of turning above the band top: E = 1.637884 k_t d^2 = 26.2061 I c^2/d^2 (barrier 1.5); kinetic part at that rate (1/2) I omega_max^2 = 0.571429; mean angular momentum I*omega_max = 1.069045 sqrt(k_t d^2 I) = 4.276180 I c/d; E/(L*rate) = 1.433148
+   slide-only: least energy with the rate of turning above the band top: E = 0.781734 k_t d^2 = 12.5077 I c^2/d^2 (barrier 0.375); kinetic part at that rate (1/2) I omega_max^2 = 0.571429; mean angular momentum I*omega_max = 1.069045 sqrt(k_t d^2 I) = 4.276180 I c/d; E/(L*rate) = 0.684017
+   rate of turning just above the barrier tends to zero (the sphere lingers at the top), so slow turning sits inside the band:
+      full spring: E = barrier*1.0001: rate 0.4541, E = barrier*1.01: rate 0.7389, E = barrier*1.1: rate 1.0879, E = barrier*1.5: rate 1.6423, E = barrier*2.0: rate 2.0752
+      slide-only: E = barrier*1.0001: rate 0.2271, E = barrier*1.01: rate 0.3694, E = barrier*1.1: rate 0.5439, E = barrier*1.5: rate 0.8212, E = barrier*2.0: rate 1.0376

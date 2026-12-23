@@ -1,0 +1,839 @@
+{
+ "four_alone": [
+  {
+   "level": "bond",
+   "form": "linear",
+   "yield_deg": 30,
+   "result": "still outward, all 6 contacts dead",
+   "energy": 0.4019237886466839,
+   "hedgehog_shape_after_kick": 0
+  },
+  {
+   "level": "bond",
+   "form": "linear",
+   "yield_deg": 60,
+   "result": "still outward, all 6 contacts dead",
+   "energy": 1.4999999999999998,
+   "hedgehog_shape_after_kick": 0
+  },
+  {
+   "level": "bond",
+   "form": "linear",
+   "yield_deg": 90,
+   "result": "still outward, all 6 contacts dead",
+   "energy": 2.9999999999999996,
+   "hedgehog_shape_after_kick": 0
+  },
+  {
+   "level": "bond",
+   "form": "linear",
+   "yield_deg": 120,
+   "result": "other",
+   "energy": 2.999999999999999,
+   "hedgehog_shape_after_kick": null
+  },
+  {
+   "level": "bond",
+   "form": "linear",
+   "yield_deg": 150,
+   "result": "collapsed to parallel",
+   "energy": -2.220446049250313e-16,
+   "hedgehog_shape_after_kick": null
+  },
+  {
+   "level": "bond",
+   "form": "sqrt",
+   "yield_deg": 30,
+   "result": "still outward, all 6 contacts dead",
+   "energy": 0.5358983848622452,
+   "hedgehog_shape_after_kick": 0
+  },
+  {
+   "level": "bond",
+   "form": "sqrt",
+   "yield_deg": 60,
+   "result": "still outward, all 6 contacts dead",
+   "energy": 1.9999999999999996,
+   "hedgehog_shape_after_kick": 0
+  },
+  {
+   "level": "bond",
+   "form": "sqrt",
+   "yield_deg": 90,
+   "result": "still outward, all 6 contacts dead",
+   "energy": 3.9999999999999996,
+   "hedgehog_shape_after_kick": 0
+  },
+  {
+   "level": "bond",
+   "form": "sqrt",
+   "yield_deg": 120,
+   "result": "collapsed to parallel",
+   "energy": 2.2204460492503128e-16,
+   "hedgehog_shape_after_kick": null
+  },
+  {
+   "level": "bond",
+   "form": "sqrt",
+   "yield_deg": 150,
+   "result": "collapsed to parallel",
+   "energy": 0.0,
+   "hedgehog_shape_after_kick": null
+  },
+  {
+   "level": "bond",
+   "form": "sharp",
+   "yield_deg": 30,
+   "result": "still outward, all 6 contacts dead",
+   "energy": 0.8038475772933678,
+   "hedgehog_shape_after_kick": 0
+  },
+  {
+   "level": "bond",
+   "form": "sharp",
+   "yield_deg": 60,
+   "result": "still outward, all 6 contacts dead",
+   "energy": 2.9999999999999996,
+   "hedgehog_shape_after_kick": 0
+  },
+  {
+   "level": "bond",
+   "form": "sharp",
+   "yield_deg": 90,
+   "result": "still outward, all 6 contacts dead",
+   "energy": 5.999999999999999,
+   "hedgehog_shape_after_kick": 0
+  },
+  {
+   "level": "bond",
+   "form": "sharp",
+   "yield_deg": 120,
+   "result": "collapsed to parallel",
+   "energy": 0.0,
+   "hedgehog_shape_after_kick": null
+  },
+  {
+   "level": "bond",
+   "form": "sharp",
+   "yield_deg": 150,
+   "result": "collapsed to parallel",
+   "energy": -4.440892098500626e-16,
+   "hedgehog_shape_after_kick": null
+  },
+  {
+   "level": "node",
+   "form": "linear",
+   "yield_deg": 30,
+   "result": "still outward, all 6 contacts dead",
+   "energy": 0.4019237886466839,
+   "hedgehog_shape_after_kick": 0
+  },
+  {
+   "level": "node",
+   "form": "linear",
+   "yield_deg": 60,
+   "result": "still outward, all 6 contacts dead",
+   "energy": 1.4999999999999996,
+   "hedgehog_shape_after_kick": 0
+  },
+  {
+   "level": "node",
+   "form": "linear",
+   "yield_deg": 90,
+   "result": "still outward, all 6 contacts dead",
+   "energy": 2.9999999999999996,
+   "hedgehog_shape_after_kick": 0
+  },
+  {
+   "level": "node",
+   "form": "linear",
+   "yield_deg": 120,
+   "result": "collapsed to parallel",
+   "energy": -2.220446049250313e-16,
+   "hedgehog_shape_after_kick": null
+  },
+  {
+   "level": "node",
+   "form": "linear",
+   "yield_deg": 150,
+   "result": "collapsed to parallel",
+   "energy": 0.0,
+   "hedgehog_shape_after_kick": null
+  },
+  {
+   "level": "node",
+   "form": "sqrt",
+   "yield_deg": 30,
+   "result": "still outward, all 6 contacts dead",
+   "energy": 0.5358983848622452,
+   "hedgehog_shape_after_kick": 0
+  },
+  {
+   "level": "node",
+   "form": "sqrt",
+   "yield_deg": 60,
+   "result": "still outward, all 6 contacts dead",
+   "energy": 1.9999999999999996,
+   "hedgehog_shape_after_kick": 0
+  },
+  {
+   "level": "node",
+   "form": "sqrt",
+   "yield_deg": 90,
+   "result": "still outward, all 6 contacts dead",
+   "energy": 4.0,
+   "hedgehog_shape_after_kick": 0
+  },
+  {
+   "level": "node",
+   "form": "sqrt",
+   "yield_deg": 120,
+   "result": "collapsed to parallel",
+   "energy": 0.0,
+   "hedgehog_shape_after_kick": null
+  },
+  {
+   "level": "node",
+   "form": "sqrt",
+   "yield_deg": 150,
+   "result": "collapsed to parallel",
+   "energy": 0.0,
+   "hedgehog_shape_after_kick": null
+  }
+ ],
+ "four_in_uniform": [
+  {
+   "level": "bond",
+   "form": "linear",
+   "yield_deg": 30,
+   "windings_left": [
+    [
+     "tet",
+     1
+    ],
+    [
+     "oct",
+     -1
+    ]
+   ],
+   "dead_contacts": 42,
+   "energy": 2.813466520526787,
+   "arrows_off": 4,
+   "same_after_kick": 0
+  },
+  {
+   "level": "bond",
+   "form": "linear",
+   "yield_deg": 60,
+   "windings_left": [],
+   "dead_contacts": 23,
+   "energy": 5.749999999999999,
+   "arrows_off": 2,
+   "same_after_kick": 5
+  },
+  {
+   "level": "bond",
+   "form": "linear",
+   "yield_deg": 90,
+   "windings_left": [],
+   "dead_contacts": 23,
+   "energy": 11.499999999999998,
+   "arrows_off": 2,
+   "same_after_kick": 5
+  },
+  {
+   "level": "bond",
+   "form": "linear",
+   "yield_deg": 120,
+   "windings_left": [],
+   "dead_contacts": 0,
+   "energy": 0.0,
+   "arrows_off": 0,
+   "same_after_kick": null
+  },
+  {
+   "level": "bond",
+   "form": "linear",
+   "yield_deg": 150,
+   "windings_left": [],
+   "dead_contacts": 0,
+   "energy": 0.0,
+   "arrows_off": 0,
+   "same_after_kick": null
+  },
+  {
+   "level": "bond",
+   "form": "sqrt",
+   "yield_deg": 30,
+   "windings_left": [
+    [
+     "tet",
+     1
+    ],
+    [
+     "oct",
+     -1
+    ]
+   ],
+   "dead_contacts": 42,
+   "energy": 3.7512886940357157,
+   "arrows_off": 4,
+   "same_after_kick": 0
+  },
+  {
+   "level": "bond",
+   "form": "sqrt",
+   "yield_deg": 60,
+   "windings_left": [],
+   "dead_contacts": 23,
+   "energy": 7.666666666666665,
+   "arrows_off": 2,
+   "same_after_kick": 5
+  },
+  {
+   "level": "bond",
+   "form": "sqrt",
+   "yield_deg": 90,
+   "windings_left": [],
+   "dead_contacts": 23,
+   "energy": 15.333333333333334,
+   "arrows_off": 2,
+   "same_after_kick": 4
+  },
+  {
+   "level": "bond",
+   "form": "sqrt",
+   "yield_deg": 120,
+   "windings_left": [],
+   "dead_contacts": 0,
+   "energy": 0.0,
+   "arrows_off": 0,
+   "same_after_kick": null
+  },
+  {
+   "level": "bond",
+   "form": "sqrt",
+   "yield_deg": 150,
+   "windings_left": [],
+   "dead_contacts": 0,
+   "energy": 0.0,
+   "arrows_off": 0,
+   "same_after_kick": null
+  },
+  {
+   "level": "bond",
+   "form": "sharp",
+   "yield_deg": 30,
+   "windings_left": [
+    [
+     "tet",
+     1
+    ],
+    [
+     "oct",
+     -1
+    ]
+   ],
+   "dead_contacts": 42,
+   "energy": 5.626933041053574,
+   "arrows_off": 4,
+   "same_after_kick": 2
+  },
+  {
+   "level": "bond",
+   "form": "sharp",
+   "yield_deg": 60,
+   "windings_left": [],
+   "dead_contacts": 23,
+   "energy": 11.499999999999998,
+   "arrows_off": 2,
+   "same_after_kick": 5
+  },
+  {
+   "level": "bond",
+   "form": "sharp",
+   "yield_deg": 90,
+   "windings_left": [],
+   "dead_contacts": 23,
+   "energy": 22.999999999999996,
+   "arrows_off": 2,
+   "same_after_kick": 5
+  },
+  {
+   "level": "bond",
+   "form": "sharp",
+   "yield_deg": 120,
+   "windings_left": [],
+   "dead_contacts": 0,
+   "energy": 0.0,
+   "arrows_off": 0,
+   "same_after_kick": null
+  },
+  {
+   "level": "bond",
+   "form": "sharp",
+   "yield_deg": 150,
+   "windings_left": [],
+   "dead_contacts": 0,
+   "energy": 0.0,
+   "arrows_off": 0,
+   "same_after_kick": null
+  },
+  {
+   "level": "node",
+   "form": "linear",
+   "yield_deg": 30,
+   "windings_left": [],
+   "dead_contacts": 0,
+   "energy": 0.0,
+   "arrows_off": 0,
+   "same_after_kick": null
+  },
+  {
+   "level": "node",
+   "form": "linear",
+   "yield_deg": 60,
+   "windings_left": [],
+   "dead_contacts": 0,
+   "energy": 0.0,
+   "arrows_off": 0,
+   "same_after_kick": null
+  },
+  {
+   "level": "node",
+   "form": "linear",
+   "yield_deg": 90,
+   "windings_left": [],
+   "dead_contacts": 0,
+   "energy": 0.0,
+   "arrows_off": 0,
+   "same_after_kick": null
+  },
+  {
+   "level": "node",
+   "form": "linear",
+   "yield_deg": 120,
+   "windings_left": [],
+   "dead_contacts": 0,
+   "energy": 0.0,
+   "arrows_off": 0,
+   "same_after_kick": null
+  },
+  {
+   "level": "node",
+   "form": "linear",
+   "yield_deg": 150,
+   "windings_left": [],
+   "dead_contacts": 0,
+   "energy": 0.0,
+   "arrows_off": 0,
+   "same_after_kick": null
+  },
+  {
+   "level": "node",
+   "form": "sqrt",
+   "yield_deg": 30,
+   "windings_left": [],
+   "dead_contacts": 0,
+   "energy": 0.0,
+   "arrows_off": 0,
+   "same_after_kick": null
+  },
+  {
+   "level": "node",
+   "form": "sqrt",
+   "yield_deg": 60,
+   "windings_left": [],
+   "dead_contacts": 0,
+   "energy": 0.0,
+   "arrows_off": 0,
+   "same_after_kick": null
+  },
+  {
+   "level": "node",
+   "form": "sqrt",
+   "yield_deg": 90,
+   "windings_left": [],
+   "dead_contacts": 0,
+   "energy": 0.0,
+   "arrows_off": 0,
+   "same_after_kick": null
+  },
+  {
+   "level": "node",
+   "form": "sqrt",
+   "yield_deg": 120,
+   "windings_left": [],
+   "dead_contacts": 0,
+   "energy": 0.0,
+   "arrows_off": 0,
+   "same_after_kick": null
+  },
+  {
+   "level": "node",
+   "form": "sqrt",
+   "yield_deg": 150,
+   "windings_left": [],
+   "dead_contacts": 0,
+   "energy": 0.0,
+   "arrows_off": 0,
+   "same_after_kick": null
+  },
+  {
+   "size_check": true,
+   "R": 6,
+   "yield_deg": 30,
+   "energy": 2.813466520526787
+  },
+  {
+   "size_check": true,
+   "R": 6,
+   "yield_deg": 60,
+   "energy": 5.749999999999999
+  },
+  {
+   "size_check": true,
+   "R": 8,
+   "yield_deg": 30,
+   "energy": 2.813466520526787
+  },
+  {
+   "size_check": true,
+   "R": 8,
+   "yield_deg": 60,
+   "energy": 5.750000000000002
+  },
+  {
+   "size_check": true,
+   "R": 10,
+   "yield_deg": 30,
+   "energy": 2.813466520526787
+  },
+  {
+   "size_check": true,
+   "R": 10,
+   "yield_deg": 60,
+   "energy": 5.750000000000072
+  }
+ ],
+ "hedgehog_block": [
+  {
+   "level": "bond",
+   "form": "linear",
+   "yield_deg": 60,
+   "free_windings": [],
+   "free_dead": 0,
+   "free_energy": 4.807265696626925e-14,
+   "free_sweeps": 331,
+   "held_energy": 102.4070586132012,
+   "held_dead": 55,
+   "held_windings": [
+    [
+     "tet",
+     1
+    ]
+   ]
+  },
+  {
+   "level": "bond",
+   "form": "linear",
+   "yield_deg": 90,
+   "free_windings": [],
+   "free_dead": 0,
+   "free_energy": 2.14273043752655e-14,
+   "free_sweeps": 519,
+   "held_energy": 113.71361179866352,
+   "held_dead": 6,
+   "held_windings": [
+    [
+     "tet",
+     1
+    ]
+   ]
+  },
+  {
+   "level": "bond",
+   "form": "linear",
+   "yield_deg": 120,
+   "free_windings": [],
+   "free_dead": 0,
+   "free_energy": 3.8746783559417963e-14,
+   "free_sweeps": 436,
+   "held_energy": 117.78572800427436,
+   "held_dead": 0,
+   "held_windings": [
+    [
+     "tet",
+     1
+    ]
+   ]
+  },
+  {
+   "level": "bond",
+   "form": "sqrt",
+   "yield_deg": 60,
+   "free_windings": [],
+   "free_dead": 0,
+   "free_energy": 8.082423619271137e-14,
+   "free_sweeps": 327,
+   "held_energy": 110.15657792605131,
+   "held_dead": 34,
+   "held_windings": [
+    [
+     "tet",
+     1
+    ]
+   ]
+  },
+  {
+   "level": "bond",
+   "form": "sqrt",
+   "yield_deg": 90,
+   "free_windings": [],
+   "free_dead": 0,
+   "free_energy": 1.026586223436728e-13,
+   "free_sweeps": 677,
+   "held_energy": 118.43370590136473,
+   "held_dead": 6,
+   "held_windings": [
+    [
+     "tet",
+     1
+    ]
+   ]
+  },
+  {
+   "level": "bond",
+   "form": "sqrt",
+   "yield_deg": 120,
+   "free_windings": [],
+   "free_dead": 0,
+   "free_energy": 1.3045120539345584e-13,
+   "free_sweeps": 376,
+   "held_energy": 121.65220529030518,
+   "held_dead": 0,
+   "held_windings": [
+    [
+     "tet",
+     1
+    ]
+   ]
+  },
+  {
+   "level": "bond",
+   "form": "sharp",
+   "yield_deg": 60,
+   "free_windings": [],
+   "free_dead": 0,
+   "free_energy": 3.097522238704187e-14,
+   "free_sweeps": 794,
+   "held_energy": 121.58953150631905,
+   "held_dead": 6,
+   "held_windings": [
+    [
+     "tet",
+     1
+    ]
+   ]
+  },
+  {
+   "level": "bond",
+   "form": "sharp",
+   "yield_deg": 90,
+   "free_windings": [],
+   "free_dead": 0,
+   "free_energy": 3.042011087472929e-14,
+   "free_sweeps": 1017,
+   "held_energy": 124.58953150631902,
+   "held_dead": 6,
+   "held_windings": [
+    [
+     "tet",
+     1
+    ]
+   ]
+  },
+  {
+   "level": "bond",
+   "form": "sharp",
+   "yield_deg": 120,
+   "free_windings": [],
+   "free_dead": 0,
+   "free_energy": 5.995204332975845e-15,
+   "free_sweeps": 467,
+   "held_energy": 126.58953150631905,
+   "held_dead": 0,
+   "held_windings": [
+    [
+     "tet",
+     1
+    ]
+   ]
+  },
+  {
+   "level": "node",
+   "form": "linear",
+   "yield_deg": 60,
+   "free_windings": [],
+   "free_dead": 0,
+   "free_energy": -1.3877787807814473e-14,
+   "free_sweeps": 508,
+   "held_energy": 108.4736166262849,
+   "held_dead": 6,
+   "held_windings": [
+    [
+     "tet",
+     1
+    ]
+   ]
+  },
+  {
+   "level": "node",
+   "form": "linear",
+   "yield_deg": 90,
+   "free_windings": [],
+   "free_dead": 0,
+   "free_energy": 5.440092820663267e-15,
+   "free_sweeps": 421,
+   "held_energy": 117.44285065878003,
+   "held_dead": 0,
+   "held_windings": [
+    [
+     "tet",
+     1
+    ]
+   ]
+  },
+  {
+   "level": "node",
+   "form": "linear",
+   "yield_deg": 120,
+   "free_windings": [],
+   "free_dead": 0,
+   "free_energy": -4.884981308350689e-15,
+   "free_sweeps": 473,
+   "held_energy": 120.49349773550907,
+   "held_dead": 0,
+   "held_windings": [
+    [
+     "tet",
+     1
+    ]
+   ]
+  },
+  {
+   "level": "node",
+   "form": "sqrt",
+   "yield_deg": 60,
+   "free_windings": [],
+   "free_dead": 0,
+   "free_energy": 7.299716386910402e-14,
+   "free_sweeps": 631,
+   "held_energy": 115.14743146509855,
+   "held_dead": 6,
+   "held_windings": [
+    [
+     "tet",
+     1
+    ]
+   ]
+  },
+  {
+   "level": "node",
+   "form": "sqrt",
+   "yield_deg": 90,
+   "free_windings": [],
+   "free_dead": 0,
+   "free_energy": 8.104628079763643e-14,
+   "free_sweeps": 452,
+   "held_energy": 121.67883128798695,
+   "held_dead": 0,
+   "held_windings": [
+    [
+     "tet",
+     1
+    ]
+   ]
+  },
+  {
+   "level": "node",
+   "form": "sqrt",
+   "yield_deg": 120,
+   "free_windings": [],
+   "free_dead": 0,
+   "free_energy": 4.385380947269367e-14,
+   "free_sweeps": 442,
+   "held_energy": 123.40500748579746,
+   "held_dead": 0,
+   "held_windings": [
+    [
+     "tet",
+     1
+    ]
+   ]
+  }
+ ],
+ "held_scaling": {
+  "rows": [
+   {
+    "R": 6,
+    "plain": 126.58953150631895,
+    "soft": 113.71361179866352
+   },
+   {
+    "R": 8,
+    "plain": 177.30631252376446,
+    "soft": 163.98032545845058
+   },
+   {
+    "R": 10,
+    "plain": 227.46390500388935,
+    "soft": 213.875115433623
+   }
+  ],
+  "slope_plain": 25.2185933743926,
+  "slope_soft": 25.04037590873987
+ },
+ "soft_push": [
+  {
+   "level": "bond",
+   "form": "linear",
+   "yield_deg": 90,
+   "total_min": 1,
+   "total_max": 1,
+   "gaps_min": 1,
+   "gaps_max": 1,
+   "hops": 6,
+   "share_tet": 0.2809917355371901,
+   "legs_disagree": 0.4132231404958678,
+   "max_leg_gap": 0.9598936602097297
+  },
+  {
+   "level": "bond",
+   "form": "sharp",
+   "yield_deg": 90,
+   "total_min": 1,
+   "total_max": 1,
+   "gaps_min": 1,
+   "gaps_max": 1,
+   "hops": 3,
+   "share_tet": 0.38016528925619836,
+   "legs_disagree": 0.7355371900826446,
+   "max_leg_gap": 1.3011595954304198
+  },
+  {
+   "level": "node",
+   "form": "linear",
+   "yield_deg": 90,
+   "total_min": 1,
+   "total_max": 1,
+   "gaps_min": 1,
+   "gaps_max": 1,
+   "hops": 6,
+   "share_tet": 0.4380165289256198,
+   "legs_disagree": 0.0,
+   "max_leg_gap": 5.684341886080802e-14
+  }
+ ],
+ "runtime_s": 229.20614218711853
+}

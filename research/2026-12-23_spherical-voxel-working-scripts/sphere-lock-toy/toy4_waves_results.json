@@ -1,0 +1,1793 @@
+{
+ "polarizations": [
+  {
+   "rule": "rolling contact, k_n = k_t, solid spheres",
+   "carrier": "spin",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [],
+     "gaps": [
+      6.3244,
+      6.3244,
+      6.3245
+     ]
+    },
+    "face diagonal": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [],
+     "gaps": [
+      6.3244,
+      6.3244,
+      6.3245
+     ]
+    },
+    "body diagonal": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [],
+     "gaps": [
+      6.3244,
+      6.3244,
+      6.3245
+     ]
+    }
+   }
+  },
+  {
+   "rule": "rolling contact, k_n = k_t, solid spheres",
+   "carrier": "centre",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      1.4142,
+      1.4142,
+      1.4142
+     ],
+     "gaps": []
+    },
+    "face diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      1.4142,
+      1.4142,
+      1.4142
+     ],
+     "gaps": []
+    },
+    "body diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      1.4142,
+      1.4142,
+      1.4142
+     ],
+     "gaps": []
+    }
+   }
+  },
+  {
+   "rule": "rolling contact, k_n = k_t, solid spheres",
+   "carrier": "both",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [
+      1.0,
+      1.0,
+      1.4142
+     ],
+     "gaps": [
+      6.3245,
+      6.3245,
+      6.3245
+     ]
+    },
+    "face diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [
+      1.0,
+      1.0,
+      1.4142
+     ],
+     "gaps": [
+      6.3244,
+      6.3245,
+      6.3245
+     ]
+    },
+    "body diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [
+      1.0,
+      1.0,
+      1.4142
+     ],
+     "gaps": [
+      6.3245,
+      6.3245,
+      6.3245
+     ]
+    }
+   }
+  },
+  {
+   "rule": "rolling contact, k_n = 1.5 k_t, solid spheres",
+   "carrier": "spin",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [],
+     "gaps": [
+      6.3244,
+      6.3244,
+      6.3245
+     ]
+    },
+    "face diagonal": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [],
+     "gaps": [
+      6.3244,
+      6.3244,
+      6.3245
+     ]
+    },
+    "body diagonal": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [],
+     "gaps": [
+      6.3244,
+      6.3244,
+      6.3245
+     ]
+    }
+   }
+  },
+  {
+   "rule": "rolling contact, k_n = 1.5 k_t, solid spheres",
+   "carrier": "centre",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      1.5,
+      1.5,
+      1.5811
+     ],
+     "gaps": []
+    },
+    "face diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      1.4577,
+      1.5,
+      1.6202
+     ],
+     "gaps": []
+    },
+    "body diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      1.4719,
+      1.4719,
+      1.633
+     ],
+     "gaps": []
+    }
+   }
+  },
+  {
+   "rule": "rolling contact, k_n = 1.5 k_t, solid spheres",
+   "carrier": "both",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [
+      1.118,
+      1.118,
+      1.5811
+     ],
+     "gaps": [
+      6.3245,
+      6.3245,
+      6.3245
+     ]
+    },
+    "face diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [
+      1.0607,
+      1.118,
+      1.6202
+     ],
+     "gaps": [
+      6.3244,
+      6.3245,
+      6.3245
+     ]
+    },
+    "body diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [
+      1.0801,
+      1.0801,
+      1.633
+     ],
+     "gaps": [
+      6.3245,
+      6.3245,
+      6.3245
+     ]
+    }
+   }
+  },
+  {
+   "rule": "rolling contact, k_n = 10 k_t, solid spheres",
+   "carrier": "spin",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [],
+     "gaps": [
+      6.3244,
+      6.3244,
+      6.3245
+     ]
+    },
+    "face diagonal": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [],
+     "gaps": [
+      6.3244,
+      6.3244,
+      6.3245
+     ]
+    },
+    "body diagonal": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [],
+     "gaps": [
+      6.3244,
+      6.3244,
+      6.3245
+     ]
+    }
+   }
+  },
+  {
+   "rule": "rolling contact, k_n = 10 k_t, solid spheres",
+   "carrier": "centre",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      2.5495,
+      2.5495,
+      3.3166
+     ],
+     "gaps": []
+    },
+    "face diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      2.0615,
+      2.5495,
+      3.64
+     ],
+     "gaps": []
+    },
+    "body diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      2.236,
+      2.236,
+      3.7416
+     ],
+     "gaps": []
+    }
+   }
+  },
+  {
+   "rule": "rolling contact, k_n = 10 k_t, solid spheres",
+   "carrier": "both",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [
+      2.3452,
+      2.3452,
+      3.3166
+     ],
+     "gaps": [
+      6.3245,
+      6.3245,
+      6.3245
+     ]
+    },
+    "face diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [
+      1.8028,
+      2.3452,
+      3.64
+     ],
+     "gaps": [
+      6.3244,
+      6.3245,
+      6.3245
+     ]
+    },
+    "body diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [
+      2.0,
+      2.0,
+      3.7416
+     ],
+     "gaps": [
+      6.3245,
+      6.3245,
+      6.3245
+     ]
+    }
+   }
+  },
+  {
+   "rule": "rolling contact, k_n = k_t, hollow spheres",
+   "carrier": "spin",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [],
+     "gaps": [
+      4.8989,
+      4.8989,
+      4.8989
+     ]
+    },
+    "face diagonal": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [],
+     "gaps": [
+      4.8989,
+      4.8989,
+      4.8989
+     ]
+    },
+    "body diagonal": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [],
+     "gaps": [
+      4.8989,
+      4.8989,
+      4.8989
+     ]
+    }
+   }
+  },
+  {
+   "rule": "rolling contact, k_n = k_t, hollow spheres",
+   "carrier": "centre",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      1.4142,
+      1.4142,
+      1.4142
+     ],
+     "gaps": []
+    },
+    "face diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      1.4142,
+      1.4142,
+      1.4142
+     ],
+     "gaps": []
+    },
+    "body diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      1.4142,
+      1.4142,
+      1.4142
+     ],
+     "gaps": []
+    }
+   }
+  },
+  {
+   "rule": "rolling contact, k_n = k_t, hollow spheres",
+   "carrier": "both",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [
+      1.0,
+      1.0,
+      1.4142
+     ],
+     "gaps": [
+      4.8989,
+      4.8989,
+      4.8989
+     ]
+    },
+    "face diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [
+      1.0,
+      1.0,
+      1.4142
+     ],
+     "gaps": [
+      4.8989,
+      4.8989,
+      4.8989
+     ]
+    },
+    "body diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [
+      1.0,
+      1.0,
+      1.4142
+     ],
+     "gaps": [
+      4.8989,
+      4.8989,
+      4.8989
+     ]
+    }
+   }
+  },
+  {
+   "rule": "rolling contact with twist gripped, k_n = k_t",
+   "carrier": "spin",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [],
+     "gaps": [
+      6.3245,
+      6.3245,
+      6.3246
+     ]
+    },
+    "face diagonal": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [],
+     "gaps": [
+      6.3244,
+      6.3245,
+      6.3246
+     ]
+    },
+    "body diagonal": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [],
+     "gaps": [
+      6.3244,
+      6.3244,
+      6.3246
+     ]
+    }
+   }
+  },
+  {
+   "rule": "rolling contact with twist gripped, k_n = k_t",
+   "carrier": "centre",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      1.4142,
+      1.4142,
+      1.4142
+     ],
+     "gaps": []
+    },
+    "face diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      1.4142,
+      1.4142,
+      1.4142
+     ],
+     "gaps": []
+    },
+    "body diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      1.4142,
+      1.4142,
+      1.4142
+     ],
+     "gaps": []
+    }
+   }
+  },
+  {
+   "rule": "rolling contact with twist gripped, k_n = k_t",
+   "carrier": "both",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [
+      1.0,
+      1.0,
+      1.4142
+     ],
+     "gaps": [
+      6.3245,
+      6.3245,
+      6.3246
+     ]
+    },
+    "face diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [
+      1.0,
+      1.0,
+      1.4142
+     ],
+     "gaps": [
+      6.3245,
+      6.3245,
+      6.3246
+     ]
+    },
+    "body diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 3,
+     "speeds": [
+      1.0,
+      1.0,
+      1.4142
+     ],
+     "gaps": [
+      6.3245,
+      6.3245,
+      6.3246
+     ]
+    }
+   }
+  },
+  {
+   "rule": "plain springs only (control: k_t = 0)",
+   "carrier": "spin",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 3,
+     "gapped": 0,
+     "speeds": [],
+     "gaps": []
+    },
+    "face diagonal": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 3,
+     "gapped": 0,
+     "speeds": [],
+     "gaps": []
+    },
+    "body diagonal": {
+     "travelling_no_gap": 0,
+     "along_travel": 0,
+     "across_travel": 0,
+     "not_travelling": 3,
+     "gapped": 0,
+     "speeds": [],
+     "gaps": []
+    }
+   }
+  },
+  {
+   "rule": "plain springs only (control: k_t = 0)",
+   "carrier": "centre",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      0.7071,
+      0.7071,
+      1.0
+     ],
+     "gaps": []
+    },
+    "face diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      0.5,
+      0.7071,
+      1.118
+     ],
+     "gaps": []
+    },
+    "body diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      0.5773,
+      0.5773,
+      1.1547
+     ],
+     "gaps": []
+    }
+   }
+  },
+  {
+   "rule": "plain springs only (control: k_t = 0)",
+   "carrier": "both",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 3,
+     "gapped": 0,
+     "speeds": [
+      0.7071,
+      0.7071,
+      1.0
+     ],
+     "gaps": []
+    },
+    "face diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 3,
+     "gapped": 0,
+     "speeds": [
+      0.5,
+      0.7071,
+      1.118
+     ],
+     "gaps": []
+    },
+    "body diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 3,
+     "gapped": 0,
+     "speeds": [
+      0.5773,
+      0.5773,
+      1.1547
+     ],
+     "gaps": []
+    }
+   }
+  },
+  {
+   "rule": "agree rule on the turns (control; spin only is toy1-3)",
+   "carrier": "spin",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      4.4721,
+      4.4721,
+      4.4721
+     ],
+     "gaps": []
+    },
+    "face diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      4.4721,
+      4.4721,
+      4.4721
+     ],
+     "gaps": []
+    },
+    "body diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      4.4721,
+      4.4721,
+      4.4721
+     ],
+     "gaps": []
+    }
+   }
+  },
+  {
+   "rule": "agree rule on the turns (control; spin only is toy1-3)",
+   "carrier": "centre",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      0.7071,
+      0.7071,
+      1.0
+     ],
+     "gaps": []
+    },
+    "face diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      0.5,
+      0.7071,
+      1.118
+     ],
+     "gaps": []
+    },
+    "body diagonal": {
+     "travelling_no_gap": 3,
+     "along_travel": 1,
+     "across_travel": 2,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      0.5773,
+      0.5773,
+      1.1547
+     ],
+     "gaps": []
+    }
+   }
+  },
+  {
+   "rule": "agree rule on the turns (control; spin only is toy1-3)",
+   "carrier": "both",
+   "by_direction": {
+    "cube edge": {
+     "travelling_no_gap": 6,
+     "along_travel": 2,
+     "across_travel": 4,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      0.7071,
+      0.7071,
+      1.0,
+      4.4721,
+      4.4721,
+      4.4721
+     ],
+     "gaps": []
+    },
+    "face diagonal": {
+     "travelling_no_gap": 6,
+     "along_travel": 2,
+     "across_travel": 4,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      0.5,
+      0.7071,
+      1.118,
+      4.4721,
+      4.4721,
+      4.4721
+     ],
+     "gaps": []
+    },
+    "body diagonal": {
+     "travelling_no_gap": 6,
+     "along_travel": 2,
+     "across_travel": 4,
+     "not_travelling": 0,
+     "gapped": 0,
+     "speeds": [
+      0.5773,
+      0.5773,
+      1.1547,
+      4.4721,
+      4.4721,
+      4.4721
+     ],
+     "gaps": []
+    }
+   }
+  },
+  {
+   "spin_band": "twist free",
+   "lowest": 1.937875828976442,
+   "highest": 4.0,
+   "lowest_at": [
+    5.6286868376817125,
+    3.141592653589793,
+    5.497787143782138
+   ]
+  },
+  {
+   "spin_band": "twist gripped",
+   "lowest": 2.6457513110645903,
+   "highest": 4.47213595499958,
+   "lowest_at": [
+    3.141592653589793,
+    5.235987755982989,
+    1.0471975511965976
+   ]
+  },
+  {
+   "spin_band": "agree",
+   "lowest": 0.0,
+   "highest": 4.0
+  }
+ ],
+ "reflection": [
+  {
+   "S": 1.0,
+   "torque_reflection": 2.38423848845293e-05,
+   "predicted": 0.0,
+   "energy_back": 2.131656749912359e-09,
+   "predicted_energy_back": 0.0,
+   "energy_error": 2.4826118938392483e-10
+  },
+  {
+   "S": 0.5,
+   "torque_reflection": -0.17164199533639368,
+   "predicted": -0.17157287525380988,
+   "energy_back": 0.029471988298470277,
+   "predicted_energy_back": 0.029437251522859406,
+   "energy_error": 2.4826474209760363e-10
+  },
+  {
+   "S": 0.25,
+   "torque_reflection": -0.3335220322669929,
+   "predicted": -0.3333333333333333,
+   "energy_back": 0.11129666570039858,
+   "predicted_energy_back": 0.1111111111111111,
+   "energy_error": 2.4826407596378886e-10
+  },
+  {
+   "S": 0.1,
+   "torque_reflection": -0.5199567225112595,
+   "predicted": -0.5194938532959156,
+   "energy_back": 0.2705877837078465,
+   "predicted_energy_back": 0.26987386361223825,
+   "energy_error": 2.4826496414220856e-10
+  },
+  {
+   "S": 0.01,
+   "torque_reflection": -0.8205235982916661,
+   "predicted": -0.8181818181818181,
+   "energy_back": 0.6751424015663685,
+   "predicted_energy_back": 0.6694214876033057,
+   "energy_error": 2.4826385391918393e-10
+  },
+  {
+   "S": 0.001,
+   "torque_reflection": -0.9490705808631055,
+   "predicted": -0.9386931399365689,
+   "energy_back": 0.9119981210368757,
+   "predicted_energy_back": 0.8811448109639749,
+   "energy_error": 7.391265377520995e-10
+  },
+  {
+   "S": 0.0,
+   "torque_reflection": -1.0000096667533447,
+   "predicted": -1.0,
+   "energy_back": 1.0000000002482647,
+   "predicted_energy_back": 1.0,
+   "energy_error": 2.4826474209760363e-10
+  },
+  {
+   "thin_wall": true,
+   "S": 0.1,
+   "thickness": 1,
+   "through_short": 0.7898613983419986,
+   "through_long": 0.9680003467908805,
+   "through_very_long": 0.9969776570555194
+  },
+  {
+   "thin_wall": true,
+   "S": 0.1,
+   "thickness": 3,
+   "through_short": 0.45020529280555494,
+   "through_long": 0.7990420659790254,
+   "through_very_long": 0.9739947717161107
+  },
+  {
+   "thin_wall": true,
+   "S": 0.1,
+   "thickness": 10,
+   "through_short": 0.5664374464064804,
+   "through_long": 0.44137086539959247,
+   "through_very_long": 0.8000445578938822
+  },
+  {
+   "thin_wall": true,
+   "S": 0.01,
+   "thickness": 1,
+   "through_short": 0.05798576502989391,
+   "through_long": 0.2886429961519024,
+   "through_very_long": 0.7604540494784027
+  },
+  {
+   "thin_wall": true,
+   "S": 0.01,
+   "thickness": 3,
+   "through_short": 0.14912972178084039,
+   "through_long": 0.07580002524374384,
+   "through_very_long": 0.33221701981680213
+  },
+  {
+   "thin_wall": true,
+   "S": 0.01,
+   "thickness": 10,
+   "through_short": 0.15111236819960822,
+   "through_long": 0.19378538796459702,
+   "through_very_long": 0.07732985016090692
+  },
+  {
+   "thin_wall": true,
+   "S": 0.0,
+   "thickness": 1,
+   "through_short": 0.0,
+   "through_long": 1.4458670715823278e-236,
+   "through_very_long": 1.884752604379833e-21
+  },
+  {
+   "thin_wall": true,
+   "S": 0.0,
+   "thickness": 3,
+   "through_short": 0.0,
+   "through_long": 6.409483075833546e-238,
+   "through_very_long": 1.42745312346728e-21
+  },
+  {
+   "thin_wall": true,
+   "S": 0.0,
+   "thickness": 10,
+   "through_short": 0.0,
+   "through_long": 1.0959503926242295e-242,
+   "through_very_long": 5.362567022801106e-22
+  }
+ ],
+ "self_wall": [
+  {
+   "form": "linear",
+   "margin_deg": 5.0,
+   "pulse_deg": 0.5,
+   "pulse_energy": 2.249511766360995e-06,
+   "energy_beyond": 3.266139558259311e-83,
+   "contact_end": "dead",
+   "twist_end_deg": 65.00000000004768,
+   "wall_energy_released": 0.0,
+   "energy_error": 2.6645352591003757e-15
+  },
+  {
+   "form": "linear",
+   "margin_deg": 5.0,
+   "pulse_deg": 2.0,
+   "pulse_energy": 3.599218475012625e-05,
+   "energy_beyond": 5.2258232932148973e-82,
+   "contact_end": "dead",
+   "twist_end_deg": 65.00000000305069,
+   "wall_energy_released": 0.0,
+   "energy_error": 8.215650382226158e-15
+  },
+  {
+   "form": "linear",
+   "margin_deg": 5.0,
+   "pulse_deg": 3.0,
+   "pulse_energy": 8.09824050906639e-05,
+   "energy_beyond": 0.12464628234279504,
+   "contact_end": "live",
+   "twist_end_deg": -0.2661582455573654,
+   "wall_energy_released": 0.24998921055456785,
+   "energy_error": 0.00015282611416245206
+  },
+  {
+   "form": "linear",
+   "margin_deg": 5.0,
+   "pulse_deg": 5.0,
+   "pulse_energy": 0.00022495103105872794,
+   "energy_beyond": 0.12422037799400344,
+   "contact_end": "live",
+   "twist_end_deg": 0.6922257690118977,
+   "wall_energy_released": 0.24992702345724185,
+   "energy_error": 0.00014043987176604045
+  },
+  {
+   "form": "linear",
+   "margin_deg": 5.0,
+   "pulse_deg": 12.0,
+   "pulse_energy": 0.0012957139037287839,
+   "energy_beyond": 0.12470453624248931,
+   "contact_end": "live",
+   "twist_end_deg": -0.15458500119054858,
+   "wall_energy_released": 0.24999636036692774,
+   "energy_error": 0.00016320769831645876
+  },
+  {
+   "form": "linear",
+   "margin_deg": 5.0,
+   "pulse_deg": 20.0,
+   "pulse_energy": 0.0035991811752421957,
+   "energy_beyond": 0.1267038017245221,
+   "contact_end": "live",
+   "twist_end_deg": -0.27771461000132597,
+   "wall_energy_released": 0.24998825329011062,
+   "energy_error": 0.00015082291046542018
+  },
+  {
+   "form": "linear",
+   "margin_deg": 5.0,
+   "pulse_deg": -5.0,
+   "pulse_energy": 0.00022495103105872794,
+   "energy_beyond": 3.266139558259311e-81,
+   "contact_end": "dead",
+   "twist_end_deg": 64.99999995233301,
+   "wall_energy_released": 0.0,
+   "energy_error": 5.284661597215745e-14
+  },
+  {
+   "form": "linear",
+   "margin_deg": 5.0,
+   "pulse_deg": -20.0,
+   "pulse_energy": 0.0035991811752421957,
+   "energy_beyond": 5.225823293214897e-80,
+   "contact_end": "dead",
+   "twist_end_deg": 64.99999694930132,
+   "wall_energy_released": 0.0,
+   "energy_error": 1.0380585280245214e-12
+  },
+  {
+   "form": "linear",
+   "margin_deg": 20.0,
+   "pulse_deg": 0.5,
+   "pulse_energy": 2.249511766360995e-06,
+   "energy_beyond": 3.266139558259311e-83,
+   "contact_end": "dead",
+   "twist_end_deg": 80.00000000004766,
+   "wall_energy_released": 0.0,
+   "energy_error": 2.6645352591003757e-15
+  },
+  {
+   "form": "linear",
+   "margin_deg": 20.0,
+   "pulse_deg": 2.0,
+   "pulse_energy": 3.599218475012625e-05,
+   "energy_beyond": 5.2258232932148973e-82,
+   "contact_end": "dead",
+   "twist_end_deg": 80.00000000305069,
+   "wall_energy_released": 0.0,
+   "energy_error": 8.215650382226158e-15
+  },
+  {
+   "form": "linear",
+   "margin_deg": 20.0,
+   "pulse_deg": 3.0,
+   "pulse_energy": 8.09824050906639e-05,
+   "energy_beyond": 1.175810240973352e-81,
+   "contact_end": "dead",
+   "twist_end_deg": 80.00000001029606,
+   "wall_energy_released": 0.0,
+   "energy_error": 1.532107773982716e-14
+  },
+  {
+   "form": "linear",
+   "margin_deg": 20.0,
+   "pulse_deg": 5.0,
+   "pulse_energy": 0.00022495103105872794,
+   "energy_beyond": 3.266139558259311e-81,
+   "contact_end": "dead",
+   "twist_end_deg": 80.00000004766699,
+   "wall_energy_released": 0.0,
+   "energy_error": 5.284661597215745e-14
+  },
+  {
+   "form": "linear",
+   "margin_deg": 20.0,
+   "pulse_deg": 12.0,
+   "pulse_energy": 0.0012957139037287839,
+   "energy_beyond": 0.12411186460784768,
+   "contact_end": "live",
+   "twist_end_deg": -0.6031911885105831,
+   "wall_energy_released": 0.24994458764109753,
+   "energy_error": 0.00015841720015929983
+  },
+  {
+   "form": "linear",
+   "margin_deg": 20.0,
+   "pulse_deg": 20.0,
+   "pulse_energy": 0.0035991811752421957,
+   "energy_beyond": 0.12420923109744025,
+   "contact_end": "live",
+   "twist_end_deg": 0.07195291335723313,
+   "wall_energy_released": 0.24999921146476123,
+   "energy_error": 0.00016273786414677804
+  },
+  {
+   "form": "linear",
+   "margin_deg": 20.0,
+   "pulse_deg": -5.0,
+   "pulse_energy": 0.00022495103105872794,
+   "energy_beyond": 3.266139558259311e-81,
+   "contact_end": "dead",
+   "twist_end_deg": 79.99999995233301,
+   "wall_energy_released": 0.0,
+   "energy_error": 5.284661597215745e-14
+  },
+  {
+   "form": "linear",
+   "margin_deg": 20.0,
+   "pulse_deg": -20.0,
+   "pulse_energy": 0.0035991811752421957,
+   "energy_beyond": 5.225823293214897e-80,
+   "contact_end": "dead",
+   "twist_end_deg": 79.9999969493013,
+   "wall_energy_released": 0.0,
+   "energy_error": 1.0380585280245214e-12
+  },
+  {
+   "form": "sharp",
+   "margin_deg": 5.0,
+   "pulse_deg": 0.5,
+   "pulse_energy": 2.2495117789759653e-06,
+   "energy_beyond": 3.266139558259311e-83,
+   "contact_end": "dead",
+   "twist_end_deg": 65.0000000000068,
+   "wall_energy_released": 0.0,
+   "energy_error": 1.7763568394002505e-15
+  },
+  {
+   "form": "sharp",
+   "margin_deg": 5.0,
+   "pulse_deg": 2.0,
+   "pulse_energy": 3.5992187979558206e-05,
+   "energy_beyond": 5.2258232932148973e-82,
+   "contact_end": "dead",
+   "twist_end_deg": 65.00000000043582,
+   "wall_energy_released": 0.0,
+   "energy_error": 3.3306690738754696e-15
+  },
+  {
+   "form": "sharp",
+   "margin_deg": 5.0,
+   "pulse_deg": 3.0,
+   "pulse_energy": 8.098242143966177e-05,
+   "energy_beyond": 0.24962803335891132,
+   "contact_end": "live",
+   "twist_end_deg": -0.9765354603868016,
+   "wall_energy_released": 0.4998547586547645,
+   "energy_error": 0.000433638605355835
+  },
+  {
+   "form": "sharp",
+   "margin_deg": 5.0,
+   "pulse_deg": 5.0,
+   "pulse_energy": 0.00022495115720836843,
+   "energy_beyond": 0.249263326104376,
+   "contact_end": "live",
+   "twist_end_deg": 1.092385933356912,
+   "wall_energy_released": 0.49981825445165806,
+   "energy_error": 0.00028414304504709165
+  },
+  {
+   "form": "sharp",
+   "margin_deg": 5.0,
+   "pulse_deg": 12.0,
+   "pulse_energy": 0.0012957180890626006,
+   "energy_beyond": 0.24993206634233991,
+   "contact_end": "live",
+   "twist_end_deg": 0.3281260266029412,
+   "wall_energy_released": 0.49998360147026777,
+   "energy_error": 0.0002541087918503937
+  },
+  {
+   "form": "sharp",
+   "margin_deg": 5.0,
+   "pulse_deg": 20.0,
+   "pulse_energy": 0.0035992134693436026,
+   "energy_beyond": 0.25206555249735957,
+   "contact_end": "live",
+   "twist_end_deg": -0.9106964278908461,
+   "wall_energy_released": 0.4998736826917979,
+   "energy_error": 0.0006515014591816914
+  },
+  {
+   "form": "sharp",
+   "margin_deg": 5.0,
+   "pulse_deg": -5.0,
+   "pulse_energy": 0.00022495115720836843,
+   "energy_beyond": 3.266139558259311e-81,
+   "contact_end": "dead",
+   "twist_end_deg": 64.99999999319043,
+   "wall_energy_released": 0.0,
+   "energy_error": 2.531308496145357e-14
+  },
+  {
+   "form": "sharp",
+   "margin_deg": 5.0,
+   "pulse_deg": -20.0,
+   "pulse_energy": 0.0035992134693436026,
+   "energy_beyond": 5.225823293214897e-80,
+   "contact_end": "dead",
+   "twist_end_deg": 64.99999956418807,
+   "wall_energy_released": 0.0,
+   "energy_error": 4.4986236957811343e-13
+  },
+  {
+   "form": "sharp",
+   "margin_deg": 20.0,
+   "pulse_deg": 0.5,
+   "pulse_energy": 2.2495117789759653e-06,
+   "energy_beyond": 3.266139558259311e-83,
+   "contact_end": "dead",
+   "twist_end_deg": 80.0000000000068,
+   "wall_energy_released": 0.0,
+   "energy_error": 1.7763568394002505e-15
+  },
+  {
+   "form": "sharp",
+   "margin_deg": 20.0,
+   "pulse_deg": 2.0,
+   "pulse_energy": 3.5992187979558206e-05,
+   "energy_beyond": 5.2258232932148973e-82,
+   "contact_end": "dead",
+   "twist_end_deg": 80.0000000004358,
+   "wall_energy_released": 0.0,
+   "energy_error": 3.3306690738754696e-15
+  },
+  {
+   "form": "sharp",
+   "margin_deg": 20.0,
+   "pulse_deg": 3.0,
+   "pulse_energy": 8.098242143966177e-05,
+   "energy_beyond": 1.175810240973352e-81,
+   "contact_end": "dead",
+   "twist_end_deg": 80.00000000147087,
+   "wall_energy_released": 0.0,
+   "energy_error": 8.215650382226158e-15
+  },
+  {
+   "form": "sharp",
+   "margin_deg": 20.0,
+   "pulse_deg": 5.0,
+   "pulse_energy": 0.00022495115720836843,
+   "energy_beyond": 3.266139558259311e-81,
+   "contact_end": "dead",
+   "twist_end_deg": 80.00000000680957,
+   "wall_energy_released": 0.0,
+   "energy_error": 2.531308496145357e-14
+  },
+  {
+   "form": "sharp",
+   "margin_deg": 20.0,
+   "pulse_deg": 12.0,
+   "pulse_energy": 0.0012957180890626006,
+   "energy_beyond": 0.24897872137176885,
+   "contact_end": "live",
+   "twist_end_deg": -0.9731365912398351,
+   "wall_energy_released": 0.4998557679071792,
+   "energy_error": 0.0005230626233845292
+  },
+  {
+   "form": "sharp",
+   "margin_deg": 20.0,
+   "pulse_deg": 20.0,
+   "pulse_energy": 0.0035992134693436026,
+   "energy_beyond": 0.24914751437897176,
+   "contact_end": "live",
+   "twist_end_deg": 1.0869172965748668,
+   "wall_energy_released": 0.4998200695296927,
+   "energy_error": 6.217438936229058e-05
+  },
+  {
+   "form": "sharp",
+   "margin_deg": 20.0,
+   "pulse_deg": -5.0,
+   "pulse_energy": 0.00022495115720836843,
+   "energy_beyond": 3.266139558259311e-81,
+   "contact_end": "dead",
+   "twist_end_deg": 79.99999999319041,
+   "wall_energy_released": 0.0,
+   "energy_error": 2.531308496145357e-14
+  },
+  {
+   "form": "sharp",
+   "margin_deg": 20.0,
+   "pulse_deg": -20.0,
+   "pulse_energy": 0.0035992134693436026,
+   "energy_beyond": 5.225823293214897e-80,
+   "contact_end": "dead",
+   "twist_end_deg": 79.99999956418807,
+   "wall_energy_released": 0.0,
+   "energy_error": 4.4986236957811343e-13
+  }
+ ],
+ "graded": [
+  {
+   "case": "uniform",
+   "lowest": [
+    1.0088839489302555,
+    1.0088839489302623,
+    1.4207983934283173,
+    1.4207983934283184,
+    1.4207983934283208,
+    1.4207983934283248
+   ],
+   "highest": 3.9680352800596252
+  },
+  {
+   "case": "plain cosine law",
+   "unstable": 0,
+   "negative_contacts": 6,
+   "dead": 0,
+   "profile": [
+    [
+     0.375,
+     109.47122063449069,
+     -0.3333333333333333,
+     -0.33333333345454524
+    ],
+    [
+     1.0,
+     47.62978051650865,
+     0.6507765128439964,
+     0.5267655106570699
+    ],
+    [
+     1.5,
+     30.18506606050453,
+     0.853958861702543,
+     0.7563418310297567
+    ],
+    [
+     2.125,
+     21.272070183392298,
+     0.9271028274008382,
+     0.8562766480149827
+    ],
+    [
+     3.0,
+     14.959352800963606,
+     0.9632773494703855,
+     0.928799970331198
+    ],
+    [
+     4.25,
+     11.186833864149264,
+     0.9797515604389633,
+     0.9616429889412339
+    ]
+   ],
+   "modes": [
+    [
+     0.6185932827959942,
+     1.533215705011192,
+     0.08011819399182887
+    ],
+    [
+     0.6185932829193233,
+     1.533215705117441,
+     0.07964790090259453
+    ],
+    [
+     0.6185932829873795,
+     1.5332157051837747,
+     0.08363098663947263
+    ],
+    [
+     0.9955600873432843,
+     2.153778092927158,
+     0.3512251649446382
+    ]
+   ]
+  },
+  {
+   "case": "linear fall-off, yield 120 deg",
+   "unstable": 0,
+   "negative_contacts": 30,
+   "dead": 0,
+   "profile": [
+    [
+     0.375,
+     109.47122063449068,
+     -0.6296296296296289,
+     -0.6296296543305996
+    ],
+    [
+     1.0,
+     47.557067850217344,
+     0.14895108758100786,
+     -0.11936392487263353
+    ],
+    [
+     1.5,
+     30.16878074688299,
+     0.5972078667205956,
+     0.341098902409292
+    ],
+    [
+     2.125,
+     21.279656549154772,
+     0.7897944650012784,
+     0.6007448031460297
+    ],
+    [
+     3.0,
+     14.96209752001484,
+     0.8920342863627192,
+     0.7920561150710972
+    ],
+    [
+     4.25,
+     11.18735961691133,
+     0.9399017782369464,
+     0.8865894773336382
+    ]
+   ],
+   "modes": [
+    [
+     0.41723525707751585,
+     1.2940076586239209,
+     0.03604909850486234
+    ],
+    [
+     0.4172352871741519,
+     1.2940076885269314,
+     0.03964878114211355
+    ],
+    [
+     0.4172353259128537,
+     1.294007726496309,
+     0.03550321739159609
+    ],
+    [
+     0.8322003597221497,
+     0.8626608526777543,
+     0.01665200185147826
+    ]
+   ]
+  },
+  {
+   "case": "linear fall-off, yield 90 deg",
+   "unstable": 0,
+   "negative_contacts": 42,
+   "dead": 6,
+   "profile": [
+    [
+     0.375,
+     109.47122063449069,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     47.5002765738002,
+     -0.10092352016416177,
+     -0.4400624953107346
+    ],
+    [
+     1.5,
+     30.15824454893012,
+     0.46910911509478953,
+     0.12739239052131224
+    ],
+    [
+     2.125,
+     21.28660751015424,
+     0.7209810672473463,
+     0.4759853080436071
+    ],
+    [
+     3.0,
+     14.964347032912196,
+     0.8563929770661182,
+     0.7229861030438476
+    ],
+    [
+     4.25,
+     11.18766225757797,
+     0.9199772511612966,
+     0.8488835114321054
+    ]
+   ],
+   "modes": [
+    [
+     0.6228264284750551,
+     1.4608288742665092,
+     0.05330830341110072
+    ],
+    [
+     0.6228264307935314,
+     1.4608288672152858,
+     0.05907652715829796
+    ],
+    [
+     0.622826433153634,
+     1.4608288610719276,
+     0.05293795621185168
+    ],
+    [
+     0.8890600576449552,
+     1.0156866346631153,
+     0.025164064361012307
+    ]
+   ]
+  },
+  {
+   "case": "linear fall-off, yield 60 deg",
+   "unstable": 0,
+   "negative_contacts": 42,
+   "dead": 63,
+   "profile": [
+    [
+     0.375,
+     108.25616127692267,
+     0.023026580812019175,
+     0.0
+    ],
+    [
+     1.0,
+     47.02544981770654,
+     0.41583593395657814,
+     0.0
+    ],
+    [
+     1.5,
+     32.05323373905614,
+     0.45918047131673595,
+     -0.6862131496077102
+    ],
+    [
+     2.125,
+     23.06357090984582,
+     0.4875322022340795,
+     -1.3121505138531016
+    ],
+    [
+     3.0,
+     15.320189951886912,
+     0.7343161637020367,
+     -0.29405174671847817
+    ],
+    [
+     4.25,
+     11.228731111177627,
+     0.859168532046924,
+     0.6508574775021256
+    ]
+   ],
+   "modes": [
+    [
+     0.4549043067219468,
+     2.0196538418846695,
+     0.022741111502177114
+    ],
+    [
+     0.6502758388117378,
+     2.06487385074009,
+     0.21599182351129287
+    ],
+    [
+     0.7448719693167167,
+     1.9815255901184268,
+     0.2811754595812856
+    ],
+    [
+     0.8453136143220058,
+     1.936773497941633,
+     0.23854256384570516
+    ]
+   ]
+  }
+ ]
+}

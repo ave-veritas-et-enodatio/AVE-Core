@@ -1,0 +1,504 @@
+{
+ "S2_ten_motions": [
+  {
+   "J_over_kappa": 0.05,
+   "I_over_rho": 0.3,
+   "max_relative_dev_from_paper": 1.0709855724517068e-15,
+   "largest_of_the_four_free_motions": 2.0794243938595924e-14,
+   "lowest_other_omega2_times_rho_over_J": 1.1025344871735503
+  },
+  {
+   "J_over_kappa": 1.0,
+   "I_over_rho": 1.0,
+   "max_relative_dev_from_paper": 1.279487738195683e-15,
+   "largest_of_the_four_free_motions": 1.3899678834552651e-14,
+   "lowest_other_omega2_times_rho_over_J": 1.0336424276938505
+  },
+  {
+   "J_over_kappa": 7.0,
+   "I_over_rho": 12.0,
+   "max_relative_dev_from_paper": 1.1944559914619094e-15,
+   "largest_of_the_four_free_motions": 1.5605058370764044e-14,
+   "lowest_other_omega2_times_rho_over_J": 1.006142251365184
+  }
+ ],
+ "neighbour_matrix_vs_3_minus_DtD_max_dev": 1.807312143953211e-15,
+ "levels_grid_96": {
+  "lowest_of_each": [
+   -3.0,
+   -1.732050807568877,
+   -0.9999999999999996,
+   1.0000000000000004
+  ],
+  "highest_of_each": [
+   -1.0,
+   0.9999999999999994,
+   1.732050807568877,
+   3.0
+  ]
+ },
+ "levels_shifted_grid_96": {
+  "lowest_of_each": [
+   -2.9997322758191247,
+   -1.7130562846434596,
+   -0.9672765367470274,
+   1.032723463252973
+  ],
+  "highest_of_each": [
+   -1.032723463252973,
+   0.9672765367470271,
+   1.7130562846434583,
+   2.9997322758191247
+  ]
+ },
+ "largest_group_speed_in_t_d_over_hbar": {
+  "grid": 1.6329931618554536,
+  "shifted_grid": 1.6325133573293458,
+  "by_level_grid": [
+   1.413456374720708,
+   1.6329931618554536,
+   1.6329931618554534,
+   1.4134563747207085
+  ],
+  "by_level_shifted_grid": [
+   1.4140242527893105,
+   1.6325133573293458,
+   1.6325133573293458,
+   1.4140242527893097
+  ],
+  "where_grid": [
+   2.5916817139257136,
+   2.5916817139257136,
+   2.5916817139257136,
+   1
+  ],
+  "where_shifted": [
+   4.072642693311836,
+   2.5916817139257136,
+   2.6148217292286215,
+   2
+  ]
+ },
+ "two_colouring_levels_at_k_plus_H_are_minus_those_at_k_max_dev": 2.6645352591003757e-15,
+ "special_wave_vectors": {
+  "Gamma": {
+   "levels_and_fold": [
+    [
+     3.0,
+     1
+    ],
+    [
+     -0.9999999999999996,
+     3
+    ]
+   ],
+   "straight_line_slopes_in_t_d_over_hbar": [
+    {
+     "level": -0.9999999999999996,
+     "fold": 3,
+     "slopes_along_four_directions": [
+      [
+       -1.414214,
+       -0.0,
+       1.414214
+      ]
+     ]
+    }
+   ]
+  },
+  "H": {
+   "levels_and_fold": [
+    [
+     1.0000000000000002,
+     3
+    ],
+    [
+     -2.999999999999999,
+     1
+    ]
+   ],
+   "straight_line_slopes_in_t_d_over_hbar": [
+    {
+     "level": 1.0000000000000002,
+     "fold": 3,
+     "slopes_along_four_directions": [
+      [
+       -1.414214,
+       -0.0,
+       1.414214
+      ]
+     ]
+    }
+   ]
+  },
+  "P": {
+   "levels_and_fold": [
+    [
+     1.732050807568877,
+     2
+    ],
+    [
+     -1.7320508075688765,
+     2
+    ]
+   ],
+   "straight_line_slopes_in_t_d_over_hbar": [
+    {
+     "level": 1.732050807568877,
+     "fold": 2,
+     "slopes_along_four_directions": [
+      [
+       -0.816497,
+       0.816497
+      ]
+     ]
+    },
+    {
+     "level": -1.7320508075688765,
+     "fold": 2,
+     "slopes_along_four_directions": [
+      [
+       -0.816497,
+       0.816497
+      ]
+     ]
+    }
+   ]
+  },
+  "N": {
+   "levels_and_fold": [
+    [
+     2.2360679774997894,
+     1
+    ],
+    [
+     0.9999999999999999,
+     1
+    ],
+    [
+     -1.0000000000000002,
+     1
+    ],
+    [
+     -2.23606797749979,
+     1
+    ]
+   ],
+   "straight_line_slopes_in_t_d_over_hbar": []
+  },
+  "minus_P": {
+   "levels_and_fold": [
+    [
+     1.732050807568877,
+     2
+    ],
+    [
+     -1.7320508075688765,
+     2
+    ]
+   ],
+   "straight_line_slopes_in_t_d_over_hbar": [
+    {
+     "level": 1.732050807568877,
+     "fold": 2,
+     "slopes_along_four_directions": [
+      [
+       -0.816497,
+       0.816497
+      ]
+     ]
+    },
+    {
+     "level": -1.7320508075688765,
+     "fold": 2,
+     "slopes_along_four_directions": [
+      [
+       -0.816497,
+       0.816497
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "curvature_c2_min_max": [
+  0.49998444444576684,
+  0.4999933333313019
+ ],
+ "curvature_c2_three_directions": {
+  "[100]": 0.4999933333313019,
+  "[110]": 0.4999866666689501,
+  "[111]": 0.49998444444576684
+ },
+ "next_term_c4_three_directions": {
+  "[100]": -0.02083263723566079,
+  "[110]": -0.041679522333470935,
+  "[111]": -0.04860871982703684
+ },
+ "next_term_c4_min_max": [
+  -0.04860871982703684,
+  -0.02083263723566079
+ ],
+ "G_same_place_grids": [
+  0.7701282171942243,
+  0.7761632374353581
+ ],
+ "G_neighbour_grid_96_six_contacts": [
+  0.4428302808622505,
+  0.4428302808622505,
+  0.4428302808622505,
+  0.44283028086225057,
+  0.4428302808622505,
+  0.4428302808622505
+ ],
+ "G0_minus_G1_grid_96": 0.3333329565731075,
+ "G0_minus_G1_identity": 0.3333333333333333,
+ "self_consistent_edge_J_over_U": 0.16666666672500008,
+ "paper_value": 0.16666666666666666,
+ "numbers_in_hbar_c_over_d": {
+  "g2": 0.09170123694547716,
+  "hbar2_over_rho": 0.016210641621835314,
+  "kappa": 1.9277460281342014,
+  "field_of_one_unit_f": 0.006339967816208759,
+  "f_over_alpha": 0.8688038233220157,
+  "hop_factor_F": 0.9985032959857176,
+  "exponent_g2_T_over_4": 0.001497825194591893,
+  "top_of_light_band": 1.224744871391589,
+  "S5_by_choice_at_the_edge": {
+   "t": 0.5754342520270429,
+   "rest_energy": 1.7378179982810693,
+   "U": 6.915561573091979,
+   "contact_length_for_electron_fm": 671.074526133443
+  },
+  "table": [
+   {
+    "U": 0.01,
+    "J_over_edge": 0.1,
+    "t": 8.32086079988098e-05,
+    "rest_energy": 0.01109034199221233,
+    "rest_over_f": 1.749274178310301,
+    "inertia_times_c2": 12017.987369940185,
+    "inertia_c2_over_rest": 1083644.4339028725,
+    "all_energies_span_6t_over_rest": 0.04501679464379319,
+    "rise_of_rho_fraction_range": [
+     7.587156289241044e-05,
+     0.00012320702532714507
+    ],
+    "rest_frequency_if_in_step_sqrt_J_hb2rho": 0.0016437072743159648
+   },
+   {
+    "U": 0.01,
+    "J_over_edge": 0.5,
+    "t": 0.00041604303999404903,
+    "rest_energy": 0.010091838696226613,
+    "rest_over_f": 1.5917807453889314,
+    "inertia_times_c2": 2403.5974739880367,
+    "inertia_c2_over_rest": 238172.40310100807,
+    "all_energies_span_6t_over_rest": 0.2473541556800405,
+    "rise_of_rho_fraction_range": [
+     0.0018967890723102614,
+     0.0030801756331786277
+    ],
+    "rest_frequency_if_in_step_sqrt_J_hb2rho": 0.0036754412004813917
+   },
+   {
+    "U": 0.01,
+    "J_over_edge": 1.0,
+    "t": 0.0008320860799880981,
+    "rest_energy": 0.008843709576244465,
+    "rest_over_f": 1.3949139542372189,
+    "inertia_times_c2": 1201.7987369940183,
+    "inertia_c2_over_rest": 135893.0578433094,
+    "all_energies_span_6t_over_rest": 0.564527412042028,
+    "rise_of_rho_fraction_range": [
+     0.0075871562892410455,
+     0.01232070253271451
+    ],
+    "rest_frequency_if_in_step_sqrt_J_hb2rho": 0.005197858793425634
+   },
+   {
+    "U": 0.1,
+    "J_over_edge": 0.1,
+    "t": 0.0008320860799880982,
+    "rest_energy": 0.053843709576244465,
+    "rest_over_f": 8.492741783103009,
+    "inertia_times_c2": 1201.798736994018,
+    "inertia_c2_over_rest": 22320.13259213189,
+    "all_energies_span_6t_over_rest": 0.09272237219946781,
+    "rise_of_rho_fraction_range": [
+     3.5641542740424793e-05,
+     3.845315901200038e-05
+    ],
+    "rest_frequency_if_in_step_sqrt_J_hb2rho": 0.005197858793425635
+   },
+   {
+    "U": 0.1,
+    "J_over_edge": 0.5,
+    "t": 0.00416043039994049,
+    "rest_energy": 0.04385867661638729,
+    "rest_over_f": 6.917807453889311,
+    "inertia_times_c2": 240.35974739880368,
+    "inertia_c2_over_rest": 5480.323756713536,
+    "all_energies_span_6t_over_rest": 0.5691594987687331,
+    "rise_of_rho_fraction_range": [
+     0.0008910385685106197,
+     0.0009613289753000092
+    ],
+    "rest_frequency_if_in_step_sqrt_J_hb2rho": 0.011622765599544754
+   },
+   {
+    "U": 0.1,
+    "J_over_edge": 1.0,
+    "t": 0.00832086079988098,
+    "rest_energy": 0.03137738541656582,
+    "rest_over_f": 4.949139542372188,
+    "inertia_times_c2": 120.17987369940184,
+    "inertia_c2_over_rest": 3830.143018734518,
+    "all_energies_span_6t_over_rest": 1.591119340776166,
+    "rise_of_rho_fraction_range": [
+     0.0035641542740424787,
+     0.0038453159012000367
+    ],
+    "rest_frequency_if_in_step_sqrt_J_hb2rho": 0.01643707274315965
+   },
+   {
+    "U": 1.0,
+    "J_over_edge": 0.1,
+    "t": 0.00832086079988098,
+    "rest_energy": 0.4813773854165658,
+    "rest_over_f": 75.92741783103008,
+    "inertia_times_c2": 120.17987369940184,
+    "inertia_c2_over_rest": 249.65832907875952,
+    "all_energies_span_6t_over_rest": 0.10371314962393285,
+    "rise_of_rho_fraction_range": [
+     4.395213570766954e-06,
+     4.430742025214979e-06
+    ],
+    "rest_frequency_if_in_step_sqrt_J_hb2rho": 0.01643707274315965
+   },
+   {
+    "U": 1.0,
+    "J_over_edge": 0.5,
+    "t": 0.0416043039994049,
+    "rest_energy": 0.381527055817994,
+    "rest_over_f": 60.1780745388931,
+    "inertia_times_c2": 24.03597473988037,
+    "inertia_c2_over_rest": 62.99939774480014,
+    "all_energies_span_6t_over_rest": 0.6542807913353134,
+    "rise_of_rho_fraction_range": [
+     0.00010988033926917384,
+     0.00011076855063037446
+    ],
+    "rest_frequency_if_in_step_sqrt_J_hb2rho": 0.03675441200481391
+   },
+   {
+    "U": 1.0,
+    "J_over_edge": 1.0,
+    "t": 0.0832086079988098,
+    "rest_energy": 0.2567141438197793,
+    "rest_over_f": 40.491395423721876,
+    "inertia_times_c2": 12.017987369940185,
+    "inertia_c2_over_rest": 46.814667829043174,
+    "all_energies_span_6t_over_rest": 1.94477655404662,
+    "rise_of_rho_fraction_range": [
+     0.00043952135707669537,
+     0.00044307420252149784
+    ],
+    "rest_frequency_if_in_step_sqrt_J_hb2rho": 0.05197858793425634
+   },
+   {
+    "U": 10.0,
+    "J_over_edge": 0.1,
+    "t": 0.0832086079988098,
+    "rest_energy": 4.75671414381978,
+    "rest_over_f": 750.274178310301,
+    "inertia_times_c2": 12.017987369940185,
+    "inertia_c2_over_rest": 2.526531342135559,
+    "all_energies_span_6t_over_rest": 0.1049572526113468,
+    "rise_of_rho_fraction_range": [
+     4.492024360841534e-07,
+     4.49566430708696e-07
+    ],
+    "rest_frequency_if_in_step_sqrt_J_hb2rho": 0.05197858793425634
+   },
+   {
+    "U": 10.0,
+    "J_over_edge": 0.5,
+    "t": 0.416043039994049,
+    "rest_energy": 3.758210847834062,
+    "rest_over_f": 592.7807453889311,
+    "inertia_times_c2": 2.403597473988037,
+    "inertia_c2_over_rest": 0.6395589740190554,
+    "all_energies_span_6t_over_rest": 0.6642145268147851,
+    "rise_of_rho_fraction_range": [
+     1.1230060902103834e-05,
+     1.1239160767717402e-05
+    ],
+    "rest_frequency_if_in_step_sqrt_J_hb2rho": 0.11622765599544756
+   },
+   {
+    "U": 10.0,
+    "J_over_edge": 1.0,
+    "t": 0.832086079988098,
+    "rest_energy": 2.510081727851915,
+    "rest_over_f": 395.9139542372189,
+    "inertia_times_c2": 1.2017987369940184,
+    "inertia_c2_over_rest": 0.4787886878976236,
+    "all_energies_span_6t_over_rest": 1.9889856272532997,
+    "rise_of_rho_fraction_range": [
+     4.492024360841534e-05,
+     4.495664307086961e-05
+    ],
+    "rest_frequency_if_in_step_sqrt_J_hb2rho": 0.1643707274315965
+   },
+   {
+    "U": 100.0,
+    "J_over_edge": 0.1,
+    "t": 0.832086079988098,
+    "rest_energy": 47.51008172785192,
+    "rest_over_f": 7493.74178310301,
+    "inertia_times_c2": 1.2017987369940184,
+    "inertia_c2_over_rest": 0.025295657117118488,
+    "all_energies_span_6t_over_rest": 0.10508330649748843,
+    "rise_of_rho_fraction_range": [
+     4.501861246446921e-08,
+     4.502226126884986e-08
+    ],
+    "rest_frequency_if_in_step_sqrt_J_hb2rho": 0.1643707274315965
+   },
+   {
+    "U": 100.0,
+    "J_over_edge": 0.5,
+    "t": 4.16043039994049,
+    "rest_energy": 37.52504876799474,
+    "rest_over_f": 5918.807453889312,
+    "inertia_times_c2": 0.24035974739880367,
+    "inertia_c2_over_rest": 0.006405314724169191,
+    "all_energies_span_6t_over_rest": 0.6652245158688141,
+    "rise_of_rho_fraction_range": [
+     1.1254653116117305e-06,
+     1.1255565317212467e-06
+    ],
+    "rest_frequency_if_in_step_sqrt_J_hb2rho": 0.3675441200481392
+   },
+   {
+    "U": 100.0,
+    "J_over_edge": 1.0,
+    "t": 8.32086079988098,
+    "rest_energy": 25.04375756817327,
+    "rest_over_f": 3950.1395423721883,
+    "inertia_times_c2": 0.12017987369940183,
+    "inertia_c2_over_rest": 0.0047987956029462535,
+    "all_energies_span_6t_over_rest": 1.9935173331470442,
+    "rise_of_rho_fraction_range": [
+     4.501861246446922e-06,
+     4.502226126884987e-06
+    ],
+    "rest_frequency_if_in_step_sqrt_J_hb2rho": 0.5197858793425635
+   }
+  ],
+  "span_over_rest_upper_bound_below_edge": 1.9940221310433348,
+  "electron_rest_energy_needs_d_at_least_fm": 2.448237331050733,
+  "LEP_ratio_needed": 204500
+ }
+}

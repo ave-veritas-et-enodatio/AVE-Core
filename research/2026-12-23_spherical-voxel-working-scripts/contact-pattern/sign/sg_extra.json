@@ -1,0 +1,13 @@
+{
+ "off_diagonal_elements": 342,
+ "elements_whose_sign_the_rule_changes": 228,
+ "max_difference_rule_vs_plain_all_levels": 0.0,
+ "lowest_plain": -5.107745397690149,
+ "lowest_with_one_ring_turned_to_half_a_turn": -2.4217663479122793,
+ "shift_of_lowest_level": 2.6859790497778695,
+ "max_difference_forty_lowest_one_ring_turned": 2.6859790497778695,
+ "relabelling_consistent": true,
+ "states_reached": 127,
+ "states_relabelled_minus": 60,
+ "max_abs_of_D_H0_D_minus_H1": 0.0
+}

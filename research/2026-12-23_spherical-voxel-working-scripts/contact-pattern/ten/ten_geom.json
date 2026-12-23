@@ -1,0 +1,457 @@
+{
+ "srs_nn": 1.0,
+ "srs_cubic_side_in_d": 2.82842712474619,
+ "ten_rings_through_a_sphere": 15,
+ "shortest_ring": 10,
+ "ten_rings_through_a_contact": 10,
+ "ring_sum_r2_all": [
+  20.5
+ ],
+ "cells_with_this_sphere_as_hub": 2,
+ "cells": [
+  {
+   "n": 14,
+   "hub_to_hub": 2.4495,
+   "centroid_minus_hub_midpoint": 0.0,
+   "dist_from_centre": [
+    [
+     1.2247,
+     2
+    ],
+    [
+     1.5811,
+     12
+    ]
+   ],
+   "stats": {
+    "name": "cell of fourteen",
+    "n": 14,
+    "contacts": 15,
+    "min_centre_distance": 1.0,
+    "contacts_per_sphere": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3
+    ],
+    "sum_r2": 33.0,
+    "second_moments": [
+     10.0,
+     10.0,
+     13.0
+    ],
+    "evenness": 0.7692,
+    "r_min": 1.2247,
+    "r_max": 1.5811,
+    "hole_diameter": 1.4495,
+    "enclosing_diameter": 4.1623
+   }
+  },
+  {
+   "n": 14,
+   "hub_to_hub": 2.4495,
+   "centroid_minus_hub_midpoint": 0.0,
+   "dist_from_centre": [
+    [
+     1.2247,
+     2
+    ],
+    [
+     1.5811,
+     12
+    ]
+   ],
+   "stats": {
+    "name": "cell of fourteen",
+    "n": 14,
+    "contacts": 15,
+    "min_centre_distance": 1.0,
+    "contacts_per_sphere": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3
+    ],
+    "sum_r2": 33.0,
+    "second_moments": [
+     10.0,
+     10.0,
+     13.0
+    ],
+    "evenness": 0.7692,
+    "r_min": 1.2247,
+    "r_max": 1.5811,
+    "hole_diameter": 1.4495,
+    "enclosing_diameter": 4.1623
+   }
+  }
+ ],
+ "mirror_net_neighbour_distances": [
+  1.0,
+  1.0,
+  1.0,
+  1.7321,
+  1.7321,
+  1.7321,
+  1.7321
+ ],
+ "torsion_primary": [
+  [
+   -0.7071,
+   6
+  ],
+  [
+   0.7071,
+   6
+  ]
+ ],
+ "mirror_coordination": 3,
+ "torsion_mirror": [
+  [
+   -0.7071,
+   6
+  ],
+  [
+   0.7071,
+   6
+  ]
+ ],
+ "mirror_site_to_primary_spheres": [
+  1.2247,
+  1.2247,
+  1.5811,
+  1.5811,
+  1.5811,
+  1.5811
+ ],
+ "ring_centre_to_mirror_sites": [
+  0.5,
+  0.5,
+  1.3229,
+  1.3229
+ ],
+ "ring_centre_is_midpoint_of_mirror_contact": true,
+ "angle_between_mirror_contact_and_ring_normal_deg": 0.0,
+ "ring_centre_to_ring_spheres": [
+  [
+   1.3229,
+   4
+  ],
+  [
+   1.5,
+   6
+  ]
+ ],
+ "ring_centre_to_nearest_primary": [
+  1.3229,
+  1.3229,
+  1.3229,
+  1.3229,
+  1.5,
+  1.5,
+  1.5,
+  1.5,
+  1.5,
+  1.5,
+  1.9365,
+  1.9365
+ ],
+ "voronoi_neighbours_srs": 17,
+ "voronoi_neighbour_distances": [
+  [
+   1.0,
+   3
+  ],
+  [
+   1.7321,
+   6
+  ],
+  [
+   2.2361,
+   6
+  ],
+  [
+   2.4495,
+   2
+  ]
+ ],
+ "srs_shell_counts": [
+  3,
+  6,
+  12,
+  24,
+  35
+ ],
+ "hole_three_touching": 0.1547,
+ "hole_four_tetra": 0.2247,
+ "hole_six_octa": 0.4142,
+ "icosahedron_circumradius_per_edge": 0.9511,
+ "tetra_neighbour_spacing": 1.633,
+ "tetra_window_circumradius": 0.9428,
+ "clusters": [
+  {
+   "name": "ring of ten as it sits in the srs net",
+   "n": 10,
+   "contacts": 10,
+   "min_centre_distance": 1.0,
+   "contacts_per_sphere": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "sum_r2": 20.5,
+   "second_moments": [
+    1.0,
+    9.5,
+    10.0
+   ],
+   "evenness": 0.1,
+   "r_min": 1.3229,
+   "r_max": 1.5,
+   "hole_diameter": 1.6458,
+   "enclosing_diameter": 4.0,
+   "rms_out_of_plane": 0.3162,
+   "normal": [
+    -0.7071067811865475,
+    -0.7071067811865476,
+    -5.139375601407828e-17
+   ],
+   "angles_deg": [
+    120.0
+   ]
+  },
+  {
+   "name": "flat ring of ten",
+   "n": 10,
+   "contacts": 10,
+   "min_centre_distance": 1.0,
+   "contacts_per_sphere": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "sum_r2": 26.1803,
+   "second_moments": [
+    0.0,
+    13.0902,
+    13.0902
+   ],
+   "evenness": 0.0,
+   "r_min": 1.618,
+   "r_max": 1.618,
+   "hole_diameter": 2.2361,
+   "enclosing_diameter": 4.2361
+  },
+  {
+   "name": "two stacked rings of five (pentagonal prism)",
+   "n": 10,
+   "contacts": 15,
+   "min_centre_distance": 1.0,
+   "contacts_per_sphere": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "sum_r2": 9.7361,
+   "second_moments": [
+    2.5,
+    3.618,
+    3.618
+   ],
+   "evenness": 0.691,
+   "r_min": 0.9867,
+   "r_max": 0.9867,
+   "hole_diameter": 0.9734,
+   "enclosing_diameter": 2.9734
+  },
+  {
+   "name": "two staggered rings of five (pentagonal antiprism)",
+   "n": 10,
+   "contacts": 20,
+   "min_centre_distance": 1.0,
+   "contacts_per_sphere": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "sum_r2": 9.0451,
+   "second_moments": [
+    1.809,
+    3.618,
+    3.618
+   ],
+   "evenness": 0.5,
+   "r_min": 0.9511,
+   "r_max": 0.9511,
+   "hole_diameter": 0.9021,
+   "enclosing_diameter": 2.9021
+  },
+  {
+   "name": "tetrahedral stack 1+3+6",
+   "n": 10,
+   "contacts": 24,
+   "min_centre_distance": 1.0,
+   "contacts_per_sphere": [
+    3,
+    3,
+    3,
+    3,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "sum_r2": 9.0,
+   "second_moments": [
+    3.0,
+    3.0,
+    3.0
+   ],
+   "evenness": 1.0,
+   "r_min": 0.7071,
+   "r_max": 1.2247,
+   "hole_diameter": 0.4142,
+   "enclosing_diameter": 3.4495
+  },
+  {
+   "name": "capped square antiprism pair (gyroelongated square bipyramid)",
+   "n": 10,
+   "contacts": 24,
+   "min_centre_distance": 1.0,
+   "contacts_per_sphere": [
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "sum_r2": 7.957,
+   "second_moments": [
+    2.0,
+    2.0,
+    3.957
+   ],
+   "evenness": 0.5054,
+   "r_min": 0.8227,
+   "r_max": 1.1276,
+   "hole_diameter": 0.6453,
+   "enclosing_diameter": 3.2551
+  },
+  {
+   "name": "layer of seven plus three on top (nine round one)",
+   "n": 10,
+   "contacts": 24,
+   "min_centre_distance": 1.0,
+   "contacts_per_sphere": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    9
+   ],
+   "sum_r2": 8.4,
+   "second_moments": [
+    1.4,
+    3.5,
+    3.5
+   ],
+   "evenness": 0.4,
+   "r_min": 0.2449,
+   "r_max": 1.0296,
+   "hole_diameter": -0.5101,
+   "enclosing_diameter": 3.0591
+  },
+  {
+   "name": "twelve round one, close packing (thirteen)",
+   "n": 13,
+   "contacts": 36,
+   "min_centre_distance": 1.0,
+   "contacts_per_sphere": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    12
+   ],
+   "sum_r2": 12.0,
+   "second_moments": [
+    4.0,
+    4.0,
+    4.0
+   ],
+   "evenness": 1.0,
+   "r_min": 0.0,
+   "r_max": 1.0,
+   "hole_diameter": -1.0,
+   "enclosing_diameter": 3.0
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+
+====================================================================================================
+M1. A free moving packet. mu = 0.01 (own length 100), width 800. Its motion is followed for 2,000.
+    v = measured speed of its centre.  'carrier rate' = rate of its phase read at its own centre as it moves.
+    'ripple' = wave number of the pattern at its centre (de Broglie's wave number).
+    Expected: carrier rate = mu sqrt(1 - v^2/c^2);  ripple = mu v / (c^2 sqrt(1 - v^2/c^2)).
+====================================================================================================
+    gamma |  speed/c  | carrier rate / mu: measured, sqrt(1 - v^2) | ripple: measured, expected | wavelength of the ripple (grains)
+     1.0  | 0.000000  |   1.003850   1.000000                 |  0.000038  0.000000       | 163210.1
+     1.5  | 0.744445  |   0.668828   0.667684                 |  0.011187  0.011150       |    561.6
+     2.0  | 0.865577  |   0.501190   0.500775                 |  0.017324  0.017285       |    362.7
+     3.0  | 0.942363  |   0.334382   0.334591                 |  0.028289  0.028165       |    222.1
+   T7: NOT as expected
+
+====================================================================================================
+M2. Contraction needs something that is held together. The same kind of wave in its real, second-order
+    form (a line of angles, neighbour stiffness 1, inertia 1, restoring term w0^2 sin(angle), w0 = 0.05)
+    has small waves w^2 = w0^2 + c^2 k^2 and one self-held large pattern, the kink, 20 grains wide at rest.
+    A steady uniform torque f = 5e-5 pushes the kink (force 2 pi f). 8,192 sites, leapfrog, step 0.1.
+    width = 2 / (steepest slope).  'inertia from the push' = 2 pi f t sqrt(1 - v^2) / v; rest energy / c^2 = 8 w0 = 0.4.
+====================================================================================================
+   width at rest, measured on the grid: 20.002 grains (smooth-medium value 20)
+     speed/c | width / rest width: measured, sqrt(1 - v^2/c^2), differ by | inertia from the push | time
+     0.5167  |   2551.4141   0.8561   +297911.20 per cent           |   1.2878            |   2474
+     0.5167  |   2551.4141   0.8561   +297911.20 per cent           |   1.2878            |   2474
+      0.60   | not reached
+      0.80   | not reached
+      0.90   | not reached
+      0.95   | not reached
+   highest speed reached by t = 4000: 0.5167 c (never above c: True)
+   T8: NOT as expected
+
+run time 17 s
+
+real	0m17.184s
+user	0m16.743s
+sys	0m0.657s

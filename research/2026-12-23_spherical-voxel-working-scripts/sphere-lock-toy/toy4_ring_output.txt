@@ -1,0 +1,69 @@
+
+==============================================================================
+T1. The (2,3) on a ring of free frames, with inertia, STARTED AT REST
+    (cosine law, even (2,3) at 45 deg tilt plus noise of 0.001; 5 runs of 400 time units each)
+==============================================================================
+     N | runs that lost the (2,3) | time of first loss (mean) | share of later readings that say (2,3) | energy check
+     7 | 5/5                      |        4.0                |    0.0%                                | 8.5e-04
+     8 | 5/5                      |        4.5                |    0.0%                                | 7.9e-04
+     9 | 5/5                      |        4.8                |    0.0%                                | 8.3e-04
+    10 | 5/5                      |        5.0                |    0.2%                                | 7.4e-04
+    11 | 5/5                      |        7.1                |    0.0%                                | 6.7e-04
+    12 | 5/5                      |        5.5                |    0.5%                                | 8.1e-04
+    13 | 5/5                      |        7.3                |    0.3%                                | 7.3e-04
+    16 | 5/5                      |        7.0                |    0.8%                                | 6.3e-04
+    24 | 5/5                      |       11.1                |    1.9%                                | 3.6e-04
+    40 | 5/5                      |       16.0                |    9.2%                                | 7.0e-05
+
+==============================================================================
+T2. The same ring TURNING. Exact solutions of the toy's equations exist whenever the two phases
+    turn at steady rates w1 (2-turn phase) and w2 (3-turn phase) with
+        I (w2^2 - w1^2) = 2 J (cos a - cos b),   a = 2*360/N,  b = 3*360/N,
+    at any tilt. Write w1 = x * wc, where wc is the rate that works with w1 = 0.
+    x = 0: only the 3-turn phase turns. x > 0: both turn the same way. x < 0: opposite ways.
+    Tilt 45 deg, noise 0.001, 2 runs of 800 time units. Entry: runs that kept the (2,3) throughout
+    (and, if any did not, the earliest loss time).
+==============================================================================
+     N    wc   | x= +0.0    x= +1.0    x= +2.0    x= +3.0    x= +5.0    x=+10.0    x= -2.0  | worst energy check
+     7  1.1649 | 0/2 (    4) 0/2 (    5) 0/2 (    4) 0/2 (    4) 0/2 (    4) 0/2 (    5) 0/2 (    5) | 6.6e-04
+     8  1.1892 | 0/2 (    5) 0/2 (    6) 0/2 (    6) 0/2 (    6) 0/2 (    6) 0/2 (    6) 0/2 (    6) | 5.7e-04
+     9  1.1607 | 0/2 (    6) 0/2 (   10) 0/2 (   10) 0/2 (    8) 0/2 (    8) 0/2 (    9) 0/2 (    8) | 5.4e-04
+    10  1.1118 | 0/2 (    6) 0/2 (   30) 0/2 (   26) 0/2 (   20) 0/2 (   20) 0/2 (   18) 0/2 (   10) | 5.0e-04
+    11  1.0562 | 0/2 (    7) 0/2 (   26) 0/2 (   34) 0/2 (   40) 0/2 (   62) 0/2 (  122) 0/2 (   11) | 5.3e-04
+    12  1.0000 | 0/2 (    8) 0/2 (   39) 0/2 (   68) 0/2 (  113) 0/2 (  219) 0/2 (  597) 0/2 (   14) | 5.0e-04
+    13  0.9461 | 0/2 (    8) 0/2 (   61) 0/2 (  258) 2/2         2/2         2/2         0/2 (   16) | 5.1e-04
+    16  0.8055 | 0/2 (   10) 0/2 (  102) 2/2         2/2         2/2         2/2         0/2 (   20) | 4.8e-04
+    24  0.5638 | 0/2 (   15) 2/2         2/2         2/2         2/2         2/2         0/2 (   30) | 4.1e-04
+    40  0.3466 | 0/2 (   26) 2/2         2/2         2/2         2/2         2/2         0/2 (   45) | 2.5e-04
+
+==============================================================================
+T2b. Knocks, other tilts and a wrong rate, for turning rings that held in T2
+     (3 runs of 1000 time units each; entry = runs that kept the (2,3))
+==============================================================================
+     N   x  | knock 1 deg  5 deg  15 deg  30 deg | tilt 20 deg  70 deg | w2 set 10% too slow  10% too fast
+    16  3.0 |       3/3    3/3    0/3     0/3   |      3/3     3/3   |        3/3              3/3
+    24  2.0 |       3/3    3/3    3/3     0/3   |      3/3     3/3   |        3/3              3/3
+    24  5.0 |       3/3    3/3    2/3     0/3   |      3/3     3/3   |        3/3              3/3
+    40  2.0 |       3/3    3/3    2/3     0/3   |      3/3     3/3   |        3/3              3/3
+    10  5.0 |       0/3    0/3    0/3     0/3   |      3/3     0/3   |        0/3              0/3
+    10 10.0 |       0/3    0/3    0/3     0/3   |      3/3     0/3   |        0/3              0/3
+
+==============================================================================
+T2c. Short rings, 7 to 12 (10 is the shortest ring of the srs net), turning with x = 5,
+     at lopsided tilts (a small tilt puts little weight on the 3-turn phase).
+     2 runs of 800 time units; entry = runs that kept the (2,3); in brackets the largest
+     3-phase step in degrees (360 * 3 / N) and the weight of the 3-turn phase, sin^2(tilt).
+==============================================================================
+     N  (3-phase step) | tilt 10 deg (0.03)  20 deg (0.12)  30 deg (0.25)  45 deg (0.50)
+     7  (154.3 deg)     |      0/2              0/2              0/2              0/2
+     8  (135.0 deg)     |      0/2              0/2              0/2              0/2
+     9  (120.0 deg)     |      2/2              2/2              0/2              0/2
+    10  (108.0 deg)     |      2/2              2/2              2/2              0/2
+    11  ( 98.2 deg)     |      2/2              2/2              2/2              0/2
+    12  ( 90.0 deg)     |      2/2              2/2              0/2              0/2
+
+run time 322 s
+
+real	5m21.861s
+user	5m20.122s
+sys	0m0.032s

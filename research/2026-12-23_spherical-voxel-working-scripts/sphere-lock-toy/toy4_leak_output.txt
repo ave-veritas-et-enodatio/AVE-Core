@@ -1,0 +1,25 @@
+
+==============================================================================
+T3. LEAK. A turning (2,3) (N = 24, tilt 45 deg) with every ring node also touching one line of
+    160 outside nodes at rest (same agree rule, coupling g to the ring). The far end of every line
+    soaks up whatever arrives (an outgoing-wave boundary). A line of nodes can carry waves only up
+    to the frequency 2 sqrt(J / I) = 2. Two turning rates are tried: one inside that range (x = 2)
+    and one above it (x = 5).
+==============================================================================
+      x   w1    w2     g   | (2,3) lost at time | turns before loss | loss rate of turning momentum: measured, g^2/w2^2 | share of the ring's energy gone by then | energy check
+     2.0 1.128 1.261  0.00 | kept to 3000       |               602 |                   6.01e-18,  0.00e+00        |                   0.00% | 2.1e-09
+     2.0 1.128 1.261  0.03 | 804.0              |               161 |                   4.95e-04,  5.66e-04        |                  55.20% | 1.6e-04
+     2.0 1.128 1.261  0.10 | 75.0               |                15 |                   7.91e-03,  6.29e-03        |                  56.86% | 2.4e-06
+     2.0 1.128 1.261  0.30 | 22.0               |                 4 |                   1.43e-01,  5.66e-02        |                  84.38% | 6.3e-05
+     2.0 1.128 1.261  1.00 | 15.0               |                 3 |                   6.30e-01,  6.29e-01        |                  85.57% | 2.3e-04
+     5.0 2.819 2.875  0.00 | kept to 3000       |              1373 |                  -7.71e-18,  0.00e+00        |                  -0.00% | 1.1e-08
+     5.0 2.819 2.875  0.03 | kept to 3000       |              1373 |                  -1.67e-10,  1.09e-04        |                   1.00% | 1.6e-05
+     5.0 2.819 2.875  0.10 | kept to 3000       |              1373 |                   2.49e-06,  1.21e-03        |                   4.46% | 7.4e-05
+     5.0 2.819 2.875  0.30 | 316.0              |               145 |                   3.21e-04,  1.09e-02        |                  10.33% | 9.4e-05
+     5.0 2.819 2.875  1.00 | 36.0               |                16 |                   3.10e-01,  1.21e-01        |                  96.77% | 1.9e-04
+
+run time 169 s
+
+real	2m49.242s
+user	2m34.454s
+sys	0m13.636s

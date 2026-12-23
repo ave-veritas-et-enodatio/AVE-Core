@@ -1,0 +1,212 @@
+{
+ "contacts": 768,
+ "rings": 768,
+ "cells": 512,
+ "steps_to_the_opposite_unit": 12,
+ "singular_values_gap": [
+  3.0049022033209067,
+  4.9227844771419196e-14
+ ],
+ "rank_of_ring_sums": 254,
+ "contact_patterns_with_no_ring_sum": 514,
+ "share_of_a_ring_in_moving_patterns_min_max": [
+  0.330729166666666,
+  0.33072916666666724
+ ],
+ "energy": 32.255059735020126,
+ "energy_from_the_energy_function_of_the_contact_numbers": 32.255059735020126,
+ "whole_numbers_recovered": true,
+ "counts_recovered": true,
+ "largest_ring_field_turns": 0.34869586365474026,
+ "own_ring_fields_turns": [
+  0.34869586365474026,
+  0.3338582726905193,
+  0.31744586365474037
+ ],
+ "gradient_max": 4.7101211819722266e-14,
+ "second_difference_vs_empty_medium_matrix_max_dev_at_unit": 1.5489771243437644e-08,
+ "second_difference_vs_empty_medium_matrix_max_dev_in_empty_medium": 3.552713678800501e-15,
+ "matrix_of_second_derivatives_least_eigenvalue": -3.587347664349738e-14,
+ "matrix_of_second_derivatives_zero_eigenvalues": 514,
+ "shifts_of_zero_marks": 511,
+ "whole_turn_changes_lowest_six": [
+  {
+   "ring": 637,
+   "is_own_ring": false,
+   "energy_change": -0.5550841978990959,
+   "ring_field_turns": 0.34869586365474026
+  },
+  {
+   "ring": 0,
+   "is_own_ring": true,
+   "energy_change": -0.5550841978990937,
+   "ring_field_turns": 0.34869586365474026
+  },
+  {
+   "ring": 1,
+   "is_own_ring": true,
+   "energy_change": 0.030680414429043328,
+   "ring_field_turns": 0.3338582726905193
+  },
+  {
+   "ring": 490,
+   "is_own_ring": false,
+   "energy_change": 0.030680414429052096,
+   "ring_field_turns": 0.3338582726905192
+  },
+  {
+   "ring": 2,
+   "is_own_ring": true,
+   "energy_change": 0.6786163522370519,
+   "ring_field_turns": 0.31744586365474037
+  },
+  {
+   "ring": 489,
+   "is_own_ring": false,
+   "energy_change": 0.6786163522370738,
+   "ring_field_turns": 0.31744586365474065
+  }
+ ],
+ "whole_turn_changes_lowest_not_own_ring_nor_of_the_far_unit": 5.355992356525821,
+ "whole_turn_formula_vs_direct_solve_max_dev": 1.9539925233402755e-14,
+ "steps": [
+  {
+   "ring": 0,
+   "field_at_rest_turns": 0.34869586365474026,
+   "stiffness_1_over_share": 3.0236220472440953,
+   "table": [
+    {
+     "ring_field_turns": 0.3486958636547391,
+     "energy_above_rest": 0.0,
+     "half_stiffness_times_square": 0.0,
+     "largest_other_ring_turns": 0.3486958636547409,
+     "energy_function_minus_fixed_whole_numbers": 0.0
+    },
+    {
+     "ring_field_turns": 0.38652189774105505,
+     "energy_above_rest": 0.08539626251766208,
+     "half_stiffness_times_square": 0.08539626251765213,
+     "largest_other_ring_turns": 0.34842686592018113,
+     "energy_function_minus_fixed_whole_numbers": -1.4210854715202004e-14
+    },
+    {
+     "ring_field_turns": 0.42434793182736813,
+     "energy_above_rest": 0.3415850500705915,
+     "half_stiffness_times_square": 0.34158505007060785,
+     "largest_other_ring_turns": 0.34815786818562106,
+     "energy_function_minus_fixed_whole_numbers": 0.0
+    },
+    {
+     "ring_field_turns": 0.46217396591368476,
+     "energy_above_rest": 0.7685663626588664,
+     "half_stiffness_times_square": 0.7685663626588671,
+     "largest_other_ring_turns": 0.347888870451061,
+     "energy_function_minus_fixed_whole_numbers": 7.105427357601002e-15
+    },
+    {
+     "ring_field_turns": 0.4999999999999994,
+     "energy_above_rest": 1.3663402002824228,
+     "half_stiffness_times_square": 1.3663402002824314,
+     "largest_other_ring_turns": 0.3476198727165011,
+     "energy_function_minus_fixed_whole_numbers": 0.0
+    }
+   ],
+   "energy_in_neighbouring_cell_minus_rest": -0.5550841978990952,
+   "step_height": 1.3663402002824228,
+   "step_height_over_pi2_over_6": 0.8306352381043436,
+   "step_height_over_energy_of_the_pair_state": 0.042360492012946206
+  },
+  {
+   "ring": 1,
+   "field_at_rest_turns": 0.3338582726905193,
+   "stiffness_1_over_share": 3.0236220472440944,
+   "table": [
+    {
+     "ring_field_turns": 0.3338582726905201,
+     "energy_above_rest": 0.0,
+     "half_stiffness_times_square": 0.0,
+     "largest_other_ring_turns": 0.34869586365474065,
+     "energy_function_minus_fixed_whole_numbers": 7.105427357601002e-15
+    },
+    {
+     "ring_field_turns": 0.37539370451789056,
+     "energy_above_rest": 0.1029662045578732,
+     "half_stiffness_times_square": 0.10296620455786236,
+     "largest_other_ring_turns": 0.34859826412650247,
+     "energy_function_minus_fixed_whole_numbers": 0.0
+    },
+    {
+     "ring_field_turns": 0.4169291363452607,
+     "energy_above_rest": 0.41186481823146437,
+     "half_stiffness_times_square": 0.41186481823145016,
+     "largest_other_ring_turns": 0.34850066459826423,
+     "energy_function_minus_fixed_whole_numbers": 0.0
+    },
+    {
+     "ring_field_turns": 0.45846456817263126,
+     "energy_above_rest": 0.9266958410207877,
+     "half_stiffness_times_square": 0.9266958410207624,
+     "largest_other_ring_turns": 0.34840306507002583,
+     "energy_function_minus_fixed_whole_numbers": 0.0
+    },
+    {
+     "ring_field_turns": 0.500000000000001,
+     "energy_above_rest": 1.6474592729258148,
+     "half_stiffness_times_square": 1.6474592729257993,
+     "largest_other_ring_turns": 0.34830546554178765,
+     "energy_function_minus_fixed_whole_numbers": -3.552713678800501e-14
+    }
+   ],
+   "energy_in_neighbouring_cell_minus_rest": 0.030680414429049563,
+   "step_height": 1.6474592729258148,
+   "step_height_over_pi2_over_6": 1.0015351412123326,
+   "step_height_over_energy_of_the_pair_state": 0.051075995098441164
+  },
+  {
+   "ring": 2,
+   "field_at_rest_turns": 0.31744586365474037,
+   "stiffness_1_over_share": 3.023622047244093,
+   "table": [
+    {
+     "ring_field_turns": 0.3174458636547404,
+     "energy_above_rest": 0.0,
+     "half_stiffness_times_square": 0.0,
+     "largest_other_ring_turns": 0.34869586365474037,
+     "energy_function_minus_fixed_whole_numbers": 0.0
+    },
+    {
+     "ring_field_turns": 0.36308439774105516,
+     "energy_above_rest": 0.1243141650076538,
+     "half_stiffness_times_square": 0.1243141650076491,
+     "largest_other_ring_turns": 0.34912766050340793,
+     "energy_function_minus_fixed_whole_numbers": 0.0
+    },
+    {
+     "ring_field_turns": 0.40872293182736996,
+     "energy_above_rest": 0.497256660030601,
+     "half_stiffness_times_square": 0.49725666003059604,
+     "largest_other_ring_turns": 0.34955945735207594,
+     "energy_function_minus_fixed_whole_numbers": 0.0
+    },
+    {
+     "ring_field_turns": 0.4543614659136847,
+     "energy_above_rest": 1.1188274850688344,
+     "half_stiffness_times_square": 1.1188274850688409,
+     "largest_other_ring_turns": 0.34999125420074406,
+     "energy_function_minus_fixed_whole_numbers": 0.0
+    },
+    {
+     "ring_field_turns": 0.49999999999999956,
+     "energy_above_rest": 1.9890266401223897,
+     "half_stiffness_times_square": 1.9890266401223848,
+     "largest_other_ring_turns": 0.35042305104941207,
+     "energy_function_minus_fixed_whole_numbers": 0.0
+    }
+   ],
+   "energy_in_neighbouring_cell_minus_rest": 0.6786163522370714,
+   "step_height": 1.9890266401223897,
+   "step_height_over_pi2_over_6": 1.2091832008400565,
+   "step_height_over_energy_of_the_pair_state": 0.06166556988151703
+  }
+ ]
+}

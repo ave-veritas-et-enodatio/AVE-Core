@@ -1,0 +1,158 @@
+# Working scripts and saved outputs of the spherical-voxel program: index
+
+Date: 2026-12-23. Branch `analysis/voxel-pitch-kill-tests`. Kind: a record, not a result.
+No claim about the medium is made in this folder. Hypothesis level throughout, as in the
+notes these files belong to.
+
+**What this is.** The scripts that produced the figures in this branch's notes, and the
+outputs they saved, copied as they stood on 2026-12-23 from the working store into this
+folder: 240 files, 2.5 MB. Added on Grant's word (typed, 2026-12-23 01:23Z: "Go", in answer
+to an offer to add the toy scripts and outputs to the branch as new files). Until now only
+the notes were on the branch.
+
+## 1. How to read these files
+
+1. **As-run records.** Nothing was run again in adding them and no script was changed.
+   What was renamed or left out is in section 3.
+2. **Paths are those of the machine the scripts ran on.** Three kinds appear: a working
+   folder under /tmp/calc that no longer exists; the repository's checkout at
+   /home/user/ave-core; and the working store at /mnt/project-files/contact-pattern, which
+   is the folder `research/2026-12-23_spherical-voxel-working-scripts/contact-pattern/`
+   here. Section 2 lists the scripts each kind affects.
+3. **What the scripts need.** numpy in most; scipy and mpmath in some. Four folders
+   hold a small loader (corpus_loader.py) that imports the corpus's own net builder from
+   `src/ave/topological/srs_dec.py` and `src/ave/core/chiral_lattice.py` to build the srs
+   net and its whole-number tables. It steps nothing in time and runs no engine.
+4. **What was stepped in time.** On this branch's medium, one folder only:
+   `research/2026-12-23_spherical-voxel-working-scripts/derivation-04/run/`, a standalone
+   calculation that is not the engine, run once on Grant's choice by card (2026-12-21
+   22:41Z, "Run it once, off the engine"). That go-ahead is used. The toy folder holds
+   time-stepped toys too (section 6). Everything else is linear algebra on fixed tables,
+   sums, quadrature and exact arithmetic.
+5. **Repeated helpers.** Some helper scripts sit byte for byte in several folders, so
+   that each folder could be run alone: br_dress.py (five folders), corpus_loader.py and
+   cp_bloch.py (four), sg_algebra.py (three), lk_field.py (two). Checked by checksum
+   today.
+6. **Generators.** Three scripts (mknote.py, mknote_ring.py, mknote_holder.py) fill a
+   result note from a stored output and a template, and copy the frozen lines from the
+   frozen note. The first two write the result note in place, at the checkout path of
+   item 2.
+
+## 2. Known gaps
+
+An independent check of this branch's records (2026-12-23) found the first four; each
+was confirmed here by search before being listed.
+
+- **Seven scripts do not run as saved**, because they point at the working folder of
+  item 2: cl_hub.py (cluster); ring_tests.py, ring_extra.py, ring_extra2.py (ring-alone);
+  d4r_static.py, d4r_tip.py, d4r_valid.py (derivation-04/run). The three ring scripts
+  import br_dress from that folder; the file of the same name in the big-ratio folder is
+  the same file, byte for byte.
+- **Three saved outputs have no saved script**: sp_b_extra3.json and sp_b_extra4.json
+  (spin-sphere), rs_table.json (rings). The independent check reports that it recomputed
+  their figures and that they agree; that has not been repeated here.
+- **Two folders hold scripts and no outputs**: derivation-01 and derivation-02. Their
+  figures were printed and copied into the notes, not saved.
+- **One test's counts do not reproduce exactly.** In ring_tests.py the test by
+  whole-number minors picks its minors at random; the independent check's rerun reached
+  the same verdicts with different counts.
+- **Nine more scripts name the checkout or the working store** and so run only with those
+  paths in place: the four copies of corpus_loader.py, mknote.py, mknote_ring.py,
+  cl_cell.py, ee_numbers.py, sv_checks.py.
+- **One script saves nothing.** level_identities_check.py (holder) prints its figures;
+  they are in the note it belongs to.
+- **The outputs at the top of the contact-pattern folder** were saved by redirecting what
+  each script prints, so no script names them. They are matched to scripts in section 4
+  by name.
+
+## 3. Renamed and left out
+
+- Renamed: the two files run.log (holder, ring-alone) are stored as run_log.txt, because
+  the repository ignores files ending in .log. The level check was given its present
+  name when it was stored.
+- Left out: 46 empty error files of the derivation-4 run (zero bytes each); compiled
+  caches; two superseded drafts of notes whose final forms are on the branch; the
+  interactive pictures and the search of the repository's history, which are not scripts
+  behind any note here and stay in the working store.
+
+## 4. The contact-pattern medium
+
+Folder `research/2026-12-23_spherical-voxel-working-scripts/contact-pattern/`. Scripts and
+outputs for the medium with one number on each contact of the srs net.
+
+### 4.1 Top of the folder: waves and charge count
+
+Belongs to `research/2026-12-21_contact-pattern-medium-wave-and-charge-count_result.md`.
+
+| File | What it is |
+|---|---|
+| corpus_loader.py | Loads the corpus's net builder and whole-number tables as they stand |
+| cp_struct.py | Structure of the srs net with its ten-rings: counts, cells, the net of cells |
+| struct_L3.json, struct_L4.json | Its output for blocks of side 3 and 4 |
+| cp_bloch.py | The medium in wave-vector form; a helper for the scripts below and in later folders |
+| cp_waves.py, waves.json | Wave count: the six frequencies at each wave vector, and its output |
+| cp_waves2.py, waves2.json | Extra read-outs for the wave count, and its output |
+| cp_charge.py, charge.json | Charge count, static part, and its output |
+| cp_angle.py, angle.json | With the number read as an angle: a row of rings each holding one whole turn, and its output |
+| cp_angle_whole.py, angle_whole.json | Extra: whether two rows of rings joining the same two cells differ by whole turns, and its output |
+
+### 4.2 Later steps, one folder each
+
+| Folder | Belongs to | Files |
+|---|---|---|
+| lock | `research/2026-12-21_contact-pattern-medium-lock-and-mass_result.md` | lk_block.py with block.json (one unit of count on the corpus's block of 512 spheres); lk_field.py with field.json (one unit on the unbounded net); lk_extra.py with extra.json (extra read-out) |
+| whole-turns | `research/2026-12-22_contact-pattern-medium-whole-turns-and-h_result.md` | wh_sums.py with sums.json (the sums behind its tests H2 to H6); helpers corpus_loader.py, cp_bloch.py, lk_field.py |
+| sphere-angle | `research/2026-12-22_contact-pattern-medium-one-angle-on-each-sphere_result.md` | sa_sums.py with sums.json (the sums behind S2 to S6); helpers corpus_loader.py, cp_bloch.py |
+| spin | `research/2026-12-22_contact-pattern-medium-spin-one-half-two-places_result.md` | sp_sums.py with sums.json; helpers corpus_loader.py, cp_bloch.py |
+| cluster | `research/2026-12-22_contact-pattern-medium-small-cluster-exact-levels_result.md` | cl_ring.py with ring.json (exact levels on a ring of ten); cl_lock.py with lock.json (how well a lone ring holds its spheres' angles in step); cl_cell.py with cell.json (star of four, and one cell); cl_hub.py (a read-out that reuses the cell script; does not run as saved) |
+| ee | `research/2026-12-22_electrical-review-of-the-contact-pattern-medium_note.md` | ee_numbers.py with ee_numbers.json (element values; static arithmetic and one geometric sum) |
+| survey | `research/2026-12-22_published-results-for-media-of-this-kind_result.md` | sv_checks.py with sv_checks.json (arithmetic and the eigenvalues of one fixed 4 by 4 matrix) |
+| ten | `research/2026-12-22_ten-spheres-trapped-sphere-tetrahedron-and-23_note.md` | ten_geom.py with ten_geom.json (static geometry of ten spheres round one); ten_group.py with ten_group.json (group checks on small fixed matrices); ten_numbers.py with ten_numbers.json (arithmetic); ten_hand2.py (a handedness check that prints only) |
+| backreact | `research/2026-12-22_contact-pattern-medium-back-reaction-of-light-on-the-moving-unit_result.md` | br_dress.py with br_L6_8_10.json (the frozen sums, blocks of side 6, 8, 10); br_extra.py with br_extra.json, br_extra2.py with br_extra2.json, br_gauge.py with br_gauge.json (extras off the frozen list) |
+| ratios | `research/2026-12-22_impedance-ratios-geometry-identification-or-coincidence_note.md` | ratios.py with ratios.json (arithmetic, including how cheaply plain expressions reach one per cent) |
+| sign | `research/2026-12-22_contact-pattern-medium-the-sign-that-gives-exclusion_result.md` | sg_algebra.py with sg_algebra.json (exact sign algebra on closed blocks); sg_levels.py with sg_levels.json (tests X7, X8, Y1 to Y3); sg_extra.py with sg_extra.json (extras); helper br_dress.py |
+| rings | `research/2026-12-22_contact-pattern-medium-ring-signs-other-than-rest_result.md` | rs_list.py with rs_list.json (the list of patterns, exact arithmetic modulo 2); rs_levels.py with rs_levels.json (one unit's levels for each pattern); rs_sea.py with rs_sea.json (the half-filled sea); rs_extra.py with rs_extra.json (extra); rs_table.json (no saved script; the independent check names it as the only saved source of one row of the table in the note's section 3.1); helpers br_dress.py, sg_algebra.py |
+| spin-sphere | `research/2026-12-22_contact-pattern-medium-a-spin-on-each-sphere_result.md` | sp_a.py with sp_a.json (reading A); sp_b.py with sp_b_levels.json (reading B, stage 1); sp_b_sea.py with sp_b_sea.json (reading B, stage 2, the frozen sea search); sp_b_extra.py with sp_b_extra.json and sp_b_extra2.py with sp_b_extra2.json (extras off the frozen list); sp_b_extra3.json, sp_b_extra4.json (no saved script); helpers br_dress.py, sg_algebra.py |
+| big-ratio | `research/2026-12-22_what-law-gives-the-big-ratio_result.md` | br_tests.py with br_tests.json (the frozen tests); br_extra.py with br_extra.json (extras); mknote.py and note_tpl.md (generator and template of the result note); helper br_dress.py |
+| flywheel | `research/2026-12-23_flywheel-saturation-network-equations-and-mapping-to-known-physics_note.md` | fly.py with fly.json (identities and scalings; no model) |
+| eom | `research/2026-12-23_equations-of-motion-inputs-and-map-to-known-physics_note.md` | eom_check.py with eom_check.json (cross-checks on fixed tables) |
+| ring-alone | `research/2026-12-23_a-ring-that-can-slip-alone_result.md` | ring_tests.py with ring_tests.json (the frozen tests); ring_extra.py with ring_extra.json and ring_extra2.py (cross-checks beside the frozen list); run_log.txt (what the tests printed); mknote_ring.py and ring_note_tpl.md (generator and template). The three ring scripts do not run as saved |
+| holder | `research/2026-12-23_what-could-hold-a-pattern-of-the-electrons-size_result.md` | holder_tests.py with holder_tests.json (the frozen tests, on paper: identities at random field values, quadratures, roots, one exact rank); run_log.txt; mknote_holder.py, holder_note_tpl.md and holder_tests_filled.json (generator, template, and the derived figures the generator wrote). level_identities_check.py belongs to `research/2026-12-23_where-the-43-kv-level-comes-from-and-what-the-vacuum-data-sheet-gives_note.md` (the identities for the 43.65 kV level and the one-cell arithmetic) |
+
+## 5. Derivations 1 to 4 on the first medium
+
+| Folder | Belongs to | Files |
+|---|---|---|
+| `research/2026-12-23_spherical-voxel-working-scripts/derivation-01/` | `research/2026-12-21_derivation-01-small-signal-wave-equation_result.md` | d1.py (small-signal waves of a sphere packing with a four-stiffness contact law); d1_chk.py, d1_extra.py, d1_free.py, d1_more.py, d1_rot.py, d1_srsR.py (its checks and read-outs). No saved outputs |
+| same folder | `research/2026-12-21_derivation-01-attempt-2-non-handed-nets_result.md` | d1b.py (rotation-only gear model on three nets); d1b_cnt.py, d1b_t5.py (frozen read-outs to more digits); d1b_g.py, d1b_geom.py, d1b_hel.py, d1b_planes.py (checks outside the frozen tests). No saved outputs |
+| `research/2026-12-23_spherical-voxel-working-scripts/derivation-02/` | `research/2026-12-21_derivation-02-first-nonlinearity_result.md` | d2.py (first nonlinearity from contact geometry); d2f.py (where the 7 and the 4 come from). No saved outputs |
+| `research/2026-12-23_spherical-voxel-working-scripts/derivation-03/` | `research/2026-12-21_derivation-03-far-field-of-a-winding_result.md` | d3.py with d3_out.txt (states of self-stress of the rolling conditions); d3b.py with d3b_out.txt (extra read-outs, not in the frozen method) |
+| `research/2026-12-23_spherical-voxel-working-scripts/derivation-04/` | `research/2026-12-21_derivation-04-turning-lock_result.md` | d4.py with d4_out.txt (paper part: the 24 frequency branches); d4b.py with d4b_out.txt (the flat branches) |
+| `research/2026-12-23_spherical-voxel-working-scripts/derivation-04/run/` | `research/2026-12-21_derivation-04-turning-lock-run_result.md` | d4r.py (the standalone time-stepped script as it stood at the end); d4r_asfirstbatch.py (as it stood for the first batch) and d4r_print_only_changes.diff (the difference between the two); batch1.txt to batch4.txt (the runs asked for in each batch); the folder runs (46 run records: b1_1 to b1_12, b2_1 to b2_8, b3_1 to b3_12, b4_1 to b4_14, all .json); v1.json, v2.json (the two validations); d4r_out.txt (the printed read-outs); d4r_show.py, d4r_tip.py, d4r_valid.py (read-outs of the run records); d4r_static.py (static checks of the run script, nothing stepped). Three of these do not run as saved |
+
+## 6. The sphere-lock toys
+
+Folder `research/2026-12-23_spherical-voxel-working-scripts/sphere-lock-toy/`. Five
+standalone toys from a separate piece of work beside this branch. Each says in its own
+header that it uses nothing from the corpus's engines. They belong to no result note on
+this branch; their write-ups are not on it. Two notes here mention them: the definitions
+note (`research/2026-12-22_electron-bulk-and-local-definitions-problem-and-solution-space_note.md`)
+says that classical toys stepped in time exist beside the branch, and the flywheel note
+discusses the wave toy and corrects one thing said about it. They were
+not written in the work that produced the notes above; they were read before being added
+and were not run again. The go-ahead for each run was given in that separate work and is
+not recorded in these files, except toy 5's, which its expectations file quotes.
+
+| Toy | Files |
+|---|---|
+| 1. How many nodes a (2,3) winding needs, and whether it survives relaxation | toy1_winding_23.py; toy1_output.txt, toy1_results.json |
+| 2. Whether a hedgehog on four touching nodes survives being pushed from cell to cell | toy2_hedgehog_push.py; toy2_output.txt, toy2_results.json |
+| 3. The same two tests with a coupling that falls with the local strain | toy3_backreaction.py; parts ring and lattice: toy3_ring_output.txt, toy3_ring_results.json, toy3_lattice_output.txt, toy3_lattice_results.json |
+| 4. The same toy with inertia, stepped in time | toy4_inertia.py; parts waves, ring, leak, tops, field, knot: toy4_waves_output.txt, toy4_waves_results.json, toy4_ring_output.txt, toy4_ring_results.json, toy4_leak_output.txt, toy4_leak_results.json, toy4_tops_output.txt, toy4_tops_results.json, toy4_field_output.txt, toy4_field_results.json, toy4_knot_output.txt, toy4_knot_results.json |
+| 5. A classical wave with a rest frequency on a line of sites, stepped in time | toy5_expectations.txt (written before the script); toy5_wave.py; parts relation, push, moving: toy5_relation_output.txt, toy5_relation_results.json, toy5_push_output.txt, toy5_push_results.json, toy5_moving_output.txt, toy5_moving_results.json; toy5_moving_output_first_pass.txt (the first output of the moving part, kept; the script's own text says a sign error in the torque was the only change); toy5_followup.py with toy5_followup_output.txt and toy5_followup_results.json (checks made after the results were seen, marked as such) |
+
+## 7. What this folder does not change
+
+No file that exists on main is edited by adding it. No new calculation was made. The
+verdicts in the notes rest on the notes' own tables; these files are the means to check
+them. A script that does not run as saved is listed as such above and is left as it was.

@@ -1,0 +1,460 @@
+{
+ "place1": {
+  "R=4": {
+   "cells": 99,
+   "rings": 177,
+   "contacts": 315,
+   "spheres": 238,
+   "rank_ring_matrix": 78,
+   "independent_closed_paths": 78,
+   "own_rings_turns": [
+    -0.33333333333333454,
+    -0.33333333333333287,
+    -0.33333333333333265
+   ],
+   "own_rings_dev_from_third": 1.2212453270876722e-15,
+   "lines_out_of_middle_cell_turns": -1.0,
+   "lines_out_of_other_cells_max": 1.7669748230352872e-16,
+   "field_energy_over_kappa": 13.391815996957815,
+   "lowest12_with_pole": [
+    -2.809352065772802,
+    -2.809352065772801,
+    -2.6479273143096758,
+    -2.633440147399891,
+    -2.6334401473998907,
+    -2.6308857620351387,
+    -2.465878162646376,
+    -2.4588224548966537,
+    -2.458822454896652,
+    -2.451057641287628,
+    -2.4510576412876275,
+    -2.4408048390087806
+   ],
+   "lowest12_no_pole": [
+    -2.853316214420303,
+    -2.7095070257420284,
+    -2.709507025742026,
+    -2.707027943363474,
+    -2.5428706140083075,
+    -2.542870614008307,
+    -2.5346726867991225,
+    -2.5336045769957805,
+    -2.5336045769957787,
+    -2.4737299558051333,
+    -2.3746751105298336,
+    -2.3548824514890105
+   ],
+   "split_lowest_pair_with_pole": 8.881784197001252e-16,
+   "next_gap_with_pole": 0.1614247514631253,
+   "gap_no_pole": 0.1438091886782744,
+   "lowest_with_pole_minus_free_bottom": 0.19064793422719806,
+   "lowest_no_pole_minus_free_bottom": 0.1466837855796972,
+   "group_sizes_with_pole": [
+    2,
+    4,
+    8
+   ],
+   "group_sizes_no_pole": [
+    1,
+    3,
+    5,
+    1
+   ],
+   "height_ratio_second_to_first_with_pole": 1.9070579426293197,
+   "height_ratio_second_to_first_no_pole": 1.9860363836365684
+  },
+  "R=6": {
+   "cells": 302,
+   "rings": 513,
+   "contacts": 786,
+   "spheres": 576,
+   "rank_ring_matrix": 211,
+   "independent_closed_paths": 211,
+   "own_rings_turns": [
+    -0.3333333333333338,
+    -0.33333333333333304,
+    -0.33333333333333315
+   ],
+   "own_rings_dev_from_third": 4.996003610813204e-16,
+   "lines_out_of_middle_cell_turns": -1.0,
+   "lines_out_of_other_cells_max": 1.236882376124701e-16,
+   "field_energy_over_kappa": 14.014262280615894,
+   "lowest12_with_pole": [
+    -2.888290607993176,
+    -2.8882906079931745,
+    -2.7929103431733666,
+    -2.7867314820900817,
+    -2.786731482090081,
+    -2.7798240376778733,
+    -2.6813971051243977,
+    -2.6813971051243968,
+    -2.671626199796275,
+    -2.671626199796274,
+    -2.6685216141737462,
+    -2.6677008281984746
+   ],
+   "lowest12_no_pole": [
+    -2.9152945031082234,
+    -2.8306475839819187,
+    -2.8295578960832444,
+    -2.8295578960832435,
+    -2.7352999059597347,
+    -2.7261042208130575,
+    -2.726104220813054,
+    -2.7203162355366173,
+    -2.7203162355366173,
+    -2.681819104009159,
+    -2.6143677201808284,
+    -2.6125978385509243
+   ],
+   "split_lowest_pair_with_pole": 1.3322676295501878e-15,
+   "next_gap_with_pole": 0.09538026481980788,
+   "gap_no_pole": 0.08464691912630462,
+   "lowest_with_pole_minus_free_bottom": 0.11170939200682417,
+   "lowest_no_pole_minus_free_bottom": 0.08470549689177664,
+   "group_sizes_with_pole": [
+    2,
+    4,
+    6,
+    2
+   ],
+   "group_sizes_no_pole": [
+    1,
+    3,
+    5,
+    1
+   ],
+   "height_ratio_second_to_first_with_pole": 1.9107673930327125,
+   "height_ratio_second_to_first_no_pole": 2.007884740166249
+  },
+  "R=8": {
+   "cells": 757,
+   "rings": 1245,
+   "contacts": 1719,
+   "spheres": 1232,
+   "rank_ring_matrix": 488,
+   "independent_closed_paths": 488,
+   "own_rings_turns": [
+    -0.33333333333333365,
+    -0.3333333333333328,
+    -0.33333333333333354
+   ],
+   "own_rings_dev_from_third": 4.996003610813204e-16,
+   "lines_out_of_middle_cell_turns": -1.0,
+   "lines_out_of_other_cells_max": 1.0601848938211722e-16,
+   "field_energy_over_kappa": 14.374986211066096,
+   "lowest12_with_pole": [
+    -2.930651958185964,
+    -2.9306519581859622,
+    -2.869045463139465,
+    -2.866485638069357,
+    -2.866485638069356,
+    -2.866175645811279,
+    -2.796098981163124,
+    -2.796098981163122,
+    -2.7954119808777746,
+    -2.79457896178257,
+    -2.792474859446025,
+    -2.792474859446025
+   ],
+   "lowest12_no_pole": [
+    -2.9478622170544453,
+    -2.894740396754613,
+    -2.894740396754612,
+    -2.8937346234885557,
+    -2.8292856909003437,
+    -2.8292856909003423,
+    -2.8285474200573515,
+    -2.828547420057351,
+    -2.82625760498259,
+    -2.7979981643375815,
+    -2.7557452946071748,
+    -2.754015546459124
+   ],
+   "split_lowest_pair_with_pole": 1.7763568394002505e-15,
+   "next_gap_with_pole": 0.0616064950464974,
+   "gap_no_pole": 0.05312182029983248,
+   "lowest_with_pole_minus_free_bottom": 0.06934804181403598,
+   "lowest_no_pole_minus_free_bottom": 0.05213778294555471,
+   "group_sizes_with_pole": [
+    2,
+    4,
+    6,
+    2
+   ],
+   "group_sizes_no_pole": [
+    1,
+    3,
+    5,
+    1
+   ],
+   "height_ratio_second_to_first_with_pole": 1.917168823370079,
+   "height_ratio_second_to_first_no_pole": 2.0253040124665027
+  }
+ },
+ "levels": {
+  "P": [
+   -1.7320508075688772,
+   -1.7320508075688772,
+   1.7320508075688772,
+   1.7320508075688772
+  ],
+  "-P": [
+   -1.7320508075688772,
+   -1.7320508075688772,
+   1.7320508075688772,
+   1.7320508075688772
+  ],
+  "zone centre": [
+   -1.0,
+   -0.9999999999999999,
+   -0.9999999999999996,
+   3.0
+  ],
+  "H": [
+   -3.0,
+   0.9999999999999997,
+   1.0,
+   1.0000000000000002
+  ]
+ },
+ "W1_W2": {
+  "P, level +1.7321": {
+   "speed": 0.8164965809277261,
+   "MMt_dev": 8.128987127103448e-16,
+   "common_slope": 3.903127820947816e-16,
+   "det_over_v3": -0.9999999999999998
+  },
+  "P, level -1.7321": {
+   "speed": 0.816496580927726,
+   "MMt_dev": 1.1102230246251565e-15,
+   "common_slope": 4.996003610813204e-16,
+   "det_over_v3": 0.9999999999999998
+  },
+  "-P, level +1.7321": {
+   "speed": 0.8164965809277261,
+   "MMt_dev": 8.128987127103448e-16,
+   "common_slope": 3.903127820947816e-16,
+   "det_over_v3": -0.9999999999999998
+  },
+  "-P, level -1.7321": {
+   "speed": 0.816496580927726,
+   "MMt_dev": 1.1102230246251565e-15,
+   "common_slope": 4.996003610813204e-16,
+   "det_over_v3": 0.9999999999999998
+  }
+ },
+ "turning_convention_check_upper_branch_of_sigma_dot_q": 1.000000000000011,
+ "turning": {
+  "P": {
+   "branch 1 (level at the point -1.7321)": -1.0000000000000033,
+   "branch 2 (level at the point -1.7321)": 0.999999999999999,
+   "branch 3 (level at the point +1.7321)": 0.9999999999999984,
+   "branch 4 (level at the point +1.7321)": -0.9999999999999976
+  },
+  "-P": {
+   "branch 1 (level at the point -1.7321)": -0.9999999999999991,
+   "branch 2 (level at the point -1.7321)": 1.0000000000000002,
+   "branch 3 (level at the point +1.7321)": 1.0000000000000009,
+   "branch 4 (level at the point +1.7321)": -0.9999999999999991
+  },
+  "zone centre": {
+   "branch 1 (level at the point -1.0000)": 2.0000000000000018,
+   "branch 2 (level at the point -1.0000)": 7.447414941693223e-18,
+   "branch 3 (level at the point -1.0000)": -1.999999999999997,
+   "branch 4 (level at the point +3.0000)": -3.2203763632907238e-18
+  },
+  "H": {
+   "branch 1 (level at the point -3.0000)": -1.4288760523388338e-17,
+   "branch 2 (level at the point +1.0000)": -1.999999999999999,
+   "branch 3 (level at the point +1.0000)": -2.002729642563799e-17,
+   "branch 4 (level at the point +1.0000)": 2.000000000000003
+  }
+ },
+ "motions_of_the_net_found": 24,
+ "half_turns_found": {
+  "x": 1,
+  "y": 1,
+  "z": 1,
+  "third_turn_111": 1
+ },
+ "W3": {
+  "P": {
+   "motions_that_keep_the_point": 12,
+   "max_dev_motion_vs_neighbour_matrix": 1.9755166894208424e-15,
+   "order_factor": {
+    "level -1.7321 (2-fold)": {
+     "factor_real": -1.0,
+     "factor_imag": -9.637194124728673e-17,
+     "dev_from_multiple_of_unit": 5.94778566969484e-16
+    },
+    "level +1.7321 (2-fold)": {
+     "factor_real": -1.0000000000000002,
+     "factor_imag": 1.6101889016322366e-16,
+     "dev_from_multiple_of_unit": 3.7447246097685316e-16
+    }
+   },
+   "third_turn_cubed": [
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "H": {
+   "motions_that_keep_the_point": 24,
+   "max_dev_motion_vs_neighbour_matrix": 2.762875026131787e-15,
+   "order_factor": {
+    "level -3.0000 (1-fold)": {
+     "factor_real": 0.9999999999999996,
+     "factor_imag": -2.9582283945787943e-31,
+     "dev_from_multiple_of_unit": 0.0
+    },
+    "level +1.0000 (3-fold)": {
+     "factor_real": 1.0000000000000002,
+     "factor_imag": 7.761205746428172e-16,
+     "dev_from_multiple_of_unit": 1.923531690322293e-15
+    }
+   },
+   "third_turn_cubed": [
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "zone centre": {
+   "motions_that_keep_the_point": 24,
+   "max_dev_motion_vs_neighbour_matrix": 0.0,
+   "order_factor": {
+    "level -1.0000 (3-fold)": {
+     "factor_real": 0.9999999999999999,
+     "factor_imag": 0.0,
+     "dev_from_multiple_of_unit": 3.3306690738754696e-16
+    },
+    "level +3.0000 (1-fold)": {
+     "factor_real": 1.0000000000000004,
+     "factor_imag": 0.0,
+     "dev_from_multiple_of_unit": 0.0
+    }
+   },
+   "third_turn_cubed": [
+    1.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "step_between_the_two_orders_over_cube_side": [
+  1.0,
+  -1.0000000000000002,
+  -1.0
+ ],
+ "step_rotation_is_identity": true,
+ "phase_of_that_step_at_P_over_pi": -1.0000000000000002,
+ "W4": {
+  "offset 0.01 along [100], level +root3, energy -1.74020": {
+   "size_times_2q_over_ev": 0.9987714606436336,
+   "along_offset": -1.0
+  },
+  "offset 0.01 along [100], level +root3, energy -1.72387": {
+   "size_times_2q_over_ev": 1.0011285356031716,
+   "along_offset": -1.0
+  },
+  "offset 0.01 along [100], level -root3, energy +1.72387": {
+   "size_times_2q_over_ev": 1.0011285356031852,
+   "along_offset": 1.0
+  },
+  "offset 0.01 along [100], level -root3, energy +1.74020": {
+   "size_times_2q_over_ev": 0.9987714606436477,
+   "along_offset": 1.0
+  },
+  "offset 0.01 along [110], level +root3, energy -1.74020": {
+   "size_times_2q_over_ev": 0.9987632207410877,
+   "along_offset": -0.9999917432281137
+  },
+  "offset 0.01 along [110], level +root3, energy -1.72387": {
+   "size_times_2q_over_ev": 1.001120118992162,
+   "along_offset": -0.9999915860537667
+  },
+  "offset 0.01 along [110], level -root3, energy +1.72387": {
+   "size_times_2q_over_ev": 1.001120118992162,
+   "along_offset": 0.9999915860537669
+  },
+  "offset 0.01 along [110], level -root3, energy +1.74020": {
+   "size_times_2q_over_ev": 0.9987632207410877,
+   "along_offset": 0.9999917432281135
+  },
+  "offset 0.01 along [111], level +root3, energy -1.74016": {
+   "size_times_2q_over_ev": 1.0129919127018425,
+   "along_offset": -1.0000000000000002
+  },
+  "offset 0.01 along [111], level +root3, energy -1.72391": {
+   "size_times_2q_over_ev": 1.0154155258746875,
+   "along_offset": -1.0
+  },
+  "offset 0.01 along [111], level -root3, energy +1.72383": {
+   "size_times_2q_over_ev": 0.987063642656105,
+   "along_offset": 1.0000000000000002
+  },
+  "offset 0.01 along [111], level -root3, energy +1.74023": {
+   "size_times_2q_over_ev": 0.9847733677550069,
+   "along_offset": 1.0000000000000002
+  },
+  "offset 0.001 along [100], level +root3, energy -1.73287": {
+   "size_times_2q_over_ev": 0.9998816488439846,
+   "along_offset": -1.0
+  },
+  "offset 0.001 along [100], level +root3, energy -1.73123": {
+   "size_times_2q_over_ev": 1.0001173511567578,
+   "along_offset": -1.0
+  },
+  "offset 0.001 along [100], level -root3, energy +1.73123": {
+   "size_times_2q_over_ev": 1.0001173511567587,
+   "along_offset": 1.0
+  },
+  "offset 0.001 along [100], level -root3, energy +1.73287": {
+   "size_times_2q_over_ev": 0.9998816488439851,
+   "along_offset": 1.0
+  },
+  "offset 0.001 along [110], level +root3, energy -1.73287": {
+   "size_times_2q_over_ev": 0.9998815655988388,
+   "along_offset": -0.9999999167450314
+  },
+  "offset 0.001 along [110], level +root3, energy -1.73123": {
+   "size_times_2q_over_ev": 1.0001172677348362,
+   "along_offset": -0.9999999165878963
+  },
+  "offset 0.001 along [110], level -root3, energy +1.73123": {
+   "size_times_2q_over_ev": 1.0001172677344268,
+   "along_offset": 0.9999999165878967
+  },
+  "offset 0.001 along [110], level -root3, energy +1.73287": {
+   "size_times_2q_over_ev": 0.9998815655984294,
+   "along_offset": 0.9999999167450317
+  },
+  "offset 0.001 along [111], level +root3, energy -1.73287": {
+   "size_times_2q_over_ev": 1.0012966407211399,
+   "along_offset": -1.0000000000000002
+  },
+  "offset 0.001 along [111], level +root3, energy -1.73123": {
+   "size_times_2q_over_ev": 1.0015330095698816,
+   "along_offset": -1.0
+  },
+  "offset 0.001 along [111], level -root3, energy +1.73123": {
+   "size_times_2q_over_ev": 0.9987039148344252,
+   "along_offset": 1.0000000000000002
+  },
+  "offset 0.001 along [111], level -root3, energy +1.73287": {
+   "size_times_2q_over_ev": 0.9984688793195107,
+   "along_offset": 1.0000000000000002
+  }
+ },
+ "speeds": {
+  "v_at_P": 0.816496580927726,
+  "hop_for_v_equal_c_in_hbar_c_over_d": 1.224744871391589,
+  "fastest_wave_of_the_unit_then_over_c": 2.0,
+  "crossings_above_lowest_level_in_hops": [
+   1.2679491924311228,
+   4.732050807568877
+  ]
+ }
+}

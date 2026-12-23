@@ -1,0 +1,246 @@
+{
+ "star": {
+  "levels_sign_rule": [
+   0.998267449985288,
+   0.9982674499852888,
+   0.999996000016,
+   1.0000000000000007,
+   1.0017315500127115,
+   1.0017315500127117,
+   2.0,
+   2.0000010000019994,
+   2.0000010000020003,
+   2.0000039999840005
+  ],
+  "six_lowest_from_mean_in_t": [
+   -1.7315500167119913,
+   -1.7315500167112141,
+   -0.002999986000062904,
+   0.0009999980006281106,
+   1.7325500107114866,
+   1.7325500107117087
+  ],
+  "states_with_spins": 160,
+  "largest_difference_from_sixteen_copies": 1.2878587085651816e-14
+ },
+ "blocks": [
+  {
+   "L": 4,
+   "spheres": 256,
+   "contacts": 384,
+   "rings": 384,
+   "A1_each_kind_of_contact_one_axis": true,
+   "A1_kinds_of_contact_per_axis": [
+    2,
+    2,
+    2
+   ],
+   "A1_three_different_axes_at_every_sphere": true,
+   "A2_pairs_of_hops": 73536,
+   "A2_mismatches": 0,
+   "A2_matrix_rule_against_operator_mismatches": 0,
+   "A3_ring_spin_parts_hermitian": true,
+   "A3_ring_spin_parts_with_minus_in_front": 384,
+   "A3_ring_pairs": 73536,
+   "A3_ring_ring_anticommuting_pairs": 0,
+   "A3_ring_hop_pairs": 147456,
+   "A3_ring_hop_anticommuting_pairs": 0,
+   "A3_spheres_touched_by_a_ring_spin_part": [
+    10
+   ],
+   "A3_exchange_plus": 0,
+   "A3_exchange_minus": 256,
+   "A4_cells": 256,
+   "A4_cells_product_identity": 256,
+   "A6_closed_sets_of_rings_log2": 258,
+   "A6_of_which_made_of_cells_log2": 255,
+   "A6_sheets_found": 3,
+   "A6_sheets": [
+    {
+     "rings_in_sheet": 16,
+     "proportional_to_identity": true,
+     "sign": 1
+    },
+    {
+     "rings_in_sheet": 16,
+     "proportional_to_identity": true,
+     "sign": 1
+    },
+    {
+     "rings_in_sheet": 32,
+     "proportional_to_identity": true,
+     "sign": 1
+    }
+   ],
+   "A6_all_combinations": [
+    {
+     "combination": [
+      0,
+      0,
+      1
+     ],
+     "sign": 1
+    },
+    {
+     "combination": [
+      0,
+      1,
+      0
+     ],
+     "sign": 1
+    },
+    {
+     "combination": [
+      0,
+      1,
+      1
+     ],
+     "sign": 1
+    },
+    {
+     "combination": [
+      1,
+      0,
+      0
+     ],
+     "sign": 1
+    },
+    {
+     "combination": [
+      1,
+      0,
+      1
+     ],
+     "sign": 1
+    },
+    {
+     "combination": [
+      1,
+      1,
+      0
+     ],
+     "sign": 1
+    },
+    {
+     "combination": [
+      1,
+      1,
+      1
+     ],
+     "sign": 1
+    }
+   ],
+   "A6_check_cells_give_plus": true,
+   "extra_independent_ring_signs": 126
+  },
+  {
+   "L": 5,
+   "spheres": 500,
+   "contacts": 750,
+   "rings": 750,
+   "A1_each_kind_of_contact_one_axis": true,
+   "A1_kinds_of_contact_per_axis": [
+    2,
+    2,
+    2
+   ],
+   "A1_three_different_axes_at_every_sphere": true,
+   "A2_pairs_of_hops": 280875,
+   "A2_mismatches": 0,
+   "A2_matrix_rule_against_operator_mismatches": 0,
+   "A3_ring_spin_parts_hermitian": true,
+   "A3_ring_spin_parts_with_minus_in_front": 750,
+   "A3_ring_pairs": 280875,
+   "A3_ring_ring_anticommuting_pairs": 0,
+   "A3_ring_hop_pairs": 562500,
+   "A3_ring_hop_anticommuting_pairs": 0,
+   "A3_spheres_touched_by_a_ring_spin_part": [
+    10
+   ],
+   "A3_exchange_plus": 0,
+   "A3_exchange_minus": 500,
+   "A4_cells": 500,
+   "A4_cells_product_identity": 500,
+   "A6_closed_sets_of_rings_log2": 502,
+   "A6_of_which_made_of_cells_log2": 499,
+   "A6_sheets_found": 3,
+   "A6_sheets": [
+    {
+     "rings_in_sheet": 25,
+     "proportional_to_identity": true,
+     "sign": 1
+    },
+    {
+     "rings_in_sheet": 25,
+     "proportional_to_identity": true,
+     "sign": 1
+    },
+    {
+     "rings_in_sheet": 50,
+     "proportional_to_identity": true,
+     "sign": 1
+    }
+   ],
+   "A6_all_combinations": [
+    {
+     "combination": [
+      0,
+      0,
+      1
+     ],
+     "sign": 1
+    },
+    {
+     "combination": [
+      0,
+      1,
+      0
+     ],
+     "sign": 1
+    },
+    {
+     "combination": [
+      0,
+      1,
+      1
+     ],
+     "sign": 1
+    },
+    {
+     "combination": [
+      1,
+      0,
+      0
+     ],
+     "sign": 1
+    },
+    {
+     "combination": [
+      1,
+      0,
+      1
+     ],
+     "sign": 1
+    },
+    {
+     "combination": [
+      1,
+      1,
+      0
+     ],
+     "sign": 1
+    },
+    {
+     "combination": [
+      1,
+      1,
+      1
+     ],
+     "sign": 1
+    }
+   ],
+   "A6_check_cells_give_plus": true,
+   "extra_independent_ring_signs": 248
+  }
+ ]
+}
