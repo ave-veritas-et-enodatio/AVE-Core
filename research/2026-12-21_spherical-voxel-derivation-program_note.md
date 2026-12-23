@@ -489,3 +489,18 @@ needs a state of zero weight first, which the branch still lacks. A near miss is
 and logged in the charter's register as not met: the net's two shortest closed loops, 10 and
 14, give 211.53 by the lone-ring formula against the muon's 206.768, while the tau misses by
 a factor of 2.48. Bears on items 5 and 8. Nothing is carried into the other notes.
+
+**2026-12-23, flywheel, saturation, network equations and mapping to known physics.** After
+choosing the ring step by card (00:08Z) Grant typed eight questions (00:09Z to 00:24Z). The
+checked answers are in
+`research/2026-12-23_flywheel-saturation-network-equations-and-mapping-to-known-physics_note.md`.
+In short: a flywheel of circulating energy with half a unit of spin has radius
+$\ell_{node}/2$, which relates weight and size and fixes neither; saturation could hold a
+size only with the slowing sign and at a level that is the electron's own scale, which
+makes it an input and leaves the big ratio in the knee of a storage curve; the corpus's
+nonlinear wave equation has the speeding sign, holds no pattern by the corpus's own tests
+and contains no length; the bulk of this branch's medium maps to known physics exactly and
+the pattern does not yet. He asked whether a note with every equation of motion and every
+input should come before the ring step and was advised yes; it is written next, and the
+ring step follows with the flywheel reading added to its list. Bears on items 5, 8 and 9.
+It changes no assumption.
