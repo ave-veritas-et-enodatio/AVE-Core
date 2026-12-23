@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 00:30Z by the container clock, with the result on the pattern's own wave and its rest rate (section 9G, row 19, questions 22 and 23) and his electrical tools in the language map (section 4A), after the result on his ring (section 9F) and his ruling that Planck's constant is an input (section 4).
+**Last updated:** 2026-12-23, 21:10Z by the clock as read now (the times of the last few log entries ran ahead of it by about three hours; their order is right), with the search for both hands at one level defined and its tests fixed (section 9H), after the result on the pattern's own wave and its rest rate (section 9G, row 19, questions 22 and 23), the result on his ring (section 9F) and his ruling that Planck's constant is an input (section 4).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -1012,6 +1012,32 @@ review of EE fundamental tools and math" and "Torque constant? FoC motor drivers
 
 **For Grant:** questions 22 and 23 of section 9.
 
+## 9H. Both hands at one level: his choice, and the search
+
+**Status, 2026-12-23, about 21:10Z: defined, fourteen lines fixed, none worked yet.** Definition and test note:
+`research/2026-12-23_both-hands-at-one-level-a-search-of-the-nets-and-hop-rules-the-branch-has-for-two-part-waves-of-both-hands-above-a-filled-sea-the-list-and-tests_prereg.md`.
+
+**His words.** Card, 20:49Z: he chose "Find both hands at one level" on the question
+"Choose the next paper step now that the missing partner is named".
+
+**What is looked for.** The last step found that the electron's rest rate needs two
+two-part waves of opposite hand at one level, so that a small link can join them, and
+that our net has one hand at each level. A two-part wave is a place where two of the
+moving unit's levels cross in straight lines. It can only be the lowest state above a
+filled sea whose top touches the empty levels at such points and nowhere else. The
+search asks whether any arrangement of spheres and hop rule already on the branch has
+that.
+
+**The list.** Eight arrangements (srs, its mirror image, the two together, ths, diamond,
+simple cubic, body-centred, face-centred) under three rules for the moving unit: the
+plain hop, half-turn rings alike by kind, and a two-state unit that turns as it hops.
+
+**Said beforehand.** Points only at the top of a sea already means both hands at one
+level (the count of hands, standard). Simple cubic with half a turn through every square
+is known to pass, and is the published construction. Our net is known from three earlier
+steps not to. The open lines are diamond, ths, body-centred and face-centred, and the
+hands of the sixteen points our net shows with the two-state unit.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -1144,3 +1170,8 @@ document doesn't have to be one page."
   six fixed lines hold, none of which could have surprised. Row 19 in section 5, a row
   in section 6, a paragraph in section 8, questions 22 and 23, a sentence in finding 2
   of section 1, and the standing of four rows of the language map brought up to date.
+- **2026-12-23, 21:10Z by the clock as read now** (the times of the last few entries
+  above ran ahead of it by about three hours; their order is right). New section 9H:
+  his card choice "Find both hands at one level", the search defined over eight
+  arrangements and three hop rules with fourteen lines fixed and none worked, and what
+  was known beforehand declared.

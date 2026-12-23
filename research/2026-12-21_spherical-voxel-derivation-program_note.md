@@ -1183,3 +1183,14 @@ spheres' angles in step, where it is ruled out. For the second, two waves of opp
 is the only way that fits the electron, the net lacks the partner. The rate is put in either way: a coupling
 of 5.36e-29 of the contact's stiffness, or a link of 1.06e-15 of the hop. His electrical tools, checked, are
 in the language map of the living document. No value for the muon ratio. Mine, un-audited; not a ruling.
+
+**2026-12-23, 20:49Z, the search for both hands at one level.** Grant chose "Find both hands at one level" on
+the card asking "Choose the next paper step now that the missing partner is named". The card's text for it:
+"I search the nets and sign rules the branch already has for two-part waves of both hands at one level as the
+lowest states, by eigenvalues of fixed matrices on paper." Read as his go-ahead for that paper step and
+nothing more. Definition and test note
+`research/2026-12-23_both-hands-at-one-level-a-search-of-the-nets-and-hop-rules-the-branch-has-for-two-part-waves-of-both-hands-above-a-filled-sea-the-list-and-tests_prereg.md`,
+committed before any of its tests was worked: eight arrangements of spheres, three hop rules, the pass
+conditions, fourteen fixed lines, and a declaration of which lines were known beforehand (simple cubic with
+half a turn through every square, known to pass; our own net, known from three earlier steps not to) and
+which are open (diamond, ths, body-centred, face-centred).
