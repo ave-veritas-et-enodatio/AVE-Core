@@ -539,3 +539,14 @@ medium supplies the half turn. Nothing in the family lands in the band round the
 exponent. Three figures I had written in advance were wrong and are set out in the note.
 Bears on items 5, 6 and 8: the leak route at one ring of this medium is not there without
 hardware put in by hand. Nothing from it is carried into the other notes unless he rules.
+
+**2026-12-23, stock-take after ten steps.** At Grant's card choice ("Take stock on one
+page", 01:10Z), in
+`research/2026-12-23_stock-take-after-ten-steps-on-the-contact-pattern-medium_note.md`.
+Nothing computed. The ten paper steps on the contact-pattern medium are set in one table.
+Each closed a different way of bridging one gap: the medium has one length, and what it
+holds weighs at the grain's own level, where the electron is at most $1.3\times10^{-15}$
+of it. The routes left to the electron's weight are a leak in two untested forms, the
+electron's size put in as a characterised level, and his cage round a trapped sphere. The
+first ruling asked of him is whether the weight is to be derived or characterised. Items
+5, 6 and 8 wait on that.
