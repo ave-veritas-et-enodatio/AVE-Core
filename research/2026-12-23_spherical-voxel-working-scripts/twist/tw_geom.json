@@ -1,0 +1,214 @@
+{
+ "rows": [
+  {
+   "tube_over_ring": 0.1,
+   "q=+3": {
+    "torsion_least": -0.1278733320198435,
+    "torsion_greatest": 0.4804804804804807,
+    "torsion_one_sign": false,
+    "torsion_mean_outer_half": -0.09582491348432344,
+    "torsion_mean_inner_half": 0.13428255266385675,
+    "rise_per_radian_round_axis_outer_half": [
+     9.18485099360515e-18,
+     0.15000000000000002
+    ],
+    "rise_per_radian_round_axis_inner_half": [
+     -0.15000000000000002,
+     -6.429395695523605e-17
+    ],
+    "turns_round_tube_per_turn_round_axis": 1.5,
+    "linking_with_tube_centre_line": -2.999999999999995
+   },
+   "q=-3": {
+    "torsion_least": -0.4804804804804807,
+    "torsion_greatest": 0.1278733320198435,
+    "torsion_one_sign": false,
+    "torsion_mean_outer_half": 0.09582244822558482,
+    "torsion_mean_inner_half": -0.13426091379161667,
+    "rise_per_radian_round_axis_outer_half": [
+     -0.15000000000000002,
+     6.429395695523605e-17
+    ],
+    "rise_per_radian_round_axis_inner_half": [
+     -8.266365894244636e-17,
+     0.15000000000000002
+    ],
+    "turns_round_tube_per_turn_round_axis": -1.5,
+    "linking_with_tube_centre_line": 2.999999999999995
+   },
+   "mirror_of_plus3_minus_curve_of_minus3": 0.0,
+   "tube_angle_after_one_lap_in_units_of_pi": 3.0,
+   "offset_from_tube_centre_after_one_lap_plus_offset_before": 2.248201624865942e-15,
+   "curvature_sum_outer_half_over_4pi": 1.0000001028083865,
+   "curvature_sum_inner_half_over_4pi": -1.0000001028083867
+  },
+  {
+   "tube_over_ring": 0.3,
+   "q=+3": {
+    "torsion_least": -1.4473387013592145,
+    "torsion_greatest": 75.3790613718411,
+    "torsion_one_sign": false,
+    "torsion_mean_outer_half": -0.1259591121466381,
+    "torsion_mean_inner_half": 0.4991469277266021,
+    "rise_per_radian_round_axis_outer_half": [
+     2.7554552980815445e-17,
+     0.44999999999999996
+    ],
+    "rise_per_radian_round_axis_inner_half": [
+     -0.44999999999999996,
+     -1.928818708657081e-16
+    ],
+    "turns_round_tube_per_turn_round_axis": 1.5,
+    "linking_with_tube_centre_line": -2.9999999999999987
+   },
+   "q=-3": {
+    "torsion_least": -75.3790613718411,
+    "torsion_greatest": 1.4473387013592145,
+    "torsion_one_sign": false,
+    "torsion_mean_outer_half": 0.12592694872720633,
+    "torsion_mean_inner_half": -0.49906268183795655,
+    "rise_per_radian_round_axis_outer_half": [
+     -0.44999999999999996,
+     1.928818708657081e-16
+    ],
+    "rise_per_radian_round_axis_inner_half": [
+     -2.4799097682733903e-16,
+     0.44999999999999996
+    ],
+    "turns_round_tube_per_turn_round_axis": -1.5,
+    "linking_with_tube_centre_line": 2.9999999999999987
+   },
+   "mirror_of_plus3_minus_curve_of_minus3": 0.0,
+   "tube_angle_after_one_lap_in_units_of_pi": 3.0,
+   "offset_from_tube_centre_after_one_lap_plus_offset_before": 2.7200464103316335e-15,
+   "curvature_sum_outer_half_over_4pi": 1.0000001028083865,
+   "curvature_sum_inner_half_over_4pi": -1.0000001028083867
+  },
+  {
+   "tube_over_ring": 0.5,
+   "q=+3": {
+    "torsion_least": -5.907692307692308,
+    "torsion_greatest": 0.1523809523809524,
+    "torsion_one_sign": false,
+    "torsion_mean_outer_half": -0.05280935657599451,
+    "torsion_mean_inner_half": -2.5292101538603324,
+    "rise_per_radian_round_axis_outer_half": [
+     4.592425496802574e-17,
+     0.75
+    ],
+    "rise_per_radian_round_axis_inner_half": [
+     -0.75,
+     -3.214697847761802e-16
+    ],
+    "turns_round_tube_per_turn_round_axis": 1.5,
+    "linking_with_tube_centre_line": -2.999999999999996
+   },
+   "q=-3": {
+    "torsion_least": -0.1523809523809524,
+    "torsion_greatest": 5.907692307692308,
+    "torsion_one_sign": false,
+    "torsion_mean_outer_half": 0.05276773192879936,
+    "torsion_mean_inner_half": 2.529045422033352,
+    "rise_per_radian_round_axis_outer_half": [
+     -0.75,
+     3.214697847761802e-16
+    ],
+    "rise_per_radian_round_axis_inner_half": [
+     -4.133182947122317e-16,
+     0.75
+    ],
+    "turns_round_tube_per_turn_round_axis": -1.5,
+    "linking_with_tube_centre_line": 2.999999999999996
+   },
+   "mirror_of_plus3_minus_curve_of_minus3": 0.0,
+   "tube_angle_after_one_lap_in_units_of_pi": 3.0,
+   "offset_from_tube_centre_after_one_lap_plus_offset_before": 3.219646771412954e-15,
+   "curvature_sum_outer_half_over_4pi": 1.0000001028083865,
+   "curvature_sum_inner_half_over_4pi": -1.0000001028083865
+  },
+  {
+   "tube_over_ring": 0.7,
+   "q=+3": {
+    "torsion_least": -3.522012578616354,
+    "torsion_greatest": 0.20878842486150095,
+    "torsion_one_sign": false,
+    "torsion_mean_outer_half": 0.017572270866555335,
+    "torsion_mean_inner_half": -1.8816321740873088,
+    "rise_per_radian_round_axis_outer_half": [
+     6.429395695523604e-17,
+     1.0499999999999998
+    ],
+    "rise_per_radian_round_axis_inner_half": [
+     -1.0499999999999998,
+     -4.500576986866522e-16
+    ],
+    "turns_round_tube_per_turn_round_axis": 1.5,
+    "linking_with_tube_centre_line": -2.9999999999999925
+   },
+   "q=-3": {
+    "torsion_least": -0.20878842486150095,
+    "torsion_greatest": 3.522012578616354,
+    "torsion_one_sign": false,
+    "torsion_mean_outer_half": -0.017611556197464993,
+    "torsion_mean_inner_half": 1.8815131990219502,
+    "rise_per_radian_round_axis_outer_half": [
+     -1.0499999999999998,
+     4.500576986866522e-16
+    ],
+    "rise_per_radian_round_axis_inner_half": [
+     -5.786456125971243e-16,
+     1.0499999999999998
+    ],
+    "turns_round_tube_per_turn_round_axis": -1.5,
+    "linking_with_tube_centre_line": 2.9999999999999925
+   },
+   "mirror_of_plus3_minus_curve_of_minus3": 0.0,
+   "tube_angle_after_one_lap_in_units_of_pi": 3.0,
+   "offset_from_tube_centre_after_one_lap_plus_offset_before": 3.774758283725532e-15,
+   "curvature_sum_outer_half_over_4pi": 1.0000001028083865,
+   "curvature_sum_inner_half_over_4pi": -1.0000001028083867
+  },
+  {
+   "tube_over_ring": 0.9,
+   "q=+3": {
+    "torsion_least": -2.3727432185822366,
+    "torsion_greatest": 0.23425889829142263,
+    "torsion_one_sign": false,
+    "torsion_mean_outer_half": 0.06460065756505966,
+    "torsion_mean_inner_half": -1.3883367561806765,
+    "rise_per_radian_round_axis_outer_half": [
+     8.266365894244634e-17,
+     1.35
+    ],
+    "rise_per_radian_round_axis_inner_half": [
+     -1.35,
+     -5.786456125971244e-16
+    ],
+    "turns_round_tube_per_turn_round_axis": 1.5,
+    "linking_with_tube_centre_line": -2.9999999999999996
+   },
+   "q=-3": {
+    "torsion_least": -0.23425889829142263,
+    "torsion_greatest": 2.3727432185822366,
+    "torsion_one_sign": false,
+    "torsion_mean_outer_half": -0.06463525053229069,
+    "torsion_mean_inner_half": 1.3882502753540837,
+    "rise_per_radian_round_axis_outer_half": [
+     -1.35,
+     5.786456125971244e-16
+    ],
+    "rise_per_radian_round_axis_inner_half": [
+     -7.439729304820171e-16,
+     1.35
+    ],
+    "turns_round_tube_per_turn_round_axis": -1.5,
+    "linking_with_tube_centre_line": 2.9999999999999996
+   },
+   "mirror_of_plus3_minus_curve_of_minus3": 0.0,
+   "tube_angle_after_one_lap_in_units_of_pi": 3.0,
+   "offset_from_tube_centre_after_one_lap_plus_offset_before": 4.3298697960381105e-15,
+   "curvature_sum_outer_half_over_4pi": 1.0000001028083867,
+   "curvature_sum_inner_half_over_4pi": -1.0000001028083865
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+# The ring as the source of the missing partner — prograde and retrograde sit at one level on our net and are of one hand; no link that keeps the count gives them a rest rate; the ring does not supply the partner as put, and what would have to be true
+
+Date: 2026-12-23. Branch `analysis/voxel-pitch-kill-tests`. A result note. Hypothesis
+level. Nothing here is a ruling. Paper only: static geometry, arithmetic and the
+eigenvalues of small fixed matrices. No run, no engine, no time stepping, no edit to any
+existing file. The search stayed on our net, as he chose.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<PRECOMMIT>>` (the tests were committed before any was worked)
+
+**Tags.** Kind: a check of stated candidates against definitions, with the tests fixed
+first. Where: the wave is of the bulk; the ring is local. How fast: at the moving unit's
+own levels, of the order of the hop. How strong: small signal, one unit at a time.
+Depends on our net: lines K0 to K4 are worked on our net; K1 to K3 would hold on any net
+with no rotation and no magnet in it, for the reasons given.
+
+**Inputs, named as his ruling asks.** Planck's constant, in the hop, in every speed and
+in line K6. The electron's weight and the speed of light enter K6 and §8 only.
+
+**Labels.** *Grant*: his words. *Given*: an answer he was given in the project's
+discussion, unchecked when given. *Carried*: from a finished note on this branch.
+*Standard*: textbook. *From memory*: not retrieved today. *By head*: reasoned before the
+tests were fixed. *Computed*: from the saved output. *Mine*: my reading, un-audited.
+
+**PROGRADE AND RETROGRADE ARE AT ONE LEVEL BUT OF ONE HAND, AND THE RING DOES NOT SUPPLY
+THE PARTNER.** All nine lines hold. I expected every one to, and said so before working
+them, so this result confirms reasoning on our net's own matrices. Nothing in it
+surprised.
+
+## 1. In short
+
+1. **His picture is right in one sense.** Seen from the ring's own axis, a (2,3) winding
+   rises on the whole outer half and falls on the whole inner half while going round the
+   axis one way. About that axis the two halves are opposite screws (*computed*).
+2. **That is the shape of the path, not the hand of the wave.** The hand the rest rate
+   needs is the wave's own: whether its turning is a right or a left screw about its own
+   travel. Only a mirror reverses it. Going round a ring reverses the travel and the
+   turning together, so the hand stays (K4).
+3. **Prograde and retrograde do sit at one level on our net**, to <<K1_WORST>>, under
+   every rule tried (K1). Our net's hand does not split them. A ring gyro is split by
+   rotation, and a hand is not a rotation.
+4. **They are of one hand** (K2). On our net the retrograde wave has the turning number
+   of the prograde one, at every meeting checked.
+5. **So no link that keeps the count gives them a rest rate** (K3). Forty such links
+   were tried; the levels still meet every time. Hands are whole numbers that add: two
+   of $-1$ make $-2$, which cannot be cancelled; a $-1$ and a $+1$ make nothing, which
+   can. A link that breaks the count can join two of one hand. That is the fourth way of
+   the rest-rate step, where the charge is no longer sharp (*carried*, Sources 1).
+6. **The sign after one lap is real and is the wave's own.** Any two-part wave carried
+   once round in direction comes back with its sign reversed, on every plane tried, with
+   no (2,3) in it (K4). A wave and minus the same wave are one state, not two partners.
+7. **What a ring of prograde and retrograde does give** is a standing wave. If
+   something holds it, it has a rest energy and the right inertia, and in motion it
+   shows de Broglie's wavelength (K6, an identity). That is the held pattern of the
+   earlier step, with its holder still missing and its ladder still counted against
+   (*carried*, Sources 5).
+
+## 2. The fixed lines and what came out (*computed*)
+
+<<FROZEN>>
+
+Nine lines, all hold. None could be said to have been open: each was expected to hold
+and the test note says so.
+
+## 3. What is opposite on the two halves of a toroid with a (2,3), and what is not
+
+| what | outer half against inner half | reversed by a mirror | the hand the rest rate needs |
+|---|---|---|---|
+| rise along the ring's axis while going round it one way | **opposite**: up outside, down inside | yes | no: the shape of the path, seen from one axis |
+| turning about the tube's own centre line | the same: one and a half turns for each turn round the axis | yes | no |
+| times the winding links the tube's centre line | one whole number for the whole winding: <<LINK_P>> | yes: <<LINK_M>> for the (2,$-$3) | no: the hand of the shape |
+| the winding's local twist (torsion) | both signs along the curve, at every ratio tried | yes | no |
+| the curvature of the torus's surface | **opposite**: $+4\pi$ and $-4\pi$ in sum | no | no: not a hand |
+| direction of travel of a wave going round | **opposite** | no | no: the wave's turning reverses with it |
+| the wave's hand, its turning number | the same | yes | **yes** |
+
+So three things really are opposite on the two halves: the screw sense about the ring's
+own axis, the surface's curvature, and the direction of travel. None of them is the
+hand of the wave. A (2,3) winding as a whole has one hand, and its mirror image is the
+(2,$-$3), a different object and not the other half of the same one.
+
+I had expected the winding's torsion to have one sign and it does not (declared in the
+test note). It takes both signs, between <<TOR_LO>> and <<TOR_HI>> at a tube a tenth of
+the ring. That does not change the table: torsion is the path's, and a mirror reverses
+it everywhere at once.
+
+## 4. Prograde and retrograde on our net (*computed*)
+
+Prograde and retrograde are a wave and the same wave going the other way: wave vector
+$k$ and wave vector $-k$.
+
+- **One level (K1).** The levels at $k$ and at $-k$ agree to <<K1_WORST>> at 200 random
+  wave vectors: for the plain hop (<<K1_PLAIN>>), for 40 random patterns of signs on the
+  hops (<<K1_SIGNS>>), and for the two-state unit at eight angles (<<K1_TWO>> at worst).
+  The two-state rule has a hand, and still does not split them.
+- **One hand (K2).** With the plain hop the meetings at P and at minus P are both at
+  <<K2_LEVEL>> with turning number <<K2_TP>> and <<K2_TM>>. With the two-state unit at
+  $-120^\circ$, each of the sixteen meeting places has the same eight levels at its
+  reverse (to <<K2_LV>>) and the same turning number (to <<K2_TN>>): the eight at
+  $-0.01452$ have <<K2_TLO>> there and the eight at $+0.01452$ have <<K2_THI>>.
+- **No rest rate from a link that keeps the count (K3).** In the cube cell P and minus P
+  fall on one corner and four levels meet there, with turning number <<K0_CUBE_T>> for
+  the upper two. Twenty real and twenty complex random changes to the twelve hops, of
+  size 0.02, join the two. In every one the upper and lower pairs stay apart on the
+  sphere (least gap <<K3_GAP>>), the turning number stays <<K3_T>>, and a search inside
+  finds a place where the middle levels still meet (gap <<K3_IN>> at worst). The
+  complex changes break the rule that a wave and its reverse are alike, and still open
+  nothing.
+
+**So the retrograde partner is the partner of the fourth way of the rest-rate step**: a
+wave and its own time-reverse (*carried*, Sources 1). That way gets a rest rate only
+from a link that breaks the count. Then the charge is not sharp and light gets a rest
+rate (*standard*, *from memory*: a superconductor). The electron's charge is sharp.
+
+**What the ring does to our net's hand: nothing.** A ring is a path, and a path is not a
+mirror. With the two-state unit the two hands stay <<GAP_HOPS>> hops apart, which is
+<<GAP_OVER_LINK>> times the link the rest rate needs. The pattern itself is a small
+signal by thirty places (*carried*, Sources 5), so it cannot shift levels by that.
+
+## 5. The answers he was given, one by one
+
+| answer | verdict | by |
+|---|---|---|
+| A1. Twisting cannot reverse a hand; the toroid is one-handed in both halves | **Right** for the hand of the shape and of the wave. About the ring's own axis the two halves are opposite screws (A5), so his picture has a true sense | §3 |
+| A2. Travel reverses between the halves, so one circulating wave looks like two partners | **The first half is right, the conclusion is not.** Turning reverses with travel, so the hand is the same on both halves | K4, K2 |
+| A3. An odd sum of two and three reverses the sign after one lap; two laps are two copies at one level | **Not as put.** The winding closes after two laps because its first number is 2, and sits on the far side of the tube after one. The sign after a lap is any two-part wave's own. A wave and minus itself are one state | K4, K5, §8 |
+| A4. So the ring could supply the partner without a change of net | **Not supported** | S1 |
+| A5. About the ring's axis the inner and outer legs are opposite screws | **Right**, as geometry | §3, §8 |
+| A6. Superposition: sums and differences are ordinary; the quantum rule is not explained | **Right**, with the notes in §6 | §6 |
+| A7(1). The deciding test is whether our net's hand splits prograde from retrograde | **It does not split them**, so that test is passed. But it does not decide: one level is not enough | K1 |
+| A7(2). Equal parts are the object at rest, an imbalance is the object moving, and this ties inertia to the rest rate | **Right for a held standing wave at light's speed.** It needs the holder, one speed for the unit and for light, and it brings the ladder | K6, §7 |
+| A7(3). If the ring gives the form of Dirac's equation, spin one-half and a factor of two come with it | **It does not give that form.** Dirac's needs opposite hands joined by a link that keeps the count. The ring's pair is of one hand | K2, K3 |
+
+## 6. Superposition (*Grant*: "could this explain superposition?")
+
+What he was told stands. In my words:
+
+- Two states at one level, whatever they are, can be added in any proportion. That is
+  true of any linear medium: two coupled pendulums, two polarisations of light. Prograde
+  and retrograde on our net are such a pair (K1), and their sum and difference are
+  standing waves.
+- With a link, the sum and the difference part by twice the link. Here no link that
+  keeps the count parts them (K3).
+- The sign reversed after one lap is the mark of a two-part wave and is the same thing
+  as a spin one-half needing two full turns (K4). It comes from the two parts, not from
+  the (2,3).
+- What is quantum is not in this: that one whole unit is found in one place, the odds,
+  and the correlations between separated parts, which no picture of local waves
+  reproduces (Bell's theorem; *standard*, *from memory*). On this branch the quantum
+  rule goes in with Planck's constant, as an input, by his ruling.
+
+## 7. What would have to be true for a ring to supply the partner (*mine*)
+
+Four ways, none of them shown.
+
+1. **The medium carries the opposite hand at the same level**, as the mirror-symmetric
+   arrangements of the last step do. Then a ring is not needed for the partner. The
+   standard picture of the electron at rest as a circulation at light's speed has its
+   spin along the ring's axis, and that is an equal mix of both hands at every point of
+   the ring (*standard*, *from memory*). It uses the partner; it does not make it.
+2. **The ring is held shut.** Then prograde and retrograde make a standing wave with a
+   rest energy and the right inertia (K6). With the electron's rest energy and light's
+   speed its radius is <<R_PLAIN>> of the electron's own length, or <<R_HALF>> with the
+   sign reversed after a lap, and the next state weighs <<NEXT_PLAIN>> or <<NEXT_HALF>>
+   times the lowest. Nothing in the medium holds it, and the next state is not seen
+   (*carried*, Sources 4 and 5).
+3. **The two partners are the object and its mirror image**, a (2,3) and a (2,$-$3),
+   joined by tunnelling, as the two forms of a handed molecule are (*standard*, *from
+   memory*). They sit at one level only if what the object feels has no hand, and ours
+   has one. A link of that kind as small as the electron's would need an action of
+   <<ACTION>> in units of $\hbar$ (arithmetic; nothing gives that number). And it does
+   not by itself tie inertia to the rest rate.
+4. **The pattern lives on a one-sided band.** The (2,3) winding is the whole edge of a
+   band with three half-twists, and a pattern carried once round that band comes back
+   mirror-reversed in the band (K5). But the surface of a voxel is two-sided however it
+   is twisted or pierced (K5), his ruling puts the pattern on voxels' surfaces, and a
+   hand within a sheet is not the wave's hand.
+
+**One thing our net can carry that is ring-shaped.** Half-turn rings on our net come two
+to a cell, so they form lines that enter a cell by one ring and leave by another, and a
+line can close on itself (*carried*, Sources 2; the closing is *by head*). A unit
+carried once round such a tube comes back with its sign reversed. Whether a closed tube
+guides or holds a unit is not worked. It would be a matrix on a block of the net.
+
+## 8. Reported, not tests (R1)
+
+(a) The geometry worked before the tests were fixed (*computed*; ring radius 1):
+
+| tube over ring | rise for each radian round the axis, outer half | inner half | links the centre line, (2,3) and (2,$-$3) | torsion, least and greatest | surface curvature, outer and inner half, over $4\pi$ |
+|---|---|---|---|---|---|
+<<GEOM_ROWS>>
+
+The mirror image of the (2,3) winding in the ring's plane is the (2,$-$3) winding point
+for point (<<MIRROR>>). After one turn round the axis the winding is on the far side of
+the tube (to <<FARSIDE>>). The torsion is largest where the curve is nearly straight.
+
+(b) The least gap between the two middle levels found inside the sphere, over the forty
+changes of K3: <<K3_IN>> at worst. The levels still meet in every one.
+
+(c) The gap in level between our net's two hands with the two-state unit, <<GAP_HOPS>>
+hops, over the link the electron's rest rate needs, <<LINK>> of the hop:
+<<GAP_OVER_LINK>>.
+
+(d) A held ring whose lowest standing wave at light's speed has the electron's rest
+energy: radius <<R_PLAIN>> of the electron's own length (<<R_PLAIN_M>> m) with the next
+state at <<NEXT_PLAIN>> times; with the sign reversed after a lap, <<R_HALF>>
+(<<R_HALF_M>> m) and <<NEXT_HALF>> times.
+
+(e) The action a tunnelling link of <<LINK>> of the hop would need: <<ACTION>> $\hbar$.
+
+## 9. What this changes
+
+- **The partner is still missing on our net.** The ring does not supply it. The pair the
+  ring does offer, prograde and retrograde, was already on the list as the fourth way,
+  and is now tested not to open under any link that keeps the count.
+- **His picture of two halves is kept, with its exact meaning** (§3).
+- **Retrograde** is his word for the wave going the other way, and is used from here on.
+- **No value for the muon.** Nothing here bears on the ratio.
+
+## 10. For Grant
+
+- **Question 26.** The ring's own pair, prograde and retrograde, can only be joined by a
+  link that blurs the charge. The partner of opposite hand is on the arrangements of the
+  last step and not on ours. Does the search stay on our net, where the one ring-shaped
+  thing left to try is a closed tube of half-turn rings, or take up those arrangements?
+
+## 11. Limits
+
+- Every line was expected to hold. This is a check of reasoning, not a search.
+- No ring was built in the net. The statements about a ring rest on what a wave of the
+  net does when its direction is turned (K4) and reversed (K1, K2), and on standard
+  results named as such.
+- K3 tries links that repeat with the cube. A whole number that is not zero cannot be
+  removed by any small link (*standard*); forty were tried.
+- The third and fourth ways of §7 are stated, not worked.
+- Mine, un-audited.
+
+## Sources
+
+<<SOURCES>>
+
+## Files
+
+Scripts and saved output: `research/2026-12-23_spherical-voxel-working-scripts/twist/`.
+The geometry worked before the tests were fixed: the script named tw_geom, its output
+and its log. The fixed lines: the script named twist_tests, its output and its log. The
+generators of this note and of the test note, with their templates.

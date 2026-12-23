@@ -1219,3 +1219,14 @@ retrograde (typed, 21:54Z), with the question "could this explain superposition?
 committed before any of its tests was worked: his words, the answers he was given marked unchecked, three
 meanings of "hand" set apart, nine fixed lines, and a declaration that the plain geometry of the winding was
 worked before the step was chosen and that every line is expected to hold.
+
+**2026-12-23, 22:10Z, the ring as the source of the missing partner: result.**
+`research/2026-12-23_the-ring-as-the-source-of-the-missing-partner-prograde-and-retrograde-sit-at-one-level-and-are-of-one-hand-no-count-keeping-link-gives-them-a-rest-rate_result.md`.
+PROGRADE AND RETROGRADE ARE AT ONE LEVEL BUT OF ONE HAND, AND THE RING DOES NOT SUPPLY THE PARTNER. All nine
+fixed lines hold, and every one was expected to: this checks reasoning on our net's own matrices. Seen from the
+ring's own axis the (2,3) winding's outer and inner halves are opposite screws, which is the true sense of his
+picture; the wave's own hand is the same on both. A wave and the same wave run backwards sit at one level under
+every rule tried and have one turning number; forty links that keep the count leave the levels meeting; the
+pair is the fourth way of the rest-rate step, joined only by a link that blurs the charge. The answers he was
+given are judged one by one in the note's section 5. No value for the muon ratio. Scripts and saved output:
+`research/2026-12-23_spherical-voxel-working-scripts/twist/`.
