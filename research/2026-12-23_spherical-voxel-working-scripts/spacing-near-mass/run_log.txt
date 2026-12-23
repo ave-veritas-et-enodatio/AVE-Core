@@ -1,0 +1,28 @@
+F1 holds
+F2 FAILS
+F3 FAILS
+G1 holds
+F2: {'n_below_1e-9_at_zero': 3, 'smallest_on_grid': -3.555935749532055e-15, 'where_frac': [0.8333333333333334, 0.4166666666666667, 0.0], 'grid_points_with_free_motions': 506, 'grid_points': 1727, 'free_motions_per_point_hist': {'0': 1221, '1': 506}, 'smallest_random': 7.486158180211344e-10, 'random_points_with_free_motions': 38, 'largest': 4.571418117580835, 'holds': False}
+F2 eig at zero: [-0. -0. -0.  1.  1.  2.  2.  2.  4.  4.  4.  4.]
+long-wave speeds squared: {'100': [0.0, 0.24996, 0.25004, 1000000.0], '110': [-0.0, 0.24996, 0.25004, 1000000.0], '111': [0.0, 0.24993, 0.25007, 1000000.0]}
+F3: left out 2165 own contact -76.41722242911841 ratio 0.3145306643103681 power -1.9659470734468592
+  r 1 contacts 4 rms 7.6038e+00 mean closing -2.2811e+01 r*rms 7.6038e+00
+  r 2 contacts 28 rms 2.3727e+01 mean closing +1.7174e+01 r*rms 4.7453e+01
+  r 3 contacts 62 rms 1.1083e+01 mean closing -6.0310e+00 r*rms 3.3250e+01
+  r 4 contacts 96 rms 9.1455e+00 mean closing -1.9977e+00 r*rms 3.6582e+01
+  r 5 contacts 172 rms 9.0478e+00 mean closing +1.6914e+00 r*rms 4.5239e+01
+  r 6 contacts 250 rms 5.8964e+00 mean closing -1.4112e+00 r*rms 3.5379e+01
+  r 7 contacts 316 rms 4.7164e+00 mean closing +1.4177e+00 r*rms 3.3015e+01
+  r 8 contacts 466 rms 3.3065e+00 mean closing -9.2232e-01 r*rms 2.6452e+01
+  r 9 contacts 512 rms 2.1958e+00 mean closing +3.7045e-01 r*rms 1.9762e+01
+  r 10 contacts 624 rms 2.1781e+00 mean closing -5.8832e-01 r*rms 2.1781e+01
+  r 11 contacts 822 rms 1.4816e+00 mean closing +2.6250e-01 r*rms 1.6297e+01
+  r 12 contacts 992 rms 1.2438e+00 mean closing -1.1242e-01 r*rms 1.4926e+01
+  r 13 contacts 1120 rms 8.7334e-01 mean closing +1.2240e-01 r*rms 1.1353e+01
+  r 14 contacts 1274 rms 1.0769e+00 mean closing +5.8151e-02 r*rms 1.5077e+01
+G1: found 0.03719851253059278 wanted 0.03737790319939982 ratio 0.9952006224680383
+dimension counting: {'c4_over_4piG_newton': 9.630907773444846e+42, 'c4_over_G_newton': 1.2102555643382063e+44, 'F0_times_b_newton': 5.448064156468068e+43, 'grain_over_planck_times_sqrt_n5_over_b': 2.069390000527027, 'planck_length_m': 1.61625502392855e-35}
+
+real	0m1.821s
+user	0m3.583s
+sys	0m0.238s

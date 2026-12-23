@@ -891,3 +891,20 @@ Every tested result of the day stands and nothing restarts. One thing is redone:
 near a mass was written as spheres sitting closer in a flat space, and a count of sections
 shows that shifting the spheres of a regular net cannot give more than half the measured
 slowing of light. By head; the testable parts go into the next test note. Not a ruling.
+
+**2026-12-23, why the spacing closes near a mass.** Grant chose this step at 16:47Z. Test note
+`research/2026-12-23_why-the-spacing-closes-near-a-mass-spheres-joined-by-fixed-pulls-a-count-of-sections-and-gausss-law-on-our-net_prereg.md`,
+result
+`research/2026-12-23_why-the-spacing-closes-near-a-mass-a-net-of-fixed-pulls-does-not-hold-its-shape-and-one-over-distance-is-gausss-law_result.md`.
+A net of points joined by links that pull equally at every length does not hold its shape: it has
+free motions that only change contact lengths, and no push-pull long wave. It resists only
+turning. Round a pattern there is no steady closing. One over distance is Gauss's law on the
+net for any variable whose energy opposes only differences, with a constant confirmed here.
+So fixed pulls do not supply the closing and do not set the spacing. One of the two failed
+tests went against the figure I had written beforehand. Not a ruling.
+
+**2026-12-23, Feynman diagrams.** Grant asked (17:17Z, spoken) what Feynman diagrams would be
+here, and (17:19Z) that it be documented in context and that one document be kept for the whole
+effort. The dictionary and its check are in
+`research/2026-12-23_feynman-diagrams-on-the-net-what-each-part-is-in-circuit-terms-and-what-the-branch-has-of-each_note.md`.
+
