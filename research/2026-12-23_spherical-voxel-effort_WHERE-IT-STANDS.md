@@ -422,7 +422,9 @@ gave each sphere one number of its own (an angle, and a spin, both 2026-12-22). 
 first showed that a sphere's own number, tied to the numbers on its contacts, gives
 light a rest frequency whenever the spheres are in step. Any core has to avoid that.
 
-**Status:** the tests are being fixed. Nothing is worked yet.
+**Status:** the tests are fixed, in
+`research/2026-12-23_a-voxel-with-a-core-can-the-exchange-between-boundary-and-core-hold-the-missing-level-and-carry-the-hand_prereg.md`.
+None is worked yet.
 
 ## 10. How far to trust it
 
@@ -497,3 +499,4 @@ document doesn't have to be one page."
   question 11 shortened and question 12 added in section 9, the last point of section 9B
   amended. Section 9C added with his two questions on the exchange between boundary and
   core, his yes, and the step's scope.
+- **2026-12-23, tests fixed for the step on a voxel's core.** Status line of section 9C.

@@ -953,3 +953,12 @@ Offered a paper step on the core with the curl in its definition, he typed at 18
 "Yes let’s proceed with that, let’s update the tracker/one pager first and commit then dig in"
 The single living document was brought up to date first, as he asked (its sections 3.1 and 9C). The
 step's test note follows in the next commit.
+
+**2026-12-23, a voxel with a core: tests fixed.** Nine tests and a headline rule, before any is worked,
+in `research/2026-12-23_a-voxel-with-a-core-can-the-exchange-between-boundary-and-core-hold-the-missing-level-and-carry-the-hand_prereg.md`.
+The level half asks what a core must keep fixed for the pull to be the same at any spacing, whether the
+voxel can then be at rest at every size, and what a preferred size would do to the closing near a mass.
+The hand half reads "a preferred curl in the exchange" as a contact whose squeeze is tied to its twist in
+one sense, and asks what waves of touching spheres then show, on five nets. Declared beforehand: the level
+half is mostly bookkeeping and I expect the exchange to carry the level only as a fixed rate that is
+itself the input; on the hand, what diamond does and the size of the sideways split are not known to me.
