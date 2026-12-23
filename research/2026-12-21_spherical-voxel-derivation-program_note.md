@@ -999,3 +999,15 @@ law; theories that start even-handed and choose (Pati and Salam; Mohapatra and S
 heavier carrier for the other hand, not seen so far.
 (6) Not explained by it: why only the weak force shows the hand, and its range.
 Formation stays set aside. The single document's section 9C carries the short form.
+
+**2026-12-23, which nets let the sizes vary: tests fixed.** Grant, typed, 18:50Z: "Proceed", in reply to
+a recommendation to take this step first of the four then on offer. Six tests and a headline rule, before
+any is worked, in
+`research/2026-12-23_which-nets-let-the-spheres-sizes-vary-from-place-to-place-with-every-contact-kept_prereg.md`.
+The step asks on which of five nets the spheres' sizes can change from place to place with every contact
+kept: how many ways, in which directions, whether a closing that falls off as one over distance can be
+followed, and what change of shape it costs. Declared beforehand: every expected answer was reasoned by
+head (the count of freedoms by contacts, the rule for slow waves, the exact maps that keep every angle);
+two parts can hardly fail and are labelled so; and the review's finding stands that a net with the same
+neighbours everywhere gives half the bending of light however the spheres shift, so the step can settle a
+necessary condition and no more. It supposes a voxel has no size of its own, which is his to rule.

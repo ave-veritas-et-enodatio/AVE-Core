@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 19:00Z, with his question on where the hand came from (end of section 9C).
+**Last updated:** 2026-12-23, tests fixed for the step on which nets let the sizes vary (section 9D).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -500,6 +500,29 @@ published source, is in the log's paragraph of the same hour):
   hand, not seen so far (*from memory*). His idea is of that family.
 - **Not explained by it:** why only the weak force shows the hand, and its range.
 
+## 9D. Which nets let the spheres' sizes vary: his go-ahead, and the step
+
+His word, typed, 2026-12-23 18:50Z: "Proceed". It was his reply to a recommendation to
+take this step first of the four then on offer, with the step on what holds a wide
+pattern open to follow it. A paper step. No ruling.
+
+**Status: tests fixed, not yet worked.** Test note:
+`research/2026-12-23_which-nets-let-the-spheres-sizes-vary-from-place-to-place-with-every-contact-kept_prereg.md`.
+
+- **Why it is asked.** The core step found that a voxel can have no size of its own if
+  gravity is the closing of the spacing (section 9C). The spheres near a mass then have
+  to be smaller than those far off and all still touch.
+- **What is tested.** Six tests on five nets, by counting and exact geometry: how many
+  ways a net can change its spheres' sizes with every contact kept; in which directions;
+  whether it can follow a closing that falls off as one over distance; and what change
+  of shape that costs.
+- **What it cannot settle, known beforehand** (section 7, the review of this afternoon):
+  a net with the same neighbours everywhere gives half the bending of light however its
+  spheres shift. This step sorts the nets on a necessary condition. The other half needs
+  rows that end, or a packing with no rows.
+- **Where it leans on his open questions.** It supposes a voxel has no size of its own
+  (question 13). It does not use the preferred curl (question 14).
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -579,3 +602,5 @@ document doesn't have to be one page."
   questions 13 and 14 to section 9.
 - **2026-12-23, 19:00Z.** His typed question on whether the hand was chosen by the first
   voxel: a part added at the end of section 9C, and question 15 in section 9.
+- **2026-12-23, tests fixed for the step on which nets let the sizes vary.** New section
+  9D with his go-ahead and the status line.
