@@ -1314,3 +1314,8 @@ lines hold; two were open.
 His choice by card at 00:19Z, read under the new aim. Six lines fixed, none worked: which ring pattern the charge's filled sea
 asks for on three nets; what it costs in light's rings; whether contact angles alone, of any size, give a rest rate; and when a
 ripple would form by itself.
+
+**2026-12-24, 03:14Z, expansion, churn and a twist at every contact: test note.**
+`research/2026-12-24_could-the-expansion-or-voxels-made-and-lost-all-the-time-hold-the-background-through-a-twist-at-every-contact-definitions-and-tests_prereg.md`.
+His point that an even push can still be linked to something. Seven lines fixed, none worked, numbered on from the first six of
+the step on what makes and holds the background.

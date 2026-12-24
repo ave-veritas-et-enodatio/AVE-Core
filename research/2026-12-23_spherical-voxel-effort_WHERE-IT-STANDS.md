@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 03:05Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the test note of the step on what makes and holds the background (section 9P: six lines fixed, none worked). Earlier the same night: the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 03:14Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with seven lines added to the step on what makes and holds the background, for his point that an even push can still be linked to something (section 9P; none of the seven worked). Earlier the same night: that step's first six lines, the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -1700,6 +1700,16 @@ inertia and the spin rest on, half a turn through every ring with a ripple on to
 anything in the medium hold it there? Two parties to the bill are weighed: the rings, which
 give light its stiffness, and the filled sea of the charge's hop.
 
+**Added 03:14Z: could an expansion, or a churn, hold it?** Test note: `research/2026-12-24_could-the-expansion-or-voxels-made-and-lost-all-the-time-hold-the-background-through-a-twist-at-every-contact-definitions-and-tests_prereg.md`.
+Spoken by him, machine-transcribed, none a ruling: "Just because it's pushing out equally
+doesn't also mean that there's not a linkage" (03:08Z); "I think that can make sense that the
+constant genesis or expansion is keeping the spin biased" (03:09Z); "What's the most direct
+fundamental path to answering that?" (03:09Z). He is right that the last step left something
+out: an even push has no direction, but it can carry a sense, a twist about every contact.
+Seven lines fixed, none worked: which kind of number an even push can move; whether a twist
+at every contact makes the background and is held by the rings having to close; what a churn
+in balance can bias; and what a drift would do to clocks.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -1905,3 +1915,5 @@ document doesn't have to be one page."
   the net's hand, was wrong and is corrected in the result.
 - **2026-12-24, 03:05Z by the clock as read now.** Section 9P added: what makes the background and
   what holds it, six lines fixed and none worked.
+- **2026-12-24, 03:14Z by the clock as read now.** Section 9P: seven lines added and fixed for his
+  point on a linkage, none worked. The first six are worked and wait for the result note.
