@@ -1,0 +1,40 @@
+{
+ "rows": [
+  {
+   "field over E_S": 1.0,
+   "passed": 0.043201650108396085,
+   "expected": 0.04321391826377226,
+   "ratio": 0.9997161063872688,
+   "passed and returned": 0.9999999999999996,
+   "loss in dB": 13.644996647757194,
+   "sections": 3500
+  },
+  {
+   "field over E_S": 0.5,
+   "passed": 0.0018650083147535882,
+   "expected": 0.0018674427317079893,
+   "ratio": 0.9986963900348502,
+   "passed and returned": 0.9999999999999993,
+   "loss in dB": 27.293192276389114,
+   "sections": 7000
+  },
+  {
+   "field over E_S": 0.3,
+   "passed": 2.830792677280622e-05,
+   "expected": 2.8319059145162073e-05,
+   "ratio": 0.9996068946959434,
+   "passed and returned": 0.9999999999999978,
+   "loss in dB": 45.4809193650211,
+   "sections": 11667
+  },
+  {
+   "field over E_S": 0.2,
+   "passed": 1.5061130438868586e-07,
+   "expected": 1.5070172753900654e-07,
+   "ratio": 0.999399985973636,
+   "passed and returned": 0.9999999999999972,
+   "loss in dB": 68.22142430197869,
+   "sections": 17500
+  }
+ ]
+}

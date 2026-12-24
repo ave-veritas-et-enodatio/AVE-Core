@@ -1,0 +1,229 @@
+{
+ "lights, rest rates each": 1.2,
+ "rows": [
+  {
+   "strength": 0.1,
+   "length": 5,
+   "with exclusion": {
+    "share out as an electron's wave": 0.0004543723289993027,
+    "share left as a filled wave": 0.9995456276710074,
+    "at": 2.2000002999999997
+   },
+   "without": {
+    "share out as an electron's wave": 0.00036348211246319304,
+    "share left as a filled wave": 1.00036348211247,
+    "at": 1.2000003
+   }
+  },
+  {
+   "strength": 0.1,
+   "length": 20,
+   "with exclusion": {
+    "share out as an electron's wave": 0.007390736487182993,
+    "share left as a filled wave": 0.9926092635128102,
+    "at": 1.2000008999999998
+   },
+   "without": {
+    "share out as an electron's wave": 0.005826213733629175,
+    "share left as a filled wave": 1.0058262137336549,
+    "at": 1.2000003
+   }
+  },
+  {
+   "strength": 0.1,
+   "length": 80,
+   "with exclusion": {
+    "share out as an electron's wave": 0.11808711889657145,
+    "share left as a filled wave": 0.8819128811034049,
+    "at": 1.2000008999999998
+   },
+   "without": {
+    "share out as an electron's wave": 0.09867204968294621,
+    "share left as a filled wave": 1.0986720496830606,
+    "at": 1.2000003
+   }
+  },
+  {
+   "strength": 0.1,
+   "length": 320,
+   "with exclusion": {
+    "share out as an electron's wave": 0.7968916138665643,
+    "share left as a filled wave": 0.2031083861334337,
+    "at": 1.2000008999999998
+   },
+   "without": {
+    "share out as an electron's wave": 7.349793729806316,
+    "share left as a filled wave": 8.349793729808376,
+    "at": 1.2000003
+   }
+  },
+  {
+   "strength": 0.2,
+   "length": 5,
+   "with exclusion": {
+    "share out as an electron's wave": 0.006487936555002104,
+    "share left as a filled wave": 0.9935120634449977,
+    "at": 1.3861120111111107
+   },
+   "without": {
+    "share out as an electron's wave": 0.006187268839593843,
+    "share left as a filled wave": 1.0061872688395905,
+    "at": 1.2000008999999998
+   }
+  },
+  {
+   "strength": 0.2,
+   "length": 20,
+   "with exclusion": {
+    "share out as an electron's wave": 0.11425896683702579,
+    "share left as a filled wave": 0.8857410331629809,
+    "at": 1.2000008999999998
+   },
+   "without": {
+    "share out as an electron's wave": 0.10552005588734312,
+    "share left as a filled wave": 1.1055200558873628,
+    "at": 1.2000003
+   }
+  },
+  {
+   "strength": 0.2,
+   "length": 80,
+   "with exclusion": {
+    "share out as an electron's wave": 0.7817985374322541,
+    "share left as a filled wave": 0.218201462567783,
+    "at": 1.2000008999999998
+   },
+   "without": {
+    "share out as an electron's wave": 9.817696868693966,
+    "share left as a filled wave": 10.817696868694817,
+    "at": 1.2000003
+   }
+  },
+  {
+   "strength": 0.2,
+   "length": 320,
+   "with exclusion": {
+    "share out as an electron's wave": 0.9766510226181063,
+    "share left as a filled wave": 0.02334897738194508,
+    "at": 1.2074083074074073
+   },
+   "without": {
+    "share out as an electron's wave": 10.770889164203739,
+    "share left as a filled wave": 11.770889164207402,
+    "at": 1.2000003
+   }
+  },
+  {
+   "strength": 0.4,
+   "length": 2,
+   "with exclusion": {
+    "share out as an electron's wave": 0.01274048293568602,
+    "share left as a filled wave": 0.9872595170643251,
+    "at": 2.2000003
+   },
+   "without": {
+    "share out as an electron's wave": 0.04220627732991946,
+    "share left as a filled wave": 1.0422062773299186,
+    "at": 1.3805564555555554
+   }
+  },
+  {
+   "strength": 0.4,
+   "length": 5,
+   "with exclusion": {
+    "share out as an electron's wave": 0.14785117866977937,
+    "share left as a filled wave": 0.8521488213302187,
+    "at": 1.2083342333333331
+   },
+   "without": {
+    "share out as an electron's wave": 0.2085621334635429,
+    "share left as a filled wave": 1.2085621334635401,
+    "at": 1.2000008999999998
+   }
+  },
+  {
+   "strength": 0.4,
+   "length": 20,
+   "with exclusion": {
+    "share out as an electron's wave": 0.6780283920149208,
+    "share left as a filled wave": 0.321971607985076,
+    "at": 1.2083339333333332
+   },
+   "without": {
+    "share out as an electron's wave": 5960.029065898592,
+    "share left as a filled wave": 5961.029065898654,
+    "at": 1.2000003
+   }
+  },
+  {
+   "strength": 0.4,
+   "length": 80,
+   "with exclusion": {
+    "share out as an electron's wave": 0.9090355546715191,
+    "share left as a filled wave": 0.09096444532846684,
+    "at": 1.2348967333333332
+   },
+   "without": {
+    "share out as an electron's wave": 1.350140313016345,
+    "share left as a filled wave": 2.35014031301627,
+    "at": 1.2269106222222221
+   }
+  },
+  {
+   "strength": 0.8,
+   "length": 2,
+   "with exclusion": {
+    "share out as an electron's wave": 0.069094496906087,
+    "share left as a filled wave": 0.9309055030939115,
+    "at": 1.3527786777777777
+   },
+   "without": {
+    "share out as an electron's wave": 0.3439312255051623,
+    "share left as a filled wave": 1.3439312255051599,
+    "at": 1.2000008999999998
+   }
+  },
+  {
+   "strength": 0.8,
+   "length": 5,
+   "with exclusion": {
+    "share out as an electron's wave": 0.24568615260479332,
+    "share left as a filled wave": 0.754313847395209,
+    "at": 1.3750008999999999
+   },
+   "without": {
+    "share out as an electron's wave": 8.477683652947844,
+    "share left as a filled wave": 9.477683652947881,
+    "at": 1.2000003
+   }
+  },
+  {
+   "strength": 0.8,
+   "length": 20,
+   "with exclusion": {
+    "share out as an electron's wave": 0.5386220826013304,
+    "share left as a filled wave": 0.46137791739866296,
+    "at": 1.4180564555555555
+   },
+   "without": {
+    "share out as an electron's wave": 1.5688267701627518,
+    "share left as a filled wave": 2.5688267701626843,
+    "at": 1.2631953444444441
+   }
+  },
+  {
+   "strength": 0.8,
+   "length": 80,
+   "with exclusion": {
+    "share out as an electron's wave": 0.18670215957447228,
+    "share left as a filled wave": 0.8132978404255266,
+    "at": 1.1937502999999998
+   },
+   "without": {
+    "share out as an electron's wave": 6.5072313100463575,
+    "share left as a filled wave": 7.50723131004626,
+    "at": 1.2000003
+   }
+  }
+ ]
+}

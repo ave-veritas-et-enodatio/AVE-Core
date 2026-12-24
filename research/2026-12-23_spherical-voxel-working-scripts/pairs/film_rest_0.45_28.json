@@ -1,0 +1,33 @@
+{
+ "net": "four",
+ "grid": 28,
+ "points": 3084,
+ "share inside": 0.4499622167983332,
+ "bend": 0.09066687894930466,
+ "area over space, times radius": 0.9556467297213889,
+ "whole bend over 2 pi": -4.00000000000012,
+ "last step of the search": 3.0554801488732777e-12,
+ "rest": 0.09043358567686714,
+ "rates": [
+  0.0904335856768669,
+  0.09043358567686736,
+  2.0459998570195617,
+  2.0459998570195688
+ ],
+ "just above, share with one spin everywhere": [
+  0.9999980480320846,
+  0.9999980480320869
+ ],
+ "just above, share turned": [
+  2.126144520047773e-12,
+  2.126144521587051e-12
+ ],
+ "just below, share turned": [
+  0.9999980480320853,
+  0.9999980480320863
+ ],
+ "just below, share with one spin everywhere": [
+  2.126144519023373e-12,
+  2.126144521276628e-12
+ ]
+}

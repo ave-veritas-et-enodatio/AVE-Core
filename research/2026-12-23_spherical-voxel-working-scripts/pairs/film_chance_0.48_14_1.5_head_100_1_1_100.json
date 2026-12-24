@@ -1,0 +1,37 @@
+{
+ "net": "four",
+ "grid": 14,
+ "points": 774,
+ "share inside": 0.48008039015892084,
+ "bend": 0.03611381008386988,
+ "area over space, times radius": 0.9619609987370367,
+ "whole bend over 2 pi": -4.000000000000033,
+ "last step of the search": 4.34899334494878e-10,
+ "rest": 0.03548690804050132,
+ "rest energies each": 1.5,
+ "geometry": "head_100",
+ "light's rates over the long-wave law": [
+  [
+   0.9995508465568208,
+   1.000150367261554
+  ],
+  [
+   0.9995508465568196,
+   1.0001503672615535
+  ]
+ ],
+ "x seen": 1.4997759103637804,
+ "film over textbook": 0.9962243157625419,
+ "same over crossed, film": 0.5723902581578858,
+ "same over crossed, textbook": 0.5689723009048921,
+ "textbook by this script, in classical radii squared": 1.8964800880255293,
+ "textbook's formula": 2.1135039849177213,
+ "by direction (cosine, push, room)": [
+  [
+   0.5,
+   0.9742953543224145,
+   1.0225075089836366
+  ]
+ ],
+ "waves": 100
+}

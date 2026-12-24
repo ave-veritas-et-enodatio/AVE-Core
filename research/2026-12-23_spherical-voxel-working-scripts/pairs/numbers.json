@@ -1,0 +1,253 @@
+{
+ "basics": {
+  "edge of the stopband in Hz": 1.2355899640927048e+20,
+  "electron's length in m": 3.861592678419398e-13,
+  "time of one turn over 2 pi in s": 1.2880886680882613e-21,
+  "wavelength of a rest-energy photon in m": 2.4263102379357026e-12,
+  "wave in between lasts, s": 9.108162319747576e-22,
+  "fall between, dB for each electron length": 8.685889638065035,
+  "least energy of the partner, eV, head on": {
+   "one like itself": 510998.95,
+   "green laser light 2.35 eV": 110973194603.10349,
+   "starlight 1 eV": 261119926901.1025,
+   "the sky's background 6.3e-4 eV": 411861083440224.75
+  },
+  "best energy each, MeV": 0.7168392528964453,
+  "best chance, m^2": 1.7006316502136426e-29,
+  "same in barn": 0.17006316502136426,
+  "single photons, each held to one wavelength squared: chance": 5.684877849588191e-06,
+  "one meeting in": 175905.27474085294,
+  "photons in each packet for one pair": 419.41062783488564,
+  "strength a of one rest-energy photon in a cube of its wavelength": 0.02719147659331441,
+  "line moved by two such, share of the rest rate": 0.0007393763993247655,
+  "Schwinger's field V/m": 1.3232854745549156e+18,
+  "line moved by two such, eV": 377.82056370973584,
+  "loss in dB times field over E_S": 13.643763538418412
+ },
+ "several": {
+  "x seen with one": 0.5073242699722714,
+  "least number": 4,
+  "x seen with five": 1.1344115542934543
+ },
+ "apart": {
+  "pull's energy at one electron length, eV": 3728.9394981531655,
+  "energy each over the threshold below which the pull matters, eV": 134.28280854446248,
+  "speed each at the best energy, over light's": 0.7013164060110616,
+  "bound pair below the threshold, eV": 6.802846552271184,
+  "its decay by the lowest order, per microsecond": 8032.502901614977,
+  "measured": 7990.9,
+  "its line's width, eV": 5.287089453676923e-06,
+  "width over the line's own energy": 5.173287981978165e-12
+ },
+ "slow light": {
+  "green photons for one pair": 434338.24904377386,
+  "strongest focus, field over E_S": 0.0006559590616197031,
+  "loss there, dB": 20799.71805668641,
+  "field over E_S for a loss of 200 dB": 0.06821881769209207
+ },
+ "sweep": [
+  {
+   "strength": 0.03,
+   "line climbs": 0.0009,
+   "tie": 0.000225,
+   "held": 0.2,
+   "sweep for half, rest rates squared": 4.589014643600033e-07,
+   "for 99 per cent": 6.90715529132432e-08,
+   "cycles of light at least, for 99 per cent across the climb": 2073.7835294165257
+  },
+  {
+   "strength": 0.1,
+   "line climbs": 0.010000000000000002,
+   "tie": 0.0025000000000000005,
+   "held": 0.2,
+   "sweep for half, rest rates squared": 5.665450177283994e-05,
+   "for 99 per cent": 8.52735221151151e-06,
+   "cycles of light at least, for 99 per cent across the climb": 186.64051764748726
+  },
+  {
+   "strength": 0.3,
+   "line climbs": 0.09,
+   "tie": 0.0225,
+   "held": 0.2,
+   "sweep for half, rest rates squared": 0.004589014643600034,
+   "for 99 per cent": 0.0006907155291324322,
+   "cycles of light at least, for 99 per cent across the climb": 20.737835294165254
+  }
+ ],
+ "roll table (axis, wave number, electron, light twice)": [
+  [
+   "100",
+   0.1,
+   1.0005356569876023,
+   0.9990527112855694,
+   0.9991960012488469
+  ],
+  [
+   "100",
+   0.2,
+   1.000977779717332,
+   0.9964459685500143,
+   0.9965872224264992
+  ],
+  [
+   "100",
+   0.3,
+   1.001706181647731,
+   0.9921347546566819,
+   0.9922723001841454
+  ],
+  [
+   "100",
+   0.4,
+   1.0027084514988973,
+   0.9861598671126968,
+   0.9862926789851045
+  ],
+  [
+   "100",
+   0.5,
+   1.003967808694217,
+   0.9785910834998471,
+   0.9787175587263736
+  ],
+  [
+   "100",
+   0.6,
+   1.0054636270525366,
+   0.9694546928863987,
+   0.9695732146755016
+  ],
+  [
+   "110",
+   0.1,
+   0.9999528599172205,
+   0.9991235098322333,
+   0.999153568022841
+  ],
+  [
+   "110",
+   0.2,
+   0.998032932584577,
+   0.9965071687682651,
+   0.9964139664289167
+  ],
+  [
+   "110",
+   0.3,
+   0.9948112799609317,
+   0.9920840115261785,
+   0.9919904156320004
+  ],
+  [
+   "110",
+   0.4,
+   0.9902563857030574,
+   0.9856892657750024,
+   0.9861486217227666
+  ],
+  [
+   "110",
+   0.5,
+   0.9843267108846037,
+   0.9776459687642555,
+   0.978716841454851
+  ],
+  [
+   "110",
+   0.6,
+   0.9769738857514003,
+   0.9681794453109409,
+   0.9696467315445161
+  ],
+  [
+   "111",
+   0.1,
+   1.0000205990949398,
+   0.9991916376245253,
+   0.9992178902062474
+  ],
+  [
+   "111",
+   0.2,
+   0.9972863803540564,
+   0.9964905394056114,
+   0.9965166627907749
+  ],
+  [
+   "111",
+   0.3,
+   0.9926239823490433,
+   0.9920286543280764,
+   0.9920545831840193
+  ],
+  [
+   "111",
+   0.4,
+   0.9858687429917287,
+   0.9858653142595868,
+   0.9858910315794808
+  ],
+  [
+   "111",
+   0.5,
+   0.9767770216435464,
+   0.978076411513265,
+   0.9781017992380188
+  ],
+  [
+   "111",
+   0.6,
+   0.965013666652884,
+   0.9687707298258283,
+   0.9687959915144161
+  ]
+ ],
+ "roll-offs": {
+  "100": {
+   "electron": -0.014826735899868925,
+   "light": 0.08706249077669452,
+   "light, first": 0.08702781209179848,
+   "light, second": 0.08709716946159506
+  },
+  "110": {
+   "electron": 0.06379882522485333,
+   "light": 0.08961686184159476,
+   "light, first": 0.09107296538471629,
+   "light, second": 0.08816075829847365
+  },
+  "111": {
+   "electron": 0.08945164455576474,
+   "light": 0.09048740810590963,
+   "light, first": 0.09048504719624421,
+   "light, second": 0.09048976901557641
+  }
+ },
+ "ceilings": {
+  "100": {
+   "photon falls apart": false,
+   "electron sheds light": true,
+   "radius for electrons of 1.03 PeV, m": 3.186963239237037e-31,
+   "radius for electrons of 2.3 PeV, m": 6.391397543490685e-32,
+   "share of it shed at once": 0.0001
+  },
+  "110": {
+   "photon falls apart": false,
+   "electron sheds light": true,
+   "radius for electrons of 1.03 PeV, m": 2.5592837824679567e-30,
+   "radius for electrons of 2.3 PeV, m": 5.132597665066646e-31,
+   "share of it shed at once": 0.946425697
+  },
+  "111": {
+   "photon falls apart": false,
+   "electron sheds light": true,
+   "radius for electrons of 1.03 PeV, m": 6.748533585570314e-29,
+   "radius for electrons of 2.3 PeV, m": 1.3534062912914075e-29,
+   "share of it shed at once": 0.998085363
+  },
+  "share of all directions in which a photon can fall apart": 0.0,
+  "check: electron along 110 from the other two": [
+   0.06338204944185633,
+   0.06379882522485333
+  ]
+ }
+}

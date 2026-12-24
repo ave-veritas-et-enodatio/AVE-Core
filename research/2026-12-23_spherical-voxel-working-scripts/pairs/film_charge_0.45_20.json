@@ -1,0 +1,16 @@
+{
+ "net": "four",
+ "grid": 20,
+ "points": 1572,
+ "share inside": 0.4499632847388474,
+ "bend": 0.09072221198788673,
+ "area over space, times radius": 0.9563972987226432,
+ "whole bend over 2 pi": -4.000000000000063,
+ "last step of the search": 6.044194211152363e-11,
+ "even field's store": 0.6632525345003709,
+ "far field's store, three directions": [
+  0.6632280966334329,
+  0.6636603167130604,
+  0.6640937297142708
+ ]
+}
