@@ -1,0 +1,19 @@
+{
+ "net": "four",
+ "grid": 14,
+ "points": 644,
+ "share inside": 0.49999229265651024,
+ "bend": -4.6002099858067213e-05,
+ "area over space, times radius": 0.963542130877906,
+ "whole bend over 2 pi": -4.000000000000022,
+ "last step of the search": 8.153638193481446e-10,
+ "places": 4,
+ "waves": 60,
+ "level added per unit of strength": 1.3066833886621284e-06,
+ "by place": [
+  1.9333908920781536e-06,
+  2.619293592491003e-07,
+  1.1753973240429518e-06,
+  1.8560159792783079e-06
+ ]
+}

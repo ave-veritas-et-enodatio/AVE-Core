@@ -1,0 +1,14 @@
+{
+ "net": "four",
+ "grid": 14,
+ "points": 762,
+ "share inside": 0.4498996622470544,
+ "bend": 0.09177403770975139,
+ "area over space, times radius": 0.957988651870078,
+ "whole bend over 2 pi": -4.000000000000029,
+ "last step of the search": 9.264640595560046e-10,
+ "level": 0.09100070357251035,
+ "top speed": 0.6649693642846496,
+ "inertia over level by top speed squared": 1.0018056916826747,
+ "g": 2.005384001310227
+}

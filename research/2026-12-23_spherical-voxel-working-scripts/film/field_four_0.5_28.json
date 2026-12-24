@@ -1,0 +1,51 @@
+{
+ "net": "four",
+ "grid": 28,
+ "points": 2796,
+ "share inside": 0.499999662391853,
+ "bend": -1.6140152473594742e-05,
+ "area over space, times radius": 0.9604020230777456,
+ "whole bend over 2 pi": -4.000000000000107,
+ "last step of the search": 4.7148870435544554e-12,
+ "directions": [
+  {
+   "direction": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "speed of the free wave": 0.8164628316485314,
+   "next rate": 1.7709215041967703,
+   "field times square, over two thirds, at 0.05": 1.0000252460227563,
+   "field times square, over two thirds, at 0.1": 1.0000826363996131,
+   "field times square, over two thirds, at 0.2": 1.0003120945864874,
+   "field times square, over two thirds, at 0.4": 1.001228304357517
+  },
+  {
+   "direction": [
+    0.7071067811865475,
+    0.7071067811865475,
+    0.0
+   ],
+   "speed of the free wave": 0.8167187156233996,
+   "next rate": 1.7704548258208637,
+   "field times square, over two thirds, at 0.05": 0.9993258737505433,
+   "field times square, over two thirds, at 0.1": 0.9994559618655722,
+   "field times square, over two thirds, at 0.2": 0.999976999249411,
+   "field times square, over two thirds, at 0.4": 1.002072454826719
+  },
+  {
+   "direction": [
+    0.5773502691896258,
+    0.5773502691896258,
+    0.5773502691896258
+   ],
+   "speed of the free wave": 0.8169988036453205,
+   "next rate": 1.770618675276617,
+   "field times square, over two thirds, at 0.05": 0.998616264110246,
+   "field times square, over two thirds, at 0.1": 0.9987707659376689,
+   "field times square, over two thirds, at 0.2": 0.9993893715284043,
+   "field times square, over two thirds, at 0.4": 1.0018733952723013
+  }
+ ]
+}

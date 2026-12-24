@@ -1,0 +1,19 @@
+{
+ "net": "eight",
+ "grid": 14,
+ "points": 918,
+ "share inside": 0.5374985953088788,
+ "bend": 0.0,
+ "area over space, times radius": 1.3812930319233259,
+ "whole bend over 2 pi": -6.000000000000032,
+ "last step of the search": 2.088151899956953e-06,
+ "places": 4,
+ "waves": 60,
+ "level added per unit of strength": 0.0008763111630923684,
+ "by place": [
+  0.0011260979457816925,
+  0.001126097945781677,
+  0.0011260979457816864,
+  0.00012695081502441782
+ ]
+}
