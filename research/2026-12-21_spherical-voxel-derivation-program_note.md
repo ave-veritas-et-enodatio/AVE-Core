@@ -1542,3 +1542,7 @@ A band map, a steady-state network analyzer and a reader for time records, check
 **2026-12-24, 19:01Z, the two speeds: test note.**
 `research/2026-12-24_why-would-the-electrons-top-speed-be-lights-six-possible-reasons-on-the-matched-surface-definitions-and-tests_prereg.md`.
 Eight lines fixed, none worked by script; what is expected by head is said.
+
+**2026-12-24, 19:19Z, how a pair is made: test note.**
+`research/2026-12-24_how-an-electron-and-a-positron-are-made-on-the-matched-surface-network-equations-with-light-as-the-drive-auto-resonance-and-a-phased-array-definitions-and-tests_prereg.md`.
+Ten lines fixed, none worked by script; what is expected by head is said.
