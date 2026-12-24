@@ -1566,3 +1566,7 @@ Six lines fixed, none worked by script; what is expected by head is said.
 **2026-12-24, 20:13Z, trapping light's own wave: result.**
 `research/2026-12-24_light-cannot-hold-itself-in-place-by-slowing-a-wall-holds-it-at-one-size-and-weight-if-it-whirls-but-a-wall-that-keeps-light-in-keeps-light-out-and-x-rays-find-no-such-ball-round-an-electron_result.md`.
 Five of six lines hold; one fails in its first half as worded. Slowing never closes a trap for light. A wall holds a whirling wave at one size and weight, with the right inertia, but a wall that keeps light in keeps light out, and X-rays find no such ball round an electron.
+
+**2026-12-24, 20:14Z, half spin, exclusion and light out of linking: test note.**
+`research/2026-12-24_can-half-spin-exclusion-and-light-come-out-of-how-lines-are-linked-on-the-matched-surface-and-could-new-voxels-bring-it-definitions-and-tests_prereg.md`.
+Fourteen lines fixed, none worked by script; what is expected by head is said.
