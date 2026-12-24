@@ -1630,3 +1630,7 @@ Of eight lines six hold and two fail as worded. Boiling holds the push and not t
 **2026-12-24, 22:35Z, a line as a pair of wires: test note.**
 `research/2026-12-24_does-a-line-with-a-current-out-along-one-edge-and-back-along-the-other-tie-spin-to-motion-by-the-one-rule-about-a-full-twist-definitions-and-tests_prereg.md`.
 Seven lines fixed, none worked by script; what is expected by head is said.
+
+**2026-12-24, 22:47Z, which partner lets voxel and gap be exactly alike: test note.**
+`research/2026-12-24_which-partner-lets-voxel-and-gap-be-exactly-alike-a-twin-or-the-up-and-down-quarks-the-weight-as-a-leak-between-the-two-sides-and-what-it-costs-definitions-and-tests_prereg.md`.
+Ten lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant; worked while the card waits.
