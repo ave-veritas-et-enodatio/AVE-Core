@@ -1514,3 +1514,7 @@ One light stays free and even, the coat's own filled sea ties its sheets, and no
 **2026-12-24, 16:57Z, the higher surface patterns in the coat: test note.**
 `research/2026-12-24_the-higher-surface-patterns-let-into-the-full-coat-does-exactly-one-light-electron-survive-definitions-and-tests_prereg.md`.
 Seven lines fixed, none worked by script; what is known from the last steps is said.
+
+**2026-12-24, 17:05Z, the higher surface patterns in the coat: result.**
+`research/2026-12-24_with-all-the-surface-patterns-let-in-the-coat-as-it-stood-loses-its-light-electron-and-if-the-ports-keep-the-spin-locked-to-the-surface-as-one-smooth-surface-would-it-holds-exactly-one-again_result.md`.
+The coat as it stood loses its light electron once all patterns are in. If the ports keep the wave's spin locked to the surface, as one smooth surface would, it holds exactly one again; that was found after the fixed lines had failed. Two lines hold and five fail.

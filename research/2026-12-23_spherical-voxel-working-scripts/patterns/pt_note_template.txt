@@ -1,0 +1,90 @@
+# With all the surface patterns let in, the coat as it stood loses its light electron; if the ports keep the wave's spin locked to the surface, as one smooth surface would, it holds exactly one again
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, un-audited. Paper only: patterns on a sphere, levels of fixed nets, counting. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* waves that live on the voxels' surfaces, with all their patterns. *Where:* bulk, alike at every voxel. *How fast:* at rest, near one operating frequency. *How strong:* small signal. *Depends on our net:* the numbers do.
+**Inputs, named as his ruling asks.** Planck's constant, light's speed, the unit of charge, the electron's weight.
+**Put in by hand, as before:** the wave, the sheets, the step from sheet to sheet, the leak, exclusion's sign, a half-full sea. **And now:** what a port does to the wave's spin.
+
+*Grant*, by a tap at 16:55Z: "Let the complicated patterns in". Not a ruling.
+
+## 1. In short
+
+- **The coat as it stood does not survive.** With the higher patterns in, coats of 4, 6 and 8 sheets have a leftover of <<L4>>, <<L6>> and <<L8>> of the store. It hardly falls with more sheets, so there is no light electron.
+- **Why.** A port as I had written it passes the wave with its spin unchanged. Opening such ports moves the two levels that should meet, both the same way, faster than it moves them apart. Through its depth the coat is then like a metal: filled and empty levels overlap, and there is no gap left to hold an electron in.
+- **What mends it (*added after*, so not a passed test).** Let the port keep the wave's spin at the same angle to the surface, as it would be if the two sheets were joined into one smooth surface. Then the two levels move exactly opposite ways, for every pattern and every width.
+- **With that one change the coat holds exactly one light electron with all patterns in.** The leftover falls to about <<KF>> a sheet, the speed is the same every way, no other level is near, and with sheets that grow outward nothing has to be set. About nine tenths of the electron is still in the two lowest patterns.
+- **Wide ports settle, narrow ones do not.** From about 44 degrees up to the width at which the ports touch (54.7) the answer stops moving as patterns are added. At 30 degrees and below there was no balance once all patterns were in.
+- **What it says about his picture.** He called the coat "continuous". Running on through every port was not enough. It also has to run on *smoothly*, so that the spin follows the surface round.
+
+## 2. The frozen lines
+
+<<FROZEN>>
+
+**Two hold and five fail.** They were fixed for ports that leave the spin unchanged. Q189 holds with nothing in it, since there is no electron there for another to compete with. All that follows on ports that keep the spin locked was thought of after these failures, and has not been put to a test fixed beforehand.
+
+## 3. One sheet, all patterns
+
+Port strength at which one electron passes the balance, in stores, by the highest pattern let in:
+
+| Width of the ports | spin unchanged: 15/2 | 21/2 | 27/2 | 31/2 | spin kept to the surface: 15/2 | 21/2 | 27/2 | 31/2 |
+|---|---|---|---|---|---|---|---|---|
+| 20 degrees | <<U20>> | <<S20>> |
+| 30 degrees | <<U30>> | <<S30>> |
+| 40 degrees | <<U40>> | <<S40>> |
+| 54 degrees | <<U54>> | <<S54>> |
+
+At 44 and 48 degrees, with the spin kept, it is 0.61 and 0.49, settled to one per cent.
+
+**The shift.** With the spin unchanged, as the ports are opened past the balance:
+
+| Width, patterns up to 21/2 | 44 | 48 | 52 | 54 |
+|---|---|---|---|---|
+| how fast each level moves away from the middle, in stores for each share of strength | <<P44>> | <<P48>> | <<P52>> | <<P54>> |
+| how fast their middle moves | <<M44>> | <<M48>> | <<M52>> | <<M54>> |
+
+The middle outruns the parting at every width where the answer settles. *By head:* no leak and no step can then hold an electron in the depth. The last steps used the two lowest patterns and ports as small as points. There the middle does not move at all, so this could not be seen.
+
+**Why keeping the spin mends it.** Call the two hands *spin outward* and *spin inward*. *Standard:* on any smooth surface the wave's motion turns one hand into the other and never into itself, so its levels come in pairs, plus and minus. A port that keeps the spin at its angle to the surface respects that; a port that leaves the spin unchanged does not, because the surface curves away inside the patch. With the rule kept the middle stays at nought exactly (checked, to $10^{-13}$), and the electron's two hands are spin outward at one face of the coat and spin inward at the other.
+
+## 4. The full coat with the spin kept (*added after*)
+
+Ports of 54 degrees, strength at the balance, leak 0.1, step 0.125 of a store:
+
+| Sheets | 4 | 6 | 8 | 10 | 12 |
+|---|---|---|---|---|---|
+| leftover, spin unchanged, patterns up to 9/2 | <<L4>> | <<L6>> | <<L8>> | | |
+| leftover, spin kept, patterns up to 9/2 | <<K4>> | <<K6>> | <<K8>> | <<K10>> | <<K12>> |
+| leftover, spin kept, patterns up to 15/2 | <<H4>> | <<H6>> | <<H8>> | | |
+
+- **One electron.** The next level at the same place is <<NX>> of a store away, and no other place in the repeat comes nearer than <<ONE>>. The speed is alike in every direction to a part in $10^4$.
+- **The rule holds.** The electron is there exactly when the balance of one sheet lies between $1-2c$ and $1+2c$ times the port strength, in all of 12 settings. Near the rim of that window it takes longer coats to see it.
+- **Nothing to set.** With 20 sheets that grow outward, changing all stores by 10 per cent either way leaves the leftover at <<G9>>, <<G0>> and <<G1>> of a store, and moves the inner hand from sheet <<PL>> to <<PH>>.
+- **What it is made of.** <<S1>> per cent of the electron's wave is in the patterns with $j=1/2$, none in $3/2$, <<S5>> per cent in $5/2$, and less in each kind above.
+- **The electron's weight** would take about <<NS>> sheets, before the push of all the lights is counted.
+- **Light.** The swap that kept light without a hand in section 9AN holds for every pattern if the spin is kept. With the spin unchanged it fails, so such a coat could have turned light's plane.
+
+## 5. Where this points (*by head, not worked*)
+
+If the coat is one smooth surface that runs through every port by a neck, there is no port strength, no patch and perhaps no leak left to choose. The only number is the neck's width against the voxel's. A very narrow neck is separate voxels, and no electron has passed. A very wide one is the strong port, and one electron has passed (up to four stores, the strongest tried). If so, there has to be a neck width between them at which the electron is exactly light. And sheets further out in a coat have wider necks for their size, so each coat would hold that width at some depth by itself. That is a guess that can be tested on paper.
+
+## 6. What this does not show
+
+- That a real port keeps the spin locked. It is put in, though a smooth surface would do it.
+- Ports narrower than 40 degrees. With all patterns in, they gave nothing.
+- The push of the lights, and the light count, with the higher patterns in.
+- Why there is such a wave, or why there are sheets.
+
+## 7. Sources
+
+From the branch:
+
+<<SOURCES>>
+
+Looked up on 2026-12-24, after the lines were fixed (as summarized to me, not the full paper):
+
+- <<LOOK>>
