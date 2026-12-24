@@ -1,0 +1,1418 @@
+{
+ "jobs": {
+  "stiffness 10 at 0.5 of the ring-down's rate": {
+   "name": "stiffness 10 at 0.5 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.3160012000320825,
+   "window": 0,
+   "worst": 3.774758283725532e-15,
+   "group": "band",
+   "height": 0.9995580080464763,
+   "scatter": 0.0014882905958316709,
+   "power": 0.999113996440942,
+   "power_scatter": 0.002103831624094932,
+   "phase": 0.9810553438413074
+  },
+  "clocks 5 at 0.5 of the ring-down's rate": {
+   "name": "clocks 5 at 0.5 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.3160012000320825,
+   "window": 0,
+   "worst": 5.773159728050814e-15,
+   "group": "band",
+   "height": 0.7847522812610304,
+   "scatter": 0.031029287525657135,
+   "power": 0.6148733262600413,
+   "power_scatter": 0.03444998755402916,
+   "phase": 2.0599912826676396
+  },
+  "clocks 3 at 0.75 of the ring-down's rate": {
+   "name": "clocks 3 at 0.75 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.47400180004812376,
+   "window": 0,
+   "worst": 1.5210055437364645e-14,
+   "group": "band",
+   "height": 0.7111865568489008,
+   "scatter": 0.035194186740771974,
+   "power": 0.5045476878622503,
+   "power_scatter": 0.03541891036304677,
+   "phase": 2.3638800411564387
+  },
+  "stiffness 10 at 1 of the ring-down's rate": {
+   "name": "stiffness 10 at 1 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.632002400064165,
+   "window": 0,
+   "worst": 5.10702591327572e-15,
+   "group": "band",
+   "height": 0.6832307725543436,
+   "scatter": 0.03655584910580815,
+   "power": 0.46546795846135863,
+   "power_scatter": 0.03534678238503779,
+   "phase": 1.7439578031804164
+  },
+  "clocks 5 at 1 of the ring-down's rate": {
+   "name": "clocks 5 at 1 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.632002400064165,
+   "window": 0,
+   "worst": 5.662137425588298e-15,
+   "group": "band",
+   "height": 0.09536843752044225,
+   "scatter": 0.04983443417845726,
+   "power": 0.006611668045203507,
+   "power_scatter": 0.0071653786740839024,
+   "phase": -1.5836993787074602
+  },
+  "clocks 3 at 1.25 of the ring-down's rate": {
+   "name": "clocks 3 at 1.25 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.7900030000802062,
+   "window": 0,
+   "worst": 3.219646771412954e-15,
+   "group": "band",
+   "height": 0.3605934510012646,
+   "scatter": 0.04669455923759724,
+   "power": 0.12784725504260794,
+   "power_scatter": 0.023911793477298063,
+   "phase": -2.5592218876676043
+  },
+  "stiffness 10 at 1.5 of the ring-down's rate": {
+   "name": "stiffness 10 at 1.5 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.9480036000962475,
+   "window": 0,
+   "worst": 8.881784197001252e-15,
+   "group": "band",
+   "height": 0.3495478554576508,
+   "scatter": 0.04690459299442127,
+   "power": 0.11998366241107045,
+   "power_scatter": 0.02329073753604467,
+   "phase": 2.6597600061680975
+  },
+  "clocks 5 at 1.5 of the ring-down's rate": {
+   "name": "clocks 5 at 1.5 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.9480036000962475,
+   "window": 0,
+   "worst": 9.103828801926284e-15,
+   "group": "band",
+   "height": 0.17564100728376209,
+   "scatter": 0.04928435818090897,
+   "power": 0.028420815478350438,
+   "power_scatter": 0.012480574034300293,
+   "phase": -0.856748776628707
+  },
+  "cut 0.5 at 0.5 of the ring-down's rate": {
+   "name": "cut 0.5 at 0.5 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.3160012000320825,
+   "window": 0,
+   "worst": 5.551115123125783e-15,
+   "group": "band",
+   "height": 0.6553533719527282,
+   "scatter": 0.037813417340978275,
+   "power": 0.428058187598808,
+   "power_scatter": 0.03507499579588944,
+   "phase": -1.9954498082040486
+  },
+  "clocks 8 at 0.5 of the ring-down's rate": {
+   "name": "clocks 8 at 0.5 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.3160012000320825,
+   "window": 0,
+   "worst": 6.439293542825908e-15,
+   "group": "band",
+   "height": 0.4652799574442723,
+   "scatter": 0.044313605609416544,
+   "power": 0.21452174315723693,
+   "power_scatter": 0.02922463218031287,
+   "phase": 2.0342073320839997
+  },
+  "missing 0.2 at 0.75 of the ring-down's rate": {
+   "name": "missing 0.2 at 0.75 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.47400180004812376,
+   "window": 0,
+   "worst": 1.4099832412739488e-14,
+   "group": "band",
+   "height": 0.8452504903345419,
+   "scatter": 0.026751975477577104,
+   "power": 0.7137327232188306,
+   "power_scatter": 0.031986374568090406,
+   "phase": 3.0702336175164677
+  },
+  "cut 0.5 at 1 of the ring-down's rate": {
+   "name": "cut 0.5 at 1 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.632002400064165,
+   "window": 0,
+   "worst": 6.328271240363392e-15,
+   "group": "band",
+   "height": 0.19560543668057437,
+   "scatter": 0.04909554168543174,
+   "power": 0.03585111464561223,
+   "power_scatter": 0.013793431180913114,
+   "phase": -2.1512115546391852
+  },
+  "clocks 8 at 1 of the ring-down's rate": {
+   "name": "clocks 8 at 1 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.632002400064165,
+   "window": 0,
+   "worst": 7.66053886991358e-15,
+   "group": "band",
+   "height": 0.16920820899500152,
+   "scatter": 0.04934073088567489,
+   "power": 0.02619691026696352,
+   "power_scatter": 0.01205544044722739,
+   "phase": 0.1841318560964089
+  },
+  "missing 0.2 at 1.25 of the ring-down's rate": {
+   "name": "missing 0.2 at 1.25 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.7900030000802062,
+   "window": 0,
+   "worst": 3.3306690738754696e-15,
+   "group": "band",
+   "height": 0.6265488040615325,
+   "scatter": 0.03901791234846806,
+   "power": 0.39104100638690387,
+   "power_scatter": 0.03460625334895806,
+   "phase": -2.9242696299408864
+  },
+  "cut 0.5 at 1.5 of the ring-down's rate": {
+   "name": "cut 0.5 at 1.5 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.9480036000962475,
+   "window": 0,
+   "worst": 8.659739592076221e-15,
+   "group": "band",
+   "height": 0.3428506143919957,
+   "scatter": 0.0470283191015943,
+   "power": 0.11533488099144755,
+   "power_scatter": 0.022909344994575923,
+   "phase": 1.7300822652684595
+  },
+  "clocks 8 at 1.5 of the ring-down's rate": {
+   "name": "clocks 8 at 1.5 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.9480036000962475,
+   "window": 0,
+   "worst": 9.103828801926284e-15,
+   "group": "band",
+   "height": 0.1817484709243781,
+   "scatter": 0.049228827193614655,
+   "power": 0.030609029256490738,
+   "power_scatter": 0.012883334639673545,
+   "phase": -1.7045808021315194
+  },
+  "clocks 3 at 0.5 of the ring-down's rate": {
+   "name": "clocks 3 at 0.5 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.3160012000320825,
+   "window": 0,
+   "worst": 1.3655743202889425e-14,
+   "group": "band",
+   "height": 0.996712426935772,
+   "scatter": 0.004056103415446899,
+   "power": 0.9934192100332798,
+   "power_scatter": 0.0057173619662485575,
+   "phase": 1.560173090942191
+  },
+  "stiffness 10 at 0.75 of the ring-down's rate": {
+   "name": "stiffness 10 at 0.75 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.47400180004812376,
+   "window": 0,
+   "worst": 1.4876988529977098e-14,
+   "group": "band",
+   "height": 0.9646259865820601,
+   "scatter": 0.013197621302588832,
+   "power": 0.9303291167813662,
+   "power_scatter": 0.01800486793481653,
+   "phase": 1.3786912364980144
+  },
+  "clocks 5 at 0.75 of the ring-down's rate": {
+   "name": "clocks 5 at 0.75 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.47400180004812376,
+   "window": 0,
+   "worst": 1.554312234475219e-14,
+   "group": "band",
+   "height": 0.23001493645939522,
+   "scatter": 0.04872029341033273,
+   "power": 0.050533204004430704,
+   "power_scatter": 0.01602500800079283,
+   "phase": 2.4382973812855973
+  },
+  "clocks 3 at 1 of the ring-down's rate": {
+   "name": "clocks 3 at 1 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.632002400064165,
+   "window": 0,
+   "worst": 4.773959005888173e-15,
+   "group": "band",
+   "height": 0.4371899473024195,
+   "scatter": 0.045024775969147786,
+   "power": 0.1891078195712204,
+   "power_scatter": 0.027911632891080652,
+   "phase": -3.121378040034721
+  },
+  "stiffness 10 at 1.25 of the ring-down's rate": {
+   "name": "stiffness 10 at 1.25 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.7900030000802062,
+   "window": 0,
+   "worst": 3.552713678800501e-15,
+   "group": "band",
+   "height": 0.5079758486872583,
+   "scatter": 0.04312250246011015,
+   "power": 0.25617991263111817,
+   "power_scatter": 0.031034377809481813,
+   "phase": 2.315606918921822
+  },
+  "clocks 5 at 1.25 of the ring-down's rate": {
+   "name": "clocks 5 at 1.25 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.7900030000802062,
+   "window": 0,
+   "worst": 6.217248937900877e-15,
+   "group": "band",
+   "height": 0.21974800112610973,
+   "scatter": 0.04883892034385673,
+   "power": 0.045903943858567144,
+   "power_scatter": 0.015363982900454076,
+   "phase": -1.0780807652480116
+  },
+  "clocks 3 at 1.5 of the ring-down's rate": {
+   "name": "clocks 3 at 1.5 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.9480036000962475,
+   "window": 0,
+   "worst": 8.659739592076221e-15,
+   "group": "band",
+   "height": 0.40316769831467747,
+   "scatter": 0.04581360861605609,
+   "power": 0.1604453062299296,
+   "power_scatter": 0.026205515187940957,
+   "phase": -2.1524342770800615
+  },
+  "missing 0.2 at 0.5 of the ring-down's rate": {
+   "name": "missing 0.2 at 0.5 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.3160012000320825,
+   "window": 0,
+   "worst": 4.884981308350689e-15,
+   "group": "band",
+   "height": 0.9776174928770741,
+   "scatter": 0.01053268425644562,
+   "power": 0.9556250249416101,
+   "power_scatter": 0.014562489642228262,
+   "phase": 1.9790038534466166
+  },
+  "cut 0.5 at 0.75 of the ring-down's rate": {
+   "name": "cut 0.5 at 0.75 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.47400180004812376,
+   "window": 0,
+   "worst": 1.4654943925052066e-14,
+   "group": "band",
+   "height": 0.4973280546406112,
+   "scatter": 0.043432452844257514,
+   "power": 0.24544881597254609,
+   "power_scatter": 0.03060545276541116,
+   "phase": -1.888177224555573
+  },
+  "clocks 8 at 0.75 of the ring-down's rate": {
+   "name": "clocks 8 at 0.75 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.47400180004812376,
+   "window": 0,
+   "worst": 1.6542323066914832e-14,
+   "group": "band",
+   "height": 0.1891774145929224,
+   "scatter": 0.049158632939709526,
+   "power": 0.03337152299956135,
+   "power_scatter": 0.013371939696488833,
+   "phase": 1.125713822708056
+  },
+  "missing 0.2 at 1 of the ring-down's rate": {
+   "name": "missing 0.2 at 1 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.632002400064165,
+   "window": 0,
+   "worst": 7.327471962526033e-15,
+   "group": "band",
+   "height": 0.728181797670265,
+   "scatter": 0.034312118523170794,
+   "power": 0.5290714089807507,
+   "power_scatter": 0.03535438478440623,
+   "phase": -3.0067021366766418
+  },
+  "cut 0.5 at 1.25 of the ring-down's rate": {
+   "name": "cut 0.5 at 1.25 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.7900030000802062,
+   "window": 0,
+   "worst": 3.552713678800501e-15,
+   "group": "band",
+   "height": 0.4424424012603208,
+   "scatter": 0.04489600128347312,
+   "power": 0.1937396275017531,
+   "power_scatter": 0.028164010140888502,
+   "phase": 2.076396843472283
+  },
+  "clocks 8 at 1.25 of the ring-down's rate": {
+   "name": "clocks 8 at 1.25 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.7900030000802062,
+   "window": 0,
+   "worst": 3.552713678800501e-15,
+   "group": "band",
+   "height": 0.0931987362630685,
+   "scatter": 0.04984472117959029,
+   "power": 0.006201508211561902,
+   "power_scatter": 0.007023774774299605,
+   "phase": 0.013075074034296424
+  },
+  "missing 0.2 at 1.5 of the ring-down's rate": {
+   "name": "missing 0.2 at 1.5 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.9480036000962475,
+   "window": 0,
+   "worst": 8.659739592076221e-15,
+   "group": "band",
+   "height": 0.45339120926324084,
+   "scatter": 0.044621392853175554,
+   "power": 0.20357251993702644,
+   "power_scatter": 0.028680076865723596,
+   "phase": -2.137747016101075
+  },
+  "clocks 12 at 0.5 of the ring-down's rate": {
+   "name": "clocks 12 at 0.5 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.3160012000320825,
+   "window": 0,
+   "worst": 6.217248937900877e-15,
+   "group": "band",
+   "height": 0.3741693978009317,
+   "scatter": 0.046426087584398174,
+   "power": 0.13784735664231768,
+   "power_scatter": 0.024660987899486713,
+   "phase": 1.818033738142926
+  },
+  "clocks 12 at 1 of the ring-down's rate": {
+   "name": "clocks 12 at 1 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.632002400064165,
+   "window": 0,
+   "worst": 9.2148511043888e-15,
+   "group": "band",
+   "height": 0.26514342010046077,
+   "scatter": 0.048270825541310944,
+   "power": 0.06797096062412974,
+   "power_scatter": 0.0182494454880638,
+   "phase": 0.39056735525100594
+  },
+  "clocks 12 at 1.5 of the ring-down's rate": {
+   "name": "clocks 12 at 1.5 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.9480036000962475,
+   "window": 0,
+   "worst": 9.103828801926284e-15,
+   "group": "band",
+   "height": 0.32216096480380046,
+   "scatter": 0.04739352431777851,
+   "power": 0.1015415410960557,
+   "power_scatter": 0.02170921003132127,
+   "phase": -1.5291723547477605
+  },
+  "clocks 20 at 0.5 of the ring-down's rate": {
+   "name": "clocks 20 at 0.5 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.3160012000320825,
+   "window": 0,
+   "worst": 8.881784197001252e-15,
+   "group": "band",
+   "height": 0.5768206662754358,
+   "scatter": 0.040894690813548726,
+   "power": 0.331049705305702,
+   "power_scatter": 0.03340163935240331,
+   "phase": 1.4551757954948592
+  },
+  "clocks 20 at 1 of the ring-down's rate": {
+   "name": "clocks 20 at 1 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.632002400064165,
+   "window": 0,
+   "worst": 5.995204332975845e-15,
+   "group": "band",
+   "height": 0.2813078999846334,
+   "scatter": 0.048040966890405115,
+   "power": 0.0768262000939995,
+   "power_scatter": 0.01925095738739239,
+   "phase": -0.029797119770406402
+  },
+  "clocks 20 at 1.5 of the ring-down's rate": {
+   "name": "clocks 20 at 1.5 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.9480036000962475,
+   "window": 0,
+   "worst": 8.992806499463768e-15,
+   "group": "band",
+   "height": 0.3347623641718216,
+   "scatter": 0.04717413376073185,
+   "power": 0.10984044156983187,
+   "power_scatter": 0.0224440369712724,
+   "phase": -1.5861579924832347
+  },
+  "clocks 12 at 0.75 of the ring-down's rate": {
+   "name": "clocks 12 at 0.75 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.47400180004812376,
+   "window": 0,
+   "worst": 1.509903313490213e-14,
+   "group": "band",
+   "height": 0.3924527149229174,
+   "scatter": 0.046046202865925895,
+   "power": 0.15189888065199866,
+   "power_scatter": 0.02564399480054404,
+   "phase": 0.862368026872831
+  },
+  "clocks 12 at 1.25 of the ring-down's rate": {
+   "name": "clocks 12 at 1.25 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.7900030000802062,
+   "window": 0,
+   "worst": 3.774758283725532e-15,
+   "group": "band",
+   "height": 0.29647330618826373,
+   "scatter": 0.04781185921398839,
+   "power": 0.08561044740070173,
+   "power_scatter": 0.02017631094237605,
+   "phase": -0.8813424732345061
+  },
+  "clocks 20 at 0.75 of the ring-down's rate": {
+   "name": "clocks 20 at 0.75 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.47400180004812376,
+   "window": 0,
+   "worst": 1.6209256159527285e-14,
+   "group": "band",
+   "height": 0.39095327732991103,
+   "scatter": 0.04607816000488832,
+   "power": 0.15072126822556223,
+   "power_scatter": 0.02556454051962958,
+   "phase": 1.0132695106974838
+  },
+  "clocks 20 at 1.25 of the ring-down's rate": {
+   "name": "clocks 20 at 1.25 of the ring-down's rate",
+   "samples": 400,
+   "layers": 12,
+   "size": [
+    12,
+    12
+   ],
+   "measure": 0.7900030000802062,
+   "window": 0,
+   "worst": 8.881784197001252e-15,
+   "group": "band",
+   "height": 0.3158516493647852,
+   "scatter": 0.04749984132920458,
+   "power": 0.0975060294801556,
+   "power_scatter": 0.021336935267367147,
+   "phase": -0.8116795730032618
+  },
+  "clocks 3, measure 0.645": {
+   "name": "clocks 3, measure 0.645",
+   "samples": 20,
+   "layers": 40,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 0.645,
+   "window": 0.1,
+   "worst": null,
+   "group": "fast",
+   "height": 0.4962037884235178,
+   "scatter": 0.011176863417032645,
+   "power": 0.24609327737000822,
+   "power_scatter": 0.007844225983642672,
+   "phase": 1.1768937829096324
+  },
+  "clocks 3, measure 6.5": {
+   "name": "clocks 3, measure 6.5",
+   "samples": 100,
+   "layers": 40,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 6.5,
+   "window": 0.1,
+   "worst": null,
+   "group": "fast",
+   "height": 0.10954234229543452,
+   "scatter": 0.012330905508025179,
+   "power": 0.011847473524922299,
+   "power_scatter": 0.0019162997128030325,
+   "phase": 0.1712159634132204
+  },
+  "clocks 3, measure 3.0": {
+   "name": "clocks 3, measure 3.0",
+   "samples": 20,
+   "layers": 40,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 3.0,
+   "window": 0.1,
+   "worst": null,
+   "group": "fast",
+   "height": 0.21133341998142727,
+   "scatter": 0.021367918115811256,
+   "power": 0.04420522647644231,
+   "power_scatter": 0.006402543465353522,
+   "phase": -0.5592406778169191
+  },
+  "clocks 3, measure 13.0": {
+   "name": "clocks 3, measure 13.0",
+   "samples": 100,
+   "layers": 40,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 13.0,
+   "window": 0.1,
+   "worst": null,
+   "group": "fast",
+   "height": 0.12012427916000418,
+   "scatter": 0.013925289229288889,
+   "power": 0.014235928763591265,
+   "power_scatter": 0.0023735817278834202,
+   "phase": 1.4580566179034031
+  },
+  "clocks 3, with spin, 32 wide": {
+   "name": "clocks 3, with spin, 32 wide",
+   "samples": 4,
+   "layers": 12,
+   "size": [
+    32,
+    32
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.1,
+   "worst": null,
+   "group": "fixed",
+   "height": 0.33947134336701934,
+   "scatter": 0.012985952341224714,
+   "power": 0.11507215800920019,
+   "power_scatter": 0.006236640951753636,
+   "phase": 0.5075885774660334
+  },
+  "clocks 3, no spin": {
+   "name": "clocks 3, no spin",
+   "samples": 16,
+   "layers": 12,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 1.49468,
+   "window": 0.1,
+   "worst": null,
+   "group": "fixed",
+   "height": 0.19381258832733547,
+   "scatter": 0.019659385786769065,
+   "power": 0.0371768279446282,
+   "power_scatter": 0.005402330900904797,
+   "phase": 2.509479320311647
+  },
+  "clocks 3, with spin, window 0.2": {
+   "name": "clocks 3, with spin, window 0.2",
+   "samples": 16,
+   "layers": 12,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.2,
+   "worst": null,
+   "group": "fixed",
+   "height": 0.18502171610599946,
+   "scatter": 0.012050408266605146,
+   "power": 0.034087823091417196,
+   "power_scatter": 0.003156454489185053,
+   "phase": -0.15326118798594696
+  },
+  "stiffness 10, with spin": {
+   "name": "stiffness 10, with spin",
+   "samples": 16,
+   "layers": 12,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.1,
+   "worst": null,
+   "group": "fixed",
+   "height": 0.7717005182374914,
+   "scatter": 0.019394478457817402,
+   "power": 0.5951455440533621,
+   "power_scatter": 0.021169493243299472,
+   "phase": -0.7668451351092442
+  },
+  "missing 0.2, with spin": {
+   "name": "missing 0.2, with spin",
+   "samples": 16,
+   "layers": 12,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.1,
+   "worst": null,
+   "group": "fixed",
+   "height": 1.026389406064307,
+   "scatter": 0.017274074947783997,
+   "power": 1.0531768192157394,
+   "power_scatter": 0.025075679431104756,
+   "phase": 0.8854654450100017
+  },
+  "missing 0.2, no spin": {
+   "name": "missing 0.2, no spin",
+   "samples": 16,
+   "layers": 12,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 1.49468,
+   "window": 0.1,
+   "worst": null,
+   "group": "fixed",
+   "height": 0.8871258753247405,
+   "scatter": 0.02286444853664464,
+   "power": 0.7864695356638022,
+   "power_scatter": 0.028690167715999932,
+   "phase": 1.3165522390275362
+  },
+  "slow clocks only 3, with spin": {
+   "name": "slow clocks only 3, with spin",
+   "samples": 16,
+   "layers": 12,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.1,
+   "worst": null,
+   "group": "fixed",
+   "height": 0.4755603144690505,
+   "scatter": 0.008789416835999908,
+   "power": 0.22608035884958524,
+   "power_scatter": 0.005911772997270633,
+   "phase": 1.8726751860858621
+  },
+  "cut 0.5, with spin": {
+   "name": "cut 0.5, with spin",
+   "samples": 16,
+   "layers": 12,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.1,
+   "worst": null,
+   "group": "fixed",
+   "height": 0.6568124656441381,
+   "scatter": 0.01845126584945593,
+   "power": 0.43106216581408474,
+   "power_scatter": 0.01714226548239949,
+   "phase": 0.8658734503300862
+  },
+  "stiffness 10, no spin": {
+   "name": "stiffness 10, no spin",
+   "samples": 16,
+   "layers": 12,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 1.49468,
+   "window": 0.1,
+   "worst": null,
+   "group": "fixed",
+   "height": 0.3982365143641513,
+   "scatter": 0.027375845198548982,
+   "power": 0.15784288447257397,
+   "power_scatter": 0.015436046487389424,
+   "phase": -1.911240133230015
+  },
+  "clocks 3, with spin, 24 layers": {
+   "name": "clocks 3, with spin, 24 layers",
+   "samples": 8,
+   "layers": 24,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.1,
+   "worst": null,
+   "group": "fixed",
+   "height": 0.37992255615857434,
+   "scatter": 0.019916390725834898,
+   "power": 0.14394448605852095,
+   "power_scatter": 0.01070825931321433,
+   "phase": 0.9945732807782096
+  },
+  "fast clocks only 3, with spin": {
+   "name": "fast clocks only 3, with spin",
+   "samples": 16,
+   "layers": 12,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.1,
+   "worst": null,
+   "group": "fixed",
+   "height": 1.138669821641958,
+   "scatter": 0.008001454869196912,
+   "power": 1.2965049394381045,
+   "power_scatter": 0.012885080307119287,
+   "phase": -1.160919323625669
+  },
+  "clocks 3, with spin": {
+   "name": "clocks 3, with spin",
+   "samples": 16,
+   "layers": 12,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.1,
+   "worst": null,
+   "group": "fixed",
+   "height": 0.3419056696935905,
+   "scatter": 0.011042738454966353,
+   "power": 0.1167775448960378,
+   "power_scatter": 0.00534086147724989,
+   "phase": 0.5820019953025781
+  },
+  "cut 0.5, no spin": {
+   "name": "cut 0.5, no spin",
+   "samples": 16,
+   "layers": 12,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 1.49468,
+   "window": 0.1,
+   "worst": null,
+   "group": "fixed",
+   "height": 0.6908080784427699,
+   "scatter": 0.03511407644412581,
+   "power": 0.47598280287726824,
+   "power_scatter": 0.03432685377192488,
+   "phase": 0.6464299596077667
+  },
+  "clocks 3, with spin, window 0.03": {
+   "name": "clocks 3, with spin, window 0.03",
+   "samples": 16,
+   "layers": 12,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.03,
+   "worst": null,
+   "group": "fixed",
+   "height": 0.44897153024358233,
+   "scatter": 0.017907285731979725,
+   "power": 0.2012547640869772,
+   "power_scatter": 0.011374602189642109,
+   "phase": 0.7156839783966502
+  },
+  "patches without end, 63 layers": {
+   "name": "patches without end, 63 layers",
+   "samples": 3000,
+   "layers": 63,
+   "size": [
+    1
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.1,
+   "worst": null,
+   "group": "sizes",
+   "height": 0.4459035647226368,
+   "scatter": 0.0160650315808733,
+   "power": 0.19857190379266032,
+   "power_scatter": 0.0101339419154972,
+   "phase": 0.11650573252099056
+  },
+  "patches without end, 31 layers": {
+   "name": "patches without end, 31 layers",
+   "samples": 3000,
+   "layers": 31,
+   "size": [
+    1
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.1,
+   "worst": null,
+   "group": "sizes",
+   "height": 0.48537263458405455,
+   "scatter": 0.015822051900940957,
+   "power": 0.23533625707671008,
+   "power_scatter": 0.01086346653298834,
+   "phase": 0.09569204884646622
+  },
+  "patches 1 times as broad as deep, 63 layers": {
+   "name": "patches 1 times as broad as deep, 63 layers",
+   "samples": 100,
+   "layers": 63,
+   "size": [
+    256
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.1,
+   "worst": null,
+   "group": "sizes",
+   "height": 0.5839464818130004,
+   "scatter": 0.01206252527982078,
+   "power": 0.34084798910565445,
+   "power_scatter": 0.00996259796175331,
+   "phase": 0.4249293791197611
+  },
+  "patches 1 times as broad as deep, 15 layers": {
+   "name": "patches 1 times as broad as deep, 15 layers",
+   "samples": 400,
+   "layers": 15,
+   "size": [
+    256
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.1,
+   "worst": null,
+   "group": "sizes",
+   "height": 0.5828743629028053,
+   "scatter": 0.004611918532443732,
+   "power": 0.33972125313680124,
+   "power_scatter": 0.0038017046663631833,
+   "phase": 0.21502191559867173
+  },
+  "patches without end, 15 layers": {
+   "name": "patches without end, 15 layers",
+   "samples": 3000,
+   "layers": 15,
+   "size": [
+    1
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.1,
+   "worst": null,
+   "group": "sizes",
+   "height": 0.5174551047594597,
+   "scatter": 0.01566422599352686,
+   "power": 0.2675144174656471,
+   "power_scatter": 0.0114655814787975,
+   "phase": 0.04461525730281798
+  },
+  "patches 4 times as broad as deep, 63 layers": {
+   "name": "patches 4 times as broad as deep, 63 layers",
+   "samples": 100,
+   "layers": 63,
+   "size": [
+    256
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.1,
+   "worst": null,
+   "group": "sizes",
+   "height": 0.45610306456158184,
+   "scatter": 0.023409756075717842,
+   "power": 0.2074819888229419,
+   "power_scatter": 0.015109869224944755,
+   "phase": 0.20699557272262406
+  },
+  "patches 4 times as broad as deep, 15 layers": {
+   "name": "patches 4 times as broad as deep, 15 layers",
+   "samples": 400,
+   "layers": 15,
+   "size": [
+    256
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.1,
+   "worst": null,
+   "group": "sizes",
+   "height": 0.5246145611943925,
+   "scatter": 0.007558893656451092,
+   "power": 0.2751633009438755,
+   "power_scatter": 0.005608362969512847,
+   "phase": 0.037381040595213376
+  },
+  "patches 1 times as broad as deep, 31 layers": {
+   "name": "patches 1 times as broad as deep, 31 layers",
+   "samples": 200,
+   "layers": 31,
+   "size": [
+    256
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.1,
+   "worst": null,
+   "group": "sizes",
+   "height": 0.5649064854167518,
+   "scatter": 0.007404442632467682,
+   "power": 0.31906451149520937,
+   "power_scatter": 0.005915651535147526,
+   "phase": 0.34309350758235674
+  },
+  "patches 4 times as broad as deep, 31 layers": {
+   "name": "patches 4 times as broad as deep, 31 layers",
+   "samples": 200,
+   "layers": 31,
+   "size": [
+    256
+   ],
+   "measure": 0.632002400064165,
+   "window": 0.1,
+   "worst": null,
+   "group": "sizes",
+   "height": 0.49062100834317635,
+   "scatter": 0.014256412167088351,
+   "power": 0.2405057285397972,
+   "power_scatter": 0.009893797956692178,
+   "phase": 0.13953575307286947
+  },
+  "ends uneven, patches 100 wide": {
+   "name": "ends uneven, patches 100 wide",
+   "samples": 90,
+   "layers": 12,
+   "size": [
+    400
+   ],
+   "measure": 1.49468,
+   "window": 0.1,
+   "worst": null,
+   "group": "uneven",
+   "height": 0.06127449434894496,
+   "scatter": 0.03284081046921123,
+   "power": 0.0026760448254442345,
+   "power_scatter": 0.0030433432430829657,
+   "phase": 1.0706365341712443
+  },
+  "ends uneven, patches 40 wide": {
+   "name": "ends uneven, patches 40 wide",
+   "samples": 60,
+   "layers": 12,
+   "size": [
+    400
+   ],
+   "measure": 1.49468,
+   "window": 0.1,
+   "worst": null,
+   "group": "uneven",
+   "height": 0.04455041479741106,
+   "scatter": 0.0335806518109427,
+   "power": 0.0008570792825736131,
+   "power_scatter": 0.0023974654882354344,
+   "phase": 0.1335169696113118
+  },
+  "ends uneven, patches 10 wide": {
+   "name": "ends uneven, patches 10 wide",
+   "samples": 40,
+   "layers": 12,
+   "size": [
+    400
+   ],
+   "measure": 1.49468,
+   "window": 0.1,
+   "worst": null,
+   "group": "uneven",
+   "height": 0.08817950184233493,
+   "scatter": 0.02990403504881683,
+   "power": 0.006881373232961484,
+   "power_scatter": 0.0038348937814179865,
+   "phase": -1.0099336072808336
+  },
+  "ends uneven, patches 2 wide": {
+   "name": "ends uneven, patches 2 wide",
+   "samples": 30,
+   "layers": 12,
+   "size": [
+    400
+   ],
+   "measure": 1.49468,
+   "window": 0.1,
+   "worst": null,
+   "group": "uneven",
+   "height": 0.2122860410967854,
+   "scatter": 0.026295604564962903,
+   "power": 0.044373904425109155,
+   "power_scatter": 0.007924632548712566,
+   "phase": -2.019912401926973
+  },
+  "ends uneven, patches 5 wide": {
+   "name": "ends uneven, patches 5 wide",
+   "samples": 40,
+   "layers": 12,
+   "size": [
+    400
+   ],
+   "measure": 1.49468,
+   "window": 0.1,
+   "worst": null,
+   "group": "uneven",
+   "height": 0.1378519441939661,
+   "scatter": 0.027941089391001164,
+   "power": 0.018222454041700427,
+   "power_scatter": 0.005502835752527738,
+   "phase": -1.6405406161223746
+  },
+  "ends uneven both ways, patches 1 wide": {
+   "name": "ends uneven both ways, patches 1 wide",
+   "samples": 40,
+   "layers": 12,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 1.49468,
+   "window": 0.1,
+   "worst": null,
+   "group": "uneven",
+   "height": 0.9242039245992332,
+   "scatter": 0.01127921040187721,
+   "power": 0.8540256736573352,
+   "power_scatter": 0.014742721958987877,
+   "phase": -0.42698794432974646
+  },
+  "ends uneven both ways, patches 2 wide": {
+   "name": "ends uneven both ways, patches 2 wide",
+   "samples": 40,
+   "layers": 12,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 1.49468,
+   "window": 0.1,
+   "worst": null,
+   "group": "uneven",
+   "height": 0.8023836991215858,
+   "scatter": 0.025029372363663274,
+   "power": 0.6431931311351206,
+   "power_scatter": 0.0284087860708131,
+   "phase": -0.17854851778190778
+  },
+  "ends uneven both ways, patches 4 wide": {
+   "name": "ends uneven both ways, patches 4 wide",
+   "samples": 40,
+   "layers": 12,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 1.49468,
+   "window": 0.1,
+   "worst": null,
+   "group": "uneven",
+   "height": 0.4676496709391241,
+   "scatter": 0.06996273929512106,
+   "power": 0.21380142983979397,
+   "power_scatter": 0.04652849421258964,
+   "phase": 0.22407535555476474
+  },
+  "ends uneven both ways, patches 8 wide": {
+   "name": "ends uneven both ways, patches 8 wide",
+   "samples": 60,
+   "layers": 12,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 1.49468,
+   "window": 0.1,
+   "worst": null,
+   "group": "uneven",
+   "height": 0.15782284068214808,
+   "scatter": 0.07408057401010773,
+   "power": 0.019420117595315645,
+   "power_scatter": 0.017421386934362973,
+   "phase": 1.5827371153231347
+  },
+  "ends uneven both ways, patches 12 wide": {
+   "name": "ends uneven both ways, patches 12 wide",
+   "samples": 60,
+   "layers": 12,
+   "size": [
+    24,
+    24
+   ],
+   "measure": 1.49468,
+   "window": 0.1,
+   "worst": null,
+   "group": "uneven",
+   "height": 0.23563920764766638,
+   "scatter": 0.11359594630269092,
+   "power": 0.0426217971644162,
+   "power_scatter": 0.039994116266375626,
+   "phase": 2.0088236265087716
+  }
+ },
+ "over_the_band": {
+  "stiffness 10": {
+   "power": 0.5542149293451711,
+   "power_scatter": 0.011106011818510769,
+   "rates": 5
+  },
+  "clocks 5": {
+   "power": 0.14926859152931862,
+   "power_scatter": 0.008687374457757305,
+   "rates": 5
+  },
+  "clocks 3": {
+   "power": 0.3950734557478576,
+   "power_scatter": 0.01153212830898349,
+   "rates": 5
+  },
+  "cut 0.5": {
+   "power": 0.20368652534203338,
+   "power_scatter": 0.012124780192806191,
+   "rates": 5
+  },
+  "clocks 8": {
+   "power": 0.06218014277836289,
+   "power_scatter": 0.007466017051187756,
+   "rates": 5
+  },
+  "missing 0.2": {
+   "power": 0.5586085366930243,
+   "power_scatter": 0.013424256204274598,
+   "rates": 5
+  },
+  "clocks 12": {
+   "power": 0.1089738372830407,
+   "power_scatter": 0.009954284258666186,
+   "rates": 5
+  },
+  "clocks 20": {
+   "power": 0.15318872893505026,
+   "power_scatter": 0.011133398772900675,
+   "rates": 5
+  }
+ }
+}
