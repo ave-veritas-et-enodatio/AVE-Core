@@ -82,7 +82,7 @@ Each wave's rate falls behind its long-wave speed as $1-s\,(kR)^2$, with R the v
 
 - **I had expected light to run ahead.** It does not: along two of the three directions it is behind, and along the third the two are alike as near as can be told. A photon falls apart only if it is ahead. Over all directions, worked from the axes by the net's symmetry, none was found. *Left open:* right along the long diagonal, at energies near the grain's own, light does get ahead.
 - **The other way round.** Along a cube axis the electron's wave does not fall behind at all, so a fast enough electron outruns light and sheds it. The Crab nebula shows light of $1.12\pm0.09$ PeV, so if electrons make that light, as is generally held, it has some of 1.03 PeV at least. That asks for neighbors closer than <<DC1>> m, and <<DC2>> m if the electrons reach 2.3 PeV. Along a face's diagonal the ceiling is about eight times looser.
-- The step on the two speeds found light's own slowing separately, 0.086 to 0.091, the same as here. Its ceiling and the ones already on the branch lie at $0.7$ to $1.3\times10^{-31}$ m, so this one agrees with them and adds no new limit at 2.3 PeV.
+- The step on the two speeds found light's own slowing separately, 0.086 to 0.091, the same as here. Ceilings of $0.7$ to $1.3\times10^{-31}$ m were on the branch already, but for another kind of electron, a wave that hops from voxel to voxel, and from light of 3.3 PeV that does not part into a pair. They are alike in size to this one and rest on something else. *Corrected at 19:47Z:* this line first counted that step's own ceiling, $8\times10^{-32}$ m, as one more that agrees. That step is withdrawing it.
 
 ## 7. Auto-resonance
 
@@ -139,6 +139,7 @@ Each wave's rate falls behind its long-wave speed as $1-s\,(kR)^2$, with R the v
 ## 13. Where I was wrong
 
 - Q306: I read a hint in the last step's outputs as light rolling off less than the electron. It rolls off more.
+- *Added at 19:47Z:* in section 6 I had taken the ceiling of the step on the two speeds as agreeing with mine, without checking how it was drawn. It used a limit for electrons faster than light, where light's own slowing would make such an electron slower. That thread found this itself.
 - At 18:56Z I told Grant that the time of arrival decides whether a pair forms. That is so for beams that cross or are tightly focused. For two packets head on along one line, a late one only moves the place where they meet.
 
 ## 14. Sources
