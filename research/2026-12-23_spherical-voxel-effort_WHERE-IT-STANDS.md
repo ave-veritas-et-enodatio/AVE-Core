@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 05:11Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with eight lines fixed, none worked, on his (2,3) as a knotted line (section 9AA), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 05:21Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -369,6 +369,7 @@ The reasoning is in sections 8 and 9 of
 | 35 | One blocked voxel cannot trap a current that runs round its outside, and neither can any closed loop of up to twelve blocked voxels. A coat in step across all ports would stop light | every loop shape up to twelve on the four-port net; one of fourteen does trap a turn | `research/2026-12-24_one-superconducting-coat-is-the-surface-light-already-rides-in-step-on-each-voxel-and-loose-across-the-ports-and-one-blocked-voxel-traps-no-current-round-its-outside_result.md` |
 | 36 | On the four-port net with one plain hop, a fast electron outruns light and a fast positron lags, at any grain allowed | exact levels, 25 directions, eight meetings, checked two ways; a further hop of a twelfth cancels it, by hand | `research/2026-12-24_nothing-in-the-medium-sets-the-voxels-size-the-old-figure-is-a-right-ceiling-air-showers-lower-it-energy-is-the-better-handle-and-the-four-port-electron-needs-one-more-hop_result.md` |
 | 37 | A lock of one voxel as the electron: nothing found can pay for its cost, tune it safely, make it light to push, or screen it; a (2,3) round its ports adds to it | an argument for any net, checked at every filling of 1,024 voxels; sums and curvatures on the four-port net | `research/2026-12-24_a-lock-of-one-voxel-can-never-be-the-electron-its-cost-cannot-be-paid-screened-or-pushed-lightly-and-a-2-3-round-its-ports-only-adds-to-it_result.md` |
+| 38 | A winding pattern in the link carries whole charge, p times q units: 1 for (1,1), 2 for (1,2), 6 for (2,3). On the four-port net the link's four parts are alike by symmetry | exact levels on simple cubic, two hands, up to 8,000 voxels; second-order sums on the four-port net | `research/2026-12-24_the-2-3-in-the-link-brings-six-units-of-whole-charge-and-not-one-nothing-holds-its-size-and-the-plain-wave-is-lighter-four-open-ports-make-the-links-four-parts-alike_result.md` |
 
 ## 6. What failed or is closed
 
@@ -412,6 +413,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | His circulating current as the (2,3) lock | **A form of it, not yet the lock.** The ports make his tetrahedron, and the background forces a half-turn current that stays. Two and three are not picked | row 33 above; section 9V |
 | His whole picture: a locked center, turns in it, four neighbors, a constant push | **A consistent lock with a pointlike charge, and not the electron's weight.** Whole numbers keep it shut; two and three are not picked | row 34 above; section 9W |
 | Weight, if the electron is a lock made of the grain's own parts | **No.** It weighs at the grain's level and is as heavy to push. Light things live in the ripple | row 37 above; section 9Y |
+| A (2,3) knotted line as the electron, of the net's own parts or in the link | **No.** The first comes undone at no cost or is nanometers wide; the second brings six units, is not held, is spread over 2.2 electron lengths and is not lighter than the plain wave | row 38 above; section 9AA |
 
 ## 7. How the steps fit together
 
@@ -1952,7 +1954,7 @@ Circuit drawing: `research/2026-12-23_spherical-voxel-working-scripts/turns/circ
 | A circulating current on a ring of voxels, toroidal and poloidal | his | worked: the medium forces half a turn that stays; two and three would need a strong, handed coupling of the two ways round |
 | Three voxels docked through a fourth to balance | his | worked: they cancel, or leave one unit; no lock |
 | Trapped turns at all four ports, as what keeps them locked | his picture as a whole; the way a turn shuts a port is mine | worked: they shut it exactly if a contact has a rim; heavy (section 9W), and closed as the electron by its weight (section 9Y) |
-| A (2,3) as a knotted line, the simplest knot | his | put forward 05:00Z; lines fixed, none worked (section 9AA) |
+| A (2,3) as a knotted line, the simplest knot | his | worked: a real pattern in the link, but it brings six units of charge, nothing holds it, and the plain wave is lighter (section 9AA) |
 
 He proposed the three between 04:23Z and 04:28Z, spoken, machine-transcribed. When told
 that voxels on neither net form triangles, he said: "The voxels don't, but what about the
@@ -2103,16 +2105,57 @@ size the right way to think about it, or is amount of energy a better way?"
 - **So the working assumption of four open ports (section 9Q, question 42) now has a cost,** and
   every result on that net that uses the electron's wave leans on that further hop.
 
-## 9AA. The (2,3) as a knotted line: his candidate, and the lines fixed (none worked)
+## 9AA. The (2,3) as a knotted line: his candidate, and the step's result
 
-**Status, 2026-12-24, 05:11Z: defined; eight lines fixed; none worked.** Test note:
+**Status, 2026-12-24, 05:21Z: worked.** Eight lines: six hold; Q87 fails for the (1,1) and holds for the
+(2,3); Q89 fails. Test note:
 `research/2026-12-24_the-2-3-as-a-knotted-line-can-it-cross-itself-what-would-hold-its-size-where-does-the-charge-sit-and-what-does-it-weigh-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_the-2-3-in-the-link-brings-six-units-of-whole-charge-and-not-one-nothing-holds-its-size-and-the-plain-wave-is-lighter-four-open-ports-make-the-links-four-parts-alike_result.md`.
 
-His words are in section 9Y. What will be asked: whether a line made of the net's own parts can pass
-through itself; what a tube of whole flux in the shape of the knot weighs; whether the plain ring
-is lighter; and then the same (2,3) in the link, which has four parts: the whole number it carries,
-the charge that comes with it, whether anything holds its size, how wide the charge is, and what it
-weighs. Only the first step of the order of work is taken here: is there a pattern that holds itself.
+His words are in section 9Y.
+
+- **The geometry is right.** The (2,3) is the simplest knot, and this medium has a place for it: the
+  link has four parts, and a pattern that turns two of them twice one way and the other two three
+  times the other way is made of (2,3) knots.
+- **It brings whole charge, and six units of it.** The count is p times q: 1, 2 and 6 for (1,1),
+  (1,2) and (2,3), read from the filled levels. One electron asks for one and one. Whole charge by
+  winding is a form the medium gives, with nothing fitted.
+- **Nothing found holds its size.** The sea and the charge squeeze it down to about a voxel. An even
+  pressure pushes in as well. So there is no operating point yet and no modes to look for.
+- **It fails two tests that come before that.** Where it carries its charge, the charge is spread over
+  2.2 electron lengths, $8\times10^6$ times too wide. And the same charge is lighter as a plain wave.
+- **A line of the net's own parts is not locked by a knot.** The shortest (2,3), 36 rings, comes undone
+  one contact at a time without ever growing. A tube of whole flux in that shape is as light as an
+  electron only when it is 0.6 to 2.3 nanometers wide.
+- **Good news for four open ports.** On that net the link's four parts are four ripples of the level,
+  alike by symmetry. On simple cubic they are not alike, and a pattern as wide as the electron then
+  weighs some $10^{30}$ electrons. So the lead in section 9Y, that a pattern in the ripple is light,
+  holds only where the parts are alike.
+
+## 9AB. A check from first principles of what is being tried: his request
+
+*Grant*, typed, 05:19Z: "Step back and take a first principles audit of what we are trying". He was given
+an answer at once, and it was then set against the results here. **It stands, with the notes in the
+last column.** None of it is a ruling. Whether "stable" may mean "nothing lighter to turn into" is his
+to say, and he has not said.
+
+| Point | Does it stand? |
+|---|---|
+| Anything built of a few voxels is too heavy, for one reason: energy goes as one over size | **Yes** (section 9Y). At the coarsest grain it is at least $10^{14}$ electrons |
+| A wave needs no lock to be stable. Charge is kept, so the lightest charged thing has nothing to turn into | **Yes**, by the kept count (section 2.2). Not worked: every other thing that could carry the count |
+| The plain wave of charge in the rippled background may already have the electron's form | **For most of the list.** Whole charge, Coulomb's field, light left free and a sharp charge without help; rest rate, inertia, spin one-half with g = 2 on the background. Exclusion fits and does not follow: its sign is put in |
+| Put in by hand: Planck's constant, contacts that act as angles, the exclusion sign, the four ports with their twist, the ripple's size | **Yes, and three more:** that the charge feels the twist; that the charge's wave has light's speed, on every net; and that the ripple is there at all |
+| Missing: what makes the ripple | **Yes, and first.** On four ports also why its arrow points one way, since all four ways are alike (section 9AA) |
+| Missing: why four copies of the electron | **Yes** on four ports. Two on simple cubic |
+| Missing: one top speed on four ports | **Yes** (section 9Z). There the electron runs ahead and the positron behind; one more hop would mend it, by hand |
+| Missing: one medium with all of it at once | **Yes.** Simple cubic has no first-order fault in speed and two copies, but its ripple's parts are not alike and nothing there supplies the turn of 120 degrees. Four ports have the twist and the alike parts, and the fault in speed |
+
+**What has been tried as a lock, and what closed it:** one port shut to one neighbor (holds no charge);
+a voxel with all four ports shut (weight); turns kept round the ports (weight); a (2,3) in the voxels'
+alignment (weight, no charge); a pattern of seats (undoes from its edge); a circulating pair on a ring
+of six (grain-sized); a (2,3) in the link (six units, not held, spread charge). **Seven tries, and in
+each the plain wave was the lighter or the sharper thing.** That is the case for giving the wave the
+main effort (*mine*).
 
 ## 10. How far to trust it
 
@@ -2371,3 +2414,6 @@ document doesn't have to be one page."
   section 7 added; the locked center is closed as a candidate for the electron, by its weight.
 - **2026-12-24, 05:11Z by the clock as read now.** Section 9AA added: his (2,3) as a knotted line. Eight
   lines fixed, none worked.
+- **2026-12-24, 05:21Z by the clock as read now.** Section 9AA filled from the result; row 38 and a row in
+  section 6 added. Section 9AB added: his request for a check from first principles, set against
+  the results.

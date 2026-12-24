@@ -1,0 +1,60 @@
+{
+ "p": 1,
+ "q": 1,
+ "hand": 1,
+ "link": 0.35,
+ "rest_rate_in_hops": 0.7,
+ "side": 24,
+ "blocks": 4,
+ "electron_length_in_sites": 2.857142857142857,
+ "edge": [
+  -0.7000000000000004,
+  0.6999999999999938
+ ],
+ "even_level_and_hop": [
+  -1.24745264707617,
+  -1.2237861386880524,
+  -1.2238812727595705
+ ],
+ "rows": [
+  {
+   "size_in_sites": 0.5,
+   "size_in_electron_lengths": 0.175,
+   "more_below_the_middle": 0,
+   "inside_the_gap": [],
+   "energy_over_rest_rate_with_-1": -0.04441865186631081,
+   "energy_over_rest_rate_with_+0": -1.0444186518621532,
+   "energy_over_rest_rate_with_+1": -0.045267342304993824,
+   "half_the_sum_of_levels_over_rest_rate": -1.0000000000010394,
+   "even_part_over_rest_rate": 0.0
+  },
+  {
+   "size_in_sites": 1.5,
+   "size_in_electron_lengths": 0.5249999999999999,
+   "more_below_the_middle": 0,
+   "inside_the_gap": [],
+   "energy_over_rest_rate_with_-1": 5.2653910752165505,
+   "energy_over_rest_rate_with_+0": 4.28268664139718,
+   "energy_over_rest_rate_with_+1": 5.276831504202814,
+   "half_the_sum_of_levels_over_rest_rate": 0.10262122802877068,
+   "even_part_over_rest_rate": 1.6238193788615016
+  },
+  {
+   "size_in_sites": 2.8571,
+   "size_in_electron_lengths": 0.9999849999999999,
+   "more_below_the_middle": 0,
+   "inside_the_gap": [
+    -0.4312059597089351,
+    0.8742988743607341,
+    0.8742988743607342,
+    0.8742988743607423
+   ],
+   "energy_over_rest_rate_with_-1": 13.448740026916703,
+   "energy_over_rest_rate_with_+0": 13.01753406720049,
+   "energy_over_rest_rate_with_+1": 13.891832941564125,
+   "half_the_sum_of_levels_over_rest_rate": -0.07319599246329744,
+   "even_part_over_rest_rate": 11.14446116369178
+  }
+ ],
+ "seconds": 52.6
+}

@@ -1,0 +1,29 @@
+{
+ "h/e (2,3)": {
+  "weight_times_width": 5982.078150765734,
+  "width_for_one_electron_in_electron_lengths": 5982.078150765734,
+  "width_in_nm": 2.310034916468526,
+  "weight_at_one_electron_length": 5982.078150765734
+ },
+ "h/e ring": {
+  "weight_times_width": 1148.0301021164107,
+  "width_for_one_electron_in_electron_lengths": 1148.0301021164107,
+  "width_in_nm": 0.4433224632323416,
+  "weight_at_one_electron_length": 1148.0301021164107
+ },
+ "h/2e (2,3)": {
+  "weight_times_width": 1495.5195376914335,
+  "width_for_one_electron_in_electron_lengths": 1495.5195376914335,
+  "width_in_nm": 0.5775087291171315,
+  "weight_at_one_electron_length": 1495.5195376914335
+ },
+ "h/2e ring": {
+  "weight_times_width": 287.0075255291027,
+  "width_for_one_electron_in_electron_lengths": 287.0075255291027,
+  "width_in_nm": 0.1108306158080854,
+  "weight_at_one_electron_length": 287.0075255291027
+ },
+ "hydrogen_across_in_electron_lengths": 274.07199835518026,
+ "ratio": 5.210732836828654,
+ "seconds": 0.0
+}

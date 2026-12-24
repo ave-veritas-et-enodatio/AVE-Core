@@ -1,0 +1,113 @@
+{
+ "p": 1,
+ "q": 1,
+ "hand": -1,
+ "link": 0.7,
+ "rest_rate_in_hops": 1.4,
+ "side": 12,
+ "blocks": 4,
+ "electron_length_in_sites": 1.4285714285714286,
+ "edge": [
+  -1.399999999999996,
+  1.3999999999999964
+ ],
+ "even_level_and_hop": [
+  -1.3924512858588765,
+  -1.3043830460540087,
+  -1.3055937179272297
+ ],
+ "rows": [
+  {
+   "size_in_sites": 0.5,
+   "size_in_electron_lengths": 0.35,
+   "more_below_the_middle": 0,
+   "inside_the_gap": [
+    0.894918364674351
+   ],
+   "energy_over_rest_rate_with_-1": 0.6974031181312057,
+   "energy_over_rest_rate_with_+0": -0.30259688186853445,
+   "energy_over_rest_rate_with_+1": 0.592321482805411,
+   "half_the_sum_of_levels_over_rest_rate": -1.000000000000065,
+   "even_part_over_rest_rate": 0.0
+  },
+  {
+   "size_in_sites": 1.0,
+   "size_in_electron_lengths": 0.7,
+   "more_below_the_middle": 0,
+   "inside_the_gap": [
+    -0.9240534412442567,
+    -0.9240534412442528,
+    0.9686167447596766
+   ],
+   "energy_over_rest_rate_with_-1": 1.9545159733609452,
+   "energy_over_rest_rate_with_+0": 1.0304625321165466,
+   "energy_over_rest_rate_with_+1": 1.9990792768762082,
+   "half_the_sum_of_levels_over_rest_rate": -0.016697589935899617,
+   "even_part_over_rest_rate": 0.9246470255771135
+  },
+  {
+   "size_in_sites": 1.4286,
+   "size_in_electron_lengths": 1.00002,
+   "more_below_the_middle": 0,
+   "inside_the_gap": [
+    -0.876716494245067,
+    -0.8767164942450636,
+    -0.8158258655986378,
+    0.46416508819177477,
+    0.9636663032889586,
+    0.9636663032889651
+   ],
+   "energy_over_rest_rate_with_-1": 5.392474497169003,
+   "energy_over_rest_rate_with_+0": 4.576648631570412,
+   "energy_over_rest_rate_with_+1": 5.04081371976229,
+   "half_the_sum_of_levels_over_rest_rate": 0.22311909371182995,
+   "even_part_over_rest_rate": 2.5840183876836176
+  },
+  {
+   "size_in_sites": 2.0,
+   "size_in_electron_lengths": 1.4,
+   "more_below_the_middle": 0,
+   "inside_the_gap": [
+    -0.9656029791820355,
+    -0.7322159817532488,
+    -0.7322159817532453,
+    -0.6834409363116695,
+    0.10290178868110107,
+    0.9158913631008512,
+    0.9190153101300537,
+    0.9190153101300603
+   ],
+   "energy_over_rest_rate_with_-1": 9.79688757994544,
+   "energy_over_rest_rate_with_+0": 9.113446643633715,
+   "energy_over_rest_rate_with_+1": 9.21634843231524,
+   "half_the_sum_of_levels_over_rest_rate": 0.16928878862342703,
+   "even_part_over_rest_rate": 7.031014087877039
+  },
+  {
+   "size_in_sites": 2.8571,
+   "size_in_electron_lengths": 1.9999699999999998,
+   "more_below_the_middle": 1,
+   "inside_the_gap": [
+    -0.9691416180708144,
+    -0.9691416180708132,
+    -0.963051017093293,
+    -0.9481617769815452,
+    -0.930245130598035,
+    -0.9207726600310708,
+    -0.6437850001776471,
+    -0.6356882771017964,
+    -0.6356882771017947,
+    -0.17590061415854905,
+    0.8591284975992406,
+    0.8608791730029217,
+    0.8608791730029284
+   ],
+   "energy_over_rest_rate_with_-1": 24.62829729106326,
+   "energy_over_rest_rate_with_+0": 23.992609013961818,
+   "energy_over_rest_rate_with_+1": 23.81670839980286,
+   "half_the_sum_of_levels_over_rest_rate": -0.07319599246329744,
+   "even_part_over_rest_rate": 20.45247159747881
+  }
+ ],
+ "seconds": 0.4
+}

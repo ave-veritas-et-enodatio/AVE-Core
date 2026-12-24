@@ -1,0 +1,21 @@
+{
+ "1,1": {
+  "covers": 0.9999698965794844,
+  "stiffness_energy_over_size": 59.374447296638294
+ },
+ "1,2": {
+  "covers": 1.9988841478184354,
+  "stiffness_energy_over_size": 118.65388048010115
+ },
+ "2,3": {
+  "covers": 5.989995378314183,
+  "stiffness_energy_over_size": 276.40516272161693
+ },
+ "lines_of_the_2_3": {
+  "knot_number": 3,
+  "and_the_other": 3,
+  "linked": -6.0000521933800774,
+  "plain_ring_knot_number": 1
+ },
+ "seconds": 21.9
+}

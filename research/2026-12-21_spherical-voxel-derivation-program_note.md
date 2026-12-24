@@ -1410,3 +1410,7 @@ A lock of one voxel can never be the electron in this medium: its cost cannot be
 **2026-12-24, 05:11Z, the (2,3) as a knotted line: test note.**
 `research/2026-12-24_the-2-3-as-a-knotted-line-can-it-cross-itself-what-would-hold-its-size-where-does-the-charge-sit-and-what-does-it-weigh-definitions-and-tests_prereg.md`.
 Eight lines fixed, none worked.
+
+**2026-12-24, 05:21Z, the (2,3) as a knotted line: result.**
+`research/2026-12-24_the-2-3-in-the-link-brings-six-units-of-whole-charge-and-not-one-nothing-holds-its-size-and-the-plain-wave-is-lighter-four-open-ports-make-the-links-four-parts-alike_result.md`.
+In the link it brings whole charge, six units and not one. Nothing found holds its size, its charge is spread, and the plain wave is lighter. A line of the net's own parts can cross itself at no cost. Four open ports make the link's four parts alike. Six of eight lines hold.

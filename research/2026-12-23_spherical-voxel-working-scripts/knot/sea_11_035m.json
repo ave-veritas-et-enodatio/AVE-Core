@@ -1,0 +1,38 @@
+{
+ "p": 1,
+ "q": 1,
+ "hand": -1,
+ "link": 0.35,
+ "rest_rate_in_hops": 0.7,
+ "side": 24,
+ "blocks": 4,
+ "electron_length_in_sites": 2.857142857142857,
+ "edge": [
+  -0.7000000000000004,
+  0.6999999999999938
+ ],
+ "even_level_and_hop": [
+  -1.24745264707617,
+  -1.2237861386880524,
+  -1.2238812727595705
+ ],
+ "rows": [
+  {
+   "size_in_sites": 2.8571,
+   "size_in_electron_lengths": 0.9999849999999999,
+   "more_below_the_middle": 0,
+   "inside_the_gap": [
+    -0.8747139936896322,
+    -0.8745441338085775,
+    -0.8745441338085658,
+    0.43129253002899987
+   ],
+   "energy_over_rest_rate_with_-1": 14.550388726617843,
+   "energy_over_rest_rate_with_+0": 13.675844592809362,
+   "energy_over_rest_rate_with_+1": 14.107137122835931,
+   "half_the_sum_of_levels_over_rest_rate": -0.0731959924606989,
+   "even_part_over_rest_rate": 11.14446116369178
+  }
+ ],
+ "seconds": 26.5
+}
