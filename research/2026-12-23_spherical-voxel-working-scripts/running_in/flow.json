@@ -1,0 +1,35 @@
+{
+ "flow_in_space_parts": {
+  "(1, 2)(1, 2)": "0",
+  "(1, 2)(1, 3)": "0",
+  "(1, 2)(2, 3)": "0",
+  "(1, 3)(1, 2)": "0",
+  "(1, 3)(1, 3)": "0",
+  "(1, 3)(2, 3)": "0",
+  "(2, 3)(1, 2)": "0",
+  "(2, 3)(1, 3)": "0",
+  "(2, 3)(2, 3)": "0"
+ },
+ "wave_in_space_parts": {
+  "(1, 2)(1, 2)": "0",
+  "(1, 2)(1, 3)": "0",
+  "(1, 2)(2, 3)": "0",
+  "(1, 3)(1, 2)": "0",
+  "(1, 3)(1, 3)": "-Subs(Derivative(f(_xi_1), (_xi_1, 2)), _xi_1, t - z)/2",
+  "(1, 3)(2, 3)": "0",
+  "(2, 3)(1, 2)": "0",
+  "(2, 3)(1, 3)": "0",
+  "(2, 3)(2, 3)": "Subs(Derivative(f(_xi_1), (_xi_1, 2)), _xi_1, t - z)/2"
+ },
+ "one_mass_uneven": "0",
+ "series_k": "-1/3",
+ "two_masses_uneven": "a**2*b0**2*(3*sin(theta)**2 - 2)/r**5",
+ "coefficient": "-2",
+ "pairs_own_tidal_pull_same_units": "6",
+ "coefficient_by_numbers_at_30": -2.0058645326216187,
+ "turning": 8.238295352326619e-09,
+ "Q633": {
+  "holds": true,
+  "text": "flow: all nine parts in space nought; wave: 2 not; one mass 0; two masses -2 (by numbers at 30 half-distances -2.006) against the pair's own 6"
+ }
+}

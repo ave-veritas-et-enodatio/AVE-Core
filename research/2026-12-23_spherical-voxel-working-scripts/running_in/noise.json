@@ -1,0 +1,45 @@
+{
+ "theta": 0.002633684435266617,
+ "T_longest": 4.685682713343581e-12,
+ "light": {
+  "spot_m2": 5.102928700544234e-77,
+  "by_earth": 33558.407074167226,
+  "by_galaxy": 175000.0,
+  "share_missing_allowed_on_the_way": 5.670376967436948e-26
+ },
+ "seen_knocks_per_s_and_nucleon": 6.773020041110472e-39,
+ "T_shortest_flow": 2.607671746699059e-25,
+ "by_knocks": 2.607671746699059e-25,
+ "by_heat": 9.189775230391168e-28,
+ "window_flow": 17968836450657.516,
+ "T_shortest_contact": {
+  "a nucleus counts as one": 7.998615170354855e-14,
+  "each nucleon counts": 1.2737189635574799e-12,
+  "each quark counts": 2.649442211210352e-12
+ },
+ "T_shortest_contact_electrons": 2.780618890652414e-14,
+ "window_contact": {
+  "a nucleus counts as one": 58.58117453518773,
+  "each nucleon counts": 3.6787414236626677,
+  "each quark counts": 1.7685544125165151
+ },
+ "contact_W_per_kg_if_free": {
+  "1e-21": 5.37125183456321e-05,
+  "1e-19": 1.8056760735656669e-06,
+  "1e-17": 1.7768810628153137e-07,
+  "1e-15": 1.7765939089945015e-08
+ },
+ "flow_heat_at_shortest_W_kg": 2.3052556323931887e-21,
+ "jitter_m_per_rthz_at_100hz": 1.1520387108986865e-47,
+ "voxels_gone_per_m3_s": 2.1069475482132934e+79,
+ "Q636": {
+  "holds": false,
+  "first_half": true,
+  "second_half": {
+   "a nucleus counts as one": 1.0,
+   "each nucleon counts": 0.0,
+   "each quark counts": 0.0
+  },
+  "text": "flow only: 2.61e-25 to 4.69e-12 s, a factor 1.8e+13; contact: a nucleus counts as one 59, each nucleon counts 3.7, each quark counts 1.8"
+ }
+}

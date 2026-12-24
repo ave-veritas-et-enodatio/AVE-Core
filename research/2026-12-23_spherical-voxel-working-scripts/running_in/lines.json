@@ -1,0 +1,211 @@
+{
+ "lines": {
+  "Q632": {
+   "holds": true,
+   "text": "2.634e-03 a second; outside over inside 467.7; 2.20e+05 times too weak"
+  },
+  "Q635": {
+   "holds": true,
+   "text": "Uranus 3.6e-06, the Moon 7.6e-06, the Earth 8.2e-06, copper 3.4e-05 J/m^3; books 7.11e+23, 2.1e+28 to 1.9e+29 times"
+  },
+  "Q637": {
+   "holds": true,
+   "text": "0.3248 of light's speed at the edge; 16.324 (GM/c^2)^2 c a second; inside gains 1.0028, 1.0003, 1.00003 of it"
+  },
+  "Q638": {
+   "holds": true,
+   "text": "4.281 GM/c^3 (published law 4.348), 91 s for our galaxy's hole; one fold 0.9185 (published 0.9186)"
+  },
+  "Q640": {
+   "holds": true,
+   "text": "tube 32.5 edge radii (paths 32.5), bent within 81.9 (share there 0.0854)"
+  },
+  "Q641": {
+   "holds": true,
+   "text": "5.301 eta r_s c^2; under 4.02e+08 Pa s at any mass, 5.72 times under the waves' 2.3e+09; 56 Pa s at Gaia BH1"
+  },
+  "Q642": {
+   "holds": true,
+   "text": "goes round: 17.4 Pa by its place, 1435 Pa by the greatest pull; drains: 535 Pa; books 1.04e+22, 7.2e+18 times"
+  },
+  "Q643": {
+   "holds": true,
+   "text": "under 8.16e+03 J/m^3; books 8.7e+19 times that; holes take in 7.0e-21 of growth (2.3e-19 if all had 1e10 suns)"
+  }
+ },
+ "numbers": {
+  "Q632": {
+   "share_a_second_at_ground": 0.002633684435266617,
+   "lost_outside_over_inside": 467.6662295134343,
+   "by_formula": 467.6662295134344,
+   "too_weak_at_the_moon": 219648.03468633918,
+   "lost_a_second_at_ground_of_ten_suns": 15226.44805844453,
+   "minutes_to_lose_e_fold": 6.328270176749343
+  },
+  "Q635": {
+   "J_per_m3_gone": {
+    "Uranus": 3.649100768118862e-06,
+    "the Moon": 7.576791338706065e-06,
+    "the Earth": 8.188708105026148e-06
+   },
+   "cold_copper": 3.4020780470204465e-05,
+   "books_J_m3": 7.108877312298718e+23,
+   "books_over": {
+    "Uranus": 1.9481175675955356e+29,
+    "the Moon": 9.38243775565389e+28,
+    "the Earth": 8.681317273887635e+28,
+    "cold copper": 2.089569143930928e+28
+   },
+   "per_voxel_J": 4.561375960148578e-88,
+   "per_voxel_eV": 2.846986944729453e-69
+  },
+  "Q637": {
+   "C_max_in_GM_c2_squared": 1.299038105676658,
+   "by_search": 1.299038105676658,
+   "in_r_s_squared": 0.3247595264191645,
+   "speed_at_edge_in_c": 0.3247595264191645,
+   "volume_a_second_in_GM": 16.32419427810796,
+   "published_growth": 16.32419427810796,
+   "inside_gain_over_what_runs_in": {
+    "0.1 per cent short": 1.0028327853600087,
+    "0.01": 1.0002830437258698,
+    "0.001": 1.0000283012546622
+   },
+   "m3_a_second": {
+    "our galaxy's hole": 1.9731317767343567e+29,
+    "ten suns": 1.0671345466383758e+18
+   }
+  },
+  "Q638": {
+   "time_to_1_per_cent": 4.281310656285597,
+   "by_the_published_law": 4.347804077947279,
+   "seconds_for_our_galaxys_hole": 90.67923663827567,
+   "seconds_for_62_suns": 0.001307468063156533,
+   "missing": {
+    "0.5": 0.7363137968653483,
+    "0.3": 1.2051819659340623,
+    "0.2": 1.5692543339169884,
+    "0.1": 2.190696629381535,
+    "0.05": 2.815939876934336,
+    "0.02": 3.6484458259872166,
+    "0.01": 4.281310656285597,
+    "0.005": 4.915775802821133,
+    "0.001": 6.391999735216912,
+    "0.0001": 8.506436421922299,
+    "1e-05": 10.62141509404563
+   },
+   "one_fold": {
+    "0.5 to 0.3": 0.9178634493940395,
+    "0.3 to 0.2": 0.8979129417118773,
+    "0.2 to 0.1": 0.8965517178653551,
+    "0.1 to 0.05": 0.9020353325937367,
+    "0.05 to 0.02": 0.9085609185963242,
+    "0.02 to 0.01": 0.9130309522245088,
+    "0.01 to 0.005": 0.9153397205237076,
+    "0.005 to 0.001": 0.9172295004304638,
+    "0.001 to 0.0001": 0.9182881853699445,
+    "0.0001 to 1e-05": 0.9185235666462299
+   },
+   "published_fold": 0.9185586535436917
+  },
+  "Q640": {
+   "speed_m_s": 369820.0,
+   "tube_radius_in_edge_radii": 32.45085169981933,
+   "tube_by_paths": 32.46099096441614,
+   "still_place_behind": 16.225425849909666,
+   "bent_for_good_within": 81.88520442136829,
+   "share_there_by_paths": 0.08542454086892516,
+   "at_600_km_s": {
+    "tube": 25.476846571494054,
+    "bent": 64.28727383849346
+   },
+   "tube_for_our_galaxys_hole_m": 412105026718.7598
+  },
+  "Q641": {
+   "heat_over_eta_rs_c2": 5.301437602932776,
+   "by_sum": 5.301437602932775,
+   "eta_to_last_Pa_s": {
+    "10.0": 402446417.04793346,
+    "4300000.0": 402446417.0479335,
+    "6500000000.0": 402446417.04793346
+   },
+   "waves_allow": 2300000000.0,
+   "waves_over": 5.715046531836952,
+   "eta_if_seen_gaia_bh1": 55.84680173658612,
+   "share_of_weight_spent_at_waves_limit": 5.715046531836952,
+   "eta_if_seen": {
+    "SgrA* 5e28 W": 223.10890062539812,
+    "M87* 1e35 W": 295190.2377505267
+   }
+  },
+  "Q642": {
+   "push_over_k_R2": 43.93835879146564,
+   "offset_pc": 2.385283313916384,
+   "pull_at_offset": 2.18294013342089e-11,
+   "greatest_pull": 1.7975017788956853e-09,
+   "k_goes_round_by_offset_Pa": 17.42516775469272,
+   "k_goes_round_by_greatest_pull_Pa": 1434.843290343995,
+   "k_drains_Pa": 535.002766052615,
+   "work_by_sum_over_formula": 1.0,
+   "books_load_Pa": 1.0375196823948305e+22,
+   "books_over_the_loosest": 7.230891968321443e+18,
+   "seconds_until_the_books_load_would_use_up_our_galaxys_hole": 24.598495827058002,
+   "seconds_until_the_books_load_would_stop_ten_suns_at_370_km_s": 18494.49805496693,
+   "other_holes_Pa": {
+    "gaia_bh1_goes_round_on_its_orbit_1e9_years": 123055762.63816603,
+    "gaia_bh1_drains": 361488355440.95624,
+    "SgrA_drains": 808725.1114748835
+   },
+   "k_if_heat_were_seen_Pa": {
+    "SgrA* 5e28 W": 0.022122168855814906,
+    "M87* 1e35 W": 0.01936278826717243
+   },
+   "air_Pa": 101325
+  },
+  "Q643": {
+   "energy_plus_pressure_under_J_m3": 8164.393826416864,
+   "books_over": 8.707170995716917e+19,
+   "share_of_growth_taken_in_if_all_holes_weigh": {
+    "100000000.0": 2.32801743422365e-21,
+    "300000000.0": 6.984052302670949e-21,
+    "1000000000.0": 2.3280174342236502e-20,
+    "10000000000.0": 2.32801743422365e-19
+   },
+   "volume_taken_in_1e10_years_as_a_ball_pc": {
+    "our galaxy's": 0.07968439341349276,
+    "M87's": 10.495501741342617
+   },
+   "seconds_until_the_books_weight_would_double_M87": 0.0036243229879743114
+  },
+  "added_after": {
+   "line_defects_per_m2_for_the_stream_to_slip_at_the_ground": 1.7570051313743302e+16,
+   "spacing_of_those_lines_nm": 7.544205069805129,
+   "shape_flow_a_second_at_ground": 0.0017557896235110778,
+   "friction_of_the_stream_by_cold_copper_Pa_s": 0.009688171069769914,
+   "least_drift_for_a_proton_as_one_m_s": 0.00011343659051577646,
+   "voxels_a_second_at_full_drain": 1.947209133682345e+35,
+   "growth_feeds_the_drain_within_pc": 0.06254535760304952,
+   "least_drain": {
+    "m_s": 1.15e-16,
+    "metres_in_1e10_years": 36.29124,
+    "share_of_full": 1.181177696948502e-24,
+    "lets_the_books_load_be_paid_by_the_weight": 1.515341976651268e-08
+   },
+   "loosest_yield_load_M87_Pa": 8597578.40559119,
+   "hours_through_our_galaxys_hole_at_370_and_600_km_s": [
+    19.077388012918565,
+    11.758666058229238
+   ],
+   "air_at_sea_level_Pa": 101325.0,
+   "stretch_at_the_surface": {
+    "the Earth": 6.961274586591855e-10,
+    "the Sun": 2.1225025704332356e-06,
+    "J0740+6620": 0.237730105058015
+   },
+   "load_of_a_caught_wave_Pa": 23796225823.361916,
+   "least_drift_for_x_rays_of_1_keV_m_s": 1.208994621042459e-10,
+   "books_over_the_loosest_of_all": 1206758035169658.0,
+   "caught_wave_over_the_loosest_of_all": 2767.782356935148
+  }
+ }
+}
