@@ -1374,3 +1374,9 @@ what would set its size.
 The first pass looked at the wrong level of the charge and does not answer his question.
 `research/2026-12-24_one-port-locked-to-one-neighbor-at-the-electrons-own-level-and-where-an-uneven-drive-goes-definitions-and-tests_prereg.md`.
 Eight lines at the right level, none worked, with his Y transformer and an uneven drive among them.
+
+**2026-12-24, 04:32Z, one port locked to one neighbor: result; circulating current: test note.**
+`research/2026-12-24_one-port-locked-to-one-neighbor-holds-no-charge-and-is-not-the-electron-a-voxel-with-all-four-ports-locked-does-catch-one_result.md`.
+One locked port holds no charge; a voxel with all four ports locked catches one, at about 9 x 10^14 electrons, with nothing yet to keep it locked.
+`research/2026-12-24_circulating-current-as-the-2-3-lock-four-ys-as-a-tetrahedron-of-ports-a-ring-of-voxels-and-three-docked-voxels-definitions-and-tests_prereg.md`.
+His circulating current, four Ys on the ports, and three docked voxels. Six lines fixed, none worked.

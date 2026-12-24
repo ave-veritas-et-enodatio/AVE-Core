@@ -1,0 +1,6 @@
+[    1.8s] nets built
+[    2.2s] open {'waves': 126, 'largest_common_part': 1.8041124150158794e-16, 'top_rate_squared': 16.00000000000001}
+[    2.2s] tied hard {'waves': 126, 'largest_common_part': 1.942890293094024e-16, 'top_rate_squared': 16.000000000000018}
+[    2.3s] passes nothing {'waves': 125, 'largest_common_part': 2.220446049250313e-16, 'top_rate_squared': 16.00000000000001}
+[    2.3s] Q51 True
+[    2.3s] written

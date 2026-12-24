@@ -1,0 +1,221 @@
+{
+ "Q48": {
+  "by_rest_rate": {
+   "0.3": {
+    "below_open": 256,
+    "quarter": 256,
+    "pair": {
+     "count_changes": [
+      0
+     ],
+     "cost_in_hops": [
+      0.2103581266048309,
+      0.7967279489278667
+     ],
+     "nearest_level_to_mid_gap_in_rest_rates": 0.7416177195279546,
+     "cases": 32
+    },
+    "outer": {
+     "count_changes": [
+      -1,
+      0
+     ],
+     "cost_in_hops": [
+      1.8937088596257468,
+      2.014504053110329
+     ],
+     "nearest_level_to_mid_gap_in_rest_rates": 0.23777242631068507,
+     "cases": 8
+    },
+    "lone": {
+     "count_changes": [
+      -1,
+      0
+     ],
+     "cost_in_hops": [
+      1.1039341691983964,
+      1.4935984077778244
+     ],
+     "nearest_level_to_mid_gap_in_rest_rates": 0.3198384958531723,
+     "cases": 8
+    }
+   },
+   "0.1": {
+    "below_open": 256,
+    "quarter": 256,
+    "pair": {
+     "count_changes": [
+      0
+     ],
+     "cost_in_hops": [
+      0.3537042802064434,
+      0.5538491312047427
+     ],
+     "nearest_level_to_mid_gap_in_rest_rates": 2.552789818534844,
+     "cases": 32
+    },
+    "outer": {
+     "count_changes": [
+      -1
+     ],
+     "cost_in_hops": [
+      1.9225176655813243,
+      2.017801213009875
+     ],
+     "nearest_level_to_mid_gap_in_rest_rates": 1.2812077460401516,
+     "cases": 8
+    },
+    "lone": {
+     "count_changes": [
+      -1,
+      0
+     ],
+     "cost_in_hops": [
+      1.3030365338497063,
+      1.413885671136427
+     ],
+     "nearest_level_to_mid_gap_in_rest_rates": 0.4420438641902624,
+     "cases": 8
+    }
+   }
+  },
+  "holds": true
+ },
+ "Q50": {
+  "cost_in_hops": [
+   0.2103581266048309,
+   0.7967279489278667
+  ],
+  "cost_in_electron_weights": [
+   140697500988074.17,
+   532889473731082.9
+  ],
+  "hop_in_electron_weights": 668847471019658.0,
+  "holds": true
+ },
+ "Q52": {
+  "rows": [
+   {
+    "radius": 3,
+    "voxels": 74,
+    "nearest_times_radius_over_hbar_c": 0.01924810808038576,
+    "first_ten": [
+     -0.019,
+     -0.019,
+     0.055,
+     0.055,
+     0.215,
+     -0.779,
+     -1.011,
+     -1.011,
+     -1.094,
+     -1.094
+    ],
+    "share_in_the_outer_diameter": 0.7790765824136128,
+    "share_of_voxels_there": 0.6081081081081081,
+    "levels_within_one_hbar_c_over_radius": 6
+   },
+   {
+    "radius": 4,
+    "voxels": 166,
+    "nearest_times_radius_over_hbar_c": 0.1628632842243889,
+    "first_ten": [
+     -0.163,
+     -0.163,
+     -0.188,
+     -0.188,
+     -0.327,
+     0.771,
+     0.771,
+     -0.784,
+     -0.873,
+     1.052
+    ],
+    "share_in_the_outer_diameter": 0.7991998111417398,
+    "share_of_voxels_there": 0.572289156626506,
+    "levels_within_one_hbar_c_over_radius": 9
+   },
+   {
+    "radius": 5,
+    "voxels": 342,
+    "nearest_times_radius_over_hbar_c": 0.14972659329031826,
+    "first_ten": [
+     0.15,
+     -0.375,
+     -0.375,
+     0.574,
+     0.574,
+     -0.668,
+     -0.668,
+     0.887,
+     0.887,
+     -1.13
+    ],
+    "share_in_the_outer_diameter": 0.8931466143661365,
+    "share_of_voxels_there": 0.5233918128654971,
+    "levels_within_one_hbar_c_over_radius": 9
+   },
+   {
+    "radius": 6,
+    "voxels": 588,
+    "nearest_times_radius_over_hbar_c": 0.08679942074317168,
+    "first_ten": [
+     -0.087,
+     0.199,
+     0.348,
+     0.348,
+     -0.355,
+     0.391,
+     0.401,
+     0.401,
+     0.566,
+     0.574
+    ],
+    "share_in_the_outer_diameter": 0.7952294380984968,
+    "share_of_voxels_there": 0.43197278911564624,
+    "levels_within_one_hbar_c_over_radius": 18
+   },
+   {
+    "radius": 7,
+    "voxels": 942,
+    "nearest_times_radius_over_hbar_c": 0.013845916739530943,
+    "first_ten": [
+     -0.014,
+     -0.014,
+     -0.242,
+     -0.242,
+     -0.616,
+     -0.701,
+     1.012,
+     1.052,
+     -1.053,
+     1.061
+    ],
+    "share_in_the_outer_diameter": 0.5902050324823451,
+    "share_of_voxels_there": 0.32802547770700635,
+    "levels_within_one_hbar_c_over_radius": 6
+   },
+   {
+    "radius": 8,
+    "voxels": 1382,
+    "nearest_times_radius_over_hbar_c": 0.007366091805936057,
+    "first_ten": [
+     0.007,
+     -0.057,
+     0.335,
+     0.335,
+     0.385,
+     0.385,
+     0.636,
+     0.804,
+     0.804,
+     0.822
+    ],
+    "share_in_the_outer_diameter": 0.6963862062267664,
+    "share_of_voxels_there": 0.3379160636758321,
+    "levels_within_one_hbar_c_over_radius": 18
+   }
+  ],
+  "holds": false
+ }
+}

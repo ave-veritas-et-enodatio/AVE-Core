@@ -1,0 +1,63 @@
+{
+ "rest_rate": 0.1,
+ "by_ports_shut": {
+  "1": {
+   "cases": 16,
+   "with_a_level_inside": 0,
+   "places": [],
+   "least_test_number": 0.3497060408758437
+  },
+  "2": {
+   "cases": 24,
+   "with_a_level_inside": 0,
+   "places": [],
+   "least_test_number": 0.01918904023338659
+  },
+  "3": {
+   "cases": 16,
+   "with_a_level_inside": 16,
+   "places": [
+    -0.944,
+    -0.757,
+    -0.266,
+    0.064
+   ],
+   "least_test_number": 0.001278786970393459
+  },
+  "4": {
+   "cases": 4,
+   "with_a_level_inside": 4,
+   "places": [
+    -0.554,
+    0.442
+   ],
+   "least_test_number": 0.0007960510135756703
+  }
+ },
+ "level_of_a_lone_voxel": [
+  {
+   "voxel": 0,
+   "at": -0.5542112230557927,
+   "share_on_the_four_neighbours": 0.30697875703580485
+  },
+  {
+   "voxel": 1,
+   "at": -0.5542112230557946,
+   "share_on_the_four_neighbours": 0.30697875703581473
+  },
+  {
+   "voxel": 2,
+   "at": 0.4420734284787013,
+   "share_on_the_four_neighbours": 0.2941894998847268
+  },
+  {
+   "voxel": 3,
+   "at": 0.4420734284787037,
+   "share_on_the_four_neighbours": 0.2941894998847292
+  }
+ ],
+ "sizes": [
+  32,
+  20
+ ]
+}

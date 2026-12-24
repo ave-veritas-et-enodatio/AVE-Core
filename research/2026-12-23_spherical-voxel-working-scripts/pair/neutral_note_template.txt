@@ -1,0 +1,86 @@
+# One port locked to one neighbor is not the electron: it holds no charge and costs hundreds of trillions of electrons; a voxel with all four ports locked does catch a charge, and that is new
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level. Paper only: levels of fixed matrices, static responses, sums over levels, one small circuit
+solved at fixed rates. No engine, nothing stepped in time, nothing relaxed, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* ports locked in one place, in a vacuum with every other port open. *Where:* one contact, one voxel, and what gathers round them.
+*How fast:* at rest, except Q51 and Q53. *How strong:* full scale at the lock, small signal elsewhere. *Depends on our net:* yes, on the four-port net (diamond) with
+the twisted background; Q53 is a plain circuit.
+**Inputs, named as his ruling asks.** Planck's constant, light's speed, the electron's weight, the grain bound $d<5\times10^{-28}$ m. **Dials of the
+medium:** the hop, tied to light's speed; the ripple along a body diagonal, whose size is the electron's rest rate put in.
+**Labels.** *Grant*: his words. *Standard*: textbook, from memory. *Mine*: un-audited. *Bookkeeping*: could not have failed.
+
+---
+
+## 1. The answer, asked as a soliton
+
+*Grant*, typed: "That could be it, 4th port locked to a neighbor?" and "Locked, stable soliton".
+
+| | one port locked to one neighbor | a voxel with all four ports locked |
+|---|---|---|
+| Does it hold a charge? | no | **yes, one level inside the gap, room for two** |
+| What conserves it? | nothing: it can be opened by degrees and no level crosses | nothing found |
+| What stops it shrinking? | it is one contact already | it is one voxel already |
+| What stops it spreading or opening? | nothing: opening it gives energy back | nothing: opening it gives energy back |
+| Its size | one contact | core one voxel, tail as wide as the electron |
+| Its cost, at the coarsest grain | <<CP>> electrons | <<CL>> electrons |
+
+**So the locked pair is not the electron,** in either reading. Held rigidly it changes nothing a charge can feel. **The new thing is the last column.** When every port of one voxel
+locks, a level appears inside the gap, by itself, with nothing tuned. Two ports never do it. Three do it only for a rest rate that is
+large against the hop, which the electron's is not.
+
+## 2. The lines
+
+<<FROZEN>>
+
+## 3. What was found
+
+**One port (Q47, Q48, Q50).** <<PAIR>>
+
+**All four (Q47; the rest added after).** <<LONE>>
+
+**Why it does not need tuning** (*mine*). Two hops below the middle the net looks the same upwards and downwards from the meeting of its levels, as seen from one voxel. A
+voxel that is cut out leaves a hole that has to put its level where that balance point is. So the level's place scales with the rest rate and
+stays inside the gap however small the rest rate is.
+
+**What it is not.** It is not the electron. It is a trap at one voxel that weighs as much as the cost of locking four ports, and nothing in these lines keeps
+it locked. If such voxels were common, charges would fall into them. It does say what a locked surface has to do to hold a charge: close all the way round a voxel.
+
+**The dial (Q49)** was not tested as written: in the range fixed, nothing crosses at the two smaller rest rates. *Added after:* a level crosses only if the contact is
+reversed and made about three times as strong.
+
+**The neutral (Q51), his Y transformer.** <<LIGHT>> In his picture: the neutral current is the charge
+arriving at a voxel. It is a kept count, whole, and it has no ringing of its own, locked or not. The picture is right for charge and does not add a wave.
+
+**An uneven drive on three ports (Q53).** The answer to "What happens to the 4th?" for plain lines and a voxel with a store of its own:
+
+| the fourth port | what the leftover does |
+|---|---|
+| open to the net | half of the sum goes out by the fourth as a wave; the rest is shared back by the three |
+| shut | nothing goes in to stay: all of it comes back out of the three, and the voxel's level swings 4/3 as far |
+| tied hard to a neighbor | each of the neighbor's three other ports takes a third of the sum |
+
+The voxel's own store takes the rate times $CZ$ of what the fourth port takes. For a store of one voxel's size at the electron's rest rate that is <<CZ>>. So it is
+not a transduction into the voxel: at that rate a voxel is far too small to hold anything back, and it passes on or sends back what arrives. The common-mode swing of its level is real while the
+drive lasts. On this branch's medium there is one more thing the leftover can be, a whole charge.
+
+**A closed surface (Q52) has no push of its own.** <<BALL>>
+
+## 4. What is not shown
+
+A law by which a charge and the lock hold each other. What a lock costs besides the sea. Whether the charge caught at a locked voxel is free of light's
+objections. How such a voxel could move. The corpus's own circuit on the bond.
+
+## 5. Errors and additions
+
+- The count of Q48 was first worked on a block whose far sides let a wave sit exactly at the meeting, which put false levels inside the gap for the six outer ports. The far sides are now
+  joined with a change of sign. The line's answer was nought both times; the endless-net sums do not use a block.
+- I had left the lone voxel in Q47 expecting nothing. That was wrong, and it is the most useful thing here.
+
+## 6. Sources
+
+<<SOURCES>>

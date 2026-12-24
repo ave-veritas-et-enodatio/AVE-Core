@@ -1,0 +1,127 @@
+{
+ "Q47": {
+  "by_rest_rate": {
+   "0.1": {
+    "ripple": 0.2007561463640741,
+    "gap": [
+     -2.1075614636425426,
+     -1.9075614636427347
+    ],
+    "change_with_grid": 0.0001466923953064858,
+    "mu_at_mid_gap": [
+     0.12623285626884975,
+     0.375890357834728
+    ],
+    "mu_all": [
+     0.023701361031680163,
+     0.5211400512243644
+    ],
+    "shut_pair_caught": 0,
+    "nearest_mu_to_one": 0.47885994877563565,
+    "six_outer_caught": 0,
+    "pair_green_signs": [
+     1
+    ],
+    "lone_voxel_caught": 64,
+    "lone_green": [
+     -0.11126528690793405,
+     0.13304448936693405
+    ],
+    "strengths_that_catch_added_after_any_size": [
+     -6.921867804925587,
+     -1.6603502302117614
+    ],
+    "widths_added_after": [
+     0.11803095596448296,
+     40.53683103262358
+    ],
+    "strengths_that_catch": [
+     -1.6604
+    ],
+    "widths": [
+     1.11647
+    ]
+   },
+   "0.05": {
+    "ripple": 0.10009394083808731,
+    "gap": [
+     -2.05187881676006,
+     -1.951878816759977
+    ],
+    "change_with_grid": 4.1285288232412176e-05,
+    "mu_at_mid_gap": [
+     0.18543846301753364,
+     0.3151046927144007
+    ],
+    "mu_all": [
+     0.1298153751972511,
+     0.38157900886213625
+    ],
+    "shut_pair_caught": 0,
+    "nearest_mu_to_one": 0.6184209911378638,
+    "six_outer_caught": 0,
+    "pair_green_signs": [
+     1
+    ],
+    "lone_voxel_caught": 64,
+    "lone_green": [
+     -0.059066797837068696,
+     0.0646007287629239
+    ],
+    "strengths_that_catch_added_after_any_size": [
+     -4.392624505874208,
+     -2.173548420957231
+    ],
+    "widths_added_after": [
+     0.0688028016187155,
+     3.2715727155056413
+    ],
+    "strengths_that_catch": [],
+    "widths": []
+   },
+   "0.025": {
+    "ripple": 0.05001172470410894,
+    "gap": [
+     -2.025468988164493,
+     -1.975468988164498
+    ],
+    "change_with_grid": 1.9385158800871993e-05,
+    "mu_at_mid_gap": [
+     0.21705179533567034,
+     0.2830862071997327
+    ],
+    "mu_all": [
+     0.18808343857274426,
+     0.314790488104633
+    ],
+    "shut_pair_caught": 0,
+    "nearest_mu_to_one": 0.6852095118953669,
+    "six_outer_caught": 0,
+    "pair_green_signs": [
+     1
+    ],
+    "lone_voxel_caught": 64,
+    "lone_green": [
+     -0.030422919305313087,
+     0.03181840555884652
+    ],
+    "strengths_that_catch_added_after_any_size": [
+     -3.607195247814012,
+     -2.5324928398734934
+    ],
+    "widths_added_after": [
+     0.037028676297769576,
+     1.0643418002106042
+    ],
+    "strengths_that_catch": [],
+    "widths": []
+   }
+  },
+  "holds": false
+ },
+ "Q49": {
+  "width_ratio_on_halving": [],
+  "width_at_the_electrons_rest_rate": null,
+  "holds": null
+ }
+}

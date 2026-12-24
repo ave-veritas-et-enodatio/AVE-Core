@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 04:24Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right). His idea that the electron is one port locked to one neighbor (section 9U): the first pass looked at the wrong level and does not answer it, and eight lines are fixed at the right one, with his Y transformer and the uneven drive among them; none worked. Just before it: a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 04:32Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on one port locked to one neighbor (section 9U: it holds no charge and is not the electron; a voxel with all four ports locked does catch one), and the list of candidates for the lock with his circulating current and four-Y tetrahedron on it (section 9V: six lines fixed, none worked). Just before it: a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -363,6 +363,7 @@ The reasoning is in sections 8 and 9 of
 | 29 | The three extra waves of the twisted background do not rule it out. A charge that rides its voxel feels none of them. Left free and once hot, they are just outside two of three published totals from the oldest light. Four ports at fixed places on the voxel fit the background as it is and leave no soft wave | tested; two lines were real tests against measurement and one of them, the heat, failed narrowly. Put in: that the charge rides; that ports are places on the voxel | `research/2026-12-24_the-three-extra-waves-do-not-kill-the-twist-a-charge-that-rides-its-voxel-feels-none-the-oldest-light-leans-against-free-ones-and-four-fixed-ports-take-them-away_result.md` |
 | 30 | Neighboring voxels line up: a small turn takes each neighbor 0.44 of the way and fades as one over the distance. This holds the background. A (2,3) wound into the alignment weighs 3.5 x 10^33 electrons at the electron's width, has no width of its own, holds no charge and has whole spin | tested for smooth voxels on the four-port net; the grip is at its least value and not measured | `research/2026-12-24_neighboring-voxels-line-up-but-a-2-3-wound-into-that-is-not-what-locks-the-electron-it-weighs-tons-shrinks-to-the-grain-and-holds-no-charge_result.md` |
 | 31 | With four ports at fixed places every voxel has twelve seats and all lock in step. Two half turns or three third turns make a whole one, and either reverses a spin-half. No finite pattern of seats is held: it comes undone from its edge with no step that costs | tested on the four-port net; needs half a turn off to cost no more than twice a third of a turn off; the charge's own energy is not counted | `research/2026-12-24_with-four-fixed-ports-the-voxels-lock-in-step-and-a-two-and-a-three-come-out-of-the-steps-but-no-finite-pattern-of-seats-is-held_result.md` |
+| 32 | One port locked to one neighbor holds no level and no charge. A voxel with all four ports locked has one level inside the gap by itself, with room for one charge of each spin, however small the rest rate. A voxel at the electron's rate stores nothing: an uneven drive on three ports goes out by the fourth or comes back | tested on the four-port net; a lock's cost is only what it costs the charge's sea; nothing found that keeps it locked | `research/2026-12-24_one-port-locked-to-one-neighbor-holds-no-charge-and-is-not-the-electron-a-voxel-with-all-four-ports-locked-does-catch-one_result.md` |
 
 ## 6. What failed or is closed
 
@@ -402,6 +403,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | The three extra waves slower than light, if a charge is left behind when its voxel turns under it | **No.** Electrons of 40 TeV would lose all their energy in a millionth of a millionth of a second | row 29 above; section 9R |
 | A (2,3) wound into the voxels' alignment as what locks the electron | **No, for smooth voxels.** It weighs tons at the electron's width, shrinks to the grain, holds no charge and has whole spin | row 30 above; section 9S |
 | A (2,3), or any finite pattern, locked into the seats of voxels with four fixed ports | **No,** for a contact that charges no more than twice as much for a half turn off as for a third | row 31 above; section 9T |
+| One port locked to one neighbor as the electron | **No.** It holds no charge, nothing keeps it shut, and it weighs some 10^14 electrons | row 32 above; section 9U |
 
 ## 7. How the steps fit together
 
@@ -1884,38 +1886,65 @@ ports is our net, the four-port net with one port shut on every voxel (section 9
 one does not hold the background. A port shut in one place only, in a vacuum whose ports are
 open, has not been tried.
 
-## 9U. One port locked to one neighbor, as a locked, stable soliton: his idea, a first pass at the wrong level, and new lines (none worked)
+## 9U. One port locked to one neighbor, as a locked, stable soliton: his idea, and the step's result
 
-**Status, 2026-12-24, 04:24Z: first pass worked and set aside; eight new lines fixed, none
-worked.** First test note: `research/2026-12-24_one-port-locked-to-one-neighbor-is-that-pair-a-locked-stable-soliton-and-is-it-the-electron-definitions-and-tests_prereg.md`.
-First pass: `research/2026-12-24_one-port-locked-to-one-neighbor-first-pass-at-the-wrong-level-on-the-four-port-net-the-electrons-place-is-two-hops-below-the-middle_result.md`.
-New test note: `research/2026-12-24_one-port-locked-to-one-neighbor-at-the-electrons-own-level-and-where-an-uneven-drive-goes-definitions-and-tests_prereg.md`.
+**Status, 2026-12-24, 04:32Z: worked.** Test note: `research/2026-12-24_one-port-locked-to-one-neighbor-at-the-electrons-own-level-and-where-an-uneven-drive-goes-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_one-port-locked-to-one-neighbor-holds-no-charge-and-is-not-the-electron-a-voxel-with-all-four-ports-locked-does-catch-one_result.md`.
+Before it, a first pass at the wrong level: `research/2026-12-24_one-port-locked-to-one-neighbor-first-pass-at-the-wrong-level-on-the-four-port-net-the-electrons-place-is-two-hops-below-the-middle_result.md`,
+from `research/2026-12-24_one-port-locked-to-one-neighbor-is-that-pair-a-locked-stable-soliton-and-is-it-the-electron-definitions-and-tests_prereg.md`.
 
 Typed by him: "That could be it, 4th port locked to a neighbor?" (04:11Z) and "Locked, stable
-soliton" (04:12Z). The vacuum's ports are open and the electron is a place where one has
-locked. A contact joins two voxels, so a port shut at one is shut at its neighbor: three
-neighbors and four ports, at a pair and nowhere else.
+soliton" (04:12Z). A contact joins two voxels, so a port shut at one is shut at its neighbor.
+The older corpus also puts the electron on a neighboring pair. It is the same place and not
+the same thing: there the bond is the live part and the walls stand round the pair; here the
+bond is what locks. Both were worked.
 
-The older corpus also puts the electron on a neighboring pair, one voxel of each kind. It is
-the same place and not the same thing. There the bond between the two is the live part and
-the walls stand round the pair; here the bond itself is what locks.
+- **One locked port holds no charge** and no level, in any of its three readings. It can be
+  opened by degrees with nothing in the way. It costs 0.2 to 0.8 hop, some 10^14 electrons.
+- **A voxel with all four ports locked does catch a charge** (*mine*, and not expected). One
+  level appears inside the gap by itself, with nothing tuned, however small the rest rate.
+  It has room for two, one of each spin. It sits at the grain with a thin tail as wide as the
+  electron. Two locked ports do not do it.
+- **It is not the electron either.** Locking four ports costs about 9 x 10^14 electrons, and
+  nothing yet keeps them locked.
+- **A Y transformer** (spoken, 04:20Z: "Feels like we're talking about a Y transformer.").
+  The neutral current is the charge arriving at a voxel. It is a kept, whole count, and it has
+  no ringing of its own, locked or not.
+- **An uneven drive on three ports** (04:22Z). With the fourth open, half of the sum leaves by
+  it. With it shut, all comes back out of the three, and the voxel's level swings 4/3 as far.
+  At the electron's rate a voxel is too small a store to keep any: 1 part in 10^15.
+- **A closed surface of locked ports has no push of its own.** A charge shut in sits on the
+  wall at almost no cost.
 
 **The mistake in the first pass** (*mine*). It looked at the middle of the charge's levels. On
-the four-port net the electron's place is two hops lower, with a quarter of the levels below
-it, as sections of this document and two earlier results already said. So its six answers do
-not bear on his idea.
+the four-port net the electron's place is two hops lower, as two earlier results already said.
 
-**A Y transformer** (his words, spoken, 04:20Z: "Feels like we're talking about a Y
-transformer."). Three ports are the windings and the fourth is the neutral. The part common
-to a voxel's contacts is the neutral current, and on this branch that is the charge. At
-04:22Z, spoken, he asked what an uneven drive on three ports does to the fourth, and whether
-that is "the transduction into the voxel itself", "a common mode bias". Both are in the new
-lines (Q51, Q53).
+**A lead kept for the item on gravity as a common mode, not started.** 04:22Z: "Which could be
+how the surrounding voxels impact that voxel's relativity." Beside it stand what the branch
+already has: an even change of a contact's two stores delays a wave and does not reflect it
+(section 4A), and the step on spacing near a mass.
 
-**A lead kept for the item on gravity as a common mode, not started.** In the same breath:
-"Which could be how the surrounding voxels impact that voxel's relativity." Beside it stand
-what the branch already has: an even change of a contact's two stores delays a wave and does
-not reflect it (section 4A), and the step on spacing near a mass.
+## 9V. Candidates for the lock, and circulating current as the (2,3): his ideas, and the lines fixed (none worked)
+
+**Status, 2026-12-24, 04:32Z: defined; six lines fixed; none worked.** Test note:
+`research/2026-12-24_circulating-current-as-the-2-3-lock-four-ys-as-a-tetrahedron-of-ports-a-ring-of-voxels-and-three-docked-voxels-definitions-and-tests_prereg.md`.
+
+| candidate | whose | where it stands |
+|---|---|---|
+| A (2,3) wound into the voxels' alignment | his question | worked: no (section 9S) |
+| A pattern of seats, with fixed ports | his question | worked: not held (section 9T) |
+| One port locked to one neighbor | his | worked: holds no charge (section 9U) |
+| One voxel with all four ports locked | came out of the last | catches a charge; too costly, and nothing keeps it locked (section 9U) |
+| Four Ys as a tetrahedron of ports on one voxel, with trapped turns | his | **untested** |
+| A circulating current on a ring of voxels, toroidal and poloidal | his | **untested here**; on a plain ring six lower windings are lighter (section 9F) |
+| Three voxels docked through a fourth to balance | his | **untested** |
+
+He proposed the last three between 04:23Z and 04:28Z, spoken, machine-transcribed. When told
+that voxels on neither net form triangles, he said: "The voxels don't, but what about the
+virtual electromagnetic lattice? Where the ports connect? Voxels might not, but ports might,
+right?" By head he is right for four open ports: the four contacts of a voxel are the corners
+of a tetrahedron, joined across its own surface, and each corner is shared with a neighbor.
+That is the first line to be worked.
 
 ## 10. How far to trust it
 
@@ -2153,3 +2182,7 @@ document doesn't have to be one page."
   his question on an uneven drive, and his lead on gravity recorded. In sections 9S and 9T
   the even ripple used in lines Q33 and Q35 is not the one that gives a rest rate on this
   net; those results do not depend on it.
+- **2026-12-24, 04:32Z by the clock as read now.** Section 9U rewritten from the result. Row 32
+  and a row in section 6 added. Section 9V added: the candidates for the lock in one table,
+  with his circulating current, his four Ys on the ports and his three docked voxels; six
+  lines fixed, none worked.
