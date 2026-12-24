@@ -1522,3 +1522,7 @@ The coat as it stood loses its light electron once all patterns are in. If the p
 **2026-12-24, 17:22Z, one smooth surface with necks: test note.**
 `research/2026-12-24_one-smooth-surface-with-a-neck-at-every-port-is-there-a-neck-width-that-gives-exactly-one-light-electron-definitions-and-tests_prereg.md`.
 Seven lines fixed, none worked by script; what is expected by head is said.
+
+**2026-12-24, 17:29Z, one smooth surface with a neck at every port: result.**
+`research/2026-12-24_round-voxels-joined-by-smooth-necks-give-no-light-electron-and-a-surface-on-which-voxels-and-gaps-are-alike-gives-exactly-one_result.md`.
+Round voxels joined by smooth necks give no light electron at any neck width; all seven fixed lines fail. A surface on which voxels and gaps are alike gives exactly one, held there by symmetry; that was found after the fixed lines had failed.

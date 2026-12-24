@@ -1,0 +1,83 @@
+# Round voxels that touch or stand apart, joined by smooth necks, give no light electron at any neck width; a smooth surface on which the voxels and the gaps between them are alike gives exactly one, held there by symmetry
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, un-audited. Paper only: levels of a wave on fixed surfaces, counting. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* a wave that lives on one smooth surface running through all voxels and ports. *Where:* bulk, alike at every voxel. *How fast:* at rest, near one operating frequency. *How strong:* small signal. *Depends on our net:* the numbers do; the symmetry below needs a net whose gaps form the same net.
+**Inputs, named as his ruling asks.** Planck's constant, light's speed, the unit of charge, the electron's weight.
+**Put in by hand:** the two-part wave with spin tied to motion, exclusion's sign, a half-full sea. **No longer needed here:** port strength, patches, leak, sheets.
+
+*Grant*, by a tap at 17:19Z: "Test one smooth surface". Not a ruling.
+
+## 1. In short
+
+- **The test as fixed fails, all seven lines.** Take round voxels that touch and join them by smooth necks. The lowest level falls as the necks widen, from 1 for separate voxels to <<TEND>> where the necks run into each other. It never reaches nought, so no electron is light. Voxels that stand apart are worse (<<AEND>>).
+- **But one surface does it, and it was not chosen for that.** I had put in a textbook formula surface as a check on shape. Its level goes to nought just at the point where the voxels and the gaps between them are the same shape and size.
+- **It has to be so, by symmetry (*found after the lines had failed*).** On the four-port net the gaps form a second net exactly like the first. If the surface is the same seen from inside and from outside, shifting by half the repeat trades voxels for gaps and turns every level into its opposite. *By head:* at the middle one pair of levels then has no opposite left to trade with except itself, so it has to sit at nought. The numbers agree, on three such surfaces.
+- **There is exactly one light electron there,** with one speed in every direction, and nothing else light anywhere in the repeat.
+- **What that could mean for the balance.** Before, either ports and store had to be equal to about a part in $10^{15}$, or some thirty to fifty waves or sheets had to stand in a row. Here neither is needed: the balance is that inside and outside are alike. **The electron's weight is then how far voxels and gaps are from alike.**
+- **What it does not give:** why they would be alike, and why not quite. The tiny number has moved to a new place; it is not explained. The coat did better there, since it made the number out of a count. The electron's weight stays an input, as before.
+
+## 2. The frozen lines
+
+<<FROZEN>>
+
+**All seven fail.** Three of them (Q194, Q195, Q198) and half of Q192 fail only because there is no such waist. The repair of the last step, one smooth surface through every port, does not work by itself on round voxels. All that follows about the balanced surface was found after, in looking at why, and has not passed a test fixed beforehand.
+
+## 3. Round voxels with necks
+
+Lowest level at the middle of the repeat, in wave speed over voxel radius (a separate voxel has 1):
+
+| Centers apart, in radii | waist narrow | about 0.4 | where the necks meet | share of space inside, there |
+|---|---|---|---|---|
+| 2.2, standing apart | <<A0>> | <<A4>> | <<A8>> | <<AV>> |
+| 2.0, touching | <<T0>> | <<T4>> | <<T8>> | <<TV>> |
+| 1.8, overlapping | | | <<O8>> | <<OV>> |
+| 1.7, overlapping more (*added after*) | | | <<D8>>, past nought | <<DV>> |
+
+- Only round voxels that overlap a good deal let an electron pass: at 1.7 radii the level goes through nought at a waist of about <<DW>>, with <<DS>> per cent of space inside. So round shapes can reach the balance, but there it is a matter of setting the width.
+- **In a coat of nested surfaces** (Q197) the level falls from <<N0>> to <<N1>> with depth and does not reach nought either.
+- The covering cannot follow the sharp crease of overlapping spheres with a very narrow waist; those rows are left out.
+
+## 4. The balanced surface (*added after*)
+
+**In circuit words.** It is a bridge. The wave on the surface sees the voxel on one side and the gap on the other. If the two arms are the same the bridge is balanced whatever the arms are made of, and nobody has to trim it. The electron's weight is the small signal that is left when the arms differ slightly.
+
+| Formula's level | 0.95 | 0.7 | 0.4 | 0.12 | 0 | -0.25 |
+|---|---|---|---|---|---|---|
+| share of space inside the voxels | <<F0>> | <<F2>> | <<F4>> | <<F6>> | <<F7>> | <<FM>> |
+| lowest level, with its sign | <<E0>> | <<E2>> | <<E4>> | <<E6>> | <<E7>> | <<EM>> |
+
+- **It goes to nought as the covering is made finer,** as the square of the step: <<C14>>, <<C10>>, <<C07>> and <<C05>> for steps of 0.14, 0.10, 0.07 and 0.05.
+- **Past the balance the sign turns.** With more space inside than outside the level comes back with the opposite sign. Those are the same surfaces with voxels and gaps traded.
+- **It is the symmetry and not the formula.** Mix in a term that keeps voxels and gaps alike, and the shape changes but the level stays at nought (<<OD>> and <<OD2>> at the finest covering, still falling). Mix in a term that does not, and it moves to <<LP>> and stays there.
+- **One electron:** four levels meet at the middle, the next are <<NX>> away. Of <<ZP>> other places in the repeat none comes below <<ZL>>, and that is the electron's own slope half a unit out. The speeds in five directions agree to <<SPD>>.
+- **How near alike.** Close to the balance the level is about <<SL>> times the share inside less one half. For the electron's weight, at a grain of $5\times10^{-28}$ m, the share would differ from one half by about <<OFF>>.
+- **Protected.** *By head:* nothing that treats inside and outside alike can move the level off nought. The push of the charge's own field should be of that kind if light rides the surface itself. *Not worked.* Before, each such push had to be made up for.
+
+## 5. How this sits with what came before
+
+- His ruling stands without help: "Pattern, which can only exists on surfaces of voxels". This wave lives on the surface and nowhere else, and there is nothing to say about the inside.
+- His word "continuous" (section 9X) also stands: it is one surface through every voxel and port.
+- The voxels are no longer round balls that touch. Their necks are wide, 0.71 of a voxel's mean radius, and they fill half of space.
+- The coat of sheets, the row of waves, the leak and the store may not be needed. They stay on record until this has been tested.
+
+## 6. What this does not show
+
+- Why inside and outside would be alike, or why not quite.
+- Whether light is free on this surface, and what the charge's field does there.
+- Whether the three-port net does the same. *Standard:* its balanced surface is the gyroid, on which the gaps form the same net in mirror image, so the trade there comes with a mirror. *Not worked.*
+- Where the wave, exclusion and the half-full sea come from.
+
+## 7. Sources
+
+From the branch:
+
+<<SOURCES>>
+
+Looked up on 2026-12-24, after the lines were fixed (as summarized to me, not the full papers):
+
+<<LOOK>>
