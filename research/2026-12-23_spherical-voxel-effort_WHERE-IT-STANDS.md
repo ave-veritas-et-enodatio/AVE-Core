@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 16:44Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with seven lines fixed, none worked by script, on light with the coat in place (section 9AN), the result on whether a voxel's surface carries the row of waves (section 9AM), the result on what holds the balance (section 9AL), the result on spin one-half and exclusion as black boxes (section 9AK), the result on defects in the net, his idea from crystallography (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 16:53Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on light with the coat in place (section 9AN), the result on whether a voxel's surface carries the row of waves (section 9AM), the result on what holds the balance (section 9AL), the result on spin one-half and exclusion as black boxes (section 9AK), the result on defects in the net, his idea from crystallography (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -332,6 +332,7 @@ The reasoning is in sections 8 and 9 of
 | What spin one-half and exclusion ask of the ports, with nothing said of the inside | spin: small signal, at one contact. Exclusion: whole units, at one voxel | symmetry: a wave with half a unit of turning about its contact. The order of two hops, for the sign of a swap | section 9AK | used: spin fits in a linear equivalent circuit, exclusion does not |
 | What keeps the ports and the store in balance (his "flipping direction is a different action than regulating flow") | large signal at the voxel; at rest | a regulator leaves an error of the push over one plus the gain; a comparator leaves none below its threshold; a ladder of lines falls by a fixed factor a step | section 9AL | used: flip and not regulate; the ladder gives one light electron |
 | Where the row of waves could sit (his ruling "surfaces of voxels", his continuous coat) | small signal; at rest; in the thickness of a voxel's surface | a line whose cutoff changes along its length turns a wave back where cutoff and frequency agree, with nobody to tune the place; leak through a skin, in nepers | section 9AM | used: a coat of sheets that runs on through every port; one hand at the depth of exact balance, the other at the outer face |
+| Light on a coat of many sheets (his "common mode vs differential mode", used by the same algebra) | small signal; far below the grain's own rate; every port | many lines side by side, coupled to their neighbors: the common mode runs at any low frequency, the differential modes have a cutoff; a line held in step like a superconductor stops the common mode | section 9AN | used: light is the common mode; the coat's own filled sea is the coupling |
 | A pattern with a fast rate of its own, seen slowly | small; slow against the pattern's rate; bulk | the frame turning at the pattern's rate (the Park step of field-oriented control): what is left is a slow envelope with inertia $\hbar\Omega/v^2$, and that is Schrödinger's equation. In-step drive shifts the rate; drive a quarter turn ahead does work | section 9G | checked as an identity |
 | What links the count's side and the wave's side | any; one machine without loss | one constant both ways (torque constant equals back-EMF constant). For this hardware it is $\hbar/e$: volts for each radian a second (Josephson's relation) and newton-metres for each ampere | section 9G | $\hbar$ is an input; 510,999 volts at the electron's rest rate |
 | Where a rest rate comes from | small; at the rate; bulk | two partner waves with a link: their sum and difference (common and differential) modes sit at plus and minus the link's rate, and the gap is the energy to make a pair. Coupled-mode theory | section 9G | our net lacks the partner |
@@ -402,6 +403,7 @@ The reasoning is in sections 8 and 9 of
 | 46 | Spin one-half needs a contact that passes half a unit of turning about its own axis, either way round; exclusion needs hops through two ports of one voxel to count opposite by their order. At the ports neither brings the other, but the medium's one electron needs both: without exclusion its sea falls to the lowest level | symmetry counts and levels of fixed nets; both statements are put in, and most of the lines were known by head | `research/2026-12-24_spin-one-half-and-exclusion-as-black-boxes-half-a-unit-of-turning-at-each-contact-and-a-sign-by-order-at-each-voxel-neither-brings-the-other-but-the-electron-needs-both_result.md` |
 | 47 | The balance can be held exactly by things that flip and not by things that regulate. Hardware that only flips gives at least four electrons on an even net. One electron is held by two hard stops on one rail, or by a row of waves side by side at each port, where the leftover falls to about 0.32 for each wave and about 29 waves reach the electron's weight, with the charge's own steady field put in | levels of fixed nets, a count, static sums to first order in the field; rows up to 8 worked, the rest carried on at the same factor; the stops and the row are put in | `research/2026-12-24_what-holds-the-balance-not-a-regulator-but-a-flip-hardware-that-only-flips-gives-at-least-four-electrons-and-one-is-held-by-two-hard-stops-on-one-rail-or-some-thirty-waves-side-by-side_result.md` |
 | 48 | A two-part wave on a sphere, spin tied to motion, gives the even medium's two states and its steered hop exactly, if only its two lowest patterns count. A coat of such sheets that runs on through every port holds one electron; its leftover falls to about 0.46 for each sheet, some 43 sheets for the electron's weight. With sheets that grow outward one hand sits at the depth where the balance is exact, and nothing has to be set | patterns on a sphere, levels of fixed nets; the wave, the sheets and the steps are put in; with the next patterns let in, the balance on one sheet moves far away or is lost, by the width of the port | `research/2026-12-24_one-smooth-surface-does-not-carry-the-row-of-waves-but-a-coat-with-some-thickness-that-runs-on-through-every-port-does-and-with-sheets-that-grow-outward-it-finds-its-own-balance_result.md` |
+| 49 | With a coat of sheets that run on through every port there is one light, free and with one speed every way, as long as every port is loose in phase. The filled sea of the coat ties the sheets together by itself, so the other lights weigh some 1.3 x 10^13 electrons. No coat of this kind gives light a left or right hand: a mirror joined with a swap of filled and empty turns each into itself | modes of fixed networks, static sums over a filled sea, one exact swap; the ports' looseness is put in; the push of all the lights is first order only, and wants a store that sits low enough | `research/2026-12-24_with-the-coat-in-place-one-light-stays-free-even-and-without-a-hand-the-coats-own-sea-ties-its-sheets-together-and-the-electron-stays-light-if-the-store-sits-low-enough_result.md` |
 
 ## 6. What failed or is closed
 
@@ -456,6 +458,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | Spin one-half bringing exclusion by itself at the ports, or the ports making light's speed the electron's top speed | **No.** All four combinations of the two signs can be written down; on like lines light runs 1.5 times as fast as the electron's limit | section 9AK |
 | A regulator that reads the load, exclusion by itself, or hysteresis at each step of a moving electron, as what holds the balance | **No.** The load gives no mark at the balance and the gain would be $4\times10^{14}$; exclusion's own stop does not balance unless charge pushed alike at all distances; a moving electron shows no threshold | section 9AL |
 | The patterns of one smooth surface, sorted by nodes, as the row of waves; or coats that only touch at the ports | **No.** A port ties every pattern to every other and no place in a row can be named; with touching coats the leftover stays at 0.26 hop for any number of sheets | section 9AM |
+| A coat of sheets that are not tied to each other; or a coat held in step across the ports, on even one sheet | **No.** Not tied, there is a light for each sheet. In step on one sheet of eight, no light is left | section 9AN |
 
 ## 7. How the steps fit together
 
@@ -2558,22 +2561,39 @@ loop with a weak link. Nothing in this step needs memory.
 coat in place. Section 9X found that a coat in step across all ports would stop light; this one has to be a path for
 the electron and still loose in phase at the ports.
 
-## 9AN. Light with the coat in place: his go-ahead (seven lines fixed, none worked by script)
+## 9AN. Light with the coat in place: his go-ahead, and the step's result
 
-**Status, 2026-12-24, 16:44Z: defined; seven lines fixed; none worked by script, some known by head.** Test note:
+**Status, 2026-12-24, 16:53Z: worked. The coat passes, with one new condition.** Seven lines; six hold and one fails, and
+the failure goes the coat's way. Test note:
 `research/2026-12-24_light-with-the-coat-in-place-does-one-light-stay-free-and-even-when-the-coat-runs-on-through-every-port-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_with-the-coat-in-place-one-light-stays-free-even-and-without-a-hand-the-coats-own-sea-ties-its-sheets-together-and-the-electron-stays-light-if-the-store-sits-low-enough_result.md`.
 
-*Grant*, by a tap at 16:41Z: "Check light with the coat". Not a ruling. With many sheets each port is many lines side
-by side. To be asked: whether one light stays free or there is one for each sheet, whether the coat stops it, whether
-it turns light's plane, and whether the electron stays light when all the lights push on it.
+*Grant*, by a tap at 16:41Z: "Check light with the coat". Not a ruling.
 
-**A lead kept for the item on gravity, not started.** *Grant*, typed, 16:42Z: "And if the thickness changes
-relatively... maybe that's where excess strain goes for \"gravity\"". An idea, not a ruling. *Mine, by head:* the
-direction is right. Clocks run slow near a mass, so seen from far away an electron there weighs less, and here a
+- **One light stays free,** with one speed in every direction, carried by all the sheets together. In circuit words each
+  port is many lines side by side; light is the common mode and the differential modes have a cutoff.
+- **The coat ties its own sheets.** Shifting one sheet against the next costs its filled sea energy; shifting all alike
+  costs nothing. That alone makes every other light weigh about 1.3 x 10^13 electrons.
+- **No hand, for any coat.** I had expected sheets that grow outward to turn light's plane. They do not, exactly: a
+  mirror joined with a swap of filled and empty turns every such coat into itself, and light cannot tell plus from minus.
+- **What would stop light:** a phase held in step across the ports, on even one sheet of eight.
+- **The electron stays light under the push of all the lights,** with a condition. Sheets that share the measured
+  strength each push as many times harder as there are sheets, and that raises the store. From a store of 4.2 there may
+  be no number of sheets that reaches the electron's weight; from 3.6 there is, at about 39 to 54.
+
+**Put in by hand:** that every port is loose in phase. **Not worked:** the push beyond first order, and the higher surface
+patterns, which stay the largest mark against the coat.
+
+**Two leads of his on thickness and gravity, not started.** *Grant*, typed. 16:42Z: "And if the thickness changes
+relatively... maybe that's where excess strain goes for \"gravity\"". 16:48Z: "Yes. Every surface of every voxel,
+diluted by the connections" and "Which would project weekly" (I read: weakly). Ideas, not rulings. *Mine, by head:*
+the direction is right. Clocks run slow near a mass, so seen from far away an electron there weighs less, and here a
 thicker coat makes a lighter electron. With 34 nepers of leak, a coat thicker by $2\times10^{-11}$ would match the
-$7\times10^{-10}$ at the Earth's surface. Against it: clocks show that the electron's and the proton's weights follow
-the Sun's potential alike, to about one part in $10^6$ of it (section 9AL), so the proton and light's own slowing would
-have to follow the same thickness.
+$7\times10^{-10}$ at the Earth's surface. Sharing among all surfaces does not ask what a thing is made of, and
+gravity does not either. Against it, for now: clocks show that the electron's and the proton's weights follow the Sun's
+potential alike, to about one part in $10^6$ of it (section 9AL), so the proton and light's own slowing would have to
+follow the same thickness; and the dilution would have to supply some $4\times10^{42}$ against the electric push
+between two electrons.
 
 ## 10. How far to trust it
 
@@ -2883,3 +2903,5 @@ document doesn't have to be one page."
   a row in section 4A and question 50 added.
 - **2026-12-24, 16:44Z by the clock as read now.** Section 9AN added: light with the coat in place, at his word. Seven
   lines fixed, none worked by script. His lead on thickness and gravity recorded there, not started.
+- **2026-12-24, 16:53Z by the clock as read now.** Section 9AN filled from the result; row 49, a row in section 6 and
+  a row in section 4A added. His second lead on gravity, 16:48Z, recorded there, not started.

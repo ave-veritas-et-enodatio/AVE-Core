@@ -1,0 +1,66 @@
+{
+ "tied": {
+  "2": {
+   "free": [
+    2
+   ],
+   "still": [
+    4
+   ],
+   "least_other": 0.544185543845448
+  },
+  "4": {
+   "free": [
+    2
+   ],
+   "still": [
+    8
+   ],
+   "least_other": 0.35622427596730727
+  },
+  "8": {
+   "free": [
+    2
+   ],
+   "still": [
+    16
+   ],
+   "least_other": 0.2888645366941856
+  }
+ },
+ "untied": {
+  "2": {
+   "free": [
+    4
+   ],
+   "still": [
+    6
+   ]
+  },
+  "4": {
+   "free": [
+    8
+   ],
+   "still": [
+    14
+   ]
+  },
+  "8": {
+   "free": [
+    16
+   ],
+   "still": [
+    30
+   ]
+  }
+ },
+ "even net's speed": {
+  "cube axis": 2.3094009484584457,
+  "diagonal": 2.3094009163834346,
+  "port": 2.309400905691761,
+  "other": 2.3094009163834315
+ },
+ "far field over the even net's": 1.0000004878727338,
+ "speed differs by at most": 7.859618057604045e-06,
+ "far field differs by at most": 4.505034626167692e-05
+}

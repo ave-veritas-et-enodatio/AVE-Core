@@ -1,0 +1,50 @@
+{
+ "ports of one sheet in step, 0.001": {
+  "still": 14,
+  "free": 0,
+  "lowest_other": 0.011176518318104171,
+  "biggest_still": 2.022856250247389e-15,
+  "rest_rate": 0.011176497819344865,
+  "by_head": 0.011180339887498949
+ },
+ "ports of one sheet in step, 0.1": {
+  "still": 14,
+  "free": 0,
+  "lowest_other": 0.10807674563222164,
+  "biggest_still": 3.2118362151139703e-15,
+  "rest_rate": 0.10807653949939514,
+  "by_head": 0.11180339887498948
+ },
+ "ports of one sheet in step, 1": {
+  "still": 14,
+  "free": 0,
+  "lowest_other": 0.26366706956978503,
+  "biggest_still": 2.6286472213319064e-15,
+  "rest_rate": 0.26366645045748865,
+  "by_head": 0.3535533905932738
+ },
+ "sheets in step on each voxel, 0.1": {
+  "still": 2,
+  "free": 2,
+  "lowest_other": 0.04295644672310043,
+  "biggest_still": 5.954093746460979e-16
+ },
+ "sheets in step on each voxel, 1": {
+  "still": 2,
+  "free": 2,
+  "lowest_other": 0.12909153419932468,
+  "biggest_still": 6.116847955325739e-16
+ },
+ "sheets in step on each voxel, 10": {
+  "still": 2,
+  "free": 2,
+  "lowest_other": 0.29027585860240296,
+  "biggest_still": 8.687886914819254e-16
+ },
+ "sheets in step on each voxel, no tie": {
+  "still": 16,
+  "free": 16,
+  "lowest_other": 1.0,
+  "biggest_still": 1.1100849631481627e-21
+ }
+}

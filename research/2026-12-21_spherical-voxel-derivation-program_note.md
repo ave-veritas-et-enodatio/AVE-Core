@@ -1506,3 +1506,7 @@ One smooth surface does not. A coat with some thickness that runs on through eve
 **2026-12-24, 16:44Z, light with the coat in place: test note.**
 `research/2026-12-24_light-with-the-coat-in-place-does-one-light-stay-free-and-even-when-the-coat-runs-on-through-every-port-definitions-and-tests_prereg.md`.
 Seven lines fixed, none worked by script; some known by head and said so.
+
+**2026-12-24, 16:53Z, light with the coat in place: result.**
+`research/2026-12-24_with-the-coat-in-place-one-light-stays-free-even-and-without-a-hand-the-coats-own-sea-ties-its-sheets-together-and-the-electron-stays-light-if-the-store-sits-low-enough_result.md`.
+One light stays free and even, the coat's own filled sea ties its sheets, and no coat of this kind gives light a hand. The electron stays light under the push of all the lights if the store sits low enough. Six lines hold and one fails, the coat's way.

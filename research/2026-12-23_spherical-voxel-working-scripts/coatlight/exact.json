@@ -1,0 +1,66 @@
+{
+ "alike": {
+  "mirror with filled and empty swapped, off by": 0.0,
+  "mirror with the sheets turned over, off by": 0.0,
+  "port": {
+   "wavenumber": 0.47123889803846886,
+   "difference at rest": 0.0,
+   "one time order alone": 0.0,
+   "hand": 0.0
+  },
+  "cube axis": {
+   "wavenumber": 0.5441398092702652,
+   "difference at rest": 0.0,
+   "one time order alone": 0.0,
+   "hand": 0.0
+  }
+ },
+ "twoway": {
+  "mirror with filled and empty swapped, off by": 0.0,
+  "mirror with the sheets turned over, off by": 0.0,
+  "port": {
+   "wavenumber": 0.47123889803846886,
+   "difference at rest": 0.0,
+   "one time order alone": 0.0,
+   "hand": -9.355024472479738e-16
+  },
+  "cube axis": {
+   "wavenumber": 0.5441398092702652,
+   "difference at rest": 0.0,
+   "one time order alone": 0.0,
+   "hand": 0.0
+  }
+ },
+ "oneway": {
+  "mirror with filled and empty swapped, off by": 0.0,
+  "mirror with the sheets turned over, off by": 1.0,
+  "port": {
+   "wavenumber": 0.47123889803846886,
+   "difference at rest": 0.0,
+   "one time order alone": 0.0,
+   "hand": 4.677512236239869e-16
+  },
+  "cube axis": {
+   "wavenumber": 0.5441398092702652,
+   "difference at rest": 0.0,
+   "one time order alone": 0.0,
+   "hand": 0.0
+  }
+ },
+ "random": {
+  "mirror with filled and empty swapped, off by": 0.0,
+  "mirror with the sheets turned over, off by": 0.7164570192700199,
+  "port": {
+   "wavenumber": 0.47123889803846886,
+   "difference at rest": 0.0,
+   "one time order alone": 0.0,
+   "hand": 0.0
+  },
+  "cube axis": {
+   "wavenumber": 0.5441398092702652,
+   "difference at rest": -1.7763568394002505e-15,
+   "one time order alone": -1.7763568394002505e-15,
+   "hand": -1.743468674748238e-15
+  }
+ }
+}
