@@ -1,0 +1,102 @@
+{
+ "rest_rate": 0.05,
+ "ripple_of_center": [
+  1.0,
+  1.0,
+  -1.0,
+  -1.0
+ ],
+ "by_open_ports": {
+  "3": {
+   "cases": 4,
+   "levels_inside": [
+    1
+   ],
+   "cases_with_none": 0,
+   "by_center": {
+    "0": [
+     1
+    ],
+    "1": [
+     1
+    ],
+    "2": [
+     1
+    ],
+    "3": [
+     1
+    ]
+   },
+   "places": [
+    -0.53,
+    0.47
+   ]
+  },
+  "2": {
+   "cases": 324,
+   "levels_inside": [
+    0
+   ],
+   "cases_with_none": 324,
+   "by_center": {
+    "0": [
+     0
+    ],
+    "1": [
+     0
+    ],
+    "2": [
+     0
+    ],
+    "3": [
+     0
+    ]
+   },
+   "places": []
+  },
+  "1": {
+   "cases": 324,
+   "levels_inside": [
+    0
+   ],
+   "cases_with_none": 324,
+   "by_center": {
+    "0": [
+     0
+    ],
+    "1": [
+     0
+    ],
+    "2": [
+     0
+    ],
+    "3": [
+     0
+    ]
+   },
+   "places": []
+  },
+  "0": {
+   "cases": 4,
+   "levels_inside": [
+    0
+   ],
+   "cases_with_none": 4,
+   "by_center": {
+    "0": [
+     0
+    ],
+    "1": [
+     0
+    ],
+    "2": [
+     0
+    ],
+    "3": [
+     0
+    ]
+   },
+   "places": []
+  }
+ }
+}

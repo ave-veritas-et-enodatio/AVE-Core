@@ -1388,3 +1388,9 @@ His tetrahedron of ports is real on the four-port net. Turns are held only round
 **2026-12-24, 04:44Z, a locked center, its four neighbors, trapped turns and a constant pressure: test note.**
 `research/2026-12-24_a-locked-center-its-four-neighbors-trapped-turns-and-a-constant-pressure-on-the-ports-can-they-hold-each-other-definitions-and-tests_prereg.md`.
 Nine lines fixed, none worked.
+
+**2026-12-24, 04:53Z, a locked center with four neighbors: result; one superconducting coat with a break: test note.**
+`research/2026-12-24_a-locked-center-with-four-neighbors-trapped-turns-can-shut-it-exactly-the-caught-charge-is-pointlike-the-neighbors-keep-three-ports-open-and-a-constant-pressure-sets-a-size-but-locks-no-voxel_result.md`.
+Eight of nine lines hold. Trapped turns can shut the center exactly, the caught charge is pointlike, the group is far too heavy, and a constant pressure sets a size but locks no voxel.
+`research/2026-12-24_one-superconducting-coat-over-every-voxel-and-port-with-a-break-in-it-is-that-the-surface-light-rides-and-can-a-break-trap-a-turn-definitions-and-tests_prereg.md`.
+Four lines fixed, none worked.

@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 04:44Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with nine lines fixed, none worked, on his locked center with four neighbors and his constant pressure on the ports (section 9W), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 04:53Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with his whole picture of the electron as the present candidate, set against the results part by part (section 9W), four lines fixed on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -365,6 +365,7 @@ The reasoning is in sections 8 and 9 of
 | 31 | With four ports at fixed places every voxel has twelve seats and all lock in step. Two half turns or three third turns make a whole one, and either reverses a spin-half. No finite pattern of seats is held: it comes undone from its edge with no step that costs | tested on the four-port net; needs half a turn off to cost no more than twice a third of a turn off; the charge's own energy is not counted | `research/2026-12-24_with-four-fixed-ports-the-voxels-lock-in-step-and-a-two-and-a-three-come-out-of-the-steps-but-no-finite-pattern-of-seats-is-held_result.md` |
 | 32 | One port locked to one neighbor holds no level and no charge. A voxel with all four ports locked has one level inside the gap by itself, with room for one charge of each spin, however small the rest rate. A voxel at the electron's rate stores nothing: an uneven drive on three ports goes out by the fourth or comes back | tested on the four-port net; a lock's cost is only what it costs the charge's sea; nothing found that keeps it locked | `research/2026-12-24_one-port-locked-to-one-neighbor-holds-no-charge-and-is-not-the-electron-a-voxel-with-all-four-ports-locked-does-catch-one_result.md` |
 | 33 | On one voxel, whole turns between ports are not held unless each port is a hole in a lossless skin. No (2,3) is picked: smaller pairs cost less for any two separate stores, and the twist the medium holds winds (1,2). Three voxels docked to balance cancel or leave one unit | tested for alike ports and for the four-port net; a handed coupling of the two ways round, of 0.982 or more, is not excluded | `research/2026-12-24_circulating-current-as-the-2-3-lock-his-tetrahedron-of-ports-is-real-turns-are-held-only-round-open-ports-nothing-picks-two-and-three-and-the-twist-gives-one-and-two_result.md` |
+| 34 | A voxel with four shut ports catches a charge only while its neighbors keep their other three ports open, or nearly all. The group is pointlike and far too heavy: it answers light and magnets nothing like an electron. A constant pressure can set the electron's size and cannot shut a voxel | tested on the four-port net at two rest rates; the rim of a contact is added by hand; nothing found that takes the lock's cost off the weight | `research/2026-12-24_a-locked-center-with-four-neighbors-trapped-turns-can-shut-it-exactly-the-caught-charge-is-pointlike-the-neighbors-keep-three-ports-open-and-a-constant-pressure-sets-a-size-but-locks-no-voxel_result.md` |
 
 ## 6. What failed or is closed
 
@@ -406,6 +407,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | A (2,3), or any finite pattern, locked into the seats of voxels with four fixed ports | **No,** for a contact that charges no more than twice as much for a half turn off as for a third | row 31 above; section 9T |
 | One port locked to one neighbor as the electron | **No.** It holds no charge, nothing keeps it shut, and it weighs some 10^14 electrons | row 32 above; section 9U |
 | His circulating current as the (2,3) lock | **A form of it, not yet the lock.** The ports make his tetrahedron, and the background forces a half-turn current that stays. Two and three are not picked | row 33 above; section 9V |
+| His whole picture: a locked center, turns in it, four neighbors, a constant push | **A consistent lock with a pointlike charge, and not the electron's weight.** Whole numbers keep it shut; two and three are not picked | row 34 above; section 9W |
 
 ## 7. How the steps fit together
 
@@ -667,7 +669,10 @@ was kept for the parallel step and is unused.
 42. **Is the vacuum's fourth port open?** (section 9Q) The data sheet draws four neighbors to
     a voxel and the first axiom three. They are one structure, with one port open or shut. The
     background needs it open, on every voxel, and as open as the other three. This is question
-    39 put as a question about the voxel and not about a net.
+    39 put as a question about the voxel and not about a net. *Working assumption, not a ruling:*
+    told that most of this work now assumes it open, he said (spoken, machine-transcribed,
+    04:51Z on 2026-12-24): "I'd say most of it assumes that's okay." Read as: go on with four open
+    ports, for this question and for 39. He can change it.
 
 43. **Are a voxel's ports fixed places on it?** *Answered by him, spoken, 04:03Z on 2026-12-24:
     "Fixed makes sense."* (section 9T) As it was asked: (section 9R) If yes, the three extra waves are
@@ -1942,7 +1947,7 @@ Circuit drawing: `research/2026-12-23_spherical-voxel-working-scripts/turns/circ
 | Four Ys as a tetrahedron of ports on one voxel, with trapped turns | his | worked: a real place; turns are held if each port is a hole in a lossless skin; two and three are not picked |
 | A circulating current on a ring of voxels, toroidal and poloidal | his | worked: the medium forces half a turn that stays; two and three would need a strong, handed coupling of the two ways round |
 | Three voxels docked through a fourth to balance | his | worked: they cancel, or leave one unit; no lock |
-| Trapped turns at all four ports, as what keeps them locked | mine, from his tetrahedron and the voxel with four locked ports | **untested lead** |
+| Trapped turns at all four ports, as what keeps them locked | his picture as a whole; the way a turn shuts a port is mine | worked: they shut it exactly if a contact has a rim; heavy (section 9W, the present candidate) |
 
 He proposed the three between 04:23Z and 04:28Z, spoken, machine-transcribed. When told
 that voxels on neither net form triangles, he said: "The voxels don't, but what about the
@@ -1969,26 +1974,55 @@ right?"
   numbers on its two sides. So trapped turns at all four ports might be what keeps them locked,
   and a voxel with four locked ports is the one thing found that catches a charge by itself.
 
-## 9W. A locked center, its four neighbors, trapped turns, and a constant pressure on the ports: his ideas, and the lines fixed (none worked)
+## 9W. The present candidate: his whole picture, a locked center with four neighbors, trapped turns and a constant pressure on the ports
 
-**Status, 2026-12-24, 04:44Z: defined; nine lines fixed; none worked.** Test note:
-`research/2026-12-24_a-locked-center-its-four-neighbors-trapped-turns-and-a-constant-pressure-on-the-ports-can-they-hold-each-other-definitions-and-tests_prereg.md`.
+**Status, 2026-12-24, 04:53Z: worked.** Nine lines: eight hold, five of them bookkeeping or
+textbook; Q63 fails, usefully. Test note: `research/2026-12-24_a-locked-center-its-four-neighbors-trapped-turns-and-a-constant-pressure-on-the-ports-can-they-hold-each-other-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_a-locked-center-with-four-neighbors-trapped-turns-can-shut-it-exactly-the-caught-charge-is-pointlike-the-neighbors-keep-three-ports-open-and-a-constant-pressure-sets-a-size-but-locks-no-voxel_result.md`.
 
-Spoken, machine-transcribed ("sports" read as ports). 04:40Z: "And that's a tricky example. The
-center voxel would have all the sports shut, right? So it would have charge held within it or
-circulation in it. And the four voxels surrounding it may have certain ports that are blocked
-or locked, right? Which means that it have the remainder of one. Open for interaction,
-scattering, etc. with wave patterns." 04:41Z: "Well, wouldn't the common mode be constant
-pressure pushing in each port?"
+**His picture, in his own words** (spoken 04:46Z, machine-transcribed; something he imagines,
+not a ruling): "Okay, for me to repeat back the overall physical picture of what I'm imagining
+from the medium or the vacuum box's perspective. You have a central voxel who has a 2-3
+recirculation current in it. From having all four ports blocked, and that is from four neighbors
+forming a tetrahedron around it. Where one port from each of the neighbors is blocking a port on
+that center voxel. And then the neighbor ports are probably all slightly different, right? So if
+there's four ports, there's one different port blocking. That would mean that you have a
+consistent, even influx or pressure from the 377 ohm impedance of the vacuum all around, with the
+connected nearest neighbors, rather. Of the voxel on the tetrahedron portion. Pushing back
+against the sealed charge within the central voxel. Or something along those lines."
 
-What will be asked: whether trapped turns can be what keeps the center shut; whether the caught
-charge holds the lock or only the lock the charge; whether shutting more ports on the four
-neighbors costs more; whether the group is pointlike when struck and how it answers light; and
-whether a constant pressure pushing in, against circulation pushing out, can set a size. The
-pressure is the dial.
+It grew from his words of 04:40Z ("The center voxel would have all the sports shut, right? So it
+would have charge held within it or circulation in it.", ports) and of 04:41Z ("Well, wouldn't
+the common mode be constant pressure pushing in each port?").
 
-One correction to a picture he was given: the caught charge does not sit inside the center. It
-sits on the net round it, mostly close by.
+| part | where it stands |
+|---|---|
+| Four neighbors, each blocking with a different one of its ports | right, by the geometry of four open ports |
+| A current in a center whose ports are blocked | they fit together if a contact has a rim: a trapped turn is what shuts the port to charge, exactly and by a whole number |
+| Each neighbor blocks with one port only | it has to be so: with one more shut on each neighbor nothing is caught |
+| Two and three | not picked; the cheapest set that shuts all four is one, one, minus one, minus one |
+| The charge sealed inside | possible, and two hops dearer; the level that is caught by itself lies on the net round the center |
+| Pointlike | **yes, a form the medium gives:** the caught charge is sharp, its root mean square distance goes as the root of the grain times the electron's length, $1.7\times10^{-20}$ m |
+| An even, constant push | sets 4/3 of the electron's length at $3.6\times10^{22}$ J/m3, a calibrated number; 61 powers of ten too weak to shut a voxel |
+| Its weight, its magnet, how it scatters light | **no:** it weighs the lock, some $10^{15}$ electrons and more with the turns, and answers light about $10^{-30}$ as much as an electron |
+
+So the picture now has a consistent lock and a pointlike charge, and it is a heavy seat and not
+the electron. What is missing is a reason for the lock's cost not to count as weight, or a way for
+the lock to be light. The pressure is Poincaré's idea of 1905 and the bag model's; Casimir's hope that
+the vacuum's own push would supply it came out with the wrong sign for a conducting ball.
+
+## 9X. One superconducting coat over every voxel and port, with a break in it: his idea, and the lines fixed (none worked)
+
+**Status, 2026-12-24, 04:53Z: defined; four lines fixed; none worked.** Test note:
+`research/2026-12-24_one-superconducting-coat-over-every-voxel-and-port-with-a-break-in-it-is-that-the-surface-light-rides-and-can-a-break-trap-a-turn-definitions-and-tests_prereg.md`.
+
+Spoken, machine-transcribed. 04:47Z, asked whether a lossless skin is a new ingredient: "What
+were we talking about carrying the waves on the boundary conditions anyways? Like, are we just
+saying the same thing?" 04:49Z: "Yeah, I guess if in theory you were to say that the surface of
+all the voxels and the ports connecting them together was all a superconducting material, or
+flux, that would evenly coat every single voxel and port out there, right? So it would be
+continuous. And for a soliton to form, it would have to be a discontinuity in that. Something has
+to break that surface of superconduction. To cause recirculation."
 
 ## 10. How far to trust it
 
@@ -2235,3 +2269,7 @@ document doesn't have to be one page."
   circuit drawing added beside the scripts.
 - **2026-12-24, 04:44Z by the clock as read now.** Section 9W added: his locked center with four
   neighbors, and his constant pressure on the ports. Nine lines fixed, none worked.
+- **2026-12-24, 04:53Z by the clock as read now.** Section 9W rewritten as the present candidate, his
+  picture in his own words, set against the results. Row 34 and a row in section 6 added. Four
+  open ports recorded as a working assumption under question 42. Section 9X added: his
+  superconducting coat with a break in it; four lines fixed, none worked.
