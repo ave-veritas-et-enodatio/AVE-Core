@@ -1,0 +1,87 @@
+# Neighboring voxels do line up, but a (2,3) wound into that is not what locks the electron: it weighs tons at the electron's width, shrinks to the grain, and holds no charge
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level. Paper only: a static response, counts, static sums over fixed arrangements, levels of fixed
+matrices, arithmetic. No engine, nothing stepped in time, nothing relaxed, no file on `main` edited, no claim minted.
+Prereg-file: `<<PREREG>>`
+
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* the turning of the voxels as a field, and knots in it. *Where:* one contact, then a knot of any width up to the electron's.
+*How fast:* at rest. *How strong:* small signal for Q28; full scale for the knots. *Depends on our net:* Q29 is about our three-port net, the rest about
+diamond, the four-port net with the twisted background. **All of it is for smooth voxels that touch anywhere.** Fixed ports are the next step.
+**Inputs, named as his ruling asks.** Planck's constant, light's speed, the electron's weight, the grain bound $d<5\times10^{-28}$ m. **Dials of the
+medium:** the contact's grip on twist $K$, at its least value from line Q23.
+**Labels.** *Grant*: his words. *Standard*: textbook, from memory. *Mine*: un-audited. *Bookkeeping*: could not have failed.
+
+---
+
+## 1. The answer
+
+**Yes, neighbors polarize each other. No, a (2,3) in that is not what holds the electron.** The alignment is what holds the background steady, and the
+background is what gives the electron its rest rate and its spin one-half (section 9P of the single document). The electron itself is kept by its count.
+
+- **They line up.** Turn one voxel a little and each neighbor follows by <<NB>> of it. The pull fades as one over the distance.
+- **A (2,3) can be wound into it, and it is a real whole number: six.** Nothing in the medium could undo it while it is wide.
+- **It weighs tons.** At the electron's width, at the least grip the background can have, a (2,3) knot weighs <<W23>> electrons, about <<T23>>
+  tons, and the simplest knot <<W11>>, about <<T11>> tons. The electron's own weight is a small signal on this field and cannot be a knot in it.
+- **It has no width of its own.** A smaller knot always costs less, so it shrinks until contacts slip, under four voxels across its radius, and is gone.
+- **It holds no charge,** and an even number like six can only have whole spin.
+
+## 2. The lines
+
+<<FROZEN>>
+
+## 3. What was found
+
+**Lining up (Q28).** In the voxels' own frames the twisted background is calm everywhere, and a small turn spreads as in a resistor network: one voxel
+held turned by a small angle, its four neighbors follow by <<NB>>, a voxel four diameters away by 0.10, one ten diameters away by 0.04.
+Distance times turn stays between <<PLO>> and <<PHI>> from 4 to 10 diameters; the smooth formula gives <<PSM>>.
+
+**Polarity on our net (Q29).** On the three-port net the fourth port points up or down the voxel's own axis, and voxels along that axis pair off. A row has
+two ways to do it. It is a switch for the whole row, with no dial between: nothing that a two and a three could be wound into.
+
+**The number (Q30) and the weight (Q31).** <<TABLE>>
+
+**No size (Q32).** Laid on diamond with its middle at four different places, the (1,1) knot's energy falls all the way from a radius of 8 diameters to first slip
+at <<SLIPS>> diameters. At 5 diameters it is <<E5>> $K$ on the net against <<S5>> $K$ for the smooth formula. The net does not stiffen and hold it.
+*Added after:* the (2,3) knot first slips near 9 diameters.
+
+**No charge (Q33).** On an open block of <<NVOX>> voxels, contacts up to <<MT5>> degrees off, the levels of a riding charge are the same with the knot as
+without it to <<DQ33>> hops, with and without the ripple. *Added after:* with a knot of size 2, past slip, levels move by up to
+<<SLIPMOVE>> hop. So a charge feels slipped contacts and not the turning.
+
+**A closed line (Q34) fails as written, and the reason is useful.** A line round which the voxels' frame makes one full turn was to flip the
+six-rings that it threads and no others. On four circles <<Q34ROWS>>
+So the six-rings right at the line disagree. The reason: a full turn shared by the six contacts of one ring is 60 degrees each, and 60 degrees is just
+where a contact can first slip. *Added after:* of about five thousand circuits on each circle that keep at least one diameter clear of the line,
+the sign flips on exactly those that go round it, with no exception. So the line flips every circuit round it and its core is one voxel wide. That a charge
+feels it stands; which small rings are flipped is settled contact by contact. Its weight at the electron's circumference is <<WL>> electrons.
+
+## 4. What this says about what locks the electron
+
+Three things were being called a lock, and they are now separate (*mine*).
+
+1. **The stage.** Voxels lock to their neighbors, 120 degrees at every contact. That is his polarization, and it is needed: without it no half turn round
+   the rings, so no rest rate and no spin one-half.
+2. **The actor.** The electron is a whole count on this stage. A count cannot leak away, so it needs no knot to hold it.
+3. **The (2,3).** In the corpus it lives in the two phases of a ring of current and not in the turning of the voxels. Nothing here tests that one. What is
+   shown is that it cannot be moved over into the voxels' alignment and keep the electron's weight, width, charge or spin.
+
+## 5. What is not shown
+
+That no other field of the medium holds a (2,3). Anything with fixed ports, where the turning comes in steps and the pull between neighbors no
+longer fades as one over the distance: that is the next note. Whether a charge is caught by the closed line. The least grip is a bound and
+not a value; a larger one makes every weight here larger. A finer grain does too.
+
+## 6. Errors and additions
+
+- The first pass of Q28 gave distance times turn between 0.34 and 0.48 and would have failed. The block's far sides were taken out in one power of the width
+  only. With the next power taken out as well, and three block sizes, the figures are those above, and two sets of blocks agree. The line was
+  not changed.
+- My lean on Q34's first half was wrong, and could have been seen by head: six contacts, 360 degrees.
+- The (2,3) knot was not summed to all distances on the net, so no energy is given for it there.
+
+## 7. Sources
+
+<<SOURCES>>

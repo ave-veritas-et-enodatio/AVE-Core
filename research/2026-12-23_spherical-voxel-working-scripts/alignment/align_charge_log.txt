@@ -1,0 +1,7 @@
+[    1.8s] nets built
+[    4.6s] {'size': 5.0, 'ripple': 0.0, 'largest_misturn': 45.65209165226444, 'largest_difference': 2.7977620220553945e-14}
+[    7.2s] {'size': 5.0, 'ripple': 0.3, 'largest_misturn': 45.65209165226444, 'largest_difference': 2.398081733190338e-14}
+[    9.7s] {'size': 2.0, 'ripple': 0.0, 'largest_misturn': 111.80237594867793, 'largest_difference': 0.28742996318290626}
+[   12.2s] {'size': 2.0, 'ripple': 0.3, 'largest_misturn': 111.80237594867793, 'largest_difference': 0.2859485446887522}
+[   12.2s] Q33 True 775
+[   12.2s] written

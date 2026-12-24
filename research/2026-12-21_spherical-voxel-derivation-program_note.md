@@ -1353,3 +1353,9 @@ ports at fixed places on the voxel fit the background and leave no soft wave.
 `research/2026-12-24_do-neighboring-voxels-line-up-and-is-a-2-3-wound-into-that-alignment-what-locks-the-electron-definitions-and-tests_prereg.md`.
 His question of 03:27Z. Seven lines fixed, none worked: how far neighbors follow, the whole number of a (2,3), its weight at the
 electron's width, its size, whether it holds charge, and a closed line that flips ring signs.
+
+**2026-12-24, 04:09Z, alignment and the (2,3): result; fixed ports: test note.**
+`research/2026-12-24_neighboring-voxels-line-up-but-a-2-3-wound-into-that-is-not-what-locks-the-electron-it-weighs-tons-shrinks-to-the-grain-and-holds-no-charge_result.md`.
+Neighbors line up and that holds the background; a (2,3) wound into it is not what locks the electron.
+`research/2026-12-24_four-ports-at-fixed-places-do-the-voxels-lock-in-step-and-does-that-lock-a-2-3-definitions-and-tests_prereg.md`.
+His answer of 04:03Z, "Fixed makes sense", taken as the working model. Five lines fixed, none worked.

@@ -1,0 +1,32 @@
+{
+ "Q33": {
+  "voxels": 775,
+  "rows": [
+   {
+    "size": 5.0,
+    "ripple": 0.0,
+    "largest_misturn": 45.65209165226444,
+    "largest_difference": 2.7977620220553945e-14
+   },
+   {
+    "size": 5.0,
+    "ripple": 0.3,
+    "largest_misturn": 45.65209165226444,
+    "largest_difference": 2.398081733190338e-14
+   },
+   {
+    "size": 2.0,
+    "ripple": 0.0,
+    "largest_misturn": 111.80237594867793,
+    "largest_difference": 0.28742996318290626
+   },
+   {
+    "size": 2.0,
+    "ripple": 0.3,
+    "largest_misturn": 111.80237594867793,
+    "largest_difference": 0.2859485446887522
+   }
+  ],
+  "holds": true
+ }
+}

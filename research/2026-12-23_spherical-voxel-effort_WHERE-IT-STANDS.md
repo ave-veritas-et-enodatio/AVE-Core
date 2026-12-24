@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 04:02Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the test note on his question whether neighboring voxels line up and whether a (2,3) wound into that is what locks the electron (section 9S: seven lines fixed, none worked). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 04:09Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on his question whether neighboring voxels line up and lock a (2,3) (section 9S: they line up; a (2,3) in that is not what holds the electron), and his answer that a voxel's ports are fixed places, with five lines fixed for that case (section 9T, none worked). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -361,6 +361,7 @@ The reasoning is in sections 8 and 9 of
 | 27 | What can make and hold the background. The charge's own filled sea asks for half a turn in every ring on simple cubic and diamond, not on ours; on the contacts light runs on it is outweighed 684 and 412 times. A twist of 120 degrees about every contact of diamond is the same background. It holds itself, because the spheres can only fit round every ring at that angle: stiff for any twist the contact would choose for itself from 44.5 to 191.3 degrees, and the lowest state found from 80 to 160 | tested, two results; four of thirteen lines were open or in part open. The rival search was added after. Put in: diamond, that a contact has a twist of its own, that the charge is turned with the contact. Price: three soft waves; four copies and not two | `research/2026-12-24_can-the-contact-angles-alone-make-the-background-no-the-charges-sea-asks-for-it-on-simple-cubic-and-diamond-but-lights-stiffness-outweighs-it-and-angles-alone-give-no-rest-rate_result.md`, `research/2026-12-24_a-twist-at-every-contact-makes-the-background-on-diamond-and-the-closing-of-the-rings-holds-it-with-no-feed-a-one-way-turning-cannot-be-paid-for-by-the-expansion-not-on-our-net_result.md` |
 | 28 | Our net is diamond with one contact shut at every sphere, matched sphere by sphere; two patterns do it, mirror images, so the choice of shut ports is what gives our net its hand. The background needs the fourth port open and as open as the other three. A dead-end inside, twisted material, pierced spheres and the wave's own turn do not give our net the background | tested; three of seven lines were open and one of them failed; one passes only by its letter. Complete for blocks of up to 16 spheres | `research/2026-12-24_our-net-is-the-four-port-net-with-one-port-shut-on-every-voxel-an-inside-alone-or-twisted-material-does-not-give-the-background-and-a-half-shut-port-sets-the-two-hands-apart_result.md` |
 | 29 | The three extra waves of the twisted background do not rule it out. A charge that rides its voxel feels none of them. Left free and once hot, they are just outside two of three published totals from the oldest light. Four ports at fixed places on the voxel fit the background as it is and leave no soft wave | tested; two lines were real tests against measurement and one of them, the heat, failed narrowly. Put in: that the charge rides; that ports are places on the voxel | `research/2026-12-24_the-three-extra-waves-do-not-kill-the-twist-a-charge-that-rides-its-voxel-feels-none-the-oldest-light-leans-against-free-ones-and-four-fixed-ports-take-them-away_result.md` |
+| 30 | Neighboring voxels line up: a small turn takes each neighbor 0.44 of the way and fades as one over the distance. This holds the background. A (2,3) wound into the alignment weighs 3.5 x 10^33 electrons at the electron's width, has no width of its own, holds no charge and has whole spin | tested for smooth voxels on the four-port net; the grip is at its least value and not measured | `research/2026-12-24_neighboring-voxels-line-up-but-a-2-3-wound-into-that-is-not-what-locks-the-electron-it-weighs-tons-shrinks-to-the-grain-and-holds-no-charge_result.md` |
 
 ## 6. What failed or is closed
 
@@ -398,6 +399,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | Contact angles alone as the background or as the source of a rest rate; an even push moving the contact angles by any linkage; a churn of voxels in balance, or the expansion, as what keeps a turning going one way; a background that follows the expansion in proportion; the twisted background on our net | **No** to each. Light's stiffness outweighs the sea; no pattern of angles opened the levels in 72 starts; an even push cannot move a number with an arrow; balance turns nothing, and the expansion is 39 powers of ten too slow; clocks rule out the drift by eight and nearly six powers of ten; on ours the spheres close with a spin-half returned as it was | row 27 above; section 9P |
 | The voxel's inside as the fourth port, with no way out; its material twisting, solid or bent; pierced voxels; the turn a wave picks up as its path bends: each as what gives our net the background. A fourth port that is a little shut, as the ripple that gives the rest rate | **No** to each. The first moves levels only; the second leaves at most two rings of a cell with the half turn; the third and fourth give the rings but not the two hands above a filled sea. The last sets the two hands apart and opens nothing | row 28 above; section 9Q |
 | The three extra waves slower than light, if a charge is left behind when its voxel turns under it | **No.** Electrons of 40 TeV would lose all their energy in a millionth of a millionth of a second | row 29 above; section 9R |
+| A (2,3) wound into the voxels' alignment as what locks the electron | **No, for smooth voxels.** It weighs tons at the electron's width, shrinks to the grain, holds no charge and has whole spin | row 30 above; section 9S |
 
 ## 7. How the steps fit together
 
@@ -661,7 +663,8 @@ was kept for the parallel step and is unused.
     background needs it open, on every voxel, and as open as the other three. This is question
     39 put as a question about the voxel and not about a net.
 
-43. **Are a voxel's ports fixed places on it?** (section 9R) If yes, the three extra waves are
+43. **Are a voxel's ports fixed places on it?** *Answered by him, spoken, 04:03Z on 2026-12-24:
+    "Fixed makes sense."* (section 9T) As it was asked: (section 9R) If yes, the three extra waves are
     gone and the twist comes in steps. The branch's medium so far is made of smooth balls that
     touch anywhere. It goes with question 36, contacts on a voxel or openings between gaps.
 
@@ -1822,16 +1825,46 @@ locked to one another and not to the stator.
 hbar d / c and the grip on twist at least 14.5 hbar c / d, so that Planck's constant does not
 shake the rings' signs loose, with the waves at light's speed. These are bounds and not values.
 
-## 9S. Do neighbors line up, and is a (2,3) in that what locks the electron? His question, and the lines fixed (none worked)
+## 9S. Do neighbors line up, and is a (2,3) in that what locks the electron? His question, and the step's result
 
-**Status, 2026-12-24, 04:02Z: defined; seven lines fixed; none worked.** Test note: `research/2026-12-24_do-neighboring-voxels-line-up-and-is-a-2-3-wound-into-that-alignment-what-locks-the-electron-definitions-and-tests_prereg.md`.
+**Status, 2026-12-24, 04:09Z: worked.** Seven lines: six hold, three of them bookkeeping; one
+fails as written (Q34). Test note: `research/2026-12-24_do-neighboring-voxels-line-up-and-is-a-2-3-wound-into-that-alignment-what-locks-the-electron-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_neighboring-voxels-line-up-but-a-2-3-wound-into-that-is-not-what-locks-the-electron-it-weighs-tons-shrinks-to-the-grain-and-holds-no-charge_result.md`.
 
 Spoken by him at 03:27Z, machine-transcribed: "Would it be possible for adjacent voxels to
 actually get polarized through this port? With each other? And if their orientation is locked
 into the future phase space, is that what's actually blocking the electron?" ("future" read as
-(2,3), "blocking" as locking.) Asked of the alignment: how far one voxel's turn pulls its
-neighbors; whether it can hold a (2,3); and what such a knot would weigh, how wide it would
-be, and whether it has the electron's charge and spin.
+(2,3), "blocking" as locking.)
+
+- **Neighbors do polarize each other.** A voxel turned a little takes each neighbor 0.44 of
+  the way, and the pull fades as one over the distance. This is what holds the background,
+  and the background is what gives the rest rate and spin one-half.
+- **On our three-port net it is only a switch.** The fourth port points up or down its axis,
+  one choice of two for a whole row, and nothing a two and a three could be wound into.
+- **A (2,3) can be wound into the alignment of the four-port net, but it is not the
+  electron.** At the electron's width it weighs about three tons (3.5 x 10^33 electrons). It
+  has no width of its own and shrinks to the grain. It holds no charge. Its whole number is
+  six, and an even number has whole spin.
+- **A closed line of one full turn** flips the sign of every circuit that goes round it with
+  a diameter to spare. The small rings at the line itself disagree, which failed the line as
+  written: a full turn shared by six contacts is 60 degrees each, just where a contact slips.
+
+So the alignment holds the stage and the electron is kept by its count. The corpus's own
+(2,3) lives in two phases of a ring of current. It is not tested by this.
+
+## 9T. Ports at fixed places: his answer, and the lines fixed (none worked)
+
+**Status, 2026-12-24, 04:09Z: defined; five lines fixed; none worked.** Test note:
+`research/2026-12-24_four-ports-at-fixed-places-do-the-voxels-lock-in-step-and-does-that-lock-a-2-3-definitions-and-tests_prereg.md`.
+
+Asked whether a voxel's ports are fixed places on it (question 43), he said at 04:03Z,
+spoken, machine-transcribed: "Are these ports in phase space or real space? Either way, I
+think. Fixed makes sense." Fixed ports are the working model from here. Whether the fourth
+port is open (question 42) he did not say.
+
+A port is a real place on the surface. In the space of turns it leaves only twelve ways to
+sit. Asked now: whether all voxels then fall into step, how far a turn still reaches,
+whether a two and a three come out of the steps, and whether a finite pattern can be locked.
 
 ## 10. How far to trust it
 
@@ -2057,3 +2090,6 @@ document doesn't have to be one page."
   row in section 6 and question 43 added; section 1 brought up to date.
 - **2026-12-24, 04:02Z by the clock as read now.** Section 9S added: do neighbors line up, and
   is a (2,3) in that what locks the electron; seven lines fixed and none worked.
+- **2026-12-24, 04:09Z by the clock as read now.** Section 9S rewritten from the result. Row 30
+  and a row in section 6 added. His answer to question 43 recorded, and section 9T added with
+  five lines fixed for ports at fixed places, none worked.

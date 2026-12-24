@@ -1,0 +1,16 @@
+[    1.2s] nets built
+[    3.8s] Q32 {'voxels': 57255, 'first_slip_at_size': {'a voxel': 3.732050810009241, 'a contact': 3.7978770583868027, 'a point of no symmetry': 3.793127117678523, 'a cell': 3.533850818872452}, 'falls_all_the_way': True, 'below_the_smooth_formula': True, 'holds': True}
+[    3.8s] {'centre': 'a point of no symmetry', 'knot': '(1, 1)', 'size': 8, 'energy': 817.949723482187, 'smooth': 820.5435011180241, 'largest_misturn': 28.602656538045235}
+[    3.8s] {'centre': 'a point of no symmetry', 'knot': '(1, 1)', 'size': 7, 'energy': 714.9932100173897, 'smooth': 717.975563478271, 'largest_misturn': 32.67297873017983}
+[    3.8s] {'centre': 'a point of no symmetry', 'knot': '(1, 1)', 'size': 6, 'energy': 611.9169079637228, 'smooth': 615.407625838518, 'largest_misturn': 38.09018202241736}
+[    3.8s] {'centre': 'a point of no symmetry', 'knot': '(1, 1)', 'size': 5, 'energy': 508.65135934513756, 'smooth': 512.8396881987651, 'largest_misturn': 45.65209165226444}
+[    3.8s] {'centre': 'a point of no symmetry', 'knot': '(1, 1)', 'size': 4.5, 'energy': 456.91017482253915, 'smooth': 461.55571937888857, 'largest_misturn': 50.67684050938996}
+[    3.8s] {'centre': 'a point of no symmetry', 'knot': '(1, 1)', 'size': 4.25, 'energy': 431.0020426104221, 'smooth': 435.9137349689503, 'largest_misturn': 53.62571492279826}
+[    3.8s] {'centre': 'a point of no symmetry', 'knot': '(1, 1)', 'size': 4, 'energy': 405.0631198943104, 'smooth': 410.27175055901205, 'largest_misturn': 56.93668904856426}
+[    3.8s] {'centre': 'a point of no symmetry', 'knot': '(1, 1)', 'size': 3.75, 'energy': 379.0878147164261, 'smooth': 384.6297661490738, 'largest_misturn': 60.68030501698911}
+[    3.8s] {'centre': 'a point of no symmetry', 'knot': '(1, 1)', 'size': 3.5, 'energy': 353.0691588675865, 'smooth': 358.9877817391355, 'largest_misturn': 64.94653400829996}
+[    3.8s] {'centre': 'a point of no symmetry', 'knot': '(1, 1)', 'size': 3.25, 'energy': 326.998384794104, 'smooth': 333.3457973291973, 'largest_misturn': 69.85188629515629}
+[    3.8s] {'centre': 'a point of no symmetry', 'knot': '(1, 1)', 'size': 3, 'energy': 300.864353390637, 'smooth': 307.703812919259, 'largest_misturn': 75.54984729661714}
+[    3.8s] {'centre': 'a point of no symmetry', 'knot': '(1, 1)', 'size': 2.75, 'energy': 274.6527807184629, 'smooth': 282.0618285093208, 'largest_misturn': 82.24657598748719}
+[    3.8s] {'centre': 'a point of no symmetry', 'knot': '(1, 1)', 'size': 2.5, 'energy': 248.34520247638122, 'smooth': 256.41984409938254, 'largest_misturn': 90.2251757470089}
+[    3.8s] written

@@ -1,0 +1,688 @@
+{
+ "Q32": {
+  "voxels": 57255,
+  "rows": [
+   {
+    "centre": "a voxel",
+    "knot": "(1, 1)",
+    "size": 8,
+    "energy": 817.880439308429,
+    "smooth": 820.5435011180241,
+    "largest_misturn": 28.500065395607244
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(1, 1)",
+    "size": 7,
+    "energy": 714.9379585441727,
+    "smooth": 717.975563478271,
+    "largest_misturn": 32.520409416623885
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(1, 1)",
+    "size": 6,
+    "energy": 611.8748273173452,
+    "smooth": 615.407625838518,
+    "largest_misturn": 37.84928883210243
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(1, 1)",
+    "size": 5,
+    "energy": 508.6212174322425,
+    "smooth": 512.8396881987651,
+    "largest_misturn": 45.23972989608084
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(1, 1)",
+    "size": 4.5,
+    "energy": 456.88542744355715,
+    "smooth": 461.55571937888857,
+    "largest_misturn": 50.115230836606045
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(1, 1)",
+    "size": 4.25,
+    "energy": 430.97982997028544,
+    "smooth": 435.9137349689503,
+    "largest_misturn": 52.96207966074883
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(1, 1)",
+    "size": 4,
+    "energy": 405.04332684431915,
+    "smooth": 410.27175055901205,
+    "largest_misturn": 56.14497387170592
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(1, 1)",
+    "size": 3.75,
+    "energy": 379.07032121218003,
+    "smooth": 384.6297661490738,
+    "largest_misturn": 59.72566871255021
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(1, 1)",
+    "size": 3.5,
+    "energy": 353.0538400783224,
+    "smooth": 358.9877817391355,
+    "largest_misturn": 63.781583603691416
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(1, 1)",
+    "size": 3.25,
+    "energy": 326.98511091345017,
+    "smooth": 333.3457973291973,
+    "largest_misturn": 68.4109158762095
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(1, 1)",
+    "size": 3,
+    "energy": 300.85298817385024,
+    "smooth": 307.703812919259,
+    "largest_misturn": 73.73979529168808
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(1, 1)",
+    "size": 2.75,
+    "energy": 274.64317503340084,
+    "smooth": 282.0618285093208,
+    "largest_misturn": 79.93242608759992
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(1, 1)",
+    "size": 2.5,
+    "energy": 248.3371691086986,
+    "smooth": 256.41984409938254,
+    "largest_misturn": 87.20563794540725
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(2, 3)",
+    "size": 16,
+    "energy": 2099.7492599352245,
+    "smooth": NaN,
+    "largest_misturn": 33.45014454785365
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(2, 3)",
+    "size": 14,
+    "energy": 2157.9636680989033,
+    "smooth": NaN,
+    "largest_misturn": 38.171685137365486
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(2, 3)",
+    "size": 12,
+    "energy": 2208.9236767401067,
+    "smooth": NaN,
+    "largest_misturn": 44.12960424493306
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(2, 3)",
+    "size": 10,
+    "energy": 2211.9632215650445,
+    "smooth": NaN,
+    "largest_misturn": 52.156898102759136
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(2, 3)",
+    "size": 9,
+    "energy": 2169.169433097448,
+    "smooth": NaN,
+    "largest_misturn": 58.49631467753447
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(2, 3)",
+    "size": 8,
+    "energy": 2082.6800259630654,
+    "smooth": NaN,
+    "largest_misturn": 64.58028589903633
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(2, 3)",
+    "size": 7,
+    "energy": 1948.0107642182925,
+    "smooth": NaN,
+    "largest_misturn": 74.17123981179756
+   },
+   {
+    "centre": "a voxel",
+    "knot": "(2, 3)",
+    "size": 6,
+    "energy": 1765.7059213235652,
+    "smooth": NaN,
+    "largest_misturn": 85.74876352534538
+   },
+   {
+    "centre": "a contact",
+    "knot": "(1, 1)",
+    "size": 8,
+    "energy": 818.0170424241854,
+    "smooth": 820.5435011180241,
+    "largest_misturn": 28.610674999978656
+   },
+   {
+    "centre": "a contact",
+    "knot": "(1, 1)",
+    "size": 7,
+    "energy": 715.0469077728437,
+    "smooth": 717.975563478271,
+    "largest_misturn": 32.684934239799034
+   },
+   {
+    "centre": "a contact",
+    "knot": "(1, 1)",
+    "size": 6,
+    "energy": 611.9578145191666,
+    "smooth": 615.407625838518,
+    "largest_misturn": 38.109133525809256
+   },
+   {
+    "centre": "a contact",
+    "knot": "(1, 1)",
+    "size": 5,
+    "energy": 508.6806660728029,
+    "smooth": 512.8396881987651,
+    "largest_misturn": 45.684745099997194
+   },
+   {
+    "centre": "a contact",
+    "knot": "(1, 1)",
+    "size": 4.5,
+    "energy": 456.9342386010643,
+    "smooth": 461.55571937888857,
+    "largest_misturn": 50.72153396727929
+   },
+   {
+    "centre": "a contact",
+    "knot": "(1, 1)",
+    "size": 4.25,
+    "energy": 431.0236425568006,
+    "smooth": 435.9137349689503,
+    "largest_misturn": 53.67869446205545
+   },
+   {
+    "centre": "a contact",
+    "knot": "(1, 1)",
+    "size": 4,
+    "energy": 405.0823677531339,
+    "smooth": 410.27175055901205,
+    "largest_misturn": 57.000130791214424
+   },
+   {
+    "centre": "a contact",
+    "knot": "(1, 1)",
+    "size": 3.75,
+    "energy": 379.1048270089876,
+    "smooth": 384.6297661490738,
+    "largest_misturn": 60.75714694873156
+   },
+   {
+    "centre": "a contact",
+    "knot": "(1, 1)",
+    "size": 3.5,
+    "energy": 353.0840566958185,
+    "smooth": 358.9877817391355,
+    "largest_misturn": 65.0408188332478
+   },
+   {
+    "centre": "a contact",
+    "knot": "(1, 1)",
+    "size": 3.25,
+    "energy": 327.01129359937534,
+    "smooth": 333.3457973291973,
+    "largest_misturn": 69.96929810044169
+   },
+   {
+    "centre": "a contact",
+    "knot": "(1, 1)",
+    "size": 3,
+    "energy": 300.87540258294865,
+    "smooth": 307.703812919259,
+    "largest_misturn": 75.6985776642049
+   },
+   {
+    "centre": "a contact",
+    "knot": "(1, 1)",
+    "size": 2.75,
+    "energy": 274.66210286205217,
+    "smooth": 282.0618285093208,
+    "largest_misturn": 82.4387717501283
+   },
+   {
+    "centre": "a contact",
+    "knot": "(1, 1)",
+    "size": 2.5,
+    "energy": 248.3529309155974,
+    "smooth": 256.41984409938254,
+    "largest_misturn": 90.4794597921617
+   },
+   {
+    "centre": "a contact",
+    "knot": "(2, 3)",
+    "size": 16,
+    "energy": 2100.8796015479197,
+    "smooth": NaN,
+    "largest_misturn": 33.36722346324006
+   },
+   {
+    "centre": "a contact",
+    "knot": "(2, 3)",
+    "size": 14,
+    "energy": 2159.1074131962278,
+    "smooth": NaN,
+    "largest_misturn": 38.20170452156647
+   },
+   {
+    "centre": "a contact",
+    "knot": "(2, 3)",
+    "size": 12,
+    "energy": 2210.099514016206,
+    "smooth": NaN,
+    "largest_misturn": 44.22417121982909
+   },
+   {
+    "centre": "a contact",
+    "knot": "(2, 3)",
+    "size": 10,
+    "energy": 2212.97669910928,
+    "smooth": NaN,
+    "largest_misturn": 52.94514824484397
+   },
+   {
+    "centre": "a contact",
+    "knot": "(2, 3)",
+    "size": 9,
+    "energy": 2170.006407007315,
+    "smooth": NaN,
+    "largest_misturn": 58.45887713667481
+   },
+   {
+    "centre": "a contact",
+    "knot": "(2, 3)",
+    "size": 8,
+    "energy": 2083.3233301719206,
+    "smooth": NaN,
+    "largest_misturn": 65.48669567307012
+   },
+   {
+    "centre": "a contact",
+    "knot": "(2, 3)",
+    "size": 7,
+    "energy": 1948.477072844435,
+    "smooth": NaN,
+    "largest_misturn": 73.90481115873003
+   },
+   {
+    "centre": "a contact",
+    "knot": "(2, 3)",
+    "size": 6,
+    "energy": 1766.0457011642645,
+    "smooth": NaN,
+    "largest_misturn": 85.7488754046866
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(1, 1)",
+    "size": 8,
+    "energy": 817.949723482187,
+    "smooth": 820.5435011180241,
+    "largest_misturn": 28.602656538045235
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(1, 1)",
+    "size": 7,
+    "energy": 714.9932100173897,
+    "smooth": 717.975563478271,
+    "largest_misturn": 32.67297873017983
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(1, 1)",
+    "size": 6,
+    "energy": 611.9169079637228,
+    "smooth": 615.407625838518,
+    "largest_misturn": 38.09018202241736
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(1, 1)",
+    "size": 5,
+    "energy": 508.65135934513756,
+    "smooth": 512.8396881987651,
+    "largest_misturn": 45.65209165226444
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(1, 1)",
+    "size": 4.5,
+    "energy": 456.91017482253915,
+    "smooth": 461.55571937888857,
+    "largest_misturn": 50.67684050938996
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(1, 1)",
+    "size": 4.25,
+    "energy": 431.0020426104221,
+    "smooth": 435.9137349689503,
+    "largest_misturn": 53.62571492279826
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(1, 1)",
+    "size": 4,
+    "energy": 405.0631198943104,
+    "smooth": 410.27175055901205,
+    "largest_misturn": 56.93668904856426
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(1, 1)",
+    "size": 3.75,
+    "energy": 379.0878147164261,
+    "smooth": 384.6297661490738,
+    "largest_misturn": 60.68030501698911
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(1, 1)",
+    "size": 3.5,
+    "energy": 353.0691588675865,
+    "smooth": 358.9877817391355,
+    "largest_misturn": 64.94653400829996
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(1, 1)",
+    "size": 3.25,
+    "energy": 326.998384794104,
+    "smooth": 333.3457973291973,
+    "largest_misturn": 69.85188629515629
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(1, 1)",
+    "size": 3,
+    "energy": 300.864353390637,
+    "smooth": 307.703812919259,
+    "largest_misturn": 75.54984729661714
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(1, 1)",
+    "size": 2.75,
+    "energy": 274.6527807184629,
+    "smooth": 282.0618285093208,
+    "largest_misturn": 82.24657598748719
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(1, 1)",
+    "size": 2.5,
+    "energy": 248.34520247638122,
+    "smooth": 256.41984409938254,
+    "largest_misturn": 90.2251757470089
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(2, 3)",
+    "size": 16,
+    "energy": 2100.3081422562645,
+    "smooth": NaN,
+    "largest_misturn": 33.362491990864086
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(2, 3)",
+    "size": 14,
+    "energy": 2158.487121276402,
+    "smooth": NaN,
+    "largest_misturn": 38.24620933790731
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(2, 3)",
+    "size": 12,
+    "energy": 2209.4288961417465,
+    "smooth": NaN,
+    "largest_misturn": 44.354170825041926
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(2, 3)",
+    "size": 10,
+    "energy": 2212.374236521544,
+    "smooth": NaN,
+    "largest_misturn": 53.02688452771235
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(2, 3)",
+    "size": 9,
+    "energy": 2169.4967062043424,
+    "smooth": NaN,
+    "largest_misturn": 58.56897862809706
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(2, 3)",
+    "size": 8,
+    "energy": 2082.9228006892745,
+    "smooth": NaN,
+    "largest_misturn": 65.60925638599542
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(2, 3)",
+    "size": 7,
+    "energy": 1948.181019682018,
+    "smooth": NaN,
+    "largest_misturn": 74.52734267770684
+   },
+   {
+    "centre": "a point of no symmetry",
+    "knot": "(2, 3)",
+    "size": 6,
+    "energy": 1765.8390832780585,
+    "smooth": NaN,
+    "largest_misturn": 86.33747752662563
+   },
+   {
+    "centre": "a cell",
+    "knot": "(1, 1)",
+    "size": 8,
+    "energy": 817.4072921304322,
+    "smooth": 820.5435011180241,
+    "largest_misturn": 28.206256578535555
+   },
+   {
+    "centre": "a cell",
+    "knot": "(1, 1)",
+    "size": 7,
+    "energy": 714.5602257591601,
+    "smooth": 717.975563478271,
+    "largest_misturn": 32.08390972884288
+   },
+   {
+    "centre": "a cell",
+    "knot": "(1, 1)",
+    "size": 6,
+    "energy": 611.5868524282024,
+    "smooth": 615.407625838518,
+    "largest_misturn": 37.161166004520986
+   },
+   {
+    "centre": "a cell",
+    "knot": "(1, 1)",
+    "size": 5,
+    "energy": 508.41476461477527,
+    "smooth": 512.8396881987651,
+    "largest_misturn": 44.06483325970703
+   },
+   {
+    "centre": "a cell",
+    "knot": "(1, 1)",
+    "size": 4.5,
+    "energy": 456.7158585080807,
+    "smooth": 461.55571937888857,
+    "largest_misturn": 48.518263911215904
+   },
+   {
+    "centre": "a cell",
+    "knot": "(1, 1)",
+    "size": 4.25,
+    "energy": 430.82760171442555,
+    "smooth": 435.9137349689503,
+    "largest_misturn": 51.077377511937804
+   },
+   {
+    "centre": "a cell",
+    "knot": "(1, 1)",
+    "size": 4,
+    "energy": 404.9076573349097,
+    "smooth": 410.27175055901205,
+    "largest_misturn": 53.8999118552899
+   },
+   {
+    "centre": "a cell",
+    "knot": "(1, 1)",
+    "size": 3.75,
+    "energy": 378.9503942573474,
+    "smooth": 384.6297661490738,
+    "largest_misturn": 57.02352422922205
+   },
+   {
+    "centre": "a cell",
+    "knot": "(1, 1)",
+    "size": 3.5,
+    "energy": 352.9488070774189,
+    "smooth": 358.9877817391355,
+    "largest_misturn": 60.49144029395096
+   },
+   {
+    "centre": "a cell",
+    "knot": "(1, 1)",
+    "size": 3.25,
+    "energy": 326.8940947429859,
+    "smooth": 333.3457973291973,
+    "largest_misturn": 64.35237914534302
+   },
+   {
+    "centre": "a cell",
+    "knot": "(1, 1)",
+    "size": 3,
+    "energy": 300.77509489938893,
+    "smooth": 307.703812919259,
+    "largest_misturn": 68.6593229849078
+   },
+   {
+    "centre": "a cell",
+    "knot": "(1, 1)",
+    "size": 2.75,
+    "energy": 274.57753495548224,
+    "smooth": 282.0618285093208,
+    "largest_misturn": 73.4657702333797
+   },
+   {
+    "centre": "a cell",
+    "knot": "(1, 1)",
+    "size": 2.5,
+    "energy": 248.2830835195712,
+    "smooth": 256.41984409938254,
+    "largest_misturn": 78.81668391596914
+   },
+   {
+    "centre": "a cell",
+    "knot": "(2, 3)",
+    "size": 16,
+    "energy": 2094.2949182138377,
+    "smooth": NaN,
+    "largest_misturn": 33.542385809413865
+   },
+   {
+    "centre": "a cell",
+    "knot": "(2, 3)",
+    "size": 14,
+    "energy": 2152.60845672234,
+    "smooth": NaN,
+    "largest_misturn": 38.130958741668785
+   },
+   {
+    "centre": "a cell",
+    "knot": "(2, 3)",
+    "size": 12,
+    "energy": 2204.0073337375366,
+    "smooth": NaN,
+    "largest_misturn": 44.18444557264706
+   },
+   {
+    "centre": "a cell",
+    "knot": "(2, 3)",
+    "size": 10,
+    "energy": 2208.1043297908454,
+    "smooth": NaN,
+    "largest_misturn": 52.18010400426218
+   },
+   {
+    "centre": "a cell",
+    "knot": "(2, 3)",
+    "size": 9,
+    "energy": 2166.0512660022246,
+    "smooth": NaN,
+    "largest_misturn": 58.83203411831672
+   },
+   {
+    "centre": "a cell",
+    "knot": "(2, 3)",
+    "size": 8,
+    "energy": 2080.3189396503694,
+    "smooth": NaN,
+    "largest_misturn": 65.12607482683
+   },
+   {
+    "centre": "a cell",
+    "knot": "(2, 3)",
+    "size": 7,
+    "energy": 1946.3277929685387,
+    "smooth": NaN,
+    "largest_misturn": 73.38806978121929
+   },
+   {
+    "centre": "a cell",
+    "knot": "(2, 3)",
+    "size": 6,
+    "energy": 1764.6059077882776,
+    "smooth": NaN,
+    "largest_misturn": 85.73889452798123
+   }
+  ],
+  "first_slip_at_size": {
+   "a voxel": 3.732050810009241,
+   "a contact": 3.7978770583868027,
+   "a point of no symmetry": 3.793127117678523,
+   "a cell": 3.533850818872452
+  },
+  "falls_all_the_way": true,
+  "below_the_smooth_formula": true,
+  "holds": true
+ }
+}
