@@ -1,0 +1,161 @@
+# Is it the surface that fills and not the voxel? — RESULT: IN KIND, YES, AT ONE GRAIN: a whole turn kept inside holds a cell's openings at or past their level with no supply; one opening alone does not latch; one turn fills at most four openings; NOT YET THE ELECTRON
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level. Paper only: integrals, static linear solves, least values of fixed functions and
+eigenvalues of fixed matrices. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: <<PREREG>>
+Prereg-commit: <<COMMIT>>
+
+**Tags.** *Kind:* what one opening does at its limit and what holds it there. *Where:* one opening, the openings of one cell,
+then a layer. *How fast:* at rest; the last line, a slow wave. *How strong:* full scale, one grain. *Depends on our net:* yes, by
+the number of openings to a cell; worked for three, four and six.
+**Inputs, named as his ruling asks.** Planck's constant (the full scale of an opening, and the electron's length), the
+fine-structure constant, the electron's weight, the largest grain light allows ($d=5\times10^{-28}$ m). **Put in:** law (a), the
+corpus's kernel read as the small-signal rise and continued past its level.
+**Labels.** *Grant*, *Corpus*, *Standard* (from memory), *Mine* (un-audited), *Bookkeeping*: as in the test note. "Added after"
+marks what was worked once the lines had been.
+
+---
+
+## 0. One screen
+
+1. **His idea holds in kind.** On this medium a gap cell has no inner state of its own. What it has is openings, and a whole turn
+   kept inside puts each of them at 120, 90 or 60 degrees on a net of three, four or six openings to a cell. The level is reached
+   at 90. So on our net the openings stand **past** their level, on a four-opening net exactly **at** it, and on simple cubic
+   short of it. All three rest there.
+2. **What holds them there is the turn kept inside, and not a supply.** Energy is stored and none is used.
+3. **One opening alone does not latch.** Whether it can is a pure ratio, the opening's own stiffness over that of the rest.
+   It has to exceed 4.6033 with no push from outside, or 1 with one. The nets give 1/2, 1 and 2.
+4. **So the kick has to move more than one opening.** A turn and its opposite in neighbouring cells fall back together on all
+   three nets. The nearest pair found to stay apart is 4.9 cell spacings on ours, 2.3 on diamond and 1.4 on simple cubic.
+5. **One whole turn fills at most four openings.** It cannot fill a surface as wide as the electron, which would have about
+   $7\times10^{30}$ of them.
+6. **A layer of openings turns the electron's own wave back only if it is blocked to $6.5\times10^{-16}$.** Half blocked, it lets
+   everything through.
+7. **Not yet the electron.** This is the grain-sized lock of 2026-12-21 again, seen from its surface: about
+   <<WEIGHT>> electron weights, and its count is not the electron's charge.
+
+**By the new aim.** *Form the medium gives:* a held object whose surface is at its limit and whose inside is a kept whole number,
+with no supply. *Dials:* none for the angles; the law of the opening is put in. *The electron's behaviors it bears on:* stability
+and whole charge, in kind. It gives nothing on the rest rate, spin or exclusion.
+
+## 1. The fixed lines and how each came out
+
+<<FROZEN>>
+
+**How much of it was a test.** Y5 and Y6 were open; both came out as written. I leaned to "held" for Y5 and had said so, with
+less confidence for diamond. The others could hardly fail.
+
+## 2. The unit at rest, seen from its openings
+
+| Net of cells | openings to a cell | flow through each | what a small wave finds there ($S$) | largest flow elsewhere | least curvature (straight law: 1) | energy, straight law | energy, law (a) |
+|---|---|---|---|---|---|---|---|
+<<ROWS>>
+
+Flows in degrees. Energies in units of an opening's stiffness, for a net without end. The straight law's is extrapolated from two
+blocks; on ours it was already known as 15.440, and the extrapolation gives <<EXTR>>. The saving under law (a) sits close in and
+differs by less than 0.01 between blocks. A disturbance of up to 2 radians in all, spread over the whole block, falls back to the
+same state on each net (*added after*).
+
+**The four-opening cell is the exact one.** Volume 9 gives its cell four ports, and with one whole turn inside, each port sits
+at the level to rounding. That is $360/4=90$ and nothing deeper, and it holds only for law (a). It is the one case where the wall
+of Volume 9, $A=1$ at every port, comes out without being placed there by hand. The same number, $\sin 60^\circ=0.866$, that the
+corpus uses for its avalanche onset turns up for three and for six openings; I do not count that.
+
+**Which sign the reflection has.** An opening with no small-signal stiffness passes no push. The push is then turned back with
+minus one and the rate with plus one, in the same event. Volume 9 says as much: the sign has to be worked out from what is named
+as voltage and where one stands, and only the size of one is forced (Sources 2). So "short or open" is not a question the filled
+opening can settle by itself.
+
+**Nothing rings inside** (*by head*). Filling only softens openings, so it can only lower the medium's frequencies. The medium's
+own band starts at nought. A lowered frequency is therefore still inside the band and leaks. The picture of a filled wall with an
+inside that keeps ringing needs something in the cell that this medium does not have.
+
+## 3. His transistor analogy, term by term
+
+| Transistor | Here | Standing |
+|---|---|---|
+| bias, the operating point | the steady flow through an opening | set by the turn kept inside: 120, 90 or 60 degrees |
+| large-signal model | push = level times sine of the flow | law (a), put in |
+| small-signal model | the slope at the operating point | the corpus's $S$ is exactly that slope over its value at rest (Y1) |
+| transconductance | that slope: push per flow | falls to nought at the level and is negative past it |
+| beta, a pure ratio | the opening's own stiffness over the rest's | $(z-2)/2$: 1/2, 1, 2. A count of openings, and not the fine-structure constant |
+| the latch | two resting states | not one opening; the whole turn kept in a cell |
+| the transient that sets it | making a turn and its opposite some way apart | needs many openings to go over, and the surplus has to leave as light, since nothing in a lossless medium settles otherwise |
+| the supply | none needed to hold; what is held is stored energy | the kick needs energy once |
+
+**On the fine-structure constant as beta.** He was told it is a natural candidate. It is not this beta. It does appear in the
+product a circuit designer would look at next, a transconductance times its load: $e^2/h$ into the medium's 376.73 ohms gives
+$2\alpha=0.0146$. That is an identity, since it is how the constant is defined, so it derives nothing. It does say that such a
+stage weakens what passes and could not hold itself on by going round a loop.
+
+**Gain.** He was told a lossless medium cannot amplify. Held as stated: an opening at rest has two terminals and stores energy, so
+it cannot give out more power than it takes in. *Standard* exception: a lossless element whose bias is swung in time can move
+power from the swing to a signal. Nothing here swings.
+
+**The growth of the universe as the supply or the bias.** The watts are as the test note gives them. One correction to that note:
+I wrote that growth could push on an opening through the net's hand. It cannot. Growth is the same in every direction, and on all
+three nets a half-turn of the net about an axis across an opening swaps its two sides, so there is no preferred way through.
+It can change a stiffness evenly and cannot set a flow. **It is not the bias he is looking for.**
+
+## 4. What this says about the electron's surface
+
+- **A surface as wide as the electron cannot be filled by one count.** Four openings is the most a whole turn can bring to 90
+  degrees. Over a sphere of the electron's length each opening would carry about $5\times10^{-31}$ of its level, which is the
+  "small signal by thirty places" of section 9E of the single document, met again.
+- **Half measures are invisible.** At the electron's rate an opening is so thin that a layer at $S=1/2$ turns back
+  $4\times10^{-31}$ of the power. A wall one opening thick has to be blocked to $6.5\times10^{-16}$, within
+  $2\times10^{-31}$ of its level. A thick skin can do with less, in proportion to its thickness; that is the graded skin of
+  Volume 9 and of his own remark of 2026-08-03 (Sources 2), and it needs something to hold it.
+- **On our net, $S$ at the unit's openings is $-1/2$**, past blocked. A small push there gets a reply of the wrong sign, and
+  only the rest of the net keeps it steady.
+
+## 5. The two readings of "surface"
+
+The medium has two nets, spheres with contacts and gap cells with openings. This step worked the openings, his "pores". Read as
+the contacts on a sphere, his "surface", the arithmetic is the same with one change: a unit of count on a sphere need not be one
+whole turn of the contact's law, so the shares become $360r/z$ with $r$ a number nothing yet fixes. That matters, because the count
+on the spheres is the one that can be the electron's charge (Sources 1). With $r=1$ the contacts of a sphere on our net would
+stand past their level at 120 degrees too. **Whether the contact's own store follows such a law, and what $r$ is, is open.**
+
+## 6. The review of Volume 9 he attached
+
+Its line references were checked against the files. All those I followed say what the review reports, in chapters 3, 3a, 5, 7, 13
+and 19. Two things to add to it (*mine*):
+
+- **Volume 9 puts the filled place in two spots.** Chapter 3 says "saturated core"; the electron's circuit in chapter 3a puts the
+  wall round the outside and leaves the inside far below its level, which is his picture. The second is the more
+  detailed of the two.
+- **The kernel is used in three ways**, and which one is meant decides everything here. Only the small-signal rise has whole
+  turns in it. The whole-swing rise never reaches its level at all. The whole-swing fall, used for the sideways dielectric that is
+  meant to be the electron's wall, passes no small signal already at 71 per cent of its level, not at the level.
+
+## 7. Limits
+
+- Law (a) is put in. The corpus states the kernel up to the level; going past it, as our net needs, is the same sine carried on.
+- Finite blocks, up to 2,048 cells for the unit. The pair separations are the nearest among one example of each distance tried,
+  on blocks a few steps across; on diamond a pair at 3.0 held on one block and a different pair at the same distance did not on a
+  larger one. The order of the three nets is safe and the figures are not exact.
+- At rest only. How the unit moves under law (a), and whether a slow wave loosens it, is not worked.
+- The search for a held pair was checked by a second method (*added after*): Newton's method from the same start settles on the
+  same held states, and elsewhere finds only states with a downhill way out.
+- Un-audited.
+
+## 8. For Grant
+
+- **Which surface do you mean:** the contacts on a sphere, where the electron's charge can sit, or the openings between gaps, where
+  this lock sits?
+- **What is the "virtual magnetic bias"?** I read it as a steady background with half a turn through every ring. That is what
+  gives the rest rate, inertia and spin on the branch, and it is put in by hand.
+- **May the kernel be read as the small-signal rise?** It is the only one of the three that carries whole turns, and it slows waves
+  under strain, as you ruled.
+
+**Next, as you picked:** whether contact angles alone can build the circulation. Under the new aim that is the same as asking what
+in the medium could set the background.
+
+## 9. Sources
+
+<<SOURCES>>
+
+Scripts and outputs: `research/2026-12-23_spherical-voxel-working-scripts/openings/`.

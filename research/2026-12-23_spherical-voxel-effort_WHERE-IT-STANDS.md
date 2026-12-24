@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 02:53Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with **the changed aim** (sections 1, 2 and 8): the muon ratio is no longer the goal; the goal is the form of the electron's own behaviors, with values calibrated. Also a sort of those behaviors (section 2.2), the parallel step on a second state closed (section 9L), and the test note of the step on his idea that the surface fills and not the voxel (section 9O: seven lines fixed, none worked).
+**Last updated:** 2026-12-24, 03:01Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result of the step on his idea that the surface fills and not the voxel (section 9O, row 26, questions 36 to 38): in kind yes, at one grain, held by the whole turn kept inside and by no supply; not yet the electron. Earlier the same night: the changed aim (sections 1, 2 and 8) and the sort of the electron's behaviors (section 2.2).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -139,7 +139,7 @@ small-signal answer. The sort says what the branch has found, not what might be.
 | Spin one-half, $g=2$ | bias: the wave of two parts it makes | yes for the wave (section 6 row on spin; row 20) | the background |
 | Exclusion | boundary | no: fits, does not follow (row 4) | the sign |
 | Pointlike when struck | boundary | yes: the count sits on one sphere | none |
-| Stability | boundary: the count is kept, and nothing lighter is known to carry it | in part; what else could carry it is not worked | none |
+| Stability | boundary: the count is kept, and nothing lighter is known to carry it | in part; what else could carry it is not worked. For the grain-sized lock: held by the turn inside, with no supply (row 26) | none for the count; the opening's law for the lock |
 
 **What stands out** (*mine*). The hard ones all sit on the background, and the background is
 put in. No wall takes part in any form found so far. His proposal that the surface fills
@@ -319,7 +319,7 @@ The reasoning is in sections 8 and 9 of
 | Even and odd in time: a link with a phase | small; at the hop's rate; bulk | a change with a phase adds $i\,c$ to a hop one way and $-i\,c$ the other. What is physical is the sum of phases round a closed loop (the flux). Running time backwards reverses it. A hand is not this: a mirror image reads the same forwards and backwards | section 9M, definitions E1 to E3 | used: a phase on the contacts gives no rest rate; a phase on joins beyond the contacts does; with a real link it parts the two copies |
 | The link as a quaternion, and as a quaternion with complex numbers in it | small; at the hop's rate; bulk | with no phase the link between the two hands of two copies is four real numbers with one size, the same for both copies; with a phase it is eight real numbers with two sizes, $\lvert A\rvert^2+\lvert B\rvert^2\pm2\lvert A\rvert\lvert B\rvert\sin\Theta$ | section 9M, lines N1 and N5 | used: the split is 4 and 4 on both nets, and the rule holds to rounding on 200 mixtures on each. The two copies are each other's reverse in time |
 | The link's angle, and what light gets from a filled sea | small; at light's frequencies, far below the rest rate; bulk and the longest paths | between the two hands of two copies a clean link is a two-by-two matrix of complex numbers: two sizes and the angle of its determinant. Standard theory (from memory) gives light one term from that angle; a uniform angle changes nothing, and a change of it turns light's plane by $\alpha/2\pi$ of the change | section 9N, lines V0 to V3 | used: the angle follows the dials to rounding on both nets; a link all of phase sits half a turn from a real one; a sheet across which the angle changes turns light's plane by the arctangent of $\alpha\,\Delta\vartheta/2\pi$; measurement allows a half-turn step |
-| One opening near its limit: its working point, what holds it, what a small wave sees there | full scale at the working point, small on top; at rest, then slow; one opening | the transistor's two models: a large-signal law of push against flow, and its slope at the working point (the transconductance). Whether it can rest over with no supply is the load-line test, a pure ratio of its own stiffness to that of the rest | section 9O (fixed, not yet worked) | by head only |
+| One opening near its limit: its working point, what holds it, what a small wave sees there | full scale at the working point, small on top; at rest, then slow; one opening | the transistor's two models: a large-signal law of push against flow, and its slope at the working point (the transconductance). Whether it can rest over with no supply is the load-line test, a pure ratio of its own stiffness to that of the rest | section 9O | used: on none of three nets does one opening alone rest over; a whole turn kept in a cell holds its openings over |
 | Gravity's waves; the dragging of frames; the second half of light's bending | small; waves and one instant; bulk | neither: a strain with two directions in it, five numbers that one quaternion or biquaternion does not hold | not worked | open (question 1) |
 
 ## 5. What stands
@@ -350,6 +350,8 @@ The reasoning is in sections 8 and 9 of
 | 22 | Linking the two hands. On simple cubic and on diamond, with half a turn through their rings, a ripple is a clean link: two kinds of sphere by turns or the contacts along one axis strong and weak by turns on simple cubic, a ripple of level along a body diagonal on diamond. It gives both copies a rest rate and nothing else at first order. Four independent kinds on each net, and every two anticommute, so every real link tried holds the two copies to one rest rate. On our own net with its net of cells, joined evenly, the four levels at P stay together exactly, and no even-handed link gives a rest rate; a link that tells the two nets apart does, and a clean one | *Tested* 2026-12-23: fourteen lines fixed first, all hold. Four were open (the copies on simple cubic, a clean link on diamond, the copies there, the four levels at P). One I expected to fail and it held. A count carried into the test note was wrong (48 joins, not 24) and one measure was chosen after the output was seen; both set out in the note. Three lines are textbook checks on plain objects. First order in a small link. Mine, un-audited | The first half is not on our net. The second half is on our net with its net of cells, and is conditional on the gaps seating the same count as the spheres | `research/2026-12-23_linking-the-two-hands-a-ripple-gives-a-rest-rate-on-simple-cubic-and-diamond-and-holds-the-two-copies-equal-on-our-two-nets-only-an-uneven-link-does_result.md` |
 | 24 | A phase in the link. On simple cubic and on diamond, with half a turn through their rings, the eight dimensions of rest rate split into 4 that read the same backwards in time and 4 that reverse. Real links reach the first four and hold the two copies equal. Links with a phase reach the other four and, alone, hold them equal too. The two kinds together part the copies: squared rest rates $\lvert A\rvert^2+\lvert B\rvert^2\pm2\lvert A\rvert\lvert B\rvert\sin\Theta$, the sum and the difference at a right angle, and one copy with no rest rate when the two kinds are equal. The phase must sit on joins beyond the contacts; on the contacts it gives no rest rate, and a ripple of contacts with a phase offset is relabelled away. The two copies are each other's reverse in time | *Tested* 2026-12-23: twelve lines fixed first. All with a pass condition hold but one, a relabelling check on simple cubic that I worded as a quotient of two noughts; the identity itself holds. What I reasoned beforehand came out, so two lines could hardly have surprised; four were open. First order in a small link, checked against the full matrix. Joins to the third separation only. Mine, un-audited | Not on our net, which has one pair and no second copy | `research/2026-12-23_a-phase-in-the-link-a-phase-with-a-real-link-parts-the-two-copies-on-simple-cubic-and-diamond-by-a-rule-of-sum-and-difference-the-phase-must-sit-off-the-contacts-and-the-ratio-is-a-dial_result.md` |
 | 25 | Would light notice the circulation. Between the two hands of two copies a clean link is a two-by-two matrix of complex numbers: its two sizes are the two rest rates and the third number is the angle of its determinant. All real links share one angle; a link all of phase sits half a turn away; the angle follows the dials of row 24 to rounding on both nets. By standard theory of a filled sea, looked up and measured in the laboratory on other materials, that angle is the link's only trace in light's equations, and a uniform angle drops out. Where it changes, light's plane turns by the arctangent of $\alpha\,\Delta\vartheta/2\pi$ at every frequency: 0.209 degrees for half a turn. The measured ratio leaves the angle free, a third dial. Six analyses of the oldest light (0.05 to 0.35 degrees) all allow a half-turn step by the rule fixed first; none requires one. The step's size falls inside the reported hint and is not counted | *Tested* 2026-12-24: seven lines fixed before any was worked or any measured figure looked up. All with a pass condition hold but one figure, 0.2090 where the value 0.20905 rounds to 0.2091, which I had cut short. The line on the angle could have failed. The sea's term is standard theory and is not tested on the branch; the lattice's own angle is not computed. The two-by-two matrix and the three settings on each net were added after | No. Simple cubic and diamond; nothing on our net | `research/2026-12-24_would-light-notice-the-circulation-a-uniform-one-no-its-only-trace-is-one-angle-that-drops-out-of-lights-equations-a-half-turn-step-would-turn-lights-plane-by-0.209-degrees-which-measurement-allows_result.md` |
+| 26 | An opening at its limit. The corpus's kernel read as a small-signal rise is the slope of a sine: push equals level times the sine of the flow, and the level is reached at 90 degrees. One whole turn kept in a cell puts $360/z$ degrees on each of its $z$ openings: 120 on our net, 90 on a net of four openings, 60 on simple cubic. The state rests on all three, past the level on ours, exactly at it for four, with least curvature 0.105, 0.302 and 0.589 of the straight law's. Whether one opening alone can rest over is a pure ratio, $(z-2)/2$, that would have to exceed 4.6033; it does not on any. One whole turn fills at most four openings | *Tested* 2026-12-24: seven lines, all hold. Two were open; five are identities or textbook. The law of the opening is *put in* | The angles and the ratio go by the number of openings to a cell | `research/2026-12-24_is-it-the-surface-that-fills-in-kind-yes-at-one-grain-a-whole-turn-kept-inside-holds-the-cells-openings-at-or-past-their-level-with-no-supply-one-opening-alone-does-not-latch-not-yet-the-electron_result.md` |
+
 ## 6. What failed or is closed
 
 Listed so that nobody repeats it. Each line is a result note's own verdict.
@@ -382,6 +384,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | A real link that gives the second copy a different rest rate from the first, on simple cubic or diamond; an even-handed link between our net and its net of cells as the electron's link | **No** to each, within the families tried (levels, real changes to hops, real second-neighbour hops; joins between the nets as far as the second separation). The copies are held equal. An even-handed link moves or spreads the meeting and does not open it | row 22 above; section 9K |
 | A phase on the contacts, or his ripple of contacts carrying a phase offset, as what parts the two copies; a link with a phase taken alone | **No** to each. A phase on the contacts has no rest-rate part; the phase part of the ripple has no action at all; links with a phase alone hold the copies equal. It takes a phase on joins beyond the contacts together with a real link | row 24 above; section 9M |
 | Light as a way to rule a uniform circulation of this kind in or out; a medium whose lighter copy is weightless with its meeting places set apart | **Light cannot tell** for the first: the link's phase leaves one angle, and a uniform angle is not in light's equations. **Ruled out by light** for the second, by some forty orders against the measured limit on a turning that grows with the path; the settings for the measured ratio lie about 210 band half-widths outside it | row 25 above; section 9N |
+| One opening alone as a latch with no supply; the growth of the universe as the supply or as the bias; the fine-structure constant as the latch's beta; one count filling a surface as wide as the electron | **No** to each. The ratio is 1/2, 1 or 2 where 4.6 is needed. Growth is the same in every direction and an opening has two like sides, so it sets no flow. The ratio is a count of openings. A whole turn fills four openings at most, where such a surface has about $7\times10^{30}$ | row 26 above; section 9O |
 
 ## 7. How the steps fit together
 
@@ -622,6 +625,16 @@ was kept for the parallel step and is unused.
 35. **The hint in the oldest light.** (section 9N) A half-turn step would turn its plane
    by 0.209 degrees, inside the reported range. Not counted. It bears only on the
    history items you parked. Keep it parked?
+36. **Which surface do you mean?** (section 9O) The contacts on a sphere, where the count that
+   can be the electron's charge sits, or the openings between gaps, where the lock that was
+   worked sits? For the contacts one number is missing: how much of a contact's own turn
+   one unit of charge takes.
+37. **What is the "virtual magnetic bias"?** (section 2.2) Read here as a steady background
+   with half a turn through every ring. It gives the rest rate, the inertia and the spin,
+   and it is put in by hand.
+38. **May the corpus's kernel be read as the small-signal rise?** (section 9O) The corpus uses
+   it in three ways. This one carries whole turns and slows waves under strain, as he
+   ruled; the other two do not do both.
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -1636,10 +1649,12 @@ angle; the matrix that gives the angle itself was built afterwards and is labell
 **Still missing.** That the medium holds any such circulation. What sets the three
 dials. The lattice's own angle. A third state. Anything on our own net.
 
-## 9O. His idea that the surface fills and not the voxel, his transistor analogy, and the lines fixed (none worked)
+## 9O. His idea that the surface fills and not the voxel, his transistor analogy, and the step's result
 
-**Status, 2026-12-24, 02:53Z: defined; seven lines fixed; none worked.** Test note:
-`research/2026-12-24_is-it-the-surface-that-fills-not-the-voxel-and-can-a-lossless-opening-hold-itself-over-without-a-supply-definitions-and-tests_prereg.md`.
+**Status, 2026-12-24, 03:01Z: worked. All seven fixed lines hold; two of them were open.** Test
+note: `research/2026-12-24_is-it-the-surface-that-fills-not-the-voxel-and-can-a-lossless-opening-hold-itself-over-without-a-supply-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_is-it-the-surface-that-fills-in-kind-yes-at-one-grain-a-whole-turn-kept-inside-holds-the-cells-openings-at-or-past-their-level-with-no-supply-one-opening-alone-does-not-latch-not-yet-the-electron_result.md`.
+Scripts: `research/2026-12-23_spherical-voxel-working-scripts/openings/`. Mine, un-audited.
 
 **His words.** Typed, 01:56Z: "Review this as well, we’ve been saying when a voxel saturates or
 something to create a stable lock, but I think it’s actually the surface or the pores
@@ -1651,16 +1666,29 @@ model for transistors. We also have the beta and the transconductance factor, ri
 And if expansion is constant, is that not unlike a constant voltage power supply?" Ideas and
 questions, not rulings.
 
-**What is asked.** Whether it is an opening between cells that reaches its limit and not the
-cell; whether a lossless opening can have two states it can rest in, and what holds it over;
-and what a surface of such openings does to a wave. Worked on three nets, with three, four
-and six openings to a cell.
+**The result.**
 
-**The growth of the universe as a supply** (arithmetic, no line). Fair in form: an energy per
-volume that stays the same as volume is added is a supply at a fixed level. In a cube of
-the electron's length it delivers $2\times10^{-64}$ watts. As a bias it needs a level and no
-power, and the level is $2.8\times10^{-39}$ in one turn of the electron's phase, where holding
-an opening over with a push takes tens of degrees.
+- **In kind he is right.** What fills is the openings of a cell. The cell itself has no
+  inner state on this medium, only a whole number kept inside it. That number holds the
+  openings past their level on our net, exactly at it on a net of four openings to a cell,
+  which is the case of Volume 9's four-port cell, and short of it on simple cubic.
+- **No supply is needed to hold it.** It is stored energy. But one opening alone does not
+  latch, and a turn and its opposite in neighbouring cells fall back together. Making a held
+  pair moves many openings at once, and the surplus has to leave as light.
+- **His transistor, term by term.** The bias is the steady flow through an opening. The
+  transconductance is the slope there, and the corpus's $S$ is exactly that slope over its
+  value at rest. The latch's beta is the opening's own stiffness over the rest's, a count of
+  openings and not the fine-structure constant.
+- **The growth of the universe** is a fair picture of a supply at a fixed level. It is
+  $3\times10^{-72}$ of the power going round in an electron, and it sets no flow through an
+  opening, because an opening has two like sides.
+- **It is not the electron.** It is the grain-sized lock of 2026-12-21 seen from its surface,
+  about $4\times10^{12}$ electron weights, and its count is not the electron's charge. One
+  whole turn fills at most four openings, so it cannot fill a surface of the electron's
+  width. A layer of openings turns the electron's own wave back only if blocked to
+  $6.5\times10^{-16}$.
+- **The sign** of the reflection, short or open, is not settled by an opening being filled:
+  the push comes back with minus one and the rate with plus one in the same event.
 
 ## 10. How far to trust it
 
@@ -1859,3 +1887,9 @@ document doesn't have to be one page."
   Section 9L closed with the parallel step's own note. Section 9O added: his idea that the
   surface fills and not the voxel, and his transistor analogy, seven lines fixed and none
   worked. One row in the language map.
+- **2026-12-24, 03:01Z by the clock as read now.** Section 9O rewritten from the result: his idea
+  that the surface fills holds in kind at one grain, held by the whole turn kept inside and
+  not by a supply; one opening alone does not latch; not yet the electron. Row 26, a row in
+  section 6, questions 36 to 38, the row on stability in section 2.2 and one row of the
+  language map brought up to date. One sentence of the test note, on growth pushing through
+  the net's hand, was wrong and is corrected in the result.

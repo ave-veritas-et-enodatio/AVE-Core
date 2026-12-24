@@ -1300,3 +1300,11 @@ His idea of 01:56Z and his transistor analogy of 02:45Z to 02:47Z. The electron'
 and seven lines fixed, none worked: the corpus's kernel in its three uses; the pure ratio that decides whether an opening can
 rest over with no supply; what one kept whole turn does to the openings of its cell on three nets; and what a filled layer
 does to a slow wave.
+
+**2026-12-24, 03:01Z, is it the surface that fills: result.**
+`research/2026-12-24_is-it-the-surface-that-fills-in-kind-yes-at-one-grain-a-whole-turn-kept-inside-holds-the-cells-openings-at-or-past-their-level-with-no-supply-one-opening-alone-does-not-latch-not-yet-the-electron_result.md`.
+In kind, yes, at one grain. A whole turn kept in a cell puts 120, 90 or 60 degrees on each of its openings, for three, four
+or six of them, where the level is at 90; the state rests on all three nets and needs no supply. One opening alone does not
+latch: the pure ratio that decides it is 1/2, 1 and 2, where 4.6 is needed. One whole turn fills at most four openings, so it
+cannot fill a surface of the electron's width. The object is the grain-sized lock of 2026-12-21, not the electron. All seven
+lines hold; two were open.
