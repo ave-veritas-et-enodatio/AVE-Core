@@ -1,6 +1,6 @@
 # A second state at the muon ratio: set aside and incomplete — which lines were worked, which were checked, and which were not touched
 
-Date: 2026-12-24, 02:50Z by the clock as read. Branch `analysis/voxel-pitch-kill-tests`.
+Date: 2026-12-24, 02:43Z by the clock, the time of its commit. Branch `analysis/voxel-pitch-kill-tests`.
 A closing note, not a result note. **SET ASIDE. INCOMPLETE. NO HEADLINE IS DRAWN.**
 Hypothesis level. Nothing here is a ruling. Paper only; no existing file is edited.
 
