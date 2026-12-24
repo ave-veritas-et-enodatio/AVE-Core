@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 04:41Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 04:44Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with nine lines fixed, none worked, on his locked center with four neighbors and his constant pressure on the ports (section 9W), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -1969,6 +1969,27 @@ right?"
   numbers on its two sides. So trapped turns at all four ports might be what keeps them locked,
   and a voxel with four locked ports is the one thing found that catches a charge by itself.
 
+## 9W. A locked center, its four neighbors, trapped turns, and a constant pressure on the ports: his ideas, and the lines fixed (none worked)
+
+**Status, 2026-12-24, 04:44Z: defined; nine lines fixed; none worked.** Test note:
+`research/2026-12-24_a-locked-center-its-four-neighbors-trapped-turns-and-a-constant-pressure-on-the-ports-can-they-hold-each-other-definitions-and-tests_prereg.md`.
+
+Spoken, machine-transcribed ("sports" read as ports). 04:40Z: "And that's a tricky example. The
+center voxel would have all the sports shut, right? So it would have charge held within it or
+circulation in it. And the four voxels surrounding it may have certain ports that are blocked
+or locked, right? Which means that it have the remainder of one. Open for interaction,
+scattering, etc. with wave patterns." 04:41Z: "Well, wouldn't the common mode be constant
+pressure pushing in each port?"
+
+What will be asked: whether trapped turns can be what keeps the center shut; whether the caught
+charge holds the lock or only the lock the charge; whether shutting more ports on the four
+neighbors costs more; whether the group is pointlike when struck and how it answers light; and
+whether a constant pressure pushing in, against circulation pushing out, can set a size. The
+pressure is the dial.
+
+One correction to a picture he was given: the caught charge does not sit inside the center. It
+sits on the net round it, mostly close by.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -2212,3 +2233,5 @@ document doesn't have to be one page."
 - **2026-12-24, 04:41Z by the clock as read now.** Section 9V rewritten from the result, with the
   candidates' table brought up to date. Row 33 and a row in section 6 added. A corrected
   circuit drawing added beside the scripts.
+- **2026-12-24, 04:44Z by the clock as read now.** Section 9W added: his locked center with four
+  neighbors, and his constant pressure on the ports. Nine lines fixed, none worked.

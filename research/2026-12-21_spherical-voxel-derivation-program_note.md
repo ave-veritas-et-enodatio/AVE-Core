@@ -1384,3 +1384,7 @@ His circulating current, four Ys on the ports, and three docked voxels. Six line
 **2026-12-24, 04:41Z, circulating current as the (2,3) lock: result.**
 `research/2026-12-24_circulating-current-as-the-2-3-lock-his-tetrahedron-of-ports-is-real-turns-are-held-only-round-open-ports-nothing-picks-two-and-three-and-the-twist-gives-one-and-two_result.md`.
 His tetrahedron of ports is real on the four-port net. Turns are held only round open ports, nothing picks two and three, and the twist gives one and two. Six lines hold, five of them bookkeeping or textbook.
+
+**2026-12-24, 04:44Z, a locked center, its four neighbors, trapped turns and a constant pressure: test note.**
+`research/2026-12-24_a-locked-center-its-four-neighbors-trapped-turns-and-a-constant-pressure-on-the-ports-can-they-hold-each-other-definitions-and-tests_prereg.md`.
+Nine lines fixed, none worked.
