@@ -1650,3 +1650,7 @@ Six lines fixed, none worked; what is known or expected is said.
 **2026-12-24, 23:40Z, if the boundary differs from place to place: result.**
 `research/2026-12-24_if-the-boundary-differs-from-place-to-place-measurement-leaves-it-very-little-room-light-finds-patches-of-any-width-alike-and-the-electron-averages-the-bend-over-its-own-length_result.md`.
 All six lines hold. Random patches of any width are alike in light's speed to a few parts in $10^{19}$, single voxels to one in $10^{12}$. The electron averages the bend over its own length. Where the bend changes sign a wave with no weight runs along the wall.
+
+**2026-12-24, 23:45Z, one light electron at the end of a two-wire line: test note.**
+`research/2026-12-24_does-an-end-that-reaches-into-voxel-and-gap-leave-just-one-light-electron-and-what-then-has-to-run-along-its-two-wires-definitions-and-tests_prereg.md`.
+Eight lines fixed, none worked by script; what is expected by head is said.
