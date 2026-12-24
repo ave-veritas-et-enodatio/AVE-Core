@@ -1434,3 +1434,7 @@ The volume prints both answers. By the level beside it a port opens, thousands o
 **2026-12-24, 10:13Z, the ripple put in and the list checked on one medium: test note.**
 `research/2026-12-24_with-the-ripple-put-in-by-hand-does-one-medium-carry-the-whole-list-of-the-electrons-behaviors-at-once-definitions-and-tests_prereg.md`.
 Nine lines fixed, none worked.
+
+**2026-12-24, 10:19Z, the ripple put in and the list checked on one medium: result.**
+`research/2026-12-24_with-the-ripple-put-in-one-medium-carries-the-form-of-the-whole-list-at-once-but-it-holds-four-electrons-where-nature-has-one-and-that-rules-it-out-as-it-stands_result.md`.
+As form the list holds with everything in at once. The medium holds four electrons where measurement allows one, so it is ruled out as it stands. What parts the copies comes before what makes the ripple. All nine lines hold, two of them bookkeeping.

@@ -1,0 +1,15 @@
+{
+ "contact_length": [
+  1.0,
+  1.0000000000000004
+ ],
+ "speed_in_hops_times_d": 2.309401071665107,
+ "light_rates_over_speed_times_momentum": [
+  0.9999999438551735,
+  0.9999999439722652
+ ],
+ "ripple": 1.0,
+ "answer to an even contact angle, 12 a side": 2.538318900257461e-09,
+ "answer to an even contact angle, 16 a side": 7.878560956770836e-12,
+ "answer to an even contact angle, 20 a side": 2.559520808189178e-14
+}

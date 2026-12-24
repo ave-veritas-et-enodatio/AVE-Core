@@ -1,0 +1,95 @@
+# With the ripple put in, one medium carries the form of the whole list at once, but it holds four electrons where nature has one, and that rules it out as it stands
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, un-audited. Paper only: levels of a fixed net, their slopes and curvatures, arithmetic, comparison with published measurements. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* one unit of charge as a wave in a steady background. *Where:* the bulk; the charge itself is counted on one voxel. *How fast:* at the electron's rest rate, and in motion. *How strong:* small signal. *Depends on our net:* yes, the four-port net, his working assumption.
+**Inputs, named as his ruling asks.** Planck's constant, light's speed, the unit of charge, the electron's weight.
+**Dials, all set by hand:** listed in section 3.
+
+*Grant*, by a tap at 10:10Z: "Put the ripple in, check the list". A go-ahead for this step on paper, not a ruling.
+
+## 1. In short
+
+- **As form, the list holds on one medium with everything in at once.** That had not been checked before. Rest energy is tied to inertia by light's speed, alike in every direction. The magnet comes out at $g=2$. Nothing lighter carries the charge. A fast electron does not outrun light. Light stays free.
+- **It fails on a count.** The medium holds four electrons, alike in every way, where nature has one. I had carried this as a loose end. Set against measurement it is fatal: lithium would hold on to its loosest electron with about <<LI>> eV and not 5.4, and the hydrogen Lamb shift would be off by <<LAMB>> MHz where it is known to 0.003.
+- **So what parts the copies comes before what makes the ripple.** The other three would have to be at least <<HEAVY>> times heavier than the electron, or not be there.
+- **There is a lead with one electron and not four,** on the same four-port net, from published work on real materials (section 6). It is not worked here.
+
+## 2. The page
+
+Everything in one medium: four open ports, the twist, the ripple shared alike, the further hop, a sea a quarter full.
+
+| Behavior | Given by the medium | Put in by hand | Missing, or against measurement |
+|---|---|---|---|
+| Whole charge | yes: the count on a voxel is kept | that a contact's number is an angle; $\hbar$; an even background of half a unit on every voxel, to be neutral | why half a unit |
+| Coulomb's field | yes | the strength, $\alpha$ | nothing |
+| Light left free | yes, with all of it in | light's speed | nothing |
+| Rest energy tied to inertia | the tie, alike in every direction | the twist, and that the charge feels it; the ripple and its size; the charge's top speed set to light's; the further hop at a twelfth | what makes the ripple; two stiffnesses it needs |
+| Spin one-half, $g=2$ | yes, for every copy | the twist | nothing |
+| Exclusion | no | the sign | **against measurement: the lowest orbit of an atom would hold eight** |
+| Pointlike when struck | yes: the count sits on one voxel | nothing | nothing |
+| Stability | yes: the charge is kept and nothing lighter carries it | nothing | whether that is what he means by stable is his to say |
+| *One electron, not four* (not on his list) | **no: four** | | **against measurement, by thousands of times or more** |
+
+## 3. The dials, counted
+
+Set by hand: the ripple's size; the further hop, to a part in $10^{13}$ or finer at the coarsest grain (section 9Z of the living document); the charge's top speed, equal to light's to about <<SPEED>> (*by head*, from light of 1.12 PeV that arrives whole); the exclusion sign; the filling; the strength $\alpha$. Assumed: that the charge
+feels the twist. Owed: the ripple's two stiffnesses. **That is a lot of hand-setting for one particle,** and two of them, the further hop and the half unit, belong only to this net at this filling.
+
+## 4. The frozen lines
+
+<<FROZEN>>
+
+All nine hold. Two are *bookkeeping* (Q114, Q115). Two could hardly fail and are the ones that count against the medium (Q112, Q113). Q111 was open.
+
+## 5. The figures
+
+| At a rest energy of, in plain hops | 0.02 | 0.01 | 0.005 |
+|---|---|---|---|
+| rest energy over inertia times speed squared, electron | <<T1>> | <<T2>> | <<T3>> |
+| the same, positron | <<P1>> | <<P2>> | <<P3>> |
+| half of $g$, electron | <<G1>> | <<G2>> | <<G3>> |
+| half of $g$, positron | <<H1>> | <<H2>> | <<H3>> |
+
+- **The grain's mark on the magnet** is a quarter of the rest energy in hops, down for the electron and up for the positron. At the electron's rate it is <<MAG>> at the coarsest grain, far under what can be measured.
+- **In fast motion** each falls below its long-wave speed as the square of momentum times grain: the electron by <<EL>> of that square, the positron by <<PO>>, light by <<LT>>. So the electron is always the slower. The other side of that was found before: a fast enough light would part into an electron and a
+  positron, and light of 3.3 PeV arrives whole. With the further hop in, that asks for a grain under 7 to $8\times10^{-32}$ m. **This is the right ceiling for this medium,** and not the "coarsest grain" of $5\times10^{-28}$ m; the ripple is then <<RF>> of a hop.
+- **The copies.** Two come from the net and the voxel's two states double them. One more copy as light as the electron screens the hydrogen 2S level by 27 MHz. Its trace in the electron's magnet is 0.0157 of $(\alpha/\pi)^2$. Three of them move the magnet by <<MOV>>; it is known to about $10^{-12}$.
+- **Lithium** by the textbook one-dial estimate, which gives <<L2>> eV for two electrons where <<L2M>> is measured, so it is good to about 1 per cent there.
+
+## 6. How four could become one (leads, not worked)
+
+- **The branch's own way** (section 9M): a real link and a link with a phase give two copies the sum and the difference of their sizes. To leave the second copy as heavy as searches ask, the two would have to match to a part in 100,000. It parts two and not four, and needs something in the medium that tells forwards from
+  backwards in time.
+- **A known way** (*standard*, looked up): in real materials a charge whose spin steers its hop to second neighbors, on the four-port net itself, has its levels meeting at three places when the four ports are alike. Turn one port of each voxel up past three times the others and the material changes kind. At such a change of
+  kind there can be exactly one meeting, one electron. *By head, not tested:* there the levels are alike above and below, so the twelfth is not needed; the sea is half full, so the background is one whole unit a voxel; and the rest energy is how far the odd port is from the balance, so no ripple is needed. *Against it, by
+  head:* one odd port gives the net an axis, and the electron's speed may then differ with direction, which measurement does not allow.
+
+That would take the present background, the ripple and the further hop out together. It is a different object on the same net. Nothing here shows it works.
+
+## 7. What this does not show
+
+- That the ripple, the twist or any dial has a cause. They were put in.
+- Light and charge acting on each other beyond the first step. The equal top speeds would have to survive that.
+- The magnet's own small excess (a part in a thousand), which is light's doing and not the grain's.
+- The voxel's own magnet, if it has one, is not counted.
+
+## 8. Sources
+
+From the branch:
+
+<<SOURCES>>
+
+Looked up on 2026-12-24, after the lines were fixed:
+
+- Hydrogen Lamb shift, 1057.8298(32) MHz: Bezginov and others, Science 2019, <https://indico.global/event/11231/attachments/47890/90695/1007.full.pdf>.
+- Screening's share of it, -27 MHz: <https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Quantum_Mechanics_(Walet)/12%3A_Quantum_Mechanics_of_the_Hydrogen_Atom/12.05%3A_Smaller_Effects/12.5.02%3A_The_Lamb_Shift>. My own arithmetic gives <<ONE>>.
+- The loop's trace in the magnet, $119/36-\pi^2/3$ at equal weight, and $5.197\times10^{-7}$ for the muon: Passera, <https://ar5iv.arxiv.org/html/hep-ph/0606174>.
+- The electron's magnet, measured to 0.13 parts in $10^{12}$ and agreeing to about one: carried from the ripple's result note, <https://arxiv.org/abs/2209.13084>.
+- Lithium, 5.391719 and 75.6400 eV: NIST, <https://pml.nist.gov/PhysRefData/Handbook/Tables/lithiumtable1.htm>.
+- Charged heavy leptons, above 100.8 GeV: Particle Data Group, <https://pdglive.lbl.gov/view/S025MS>.
+- The four-port net with a spin-steered second hop: Fu, Kane and Mele, <https://ar5iv.arxiv.org/html/cond-mat/0607699>; one meeting at a change of kind: Young and others, <https://arxiv.org/pdf/1111.6483>.

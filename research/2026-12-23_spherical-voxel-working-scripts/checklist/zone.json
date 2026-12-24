@@ -1,0 +1,56 @@
+{
+ "contact_length": [
+  1.0,
+  1.0000000000000004
+ ],
+ "further_hop": 0.08333333333333333,
+ "levels_at_the_meeting_without_the_ripple": [
+  -2.666666667,
+  -2.666666667,
+  -2.666666667,
+  -2.666666667,
+  -2.666666667,
+  -2.666666667,
+  -2.666666667,
+  -2.666666667,
+  2.666666667,
+  2.666666667,
+  2.666666667,
+  2.666666667,
+  2.666666667,
+  2.666666667,
+  2.666666667,
+  2.666666667
+ ],
+ "speed_in_hops_times_d": 2.309401071665107,
+ "zone": {
+  "ripple out": {
+   "next above the sea": {
+    "value_from_the_meeting": 4.8832049515112885e-12,
+    "starts_that_reach_it": 24,
+    "farthest_of_these_from_the_meeting": 1.0789675831886077e-11,
+    "other_ends": []
+   },
+   "top of the sea": {
+    "value_from_the_meeting": -4.8832049515112885e-12,
+    "starts_that_reach_it": 24,
+    "farthest_of_these_from_the_meeting": 1.1729966410201004e-11,
+    "other_ends": []
+   }
+  },
+  "ripple in": {
+   "next above the sea": {
+    "value_from_the_meeting": 0.02000000000008395,
+    "starts_that_reach_it": 24,
+    "farthest_of_these_from_the_meeting": 8.36810856167067e-08,
+    "other_ends": []
+   },
+   "top of the sea": {
+    "value_from_the_meeting": -0.020000000000085283,
+    "starts_that_reach_it": 24,
+    "farthest_of_these_from_the_meeting": 8.36810856167067e-08,
+    "other_ends": []
+   }
+  }
+ }
+}

@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 10:13Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with nine lines fixed, none worked, on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 10:19Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -145,6 +145,10 @@ small-signal answer. The sort says what the branch has found, not what might be.
 | Exclusion | boundary | no: fits, does not follow (row 4) | the sign |
 | Pointlike when struck | boundary | yes: the count sits on one sphere | none |
 | Stability | boundary: the count is kept, and nothing lighter is known to carry it | in part; what else could carry it is not worked. For the grain-sized lock: held by the turn inside, with no supply (row 26) | none for the count; the opening's law for the lock |
+
+**Everything in one medium at once** (section 9AE, 2026-12-24). The passes above come from different nets.
+On the four-port net with all of it in, the forms hold together. The count of electrons does not: there
+are four, all alike, and measurement allows one.
 
 **What stands out** (*mine*). The hard ones all sit on the background, and the background is
 put in. No wall takes part in any form found so far. His proposal that the surface fills
@@ -372,6 +376,7 @@ The reasoning is in sections 8 and 9 of
 | 38 | A winding pattern in the link carries whole charge, p times q units: 1 for (1,1), 2 for (1,2), 6 for (2,3). On the four-port net the link's four parts are alike by symmetry | exact levels on simple cubic, two hands, up to 8,000 voxels; second-order sums on the four-port net | `research/2026-12-24_the-2-3-in-the-link-brings-six-units-of-whole-charge-and-not-one-nothing-holds-its-size-and-the-plain-wave-is-lighter-four-open-ports-make-the-links-four-parts-alike_result.md` |
 | 39 | The vacuum's own lowest state settles into the clean ripple by itself if its ports open with what passes through them, past a threshold; the four ports are the ripple's four parts | second-order sums and fine grids on the four-port net with its twist, his working assumption; that ports open is assumed | `research/2026-12-24_a-standing-wave-can-make-the-ripple-by-itself-if-its-ports-open-where-it-is-strong-not-if-they-narrow-its-size-is-a-very-fine-dial-and-made-by-the-sea-alone-it-would-have-been-seen_result.md` |
 | 40 | Volume 9 prints both answers for a loaded port. By level it opens and is thousands of times too weak; by flow it chokes, or opens with nothing found to stop it. Light's own jitter in empty space passes two of its three limits at any grain | sums over levels and second-order answers on the four-port net, his working assumption; that the charge's hop follows the port's elements is assumed | `research/2026-12-24_volume-9-prints-both-answers-for-a-loaded-port-the-level-hardly-loads-it-the-flow-chokes-it-or-opens-it-with-nothing-to-stop-it-so-none-of-its-laws-makes-the-small-ripple_result.md` |
+| 41 | With everything in at once on the four-port net, rest energy is tied to inertia alike in every direction, $g=2$, nothing lighter carries the charge, a fast electron stays behind light, and light stays free | levels, slopes and curvatures of a fixed net at rest energies of 0.005 to 0.02 hop; the twist, the ripple, the further hop, the sign and the filling are put in | `research/2026-12-24_with-the-ripple-put-in-one-medium-carries-the-form-of-the-whole-list-at-once-but-it-holds-four-electrons-where-nature-has-one-and-that-rules-it-out-as-it-stands_result.md` |
 
 ## 6. What failed or is closed
 
@@ -418,6 +423,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | A (2,3) knotted line as the electron, of the net's own parts or in the link | **No.** The first comes undone at no cost or is nanometers wide; the second brings six units, is not held, is spread over 2.2 electron lengths and is not lighter than the plain wave | row 38 above; section 9AA |
 | Ports that narrow where the vacuum's wave passes hardest, as what makes the ripple; and a ripple made by the sea alone | **No.** Narrowing evens the wave out at any strength; made by the sea alone, the ripple's own wave at 1.02 MeV would move the electron's magnet by a part in a thousand | row 39 above; section 9AC |
 | Volume 9's printed laws for a loaded port, as what makes a small ripple | **No.** Too weak by level; by flow it chokes, or jumps to a ripple as strong as the net | row 40 above; section 9AD |
+| The four-port medium with the twist and the ripple, as it stands, as the electron's medium | **Ruled out by measurement on the count.** It holds four electrons of one weight; atoms, the Lamb shift and the electron's magnet allow one | row 41 above; section 9AE |
 
 ## 7. How the steps fit together
 
@@ -2157,7 +2163,7 @@ to say, and he has not said.
 | The plain wave of charge in the rippled background may already have the electron's form | **For most of the list.** Whole charge, Coulomb's field, light left free and a sharp charge without help; rest rate, inertia, spin one-half with g = 2 on the background. Exclusion fits and does not follow: its sign is put in |
 | Put in by hand: Planck's constant, contacts that act as angles, the exclusion sign, the four ports with their twist, the ripple's size | **Yes, and three more:** that the charge feels the twist; that the charge's wave has light's speed, on every net; and that the ripple is there at all |
 | Missing: what makes the ripple | **Yes, and first.** *Since worked (section 9AC):* the vacuum's own standing wave does, if the ports open where it is strong; the lowest state shares the ripple alike among the four ports, by a small margin. *And (section 9AD):* none of Volume 9's laws for a loaded port gives a small one |
-| Missing: why four copies of the electron | **Yes** on four ports. Two on simple cubic |
+| Missing: why four copies of the electron | **Yes** on four ports. Two on simple cubic. *Since set against measurement (section 9AE):* fatal as it stands |
 | Missing: one top speed on four ports | **Yes** (section 9Z). There the electron runs ahead and the positron behind; one more hop would mend it, by hand |
 | Missing: one medium with all of it at once | **Yes.** Simple cubic has no first-order fault in speed and two copies, but its ripple's parts are not alike and nothing there supplies the turn of 120 degrees. Four ports have the twist and the alike parts, and the fault in speed |
 
@@ -2229,20 +2235,32 @@ Result: `research/2026-12-24_volume-9-prints-both-answers-for-a-loaded-port-the-
 - **Assumed all through:** that the charge's way through a port follows the port's inductor or capacitor.
   The volume does not say so.
 
-## 9AE. The ripple put in, and the list checked on one medium: his choice, and the lines fixed (none worked)
+## 9AE. The ripple put in, and the list checked on one medium: his choice, and the step's result
 
-**Status, 2026-12-24, 10:13Z: defined; nine lines fixed; none worked.** Test note:
+**Status, 2026-12-24, 10:19Z: worked.** Nine lines, all hold; two are bookkeeping, and the two that matter most
+count against the medium. Test note:
 `research/2026-12-24_with-the-ripple-put-in-by-hand-does-one-medium-carry-the-whole-list-of-the-electrons-behaviors-at-once-definitions-and-tests_prereg.md`.
+Result, with the whole list on one page: `research/2026-12-24_with-the-ripple-put-in-one-medium-carries-the-form-of-the-whole-list-at-once-but-it-holds-four-electrons-where-nature-has-one-and-that-rules-it-out-as-it-stands_result.md`.
 
-*Grant*, by a tap, 10:10Z: "Put the ripple in, check the list". The ripple is then a calibrated value,
-like the electron's weight. Not a ruling.
+*Grant*, by a tap, 10:10Z: "Put the ripple in, check the list". Not a ruling.
 
-The passes in section 2.2 come from different nets and settings. Here everything goes into one medium at
-once: four open ports, the twist, the ripple, the further hop that mends the speed, a sea a quarter
-full. What will be asked: rest energy, inertia and magnet with all of it in; whether anything lighter
-carries the charge; whether a fast electron outruns light; and **what the four copies of the electron
-do to atoms and to the best-measured numbers,** which the branch has not set against measurement
-before.
+- **As form, the list holds on one medium with everything in at once:** rest energy tied to inertia,
+  alike in every direction; $g=2$; nothing lighter carrying the charge; a fast electron that does not
+  outrun light; light free. Exclusion is still put in.
+- **It fails on a count.** There are four electrons, all alike, where nature has one. Lithium would hold on
+  to its loosest electron with about 34 eV and not 5.4. The hydrogen Lamb shift would be off by 81 MHz
+  where it is known to 0.003. The electron's magnet would be off some 250,000 times what is allowed.
+  *This had been carried as a loose end and not set against measurement.*
+- **What parts the copies now comes before what makes the ripple.** The other three have to be 200,000
+  times heavier than the electron, or not be there.
+- **The hand-setting is heavy.** Six dials are set by hand, and two more things are owed to the ripple. The
+  further hop and the background of half a unit a voxel belong only to this net at this filling.
+- **The grain's ceiling for this medium** is 7 to $8\times10^{-32}$ m, from light of 3.3 PeV (section 9Z's
+  result), and not the "coarsest grain" of $5\times10^{-28}$ m used for most figures here.
+- **A lead, not worked.** On the same net, published work on real materials has a charge whose spin steers
+  its hop to second neighbors. With one port of each voxel about three times as open as the others, its
+  levels can meet at exactly one place: one electron. By head it needs no ripple and no further hop, and
+  one whole unit a voxel. By head it may give the electron a speed that differs with direction.
 
 ## 10. How far to trust it
 
@@ -2514,3 +2532,5 @@ document doesn't have to be one page."
   section 6 and question 45 added; question 44 and one row of section 9AB brought up to date.
 - **2026-12-24, 10:13Z by the clock as read now.** Section 9AE added: his choice to put the ripple in and
   check the list on one medium. Nine lines fixed, none worked.
+- **2026-12-24, 10:19Z by the clock as read now.** Section 9AE filled from the result; row 41 and a row in
+  section 6 added; section 2.2 and one row of section 9AB brought up to date.
