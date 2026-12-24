@@ -1,0 +1,98 @@
+{
+ "net": "four",
+ "grid": 45,
+ "points": 7968,
+ "share inside": 0.4998350260594994,
+ "bend": 0.0,
+ "area over space, times radius": 0.959775851775432,
+ "average bend, times stiffness over P R^2": -0.14779821559492537,
+ "bend by place, least and most, over the average": [
+  -0.8368964986038742,
+  -1.111753129764449
+ ],
+ "one sign everywhere": true,
+ "share gained, times stiffness over P R^3": 0.08429558733902812,
+ "by tension: push for a unit of share, average bend for a unit of share": {
+  "-1.0": [
+   15.384777009442601,
+   -1.7528876194266456
+  ],
+  "-0.5": [
+   13.623933278376331,
+   -1.753115542998043
+  ],
+  "+0.0": [
+   11.863017170496763,
+   -1.7533327694055962
+  ],
+  "+1.0": [
+   8.340987379895159,
+   -1.7537380210115177
+  ],
+  "+2.0": [
+   4.818722474673578,
+   -1.7541085230961229
+  ],
+  "+3.0": [
+   1.2962514985364304,
+   -1.754448568267109
+  ],
+  "+3.3": [
+   0.23947377848498783,
+   -1.7545451979417206
+  ]
+ },
+ "pushed films": [
+  {
+   "most over least bend, evened out: read off, and by the solution": [
+    1.2762615397937025,
+    1.2577798367167632
+   ],
+   "share gained": 0.009990637792507473,
+   "average bend": -0.017511184275963793,
+   "electron's level": 0.017499152577223915,
+   "level from four waves": 0.01749915257728776,
+   "bend from place to place": [
+    -0.02767483927805504,
+    -0.022998374946709546,
+    -0.017012943607684138,
+    -0.010405630989116423,
+    0.015432624224796796
+   ]
+  },
+  {
+   "most over least bend, evened out: read off, and by the solution": [
+    1.275859490596345,
+    1.2577013698106796
+   ],
+   "share gained": 0.019977400509518517,
+   "average bend": -0.03504123603826654,
+   "electron's level": 0.035024329247413055,
+   "level from four waves": 0.03502432924747186,
+   "bend from place to place": [
+    -0.055638271837684564,
+    -0.0460178616479092,
+    -0.0340963516706976,
+    -0.020766405579966285,
+    0.03090710612855903
+   ]
+  },
+  {
+   "most over least bend, evened out: read off, and by the solution": [
+    1.2802464003094092,
+    1.2573950397056655
+   ],
+   "share gained": 0.03992379844579369,
+   "average bend": -0.07023380358845291,
+   "electron's level": 0.07020723702472564,
+   "level from four waves": 0.07020723702477694,
+   "bend from place to place": [
+    -0.11268688332696905,
+    -0.09199924325177633,
+    -0.06842995403218027,
+    -0.04114081313869244,
+    0.062272486687084606
+   ]
+  }
+ ]
+}

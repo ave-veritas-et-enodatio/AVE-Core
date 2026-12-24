@@ -1,0 +1,16 @@
+{
+ "net": "three",
+ "grid": 14,
+ "points": 704,
+ "share inside": 0.39999999094328953,
+ "bend": 0.1372024443544842,
+ "area over space, times radius": 0.7621366732556257,
+ "highest rate reached everywhere": 8.617612731202088,
+ "energy at t = 0.35": -10.839659521093434,
+ "energy at t = 0.5": -3.5887629323121564,
+ "energy at t = 0.7": -1.3069655161429856,
+ "energy at t = 1.0": -0.4682786957285787,
+ "energy of 10 waves a voxel": -29.45725277600087,
+ "energy of 20 waves a voxel": -82.32650925556173,
+ "energy of 30 waves a voxel": -148.83061224710042
+}

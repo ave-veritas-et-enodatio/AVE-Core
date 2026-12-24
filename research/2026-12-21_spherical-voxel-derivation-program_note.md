@@ -1570,3 +1570,7 @@ Five of six lines hold; one fails in its first half as worded. Slowing never clo
 **2026-12-24, 20:14Z, half spin, exclusion and light out of linking: test note.**
 `research/2026-12-24_can-half-spin-exclusion-and-light-come-out-of-how-lines-are-linked-on-the-matched-surface-and-could-new-voxels-bring-it-definitions-and-tests_prereg.md`.
 Fourteen lines fixed, none worked by script; what is expected by head is said.
+
+**2026-12-24, 20:19Z, a steady push on the voxels' surface: result.**
+`research/2026-12-24_a-steady-one-sided-push-gives-the-electrons-weight-its-form-if-the-voxels-surface-resists-bending-tension-alone-cannot-hold-voxel-and-gap-alike-and-that-push-is-neither-the-expansions-nor-a-rate-of-forming_result.md`.
+All ten lines hold, about half known by head. A steady one-sided push gives the electron's weight its form if the surface resists bending; tension alone cannot hold voxel and gap alike; the push is neither the expansion's own nor a rate. What tells a voxel from a gap, and what makes the surface stiff, are open.

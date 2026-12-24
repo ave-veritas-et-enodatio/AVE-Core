@@ -1,0 +1,141 @@
+# A steady one-sided push gives the electron's weight its form if the voxels' surface resists bending; tension alone cannot hold voxel and gap alike; and that push is neither the expansion's nor a rate of forming
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: shapes of least energy, small ripples on fixed shapes, sums over levels, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* the shape of one smooth surface that runs through all voxels and ports, at rest, under a steady push. *Where:* bulk, alike at every voxel; ripples of every wavelength down to next neighbors. *How fast:* at rest; and how slowly the push may change over billions of years. *How strong:* small signal for the ripples; the electron's own pull on the shape to first order. *Depends on our net:* the numbers do. The four- and three-port nets behave alike, the eight-port net does not.
+**Inputs, named as Grant's ruling asks.** Planck's constant, light's speed, the unit of charge, the electron's weight. The voxel's spacing is not known, so three values are carried side by side.
+**Put in by hand:** the two-part wave with spin tied to motion, exclusion's sign, a half-full sea, and the electron's top speed set equal to light's. *New in this step, and also put in:* that the surface has a tension and a stiffness, that a net holds the voxels in place, and the push itself.
+**Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *Mine*: un-audited. *By head*: worked without a script. *Added after*: not among the fixed lines.
+
+*Grant*, in the project chat at 19:13Z: "Even if it's slow, that doesn't mean it's not continuous process, right? So even if a new voxel doesn't appear right away, that pressure of another one starting to form could always be there." And at 19:14Z: "Feels like this should map pretty cleanly to cavitation. What do you think? A consistent cavitation rate?" Ideas, not rulings.
+
+## 1. In short
+
+- **The form: yes.** A steady push on one side of the voxels' surface gives the surface a steady average bend, in step with the push. That bend is the electron's weight. No voxel has to form for it. The push only has to be there, as Grant said.
+- **It needs a surface that resists bending.** With tension alone, as in soap films and ordinary bubbles, the state in which voxel and gap are alike sits on a hilltop, and it runs away. A stiff surface turns the hilltop into a valley. The push then shifts the resting place a little, and that shift is the weight.
+- **Held just short of giving way** is a real state of this model. Tension flattens the valley. At <<GC>> times the stiffness over the voxel radius squared the valley is flat, and past that one side swells at the other's cost.
+- **A consistent cavitation rate: no.** The push can be steady, but the weight cannot come from a rate of forming. The universe grew <<GROW>> times as fast when the oldest light set out, and the electron weighed the same then to about 1 per cent.
+- **Not the expansion's own push either.** That is too weak by <<SHORT>> powers of ten at least.
+- **The size is still one calibrated number:** the push over the stiffness. It is about $3\times10^{-15}$ at the coarsest spacing, and less at finer ones. The small number has moved there. It is not explained.
+- **The largest mark against:** nothing in the medium yet tells a voxel from a gap, and without that there is no one-sided push.
+
+![Hilltop, valley, push](2026-12-23_spherical-voxel-working-scripts/pressure/hill_valley_push.png)
+
+## 2. The fixed lines and what became of them
+
+<<FROZEN>>
+
+All ten hold, which says less than it seems to. *Known by head before the note was fixed:* Q500, Q502, Q501 on the four-port net, the first two clauses of Q505, and Q507 to Q509, which are arithmetic on measured figures that I looked up afterward. *Could have gone otherwise:* Q503, Q504, the rest of Q505, and Q506.
+
+## 3. What the push does
+
+On the four-port net, with P the pressure in voxels less that in gaps, $\kappa$ the stiffness, $\gamma$ the tension, R the voxel radius (half the cube root of the space for one voxel) and H the size of the average bend:
+
+$$H=\frac{P}{<<KH>>\,\kappa/R^2-<<GH>>\,\gamma},\qquad m_ec^2=\hbar v_sH,\qquad v_s=\tfrac32c .$$
+
+- **In words:** a push against a spring. Stiffness is the spring, and tension takes away from it.
+- **The pushed side grows, and it is the other side that ends up bulging.** In a soap film the pushed side bulges and is the smaller one. That is the difference between a valley and a hilltop.
+- **The bend is fairly even.** The most bent place is bent <<UNEVEN>> times as much as the least bent one, all in the same sense.
+- **The electron still reads the average.** On a film pushed to a share 0.02 off, its level is <<LEVEL>> and the average bend <<BEND>>, in surface speed over radius. The rule was found on films with the same bend everywhere, and it holds where the bend varies.
+- **Bend and offset go together,** whatever the tension: H is 1.75 times the offset over R, where the offset is the voxels' share of space less the balanced one.
+
+## 4. Does the shape hold?
+
+A ripple *falls* if it lowers the energy. 217 waves of ripple were tried on each net, from next neighbors to the longest. Tension is given in stiffness over radius squared.
+
+| What is assumed | four ports | three ports | eight ports |
+|---|---|---|---|
+| Tension alone, everything free to move | some ripple falls at every wave | the same | the same |
+| Tension alone, voxels and gaps held in place | only one thing falls: every voxel swelling at once | the same | ripples of <<E8HELD>> waves fall as well |
+| The same, and each voxel and gap keeps its own space | **holds** | **holds** | falls |
+| Stiff surface, voxels and gaps held | **holds** for tensions from <<A4>> to <<B4>> | <<A3>> to <<B3>> | <<A8>> to <<B8>> |
+| Stiff surface, only the voxels held | <<A4V>> to <<B4V>> | <<A3V>> to <<B3V>> | <<A8V>> to <<B8V>> |
+
+- **With no tension at all** a stiff surface holds with nothing held (*by head*: bending can only cost energy).
+- **The first hold is stricter than it looks** (*by head*). A swelling that varies from place to place moves voxels or gaps a little, so holding both rules it out at every wavelength. The last row is the fairer test. There, on the four-port net, what gives way first is a pattern in which voxels swell in one place and shrink in another.
+- **A second way, without a push.** If voxels and gaps are held and each keeps the space it was born with, tension alone holds the balance on the four- and three-port nets. The weight is then a trim: each voxel larger than an even half by 6 parts in $10^{16}$ at the coarsest spacing. That would never drift. But every new voxel would have to be born with the same trim.
+
+## 5. What would make voxel and gap alike to begin with
+
+- The alike state has the *most* surface of all states of its kind. So a medium that gains by growing surface, and is stiff enough not to wrinkle, rests there.
+- **The electron's own sea favors that state** if its shortest wave is fixed. The alike film's sea then lies lower, by <<S45>> per voxel against a share of 0.45 and by <<S40>> against 0.40 (in $\hbar v_s/R$, four-port net, waves cut off at 0.35 R). If the *number* of its waves is fixed it favors the opposite. Which of the two holds is not known, nor whether the sea does it by gaining surface or by being stiff itself.
+- **So the two halves of Grant's picture part here** (*by head*). New voxels that come with their own gaps push for more surface on both sides alike, which favors the balance. A voxel that keeps trying to form *in a gap* pushes on one side, which gives the weight. In circuit words the first is common mode and the second is differential mode.
+
+## 6. How strong it has to be
+
+An electron weighs less where the surface is less bent, so it pulls the surface flat round itself. What it can tell of the push is one number, the push's work on the offset, W, for each unit of space. The electron's magnet asks for W of at least <<WMAG>> J/m³, or three times that if the surface answers as fast as a voxel can. Collisions of electrons with positrons ask for <<WCOL>>. The Higgs field, which plays this part in standard theory, has <<WHIGGS>>.
+
+| | spacing $5\times10^{-28}$ m | $5.5\times10^{-31}$ m | $8\times10^{-32}$ m |
+|---|---|---|---|
+| Offset: voxels' share less one half | <<OFF1>> | <<OFF2>> | <<OFF3>> |
+| Least push, from collisions (Pa) | <<LP1>> | <<LP2>> | <<LP3>> |
+| Push if the stiffness is the natural one, $\hbar v_s/R$ (Pa) | <<NP1>> | <<NP2>> | <<NP3>> |
+| That push, in units of stiffness over $R^3$ | <<PN1>> | <<PN2>> | <<PN3>> |
+| Expansion's push falls short by (magnet) | <<ES1>> | <<ES2>> | <<ES3>> |
+| Voxels inside a critical bubble | <<CB1>> | <<CB2>> | <<CB3>> |
+
+- **Strong enough is easy; small enough is the puzzle.** At the natural stiffness the push passes every limit by 17 powers of ten or more. What wants a reason is that it is so small against that stiffness.
+- **These pressures act across each voxel's own surface.** They are not a stress in the bulk, so they cannot be set beside the yield figures in the books.
+- **How near to giving way?** At the natural stiffness and the coarsest spacing, tension could flatten the valley to <<NEAR>> of its steepness before collisions would show it. Being near the edge is allowed. Nothing measured asks for it.
+- **The pull is short.** The surface answers an electron's pull within about one voxel. A soft medium does not give it a long reach, as I had thought it might.
+- *Worked* with the voxels held and the gaps free. Holding the gaps too would make the surface stiffer against the electron, and the limits looser.
+
+## 7. What measurements allow
+
+- **The expansion's push** is <<DARK>> Pa. At the coarsest spacing its work is <<WEXP>> J/m³. A single electron in <<KM3>> cubic kilometers would use that up.
+- **Clocks.** A weight that followed the rate of expansion would change by <<RATE>> a year, <<RATEX>> times what clocks allow. A weight that followed the *push* of a cavitating medium moves with the logarithm of the rate, and is still <<LOGX>> times too fast.
+- **Methanol lines** at redshift 0.89 allow a change of $4\times10^{-7}$. The logarithm gives <<METH>>.
+- **The oldest light** finds the electron's weight at $1.0078\pm0.0067$ of today's. The logarithm gives <<OLD>> per cent more.
+- **If only the steady part of the expansion counts,** clocks have nothing against it. Then it is the strength that fails.
+- **A smooth background** does not speak against slow forming. New voxels appearing at random leave an unevenness of <<SMOOTH>> in a cube of one kiloparsec.
+- **Light not scattering.** Suppose the offset were gaps in which a voxel really had formed. At $5\times10^{-28}$ m that takes a share of <<OFF1>>, where the most energetic light seen allows <<FL1>>. At $5.5\times10^{-31}$ m it takes <<OFF2>> and light allows <<FL2>>, so there light does not rule it out. *Added after, by head:* electrons would hit such flaws too. At that spacing a beam at 100 GeV would be lost in about <<LEP>> hours by this alone, and the beams at LEP lived 7 to 11 hours, limited by known causes. So flaws are open only well below that spacing.
+
+## 8. Grant's picture, point by point
+
+| Grant's words | What stands |
+|---|---|
+| "doesn't mean it's not continuous process" | Right. A push needs no voxel to appear. The steady push is the version that passes. |
+| "that pressure of another one starting to form could always be there" | It gives the weight its form, if it acts on one side only and the surface is stiff. |
+| "map pretty cleanly to cavitation" | In part. In cavitation a bubble above a critical size grows by itself and one below it shrinks. That size is the bend's radius, <<RB>> m, one and a half times the electron's own length. But in cavitation it marks a hilltop, and here a valley is needed. |
+| "A consistent cavitation rate?" | No. If the offset were voxels on their way to being born at today's rate of growth, each would have to take <<ST1>> s at the coarsest spacing, or <<ST2>> s at $5.5\times10^{-31}$ m. And the offset would then have followed the rate, which was <<GROW>> times today's. |
+
+**A lead, by head: standing starts.** In quantum mechanics a change that cannot be completed still leaves a small standing part in the lowest state. Its share falls off as an exponential of the barrier. A voxel forever starting in a gap, and never finishing, would be such a part. It has no rate, it does not drift, and it scatters nothing, because it belongs to the state of rest. The offset asks for an exponent of <<EX1>> to <<EX3>>, an ordinary number where $3\times10^{-16}$ is not. This is the nearest thing I know of to what Grant described. It is not worked.
+
+## 9. What counts against it, and where I was wrong
+
+- **Nothing tells a voxel from a gap.** On the four-port net the two are the same net, shifted. On the three-port net they are mirror images, so there something with a hand could tell them apart (*by head*).
+- **The medium cannot simply choose a side** (*added after*). With tension a little past the limit it would, as a magnet does when it cools, and nothing would have to tell the sides apart. But the valley it settles in is then so shallow that the electron's magnet would show it, by a factor of <<CHOOSE>> at the natural stiffness and at any spacing.
+- **Stiffness is put in.** Nothing here says what would make the surface stiff.
+- **A push is not the only thing that would do.** A skin whose two faces differ, so that it likes to be slightly bent, gives the same weight with no push and always holds (*by head, standard for the skins of living cells*).
+- **The stored energy.** The push stores half of W. If that had weight of its own it would outweigh dark energy <<GRAV>> times. The Higgs field in standard theory has the same trouble, and worse.
+- **I expected long ripples to fall even with voxels and gaps held.** They do not, for the reason given in section 4.
+- **The spacing $8\times10^{-32}$ m** in the fixed lines came from a ceiling that the step on the two speeds withdrew at 19:47Z, four minutes after the lines were fixed. The lines are judged as written. The matched surface's own ceiling is $5.5\times10^{-31}$ m, and Q507 holds there too.
+
+## 10. What is not shown
+
+What a voxel's surface is made of, or why it would be stiff. What tells a voxel from a gap. Why the push has its size. Nothing was followed in time: whether a disturbed surface really settles in the valley would take a run, and that needs Grant's word.
+
+**What could come next.** Standing starts: does a voxel that never finishes forming push on one side only, and what would its exponent be? What makes the surface stiff, starting with the electron's own sea. Or the sealed voxels of section 4, which need neither push nor stiffness.
+
+## 11. Checks that could have failed
+
+- On a ball the method gives the known levels of ripples, -2, 0 and 4, as <<BALL>>.
+- The surface that a small ripple gains was also measured on films really moved. On two coverings, the finer one last, it gives <<MOVED>> of the calculated level for the ripple that falls, and <<MOVED2>> at worst for two that do not.
+- *Published:* the film of the four-port net holds against ripples that keep each side's whole space, within one repeat (Ross 1992). The method agrees: there only the swelling of all voxels at once falls.
+- Read point by point, the bend of a pushed film looks rougher than the 1.33 of section 3. Evened out over a tenth of a radius it is <<ROUGH>> on ever finer coverings, where the solution, evened out in the same way, has 1.26.
+- *Weak spot:* on the eight-port net the search for the films wanders, so its films were built one by one and its numbers are good to a few per cent only.
+
+## 12. Sources
+
+From the branch and the corpus:
+
+<<SOURCES>>
+
+*Published, looked up after the lines were fixed:* clocks, [arXiv 2010.06620](https://arxiv.org/abs/2010.06620); methanol, [arXiv 1412.7757](https://arxiv.org/abs/1412.7757); the electron's weight at the oldest light, [arXiv 1912.03986](https://arxiv.org/abs/1912.03986), with a later value of $1.0047\pm0.0066$ or $1.0121\pm0.0063$ by the data used in [arXiv 2407.16845](https://arxiv.org/abs/2407.16845); the electron's magnet, [arXiv 2209.13084](https://arxiv.org/abs/2209.13084), taken as open by $10^{-12}$ because the two measured strengths of the charge disagree; collisions, [hep-ph/0104165](https://arxiv.org/abs/hep-ph/0104165), 12.4 TeV; two joined bubbles and what stops the smaller from emptying, [arXiv 1505.06115](https://arxiv.org/abs/1505.06115); films ruled by stiffness and not by tension, [cond-mat/0301325](https://arxiv.org/abs/cond-mat/0301325) and [cond-mat/0009025](https://arxiv.org/abs/cond-mat/0009025); beams at LEP, [EPAC 1998](https://epaper.kek.jp/e98/PAPERS/WEY01B.PDF).
+*Standard, from memory:* the law of Young and Laplace, the bending energy of thin skins (Helfrich 1973, Canham 1970), the second variation of area, the critical bubble.
+
+Scripts and outputs: `research/2026-12-23_spherical-voxel-working-scripts/pressure/`.

@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 20:14Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with fourteen lines fixed, none worked by script, on half spin, exclusion and light out of how lines are linked (section 9CA), the result on trapping light's own wave (section 9AT), ten lines fixed, none worked by script, on a steady push on the voxels' surface (section 9DA), the result on how a pair is made, with network equations (section 9BA), the result on what would tie the electron's top speed to light's (section 9AS), three signal tools (section 9AR), the result on the matched surface (section 9AQ), the result on one smooth surface with necks (section 9AP), the result on the higher surface patterns in the coat (section 9AO), the result on light with the coat in place (section 9AN), the result on whether a voxel's surface carries the row of waves (section 9AM), the result on what holds the balance (section 9AL), the result on spin one-half and exclusion as black boxes (section 9AK), the result on defects in the net, his idea from crystallography (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 20:19Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with fourteen lines fixed, none worked by script, on half spin, exclusion and light out of how lines are linked (section 9CA), the result on trapping light's own wave (section 9AT), the result on a steady push on the voxels' surface (section 9DA), the result on how a pair is made, with network equations (section 9BA), the result on what would tie the electron's top speed to light's (section 9AS), three signal tools (section 9AR), the result on the matched surface (section 9AQ), the result on one smooth surface with necks (section 9AP), the result on the higher surface patterns in the coat (section 9AO), the result on light with the coat in place (section 9AN), the result on whether a voxel's surface carries the row of waves (section 9AM), the result on what holds the balance (section 9AL), the result on spin one-half and exclusion as black boxes (section 9AK), the result on defects in the net, his idea from crystallography (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -340,6 +340,7 @@ The reasoning is in sections 8 and 9 of
 | A trapped standing wave (his words) | small signal for its motion; what traps it is large signal | a mode of a waveguide above its cutoff: a rest frequency, always slower than light, and light's speed as its limit. All modes of one guide share that limit | section 9AS | the one reason found for the two top speeds to be equal; nothing yet shows a trap, and light's wave brings no charge, half spin or exclusion |
 | A trap for light: a slow spot, or a wall of shut ports | small signal outside, large signal at the trap | a slow spot is a leaky resonator with a finite Q; a wall is a closed cavity under an even outside push. A two-port that loses nothing sends back the same share from both sides | section 9AT | slowing never closes the trap; a whirling wave in a wall rests at one size and weight; X-rays find no such ball round an electron |
 | How light makes a pair | small, second order in light; at the rest rate and above; a place one electron length wide; strong light only for the shift of the line | the electron's line with a tank in series and one in shunt; light as one or two pumps; the steady state over all sidebands (a mixer's conversion matrix). Two levels tied by a drive that moves the line itself: the standard rule for a sweep through a crossing | section 9BA | used: light converts filled waves and cannot build up, because of exclusion; the threshold is a gap and not a yield |
+| The voxels' surface under a push | small for ripples, large where it gives way; at rest; bulk, alike at every voxel | a surface with tension and stiffness, like a soap film and like the skin of a cell; what a ripple does to its surface decides whether a shape stands. In circuit words an even push is common mode, a one-sided push is differential mode, and voxel and gap alike is a balanced bridge | section 9DA | used: tension alone sits on a hilltop, stiffness makes a valley, and a one-sided push shifts the resting place by the electron's weight |
 | A pattern with a fast rate of its own, seen slowly | small; slow against the pattern's rate; bulk | the frame turning at the pattern's rate (the Park step of field-oriented control): what is left is a slow envelope with inertia $\hbar\Omega/v^2$, and that is Schrödinger's equation. In-step drive shifts the rate; drive a quarter turn ahead does work | section 9G | checked as an identity |
 | What links the count's side and the wave's side | any; one machine without loss | one constant both ways (torque constant equals back-EMF constant). For this hardware it is $\hbar/e$: volts for each radian a second (Josephson's relation) and newton-metres for each ampere | section 9G | $\hbar$ is an input; 510,999 volts at the electron's rest rate |
 | Where a rest rate comes from | small; at the rate; bulk | two partner waves with a link: their sum and difference (common and differential) modes sit at plus and minus the link's rate, and the gap is the energy to make a pair. Coupled-mode theory | section 9G | our net lacks the partner |
@@ -417,6 +418,7 @@ The reasoning is in sections 8 and 9 of
 | 53 | What could tie the electron's top speed to light's: of six reasons only one passes, that the electron is made of light's own wave | eight lines fixed beforehand, six hold, one fails in its second half, one has a last clause not shown; to first order in the push; a medium that pushes on itself very strongly near the voxel is not judged; the one that passes brings no charge, half spin, exclusion or sharpness | `research/2026-12-24_nothing-in-the-matched-surface-ties-the-electrons-top-speed-to-lights-of-six-reasons-only-an-electron-made-of-lights-own-wave-passes-and-that-wave-brings-no-charge-half-spin-or-sharpness_result.md` |
 | 54 | Light cannot hold itself in place by slowing. A wall holds a whirling wave at one size and one weight, with inertia right, but a wall that keeps light in keeps light out, and X-rays find no such ball round an electron | six lines fixed beforehand, five hold (three could hardly fail, one was expected), one fails in its first half as worded; the X-ray point was added after; a wall that stops only one frequency is closed by head, not by script | `research/2026-12-24_light-cannot-hold-itself-in-place-by-slowing-a-wall-holds-it-at-one-size-and-weight-if-it-whirls-but-a-wall-that-keeps-light-in-keeps-light-out-and-x-rays-find-no-such-ball-round-an-electron_result.md` |
 | 60 | On the matched surface two photons make an electron and a positron under the measured conditions and as strongly as the textbook, to 0.6 per cent. The electron's mismatch is the bend. Exclusion makes light a converter and not an amplifier. Strong light moves the pair's line up by the square of its strength | ten lines fixed beforehand, nine hold, most of them known by head; first order in each light; the two speeds set equal by hand; any net or surface with such a wave and such light would pass (*by head*) | `research/2026-12-24_on-the-matched-surface-two-photons-make-a-pair-under-the-measured-conditions-and-as-strongly-the-mismatch-is-the-bend-strong-light-moves-the-line-up-and-one-photon-alone-stays-whole_result.md` |
+| 80 | A steady one-sided push on the voxels' surface gives the electron's weight its form, one average bend in step with the push, if the surface resists bending. With tension alone the state in which voxel and gap are alike is a hilltop | ten lines fixed beforehand, all hold, about half of them known by head; the tension, the stiffness, the net that holds the voxels and the push are all put in; what tells a voxel from a gap is open; the eight-port net does worse than the two others; nothing followed in time | `research/2026-12-24_a-steady-one-sided-push-gives-the-electrons-weight-its-form-if-the-voxels-surface-resists-bending-tension-alone-cannot-hold-voxel-and-gap-alike-and-that-push-is-neither-the-expansions-nor-a-rate-of-forming_result.md` |
 
 ## 6. What failed or is closed
 
@@ -484,6 +486,10 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | Light held in place by its own slowing, or by any slow spot of any shape | **No.** The medium outside carries every frequency of light, so the wave leaks; to last as an electron does, light would have to be slowed some $2\times10^{19}$ times | section 9AT |
 | A standing wave of light in a box that an even push holds shut | **No.** It crushes its own box flat, and the total goes to nought. A whirling wave rests | section 9AT |
 | An electron made of light behind a light-tight wall | **No.** It would scatter X-rays of 60 keV ten thousand times more than an electron does. *Added after the lines* | section 9AT |
+| Tension alone, as in a soap film or a bubble, to keep voxel and gap nearly alike | **No.** Some ripple loses surface at every wave tried, on three nets. It holds only if every voxel and gap is held in place and keeps its own space | section 9DA |
+| The expansion's own push as what gives the electron its weight | **No.** Too weak by 60 powers of ten at least | section 9DA |
+| A rate of forming new voxels as what gives the electron its weight | **No.** The universe grew 23,000 times as fast when the oldest light set out, and the electron weighed the same to about 1 per cent. Clocks and distant methanol rule it out even through a logarithm | section 9DA |
+| The medium choosing by itself which side is larger, with no push | **Not at the natural stiffness.** The electron's magnet would show it by a factor of $10^{11}$. *Added after the lines* | section 9DA |
 
 ## 7. How the steps fit together
 
@@ -812,6 +818,12 @@ was kept for the parallel step and is unused.
 60. **When edits are allowed, may the corpus's account of how a pair is made be corrected?** (section 9BA) It says that a pair
     is not made by photons colliding, and that both ends of a link must be at their full limit. Pairs are measured to come
     from photons colliding, far below any limit. (Numbers 56 to 59 are kept for the step on the two speeds.)
+
+80. **May the voxels' surface resist bending, as a thin plate or the skin of a cell does?** (section 9DA) Tension alone cannot
+    keep voxel and gap alike. A stiff surface can, and a steady push on one side then gives the electron its weight.
+
+81. **What tells a voxel from a gap?** (section 9DA) A one-sided push needs something that does, and nothing in the medium so
+    far does. It could be what fills them, a skin whose two faces differ, or on the three-port net a hand.
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -2853,10 +2865,11 @@ potentially impart all of these characteristics, right?" An idea to be tested, n
   turn, read off the film alone; what it means for a (2,3) line; what an arrival hands on and what it makes; whether the two top
   speeds come out tied; which known particles do not fit.
 
-## 9DA. What keeps voxels and gaps almost alike: a steady push, Grant's idea (ten lines fixed, none worked by script)
+## 9DA. What keeps voxels and gaps almost alike: a steady push, Grant's idea, and the step's result
 
-**Status, 2026-12-24, 19:43Z: defined; ten lines fixed; none worked by script.** Test note:
+**Status, 2026-12-24, 20:19Z: worked. All ten lines hold; about half of them were known by head.** Test note:
 `research/2026-12-24_a-steady-push-on-the-voxels-surface-can-it-supply-the-bend-that-is-the-electrons-weight-does-the-shape-hold-and-how-strong-would-it-have-to-be-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_a-steady-one-sided-push-gives-the-electrons-weight-its-form-if-the-voxels-surface-resists-bending-tension-alone-cannot-hold-voxel-and-gap-alike-and-that-push-is-neither-the-expansions-nor-a-rate-of-forming_result.md`.
 Numbered 9DA because it runs beside other steps, which keep 9AS to 9AZ, 9BA and 9CA onward.
 
 *Grant*, in the project chat at 19:13Z: "Even if it's slow, that doesn't mean it's not continuous process, right? So even if a
@@ -2864,10 +2877,25 @@ new voxel doesn't appear right away, that pressure of another one starting to fo
 "Feels like this should map pretty cleanly to cavitation. What do you think? A consistent cavitation rate?" Ideas, not
 rulings.
 
-- **The question.** The electron's weight is the average bend of the voxels' surface, and it is nought if voxels and gaps are
-  exactly alike. What keeps them almost alike, and not quite?
-- **To be asked:** whether a steady push gives that bend the right form; whether the shape holds against every ripple; how
-  strong push, tension and stiffness have to be; what the expansion, the oldest light and light's free passage allow.
+- **The form: yes.** A steady push on one side of the voxels' surface gives a steady average bend, in step with the push, and
+  that bend is the electron's weight. No voxel has to form for it.
+- **It needs a stiff surface.** With tension alone, voxel and gap alike is a hilltop: some ripple runs away at every wave
+  tried, on three nets. A surface that resists bending makes it a valley, and the push shifts the resting place a little.
+- **The formula,** four-port net: bend = push / (6.77 stiffness/R² - 2.01 tension). At 3.4 stiffness/R² of tension the valley is
+  flat. Being held just short of that is allowed, and nothing measured asks for it.
+- **A consistent cavitation rate: no.** The push can be steady but the weight cannot come from a rate, and the expansion's own
+  push is too weak by 60 powers of ten at least. The oldest light, clocks and distant methanol agree on that.
+- **The size** is one calibrated number, the push over the stiffness, $3\times10^{-15}$ at the coarsest spacing. The small number
+  has moved there and is not explained.
+- **Against it:** nothing tells a voxel from a gap (question 81); the stiffness is put in (question 80); a skin whose two faces
+  differ would do the same with no push; the energy it stores would outweigh dark energy if it weighed, as the Higgs field's
+  would in standard theory.
+- **A second way, with no push:** if voxels and gaps are held and each keeps the space it was born with, tension alone holds.
+- **A lead, by head: standing starts.** A voxel forever starting in a gap and never finishing would be a small standing part of
+  the state of rest, with no rate, no drift and no scattering. Its share is an exponential, and the weight asks for an exponent
+  of 36 to 45.
+
+Picture, in `research/2026-12-23_spherical-voxel-working-scripts/pressure/`: hill_valley_push.png.
 
 ## 9EA. At what level does the vacuum give way? Grant's question, and black holes (ten lines fixed, none worked by script)
 
@@ -3243,3 +3271,5 @@ document doesn't have to be one page."
   in section 4A and question 56 added; question 55 answered as far as worked.
 - **2026-12-24, 20:14Z by the clock as read now.** Section 9CA added: half spin, exclusion and light out of how lines are linked, and new
   voxels arriving, Grant's idea. Fourteen lines fixed, none worked by script.
+- **2026-12-24, 20:19Z by the clock as read now.** Section 9DA filled from the result; row 80, four rows in section 6, one row in
+  section 4A and questions 80 and 81 added.

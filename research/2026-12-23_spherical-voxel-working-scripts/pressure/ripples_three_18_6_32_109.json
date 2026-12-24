@@ -1,0 +1,35 @@
+{
+ "net": "three",
+ "grid": 18,
+ "points": 1268,
+ "share inside": 0.4999999912094743,
+ "bend": 0.0,
+ "area over space, times radius": 0.7744879155658885,
+ "voxels": 4,
+ "gaps": 4,
+ "rows": [
+  {
+   "k": [
+    -0.25,
+    0.25,
+    0.25
+   ],
+   "free": -1.6822710596227608,
+   "free, next to nought": [
+    -0.3063638560399437,
+    0.10440056112034586
+   ],
+   "sealed and held": 7.412490440814773,
+   "held only": 4.218945769276578,
+   "voxels held only": -1.2826732950640372,
+   "window, held": [
+    -4.548918068815746,
+    null
+   ],
+   "window, voxels held": [
+    -2.704440611445865,
+    2.338592201579988
+   ]
+  }
+ ]
+}

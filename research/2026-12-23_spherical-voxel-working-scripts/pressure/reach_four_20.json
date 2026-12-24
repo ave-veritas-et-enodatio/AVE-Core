@@ -1,0 +1,55 @@
+{
+ "net": "four",
+ "grid": 20,
+ "points": 1380,
+ "share inside": 0.4998321516078774,
+ "bend": 0.0,
+ "area over space, times radius": 0.9612933349063059,
+ "rows": [
+  {
+   "direction": [
+    0,
+    0,
+    0
+   ],
+   "k R": 0,
+   "push for a unit of offset": 11.821525416909866
+  },
+  {
+   "direction": [
+    1,
+    0,
+    0
+   ],
+   "k R": 0.1,
+   "push for a unit of offset": 11.773835222756766
+  },
+  {
+   "direction": [
+    1,
+    0,
+    0
+   ],
+   "k R": 0.2,
+   "push for a unit of offset": 11.633165596526728
+  },
+  {
+   "direction": [
+    1,
+    1,
+    1
+   ],
+   "k R": 0.1,
+   "push for a unit of offset": 11.779314865307315
+  },
+  {
+   "direction": [
+    1,
+    1,
+    1
+   ],
+   "k R": 0.2,
+   "push for a unit of offset": 11.656455754759989
+  }
+ ]
+}
