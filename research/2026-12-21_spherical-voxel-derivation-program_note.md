@@ -1614,3 +1614,7 @@ Eight lines fixed, none worked by script; what is expected by head is said. Not 
 **2026-12-24, 22:05Z, half a unit at the end of a row of touching voxels: result.**
 `research/2026-12-24_a-row-of-touching-voxels-that-turn-in-whole-units-has-half-a-unit-at-its-end-because-each-shares-its-unit-with-two-neighbors-and-voxels-that-roll-tie-it-to-motion-but-exclusion-does-not-come-with-it_result.md`.
 Seven of eight lines hold; one fails in its second half, on the good side. Every voxel shares its whole unit evenly between two neighbors, so half a unit is left over at an end. A contact on which voxels can roll ties it to the end's motion. Exclusion, and why a voxel on a line carries a unit, are not supplied.
+
+**2026-12-24, 22:06Z, what can be said from the boundary alone: test note.**
+`research/2026-12-24_what-can-be-said-from-the-boundary-alone-which-results-follow-from-how-the-surface-connects-which-from-its-symmetry-shape-size-or-rule-and-which-say-something-about-the-inside-definitions-and-tests_prereg.md`.
+Six lines fixed, none worked by script; what is known or expected is said.
