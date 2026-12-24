@@ -1654,3 +1654,7 @@ All six lines hold. Random patches of any width are alike in light's speed to a 
 **2026-12-24, 23:45Z, one light electron at the end of a two-wire line: test note.**
 `research/2026-12-24_does-an-end-that-reaches-into-voxel-and-gap-leave-just-one-light-electron-and-what-then-has-to-run-along-its-two-wires-definitions-and-tests_prereg.md`.
 Eight lines fixed, none worked by script; what is expected by head is said.
+
+**2026-12-24, 23:48Z, stock-take on the electron's list.**
+`research/2026-12-24_stock-take-on-the-electrons-list-every-behavior-has-a-form-on-paper-two-half-electrons-carry-them-and-joining-the-two-is-the-biggest-open_note.md`.
+Every behavior has a form on paper, stability in part. Two half-electrons carry them, and joining the two is the biggest open. One statement of the step before is corrected there.

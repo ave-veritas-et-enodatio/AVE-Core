@@ -18,7 +18,7 @@ Prereg-commit: `30e234c1e5b88ba37ee12eab27eca4095a870c59`
 *Grant*, typed at 22:01Z: "What if they don't, and it's just the boundary conditions that differ?" He has not chosen this step; it was worked while he was away.
 
 - **It can differ only by very little.** Random patches of any width from $10^{-22}$ m to $10^7$ m may differ in light's speed by at most $3\times10^{-19}$. For single voxels at $5\times10^{-28}$ m it is about one part in $10^{12}$. Otherwise distant sources would look blurred or dim.
-- **So the boundary has the order of a crystal and not of a heap.** *Added after:* voxels that differ at random by a tenth would have to be no wider than about $8\times10^{-36}$ m, half the Planck length, for distant light to look as it does.
+- **So the boundary has the order of a crystal and not of a heap.** *Added after:* voxels that differ at random by a tenth would have to be no wider than about $8\times10^{-36}$ m, half the Planck length, for distant light to look as it does. **Corrected 2026-12-24, 23:48Z:** "the order of a crystal and not of a heap" is too strong. What is limited is light's speed from patch to patch, not the arrangement. *By head,* a net with no order whose contacts are each sized to fit their place lets an even field through as empty space does, and could pass.
 - **The electron's weight** is alike to two parts in $10^8$ among clouds in our own part of the galaxy, and to four in $10^7$ in a galaxy some seven billion light-years off. The mean bend is alike to the same shares, if it alone is what could differ.
 - **One electron says little about one voxel.** It averages the bend over its own length, some $5\times10^{44}$ voxels. Stored beams leave room for differences between voxels that are 30,000 times the bend that is the electron's whole weight.
 - **Where the bend changes slowly the electron feels a weight that differs along the way.** Worked on the surface itself, that long-wave picture holds to better than one per cent. Where the bend changes sign, a wave with no weight runs along the wall.
@@ -82,7 +82,7 @@ Clocks and light do change from place to place near masses. It has been seen acr
 ## 8. What it changes
 
 - **Grant's reading stands as a way of speaking:** what could differ is the boundary, and what is measured is that it hardly does.
-- **It adds a demand on the medium.** Whatever makes the boundary has to make it alike to parts in $10^{19}$ over all widths that have been looked at. A medium that settles into a crystal could; one that is poured or shaken could not, unless its voxels are at the Planck length or below.
+- **It adds a demand on the medium.** Whatever makes the boundary has to make it alike to parts in $10^{19}$ over all widths that have been looked at. A medium that settles into a crystal could; one that is poured or shaken could not, unless its voxels are at the Planck length or below. *Corrected, see section 1:* or whose contacts are sized to fit their places.
 - **The electron's list does not change.**
 
 ## 9. Not shown
