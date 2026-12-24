@@ -1414,3 +1414,7 @@ Eight lines fixed, none worked.
 **2026-12-24, 05:21Z, the (2,3) as a knotted line: result.**
 `research/2026-12-24_the-2-3-in-the-link-brings-six-units-of-whole-charge-and-not-one-nothing-holds-its-size-and-the-plain-wave-is-lighter-four-open-ports-make-the-links-four-parts-alike_result.md`.
 In the link it brings whole charge, six units and not one. Nothing found holds its size, its charge is spread, and the plain wave is lighter. A line of the net's own parts can cross itself at no cost. Four open ports make the link's four parts alike. Six of eight lines hold.
+
+**2026-12-24, 05:25Z, a standing wave that sees narrowed ports, as what makes the ripple: test note.**
+`research/2026-12-24_a-standing-wave-that-sees-narrowed-ports-at-its-maxima-can-the-vacuums-lowest-state-settle-into-the-ripple-by-itself-definitions-and-tests_prereg.md`.
+Nine lines fixed, none worked.

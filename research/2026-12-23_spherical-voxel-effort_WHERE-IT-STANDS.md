@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 05:21Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 05:25Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with nine lines fixed, none worked, on his standing wave that sees narrowed ports (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -2157,6 +2157,20 @@ of six (grain-sized); a (2,3) in the link (six units, not held, spread charge). 
 each the plain wave was the lighter or the sharper thing.** That is the case for giving the wave the
 main effort (*mine*).
 
+## 9AC. A standing wave that sees narrowed ports at each of its maxima: his idea for what makes the ripple, and the lines fixed (none worked)
+
+**Status, 2026-12-24, 05:25Z: defined; nine lines fixed; none worked.** Test note:
+`research/2026-12-24_a-standing-wave-that-sees-narrowed-ports-at-its-maxima-can-the-vacuums-lowest-state-settle-into-the-ripple-by-itself-definitions-and-tests_prereg.md`.
+
+*Grant*, typed. 05:20Z: "A, a standing wave that sees blocked ports at each maxima?" 05:22Z: "Wouldn’t
+the whole vacuum be filled with a standing wave pattern or carrier wave signal already?"
+
+As read here: ports blocked outright are closed by their weight. Ports narrowed a little at each
+maximum, all through space, are the ripple, which is the first thing missing in section 9AB. The wave
+is the vacuum's own lowest state, so it needs no feed. What will be asked: which ripple the sea wants
+most; which kind of port makes it; how its size is set and how finely; what waves of its own it would
+have, and whether those would have been seen; whether light stays free; whether a rest frame shows.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -2417,3 +2431,5 @@ document doesn't have to be one page."
 - **2026-12-24, 05:21Z by the clock as read now.** Section 9AA filled from the result; row 38 and a row in
   section 6 added. Section 9AB added: his request for a check from first principles, set against
   the results.
+- **2026-12-24, 05:25Z by the clock as read now.** Section 9AC added: his standing wave that sees narrowed
+  ports, as what makes the ripple. Nine lines fixed, none worked.
