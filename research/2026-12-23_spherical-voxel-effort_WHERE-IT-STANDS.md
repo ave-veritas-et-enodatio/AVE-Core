@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 05:08Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 05:11Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with eight lines fixed, none worked, on his (2,3) as a knotted line (section 9AA), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -1952,7 +1952,7 @@ Circuit drawing: `research/2026-12-23_spherical-voxel-working-scripts/turns/circ
 | A circulating current on a ring of voxels, toroidal and poloidal | his | worked: the medium forces half a turn that stays; two and three would need a strong, handed coupling of the two ways round |
 | Three voxels docked through a fourth to balance | his | worked: they cancel, or leave one unit; no lock |
 | Trapped turns at all four ports, as what keeps them locked | his picture as a whole; the way a turn shuts a port is mine | worked: they shut it exactly if a contact has a rim; heavy (section 9W), and closed as the electron by its weight (section 9Y) |
-| A (2,3) as a knotted line, the simplest knot | his | put forward 05:00Z; taken up next (section 9Y) |
+| A (2,3) as a knotted line, the simplest knot | his | put forward 05:00Z; lines fixed, none worked (section 9AA) |
 
 He proposed the three between 04:23Z and 04:28Z, spoken, machine-transcribed. When told
 that voxels on neither net form triangles, he said: "The voxels don't, but what about the
@@ -2102,6 +2102,17 @@ size the right way to think about it, or is amount of energy a better way?"
   makes it a twelfth. Simple cubic and the face-centered net do not have the problem.
 - **So the working assumption of four open ports (section 9Q, question 42) now has a cost,** and
   every result on that net that uses the electron's wave leans on that further hop.
+
+## 9AA. The (2,3) as a knotted line: his candidate, and the lines fixed (none worked)
+
+**Status, 2026-12-24, 05:11Z: defined; eight lines fixed; none worked.** Test note:
+`research/2026-12-24_the-2-3-as-a-knotted-line-can-it-cross-itself-what-would-hold-its-size-where-does-the-charge-sit-and-what-does-it-weigh-definitions-and-tests_prereg.md`.
+
+His words are in section 9Y. What will be asked: whether a line made of the net's own parts can pass
+through itself; what a tube of whole flux in the shape of the knot weighs; whether the plain ring
+is lighter; and then the same (2,3) in the link, which has four parts: the whole number it carries,
+the charge that comes with it, whether anything holds its size, how wide the charge is, and what it
+weighs. Only the first step of the order of work is taken here: is there a pattern that holds itself.
 
 ## 10. How far to trust it
 
@@ -2358,3 +2369,5 @@ document doesn't have to be one page."
   none worked. Section 9Z and row 36 added from the voxel-size step.
 - **2026-12-24, 05:08Z by the clock as read now.** Section 9Y filled from the result; row 37 and a row in
   section 7 added; the locked center is closed as a candidate for the electron, by its weight.
+- **2026-12-24, 05:11Z by the clock as read now.** Section 9AA added: his (2,3) as a knotted line. Eight
+  lines fixed, none worked.

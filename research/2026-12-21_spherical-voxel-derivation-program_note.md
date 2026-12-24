@@ -1406,3 +1406,7 @@ Nine lines fixed, none worked. The voxel-size step, worked apart: `research/2026
 **2026-12-24, 05:08Z, the weight of a one-voxel lock, and whether a (2,3) could take it away: result.**
 `research/2026-12-24_a-lock-of-one-voxel-can-never-be-the-electron-its-cost-cannot-be-paid-screened-or-pushed-lightly-and-a-2-3-round-its-ports-only-adds-to-it_result.md`.
 A lock of one voxel can never be the electron in this medium: its cost cannot be paid, tuned, screened or pushed lightly. A (2,3) adds to it. A winding can count states that cost nothing, but the link's four parts let them go. Eight of nine lines hold; the ninth fails for the positron at the largest rate.
+
+**2026-12-24, 05:11Z, the (2,3) as a knotted line: test note.**
+`research/2026-12-24_the-2-3-as-a-knotted-line-can-it-cross-itself-what-would-hold-its-size-where-does-the-charge-sit-and-what-does-it-weigh-definitions-and-tests_prereg.md`.
+Eight lines fixed, none worked.
