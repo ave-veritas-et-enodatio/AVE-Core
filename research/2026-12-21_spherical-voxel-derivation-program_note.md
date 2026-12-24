@@ -1646,3 +1646,7 @@ All seven lines hold; four of them could hardly fail. Running time backward swap
 **2026-12-24, 23:33Z, if the boundary differs from place to place: test note.**
 `research/2026-12-24_if-the-boundary-differs-from-place-to-place-what-light-and-the-electron-would-do-and-how-much-difference-measurement-leaves-room-for-definitions-and-tests_prereg.md`.
 Six lines fixed, none worked; what is known or expected is said.
+
+**2026-12-24, 23:40Z, if the boundary differs from place to place: result.**
+`research/2026-12-24_if-the-boundary-differs-from-place-to-place-measurement-leaves-it-very-little-room-light-finds-patches-of-any-width-alike-and-the-electron-averages-the-bend-over-its-own-length_result.md`.
+All six lines hold. Random patches of any width are alike in light's speed to a few parts in $10^{19}$, single voxels to one in $10^{12}$. The electron averages the bend over its own length. Where the bend changes sign a wave with no weight runs along the wall.
