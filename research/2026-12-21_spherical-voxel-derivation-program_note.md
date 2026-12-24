@@ -1343,3 +1343,8 @@ His choice by card at 03:42Z for the next step: "Test the three extra waves".
 `research/2026-12-24_the-three-extra-waves-of-the-twisted-background-can-a-charge-feel-them-do-measurements-rule-them-out-and-do-fixed-ports-take-them-away-definitions-and-tests_prereg.md`.
 His choice by card at 03:42Z. Seven lines fixed, none worked: what a charge feels of the waves, their wobble at rest, three measured
 limits, and whether four fixed ports on a voxel take the waves away.
+
+**2026-12-24, 03:59Z, the three extra waves: result.**
+`research/2026-12-24_the-three-extra-waves-do-not-kill-the-twist-a-charge-that-rides-its-voxel-feels-none-the-oldest-light-leans-against-free-ones-and-four-fixed-ports-take-them-away_result.md`.
+They do not kill the twisted background. A charge that rides its voxel feels none; free ones are leaned against by the oldest light; four
+ports at fixed places on the voxel fit the background and leave no soft wave.

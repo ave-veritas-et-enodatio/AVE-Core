@@ -1,0 +1,124 @@
+# The three extra waves of the twisted background — RESULT: THEY DO NOT KILL THE TWIST: a charge that rides its voxel feels none of them; left free they sit badly with the oldest light, if the universe was ever hot enough to stir them; and a voxel with four fixed ports does not have them at all
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level. Paper only: levels and stiffnesses of fixed matrices, sums over them, one decay rate,
+arithmetic on published figures. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: <<PREREG>>
+Prereg-commit: <<COMMIT>>
+
+**Tags.** *Kind:* small-signal waves of the voxels' own turning on a full-scale background. *Where:* the bulk medium. *How fast:* from still up
+to the fastest electrons seen. *How strong:* small signal; up to 46 degrees at a contact for Q21. *Depends on our net:* it is about diamond, the
+four-port net.
+**Inputs, named as his ruling asks.** Planck's constant, light's speed, the electron's weight, the grain bound $d<5\times10^{-28}$ m. **Dials of the
+medium:** the contact's grip on twist $K$, the voxel's moment of inertia $I$, the ports' hold $P$.
+**Labels.** *Grant*, *Standard*, *Mine* (un-audited), *Bookkeeping*: as in the test note. *Published*: retrieved 2026-12-24 after the lines were
+committed, through a tool that reports from stored copies. "Added after": worked once the lines had been.
+
+---
+
+## 0. One screen
+
+He chose this by card at 03:42Z as the quickest way to find out if the twist idea is wrong. **It is not shown to be wrong.** In motor terms the three
+waves are there because the rotors are locked to one another and not to the stator.
+
+1. **Still waves are not felt.** However the voxels are turned, up to 60 degrees at a contact, a charge that is turned with them as it hops has
+   exactly the levels of the calm background.
+2. **Moving waves are felt only if the charge does not ride.** If the unit turns along when its voxel turns under it, it feels nothing at all. If it is
+   left behind, it feels the rate of turning, and only on the label that tells its two copies apart, never on its spin.
+3. **Stars allow them** by a factor of <<RSTAR>>, even in that second case.
+4. **Their speed is a trap, in that second case.** The fastest electrons seen, at 40 TeV, would lose everything in $10^{-12}$ seconds to a wave slower than light by
+   more than about one part in $10^{16}$. So the waves would have to match light by a hand-set dial, or outrun it.
+5. **The oldest light leans against free ones.** If the universe was ever hot enough to stir them, three such waves add 0.08 to the count of
+   light things. That is allowed by one published total and just outside two others. It is a lean and not a verdict: without them
+   the expected count is already near the edge of the lowest total.
+6. **Four fixed ports remove them.** In the background every voxel sits in one of the twelve ways that put four fixed ports back on the four contacts. So
+   if a voxel touches only at ports that are places on it, the background fits as it is, and no even turning is free any more. The hold can be
+   tiny: about <<HOLD>> of the contact's grip already takes the waves out of all three tests. This is the stator: a detent, like the
+   cogging of a motor.
+
+**By the new aim.** *Form:* the background survives this test. Real ports, his subject tonight, make it safe. *Dials:* none that needs setting
+finely if the voxel has ports. *Still put in:* that a voxel has ports at fixed places, that the charge is turned with it, the ripple.
+
+## 1. The lines, as fixed, with outcomes
+
+<<FROZEN>>
+
+I had leaned to Q24 and Q25 holding and Q26 failing. Q21, Q22 and Q27 could hardly fail.
+
+## 2. What a charge feels
+
+*Mine.* Read the charge's two parts in each voxel's own frame. The turn it is given at a hop is the turn between the two voxels, so it undoes the change
+of frame, and what is left is the sign of the ring, which does not change until a contact is 60 degrees off. This is the same rule that makes the
+background work. **So the assumption already put in for the background is the one that hides the waves.** Only the rule in time is new, and
+"rides its voxel" is the plain reading of it.
+
+If the unit is left behind in time, the copy label feels $\tfrac12\hbar$ times the rate. A steady push of that kind has no pull between two charges at
+rest. It lets a fast charge shed waves and lets a hot star leak them.
+
+## 3. The wobble at rest
+
+Planck's constant alone makes each contact turn about 120 degrees with a mean square of $<<C>>\,\hbar/\sqrt{KI}$. For the wobble to stay at 20
+degrees, a third of the way to a flipped sign, $\sqrt{KI}$ must be at least <<NEED>> $\hbar$. If the waves also run at light's speed, the inertia is at least
+<<BETA>> $\hbar d/c$ and the grip at least <<KC>> $\hbar c/d$. **So the background is a stiff, heavy thing at the grain,** and the strength that
+stands in the denominator of every coupling to its waves is $f=<<F>>$ GeV at the coarsest grain light allows, and more for a finer one.
+
+## 4. Against measurement
+
+| test | published | the waves | verdict |
+|---|---|---|---|
+| star cooling, coupling to the electron | $g<1.49\times10^{-13}$, 95 per cent, so $f>3.4\times10^9$ GeV | $f=<<F>>$ GeV | allowed by <<RSTAR>>; by <<RSTRICT>> against the strictest limit quoted there |
+| fastest electrons | 40 TeV | lost in <<TL>> s if the wave is slower than light by more than $8\times10^{-17}$ | slower waves ruled out if the charge is left behind |
+<<NEFF>>
+
+**On the star line.** The published limit is for a light field that couples to the electron's spin. These couple to the copy label through the charge's
+motion, which is weaker in a star. So the comparison is on the safe side.
+**On the speed line.** The rate is $3p^4/320\pi f^2$ in natural units (*mine*, un-audited). It stays far below the travel time
+of the electron even at a grain of one Planck length: about <<TPL>> s. A wave faster than light by any amount passes this line, and would be a
+signal outrunning light. Nothing here says that is allowed otherwise.
+**On the heat line.** It applies only if the early universe was hot enough for the waves to share its heat: above about $10^{6}$ GeV by a rough
+estimate of mine, and only if the charge feels them. If the charge rides, only gravity and whatever joins them to light could stir them, and that was not
+worked. How the background formed stays parked.
+
+## 5. Four fixed ports
+
+- *The background uses eight turns.* On diamond one kind of voxel is either not turned or turned half way round one of the three cube axes; the other kind
+  is that and a further third of a turn. All are among the twelve turns that carry the four contact lines into themselves.
+- *So ports fit.* If a voxel touches only at four places fixed on it, every voxel in the background still touches at its ports. Alternate voxels need their
+  ports pointing the opposite way, which the four-port net asks of them anyway.
+- *And then the waves are gone.* A hold $P$ against sliding off the ports adds $P$ to every stiffness and pushes nothing. The background stays at exactly 120
+  degrees. The least rate of any wave of turning becomes $\sqrt{P/I}$.
+- *How big a hold* (*added after*; an estimate). To give the waves a rest energy of 0.1 GeV, above anything a star or the time of the neutrinos can stir, $P$
+  need be only <<HOLD>> of $K$ at the coarsest grain.
+- *With ports the twist comes in steps.* Each voxel has twelve ways to sit and nothing between. That is a firmer hold on the background than
+  the closing of the rings alone.
+
+## 6. What is not shown
+
+That a voxel has ports at fixed places: the medium as put on this branch is made of smooth balls. That a charge rides its voxel. What light's own
+pattern feels of the waves: by head very little, since the lowest join allowed has two powers of the grain. Knots and lines in the
+turning, which free waves allow and which ports would tie to walls. Anything on the electron's weight.
+
+## 7. Errors and additions
+
+- The first run of Q22 failed because the script gave a voxel turned by exactly half a turn no turn at all. Mended; the line had not changed.
+- The test note's Q25 allowed a mismatch of 1 part in $10^{15}$; the figure is $8\times10^{-17}$.
+- The random turnings of Q21 reached 46 degrees at a contact and not the full 60.
+- By head beforehand: 1.4 for the wobble (<<C>>), $10^{12}$ GeV for $f$ (<<F>>), 0.08 for the heat (0.080). The star limit from memory was the older one.
+- Nobody has checked this but me.
+
+## 8. Next
+
+His question of 03:27Z: whether neighbors can line up through the fourth port, and whether an orientation locked into the (2,3) is what locks the
+electron. This step adds to it: the voxels' turning is a field with three parts, and such a field can hold knots that spread over many voxels.
+
+## 9. Files and sources
+
+Scripts and saved outputs: `research/2026-12-23_spherical-voxel-working-scripts/waves/`.
+
+- Star cooling: https://arxiv.org/pdf/2609.08504 (1.49 from red giants; it quotes $3.8\times10^{-14}$ from another group as possibly too strict)
+- Fastest electrons: https://arxiv.org/html/2411.08189v1
+- Light things in the early universe: https://arxiv.org/abs/1807.06209v3 ; https://arxiv.org/abs/2503.14454 ; https://arxiv.org/pdf/2603.22391
+- Expected count 3.044 and the way heat is shared out among known particles: *standard*, from memory.
+
+<<SOURCES>>

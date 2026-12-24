@@ -1,0 +1,158 @@
+{
+ "Q27": {
+  "background_closes_on_the_block": 1.5265566588595916e-15,
+  "turns_that_the_four_lines_make": 12,
+  "every_voxel_among_them": true,
+  "different_turns_used": 8,
+  "on_one_kind": 4,
+  "on_the_other": 4,
+  "push_at_120": 0.0,
+  "least_without_hold": -4.440892098500626e-16,
+  "with_hold": [
+   {
+    "grid": 6,
+    "P": 0.001,
+    "least": 0.0009999999999994458,
+    "at_the_soft_places": 0.0009999999999994458
+   },
+   {
+    "grid": 6,
+    "P": 0.1,
+    "least": 0.09999999999999987,
+    "at_the_soft_places": 0.09999999999999987
+   },
+   {
+    "grid": 6,
+    "P": 1.0,
+    "least": 1.0,
+    "at_the_soft_places": 1.0
+   },
+   {
+    "grid": 12,
+    "P": 0.001,
+    "least": 0.0009999999999994458,
+    "at_the_soft_places": 0.0009999999999994458
+   },
+   {
+    "grid": 12,
+    "P": 0.1,
+    "least": 0.09999999999999987,
+    "at_the_soft_places": 0.09999999999999987
+   },
+   {
+    "grid": 12,
+    "P": 1.0,
+    "least": 1.0,
+    "at_the_soft_places": 1.0
+   }
+  ],
+  "holds": true
+ },
+ "Q21": {
+  "draws": 100,
+  "largest_misturn_degrees": 46.11762659851472,
+  "short_way_angles_degrees": [
+   82.04791709658109,
+   161.85749318666961
+  ],
+  "largest_difference_of_levels": 6.661338147750939e-15,
+  "holds": true
+ },
+ "Q22": {
+  "hop_in_own_frames_less_a_sign": 1.7954855119020503e-12,
+  "rate_term_against_half_the_rate": 1.3701142028750546e-10,
+  "holds": true
+ },
+ "Q23": {
+  "C_by_grid": [
+   [
+    6,
+    1.4426894940272856,
+    1.442689494027284
+   ],
+   [
+    10,
+    1.4426966895480826,
+    1.4426966895480926
+   ],
+   [
+    14,
+    1.44269745989185,
+    1.4426974598918458
+   ]
+  ],
+  "C": 1.44269745989185,
+  "least_sqrt_KI_over_hbar": 11.840240956196947,
+  "holds": true
+ },
+ "scale": {
+  "speed_factor": 0.8164965696989485,
+  "inertia_over_hbar_d_over_c": 9.667516125143806,
+  "f_GeV": 988939823765.423,
+  "hbar_c_over_d_GeV": 394653960800.0
+ },
+ "Q24": {
+  "star_limit_GeV": 3429523154.3624163,
+  "ratio": 288.36073682939667,
+  "ratio_strictest": 73.54166442628909,
+  "holds": true
+ },
+ "Q25": {
+  "energy_GeV": 40000.0,
+  "seconds_to_lose_it": 3.3705759794525986e-12,
+  "no_loss_if_slower_by_less_than": 8.159997715659455e-17,
+  "f_at_which_one_second": 5.3866381823232877e+17,
+  "seconds_at_a_planck_length_grain": 3226.7210125812953,
+  "holds": true
+ },
+ "Q26": {
+  "one_wave": 0.026772117683587383,
+  "three": 0.08031635305076215,
+  "still_sharing_when_neutrinos_let_go": 1.7142857142857142,
+  "rows": [
+   {
+    "name": "Planck 2018",
+    "value": 2.99,
+    "error": 0.17,
+    "upper95": 3.3232000000000004,
+    "expected": 3.044,
+    "with_three": 3.1243163530507623,
+    "sigmas_with_three": 0.7900961944162473,
+    "sigmas_without": 0.31764705882352834,
+    "inside": true
+   },
+   {
+    "name": "ACT DR6, 2025",
+    "value": 2.86,
+    "error": 0.13,
+    "upper95": 3.1148,
+    "expected": 3.044,
+    "with_three": 3.1243163530507623,
+    "sigmas_with_three": 2.0332027157750954,
+    "sigmas_without": 1.4153846153846166,
+    "inside": false
+   },
+   {
+    "name": "ACT, SPT and Planck together",
+    "value": 2.81,
+    "error": 0.12,
+    "upper95": 3.0452,
+    "expected": 3.044,
+    "with_three": 3.1243163530507623,
+    "sigmas_with_three": 2.619302942089685,
+    "sigmas_without": 1.95,
+    "inside": false
+   }
+  ],
+  "holds": false
+ },
+ "let_go": {
+  "T_GeV": 1373900.3215046902,
+  "note": "rate T^3/f^2 against the expansion 1.66 sqrt(g) T^2/M"
+ },
+ "hold": {
+  "K_in_hbar_c_over_d": 14.501274586570007,
+  "rest_energy_GeV": 0.1,
+  "hold_over_grip": 4.2803156534227644e-26
+ }
+}

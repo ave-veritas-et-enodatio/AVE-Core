@@ -1,0 +1,10 @@
+{
+ "retrieved": "2026-12-24, after the test lines were committed; read through a tool that reports from stored copies",
+ "g_ae_limit": 1.49e-13, "g_ae_source": "https://arxiv.org/pdf/2609.08504 (95 per cent, red giants, no distance needed)", "g_ae_strictest": 3.8e-14, "g_ae_strictest_source": "Gontcharov et al. 2026, as quoted in the same paper, which reports it as possibly too strict",
+ "electron_GeV": 40000.0, "electron_source": "https://arxiv.org/html/2411.08189v1 (H.E.S.S., measured from 0.3 to 40 TeV)",
+ "neff": [
+  {"name": "Planck 2018", "value": 2.99, "error": 0.17, "source": "https://arxiv.org/abs/1807.06209v3"},
+  {"name": "ACT DR6, 2025", "value": 2.86, "error": 0.13, "source": "https://arxiv.org/abs/2503.14454"},
+  {"name": "ACT, SPT and Planck together", "value": 2.81, "error": 0.12, "source": "https://arxiv.org/pdf/2603.22391"}
+ ]
+}

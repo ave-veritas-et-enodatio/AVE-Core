@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 03:56Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the test note on the three extra waves he chose to test (section 9R: seven lines fixed, none worked). Earlier the same night: our net is the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 03:59Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on the three extra waves he chose to test (section 9R): they do not kill the twisted background, and a voxel with four fixed ports does not have them. Next is his question whether neighbors can line up and lock a (2,3). Earlier the same night: our net is the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -41,7 +41,8 @@ is put in by hand. **The missing piece was what in the medium sets that backgrou
 is now a candidate** (section 9P): spheres turned by 120 degrees about each contact, on
 diamond, held by the rings having to close. It is not on our net, which is diamond with one
 port shut on every voxel (section 9Q). It is put in that the charge feels the turn, and it
-leaves three soft waves nobody has seen, which are being tested next.
+leaves three soft waves nobody has seen, which do not rule it out and which a voxel with
+four fixed ports does not have (section 9R).
 
 **The picture today.** One material with two parts. The part we do not observe is the
 spheres themselves. The part we do observe is a pattern on the contacts between them,
@@ -359,6 +360,7 @@ The reasoning is in sections 8 and 9 of
 | 26 | An opening at its limit. The corpus's kernel read as a small-signal rise is the slope of a sine: push equals level times the sine of the flow, and the level is reached at 90 degrees. One whole turn kept in a cell puts $360/z$ degrees on each of its $z$ openings: 120 on our net, 90 on a net of four openings, 60 on simple cubic. The state rests on all three, past the level on ours, exactly at it for four, with least curvature 0.105, 0.302 and 0.589 of the straight law's. Whether one opening alone can rest over is a pure ratio, $(z-2)/2$, that would have to exceed 4.6033; it does not on any. One whole turn fills at most four openings | *Tested* 2026-12-24: seven lines, all hold. Two were open; five are identities or textbook. The law of the opening is *put in* | The angles and the ratio go by the number of openings to a cell | `research/2026-12-24_is-it-the-surface-that-fills-in-kind-yes-at-one-grain-a-whole-turn-kept-inside-holds-the-cells-openings-at-or-past-their-level-with-no-supply-one-opening-alone-does-not-latch-not-yet-the-electron_result.md` |
 | 27 | What can make and hold the background. The charge's own filled sea asks for half a turn in every ring on simple cubic and diamond, not on ours; on the contacts light runs on it is outweighed 684 and 412 times. A twist of 120 degrees about every contact of diamond is the same background. It holds itself, because the spheres can only fit round every ring at that angle: stiff for any twist the contact would choose for itself from 44.5 to 191.3 degrees, and the lowest state found from 80 to 160 | tested, two results; four of thirteen lines were open or in part open. The rival search was added after. Put in: diamond, that a contact has a twist of its own, that the charge is turned with the contact. Price: three soft waves; four copies and not two | `research/2026-12-24_can-the-contact-angles-alone-make-the-background-no-the-charges-sea-asks-for-it-on-simple-cubic-and-diamond-but-lights-stiffness-outweighs-it-and-angles-alone-give-no-rest-rate_result.md`, `research/2026-12-24_a-twist-at-every-contact-makes-the-background-on-diamond-and-the-closing-of-the-rings-holds-it-with-no-feed-a-one-way-turning-cannot-be-paid-for-by-the-expansion-not-on-our-net_result.md` |
 | 28 | Our net is diamond with one contact shut at every sphere, matched sphere by sphere; two patterns do it, mirror images, so the choice of shut ports is what gives our net its hand. The background needs the fourth port open and as open as the other three. A dead-end inside, twisted material, pierced spheres and the wave's own turn do not give our net the background | tested; three of seven lines were open and one of them failed; one passes only by its letter. Complete for blocks of up to 16 spheres | `research/2026-12-24_our-net-is-the-four-port-net-with-one-port-shut-on-every-voxel-an-inside-alone-or-twisted-material-does-not-give-the-background-and-a-half-shut-port-sets-the-two-hands-apart_result.md` |
+| 29 | The three extra waves of the twisted background do not rule it out. A charge that rides its voxel feels none of them. Left free and once hot, they are just outside two of three published totals from the oldest light. Four ports at fixed places on the voxel fit the background as it is and leave no soft wave | tested; two lines were real tests against measurement and one of them, the heat, failed narrowly. Put in: that the charge rides; that ports are places on the voxel | `research/2026-12-24_the-three-extra-waves-do-not-kill-the-twist-a-charge-that-rides-its-voxel-feels-none-the-oldest-light-leans-against-free-ones-and-four-fixed-ports-take-them-away_result.md` |
 
 ## 6. What failed or is closed
 
@@ -395,6 +397,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | One opening alone as a latch with no supply; the growth of the universe as the supply or as the bias; the fine-structure constant as the latch's beta; one count filling a surface as wide as the electron | **No** to each. The ratio is 1/2, 1 or 2 where 4.6 is needed. Growth is the same in every direction and an opening has two like sides, so it sets no flow. The ratio is a count of openings. A whole turn fills four openings at most, where such a surface has about $7\times10^{30}$ | row 26 above; section 9O |
 | Contact angles alone as the background or as the source of a rest rate; an even push moving the contact angles by any linkage; a churn of voxels in balance, or the expansion, as what keeps a turning going one way; a background that follows the expansion in proportion; the twisted background on our net | **No** to each. Light's stiffness outweighs the sea; no pattern of angles opened the levels in 72 starts; an even push cannot move a number with an arrow; balance turns nothing, and the expansion is 39 powers of ten too slow; clocks rule out the drift by eight and nearly six powers of ten; on ours the spheres close with a spin-half returned as it was | row 27 above; section 9P |
 | The voxel's inside as the fourth port, with no way out; its material twisting, solid or bent; pierced voxels; the turn a wave picks up as its path bends: each as what gives our net the background. A fourth port that is a little shut, as the ripple that gives the rest rate | **No** to each. The first moves levels only; the second leaves at most two rings of a cell with the half turn; the third and fourth give the rings but not the two hands above a filled sea. The last sets the two hands apart and opens nothing | row 28 above; section 9Q |
+| The three extra waves slower than light, if a charge is left behind when its voxel turns under it | **No.** Electrons of 40 TeV would lose all their energy in a millionth of a millionth of a second | row 29 above; section 9R |
 
 ## 7. How the steps fit together
 
@@ -657,6 +660,10 @@ was kept for the parallel step and is unused.
     a voxel and the first axiom three. They are one structure, with one port open or shut. The
     background needs it open, on every voxel, and as open as the other three. This is question
     39 put as a question about the voxel and not about a net.
+
+43. **Are a voxel's ports fixed places on it?** (section 9R) If yes, the three extra waves are
+    gone and the twist comes in steps. The branch's medium so far is made of smooth balls that
+    touch anywhere. It goes with question 36, contacts on a voxel or openings between gaps.
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -1788,16 +1795,32 @@ leaves open. Nothing was found there on neighbors lining up.
 **A condition to mend.** P4 of section 9H lets a level that does not move at all count as a
 hand. It was caught by looking. It is to be mended before it is used again.
 
-## 9R. The three extra waves: his choice, and the lines fixed (none worked)
+## 9R. The three extra waves: his choice, and the step's result
 
-**Status, 2026-12-24, 03:56Z: defined; seven lines fixed; none worked.** Test note: `research/2026-12-24_the-three-extra-waves-of-the-twisted-background-can-a-charge-feel-them-do-measurements-rule-them-out-and-do-fixed-ports-take-them-away-definitions-and-tests_prereg.md`.
+**Status, 2026-12-24, 03:59Z: worked.** Seven lines: six hold, three of them bookkeeping or
+algebra; one fails, narrowly (Q26). Test note: `research/2026-12-24_the-three-extra-waves-of-the-twisted-background-can-a-charge-feel-them-do-measurements-rule-them-out-and-do-fixed-ports-take-them-away-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_the-three-extra-waves-do-not-kill-the-twist-a-charge-that-rides-its-voxel-feels-none-the-oldest-light-leans-against-free-ones-and-four-fixed-ports-take-them-away_result.md`.
 
 By a tap on a card at 03:42Z he chose "Test the three extra waves". The twisted background of
-section 9P leaves three slow waves of the voxels' own turning, because nothing holds all of
-them together against the net: in motor terms the rotors are locked to one another and not to
-the stator. Asked: whether a charge feels them, still or moving; how much they wobble at rest;
-what star cooling, the fastest electrons and the oldest light allow; and whether a voxel with
-four fixed ports has them at all.
+section 9P leaves three slow waves of the voxels' own turning: in motor terms the rotors are
+locked to one another and not to the stator.
+
+- **A charge that rides its voxel feels none of them,** still or moving. The rule already put
+  in for the background, that the charge is turned with the voxels as it hops, is what hides
+  them. If it is left behind when its voxel turns under it, it feels the rate of turning on
+  the label that tells its two copies apart, and nowhere else.
+- **In that second case** stars allow them by a factor of 288, but the fastest electrons seen
+  require them to be as fast as light to about one part in 10^16, or faster.
+- **The oldest light leans against free ones.** If they were ever stirred by heat they add
+  0.08 to the count of light things: allowed by one published total, just outside two others.
+- **Four fixed ports take them away.** In the background every voxel sits in one of the twelve
+  ways that put four fixed ports back on the four contacts. So ports that are places on the
+  voxel cost the background nothing and leave no free turning. A hold of 4 parts in 10^26 of
+  the contact's grip is enough.
+
+**What it adds to the medium's list.** The voxel's inertia against turning is at least 9.7
+hbar d / c and the grip on twist at least 14.5 hbar c / d, so that Planck's constant does not
+shake the rings' signs loose, with the waves at light's speed. These are bounds and not values.
 
 ## 10. How far to trust it
 
@@ -2019,3 +2042,5 @@ document doesn't have to be one page."
   He chose the test of the three extra waves as the next step (card, 03:42Z).
 - **2026-12-24, 03:56Z by the clock as read now.** Section 9R added: the three extra waves, seven
   lines fixed and none worked; no published figure looked up yet.
+- **2026-12-24, 03:59Z by the clock as read now.** Section 9R rewritten from the result. Row 29, a
+  row in section 6 and question 43 added; section 1 brought up to date.
