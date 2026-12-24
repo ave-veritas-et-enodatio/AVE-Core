@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 10:19Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 10:24Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with nine lines fixed, none worked, on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -2262,6 +2262,21 @@ Result, with the whole list on one page: `research/2026-12-24_with-the-ripple-pu
   levels can meet at exactly one place: one electron. By head it needs no ripple and no further hop, and
   one whole unit a voxel. By head it may give the electron a speed that differs with direction.
 
+## 9AF. One port on each voxel more open than the rest, and one electron: his choice, and the lines fixed (none worked)
+
+**Status, 2026-12-24, 10:24Z: defined; nine lines fixed; none worked.** Test note:
+`research/2026-12-24_one-port-on-each-voxel-more-open-than-the-rest-does-the-four-port-net-then-hold-exactly-one-electron-with-one-speed-in-every-direction-definitions-and-tests_prereg.md`.
+
+*Grant*, by a tap, 10:21Z: "Test the one-odd-port medium". Typed, 10:23Z: "One odd makes sense, 3
+ports map to 1? Like Kirchhoff current law". Neither is a ruling.
+
+The last step's medium holds four alike electrons. Published work on real materials has, on the same
+net, a charge whose spin steers its hop to second neighbors; with one port of each voxel three times
+as open as the others its levels meet at one place. What will be asked, with every odd port pointing the
+same way: is it one electron, with the right inertia and magnet, and do the electron and light still go
+alike in every direction. Then with the odd ports shared alike among the four directions: is there a
+pattern with no special direction and no hand, and does it hold one electron.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -2534,3 +2549,5 @@ document doesn't have to be one page."
   check the list on one medium. Nine lines fixed, none worked.
 - **2026-12-24, 10:19Z by the clock as read now.** Section 9AE filled from the result; row 41 and a row in
   section 6 added; section 2.2 and one row of section 9AB brought up to date.
+- **2026-12-24, 10:24Z by the clock as read now.** Section 9AF added: his choice to test one odd port to a
+  voxel. Nine lines fixed, none worked.
