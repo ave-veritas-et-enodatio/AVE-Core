@@ -1,0 +1,78 @@
+# Today's main results stand when worked a second time by other methods: the electron's wave, its weight from the bend, light's two waves, the trap and the chain all agree with the first working, and the bend sets the weight on an uneven film as well
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of waves on fixed surfaces, ringing rates of fixed shapes, one equation along a radius, exact equations for finite chains. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* the electron's wave and light on the matched surface; a trapped wave; two speeds in a chain. *Where:* bulk, alike at every voxel; the trap at the electron's size. *How fast:* long waves, and one steady frequency. *How strong:* small signal. *Depends on our net:* the figures on the surface are for the four-port film.
+**Inputs, named as his ruling asks.** Planck's constant, light's speed, the unit of charge, the electron's weight, and the equality of the two top speeds.
+**Put in by hand:** the two-part wave with spin tied to motion, exclusion's sign, what light is on the surface.
+**Labels.** *Grant*: his words. *Standard*: textbook or published. *Mine*: un-audited. *By head*: worked without a script. *Added after*: not among the fixed lines.
+
+---
+
+## 1. The answer first
+
+*Grant*, by a tap at 20:34Z: "Set it by hand, recheck today's work".
+
+- **All six lines hold.** Light's third rate agrees with the first working to 3 per cent, the small figures for slowing to 0.001, and all the others to half a per cent or better.
+- **One thing is new.** The electron's weight follows the surface's mean bend on a film whose bend varies from place to place, from about nought to twice the mean. It does so to <<UNEV>> parts in ten thousand. Before this I had shown it only for films of even bend.
+- **What this does not show.** The physics put in is the same in both workings, and I wrote both. Agreement means that the figures are not slips of code. It does not mean that the medium is right.
+- **The equal top speeds are an input now** and are named as one above. Nothing here explains them.
+
+## 2. The fixed lines and what became of them
+
+<<FROZEN>>
+
+As the test note said, the count and the long-wave speeds can be proved by hand, so the first half of Q228 and the first part of Q230 could only have failed through a wrong code.
+
+## 3. The figures side by side
+
+Levels are in surface speed over voxel radius $R$; wave numbers in $1/R$.
+
+| Figure | First working | Second working |
+|---|---|---|
+<<TABLE>>
+
+- **The least level away from the middle** is the one that says there is only one light electron. Both workings put it above a quarter of a surface speed over $R$, which is the voxel's scale.
+- **The two ways the trap's figures were found share nothing** but the wave equation and the wall.
+
+## 4. The uneven film
+
+The film given by the plain formula has bend that changes from place to place. *Second method only*, with <<WAVES>> waves of open space:
+
+| Share inside | Mean bend | Bend runs from | to | Lowest level | Level over mean bend |
+|---|---|---|---|---|---|
+<<UNEVEN>>
+
+- **So the weight does not need an even bend.** What counts is the mean over the surface.
+- *Why, by head, added after.* A wave as long as the whole net cannot follow a bend that changes within one voxel; it feels the mean. The changing part acts only by lending the wave a little of the higher levels. Those come in pairs above and below nought, and their shares nearly cancel. What is left is about the square of the unevenness over the square of the next level, <<LEFT>> parts in ten thousand here.
+- **What it means for the medium.** The surfaces need not be perfect soap films for the electron to have one weight. Their mean bend has to be the same everywhere, over patches much wider than a voxel. *Not worked:* a film whose mean bend wanders from place to place.
+
+## 5. The chain's small gap
+
+- The second working gives <<C4>> and <<C20>> where the first gave 2.058 and 7.00. The gap, <<GAP>> per cent, is well inside the line but larger than either code's own scatter.
+- *By head:* it is the carrying on from finite rings to an endless one. The spin wave's speed settles only as the logarithm of the ring's length, so rings of up to 556 places are still a little short. The first working, for an endless chain, is the better figure.
+- A direct reading of the spin wave's speed on the largest ring is still <<DIR>> per cent high at a push of 20 hops, and falls with every longer ring, as that explanation asks.
+
+## 6. Where I slipped on the way
+
+- My first code for the electron's wave gave false levels at nought at every wavelength. A rate with levels above and below nought cannot be squeezed onto a short list of waves. I changed to the squared rate, which cannot make that mistake. That was before any line was judged.
+- On the uneven film, too short a list of waves gave a level 14 per cent high. It settled as the list grew, and the figures above are from the longest list.
+- The electron's rate was worked for one of the two kinds of spin along the surface. The other has the same levels because the wave looks the same with time reversed, so each level found stands for a pair. That is an argument and not a second count.
+
+## 7. What is not covered
+
+- **Still resting on one calculation each:** the push of the charge's own field on the level, the stores of the electron's sea, the pair-making chances, the pressure and stiffness results, and the morning's steps on ports, coats and necks.
+- **The hand is the same.** An error of thought in both workings would not show. That needs a reader other than me.
+- No line on the electron's working list moves. The list stands as it did, on firmer figures.
+
+## 8. Sources
+
+From the branch:
+
+<<SOURCES>>
+
+Scripts and saved outputs: `research/2026-12-23_spherical-voxel-working-scripts/recheck/`.

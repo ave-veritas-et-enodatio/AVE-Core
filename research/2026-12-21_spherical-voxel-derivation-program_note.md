@@ -1586,3 +1586,7 @@ Five of six lines hold; one has a last clause that is not shown. Such a medium c
 **2026-12-24, 20:36Z, the two top speeds set by hand, and a second working of the main results: test note.**
 `research/2026-12-24_the-two-top-speeds-set-equal-by-hand-his-choice-and-todays-main-results-worked-a-second-time-by-other-methods-definitions-and-tests_prereg.md`.
 Six lines fixed, none worked by script; what is expected by head is said.
+
+**2026-12-24, 20:45Z, a second working of the main results: result.**
+`research/2026-12-24_todays-main-results-stand-when-worked-a-second-time-by-other-methods-the-electrons-wave-its-weight-from-the-bend-lights-two-waves-the-trap-and-the-chain-and-the-bend-need-not-be-even_result.md`.
+All six lines hold. New code and other methods give the same figures for the electron's wave, its weight from the bend, light's two waves, the trap and the chain. The weight is the mean bend on a film of uneven bend too. The same hand wrote both workings.
