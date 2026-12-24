@@ -1598,3 +1598,7 @@ Nine lines fixed, none worked by script; what is expected by head is said.
 **2026-12-24, 20:47Z, half spin, exclusion and light out of linking: result.**
 `research/2026-12-24_half-spin-and-exclusion-both-come-from-one-yes-or-no-rule-about-a-lines-twist-and-light-does-not-notice-it-new-voxels-hand-the-rule-on-but-can-neither-make-it-nor-choose-it_result.md`.
 Thirteen of fourteen lines hold, seven of which could hardly fail; one fails as expected. On the voxels' surface one yes-or-no rule, one full twist in a line counts minus, gives half spin and exclusion together, and light does not notice it. New voxels hand the rule on and do not make it. Spin tied to motion, equal top speeds and the neutral particles are not supplied.
+
+**2026-12-24, 21:09Z, half a unit at the end of a row of turning voxels: test note.**
+`research/2026-12-24_does-a-row-of-touching-voxels-each-turning-in-whole-units-have-half-a-unit-at-its-end-and-does-the-contact-tie-it-to-the-ends-motion-definitions-and-tests_prereg.md`.
+Eight lines fixed, none worked by script; what is expected by head is said.
