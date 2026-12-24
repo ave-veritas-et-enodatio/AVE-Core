@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 04:53Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with his whole picture of the electron as the present candidate, set against the results part by part (section 9W), four lines fixed on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 04:55Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -366,6 +366,7 @@ The reasoning is in sections 8 and 9 of
 | 32 | One port locked to one neighbor holds no level and no charge. A voxel with all four ports locked has one level inside the gap by itself, with room for one charge of each spin, however small the rest rate. A voxel at the electron's rate stores nothing: an uneven drive on three ports goes out by the fourth or comes back | tested on the four-port net; a lock's cost is only what it costs the charge's sea; nothing found that keeps it locked | `research/2026-12-24_one-port-locked-to-one-neighbor-holds-no-charge-and-is-not-the-electron-a-voxel-with-all-four-ports-locked-does-catch-one_result.md` |
 | 33 | On one voxel, whole turns between ports are not held unless each port is a hole in a lossless skin. No (2,3) is picked: smaller pairs cost less for any two separate stores, and the twist the medium holds winds (1,2). Three voxels docked to balance cancel or leave one unit | tested for alike ports and for the four-port net; a handed coupling of the two ways round, of 0.982 or more, is not excluded | `research/2026-12-24_circulating-current-as-the-2-3-lock-his-tetrahedron-of-ports-is-real-turns-are-held-only-round-open-ports-nothing-picks-two-and-three-and-the-twist-gives-one-and-two_result.md` |
 | 34 | A voxel with four shut ports catches a charge only while its neighbors keep their other three ports open, or nearly all. The group is pointlike and far too heavy: it answers light and magnets nothing like an electron. A constant pressure can set the electron's size and cannot shut a voxel | tested on the four-port net at two rest rates; the rim of a contact is added by hand; nothing found that takes the lock's cost off the weight | `research/2026-12-24_a-locked-center-with-four-neighbors-trapped-turns-can-shut-it-exactly-the-caught-charge-is-pointlike-the-neighbors-keep-three-ports-open-and-a-constant-pressure-sets-a-size-but-locks-no-voxel_result.md` |
+| 35 | One blocked voxel cannot trap a current that runs round its outside, and neither can any closed loop of up to twelve blocked voxels. A coat in step across all ports would stop light | every loop shape up to twelve on the four-port net; one of fourteen does trap a turn | `research/2026-12-24_one-superconducting-coat-is-the-surface-light-already-rides-in-step-on-each-voxel-and-loose-across-the-ports-and-one-blocked-voxel-traps-no-current-round-its-outside_result.md` |
 
 ## 6. What failed or is closed
 
@@ -2011,10 +2012,11 @@ the electron. What is missing is a reason for the lock's cost not to count as we
 the lock to be light. The pressure is Poincaré's idea of 1905 and the bag model's; Casimir's hope that
 the vacuum's own push would supply it came out with the wrong sign for a conducting ball.
 
-## 9X. One superconducting coat over every voxel and port, with a break in it: his idea, and the lines fixed (none worked)
+## 9X. One superconducting coat over every voxel and port, with a break in it: his idea, and the step's result
 
-**Status, 2026-12-24, 04:53Z: defined; four lines fixed; none worked.** Test note:
+**Status, 2026-12-24, 04:55Z: worked.** Four lines: three hold; Q70 fails. Test note:
 `research/2026-12-24_one-superconducting-coat-over-every-voxel-and-port-with-a-break-in-it-is-that-the-surface-light-rides-and-can-a-break-trap-a-turn-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_one-superconducting-coat-is-the-surface-light-already-rides-in-step-on-each-voxel-and-loose-across-the-ports-and-one-blocked-voxel-traps-no-current-round-its-outside_result.md`.
 
 Spoken, machine-transcribed. 04:47Z, asked whether a lossless skin is a new ingredient: "What
 were we talking about carrying the waves on the boundary conditions anyways? Like, are we just
@@ -2023,6 +2025,19 @@ all the voxels and the ports connecting them together was all a superconducting 
 flux, that would evenly coat every single voxel and port out there, right? So it would be
 continuous. And for a soliton to form, it would have to be a discontinuity in that. Something has
 to break that surface of superconduction. To cause recirculation."
+
+- **Yes, it is mostly the same thing.** One coat in two states: in step on each voxel's own
+  surface, which is the one angle the model already gives a voxel, and loose across the ports, so
+  that light stays free. In step across the ports everywhere it would be one superconductor and
+  would stop light. So the lossless skin is not a new ingredient, and nothing has to be switched
+  at the electron's voxel. What is still added is that the phase may turn round a port.
+- **A break is needed, and one blocked voxel is not enough by itself.** A current round its
+  outside slides off, since a break at a point can be passed by. A closed loop of fourteen
+  blocked voxels would trap one; no loop of twelve or fewer does.
+- **The break that works is at the port:** a turn on the center's skin that the neighbor's skin
+  does not share. It is kept because the port is a hole, and it shuts the port to charge. So the
+  current runs on the center's own skin, round its ports.
+- A break lets a current be kept. It does not start one.
 
 ## 10. How far to trust it
 
@@ -2273,3 +2288,4 @@ document doesn't have to be one page."
   picture in his own words, set against the results. Row 34 and a row in section 6 added. Four
   open ports recorded as a working assumption under question 42. Section 9X added: his
   superconducting coat with a break in it; four lines fixed, none worked.
+- **2026-12-24, 04:55Z by the clock as read now.** Section 9X filled from the result; row 35 added.

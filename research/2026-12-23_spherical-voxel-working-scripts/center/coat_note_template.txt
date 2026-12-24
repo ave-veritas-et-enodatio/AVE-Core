@@ -1,0 +1,56 @@
+# One superconducting coat with a break in it: yes, it is the surface light already rides, in step on each voxel and loose across the ports; one blocked voxel traps no current round its outside, so the current belongs on the center's own skin
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level. Paper only: counts of independent loops on a fixed net, one small circuit, one rate. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* a kept phase on the voxels' skins and across their ports. *Where:* the whole net with a few voxels blocked. *How fast:* at rest. *How strong:* full scale.
+*Depends on our net:* the four-port net, as his working assumption has it.
+**Inputs, named as his ruling asks.** Planck's constant, light's speed, the unit of charge, the grain bound $d<5\times10^{-28}$ m.
+**Labels.** *Grant*: his words. *Standard*: textbook, from memory. *Mine*: un-audited.
+
+---
+
+## 1. The answers
+
+*Grant*, 04:47Z: "Like, are we just saying the same thing?" **Yes, for the most part.** The lossless surface that light rides and the superconducting skin can be one coat, in two states.
+
+| where | state of the coat | what it does |
+|---|---|---|
+| on each voxel's own surface | in step | gives the voxel its one angle, which the model already has; can keep whole turns round its ports |
+| across the ports, in empty space | loose | lets light and charge pass; light stays free |
+| across the ports, if in step everywhere | would be one continuous superconductor | **stops light**, as a superconductor does |
+
+So the skin is not a new ingredient. It is the inside of the one angle each voxel already has, looked at closely. Nothing has to be switched at the electron's voxel, because every voxel's own skin is already
+in step. *Mine:* what is still added is that the phase may turn round a port on that skin.
+
+*Grant*, 04:49Z: "for a soliton to form, it would have to be a discontinuity in that. Something has to break that surface of superconduction. To cause recirculation." **A break is needed, and the place matters.** One blocked
+voxel cannot trap a current that runs round its outside: in a solid the loop slides off it. The break that works is at the ports themselves: a turn on the center's skin that its neighbor's skin does not
+share. That is a mismatch of phase at the port, it is what shuts the port to charge, and the turn is kept because the port is a hole. A break lets a current be kept. It does not start one.
+
+## 2. The lines
+
+<<FROZEN>>
+
+## 3. What was found
+
+**One break (Q69).** The net of <<VOX>> voxels in a repeating box has <<RINGS>> six-rings, and every closed path is a sum of them. With one voxel blocked that is still so.
+
+**A closed loop of breaks (Q70).** Every loop of voxels up to twelve long was tried, by shape: <<SHAPES>>. None traps a turn, because none leaves the net a way through. *Added after:* the outline of four six-rings
+round one contact, fourteen voxels, does trap one. That is a small closed vortex ring with a blocked core. It would cost some fourteen locks, and the last result's lock costs about $10^{15}$ electrons.
+
+**Lossless is not enough (Q71).** The current that a steady push drives round a ring of loose ports falls to nothing as the push gets slower, since each port passes it only through a capacitor. A perfect conductor keeps whatever flux it
+had. Whole turns need a kept phase.
+
+**In step everywhere (Q72).** Light would have a rest energy of <<RATE>> eV at a port strength of one $\hbar c/d$. To pass under $10^{-18}$ eV the ports' hold would have to be under <<J>> of that. So empty space is loose across
+its ports, for any purpose here.
+
+## 4. What is not shown
+
+What starts a circulation. That the phase may turn round a port. Whether a loose port next to a blocked one stays loose.
+
+## 5. Sources
+
+<<SOURCES>>

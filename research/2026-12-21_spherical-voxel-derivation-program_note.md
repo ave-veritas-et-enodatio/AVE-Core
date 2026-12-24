@@ -1394,3 +1394,7 @@ Nine lines fixed, none worked.
 Eight of nine lines hold. Trapped turns can shut the center exactly, the caught charge is pointlike, the group is far too heavy, and a constant pressure sets a size but locks no voxel.
 `research/2026-12-24_one-superconducting-coat-over-every-voxel-and-port-with-a-break-in-it-is-that-the-surface-light-rides-and-can-a-break-trap-a-turn-definitions-and-tests_prereg.md`.
 Four lines fixed, none worked.
+
+**2026-12-24, 04:55Z, one superconducting coat with a break in it: result.**
+`research/2026-12-24_one-superconducting-coat-is-the-surface-light-already-rides-in-step-on-each-voxel-and-loose-across-the-ports-and-one-blocked-voxel-traps-no-current-round-its-outside_result.md`.
+The coat is the surface light already rides, in step on each voxel and loose across the ports. One blocked voxel traps nothing round its outside; the turns belong on the center's own skin. Three of four lines hold.

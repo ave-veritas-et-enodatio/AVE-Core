@@ -1,0 +1,6 @@
+6 {'loops_through_one_voxel': 12, 'shapes': 1, 'trapped_counts': {'0': 1}} 1
+8 {'loops_through_one_voxel': 24, 'shapes': 1, 'trapped_counts': {'0': 1}} 1
+10 {'loops_through_one_voxel': 240, 'shapes': 3, 'trapped_counts': {'0': 3}} 1
+12 {'loops_through_one_voxel': 1128, 'shapes': 7, 'trapped_counts': {'0': 7}} 2
+{'voxels': 14, 'rings': 4, 'trapped': 1}
+{"net": {"voxels": 432, "ports": 864, "six_rings": 864, "unbroken": 0}, "one_voxel": [0, 0], "one_port_cut_pair": 0, "closed_loops": {"6": {"loops_through_one_voxel": 12, "shapes": 1, "trapped_counts": {"0": 1}}, "8": {"loops_through_one_voxel": 24, "shapes": 1, "trapped_counts": {"0": 1}}, "10": {"loops_through_one_voxel": 240, "shapes": 3, "trapped_counts": {"0": 3}}, "12": {"loops_through_one_voxel": 1128, "shapes": 7, "trapped_counts": {"0": 7}}}, "outline_of_four_rings": {"voxels": 14, "rings": 4, "trapped": 1}, "ring_of_loose_ports_current_for_unit_push": {"0.1": 0.01669449081803005, "0.01": 0.0016666944449074152, "0.001": 0.00016666669444444907}, "ring_of_perfect_conductor_flux_kept": "any amount: the flux through a closed loop with no resistance cannot change", "in_step_everywhere": {"rest_energy_eV_at_full_strength": 7.864196933325904e+19, "strength_that_meets_1e_18_eV": 1.6169300752490493e-76}, "seconds": 2.28777813911438}
