@@ -1518,3 +1518,7 @@ Seven lines fixed, none worked by script; what is known from the last steps is s
 **2026-12-24, 17:05Z, the higher surface patterns in the coat: result.**
 `research/2026-12-24_with-all-the-surface-patterns-let-in-the-coat-as-it-stood-loses-its-light-electron-and-if-the-ports-keep-the-spin-locked-to-the-surface-as-one-smooth-surface-would-it-holds-exactly-one-again_result.md`.
 The coat as it stood loses its light electron once all patterns are in. If the ports keep the wave's spin locked to the surface, as one smooth surface would, it holds exactly one again; that was found after the fixed lines had failed. Two lines hold and five fail.
+
+**2026-12-24, 17:22Z, one smooth surface with necks: test note.**
+`research/2026-12-24_one-smooth-surface-with-a-neck-at-every-port-is-there-a-neck-width-that-gives-exactly-one-light-electron-definitions-and-tests_prereg.md`.
+Seven lines fixed, none worked by script; what is expected by head is said.

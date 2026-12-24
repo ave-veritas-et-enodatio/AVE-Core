@@ -97,3 +97,7 @@ From the branch:
 Looked up on 2026-12-24, after the lines were fixed (as summarized to me, not the full paper):
 
 - On the edge of any space with a wave of this kind the wave's own motion $D$ and the turn $\gamma$ along the outward direction obey $D\gamma=-\gamma D$, and on a closed edge the levels are even about nought: <https://arxiv.org/pdf/math/0701843>.
+
+## 8. Correction
+
+*Corrected 2026-12-24, 17:22Z.* Section 3 says that the electron's two hands are spin outward at one face of the coat and spin inward at the other. That is wrong. Checked in the coat of ten sheets: at each face the hand is an even mix of the two, with no spin outward or inward on balance. That is as it must be, since such a wave moves the way its spin points, and nothing leaves through a face. The two hands differ in the way the mix is phased. The even pairs of levels, and every number in this note, do not rest on that sentence.
