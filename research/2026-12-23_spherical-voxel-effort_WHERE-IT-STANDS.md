@@ -2820,6 +2820,34 @@ rulings.
 - **To be asked:** whether a steady push gives that bend the right form; whether the shape holds against every ripple; how
   strong push, tension and stiffness have to be; what the expansion, the oldest light and light's free passage allow.
 
+## 9EA. At what level does the vacuum give way? Grant's question, and black holes (ten lines fixed, none worked by script)
+
+**Status, 2026-12-24, 19:58Z: defined; ten lines fixed; none worked by script.** Test note:
+`research/2026-12-24_at-what-level-does-the-vacuum-give-way-is-a-black-holes-edge-that-place-and-is-it-a-junction-a-choked-channel-or-a-tear-definitions-and-tests_prereg.md`.
+Numbered 9EA because it runs beside other steps, which keep 9AS to 9AZ, 9BA, 9CA and 9DA.
+
+*Grant*, in the project chat at 19:19Z: "It almost feels like this large signal is something we could walk in terms of the
+concept of what a black hole means here. An actual phase transition in the medium, a melting of the voxels, question
+mark?" And at 19:20Z: "If it's a material, there should be a yield or rupture point. And look at the event horizon. Seems
+awefully like a transistor junction". Questions and pictures, not rulings.
+
+- **The question.** Is a yield point set by how deep a place lies, by the pull there, by the stretch, by the load on one place
+  or by heat? And is a black hole's edge that point?
+- **To be asked:** what the sizes of black holes say; what one voxel would notice at the edge; whether the books' edge at
+  $7GM/c^2$ can stand; which of a transistor's two limits the edge is like; what a net that stands still would send back.
+
+## 9EB. The books' heat, entropy and growth of the universe: Grant's request (ten lines fixed, none worked by script)
+
+**Status, 2026-12-24, 19:58Z: defined; ten lines fixed; none worked by script.** Test note:
+`research/2026-12-24_the-books-heat-entropy-and-growth-of-the-universe-checked-against-themselves-and-against-measurement-volumes-three-four-and-nine-definitions-and-tests_prereg.md`.
+
+*Grant*, at 19:21Z: "Yes, but also review the thermodynamic process of the universe within AVE and if there's any notation
+of it in volume nine, believe volume four also be good to look at". This opens cosmology for a review (section 11).
+
+- **To be asked:** whether the story in Volumes 3, 4 and 9 agrees with itself and with what has been measured: the heat the
+  vacuum holds, its melting temperature, the latent heat, the arrow of time, the entropy of an edge, the rate of growth
+  and who pays for it.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -2850,7 +2878,8 @@ rulings.
 
 - Formation and cosmology: how the material formed, the dark sector, a growing vacuum,
   what the far boundary is. Set aside by him on 2026-12-21. Reopened by him on
-  2026-12-23 for the one step of section 9A, and for nothing else.
+  2026-12-23 for the one step of section 9A, and for nothing else. Opened by him again on
+  2026-12-24 for a review of the books' thermodynamics (section 9EB).
 - Runs that need his word: a net that is not regular; a second run of derivation 4; the
   grid-refinement run on the engine.
 - The muon's mass ratio as the aim, set aside by him on 2026-12-24.
@@ -3156,3 +3185,6 @@ document doesn't have to be one page."
   section 4A and question 60 added; question 20 answered in part.
 - **2026-12-24, 19:47Z by the clock as read now.** Section 9AS: one figure of its result note withdrawn, the ceiling on the
   voxel's size in the one-wave reading. Found from the roll-offs worked in section 9BA.
+- **2026-12-24, 19:58Z by the clock as read now.** Sections 9EA and 9EB added: at what level the vacuum gives way, with black
+  holes and his transistor, and a review of the books' heat, entropy and growth, both at Grant's word. Twenty lines fixed,
+  none worked by script. Section 11 says that cosmology is open for that review.
