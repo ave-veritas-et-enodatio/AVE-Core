@@ -1398,3 +1398,7 @@ Four lines fixed, none worked.
 **2026-12-24, 04:55Z, one superconducting coat with a break in it: result.**
 `research/2026-12-24_one-superconducting-coat-is-the-surface-light-already-rides-in-step-on-each-voxel-and-loose-across-the-ports-and-one-blocked-voxel-traps-no-current-round-its-outside_result.md`.
 The coat is the surface light already rides, in step on each voxel and loose across the ports. One blocked voxel traps nothing round its outside; the turns belong on the center's own skin. Three of four lines hold.
+
+**2026-12-24, 05:05Z, the weight of a one-voxel lock, and whether a (2,3) could take it away: test note.**
+`research/2026-12-24_can-a-lock-of-one-voxel-ever-weigh-as-little-as-an-electron-every-way-its-cost-could-stop-counting-and-whether-a-2-3-could-take-it-away-definitions-and-tests_prereg.md`.
+Nine lines fixed, none worked. The voxel-size step, worked apart: `research/2026-12-24_nothing-in-the-medium-sets-the-voxels-size-the-old-figure-is-a-right-ceiling-air-showers-lower-it-energy-is-the-better-handle-and-the-four-port-electron-needs-one-more-hop_result.md`.
