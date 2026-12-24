@@ -1,0 +1,34 @@
+{
+ "8 voxels": {
+  "contacts": 16,
+  "rings": 16,
+  "contacts per ring": [
+   6
+  ],
+  "rings per contact": [
+   6
+  ],
+  "angles in degrees, of 720 tried, at which every pair of loops can be at rest": [
+   0.0,
+   180.0
+  ],
+  "moves tried on random patterns": 12800,
+  "moves for which the relabelling fails": 0
+ },
+ "64 voxels": {
+  "contacts": 128,
+  "rings": 128,
+  "contacts per ring": [
+   6
+  ],
+  "rings per contact": [
+   6
+  ],
+  "angles in degrees, of 720 tried, at which every pair of loops can be at rest": [
+   0.0,
+   180.0
+  ],
+  "moves tried on random patterns": 102400,
+  "moves for which the relabelling fails": 0
+ }
+}

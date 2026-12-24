@@ -1594,3 +1594,7 @@ All six lines hold. New code and other methods give the same figures for the ele
 **2026-12-24, 20:46Z, what tells a voxel from a gap: test note.**
 `research/2026-12-24_what-tells-a-voxel-from-a-gap-what-the-electrons-own-wave-demands-of-the-two-sides-how-large-the-difference-is-and-what-each-cause-would-show-in-measurements-definitions-and-tests_prereg.md`.
 Nine lines fixed, none worked by script; what is expected by head is said.
+
+**2026-12-24, 20:47Z, half spin, exclusion and light out of linking: result.**
+`research/2026-12-24_half-spin-and-exclusion-both-come-from-one-yes-or-no-rule-about-a-lines-twist-and-light-does-not-notice-it-new-voxels-hand-the-rule-on-but-can-neither-make-it-nor-choose-it_result.md`.
+Thirteen of fourteen lines hold, seven of which could hardly fail; one fails as expected. On the voxels' surface one yes-or-no rule, one full twist in a line counts minus, gives half spin and exclusion together, and light does not notice it. New voxels hand the rule on and do not make it. Spin tied to motion, equal top speeds and the neutral particles are not supplied.

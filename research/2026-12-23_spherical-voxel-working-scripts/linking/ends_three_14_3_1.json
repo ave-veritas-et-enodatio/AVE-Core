@@ -1,0 +1,48 @@
+{
+ "net": "three",
+ "grid": 14,
+ "draw": 1,
+ "block": 3,
+ "hops": 162,
+ "loops": 324,
+ "pairs of hops: sharing a voxel, and of these those that count opposite by order": [
+  324,
+  216
+ ],
+ "pairs of hops: sharing none, and of these those that count opposite": [
+  12717,
+  0
+ ],
+ "pairs of a loop and a hop that count opposite": 0,
+ "pairs of loops that count opposite": 0,
+ "most voxels shared by two hops": 1,
+ "swaps tried": 108,
+ "swaps that count minus": 108,
+ "full turns tried, voxel necks and gap necks": [
+  26,
+  32
+ ],
+ "necks of each kind tried, of all": [
+  [
+   5,
+   6
+  ],
+  [
+   6,
+   6
+  ]
+ ],
+ "full turns that count minus": [
+  26,
+  32
+ ],
+ "the strips differ only by circles round points with no end": true,
+ "points per hop": [
+  13,
+  19,
+  14,
+  15,
+  17,
+  15
+ ]
+}

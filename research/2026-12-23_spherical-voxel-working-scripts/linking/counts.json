@@ -1,0 +1,20 @@
+{
+ "electron's length, m": 3.861592671986303e-13,
+ "electron's beat, s": 1.2880886656549255e-21,
+ "space per voxel, m3": 1.924500897298753e-82,
+ "voxels in that length cubed": 2.9921355705950193e+44,
+ "at 67.4 km/s/Mpc": {
+  "years between arrivals at one voxel": 4835767664.098858,
+  "arrivals a second in the electron's length cubed": 1.9607032698532947e+27,
+  "in one beat": 2525559.6586105796,
+  "share of the voxels in one beat": 8.440659184798717e-39,
+  "speed of light if finished arrivals were the only closing, m/s": 6.450047804053793e-19
+ },
+ "at 73.5 km/s/Mpc": {
+  "years between arrivals at one voxel": 4434431844.357321,
+  "arrivals a second in the electron's length cubed": 2.138155642940907e+27,
+  "in one beat": 2754134.049078302,
+  "share of the voxels in one beat": 9.204576410722633e-39,
+  "speed of light if finished arrivals were the only closing, m/s": 6.735605682543015e-19
+ }
+}

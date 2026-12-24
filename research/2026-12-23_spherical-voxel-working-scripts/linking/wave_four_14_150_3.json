@@ -1,0 +1,21 @@
+{
+ "net": "four",
+ "grid": 14,
+ "part": 3,
+ "lines": 150,
+ "odd": 20,
+ "wave's sign is the opposite of the rule's": 150,
+ "rule's sign is that of the twists": 150,
+ "the film code's own spins give the same sign": 150,
+ "largest part of theirs out of line": 3.948230631323213e-15,
+ "how many lines have each number of twists": {
+  "-1": 9,
+  "0": 129,
+  "1": 11,
+  "2": 1
+ },
+ "edges per line, least and most": [
+  8,
+  257
+ ]
+}

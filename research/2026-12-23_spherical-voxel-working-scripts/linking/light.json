@@ -1,0 +1,35 @@
+{
+ "states": 361,
+ "settings tried": 12,
+ "largest difference between the two rules, over all levels": 5.044853423896711e-13,
+ "lowest level against the angle per line, both closing strengths 1, stores 0.02": [
+  [
+   0,
+   -3.8011884029021656
+  ],
+  [
+   30,
+   -3.0671536516811324
+  ],
+  [
+   60,
+   -2.590185744914709
+  ],
+  [
+   90,
+   -2.6627868877925467
+  ],
+  [
+   120,
+   -2.5901857449147165
+  ],
+  [
+   150,
+   -3.0671536516811386
+  ],
+  [
+   180,
+   -3.8011884029021807
+  ]
+ ]
+}

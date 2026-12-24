@@ -1,0 +1,28 @@
+{
+ "net": "four",
+ "grid": 14,
+ "part": 0,
+ "lines": 150,
+ "odd": 25,
+ "agree": 150,
+ "twists seen": [
+  -2,
+  2
+ ],
+ "how many lines have each number of twists": {
+  "-2": 6,
+  "-1": 16,
+  "0": 115,
+  "1": 9,
+  "2": 4
+ },
+ "loops laid, least and most": [
+  0,
+  8
+ ],
+ "edges per line, least and most": [
+  47,
+  370
+ ],
+ "lines that need at least one loop": 125
+}

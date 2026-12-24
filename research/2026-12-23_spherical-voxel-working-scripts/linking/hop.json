@@ -1,0 +1,22 @@
+{
+ "reads the same when time runs backward": {
+  "draws": 200,
+  "largest first-order link of the two lowest": 2.6447525863869427e-14,
+  "smallest": 2.159996156556276e-16,
+  "typical": 1.5716055981047024e-15,
+  "a sixth of a turn gives the two lowest a phase of, in degrees": [
+   -30.0,
+   30.0
+  ]
+ },
+ "the line's direction reverses with time": {
+  "draws": 200,
+  "largest first-order link of the two lowest": 6.624118248041696,
+  "smallest": 0.17046170966548865,
+  "typical": 2.2445403370576873,
+  "a sixth of a turn gives the two lowest a phase of, in degrees": [
+   -30.0,
+   30.0
+  ]
+ }
+}

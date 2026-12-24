@@ -1,0 +1,59 @@
+{
+ "light's speed over root(u K), three smallest rates in four directions": [
+  [
+   0.0,
+   0.0,
+   3.2659137467208934,
+   3.2659137467208934
+  ],
+  [
+   2.3283064365386966e-08,
+   4.656612873077393e-08,
+   3.2658956033503608,
+   3.2658956033503608
+  ],
+  [
+   7.081978934950617e-17,
+   3.4924596548080444e-08,
+   3.2658895546059328,
+   3.2658895546059328
+  ],
+  [
+   0.0,
+   0.0,
+   3.2658956030202737,
+   3.2658956030202755
+  ]
+ ],
+ "root of 32/3": 3.265986323710904,
+ "an end's top speed over its hop": 2.308911745754236,
+ "4 over root 3": 2.3094010767585034,
+ "orders of six hops, summed": 252.00000000000023,
+ "closing strength over hop^6 / cost^5": 7.875000000000007,
+ "store over closing strength at light's measured strength": 0.016818233714661086,
+ "end over light where making an end costs nothing (hop = cost/4)": 708.8464582666954,
+ "table: hop over cost, end over light": [
+  [
+   0.05,
+   2215145.1820834223
+  ],
+  [
+   0.1,
+   69223.28694010695
+  ],
+  [
+   0.15,
+   9115.823794581991
+  ],
+  [
+   0.2,
+   2163.227716878342
+  ],
+  [
+   0.25,
+   708.8464582666954
+  ]
+ ],
+ "hop over cost at which the two would be equal": 0.929074292748901,
+ "end over light in general": "4 pi alpha times hop over store = 0.09168 times hop over store"
+}

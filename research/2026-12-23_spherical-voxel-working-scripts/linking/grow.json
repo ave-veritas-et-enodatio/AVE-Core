@@ -1,0 +1,40 @@
+{
+ "start": {
+  "voxels": 64,
+  "contacts": 128,
+  "handles": 65,
+  "rings": 65,
+  "hop pairs that both enter or both leave a shared voxel and count opposite by order, of all such": [
+   384,
+   384
+  ],
+  "hop pairs that share none and count opposite": 0,
+  "loop pairs that count opposite": 0,
+  "loop and hop pairs that count opposite": 0,
+  "swaps tried": 256,
+  "swaps that count plus": 0
+ },
+ "grown": {
+  "voxels": 192,
+  "contacts": 384,
+  "handles": 193,
+  "rings": 193,
+  "hop pairs that both enter or both leave a shared voxel and count opposite by order, of all such": [
+   762,
+   762
+  ],
+  "hop pairs that share none and count opposite": 0,
+  "loop pairs that count opposite": 0,
+  "loop and hop pairs that count opposite": 0,
+  "swaps tried": 768,
+  "swaps that count plus": 0
+ },
+ "arrivals": 128,
+ "old lines drawn at random": 200,
+ "of these with a minus before": 91,
+ "whose sign is the same after": 200,
+ "contacts passed by the longest, before and after": [
+  30,
+  108
+ ]
+}
