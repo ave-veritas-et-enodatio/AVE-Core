@@ -1466,3 +1466,7 @@ An odd port makes no charge and holds none at any strength. A wide hollow could 
 **2026-12-24, 15:16Z, the voxel as a black box: test note.**
 `research/2026-12-24_the-voxel-as-a-black-box-what-must-its-four-ports-do-for-one-electron-with-nothing-assumed-inside-definitions-and-tests_prereg.md`.
 Eight lines fixed, none worked by script; much known by head and said so.
+
+**2026-12-24, 15:21Z, the voxel as a black box: result.**
+`research/2026-12-24_the-voxel-as-a-black-box-open-to-one-mode-and-shorted-to-another-at-one-frequency-gives-exactly-one-electron-whatever-is-inside-and-nothing-at-small-signal-holds-the-balance_result.md`.
+A voxel open to the common mode and shorted to the half mode at one frequency gives exactly one electron, whatever is inside. The two inside states are not needed. Nothing at small signal holds the balance. Six lines hold and two fail as written.

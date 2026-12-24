@@ -1,0 +1,34 @@
+{
+ "port matrices alike in every direction": 2,
+ "s swaps common and half": true,
+ "s keeps three-halves": true,
+ "s on three-halves": [
+  -1.0,
+  -1.0,
+  -0.0,
+  -0.0,
+  0.0,
+  0.0,
+  1.0,
+  1.0
+ ],
+ "least misfit, energy flow kept": 1.0000000010832037,
+ "recipe at the middle of its gap, energy flow turned round": [
+  0.9999999999999999,
+  1.0
+ ],
+ "and away from it": [
+  [
+   0.001,
+   0.8183861337812552
+  ],
+  [
+   0.005,
+   0.33374973974599215
+  ],
+  [
+   0.02,
+   -0.33500208594077413
+  ]
+ ]
+}

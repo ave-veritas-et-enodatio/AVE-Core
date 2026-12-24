@@ -1,0 +1,19 @@
+{
+ "mirror": {
+  "two-part": 3,
+  "one number": 2
+ },
+ "handed": {
+  "two-part": 4,
+  "one number": 2
+ },
+ "sizes two-part": [
+  2,
+  2,
+  4
+ ],
+ "sizes one number": [
+  1,
+  3
+ ]
+}
