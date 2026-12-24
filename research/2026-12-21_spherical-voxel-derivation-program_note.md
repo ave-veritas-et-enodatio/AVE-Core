@@ -1618,3 +1618,7 @@ Seven of eight lines hold; one fails in its second half, on the good side. Every
 **2026-12-24, 22:06Z, what can be said from the boundary alone: test note.**
 `research/2026-12-24_what-can-be-said-from-the-boundary-alone-which-results-follow-from-how-the-surface-connects-which-from-its-symmetry-shape-size-or-rule-and-which-say-something-about-the-inside-definitions-and-tests_prereg.md`.
 Six lines fixed, none worked by script; what is known or expected is said.
+
+**2026-12-24, 22:11Z, what can be said from the boundary alone: result.**
+`research/2026-12-24_the-boundary-alone-carries-the-results-how-it-connects-gives-lights-two-waves-symmetry-gives-one-speed-every-way-the-electrons-weight-needs-its-shape-and-of-the-inside-light-tells-only-that-one-side-is-open_result.md`.
+Three lines hold and three fail in part. How the surface connects gives light its two waves; symmetry gives one speed every way; the electron's weight needs the shape; of the inside light tells only that at least one side lets its magnetic part through. The day's results are sorted that way.

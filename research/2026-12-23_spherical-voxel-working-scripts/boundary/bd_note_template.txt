@@ -1,0 +1,107 @@
+# What can be said from the boundary alone: how the voxels' surface connects gives light its two waves, symmetry gives one speed in every direction, the electron's weight needs the shape, and of the inside light tells only that one side lets its magnetic part through
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of waves on fixed surfaces and steady fields round them. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* the electron's wave and light on the voxels' surface. *Where:* bulk, alike at every repeat. *How fast:* long waves. *How strong:* small signal. *Depends on our net:* the figures are for the four-port net; the sorting is not.
+**Inputs, named as his ruling asks.** Planck's constant, light's speed, the unit of charge, the electron's weight, and the equality of the two top speeds.
+**Put in by hand:** the two-part wave with spin tied to motion, exclusion's sign, what light is on the surface.
+**Labels.** *Grant*: his words. *Standard*: textbook or published. *Mine*: un-audited. *By head*: worked without a script. *Added after*: not among the fixed lines.
+
+---
+
+## 1. The answer first
+
+*Grant*, typed at 22:01Z: "So it's there as pure topology. Can we actually say anything else from it?" and "it's just the boundary conditions that are influencing its path." His whole message is in the test note.
+
+- **On the voxel: he is right.** Nothing worked so far sees what a voxel is. Every figure of the last day that rests on the surface can be said of the boundary alone. The few statements that lean on the inside are marked in section 5.
+- **On the boundary: there is more than topology, and it is needed.** I bent the surface hard without cutting or joining it. What stayed was light's two waves. What moved was the electron's weight. It follows the surface's mean bend, which topology does not fix.
+- **A connection has no length in it.** So no weight and no size can come from topology, whatever the net. That is his own split of form and value: connection and symmetry give forms, shape and size carry values.
+- **Symmetry does more than I had thought.** With the turns of the cube kept, a hard bending moved light's speed by <<DL>> per cent and the electron's top speed by <<DE>> per cent. With no symmetry left, light's two waves run up to <<BI>> per cent apart, and the electron's two spin states part by up to <<PART>> per cent once it moves. Neither is seen in nature.
+- **Of the inside, light tells one thing:** at least one of the two sides lets its magnetic part through. It cannot tell which.
+
+## 2. The fixed lines and what became of them
+
+<<FROZEN>>
+
+Three hold and three fail in part. Two of the failures are figures I had expected by head and had wrong; one asks for more exactness than my code reaches. Q234 could hardly fail.
+
+## 3. One connection, three shapes
+
+| Film | Share inside | Spread of the bend | Mean bend | Lowest level | Light's speeds, over all directions tried | Electron's top speed, the same |
+|---|---|---|---|---|---|---|
+<<FILMS>>
+
+Bends and levels are in $1/R$ and in surface speed over $R$, with $R$ the voxel radius. Light's speed is in units set by the sheet's store. "Spread" is the root of the mean square.
+
+- **The weight is the mean bend to 0.003,** though on the bent films the bend itself swings between -1.1 and 1.3 at the widest. I had allowed for ten times as much.
+- **Cut the voxels apart** and nothing is left for light: all three stores are nought. So "the surface runs on in three directions" is a real condition, and it is one of connection.
+- **Why the pairs count.** On the film with no center of symmetry the two spin states of a moving electron have different energies. *From memory, not looked up:* no such difference has been seen, nor any between light's two waves over cosmic distances. So the boundary has to have its symmetry, at least on the average over many voxels. That is a statement about the boundary which measurement backs.
+
+## 4. Shutting one side
+
+| Share inside | Open side | Part of the flux still carried | Light's speed, over its speed with both sides open |
+|---|---|---|---|
+<<SHUT>>
+
+- **Light does not need the voxel to be open.** With either side closed to its magnetic part there are still two free waves; they are only faster. Since the sheet's store is a number we set, light's measured speed cannot tell the three cases apart.
+- With both sides closed nothing is carried and there is no light. So the one thing said of the inside is a yes for at least one side.
+- That answers part of question 53. Light's magnetic part has to pass through voxels or gaps, and not through both.
+- *My figure was wrong.* I had taken from memory that this surface nearly reaches the most any medium could carry with half of it closed, 0.40. It carries 0.333. I have no derivation of that number.
+
+## 5. The day's results, sorted
+
+Each goes to the first group that is enough to fix it. *Mine,* and by head apart from the lines above.
+
+| Result | What fixes it | Said of the boundary alone |
+|---|---|---|
+| Light is free, with two waves (9AQ) | connection, and the rule on the surface | the surface runs on in three directions |
+| Light has one speed in every direction (9AQ) | symmetry | the turns of a cube |
+| The value of that speed | shape, and the sheet's store | set to the measured one |
+| A charge's field is Coulomb's (9AQ) | connection, and the rule that lines do not end | the same |
+| Exactly one light electron (9AP) | symmetry, and the rule | the surface looks nearly the same from both sides |
+| The electron's weight (9AQ, 9AV) | shape | mean bend times surface speed |
+| Why it is so small | not fixed by anything here | one calibrated number |
+| Its inertia, and g = 2 (9AQ) | the rule: spin tied to motion | the same |
+| Equal top speeds (9AS, 9AV) | put in by hand | one number |
+| Half spin and exclusion (9CA) | connection, which says which loops hold a full twist; the rule, which says a full twist counts minus | the same |
+| Light and matter make pairs (9BA) | the rule, and equal speeds | any surface with such waves would pass |
+| A steady push supplies the bend (9DA) | shape; tension and stiffness belong to the surface | only the *difference* of push between the two sides counts |
+| Voxel and gap are two unlike states (9DB) | **leans on the inside** | the two sides send the electron's wave back half a turn apart, one as a short and one as an open |
+| What holds the two states level (9DC, open) | **leans on the inside** | why the two answers are so nearly balanced |
+| Voxels that turn in whole units, for half a unit at a row's end (9CB) | **leans on the inside** | a pattern on a closed stretch of surface that turns in whole units |
+| A black hole's edge is a level (9EA) | neither: the law of slowing, as measured | the same |
+| The skin there, its melting and its yield (9EA, 9EC) | connection and order; **the voxel's strength leans on the inside** | where the surface stops running on in good order |
+| Heat and entropy for each voxel (9EB) | **leans on the inside** | the number of ways the boundary can be |
+
+- **Those that lean on the inside can all be said again** as statements about what each side presents to a wave. In that form they keep what they predict. What they lose is the picture: "vapor and water", "strength", "turning".
+- **An unlikeness between voxels** is in the same case. No measurement could tell unlike voxels from unlike boundaries. What measurement limits is the boundary: section 9EC has light's speed alike from place to place to two parts in $10^{13}$, at a spacing of $5\times10^{-28}$ m.
+
+## 6. In circuit words
+
+- **A coaxial line.** The number of separate conductors gives the number of basic waves: that is connection. The proportions give the impedance: that is shape. Nothing about what the metal is like deep inside enters, only its surface.
+- **His Thévenin equivalent.** The inside enters through its answer at the port and in no other way. If it stores or delays, that shows as an answer that changes with frequency. So the inside is not beyond reach in principle; it would show at rates near a voxel's own, where light no longer passes as if the surface were smooth.
+- **A strict boundary condition stores nothing.** Ours has a store and a speed. So the boundary is a sheet with an impedance, and that sheet is what the model is made of.
+
+## 7. What it changes
+
+- **From here on the notes speak of the boundary.** "Voxel" is the name of one of its sides. A statement about the inside is marked as an assumption. *This follows his question; it is not his ruling (question 58).*
+- **The open questions move to the sheet.** What gives it its store and speed, why spin is tied to motion on it, why a full twist counts minus, and why its two sides are so nearly balanced.
+- **The electron's list does not change.** No behavior is won or lost by this step.
+
+## 8. Not shown
+
+- That the pairs at the middle are exact on the uneven films. The argument from the sign rule is *standard*; my figures close in on it and stop at <<PAIRGAP>>.
+- That the sorting holds for the three-port net. It has no center of symmetry, and its two hands were found to part before.
+- What a wandering mean bend does, from one region to the next.
+
+## 9. Sources
+
+From the branch:
+
+<<SOURCES>>
+
+Scripts and saved outputs: `research/2026-12-23_spherical-voxel-working-scripts/boundary/`.

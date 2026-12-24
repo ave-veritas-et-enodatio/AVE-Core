@@ -1,0 +1,56 @@
+[
+ {
+  "kind": "plain",
+  "share": 0.5,
+  "open": "gaps",
+  "grid": 48,
+  "open_share": 0.49052372685185186,
+  "carried": 0.33332115765694365,
+  "done": 0
+ },
+ {
+  "kind": "plain",
+  "share": 0.5,
+  "open": "gaps",
+  "grid": 72,
+  "open_share": 0.49564900548696844,
+  "carried": 0.33304230696658205,
+  "done": 0
+ },
+ {
+  "kind": "plain",
+  "share": 0.5,
+  "open": "voxels",
+  "grid": 72,
+  "open_share": 0.5043509945130316,
+  "carried": 0.3330621539113063,
+  "done": 0
+ },
+ {
+  "kind": "plain",
+  "share": 0.45,
+  "open": "gaps",
+  "grid": 48,
+  "open_share": 0.5459346064814815,
+  "carried": 0.383608465445018,
+  "done": 0
+ },
+ {
+  "kind": "plain",
+  "share": 0.45,
+  "open": "gaps",
+  "grid": 72,
+  "open_share": 0.5503900891632373,
+  "carried": 0.3832355081558786,
+  "done": 0
+ },
+ {
+  "kind": "plain",
+  "share": 0.45,
+  "open": "voxels",
+  "grid": 72,
+  "open_share": 0.4496099108367627,
+  "carried": 0.28610253238970473,
+  "done": 0
+ }
+]
