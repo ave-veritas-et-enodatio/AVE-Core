@@ -1,0 +1,304 @@
+{
+ "ceilings in m": {
+  "srs": {
+   "arrival, old limit": 5.005185881691624e-28,
+   "arrival, new limit": 5.295341584978095e-28,
+   "ordinary showers": 2.149285702138168e-29
+  },
+  "diamond": {
+   "arrival, old limit": 8.109327961643835e-28,
+   "arrival, new limit": 8.579433930434783e-28,
+   "ordinary showers": 3.482240830588235e-29,
+   "Crab electrons, first order": 2.799435777987236e-40,
+   "LEP electrons do not radiate": 3.9102835054575017e-29,
+   "light does not part, in Planck lengths": 1.5624497683742316e-06
+  },
+  "simple cubic": {
+   "arrival, old limit": 1.621865592328767e-27,
+   "arrival, new limit": 1.7158867860869566e-27,
+   "ordinary showers": 6.96448166117647e-29,
+   "Crab electrons, diagonal": 2.959904706e-32,
+   "Crab electrons, edge": 1.7089017787847397e-32
+  }
+ },
+ "electron's length over the ceiling": {
+  "srs, arrival, old limit": 771518335122107.2,
+  "srs, arrival, new limit": 729243357855142.4,
+  "srs, ordinary showers": 1.796686533846003e+16,
+  "diamond, arrival, old limit": 476191454666068.0,
+  "diamond, arrival, new limit": 450098772218612.2,
+  "diamond, ordinary showers": 1.1089390040168706e+16,
+  "diamond, Crab electrons, first order": 1.3794182059057062e+27,
+  "diamond, LEP electrons do not radiate": 9875480059258754.0,
+  "simple cubic, arrival, old limit": 238095727333034.0,
+  "simple cubic, arrival, new limit": 225049386109306.1,
+  "simple cubic, ordinary showers": 5544695020084353.0,
+  "simple cubic, Crab electrons, diagonal": 1.304634122372789e+19,
+  "simple cubic, Crab electrons, edge": 2.259692585237703e+19
+ },
+ "spheres inside one electron's length at 5e-28 m": {
+  "srs": 6.822334199230405e+44
+ },
+ "a hop of three contacts on diamond": {
+  "g = 0.000000": {
+   "electron first order": [
+    0.2886738149286851,
+    0.2886753153449727
+   ],
+   "positron first order": [
+    -0.28867628106722126,
+    -0.28867494502971136
+   ],
+   "electron second order": [
+    -0.12953800914837502,
+    -0.05555882275019313
+   ],
+   "positron second order": [
+    -0.1295487082025181,
+    -0.05555876960989359
+   ]
+  },
+  "g = 0.083333": {
+   "electron first order": [
+    8.349868130773942e-07,
+    1.959101974550181e-06
+   ],
+   "positron first order": [
+    9.972653600000515e-07,
+    2.1117193534365793e-06
+   ],
+   "electron second order": [
+    -0.24079986997198327,
+    -0.16673309538351397
+   ],
+   "positron second order": [
+    -0.24081163618242724,
+    -0.1667363025319406
+   ]
+  },
+  "g = 0.083417": {
+   "electron first order": [
+    -0.00014342937267182372,
+    -0.00014230544867438837
+   ],
+   "positron first order": [
+    0.00014526316673222047,
+    0.00014637810944394096
+   ],
+   "electron second order": [
+    -0.24085547304828292,
+    -0.16678865447366517
+   ],
+   "positron second order": [
+    -0.24086723976939106,
+    -0.16679186323199197
+   ]
+  },
+  "ceiling once the hop is exact, m": [
+   6.579386473168691e-32,
+   8.210203460571725e-32
+  ],
+  "matrix against closed form": 5.329070518200751e-15,
+  "hop of two contacts, -0.1": {
+   "electron": 0.20619691910800583,
+   "positron": -0.20619609300801395
+  },
+  "hop of two contacts, 0.1": {
+   "electron": 0.48112352319692114,
+   "positron": -0.48112682884220526
+  }
+ },
+ "how exact that hop must be": {
+  "at_5e_28": 1.0165230225431012e-13,
+  "at_3p34e_35": 1.5217410517112293e-06
+ },
+ "any electron, roll-off r times light's": {
+  "least_share_of_pairs": 0.0019977319607326098,
+  "share_at_the_arrival_ceiling": 4.846471393913282e-06,
+  "0": {
+   "K": 5557.505449058854,
+   "srs, 957 TeV event": 2.149285702138168e-29,
+   "diamond, 957 TeV event": 3.482240830588235e-29,
+   "srs, scaled to 3.3 PeV": 1.7815417112115537e-30,
+   "diamond, scaled to 3.3 PeV": 2.886427468439975e-30
+  },
+  "0.5": {
+   "K": 9927.927940210664,
+   "srs, 957 TeV event": 2.872655250702074e-29,
+   "diamond, 957 TeV event": 4.654233448929992e-29,
+   "srs, scaled to 3.3 PeV": 2.381142323687049e-30,
+   "diamond, scaled to 3.3 PeV": 3.85789149145503e-30
+  },
+  "0.9": {
+   "K": 36132.01853185897,
+   "srs, 957 TeV event": 5.480249273517702e-29,
+   "diamond, 957 TeV event": 8.87901862607657e-29,
+   "srs, scaled to 3.3 PeV": 4.542575544468476e-30,
+   "diamond, scaled to 3.3 PeV": 7.359813551657275e-30
+  },
+  "0.99": {
+   "K": 181784.48205283206,
+   "srs, 957 TeV event": 1.2292284536819366e-28,
+   "diamond, 957 TeV event": 1.9915777168543721e-28,
+   "srs, scaled to 3.3 PeV": 1.0189067747781766e-29,
+   "diamond, scaled to 3.3 PeV": 1.650817650797105e-29
+  },
+  "1": {
+   "K": 680470.8428314023,
+   "srs, 957 TeV event": 2.378257973927526e-28,
+   "diamond, 957 TeV event": 3.8532183107362843e-28,
+   "srs, scaled to 3.3 PeV": 1.971336698680086e-29,
+   "diamond, scaled to 3.3 PeV": 3.1939304933502564e-29
+  },
+  "1.01": {
+   "K": 60600.003485855974,
+   "srs, 957 TeV event": 7.097256898017393e-29,
+   "diamond, 957 TeV event": 1.1498870406509311e-28,
+   "srs, scaled to 3.3 PeV": 5.8829122561152546e-30,
+   "diamond, scaled to 3.3 PeV": 9.531407220842135e-30
+  },
+  "1.03": {
+   "K": 6866.666793189719,
+   "srs, 957 TeV event": 2.3890607199207756e-29,
+   "diamond, 957 TeV event": 3.870720759639539e-29,
+   "srs, scaled to 3.3 PeV": 1.9802910887658023e-30,
+   "diamond, scaled to 3.3 PeV": 3.2084382634147376e-30
+  },
+  "1.1": {
+   "K": 660.00000179566,
+   "srs, 957 TeV event": 7.406724131760338e-30,
+   "diamond, 957 TeV event": 1.2000264630644713e-29,
+   "srs, scaled to 3.3 PeV": 6.13942947233171e-31,
+   "diamond, scaled to 3.3 PeV": 9.947012611586203e-31
+  },
+  "1.5": {
+   "K": 36.000000010036985,
+   "srs, 957 TeV event": 1.7298380727692904e-30,
+   "diamond, 957 TeV event": 2.8026579999628396e-30,
+   "srs, scaled to 3.3 PeV": 1.433861806838644e-31,
+   "diamond, scaled to 3.3 PeV": 2.323121641867958e-31
+  },
+  "2": {
+   "K": 12.000000000719806,
+   "srs, 957 TeV event": 9.987224768585422e-31,
+   "diamond, 957 TeV event": 1.6181153505479643e-30,
+   "srs, scaled to 3.3 PeV": 8.278405000684397e-32,
+   "diamond, scaled to 3.3 PeV": 1.341254905145963e-31
+  },
+  "4": {
+   "K": 2.6666666667343484,
+   "srs, 957 TeV event": 4.708022905985877e-31,
+   "diamond, 957 TeV event": 7.62786891396478e-31,
+   "srs, scaled to 3.3 PeV": 3.9024775421941894e-32,
+   "diamond, scaled to 3.3 PeV": 6.322736258080142e-32
+  },
+  "10": {
+   "K": 0.7407407407416725,
+   "srs, 957 TeV event": 2.4813459431634305e-31,
+   "diamond, 957 TeV event": 4.02023991017212e-31,
+   "srs, scaled to 3.3 PeV": 2.0567862584734406e-32,
+   "diamond, scaled to 3.3 PeV": 3.3323746033037134e-32
+  }
+ },
+ "ring-to-ring push allowed": {
+  "srs_at_its_ceiling": 2.2230868765985053e-24,
+  "srs_ceiling_if_the_push_is_one": 1.1772004384671132e-51,
+  "diamond_at_its_ceiling_rough": 2.203769142309106e-09,
+  "diamond_ceiling_if_the_push_is_one_rough": 4.0275568838106064e-32
+ },
+ "flat push on simple cubic": {
+  "power": 1.9999627176531287,
+  "split_over_strength_over_kd2": 0.24037136350803065
+ },
+ "uneven rings": {
+  "srs": {
+   "rings per volume": 0.5303300858899105,
+   "sum over sigma^2 k^4/(2 pi n)": [
+    0.9999727292445347,
+    1.00008341229416
+   ]
+  },
+  "diamond": {
+   "rings per volume": 1.2990381056766576,
+   "sum over sigma^2 k^4/(2 pi n)": [
+    0.9999818440457704,
+    1.0000555526151147
+   ]
+  }
+ },
+ "face-centered light": {
+  "contacts_per_sphere": 12,
+  "rings": 8,
+  "speed_squared": 0.24999973957386112,
+  "least_beta": 0.004166613000015453,
+  "greatest_beta": 0.011111108986143016,
+  "ceiling_m": 3.1327865047538044e-27,
+  "faces_of_one_kind": 4
+ },
+ "face-centered electron": {
+  "ceiling_m": [
+   7.529304967910027e-32,
+   8.259578860651137e-32
+  ],
+  "meeting_level": [
+   -5.570700268084442e-16,
+   5.570700268084443e-16
+  ],
+  "meeting_at": [
+   1.1107207345395915,
+   1.1107207345395915,
+   1.1107207345395915
+  ],
+  "speed": [
+   2.828427120415882,
+   2.828427123332266
+  ],
+  "electron_first_order": [
+   1.0415019919699456e-07,
+   3.1896360834012465e-07
+  ],
+  "positron_first_order": [
+   1.0415004742354678e-07,
+   3.1896368946362325e-07
+  ],
+  "electron_second_order": [
+   -0.11112407244033123,
+   -0.08334062421177527
+  ]
+ },
+ "the 300 TeV event read as our roll-off, m": {
+  "srs": {
+   "central": [
+    2.10990463000555e-28,
+    2.302094684794816e-28
+   ],
+   "whole range": [
+    1.474664526347965e-28,
+    3.1502348318244846e-28
+   ]
+  },
+  "diamond": {
+   "central": [
+    3.2301185934058316e-28,
+    3.729819678834545e-28
+   ],
+   "whole range": [
+    2.2576097695847213e-28,
+    5.103963771036745e-28
+   ]
+  },
+  "scale_GeV": 1587157000000.0,
+  "shower_limit_over_it": 10.710975662773123
+ },
+ "gravity's strength on the fixed-pull reading": {
+  "ring_stiffness_in_hbar_c_over_d": 1.9277460306241387,
+  "c4_over_4piG_newton": 9.630907773444846e+42,
+  "size_m_times_root_b_over_n5": 3.3446619853413983e-35,
+  "in_planck_lengths": 2.069390031487233
+ },
+ "one over the fine-structure constant at the grain, electron alone (standard, leading log)": {
+  "5.3e-28 m": 129.7738335480233,
+  "2.1e-29 m": 129.0887554311147,
+  "Planck length": 126.10145191762916
+ }
+}

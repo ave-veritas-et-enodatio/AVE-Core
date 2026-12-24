@@ -1,0 +1,135 @@
+V1 srs
+    waves = [2]
+    two_waves_unlike = 4.0190073491430667e-14
+    speed_off_from_pencil = 1.736111052696998e-07
+    beta_off_from_pencil = 4.382361140642388e-11
+    least_beta = 0.14583333329071246
+    ceiling_old_limit_m = 5.005185882423025e-28
+    ceiling_new_limit_m = 5.295341585751896e-28
+V2 diamond
+    waves = [2]
+    two_waves_unlike = 2.4868995751603507e-14
+    speed_off_from_pencil = 7.407407209836236e-08
+    beta_off_from_pencil = 1.4221956945448255e-11
+    least_beta = 0.05555555555277388
+    ceiling_old_limit_m = 8.109327961846852e-28
+    ceiling_new_limit_m = 8.579433930649569e-28
+V2 ratios to srs
+    diamond = 1.6201851744057711
+    cubic = 3.2403703491407168
+V2 simple cubic
+    waves = [2]
+    two_waves_unlike = 1.1102230246251565e-15
+    speed_off_from_pencil = 4.166666622840154e-08
+    beta_off_from_pencil = 6.265706703478813e-12
+    least_beta = 0.013888888885371653
+    ceiling_old_limit_m = 1.6218655925341284e-27
+    ceiling_new_limit_m = 1.715886786304223e-27
+V3 diamond
+    classes = [{'distance': 0.816497, 'neighbors': 6.0, 'split_at_0.01': 1.6470747296859346e-15, 'split_at_0.04': 4.492518084673222e-16, 'power': None}, {'distance': 1.414214, 'neighbors': 12.0, 'split_at_0.01': 2.1929534421878266e-07, 'split_at_0.04': 3.508029156581953e-06, 'power': 1.9998568252606324}, {'distance': 1.632993, 'neighbors': 12.0, 'split_at_0.01': 1.419565662311081e-15, 'split_at_0.04': 4.259259734932104e-16, 'power': None}, {'distance': 1.825742, 'neighbors': 12.0, 'split_at_0.01': 8.771669493755092e-07, 'split_at_0.04': 1.402842426002302e-05, 'power': 1.9996788517120203}, {'distance': 2.160247, 'neighbors': 24.0, 'split_at_0.01': 4.3286612311636004e-07, 'split_at_0.04': 6.9176255918398745e-06, 'power': 1.9991420647632516}]
+V3 simple cubic
+    classes = [{'distance': 0.707107, 'neighbors': 8.0, 'split_at_0.01': 3.469459457762144e-16, 'split_at_0.04': 6.939328238062374e-16, 'power': None}, {'distance': 1.0, 'neighbors': 6.0, 'split_at_0.01': 6.739676867925082e-16, 'split_at_0.04': 5.055064994266158e-16, 'power': None}, {'distance': 1.224745, 'neighbors': 16.0, 'split_at_0.01': 3.469459457762144e-16, 'split_at_0.04': 6.939328238062374e-16, 'power': None}, {'distance': 1.414214, 'neighbors': 12.0, 'split_at_0.01': 6.556667157055103e-16, 'split_at_0.04': 3.2786019610521053e-16, 'power': None}, {'distance': 1.581139, 'neighbors': 16.0, 'split_at_0.01': 3.469459457762144e-16, 'split_at_0.04': 6.939328238062374e-16, 'power': None}]
+V3 srs
+    classes = [{'distance': 0.866025, 'neighbors': 4.0, 'split_at_0.01': 1.2205681219019413e-15, 'split_at_0.04': 7.325021814261107e-16, 'power': None}, {'distance': 1.581139, 'neighbors': 4.0, 'split_at_0.01': 1.1039902030997666e-15, 'split_at_0.04': 6.134629846276786e-16, 'power': None}, {'distance': 1.658312, 'neighbors': 4.0, 'split_at_0.01': 7.000986051496175e-05, 'split_at_0.04': 0.00027999671183880824, 'power': 0.9998899237528164}, {'distance': 2.179449, 'neighbors': 12.0, 'split_at_0.01': 0.00027459279424714265, 'split_at_0.04': 0.001097664391847368, 'power': 0.9995356744363048}, {'distance': 2.44949, 'neighbors': 8.0, 'split_at_0.01': 1.0623190026127354e-15, 'split_at_0.04': 7.08408007040691e-16, 'power': None}]
+V4a simple cubic, exact stores
+    largest_beta_left = 3.168992845914431e-10
+    next_order_least = 0.0009904871826430883
+    next_order_greatest = 0.005555540193829162
+    next_order_along_edge = [0.005555540193829162, 0.005555540193829162]
+    one_over_180 = 0.005555555555555556
+V4b diamond
+    settings = {'-0.005': {'moved_by': 0.013333333323106709, 'uneven_by': 1.2397478876824408e-11, 'spread': 0.018518518511423387}, '0.005': {'moved_by': -0.013333333323080804, 'uneven_by': 9.621935193049325e-12, 'spread': 0.01851851852021265}, '0.01': {'moved_by': -0.026666666641036084, 'uneven_by': 1.65608256275096e-11, 'spread': 0.018518518529927103}}
+    spread_by_pencil = 0.018518518518518517
+V4b srs
+    settings = {'-0.005': {'moved_by': 0.07999999971916028, 'uneven_by': 9.751457974438438e-11, 'spread': 0.027777777734290993}, '0.005': {'moved_by': -0.07999999950977961, 'uneven_by': 1.0630385460785874e-10, 'spread': 0.027777777905080292}, '0.01': {'moved_by': -0.15999999875180676, 'uneven_by': 2.4360141681611935e-10, 'spread': 0.0277777780425629}}
+    spread_by_pencil = 0.027777777777777776
+V4c ceiling with the roll-off nulled
+    allowed_delay_share = 1.5437933207309392e-16
+    ceiling_m = 1.1844889223862562e-23
+V5 diamond
+    top_in_c_over_d = 1.7320508075688785
+    pencil = 1.7320508075688772
+    off = 6.661338147750939e-16
+    ceiling_m = 1.0282200835046577e-22
+V5 simple cubic
+    top_in_c_over_d = 3.4641016151377553
+    pencil = 3.4641016151377544
+    off = 2.220446049250313e-16
+    ceiling_m = 2.0564401670093145e-22
+V5 srs
+    top_in_c_over_d = 1.2247448713915892
+    pencil = 1.224744871391589
+    off = 2.220446049250313e-16
+    ceiling_m = 7.270613935983412e-23
+V6a simple cubic
+    meeting_at = [1.5707963267948966, 1.5707963267948966, 1.5707963267948966]
+    levels_off_from_closed_form = 3.552713678800501e-15
+    first_order_largest = 4.166080156017915e-07
+    second_order_over_pencil = [-1.0001798485429956, -1.0000583217363077]
+    speed = [1.9999999960005934, 1.9999999995557705]
+V6b diamond
+    lowest_eight_spread_at_start = 3.1086244689504383e-15
+    sign_pattern_shift = [0.6801747615878315, 0.6801747615878315, 0.6801747615878315]
+    sign_pattern_off_from_closed_form = 5.329070518200751e-15
+    two_part_unit_off_from_closed_form = 3.1086244689504383e-15
+    electron_first_order = [0.2886738148671342, 0.2886753153862292]
+    positron_first_order = [-0.288676281142283, -0.28867494493026763]
+    pencil = 0.2886751345948129
+    speed = [1.154700537325101, 1.154700545709268]
+    speed_pencil = 1.1547005383792517
+    meetings = 8
+V6c light parts into a pair
+    simple cubic, edge = {'k': 0.028283803827816745, 'pencil': 0.0282842712474619, 'ratio_k4': 0.9999338985184403, 'share': 0.14641717711197474, 'sideways': 3.122332603066245e-09}
+    diamond, edge = {'k': 0.005645335405997198, 'pencil': 0.005646216173286173, 'ratio_k3': 0.9995320955436277, 'electron_share': 0.21073547692411657, 'sideways': 6.378805165892743e-08}
+    simple cubic, diagonal = {'k': 0.03722383757071383, 'pencil': 0.03722419436408398, 'ratio_k4': 0.9999616606084849, 'share': 0.14642963362359754, 'sideways': 2.2337334815162404e-09}
+    diamond, diagonal = {'k': 0.005644156288669579, 'pencil': 0.005646216173286173, 'ratio_k3': 0.9989059222250826, 'electron_share': 0.21067509931018807, 'sideways': 7.119282236858514e-08}
+V6c with the branch's ripple
+    clean_ripples = 4
+    pattern = [[0, 0, 1], -1]
+    gap_in_hops = 0.0019999992499974972
+    rest_rate = 0.0008660250790238284
+    k = 0.023794543697467693
+    pencil = 0.023811009826748813
+    ratio_k3 = 0.9979268315204216
+    electron_share = 0.20883908393253764
+    sideways = 1.118806361916564e-07
+V6d ceilings
+    light_energy_eV = 3324000000000000.0
+    cubic_edge_m = 7.300866961142505e-32
+    cubic_diagonal_m = 1.2645472515999809e-31
+    diamond_m = 2.5253172503836937e-41
+V7 diamond
+    contacts_per_volume = 1.2990381056766576
+    sum_over_pencil = [1.000648473770663, 1.000694845187422]
+    ceiling_burst_m = 5.914509094399683e-35
+    ceiling_galaxy_m = 7.435914139748511e-37
+    alike_to_at_5e_28 = {'burst': 4.068394414283287e-11, 'galaxy': 5.735173269051168e-14}
+    ceiling_if_uneven_by_1_per_cent_m = 1.602019137477278e-35
+    ceiling_if_uneven_by_1e_6_m = 7.435914139748507e-33
+V7 srs
+    contacts_per_volume = 0.5303300858899105
+    sum_over_pencil = [1.001599139467483, 1.0016688403836929]
+    ceiling_burst_m = 4.3875979899859334e-35
+    ceiling_galaxy_m = 5.516231594632459e-37
+    alike_to_at_5e_28 = {'burst': 2.5994725563603584e-11, 'galaxy': 3.664449411917796e-14}
+    ceiling_if_uneven_by_1_per_cent_m = 1.1884360705726063e-35
+    ceiling_if_uneven_by_1e_6_m = 5.516231594632456e-33
+V8 the others alone
+    cavity_m = 3.213016900750453e-15
+    sharpness_m = 1.915795926213592e-20
+    shortened_electron_m = 1.9157959262135922e-22
+    weaker_than_arrival_times_by = [6067629158042.748, 36178892.243106626, 361788.9224310662]
+V9 the count
+    rank = 5
+    dials = 6
+    free_direction = {'spacing': 1.0, 'inertia': 1.0, 'stiffness': -1.0, 'hop': -1.0, 'link': -0.0, 'pull': -0.0}
+    rank_if_stiffness_is_pull_times_spacing = [5, 'of 5 dials: spacing, inertia, hop, link, pull']
+V10 as an energy
+    hbar_c_over_d_GeV = 394653960799.99994
+    joule = 63.230535450931185
+    electrons = 772318535683879.5
+    size_ratio_greatest_to_least = 3.2403703491407168
+    top_of_band_over_E2 = {'srs': 0.6614378277661478, 'diamond': 0.5773502691896262, 'simple cubic': 0.5773502691896258}
+    top_of_band_GeV = {'srs': 456392101158.64197, 'diamond': 398371685740.84204, 'simple cubic': 398371685740.84186}
+    top_of_band_Hz = {'srs': 1.1035511910206481e+35, 'diamond': 9.632584506877702e+34, 'simple cubic': 9.632584506877697e+34}
+    electron_Hz = 1.2355899640927048e+20
