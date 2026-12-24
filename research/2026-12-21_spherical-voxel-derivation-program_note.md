@@ -1363,3 +1363,8 @@ His answer of 04:03Z, "Fixed makes sense", taken as the working model. Five line
 **2026-12-24, 04:12Z, ports at fixed places: result.**
 `research/2026-12-24_with-four-fixed-ports-the-voxels-lock-in-step-and-a-two-and-a-three-come-out-of-the-steps-but-no-finite-pattern-of-seats-is-held_result.md`.
 The voxels lock in step, twelve ways; a two and a three come out of the steps; no finite pattern of seats is held.
+
+**2026-12-24, 04:14Z, one port locked to one neighbor: test note.**
+`research/2026-12-24_one-port-locked-to-one-neighbor-is-that-pair-a-locked-stable-soliton-and-is-it-the-electron-definitions-and-tests_prereg.md`.
+His idea of 04:11Z and 04:12Z. Six lines fixed, none worked: whether any level falls below the rest rate, what the pair costs, whether it catches a charge, and
+what would set its size.
