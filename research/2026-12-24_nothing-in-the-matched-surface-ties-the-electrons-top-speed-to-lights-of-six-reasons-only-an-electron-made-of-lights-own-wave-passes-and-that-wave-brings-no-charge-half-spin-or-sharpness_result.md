@@ -127,3 +127,9 @@ Read today, through a page reader that works from stored copies:
 - From memory, not looked up: the smallest two-part walk on the body-centered net (I. Bialynicki-Birula, 1994); the sharpness figure of $10^{-19}$ m; the collapse of self-held light in three directions.
 
 Scripts and saved outputs: `research/2026-12-23_spherical-voxel-working-scripts/speeds/`.
+
+## 11. Correction, added 19:47Z
+
+**One figure in section 4 is withdrawn: voxels closer than $8\times10^{-32}$ m for electrons of 2.3 PeV, under "One wave".** I set light's own slowing against a limit that holds for an electron *faster* than light. An electron made of light's wave would be slower and not faster, so that limit does not apply to it. How a trapped pattern slows at such energies has not been worked, so this reading gives no ceiling of its own yet. The branch's ceilings from light's arrival times and from air showers do not depend on it. No fixed line used the figure, and the answer in section 1 does not change.
+
+For the reading with two kinds of wave, the pair-making step on this branch (section 9BA of the living document) finds that a very fast electron would outrun light along a cube axis, which asks for neighbors closer than about $1.1\times10^{-31}$ m with electrons of 2.3 PeV. By hand, from its figures, I get the same.
