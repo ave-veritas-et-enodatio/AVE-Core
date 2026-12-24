@@ -1402,3 +1402,7 @@ The coat is the surface light already rides, in step on each voxel and loose acr
 **2026-12-24, 05:05Z, the weight of a one-voxel lock, and whether a (2,3) could take it away: test note.**
 `research/2026-12-24_can-a-lock-of-one-voxel-ever-weigh-as-little-as-an-electron-every-way-its-cost-could-stop-counting-and-whether-a-2-3-could-take-it-away-definitions-and-tests_prereg.md`.
 Nine lines fixed, none worked. The voxel-size step, worked apart: `research/2026-12-24_nothing-in-the-medium-sets-the-voxels-size-the-old-figure-is-a-right-ceiling-air-showers-lower-it-energy-is-the-better-handle-and-the-four-port-electron-needs-one-more-hop_result.md`.
+
+**2026-12-24, 05:08Z, the weight of a one-voxel lock, and whether a (2,3) could take it away: result.**
+`research/2026-12-24_a-lock-of-one-voxel-can-never-be-the-electron-its-cost-cannot-be-paid-screened-or-pushed-lightly-and-a-2-3-round-its-ports-only-adds-to-it_result.md`.
+A lock of one voxel can never be the electron in this medium: its cost cannot be paid, tuned, screened or pushed lightly. A (2,3) adds to it. A winding can count states that cost nothing, but the link's four parts let them go. Eight of nine lines hold; the ninth fails for the positron at the largest rate.

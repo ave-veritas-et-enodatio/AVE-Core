@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 05:05Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with nine lines fixed, none worked, on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 05:08Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -368,6 +368,7 @@ The reasoning is in sections 8 and 9 of
 | 34 | A voxel with four shut ports catches a charge only while its neighbors keep their other three ports open, or nearly all. The group is pointlike and far too heavy: it answers light and magnets nothing like an electron. A constant pressure can set the electron's size and cannot shut a voxel | tested on the four-port net at two rest rates; the rim of a contact is added by hand; nothing found that takes the lock's cost off the weight | `research/2026-12-24_a-locked-center-with-four-neighbors-trapped-turns-can-shut-it-exactly-the-caught-charge-is-pointlike-the-neighbors-keep-three-ports-open-and-a-constant-pressure-sets-a-size-but-locks-no-voxel_result.md` |
 | 35 | One blocked voxel cannot trap a current that runs round its outside, and neither can any closed loop of up to twelve blocked voxels. A coat in step across all ports would stop light | every loop shape up to twelve on the four-port net; one of fourteen does trap a turn | `research/2026-12-24_one-superconducting-coat-is-the-surface-light-already-rides-in-step-on-each-voxel-and-loose-across-the-ports-and-one-blocked-voxel-traps-no-current-round-its-outside_result.md` |
 | 36 | On the four-port net with one plain hop, a fast electron outruns light and a fast positron lags, at any grain allowed | exact levels, 25 directions, eight meetings, checked two ways; a further hop of a twelfth cancels it, by hand | `research/2026-12-24_nothing-in-the-medium-sets-the-voxels-size-the-old-figure-is-a-right-ceiling-air-showers-lower-it-energy-is-the-better-handle-and-the-four-port-electron-needs-one-more-hop_result.md` |
+| 37 | A lock of one voxel as the electron: nothing found can pay for its cost, tune it safely, make it light to push, or screen it; a (2,3) round its ports adds to it | an argument for any net, checked at every filling of 1,024 voxels; sums and curvatures on the four-port net | `research/2026-12-24_a-lock-of-one-voxel-can-never-be-the-electron-its-cost-cannot-be-paid-screened-or-pushed-lightly-and-a-2-3-round-its-ports-only-adds-to-it_result.md` |
 
 ## 6. What failed or is closed
 
@@ -410,6 +411,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | One port locked to one neighbor as the electron | **No.** It holds no charge, nothing keeps it shut, and it weighs some 10^14 electrons | row 32 above; section 9U |
 | His circulating current as the (2,3) lock | **A form of it, not yet the lock.** The ports make his tetrahedron, and the background forces a half-turn current that stays. Two and three are not picked | row 33 above; section 9V |
 | His whole picture: a locked center, turns in it, four neighbors, a constant push | **A consistent lock with a pointlike charge, and not the electron's weight.** Whole numbers keep it shut; two and three are not picked | row 34 above; section 9W |
+| Weight, if the electron is a lock made of the grain's own parts | **No.** It weighs at the grain's level and is as heavy to push. Light things live in the ripple | row 37 above; section 9Y |
 
 ## 7. How the steps fit together
 
@@ -1949,7 +1951,8 @@ Circuit drawing: `research/2026-12-23_spherical-voxel-working-scripts/turns/circ
 | Four Ys as a tetrahedron of ports on one voxel, with trapped turns | his | worked: a real place; turns are held if each port is a hole in a lossless skin; two and three are not picked |
 | A circulating current on a ring of voxels, toroidal and poloidal | his | worked: the medium forces half a turn that stays; two and three would need a strong, handed coupling of the two ways round |
 | Three voxels docked through a fourth to balance | his | worked: they cancel, or leave one unit; no lock |
-| Trapped turns at all four ports, as what keeps them locked | his picture as a whole; the way a turn shuts a port is mine | worked: they shut it exactly if a contact has a rim; heavy (section 9W, the present candidate) |
+| Trapped turns at all four ports, as what keeps them locked | his picture as a whole; the way a turn shuts a port is mine | worked: they shut it exactly if a contact has a rim; heavy (section 9W), and closed as the electron by its weight (section 9Y) |
+| A (2,3) as a knotted line, the simplest knot | his | put forward 05:00Z; taken up next (section 9Y) |
 
 He proposed the three between 04:23Z and 04:28Z, spoken, machine-transcribed. When told
 that voxels on neither net form triangles, he said: "The voxels don't, but what about the
@@ -1976,7 +1979,7 @@ right?"
   numbers on its two sides. So trapped turns at all four ports might be what keeps them locked,
   and a voxel with four locked ports is the one thing found that catches a charge by itself.
 
-## 9W. The present candidate: his whole picture, a locked center with four neighbors, trapped turns and a constant pressure on the ports
+## 9W. The candidate up to 05:08Z, since closed by its weight (section 9Y): his whole picture, a locked center with four neighbors, trapped turns and a constant pressure on the ports
 
 **Status, 2026-12-24, 04:53Z: worked.** Nine lines: eight hold, five of them bookkeeping or
 textbook; Q63 fails, usefully. Test note: `research/2026-12-24_a-locked-center-its-four-neighbors-trapped-turns-and-a-constant-pressure-on-the-ports-can-they-hold-each-other-definitions-and-tests_prereg.md`.
@@ -2040,20 +2043,32 @@ to break that surface of superconduction. To cause recirculation."
   current runs on the center's own skin, round its ports.
 - A break lets a current be kept. It does not start one.
 
-## 9Y. The lock's weight, and whether a (2,3) could take it away: his choice, his question, and the lines fixed (none worked)
+## 9Y. The lock's weight, and whether a (2,3) could take it away: his choice, his question, and the step's result
 
-**Status, 2026-12-24, 05:05Z: defined; nine lines fixed; none worked.** Test note:
+**Status, 2026-12-24, 05:08Z: worked.** Nine lines: eight hold; Q79 holds for the electron and fails for
+the positron at the largest rate. Test note:
 `research/2026-12-24_can-a-lock-of-one-voxel-ever-weigh-as-little-as-an-electron-every-way-its-cost-could-stop-counting-and-whether-a-2-3-could-take-it-away-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_a-lock-of-one-voxel-can-never-be-the-electron-its-cost-cannot-be-paid-screened-or-pushed-lightly-and-a-2-3-round-its-ports-only-adds-to-it_result.md`.
 
 By a tap at 04:56Z he chose "Go after the weight". Spoken, machine-transcribed, 04:59Z: "Could
 the 2-3 do this screening of the weight?"
 
-What will be asked: every way the lock's cost could fail to count as weight (that it is not a
-cost, that something pays for it, that it is tuned away, that the lock is light to push, that
-the grain is larger); whether a (2,3) adds to the cost or lowers it; and whether a winding makes
-sure of a state that costs nothing.
+- **No way was found for the lock's cost to stop counting.** It is always a cost, on any net. What
+  the medium has of the other sign pays 0.8 per cent of it. Tuning would need one part in
+  $10^{15}$, and past that, empty space fills with locks. A lock is also heavy to push: at least a
+  hop's worth, $6.7\times10^{14}$ electrons. The grain would have to be the electron's own length.
+  So **a lock of one voxel can never be the electron.** What it does do stands (sections 9U to 9X).
+- **A (2,3) does not take the weight away; it adds.** Charge can be screened because it comes in
+  plus and minus. The energy of a turn goes as its square. A (2,3) round the ports costs 6.5 times
+  the cheapest set, and on a three-place rim the port with 3 turns is not shut.
+- **A winding can make states that cost nothing,** two for each turn on simple cubic, so two or
+  three could set how many. This medium does not make sure of them: the link has four parts, and
+  a little of a third part lifts them all.
+- **What is light is the wave,** whose inertia is its rest energy over light's speed squared, both
+  set by the ripple. So whatever the electron is, it is made in the ripple and not of the grain's
+  own parts (*mine*).
 
-**His next candidate, recorded and not started: the (2,3) as a knotted line.** Spoken,
+**His next candidate, taken up next: the (2,3) as a knotted line.** Spoken,
 machine-transcribed. 05:00Z: "Right, but if you look back in the history of AVE core, why did we
 pick 2-3 to begin with? Has to do with the Taurus. Not and it being the easiest way to tie a
 knot. And it's a fundamental lock. If we're talking about a fundamental stable charged particle,
@@ -2341,3 +2356,5 @@ document doesn't have to be one page."
 - **2026-12-24, 05:05Z by the clock as read now.** Section 9Y added: the lock's weight, his question
   whether a (2,3) could take it away, and his next candidate, a knotted line; nine lines fixed,
   none worked. Section 9Z and row 36 added from the voxel-size step.
+- **2026-12-24, 05:08Z by the clock as read now.** Section 9Y filled from the result; row 37 and a row in
+  section 7 added; the locked center is closed as a candidate for the electron, by its weight.
