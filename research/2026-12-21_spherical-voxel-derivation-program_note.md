@@ -1482,3 +1482,7 @@ No missing voxel, slip, wrong stacking or whirl carries a charge. A port turned 
 **2026-12-24, 15:35Z, spin one-half and exclusion as black boxes: test note.**
 `research/2026-12-24_spin-one-half-and-exclusion-as-black-boxes-what-must-the-ports-do-definitions-and-tests_prereg.md`.
 Six lines fixed, none worked by script; most known by head and said so.
+
+**2026-12-24, 15:39Z, spin one-half and exclusion as black boxes: result.**
+`research/2026-12-24_spin-one-half-and-exclusion-as-black-boxes-half-a-unit-of-turning-at-each-contact-and-a-sign-by-order-at-each-voxel-neither-brings-the-other-but-the-electron-needs-both_result.md`.
+Spin one-half is half a unit of turning at each contact, either way round; exclusion is a sign by order at each voxel. At the ports neither brings the other, but the medium's one electron needs both. Both are put in. Six lines hold, most of them known by head.

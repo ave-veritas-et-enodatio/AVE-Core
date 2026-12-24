@@ -1,0 +1,7 @@
+{
+ "none": 1,
+ "one unit": 1,
+ "half a unit": -1,
+ "half a unit, other way": -1,
+ "one and a half": -1
+}

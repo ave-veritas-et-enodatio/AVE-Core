@@ -1,0 +1,38 @@
+{
+ "no turning, order sign 1": {
+  "two orders differ by": [
+   1
+  ],
+  "swap gives": [
+   1
+  ],
+  "full turn gives": 1
+ },
+ "half unit, order sign 1": {
+  "two orders differ by": [
+   1
+  ],
+  "swap gives": [
+   1
+  ],
+  "full turn gives": -1
+ },
+ "no turning, order sign -1": {
+  "two orders differ by": [
+   -1
+  ],
+  "swap gives": [
+   -1
+  ],
+  "full turn gives": 1
+ },
+ "half unit, order sign -1": {
+  "two orders differ by": [
+   -1
+  ],
+  "swap gives": [
+   -1
+  ],
+  "full turn gives": -1
+ }
+}
