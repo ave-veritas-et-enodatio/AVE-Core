@@ -1642,3 +1642,7 @@ Of ten lines seven hold and three fail as worded. With a partner voxel and gap c
 **2026-12-24, 23:16Z, a line as a pair of wires: result.**
 `research/2026-12-24_a-line-with-a-current-out-along-one-edge-and-back-along-the-other-gives-half-spin-exclusion-and-the-tie-to-motion-by-one-rule-if-the-strip-is-limp-and-its-wires-are-whole_result.md`.
 All seven lines hold; four of them could hardly fail. Running time backward swaps the go and the return current, which is the strip turned over; twice is a full twist and counts minus. So one rule gives half spin, exclusion and the tie of spin to motion, if the strip is limp and its wires stay whole. Not supplied: the minus, the pair of currents, and one light electron.
+
+**2026-12-24, 23:33Z, if the boundary differs from place to place: test note.**
+`research/2026-12-24_if-the-boundary-differs-from-place-to-place-what-light-and-the-electron-would-do-and-how-much-difference-measurement-leaves-room-for-definitions-and-tests_prereg.md`.
+Six lines fixed, none worked; what is known or expected is said.
