@@ -1,0 +1,47 @@
+{
+ "grains in a radius": 5.5,
+ "strength": 0.5,
+ "shape": 1,
+ "share": 0.5,
+ "eight levels, v/R": [
+  -7.844473768475746e-16,
+  -7.692414413784654e-17,
+  1.402822085924682e-16,
+  3.296110129627494e-16,
+  5.49351688271249e-16,
+  8.181389593575616e-16,
+  1.2085737141967479e-15,
+  1.4897344425765513e-15
+ ],
+ "weight, half their spread, v/R": 1.137090909712063e-15,
+ "their common shift, v/R": 4.592900631214883e-16,
+ "next level, v/R": 1.129256600942527,
+ "the medium changes under each shift by": [
+  2.3314683517128287e-15,
+  2.4424906541753444e-15,
+  2.275957200481571e-15,
+  3.6637359812630166e-15
+ ],
+ "top speed along each axis, v": [
+  0.7460408805847195,
+  0.7460408805847196,
+  0.7460408805847194
+ ],
+ "hand squared misses one by": 0.0016556312589047285,
+ "fixed phase, size and angle over pi": [
+  0.9999992986865169,
+  -0.5
+ ],
+ "half step misses the hand by": 0.0009119240875724577,
+ "what the shift does to the eight, angles over pi": [
+  -0.5,
+  -0.5,
+  -0.5,
+  -0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5
+ ],
+ "shifts along two axes trade places with a minus, miss": 1.3322676295501878e-15
+}

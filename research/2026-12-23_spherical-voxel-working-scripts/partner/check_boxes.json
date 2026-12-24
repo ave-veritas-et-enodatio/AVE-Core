@@ -1,0 +1,16 @@
+{
+ "two, box 8, four draws in full, largest difference, v/a": 1.3877787807814457e-16,
+ "one, box 6, four draws in full, largest difference, v/a": 1.4200922555940299e-11,
+ "one wave, box 6, second order over unevenness squared; drawn": [
+  -0.2941493289619311,
+  -0.3116892007745926
+ ],
+ "one wave, box 8, second order over unevenness squared; drawn": [
+  -0.2947847696293989,
+  -0.3042430576112887
+ ],
+ "one wave, box 10, second order over unevenness squared; drawn": [
+  -0.295146775892664,
+  -0.29561771027302436
+ ]
+}

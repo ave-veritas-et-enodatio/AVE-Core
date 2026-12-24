@@ -1634,3 +1634,7 @@ Seven lines fixed, none worked by script; what is expected by head is said.
 **2026-12-24, 22:47Z, which partner lets voxel and gap be exactly alike: test note.**
 `research/2026-12-24_which-partner-lets-voxel-and-gap-be-exactly-alike-a-twin-or-the-up-and-down-quarks-the-weight-as-a-leak-between-the-two-sides-and-what-it-costs-definitions-and-tests_prereg.md`.
 Ten lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant; worked while the card waits.
+
+**2026-12-24, 23:13Z, which partner lets voxel and gap be exactly alike: result.**
+`research/2026-12-24_with-a-partner-voxel-and-gap-can-be-exactly-alike-and-the-electrons-weight-is-the-small-difference-between-them-the-partner-nature-offers-is-the-up-and-down-quark-together-and-the-price-is-a-proton-that-may-decay_result.md`.
+Of ten lines seven hold and three fail as worded. With a partner voxel and gap can be exactly alike, and the small difference between them is the electron's weight and stays small by itself. The count allows the up and the down quark together. The price is a proton that may decay, and nobody has built such a medium.

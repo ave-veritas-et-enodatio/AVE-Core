@@ -1,0 +1,57 @@
+{
+ "electron's weight at 5e-28 m, v/a": 1.294802537808459e-15,
+ "sum over the net less 4 pi/p^2 at p = 0.01": -2.837293036180199,
+ "grain of two waves": {
+  "0.1": {
+   "exchange, over alpha": 0.658219738040877,
+   "density, over alpha": 0.7889202004882951,
+   "change of the weight": 0.010560290355012276,
+   "constant beside ln(1/m)": 2.2437391066055863
+  },
+  "0.01": {
+   "exchange, over alpha": 1.3872409774369507,
+   "density, over alpha": 0.795633932926039,
+   "change of the weight": 0.015929207845326757,
+   "constant beside ln(1/m)": 2.2525335961137554
+  },
+  "0.001": {
+   "exchange, over alpha": 2.1201154505370607,
+   "density, over alpha": 0.795741643183973,
+   "change of the weight": 0.02127803726757254,
+   "constant beside ln(1/m)": 2.2526799455695468
+  },
+  "0.0001": {
+   "exchange, over alpha": 2.8530502193117058,
+   "density, over alpha": 0.7957431239536297,
+   "change of the weight": 0.026626531494584393,
+   "constant beside ln(1/m)": 2.252681989693535
+  },
+  "1e-06": {
+   "exchange, over alpha": 4.318921406436328,
+   "density, over alpha": 0.7957431430264432,
+   "change of the weight": 0.0373235105139254,
+   "constant beside ln(1/m)": 2.2526820162041155
+  },
+  "1.295e-15": {
+   "exchange, over alpha": 10.833103426556036,
+   "density, over alpha": 0.795743143029166,
+   "change of the weight": 0.08485979344438684,
+   "constant beside ln(1/m)": 2.252680760889433
+  }
+ },
+ "for each factor of e, over alpha/pi": {
+  "1e-2 to 1e-3": 1.0000635587610796,
+  "1e-3 to 1e-4": 1.0000008877517688,
+  "1e-2 to 1e-4": 1.000032223256424
+ },
+ "grain of one wave": {
+  "weight of its own, v/a": -0.0019231112203129909,
+  "over alpha": -0.2635354672636998,
+  "in electrons": 1485254441629.3677
+ },
+ "the same with fewer points": {
+  "two waves, at the electron's weight": 0.0848597929402133,
+  "one wave, over alpha": -0.263535472462517
+ },
+ "with the moving part, standard, 3 alpha/2 pi for each factor of e": 0.11944083407942395
+}

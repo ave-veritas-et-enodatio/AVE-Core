@@ -1,0 +1,120 @@
+{
+ "price": {
+  "energy of the spacing, GeV": 394653960800.0,
+  "life at 5e-28 m, years": {
+   "as it stands": 4.671724253428811e+18,
+   "with the force three times as strong on the way down": 5.190804726032013e+17
+  },
+  "too short by": 5137289509838943.0,
+  "largest spacing, m": {
+   "as it stands": 5.905905507386166e-32,
+   "three times": 3.4097761344978965e-32
+  },
+  "finer than the present ceiling by": 8466.102266192367,
+  "electron's weight there, over the top scale": 1.5293962878041124e-19
+ },
+ "one bend": {
+  "5e-28 m": {
+   "energy, GeV": 394653960800.0,
+   "electron, up, down as measured, run up": [
+    1,
+    1.2253333155782864,
+    2.727867882417115
+   ],
+   "with equal weights there, at 2 GeV, MeV": {
+    "up": 1.7627856621041968,
+    "down": 1.7229573434602756
+   },
+   "neutron less proton, MeV": -1.0395147098357014,
+   "energy set free when hydrogen turns into a neutron, MeV": 1.5505136598357012
+  },
+  "6e-32 m": {
+   "energy, GeV": 3288783006666667.0,
+   "electron, up, down as measured, run up": [
+    1,
+    1.0814194650862419,
+    2.4440382444685262
+   ],
+   "with equal weights there, at 2 GeV, MeV": {
+    "up": 1.997374811288183,
+    "down": 1.9230468306448492
+   },
+   "neutron less proton, MeV": -1.0737427209532289,
+   "energy set free when hydrogen turns into a neutron, MeV": 1.5847416709532287
+  },
+  "down less up needed for hydrogen to last, MeV": 1.5229910051587299,
+  "as measured, MeV": 2.54
+ },
+ "twin": {
+  "shift of the magnetic moment by a loop of a twin": 8.464133211485027e-08,
+  "over the agreement of 1e-12": 84641.33211485027
+ },
+ "ring": {
+  "45.6 GeV, 48 hours": {
+   "path, m": 51804136742400.0,
+   "random part allowed, over hbar c / spacing, at 5e-28 m": 6.739758559538889e-11
+  },
+  "the same, one hour": {
+   "path, m": 1079252848800.0,
+   "random part allowed, over hbar c / spacing, at 5e-28 m": 4.669441702347435e-10
+  },
+  "that over the electron's own weight": 52052.404615659674,
+  "random part allowed at 6e-32 m": 6.152529658663291e-09,
+  "voxel repeats in the electron's own length cubed": 4.6066940953828205e+44,
+  "what a random part of the allowed size leaves on the average over them, over the electron's weight": 2.4251919048837466e-18
+ },
+ "heavy": {
+  "muon, charm, strange": [
+   1,
+   2.9516538219162007,
+   0.2585776475709823
+  ],
+  "tau, top, bottom": [
+   1,
+   52.0770111951953,
+   0.731955178946446
+  ],
+  "top over electron": 186357.31036034456,
+  "top's weight there over the spacing's energy": 2.3059100468949378e-10,
+  "the electron's": 1.2373595875773158e-15,
+  "174 GeV over the spacing's energy": 4.4114595897399134e-10
+ },
+ "tremble": {
+  "5e-28 m": {
+   "offset of the share that is the electron's weight": 2.847827023813807e-16,
+   "swing of the share at one voxel, rms": {
+    "1": 0.07258615570478988,
+    "3": 0.12572290960680158
+   },
+   "the same as a path of the boundary, over R": {
+    "1": 0.07561057885915613,
+    "3": 0.13096136417375165
+   },
+   "swing over offset": {
+    "1": 254882600304784.6,
+    "3": 441469613693157.5
+   },
+   "voxels in the electron's own length cubed": 2.992135585548972e+44,
+   "unsteadiness of the mean over them, over the offset": 2.0299986941013223e-08,
+   "stiffness needed to bring the swing under the offset, over the natural one": 1.233027567034469e+29
+  },
+  "5.5e-31 m": {
+   "offset of the share that is the electron's weight": 3.1326097261951873e-19,
+   "swing of the share at one voxel, rms": {
+    "1": 0.07258615570478988,
+    "3": 0.12572290960680158
+   },
+   "the same as a path of the boundary, over R": {
+    "1": 0.07561057885915613,
+    "3": 0.13096136417375165
+   },
+   "swing over offset": {
+    "1": 2.3171145482253146e+17,
+    "3": 4.0133601244832506e+17
+   },
+   "voxels in the electron's own length cubed": 2.2480357517272527e+53,
+   "unsteadiness of the mean over them, over the offset": 6.732743993245533e-10,
+   "stiffness needed to bring the swing under the offset, over the natural one": 1.019031047135925e+35
+  }
+ }
+}

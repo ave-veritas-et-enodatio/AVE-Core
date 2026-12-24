@@ -1,0 +1,46 @@
+{
+ "10 steps, strength 1.0, share 0.5": {
+  "all levels at once (size of the eight, next)": [
+   4.574616616158098e-13,
+   0.9142954098357076
+  ],
+  "search": [
+   6.522831320215916e-16,
+   0.9142954098380808
+  ],
+  "largest difference, v/R": 2.3732127374387346e-12
+ },
+ "10 steps, strength 0.5, share 0.48": {
+  "all levels at once (size of the eight, next)": [
+   0.04235081124221443,
+   1.2122963043306005
+  ],
+  "search": [
+   0.04235081124202503,
+   1.2122963043323496
+  ],
+  "largest difference, v/R": 1.7490453529944716e-12
+ },
+ "14 steps, strength 0.5, share 0.5": {
+  "all levels at once (size of the eight, next)": [
+   3.659538699263476e-12,
+   1.205899218366354
+  ],
+  "search": [
+   7.331375090346981e-16,
+   1.2058992183684365
+  ],
+  "largest difference, v/R": 3.658805561754441e-12
+ },
+ "14 steps, strength 1.0, share 0.48": {
+  "all levels at once (size of the eight, next)": [
+   0.0445517809741007,
+   0.8402090464173296
+  ],
+  "search": [
+   0.04455178096959633,
+   0.840209046421055
+  ],
+  "largest difference, v/R": 4.5043690999335695e-12
+ }
+}

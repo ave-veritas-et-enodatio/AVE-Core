@@ -1,0 +1,32 @@
+{
+ "proton's life, years": {
+  "other units": 4.671724264559228e+18,
+  "first": 4.671724253428811e+18,
+  "ratio less one": 2.3825073025562915e-09
+ },
+ "largest spacing, m": {
+  "other units": 5.905905510903882e-32,
+  "first": 5.905905507386166e-32,
+  "ratio less one": 5.956268811502241e-10
+ },
+ "electron's weight, v/a": {
+  "other units": 1.294802537989755e-15,
+  "first": 1.294802537808459e-15,
+  "ratio less one": 1.400182192412558e-10
+ },
+ "twin in the moment": {
+  "other units": 8.464133211467271e-08,
+  "first": 8.464133211485027e-08,
+  "ratio less one": -2.0977664050292333e-12
+ },
+ "random part": {
+  "other units": 6.739758557434803e-11,
+  "first": 6.739758559538889e-11,
+  "ratio less one": -3.1219016261019306e-10
+ },
+ "own weight of one wave, electrons": {
+  "other units": 1485254441419.847,
+  "first": 1485254441629.3677,
+  "ratio less one": -1.410672689772241e-10
+ }
+}

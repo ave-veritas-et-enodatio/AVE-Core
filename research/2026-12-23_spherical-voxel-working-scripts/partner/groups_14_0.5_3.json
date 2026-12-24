@@ -1,0 +1,26 @@
+{
+ "grains in a radius": 3.5,
+ "strength": 0.5,
+ "shape": 3,
+ "what the half step multiplies by, largest miss of +i or -i": 1.4456898615017772e-15,
+ "times +i": {
+  "waves": 4,
+  "product of the three speeds, over i": -0.586210315296809,
+  "how far it is from one number for all four": 0.0020122001354064695,
+  "speeds along the three best axes, v": [
+   0.8356717159660254,
+   0.8358959510167914,
+   0.8392001085492383
+  ]
+ },
+ "times -i": {
+  "waves": 4,
+  "product of the three speeds, over i": 0.5862103152968082,
+  "how far it is from one number for all four": 0.0022379856470836636,
+  "speeds along the three best axes, v": [
+   0.8356717159660249,
+   0.835895951016791,
+   0.8392001085492379
+  ]
+ }
+}

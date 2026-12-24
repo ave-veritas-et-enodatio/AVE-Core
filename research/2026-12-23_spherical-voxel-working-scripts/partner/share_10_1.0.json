@@ -1,0 +1,44 @@
+{
+ "grains in a radius": 2.5,
+ "strength": 1.0,
+ "rows": [
+  {
+   "share": 0.48000000000000004,
+   "eight levels, v/R": [
+    -0.05992691342576351,
+    -0.05992691342576345,
+    -0.05992691342576323,
+    -0.059926913425762875,
+    0.05992691342576246,
+    0.0599269134257626,
+    0.059926913425762826,
+    0.05992691342576303
+   ],
+   "weight, half their spread, v/R": 0.05992691342576327,
+   "their common shift, v/R": -2.732189474663471e-16,
+   "next level, v/R": 0.8974426013169707,
+   "largest less smallest of the eight sizes": 1.0547118733938987e-15,
+   "above nought": 4,
+   "weight for each unit of share": 2.9963456712881693
+  },
+  {
+   "share": 0.46,
+   "eight levels, v/R": [
+    -0.11695315652360218,
+    -0.11695315652360184,
+    -0.11695315652360162,
+    -0.11695315652360155,
+    0.1169531565236013,
+    0.11695315652360143,
+    0.11695315652360155,
+    0.11695315652360176
+   ],
+   "weight, half their spread, v/R": 0.11695315652360197,
+   "their common shift, v/R": -1.5612511283791264e-16,
+   "next level, v/R": 0.8920681351516528,
+   "largest less smallest of the eight sizes": 8.743006318923108e-16,
+   "above nought": 4,
+   "weight for each unit of share": 2.9238289130900506
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "two": {
+  "0.2, 8": {
+   "draws": 160,
+   "spread, root mean square": 0.023123643006503075,
+   "signed weight, mean": 0.0006399145919692223,
+   "its standard error": 0.0006529457566313514,
+   "mean over unevenness squared": 0.015997864799230554,
+   "mean over standard error": 0.9800425004224567,
+   "least overlap": 0.9423370937248267
+  },
+  "0.2, 12": {
+   "draws": 120,
+   "spread, root mean square": 0.012414595688187976,
+   "signed weight, mean": 0.0001970220641459411,
+   "its standard error": 0.0004372129014438049,
+   "mean over unevenness squared": 0.004925551603648526,
+   "mean over standard error": 0.4506318626356098,
+   "least overlap": 0.9558866647066967
+  },
+  "0.2, 16": {
+   "draws": 80,
+   "spread, root mean square": 0.008424976837050936,
+   "signed weight, mean": 4.4557797193847905e-06,
+   "its standard error": 0.00035828885954831773,
+   "mean over unevenness squared": 0.00011139449298461974,
+   "mean over standard error": 0.01243627760294316,
+   "least overlap": 0.9723249659285653
+  },
+  "0.2, 20": {
+   "draws": 60,
+   "spread, root mean square": 0.0059106795176112345,
+   "signed weight, mean": 0.00014572054443594203,
+   "its standard error": 0.0002781573471091686,
+   "mean over unevenness squared": 0.00364301361089855,
+   "mean over standard error": 0.5238781069433731,
+   "least overlap": 0.973536636674595
+  }
+ },
+ "one": {
+  "0.2, 6": {
+   "draws": 120,
+   "spread, root mean square": 0.012770221255303358,
+   "signed weight, mean": -0.012467568030983707,
+   "its standard error": 0.0002527862981486782,
+   "mean over unevenness squared": -0.3116892007745926,
+   "mean over standard error": -49.32058470847503,
+   "least overlap": 0.31140546594697627
+  },
+  "0.2, 8": {
+   "draws": 80,
+   "spread, root mean square": 0.012277473869088963,
+   "signed weight, mean": -0.012169722304451552,
+   "its standard error": 0.00018188935883274118,
+   "mean over unevenness squared": -0.3042430576112887,
+   "mean over standard error": -66.90728024195404,
+   "least overlap": 0.30786043788722633
+  },
+  "0.2, 10": {
+   "draws": 48,
+   "spread, root mean square": 0.011882873128250598,
+   "signed weight, mean": -0.011824708410920976,
+   "its standard error": 0.0001708288862926799,
+   "mean over unevenness squared": -0.29561771027302436,
+   "mean over standard error": -69.2196072194827,
+   "least overlap": 0.11105496831253045
+  }
+ },
+ "power of the box in the spread": -1.4758967561713592,
+ "by head, 0.2 sqrt 7 L^-1.5 over the spread": {
+  "8": 1.0113180981370653,
+  "12": 1.0253557385315752,
+  "16": 0.9813644603408729,
+  "20": 1.0009136454568872
+ }
+}
