@@ -1606,3 +1606,7 @@ Eight lines fixed, none worked by script; what is expected by head is said.
 **2026-12-24, 21:17Z, what tells a voxel from a gap: result.**
 `research/2026-12-24_one-electron-on-the-voxels-surface-means-voxel-and-gap-are-two-unlike-states-of-one-medium-a-one-sided-push-then-comes-by-itself-but-likeness-can-no-longer-be-why-they-are-nearly-equal-and-light-cannot-tell-which-is-which_result.md`.
 Of nine lines six hold, two fail and one holds in its first half only. One electron on the voxels' surface asks for two unlike states of one medium, and those bring a one-sided push with them. Exactly alike sides give electrons without weight only in even numbers. Light cannot tell which side is which. What holds the two states so nearly at one energy is open.
+
+**2026-12-24, 21:52Z, what could hold voxel and gap so nearly at one energy: test note.**
+`research/2026-12-24_what-could-hold-voxel-and-gap-so-nearly-at-one-energy-a-pot-at-the-boil-a-pile-at-its-edge-a-rule-of-the-medium-rare-whole-turns-of-lights-field-or-a-finer-grain-definitions-and-tests_prereg.md`.
+Eight lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant; worked while the card waits.
