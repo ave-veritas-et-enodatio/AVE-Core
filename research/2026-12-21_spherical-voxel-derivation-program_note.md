@@ -1538,3 +1538,7 @@ All nine lines hold, five of them known by head. Light is free as two waves if i
 **2026-12-24, 18:40Z, signal tools.**
 `research/2026-12-23_spherical-voxel-working-scripts/signal_tools/README.md`.
 A band map, a steady-state network analyzer and a reader for time records, checked against known answers. No test lines; tools only.
+
+**2026-12-24, 19:01Z, the two speeds: test note.**
+`research/2026-12-24_why-would-the-electrons-top-speed-be-lights-six-possible-reasons-on-the-matched-surface-definitions-and-tests_prereg.md`.
+Eight lines fixed, none worked by script; what is expected by head is said.
