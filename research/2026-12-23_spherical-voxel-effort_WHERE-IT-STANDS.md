@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 03:59Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on the three extra waves he chose to test (section 9R): they do not kill the twisted background, and a voxel with four fixed ports does not have them. Next is his question whether neighbors can line up and lock a (2,3). Earlier the same night: our net is the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 04:02Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the test note on his question whether neighboring voxels line up and whether a (2,3) wound into that is what locks the electron (section 9S: seven lines fixed, none worked). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -1822,6 +1822,17 @@ locked to one another and not to the stator.
 hbar d / c and the grip on twist at least 14.5 hbar c / d, so that Planck's constant does not
 shake the rings' signs loose, with the waves at light's speed. These are bounds and not values.
 
+## 9S. Do neighbors line up, and is a (2,3) in that what locks the electron? His question, and the lines fixed (none worked)
+
+**Status, 2026-12-24, 04:02Z: defined; seven lines fixed; none worked.** Test note: `research/2026-12-24_do-neighboring-voxels-line-up-and-is-a-2-3-wound-into-that-alignment-what-locks-the-electron-definitions-and-tests_prereg.md`.
+
+Spoken by him at 03:27Z, machine-transcribed: "Would it be possible for adjacent voxels to
+actually get polarized through this port? With each other? And if their orientation is locked
+into the future phase space, is that what's actually blocking the electron?" ("future" read as
+(2,3), "blocking" as locking.) Asked of the alignment: how far one voxel's turn pulls its
+neighbors; whether it can hold a (2,3); and what such a knot would weigh, how wide it would
+be, and whether it has the electron's charge and spin.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -2044,3 +2055,5 @@ document doesn't have to be one page."
   lines fixed and none worked; no published figure looked up yet.
 - **2026-12-24, 03:59Z by the clock as read now.** Section 9R rewritten from the result. Row 29, a
   row in section 6 and question 43 added; section 1 brought up to date.
+- **2026-12-24, 04:02Z by the clock as read now.** Section 9S added: do neighbors line up, and
+  is a (2,3) in that what locks the electron; seven lines fixed and none worked.

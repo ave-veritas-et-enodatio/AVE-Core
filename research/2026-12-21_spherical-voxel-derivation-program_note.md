@@ -1348,3 +1348,8 @@ limits, and whether four fixed ports on a voxel take the waves away.
 `research/2026-12-24_the-three-extra-waves-do-not-kill-the-twist-a-charge-that-rides-its-voxel-feels-none-the-oldest-light-leans-against-free-ones-and-four-fixed-ports-take-them-away_result.md`.
 They do not kill the twisted background. A charge that rides its voxel feels none; free ones are leaned against by the oldest light; four
 ports at fixed places on the voxel fit the background and leave no soft wave.
+
+**2026-12-24, 04:02Z, alignment and the (2,3): test note.**
+`research/2026-12-24_do-neighboring-voxels-line-up-and-is-a-2-3-wound-into-that-alignment-what-locks-the-electron-definitions-and-tests_prereg.md`.
+His question of 03:27Z. Seven lines fixed, none worked: how far neighbors follow, the whole number of a (2,3), its weight at the
+electron's width, its size, whether it holds charge, and a closed line that flips ring signs.
