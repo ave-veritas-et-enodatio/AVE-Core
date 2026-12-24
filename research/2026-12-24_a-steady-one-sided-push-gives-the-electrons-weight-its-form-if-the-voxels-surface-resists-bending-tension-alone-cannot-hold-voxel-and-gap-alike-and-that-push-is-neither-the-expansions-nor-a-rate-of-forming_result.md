@@ -112,7 +112,7 @@ An electron weighs less where the surface is less bent, so it pulls the surface 
 | "map pretty cleanly to cavitation" | In part. In cavitation a bubble above a critical size grows by itself and one below it shrinks. That size is the bend's radius, $5.8\times10^{-13}$ m, one and a half times the electron's own length. But in cavitation it marks a hilltop, and here a valley is needed. |
 | "A consistent cavitation rate?" | No. If the offset were voxels on their way to being born at today's rate of growth, each would have to take 43 s at the coarsest spacing, or 0.05 s at $5.5\times10^{-31}$ m. And the offset would then have followed the rate, which was 23,000 times today's. |
 
-**A lead, by head: standing starts.** In quantum mechanics a change that cannot be completed still leaves a small standing part in the lowest state. Its share falls off as an exponential of the barrier. A voxel forever starting in a gap, and never finishing, would be such a part. It has no rate, it does not drift, and it scatters nothing, because it belongs to the state of rest. The offset asks for an exponent of 36 to 45, an ordinary number where $3\times10^{-16}$ is not. This is the nearest thing I know of to what Grant described. It is not worked.
+**A lead, by head: standing starts.** In quantum mechanics a change that cannot be completed still leaves a small standing part in the lowest state. Its share falls off as an exponential of the barrier. A voxel forever starting in a gap, and never finishing, would be such a part. It has no rate, it does not drift, and it scatters nothing, because it belongs to the state of rest. The offset asks for an exponent of 36 to 45, an ordinary number where $3\times10^{-16}$ is not. This is the nearest thing I know of to what Grant described. It is not worked. *Added at 20:21Z:* it does not get round the largest mark against. Where the two sides are alike, a gap starting in a voxel is just as likely, and the two cancel exactly. So standing starts could say why the weight is so small, but not what tells the sides apart.
 
 ## 9. What counts against it, and where I was wrong
 
@@ -128,7 +128,7 @@ An electron weighs less where the surface is less bent, so it pulls the surface 
 
 What a voxel's surface is made of, or why it would be stiff. What tells a voxel from a gap. Why the push has its size. Nothing was followed in time: whether a disturbed surface really settles in the valley would take a run, and that needs Grant's word.
 
-**What could come next.** Standing starts: does a voxel that never finishes forming push on one side only, and what would its exponent be? What makes the surface stiff, starting with the electron's own sea. Or the sealed voxels of section 4, which need neither push nor stiffness.
+**What could come next.** First, what tells a voxel from a gap: what fills them, the two faces of the skin, a hand on the three-port net, or starts that never finish; and what each would show in measurements. Then what makes the surface stiff, beginning with the electron's own sea. Or the sealed voxels of section 4, which need neither push nor stiffness.
 
 ## 11. Checks that could have failed
 

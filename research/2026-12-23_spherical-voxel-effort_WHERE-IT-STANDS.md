@@ -2893,7 +2893,8 @@ rulings.
 - **A second way, with no push:** if voxels and gaps are held and each keeps the space it was born with, tension alone holds.
 - **A lead, by head: standing starts.** A voxel forever starting in a gap and never finishing would be a small standing part of
   the state of rest, with no rate, no drift and no scattering. Its share is an exponential, and the weight asks for an exponent
-  of 36 to 45.
+  of 36 to 45. It could say why the weight is small, but not what tells the sides apart: where they are alike, a gap starting in
+  a voxel is just as likely and cancels it.
 
 Picture, in `research/2026-12-23_spherical-voxel-working-scripts/pressure/`: hill_valley_push.png.
 
