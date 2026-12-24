@@ -1,0 +1,297 @@
+{
+ "lines": {
+  "Q610": {
+   "holds": true,
+   "text": "2.80e+16 J/m^3, 6.7e+29 times the light; growth 6.0e+12 times as fast"
+  },
+  "Q611": {
+   "holds": true,
+   "text": "339 and 548 times; helium at 1.96 times; least 2.65e+12 K"
+  },
+  "Q612": {
+   "holds": true,
+   "text": "latent heat below 6.8e-09 of dark energy; floor below 0.103 of the light; books' smaller figure 0.94 and 1.46"
+  },
+  "Q613": {
+   "holds": true,
+   "text": "sum 0.4463, 0.2356, 0.1195, 0.04801, 0.004804, 0.0004805 for 1, 2, 4, 10, 100, 1000 steps; backwards to 0.0e+00"
+  },
+  "Q614": {
+   "holds": true,
+   "text": "gas over gain 9.3e+23 and 7.6e+22; cell 2.691e-35 m; 2.39e+14 in each voxel"
+  },
+  "Q615": {
+   "holds": true,
+   "text": "today would be 79.0; far future measured 55.8"
+  },
+  "Q616": {
+   "holds": true,
+   "text": "8.5e-29 and 1.8e-73 for each"
+  },
+  "Q617": {
+   "holds": true,
+   "text": "gives way at -0.3774 of its energy density; bill 4.79e+06 W/m^3, 1.4e+33 times dark energy's"
+  },
+  "Q618": {
+   "holds": true,
+   "text": "6 of 12 miss: cut-off, K, from the 1.6 MeV beside it; most energy in a mode over the quantum; edge entropy at one sun, k_B (nearer of two radii); first law's shortfall 7 ln2/xi; fireball over melting; strongest laser over the field rating"
+  },
+  "Q619": {
+   "holds": true,
+   "text": "ceiling 2.7262 quanta; 0.875000 and 0.962963 of Planck's energy"
+  }
+ },
+ "numbers": {
+  "given": {
+   "oldest_light_J_m3": 4.1748009276037966e-14,
+   "its_entropy_per_m3": 1479261788.2453573,
+   "dark_energy_J_m3": 5.253229220958007e-10,
+   "dark_energy_books_J_m3": 8.112482084889632e-10,
+   "H_books_per_s": 2.246561628172611e-18,
+   "H_books_km_s_Mpc": 69.32164851490971
+  },
+  "Q610": {
+   "energy_J_m3": 2.801781190229005e+16,
+   "over_light": 6.711173152481641e+29,
+   "H_per_s": 1.320257274361744e-05,
+   "over_today": 6044344619137.879,
+   "at_grain_over_light": 3.091632170636978e+74
+  },
+  "Q611": {
+   "T_melt_K": 5929896575.323551,
+   "fireballs_over": [
+    338.9603805847708,
+    548.0702671146792
+   ],
+   "freeze_out_K": 11604518121.550081,
+   "freeze_out_over": 1.9569511835738733,
+   "least_melting_K": 2650000000000.0
+  },
+  "Q612": {
+   "share_allowed": 6.423982869379015e-05,
+   "latent_most_J_m3": 3.575846618932588e-18,
+   "over_dark": 6.806949532425842e-09,
+   "over_dark_books": 4.40783299305275e-09,
+   "T_at_089": 5.116764705882353,
+   "error": 0.05144957554275265,
+   "expected": 5.13980241,
+   "floor_share_most": 0.10257584926700712,
+   "books_smaller_figure_share": {
+    "measured dark energy": 0.9437388713956946,
+    "books' dark energy": 1.4574016028973757
+   },
+   "floor_K": {
+    "1e-4, measured": 2.686328670537457,
+    "1e-4, books": 2.9946150099384483,
+    "all, measured": 26.863286705374573,
+    "all, books": 29.94615009938449
+   }
+  },
+  "Q613": {
+   "step_ratio": 4,
+   "sums": {
+    "1": 0.4462871026284195,
+    "2": 0.23556607131276688,
+    "4": 0.1195168905568911,
+    "10": 0.04800687809490642,
+    "100": 0.004804491667158489,
+    "1000": 0.00048045297544568985
+   },
+   "n_times_sum": [
+    0.4462871026284195,
+    0.47113214262553377,
+    0.4780675622275644,
+    0.4800687809490642,
+    0.4804491667158489,
+    0.4804529754456899
+   ],
+   "limit_a2_over_4": 0.4804530139182014,
+   "worst_error_backwards": 0.0,
+   "mirror": "G = 1 gives an endless sum with no heat made",
+   "matched_absorber": "G = 0 gives nought with all of it made heat"
+  },
+  "Q614": {
+   "books_gain": {
+    "2GM/c^2": 1.0699128623507672e+34,
+    "7GM/c^2": 1.3106432563796898e+35
+   },
+   "gas": 1e+58,
+   "loss_over_gain": {
+    "2GM/c^2": 9.34655554848497e+23,
+    "7GM/c^2": 7.629841264069364e+22
+   },
+   "standard_entropy_one_sun": 1.0489548861789663e+77,
+   "standard_gain": 2.202805260975829e+78,
+   "one_bit_cell_m": 2.6912411459570186e-35,
+   "hidden_in_each_voxel": 239254569822366.78,
+   "hidden_in_each_books_cell": 1.4270958969623384e+44,
+   "books_entropy_one_sun": {
+    "2GM/c^2": 5.09482315405127e+32,
+    "7GM/c^2": 6.241158363712807e+33
+   },
+   "temperature_if_the_leak_were_at_7GM_over_standard": 0.08163265306122448
+  },
+  "Q615": {
+   "books_far": 69.32164851490971,
+   "matter": 0.14309694000000003,
+   "today_if_so": 78.97126282911199,
+   "measured_far_side": 67.4,
+   "measured_near": 73.04,
+   "far_future_measured": 55.783425853921884,
+   "errors_from_far": 23.142525658223974,
+   "errors_from_near": 5.703137335684602,
+   "far_future_with_the_near_rate": 62.48097470430499
+  },
+  "Q616": {
+   "entropy_for_each_cell": {
+    "l_node": 8.518133174008142e-29,
+    "5e-28": 1.8490772353066967e-73
+   },
+   "cells_in_what_we_see": {
+    "l_node": 6.193299625517444e+117,
+    "5e-28": 2.853063678972939e+162
+   },
+   "light_entropy_in_what_we_see": 5.275535099669234e+89,
+   "metal": 1.2,
+   "time_to_double_the_lights_entropy_if_one_each_s": 1.2638770684332285e-11
+  },
+  "Q617": {
+   "own_energy_J_m3": 7.108877312298718e+23,
+   "gives_way_at_share": -0.3774280762200931,
+   "gives_way_at_Pa": -2.683089888065571e+23,
+   "bill_W_m3": 4791159.296759143,
+   "dark_energy_bill_W_m3": 3.4423653166133e-27,
+   "over": 1.3918218597068674e+33,
+   "growth_if_it_weighed_per_s": 0.06650311237026328
+  },
+  "Q618": {
+   "table": [
+    {
+     "figure": "B_snap, T",
+     "printed": 1892000000.0,
+     "worked": 1890320469.682564,
+     "off_by": 1.0008884897266748,
+     "allowed": 1.1,
+     "misses": 0.0
+    },
+    {
+     "figure": "cut-off, K, from the 1.6 MeV beside it",
+     "printed": 23000000000.0,
+     "worked": 18567228994.48013,
+     "off_by": 1.2387416564333695,
+     "allowed": 1.1,
+     "misses": true
+    },
+    {
+     "figure": "heat below equal sharing, powers of ten",
+     "printed": 28.5,
+     "worked": 28.489215462521116,
+     "off_by": 1.0003785480682355,
+     "allowed": 1.1,
+     "misses": false
+    },
+    {
+     "figure": "most energy in a mode over the quantum",
+     "printed": 1.0,
+     "worked": 2.7262445794633283,
+     "off_by": 2.7262445794633283,
+     "allowed": 1.1,
+     "misses": true
+    },
+    {
+     "figure": "last temperature, K",
+     "printed": 1e-30,
+     "worked": 2.731060660623208e-30,
+     "off_by": 2.7310606606232075,
+     "allowed": 3.0,
+     "misses": false
+    },
+    {
+     "figure": "R_H/c, billion years",
+     "printed": 14.5,
+     "worked": 14.105149583545831,
+     "off_by": 1.02799335193969,
+     "allowed": 1.1,
+     "misses": false
+    },
+    {
+     "figure": "edge entropy at one sun, k_B (nearer of two radii)",
+     "printed": 1e+36,
+     "worked": 6.241158363712807e+33,
+     "off_by": 160.2266665454567,
+     "allowed": 3.0,
+     "misses": true
+    },
+    {
+     "figure": "first law's shortfall 7 ln2/xi",
+     "printed": 3.2e-44,
+     "worked": 5.949882541133402e-44,
+     "off_by": 1.8593382941041883,
+     "allowed": 1.1,
+     "misses": true
+    },
+    {
+     "figure": "fireball over melting",
+     "printed": 0.001,
+     "worked": 338.9603805847708,
+     "off_by": 338960.3805847708,
+     "allowed": 3.0,
+     "misses": true
+    },
+    {
+     "figure": "strongest laser over the field rating",
+     "printed": 1e-08,
+     "worked": 0.0006559590614684625,
+     "off_by": 65595.90614684625,
+     "allowed": 3.0,
+     "misses": true
+    },
+    {
+     "figure": "dark energy density, kg/m^3",
+     "printed": 9.03e-27,
+     "worked": 9.026353646486424e-27,
+     "off_by": 1.0004039674996552,
+     "allowed": 1.1,
+     "misses": false
+    },
+    {
+     "figure": "diode barrier at 800 K, V",
+     "printed": 1.0482,
+     "worked": 1.048215168,
+     "off_by": 1.0000144705208929,
+     "allowed": 1.1,
+     "misses": false
+    }
+   ],
+   "missed": 6.0,
+   "xi": 8.154833696927648e+43,
+   "laser_V_m": 868021098201847.5,
+   "barrier_drift_uV_per_K": -2.7499999999999747
+  },
+  "Q619": {
+   "ceiling_over_quantum": 2.726244579285332,
+   "one_over_16_pi_alpha": 2.7262445794633283,
+   "at_most": {
+    "1": 0.8750000000000002,
+    "2": 0.9629629629629632,
+    "3": 0.9843750000000003,
+    "20": 0.9998920203001838
+   },
+   "closed_form": {
+    "1": 0.875,
+    "2": 0.962962962962963,
+    "3": 0.984375,
+    "20": 0.9998920203001835
+   }
+  },
+  "added_after": {
+   "todays_rate_over_the_books_limit_in_errors": 3.575337966432976,
+   "rate_at_233_over_the_books_limit": 3.450581530076464,
+   "doubling_time_if_the_medium_weighed_s": 10.422778060382697,
+   "entropy_a_melt_would_hold_over_the_lights": 1.4087593789465833e+28,
+   "books_count_of_an_edge_over_the_standard_one": 4.857046972353797e-45,
+   "floor_if_the_latent_heat_is_all_of_dark_energy_K": 26.863286705374573,
+   "latent_heat_that_a_floor_of_1e_30_K_needs_over_dark_energy": 1.9202749257550425e-126
+  }
+ }
+}

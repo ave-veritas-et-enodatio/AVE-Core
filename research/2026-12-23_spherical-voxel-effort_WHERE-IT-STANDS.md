@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 20:27Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with six lines fixed, none worked by script, on a medium that pushes hard on itself (section 9AU), fourteen lines fixed, none worked by script, on half spin, exclusion and light out of how lines are linked (section 9CA), the result on trapping light's own wave (section 9AT), the result on a steady push on the voxels' surface (section 9DA), the result on how a pair is made, with network equations (section 9BA), the result on what would tie the electron's top speed to light's (section 9AS), three signal tools (section 9AR), the result on the matched surface (section 9AQ), the result on one smooth surface with necks (section 9AP), the result on the higher surface patterns in the coat (section 9AO), the result on light with the coat in place (section 9AN), the result on whether a voxel's surface carries the row of waves (section 9AM), the result on what holds the balance (section 9AL), the result on spin one-half and exclusion as black boxes (section 9AK), the result on defects in the net, his idea from crystallography (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 20:30Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the results on where the vacuum gives way, with black holes (section 9EA), and on the books' heat, entropy and growth (section 9EB), six lines fixed, none worked by script, on a medium that pushes hard on itself (section 9AU), fourteen lines fixed, none worked by script, on half spin, exclusion and light out of how lines are linked (section 9CA), the result on trapping light's own wave (section 9AT), the result on a steady push on the voxels' surface (section 9DA), the result on how a pair is made, with network equations (section 9BA), the result on what would tie the electron's top speed to light's (section 9AS), three signal tools (section 9AR), the result on the matched surface (section 9AQ), the result on one smooth surface with necks (section 9AP), the result on the higher surface patterns in the coat (section 9AO), the result on light with the coat in place (section 9AN), the result on whether a voxel's surface carries the row of waves (section 9AM), the result on what holds the balance (section 9AL), the result on spin one-half and exclusion as black boxes (section 9AK), the result on defects in the net, his idea from crystallography (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -341,6 +341,8 @@ The reasoning is in sections 8 and 9 of
 | A trap for light: a slow spot, or a wall of shut ports | small signal outside, large signal at the trap | a slow spot is a leaky resonator with a finite Q; a wall is a closed cavity under an even outside push. A two-port that loses nothing sends back the same share from both sides | section 9AT | slowing never closes the trap; a whirling wave in a wall rests at one size and weight; X-rays find no such ball round an electron |
 | How light makes a pair | small, second order in light; at the rest rate and above; a place one electron length wide; strong light only for the shift of the line | the electron's line with a tank in series and one in shunt; light as one or two pumps; the steady state over all sidebands (a mixer's conversion matrix). Two levels tied by a drive that moves the line itself: the standard rule for a sweep through a crossing | section 9BA | used: light converts filled waves and cannot build up, because of exclusion; the threshold is a gap and not a yield |
 | The voxels' surface under a push | small for ripples, large where it gives way; at rest; bulk, alike at every voxel | a surface with tension and stiffness, like a soap film and like the skin of a cell; what a ripple does to its surface decides whether a shape stands. In circuit words an even push is common mode, a one-sided push is differential mode, and voxel and gap alike is a balanced bridge | section 9DA | used: tension alone sits on a hilltop, stiffness makes a valley, and a one-sided push shifts the resting place by the electron's weight |
+| Where the medium gives way: a black hole's edge | large signal; at rest or in steady flow; bulk; a skin from one to a dozen voxels thick if the medium stands still | a transistor's two limits. Pinch-off comes at a set level, at any length; breakdown comes at a set local field. A flow that reaches the speed of its own signals lets nothing back. Seen from outside, the edge is a matched load of 377 ohms per square (standard) | section 9EA | used: the edge is the pinch-off, not the junction and not a mirror. Whether the medium stands still or runs in is open |
+| Heat, noise and the arrow of time | small signal; every rate up to the heat's own; bulk | heat is scrambled phase: the mean phasor falls and the energy does not. Noise goes with a load, $4k_BT$ times its resistance. A net that loses nothing runs back exactly, so the arrow comes from counting and an ordered start. Equal sharing holds only for modes far slower than the heat; the rest need Planck's rule, with $\hbar$ as an input | section 9EB | used to check the books. The sum over reflections that they call entropy falls when a step is smoothed |
 | A pattern with a fast rate of its own, seen slowly | small; slow against the pattern's rate; bulk | the frame turning at the pattern's rate (the Park step of field-oriented control): what is left is a slow envelope with inertia $\hbar\Omega/v^2$, and that is Schrödinger's equation. In-step drive shifts the rate; drive a quarter turn ahead does work | section 9G | checked as an identity |
 | What links the count's side and the wave's side | any; one machine without loss | one constant both ways (torque constant equals back-EMF constant). For this hardware it is $\hbar/e$: volts for each radian a second (Josephson's relation) and newton-metres for each ampere | section 9G | $\hbar$ is an input; 510,999 volts at the electron's rest rate |
 | Where a rest rate comes from | small; at the rate; bulk | two partner waves with a link: their sum and difference (common and differential) modes sit at plus and minus the link's rate, and the gap is the energy to make a pair. Coupled-mode theory | section 9G | our net lacks the partner |
@@ -419,6 +421,8 @@ The reasoning is in sections 8 and 9 of
 | 54 | Light cannot hold itself in place by slowing. A wall holds a whirling wave at one size and one weight, with inertia right, but a wall that keeps light in keeps light out, and X-rays find no such ball round an electron | six lines fixed beforehand, five hold (three could hardly fail, one was expected), one fails in its first half as worded; the X-ray point was added after; a wall that stops only one frequency is closed by head, not by script | `research/2026-12-24_light-cannot-hold-itself-in-place-by-slowing-a-wall-holds-it-at-one-size-and-weight-if-it-whirls-but-a-wall-that-keeps-light-in-keeps-light-out-and-x-rays-find-no-such-ball-round-an-electron_result.md` |
 | 60 | On the matched surface two photons make an electron and a positron under the measured conditions and as strongly as the textbook, to 0.6 per cent. The electron's mismatch is the bend. Exclusion makes light a converter and not an amplifier. Strong light moves the pair's line up by the square of its strength | ten lines fixed beforehand, nine hold, most of them known by head; first order in each light; the two speeds set equal by hand; any net or surface with such a wave and such light would pass (*by head*) | `research/2026-12-24_on-the-matched-surface-two-photons-make-a-pair-under-the-measured-conditions-and-as-strongly-the-mismatch-is-the-bend-strong-light-moves-the-line-up-and-one-photon-alone-stays-whole_result.md` |
 | 80 | A steady one-sided push on the voxels' surface gives the electron's weight its form, one average bend in step with the push, if the surface resists bending. With tension alone the state in which voxel and gap are alike is a hilltop | ten lines fixed beforehand, all hold, about half of them known by head; the tension, the stiffness, the net that holds the voxels and the push are all put in; what tells a voxel from a gap is open; the eight-port net does worse than the two others; nothing followed in time | `research/2026-12-24_a-steady-one-sided-push-gives-the-electrons-weight-its-form-if-the-voxels-surface-resists-bending-tension-alone-cannot-hold-voxel-and-gap-alike-and-that-push-is-neither-the-expansions-nor-a-rate-of-forming_result.md` |
+| 90 | What sets a black hole's edge is a level, alike at every size, and no load felt on the spot. If the medium stands still round a mass it has to give way there, in a thin skin, at every size; if it runs in it does not. The edge is like a channel's pinch-off and not like a junction, it is not at $7GM/c^2$, and it is not a mirror | ten lines fixed beforehand, all hold and all were expected; four could not have failed; the law of slowing is put in as measured; nothing measured tells standing from running in; that a skin without order would look black and lose nothing was *added after* and is not worked | Hardly; the spacing sets only how thin the skin is | `research/2026-12-24_a-black-holes-edge-is-set-by-a-level-a-medium-that-stands-still-has-to-give-way-there-in-a-thin-skin-at-every-size-and-one-that-runs-in-does-not-it-is-a-pinch-off-not-a-junction-not-at-7gm-and-not-a-mirror_result.md` |
+| 91 | Of the books' account of the universe's heat these stand: heat as scramble and not loss, an arrow from counting, growth at a steady density, an edge that only grows. These do not: equal sharing, melting at 5.9 billion kelvin, a latent heat that goes into light, and the count of an edge's entropy. New voxels have to arrive cold and in order | a review; ten lines fixed beforehand, all hold and all were expected; four could not have failed; no black hole's entropy or temperature has been measured | No | `research/2026-12-24_the-books-heat-story-keeps-heat-as-scramble-an-arrow-from-counting-and-growth-at-steady-density-but-loses-its-latent-heat-its-melting-point-equal-sharing-and-the-second-law-at-a-black-holes-edge_result.md` |
 
 ## 6. What failed or is closed
 
@@ -490,6 +494,15 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | The expansion's own push as what gives the electron its weight | **No.** Too weak by 60 powers of ten at least | section 9DA |
 | A rate of forming new voxels as what gives the electron its weight | **No.** The universe grew 23,000 times as fast when the oldest light set out, and the electron weighed the same to about 1 per cent. Clocks and distant methanol rule it out even through a logarithm | section 9DA |
 | The medium choosing by itself which side is larger, with no push | **Not at the natural stiffness.** The electron's magnet would show it by a factor of $10^{11}$. *Added after the lines* | section 9DA |
+| A load felt on the spot (pull, stretch or density) as what sets a black hole's edge | **No.** All three fall with the mass, and a pulsar passes the edge of ten suns in all three and is no black hole. Only the level is alike | row 90 above; section 9EA |
+| $7GM/c^2$ as the place where matter or the medium gives way | **No.** Three pulsars shine from inside it, and two bodies that filled it would have touched at 724 km, where GW150914 was followed to 350 | section 9EA |
+| $n=1+2GM/(rc^2)$ as the law of slowing near an edge | **No.** Right far away. Near an edge it leaves light half its speed, lets none run in a circle and has no edge | section 9EA |
+| A mirror at a black hole's edge | **Hardly.** The picture of our own galaxy's makes a fully reflecting surface unlikely, and a first echo would have ten times the power left open, if as much goes in as comes out | section 9EA |
+| Heat shared equally among all the vacuum's cells | **No.** It would hold $10^{29}$ times the energy of the oldest light and more | section 9EB |
+| The vacuum melting at $5.93\times10^{9}$ K | **No.** Collider fireballs pass it 339 and 548 times over with nothing seen to melt; helium was set at twice it | section 9EB |
+| New voxels that shed a latent heat into light, or that freeze in the ordinary sense | **No.** Less than seven billionths of dark energy's density may go into light. A freezing metal sheds about one unit of entropy an atom; a new voxel may shed $10^{-28}$ at most | section 9EB |
+| The books' count of an edge's entropy, one yes-or-no for each cell of $\ell_{node}$ | **No.** A star that falls in would lower the total, and it is $2\times10^{44}$ times too low for the books' own temperature | section 9EB |
+| The sum over reflections that the books call entropy, as what only grows | **No.** It falls from 0.446 to 0.0005 when one step of four to one is smoothed into a thousand | section 9EB |
 
 ## 7. How the steps fit together
 
@@ -824,6 +837,17 @@ was kept for the parallel step and is unused.
 
 81. **What tells a voxel from a gap?** (section 9DA) A one-sided push needs something that does, and nothing in the medium so
     far does. It could be what fills them, a skin whose two faces differ, or on the three-port net a hand.
+
+90. **Does the medium stand still round a mass, or does it run in?** (section 9EA) Nothing measured outside a black hole tells
+    the two apart. Standing still goes with the ruling that waves slow under strain, and asks for a skin at the edge that sends
+    almost nothing back. Running in needs nothing special at the edge, but voxels have to vanish in every mass. I would keep
+    standing still and test a skin that has lost its order next.
+
+91. **May the latent heat, and the melting at 5.9 billion kelvin, be set aside on the branch, and growth be taken as voxels that
+    arrive cold and in order?** (section 9EB)
+
+92. **May $7GM/c^2$ be set aside on the branch as the place where the medium gives way?** (section 9EA) The books themselves would
+    be corrected only once edits are allowed.
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -2908,10 +2932,11 @@ rulings.
 
 Picture, in `research/2026-12-23_spherical-voxel-working-scripts/pressure/`: hill_valley_push.png.
 
-## 9EA. At what level does the vacuum give way? Grant's question, and black holes (ten lines fixed, none worked by script)
+## 9EA. Where the vacuum gives way, and black holes: Grant's question, and the step's result
 
-**Status, 2026-12-24, 19:58Z: defined; ten lines fixed; none worked by script.** Test note:
+**Status, 2026-12-24, 20:30Z: worked. All ten lines hold and all were expected; four of them could not have failed.** Test note:
 `research/2026-12-24_at-what-level-does-the-vacuum-give-way-is-a-black-holes-edge-that-place-and-is-it-a-junction-a-choked-channel-or-a-tear-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_a-black-holes-edge-is-set-by-a-level-a-medium-that-stands-still-has-to-give-way-there-in-a-thin-skin-at-every-size-and-one-that-runs-in-does-not-it-is-a-pinch-off-not-a-junction-not-at-7gm-and-not-a-mirror_result.md`.
 Numbered 9EA because it runs beside other steps, which keep 9AS to 9AZ, 9BA, 9CA and 9DA.
 
 *Grant*, in the project chat at 19:19Z: "It almost feels like this large signal is something we could walk in terms of the
@@ -2919,22 +2944,54 @@ concept of what a black hole means here. An actual phase transition in the mediu
 mark?" And at 19:20Z: "If it's a material, there should be a yield or rupture point. And look at the event horizon. Seems
 awefully like a transistor junction". Questions and pictures, not rulings.
 
-- **The question.** Is a yield point set by how deep a place lies, by the pull there, by the stretch, by the load on one place
-  or by heat? And is a black hole's edge that point?
-- **To be asked:** what the sizes of black holes say; what one voxel would notice at the edge; whether the books' edge at
-  $7GM/c^2$ can stand; which of a transistor's two limits the edge is like; what a net that stands still would send back.
+- **What sets the edge is a level:** how deep the place lies, $2GM/(rc^2)=1$, alike at every size. The pull, the stretch and the
+  density there all fall with the mass, and a pulsar passes small black holes in all three.
+- **Whether the medium gives way there hangs on question 90.** If it stands still round a mass, the last voxel loses all that is
+  left of its clock rate across itself, at every size, so it gives way in a thin skin: the level says where, the voxel's
+  strength says how thick. If it runs in, it feels next to nothing there.
+- **Melting has a job in the first case.** *Added after, not worked.* An even skin is a mirror. A skin that has lost its order
+  scatters, and from so close in only one part in $4\times10^{63}$ of that leads back out, so it looks black and loses nothing. It may
+  send no more than 9 per cent straight back.
+- **His transistor: yes, as a channel's pinch-off and not as a junction.** The channel chokes at a set level at any length, as the
+  edge does at any mass, and one rule gives both a temperature. A junction breaks down at a set local field, and no local
+  field is alike at every edge.
+- **Seen from outside the edge is a matched load** of 377 ohms per square. That is *standard*, and the opposite of a mirror.
+- **Three things in the books cannot stand:** $7GM/c^2$ as the place, $n=1+2GM/(rc^2)$ near an edge, and Volume 4's hard mirror.
+- **No local yield has been seen anywhere.** Stress, voltage, field, magnetic field and heat all pass the books' ratings in nature, by
+  34 to $10^{13}$ times. The note has a table of the largest loads known, as a floor.
+- **Put in:** the law of slowing, as measured. Why a clock slows with the level is not touched.
 
-## 9EB. The books' heat, entropy and growth of the universe: Grant's request (ten lines fixed, none worked by script)
+Pictures, in `research/2026-12-23_spherical-voxel-working-scripts/yield/`: what_sets_the_edge.png, pinch_off_and_the_edge.png.
 
-**Status, 2026-12-24, 19:58Z: defined; ten lines fixed; none worked by script.** Test note:
+## 9EB. The books' heat, entropy and growth of the universe: Grant's request, and the review's result
+
+**Status, 2026-12-24, 20:30Z: worked. All ten lines hold and all were expected; four of them could not have failed.** Test note:
 `research/2026-12-24_the-books-heat-entropy-and-growth-of-the-universe-checked-against-themselves-and-against-measurement-volumes-three-four-and-nine-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_the-books-heat-story-keeps-heat-as-scramble-an-arrow-from-counting-and-growth-at-steady-density-but-loses-its-latent-heat-its-melting-point-equal-sharing-and-the-second-law-at-a-black-holes-edge_result.md`.
 
 *Grant*, at 19:21Z: "Yes, but also review the thermodynamic process of the universe within AVE and if there's any notation
-of it in volume nine, believe volume four also be good to look at". This opens cosmology for a review (section 11).
+of it in volume nine, believe volume four also be good to look at".
 
-- **To be asked:** whether the story in Volumes 3, 4 and 9 agrees with itself and with what has been measured: the heat the
-  vacuum holds, its melting temperature, the latent heat, the arrow of time, the entropy of an edge, the rate of growth
-  and who pays for it.
+- **Where it is written.** Volume 9 has pieces in chapters 2, 6, 12, 14 and 17 and no account. Volume 4 has one passage, chapter 11
+  lines 133 to 137. The account is Volume 3, chapters 4, 11 and 21. It is a cycle: melt, freeze, grow, tear, melt.
+- **What stands:** heat is scrambled phase and not loss; the arrow comes from counting and needs an ordered start; growth at a
+  steady density; an edge that only grows; noise goes with a load.
+- **What does not:** heat shared equally among all cells (too much by 30 powers of ten); melting at $5.9\times10^{9}$ K (colliders pass
+  it 340 to 550 times over); a latent heat that goes into light (less than seven billionths of dark energy may); the second
+  law at an edge, where by the books' count a star that falls in lowers the total.
+- **New voxels have to arrive cold and in order,** with less than $10^{-28}$ units of entropy each for cells of $\ell_{node}$, and
+  $2\times10^{-73}$ at $5\times10^{-28}$ m. A freezing metal gives off about one an atom. This bears on section 9CA.
+- **One condition would do three jobs:** a pull as strong as the energy density. *Added after; the rule is standard.* It would pay
+  for the growth, leave the medium without weight and hide any wind. The books' own bulk law gives way at 0.377 of it.
+- **The medium's own energy has to stay out of gravity's sum,** the same trouble as in section 9DA. At the books' density
+  everything would double in size every ten seconds.
+- **A handle on the voxel's size.** One yes-or-no for each voxel of an edge asks for a spacing of $2.7\times10^{-35}$ m. At
+  $5\times10^{-28}$ m each voxel there hides $2.4\times10^{14}$ units. No edge's entropy has been measured. Section 9Z had only ceilings.
+- **Contradictions.** Sixteen between the books' own lines or with plain circuit theory, and six of twelve printed figures that miss, all
+  with file and line. No file of the books is edited.
+- **What a working account needs:** nine things, listed in section 9 of the note. None has been tried on the branch's surfaces.
+
+Picture, in `research/2026-12-23_spherical-voxel-working-scripts/yield/`: where_the_entropy_sits.png.
 
 ## 10. How far to trust it
 
@@ -2967,7 +3024,7 @@ of it in volume nine, believe volume four also be good to look at". This opens c
 - Formation and cosmology: how the material formed, the dark sector, a growing vacuum,
   what the far boundary is. Set aside by him on 2026-12-21. Reopened by him on
   2026-12-23 for the one step of section 9A, and for nothing else. Opened by him again on
-  2026-12-24 for a review of the books' thermodynamics (section 9EB).
+  2026-12-24 for a review of the books' thermodynamics, now done (section 9EB).
 - Runs that need his word: a net that is not regular; a second run of derivation 4; the
   grid-refinement run on the engine.
 - The muon's mass ratio as the aim, set aside by him on 2026-12-24.
@@ -3286,3 +3343,5 @@ document doesn't have to be one page."
   section 4A and questions 80 and 81 added.
 - **2026-12-24, 20:27Z by the clock as read now.** Section 9AU added: a medium that pushes hard on itself, at his word. Six
   lines fixed, none worked by script and nothing looked up.
+- **2026-12-24, 20:30Z by the clock as read now.** Sections 9EA and 9EB filled from their results; rows 90 and 91, nine rows in
+  section 6, two rows in section 4A and questions 90 to 92 added.

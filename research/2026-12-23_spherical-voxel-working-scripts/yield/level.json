@@ -1,0 +1,407 @@
+{
+ "lines": {
+  "Q600": {
+   "holds": true,
+   "text": "power 1.038 +- 0.015; widths 72462 km if pull, 510911 km if density"
+  },
+  "Q601": {
+   "holds": true,
+   "text": "stretch at ten suns 1.43e-64; share lost 1.000000, 1.000000, 1.000000, 1.000000"
+  },
+  "Q602": {
+   "holds": true,
+   "text": "n = 2.0 at 2GM/c^2; discs 4 and 9, standard 5.196, picture 4.75 +- 0.68"
+  },
+  "Q603": {
+   "holds": true,
+   "text": "7GM/(Rc^2) = J0740 1.66 (least 1.38), J0437 1.29 (least 1.16), J0030 1.09 (least 1.02); shells touch at 724 km, 49.8 Hz"
+  },
+  "Q604": {
+   "holds": true,
+   "text": "level left 0.666667, slope x length / s0 1.000000, 1.22 K at 1e6 m/s over 1e-6 m; holes: over Hawking's 1.000000000000"
+  },
+  "Q605": {
+   "holds": true,
+   "text": "first order 0, 0, -1, -1; stop at 7.000, 2.000, 2.000, 2.000"
+  },
+  "Q606": {
+   "holds": true,
+   "text": "delays 0.101, 0.185, 0.227 s; passes the hump 0.469 (sum 1.00000000); first return 10.6 times the limit"
+  },
+  "Q607": {
+   "holds": true,
+   "text": "2.63e-03 per second, 4.0e+14 times the growth; alike to 9.7e-07"
+  },
+  "Q608": {
+   "holds": true,
+   "text": "stress_by_pull 2.5e+09, stress_by_push 9.64e+12, field 1.83e+03, magnetic 106, heat 339, heat_second 548"
+  },
+  "Q609": {
+   "holds": true,
+   "text": "1.55e-17 m and 1.3e-07 m; 0.238 kg and 1.84e+14 kg"
+  }
+ },
+ "numbers": {
+  "Q600": {
+   "disc_M87_m": 105556257565920.0,
+   "disc_SgrA_m": 64139877625.60601,
+   "ratio_of_discs": 1645.719659492766,
+   "ratio_of_masses": 1251.1627906976744,
+   "power": 1.038433960524395,
+   "power_error": 0.014802745756628018,
+   "power_with_mass_from_the_ring": 1.0116092454076087,
+   "width_if_pull_km": 72462.21450115665,
+   "width_if_density_km": 510910.7069910806,
+   "width_if_level_km": 206.73375674468147,
+   "density_inside_edge": {
+    "ten_suns": 1.842851599598221e+17,
+    "SgrA": 996674.7428870855,
+    "M87": 0.636686751011671
+   },
+   "pull_at_edge": {
+    "ten_suns": 1521591430016.8047,
+    "SgrA": 3538584.7209693138,
+    "M87": 2828.236858767295
+   }
+  },
+  "Q601": {
+   "one sun": {
+    "edge_m": 2953.3393820668784,
+    "stretch_across_a_voxel": 1.4331224512995757e-62,
+    "level_across_a_voxel": 8.464993949494517e-32,
+    "share_of_clock_rate_lost": 1.0,
+    "clock_rate_one_spacing_out": 8.464993949494517e-32,
+    "voxels_that_share_the_load": 4.384262699591305e+62
+   },
+   "ten suns": {
+    "edge_m": 29533.393820668785,
+    "stretch_across_a_voxel": 1.4331224512995755e-64,
+    "level_across_a_voxel": 8.464993949494516e-33,
+    "share_of_clock_rate_lost": 1.0,
+    "clock_rate_one_spacing_out": 8.464993949494516e-33,
+    "voxels_that_share_the_load": 4.3842626995913055e+64
+   },
+   "4.3 million": {
+    "edge_m": 12699359342.887577,
+    "stretch_across_a_voxel": 7.750797465113983e-76,
+    "level_across_a_voxel": 1.9686032440684924e-38,
+    "share_of_clock_rate_lost": 1.0,
+    "clock_rate_one_spacing_out": 1.9686032440684924e-38,
+    "voxels_that_share_the_load": 8.106501731544324e+75
+   },
+   "5.4 billion": {
+    "edge_m": 15888965875519.807,
+    "stretch_across_a_voxel": 4.951294382677048e-82,
+    "level_across_a_voxel": 1.5734189497201703e-41,
+    "share_of_clock_rate_lost": 1.0,
+    "clock_rate_one_spacing_out": 1.5734189497201703e-41,
+    "voxels_that_share_the_load": 1.268998532820506e+82
+   },
+   "share lost at k spacings from the edge of ten suns": {
+    "1": 1.0,
+    "2": 0.5,
+    "10": 0.1,
+    "100": 0.01
+   }
+  },
+  "Q602": {
+   "light_at_2GM_over_c": 0.5,
+   "light_at_7GM_over_c": 0.7777777777777779,
+   "light_at_one_thousandth_over_c": 0.0004997501249375312,
+   "disc_if_lost_at_2GM": 4,
+   "disc_if_lost_at_7GM": 9,
+   "disc_if_only_the_center": 2.0,
+   "least_slope_of_n_times_r": 0.9999999999431555,
+   "disc_standard": 5.196152422706632,
+   "disc_by_the_second_law": {
+    "r_s = 2GM/c^2": 10.392304845413262,
+    "r_s = GM/c^2": 5.196152422706631
+   },
+   "first_order_slowing": {
+    "books_first": 2.0,
+    "books_second_with_r_s_2GM": 4.0,
+    "books_second_with_r_s_GM": 2.0,
+    "measured": 2.0
+   },
+   "measured_SgrA": 4.748380537357455,
+   "measured_SgrA_error": 0.6825187630698599,
+   "errors_from_5196": 0.6560579863550876,
+   "errors_from_9": 6.229307812021816,
+   "errors_from_4": 1.0964981152918918,
+   "ring_radius_M87": {
+    "mass_from_stars": 6.643368636630465,
+    "mass_from_the_ring": 5.49866511770337
+   },
+   "ring_radius_SgrA": 5.050638846716963
+  },
+  "Q603": {
+   "pulsars": {
+    "J0740": {
+     "strain": 1.664110735406105,
+     "strain_least": 1.3841933746062953,
+     "widths_of_edge": 2.103225419759022,
+     "level_reached": 0.47546021011603
+    },
+    "J0437": {
+     "strain": 1.2902661402462956,
+     "strain_least": 1.1596235502209793,
+     "widths_of_edge": 2.7126186534910497,
+     "level_reached": 0.3686474686417987
+    },
+    "J0030": {
+     "strain": 1.092,
+     "strain_least": 1.022,
+     "widths_of_edge": 3.2051282051282053,
+     "level_reached": 0.312
+    }
+   },
+   "touch_km": 723.5681486063852,
+   "signal_at_touch_Hz": 49.84738375036327,
+   "signal_at_350_km_Hz": 148.1697213721833
+  },
+  "Q604": {
+   "channel": {
+    "s0=300000 L=1e-07": {
+     "level_left": 0.6666666682081616,
+     "slope_per_s": 2999998722096.7886,
+     "slope_times_L_over_s0": 0.9999995740322629,
+     "temperature_K": 3.6469858601221175
+    },
+    "s0=300000 L=1e-06": {
+     "level_left": 0.6666666682081616,
+     "slope_per_s": 299999872209.67883,
+     "slope_times_L_over_s0": 0.9999995740322627,
+     "temperature_K": 0.3646985860122118
+    },
+    "s0=300000 L=1e-05": {
+     "level_left": 0.6666666682081616,
+     "slope_per_s": 29999987220.967888,
+     "slope_times_L_over_s0": 0.9999995740322631,
+     "temperature_K": 0.03646985860122118
+    },
+    "s0=1e+06 L=1e-07": {
+     "level_left": 0.6666666682062652,
+     "slope_per_s": 9999995740290.615,
+     "slope_times_L_over_s0": 0.9999995740290615,
+     "temperature_K": 12.156619533701475
+    },
+    "s0=1e+06 L=1e-06": {
+     "level_left": 0.6666666682062652,
+     "slope_per_s": 999999574029.0614,
+     "slope_times_L_over_s0": 0.9999995740290614,
+     "temperature_K": 1.2156619533701474
+    },
+    "s0=1e+06 L=1e-05": {
+     "level_left": 0.6666666682062652,
+     "slope_per_s": 99999957402.90614,
+     "slope_times_L_over_s0": 0.9999995740290615,
+     "temperature_K": 0.12156619533701474
+    }
+   },
+   "hole": {
+    "one sun": {
+     "choke_at_level": 1.0,
+     "slope_per_s": 50754.82686148177,
+     "slope_times_mass": 50754.82686148177,
+     "temperature_K": 6.170073824811394e-08,
+     "over_hawking": 0.9999999999999998
+    },
+    "ten suns": {
+     "choke_at_level": 1.0,
+     "slope_per_s": 5075.482686148178,
+     "slope_times_mass": 50754.82686148178,
+     "temperature_K": 6.170073824811395e-09,
+     "over_hawking": 1.0
+    },
+    "4.3 million": {
+     "choke_at_level": 1.0,
+     "slope_per_s": 0.011803448107321344,
+     "slope_times_mass": 50754.82686148178,
+     "temperature_K": 1.434900889491022e-14,
+     "over_hawking": 0.9999999999999998
+    },
+    "5.4 billion": {
+     "choke_at_level": 1.0,
+     "slope_per_s": 9.433982688007765e-06,
+     "slope_times_mass": 50754.82686148178,
+     "temperature_K": 1.146853870782787e-17,
+     "over_hawking": 0.9999999999999996
+    }
+   },
+   "pair_exponents": "Schwinger pi m^2 c^3/(hbar e E), choke 2 pi m c^3/(hbar a) with a = eE/m: ratio 2"
+  },
+  "Q605": {
+   "A = 7GM/rc^2, rate S (Volume 3 ch. 15, 20, 21)": {
+    "first_order": 0.0,
+    "second_order": -24.5,
+    "stops_at_r_over_GM": 7.0
+   },
+   "A = r_s/r, rate S (Volume 9 ch. 7 line 27)": {
+    "first_order": 0.0,
+    "second_order": -2.0,
+    "stops_at_r_over_GM": 2.0
+   },
+   "A^2 = r_s/r, rate S (research 2026-06-11, line 238)": {
+    "first_order": -1.0,
+    "second_order": -0.5,
+    "stops_at_r_over_GM": 2.0
+   },
+   "A^2 = 1-(1-r_s/r)^2, rate sqrt(S) (research 2026-06-11, line 231)": {
+    "first_order": -1.0,
+    "second_order": -0.5,
+    "stops_at_r_over_GM": 2.0
+   }
+  },
+  "Q606": {
+   "delay_s": {
+    "l_node": 0.100893238636687,
+    "4e-13": 0.1008072051079506,
+    "5e-28": 0.1846443243679361,
+    "1.6e-35": 0.22680649581370652
+   },
+   "passed": 0.4685818755364852,
+   "passed_plus_returned": 1.0000000000003686,
+   "passed_far_400_800": [
+    0.4685818755322257,
+    0.4685818755450103
+   ],
+   "passed_at": {
+    "0.3": 0.05479056103756034,
+    "0.34": 0.20709655294224386,
+    "0.37367": 0.4685818755364852,
+    "0.4": 0.6898213315493258,
+    "0.45": 0.9244052901005996
+   },
+   "limit_power": 0.04409999999999999,
+   "first_return_over_limit": 10.625439354568828
+  },
+  "Q607": {
+   "share_per_s_at_earth": 0.0026336913822036312,
+   "share_per_s_at_edge_of_ten_suns": 15226.44805844453,
+   "growth_per_s": 6.552855723256507e-18,
+   "ratio": 401915057103499.3,
+   "slowing_alike_alpha": 3.6000000000000005e-08,
+   "slowing_alike_mass_ratio": 9.7e-07,
+   "inflow_speed_at_earth_m_s": 11186.165197346223
+  },
+  "Q608": {
+   "load": {
+    "field_at_uranium": 2.4192245860006085e+21,
+    "tension_at_uranium_Pa": 2.5910220529348323e+31,
+    "push_in_proton_Pa": 1e+35,
+    "fireball_J_m3": 1.97067725982e+36,
+    "fireball_center_J_m3": 3.4446797631e+36,
+    "nucleus_J_m3": 2.3878686744179135e+34,
+    "magnetar_T": 200000000000.0
+   },
+   "over": {
+    "stress_by_pull": 2497323276.753812,
+    "stress_by_push": 9638371367488.406,
+    "field": 1828.195526815838,
+    "magnetic": 105.80216593305231,
+    "heat": 338.9603805847708,
+    "heat_second": 548.0702671146792
+   },
+   "uranium_shift_eV": {
+    "measured": 460.2,
+    "error": 4.6,
+    "reckoned": 463.69,
+    "page": "https://arxiv.org/pdf/2309.15456"
+   },
+   "ratings": {
+    "stress_Pa": 1.0375196823948305e+22,
+    "field_V_m": 1.323285474948166e+18,
+    "magnetic_T": 1890320469.682564,
+    "heat_K": 5929896575.323551
+   }
+  },
+  "Q609": {
+   "ten_suns_grain_m": 1.5455193846041568e-17,
+   "ten_suns_l_node_m": 1.3009844184619697e-07,
+   "lightest_grain_kg": 0.23804589301924223,
+   "lightest_l_node_kg": 183847255466167.3,
+   "ten_suns_planck_m": 1.5683189096224577e-22
+  },
+  "survived": {
+   "level_2GM_over_rc2": {
+    "value": 0.47546021011603,
+    "where": "surface of J0740+6620"
+   },
+   "pull_m_s2": {
+    "value": 2283357196181.1978,
+    "where": "surface of J0740+6620, held still",
+    "share_of_clock_rate_lost_across_a_voxel": 1.2702887561607214e-32,
+    "skin_if_that_were_the_limit_m": 39361.1293160764
+   },
+   "stretch_per_s2": {
+    "value": 127997226.95903026,
+    "where": "surface of J0740+6620"
+   },
+   "push_Pa": {
+    "value": 1e+35,
+    "where": "inside a proton, steady"
+   },
+   "energy_J_m3": {
+    "value": 1.97067725982e+36,
+    "where": "lead on lead, 1 fm/c after, for about 1e-23 s"
+   },
+   "pull_along_field_lines_Pa": {
+    "value": 2.5910220529348323e+31,
+    "where": "surface of a uranium nucleus"
+   },
+   "field_V_m": {
+    "value": 2.4192245860006085e+21,
+    "where": "surface of a uranium nucleus"
+   },
+   "magnetic_T": {
+    "value": 200000000000.0,
+    "where": "SGR 1806-20"
+   },
+   "heat_K": {
+    "value": 3250000000000.0,
+    "error": 600000000000.0,
+    "where": "gold on gold"
+   }
+  },
+  "skin": {
+   "limit 1 of the clock rate lost across a voxel": {
+    "spacings": 1.0,
+    "metres": 5e-28
+   },
+   "limit 0.0854 of the clock rate lost across a voxel": {
+    "spacings": 11.70623761435312,
+    "metres": 5.85311880717656e-27
+   },
+   "limit 0.0073 of the clock rate lost across a voxel": {
+    "spacings": 137.0359990836958,
+    "metres": 6.85179995418479e-26
+   }
+  },
+  "added_after": {
+   "heat_felt_times_distance_m_K": 0.0003644464403415101,
+   "heat_felt_one_spacing_out_K": 7.288928806830202e+23,
+   "distance_where_it_is_the_printed_melting_K_m": 6.145915627906628e-14,
+   "distance_where_it_is_2_65e12_K_m": 1.3752695861943777e-16,
+   "heat_seen_from_far_ten_suns_K": 6.170073824811395e-09,
+   "energy_of_what_falls_in_over_its_rest_energy_one_spacing_out": {
+    "one sun": 1.1813357528267514e+31,
+    "ten suns": 1.1813357528267513e+32,
+    "4.3 million": 5.07974373715503e+37,
+    "5.4 billion": 6.355586350207923e+40
+   },
+   "push_on_a_voxel_with_the_books_weight_one_spacing_out_Pa": 7.108877312298718e+23,
+   "spacings_out_where_that_push_is_the_books_rating": 68.5179995418479,
+   "resistance_of_the_edge_ohm_per_square": 376.7303134617707,
+   "packing_at_the_ground_over_the_moons_distance_if_none_vanish": 468.6662295134344,
+   "first_return_amplitude_over_limit": 3.2596685958190332,
+   "share_that_gets_out_one_spacing_off": {
+    "one sun": 2.4183941365680336e-62,
+    "ten suns": 2.4183941365680334e-64,
+    "4.3 million": 1.3079470722379848e-75,
+    "5.4 billion": 8.355309270767517e-82
+   },
+   "most_a_skin_may_send_straight_back": 0.0941137553592088,
+   "wavelength_of_the_ring_down_one_spacing_out_in_spacings": 4.203699325059268
+  }
+ }
+}
