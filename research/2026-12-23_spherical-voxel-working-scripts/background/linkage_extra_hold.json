@@ -1,0 +1,22 @@
+{
+ "simple cubic": {
+  "stiff_at_every_third_degree_from": 99,
+  "to": 261,
+  "all_between": true
+ },
+ "diamond": {
+  "stiff_at_every_third_degree_from": 45,
+  "to": 189,
+  "all_between": true
+ },
+ "diamond edges, grids of 8 and 12": [
+  42.2032356262207,
+  43.47524642944336,
+  191.31431579589844,
+  191.31431579589844
+ ],
+ "second derivative by differences and by formula": [
+  4.1540548880725225,
+  4.154055389705557
+ ]
+}

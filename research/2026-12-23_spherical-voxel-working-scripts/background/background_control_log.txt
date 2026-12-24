@@ -1,0 +1,11 @@
+[    1.3s] nets built
+0.1 gap with no added angles 0.3999999999999999 expected 0.4
+   start 0.0 after the climb 0.0
+   start 0.0 after the climb 0.37919
+   start 0.0 after the climb 0.36993
+   start 0.0 after the climb 0.38455
+0.3 gap with no added angles 1.1999999999999995 expected 1.2
+   start 0.0 after the climb 1.1884
+   start 0.0 after the climb 1.16386
+   start 0.11566 after the climb 1.15773
+   start 0.0 after the climb 1.18456

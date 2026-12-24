@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 03:14Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with seven lines added to the step on what makes and holds the background, for his point that an even push can still be linked to something (section 9P; none of the seven worked). Earlier the same night: that step's first six lines, the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 03:21Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with both results of the step on what makes and holds the background (section 9P, row 27, questions 39 to 41): the angles light runs on cannot; a twist at every contact does, on diamond and not on our net, and holds itself with no feed. Earlier the same night: the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -37,7 +37,10 @@ medium gives the form of four without help: whole charge, Coulomb's field, free 
 and a charge that sits on one point. It gives the form of three more, a rest rate, its
 inertia and spin one-half, only on a steady background pattern that is put in by hand,
 and the three together with both hands only on nets that are not ours. The exclusion sign
-is put in by hand. **The missing piece is what in the medium sets that background.**
+is put in by hand. **The missing piece was what in the medium sets that background. There
+is now a candidate** (section 9P): spheres turned by 120 degrees about each contact, on
+diamond, held by the rings having to close. It is not on our net, it is put in that the
+charge feels the turn, and it leaves three soft waves nobody has seen.
 
 **The picture today.** One material with two parts. The part we do not observe is the
 spheres themselves. The part we do observe is a pattern on the contacts between them,
@@ -134,7 +137,7 @@ small-signal answer. The sort says what the branch has found, not what might be.
 | Whole charge | boundary | yes (rows 2, 3) | the contact's number is an angle; $\hbar$ |
 | Coulomb's field | bulk, no bias | yes (row 2) | the strength, $\alpha$ |
 | Light left free | bulk; the bias must be one light does not feel | yes (rows 1, 25) | light's speed |
-| Rest rate | bias: half a turn through every ring, and a ripple | on simple cubic and diamond, not on ours (rows 20, 22) | the background, and the ripple's size |
+| Rest rate | bias: half a turn through every ring, and a ripple | on simple cubic and diamond, not on ours (rows 20, 22) | the ripple's size; the background, or on diamond a contact with a twist of its own anywhere in a wide range (row 27) |
 | Inertia tied to it | bias, with the bulk's speed | follows from the rest rate | the charge's wave given light's speed |
 | Spin one-half, $g=2$ | bias: the wave of two parts it makes | yes for the wave (section 6 row on spin; row 20) | the background |
 | Exclusion | boundary | no: fits, does not follow (row 4) | the sign |
@@ -320,6 +323,7 @@ The reasoning is in sections 8 and 9 of
 | The link as a quaternion, and as a quaternion with complex numbers in it | small; at the hop's rate; bulk | with no phase the link between the two hands of two copies is four real numbers with one size, the same for both copies; with a phase it is eight real numbers with two sizes, $\lvert A\rvert^2+\lvert B\rvert^2\pm2\lvert A\rvert\lvert B\rvert\sin\Theta$ | section 9M, lines N1 and N5 | used: the split is 4 and 4 on both nets, and the rule holds to rounding on 200 mixtures on each. The two copies are each other's reverse in time |
 | The link's angle, and what light gets from a filled sea | small; at light's frequencies, far below the rest rate; bulk and the longest paths | between the two hands of two copies a clean link is a two-by-two matrix of complex numbers: two sizes and the angle of its determinant. Standard theory (from memory) gives light one term from that angle; a uniform angle changes nothing, and a change of it turns light's plane by $\alpha/2\pi$ of the change | section 9N, lines V0 to V3 | used: the angle follows the dials to rounding on both nets; a link all of phase sits half a turn from a real one; a sheet across which the angle changes turns light's plane by the arctangent of $\alpha\,\Delta\vartheta/2\pi$; measurement allows a half-turn step |
 | One opening near its limit: its working point, what holds it, what a small wave sees there | full scale at the working point, small on top; at rest, then slow; one opening | the transistor's two models: a large-signal law of push against flow, and its slope at the working point (the transconductance). Whether it can rest over with no supply is the load-line test, a pure ratio of its own stiffness to that of the rest | section 9O | used: on none of three nets does one opening alone rest over; a whole turn kept in a cell holds its openings over |
+| A twist at a contact, and a walk round a ring of turned spheres | full scale; at rest; the contact, then the ring | a turn about a line, the same read from either end: an ordinary quaternion of size one. Multiply the turns round a ring: the sphere's own answer is the product with its sign ignored, a spin-half's is the product with its sign. The contact angle is a different kind of number, with an arrow | section 9P, lines Q7 to Q9 | used: on diamond six turns of 120 degrees bring the sphere back as it was and the spin-half back reversed |
 | Gravity's waves; the dragging of frames; the second half of light's bending | small; waves and one instant; bulk | neither: a strain with two directions in it, five numbers that one quaternion or biquaternion does not hold | not worked | open (question 1) |
 
 ## 5. What stands
@@ -351,7 +355,7 @@ The reasoning is in sections 8 and 9 of
 | 24 | A phase in the link. On simple cubic and on diamond, with half a turn through their rings, the eight dimensions of rest rate split into 4 that read the same backwards in time and 4 that reverse. Real links reach the first four and hold the two copies equal. Links with a phase reach the other four and, alone, hold them equal too. The two kinds together part the copies: squared rest rates $\lvert A\rvert^2+\lvert B\rvert^2\pm2\lvert A\rvert\lvert B\rvert\sin\Theta$, the sum and the difference at a right angle, and one copy with no rest rate when the two kinds are equal. The phase must sit on joins beyond the contacts; on the contacts it gives no rest rate, and a ripple of contacts with a phase offset is relabelled away. The two copies are each other's reverse in time | *Tested* 2026-12-23: twelve lines fixed first. All with a pass condition hold but one, a relabelling check on simple cubic that I worded as a quotient of two noughts; the identity itself holds. What I reasoned beforehand came out, so two lines could hardly have surprised; four were open. First order in a small link, checked against the full matrix. Joins to the third separation only. Mine, un-audited | Not on our net, which has one pair and no second copy | `research/2026-12-23_a-phase-in-the-link-a-phase-with-a-real-link-parts-the-two-copies-on-simple-cubic-and-diamond-by-a-rule-of-sum-and-difference-the-phase-must-sit-off-the-contacts-and-the-ratio-is-a-dial_result.md` |
 | 25 | Would light notice the circulation. Between the two hands of two copies a clean link is a two-by-two matrix of complex numbers: its two sizes are the two rest rates and the third number is the angle of its determinant. All real links share one angle; a link all of phase sits half a turn away; the angle follows the dials of row 24 to rounding on both nets. By standard theory of a filled sea, looked up and measured in the laboratory on other materials, that angle is the link's only trace in light's equations, and a uniform angle drops out. Where it changes, light's plane turns by the arctangent of $\alpha\,\Delta\vartheta/2\pi$ at every frequency: 0.209 degrees for half a turn. The measured ratio leaves the angle free, a third dial. Six analyses of the oldest light (0.05 to 0.35 degrees) all allow a half-turn step by the rule fixed first; none requires one. The step's size falls inside the reported hint and is not counted | *Tested* 2026-12-24: seven lines fixed before any was worked or any measured figure looked up. All with a pass condition hold but one figure, 0.2090 where the value 0.20905 rounds to 0.2091, which I had cut short. The line on the angle could have failed. The sea's term is standard theory and is not tested on the branch; the lattice's own angle is not computed. The two-by-two matrix and the three settings on each net were added after | No. Simple cubic and diamond; nothing on our net | `research/2026-12-24_would-light-notice-the-circulation-a-uniform-one-no-its-only-trace-is-one-angle-that-drops-out-of-lights-equations-a-half-turn-step-would-turn-lights-plane-by-0.209-degrees-which-measurement-allows_result.md` |
 | 26 | An opening at its limit. The corpus's kernel read as a small-signal rise is the slope of a sine: push equals level times the sine of the flow, and the level is reached at 90 degrees. One whole turn kept in a cell puts $360/z$ degrees on each of its $z$ openings: 120 on our net, 90 on a net of four openings, 60 on simple cubic. The state rests on all three, past the level on ours, exactly at it for four, with least curvature 0.105, 0.302 and 0.589 of the straight law's. Whether one opening alone can rest over is a pure ratio, $(z-2)/2$, that would have to exceed 4.6033; it does not on any. One whole turn fills at most four openings | *Tested* 2026-12-24: seven lines, all hold. Two were open; five are identities or textbook. The law of the opening is *put in* | The angles and the ratio go by the number of openings to a cell | `research/2026-12-24_is-it-the-surface-that-fills-in-kind-yes-at-one-grain-a-whole-turn-kept-inside-holds-the-cells-openings-at-or-past-their-level-with-no-supply-one-opening-alone-does-not-latch-not-yet-the-electron_result.md` |
-
+| 27 | What can make and hold the background. The charge's own filled sea asks for half a turn in every ring on simple cubic and diamond, not on ours; on the contacts light runs on it is outweighed 684 and 412 times. A twist of 120 degrees about every contact of diamond is the same background. It holds itself, because the spheres can only fit round every ring at that angle: stiff for any twist the contact would choose for itself from 44.5 to 191.3 degrees, and the lowest state found from 80 to 160 | tested, two results; four of thirteen lines were open or in part open. The rival search was added after. Put in: diamond, that a contact has a twist of its own, that the charge is turned with the contact. Price: three soft waves; four copies and not two | `research/2026-12-24_can-the-contact-angles-alone-make-the-background-no-the-charges-sea-asks-for-it-on-simple-cubic-and-diamond-but-lights-stiffness-outweighs-it-and-angles-alone-give-no-rest-rate_result.md`, `research/2026-12-24_a-twist-at-every-contact-makes-the-background-on-diamond-and-the-closing-of-the-rings-holds-it-with-no-feed-a-one-way-turning-cannot-be-paid-for-by-the-expansion-not-on-our-net_result.md` |
 ## 6. What failed or is closed
 
 Listed so that nobody repeats it. Each line is a result note's own verdict.
@@ -385,6 +389,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | A phase on the contacts, or his ripple of contacts carrying a phase offset, as what parts the two copies; a link with a phase taken alone | **No** to each. A phase on the contacts has no rest-rate part; the phase part of the ripple has no action at all; links with a phase alone hold the copies equal. It takes a phase on joins beyond the contacts together with a real link | row 24 above; section 9M |
 | Light as a way to rule a uniform circulation of this kind in or out; a medium whose lighter copy is weightless with its meeting places set apart | **Light cannot tell** for the first: the link's phase leaves one angle, and a uniform angle is not in light's equations. **Ruled out by light** for the second, by some forty orders against the measured limit on a turning that grows with the path; the settings for the measured ratio lie about 210 band half-widths outside it | row 25 above; section 9N |
 | One opening alone as a latch with no supply; the growth of the universe as the supply or as the bias; the fine-structure constant as the latch's beta; one count filling a surface as wide as the electron | **No** to each. The ratio is 1/2, 1 or 2 where 4.6 is needed. Growth is the same in every direction and an opening has two like sides, so it sets no flow. The ratio is a count of openings. A whole turn fills four openings at most, where such a surface has about $7\times10^{30}$ | row 26 above; section 9O |
+| Contact angles alone as the background or as the source of a rest rate; an even push moving the contact angles by any linkage; a churn of voxels in balance, or the expansion, as what keeps a turning going one way; a background that follows the expansion in proportion; the twisted background on our net | **No** to each. Light's stiffness outweighs the sea; no pattern of angles opened the levels in 72 starts; an even push cannot move a number with an arrow; balance turns nothing, and the expansion is 39 powers of ten too slow; clocks rule out the drift by eight and nearly six powers of ten; on ours the spheres close with a spin-half returned as it was | row 27 above; section 9P |
 
 ## 7. How the steps fit together
 
@@ -635,6 +640,13 @@ was kept for the parallel step and is unused.
 38. **May the corpus's kernel be read as the small-signal rise?** (section 9O) The corpus uses
    it in three ways. This one carries whole turns and slows waves under strain, as he
    ruled; the other two do not do both.
+39. **May the search for matter move to diamond?** (section 9P) Both backgrounds found that
+   give a rest rate need a net that is its own mirror image. Yours of 2026-07-03 names srs
+   as the medium's net. Light works on both.
+40. **Is a charge turned with the voxel it sits on as it hops?** (section 9P) If yes, a twist
+   at the contacts makes the background. If no, it is unseen by the charge.
+41. **Does your picture need the spin to keep turning one way,** or only a steady twist that
+   stays? The first needs a turning started once and lossless; the second holds itself.
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -1690,25 +1702,43 @@ questions, not rulings.
 - **The sign** of the reflection, short or open, is not settled by an opening being filled:
   the push comes back with minus one and the rate with plus one in the same event.
 
-## 9P. What makes the background, and what holds it: the step he chose, and the lines fixed (none worked)
+## 9P. What makes the background, and what holds it: the step he chose, his point on a linkage, and the results
 
-**Status, 2026-12-24, 03:05Z: defined; six lines fixed; none worked.** Test note: `research/2026-12-24_can-the-contact-angles-alone-make-the-background-the-electrons-behaviors-rest-on-and-what-would-hold-it-there-definitions-and-tests_prereg.md`.
+**Status, 2026-12-24, 03:21Z: worked. All thirteen fixed lines hold; Q2, Q5 and Q10 were open.**
+First six lines: `research/2026-12-24_can-the-contact-angles-alone-make-the-background-the-electrons-behaviors-rest-on-and-what-would-hold-it-there-definitions-and-tests_prereg.md`; result `research/2026-12-24_can-the-contact-angles-alone-make-the-background-no-the-charges-sea-asks-for-it-on-simple-cubic-and-diamond-but-lights-stiffness-outweighs-it-and-angles-alone-give-no-rest-rate_result.md`.
+Seven more, for his point on a linkage: `research/2026-12-24_could-the-expansion-or-voxels-made-and-lost-all-the-time-hold-the-background-through-a-twist-at-every-contact-definitions-and-tests_prereg.md`; result `research/2026-12-24_a-twist-at-every-contact-makes-the-background-on-diamond-and-the-closing-of-the-rings-holds-it-with-no-feed-a-one-way-turning-cannot-be-paid-for-by-the-expansion-not-on-our-net_result.md`.
+Scripts: `research/2026-12-23_spherical-voxel-working-scripts/background/`. Mine, un-audited.
 
-By a tap on a card at 00:19Z he chose "Can contacts alone build the phase?". Under the new
-aim it reads: can steady angles on the contacts make the background that the rest rate, the
-inertia and the spin rest on, half a turn through every ring with a ripple on top, and does
-anything in the medium hold it there? Two parties to the bill are weighed: the rings, which
-give light its stiffness, and the filled sea of the charge's hop.
+**His words.** By a tap at 00:19Z: "Can contacts alone build the phase?". Then, spoken,
+machine-transcribed, none a ruling. 03:08Z: "It pushes equally in all directions of the
+electromagnetic lattice. Just because it's pushing out equally doesn't also mean that there's
+not a linkage so right? So out uniformly in every direction in our perception could mean
+something separate from the medium itself." 03:09Z: "No, I think that can make sense that the
+constant genesis or expansion is keeping the spin biased." 03:09Z: "What's the most direct
+fundamental path to answering that?"
 
-**Added 03:14Z: could an expansion, or a churn, hold it?** Test note: `research/2026-12-24_could-the-expansion-or-voxels-made-and-lost-all-the-time-hold-the-background-through-a-twist-at-every-contact-definitions-and-tests_prereg.md`.
-Spoken by him, machine-transcribed, none a ruling: "Just because it's pushing out equally
-doesn't also mean that there's not a linkage" (03:08Z); "I think that can make sense that the
-constant genesis or expansion is keeping the spin biased" (03:09Z); "What's the most direct
-fundamental path to answering that?" (03:09Z). He is right that the last step left something
-out: an even push has no direction, but it can carry a sense, a twist about every contact.
-Seven lines fixed, none worked: which kind of number an even push can move; whether a twist
-at every contact makes the background and is held by the rings having to close; what a churn
-in balance can bias; and what a drift would do to clocks.
+**The result.**
+
+- **The angles light runs on cannot make the background.** The charge's own filled sea does
+  ask for it, on simple cubic and on diamond. Light's stiffness outweighs it several
+  hundredfold. And angles alone give no rest rate; the ripple has to be one of strength.
+- **He is right that an even push can be linked to something.** It cannot move a number with
+  an arrow, such as the contact angle. It can move a twist about each contact, which has a
+  sense like a screw and no arrow.
+- **A twist is the right thing to move.** Turn each sphere by 120 degrees against its
+  neighbour about the line between them, on diamond. A walk round any ring of six brings
+  the sphere back as it was and a spin-half back reversed. That is the background.
+- **It holds itself.** Solid spheres can take one twist at every contact only where every
+  ring closes, and that is one angle. A contact that would like any twist from 44.5 to 191.3
+  degrees keeps the spheres at 120. Nothing is fed and nothing is finely set.
+- **It must be held that way.** Off by $6\times10^{-14}$ degrees and the electron's link is
+  swamped. A twist that merely followed the expansion would leave that window in minutes.
+- **A one-way turning is another matter, and the background does not need one.** A churn in
+  balance turns nothing. The expansion is 39 powers of ten too slow and has too little power
+  to keep any turning in step. A lossless turning started once is not touched by this.
+- **The price.** On our net the spheres close at 109.47 degrees and the spin-half comes back
+  as it was, so there is no background there. Three soft waves of the spheres' turning are
+  left over. The copies go from two to four. That the charge feels the twist is put in.
 
 ## 10. How far to trust it
 
@@ -1917,3 +1947,9 @@ document doesn't have to be one page."
   what holds it, six lines fixed and none worked.
 - **2026-12-24, 03:14Z by the clock as read now.** Section 9P: seven lines added and fixed for his
   point on a linkage, none worked. The first six are worked and wait for the result note.
+- **2026-12-24, 03:21Z by the clock as read now.** Section 9P rewritten from two results. The
+  angles light runs on cannot be the background; a twist at every contact can, on diamond,
+  and the closing of the rings holds it with no feed. The expansion and a churn in balance
+  cannot keep a turning going. Row 27, a row in section 6, questions 39 to 41, one row of the
+  language map, the status in section 1 and the row on the rest rate in section 2.2 brought
+  up to date.

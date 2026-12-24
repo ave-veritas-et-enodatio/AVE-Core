@@ -1319,3 +1319,11 @@ ripple would form by itself.
 `research/2026-12-24_could-the-expansion-or-voxels-made-and-lost-all-the-time-hold-the-background-through-a-twist-at-every-contact-definitions-and-tests_prereg.md`.
 His point that an even push can still be linked to something. Seven lines fixed, none worked, numbered on from the first six of
 the step on what makes and holds the background.
+
+**2026-12-24, 03:21Z, what makes and holds the background: two results.**
+`research/2026-12-24_can-the-contact-angles-alone-make-the-background-no-the-charges-sea-asks-for-it-on-simple-cubic-and-diamond-but-lights-stiffness-outweighs-it-and-angles-alone-give-no-rest-rate_result.md`.
+`research/2026-12-24_a-twist-at-every-contact-makes-the-background-on-diamond-and-the-closing-of-the-rings-holds-it-with-no-feed-a-one-way-turning-cannot-be-paid-for-by-the-expansion-not-on-our-net_result.md`.
+All thirteen lines hold; three were open. The angles light runs on cannot make the background: the charge's sea asks for it on
+simple cubic and diamond, and light's stiffness outweighs it 684 and 412 times. A twist of 120 degrees at every contact of diamond
+does make it and holds itself, because the rings close at that angle only. A churn in balance keeps no turning going and the
+expansion cannot pay for one. Not on our net, where the rings close with a spin-half returned as it was. Three soft waves are left.

@@ -1,0 +1,15 @@
+[    1.5s] nets built
+[    1.5s] Q7 simple cubic {'turns': 24, 'with_mirrors': 48, 'contacts': 3, 'directed number, turns only': 0, 'directed number, all': 0, 'twist, turns only': 1, 'twist, all': 0}
+[    1.6s] Q7 diamond {'turns': 24, 'with_mirrors': 48, 'contacts': 4, 'directed number, turns only': 0, 'directed number, all': 0, 'twist, turns only': 1, 'twist, all': 0}
+[    1.6s] Q7 srs {'turns': 24, 'with_mirrors': 24, 'contacts': 6, 'directed number, turns only': 0, 'directed number, all': 0, 'twist, turns only': 1, 'twist, all': 1}
+[    2.4s] Q8 simple cubic {'ring_length': 4, 'kinds': 3, 'closes_at': [{'degrees': 179.99999914951576, 'miss': np.float64(0.0), 'sign_by_ring': [-1, -1, -1]}], 'least_over_angles_of_the_largest_half_trace': -1.0}
+[    3.9s] Q8 diamond {'ring_length': 6, 'kinds': 4, 'closes_at': [{'degrees': 120.00000021485916, 'miss': np.float64(-1.7763568394002505e-15), 'sign_by_ring': [-1, -1, -1, -1]}], 'least_over_angles_of_the_largest_half_trace': -1.0000000000000004}
+[    9.9s] Q8 srs {'ring_length': 10, 'kinds': 6, 'closes_at': [{'degrees': 109.4712204015703, 'miss': np.float64(-8.881784197001252e-16), 'sign_by_ring': [1, 1, 1, 1, 1, 1]}], 'least_over_angles_of_the_largest_half_trace': -0.31071996494676596}
+[   10.2s] Q9 {'simple cubic': 2.8517467184984957, 'diamond': 1.072786619892511}
+[   12.3s] Q10 simple cubic stiff from 98.974 to 180.000 ties with not turned at 90.0 largest push 0.0
+[   15.0s] Q10 diamond stiff from 42.203 to 180.000 ties with not turned at 59.99999999999999 largest push 0.0
+[   15.0s] Q10 zeros in the selected range [3, 3, 3, 3, 3, 3, 3, 3, 3] True
+[   15.2s] Q11 {'soft_places_in_reciprocal_units': [[0.0, 0.5, 0.5], [0.5, 0.0, 0.5], [0.5, 0.5, 0.0]], 'soft_when_not_turned': 3, 'rate_over_wave_number_near_them': [0.8164965701068705, 0.8164965684616785, 0.8164965687471304, 0.8164965537899906, 0.8164965717385584, 0.8164965701068705, 0.8164965699708964, 0.8164965541979126, 0.8164965696989485, 0.8164965696989485, 0.8164965696989485, 0.8164965544698605], 'holds': True}
+[   15.4s] Q12 {'balance_largest_turning_over_churn': 3.192137375188888e-15, 'balance_largest_entropy': 9.43352337615609e-15, 'driven_least_turning_over_churn': 0.00043010253174243244, 'driven_median_turning_for_each_net_voxel': 1.4419576261398228, 'driven_largest_turning_for_each_net_voxel': 5.497276304301224, 'mirror_largest_turning_over_churn': 0.0, 'largest_of_J2_over_D_sigma': 0.6876169701995481, 'least_jitter': 1.228337100557537, 'holds': True}
+[   15.4s] reported {'entropy_rate': 5.315941663148565e-42, 'least_jitter': 1.1337667600419568e+83, 'seconds_to_lose_one_radian': 4.410078136189993e-84, 'one_cycle_seconds': 8.093342230439738e-21, 'power_for_a_jitter_of_one_radian_in_a_cycle': 0.3670384959406563, 'rate_ratio': 2.8338099286395134e-39}
+[   15.4s] written

@@ -1,0 +1,86 @@
+# Can the contact angles alone make the background? — RESULT: NO: the charge's own filled sea asks for half a turn in every ring on simple cubic and diamond, light's stiffness outweighs it several hundredfold, and angles alone give no rest rate
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level. Paper only: sums over wave vectors of the levels of fixed matrices, and a static
+search. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: <<PREREG>>
+Prereg-commit: <<COMMIT>>
+
+**Tags.** *Kind:* the energy of a steady background; whether levels meet. *Where:* the bulk medium. *How fast:* at rest. *How
+strong:* full scale for the half turns, any size for the added angles. *Depends on our net:* yes; three nets worked.
+**Inputs, named as his ruling asks.** Planck's constant, light's speed, the fine-structure constant.
+**Labels.** *Grant*, *Standard*, *Mine* (un-audited), *Bookkeeping*: as in the test note. *Published*: retrieved 2026-12-24 after
+the lines were fixed, through a reading tool that reports from a stored copy.
+
+---
+
+## 0. One screen
+
+*Grant* chose this step by a tap at 00:19Z. Under the new aim it asks what makes and holds the background that the rest rate, the
+inertia and the spin rest on: half a turn through every ring, and a ripple.
+
+1. **The charge's own filled sea does ask for the half turns**, on simple cubic (half full) and on diamond (a quarter full). On our
+   net it asks for none.
+2. **It is far too weak to get them on the contacts that carry light.** With light at its measured strength the rings charge
+   <<R_SC>> times what the sea gains on simple cubic and <<R_DI>> times on diamond. The sea could pay only if the fine-structure
+   constant were about <<A_SC>> or <<A_DI>>.
+3. **Contact angles alone, of any size, give no rest rate.** From <<NSTART>> starts the largest least gap found is <<GAP>> hops,
+   which is nought. The ripple has to be one of strength.
+4. **The ripple does not form by itself** unless a contact's strength costs less than <<CC>> $x^2$ hops to change by $x$.
+
+**So the pattern light runs on is not where the background can live.** The next lines of the same step (Q7 on, a separate note)
+ask whether a twist about each contact, which light does not run on, can.
+
+**By the new aim.** *Form the medium gives:* a reason for the half turns, from the charge's sea. *Dial that stops it:* the
+fine-structure constant, at its measured value. *Still put in by hand:* the background and the ripple.
+
+## 1. The lines, as fixed, with outcomes
+
+<<FROZEN>>
+
+Q2 and Q5 were open. Q1 and Q3 follow a theorem held from memory when the lines were fixed; since retrieved (*published*: E. H.
+Lieb, Physical Review Letters 73, 2158 (1994)): for a half-filled sea the least energy has half a turn in each square of a cubic net
+and none in hexagons. It does not cover diamond at a quarter full, which is worked here.
+
+## 2. The sea's energy, pattern by pattern (hops for each sphere)
+
+| net, share of the sea | pattern | energy |
+|---|---|---|
+<<ROWS>>
+
+Grids of 24 and 32 wave vectors each way agree to $5\times10^{-5}$ on simple cubic, 16 and 24 to $4\times10^{-5}$ on diamond, 10 and 12 to
+$2\times10^{-5}$ on ours.
+
+## 3. The bill
+
+| net | ring law | price of half a turn, $\hbar c/d$ a ring | gain of the sea | price over gain | fine-structure constant at which they match |
+|---|---|---|---|---|---|
+<<BILL>>
+
+*Mine.* The sea has one state of the unit for each sphere. Several hundred such seas would be needed to pay. The gain is a property
+of units that keep the exclusion sign: *standard*, from memory, a crowd of units without that sign is at its least with no turns in the
+rings. So in this medium the exclusion sign and the background are not two separate wishes: the first asks for the second.
+
+## 4. The search for a rest rate from angles
+
+Twenty-four angles, one for each contact of the doubled cell of eight spheres on top of the half-turn background; the least gap over
+all wave vectors is raised as far as it will go; starts of size 0.3, 1 and 3.14 radians, 24 of each. In every case the least gap falls
+to nought, though the ring sums end anywhere from half a turn to none. A control shows the search can find a gap when one is
+there: with contacts along one axis at $1\pm0.3$ the known gap is 1.2 hops, and from random angles the climb gets back to between 1.158
+and 1.188 in four starts of four. With $1\pm0.1$ (gap 0.4) three starts of four get back to between 0.370 and 0.385 and one stays at
+nought. So a single start can miss a small gap; seventy-two missing one is unlikely, and a search is not a proof.
+
+## 5. What is not shown
+
+What holds the background. Patterns with a longer repeat. Any change to the law of a ring. Anything on the electron's weight. No
+ruling is used up or made.
+
+## 6. Files and sources
+
+Scripts and saved outputs: `research/2026-12-23_spherical-voxel-working-scripts/background/` (background_tests, background_search,
+background_control).
+
+- Lieb: https://arxiv.org/abs/cond-mat/9410025
+
+<<SOURCES>>

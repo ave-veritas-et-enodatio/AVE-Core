@@ -1,0 +1,62 @@
+{
+ "block 2, own twist 50": {
+  "least_found_per_sphere": 0.7144247806269219,
+  "closed_state": 1.3159597133486622,
+  "not_turned": 0.7144247806269213
+ },
+ "block 2, own twist 60": {
+  "least_found_per_sphere": 1.0000000000000004,
+  "closed_state": 0.9999999999999998,
+  "not_turned": 0.9999999999999998
+ },
+ "block 2, own twist 80": {
+  "least_found_per_sphere": 0.4679111137620451,
+  "closed_state": 0.46791111376204375,
+  "not_turned": 1.6527036446661392
+ },
+ "block 2, own twist 100": {
+  "least_found_per_sphere": 0.12061475842818274,
+  "closed_state": 0.12061475842818314,
+  "not_turned": 2.3472963553338606
+ },
+ "block 2, own twist 140": {
+  "least_found_per_sphere": 0.12061475842818206,
+  "closed_state": 0.12061475842818337,
+  "not_turned": 3.532088886237956
+ },
+ "block 2, own twist 160": {
+  "least_found_per_sphere": 0.46791111376204453,
+  "closed_state": 0.467911113762044,
+  "not_turned": 3.879385241571817
+ },
+ "block 4, own twist 50": {
+  "least_found_per_sphere": 0.5534257409776349,
+  "closed_state": 1.3159597133486622,
+  "not_turned": 0.7144247806269213
+ },
+ "block 4, own twist 60": {
+  "least_found_per_sphere": 0.6484394890445451,
+  "closed_state": 0.9999999999999998,
+  "not_turned": 0.9999999999999998
+ },
+ "block 4, own twist 80": {
+  "least_found_per_sphere": 0.4679111137620507,
+  "closed_state": 0.46791111376204375,
+  "not_turned": 1.6527036446661392
+ },
+ "block 4, own twist 100": {
+  "least_found_per_sphere": 0.1206147584281872,
+  "closed_state": 0.12061475842818314,
+  "not_turned": 2.3472963553338606
+ },
+ "block 4, own twist 140": {
+  "least_found_per_sphere": 0.12061475842818924,
+  "closed_state": 0.12061475842818337,
+  "not_turned": 3.532088886237956
+ },
+ "block 4, own twist 160": {
+  "least_found_per_sphere": 0.46791111376205147,
+  "closed_state": 0.467911113762044,
+  "not_turned": 3.879385241571817
+ }
+}

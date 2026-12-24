@@ -1,0 +1,468 @@
+{
+ "Q1": {
+  "ring_length": 4,
+  "kinds": 3,
+  "rings_per_sphere": 3.0,
+  "share": 0.5,
+  "grids": [
+   16,
+   24,
+   32
+  ],
+  "rows": [
+   {
+    "half_turn_kinds": [
+     1,
+     1,
+     1
+    ],
+    "number_of_half_turn_kinds": 3,
+    "sea_energy_per_sphere": [
+     -1.193804172691046,
+     -1.1938017169564443,
+     -1.1938013090736084
+    ],
+    "jump_at_the_top": 0.33995081977732405
+   },
+   {
+    "half_turn_kinds": [
+     0,
+     1,
+     1
+    ],
+    "number_of_half_turn_kinds": 2,
+    "sea_energy_per_sphere": [
+     -1.1228860813665131,
+     -1.1228464743540683,
+     -1.1228361512826739
+    ],
+    "jump_at_the_top": 0.196270697309668
+   },
+   {
+    "half_turn_kinds": [
+     1,
+     0,
+     1
+    ],
+    "number_of_half_turn_kinds": 2,
+    "sea_energy_per_sphere": [
+     -1.1228860813665134,
+     -1.1228464743540683,
+     -1.1228361512826739
+    ],
+    "jump_at_the_top": 0.19627069730966856
+   },
+   {
+    "half_turn_kinds": [
+     1,
+     1,
+     0
+    ],
+    "number_of_half_turn_kinds": 2,
+    "sea_energy_per_sphere": [
+     -1.1228860813665134,
+     -1.1228464743540683,
+     -1.1228361512826739
+    ],
+    "jump_at_the_top": 0.19627069730966878
+   },
+   {
+    "half_turn_kinds": [
+     0,
+     0,
+     1
+    ],
+    "number_of_half_turn_kinds": 1,
+    "sea_energy_per_sphere": [
+     -1.0108450321605142,
+     -1.010921513740521,
+     -1.010938050588436
+    ],
+    "jump_at_the_top": 0.004818175179303406
+   },
+   {
+    "half_turn_kinds": [
+     0,
+     1,
+     0
+    ],
+    "number_of_half_turn_kinds": 1,
+    "sea_energy_per_sphere": [
+     -1.0108450321605142,
+     -1.010921513740521,
+     -1.010938050588436
+    ],
+    "jump_at_the_top": 0.004818175179304458
+   },
+   {
+    "half_turn_kinds": [
+     1,
+     0,
+     0
+    ],
+    "number_of_half_turn_kinds": 1,
+    "sea_energy_per_sphere": [
+     -1.0108450321605142,
+     -1.010921513740521,
+     -1.010938050588436
+    ],
+    "jump_at_the_top": 0.004818175179303904
+   },
+   {
+    "half_turn_kinds": [
+     0,
+     0,
+     0
+    ],
+    "number_of_half_turn_kinds": 0,
+    "sea_energy_per_sphere": [
+     -1.0025912932360583,
+     -1.0024394208348164,
+     -1.002441913210769
+    ],
+    "jump_at_the_top": 0.0004550897619290582
+   }
+  ],
+  "gain_per_sphere": 0.19135939586283945,
+  "gain_per_ring": 0.06378646528761316,
+  "holds": true
+ },
+ "Q2": {
+  "ring_length": 6,
+  "kinds": 4,
+  "rings_per_sphere": 2.0,
+  "share": 0.25,
+  "grids": [
+   12,
+   16,
+   24
+  ],
+  "rows": [
+   {
+    "half_turn_kinds": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "number_of_half_turn_kinds": 4,
+    "sea_energy_per_sphere": [
+     -0.6800945251579499,
+     -0.6800943244925308,
+     -0.6800942497931957
+    ],
+    "jump_at_the_top": 0.11332703508849273
+   },
+   {
+    "half_turn_kinds": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "number_of_half_turn_kinds": 2,
+    "sea_energy_per_sphere": [
+     -0.6486196808020452,
+     -0.6486240867323503,
+     -0.6486305343249257
+    ],
+    "jump_at_the_top": 8.678096636249855e-05
+   },
+   {
+    "half_turn_kinds": [
+     0,
+     1,
+     1,
+     0
+    ],
+    "number_of_half_turn_kinds": 2,
+    "sea_energy_per_sphere": [
+     -0.6486196808020452,
+     -0.6486240867323503,
+     -0.6486305343249257
+    ],
+    "jump_at_the_top": 8.678096636294264e-05
+   },
+   {
+    "half_turn_kinds": [
+     1,
+     0,
+     1,
+     0
+    ],
+    "number_of_half_turn_kinds": 2,
+    "sea_energy_per_sphere": [
+     -0.6486196808020452,
+     -0.6486240867323504,
+     -0.6486305343249257
+    ],
+    "jump_at_the_top": 8.678096636360877e-05
+   },
+   {
+    "half_turn_kinds": [
+     0,
+     1,
+     0,
+     1
+    ],
+    "number_of_half_turn_kinds": 2,
+    "sea_energy_per_sphere": [
+     -0.6486400840171387,
+     -0.6486291854553763,
+     -0.6486270066272558
+    ],
+    "jump_at_the_top": 0.0005126747644641494
+   },
+   {
+    "half_turn_kinds": [
+     1,
+     0,
+     0,
+     1
+    ],
+    "number_of_half_turn_kinds": 2,
+    "sea_energy_per_sphere": [
+     -0.6486400840171389,
+     -0.6486291854553763,
+     -0.6486270066272558
+    ],
+    "jump_at_the_top": 0.0005126747644637053
+   },
+   {
+    "half_turn_kinds": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "number_of_half_turn_kinds": 2,
+    "sea_energy_per_sphere": [
+     -0.6486400840171387,
+     -0.6486291854553763,
+     -0.6486270066272558
+    ],
+    "jump_at_the_top": 0.0005126747644637053
+   },
+   {
+    "half_turn_kinds": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "number_of_half_turn_kinds": 0,
+    "sea_energy_per_sphere": [
+     -0.6271824062169167,
+     -0.627159146379232,
+     -0.6271684621852494
+    ],
+    "jump_at_the_top": 8.675244302502882e-05
+   }
+  ],
+  "least": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "holds": true,
+  "gain_of_all_half_over_none_per_ring": 0.026462893803973153
+ },
+ "Q3": {
+  "ring_length": 10,
+  "kinds": 6,
+  "rings_per_sphere": 1.5,
+  "share": 0.5,
+  "grids": [
+   8,
+   10,
+   12
+  ],
+  "rows": [
+   {
+    "half_turn_kinds": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "number_of_half_turn_kinds": 0,
+    "sea_energy_per_sphere": [
+     -0.7699209400557944,
+     -0.7698920885757954,
+     -0.76988686022748
+    ],
+    "jump_at_the_top": 0.013066810250750842
+   },
+   {
+    "half_turn_kinds": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "number_of_half_turn_kinds": 4,
+    "sea_energy_per_sphere": [
+     -0.7629398375181276,
+     -0.7629433299236945,
+     -0.7629575000936527
+    ],
+    "jump_at_the_top": 0.02759173705827992
+   },
+   {
+    "half_turn_kinds": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     1
+    ],
+    "number_of_half_turn_kinds": 4,
+    "sea_energy_per_sphere": [
+     -0.7629398375181276,
+     -0.7629433299236945,
+     -0.7629575000936527
+    ],
+    "jump_at_the_top": 0.02759173705827755
+   },
+   {
+    "half_turn_kinds": [
+     1,
+     1,
+     0,
+     1,
+     0,
+     1
+    ],
+    "number_of_half_turn_kinds": 4,
+    "sea_energy_per_sphere": [
+     -0.7629398375181276,
+     -0.7629433299236945,
+     -0.7629575000936527
+    ],
+    "jump_at_the_top": 0.027591737058278623
+   },
+   {
+    "half_turn_kinds": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "number_of_half_turn_kinds": 3,
+    "sea_energy_per_sphere": [
+     -0.7602460566013783,
+     -0.7601868538594662,
+     -0.7602022071453968
+    ],
+    "jump_at_the_top": 1.346517470694128e-17
+   },
+   {
+    "half_turn_kinds": [
+     0,
+     1,
+     1,
+     0,
+     0,
+     1
+    ],
+    "number_of_half_turn_kinds": 3,
+    "sea_energy_per_sphere": [
+     -0.7602460566013783,
+     -0.7601868538594662,
+     -0.7602022071453968
+    ],
+    "jump_at_the_top": 6.092383194659111e-19
+   },
+   {
+    "half_turn_kinds": [
+     1,
+     0,
+     1,
+     1,
+     0,
+     0
+    ],
+    "number_of_half_turn_kinds": 3,
+    "sea_energy_per_sphere": [
+     -0.7602460566013783,
+     -0.7601868538594662,
+     -0.7602022071453968
+    ],
+    "jump_at_the_top": 6.724844957725192e-18
+   },
+   {
+    "half_turn_kinds": [
+     1,
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    "number_of_half_turn_kinds": 3,
+    "sea_energy_per_sphere": [
+     -0.7602460566013783,
+     -0.760186853859466,
+     -0.7602022071453968
+    ],
+    "jump_at_the_top": 5.404175079139141e-18
+   }
+  ],
+  "least": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "holds": true
+ },
+ "Q4": {
+  "rows": {
+   "simple cubic, cosine": {
+    "price_hbarc_over_d": 21.80995662238603,
+    "gain_hbarc_over_d": 0.03189323264380658,
+    "price_over_gain": 683.8427721004742,
+    "alpha_at_which_they_match": 4.990241813032459
+   },
+   "simple cubic, straight": {
+    "price_hbarc_over_d": 53.813910966967285,
+    "gain_hbarc_over_d": 0.03189323264380658,
+    "price_over_gain": 1687.314408293997,
+    "alpha_at_which_they_match": 12.312928140101324
+   },
+   "diamond, cosine": {
+    "price_hbarc_over_d": 9.443711217493151,
+    "gain_hbarc_over_d": 0.02291686603424075,
+    "price_over_gain": 412.0856317518735,
+    "alpha_at_which_they_match": 3.007134145472778
+   },
+   "diamond, straight": {
+    "price_hbarc_over_d": 23.301423448696834,
+    "gain_hbarc_over_d": 0.02291686603424075,
+    "price_over_gain": 1016.7805411909947,
+    "alpha_at_which_they_match": 7.4198060992060535
+   }
+  },
+  "holds": true
+ },
+ "Q6": {
+  "C_hops_per_contact_of_the_axis": {
+   "N=24, x=0.05": 0.2557773742614344,
+   "N=24, x=0.02": 0.2560926822803289,
+   "N=36, x=0.05": 0.2558633611577043,
+   "N=36, x=0.02": 0.2562086565816024
+  },
+  "spread": 0.0016847918686058402,
+  "holds": true
+ }
+}
