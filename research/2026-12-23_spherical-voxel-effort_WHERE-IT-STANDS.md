@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 15:01Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 15:16Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with eight lines fixed, none worked by script, on the voxel as a black box (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -722,6 +722,8 @@ was kept for the parallel step and is unused.
 46. **May a voxel have two inside states, a left form and a right form?** (section 9AG) The one medium that
     holds one electron with no special direction needs it. The electron's rest rate is then what is left of
     the voxel's own turning of one form into the other after the four ports have taken their share.
+    *His answer, spoken, 2026-12-24, 15:08Z:* "where did that creep in from? Because we don't know what's
+    inside of the voxel." So it is not to be assumed. Section 9AI asks what the ports alone must do.
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -2371,6 +2373,31 @@ then something causes that". Not a ruling.
   its face and the right form at its core. The leftover is then what leaks through, and it falls by a fixed
   factor with each layer.
 
+## 9AI. The voxel as a black box, his Thévenin equivalent, and what a crystal's symmetry allows (eight lines fixed, none worked by script)
+
+**Status, 2026-12-24, 15:16Z: defined; eight lines fixed; none worked by script, much known by head.** Test note:
+`research/2026-12-24_the-voxel-as-a-black-box-what-must-its-four-ports-do-for-one-electron-with-nothing-assumed-inside-definitions-and-tests_prereg.md`.
+
+*Grant*, spoken, machine-transcribed, 15:08Z to 15:11Z. On the two inside states: "Yeah, where did that creep
+in from? Because we don't know what's inside of the voxel." On the black box: "Yes, essentially, one of the
+ways I want to reframe this is that we should treat that as a Thevenin equivalent circuit, except we don't
+know what the nonlinear portions are, right?" On crystals: "Is there anything from crystallography we could be
+using here? Around like how defects form in a lattice?" and "I don't want to let go of the crystallography
+insight either. It seems like that's incredibly useful. Context. And we also need to keep our framing here
+that if the vacuum is a medium, a physical material, then it's a special material that everything else is
+derived from." None is a ruling.
+
+- **The two inside states came from a known recipe,** not from him and not from the medium. The step on a
+  voxel's depth, which would have built on them, was not started.
+- **The box:** what goes in and comes out at four ports, at each frequency, at small signal about a bias. That is
+  his equivalent circuit. What a crystal's symmetry leaves free is three numbers at each frequency.
+- **To be asked:** what those three have to do for one electron alike in every direction, which of it is required
+  and which is only a choice of inside, and where the unknown nonlinear part comes in.
+- **What may be borrowed from the study of crystals:** symmetry, counting, elasticity. Nothing that rests on atoms or
+  electrons being there already, since those are what is to come out.
+- **Next after it: defects.** Which kinds the net allows, what whole numbers they carry, what each costs, and whether
+  any can be light and free to move.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -2657,3 +2684,5 @@ document doesn't have to be one page."
   place forms an electron. Seven lines fixed, none worked by script.
 - **2026-12-24, 15:01Z by the clock as read now.** Section 9AH filled from the result; a row in section 6 and a
   row in section 4A added.
+- **2026-12-24, 15:16Z by the clock as read now.** Section 9AI added: the voxel as a black box, his Thévenin
+  equivalent, and what symmetry allows. Eight lines fixed, none worked by script. His answer put to question 46.

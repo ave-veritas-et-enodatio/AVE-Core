@@ -1462,3 +1462,7 @@ Seven lines fixed, none worked by script; some known by head and said so.
 **2026-12-24, 15:01Z, an odd port forming in one place on the even medium: result.**
 `research/2026-12-24_an-odd-port-forming-in-one-place-does-not-form-an-electron-it-makes-no-charge-and-holds-none-and-a-wide-one-holds-a-charge-only-in-a-medium-so-soft-that-atoms-would-show-it_result.md`.
 An odd port makes no charge and holds none at any strength. A wide hollow could hold one only in a medium so soft that positronium would show it. All seven lines hold, against the idea. The main debt is what holds the balance.
+
+**2026-12-24, 15:16Z, the voxel as a black box: test note.**
+`research/2026-12-24_the-voxel-as-a-black-box-what-must-its-four-ports-do-for-one-electron-with-nothing-assumed-inside-definitions-and-tests_prereg.md`.
+Eight lines fixed, none worked by script; much known by head and said so.
