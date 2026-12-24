@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 15:39Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on spin one-half and exclusion as black boxes (section 9AK), the result on defects in the net, his idea from crystallography (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 16:01Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with nine lines fixed, none worked by script, on what holds the balance (section 9AL), the result on spin one-half and exclusion as black boxes (section 9AK), the result on defects in the net, his idea from crystallography (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -2482,6 +2482,19 @@ exclusion as black boxes. Not a ruling.
 
 **Both signs are still put in by hand.** Question 48 asks whether they may be named as inputs.
 
+## 9AL. What holds the balance: his go-ahead (nine lines fixed, none worked by script)
+
+**Status, 2026-12-24, 16:01Z: defined; nine lines fixed; none worked by script, several known by head.** Test note:
+`research/2026-12-24_what-holds-the-balance-regulate-the-flow-flip-a-direction-a-mirror-rule-two-hard-stops-or-a-row-of-waves-definitions-and-tests_prereg.md`.
+
+*Grant*, by a tap at 15:56Z: "Find what holds the balance". And typed at 15:57Z, of the port turned the wrong way:
+"Ah flipping direction is a different action than regulating flow, and could have hysterisis". Neither is a ruling.
+
+The leftover between ports and store is the electron's rest energy. Its size is calibrated. The question is why it
+does not wander, when the charge's own field pushes it a million million times its size. Five kinds of action are
+put to the test: regulating a flow, flipping between two settings, a mirror rule on the hardware, two hard stops
+that share one rail, and a row of waves side by side at each port.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -2780,3 +2793,5 @@ document doesn't have to be one page."
   his word. Six lines fixed, none worked by script.
 - **2026-12-24, 15:39Z by the clock as read now.** Section 9AK filled from the result; row 46, a row in section 6,
   a row in section 4A and question 48 added.
+- **2026-12-24, 16:01Z by the clock as read now.** Section 9AL added: what holds the balance, at his word. Nine lines
+  fixed, none worked by script.

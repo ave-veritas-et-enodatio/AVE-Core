@@ -1486,3 +1486,7 @@ Six lines fixed, none worked by script; most known by head and said so.
 **2026-12-24, 15:39Z, spin one-half and exclusion as black boxes: result.**
 `research/2026-12-24_spin-one-half-and-exclusion-as-black-boxes-half-a-unit-of-turning-at-each-contact-and-a-sign-by-order-at-each-voxel-neither-brings-the-other-but-the-electron-needs-both_result.md`.
 Spin one-half is half a unit of turning at each contact, either way round; exclusion is a sign by order at each voxel. At the ports neither brings the other, but the medium's one electron needs both. Both are put in. Six lines hold, most of them known by head.
+
+**2026-12-24, 16:01Z, what holds the balance: test note.**
+`research/2026-12-24_what-holds-the-balance-regulate-the-flow-flip-a-direction-a-mirror-rule-two-hard-stops-or-a-row-of-waves-definitions-and-tests_prereg.md`.
+Nine lines fixed, none worked by script; several known by head and said so.
