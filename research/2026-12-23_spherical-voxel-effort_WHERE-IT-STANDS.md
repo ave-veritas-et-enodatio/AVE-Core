@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 08:10Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with eight lines fixed, none worked, on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 08:18Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -371,6 +371,7 @@ The reasoning is in sections 8 and 9 of
 | 37 | A lock of one voxel as the electron: nothing found can pay for its cost, tune it safely, make it light to push, or screen it; a (2,3) round its ports adds to it | an argument for any net, checked at every filling of 1,024 voxels; sums and curvatures on the four-port net | `research/2026-12-24_a-lock-of-one-voxel-can-never-be-the-electron-its-cost-cannot-be-paid-screened-or-pushed-lightly-and-a-2-3-round-its-ports-only-adds-to-it_result.md` |
 | 38 | A winding pattern in the link carries whole charge, p times q units: 1 for (1,1), 2 for (1,2), 6 for (2,3). On the four-port net the link's four parts are alike by symmetry | exact levels on simple cubic, two hands, up to 8,000 voxels; second-order sums on the four-port net | `research/2026-12-24_the-2-3-in-the-link-brings-six-units-of-whole-charge-and-not-one-nothing-holds-its-size-and-the-plain-wave-is-lighter-four-open-ports-make-the-links-four-parts-alike_result.md` |
 | 39 | The vacuum's own lowest state settles into the clean ripple by itself if its ports open with what passes through them, past a threshold; the four ports are the ripple's four parts | second-order sums and fine grids on the four-port net with its twist, his working assumption; that ports open is assumed | `research/2026-12-24_a-standing-wave-can-make-the-ripple-by-itself-if-its-ports-open-where-it-is-strong-not-if-they-narrow-its-size-is-a-very-fine-dial-and-made-by-the-sea-alone-it-would-have-been-seen_result.md` |
+| 40 | Volume 9 prints both answers for a loaded port. By level it opens and is thousands of times too weak; by flow it chokes, or opens with nothing found to stop it. Light's own jitter in empty space passes two of its three limits at any grain | sums over levels and second-order answers on the four-port net, his working assumption; that the charge's hop follows the port's elements is assumed | `research/2026-12-24_volume-9-prints-both-answers-for-a-loaded-port-the-level-hardly-loads-it-the-flow-chokes-it-or-opens-it-with-nothing-to-stop-it-so-none-of-its-laws-makes-the-small-ripple_result.md` |
 
 ## 6. What failed or is closed
 
@@ -416,6 +417,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | Weight, if the electron is a lock made of the grain's own parts | **No.** It weighs at the grain's level and is as heavy to push. Light things live in the ripple | row 37 above; section 9Y |
 | A (2,3) knotted line as the electron, of the net's own parts or in the link | **No.** The first comes undone at no cost or is nanometers wide; the second brings six units, is not held, is spread over 2.2 electron lengths and is not lighter than the plain wave | row 38 above; section 9AA |
 | Ports that narrow where the vacuum's wave passes hardest, as what makes the ripple; and a ripple made by the sea alone | **No.** Narrowing evens the wave out at any strength; made by the sea alone, the ripple's own wave at 1.02 MeV would move the electron's magnet by a part in a thousand | row 39 above; section 9AC |
+| Volume 9's printed laws for a loaded port, as what makes a small ripple | **No.** Too weak by level; by flow it chokes, or jumps to a ripple as strong as the net | row 40 above; section 9AD |
 
 ## 7. How the steps fit together
 
@@ -687,7 +689,12 @@ was kept for the parallel step and is unused.
     gone and the twist comes in steps. The branch's medium so far is made of smooth balls that
     touch anywhere. It goes with question 36, contacts on a voxel or openings between gaps.
 44. **When a port is loaded hard, does it pass more, or choke?** (section 9AC) Ports that pass more
-    where the vacuum's standing wave is strong make the ripple. Ports that choke there prevent it.
+    where the vacuum's standing wave is strong make the ripple. Ports that choke there prevent it. *He chose, 08:05Z on 2026-12-24,
+    to let Volume 9's equations decide. They print both answers, and neither gives a small ripple
+    (section 9AD).*
+45. **Which of Volume 9's two inductor lines is meant,** the one that chokes a loaded port (chapter 10,
+    $L_0/S$) or the one that opens it (chapter 7, $\mu_0S$)? (section 9AD) For the ripple it makes no
+    difference. For the volume it does.
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -2149,7 +2156,7 @@ to say, and he has not said.
 | A wave needs no lock to be stable. Charge is kept, so the lightest charged thing has nothing to turn into | **Yes**, by the kept count (section 2.2). Not worked: every other thing that could carry the count |
 | The plain wave of charge in the rippled background may already have the electron's form | **For most of the list.** Whole charge, Coulomb's field, light left free and a sharp charge without help; rest rate, inertia, spin one-half with g = 2 on the background. Exclusion fits and does not follow: its sign is put in |
 | Put in by hand: Planck's constant, contacts that act as angles, the exclusion sign, the four ports with their twist, the ripple's size | **Yes, and three more:** that the charge feels the twist; that the charge's wave has light's speed, on every net; and that the ripple is there at all |
-| Missing: what makes the ripple | **Yes, and first.** *Since worked (section 9AC):* the vacuum's own standing wave does, if the ports open where it is strong; the lowest state shares the ripple alike among the four ports, by a small margin |
+| Missing: what makes the ripple | **Yes, and first.** *Since worked (section 9AC):* the vacuum's own standing wave does, if the ports open where it is strong; the lowest state shares the ripple alike among the four ports, by a small margin. *And (section 9AD):* none of Volume 9's laws for a loaded port gives a small one |
 | Missing: why four copies of the electron | **Yes** on four ports. Two on simple cubic |
 | Missing: one top speed on four ports | **Yes** (section 9Z). There the electron runs ahead and the positron behind; one more hop would mend it, by hand |
 | Missing: one medium with all of it at once | **Yes.** Simple cubic has no first-order fault in speed and two copies, but its ripple's parts are not alike and nothing there supplies the turn of 120 degrees. Four ports have the twist and the alike parts, and the fault in speed |
@@ -2193,19 +2200,34 @@ the whole vacuum be filled with a standing wave pattern or carrier wave signal a
   port, either would open it. Whether the charge's way through a port follows them is not known.
   Question 44 asks him which way a loaded port goes.
 
-## 9AD. Does a loaded port open or choke? His choice, his float valve, and the lines fixed (none worked)
+## 9AD. Does a loaded port open or choke? His choice, his float valve, and the step's result
 
-**Status, 2026-12-24, 08:10Z: defined; eight lines fixed; none worked.** Test note:
+**Status, 2026-12-24, 08:18Z: worked.** Eight lines: seven hold, two of them bookkeeping; the open one, Q103,
+fails. Test note:
 `research/2026-12-24_does-a-loaded-port-open-or-choke-volume-9s-own-equations-put-to-what-makes-the-ripple-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_volume-9-prints-both-answers-for-a-loaded-port-the-level-hardly-loads-it-the-flow-chokes-it-or-opens-it-with-nothing-to-stop-it-so-none-of-its-laws-makes-the-small-ripple_result.md`.
 
 *Grant*, by a tap, 08:05Z, on what a port does when the wave loads it hard (question 44): "Let Volume
 9's equations decide". Typed just before it: "Like a float valve!" Neither is a ruling.
 
-A float valve answers to the level beside it and not to the flow through it. So two things are told
-apart: what loads the port, and which way it then goes. Volume 9 prints both senses. Its chapter 10
-and chapter 7 have the same inductor with the kernel below the line and above it, which is recorded
-as a conflict and not edited. What will be asked: how hard the vacuum's own jitter loads a port, by
-flow and by level; which way each printed law then moves it; and whether that is enough.
+- **Volume 9 prints both answers.** The same inductor chokes a loaded port in chapter 10 and opens it in
+  chapter 7. The capacitor chokes the port if it stands to ground and opens it if it stands in series.
+  This is recorded as a conflict and not edited (question 45).
+- **By the level beside it, as a float valve,** a port with its capacitor in series opens as the level
+  rises, which is the right way. But the charge moves that level by only a hundredth of the limit: 4,000
+  to 20,000 times too weak.
+- **By the flow through it,** chapter 10's inductor never makes a pattern. Chapter 7's can start the clean
+  ripple, but nothing found stops it. A stronger ripple needs less load than a weak one, so it comes in
+  one jump and runs to the port's limit: as strong as the net itself, $10^{14}$ times what the electron
+  needs. It gives no fine dial at all.
+- **A finding about the volume.** Carried to the grain, the yield voltage and the current limit are both
+  already passed by light's own jitter in empty space (2.0 and 22 times, in the square), whatever the
+  grain. Every answer to flow assumes that light's jitter does not count as load.
+- **So the ripple is still put in by hand.** Three things have been tried as the reason for it: the
+  contacts' angles (section 9P), the standing wave with ports that answer (section 9AC), and
+  these laws. What the first two leave open is a law that opens a port strongly enough and then brakes.
+- **Assumed all through:** that the charge's way through a port follows the port's inductor or capacitor.
+  The volume does not say so.
 
 ## 10. How far to trust it
 
@@ -2473,3 +2495,5 @@ document doesn't have to be one page."
   section 6 and question 44 added; one row of section 9AB brought up to date.
 - **2026-12-24, 08:10Z by the clock as read now.** Section 9AD added: his choice to let Volume 9 decide
   whether a loaded port opens or chokes, and his float valve. Eight lines fixed, none worked.
+- **2026-12-24, 08:18Z by the clock as read now.** Section 9AD filled from the result; row 40, a row in
+  section 6 and question 45 added; question 44 and one row of section 9AB brought up to date.

@@ -1,0 +1,95 @@
+{
+ "turning_convention_upper_branch_of_sigma_dot_q": 0.9999999999999957,
+ "pair_least_distance_between_the_two_nets": 1.2247448713915892,
+ "strength, power 0.5": {
+  "load_at_first_pattern": 0.6931674636566151,
+  "load_for_the_clean_ripple": 0.6983018355206447,
+  "first_is_clean": false,
+  "period": [
+   0,
+   0,
+   0
+  ],
+  "at_the_set_limit": 0.6492252151204201
+ },
+ "strength, power 1.0": {
+  "load_at_first_pattern": 0.5423284271549249,
+  "load_for_the_clean_ripple": 0.5423371661461955,
+  "first_is_clean": true,
+  "period": [
+   0,
+   0,
+   0
+  ],
+  "at_the_set_limit": 0.6492252151204201
+ },
+ "energy, power 0.5": {
+  "load_at_first_pattern": 0.5896643650276955,
+  "load_for_the_clean_ripple": 0.5896823960045311,
+  "first_is_clean": true,
+  "period": [
+   0,
+   0,
+   0
+  ],
+  "at_the_set_limit": 0.6492252151204201
+ },
+ "energy, power 1.0": {
+  "load_at_first_pattern": 0.44206515577167,
+  "load_for_the_clean_ripple": 0.44206661391099844,
+  "first_is_clean": true,
+  "period": [
+   0,
+   0,
+   0
+  ],
+  "at_the_set_limit": 0.6492252151204201
+ },
+ "the other current limit the corpus prints": {
+  "load": 0.7481357993180385,
+  "strength, power 0.5": {
+   "own_flow_answer": 0.1983964996676244,
+   "gain": 1.387310735312777,
+   "period": [
+    0,
+    0,
+    0
+   ],
+   "first_is_clean": false,
+   "clean_ripple_gain": 1.3003171105945053
+  },
+  "strength, power 1.0": {
+   "own_flow_answer": 0.3967929993352488,
+   "gain": 2.903634855593661,
+   "period": [
+    0,
+    0,
+    0
+   ],
+   "first_is_clean": false,
+   "clean_ripple_gain": 2.6343014721856597
+  },
+  "energy, power 0.5": {
+   "own_flow_answer": 0.1983964996676244,
+   "gain": 2.4770217042829987,
+   "period": [
+    0,
+    0,
+    0
+   ],
+   "first_is_clean": false,
+   "clean_ripple_gain": 2.397440877216613
+  },
+  "energy, power 1.0": {
+   "own_flow_answer": 0.3967929993352488,
+   "gain": 4.72798024041798,
+   "period": [
+    0,
+    0,
+    0
+   ],
+   "first_is_clean": false,
+   "clean_ripple_gain": 4.4515910586108385
+  }
+ }
+}

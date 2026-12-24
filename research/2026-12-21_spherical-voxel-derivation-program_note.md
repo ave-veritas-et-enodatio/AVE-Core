@@ -1426,3 +1426,7 @@ Ports that open where the vacuum's own standing wave is strong make the clean ri
 **2026-12-24, 08:10Z, does a loaded port open or choke, by Volume 9: test note.**
 `research/2026-12-24_does-a-loaded-port-open-or-choke-volume-9s-own-equations-put-to-what-makes-the-ripple-definitions-and-tests_prereg.md`.
 Eight lines fixed, none worked.
+
+**2026-12-24, 08:18Z, does a loaded port open or choke, by Volume 9: result.**
+`research/2026-12-24_volume-9-prints-both-answers-for-a-loaded-port-the-level-hardly-loads-it-the-flow-chokes-it-or-opens-it-with-nothing-to-stop-it-so-none-of-its-laws-makes-the-small-ripple_result.md`.
+The volume prints both answers. By the level beside it a port opens, thousands of times too weakly. By the flow it chokes, or opens and runs to its limit. None gives a small ripple. Seven of eight lines hold, two of them bookkeeping; the open one fails.

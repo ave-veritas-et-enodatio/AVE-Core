@@ -1,0 +1,32 @@
+{
+ "turning_convention_upper_branch_of_sigma_dot_q": 0.9999999999999957,
+ "pair_least_distance_between_the_two_nets": 1.2247448713915892,
+ "0.05": {
+  "start": 0.05,
+  "load": 0.5,
+  "change": 9.402837256249588e-09,
+  "rounds": 168,
+  "port_past_its_limit": null,
+  "energy_below_even_per_voxel": 1.1479706074624119e-13,
+  "highest_load_on_a_port": 0.5000003905882962,
+  "half_gap": 3.0193783473464464e-08,
+  "split": 1.8410872826279956e-10,
+  "strongest": 1.0000003913330509,
+  "weakest": 0.9999998639188076,
+  "charge_spread": 2.8852542410806592e-08
+ },
+ "0.5": {
+  "start": 0.5,
+  "load": 0.5,
+  "change": 12.359446966492705,
+  "rounds": 19,
+  "port_past_its_limit": 1.046583248864065,
+  "energy_below_even_per_voxel": NaN,
+  "highest_load_on_a_port": 1.046583248864065,
+  "half_gap": 0.031888119547848426,
+  "split": 1.5088556989324844,
+  "strongest": 2.5948809431650393,
+  "weakest": 0.8599548846649505,
+  "charge_spread": 0.851257638337134
+ }
+}

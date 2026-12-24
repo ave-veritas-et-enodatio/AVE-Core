@@ -1,0 +1,89 @@
+# Volume 9 prints both answers for a loaded port, and none of its laws makes the small ripple: the level hardly loads the port, and the flow either chokes it or opens it with nothing to stop it
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, un-audited. Paper only: reading, sums over the levels of a fixed net, second-order answers of a filled sea, roots of fixed equations, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* how a port's strength changes with what loads it. *Where:* every port of the bulk alike. *How fast:* the port follows at once. *How strong:* the vacuum's own jitter, large signal at the grain. *Depends on our net:* yes. The four-port net with half a turn through every six-ring, a quarter
+full, his working assumption.
+**Inputs, named as his ruling asks.** Planck's constant, light's speed, the unit of charge, the fine-structure constant through them. The electron's weight is not used.
+**Dials:** none, with the limits carried to the grain (test note, section 2). Section 5 moves one as a dial and says so.
+
+*Grant*, by a tap, 08:05Z, on what a port does when the wave loads it hard: "Let Volume 9's equations decide". Typed just before it: "Like a float valve!" Neither is a ruling.
+
+## 1. In short
+
+- **Volume 9 does not decide it, because it prints both answers.** One inductor is written so that a loaded port chokes (chapter 10) and so that it opens (chapter 7). The capacitor chokes the port if it stands to ground, as the bond is drawn, and opens it if it stands in series.
+- **His float valve opens the right way, but the level it floats on barely moves.** By the level beside it, a port with its capacitor in series does open as the level rises, which is what the ripple needs. But the charge moves that level by only a hundredth of the limit. The answer is <<SHORT1>> to <<SHORT2>> times too weak.
+- **By the flow through it, one printed inductor chokes the port,** and no ripple forms at any repeat tried. **The other opens it, and strongly enough** if the whole load is counted. Then the clean ripple can be the first to grow. But nothing found stops it: from a strong start some port runs to its limit. What it
+  makes is as strong as the net itself, some $10^{14}$ times what the electron needs.
+- **So the ripple stays something put in.** Its form is the medium's. That it is there, and its size, are not yet given by any law in the volume.
+- **A finding about the volume.** Carried to the grain, two of its three limits are already passed by the jitter of light in empty space, whatever the grain. Only the largest voltage limit stands.
+
+## 2. The frozen lines
+
+<<FROZEN>>
+
+Seven hold: two are *bookkeeping* (Q104, Q105), and two could hardly fail (Q100, Q102). The open one, Q103, fails, and with it one of the two printed inductors becomes able to start the ripple.
+
+## 3. How hard an empty vacuum loads a port
+
+The mean square of each, over the square of its limit. One is at the limit.
+
+| What | Over $V_{snap}^2$ | Over $V_{yield}^2$ | Over $I_{max}^2$ |
+|---|---|---|---|
+| light's own jitter | <<LVS>> | **<<LVY>>** | **<<LIM>>** |
+| the charge's own jitter, both labels | <<CVS>> | <<CVY>> | <<CIM>> |
+
+- These are pure numbers and hold at any grain. Light's are from all the waves of the net, its long waves at one speed to seven figures.
+- **What it means.** If a port's inductor is held to $I_{max}$, an empty vacuum is already past it, before any charge is there. So every answer to flow below holds only if light's own jitter does not count as load. That is an assumption, and Volume 9 does not give a reason for it.
+- With the limits kept at the printed volts and amps instead, and the grain at or below $5\times10^{-28}$ m, the loads would be past the limits by some $10^{14}$ in level or more.
+
+## 4. What each printed law does
+
+"Gain" is how much a small pattern feeds itself. At one or more it grows. The whole load is counted:
+
+| Printed law | Loaded by | The port | Gain | First pattern to grow |
+|---|---|---|---|---|
+| $L_0/S$, chapter 10 | flow | chokes | <<GA>> | none |
+| capacitor to ground, as drawn | level | chokes | *not worked; sign only* | |
+| $C_0/S$ in series, chapter 5 | level | opens | <<GC>> | none |
+| $C_0/S^3$, its small-signal form | level | opens | <<GC3>> | none |
+| $Y_0/\sqrt S$, the bond's admittance | level | opens | <<GD>> | none |
+| $\mu_0S$, chapter 7, strength as its rate | flow | opens | **<<GE1>>** | none; the clean ripple is nearest |
+| $\mu_0S$, strength as one over $L$ | flow | opens | **<<GE2>>** | an uneven one, just ahead of the clean ripple (<<GE2C>>) |
+
+- **By its own flow alone** the chapter 7 inductor answers by <<OF1>> to <<OF2>> where 0.69 is needed. It is the part of the load that goes with the charge on the two voxels that carries it past.
+- **What the charge feels is a reading** (*mine*): its hop is the port's strength. If instead energy is strength times flow, the gains are <<GX1>> and <<GX2>>, and the clean ripple is first in both.
+- **The corpus prints two current limits,** a known open item there, 124.4 A and 115.9 A at the electron's length. With the lower one the load is <<L1>> and even the weaker reading grows, at <<GS1>>. So on this law the answer turns on a choice the corpus has not made.
+
+## 5. Would the ripple start small? (*added after*)
+
+Take the chapter 7 inductor and move its limit as a dial. The first pattern grows at a load of <<TH1>> (strength as one over $L$) and it is the clean ripple. With strength as the rate, an uneven pattern comes first, <<TH2>> against <<TH2C>>.
+
+But a small ripple is not what settles. For a ripple shared among all four ports, a stronger one needs *less* load: <<J0>> at the start, <<J1>> at 0.1 hop, <<J2>> at 0.4. So the even state is given up in one jump, as a latch is, and not little by little. From a strong start, <<RUNS>>, the equations found no settled
+state: each time a port went past its limit. The strengths by then were up to <<STR>> times the even one.
+
+- **So this law gives no fine dial at all.** In the last step the ripple could be as small as wanted, with its dial matched to a part in $10^{29}$. Here it cannot be small.
+- **It needs a brake.** Something would have to stop a port opening further. The volume prints none for this law, and none is proposed here.
+- *What was not done:* not every start was tried, and energies were not compared, since no settled state was reached.
+
+## 6. What it does not show
+
+- **That the charge's way through a port follows the port's inductor or capacitor at all.** This is an assumption of the whole step and nothing in Volume 9 says it.
+- That the vacuum's ports do not open by some other law. Only the printed ones were tried.
+- Which of the two inductor lines is meant. **This is a conflict inside the volume and is his to settle.** For the ripple it does not matter: one never starts it, and the other does not stop.
+- The answer to level used the load of a port's own two voxels scaled up to the whole, which could shift those gains by tens of per cent. They are thousands of times short.
+
+## 7. Where it leaves the electron
+
+The list of behaviors is not changed. All of them that rest on the ripple still rest on a ripple put in by hand, which his rule allows for its size: the form from the medium, the value calibrated. What is owed is a reason for it to be there. Three things have now been tried as that reason: the contacts' angles, the
+standing wave with ports that answer to it, and Volume 9's port laws.
+
+## 8. Sources
+
+From the corpus and from the branch:
+
+<<SOURCES>>
