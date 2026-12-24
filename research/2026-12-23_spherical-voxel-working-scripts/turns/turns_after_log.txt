@@ -1,0 +1,55 @@
+{
+ "pitch": {
+  "120 degrees, 1 trips": {
+   "back_out_of_place_deg": 0.0,
+   "turns_round_the_tube": [
+    2.0,
+    2.0
+   ]
+  },
+  "90 degrees, 1 trips": {
+   "back_out_of_place_deg": 180.0,
+   "turns_round_the_tube": null
+  },
+  "90 degrees, 2 trips": {
+   "back_out_of_place_deg": 0.0,
+   "turns_round_the_tube": [
+    3.0,
+    3.0
+   ]
+  },
+  "60 degrees, 1 trips": {
+   "back_out_of_place_deg": 0.0,
+   "turns_round_the_tube": [
+    1.0,
+    1.0
+   ]
+  },
+  "180 degrees, 1 trips": {
+   "back_out_of_place_deg": 0.0,
+   "turns_round_the_tube": [
+    3.0,
+    3.0
+   ]
+  },
+  "-120 degrees, 1 trips": {
+   "back_out_of_place_deg": 1.2074182697257333e-06,
+   "turns_round_the_tube": [
+    -2.0,
+    -2.0
+   ]
+  },
+  "0 degrees, 1 trips": {
+   "back_out_of_place_deg": 1.9090959104164224e-06,
+   "turns_round_the_tube": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "uneven": {
+  "swap_time_s_at_0p1_hop": 3.736548880490379e-34,
+  "electron_cycle_s": 8.093299783346509e-21,
+  "unevenness_for_one_swap_an_electron_cycle_in_hops": 4.485310607759587e-15
+ }
+}

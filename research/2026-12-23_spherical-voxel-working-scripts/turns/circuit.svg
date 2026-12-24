@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 640" width="1260" height="640" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Equivalent circuit of one voxel with four open ports, drawn three ways">
+<rect width="1260" height="640" fill="#ffffff"/>
+<text x="30.0" y="40.0" font-size="23" fill="#1d2733" text-anchor="start" font-weight="600" >One voxel with four open ports, drawn three ways</text>
+<line x1="430.0" y1="75.0" x2="430.0" y2="600.0" stroke="#d5dbe2" stroke-width="1" stroke-linecap="round"/>
+<line x1="840.0" y1="75.0" x2="840.0" y2="600.0" stroke="#d5dbe2" stroke-width="1" stroke-linecap="round"/>
+<text x="30.0" y="88.0" font-size="17" fill="#1d2733" text-anchor="start" font-weight="600" >1. For charge: a Y with four arms</text>
+<g transform="translate(215.0 285.0) rotate(-135.00)">
+<line x1="0.0" y1="0.0" x2="59.4" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="107.4" y1="0.0" x2="166.9" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="59.4" y1="-15.0" x2="59.4" y2="15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="107.4" y1="-15.0" x2="107.4" y2="15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="59.4" y1="-15.0" x2="79.4" y2="-15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="87.4" y1="-15.0" x2="107.4" y2="-15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="59.4" y1="15.0" x2="107.4" y2="15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="79.4" y1="-24.0" x2="79.4" y2="-6.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="87.4" y1="-24.0" x2="87.4" y2="-6.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="76.4" y1="8.0" x2="90.4" y2="22.0" stroke="#b4501e" stroke-width="3" stroke-linecap="round"/>
+<line x1="76.4" y1="22.0" x2="90.4" y2="8.0" stroke="#b4501e" stroke-width="3" stroke-linecap="round"/>
+</g>
+<circle cx="97.0" cy="167.0" r="5.0" fill="#5a6675"/>
+<text x="97.0" y="153.0" font-size="14" fill="#5a6675" text-anchor="middle" font-weight="400" >neighbor 1</text>
+<g transform="translate(215.0 285.0) rotate(-45.00)">
+<line x1="0.0" y1="0.0" x2="59.4" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="107.4" y1="0.0" x2="166.9" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="59.4" y1="-15.0" x2="59.4" y2="15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="107.4" y1="-15.0" x2="107.4" y2="15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="59.4" y1="-15.0" x2="79.4" y2="-15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="87.4" y1="-15.0" x2="107.4" y2="-15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="59.4" y1="15.0" x2="107.4" y2="15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="79.4" y1="-24.0" x2="79.4" y2="-6.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="87.4" y1="-24.0" x2="87.4" y2="-6.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="76.4" y1="8.0" x2="90.4" y2="22.0" stroke="#b4501e" stroke-width="3" stroke-linecap="round"/>
+<line x1="76.4" y1="22.0" x2="90.4" y2="8.0" stroke="#b4501e" stroke-width="3" stroke-linecap="round"/>
+</g>
+<circle cx="333.0" cy="167.0" r="5.0" fill="#5a6675"/>
+<text x="333.0" y="153.0" font-size="14" fill="#5a6675" text-anchor="middle" font-weight="400" >neighbor 2</text>
+<g transform="translate(215.0 285.0) rotate(135.00)">
+<line x1="0.0" y1="0.0" x2="59.4" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="107.4" y1="0.0" x2="166.9" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="59.4" y1="-15.0" x2="59.4" y2="15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="107.4" y1="-15.0" x2="107.4" y2="15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="59.4" y1="-15.0" x2="79.4" y2="-15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="87.4" y1="-15.0" x2="107.4" y2="-15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="59.4" y1="15.0" x2="107.4" y2="15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="79.4" y1="-24.0" x2="79.4" y2="-6.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="87.4" y1="-24.0" x2="87.4" y2="-6.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="76.4" y1="8.0" x2="90.4" y2="22.0" stroke="#b4501e" stroke-width="3" stroke-linecap="round"/>
+<line x1="76.4" y1="22.0" x2="90.4" y2="8.0" stroke="#b4501e" stroke-width="3" stroke-linecap="round"/>
+</g>
+<circle cx="97.0" cy="403.0" r="5.0" fill="#5a6675"/>
+<text x="97.0" y="427.0" font-size="14" fill="#5a6675" text-anchor="middle" font-weight="400" >neighbor 3</text>
+<g transform="translate(215.0 285.0) rotate(45.00)">
+<line x1="0.0" y1="0.0" x2="59.4" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="107.4" y1="0.0" x2="166.9" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="59.4" y1="-15.0" x2="59.4" y2="15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="107.4" y1="-15.0" x2="107.4" y2="15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="59.4" y1="-15.0" x2="79.4" y2="-15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="87.4" y1="-15.0" x2="107.4" y2="-15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="59.4" y1="15.0" x2="107.4" y2="15.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="79.4" y1="-24.0" x2="79.4" y2="-6.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="87.4" y1="-24.0" x2="87.4" y2="-6.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="76.4" y1="8.0" x2="90.4" y2="22.0" stroke="#b4501e" stroke-width="3" stroke-linecap="round"/>
+<line x1="76.4" y1="22.0" x2="90.4" y2="8.0" stroke="#b4501e" stroke-width="3" stroke-linecap="round"/>
+</g>
+<circle cx="333.0" cy="403.0" r="5.0" fill="#5a6675"/>
+<text x="333.0" y="427.0" font-size="14" fill="#5a6675" text-anchor="middle" font-weight="400" >neighbor 4</text>
+<circle cx="215.0" cy="285.0" r="11.0" fill="#1d2733"/>
+<text x="239.0" y="290.0" font-size="14" fill="#1d2733" text-anchor="start" font-weight="400" >the voxel</text>
+<text x="30.0" y="490.0" font-size="14.5" fill="#1d2733" text-anchor="start" font-weight="400" >Each arm is one port. It is a capacitor beside</text>
+<text x="30.0" y="512.0" font-size="14.5" fill="#1d2733" text-anchor="start" font-weight="400" >a contact that levels off (cross).</text>
+<text x="30.0" y="534.0" font-size="14.5" fill="#1d2733" text-anchor="start" font-weight="400" >Capacitor: 1.02 × 10⁻³⁸ F.</text>
+<text x="30.0" y="556.0" font-size="14.5" fill="#1d2733" text-anchor="start" font-weight="400" >The neutral is the charge on the voxel. It is</text>
+<text x="30.0" y="578.0" font-size="14.5" fill="#1d2733" text-anchor="start" font-weight="400" >whole, and holding it has a cost (a dial).</text>
+<text x="450.0" y="88.0" font-size="17" fill="#1d2733" text-anchor="start" font-weight="600" >2. The same voxel seen from its ports</text>
+<g transform="translate(635.0 300.0) rotate(-90.00)">
+<line x1="0.0" y1="0.0" x2="71.0" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="79.0" y1="0.0" x2="150.0" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="71.0" y1="-10.0" x2="71.0" y2="10.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="79.0" y1="-10.0" x2="79.0" y2="10.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+</g>
+<g transform="translate(635.0 300.0) rotate(30.00)">
+<line x1="0.0" y1="0.0" x2="71.0" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="79.0" y1="0.0" x2="150.0" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="71.0" y1="-10.0" x2="71.0" y2="10.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="79.0" y1="-10.0" x2="79.0" y2="10.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+</g>
+<g transform="translate(635.0 300.0) rotate(150.00)">
+<line x1="0.0" y1="0.0" x2="71.0" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="79.0" y1="0.0" x2="150.0" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="71.0" y1="-10.0" x2="71.0" y2="10.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="79.0" y1="-10.0" x2="79.0" y2="10.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+</g>
+<g transform="translate(635.0 150.0) rotate(60.00)">
+<line x1="0.0" y1="0.0" x2="125.9" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="133.9" y1="0.0" x2="259.8" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="125.9" y1="-10.0" x2="125.9" y2="10.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="133.9" y1="-10.0" x2="133.9" y2="10.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+</g>
+<g transform="translate(764.9 375.0) rotate(180.00)">
+<line x1="0.0" y1="0.0" x2="125.9" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="133.9" y1="0.0" x2="259.8" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="125.9" y1="-10.0" x2="125.9" y2="10.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="133.9" y1="-10.0" x2="133.9" y2="10.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+</g>
+<g transform="translate(505.1 375.0) rotate(-60.00)">
+<line x1="0.0" y1="0.0" x2="125.9" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="133.9" y1="0.0" x2="259.8" y2="0.0" stroke="#1d2733" stroke-width="2" stroke-linecap="round"/>
+<line x1="125.9" y1="-10.0" x2="125.9" y2="10.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="133.9" y1="-10.0" x2="133.9" y2="10.0" stroke="#1d2733" stroke-width="2.6" stroke-linecap="round"/>
+</g>
+<circle cx="635.0" cy="300.0" r="7.0" fill="#5a6675"/>
+<circle cx="635.0" cy="150.0" r="7.0" fill="#5a6675"/>
+<circle cx="764.9" cy="375.0" r="7.0" fill="#5a6675"/>
+<circle cx="505.1" cy="375.0" r="7.0" fill="#5a6675"/>
+<text x="651.0" y="152.0" font-size="14" fill="#5a6675" text-anchor="start" font-weight="400" >neighbor 1</text>
+<text x="764.9" y="401.0" font-size="14" fill="#5a6675" text-anchor="middle" font-weight="400" >neighbor 2</text>
+<text x="505.1" y="401.0" font-size="14" fill="#5a6675" text-anchor="middle" font-weight="400" >neighbor 3</text>
+<text x="635.0" y="334.0" font-size="14" fill="#5a6675" text-anchor="middle" font-weight="400" >neighbor 4</text>
+<text x="450.0" y="490.0" font-size="14.5" fill="#1d2733" text-anchor="start" font-weight="400" >The tetrahedron. For small signals it is</text>
+<text x="450.0" y="512.0" font-size="14.5" fill="#1d2733" text-anchor="start" font-weight="400" >the same circuit as the Y, exactly, when</text>
+<text x="450.0" y="534.0" font-size="14.5" fill="#1d2733" text-anchor="start" font-weight="400" >the voxel holds no charge.</text>
+<text x="450.0" y="556.0" font-size="14.5" fill="#1d2733" text-anchor="start" font-weight="400" >Each of six links: 2.56 × 10⁻³⁹ F,</text>
+<text x="450.0" y="578.0" font-size="14.5" fill="#1d2733" text-anchor="start" font-weight="400" >a quarter of one arm.</text>
+<text x="860.0" y="88.0" font-size="17" fill="#1d2733" text-anchor="start" font-weight="600" >3. For trapped turns: skin and windows</text>
+<polygon points="1050.0,150.0 1179.9,375.0 920.1,375.0" fill="#e9f1f8"/>
+<g transform="translate(1050.0 300.0) rotate(-90.00)">
+<line x1="0.0" y1="0.0" x2="43.0" y2="0.0" stroke="#1f6fb2" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="107.0" y1="0.0" x2="150.0" y2="0.0" stroke="#1f6fb2" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 43.0 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0" fill="none" stroke="#1f6fb2" stroke-width="2.4"/></g>
+<g transform="translate(1050.0 300.0) rotate(30.00)">
+<line x1="0.0" y1="0.0" x2="43.0" y2="0.0" stroke="#1f6fb2" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="107.0" y1="0.0" x2="150.0" y2="0.0" stroke="#1f6fb2" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 43.0 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0" fill="none" stroke="#1f6fb2" stroke-width="2.4"/></g>
+<g transform="translate(1050.0 300.0) rotate(150.00)">
+<line x1="0.0" y1="0.0" x2="43.0" y2="0.0" stroke="#1f6fb2" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="107.0" y1="0.0" x2="150.0" y2="0.0" stroke="#1f6fb2" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 43.0 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0" fill="none" stroke="#1f6fb2" stroke-width="2.4"/></g>
+<g transform="translate(1050.0 150.0) rotate(60.00)">
+<line x1="0.0" y1="0.0" x2="97.9" y2="0.0" stroke="#1f6fb2" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="161.9" y1="0.0" x2="259.8" y2="0.0" stroke="#1f6fb2" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 97.9 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0" fill="none" stroke="#1f6fb2" stroke-width="2.4"/></g>
+<g transform="translate(1179.9 375.0) rotate(180.00)">
+<line x1="0.0" y1="0.0" x2="97.9" y2="0.0" stroke="#1f6fb2" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="161.9" y1="0.0" x2="259.8" y2="0.0" stroke="#1f6fb2" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 97.9 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0" fill="none" stroke="#1f6fb2" stroke-width="2.4"/></g>
+<g transform="translate(920.1 375.0) rotate(-60.00)">
+<line x1="0.0" y1="0.0" x2="97.9" y2="0.0" stroke="#1f6fb2" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="161.9" y1="0.0" x2="259.8" y2="0.0" stroke="#1f6fb2" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 97.9 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0 a 8 8 0 0 1 16 0" fill="none" stroke="#1f6fb2" stroke-width="2.4"/></g>
+<circle cx="1050.0" cy="300.0" r="7.0" fill="#1f6fb2"/>
+<circle cx="1050.0" cy="150.0" r="7.0" fill="#1f6fb2"/>
+<circle cx="1179.9" cy="375.0" r="7.0" fill="#1f6fb2"/>
+<circle cx="920.1" cy="375.0" r="7.0" fill="#1f6fb2"/>
+<text x="1099.3" y="285.0" font-size="20" fill="#1d2733" text-anchor="middle" font-weight="600" >n₁</text>
+<text x="1050.0" y="360.0" font-size="20" fill="#1d2733" text-anchor="middle" font-weight="600" >n₂</text>
+<text x="1000.7" y="285.0" font-size="20" fill="#1d2733" text-anchor="middle" font-weight="600" >n₃</text>
+<text x="1168.0" y="215.0" font-size="20" fill="#1d2733" text-anchor="middle" font-weight="600" >n₄</text>
+<text x="1168.0" y="233.0" font-size="12.5" fill="#5a6675" text-anchor="middle" font-weight="400" >(outside)</text>
+<text x="860.0" y="490.0" font-size="14.5" fill="#1d2733" text-anchor="start" font-weight="400" >Each window is a port. Each link is a strip</text>
+<text x="860.0" y="512.0" font-size="14.5" fill="#1d2733" text-anchor="start" font-weight="400" >of lossless skin between two ports.</text>
+<text x="860.0" y="534.0" font-size="14.5" fill="#1d2733" text-anchor="start" font-weight="400" >Whole turns: n₁ + n₂ + n₃ + n₄ = 0.</text>
+<text x="860.0" y="556.0" font-size="14.5" fill="#1d2733" text-anchor="start" font-weight="400" >Strip: about 7.9 × 10⁻³⁵ H for a port</text>
+<text x="860.0" y="578.0" font-size="14.5" fill="#1d2733" text-anchor="start" font-weight="400" >a quarter of a voxel in radius (a dial).</text>
+<text x="30.0" y="625.0" font-size="13" fill="#5a6675" text-anchor="start" font-weight="400" >Values at the coarsest grain still allowed, 5 × 10⁻²⁸ m; all of them shrink in step with the grain. Drawing 3 is an estimate, and it adds a lossless skin; the model so far treats a voxel as one point.</text>
+</svg>

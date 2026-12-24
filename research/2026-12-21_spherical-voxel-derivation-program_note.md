@@ -1380,3 +1380,7 @@ Eight lines at the right level, none worked, with his Y transformer and an uneve
 One locked port holds no charge; a voxel with all four ports locked catches one, at about 9 x 10^14 electrons, with nothing yet to keep it locked.
 `research/2026-12-24_circulating-current-as-the-2-3-lock-four-ys-as-a-tetrahedron-of-ports-a-ring-of-voxels-and-three-docked-voxels-definitions-and-tests_prereg.md`.
 His circulating current, four Ys on the ports, and three docked voxels. Six lines fixed, none worked.
+
+**2026-12-24, 04:41Z, circulating current as the (2,3) lock: result.**
+`research/2026-12-24_circulating-current-as-the-2-3-lock-his-tetrahedron-of-ports-is-real-turns-are-held-only-round-open-ports-nothing-picks-two-and-three-and-the-twist-gives-one-and-two_result.md`.
+His tetrahedron of ports is real on the four-port net. Turns are held only round open ports, nothing picks two and three, and the twist gives one and two. Six lines hold, five of them bookkeeping or textbook.

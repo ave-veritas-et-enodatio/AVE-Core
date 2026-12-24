@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 04:32Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on one port locked to one neighbor (section 9U: it holds no charge and is not the electron; a voxel with all four ports locked does catch one), and the list of candidates for the lock with his circulating current and four-Y tetrahedron on it (section 9V: six lines fixed, none worked). Just before it: a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 04:41Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -364,6 +364,7 @@ The reasoning is in sections 8 and 9 of
 | 30 | Neighboring voxels line up: a small turn takes each neighbor 0.44 of the way and fades as one over the distance. This holds the background. A (2,3) wound into the alignment weighs 3.5 x 10^33 electrons at the electron's width, has no width of its own, holds no charge and has whole spin | tested for smooth voxels on the four-port net; the grip is at its least value and not measured | `research/2026-12-24_neighboring-voxels-line-up-but-a-2-3-wound-into-that-is-not-what-locks-the-electron-it-weighs-tons-shrinks-to-the-grain-and-holds-no-charge_result.md` |
 | 31 | With four ports at fixed places every voxel has twelve seats and all lock in step. Two half turns or three third turns make a whole one, and either reverses a spin-half. No finite pattern of seats is held: it comes undone from its edge with no step that costs | tested on the four-port net; needs half a turn off to cost no more than twice a third of a turn off; the charge's own energy is not counted | `research/2026-12-24_with-four-fixed-ports-the-voxels-lock-in-step-and-a-two-and-a-three-come-out-of-the-steps-but-no-finite-pattern-of-seats-is-held_result.md` |
 | 32 | One port locked to one neighbor holds no level and no charge. A voxel with all four ports locked has one level inside the gap by itself, with room for one charge of each spin, however small the rest rate. A voxel at the electron's rate stores nothing: an uneven drive on three ports goes out by the fourth or comes back | tested on the four-port net; a lock's cost is only what it costs the charge's sea; nothing found that keeps it locked | `research/2026-12-24_one-port-locked-to-one-neighbor-holds-no-charge-and-is-not-the-electron-a-voxel-with-all-four-ports-locked-does-catch-one_result.md` |
+| 33 | On one voxel, whole turns between ports are not held unless each port is a hole in a lossless skin. No (2,3) is picked: smaller pairs cost less for any two separate stores, and the twist the medium holds winds (1,2). Three voxels docked to balance cancel or leave one unit | tested for alike ports and for the four-port net; a handed coupling of the two ways round, of 0.982 or more, is not excluded | `research/2026-12-24_circulating-current-as-the-2-3-lock-his-tetrahedron-of-ports-is-real-turns-are-held-only-round-open-ports-nothing-picks-two-and-three-and-the-twist-gives-one-and-two_result.md` |
 
 ## 6. What failed or is closed
 
@@ -404,6 +405,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | A (2,3) wound into the voxels' alignment as what locks the electron | **No, for smooth voxels.** It weighs tons at the electron's width, shrinks to the grain, holds no charge and has whole spin | row 30 above; section 9S |
 | A (2,3), or any finite pattern, locked into the seats of voxels with four fixed ports | **No,** for a contact that charges no more than twice as much for a half turn off as for a third | row 31 above; section 9T |
 | One port locked to one neighbor as the electron | **No.** It holds no charge, nothing keeps it shut, and it weighs some 10^14 electrons | row 32 above; section 9U |
+| His circulating current as the (2,3) lock | **A form of it, not yet the lock.** The ports make his tetrahedron, and the background forces a half-turn current that stays. Two and three are not picked | row 33 above; section 9V |
 
 ## 7. How the steps fit together
 
@@ -1924,27 +1926,48 @@ how the surrounding voxels impact that voxel's relativity." Beside it stand what
 already has: an even change of a contact's two stores delays a wave and does not reflect it
 (section 4A), and the step on spacing near a mass.
 
-## 9V. Candidates for the lock, and circulating current as the (2,3): his ideas, and the lines fixed (none worked)
+## 9V. Candidates for the lock, and circulating current as the (2,3): his ideas, and the step's result
 
-**Status, 2026-12-24, 04:32Z: defined; six lines fixed; none worked.** Test note:
-`research/2026-12-24_circulating-current-as-the-2-3-lock-four-ys-as-a-tetrahedron-of-ports-a-ring-of-voxels-and-three-docked-voxels-definitions-and-tests_prereg.md`.
+**Status, 2026-12-24, 04:41Z: worked.** Six lines, all hold; five are bookkeeping or textbook.
+Test note: `research/2026-12-24_circulating-current-as-the-2-3-lock-four-ys-as-a-tetrahedron-of-ports-a-ring-of-voxels-and-three-docked-voxels-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_circulating-current-as-the-2-3-lock-his-tetrahedron-of-ports-is-real-turns-are-held-only-round-open-ports-nothing-picks-two-and-three-and-the-twist-gives-one-and-two_result.md`.
+Circuit drawing: `research/2026-12-23_spherical-voxel-working-scripts/turns/circuit.svg`.
 
 | candidate | whose | where it stands |
 |---|---|---|
 | A (2,3) wound into the voxels' alignment | his question | worked: no (section 9S) |
 | A pattern of seats, with fixed ports | his question | worked: not held (section 9T) |
 | One port locked to one neighbor | his | worked: holds no charge (section 9U) |
-| One voxel with all four ports locked | came out of the last | catches a charge; too costly, and nothing keeps it locked (section 9U) |
-| Four Ys as a tetrahedron of ports on one voxel, with trapped turns | his | **untested** |
-| A circulating current on a ring of voxels, toroidal and poloidal | his | **untested here**; on a plain ring six lower windings are lighter (section 9F) |
-| Three voxels docked through a fourth to balance | his | **untested** |
+| One voxel with all four ports locked | came out of the last | catches a charge; too costly, and nothing found that keeps it locked (section 9U) |
+| Four Ys as a tetrahedron of ports on one voxel, with trapped turns | his | worked: a real place; turns are held if each port is a hole in a lossless skin; two and three are not picked |
+| A circulating current on a ring of voxels, toroidal and poloidal | his | worked: the medium forces half a turn that stays; two and three would need a strong, handed coupling of the two ways round |
+| Three voxels docked through a fourth to balance | his | worked: they cancel, or leave one unit; no lock |
+| Trapped turns at all four ports, as what keeps them locked | mine, from his tetrahedron and the voxel with four locked ports | **untested lead** |
 
-He proposed the last three between 04:23Z and 04:28Z, spoken, machine-transcribed. When told
+He proposed the three between 04:23Z and 04:28Z, spoken, machine-transcribed. When told
 that voxels on neither net form triangles, he said: "The voxels don't, but what about the
 virtual electromagnetic lattice? Where the ports connect? Voxels might not, but ports might,
-right?" By head he is right for four open ports: the four contacts of a voxel are the corners
-of a tetrahedron, joined across its own surface, and each corner is shared with a neighbor.
-That is the first line to be worked.
+right?"
+
+- **He is right about the ports.** With four open ports, a voxel's ports are the corners of a
+  tetrahedron, joined across its own surface, and each corner is shared with one neighbor.
+  With three ports it is a triangle. In power engineering's words the voxel is a Y with its
+  neutral at the centre, and seen from its ports it is a tetrahedron: one circuit, two
+  drawings. What the tetrahedron leaves out is the neutral, which is the charge.
+- **Turns are held only if a port is a hole.** Then four whole numbers are kept, one round each
+  port, and they add to nought. This adds a lossless skin to each voxel, which the model so far
+  does not have.
+- **A current that stays does exist.** With the background's half turn through a ring of six, a
+  charge cannot stand still; an offset picks the direction and the current remains. It is half
+  a turn in all, it is the size of the grain, and an uneven ring makes it swap back and forth.
+- **Nothing picks two and three.** *Added after:* if the long way and the short way round a ring
+  share flux, a coupling of at least 0.982, with a hand, would make (2,3) the cheapest pair.
+  The twist the medium holds winds a line on the surface twice round the tube in one trip,
+  which is (1,2). A quarter turn at each contact would give (2,3), and the rings do not close at
+  a quarter turn.
+- **A lead, not worked.** A contact passes no net current when the phase turns by different whole
+  numbers on its two sides. So trapped turns at all four ports might be what keeps them locked,
+  and a voxel with four locked ports is the one thing found that catches a charge by itself.
 
 ## 10. How far to trust it
 
@@ -2186,3 +2209,6 @@ document doesn't have to be one page."
   and a row in section 6 added. Section 9V added: the candidates for the lock in one table,
   with his circulating current, his four Ys on the ports and his three docked voxels; six
   lines fixed, none worked.
+- **2026-12-24, 04:41Z by the clock as read now.** Section 9V rewritten from the result, with the
+  candidates' table brought up to date. Row 33 and a row in section 6 added. A corrected
+  circuit drawing added beside the scripts.
