@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 08:18Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 10:13Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with nine lines fixed, none worked, on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -2229,6 +2229,21 @@ Result: `research/2026-12-24_volume-9-prints-both-answers-for-a-loaded-port-the-
 - **Assumed all through:** that the charge's way through a port follows the port's inductor or capacitor.
   The volume does not say so.
 
+## 9AE. The ripple put in, and the list checked on one medium: his choice, and the lines fixed (none worked)
+
+**Status, 2026-12-24, 10:13Z: defined; nine lines fixed; none worked.** Test note:
+`research/2026-12-24_with-the-ripple-put-in-by-hand-does-one-medium-carry-the-whole-list-of-the-electrons-behaviors-at-once-definitions-and-tests_prereg.md`.
+
+*Grant*, by a tap, 10:10Z: "Put the ripple in, check the list". The ripple is then a calibrated value,
+like the electron's weight. Not a ruling.
+
+The passes in section 2.2 come from different nets and settings. Here everything goes into one medium at
+once: four open ports, the twist, the ripple, the further hop that mends the speed, a sea a quarter
+full. What will be asked: rest energy, inertia and magnet with all of it in; whether anything lighter
+carries the charge; whether a fast electron outruns light; and **what the four copies of the electron
+do to atoms and to the best-measured numbers,** which the branch has not set against measurement
+before.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -2497,3 +2512,5 @@ document doesn't have to be one page."
   whether a loaded port opens or chokes, and his float valve. Eight lines fixed, none worked.
 - **2026-12-24, 08:18Z by the clock as read now.** Section 9AD filled from the result; row 40, a row in
   section 6 and question 45 added; question 44 and one row of section 9AB brought up to date.
+- **2026-12-24, 10:13Z by the clock as read now.** Section 9AE added: his choice to put the ripple in and
+  check the list on one medium. Nine lines fixed, none worked.

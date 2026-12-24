@@ -1430,3 +1430,7 @@ Eight lines fixed, none worked.
 **2026-12-24, 08:18Z, does a loaded port open or choke, by Volume 9: result.**
 `research/2026-12-24_volume-9-prints-both-answers-for-a-loaded-port-the-level-hardly-loads-it-the-flow-chokes-it-or-opens-it-with-nothing-to-stop-it-so-none-of-its-laws-makes-the-small-ripple_result.md`.
 The volume prints both answers. By the level beside it a port opens, thousands of times too weakly. By the flow it chokes, or opens and runs to its limit. None gives a small ripple. Seven of eight lines hold, two of them bookkeeping; the open one fails.
+
+**2026-12-24, 10:13Z, the ripple put in and the list checked on one medium: test note.**
+`research/2026-12-24_with-the-ripple-put-in-by-hand-does-one-medium-carry-the-whole-list-of-the-electrons-behaviors-at-once-definitions-and-tests_prereg.md`.
+Nine lines fixed, none worked.

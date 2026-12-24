@@ -1,4 +1,4 @@
-"""Writes the test note of the step on the (2,3) as a loaded port, by Volume 9.
+"""Writes the test note of the step on whether a loaded port opens or chokes, by Volume 9.
 Usage: loaded_mkprereg.py <out note> <template> <repository root> <clock>"""
 import os, sys, re, glob
 root = sys.argv[3]
