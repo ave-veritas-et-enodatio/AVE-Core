@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 03:50Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on his question whether there are four ports, or three and the voxel's inside (section 9Q): our net is the four-port net, diamond, with one port shut on every voxel, and it is the open fourth port that the background needs. He then chose the test of the three extra waves (card, 03:42Z), which is next. Earlier the same night: what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 03:56Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the test note on the three extra waves he chose to test (section 9R: seven lines fixed, none worked). Earlier the same night: our net is the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -1788,6 +1788,17 @@ leaves open. Nothing was found there on neighbors lining up.
 **A condition to mend.** P4 of section 9H lets a level that does not move at all count as a
 hand. It was caught by looking. It is to be mended before it is used again.
 
+## 9R. The three extra waves: his choice, and the lines fixed (none worked)
+
+**Status, 2026-12-24, 03:56Z: defined; seven lines fixed; none worked.** Test note: `research/2026-12-24_the-three-extra-waves-of-the-twisted-background-can-a-charge-feel-them-do-measurements-rule-them-out-and-do-fixed-ports-take-them-away-definitions-and-tests_prereg.md`.
+
+By a tap on a card at 03:42Z he chose "Test the three extra waves". The twisted background of
+section 9P leaves three slow waves of the voxels' own turning, because nothing holds all of
+them together against the net: in motor terms the rotors are locked to one another and not to
+the stator. Asked: whether a charge feels them, still or moving; how much they wobble at rest;
+what star cooling, the fastest electrons and the oldest light allow; and whether a voxel with
+four fixed ports has them at all.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -2006,3 +2017,5 @@ document doesn't have to be one page."
 - **2026-12-24, 03:50Z by the clock as read now.** Section 9Q rewritten from the result: our net is
   diamond with one port shut on every voxel. Row 28, a row in section 6 and question 42 added.
   He chose the test of the three extra waves as the next step (card, 03:42Z).
+- **2026-12-24, 03:56Z by the clock as read now.** Section 9R added: the three extra waves, seven
+  lines fixed and none worked; no published figure looked up yet.

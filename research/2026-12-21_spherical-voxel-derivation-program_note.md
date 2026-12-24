@@ -1338,3 +1338,8 @@ wave's own turn can each do to the rings of our net; and whether our net is diam
 Our net is the four-port net with one port shut on every voxel. A dead-end inside, twisted material, a pierced voxel and the wave's own
 turn were each worked and none gives our net the background. A fourth port a little shut sets the two hands apart and opens no gap.
 His choice by card at 03:42Z for the next step: "Test the three extra waves".
+
+**2026-12-24, 03:56Z, the three extra waves: test note.**
+`research/2026-12-24_the-three-extra-waves-of-the-twisted-background-can-a-charge-feel-them-do-measurements-rule-them-out-and-do-fixed-ports-take-them-away-definitions-and-tests_prereg.md`.
+His choice by card at 03:42Z. Seven lines fixed, none worked: what a charge feels of the waves, their wobble at rest, three measured
+limits, and whether four fixed ports on a voxel take the waves away.
