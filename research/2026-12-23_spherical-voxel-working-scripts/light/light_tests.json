@@ -1,0 +1,252 @@
+{
+ "simple cubic": {
+  "clean_links": {
+   "real": 4,
+   "with_a_phase": 4
+  },
+  "a_clean_action_joins_only_the_two_hands_miss": 7.012810574558966e-16,
+  "V0": {
+   "a_largest_miss_of_the_size_over_the_squared_product": 2.343990174010111e-14,
+   "least_ratio_of_the_two_rates_among_the_draws": 0.05078669684923648,
+   "b_largest_imaginary_part_over_size": 6.252948632049724e-16,
+   "b_all_positive": true,
+   "c_largest_miss_in_radians_with_sign_plus": 3.1192549897426707,
+   "c_largest_miss_in_radians_with_sign_minus": 1.7763568394002505e-15,
+   "c_sign": -1,
+   "c_angles_drawn_from": -3.136350332401784,
+   "c_angles_drawn_to": 3.1367326424142887,
+   "a_holds": true,
+   "b_holds": true,
+   "c_holds": true,
+   "holds": true
+  },
+  "two_by_two_added_after": {
+   "frames_miss": [
+    3.0179083576636067e-15,
+    2.6444105549865407e-15
+   ],
+   "form_miss_of_the_block": 2.208557853124267e-15,
+   "its_two_sizes_are_the_two_rates_miss": 1.252427014024314e-15,
+   "angle_itself_largest_miss_with_sign_plus": 3.1193993630449386,
+   "with_sign_minus": 1.7763568394002505e-15,
+   "sign": -1,
+   "real_links_largest_imaginary_part_over_size": 4.3841424125755234e-16,
+   "real_links_all_positive": true,
+   "angle_of_each_clean_link_with_a_phase_alone": [
+    -3.141592653589793,
+    -3.141592653589793,
+    -3.141592653589793,
+    -3.141592653589793
+   ]
+  },
+  "settings_on_this_net_added_after": {
+   "the_link_turned_back_lies_in_the_real_clean_links_miss": 0.0,
+   "rows": [
+    {
+     "angle_set": 0.0,
+     "ratio_of_the_two_rates": 206.76828270000243,
+     "ratio_minus_R_over_R": 1.176836406102666e-14,
+     "angle_found_times_sign": 5.1183765668371505e-15
+    },
+    {
+     "angle_set": 1.5707963267948966,
+     "ratio_of_the_two_rates": 206.7682827003162,
+     "ratio_minus_R_over_R": 1.5294432387236157e-12,
+     "angle_found_times_sign": 1.5707963267948828
+    },
+    {
+     "angle_set": 3.141592653589793,
+     "ratio_of_the_two_rates": 206.768282700208,
+     "ratio_minus_R_over_R": 1.0060841049153169e-12,
+     "angle_found_times_sign": 3.1415926535897722
+    }
+   ]
+  }
+ },
+ "diamond": {
+  "clean_links": {
+   "real": 4,
+   "with_a_phase": 4
+  },
+  "a_clean_action_joins_only_the_two_hands_miss": 1.4834740798725215e-15,
+  "V0": {
+   "a_largest_miss_of_the_size_over_the_squared_product": 6.430628852165456e-14,
+   "least_ratio_of_the_two_rates_among_the_draws": 0.033993454681789236,
+   "b_largest_imaginary_part_over_size": 4.474794847487063e-16,
+   "b_all_positive": true,
+   "c_largest_miss_in_radians_with_sign_plus": 3.1301923154561653,
+   "c_largest_miss_in_radians_with_sign_minus": 1.7763568394002505e-15,
+   "c_sign": -1,
+   "c_angles_drawn_from": -3.1077795632111473,
+   "c_angles_drawn_to": 3.1258443387974335,
+   "a_holds": true,
+   "b_holds": true,
+   "c_holds": true,
+   "holds": true
+  },
+  "two_by_two_added_after": {
+   "frames_miss": [
+    2.670697920442977e-15,
+    1.5571798208812718e-15
+   ],
+   "form_miss_of_the_block": 1.8700381466994374e-15,
+   "its_two_sizes_are_the_two_rates_miss": 2.2260537139962704e-15,
+   "angle_itself_largest_miss_with_sign_plus": 3.134929926772288,
+   "with_sign_minus": 1.7763568394002505e-15,
+   "sign": -1,
+   "real_links_largest_imaginary_part_over_size": 4.568662261556767e-16,
+   "real_links_all_positive": true,
+   "angle_of_each_clean_link_with_a_phase_alone": [
+    -3.141592653589793,
+    -3.141592653589793,
+    -3.141592653589793,
+    3.141592653589793
+   ]
+  },
+  "settings_on_this_net_added_after": {
+   "the_link_turned_back_lies_in_the_real_clean_links_miss": 0.0,
+   "rows": [
+    {
+     "angle_set": 0.0,
+     "ratio_of_the_two_rates": 206.76828269988846,
+     "ratio_minus_R_over_R": -5.39346345362901e-13,
+     "angle_found_times_sign": 1.7712111872536362e-15
+    },
+    {
+     "angle_set": 1.5707963267948966,
+     "ratio_of_the_two_rates": 206.76828269989653,
+     "ratio_minus_R_over_R": -5.003775171985581e-13,
+     "angle_found_times_sign": 1.5707963267948926
+    },
+    {
+     "angle_set": 3.141592653589793,
+     "ratio_of_the_two_rates": 206.7682827000429,
+     "ratio_minus_R_over_R": 2.0761170560490427e-13,
+     "angle_found_times_sign": -3.1415926535897856
+    }
+   ]
+  }
+ },
+ "V1": {
+  "rows": [
+   {
+    "change_of_the_angle": "pi/4",
+    "turned_radians": 0.0009121688187289142,
+    "wanted": 0.0009121688187289142,
+    "miss": 0.0,
+    "turned_degrees": 0.05226342351660063,
+    "strengths_of_the_two_circular_waves": [
+     0.9999995839740519,
+     0.9999995839740519
+    ],
+    "half_their_phase_difference": 0.0009121688187289142,
+    "mixing_of_the_two_circular_waves": 0.0,
+    "share_of_power_passed": 0.9999991679482769
+   },
+   {
+    "change_of_the_angle": "pi/2",
+    "turned_radians": 0.0018243361195166585,
+    "wanted": 0.0018243361195166585,
+    "miss": 0.0,
+    "turned_degrees": 0.10452676006157867,
+    "strengths_of_the_two_circular_waves": [
+     0.9999983358993227,
+     0.9999983358993227
+    ],
+    "half_their_phase_difference": 0.0018243361195166587,
+    "mixing_of_the_two_circular_waves": 5.551115123125783e-17,
+    "share_of_power_passed": 0.9999966718014155
+   },
+   {
+    "change_of_the_angle": "pi",
+    "turned_radians": 0.003648660095594895,
+    "wanted": 0.0036486600955948946,
+    "miss": 4.336808689942018e-19,
+    "turned_degrees": 0.20905282435538697,
+    "strengths_of_the_two_circular_waves": [
+     0.9999933436471378,
+     0.9999933436471378
+    ],
+    "half_their_phase_difference": 0.0036486600955948946,
+    "mixing_of_the_two_circular_waves": 5.551115123125783e-17,
+    "share_of_power_passed": 0.9999866873385828
+   },
+   {
+    "change_of_the_angle": "2 pi",
+    "turned_radians": 0.007297223046592241,
+    "wanted": 0.00729722304659224,
+    "miss": 8.673617379884035e-19,
+    "turned_degrees": 0.4181000827353319,
+    "strengths_of_the_two_circular_waves": [
+     0.9999733753860498,
+     0.9999733753860498
+    ],
+    "half_their_phase_difference": 0.00729722304659224,
+    "mixing_of_the_two_circular_waves": 0.0,
+    "share_of_power_passed": 0.99994675148097
+   }
+  ],
+  "holds_formula": true,
+  "degrees_for_pi": 0.20905282435538697,
+  "degrees_for_pi_to_four_places": "0.2091",
+  "figure_fixed": "0.2090",
+  "half_alpha_in_degrees": 0.2090537520476,
+  "holds_figure": false
+ },
+ "V2": {
+  "rows": [
+   {
+    "angle": "0",
+    "ratio_of_the_two_kinds_b_over_a": 0.990373891654638,
+    "b_over_a_minus_1": -0.009626108345362039,
+    "Theta_degrees": 90.0,
+    "short_of_a_right_angle_degrees": 0.0,
+    "ratio_returned": 206.7682827,
+    "miss_over_R": 0.0
+   },
+   {
+    "angle": "a quarter turn",
+    "ratio_of_the_two_kinds_b_over_a": 1.0,
+    "b_over_a_minus_1": 0.0,
+    "Theta_degrees": 89.44580153152023,
+    "short_of_a_right_angle_degrees": 0.5541984684797683,
+    "ratio_returned": 206.7682827,
+    "miss_over_R": 0.0
+   },
+   {
+    "angle": "half a turn",
+    "ratio_of_the_two_kinds_b_over_a": 1.0097196709510177,
+    "b_over_a_minus_1": 0.009719670951017667,
+    "Theta_degrees": 90.0,
+    "short_of_a_right_angle_degrees": 0.0,
+    "ratio_returned": 206.7682827,
+    "miss_over_R": 0.0
+   }
+  ],
+  "holds": true
+ },
+ "V4": {
+  "lambda_bar_m": 3.8615926744e-13,
+  "grain_bound_m": 5e-28,
+  "link_over_hop_electron": 2.589605078312348e-15,
+  "link_over_hop_heavier_copy": 5.354481949138432e-13,
+  "square_of_grain_over_500_nm": 1.0000000000000002e-42,
+  "turning_for_half_a_turn_radians": 0.0036486600955948946
+ },
+ "V5": {
+  "heavier_rate_used_in_hops": 0.02,
+  "largest_listed_distance_still_closed": 3e-05,
+  "least_listed_distance_open": 0.0001,
+  "gap_short_of_first_order_mean": 9.198794685507467e-07,
+  "gap_short_of_first_order_spread": 5.787909723807533e-09,
+  "half_width_by_extending_the_open_rows": 4.599396921142673e-05,
+  "distance_of_the_settings_for_R_from_1": [
+   0.009626108345362039,
+   0.009719670951017667
+  ],
+  "in_half_widths": [
+   209.29066376316422,
+   211.3249001480593
+  ]
+ }
+}

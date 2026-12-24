@@ -1278,3 +1278,11 @@ written on simple cubic for a reason of wording. No value for the muon.
 His choice by card at 23:56Z on 12-23. Seven lines fixed, none worked, no measured figure looked up: the angle of the
 link's determinant against the dials of the last step, the turning of light's plane where that angle changes, the
 family of settings that give the muon's ratio, and the measured turning of the oldest light's plane.
+
+**2026-12-24, 00:17Z, would light notice the circulation: result.**
+`research/2026-12-24_would-light-notice-the-circulation-a-uniform-one-no-its-only-trace-is-one-angle-that-drops-out-of-lights-equations-a-half-turn-step-would-turn-lights-plane-by-0.209-degrees-which-measurement-allows_result.md`.
+A uniform circulation of the kind found in the last step leaves one angle and two plain weights, and a uniform angle is
+not in light's equations (standard theory of a filled sea, looked up after fixing, not tested here). The angle follows
+the dials to rounding on both nets. A change of it by half a turn turns light's plane by 0.209 degrees; six analyses of
+the oldest light allow that and none requires it. The measured ratio leaves the angle free. One figure fixed as 0.2090
+rounds to 0.2091. No value for the muon.

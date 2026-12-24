@@ -1,0 +1,262 @@
+# Would light notice the circulation? A uniform one, no: its only trace in light's equations is one angle, and a uniform angle drops out. A change of that angle by half a turn would turn light's plane by 0.209 degrees, which every measurement found allows and none requires
+
+Date: 2026-12-24, <<CLOCK>> by the clock as read. Branch `analysis/voxel-pitch-kill-tests`. A
+result note. Hypothesis level. Nothing here is a ruling. Paper only: determinants and
+eigenvalues of small fixed matrices, one boundary condition solved, arithmetic, and
+measured figures looked up after the lines were fixed. No run, no engine, no time
+stepping, no edit to any existing file.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<PRECOMMIT>>` (the lines were committed before any was worked and before any measured figure was looked up)
+
+**Tags.** Kind: a test of one mechanism against what light is measured to do. Where: the
+bulk, and the far field over the longest paths light has travelled. How fast: at light's
+own frequencies, far below the charge's rest rate. How strong: small signal. Depends on
+our net: no. The mechanism was found on simple cubic and diamond.
+
+**Inputs, named as his ruling asks.** Planck's constant. The fine-structure constant, a
+measured input, in V1 and V3. The measured ratio 206.768 2827 in V2. The electron's
+weight and the grain bound in V4. The measured turning of the oldest light's plane in
+V3, looked up today.
+
+**Labels.** *Grant*: his words. *Carried*: from a finished note on this branch.
+*Standard*: textbook. *From memory*: not retrieved. *Looked up*: retrieved today, after
+the lines were fixed, with its source in §7. *By head*: reasoned, not computed.
+*Computed*: from the saved output. *Mine*: my reading, un-audited. *Added after*: worked
+after the lines were fixed, as a description.
+
+**LIGHT DOES NOT NOTICE A UNIFORM CIRCULATION OF THIS KIND, TO THE ORDER OF THE MEETING'S
+OWN EQUATIONS. A CHANGE OF THE LINK'S ANGLE BY HALF A TURN ALONG LIGHT'S PATH IS ALLOWED
+BY MEASUREMENT.** Every line with a pass condition holds, except one figure in V1 that I
+had cut short where it should have been rounded (§4). The headline rests on standard
+theory of a filled sea, which is not tested here; it was looked up afterwards and is
+both published and measured in the laboratory (§7). The mechanism passes this test. It
+is not thereby shown to be in the medium.
+
+## 1. In short
+
+1. **The circulation's only trace is one angle.** Between the two hands, for two
+   copies, a clean link is a two-by-two matrix of complex numbers. Relabelling the
+   copies leaves its two sizes, which are the two rest rates (*computed*, to
+   <<SC_SV>> and <<D_SV>>), and the angle of its determinant. All real links share one
+   angle (to <<SC_B>> and <<D_B>>). A phase turns it. On 200 random mixtures on each
+   net the angle follows the dials of the last step exactly as reasoned, to
+   <<SC_C>> and <<D_C>> radians.
+2. **The one-particle equations at the meeting cannot see even that** (*standard, by
+   head*). A relabelling of the two hands brings every clean link to two real rest
+   rates and nothing else. The angle matters only through the filled sea. So the link
+   with a phase, which was needed to part the copies, leaves two plain weights and one
+   angle, and nothing else that tells forwards from backwards in time.
+3. **A uniform angle drops out of light's equations** (*standard; looked up*). The sea
+   hands light one term, the angle times the product of the electric and magnetic
+   fields along one another. It enters light's equations only through the rate at
+   which the angle changes in space or time.
+4. **Where the angle changes, light's plane turns by a fixed amount** (*computed* for a
+   sheet): $\arctan(\alpha\,\Delta\vartheta/2\pi)$, the same at every frequency. For
+   half a turn that is <<DEG_PI>> degrees. It does not grow with the path. The same
+   law is measured in the laboratory on films of topological insulator, where the
+   fine-structure constant has been read off it to half a per cent (*looked up*).
+5. **A link that is all phase sits half a turn from a link that is all real** (*added
+   after, computed*: <<PURE>>). Each holds the two copies equal. Nought and half a turn
+   are the two values of the angle that read the same backwards in time, and a wall
+   between a medium at one and a medium at the other would turn light's plane by
+   those 0.209 degrees.
+6. **The muon's ratio leaves a second dial.** For the measured ratio there is a family
+   of settings, one for each angle (§3). On both nets the three I named return the
+   ratio to <<SET_MISS>> and the angle set (*added after, computed*).
+7. **Measurement allows a half-turn step and does not require one.** Six analyses of
+   the oldest light report turnings from 0.05 to 0.35 degrees with uncertainties of
+   0.06 to 0.14. By the rule fixed beforehand none excludes a step of 0.209 degrees
+   (§5). **The step's size falls inside the reported hint. I do not count that as
+   support** (§5).
+8. **The tight limits bite only if the lighter copy had no weight.** A turning that
+   grows with the path is limited to about $10^{-29}$ radians a metre (*looked up*).
+   The band on diamond where the lighter copy's levels touch would break that by some
+   forty orders, were the medium in it. The settings that give the muon's ratio lie
+   about <<BAND_N>> band half-widths outside it (§6).
+
+## 2. The lines as fixed, each with its outcome
+
+<<FROZEN>>
+
+## 3. The angle, the sheet and the second dial
+
+**The angle (V0).** *Computed* on each net, 200 mixtures of the clean links found in
+the last step (<<NCL>> real and <<NCL>> with a phase on each net).
+
+| | simple cubic | diamond |
+|---|---|---|
+| (a) size of the block's determinant against the squared product of the two rest rates, largest miss | <<SC_A>> | <<D_A>> |
+| least ratio of the two rest rates among the draws | <<SC_LR>> | <<D_LR>> |
+| (b) real links: largest imaginary part of the ratio of determinants; all positive | <<SC_B>>; yes | <<D_B>>; yes |
+| (c) twice the angle against the dials, largest miss in radians | <<SC_C>> | <<D_C>> |
+| the sign found | <<SC_S>> | <<D_S>> |
+| *added after:* the angle itself, from the two-by-two matrix, largest miss | <<SC_C2>> | <<D_C2>> |
+
+The sign is minus one on both nets. It records only which way I took the quarter turn
+$J$ in the last step, so $\vartheta=-\mathrm{atan2}\big(2\langle A,J^{-1}B\rangle,\ |A|^2-|B|^2\big)$.
+
+Line (a) is not independent of the last step: once the rule of sum and difference
+holds, the block has each rest rate twice and (a) follows.
+
+**The two-by-two matrix** (*added after*). Definition F2 fixed only twice the angle,
+because the four-by-four block holds each copy's entry twice. To tell an angle of
+nought from half a turn I built the two-by-two matrix itself: on each hand a frame in
+which the three slopes are the three Pauli matrices times the unit on the copies
+(to <<FRAME>>), in which the block is the unit on the first label times a two-by-two
+matrix on the copies (to <<FORM>>). Its two sizes are the two rest rates and the
+angle of its determinant follows the dials (table).
+
+**The sheet (V1).** *Computed* from definition F4.
+
+| change of the angle | plane turned, radians | degrees | share of the power passed |
+|---|---|---|---|
+<<V1ROWS>>
+
+The two circular waves pass with equal strength and do not mix (to <<V1MIX>>). No
+frequency enters. The reflected share is of the order of $\alpha^2$.
+
+**The second dial (V2).** For $m_1/m_2 = 206.768\,2827$:
+
+| the link's angle | the two kinds, $\lvert B\rvert/\lvert A\rvert$ | $\Theta$, degrees | ratio returned by the rule |
+|---|---|---|---|
+<<V2ROWS>>
+
+Between them lies every other angle. So the mechanism has three dials for two
+weights: the two sizes and the angle. *Added after, computed:* built from each net's
+own clean actions, the three settings return the ratio to <<SET_MISS>> and an angle of
+nought, a quarter turn and half a turn to <<SET_ANG>>.
+
+**A reason offered by the parallel step** (un-audited there and not computed here; it
+fits what is found). With one state on a sphere, running time backwards squares to
+minus one on the copies' label, so under a real link the copies pair. In the
+two-by-two matrix that is the statement that a real link is a quaternion, which has one
+size for both copies.
+
+## 4. What went wrong, and what was added after
+
+- **V1's figure.** I fixed "0.2090 degrees to four figures". The value is
+  <<DEG_PI_LONG>>, which rounds to <<DEG_PI_4>>. I had cut the figure short by head
+  where I should have rounded it. The formula holds to rounding at all four settings.
+  V3 was fixed with 0.2090 and is worked with it; with <<DEG_PI_4>> no verdict changes.
+- **Lines that could hardly fail.** V1 and V2, as their wording says. V0 could have
+  failed and did not.
+- **Figures I gave from memory** before fixing: "about 0.3 degrees, with an
+  uncertainty near 0.1" stands as a summary of the first three analyses. The fuller
+  picture, with the three later ones, is in §5.
+- **Added after the lines were fixed, as descriptions:** the two-by-two matrix; the
+  angle of a link that is all phase; the three settings built on each net; in §5 the
+  column of distances in units of each uncertainty; in §6 the rate of turning for the
+  band.
+
+## 5. Against measurement (V3)
+
+*Looked up* today, after the lines were fixed. The rule as fixed: a step of 0.2090
+degrees is excluded by an analysis if it is greater than $|\beta|+2\sigma$, and allowed
+by it otherwise.
+
+| analysis | data | $\beta$, degrees | $\lvert\beta\rvert+2\sigma$ | by the fixed rule | largest change of the angle it allows, in turns | *added after:* 0.209 lies this many $\sigma$ from $\beta$ |
+|---|---|---|---|---|---|---|
+<<V3ROWS>>
+
+**ALLOWED BY EVERY ANALYSIS FOUND.**
+
+What the analyses say of themselves (*looked up*):
+
+<<STATED>>
+
+**The closeness, said plainly.** A step of half a turn gives 0.209 degrees, and the
+reported turnings run from 0.05 to 0.35. I do not count this for the mechanism, for
+four reasons.
+
+- No number was aimed at, and reach is not a test. The figure is $\alpha/2$ and
+  belongs to any model in which such an angle steps by half a turn.
+- It is already published. Takahashi and Yin (2020) give $\tfrac12 c\,\alpha$, about
+  $0.21\,c$ degrees, for walls of an angle-like field (*looked up*).
+- The measurement is a hint. The newest analysis found, of December 2026, gets
+  $0.05\pm0.12$ for Planck when its angle is set by the other instrument, and says the
+  evidence is limited by calibration.
+- A turning that is the same over the whole sky needs the angle to have changed
+  everywhere at once between the time that light set out and now. That is a history
+  of the medium, among the items he parked on 2026-12-21. Nothing here bears on it.
+
+## 6. Sizes, and what would make light notice (V4, V5)
+
+| | value |
+|---|---|
+| phase a clean link puts on a hop, electron, at $d=5\times10^{-28}$ m | <<V4E>> |
+| the same for a copy 206.77 times heavier | <<V4M>> |
+| square of the grain over a wavelength of 500 nm | <<V4G>> |
+
+These are the orders at which the lattice itself, beyond the meeting's own equations,
+could let light tell that a link has a phase. None is within reach of measurement.
+
+**The band on diamond.** *Computed from the last step's saved output*, at a heavier
+rest rate of 0.02 of the hop. The lighter copy's levels touch for the two kinds
+matched to within <<BAND_HW>> (closed at <<BAND_IN>>, open at <<BAND_OUT>>; the edge is
+got by extending the open rows, whose gap sits <<BAND_OFF>> below first order). The
+settings that give the muon's ratio at a right angle lie <<BAND_D1>> and <<BAND_D2>>
+from equal, which is <<BAND_N1>> and <<BAND_N2>> half-widths. The band is not shown to
+scale with the link's strength.
+
+**Were the medium inside that band** (*by head, added after, orders of magnitude
+only*): levels that touch at two places set apart by $2b$ turn light's plane at
+$(\alpha/\pi)\,b$ for each unit of path (*standard, from memory*). The touching place
+found lies <<NODE>> of $1/d$ from the meeting. At the grain bound that is of the order
+of $10^{18}$ radians a metre. The measured limit on a turning that grows with the
+path is $|k_{AF}|<<<KS>>$ GeV and <<KT>> GeV for the part along time, at 95 per cent
+(Caloni and others, *looked up*), of the order of <<KS_M>> and <<KT_M>> radians a metre. Even
+if the separation shrank with the square of the link's strength down to the
+electron's, the rate would stay more than twenty orders above the limit. So a medium
+whose lighter copy is weightless in that way is ruled out by light. The electron has
+weight, so the medium is not there on other grounds too.
+
+**A medium with a gap** has no turning that grows with the path unless it carries a
+whole layered Hall effect, which a small link cannot make (*standard, from memory*).
+
+## 7. What rests on standard theory, and what was looked up
+
+Not tested on the branch: that a filled sea of two-part waves with such a link gives
+light the term of §1 item 3 with the coefficient $\alpha/\pi$, in units where light's
+energy is half the sum of the squared fields. Exclusion is put in by hand, as before.
+The lattice's own angle is not computed: only the difference between two settings,
+which the meeting's equations fix up to corrections of the order of the link over the
+hop (*standard, by head*).
+
+*Looked up* today, after fixing:
+
+<<LAWS>>
+
+Sources of the measurements of §5 and §6:
+
+<<MEAS>>
+
+## 8. What this shows, and what it does not
+
+- **Shows.** The mechanism of the last step survives its kill test in the bulk. A
+  medium with the same link everywhere looks to light exactly like one with two plain
+  weights. The link's phase leaves no mark on how light travels.
+- **Shows.** The mechanism has one more free number than was said: the angle. Nothing
+  in the bulk reads it. It would show at an edge or a wall, by a change in time, or
+  on the medium's own poles, each of which would carry the share $\vartheta/2\pi$ of a
+  unit of charge (*standard, from memory*; those poles weigh about $5\times10^{12}$
+  electrons, *carried*).
+- **Does not show** that the medium holds any such circulation, or what sets the
+  dials, or a third state, or anything on our own net.
+- **Counts against.** A free number that nothing measures. **For.** The low-energy
+  outcome is two plain weights that read the same backwards in time, as the electron
+  and the muon are measured to.
+
+## 9. Asked of Grant
+
+34. **Three dials for two weights, and the third unseen in the bulk.** Is a free number
+    that nothing in the bulk can read acceptable, or should the medium be required to
+    fix it? A medium that reads the same backwards in time would fix it to nought or
+    half a turn.
+35. **The hint in the oldest light.** A half-turn step would turn its plane by 0.209
+    degrees, inside the reported range. I have not counted it. It bears only on the
+    history items you parked. Keep it parked?
+
+## Sources
+
+<<SOURCES>>

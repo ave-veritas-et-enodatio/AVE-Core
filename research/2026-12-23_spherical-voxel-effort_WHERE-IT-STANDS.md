@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 00:06Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the test note of the step he chose by card at 23:56Z on 12-23, whether light would notice the circulation (section 9N: defined, seven lines fixed, none worked, no measured figure looked up yet). Section 9L, row 23 and question 31 are kept for the parallel step on a second state.
+**Last updated:** 2026-12-24, 00:17Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result of the step on whether light would notice the circulation (section 9N, row 25, questions 34 and 35): a uniform one, no; its only trace is one angle, which drops out of light's equations; a change of that angle by half a turn would turn light's plane by 0.209 degrees, which every measurement found allows and none requires. Section 9L, row 23 and question 31 are kept for the parallel step on a second state.
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -256,7 +256,7 @@ The reasoning is in sections 8 and 9 of
 | A link between a net and its mirror image: even-handed or uneven | small; at the hop's rate; bulk | exchange the two nets through the point between them and run time backwards. A link left unchanged is even-handed and can be written with real numbers; four real matrices that all anticommute need eight levels, so with one pair it gives no rest rate. The part that changes sign is the uneven part | section 9K, lines J5 to J7 | used: only the uneven part gives a rest rate, and an uneven real link is one that tells our net from its mirror image |
 | Even and odd in time: a link with a phase | small; at the hop's rate; bulk | a change with a phase adds $i\,c$ to a hop one way and $-i\,c$ the other. What is physical is the sum of phases round a closed loop (the flux). Running time backwards reverses it. A hand is not this: a mirror image reads the same forwards and backwards | section 9M, definitions E1 to E3 | used: a phase on the contacts gives no rest rate; a phase on joins beyond the contacts does; with a real link it parts the two copies |
 | The link as a quaternion, and as a quaternion with complex numbers in it | small; at the hop's rate; bulk | with no phase the link between the two hands of two copies is four real numbers with one size, the same for both copies; with a phase it is eight real numbers with two sizes, $\lvert A\rvert^2+\lvert B\rvert^2\pm2\lvert A\rvert\lvert B\rvert\sin\Theta$ | section 9M, lines N1 and N5 | used: the split is 4 and 4 on both nets, and the rule holds to rounding on 200 mixtures on each. The two copies are each other's reverse in time |
-| The link's angle, and what light gets from a filled sea | small; at light's frequencies, far below the rest rate; bulk and the longest paths | between the two hands of two copies a clean link is a two-by-two matrix of complex numbers: two sizes and the angle of its determinant. Standard theory (from memory) gives light one term from that angle; a uniform angle changes nothing, and a change of it turns light's plane by $\alpha/2\pi$ of the change | section 9N, lines V0 to V3 (fixed, not yet worked) | by head only |
+| The link's angle, and what light gets from a filled sea | small; at light's frequencies, far below the rest rate; bulk and the longest paths | between the two hands of two copies a clean link is a two-by-two matrix of complex numbers: two sizes and the angle of its determinant. Standard theory (from memory) gives light one term from that angle; a uniform angle changes nothing, and a change of it turns light's plane by $\alpha/2\pi$ of the change | section 9N, lines V0 to V3 | used: the angle follows the dials to rounding on both nets; a link all of phase sits half a turn from a real one; a sheet across which the angle changes turns light's plane by the arctangent of $\alpha\,\Delta\vartheta/2\pi$; measurement allows a half-turn step |
 | Gravity's waves; the dragging of frames; the second half of light's bending | small; waves and one instant; bulk | neither: a strain with two directions in it, five numbers that one quaternion or biquaternion does not hold | not worked | open (question 1) |
 
 ## 5. What stands
@@ -286,7 +286,7 @@ The reasoning is in sections 8 and 9 of
 | 21 | The ring as the source of the partner. Seen from the ring's own axis a (2,3) winding rises on the outer half and falls on the inner, so about that axis the halves are opposite screws; the wave's own hand is the same on both. A wave and the same wave run backwards, prograde and retrograde, sit at one level on our net to $5.8\times10^{-15}$ under every rule tried, and have the same turning number. Forty links that keep the count, joining the two, leave the levels meeting. The sign reversed after one lap belongs to any two-part wave. A held standing wave of the two shows de Broglie's wavelength in motion | *Tested* 2026-12-23: nine lines fixed first, all hold, and every one was expected to; the plain geometry was worked before the step was chosen and is declared. A check of reasoning on our net's matrices. Mine, un-audited | Worked on our net; the first three would hold on any net with no rotation and no magnet in it | `research/2026-12-23_the-ring-as-the-source-of-the-missing-partner-prograde-and-retrograde-sit-at-one-level-and-are-of-one-hand-no-count-keeping-link-gives-them-a-rest-rate_result.md` |
 | 22 | Linking the two hands. On simple cubic and on diamond, with half a turn through their rings, a ripple is a clean link: two kinds of sphere by turns or the contacts along one axis strong and weak by turns on simple cubic, a ripple of level along a body diagonal on diamond. It gives both copies a rest rate and nothing else at first order. Four independent kinds on each net, and every two anticommute, so every real link tried holds the two copies to one rest rate. On our own net with its net of cells, joined evenly, the four levels at P stay together exactly, and no even-handed link gives a rest rate; a link that tells the two nets apart does, and a clean one | *Tested* 2026-12-23: fourteen lines fixed first, all hold. Four were open (the copies on simple cubic, a clean link on diamond, the copies there, the four levels at P). One I expected to fail and it held. A count carried into the test note was wrong (48 joins, not 24) and one measure was chosen after the output was seen; both set out in the note. Three lines are textbook checks on plain objects. First order in a small link. Mine, un-audited | The first half is not on our net. The second half is on our net with its net of cells, and is conditional on the gaps seating the same count as the spheres | `research/2026-12-23_linking-the-two-hands-a-ripple-gives-a-rest-rate-on-simple-cubic-and-diamond-and-holds-the-two-copies-equal-on-our-two-nets-only-an-uneven-link-does_result.md` |
 | 24 | A phase in the link. On simple cubic and on diamond, with half a turn through their rings, the eight dimensions of rest rate split into 4 that read the same backwards in time and 4 that reverse. Real links reach the first four and hold the two copies equal. Links with a phase reach the other four and, alone, hold them equal too. The two kinds together part the copies: squared rest rates $\lvert A\rvert^2+\lvert B\rvert^2\pm2\lvert A\rvert\lvert B\rvert\sin\Theta$, the sum and the difference at a right angle, and one copy with no rest rate when the two kinds are equal. The phase must sit on joins beyond the contacts; on the contacts it gives no rest rate, and a ripple of contacts with a phase offset is relabelled away. The two copies are each other's reverse in time | *Tested* 2026-12-23: twelve lines fixed first. All with a pass condition hold but one, a relabelling check on simple cubic that I worded as a quotient of two noughts; the identity itself holds. What I reasoned beforehand came out, so two lines could hardly have surprised; four were open. First order in a small link, checked against the full matrix. Joins to the third separation only. Mine, un-audited | Not on our net, which has one pair and no second copy | `research/2026-12-23_a-phase-in-the-link-a-phase-with-a-real-link-parts-the-two-copies-on-simple-cubic-and-diamond-by-a-rule-of-sum-and-difference-the-phase-must-sit-off-the-contacts-and-the-ratio-is-a-dial_result.md` |
-
+| 25 | Would light notice the circulation. Between the two hands of two copies a clean link is a two-by-two matrix of complex numbers: its two sizes are the two rest rates and the third number is the angle of its determinant. All real links share one angle; a link all of phase sits half a turn away; the angle follows the dials of row 24 to rounding on both nets. By standard theory of a filled sea, looked up and measured in the laboratory on other materials, that angle is the link's only trace in light's equations, and a uniform angle drops out. Where it changes, light's plane turns by the arctangent of $\alpha\,\Delta\vartheta/2\pi$ at every frequency: 0.209 degrees for half a turn. The measured ratio leaves the angle free, a third dial. Six analyses of the oldest light (0.05 to 0.35 degrees) all allow a half-turn step by the rule fixed first; none requires one. The step's size falls inside the reported hint and is not counted | *Tested* 2026-12-24: seven lines fixed before any was worked or any measured figure looked up. All with a pass condition hold but one figure, 0.2090 where the value 0.20905 rounds to 0.2091, which I had cut short. The line on the angle could have failed. The sea's term is standard theory and is not tested on the branch; the lattice's own angle is not computed. The two-by-two matrix and the three settings on each net were added after | No. Simple cubic and diamond; nothing on our net | `research/2026-12-24_would-light-notice-the-circulation-a-uniform-one-no-its-only-trace-is-one-angle-that-drops-out-of-lights-equations-a-half-turn-step-would-turn-lights-plane-by-0.209-degrees-which-measurement-allows_result.md` |
 ## 6. What failed or is closed
 
 Listed so that nobody repeats it. Each line is a result note's own verdict.
@@ -318,6 +318,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | The ring itself, a voxel twisted into a toroid with a (2,3), as the source of the partner of opposite hand: by travel reversing on its two halves, by the sign after one lap, by the inner and outer legs as opposite screws, or by the retrograde wave | **No** to each as put. The first three do not change the wave's hand. The retrograde wave is at one level and of the same hand, and only a link that blurs the charge joins it | row 21 above; section 9I |
 | A real link that gives the second copy a different rest rate from the first, on simple cubic or diamond; an even-handed link between our net and its net of cells as the electron's link | **No** to each, within the families tried (levels, real changes to hops, real second-neighbour hops; joins between the nets as far as the second separation). The copies are held equal. An even-handed link moves or spreads the meeting and does not open it | row 22 above; section 9K |
 | A phase on the contacts, or his ripple of contacts carrying a phase offset, as what parts the two copies; a link with a phase taken alone | **No** to each. A phase on the contacts has no rest-rate part; the phase part of the ripple has no action at all; links with a phase alone hold the copies equal. It takes a phase on joins beyond the contacts together with a real link | row 24 above; section 9M |
+| Light as a way to rule a uniform circulation of this kind in or out; a medium whose lighter copy is weightless with its meeting places set apart | **Light cannot tell** for the first: the link's phase leaves one angle, and a uniform angle is not in light's equations. **Ruled out by light** for the second, by some forty orders against the measured limit on a turning that grows with the path; the settings for the measured ratio lie about 210 band half-widths outside it | row 25 above; section 9N |
 
 ## 7. How the steps fit together
 
@@ -427,6 +428,16 @@ short of one, and nothing in the nets sets either. It gives two states and not t
 it is not on our net, and it needs something in the medium that tells forwards from
 backwards in time. Not a near miss: no number came out to compare.
 
+**What the step on light adds (section 9N).** The mechanism of section 9M passes its
+kill test in the bulk: the link with a phase, which was needed to part the copies,
+leaves two plain weights and one angle, and a uniform angle is not in light's equations.
+The price is a third free number that nothing in the bulk reads. It would show only
+at a wall, by a change in time, or on the medium's poles. A half-turn step would turn
+light's plane by 0.209 degrees; the reported hint in the oldest light is of that size,
+which I have not counted, since no number was aimed at, the figure belongs to any model
+with such an angle, and the hint is limited by calibration. Not a near miss on the
+muon: no value came out.
+
 ## 9. Open questions for Grant, most impact first
 
 1. **Gravity's second half.** May the net near a mass be graded, with more and smaller
@@ -532,6 +543,13 @@ backwards in time. Not a near miss: no number came out to compare.
 33. **Two weights from one dial: a lead, or a count against?** (section 9M) Two states
    with their own kept numbers and a ratio set by how nearly two kinds of link match; no
    value for the ratio and no third state.
+34. **Three dials for two weights, the third unseen in the bulk.** (section 9N) Is a
+   free number that nothing in the bulk can read acceptable, or should the medium be
+   required to fix it? A medium that reads the same backwards in time would fix it to
+   nought or half a turn.
+35. **The hint in the oldest light.** (section 9N) A half-turn step would turn its plane
+   by 0.209 degrees, inside the reported range. Not counted. It bears only on the
+   history items you parked. Keep it parked?
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -1493,28 +1511,53 @@ acting between spheres that do not touch; a hand is not that. Whether light woul
 blind to it. What sets the dial (the parallel step takes that up). A third state.
 Anything on our own net, which has one pair and no second copy.
 
-## 9N. Would light notice the circulation? His choice, and the lines fixed (none worked)
+## 9N. Would light notice the circulation? His choice, and the step's result
 
-**Status, 2026-12-24, 00:06Z: defined; seven lines fixed; none worked; no measured figure
-looked up yet.** Test note: `research/2026-12-24_would-light-notice-the-circulation-what-a-link-with-a-phase-leaves-in-lights-equations-the-one-angle-it-sets-and-the-measured-limits-definitions-and-tests_prereg.md`.
+**Status, 2026-12-24, 00:17Z: worked.** Test note: `research/2026-12-24_would-light-notice-the-circulation-what-a-link-with-a-phase-leaves-in-lights-equations-the-one-angle-it-sets-and-the-measured-limits-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_would-light-notice-the-circulation-a-uniform-one-no-its-only-trace-is-one-angle-that-drops-out-of-lights-equations-a-half-turn-step-would-turn-lights-plane-by-0.209-degrees-which-measurement-allows_result.md`.
+
+**LIGHT DOES NOT NOTICE A UNIFORM CIRCULATION OF THIS KIND, TO THE ORDER OF THE MEETING'S
+OWN EQUATIONS. A CHANGE OF THE LINK'S ANGLE BY HALF A TURN ALONG LIGHT'S PATH IS ALLOWED
+BY MEASUREMENT.** It rests on standard theory of a filled sea, not tested on the branch.
 
 **His choice.** By a tap on a card at 23:56Z on 12-23 he chose "Would light notice the
 circulation?": check the small circulations of section 9M against how light travels in
 our medium and against measured limits on light's plane being turned. Paper and
 looked-up figures only.
 
-**What is fixed.** By head, declared: a clean link between the two hands of two copies
-is a two-by-two matrix of complex numbers with three numbers that matter, its two sizes
-and the angle of its determinant. Standard theory, held from memory, says the filled
-sea hands light one term from that angle; a uniform angle changes nothing in light's
-equations, and a change of the angle turns light's plane by $\alpha/2\pi$ of the change
-at every wavelength. The lines test the angle against the dials of section 9M on both
-nets; the figure for a sheet across which the angle changes; the family of settings
-that give the muon's ratio; and the measured turning of the oldest light's plane, to be
-looked up after fixing.
+**What was found.**
 
-**What it would not show, whichever way it falls.** That the medium has any such
-circulation. The lattice's own response away from the meeting. What sets the dials.
+- **One angle.** Between the two hands a clean link for two copies is a two-by-two
+  matrix of complex numbers. Its two sizes are the two rest rates. The third number is
+  the angle of its determinant. Real links share one angle; a phase turns it; it
+  follows the dials of section 9M to rounding on both nets.
+- **A uniform angle is not in light's equations.** The filled sea hands light one term
+  from the angle, and that term acts only where the angle changes in space or time.
+  So a medium with the same link everywhere looks to light like one with two plain
+  weights. Standard theory; looked up after the lines were fixed; measured in the
+  laboratory on films of topological insulator.
+- **Where the angle changes, light's plane turns by a fixed amount**, the same at every
+  frequency and not growing with the path: 0.209 degrees for half a turn. A link all
+  of phase sits half a turn from a link all real.
+- **The muon's ratio leaves the angle free.** Three dials for two weights: at an angle
+  of nought the two kinds are matched to 0.9626 per cent with the real one larger; at
+  half a turn the same with the other larger; at a quarter turn they are equal and
+  0.554 degrees short of a right angle.
+- **Measurement allows a half-turn step and does not require one.** Six analyses of the
+  oldest light report 0.05 to 0.35 degrees. None excludes 0.209 by the rule fixed
+  first. The size falls inside the hint; that is not counted (four reasons in the
+  note), and the newest analysis says calibration limits the evidence.
+- **The tight limits bite only on a weightless lighter copy**, which the band on
+  diamond would be, and the settings for the muon's ratio lie about 210 band
+  half-widths outside it.
+
+**What went wrong, said plainly.** I fixed the half-turn figure as 0.2090 degrees; the
+value is 0.20905, which rounds to 0.2091. No verdict turns on it. Two of the lines
+could hardly fail and are labelled so. The definition as fixed gave only twice the
+angle; the matrix that gives the angle itself was built afterwards and is labelled so.
+
+**Still missing.** That the medium holds any such circulation. What sets the three
+dials. The lattice's own angle. A third state. Anything on our own net.
 
 ## 10. How far to trust it
 
@@ -1700,3 +1743,9 @@ document doesn't have to be one page."
 - **2026-12-24, 00:06Z by the clock as read now.** Section 9N added: the step he chose by
   card at 23:56Z on 12-23, whether light would notice the circulation, with seven lines
   fixed, none worked and no measured figure looked up. One row in the language map.
+- **2026-12-24, 00:17Z by the clock as read now.** Section 9N rewritten as the result of the
+  step on whether light would notice the circulation: a uniform one, no; its only trace
+  is one angle; a half-turn step would turn light's plane by 0.209 degrees, which
+  measurement allows and does not require. Row 25, a row in section 6, a paragraph in
+  section 8, questions 34 and 35, one row of the language map brought up to date. One
+  figure was cut short where it should have been rounded, and is reported.

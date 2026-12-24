@@ -1,0 +1,17 @@
+{
+ "retrieved": "2026-12-24, after the test note was committed",
+ "analyses": [
+  {"name": "Minami and Komatsu 2020", "data": "Planck 2018", "beta": 0.35, "sigma_up": 0.14, "sigma_down": 0.14, "stated": "excludes nought at 99.2 per cent, 2.4 sigma", "url": "https://arxiv.org/abs/2011.11254"},
+  {"name": "Diego-Palazuelos and others 2022", "data": "Planck release 4, nearly full sky", "beta": 0.30, "sigma_up": 0.11, "sigma_down": 0.11, "stated": "the authors assign it no cosmological significance until the foreground is better understood", "url": "https://arxiv.org/abs/2201.07682"},
+  {"name": "Eskilt and Komatsu 2022", "data": "WMAP and Planck, nearly full sky", "beta": 0.342, "sigma_up": 0.094, "sigma_down": 0.091, "stated": "excludes nought at 99.987 per cent, 3.6 sigma", "url": "https://arxiv.org/abs/2205.13962"},
+  {"name": "Atacama Cosmology Telescope, release 6, 2025", "data": "ACT", "beta": 0.215, "sigma_up": 0.074, "sigma_down": 0.074, "stated": "excludes nought at 2.9 sigma; effects not understood remain in the data", "url": "https://arxiv.org/abs/2509.13654"},
+  {"name": "Eskilt 2026", "data": "ACT and Planck together", "beta": 0.277, "sigma_up": 0.057, "sigma_down": 0.057, "stated": "4.8 sigma taking the instruments' stated angles at face value; 3.5 sigma in a test that lessens the dust", "url": "https://arxiv.org/abs/2608.06480"},
+  {"name": "Lonappan, Keating and Arnold, December 2026", "data": "Planck with its angle set by ACT", "beta": 0.05, "sigma_up": 0.12, "sigma_down": 0.12, "stated": "consistent with nought; the evidence is limited by how the instruments' angles are calibrated", "url": "https://arxiv.org/abs/2612.13768"}
+ ],
+ "growing_with_path": {"name": "Caloni and others 2022", "data": "Planck 2018, BICEP/Keck 2018 and ACT release 4", "timelike_GeV": 1.05e-44, "spacelike_GeV": 0.51e-44, "level": "95 per cent", "url": "https://arxiv.org/abs/2212.04867"},
+ "law": [
+  {"name": "Wu and others 2016 (measured, films of a topological insulator)", "what": "tan of the Faraday angle = 2 alpha/(1+n) times (N_t + 1/2 + N_b + 1/2), n the substrate's index; the added term written as -2 alpha sqrt(eps0/mu0) (theta/2 pi) E.B; alpha recovered as 1/137.9", "url": "https://arxiv.org/abs/1603.04317"},
+  {"name": "Tse and MacDonald 2011", "what": "for a thin film the low-frequency Faraday angle is quantised at whole multiples of the fine-structure constant; each surface carries a half-integer Hall conductance", "url": "https://arxiv.org/abs/1108.3858"},
+  {"name": "Takahashi and Yin 2020", "what": "walls between regions of an angle-like field turn the oldest light's plane by (1/2) c alpha, about 0.21 c degrees, c a whole-number coefficient", "url": "https://arxiv.org/abs/2012.11576"}
+ ]
+}
