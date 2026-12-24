@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 03:21Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with both results of the step on what makes and holds the background (section 9P, row 27, questions 39 to 41): the angles light runs on cannot; a twist at every contact does, on diamond and not on our net, and holds itself with no feed. Earlier the same night: the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 03:33Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the test note on his question whether there are four ports, or three and the voxel's inside (section 9Q: seven lines fixed, none worked). Earlier the same night: the results on what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -1740,6 +1740,28 @@ fundamental path to answering that?"
   as it was, so there is no background there. Three soft waves of the spheres' turning are
   left over. The copies go from two to four. That the charge feels the twist is put in.
 
+## 9Q. Four ports, or three and the voxel's inside: his question, and the lines fixed (none worked)
+
+**Status, 2026-12-24, 03:33Z: defined; seven lines fixed; none worked.** Test note: `research/2026-12-24_four-ports-or-three-and-the-voxels-inside-what-an-inside-can-add-on-our-net-and-whether-a-fourth-contact-ties-our-net-to-diamond-definitions-and-tests_prereg.md`.
+
+Spoken by him at 03:25Z to 03:27Z, machine-transcribed, none a ruling: "Is it four ports or
+three ports plus the bulk steel or the inside of the Loxon? That is the point." "Is the twist
+through the physical battery material itself as well as through the wave pattern? Is that what
+we're missing? And not has to go in and out of voxel ports." And on Volume 9's fourth port:
+"Would it be possible for adjacent voxels to actually get polarized through this port?"
+
+**Read in Volume 9.** Its four ports are four real neighbors, as on diamond; the same volume
+and the first axiom give each node three. Nothing there says the fourth is the voxel's inside.
+The charge port is at its limit of 43.65 kV; the breathing port sits at the same voltage and
+is at 8.5 per cent of its own, 511 kV; the turning channel does not wall off, on one side of a
+fork the corpus leaves open.
+
+**Four readings are weighed:** an inside that is a dead end; the voxel's material twisting; a
+turn that the wave picks up as it passes in one port and out of another, or a voxel pierced so
+that the walk inside it returns a spin-half reversed; and a real fourth contact that is weak
+or shut. Whether neighbors line up through their insides, and whether a (2,3) can lock into
+that, is the step after this one.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -1953,3 +1975,5 @@ document doesn't have to be one page."
   cannot keep a turning going. Row 27, a row in section 6, questions 39 to 41, one row of the
   language map, the status in section 1 and the row on the rest rate in section 2.2 brought
   up to date.
+- **2026-12-24, 03:33Z by the clock as read now.** Section 9Q added: four ports, or three and the
+  voxel's inside; what Volume 9 says; seven lines fixed and none worked.

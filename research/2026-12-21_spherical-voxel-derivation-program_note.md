@@ -1327,3 +1327,8 @@ All thirteen lines hold; three were open. The angles light runs on cannot make t
 simple cubic and diamond, and light's stiffness outweighs it 684 and 412 times. A twist of 120 degrees at every contact of diamond
 does make it and holds itself, because the rings close at that angle only. A churn in balance keeps no turning going and the
 expansion cannot pay for one. Not on our net, where the rings close with a spin-half returned as it was. Three soft waves are left.
+
+**2026-12-24, 03:33Z, four ports or three and the voxel's inside: test note.**
+`research/2026-12-24_four-ports-or-three-and-the-voxels-inside-what-an-inside-can-add-on-our-net-and-whether-a-fourth-contact-ties-our-net-to-diamond-definitions-and-tests_prereg.md`.
+His questions of 03:25Z to 03:27Z. Seven lines fixed, none worked: what a dead-end inside, twisted material, a pierced voxel and the
+wave's own turn can each do to the rings of our net; and whether our net is diamond with one contact at each sphere shut.
