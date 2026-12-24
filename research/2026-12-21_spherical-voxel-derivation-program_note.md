@@ -1470,3 +1470,7 @@ Eight lines fixed, none worked by script; much known by head and said so.
 **2026-12-24, 15:21Z, the voxel as a black box: result.**
 `research/2026-12-24_the-voxel-as-a-black-box-open-to-one-mode-and-shorted-to-another-at-one-frequency-gives-exactly-one-electron-whatever-is-inside-and-nothing-at-small-signal-holds-the-balance_result.md`.
 A voxel open to the common mode and shorted to the half mode at one frequency gives exactly one electron, whatever is inside. The two inside states are not needed. Nothing at small signal holds the balance. Six lines hold and two fail as written.
+
+**2026-12-24, 15:26Z, defects in the net: test note.**
+`research/2026-12-24_defects-in-a-four-port-net-what-crystallography-allows-and-whether-any-of-them-is-the-electron-definitions-and-tests_prereg.md`.
+Seven lines fixed, none worked by script; some known by head and said so.
