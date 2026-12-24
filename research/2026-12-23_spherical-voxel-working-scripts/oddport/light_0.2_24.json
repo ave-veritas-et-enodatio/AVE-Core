@@ -1,0 +1,24 @@
+{
+ "distance_from_balance": 0.2,
+ "points_a_side": 24,
+ "steered": 0.75,
+ "free_light_check": [
+  1.379229953614447e-05,
+  3.110627891055734e-06
+ ],
+ "electric_along": 0.04954255155038126,
+ "electric_across": 0.026175503333871766,
+ "magnetic_along": 0.33997863722191224,
+ "magnetic_across": 0.5507667400152293,
+ "magnetic_across_second_way": 0.5507538011059853,
+ "share_added_to_light_electric": [
+  0.018172453034420114,
+  0.009601304133546009
+ ],
+ "share_added_to_light_magnetic": [
+  0.007794115392071749,
+  0.01262649783195614
+ ],
+ "two_polarizations_across_the_axis_speeds_apart": 0.0018693832304948574,
+ "along_the_axis_less_across_mean": -0.003350882835189624
+}

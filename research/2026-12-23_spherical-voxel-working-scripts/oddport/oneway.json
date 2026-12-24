@@ -1,0 +1,230 @@
+{
+ "meeting_place": [
+  -0.30151134457776363,
+  0.9045340337332909,
+  -0.30151134457776363
+ ],
+ "count": {
+  "0.1": {
+   "levels_at_the_place": [
+    -5.373819195301841e-16,
+    -5.37381919530184e-16,
+    5.37381919530184e-16,
+    5.373819195301841e-16
+   ],
+   "ends_at_nought": 80,
+   "farthest_of_them_from_the_place": 2.6806507078789492e-11,
+   "other_resting_places": [],
+   "mirror_up_down": 9.769962616701378e-15
+  },
+  "0.3": {
+   "levels_at_the_place": [
+    -1.0165245565837254e-15,
+    -1.016524556583725e-15,
+    1.016524556583725e-15,
+    1.0165245565837252e-15
+   ],
+   "ends_at_nought": 80,
+   "farthest_of_them_from_the_place": 3.9122627981227275e-12,
+   "other_resting_places": [],
+   "mirror_up_down": 1.0658141036401503e-14
+  },
+  "1.0": {
+   "levels_at_the_place": [
+    -3.063919592912139e-15,
+    -3.0639195929121388e-15,
+    3.063919592912137e-15,
+    3.0639195929121384e-15
+   ],
+   "ends_at_nought": 52,
+   "farthest_of_them_from_the_place": 9.623665948532636e-13,
+   "other_resting_places": [
+    2.0,
+    4.0
+   ],
+   "mirror_up_down": 1.0658141036401503e-14
+  }
+ },
+ "speed_along": [
+  4.000000000000002,
+  4.000000000000002,
+  4.000000000000002
+ ],
+ "speed_across": [
+  [
+   0.5333333333333334,
+   0.5333333333333334
+  ],
+  [
+   1.6000000000000003,
+   1.6
+  ],
+  [
+   5.333333333333333,
+   5.333333333333334
+  ]
+ ],
+ "steered_hop_for_one_speed": 0.7500000000000003,
+ "off_balance": {
+  "steered 0.7500, odd port 3.2": {
+   "electron": {
+    "rest_energy": 0.2000000000000002,
+    "tie_along": 1.0666666666666662,
+    "tie_across": 1.0166666666666653,
+    "pair_apart": 1.1102230246251565e-16,
+    "half_g_field_along": 0.9836065573770499,
+    "half_g_field_across": 1.008290429471556,
+    "slope_left": 2.0633222392160635e-14
+   },
+   "positron": {
+    "rest_energy": 0.2000000000000002,
+    "tie_along": 1.0666666666666662,
+    "tie_across": 1.0166666666666653,
+    "pair_apart": 5.551115123125783e-17,
+    "half_g_field_along": 0.9836065573770497,
+    "half_g_field_across": 1.0082904294715562,
+    "slope_left": 2.0592013735320374e-14
+   }
+  },
+  "steered 0.7500, odd port 3.1": {
+   "electron": {
+    "rest_energy": 0.09999999999999973,
+    "tie_along": 1.0333333333333319,
+    "tie_across": 1.0083333333333315,
+    "pair_apart": 1.1102230246251565e-16,
+    "half_g_field_along": 0.9917355371900822,
+    "half_g_field_across": 1.0041569158769688,
+    "slope_left": 3.917243224921557e-14
+   },
+   "positron": {
+    "rest_energy": 0.09999999999999973,
+    "tie_along": 1.0333333333333319,
+    "tie_across": 1.008333333333331,
+    "pair_apart": 1.249000902703301e-16,
+    "half_g_field_along": 0.9917355371900828,
+    "half_g_field_across": 1.004156915876969,
+    "slope_left": 4.0372189510689604e-14
+   }
+  },
+  "steered 0.7500, odd port 3.05": {
+   "electron": {
+    "rest_energy": 0.04999999999999986,
+    "tie_along": 1.016666666666665,
+    "tie_across": 1.0041666666666642,
+    "pair_apart": 1.1102230246251565e-16,
+    "half_g_field_along": 0.9958506224066392,
+    "half_g_field_across": 1.0020810262844198,
+    "slope_left": 7.851889785152026e-14
+   },
+   "positron": {
+    "rest_energy": 0.04999999999999986,
+    "tie_along": 1.0166666666666653,
+    "tie_across": 1.0041666666666647,
+    "pair_apart": 1.249000902703301e-16,
+    "half_g_field_along": 0.9958506224066389,
+    "half_g_field_across": 1.00208102628442,
+    "slope_left": 8.048679804512127e-14
+   }
+  },
+  "steered 0.7500, odd port 2.9": {
+   "electron": {
+    "rest_energy": 0.10000000000000005,
+    "tie_along": 0.966666666666666,
+    "tie_across": 0.9916666666666651,
+    "pair_apart": 1.1102230246251565e-16,
+    "half_g_field_along": 1.0084033613445378,
+    "half_g_field_across": 0.9958258288604857,
+    "slope_left": 3.938669438730219e-14
+   },
+   "positron": {
+    "rest_energy": 0.10000000000000005,
+    "tie_along": 0.966666666666666,
+    "tie_across": 0.9916666666666651,
+    "pair_apart": 1.1102230246251565e-16,
+    "half_g_field_along": 1.0084033613445378,
+    "half_g_field_across": 0.9958258288604854,
+    "slope_left": 3.863656820203812e-14
+   }
+  },
+  "steered 0.3000, odd port 3.2": {
+   "electron": {
+    "rest_energy": 0.2000000000000002,
+    "tie_along": 1.0666666666666662,
+    "tie_across": 1.1041666666666652,
+    "pair_apart": 2.7755575615628914e-17,
+    "half_g_field_along": 0.9056603773584909,
+    "half_g_field_across": 0.9675148090134731,
+    "slope_left": 9.479332567497706e-15
+   },
+   "positron": {
+    "rest_energy": 0.2000000000000002,
+    "tie_along": 1.0666666666666658,
+    "tie_across": 1.1041666666666652,
+    "pair_apart": 2.7755575615628914e-17,
+    "half_g_field_along": 0.9056603773584911,
+    "half_g_field_across": 0.9675148090134731,
+    "slope_left": 9.618918282111579e-15
+   }
+  },
+  "steered 0.3000, odd port 3.1": {
+   "electron": {
+    "rest_energy": 0.09999999999999977,
+    "tie_along": 1.0333333333333319,
+    "tie_across": 1.0520833333333324,
+    "pair_apart": 5.551115123125783e-17,
+    "half_g_field_along": 0.9504950495049503,
+    "half_g_field_across": 0.9830567181087995,
+    "slope_left": 1.8659721947186203e-14
+   },
+   "positron": {
+    "rest_energy": 0.09999999999999977,
+    "tie_along": 1.033333333333332,
+    "tie_across": 1.0520833333333321,
+    "pair_apart": 5.551115123125783e-17,
+    "half_g_field_along": 0.9504950495049505,
+    "half_g_field_across": 0.9830567181087995,
+    "slope_left": 1.8426189153359948e-14
+   }
+  },
+  "steered 0.3000, odd port 3.05": {
+   "electron": {
+    "rest_energy": 0.049999999999999906,
+    "tie_along": 1.016666666666667,
+    "tie_across": 1.0260416666666663,
+    "pair_apart": 0.0,
+    "half_g_field_along": 0.9746192893401021,
+    "half_g_field_across": 0.9913413941928517,
+    "slope_left": 3.7008573451345905e-14
+   },
+   "positron": {
+    "rest_energy": 0.049999999999999906,
+    "tie_along": 1.0166666666666673,
+    "tie_across": 1.026041666666666,
+    "pair_apart": 0.0,
+    "half_g_field_along": 0.9746192893401019,
+    "half_g_field_across": 0.9913413941928517,
+    "slope_left": 3.68590228551408e-14
+   }
+  },
+  "steered 0.3000, odd port 2.9": {
+   "electron": {
+    "rest_energy": 0.10000000000000006,
+    "tie_along": 0.9666666666666658,
+    "tie_across": 0.9479166666666653,
+    "pair_apart": 5.551115123125783e-17,
+    "half_g_field_along": 1.054945054945055,
+    "half_g_field_across": 1.0185472122809625,
+    "slope_left": 1.0873979298182487e-14
+   },
+   "positron": {
+    "rest_energy": 0.10000000000000006,
+    "tie_along": 0.9666666666666655,
+    "tie_across": 0.9479166666666655,
+    "pair_apart": 5.551115123125783e-17,
+    "half_g_field_along": 1.0549450549450554,
+    "half_g_field_across": 1.0185472122809627,
+    "slope_left": 1.0861283054127385e-14
+   }
+  }
+ }
+}

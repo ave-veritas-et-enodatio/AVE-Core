@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 10:24Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with nine lines fixed, none worked, on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 10:32Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -149,6 +149,9 @@ small-signal answer. The sort says what the branch has found, not what might be.
 **Everything in one medium at once** (section 9AE, 2026-12-24). The passes above come from different nets.
 On the four-port net with all of it in, the forms hold together. The count of electrons does not: there
 are four, all alike, and measurement allows one.
+**One electron, on another medium** (section 9AF, 2026-12-24). With one port of every voxel three times as open
+as the others, the same net holds one electron, with the right inertia and magnet and without the ripple. But
+it marks an axis in space that light would show. No medium here yet has one electron and no special direction.
 
 **What stands out** (*mine*). The hard ones all sit on the background, and the background is
 put in. No wall takes part in any form found so far. His proposal that the surface fills
@@ -314,6 +317,7 @@ The reasoning is in sections 8 and 9 of
 | What an outside wave sees of a fast pattern | small; slow against the pattern's own rate; from outside | the time average: a charge and a weight, then moments (circulation times area) | the Thomson value from charge and weight alone; a mirror ball against the measured law (section 9F) | the measured fall near the rest rate is a requirement, not shown |
 | A change to a contact: does it delay or reflect | small; any rate; one contact | sum and difference of the fractional changes of its two stores (his "common mode vs differential mode", used by the same algebra): the sum changes the delay and not the impedance, the difference changes the impedance and reflects | a contact as a delay and an impedance (the coupling step); section 9G | used; checked |
 | What is charge and what is light at one sphere | small; one sphere with three contacts | the three-phase split: the part common to the three contacts is the count on the sphere (the star-point current); the two rotating parts are what is left for light. The Clarke step | Gauss's law at a sphere; six contacts less four spheres leaves two waves | used; checked on the net; the rotating parts are light's two hands only along that sphere's axis |
+| Whether a voxel's ports balance (his "3 ports map to 1? Like Kirchhoff current law") | small; at the wave's own rate; one voxel | Kirchhoff's current law with the store counted: what each port brings in is its strength times the wave next door, and the sum feeds the voxel's own store. The law always holds; a balance is where the ports alone sum to nought, and the leftover near it is the rest rate | section 9AF, lines Q116 and Q117 | used: three equal ports against one odd one give one electron and mark an axis |
 | A pattern with a fast rate of its own, seen slowly | small; slow against the pattern's rate; bulk | the frame turning at the pattern's rate (the Park step of field-oriented control): what is left is a slow envelope with inertia $\hbar\Omega/v^2$, and that is Schrödinger's equation. In-step drive shifts the rate; drive a quarter turn ahead does work | section 9G | checked as an identity |
 | What links the count's side and the wave's side | any; one machine without loss | one constant both ways (torque constant equals back-EMF constant). For this hardware it is $\hbar/e$: volts for each radian a second (Josephson's relation) and newton-metres for each ampere | section 9G | $\hbar$ is an input; 510,999 volts at the electron's rest rate |
 | Where a rest rate comes from | small; at the rate; bulk | two partner waves with a link: their sum and difference (common and differential) modes sit at plus and minus the link's rate, and the gap is the energy to make a pair. Coupled-mode theory | section 9G | our net lacks the partner |
@@ -377,6 +381,7 @@ The reasoning is in sections 8 and 9 of
 | 39 | The vacuum's own lowest state settles into the clean ripple by itself if its ports open with what passes through them, past a threshold; the four ports are the ripple's four parts | second-order sums and fine grids on the four-port net with its twist, his working assumption; that ports open is assumed | `research/2026-12-24_a-standing-wave-can-make-the-ripple-by-itself-if-its-ports-open-where-it-is-strong-not-if-they-narrow-its-size-is-a-very-fine-dial-and-made-by-the-sea-alone-it-would-have-been-seen_result.md` |
 | 40 | Volume 9 prints both answers for a loaded port. By level it opens and is thousands of times too weak; by flow it chokes, or opens with nothing found to stop it. Light's own jitter in empty space passes two of its three limits at any grain | sums over levels and second-order answers on the four-port net, his working assumption; that the charge's hop follows the port's elements is assumed | `research/2026-12-24_volume-9-prints-both-answers-for-a-loaded-port-the-level-hardly-loads-it-the-flow-chokes-it-or-opens-it-with-nothing-to-stop-it-so-none-of-its-laws-makes-the-small-ripple_result.md` |
 | 41 | With everything in at once on the four-port net, rest energy is tied to inertia alike in every direction, $g=2$, nothing lighter carries the charge, a fast electron stays behind light, and light stays free | levels, slopes and curvatures of a fixed net at rest energies of 0.005 to 0.02 hop; the twist, the ripple, the further hop, the sign and the filling are put in | `research/2026-12-24_with-the-ripple-put-in-one-medium-carries-the-form-of-the-whole-list-at-once-but-it-holds-four-electrons-where-nature-has-one-and-that-rules-it-out-as-it-stands_result.md` |
+| 42 | With one port of every voxel three times as open as the others, all one way, the four-port net holds exactly one electron; its rest energy is the odd port's distance from three, tied to inertia by the speed squared, with $g=2$ | levels, slopes and curvatures of a fixed net at 0.05 to 0.2 hop from the balance; the odd port, the steered hop, the sign and the filling are put in; the electron's speed is even only at a steered hop of three quarters | `research/2026-12-24_one-odd-port-to-a-voxel-gives-exactly-one-electron-but-it-marks-an-axis-in-space-that-light-would-show-and-no-even-way-to-share-the-odd-ports-was-found_result.md` |
 
 ## 6. What failed or is closed
 
@@ -424,6 +429,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | Ports that narrow where the vacuum's wave passes hardest, as what makes the ripple; and a ripple made by the sea alone | **No.** Narrowing evens the wave out at any strength; made by the sea alone, the ripple's own wave at 1.02 MeV would move the electron's magnet by a part in a thousand | row 39 above; section 9AC |
 | Volume 9's printed laws for a loaded port, as what makes a small ripple | **No.** Too weak by level; by flow it chokes, or jumps to a ripple as strong as the net | row 40 above; section 9AD |
 | The four-port medium with the twist and the ripple, as it stands, as the electron's medium | **Ruled out by measurement on the count.** It holds four electrons of one weight; atoms, the Lamb shift and the electron's magnet allow one | row 41 above; section 9AE |
+| One odd port to a voxel, as the electron's medium | **Ruled out as it stands, on evenness.** All one way, light would have two speeds $1.7\times10^{-3}$ apart. Shared four ways on the smallest cubic pattern, it has a hand and never one electron; no cubic pattern with a center was found within 216 voxels | row 42 above; section 9AF |
 
 ## 7. How the steps fit together
 
@@ -2163,7 +2169,7 @@ to say, and he has not said.
 | The plain wave of charge in the rippled background may already have the electron's form | **For most of the list.** Whole charge, Coulomb's field, light left free and a sharp charge without help; rest rate, inertia, spin one-half with g = 2 on the background. Exclusion fits and does not follow: its sign is put in |
 | Put in by hand: Planck's constant, contacts that act as angles, the exclusion sign, the four ports with their twist, the ripple's size | **Yes, and three more:** that the charge feels the twist; that the charge's wave has light's speed, on every net; and that the ripple is there at all |
 | Missing: what makes the ripple | **Yes, and first.** *Since worked (section 9AC):* the vacuum's own standing wave does, if the ports open where it is strong; the lowest state shares the ripple alike among the four ports, by a small margin. *And (section 9AD):* none of Volume 9's laws for a loaded port gives a small one |
-| Missing: why four copies of the electron | **Yes** on four ports. Two on simple cubic. *Since set against measurement (section 9AE):* fatal as it stands |
+| Missing: why four copies of the electron | **Yes** on four ports. Two on simple cubic. *Since set against measurement (section 9AE):* fatal as it stands. *And (section 9AF):* one odd port to a voxel leaves one electron, at the price of an axis in space |
 | Missing: one top speed on four ports | **Yes** (section 9Z). There the electron runs ahead and the positron behind; one more hop would mend it, by hand |
 | Missing: one medium with all of it at once | **Yes.** Simple cubic has no first-order fault in speed and two copies, but its ripple's parts are not alike and nothing there supplies the turn of 120 degrees. Four ports have the twist and the alike parts, and the fault in speed |
 
@@ -2262,20 +2268,37 @@ Result, with the whole list on one page: `research/2026-12-24_with-the-ripple-pu
   levels can meet at exactly one place: one electron. By head it needs no ripple and no further hop, and
   one whole unit a voxel. By head it may give the electron a speed that differs with direction.
 
-## 9AF. One port on each voxel more open than the rest, and one electron: his choice, and the lines fixed (none worked)
+## 9AF. One port on each voxel more open than the rest, and one electron: his choice, and the step's result
 
-**Status, 2026-12-24, 10:24Z: defined; nine lines fixed; none worked.** Test note:
+**Status, 2026-12-24, 10:32Z: worked.** Nine lines: seven hold, one fails, one had nothing to be tested on.
+Test note:
 `research/2026-12-24_one-port-on-each-voxel-more-open-than-the-rest-does-the-four-port-net-then-hold-exactly-one-electron-with-one-speed-in-every-direction-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_one-odd-port-to-a-voxel-gives-exactly-one-electron-but-it-marks-an-axis-in-space-that-light-would-show-and-no-even-way-to-share-the-odd-ports-was-found_result.md`.
 
 *Grant*, by a tap, 10:21Z: "Test the one-odd-port medium". Typed, 10:23Z: "One odd makes sense, 3
-ports map to 1? Like Kirchhoff current law". Neither is a ruling.
+ports map to 1? Like Kirchhoff current law". Typed, 10:24Z: "Would the mismatch just be 1/2Pialpha?" None
+is a ruling.
 
-The last step's medium holds four alike electrons. Published work on real materials has, on the same
-net, a charge whose spin steers its hop to second neighbors; with one port of each voxel three times
-as open as the others its levels meet at one place. What will be asked, with every odd port pointing the
-same way: is it one electron, with the right inertia and magnet, and do the electron and light still go
-alike in every direction. Then with the odd ports shared alike among the four directions: is there a
-pattern with no special direction and no hand, and does it hold one electron.
+- **His three to one is right.** At the balance the three equal ports bring in just what the odd one takes
+  out, and nothing is left for the voxel's own store. Off the balance the leftover feeds the store, and that
+  is the rest rate. Kirchhoff's law with the store counted holds at any port size; three is where the ports
+  alone sum to nought.
+- **The count is mended.** Every odd port one way: exactly one electron, rest energy tied to inertia by the
+  speed squared, $g=2$, and no ripple, twist or further hop.
+- **The price is an axis in space.** The electron's speed is even at one hand-set strength of the steered hop
+  only. Light crossing the axis would then still have two speeds about $1.7\times10^{-3}$ apart, and
+  measurement allows about $10^{-37}$. **Ruled out as it stands.**
+- **Shared among the four directions:** the smallest cubic pattern (8 voxels) has a hand and never holds one
+  electron, for an exact reason: at the two places all its turns leave alone, the gap does not close. No
+  cubic pattern with a center was found within 64 voxels, nor, added after, within 216.
+- **The mismatch is not a number made of $\alpha$** (*by head*). It is four times the grain over the electron's
+  own length, $5.2\times10^{-15}$ at the coarsest grain, so it stays calibrated. $\alpha/2\pi$ is the first
+  part of the electron's magnetic excess, which is light's doing.
+- **What it teaches** (*mine*): the balance has to be one that no direction can claim. The plain way is all four
+  ports, alike, against the voxel's own store.
+- **A lead, not worked** (*by head*): a voxel that can hold the charge in two ways of opposite kind, one of
+  which changes sign in a mirror, with all four ports alike. That is the standard way to put one electron
+  on a net. It would add a voxel with two inside states to what is put in.
 
 ## 10. How far to trust it
 
@@ -2551,3 +2574,6 @@ document doesn't have to be one page."
   section 6 added; section 2.2 and one row of section 9AB brought up to date.
 - **2026-12-24, 10:24Z by the clock as read now.** Section 9AF added: his choice to test one odd port to a
   voxel. Nine lines fixed, none worked.
+- **2026-12-24, 10:32Z by the clock as read now.** Section 9AF filled from the result; row 42 and a row in
+  section 6 added; a row in section 4A on a voxel's ports in balance; section 2.2 and one row of section
+  9AB brought up to date.

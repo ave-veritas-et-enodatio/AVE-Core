@@ -1442,3 +1442,7 @@ As form the list holds with everything in at once. The medium holds four electro
 **2026-12-24, 10:24Z, one port on each voxel more open than the rest, and one electron: test note.**
 `research/2026-12-24_one-port-on-each-voxel-more-open-than-the-rest-does-the-four-port-net-then-hold-exactly-one-electron-with-one-speed-in-every-direction-definitions-and-tests_prereg.md`.
 Nine lines fixed, none worked.
+
+**2026-12-24, 10:32Z, one port on each voxel more open than the rest, and one electron: result.**
+`research/2026-12-24_one-odd-port-to-a-voxel-gives-exactly-one-electron-but-it-marks-an-axis-in-space-that-light-would-show-and-no-even-way-to-share-the-odd-ports-was-found_result.md`.
+All one way, the medium holds exactly one electron with the right inertia and magnet, and marks an axis in space that light would show. Shared four ways, the smallest cubic pattern has a hand and never holds one electron, and no even pattern was found. Seven lines hold, one fails, one had nothing to be tested on.
