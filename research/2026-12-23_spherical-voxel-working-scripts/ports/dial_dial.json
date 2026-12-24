@@ -1,0 +1,108 @@
+{
+ "with hop signs, x = 0.02": {
+  "six_ring_kinds": 16,
+  "least_gap": 0.0,
+  "overlap": -6.661338147750939e-16
+ },
+ "Q20": {
+  "rows": [
+   {
+    "choice": 0,
+    "x": 0.0,
+    "least_gap": 0.0,
+    "gap_over_x": null,
+    "top_of_filled_less_bottom_of_empty": 4.440892098500626e-16,
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "choice": 0,
+    "x": 0.01,
+    "least_gap": 0.0,
+    "gap_over_x": 0.0,
+    "top_of_filled_less_bottom_of_empty": 0.0050187969039279245,
+    "at": [
+     -1.360349523175663,
+     1.360349523175663,
+     1.360349523175663
+    ]
+   },
+   {
+    "choice": 0,
+    "x": 0.02,
+    "least_gap": 0.0,
+    "gap_over_x": 0.0,
+    "top_of_filled_less_bottom_of_empty": 0.0100753754569185,
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "choice": 0,
+    "x": 0.04,
+    "least_gap": 0.0,
+    "gap_over_x": 0.0,
+    "top_of_filled_less_bottom_of_empty": 0.020303007117849825,
+    "at": [
+     2.2852812098410904e-16,
+     -8.811806976925942e-17,
+     5.865265973979044e-16
+    ]
+   },
+   {
+    "choice": 1,
+    "x": 0.0,
+    "least_gap": 0.0,
+    "gap_over_x": null,
+    "top_of_filled_less_bottom_of_empty": 4.440892098500626e-16,
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "choice": 1,
+    "x": 0.01,
+    "least_gap": 0.0,
+    "gap_over_x": 0.0,
+    "top_of_filled_less_bottom_of_empty": 0.005018796903928369,
+    "at": [
+     -7.826592245451054e-16,
+     1.3243325350316877e-15,
+     -6.331452345505588e-16
+    ]
+   },
+   {
+    "choice": 1,
+    "x": 0.02,
+    "least_gap": 0.0,
+    "gap_over_x": 0.0,
+    "top_of_filled_less_bottom_of_empty": 0.010075375456917834,
+    "at": [
+     -1.3603495231756635,
+     1.360349523175664,
+     1.360349523175663
+    ]
+   },
+   {
+    "choice": 1,
+    "x": 0.04,
+    "least_gap": 0.0,
+    "gap_over_x": 0.0,
+    "top_of_filled_less_bottom_of_empty": 0.020303007117847827,
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "holds": false
+ }
+}

@@ -1332,3 +1332,9 @@ expansion cannot pay for one. Not on our net, where the rings close with a spin-
 `research/2026-12-24_four-ports-or-three-and-the-voxels-inside-what-an-inside-can-add-on-our-net-and-whether-a-fourth-contact-ties-our-net-to-diamond-definitions-and-tests_prereg.md`.
 His questions of 03:25Z to 03:27Z. Seven lines fixed, none worked: what a dead-end inside, twisted material, a pierced voxel and the
 wave's own turn can each do to the rings of our net; and whether our net is diamond with one contact at each sphere shut.
+
+**2026-12-24, 03:50Z, four ports or three and the voxel's inside: result.**
+`research/2026-12-24_our-net-is-the-four-port-net-with-one-port-shut-on-every-voxel-an-inside-alone-or-twisted-material-does-not-give-the-background-and-a-half-shut-port-sets-the-two-hands-apart_result.md`.
+Our net is the four-port net with one port shut on every voxel. A dead-end inside, twisted material, a pierced voxel and the wave's own
+turn were each worked and none gives our net the background. A fourth port a little shut sets the two hands apart and opens no gap.
+His choice by card at 03:42Z for the next step: "Test the three extra waves".

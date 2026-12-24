@@ -1,0 +1,113 @@
+{
+ "name": "pierced choice 0000",
+ "levels": 48,
+ "hermitian_miss": 0.0,
+ "per_filling": {
+  "1": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.16529774707887812
+  },
+  "2": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.1519452025281942
+  },
+  "3": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.14283979775441003
+  },
+  "4": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.14283979775441047
+  },
+  "5": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.20617175034746094
+  },
+  "6": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.06333195259305269
+  },
+  "7": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.3789373819630111
+  },
+  "8": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.37893738196301063
+  },
+  "9": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.246116365076408
+  },
+  "10": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.29520134028174505
+  },
+  "11": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.5143103062053158
+  },
+  "12": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.31103639546216644
+  },
+  "13": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.46564388457717754
+  },
+  "14": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.5163556022604616
+  },
+  "15": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.49254828979293075
+  },
+  "18": {
+   "verdict": "meet on lines or a surface",
+   "overlap_refined": 4.242132977732514e-15,
+   "places_tried": 20,
+   "least_ratio": 0.0019517044765443453
+  },
+  "19": {
+   "verdict": "meet on lines or a surface",
+   "overlap_refined": 1.7061678189990381e-15,
+   "places_tried": 20,
+   "least_ratio": 0.006763256582600475
+  },
+  "24": {
+   "verdict": "undecided",
+   "overlap_refined": 1.2809788102811392e-15,
+   "places_tried": 20,
+   "least_ratio": 0.012797795277681233
+  }
+ },
+ "verdicts": {
+  "1": "surface",
+  "2": "surface",
+  "3": "surface",
+  "4": "surface",
+  "5": "surface",
+  "6": "surface",
+  "7": "surface",
+  "8": "surface",
+  "9": "surface",
+  "10": "surface",
+  "11": "surface",
+  "12": "surface",
+  "13": "surface",
+  "14": "surface",
+  "15": "surface",
+  "18": "meet on lines or a surface",
+  "19": "meet on lines or a surface",
+  "24": "undecided"
+ },
+ "least_overlap": [
+  0.06333195259305269,
+  6
+ ],
+ "found": [],
+ "undecided": [
+  24
+ ]
+}

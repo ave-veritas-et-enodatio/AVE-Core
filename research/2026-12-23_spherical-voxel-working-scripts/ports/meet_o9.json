@@ -1,0 +1,72 @@
+{
+ "name": "own turn, twist 325.4712",
+ "levels": 12,
+ "hermitian_miss": 2.482534153247273e-16,
+ "per_filling": {
+  "1": {
+   "verdict": "surface",
+   "overlap_on_grid": 1.2360679774997876
+  },
+  "2": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.77809086606685
+  },
+  "3": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.6890088463968986
+  },
+  "4": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.6861319845407987
+  },
+  "5": {
+   "verdict": "surface",
+   "overlap_on_grid": 1.7565982538600642
+  },
+  "6": {
+   "verdict": "meet on lines or a surface",
+   "overlap_refined": 3.0954870881103688e-15,
+   "places_tried": 20,
+   "least_ratio": 8.529715531178126e-15
+  },
+  "7": {
+   "verdict": "surface",
+   "overlap_on_grid": 1.756598253860067
+  },
+  "8": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.6861319845407974
+  },
+  "9": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.6890088463969
+  },
+  "10": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.7780908660668475
+  },
+  "11": {
+   "verdict": "surface",
+   "overlap_on_grid": 1.2360679774997863
+  }
+ },
+ "verdicts": {
+  "1": "surface",
+  "2": "surface",
+  "3": "surface",
+  "4": "surface",
+  "5": "surface",
+  "6": "meet on lines or a surface",
+  "7": "surface",
+  "8": "surface",
+  "9": "surface",
+  "10": "surface",
+  "11": "surface"
+ },
+ "least_overlap": [
+  0.6861319845407974,
+  8
+ ],
+ "found": [],
+ "undecided": []
+}

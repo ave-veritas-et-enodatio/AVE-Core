@@ -1,0 +1,19 @@
+{
+ "name": "pierced choice 0001",
+ "levels": 48,
+ "hermitian_miss": 0.0,
+ "per_filling": {
+  "24": {
+   "verdict": "meet on lines or a surface",
+   "overlap_refined": 3.253237584390238e-15,
+   "places_tried": 20,
+   "least_ratio": 4.668207896669664e-16
+  }
+ },
+ "verdicts": {
+  "24": "meet on lines or a surface"
+ },
+ "least_overlap": null,
+ "found": [],
+ "undecided": []
+}

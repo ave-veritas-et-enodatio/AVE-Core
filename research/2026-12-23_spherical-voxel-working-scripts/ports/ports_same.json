@@ -1,0 +1,98 @@
+{
+ "match": [
+  {
+   "removed": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "matches": 48,
+   "first": {
+    "turned_or_mirrored": -1,
+    "spheres": [
+     1,
+     4,
+     0,
+     7,
+     2,
+     6,
+     3,
+     5
+    ]
+   }
+  },
+  {
+   "removed": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "matches": 48,
+   "first": {
+    "turned_or_mirrored": 1,
+    "spheres": [
+     1,
+     5,
+     2,
+     4,
+     3,
+     6,
+     0,
+     7
+    ]
+   }
+  }
+ ],
+ "meetings": [
+  {
+   "x": 0.0,
+   "place": [
+    0.5,
+    0.0,
+    0.0
+   ],
+   "level": -1.9999999999999996,
+   "levels_meeting": 8,
+   "alone": true,
+   "turning": 3.9999999999999964
+  },
+  {
+   "x": 0.0,
+   "place": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "level": -2.0000000000000004,
+   "levels_meeting": 8,
+   "alone": true,
+   "turning": -3.9999999999999973
+  },
+  {
+   "x": 0.02,
+   "place": [
+    0.5,
+    0.0,
+    0.0
+   ],
+   "level": -1.9800000000000009,
+   "levels_meeting": 6,
+   "alone": true,
+   "turning": 4.0
+  },
+  {
+   "x": 0.02,
+   "place": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "level": -1.9900753754569194,
+   "levels_meeting": 8,
+   "alone": true,
+   "turning": -4.0000000000000036
+  }
+ ]
+}

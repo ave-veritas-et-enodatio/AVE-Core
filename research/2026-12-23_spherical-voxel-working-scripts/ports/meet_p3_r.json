@@ -1,0 +1,236 @@
+{
+ "name": "pierced choice 0011",
+ "levels": 48,
+ "hermitian_miss": 0.0,
+ "per_filling": {
+  "1": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.1517585729766009
+  },
+  "2": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.0248919068509017
+  },
+  "3": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.3592430634849344
+  },
+  "5": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.5006908725087023
+  },
+  "6": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.08282696541128365
+  },
+  "7": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.4025210534028476
+  },
+  "9": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.08671166135358033
+  },
+  "10": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.19609989453796217
+  },
+  "11": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.29072464056307545
+  },
+  "12": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.143632495235531
+  },
+  "13": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.24854666222852995
+  },
+  "14": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.14038439814485737
+  },
+  "15": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.20476594420872662
+  },
+  "17": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.2395189476184385
+  },
+  "18": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.30267120051823804
+  },
+  "19": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.4491371438261873
+  },
+  "20": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.0033315998249500156
+  },
+  "21": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.8060634335253679
+  },
+  "22": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.7026155980104564
+  },
+  "23": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.5857864376269049
+  },
+  "25": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.5857864376269046
+  },
+  "26": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.702615598010457
+  },
+  "27": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.8060634335253677
+  },
+  "28": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.003331599824952347
+  },
+  "29": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.4491371438261872
+  },
+  "30": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.30267120051823626
+  },
+  "31": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.23951894761844006
+  },
+  "32": {
+   "verdict": "meet on lines or a surface",
+   "overlap_refined": 5.773159728050814e-15,
+   "places_tried": 20,
+   "least_ratio": 0.0
+  },
+  "33": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.2047659442087275
+  },
+  "34": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.1403843981448536
+  },
+  "35": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.24854666222853217
+  },
+  "36": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.14363249523553012
+  },
+  "37": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.2907246405630708
+  },
+  "38": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.1960998945379624
+  },
+  "39": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.08671166135357944
+  },
+  "40": {
+   "verdict": "meet on lines or a surface",
+   "overlap_refined": 8.881784197001252e-15,
+   "places_tried": 20,
+   "least_ratio": 0.0
+  },
+  "41": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.4025210534028487
+  },
+  "42": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.08282696541128454
+  },
+  "43": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.5006908725087009
+  },
+  "44": {
+   "verdict": "surface",
+   "overlap_on_grid": -4.440892098500626e-16,
+   "overlap_refined": 0.0018773412554522473,
+   "note": "pockets between grid points"
+  },
+  "45": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.3592430634849362
+  },
+  "46": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.02489190685090259
+  },
+  "47": {
+   "verdict": "surface",
+   "overlap_on_grid": 0.15175857297660178
+  }
+ },
+ "verdicts": {
+  "1": "surface",
+  "2": "surface",
+  "3": "surface",
+  "5": "surface",
+  "6": "surface",
+  "7": "surface",
+  "9": "surface",
+  "10": "surface",
+  "11": "surface",
+  "12": "surface",
+  "13": "surface",
+  "14": "surface",
+  "15": "surface",
+  "17": "surface",
+  "18": "surface",
+  "19": "surface",
+  "20": "surface",
+  "21": "surface",
+  "22": "surface",
+  "23": "surface",
+  "25": "surface",
+  "26": "surface",
+  "27": "surface",
+  "28": "surface",
+  "29": "surface",
+  "30": "surface",
+  "31": "surface",
+  "32": "meet on lines or a surface",
+  "33": "surface",
+  "34": "surface",
+  "35": "surface",
+  "36": "surface",
+  "37": "surface",
+  "38": "surface",
+  "39": "surface",
+  "40": "meet on lines or a surface",
+  "41": "surface",
+  "42": "surface",
+  "43": "surface",
+  "44": "surface",
+  "45": "surface",
+  "46": "surface",
+  "47": "surface"
+ },
+ "least_overlap": [
+  0.0018773412554522473,
+  44
+ ],
+ "found": [],
+ "undecided": []
+}

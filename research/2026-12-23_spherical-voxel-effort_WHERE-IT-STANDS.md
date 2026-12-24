@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 03:33Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the test note on his question whether there are four ports, or three and the voxel's inside (section 9Q: seven lines fixed, none worked). Earlier the same night: the results on what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 03:50Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on his question whether there are four ports, or three and the voxel's inside (section 9Q): our net is the four-port net, diamond, with one port shut on every voxel, and it is the open fourth port that the background needs. He then chose the test of the three extra waves (card, 03:42Z), which is next. Earlier the same night: what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -39,8 +39,9 @@ inertia and spin one-half, only on a steady background pattern that is put in by
 and the three together with both hands only on nets that are not ours. The exclusion sign
 is put in by hand. **The missing piece was what in the medium sets that background. There
 is now a candidate** (section 9P): spheres turned by 120 degrees about each contact, on
-diamond, held by the rings having to close. It is not on our net, it is put in that the
-charge feels the turn, and it leaves three soft waves nobody has seen.
+diamond, held by the rings having to close. It is not on our net, which is diamond with one
+port shut on every voxel (section 9Q). It is put in that the charge feels the turn, and it
+leaves three soft waves nobody has seen, which are being tested next.
 
 **The picture today.** One material with two parts. The part we do not observe is the
 spheres themselves. The part we do observe is a pattern on the contacts between them,
@@ -324,6 +325,7 @@ The reasoning is in sections 8 and 9 of
 | The link's angle, and what light gets from a filled sea | small; at light's frequencies, far below the rest rate; bulk and the longest paths | between the two hands of two copies a clean link is a two-by-two matrix of complex numbers: two sizes and the angle of its determinant. Standard theory (from memory) gives light one term from that angle; a uniform angle changes nothing, and a change of it turns light's plane by $\alpha/2\pi$ of the change | section 9N, lines V0 to V3 | used: the angle follows the dials to rounding on both nets; a link all of phase sits half a turn from a real one; a sheet across which the angle changes turns light's plane by the arctangent of $\alpha\,\Delta\vartheta/2\pi$; measurement allows a half-turn step |
 | One opening near its limit: its working point, what holds it, what a small wave sees there | full scale at the working point, small on top; at rest, then slow; one opening | the transistor's two models: a large-signal law of push against flow, and its slope at the working point (the transconductance). Whether it can rest over with no supply is the load-line test, a pure ratio of its own stiffness to that of the rest | section 9O | used: on none of three nets does one opening alone rest over; a whole turn kept in a cell holds its openings over |
 | A twist at a contact, and a walk round a ring of turned spheres | full scale; at rest; the contact, then the ring | a turn about a line, the same read from either end: an ordinary quaternion of size one. Multiply the turns round a ring: the sphere's own answer is the product with its sign ignored, a spin-half's is the product with its sign. The contact angle is a different kind of number, with an arrow | section 9P, lines Q7 to Q9 | used: on diamond six turns of 120 degrees bring the sphere back as it was and the spin-half back reversed |
+| A walk that goes in at one port of a voxel and out at another | full scale; at rest; one voxel, then the ring | solid or bent material: turns that multiply, and a walk round inside comes back to nothing. A pierced voxel: that walk has a sign of its own, minus one. The wave's own turn: 60 degrees for each pass, about the voxel's axis. The unit then lives on the contacts and not on the voxels | section 9Q, lines Q15 to Q18 | used: the three rings of a cell of our net multiply to what the insides of its two parting voxels do |
 | Gravity's waves; the dragging of frames; the second half of light's bending | small; waves and one instant; bulk | neither: a strain with two directions in it, five numbers that one quaternion or biquaternion does not hold | not worked | open (question 1) |
 
 ## 5. What stands
@@ -356,6 +358,8 @@ The reasoning is in sections 8 and 9 of
 | 25 | Would light notice the circulation. Between the two hands of two copies a clean link is a two-by-two matrix of complex numbers: its two sizes are the two rest rates and the third number is the angle of its determinant. All real links share one angle; a link all of phase sits half a turn away; the angle follows the dials of row 24 to rounding on both nets. By standard theory of a filled sea, looked up and measured in the laboratory on other materials, that angle is the link's only trace in light's equations, and a uniform angle drops out. Where it changes, light's plane turns by the arctangent of $\alpha\,\Delta\vartheta/2\pi$ at every frequency: 0.209 degrees for half a turn. The measured ratio leaves the angle free, a third dial. Six analyses of the oldest light (0.05 to 0.35 degrees) all allow a half-turn step by the rule fixed first; none requires one. The step's size falls inside the reported hint and is not counted | *Tested* 2026-12-24: seven lines fixed before any was worked or any measured figure looked up. All with a pass condition hold but one figure, 0.2090 where the value 0.20905 rounds to 0.2091, which I had cut short. The line on the angle could have failed. The sea's term is standard theory and is not tested on the branch; the lattice's own angle is not computed. The two-by-two matrix and the three settings on each net were added after | No. Simple cubic and diamond; nothing on our net | `research/2026-12-24_would-light-notice-the-circulation-a-uniform-one-no-its-only-trace-is-one-angle-that-drops-out-of-lights-equations-a-half-turn-step-would-turn-lights-plane-by-0.209-degrees-which-measurement-allows_result.md` |
 | 26 | An opening at its limit. The corpus's kernel read as a small-signal rise is the slope of a sine: push equals level times the sine of the flow, and the level is reached at 90 degrees. One whole turn kept in a cell puts $360/z$ degrees on each of its $z$ openings: 120 on our net, 90 on a net of four openings, 60 on simple cubic. The state rests on all three, past the level on ours, exactly at it for four, with least curvature 0.105, 0.302 and 0.589 of the straight law's. Whether one opening alone can rest over is a pure ratio, $(z-2)/2$, that would have to exceed 4.6033; it does not on any. One whole turn fills at most four openings | *Tested* 2026-12-24: seven lines, all hold. Two were open; five are identities or textbook. The law of the opening is *put in* | The angles and the ratio go by the number of openings to a cell | `research/2026-12-24_is-it-the-surface-that-fills-in-kind-yes-at-one-grain-a-whole-turn-kept-inside-holds-the-cells-openings-at-or-past-their-level-with-no-supply-one-opening-alone-does-not-latch-not-yet-the-electron_result.md` |
 | 27 | What can make and hold the background. The charge's own filled sea asks for half a turn in every ring on simple cubic and diamond, not on ours; on the contacts light runs on it is outweighed 684 and 412 times. A twist of 120 degrees about every contact of diamond is the same background. It holds itself, because the spheres can only fit round every ring at that angle: stiff for any twist the contact would choose for itself from 44.5 to 191.3 degrees, and the lowest state found from 80 to 160 | tested, two results; four of thirteen lines were open or in part open. The rival search was added after. Put in: diamond, that a contact has a twist of its own, that the charge is turned with the contact. Price: three soft waves; four copies and not two | `research/2026-12-24_can-the-contact-angles-alone-make-the-background-no-the-charges-sea-asks-for-it-on-simple-cubic-and-diamond-but-lights-stiffness-outweighs-it-and-angles-alone-give-no-rest-rate_result.md`, `research/2026-12-24_a-twist-at-every-contact-makes-the-background-on-diamond-and-the-closing-of-the-rings-holds-it-with-no-feed-a-one-way-turning-cannot-be-paid-for-by-the-expansion-not-on-our-net_result.md` |
+| 28 | Our net is diamond with one contact shut at every sphere, matched sphere by sphere; two patterns do it, mirror images, so the choice of shut ports is what gives our net its hand. The background needs the fourth port open and as open as the other three. A dead-end inside, twisted material, pierced spheres and the wave's own turn do not give our net the background | tested; three of seven lines were open and one of them failed; one passes only by its letter. Complete for blocks of up to 16 spheres | `research/2026-12-24_our-net-is-the-four-port-net-with-one-port-shut-on-every-voxel-an-inside-alone-or-twisted-material-does-not-give-the-background-and-a-half-shut-port-sets-the-two-hands-apart_result.md` |
+
 ## 6. What failed or is closed
 
 Listed so that nobody repeats it. Each line is a result note's own verdict.
@@ -390,6 +394,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | Light as a way to rule a uniform circulation of this kind in or out; a medium whose lighter copy is weightless with its meeting places set apart | **Light cannot tell** for the first: the link's phase leaves one angle, and a uniform angle is not in light's equations. **Ruled out by light** for the second, by some forty orders against the measured limit on a turning that grows with the path; the settings for the measured ratio lie about 210 band half-widths outside it | row 25 above; section 9N |
 | One opening alone as a latch with no supply; the growth of the universe as the supply or as the bias; the fine-structure constant as the latch's beta; one count filling a surface as wide as the electron | **No** to each. The ratio is 1/2, 1 or 2 where 4.6 is needed. Growth is the same in every direction and an opening has two like sides, so it sets no flow. The ratio is a count of openings. A whole turn fills four openings at most, where such a surface has about $7\times10^{30}$ | row 26 above; section 9O |
 | Contact angles alone as the background or as the source of a rest rate; an even push moving the contact angles by any linkage; a churn of voxels in balance, or the expansion, as what keeps a turning going one way; a background that follows the expansion in proportion; the twisted background on our net | **No** to each. Light's stiffness outweighs the sea; no pattern of angles opened the levels in 72 starts; an even push cannot move a number with an arrow; balance turns nothing, and the expansion is 39 powers of ten too slow; clocks rule out the drift by eight and nearly six powers of ten; on ours the spheres close with a spin-half returned as it was | row 27 above; section 9P |
+| The voxel's inside as the fourth port, with no way out; its material twisting, solid or bent; pierced voxels; the turn a wave picks up as its path bends: each as what gives our net the background. A fourth port that is a little shut, as the ripple that gives the rest rate | **No** to each. The first moves levels only; the second leaves at most two rings of a cell with the half turn; the third and fourth give the rings but not the two hands above a filled sea. The last sets the two hands apart and opens nothing | row 28 above; section 9Q |
 
 ## 7. How the steps fit together
 
@@ -647,6 +652,11 @@ was kept for the parallel step and is unused.
    at the contacts makes the background. If no, it is unseen by the charge.
 41. **Does your picture need the spin to keep turning one way,** or only a steady twist that
    stays? The first needs a turning started once and lossless; the second holds itself.
+
+42. **Is the vacuum's fourth port open?** (section 9Q) The data sheet draws four neighbors to
+    a voxel and the first axiom three. They are one structure, with one port open or shut. The
+    background needs it open, on every voxel, and as open as the other three. This is question
+    39 put as a question about the voxel and not about a net.
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -1740,27 +1750,43 @@ fundamental path to answering that?"
   as it was, so there is no background there. Three soft waves of the spheres' turning are
   left over. The copies go from two to four. That the charge feels the twist is put in.
 
-## 9Q. Four ports, or three and the voxel's inside: his question, and the lines fixed (none worked)
+## 9Q. Four ports, or three and the voxel's inside: his question, and the step's result
 
-**Status, 2026-12-24, 03:33Z: defined; seven lines fixed; none worked.** Test note: `research/2026-12-24_four-ports-or-three-and-the-voxels-inside-what-an-inside-can-add-on-our-net-and-whether-a-fourth-contact-ties-our-net-to-diamond-definitions-and-tests_prereg.md`.
+**Status, 2026-12-24, 03:50Z: worked.** Seven lines: five hold, one of them only by the letter
+(Q18); one missed as written by rounding (Q14); one, an open one, fails (Q20). Test note:
+`research/2026-12-24_four-ports-or-three-and-the-voxels-inside-what-an-inside-can-add-on-our-net-and-whether-a-fourth-contact-ties-our-net-to-diamond-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_our-net-is-the-four-port-net-with-one-port-shut-on-every-voxel-an-inside-alone-or-twisted-material-does-not-give-the-background-and-a-half-shut-port-sets-the-two-hands-apart_result.md`.
 
 Spoken by him at 03:25Z to 03:27Z, machine-transcribed, none a ruling: "Is it four ports or
 three ports plus the bulk steel or the inside of the Loxon? That is the point." "Is the twist
 through the physical battery material itself as well as through the wave pattern? Is that what
-we're missing? And not has to go in and out of voxel ports." And on Volume 9's fourth port:
-"Would it be possible for adjacent voxels to actually get polarized through this port?"
+we're missing? And not has to go in and out of voxel ports."
 
-**Read in Volume 9.** Its four ports are four real neighbors, as on diamond; the same volume
-and the first axiom give each node three. Nothing there says the fourth is the voxel's inside.
-The charge port is at its limit of 43.65 kV; the breathing port sits at the same voltage and
-is at 8.5 per cent of its own, 511 kV; the turning channel does not wall off, on one side of a
-fork the corpus leaves open.
+**What was found.**
 
-**Four readings are weighed:** an inside that is a dead end; the voxel's material twisting; a
-turn that the wave picks up as it passes in one port and out of another, or a voxel pierced so
-that the walk inside it returns a spin-half reversed; and a real fourth contact that is weak
-or shut. Whether neighbors line up through their insides, and whether a (2,3) can lock into
-that, is the step after this one.
+- **Four, with one shut.** Shut one port on every voxel of diamond in the right pattern and
+  what is left is our net, matched voxel by voxel. In our net's shape the shut port lies on
+  the voxel's own axis, square to its three contacts, and faces the next voxel of its kind,
+  2.449 diameters off across a gap cell. It can point up or down, and each voxel's choice is
+  tied to its neighbor's.
+- **The shut ports give our net its hand.** Two such patterns were found, mirror images.
+- **An inside with no way out** only moves levels. **Material that twists**, solid or bent,
+  leaves at most two of a cell's three rings with the half turn.
+- **A pierced voxel** does give every ring its half turn, if exactly half the voxels are
+  pierced; but no choice tried has the electron's two hands above a filled sea. Neither has
+  the turn a wave picks up by itself as its path bends.
+- **A fourth port that is a little shut** opens no gap. It sets the two hands apart by half
+  as much. So it is not the ripple, and the four ports have to be alike to about 5 parts in
+  10^15 of a hop at the largest grain allowed.
+
+**What Volume 9 says.** Its four ports are four real neighbors; its own first chapter and the
+first axiom give three. That conflict is recorded, not edited. The charge port is at its
+limit of 43.65 kV; the breathing port sits at the same voltage, at 8.5 per cent of its own
+limit of 511 kV; the turning channel does not wall off, on one side of a fork the corpus
+leaves open. Nothing was found there on neighbors lining up.
+
+**A condition to mend.** P4 of section 9H lets a level that does not move at all count as a
+hand. It was caught by looking. It is to be mended before it is used again.
 
 ## 10. How far to trust it
 
@@ -1977,3 +2003,6 @@ document doesn't have to be one page."
   up to date.
 - **2026-12-24, 03:33Z by the clock as read now.** Section 9Q added: four ports, or three and the
   voxel's inside; what Volume 9 says; seven lines fixed and none worked.
+- **2026-12-24, 03:50Z by the clock as read now.** Section 9Q rewritten from the result: our net is
+  diamond with one port shut on every voxel. Row 28, a row in section 6 and question 42 added.
+  He chose the test of the three extra waves as the next step (card, 03:42Z).

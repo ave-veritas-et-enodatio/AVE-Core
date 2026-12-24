@@ -1,0 +1,76 @@
+{
+ "name": "pierced choice 0000",
+ "levels": 48,
+ "hermitian_miss": 0.0,
+ "per_filling": {
+  "16": {
+   "overlap_refined": 1.1102492762380537e-14,
+   "places": 1,
+   "new_places_in_second_search": 0,
+   "level_spread": 0.0,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "P5": false,
+   "P6": true,
+   "speed": [
+    1.2760209022501544e-14,
+    2828.4271080164917
+   ],
+   "largest_slope_on_grid": 1.7272781037573832,
+   "turning_sum": 3.5454892027933676e-15,
+   "points": [
+    {
+     "frac": [
+      0.5000000000000008,
+      1.0,
+      0.4999999999999997
+     ],
+     "k": [
+      0.5553603672697955,
+      1.1107207345395922,
+      0.5553603672697967
+     ],
+     "level": -1.7591212044104279e-15,
+     "levels_meeting": 18,
+     "least_over_greatest_gap": [
+      0.9999972328125318,
+      0.9999889314502646
+     ],
+     "growth": 1.9999624368707427,
+     "alone": true,
+     "near_alone": true,
+     "straight": true,
+     "near_straight": true,
+     "turning": 3.5454892027933676e-15,
+     "speed_least": 1.2760209022501544e-14,
+     "speed_greatest": 2828.4271080164917
+    }
+   ],
+   "verdict": "FOUND"
+  },
+  "17": {
+   "verdict": "meet on lines or a surface",
+   "overlap_refined": 5.806608915461142e-15,
+   "places_tried": 20,
+   "least_ratio": 0.0009345443227446791
+  },
+  "20": {
+   "verdict": "meet on lines or a surface",
+   "overlap_refined": 1.3587879837141201e-15,
+   "places_tried": 20,
+   "least_ratio": 0.00044367280266308757
+  }
+ },
+ "verdicts": {
+  "16": "FOUND",
+  "17": "meet on lines or a surface",
+  "20": "meet on lines or a surface"
+ },
+ "least_overlap": null,
+ "found": [
+  16
+ ],
+ "undecided": []
+}
