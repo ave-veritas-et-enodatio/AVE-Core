@@ -1658,3 +1658,7 @@ Eight lines fixed, none worked by script; what is expected by head is said.
 **2026-12-24, 23:48Z, stock-take on the electron's list.**
 `research/2026-12-24_stock-take-on-the-electrons-list-every-behavior-has-a-form-on-paper-two-half-electrons-carry-them-and-joining-the-two-is-the-biggest-open_note.md`.
 Every behavior has a form on paper, stability in part. Two half-electrons carry them, and joining the two is the biggest open. One statement of the step before is corrected there.
+
+**2026-12-24, 23:49Z, the boundary has to tremble: test note.**
+`research/2026-12-24_the-boundary-has-to-tremble-does-its-own-shaking-hold-voxel-and-gap-level-does-it-leave-a-small-offset-and-which-pushes-fade-or-grow-on-the-way-out-definitions-and-tests_prereg.md`.
+Seven lines fixed, none worked by script; what is expected by head is said. Grant's choice of 23:29Z.
