@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 19:19Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with ten lines fixed, none worked by script, on how a pair is made (section 9BA), eight lines fixed, none worked by script, on what would tie the electron's top speed to light's (section 9AS), three signal tools (section 9AR), the result on the matched surface (section 9AQ), the result on one smooth surface with necks (section 9AP), the result on the higher surface patterns in the coat (section 9AO), the result on light with the coat in place (section 9AN), the result on whether a voxel's surface carries the row of waves (section 9AM), the result on what holds the balance (section 9AL), the result on spin one-half and exclusion as black boxes (section 9AK), the result on defects in the net, his idea from crystallography (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 19:32Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with ten lines fixed, none worked by script, on how a pair is made (section 9BA), the result on what would tie the electron's top speed to light's (section 9AS), three signal tools (section 9AR), the result on the matched surface (section 9AQ), the result on one smooth surface with necks (section 9AP), the result on the higher surface patterns in the coat (section 9AO), the result on light with the coat in place (section 9AN), the result on whether a voxel's surface carries the row of waves (section 9AM), the result on what holds the balance (section 9AL), the result on spin one-half and exclusion as black boxes (section 9AK), the result on defects in the net, his idea from crystallography (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -337,6 +337,7 @@ The reasoning is in sections 8 and 9 of
 | How far voxels and gaps are from alike | small signal; at rest; the same at every voxel | a balanced bridge: the wave on the surface sees the voxel on one side and the gap on the other, and only the difference between the two arms gives a signal | section 9AP | lead, *added after*: with the arms alike exactly one electron is light, by symmetry; the electron's weight would be the difference that is left |
 | The mean bend of the voxels' surface | small signal; at rest; the same at every voxel | the cutoff of a line: the edge of the stopband that a small mismatch between voxel and gap opens. On a soap film it is the pressure difference over twice the tension | section 9AQ | used: the electron's rest rate is the surface speed times this bend; its inertia and g = 2 follow |
 | Bands of stability (his words) | small signal; by frequency and wavelength | passbands and stopbands: what rings inside a stopband has no wave to carry its energy off. Light has no stopband near nought | section 9AQ | used as a picture; the bands are worked, the stability is not |
+| A trapped standing wave (his words) | small signal for its motion; what traps it is large signal | a mode of a waveguide above its cutoff: a rest frequency, always slower than light, and light's speed as its limit. All modes of one guide share that limit | section 9AS | the one reason found for the two top speeds to be equal; nothing yet shows a trap, and light's wave brings no charge, half spin or exclusion |
 | A pattern with a fast rate of its own, seen slowly | small; slow against the pattern's rate; bulk | the frame turning at the pattern's rate (the Park step of field-oriented control): what is left is a slow envelope with inertia $\hbar\Omega/v^2$, and that is Schrödinger's equation. In-step drive shifts the rate; drive a quarter turn ahead does work | section 9G | checked as an identity |
 | What links the count's side and the wave's side | any; one machine without loss | one constant both ways (torque constant equals back-EMF constant). For this hardware it is $\hbar/e$: volts for each radian a second (Josephson's relation) and newton-metres for each ampere | section 9G | $\hbar$ is an input; 510,999 volts at the electron's rest rate |
 | Where a rest rate comes from | small; at the rate; bulk | two partner waves with a link: their sum and difference (common and differential) modes sit at plus and minus the link's rate, and the gap is the energy to make a pair. Coupled-mode theory | section 9G | our net lacks the partner |
@@ -411,6 +412,7 @@ The reasoning is in sections 8 and 9 of
 | 50 | With all surface patterns let in, a coat holds exactly one light electron if each port keeps the wave's spin locked to the surface, as one smooth surface would: the leftover falls to about half for each sheet, one speed every way, nothing to set in a coat that grows outward. Settled for ports from 44 to 54 degrees wide | patterns on a sphere, levels of fixed nets; *added after* the fixed lines had failed for ports that leave the spin unchanged, so it still wants a test fixed beforehand; replaces the ports of rows 48 and 49 | `research/2026-12-24_with-all-the-surface-patterns-let-in-the-coat-as-it-stood-loses-its-light-electron-and-if-the-ports-keep-the-spin-locked-to-the-surface-as-one-smooth-surface-would-it-holds-exactly-one-again_result.md` |
 | 51 | On a smooth surface that looks the same from inside and from outside, voxels and gaps being alike, exactly one electron is light, with one speed every way. It is held there by symmetry, not by a setting, and needs no sheets, leak or port strength. The weight grows in step with the difference between the share of space inside and one half | levels of a wave on fixed surfaces of the four-port net; *added after* all seven fixed lines had failed, so it wants a test fixed beforehand; light and the charge's field not worked; why the two would be alike, and why not quite, is open | `research/2026-12-24_round-voxels-joined-by-smooth-necks-give-no-light-electron-and-a-surface-on-which-voxels-and-gaps-are-alike-gives-exactly-one_result.md` |
 | 52 | On the matched surface: light is free as exactly two waves with one speed; the charge has Coulomb's field; the electron's rest rate is the surface speed times the mean bend, with the inertia that goes with it and g = 2; the push of its own field leaves it light, but only if voxels and gaps are alike | nine lines fixed beforehand, all hold, five of them known by head; needs light's magnetic part to pass through voxels and gaps; the push to first order; the electron's top speed is not tied to light's | `research/2026-12-24_on-the-matched-surface-light-stays-free-the-charge-keeps-coulombs-field-and-the-one-light-electron-survives-but-nothing-ties-its-top-speed-to-lights_result.md` |
+| 53 | What could tie the electron's top speed to light's: of six reasons only one passes, that the electron is made of light's own wave | eight lines fixed beforehand, six hold, one fails in its second half, one has a last clause not shown; to first order in the push; a medium that pushes on itself very strongly near the voxel is not judged; the one that passes brings no charge, half spin, exclusion or sharpness | `research/2026-12-24_nothing-in-the-matched-surface-ties-the-electrons-top-speed-to-lights-of-six-reasons-only-an-electron-made-of-lights-own-wave-passes-and-that-wave-brings-no-charge-half-spin-or-sharpness_result.md` |
 
 ## 6. What failed or is closed
 
@@ -470,6 +472,9 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | Round voxels that touch or stand apart, joined by smooth necks | **No light electron at any neck width.** The lowest level is still 0.16 (touching) and 0.26 (apart) of a separate voxel's where the necks meet; a coat of nested surfaces does not get there either | section 9AP |
 | Light held wholly on the surface, magnetic part too | **No.** One free wave and not two, at the root of two thirds of the surface speed | section 9AQ |
 | Equal pressure on both sides of the surface as enough by itself, with sides not alike | **No.** The charge's own push then adds a level some 10^10 times the electron's weight | section 9AQ |
+| One piece of hardware for both waves as what makes the electron's top speed light's | **No.** If one material sets both, light is ahead by at least one and a half times | section 9AS |
+| Light and the electron dragging each other to one speed on the way up from the voxel | **No, at the measured charge.** About a fifth of the difference goes; nearly all of it must | section 9AS |
+| Light's whole store supplied by the electron's own sea | **No.** The speeds then differ by about 0.5 per cent, and light is far too strongly coupled unless there are some 18 kinds of whole charge | section 9AS |
 
 ## 7. How the steps fit together
 
@@ -783,6 +788,11 @@ was kept for the parallel step and is unused.
 
 54. **What would make the electron's top speed the same as light's?** (section 9AQ) On the matched surface they come from
     different parts of the hardware. They are measured equal to parts in 10^20.
+    *Worked in section 9AS:* nothing in the surface does. Being one wave with light would.
+
+55. **May the electron be light's own wave, held in place, instead of the second kind of wave that was put in by hand?**
+    (section 9AS) It would give the equal top speed for nothing. Charge, half a unit of spin and exclusion would then all
+    have to come from the way it is held.
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -2722,14 +2732,31 @@ all there. So the surface as it stands has no range in which something that coup
 With the two sides alike the electron's stopband closes too. *An example, not a claim:* a stretch with a low cutoff
 between two walls does hold a tone, and thicker walls hold it longer. That is the trap he asked about at 18:12Z.
 
-## 9AS. Tying the two speeds together: his go-ahead (eight lines fixed, none worked by script)
+## 9AS. Tying the two speeds together: his go-ahead, and the step's result
 
-**Status, 2026-12-24, 19:01Z: defined; eight lines fixed; none worked by script.** Test note:
+**Status, 2026-12-24, 19:32Z: worked. Eight lines: six hold, one fails in its second half, one has a last clause that is not shown; three could hardly fail.** Test note:
 `research/2026-12-24_why-would-the-electrons-top-speed-be-lights-six-possible-reasons-on-the-matched-surface-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_nothing-in-the-matched-surface-ties-the-electrons-top-speed-to-lights-of-six-reasons-only-an-electron-made-of-lights-own-wave-passes-and-that-wave-brings-no-charge-half-spin-or-sharpness_result.md`.
 
-*Grant*, by a tap at 18:51Z: "Tie the two speeds together". Not a ruling. To be asked: what, if anything, would make the
-electron's top speed light's own on the matched surface, without a number being set. Six reasons are to be tried: one
-material, shape, drag, light fed by the electron's sea, one beat, and one wave.
+*Grant*, by a tap at 18:51Z: "Tie the two speeds together". Not a ruling.
+
+- **Nothing in the surface as defined ties them.** The electron there is a second kind of wave, put in by hand beside light.
+  The same hardware for both is not enough: one material for both leaves light ahead by at least one and a half times.
+- **Shape does not do it,** 1.19 to 1.22 on every film tried. **Drag does not do it:** a fifth of the difference goes.
+- **Light fed by the electron's sea** comes within about 0.5 per cent and stops there, since the voxel's own shape leaves
+  its mark on the two stores unequally. It would also need some 18 kinds of whole charge.
+- **One beat for all** gives equal speeds, but parts the two hands at the next order, which measurement forbids.
+- **One reason passes: the electron made of light's own wave, held in place.** What is left over is under $10^{-31}$.
+- **The price:** that wave alone brings no charge, no half unit of spin, no exclusion, and it is $4\times10^{-13}$ m wide
+  where scattering sees a point. Nothing yet shows that it can hold itself.
+- **Where I was wrong:** a boundless charge at the voxel is not a ceiling on the drag. A medium whose parts push on each
+  other very strongly near the voxel is not excluded by this step.
+
+*Grant*, typed at 19:08Z, while this was being worked: "If an electron is made from light waves, it's just a trapped
+standing wave, right? Therefore, it should propagate with the same principles as light for the most part, other than when it
+hits other trapped waves." At 19:09Z: "Right. I suppose we could almost say that electrons are a phase change of the type of
+wave that light is made of." Views, not rulings. The first is the sixth reason, whose line was fixed at 19:01Z. He is right
+on the motion. The word that matters is one: two modes of one wave share a top speed, two kinds of wave do not (question 55).
 
 ## 9BA. How an electron and a positron are made: Grant's question (ten lines fixed, none worked by script)
 
@@ -3075,3 +3102,5 @@ document doesn't have to be one page."
   his word. Eight lines fixed, none worked by script.
 - **2026-12-24, 19:19Z by the clock as read now.** Section 9BA added: how a pair is made, with network equations, at Grant's
   word. Ten lines fixed, none worked by script.
+- **2026-12-24, 19:32Z by the clock as read now.** Section 9AS filled from the result; row 53, three rows in section 6, one row
+  in section 4A and question 55 added; question 54 answered in part. His words on a trapped standing wave recorded.

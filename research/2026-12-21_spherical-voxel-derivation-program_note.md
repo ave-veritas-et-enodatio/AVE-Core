@@ -1546,3 +1546,7 @@ Eight lines fixed, none worked by script; what is expected by head is said.
 **2026-12-24, 19:19Z, how a pair is made: test note.**
 `research/2026-12-24_how-an-electron-and-a-positron-are-made-on-the-matched-surface-network-equations-with-light-as-the-drive-auto-resonance-and-a-phased-array-definitions-and-tests_prereg.md`.
 Ten lines fixed, none worked by script; what is expected by head is said.
+
+**2026-12-24, 19:32Z, the two speeds: result.**
+`research/2026-12-24_nothing-in-the-matched-surface-ties-the-electrons-top-speed-to-lights-of-six-reasons-only-an-electron-made-of-lights-own-wave-passes-and-that-wave-brings-no-charge-half-spin-or-sharpness_result.md`.
+Six of eight lines hold; one fails in its second half and one has a last clause that is not shown. Of six reasons for the electron's top speed to be light's, only one passes: that the electron is made of light's own wave, held in place. That wave alone brings no charge, half spin, exclusion or sharpness, and nothing yet shows that it can hold itself.
