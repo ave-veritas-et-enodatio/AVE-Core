@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 00:17Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result of the step on whether light would notice the circulation (section 9N, row 25, questions 34 and 35): a uniform one, no; its only trace is one angle, which drops out of light's equations; a change of that angle by half a turn would turn light's plane by 0.209 degrees, which every measurement found allows and none requires. Section 9L, row 23 and question 31 are kept for the parallel step on a second state.
+**Last updated:** 2026-12-24, 02:53Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with **the changed aim** (sections 1, 2 and 8): the muon ratio is no longer the goal; the goal is the form of the electron's own behaviors, with values calibrated. Also a sort of those behaviors (section 2.2), the parallel step on a second state closed (section 9L), and the test note of the step on his idea that the surface fills and not the voxel (section 9O: seven lines fixed, none worked).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -25,11 +25,19 @@ written since has had a second reader. Nothing here is a ruling.
 
 ## 1. In one minute
 
-**The aim.** *Grant*, 2026-12-21: "If we can prove the muon mass ratio from a model
-where we treat vacuum voxels as spheres and we do it on this branch, we will treat that
-as a success criteria for this program." The ratio is 206.768.
+**The aim, changed on 2026-12-24.** *Grant* (spoken, machine-transcribed; sent on by him in
+writing at 00:39Z): "let's just ditch the whole muon objective here. I want to find a way
+that a physical vacuum medium can be shown to derive the electron's characteristic
+behaviors. Through the epistemology that we can find the form, but the value has to be
+calibrated." This replaces the criterion of 2026-12-21, which was the muon's mass ratio.
+That one is kept as history in sections 2.3 and 8. Nothing found under it is withdrawn.
 
-**Status: not met.** No model on the branch gives a number for the ratio yet.
+**Status under the new aim.** Of the behaviors on the working list (section 2.2), the
+medium gives the form of four without help: whole charge, Coulomb's field, free light
+and a charge that sits on one point. It gives the form of three more, a rest rate, its
+inertia and spin one-half, only on a steady background pattern that is put in by hand,
+and the three together with both hands only on nets that are not ours. The exclusion sign
+is put in by hand. **The missing piece is what in the medium sets that background.**
 
 **The picture today.** One material with two parts. The part we do not observe is the
 spheres themselves. The part we do observe is a pattern on the contacts between them,
@@ -93,13 +101,65 @@ has a size of its own. ($\hbar$ was ruled an input on 2026-12-23, section 4.)
 
 ## 2. The aim and its terms
 
+### 2.1 The aim
+
+*Grant*, 2026-12-24, as quoted in section 1. As read here, from his message:
+
+- The goal is to show how a physical vacuum medium, voxels treated as spheres, gives the
+  electron's characteristic behaviors.
+- **The medium has to give the form. Values are calibrated.** A result is not marked down
+  for a calibrated input. It is judged on whether the medium supplies the form, and each
+  result says which dial it rests on and whether the form round the dial is the medium's
+  own.
+- Earlier findings stay on record.
+
+A guard, *mine*, not his ruling: a form counts only if the medium could have failed to
+give it. What could not have failed is marked bookkeeping, as before.
+
+### 2.2 The behaviors, and what each belongs to
+
+He was offered a list on 2026-12-24 and said (02:44Z; spoken, machine-transcribed; may be
+misheard): "I think that makes sense. And uh, give it a fundamental review yourself, and
+let's make sure we're categorized as for you. Which thing they belong to, the battery
+conditions of the voxel or the virtual magnetic bias. Or the both. We actually apply
+them." ("battery" read as boundary.) It is used as the working list and he can change it.
+
+*Boundary*: a law of the contact or opening itself, or a count on one sphere. *Bias*: a
+steady background pattern that is there before the electron is. "Virtual magnetic bias"
+is his phrase, not yet defined by him; the reading is *mine*. *Bulk*: the medium's own
+small-signal answer. The sort says what the branch has found, not what might be.
+
+| Behavior | Belongs to | Form | Dial or thing put in |
+|---|---|---|---|
+| Whole charge | boundary | yes (rows 2, 3) | the contact's number is an angle; $\hbar$ |
+| Coulomb's field | bulk, no bias | yes (row 2) | the strength, $\alpha$ |
+| Light left free | bulk; the bias must be one light does not feel | yes (rows 1, 25) | light's speed |
+| Rest rate | bias: half a turn through every ring, and a ripple | on simple cubic and diamond, not on ours (rows 20, 22) | the background, and the ripple's size |
+| Inertia tied to it | bias, with the bulk's speed | follows from the rest rate | the charge's wave given light's speed |
+| Spin one-half, $g=2$ | bias: the wave of two parts it makes | yes for the wave (section 6 row on spin; row 20) | the background |
+| Exclusion | boundary | no: fits, does not follow (row 4) | the sign |
+| Pointlike when struck | boundary | yes: the count sits on one sphere | none |
+| Stability | boundary: the count is kept, and nothing lighter is known to carry it | in part; what else could carry it is not worked | none |
+
+**What stands out** (*mine*). The hard ones all sit on the background, and the background is
+put in. No wall takes part in any form found so far. His proposal that the surface fills
+(section 9O) would give the rest rate a second source, a wall; section 9E has what a wall
+costs.
+
+### 2.3 The earlier criterion, set aside 2026-12-24 and kept as history
+
+- *Grant*, 2026-12-21: "If we can prove the muon mass ratio from a model where we treat
+  vacuum voxels as spheres and we do it on this branch, we will treat that as a success
+  criteria for this program." The ratio is 206.768. **It was not met.** No model on the
+  branch gave a number for it.
 - *Grant*, 2026-12-21, on constants: "Correct, no fitted, but what about characterized?"
   and "We need the bare minimum set of characterizations that the vacuum is a material."
-- The terms of the criterion (its wording, a tolerance, the tau, a stopping rule) are
-  proposed in the charter and are **not yet confirmed** by him. He accepted the
-  charter's limits on 2026-12-21 with "let's evaluate each time we use the limits".
-- The charter keeps a register of attempts at the ratio. It has one entry: an arithmetic
-  family, not a model, that came to 211.53. Not met.
+  This carries over to the new aim.
+- The terms of that criterion were proposed in the charter and never confirmed as a
+  whole. He accepted the charter's limits with "let's evaluate each time we use the
+  limits".
+- The charter's register of attempts at the ratio has one entry: an arithmetic family, not
+  a model, that came to 211.53. Not met.
 - Charter: `research/2026-12-21_spherical-voxel-program_CHARTER.md`.
 
 ## 3. The picture
@@ -175,6 +235,8 @@ particle weighs. The muon's ratio is a large-signal question.
 
 Rulings:
 
+- **The aim is the form of the electron's behaviors, with values calibrated**, and the muon
+  ratio is dropped (2026-12-24; sections 1 and 2).
 - **The electron's length is its own and is not the vacuum's grain.** Whether a finer
   grain exists is open (2026-12-21).
 - **Waves slow under strain** (2026-12-21). This reverses the corpus's sign. No corpus
@@ -257,6 +319,7 @@ The reasoning is in sections 8 and 9 of
 | Even and odd in time: a link with a phase | small; at the hop's rate; bulk | a change with a phase adds $i\,c$ to a hop one way and $-i\,c$ the other. What is physical is the sum of phases round a closed loop (the flux). Running time backwards reverses it. A hand is not this: a mirror image reads the same forwards and backwards | section 9M, definitions E1 to E3 | used: a phase on the contacts gives no rest rate; a phase on joins beyond the contacts does; with a real link it parts the two copies |
 | The link as a quaternion, and as a quaternion with complex numbers in it | small; at the hop's rate; bulk | with no phase the link between the two hands of two copies is four real numbers with one size, the same for both copies; with a phase it is eight real numbers with two sizes, $\lvert A\rvert^2+\lvert B\rvert^2\pm2\lvert A\rvert\lvert B\rvert\sin\Theta$ | section 9M, lines N1 and N5 | used: the split is 4 and 4 on both nets, and the rule holds to rounding on 200 mixtures on each. The two copies are each other's reverse in time |
 | The link's angle, and what light gets from a filled sea | small; at light's frequencies, far below the rest rate; bulk and the longest paths | between the two hands of two copies a clean link is a two-by-two matrix of complex numbers: two sizes and the angle of its determinant. Standard theory (from memory) gives light one term from that angle; a uniform angle changes nothing, and a change of it turns light's plane by $\alpha/2\pi$ of the change | section 9N, lines V0 to V3 | used: the angle follows the dials to rounding on both nets; a link all of phase sits half a turn from a real one; a sheet across which the angle changes turns light's plane by the arctangent of $\alpha\,\Delta\vartheta/2\pi$; measurement allows a half-turn step |
+| One opening near its limit: its working point, what holds it, what a small wave sees there | full scale at the working point, small on top; at rest, then slow; one opening | the transistor's two models: a large-signal law of push against flow, and its slope at the working point (the transconductance). Whether it can rest over with no supply is the load-line test, a pure ratio of its own stiffness to that of the rest | section 9O (fixed, not yet worked) | by head only |
 | Gravity's waves; the dragging of frames; the second half of light's bending | small; waves and one instant; bulk | neither: a strain with two directions in it, five numbers that one quaternion or biquaternion does not hold | not worked | open (question 1) |
 
 ## 5. What stands
@@ -379,7 +442,12 @@ and finds that only the third, a wave with a rest rate and nothing holding it op
 not already counted against. That is the same place the earlier step on a holder ended:
 the calibration is a rate.
 
-## 8. The muon criterion: where it stands
+## 8. The muon criterion: where it stood when it was set aside
+
+**Set aside by Grant on 2026-12-24** (section 1). Kept as it stood. Read by the new aim, the
+steps below count for whether a coupling gives the electron's own behaviors in form, not
+for whether a dial lands on 206.768. That the mechanism of section 9M holds two states
+and not three stays true and useful as a statement of what it can hold.
 
 **Not met, and not close.** A ratio of two weights needs two states of one pattern. The
 branch has no pattern of the electron's size and so no second state of one.
@@ -439,6 +507,10 @@ with such an angle, and the hint is limited by calibration. Not a near miss on t
 muon: no value came out.
 
 ## 9. Open questions for Grant, most impact first
+
+**After the change of aim (2026-12-24).** Questions 9, 25, 30 and 33 were written for the
+muon ratio. I propose to close them; that is his to say, so they stay below. Question 31
+was kept for the parallel step and is unused.
 
 1. **Gravity's second half.** May the net near a mass be graded, with more and smaller
    spheres as in a mesh refined round a point? Or is it to stay regular, with a second
@@ -1457,7 +1529,12 @@ electric flux; that needing two laps is the spin one-half behaviour.
 
 **Status, 2026-12-23, 23:53Z: worked.** Test note: `research/2026-12-23_a-phase-in-the-link-on-simple-cubic-and-diamond-can-a-link-that-tells-forwards-from-backwards-in-time-give-the-two-copies-different-rest-rates-definitions-and-tests_prereg.md`.
 Result: `research/2026-12-23_a-phase-in-the-link-a-phase-with-a-real-link-parts-the-two-copies-on-simple-cubic-and-diamond-by-a-rule-of-sum-and-difference-the-phase-must-sit-off-the-contacts-and-the-ratio-is-a-dial_result.md`.
-(Section 9L is kept for the parallel step on a second state, begun at his word of 23:10Z.)
+**9L. A second state at the muon ratio: set aside, incomplete.** The parallel step begun at
+his word of 23:10Z stopped with the muon objective. Its closing note is
+`research/2026-12-24_a-second-state-at-the-muon-ratio-set-aside-and-incomplete-which-lines-were-worked-which-were-checked-and-which-were-not-touched_note.md`:
+eleven of its twenty lines were worked and checked by a second script, six were worked and
+have had no second reader, two were computed and not judged, and one was not touched. It
+draws no headline. Row 23 and question 31 were kept for it and are unused.
 
 **SIMPLE CUBIC: A PHASE WITH A REAL LINK PARTS THE COPIES AND CAN LEAVE ONE WITH NO REST
 RATE. DIAMOND: THE SAME.** The measured ratio is not derived: it is a dial.
@@ -1559,6 +1636,32 @@ angle; the matrix that gives the angle itself was built afterwards and is labell
 **Still missing.** That the medium holds any such circulation. What sets the three
 dials. The lattice's own angle. A third state. Anything on our own net.
 
+## 9O. His idea that the surface fills and not the voxel, his transistor analogy, and the lines fixed (none worked)
+
+**Status, 2026-12-24, 02:53Z: defined; seven lines fixed; none worked.** Test note:
+`research/2026-12-24_is-it-the-surface-that-fills-not-the-voxel-and-can-a-lossless-opening-hold-itself-over-without-a-supply-definitions-and-tests_prereg.md`.
+
+**His words.** Typed, 01:56Z: "Review this as well, we’ve been saying when a voxel saturates or
+something to create a stable lock, but I think it’s actually the surface or the pores
+saturating, so only the boundary conditions and transfer energy, not the actual voxel
+itself. This markdown might be useful" (with a review of Volume 9). Spoken, machine-transcribed,
+02:46Z: "Yeah, let's keep going with the transistor analogy. We have a small and large signal
+model for transistors. We also have the beta and the transconductance factor, right?" And
+02:47Z: "Are you sure it doesn't have a power supply? What's causing the constant expansion?
+And if expansion is constant, is that not unlike a constant voltage power supply?" Ideas and
+questions, not rulings.
+
+**What is asked.** Whether it is an opening between cells that reaches its limit and not the
+cell; whether a lossless opening can have two states it can rest in, and what holds it over;
+and what a surface of such openings does to a wave. Worked on three nets, with three, four
+and six openings to a cell.
+
+**The growth of the universe as a supply** (arithmetic, no line). Fair in form: an energy per
+volume that stays the same as volume is added is a supply at a fixed level. In a cube of
+the electron's length it delivers $2\times10^{-64}$ watts. As a bias it needs a level and no
+power, and the level is $2.8\times10^{-39}$ in one turn of the electron's phase, where holding
+an opening over with a push takes tens of degrees.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -1592,6 +1695,7 @@ dials. The lattice's own angle. A third state. Anything on our own net.
   2026-12-23 for the one step of section 9A, and for nothing else.
 - Runs that need his word: a net that is not regular; a second run of derivation 4; the
   grid-refinement run on the engine.
+- The muon's mass ratio as the aim, set aside by him on 2026-12-24.
 - Not started: what, if anything, feels the push-pull wave's turn; shear and gravity's
   own waves.
 
@@ -1749,3 +1853,9 @@ document doesn't have to be one page."
   measurement allows and does not require. Row 25, a row in section 6, a paragraph in
   section 8, questions 34 and 35, one row of the language map brought up to date. One
   figure was cut short where it should have been rounded, and is reported.
+- **2026-12-24, 02:53Z by the clock as read now.** The aim changed at his word: sections 1, 2 and
+  8 rewritten, with the earlier criterion kept as history; the behaviors listed and
+  sorted (section 2.2); a ruling added to section 4; four questions marked for closing.
+  Section 9L closed with the parallel step's own note. Section 9O added: his idea that the
+  surface fills and not the voxel, and his transistor analogy, seven lines fixed and none
+  worked. One row in the language map.

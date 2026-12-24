@@ -1286,3 +1286,17 @@ not in light's equations (standard theory of a filled sea, looked up after fixin
 the dials to rounding on both nets. A change of it by half a turn turns light's plane by 0.209 degrees; six analyses of
 the oldest light allow that and none requires it. The measured ratio leaves the angle free. One figure fixed as 0.2090
 rounds to 0.2091. No value for the muon.
+
+**2026-12-24, 02:53Z, the aim changed.** *Grant* (spoken, machine-transcribed; sent on by him in writing at 00:39Z): "let's just
+ditch the whole muon objective here. I want to find a way that a physical vacuum medium can be shown to derive the
+electron's characteristic behaviors. Through the epistemology that we can find the form, but the value has to be
+calibrated." Item 8 of the program, the muon, is set aside with it, and so is the parallel step on a second state, whose
+closing note is `research/2026-12-24_a-second-state-at-the-muon-ratio-set-aside-and-incomplete-which-lines-were-worked-which-were-checked-and-which-were-not-touched_note.md`.
+Results are judged from here on whether the medium supplies the form, with every dial named.
+
+**2026-12-24, 02:53Z, is it the surface that fills: test note.**
+`research/2026-12-24_is-it-the-surface-that-fills-not-the-voxel-and-can-a-lossless-opening-hold-itself-over-without-a-supply-definitions-and-tests_prereg.md`.
+His idea of 01:56Z and his transistor analogy of 02:45Z to 02:47Z. The electron's behaviors sorted by what they belong to,
+and seven lines fixed, none worked: the corpus's kernel in its three uses; the pure ratio that decides whether an opening can
+rest over with no supply; what one kept whole turn does to the openings of its cell on three nets; and what a filled layer
+does to a slow wave.
