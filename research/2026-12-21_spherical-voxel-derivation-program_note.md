@@ -1626,3 +1626,7 @@ Three lines hold and three fail in part. How the surface connects gives light it
 **2026-12-24, 22:18Z, what could hold voxel and gap so nearly at one energy: result.**
 `research/2026-12-24_a-pot-at-the-boil-holds-the-push-but-not-the-electrons-weight-which-is-the-amount-of-steam-and-for-one-electron-voxel-and-gap-can-be-held-or-be-exactly-alike-but-not-both_result.md`.
 Of eight lines six hold and two fail as worded. Boiling holds the push and not the electron's weight. For a single electron the two sides of the boundary can be held or be exactly alike, not both. What is left is no grain at all, a row, a value set by hand, or a partner.
+
+**2026-12-24, 22:35Z, a line as a pair of wires: test note.**
+`research/2026-12-24_does-a-line-with-a-current-out-along-one-edge-and-back-along-the-other-tie-spin-to-motion-by-the-one-rule-about-a-full-twist-definitions-and-tests_prereg.md`.
+Seven lines fixed, none worked by script; what is expected by head is said.
