@@ -1494,3 +1494,7 @@ Nine lines fixed, none worked by script; several known by head and said so.
 **2026-12-24, 16:05Z, what holds the balance: result.**
 `research/2026-12-24_what-holds-the-balance-not-a-regulator-but-a-flip-hardware-that-only-flips-gives-at-least-four-electrons-and-one-is-held-by-two-hard-stops-on-one-rail-or-some-thirty-waves-side-by-side_result.md`.
 A flip and not a regulator. Hardware that only flips gives at least four electrons; one electron is held by two hard stops on one rail, or by some thirty waves side by side at each port, where its weight is a fixed factor to the power of a count. Stops and row are put in. Nine lines hold.
+
+**2026-12-24, 16:33Z, whether a voxel's surface carries the row: test note.**
+`research/2026-12-24_does-a-voxels-surface-carry-the-row-of-waves-one-smooth-surface-and-a-coat-with-some-thickness-definitions-and-tests_prereg.md`.
+Eight lines fixed, none worked by script; some known by head and said so.
