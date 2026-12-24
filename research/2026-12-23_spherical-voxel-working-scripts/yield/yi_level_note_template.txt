@@ -143,6 +143,7 @@ These are loads on the medium as a whole, seen at sizes far above a voxel. The s
 
 - **The law of slowing is put in by hand.** Why a clock slows with the level is not touched.
 - **Nothing measured tells standing from running in.** It is a choice until something inside or at the edge is seen.
+- **That the skin is thin has not been measured.** With the books' yield share it is 12 spacings. The pulsar shows only that a voxel bears the loss of $1.3\times10^{-32}$ of its clock rate across itself. If that were its limit, the skin would be 39 km thick at every size.
 - **Q606 leaves out spin** and takes it that as much goes in as comes out. The search it is held against covers returns from 0.05 s on. The books' own delay of 4 ms is not tested by it.
 - **The way out from near the edge is reckoned with rays,** and with a skin that scatters evenly.
 - **The rings' widths** depend by some per cent on spin and on where the light comes from.

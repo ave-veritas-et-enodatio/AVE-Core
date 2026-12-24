@@ -1,6 +1,6 @@
 # A black hole's edge is set by a level. A medium that stands still has to give way there, in a thin skin, at every size; one that runs in does not. The edge is a transistor's pinch-off and not a junction, it is not at 7GM/c², and it is not a mirror
 
-**Date:** 2026-12-24, 20:29Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-24, 20:35Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: arithmetic, closed formulas, and one equation for a wave that passes a hump, solved at fixed rates. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-24_at-what-level-does-the-vacuum-give-way-is-a-black-holes-edge-that-place-and-is-it-a-junction-a-choked-channel-or-a-tear-definitions-and-tests_prereg.md`
@@ -143,6 +143,7 @@ These are loads on the medium as a whole, seen at sizes far above a voxel. The s
 
 - **The law of slowing is put in by hand.** Why a clock slows with the level is not touched.
 - **Nothing measured tells standing from running in.** It is a choice until something inside or at the edge is seen.
+- **That the skin is thin has not been measured.** With the books' yield share it is 12 spacings. The pulsar shows only that a voxel bears the loss of $1.3\times10^{-32}$ of its clock rate across itself. If that were its limit, the skin would be 39 km thick at every size.
 - **Q606 leaves out spin** and takes it that as much goes in as comes out. The search it is held against covers returns from 0.05 s on. The books' own delay of 4 ms is not tested by it.
 - **The way out from near the edge is reckoned with rays,** and with a skin that scatters evenly.
 - **The rings' widths** depend by some per cent on spin and on where the light comes from.
