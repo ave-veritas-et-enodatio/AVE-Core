@@ -1,0 +1,16 @@
+{
+ "largest over a face diagonal": 0.9997394215680588,
+ "where": [
+  0.005520836960578588,
+  0.7029203402476117,
+  0.7112471550912779
+ ],
+ "half of all directions have more than": 0.45317353350074924,
+ "nine in ten have more than": 0.15338887402996007,
+ "average of the fourth-order shape of the hand": -2.3436114160446664e-15,
+ "that shape on a cube axis, face and body diagonal": [
+  0.4,
+  -0.1,
+  -0.26666666666666666
+ ]
+}

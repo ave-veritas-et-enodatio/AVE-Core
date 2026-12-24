@@ -1,0 +1,25 @@
+{
+ "ways to hop": 236,
+ "levels turn over when voxel and gap trade places": {
+  "media": 500,
+  "the whole number differs between the two sides, by offset": {
+   "0.01": 0,
+   "0.1": 0,
+   "1.0": 0
+  },
+  "sides that count one": 616,
+  "of": 3000,
+  "worst miss of the rule": 0.0
+ },
+ "without that rule": {
+  "media": 500,
+  "the whole number differs between the two sides, by offset": {
+   "0.01": 2,
+   "0.1": 29,
+   "1.0": 85
+  },
+  "sides that count one": 288,
+  "of": 3000,
+  "worst miss of the rule": 0.0
+ }
+}

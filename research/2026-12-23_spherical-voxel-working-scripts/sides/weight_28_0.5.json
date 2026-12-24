@@ -1,0 +1,15 @@
+{
+ "radius in grains": 14.0,
+ "share": 0.5,
+ "weight": -0.05672336005113859,
+ "levels nearest nought at the balanced share, each up and down": [
+  -0.05672336005113859,
+  -0.056723360051139315
+ ],
+ "the next ones": [
+  -2.0843191166886252,
+  2.1743730535131225,
+  2.8905367667980895,
+  -3.031241407416898
+ ]
+}

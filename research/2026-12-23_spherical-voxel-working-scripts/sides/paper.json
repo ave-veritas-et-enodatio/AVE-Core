@@ -1,0 +1,197 @@
+{
+ "bend": 1726403384270.619,
+ "wave numbers of the burst's light today, per m": [
+  1013546143852.2982,
+  2027092287704.5964
+ ],
+ "hand on the finer covering": {
+  "four 0.40 100 0.15": {
+   "hand": -3.245694496955124e-09,
+   "over offset and wave number times R": -2.163238003427141e-07,
+   "over offset and its cube": -9.61439112634285e-06
+  },
+  "four 0.40 100 0.3": {
+   "hand": -5.970160054794412e-08,
+   "over offset and wave number times R": -1.989539854904665e-06,
+   "over offset and its cube": -2.2105998387829616e-05
+  },
+  "four 0.40 110 0.15": {
+   "hand": -7.228646917186584e-08,
+   "over offset and wave number times R": -4.817854465133498e-06,
+   "over offset and its cube": -0.00021412686511704436
+  },
+  "four 0.40 110 0.3": {
+   "hand": -1.3616247489888102e-07,
+   "over offset and wave number times R": -4.537578022489191e-06,
+   "over offset and its cube": -5.041753358321324e-05
+  },
+  "four 0.40 111 0.15": {
+   "hand": -4.0946620485658427e-07,
+   "over offset and wave number times R": -2.729070330851576e-05,
+   "over offset and its cube": -0.001212920147045145
+  },
+  "four 0.40 111 0.3": {
+   "hand": -7.884272809467067e-07,
+   "over offset and wave number times R": -2.6274128059228507e-05,
+   "over offset and its cube": -0.0002919347562136501
+  },
+  "four 0.45 100 0.15": {
+   "hand": -5.321572696002239e-07,
+   "over offset and wave number times R": -7.09022387291383e-05,
+   "over offset and its cube": -0.0031512106101839244
+  },
+  "four 0.45 100 0.3": {
+   "hand": -1.063795964244135e-06,
+   "over offset and wave number times R": -7.086769243290986e-05,
+   "over offset and its cube": -0.0007874188048101097
+  },
+  "four 0.45 110 0.15": {
+   "hand": 9.502095031864254e-08,
+   "over offset and wave number times R": 1.266016361821612e-05,
+   "over offset and its cube": 0.0005626739385873831
+  },
+  "four 0.45 110 0.3": {
+   "hand": 1.4309048249158864e-07,
+   "over offset and wave number times R": 9.53236583341972e-06,
+   "over offset and its cube": 0.00010591517592688579
+  },
+  "four 0.45 111 0.15": {
+   "hand": 5.006424595038018e-07,
+   "over offset and wave number times R": 6.670334731750993e-05,
+   "over offset and its cube": 0.002964593214111553
+  },
+  "four 0.45 111 0.3": {
+   "hand": 9.205568678286276e-07,
+   "over offset and wave number times R": 6.132542627442263e-05,
+   "over offset and its cube": 0.0006813936252713627
+  },
+  "three 0.40 100 0.15": {
+   "hand": -5.1489325685657453e-05,
+   "over offset and wave number times R": -0.003432621712376781,
+   "over offset and its cube": -0.15256096499452362
+  },
+  "three 0.40 100 0.3": {
+   "hand": -0.00035182816889497764,
+   "over offset and wave number times R": -0.011727605629831283,
+   "over offset and its cube": -0.1303067292203476
+  },
+  "three 0.40 110 0.15": {
+   "hand": 5.264826242722153e-06,
+   "over offset and wave number times R": 0.0003509884161814378,
+   "over offset and its cube": 0.01559948516361946
+  },
+  "three 0.40 110 0.3": {
+   "hand": 7.811459032108226e-05,
+   "over offset and wave number times R": 0.002603819677369119,
+   "over offset and its cube": 0.028931329748545766
+  },
+  "three 0.40 111 0.15": {
+   "hand": 2.5905429362866645e-05,
+   "over offset and wave number times R": 0.0017270286241909175,
+   "over offset and its cube": 0.07675682774181856
+  },
+  "three 0.40 111 0.3": {
+   "hand": 0.00022956944407887174,
+   "over offset and wave number times R": 0.007652314802628206,
+   "over offset and its cube": 0.08502572002920229
+  },
+  "three 0.45 100 0.15": {
+   "hand": -2.2280118380835083e-05,
+   "over offset and wave number times R": -0.0029706824507875003,
+   "over offset and its cube": -0.13203033114611115
+  },
+  "three 0.45 100 0.3": {
+   "hand": -0.0001693796724639048,
+   "over offset and wave number times R": -0.011291978164296392,
+   "over offset and its cube": -0.1254664240477377
+  },
+  "three 0.45 110 0.15": {
+   "hand": 5.691836983154138e-06,
+   "over offset and wave number times R": 0.0007589115977563094,
+   "over offset and its cube": 0.033729404344724864
+  },
+  "three 0.45 110 0.3": {
+   "hand": 4.4362190687016775e-05,
+   "over offset and wave number times R": 0.002957479379143899,
+   "over offset and its cube": 0.03286088199048777
+  },
+  "three 0.45 111 0.15": {
+   "hand": 1.5752484959479713e-05,
+   "over offset and wave number times R": 0.0021003313279373374,
+   "over offset and its cube": 0.09334805901943724
+  },
+  "three 0.45 111 0.3": {
+   "hand": 0.00011906944994429595,
+   "over offset and wave number times R": 0.007937963329645087,
+   "over offset and its cube": 0.08819959255161208
+  }
+ },
+ "three ports: hand over offset and the cube of wave number times R, small offset": {
+  "100": -0.1254664240477377,
+  "110": 0.03286088199048777,
+  "111": 0.08819959255161208
+ },
+ "bend times R for each unit of offset, three ports": 1.3712753681238727,
+ "burst, hand": {
+  "way weighted with (1+z)^3, m": 2.314864725486213e+27,
+  "radius under": 1.5263475801019878e-22,
+  "neighbors under": 2.1585814486755855e-22,
+  "turn across the band at 5e-28 m, rad": 4.5219539268108095e-23
+ },
+ "strength of the parting": {
+  "four, exact film, 0.3": 0.004719088395197114,
+  "four, exact film, 0.6": 0.004248804850415587,
+  "four, theory, slow waves": 0.00488406102767945,
+  "three, theory, slow waves": 0.007884196218377734
+ },
+ "burst, parting": {
+  "way weighted with (1+z)^2, m": 8.94940743762902e+26,
+  "four": {
+   "neighbors under, burst along a face diagonal": 7.692164651705694e-31,
+   "if it came along the middle one of all directions": 1.1426581005388839e-30,
+   "nine directions in ten put them under": 1.964045940576459e-30
+  },
+  "three": {
+   "neighbors under, burst along a face diagonal": 4.943274996221647e-31,
+   "if it came along the middle one of all directions": 7.343151730860921e-31,
+   "nine directions in ten put them under": 1.2621699650344018e-30
+  }
+ },
+ "share of all ways of lying that still show the burst's polarization after washing out in full": {
+  "set out 1.00, seen more than 0.28": 0.8193310587965338,
+  "set out 1.00, seen more than 0.48": 0.6812733109542342,
+  "set out 0.75, seen more than 0.28": 0.7564295548717217,
+  "set out 0.75, seen more than 0.48": 0.5578686722271419
+ },
+ "bursts needed before all of them lying well is less likely than one in ten": 8.248680497794698,
+ "weightless share below one half, times radius over grain, mean of four": 0.4480877261478592,
+ "by spacing": {
+  "5.0e-28": {
+   "radius": 2.886751345948129e-28,
+   "offset the weight asks for": 2.842413819128816e-16,
+   "grain if nothing else made the offset, m": 1.8311909564342956e-43,
+   "grains in a voxel radius then": 1576433815274637.5,
+   "the same over the Planck length": 1.1329839390654912e-08,
+   "push needed over natural, natural stiffness": 3.3719603941982424e-15,
+   "push of the two seas over the push needed, 1 grains in a radius": 521230713070516.5,
+   "push of the two seas over the push needed, 14 grains in a radius": 2.002359907331696e+19,
+   "store on the two sides unlike by, for the whole weight": 1.0244189059293685e-13,
+   "electric dipole from an outward moment, e cm": 2.1580042303382737e-41,
+   "that dipole under the measured limit by": 189990359720.34738
+  },
+  "5.5e-31": {
+   "radius": 3.1754264805429416e-31,
+   "offset the weight asks for": 3.126655201041698e-19,
+   "grain if nothing else made the offset, m": 2.215741057285498e-49,
+   "grains in a voxel radius then": 1.4331216502496701e+18,
+   "the same over the Planck length": 1.3709105662692446e-14,
+   "push needed over natural, natural stiffness": 3.7091564336180666e-18,
+   "push of the two seas over the push needed, 1 grains in a radius": 4.738461027913786e+17,
+   "push of the two seas over the push needed, 14 grains in a radius": 1.82032718848336e+22,
+   "store on the two sides unlike by, for the whole weight": 1.1268607965223053e-16,
+   "electric dipole from an outward moment, e cm": 2.611185118709311e-47,
+   "that dipole under the measured limit by": 1.5701682621516314e+17
+  }
+ },
+ "surface speed over v in the two-state medium, 14 grains": 0.9969225308085319
+}

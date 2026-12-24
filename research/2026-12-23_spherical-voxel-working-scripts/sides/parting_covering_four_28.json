@@ -1,0 +1,18 @@
+{
+ "net": "four",
+ "grid": 28,
+ "area over radius squared": 15.366432371444452,
+ "a44 along the three": [
+  0.01531319247708563,
+  0.01531362345438232,
+  0.015313191391718045
+ ],
+ "aE along the three": [
+  0.005545354932062495,
+  0.0055451398066407535,
+  0.005545146418406047
+ ],
+ "c": 0.00488406102767945,
+ "first order of the hand, largest entry": 1.9816134957464217e-06,
+ "square root of what the same entry could be": 0.04916337437935
+}

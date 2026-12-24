@@ -1602,3 +1602,7 @@ Thirteen of fourteen lines hold, seven of which could hardly fail; one fails as 
 **2026-12-24, 21:09Z, half a unit at the end of a row of turning voxels: test note.**
 `research/2026-12-24_does-a-row-of-touching-voxels-each-turning-in-whole-units-have-half-a-unit-at-its-end-and-does-the-contact-tie-it-to-the-ends-motion-definitions-and-tests_prereg.md`.
 Eight lines fixed, none worked by script; what is expected by head is said.
+
+**2026-12-24, 21:17Z, what tells a voxel from a gap: result.**
+`research/2026-12-24_one-electron-on-the-voxels-surface-means-voxel-and-gap-are-two-unlike-states-of-one-medium-a-one-sided-push-then-comes-by-itself-but-likeness-can-no-longer-be-why-they-are-nearly-equal-and-light-cannot-tell-which-is-which_result.md`.
+Of nine lines six hold, two fail and one holds in its first half only. One electron on the voxels' surface asks for two unlike states of one medium, and those bring a one-sided push with them. Exactly alike sides give electrons without weight only in even numbers. Light cannot tell which side is which. What holds the two states so nearly at one energy is open.

@@ -1,0 +1,26 @@
+{
+ "points": 3456,
+ "waves of the currents": 59,
+ "waves summed": 5521,
+ "direction": "face",
+ "rows": [
+  {
+   "wave number times R": 0.3,
+   "rates": [
+    0.37200106845521197,
+    0.37215909754737175
+   ],
+   "parting": 0.00042471795556774024,
+   "over the square of wave number times R": 0.004719088395197114
+  },
+  {
+   "wave number times R": 0.6,
+   "rates": [
+    0.7260971578793883,
+    0.7272086241574423
+   ],
+   "parting": 0.0015295697461496112,
+   "over the square of wave number times R": 0.004248804850415587
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "radius in grains": 10.0,
+ "strength of the two states": 0.5,
+ "levels nearest nought at the balanced share, each up and down": [
+  -0.09169467080471845,
+  -0.09169467080471935
+ ],
+ "the next ones": [
+  -2.1091946059062825,
+  2.204655348279465,
+  2.8869579170953314,
+  -3.013364609196624
+ ],
+ "share tried": [
+  0.5,
+  0.455,
+  0.4529196604273884,
+  0.45294710637572927
+ ],
+ "weight there": [
+  -0.09169467080471845,
+  -0.00405171360283952,
+  5.4168964685092646e-05,
+  -8.429001845096589e-07
+ ],
+ "share without weight": 0.4529466858447225,
+ "offset times radius over grain": -0.47053314155277526,
+ "weight for each unit of share": -1.9839459312971697,
+ "top speed": [
+  0.6798554560998388,
+  0.6793498686133778,
+  0.6791801070743462
+ ],
+ "weight for each unit of share, over one and a half top speeds": -1.9465856656533769,
+ "weight left": 4.266962582776575e-11
+}
