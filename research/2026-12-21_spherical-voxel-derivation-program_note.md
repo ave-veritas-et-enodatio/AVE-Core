@@ -1590,3 +1590,7 @@ Six lines fixed, none worked by script; what is expected by head is said.
 **2026-12-24, 20:45Z, a second working of the main results: result.**
 `research/2026-12-24_todays-main-results-stand-when-worked-a-second-time-by-other-methods-the-electrons-wave-its-weight-from-the-bend-lights-two-waves-the-trap-and-the-chain-and-the-bend-need-not-be-even_result.md`.
 All six lines hold. New code and other methods give the same figures for the electron's wave, its weight from the bend, light's two waves, the trap and the chain. The weight is the mean bend on a film of uneven bend too. The same hand wrote both workings.
+
+**2026-12-24, 20:46Z, what tells a voxel from a gap: test note.**
+`research/2026-12-24_what-tells-a-voxel-from-a-gap-what-the-electrons-own-wave-demands-of-the-two-sides-how-large-the-difference-is-and-what-each-cause-would-show-in-measurements-definitions-and-tests_prereg.md`.
+Nine lines fixed, none worked by script; what is expected by head is said.
