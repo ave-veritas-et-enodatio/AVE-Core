@@ -1562,3 +1562,7 @@ Nine of ten lines hold. The mismatch is the bend of the surface and is there bef
 **2026-12-24, 20:05Z, trapping light's own wave: test note.**
 `research/2026-12-24_can-lights-own-wave-hold-itself-in-place-a-slow-spot-a-self-made-slow-spot-and-a-wall-for-a-standing-and-a-whirling-wave-definitions-and-tests_prereg.md`.
 Six lines fixed, none worked by script; what is expected by head is said.
+
+**2026-12-24, 20:13Z, trapping light's own wave: result.**
+`research/2026-12-24_light-cannot-hold-itself-in-place-by-slowing-a-wall-holds-it-at-one-size-and-weight-if-it-whirls-but-a-wall-that-keeps-light-in-keeps-light-out-and-x-rays-find-no-such-ball-round-an-electron_result.md`.
+Five of six lines hold; one fails in its first half as worded. Slowing never closes a trap for light. A wall holds a whirling wave at one size and weight, with the right inertia, but a wall that keeps light in keeps light out, and X-rays find no such ball round an electron.
