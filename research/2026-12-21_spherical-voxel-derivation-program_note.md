@@ -1368,3 +1368,9 @@ The voxels lock in step, twelve ways; a two and a three come out of the steps; n
 `research/2026-12-24_one-port-locked-to-one-neighbor-is-that-pair-a-locked-stable-soliton-and-is-it-the-electron-definitions-and-tests_prereg.md`.
 His idea of 04:11Z and 04:12Z. Six lines fixed, none worked: whether any level falls below the rest rate, what the pair costs, whether it catches a charge, and
 what would set its size.
+
+**2026-12-24, 04:24Z, one port locked to one neighbor: first pass, and new test note.**
+`research/2026-12-24_one-port-locked-to-one-neighbor-first-pass-at-the-wrong-level-on-the-four-port-net-the-electrons-place-is-two-hops-below-the-middle_result.md`.
+The first pass looked at the wrong level of the charge and does not answer his question.
+`research/2026-12-24_one-port-locked-to-one-neighbor-at-the-electrons-own-level-and-where-an-uneven-drive-goes-definitions-and-tests_prereg.md`.
+Eight lines at the right level, none worked, with his Y transformer and an uneven drive among them.

@@ -1,0 +1,12 @@
+{
+ "Q41": {
+  "voxels": 2000,
+  "open_net": 0.09538178593928293,
+  "pair_shut": 0.08541994371347465,
+  "voxel_cut_off_levels_at_the_ripple": 2,
+  "next_level": 0.09538178593925019,
+  "strength_within_3_d": 0.2419315030806163,
+  "strength_within_6_d": 0.5759370389521452,
+  "on_first_neighbours": 0.060482875770154015
+ }
+}

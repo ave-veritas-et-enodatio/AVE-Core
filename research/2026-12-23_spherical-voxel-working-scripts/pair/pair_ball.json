@@ -1,0 +1,97 @@
+{
+ "Q45": {
+  "rows": [
+   {
+    "radius": 3,
+    "of_each_kind": [
+     37,
+     37
+    ],
+    "ports_shut": 78,
+    "ports_per_area": 0.6896714200648798,
+    "lowest_level": 1.6940658945086007e-21,
+    "lowest_times_radius_over_hbar_c": 4.401312300987771e-21,
+    "levels_below_a_hundredth_of_a_hop": 8,
+    "its_share_in_the_outer_diameter": 0.7500000000000004,
+    "share_of_voxels_there": 0.6081081081081081,
+    "first_level_not_on_the_surface": 0.3311642240306391
+   },
+   {
+    "radius": 4,
+    "of_each_kind": [
+     83,
+     83
+    ],
+    "ports_shut": 122,
+    "ports_per_area": 0.606778220537851,
+    "lowest_level": 3.3881317890172014e-21,
+    "lowest_times_radius_over_hbar_c": 1.1736832802634055e-20,
+    "levels_below_a_hundredth_of_a_hop": 4,
+    "its_share_in_the_outer_diameter": 1.0000000000000004,
+    "share_of_voxels_there": 0.572289156626506,
+    "first_level_not_on_the_surface": 0.35059227368123347
+   },
+   {
+    "radius": 5,
+    "of_each_kind": [
+     171,
+     171
+    ],
+    "ports_shut": 198,
+    "ports_per_area": 0.6302535746439055,
+    "lowest_level": 1.0210135146203336e-17,
+    "lowest_times_radius_over_hbar_c": 4.4211182063422155e-17,
+    "levels_below_a_hundredth_of_a_hop": 4,
+    "its_share_in_the_outer_diameter": 0.618417218207831,
+    "share_of_voxels_there": 0.5233918128654971,
+    "first_level_not_on_the_surface": 1.0215445850592616e-16
+   },
+   {
+    "radius": 6,
+    "of_each_kind": [
+     294,
+     294
+    ],
+    "ports_shut": 294,
+    "ports_per_area": 0.649882684291906,
+    "lowest_level": 0.007054909353350178,
+    "lowest_times_radius_over_hbar_c": 0.0366583843283862,
+    "levels_below_a_hundredth_of_a_hop": 4,
+    "its_share_in_the_outer_diameter": 0.4478468617815155,
+    "share_of_voxels_there": 0.43197278911564624,
+    "first_level_not_on_the_surface": 0.0366583843283862
+   },
+   {
+    "radius": 7,
+    "of_each_kind": [
+     471,
+     471
+    ],
+    "ports_shut": 426,
+    "ports_per_area": 0.6918367934402798,
+    "lowest_level": 1.6008922703106276e-18,
+    "lowest_times_radius_over_hbar_c": 9.704893623678034e-18,
+    "levels_below_a_hundredth_of_a_hop": 20,
+    "its_share_in_the_outer_diameter": 0.5620079337635288,
+    "share_of_voxels_there": 0.32802547770700635,
+    "first_level_not_on_the_surface": 9.704893623678034e-18
+   },
+   {
+    "radius": 8,
+    "of_each_kind": [
+     691,
+     691
+    ],
+    "ports_shut": 530,
+    "ports_per_area": 0.6590009362398791,
+    "lowest_level": 0.004443847778489373,
+    "lowest_times_radius_over_hbar_c": 0.030787880533782713,
+    "levels_below_a_hundredth_of_a_hop": 8,
+    "its_share_in_the_outer_diameter": 0.44402555744008815,
+    "share_of_voxels_there": 0.3379160636758321,
+    "first_level_not_on_the_surface": 0.030787880533782713
+   }
+  ],
+  "range_holds": false
+ }
+}

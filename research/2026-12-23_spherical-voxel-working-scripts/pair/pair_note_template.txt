@@ -1,0 +1,43 @@
+# One port locked to one neighbor, FIRST PASS AT THE WRONG LEVEL: the lines as fixed looked at the middle of the charge's levels, and on the four-port net the electron's place is two hops below it
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level. Paper only: levels of fixed matrices, sums over them, arithmetic. No engine, nothing stepped in time,
+nothing relaxed, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* ports shut or held in one place, in a vacuum with every other port open. *Where:* one contact, one voxel, then a closed surface.
+*How fast:* at rest. *How strong:* full scale at the shut port. *Depends on our net:* yes, on the four-port net (diamond) with the twisted background.
+**Inputs, named as his ruling asks.** Planck's constant, light's speed, the electron's weight, the grain bound $d<5\times10^{-28}$ m. **Dials:** the hop; the ripple.
+**Labels.** *Grant*: his words. *Standard*: textbook, from memory. *Mine*: un-audited. *Bookkeeping*: could not have failed.
+
+---
+
+## 1. The mistake
+
+The test note took the electron at rest to be a charge at the level $m$ of an even ripple between the two kinds of voxel, near the middle of the levels. **On the four-port
+net that is wrong,** and the branch already had it right: the step on both hands at one level found that at half filling this net has whole lines of meeting levels, with no single
+speed. Its cones, which are what stands for the electron, are two hops below the middle, with a quarter of the levels under them. The step on linking the two hands
+found that the even ripple does nothing there; the one that works runs along a body diagonal. I found it when the slope of the levels came out as nought in one direction.
+
+So the six lines are answered below for the level they were written for, and **they do not answer his question.** New lines at the right level are fixed in
+the next test note.
+
+*Also touched:* lines Q33 and Q35 of today's two earlier steps used the same even ripple and called it the ripple. Their results stand, since they compare a net with itself in
+other frames and hold for any pattern of level. The word was wrong there.
+
+## 2. The lines
+
+<<FROZEN>>
+
+## 3. What still carries over
+
+- **The square.** At the middle of the levels no pattern of shut ports can pull a level inside the gap. That is exact there and says nothing two hops lower.
+- **The rigid pair (Q43)** changes nothing at any level, since it changes no hop.
+- **The cost of a shut port** has to be worked again for a sea a quarter full.
+- **A closed surface at the middle of the levels has waves of its own at nought,** in four of the six balls tried, which is why Q45 fails. Whether that holds at the right level is open.
+
+## 4. Sources
+
+<<SOURCES>>
