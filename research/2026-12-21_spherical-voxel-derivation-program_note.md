@@ -1558,3 +1558,7 @@ Ten lines fixed, none worked by script; what is expected by head is said.
 **2026-12-24, 19:45Z, how a pair is made: result.**
 `research/2026-12-24_on-the-matched-surface-two-photons-make-a-pair-under-the-measured-conditions-and-as-strongly-the-mismatch-is-the-bend-strong-light-moves-the-line-up-and-one-photon-alone-stays-whole_result.md`.
 Nine of ten lines hold. The mismatch is the bend of the surface and is there before the light. Two photons lift a filled wave across the gap in two steps, under the measured conditions and as strongly as the textbook. Exclusion makes light a converter. Auto-resonance matters for strong light, sweeping up. The line on one photon alone fails in the surface's favor: it stays whole, and very fast electrons would shed light instead. The two speeds are still set equal by hand.
+
+**2026-12-24, 20:05Z, trapping light's own wave: test note.**
+`research/2026-12-24_can-lights-own-wave-hold-itself-in-place-a-slow-spot-a-self-made-slow-spot-and-a-wall-for-a-standing-and-a-whirling-wave-definitions-and-tests_prereg.md`.
+Six lines fixed, none worked by script; what is expected by head is said.
