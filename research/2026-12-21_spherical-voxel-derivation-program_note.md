@@ -1510,3 +1510,7 @@ Seven lines fixed, none worked by script; some known by head and said so.
 **2026-12-24, 16:53Z, light with the coat in place: result.**
 `research/2026-12-24_with-the-coat-in-place-one-light-stays-free-even-and-without-a-hand-the-coats-own-sea-ties-its-sheets-together-and-the-electron-stays-light-if-the-store-sits-low-enough_result.md`.
 One light stays free and even, the coat's own filled sea ties its sheets, and no coat of this kind gives light a hand. The electron stays light under the push of all the lights if the store sits low enough. Six lines hold and one fails, the coat's way.
+
+**2026-12-24, 16:57Z, the higher surface patterns in the coat: test note.**
+`research/2026-12-24_the-higher-surface-patterns-let-into-the-full-coat-does-exactly-one-light-electron-survive-definitions-and-tests_prereg.md`.
+Seven lines fixed, none worked by script; what is known from the last steps is said.
