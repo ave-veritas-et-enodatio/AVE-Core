@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 10:32Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 14:45Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with eight lines fixed, none worked by script, on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -2300,6 +2300,24 @@ is a ruling.
   which changes sign in a mirror, with all four ports alike. That is the standard way to put one electron
   on a net. It would add a voxel with two inside states to what is put in.
 
+## 9AG. Four alike ports balanced against the voxel's own store: his choice, and the lines fixed (none worked by script)
+
+**Status, 2026-12-24, 14:45Z: defined; eight lines fixed; none worked by script, several known by head.** Test note:
+`research/2026-12-24_four-alike-ports-balanced-against-the-voxels-own-store-is-there-exactly-one-electron-with-one-speed-in-every-direction-and-nothing-set-for-it-definitions-and-tests_prereg.md`.
+
+*Grant*, by a tap, 14:41Z: "Balance four ports against the store". Not a ruling.
+
+Each voxel is given two inside states, one of which changes sign in a mirror, and all four ports stay
+alike. In step, the four ports bring in 4 and the voxel's own store turns over at a rate of its own; where the
+two are equal nothing is left over, and off it the leftover is the rest rate. Said with hands: each voxel
+has a left and a right form, and the leftover is what turns one into the other. What will be asked: one
+electron, one speed in every direction with nothing set for it, light even, a fast electron against light,
+and what holds the balance.
+
+**His idea just after, to be taken next on this medium.** *Grant*, typed, 14:41Z: "Or is the odd port
+forming what forms an electron?" and "Balanced to begin with then something causes that". So: empty
+space even everywhere, and an electron where something has made a port odd. Not tested yet.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -2577,3 +2595,6 @@ document doesn't have to be one page."
 - **2026-12-24, 10:32Z by the clock as read now.** Section 9AF filled from the result; row 42 and a row in
   section 6 added; a row in section 4A on a voxel's ports in balance; section 2.2 and one row of section
   9AB brought up to date.
+- **2026-12-24, 14:45Z by the clock as read now.** Section 9AG added: his choice to balance four alike ports
+  against the voxel's own store. Eight lines fixed, none worked by script. His idea that an odd port
+  forming is what forms an electron is recorded there, to be taken next.
