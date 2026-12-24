@@ -1574,3 +1574,7 @@ Fourteen lines fixed, none worked by script; what is expected by head is said.
 **2026-12-24, 20:19Z, a steady push on the voxels' surface: result.**
 `research/2026-12-24_a-steady-one-sided-push-gives-the-electrons-weight-its-form-if-the-voxels-surface-resists-bending-tension-alone-cannot-hold-voxel-and-gap-alike-and-that-push-is-neither-the-expansions-nor-a-rate-of-forming_result.md`.
 All ten lines hold, about half known by head. A steady one-sided push gives the electron's weight its form if the surface resists bending; tension alone cannot hold voxel and gap alike; the push is neither the expansion's own nor a rate. What tells a voxel from a gap, and what makes the surface stiff, are open.
+
+**2026-12-24, 20:27Z, a medium that pushes hard on itself: test note.**
+`research/2026-12-24_can-a-medium-that-pushes-hard-on-itself-near-a-voxel-pull-the-electrons-top-speed-and-lights-together-definitions-and-tests_prereg.md`.
+Six lines fixed, none worked by script; what is expected by head is said.
