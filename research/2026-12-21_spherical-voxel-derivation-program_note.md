@@ -1422,3 +1422,7 @@ Nine lines fixed, none worked.
 **2026-12-24, 05:39Z, a standing wave and ports that answer to it, as what makes the ripple: result.**
 `research/2026-12-24_a-standing-wave-can-make-the-ripple-by-itself-if-its-ports-open-where-it-is-strong-not-if-they-narrow-its-size-is-a-very-fine-dial-and-made-by-the-sea-alone-it-would-have-been-seen_result.md`.
 Ports that open where the vacuum's own standing wave is strong make the clean ripple; ports that narrow there never do. The size is a dial matched to 3 parts in 10^29. Made by the sea alone the ripple would already have been seen. Five of nine lines hold, one more only when carried to the electron's rate.
+
+**2026-12-24, 08:10Z, does a loaded port open or choke, by Volume 9: test note.**
+`research/2026-12-24_does-a-loaded-port-open-or-choke-volume-9s-own-equations-put-to-what-makes-the-ripple-definitions-and-tests_prereg.md`.
+Eight lines fixed, none worked.

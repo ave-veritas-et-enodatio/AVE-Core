@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 05:39Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 08:10Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with eight lines fixed, none worked, on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -2193,6 +2193,20 @@ the whole vacuum be filled with a standing wave pattern or carrier wave signal a
   port, either would open it. Whether the charge's way through a port follows them is not known.
   Question 44 asks him which way a loaded port goes.
 
+## 9AD. Does a loaded port open or choke? His choice, his float valve, and the lines fixed (none worked)
+
+**Status, 2026-12-24, 08:10Z: defined; eight lines fixed; none worked.** Test note:
+`research/2026-12-24_does-a-loaded-port-open-or-choke-volume-9s-own-equations-put-to-what-makes-the-ripple-definitions-and-tests_prereg.md`.
+
+*Grant*, by a tap, 08:05Z, on what a port does when the wave loads it hard (question 44): "Let Volume
+9's equations decide". Typed just before it: "Like a float valve!" Neither is a ruling.
+
+A float valve answers to the level beside it and not to the flow through it. So two things are told
+apart: what loads the port, and which way it then goes. Volume 9 prints both senses. Its chapter 10
+and chapter 7 have the same inductor with the kernel below the line and above it, which is recorded
+as a conflict and not edited. What will be asked: how hard the vacuum's own jitter loads a port, by
+flow and by level; which way each printed law then moves it; and whether that is enough.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -2457,3 +2471,5 @@ document doesn't have to be one page."
   ports, as what makes the ripple. Nine lines fixed, none worked.
 - **2026-12-24, 05:39Z by the clock as read now.** Section 9AC filled from the result; row 39, a row in
   section 6 and question 44 added; one row of section 9AB brought up to date.
+- **2026-12-24, 08:10Z by the clock as read now.** Section 9AD added: his choice to let Volume 9 decide
+  whether a loaded port opens or chokes, and his float valve. Eight lines fixed, none worked.
