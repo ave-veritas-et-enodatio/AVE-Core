@@ -1,0 +1,92 @@
+# An odd port forming in one place does not form an electron: it makes no charge and holds none at any strength, and a wide one could hold a charge only in a medium so soft that atoms would show it
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, un-audited. Paper only: levels of a fixed net with one place changed, static sums over the filled sea, one static self-consistent pattern, comparison with published measurements. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* a change in the medium at one place, and a unit of charge near it. *Where:* one port, then a region as wide as the electron. *How fast:* at the electron's rest rate. *How strong:* the port's change is of any size; the wide one is a small signal. *Depends on our net:* the figures do, the reasons mostly do not.
+**Inputs, named as his ruling asks.** Planck's constant, light's speed, the unit of charge, the electron's weight.
+**Dials, all set by hand:** those of the even medium; how odd the port is; how stiff the medium is against being made odd.
+
+*Grant*, typed, 14:41Z: "Or is the odd port forming what forms an electron?" and "Balanced to begin with then something causes that". A question and an idea, not a ruling.
+
+## 1. In short
+
+- **No, not on this medium.** An odd port forming puts no charge anywhere. The filled sea keeps exactly two units on every voxel, whatever the ports are.
+- **It does not hold a charge either.** One port, or all four ports of one voxel, was tried at every strength from shut to ten times open. None makes a place where a charge weighs less than it does when free.
+- **Its energy is counted in hops.** Making one port odd changes the sea's energy by about a hop, which is some <<HOPE>> electrons at the coarsest grain. Part of that has a surprising sign: past the steady pull, the sea *gains* when a port goes odd, either way. So the ports need a stiffness of their own to stay alike, and the full cost of an odd port is that stiffness less the sea's part.
+- **Spread wide, it can hold a charge, but only in a medium that measurement rules out.** The balance would have to give way at a stiffness under <<KMAX>> hop a voxel. Two charges in such a medium would pull on each other so hard that positronium's lowest level would move by <<PSMHZ>> MHz, where it is known to about 3.
+- **What survives of the idea is in the signal and not in the port.** Where an electron is, the ports and the store do not balance, and what is left over is its rest rate. When it moves, its four ports carry unequal amounts. The hardware stays even throughout.
+
+## 2. The frozen lines
+
+<<FROZEN>>
+
+All seven hold, and each of them goes against the idea. Three are *bookkeeping* (Q133, Q138, Q139). **Q134, Q136 and Q137 were the real tests.** Q134 holds by its last words: not at all. By head I had expected one special strength, and there is none. My guess for the stiffness in Q136 was four times too high.
+
+## 3. The figures
+
+**One place.** At swaps of 1, 1.5 and 3, and leftovers of 0.2 down to 0.025 hop: 24 cases, no level in the gap in any. Seen another way, the strengths at which a level could appear come out negative or complex: about <<NEG>> for one port at a swap of 1, and pairs of complex numbers for the rest.
+
+| Swap | 1 | 1.5 | 3 |
+|---|---|---|---|
+| steady pull of the sea on one port, hops | <<L1>> | <<L2>> | <<L3>> |
+| shutting one port costs the sea, hops | <<S1>> | <<S2>> | <<S3>> |
+| opening one port to twice gives the sea, hops | <<D1>> | <<D2>> | <<D3>> |
+| past the steady pull, over $(p-1)^2$, near even | <<N1>> | <<N2>> | <<N3>> |
+| the same, at ten times open | <<T1>> | <<T2>> | <<T3>> |
+
+- *Check:* a closed block of 128 voxels gives <<BL>> for the pull and <<BC>> hops for a port at three times, against <<GL>> and <<GC>> in the endless net, at a swap of 1.5.
+- **So a port has to be stiffer than about <<KP1>> to <<KP3>> hops on its own account** ($\tfrac12K(p-1)^2$, by the swap), or the even medium does not stay even. *Lead, not worked:* if it were just short of that, ports would go odd everywhere at once and not in one place. That is the ripple of section 9AC of the living document.
+- **An odd port as light as the electron** is odd by a part in <<ODD>> or less, unless its own stiffness cancels the sea's part very finely.
+
+**One voxel's store instead of a port** (*added after*). If the voxel's own store is changed, one special change does hold a level: <<V1>>, <<V2>> and <<V3>> hops at the three swaps, which turns the voxel inside out. A charge is held only within a window about <<W1>> to <<W3>> times the leftover. At the electron's rest rate the store would have
+to be right to a part in <<FINE>>. This is the window I had looked for at a port. It costs the sea <<C3>> to <<C1>> hops.
+
+**Spread wide.** The charge pulls the balance toward nought round itself, and the hollow it makes holds it. Patterns of this kind exist only for a pull above <<PMIN>> (in the electron's own units). They weigh less than a free electron from <<PHOLD>> up.
+
+| Level, share of the free rest energy | 0.95 | 0.85 | 0.8 | 0.7 | 0.5 |
+|---|---|---|---|---|---|
+| pull needed | <<P1>> | <<P2>> | <<P3>> | <<P4>> | <<P5>> |
+| level and cost together | <<Q1>> | <<Q2>> | <<Q3>> | <<Q4>> | <<Q5>> |
+| width, in the electron's own lengths | <<X1>> | <<X2>> | <<X3>> | <<X4>> | <<X5>> |
+
+- *Check:* the least pull falls at a level near 0.94, as published for this problem (Soler's), 0.936.
+- **How soft that is.** At a swap of 1.5 and a grain of $5\times10^{-28}$ m the stiffness against losing balance has to be under <<KMAX>> hop a voxel. The sea's own part is <<SEA>> hop a voxel, of the sign that *favors* losing balance. The rest of the medium would have to cancel that to a part in $10^{31}$.
+- **What it would do to atoms.** The same softness pulls an electron and a positron together where they touch. Positronium's lowest level moves by <<PSEV>> eV. *Assumed:* the balance answers at once and only where the charge is. One that answers with a delay or over a distance is not worked; that is a further wave, with a dial for its rest rate.
+
+**Direction** (*bookkeeping*). The four choices of odd port give the same figures to $10^{-8}$, so an electron made of one would come in four alike kinds.
+
+**In the wave.** At rest each of the four ports brings in 1.0000 of the four that the store needs. In motion, the current through each is the electron's momentum along that port, times one number, alike for the four to a part in $10^5$.
+
+## 4. How his sentence reads now
+
+"Balanced to begin with then something causes that": in this medium empty space sits a very little off balance everywhere, and that is what gives a charge its rest energy. What causes an electron is enough energy in one place, twice the rest energy, to lift one unit out of the filled sea. It leaves a positron behind, and no port has to
+change. *That is the standard picture, and this medium has it.* What it does not have is a reason for the size of the leftover.
+
+## 5. What this closes and what it leaves
+
+- **Closed on this medium:** one port, or one voxel's four ports, made odd, as the electron. The wide form, for a balance that answers at once and on the spot.
+- **It joins the earlier locks.** One voxel changed is heavy, and what is light is the wave.
+- **Still open, and now the main debt:** what holds the balance. The last step found that the charge's own field moves it by a hundredth of a hop, and this one that the sea pushes it too.
+- **A lead on that** (*standard* in kind, from memory, not looked up; *by head*, not worked): give each voxel a depth, several layers from its face to its core. The left form can then live at the face and the right form at the core. The leftover is what leaks through from one to the other, and it falls by a fixed factor with each layer. A small
+  weight would then need no fine trim, only depth, and the charge's own field could not undo it. It fits his seat and surround. It would add a number of layers to what is put in.
+
+## 6. What this does not show
+
+- That nothing else in the medium changes where an electron is.
+- A balance that answers with a wave of its own.
+- The sea's answer to the wide hollow beyond its part in the stiffness.
+
+## 7. Sources
+
+From the branch:
+
+<<SOURCES>>
+
+Looked up on 2026-12-24, after the lines were fixed:
+
+- Positronium, lowest two levels apart by 1233607216.4(3.2) MHz as measured, and theory within 2.4 of its errors: <https://arxiv.org/pdf/1507.07841>.
+- The wide pattern, its least pull at 0.936 of the free rate: <https://arxiv.org/pdf/1707.01946>.

@@ -1,0 +1,17 @@
+{
+ "1.0": {
+  "voxels": 54,
+  "trials": 4,
+  "farthest_from_two_units": 3.552713678800501e-15
+ },
+ "1.5": {
+  "voxels": 54,
+  "trials": 4,
+  "farthest_from_two_units": 1.7763568394002505e-15
+ },
+ "3.0": {
+  "voxels": 54,
+  "trials": 4,
+  "farthest_from_two_units": 1.3322676295501878e-15
+ }
+}
