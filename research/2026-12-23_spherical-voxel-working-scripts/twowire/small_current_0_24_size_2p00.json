@@ -1,0 +1,19 @@
+{
+ "edges_told_apart_by": "current",
+ "seed": 0,
+ "keep": 24,
+ "size": 2.0,
+ "reads_same_backward": 1.0000000000000004,
+ "backward_twice": -0.9999999999999998,
+ "mark_left_after_two_pieces": 0.556704974105407,
+ "sense": [
+  1.9984014443252826e-15,
+  1.1948775302528228e-14
+ ],
+ "hand": [
+  9.47159017883337e-16,
+  3.3150565625916732e-15
+ ],
+ "states": 24,
+ "smallest_weight": 0.0008179684902806521
+}

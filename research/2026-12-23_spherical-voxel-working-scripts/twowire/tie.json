@@ -1,0 +1,47 @@
+{
+ "currents, can turn over": {
+  "draws": 200,
+  "first_order_link_over_hop": {
+   "least": 0.06730571676574477,
+   "middle": 0.3952397660963497,
+   "most": 0.9756133531419531
+  },
+  "two_lowest_apart_by_at_most": 2.0339285811132868e-13,
+  "third_above_by_at_least": 1.5851355629317592,
+  "directions_not_alike_two_lowest_apart": {
+   "least": 5.329070518200751e-15,
+   "middle": 5.247191570134646e-14,
+   "most": 2.1671553440683056e-13
+  }
+ },
+ "currents, cannot turn over": {
+  "draws": 200,
+  "first_order_link_over_hop": {
+   "least": 2.0478447833742713e-16,
+   "middle": 3.67284511634846e-15,
+   "most": 4.503640709737488e-13
+  },
+  "two_lowest_apart_by_at_most": 1.5720758028692217e-13,
+  "third_above_by_at_least": 0.0488884750316218,
+  "directions_not_alike_two_lowest_apart": {
+   "least": 3.1086244689504383e-15,
+   "middle": 3.1530333899354446e-14,
+   "most": 2.7711166694643907e-13
+  }
+ },
+ "charges, can turn over": {
+  "draws": 200,
+  "first_order_link_over_hop": {
+   "least": 8.041489092498757e-17,
+   "middle": 7.216772521498075e-16,
+   "most": 1.566179037849296e-14
+  },
+  "two_lowest_apart_by_at_most": 1.9539925233402755e-13,
+  "third_above_by_at_least": 1.221073362816347,
+  "directions_not_alike_two_lowest_apart": {
+   "least": 0.4836618009576039,
+   "middle": 4.489759921688751,
+   "most": 14.64803100422036
+  }
+ }
+}

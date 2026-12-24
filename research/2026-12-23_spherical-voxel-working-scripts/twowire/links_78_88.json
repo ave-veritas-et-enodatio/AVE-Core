@@ -1,0 +1,308 @@
+{
+ "net": "four",
+ "grid": 14,
+ "lines": 11,
+ "flat_as_twists": 11,
+ "with_crossings_as_added": 11,
+ "inner_unchanged": 11,
+ "end_differs_by_one": 11,
+ "rows": [
+  {
+   "line": 78,
+   "corners": 69,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 4,
+   "half_twists": 0,
+   "links": 0,
+   "inner_turned": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "end_turned_right_and_left": [
+    0,
+    -1
+   ]
+  },
+  {
+   "line": 79,
+   "corners": 91,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 4,
+   "half_twists": 2,
+   "links": 1,
+   "inner_turned": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "end_turned_right_and_left": [
+    2,
+    1
+   ]
+  },
+  {
+   "line": 80,
+   "corners": 104,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 6,
+   "half_twists": 2,
+   "links": 1,
+   "inner_turned": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "end_turned_right_and_left": [
+    1,
+    0
+   ]
+  },
+  {
+   "line": 81,
+   "corners": 43,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 6,
+   "half_twists": 4,
+   "links": 2,
+   "inner_turned": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "end_turned_right_and_left": [
+    3,
+    2
+   ]
+  },
+  {
+   "line": 82,
+   "corners": 65,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 6,
+   "half_twists": 0,
+   "links": 0,
+   "inner_turned": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "end_turned_right_and_left": [
+    0,
+    -1
+   ]
+  },
+  {
+   "line": 83,
+   "corners": 99,
+   "full_twists": -1,
+   "flat": -1,
+   "crossings": 4,
+   "half_twists": 0,
+   "links": -1,
+   "inner_turned": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "end_turned_right_and_left": [
+    -1,
+    -2
+   ]
+  },
+  {
+   "line": 84,
+   "corners": 44,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 4,
+   "half_twists": 0,
+   "links": 0,
+   "inner_turned": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "end_turned_right_and_left": [
+    0,
+    -1
+   ]
+  },
+  {
+   "line": 85,
+   "corners": 102,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 4,
+   "half_twists": -2,
+   "links": -1,
+   "inner_turned": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "end_turned_right_and_left": [
+    0,
+    -1
+   ]
+  },
+  {
+   "line": 86,
+   "corners": 37,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 6,
+   "half_twists": -2,
+   "links": -1,
+   "inner_turned": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "end_turned_right_and_left": [
+    0,
+    -1
+   ]
+  },
+  {
+   "line": 87,
+   "corners": 35,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 2,
+   "half_twists": 2,
+   "links": 1,
+   "inner_turned": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "end_turned_right_and_left": [
+    2,
+    1
+   ]
+  },
+  {
+   "line": 88,
+   "corners": 30,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 4,
+   "half_twists": -4,
+   "links": -2,
+   "inner_turned": [
+    -2,
+    -2,
+    -2,
+    -2,
+    -2,
+    -2,
+    -2,
+    -2,
+    -2,
+    -2,
+    -2,
+    -2
+   ],
+   "end_turned_right_and_left": [
+    -1,
+    -2
+   ]
+  }
+ ]
+}

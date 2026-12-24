@@ -1,0 +1,38 @@
+[
+ {
+  "pieces": 3,
+  "draws": 20,
+  "levels": 64,
+  "closed_largest_difference": 1.687538997430238e-14,
+  "open_lowest_is_lower_without_the_rule_by_at_least": 0.14317381934441897,
+  "closed_lowest_is_lower_without_the_rule_if_a_crossing_can_turn_into_a_cut": {
+   "strength": 0.2,
+   "least": 0.11831340590901895,
+   "most": 0.49947662979641105
+  }
+ },
+ {
+  "pieces": 4,
+  "draws": 20,
+  "levels": 256,
+  "closed_largest_difference": 0.0,
+  "open_lowest_is_lower_without_the_rule_by_at_least": 0.21465451800970214,
+  "closed_lowest_is_lower_without_the_rule_if_a_crossing_can_turn_into_a_cut": {
+   "strength": 0.2,
+   "least": 0.20624187612001244,
+   "most": 0.672065951427931
+  }
+ },
+ {
+  "pieces": 5,
+  "draws": 20,
+  "levels": 1024,
+  "closed_largest_difference": 0.0,
+  "open_lowest_is_lower_without_the_rule_by_at_least": 0.29263799070634633,
+  "closed_lowest_is_lower_without_the_rule_if_a_crossing_can_turn_into_a_cut": {
+   "strength": 0.2,
+   "least": 0.13263158115249318,
+   "most": 0.7127855360520474
+  }
+ }
+]

@@ -1,0 +1,362 @@
+{
+ "net": "four",
+ "grid": 14,
+ "lines": 13,
+ "flat_as_twists": 13,
+ "with_crossings_as_added": 13,
+ "inner_unchanged": 13,
+ "end_differs_by_one": 13,
+ "rows": [
+  {
+   "line": 39,
+   "corners": 176,
+   "full_twists": -2,
+   "flat": -2,
+   "crossings": 4,
+   "half_twists": 2,
+   "links": -1,
+   "inner_turned": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "end_turned_right_and_left": [
+    0,
+    -1
+   ]
+  },
+  {
+   "line": 40,
+   "corners": 80,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 4,
+   "half_twists": 0,
+   "links": 0,
+   "inner_turned": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "end_turned_right_and_left": [
+    0,
+    -1
+   ]
+  },
+  {
+   "line": 41,
+   "corners": 53,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 6,
+   "half_twists": 2,
+   "links": 1,
+   "inner_turned": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "end_turned_right_and_left": [
+    2,
+    1
+   ]
+  },
+  {
+   "line": 42,
+   "corners": 56,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 6,
+   "half_twists": 0,
+   "links": 0,
+   "inner_turned": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "end_turned_right_and_left": [
+    0,
+    -1
+   ]
+  },
+  {
+   "line": 43,
+   "corners": 103,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 4,
+   "half_twists": 0,
+   "links": 0,
+   "inner_turned": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "end_turned_right_and_left": [
+    0,
+    -1
+   ]
+  },
+  {
+   "line": 44,
+   "corners": 75,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 4,
+   "half_twists": 2,
+   "links": 1,
+   "inner_turned": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "end_turned_right_and_left": [
+    2,
+    1
+   ]
+  },
+  {
+   "line": 45,
+   "corners": 52,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 8,
+   "half_twists": 2,
+   "links": 1,
+   "inner_turned": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "end_turned_right_and_left": [
+    1,
+    0
+   ]
+  },
+  {
+   "line": 46,
+   "corners": 48,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 2,
+   "half_twists": -2,
+   "links": -1,
+   "inner_turned": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "end_turned_right_and_left": [
+    0,
+    -1
+   ]
+  },
+  {
+   "line": 47,
+   "corners": 130,
+   "full_twists": 1,
+   "flat": 1,
+   "crossings": 4,
+   "half_twists": 0,
+   "links": 1,
+   "inner_turned": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "end_turned_right_and_left": [
+    2,
+    1
+   ]
+  },
+  {
+   "line": 48,
+   "corners": 36,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 4,
+   "half_twists": 2,
+   "links": 1,
+   "inner_turned": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "end_turned_right_and_left": [
+    2,
+    1
+   ]
+  },
+  {
+   "line": 49,
+   "corners": 51,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 4,
+   "half_twists": -2,
+   "links": -1,
+   "inner_turned": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "end_turned_right_and_left": [
+    0,
+    -1
+   ]
+  },
+  {
+   "line": 50,
+   "corners": 72,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 2,
+   "half_twists": 0,
+   "links": 0,
+   "inner_turned": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "end_turned_right_and_left": [
+    1,
+    0
+   ]
+  },
+  {
+   "line": 51,
+   "corners": 66,
+   "full_twists": 0,
+   "flat": 0,
+   "crossings": 6,
+   "half_twists": -2,
+   "links": -1,
+   "inner_turned": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "end_turned_right_and_left": [
+    -1,
+    -2
+   ]
+  }
+ ]
+}

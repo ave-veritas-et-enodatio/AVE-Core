@@ -1,0 +1,18 @@
+{
+ "crossing_over_turning": 0.9,
+ "reversing_over_cut": 0.9,
+ "keep": 40,
+ "reads_same_backward": 0.9999999997725564,
+ "backward_twice": -1.0,
+ "mark_left_after_two_pieces": 0.7875474399394887,
+ "sense": [
+  -3.2580477437454915e-07,
+  -3.2579671757626555e-07
+ ],
+ "hand": [
+  -8.865273583985577e-08,
+  -8.865493093812572e-08
+ ],
+ "states": 40,
+ "smallest_weight": 6.266762721070217e-05
+}

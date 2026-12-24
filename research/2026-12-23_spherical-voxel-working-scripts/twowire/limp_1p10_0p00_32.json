@@ -1,0 +1,20 @@
+{
+ "root_of_stiffness_times_inertia": 1.1,
+ "flat_preferred_by": 0.0,
+ "keep": 32,
+ "patience": 2,
+ "reads_same_backward": 1.0000000000000013,
+ "inner_backward_twice": 0.9999999999999998,
+ "mark_left_after_two_pieces": 0.9784338833375389,
+ "memory_in_pieces": 91.73443465105935,
+ "fading_per_piece": [
+  0.010901031916792736,
+  0.09610356047198536
+ ],
+ "side_frozen": [
+  0.0,
+  0.0
+ ],
+ "smallest_weight": 0.000811830438552359,
+ "share_of_largest_turn": 7.825162563661416e-06
+}

@@ -1,0 +1,294 @@
+{
+ "wavenumber_times_width": 0.03,
+ "short_waves_without_sliding": [
+  {
+   "wavenumber_times_width": 0.5,
+   "found_least": 0.4844664257113262,
+   "found_most": 0.484466425711581,
+   "expected": 0.48453691534974774
+  },
+  {
+   "wavenumber_times_width": 1,
+   "found_least": 0.8796491161662059,
+   "found_most": 0.8796491165050851,
+   "expected": 0.8801011714898671
+  },
+  {
+   "wavenumber_times_width": 1.841,
+   "found_least": 1.1624075009678598,
+   "found_most": 1.1624076510443622,
+   "expected": 1.1637304347076507
+  },
+  {
+   "wavenumber_times_width": 2.5,
+   "found_least": 0.9930236365478361,
+   "found_most": 0.9930253021673546,
+   "expected": 0.994188204928548
+  },
+  {
+   "wavenumber_times_width": 3,
+   "found_least": 0.6775357822456486,
+   "found_most": 0.6775377637647442,
+   "expected": 0.6781179170518731
+  },
+  {
+   "wavenumber_times_width": 3.5,
+   "found_least": 0.27465512105290746,
+   "found_most": 0.2746763091314469,
+   "expected": 0.2747550547246544
+  },
+  {
+   "wavenumber_times_width": 3.832,
+   "found_least": 0.00014564212973546185,
+   "found_most": 0.00023007925528062414,
+   "expected": 0.0002368374330388222
+  },
+  {
+   "wavenumber_times_width": 4.2,
+   "found_least": 0.27710281793249236,
+   "found_most": 0.27736265192493453,
+   "expected": 0.2772938842520924
+  },
+  {
+   "wavenumber_times_width": 5.331,
+   "found_least": 0.6907794005351386,
+   "found_most": 0.6935205039482497,
+   "expected": 0.6922523382357245
+  }
+ ],
+ "steps": [
+  {
+   "to_the_right": true,
+   "on_the_gap_side": true,
+   "half_turns_by_the_right_hand": 1,
+   "moves_left_by": -1.0
+  },
+  {
+   "to_the_right": true,
+   "on_the_gap_side": false,
+   "half_turns_by_the_right_hand": -1,
+   "moves_left_by": -1.0
+  },
+  {
+   "to_the_right": false,
+   "on_the_gap_side": true,
+   "half_turns_by_the_right_hand": -1,
+   "moves_left_by": 1.0
+  },
+  {
+   "to_the_right": false,
+   "on_the_gap_side": false,
+   "half_turns_by_the_right_hand": 1,
+   "moves_left_by": 1.0
+  }
+ ],
+ "rows": [
+  {
+   "gap_side": 0.5461929184375139,
+   "voxel_side": 0.9638498468306967,
+   "expected": 0.012529707851795484,
+   "found_least": 0.012528294125252526,
+   "found_most": 0.012528294125282335,
+   "worst_off": 0.00011282996855788152,
+   "turns_of_the_state": -0.9999999999998312
+  },
+  {
+   "gap_side": 0.7865084170206356,
+   "voxel_side": 0.6628307735208866,
+   "expected": 0.003710329304992469,
+   "found_least": 0.0037099117998582454,
+   "found_most": 0.0037099117998850017,
+   "worst_off": 0.0001125250887196172,
+   "turns_of_the_state": -0.9999999999997874
+  },
+  {
+   "gap_side": 0.3508993680372955,
+   "voxel_side": 0.4247725842251838,
+   "expected": 0.00221619648563665,
+   "found_least": 0.0022159471496956407,
+   "found_most": 0.002215947149723785,
+   "worst_off": 0.00011250624329806058,
+   "turns_of_the_state": -0.9999999999997753
+  },
+  {
+   "gap_side": 0.4711855343485192,
+   "voxel_side": 0.8100515889042752,
+   "expected": 0.010165981636672681,
+   "found_least": 0.010164835770187286,
+   "found_most": 0.010164835770214709,
+   "worst_off": 0.00011271577368010544,
+   "turns_of_the_state": -0.9999999999999509
+  },
+  {
+   "gap_side": 0.8895924026121665,
+   "voxel_side": 0.03245940688201743,
+   "expected": 0.025713989871904472,
+   "found_least": 0.025711060964368926,
+   "found_most": 0.025711060964416332,
+   "worst_off": 0.00011390327017068991,
+   "turns_of_the_state": -1.000000000000023
+  },
+  {
+   "gap_side": 0.697359232960178,
+   "voxel_side": 0.21421833227062415,
+   "expected": 0.014494227020686614,
+   "found_least": 0.014492589999537175,
+   "found_most": 0.014492589999567485,
+   "worst_off": 0.00011294297702812983,
+   "turns_of_the_state": -1.0000000000001512
+  },
+  {
+   "gap_side": 0.3296408650932975,
+   "voxel_side": 0.11147682001374415,
+   "expected": 0.0065449213523865995,
+   "found_least": 0.006544184479543358,
+   "found_most": 0.006544184479574444,
+   "worst_off": 0.00011258696683547065,
+   "turns_of_the_state": -1.0000000000000215
+  },
+  {
+   "gap_side": 0.9590830189915218,
+   "voxel_side": 0.6461804819323594,
+   "expected": 0.009387076111774872,
+   "found_least": 0.009386018344548497,
+   "found_most": 0.009386018344580638,
+   "worst_off": 0.00011268335462288892,
+   "turns_of_the_state": -0.9999999999999081
+  },
+  {
+   "gap_side": 0.27280096478121973,
+   "voxel_side": 0.16025837457969894,
+   "expected": 0.003376277706045624,
+   "found_least": 0.0033758978071043444,
+   "found_most": 0.0033758978071327106,
+   "worst_off": 0.00011252005147543986,
+   "turns_of_the_state": -1.0000000000002094
+  },
+  {
+   "gap_side": 0.8776916489368172,
+   "voxel_side": 0.8571828012572944,
+   "expected": 0.000615265430385683,
+   "found_least": 0.0006151962151141888,
+   "found_most": 0.000615196215135061,
+   "worst_off": 0.00011249660402801176,
+   "turns_of_the_state": -0.9999999999997878
+  },
+  {
+   "gap_side": 0.096558510062008,
+   "voxel_side": 0.8520869888832205,
+   "expected": 0.022665854364636376,
+   "found_least": 0.02266327976471949,
+   "found_most": 0.022663279764756183,
+   "worst_off": 0.00011358936113625706,
+   "turns_of_the_state": -0.9999999999999797
+  },
+  {
+   "gap_side": 0.31830160471805047,
+   "voxel_side": 0.052324907622320116,
+   "expected": 0.00797930091287191,
+   "found_least": 0.007978402193731027,
+   "found_most": 0.007978402193755452,
+   "worst_off": 0.00011263131328131948,
+   "turns_of_the_state": -0.9999999999999565
+  },
+  {
+   "gap_side": 0.2515038971002185,
+   "voxel_side": 0.33139944829618595,
+   "expected": 0.002396866535879024,
+   "found_least": 0.0023965968691811446,
+   "found_most": 0.0023965968692045148,
+   "worst_off": 0.00011250801571249802,
+   "turns_of_the_state": -0.9999999999999591
+  },
+  {
+   "gap_side": 0.8313958569706816,
+   "voxel_side": 0.2814745587060602,
+   "expected": 0.016497638947938643,
+   "found_least": 0.016495773475039777,
+   "found_most": 0.016495773475073805,
+   "worst_off": 0.000113075143949537,
+   "turns_of_the_state": -0.9999999999999417
+  },
+  {
+   "gap_side": 0.9615805665990493,
+   "voxel_side": 0.49387615532526064,
+   "expected": 0.01403113233821366,
+   "found_least": 0.014029548014908688,
+   "found_most": 0.01402954801493922,
+   "worst_off": 0.00011291485724618244,
+   "turns_of_the_state": -0.9999999999998815
+  },
+  {
+   "gap_side": 0.7255181821598208,
+   "voxel_side": 0.417977827336214,
+   "expected": 0.009226210644708202,
+   "found_least": 0.009225171063151405,
+   "found_most": 0.009225171063177384,
+   "worst_off": 0.00011267698048855745,
+   "turns_of_the_state": -0.9999999999999888
+  },
+  {
+   "gap_side": 0.9018956227268511,
+   "voxel_side": 0.6205059431756831,
+   "expected": 0.00844169038653504,
+   "found_least": 0.00844073945142354,
+   "found_most": 0.008440739451445745,
+   "worst_off": 0.00011264747555972399,
+   "turns_of_the_state": -1.0000000000001457
+  },
+  {
+   "gap_side": 0.9888840125426404,
+   "voxel_side": 0.12655182742901228,
+   "expected": 0.02586996555340884,
+   "found_least": 0.025867018436665556,
+   "found_most": 0.025867018436700695,
+   "worst_off": 0.00011392039688651323,
+   "turns_of_the_state": -0.9999999999999862
+  },
+  {
+   "gap_side": 0.7635366956654239,
+   "voxel_side": 0.6738946544059511,
+   "expected": 0.0026892612377841852,
+   "found_least": 0.0026889586658275233,
+   "found_most": 0.0026889586658521702,
+   "worst_off": 0.00011251118054678155,
+   "turns_of_the_state": -0.9999999999993682
+  },
+  {
+   "gap_side": 0.602165340941035,
+   "voxel_side": 0.6400896201801796,
+   "expected": 0.0011377283771743362,
+   "found_least": 0.0011376003843877602,
+   "found_most": 0.0011376003844146831,
+   "worst_off": 0.00011249854459449704,
+   "turns_of_the_state": -0.9999999999992318
+  },
+  {
+   "gap_side": 0.7,
+   "voxel_side": 0.7,
+   "expected": 0.0,
+   "found_least": 4.829470157119431e-15,
+   "found_most": 7.505107646466058e-14,
+   "worst_off": null,
+   "turns_of_the_state": null
+  },
+  {
+   "gap_side": 0.7,
+   "voxel_side": -0.7,
+   "expected": 0.041999999999999996,
+   "found_least": 0.04199511746959422,
+   "found_most": 0.04199511746963738,
+   "worst_off": 0.00011625072394694236,
+   "turns_of_the_state": -0.9999999999999869
+  },
+  {
+   "gap_side": 0.7,
+   "voxel_side": 0.0,
+   "expected": 0.020999999999999998,
+   "found_least": 0.020997617875069596,
+   "found_most": 0.020997617875099905,
+   "worst_off": 0.00011343452049528135,
+   "turns_of_the_state": -0.9999999999999598
+  }
+ ]
+}
