@@ -1,0 +1,88 @@
+# What holds the balance: not a regulator but a flip; hardware that only flips holds it exactly but gives at least four electrons, and one electron is held by two hard stops on one rail or by some thirty waves side by side at each port
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, un-audited. Paper only: levels of fixed nets, static sums over a filled sea, counting, arithmetic on measured limits. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* what sets the bias of the voxel's ports. *Where:* bulk, alike at every voxel. *How fast:* at rest, near one operating frequency. *How strong:* large signal at the voxel; the electron itself stays small signal. *Depends on our net:* the numbers do; the sorting should not.
+**Inputs, named as his ruling asks.** Planck's constant, light's speed, the unit of charge, the electron's weight.
+**Put in by hand:** the stops, the rail and the row; also, as before, the half unit of turning, exclusion's sign and a half-full sea.
+
+*Grant*, by a tap at 15:56Z: "Find what holds the balance". *Grant*, typed, 15:57Z, of the port turned the wrong way: "Ah flipping direction is a different action than regulating flow, and could have hysterisis". Neither is a ruling.
+
+## 1. In short
+
+- **His distinction is the one that matters.** Something that *regulates* always leaves an error. Here it would need a gain of <<GAIN>> and a gauge that reads nought at the balance, and the load on a voxel gives no such mark. Something that *flips* has nothing between its two settings, so a push below its threshold does nothing at all.
+- **If the hardware itself only flips, the balance is exact, but there are at least four electrons.** That is a count, and it holds for any number of waves on the voxels, contacts and holes of a net that is its own inside-out image. Nature has one.
+- **One electron can be held in two ways.** Either the ports and the store each answer with a full plus or minus one *on the same rail*, or each port passes a *row* of waves side by side, with the electron's two hands at opposite ends.
+- **In the row the electron comes out light without a fine setting.** Each added wave brings the leftover down to about <<FACT>> of what it was. **About <<NW>> waves reach the electron's weight.** The charge's own steady field, which upset the balance a million million times over before, now only changes the 0.30 to <<FACT>>.
+- **So the electron can be light because of a count and not because of a trim.** That is the form. The value is still calibrated: a coarse setting makes the electron light, and a fine one is needed only to give it the exact weight.
+- **Hysteresis cannot sit in the steps of a moving electron.** Free electrons answer pushes so weak that any threshold or loss at a contact is under $10^{-38}$ eV. It can sit in the making of a pair, or in a setting that stays put while the charge goes by.
+
+**What is not shown:** why a voxel would have such stops or such a row. This says what the unknown part has to do.
+
+## 2. The frozen lines
+
+<<FROZEN>>
+
+**All nine hold.** Q162, Q163 and Q169 are arithmetic, and I had Q164 by hand beforehand. The ones that could have gone against this were Q161, Q165, Q166 and Q167. Q167 was the real test: a floor under the leftover would have ended the row.
+
+## 3. The five kinds of action
+
+| Action | In circuit words | Error left by a steady push | Electrons | What it needs |
+|---|---|---|---|---|
+| Regulate a flow | feedback amplifier, float valve | the push over one plus the gain | one | gain <<GAIN>>, a set point as exact, a gauge that is not there |
+| Hardware that only flips | each mode exactly open or shorted | none | **at least four** | a mirror rule at the operating frequency |
+| Two hard stops, one rail | two comparators on one supply | none | one | the same full value for both, and an ear for the neighbors |
+| A row of waves at each port | a ladder of about <<NW>> coupled lines | a small change of the factor per step | one | the row, and one coarse setting |
+| Exclusion as the stop | each level holds one unit or none | - | none held | a push that is alike at all distances, which charge does not have |
+
+**No gauge.** At the balance the sea puts <<L1>>, <<L15>> and <<L3>> more units in one store than in the other, at swaps of 1, 1.5 and 3. These are not special numbers, and the load passes through them smoothly. A law that reads the load has to be told where to stop.
+
+**The count of four.** Turning an even net inside out about a contact leaves eight places in the repeat alone. A forced electron there is a mismatch between open modes and shorted ones. The mismatches that hardware can make are tied together by the count, and of <<TRIED>> patterns tried none has fewer than four electrons. *Mine:* this may be why the ripple medium of section 9AE of the living document held four. With one two-part wave at each port it is
+worse: all eight modes stand still.
+
+**Two stops on one rail.** With $M'$ anywhere from 3.1 to 3.9 there is one electron, with leftover nought to rounding and one speed every way. Nothing else comes within <<ELSE>> of the rail from the middle. If the rails differ by one per cent, the leftover is one per cent of the rail. So the trim has moved into the word *same*: it is exact only if it is one and the same rail. One voxel cannot do this alone. Its own part of the answer is
+<<ON>> of the rail, of the wrong sign, and the rest has to come from the neighbors, falling to about <<REACH>> for each contact length.
+
+**The row.** Leftover in hops, at $M'=3.3$ and a swap of 1:
+
+| Waves in the row | 2 | 4 | 6 | 8 |
+|---|---|---|---|---|
+| no field | <<N2>> | <<N4>> | <<N6>> | <<N8>> |
+| with the charge's steady field | <<F2>> | <<F4>> | <<F6>> | <<F8>> |
+
+Every other level stays above <<ROWELSE>> of a hop, some $10^{14}$ electrons. The electron's speed is the even medium's own, alike every way to <<EVEN>> (*added after*). *Standard in kind:* Kaplan's walls and Neuberger's operator were made for just this, and the second is described as having "no need for any fine tuning". Those authors add a direction or a formula to a calculation. Here the row is a statement about hardware: **a port passes about thirty waves and not one.**
+
+## 4. His flip, and hysteresis
+
+- **What flips.** For the charge it is the direction of a contact's flow, and that is what keeps charge whole. For the balance it is the *echo* of a wave at the voxel, upright or upside down. These are two different things that both have two settings. The first does not hold the second: a port turned round says nothing of the leftover.
+- **In motion there is no threshold.** In a 1967 measurement the net force on slowly falling electrons was below 0.09 of an electron's weight, so any drag was small too. That is $5\times10^{-12}$ eV a meter, or $<<THR>>$ eV at each contact of $5\times10^{-28}$ m. A hop is $3\times10^{20}$ eV. Some have doubted that measurement; even a hundred million times weaker it would settle this.
+- **In the making of a pair there is one,** and it is twice the electron's rest energy. The pair stays when the push is gone, so there is memory. When the two meet again the energy comes back whole, as light. It is a loop with memory and without loss.
+- **The older work** ties hysteresis to a loss in every cycle. That can stand for a crossing that happens once. It cannot stand for something a moving electron does at each contact.
+- **One opening alone does not latch,** from the note of this morning on the surface that fills. A setting with two stable sides has to be put in, or made by several openings together.
+
+## 5. A new demand from gravity's side
+
+If the ports and the store are separate pieces of hardware, a squeeze of the net has to change both alike, or the electron's weight would follow the Sun's potential through the year. The measured limit is 7 with an error of 45, in units of $10^{-8}$. Read as one part in $10^{6}$ it asks that the two follow each other to <<SQ>>. **I do not see how two different things could.** With the row the demand is one part in <<SQROW>>. That is still a demand, but it is one that like parts of one material might meet. *Assumed:* that a potential squeezes the
+net by about its own size.
+
+## 6. What this leaves
+
+- **The black box now has a specification:** a port that passes a two-part wave with half a unit of turning, some thirty such waves in a row, one hand stepping up the row and the other down.
+- **Open, and next in line:** whether light stays even and free with the row in place, and whether anything in a voxel's surface would give a row. *Lead, by head, not worked:* a surface can carry many patterns side by side, one for each number of nodes, and turning ties each to its neighbors only. That has the shape of a row.
+- **Not worked:** the jitter of light on the row; the ceiling on the grain with the row; what the field does beyond first order; rows longer than 8.
+
+## 7. Sources
+
+From the branch and from the older work:
+
+<<SOURCES>>
+
+Looked up on 2026-12-24, after the lines were fixed (abstracts or summaries only):
+
+- The electron's weight and the Sun's potential, 2021: <https://arxiv.org/abs/2010.06620v1>.
+- Falling electrons, 1967, as quoted in a later paper: "less than 0.09 mg": <https://arxiv.org/pdf/gr-qc/0412096>. Doubts about it: <https://physicstoday.aip.org/news/electric-fields-may-bedevil-falling-electron-experiment>.
+- Kaplan, 1992: <https://arxiv.org/abs/hep-lat/9206013>. Neuberger, 1997: <https://arxiv.org/pdf/hep-lat/9707022>.

@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 16:01Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with nine lines fixed, none worked by script, on what holds the balance (section 9AL), the result on spin one-half and exclusion as black boxes (section 9AK), the result on defects in the net, his idea from crystallography (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 16:05Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on what holds the balance (section 9AL), the result on spin one-half and exclusion as black boxes (section 9AK), the result on defects in the net, his idea from crystallography (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -330,6 +330,7 @@ The reasoning is in sections 8 and 9 of
 | What a voxel does, with nothing said of its inside (his "Thevenin equivalent circuit") | small signal about a bias; near one operating frequency; one voxel | port language: what flows in at each of four ports for what is put on them, at each frequency, sorted by the crystal's symmetry into three modes. The large-signal part comes in only through the bias | section 9AI | used: one electron needs the common mode open and the half mode shorted at one frequency |
 | What kinds of defect a net can have (his "how defects form in a lattice") | at rest; large at the defect, small far away; one place, line, sheet or ring | counting: what can be miscounted round a closed loop (a slip) and round a closed surface (a charge). Elasticity for the pull far away, Kirchhoff's current law for the ports | section 9AJ | used: only a breach of the current law counts round a point |
 | What spin one-half and exclusion ask of the ports, with nothing said of the inside | spin: small signal, at one contact. Exclusion: whole units, at one voxel | symmetry: a wave with half a unit of turning about its contact. The order of two hops, for the sign of a swap | section 9AK | used: spin fits in a linear equivalent circuit, exclusion does not |
+| What keeps the ports and the store in balance (his "flipping direction is a different action than regulating flow") | large signal at the voxel; at rest | a regulator leaves an error of the push over one plus the gain; a comparator leaves none below its threshold; a ladder of lines falls by a fixed factor a step | section 9AL | used: flip and not regulate; the ladder gives one light electron |
 | A pattern with a fast rate of its own, seen slowly | small; slow against the pattern's rate; bulk | the frame turning at the pattern's rate (the Park step of field-oriented control): what is left is a slow envelope with inertia $\hbar\Omega/v^2$, and that is Schrödinger's equation. In-step drive shifts the rate; drive a quarter turn ahead does work | section 9G | checked as an identity |
 | What links the count's side and the wave's side | any; one machine without loss | one constant both ways (torque constant equals back-EMF constant). For this hardware it is $\hbar/e$: volts for each radian a second (Josephson's relation) and newton-metres for each ampere | section 9G | $\hbar$ is an input; 510,999 volts at the electron's rest rate |
 | Where a rest rate comes from | small; at the rate; bulk | two partner waves with a link: their sum and difference (common and differential) modes sit at plus and minus the link's rate, and the gap is the energy to make a pair. Coupled-mode theory | section 9G | our net lacks the partner |
@@ -398,6 +399,7 @@ The reasoning is in sections 8 and 9 of
 | 44 | A voxel with four like ports that is open to the common mode and shorted to the half mode at one frequency, or the reverse, gives a net with exactly one electron, alike in every direction, whatever is inside | proved for a box without loss, alike under turns and mirrors, whose ports each pass one two-part wave; checked on 200 random boxes and three kinds of inside. That a voxel does this is not shown; the two-part wave, the sign and the filling are put in | `research/2026-12-24_the-voxel-as-a-black-box-open-to-one-mode-and-shorted-to-another-at-one-frequency-gives-exactly-one-electron-whatever-is-inside-and-nothing-at-small-signal-holds-the-balance_result.md` |
 | 45 | On the four-port net with one unit of flow on every contact, a port turned the wrong way leaves two breaches of the flow rule, whole, opposite and of equal weight; they act on each other by Coulomb's law and can be carried any distance apart with everything between in order | counts on a closed block of 128 voxels, static sums; that the medium keeps the flow rule, and in whole units, is put in; its field alone weighs $7\times10^{12}$ electrons while it stands at one voxel | `research/2026-12-24_defects-in-a-four-port-net-no-missing-voxel-slip-or-whirl-is-the-electron-but-a-port-turned-the-wrong-way-makes-a-pair-of-opposite-whole-charges-heavy-until-shared-over-the-net_result.md` |
 | 46 | Spin one-half needs a contact that passes half a unit of turning about its own axis, either way round; exclusion needs hops through two ports of one voxel to count opposite by their order. At the ports neither brings the other, but the medium's one electron needs both: without exclusion its sea falls to the lowest level | symmetry counts and levels of fixed nets; both statements are put in, and most of the lines were known by head | `research/2026-12-24_spin-one-half-and-exclusion-as-black-boxes-half-a-unit-of-turning-at-each-contact-and-a-sign-by-order-at-each-voxel-neither-brings-the-other-but-the-electron-needs-both_result.md` |
+| 47 | The balance can be held exactly by things that flip and not by things that regulate. Hardware that only flips gives at least four electrons on an even net. One electron is held by two hard stops on one rail, or by a row of waves side by side at each port, where the leftover falls to about 0.32 for each wave and about 29 waves reach the electron's weight, with the charge's own steady field put in | levels of fixed nets, a count, static sums to first order in the field; rows up to 8 worked, the rest carried on at the same factor; the stops and the row are put in | `research/2026-12-24_what-holds-the-balance-not-a-regulator-but-a-flip-hardware-that-only-flips-gives-at-least-four-electrons-and-one-is-held-by-two-hard-stops-on-one-rail-or-some-thirty-waves-side-by-side_result.md` |
 
 ## 6. What failed or is closed
 
@@ -450,6 +452,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | Holding the balance by anything in the voxel's small-signal response | **No,** for a lossless box whose ports each pass one two-part wave. The one exchange that would do it asks for a perfect absorber | row 44 above; section 9AI |
 | A missing voxel, a slip line, a wrong stacking or a whirl in the net, as the electron | **No.** None carries a whole number that can be read off round a point. Missing voxels act on each other as one over distance cubed; a whirl breaks no rule and can be undone ring by ring | section 9AJ |
 | Spin one-half bringing exclusion by itself at the ports, or the ports making light's speed the electron's top speed | **No.** All four combinations of the two signs can be written down; on like lines light runs 1.5 times as fast as the electron's limit | section 9AK |
+| A regulator that reads the load, exclusion by itself, or hysteresis at each step of a moving electron, as what holds the balance | **No.** The load gives no mark at the balance and the gain would be $4\times10^{14}$; exclusion's own stop does not balance unless charge pushed alike at all distances; a moving electron shows no threshold | section 9AL |
 
 ## 7. How the steps fit together
 
@@ -742,6 +745,9 @@ was kept for the parallel step and is unused.
 48. **May the half unit of turning at a contact be named as an input, as Planck's constant is?** (section 9AK)
     Or does the medium have to explain it? The same can be asked of the sign by order at a voxel. Both are put
     in today.
+
+49. **May a port pass a row of waves side by side, some thirty of them?** (section 9AL) That is what the unknown
+    part has to look like for one light electron that stays light. It says nothing of how the inside is made.
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -2482,18 +2488,35 @@ exclusion as black boxes. Not a ruling.
 
 **Both signs are still put in by hand.** Question 48 asks whether they may be named as inputs.
 
-## 9AL. What holds the balance: his go-ahead (nine lines fixed, none worked by script)
+## 9AL. What holds the balance: his go-ahead, his flip, and the step's result
 
-**Status, 2026-12-24, 16:01Z: defined; nine lines fixed; none worked by script, several known by head.** Test note:
-`research/2026-12-24_what-holds-the-balance-regulate-the-flow-flip-a-direction-a-mirror-rule-two-hard-stops-or-a-row-of-waves-definitions-and-tests_prereg.md`.
+**Status, 2026-12-24, 16:05Z: worked.** Nine lines, all hold; three are arithmetic and one was known by hand.
+Test note: `research/2026-12-24_what-holds-the-balance-regulate-the-flow-flip-a-direction-a-mirror-rule-two-hard-stops-or-a-row-of-waves-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_what-holds-the-balance-not-a-regulator-but-a-flip-hardware-that-only-flips-gives-at-least-four-electrons-and-one-is-held-by-two-hard-stops-on-one-rail-or-some-thirty-waves-side-by-side_result.md`.
 
 *Grant*, by a tap at 15:56Z: "Find what holds the balance". And typed at 15:57Z, of the port turned the wrong way:
 "Ah flipping direction is a different action than regulating flow, and could have hysterisis". Neither is a ruling.
 
-The leftover between ports and store is the electron's rest energy. Its size is calibrated. The question is why it
-does not wander, when the charge's own field pushes it a million million times its size. Five kinds of action are
-put to the test: regulating a flow, flipping between two settings, a mirror rule on the hardware, two hard stops
-that share one rail, and a row of waves side by side at each port.
+The leftover between ports and store is the electron's rest energy. Its size is calibrated. The question was why it
+does not wander, when the charge's own field pushes it a million million times its size.
+
+- **Flip, not regulate.** A regulator always leaves an error. It would need a gain of $4\times10^{14}$ and a gauge
+  that reads nought at the balance, and the load on a voxel gives none. A thing with two settings and nothing
+  between ignores any push below its threshold.
+- **Hardware that only flips gives at least four electrons,** by a count that holds for any number of waves on an even
+  net. Nature has one.
+- **One electron is held in two ways.** By two hard stops, ports and store, on one and the same rail. Or by a *row*
+  of waves side by side at each port, one hand stepping up the row and the other down.
+- **In the row the electron is light because of a count and not a trim.** Each wave added brings the leftover to
+  about 0.32 of what it was; about 29 waves reach the electron's weight. The charge's steady field moves that factor
+  from 0.30 to 0.32 and does nothing worse. Rows up to 8 were worked.
+- **Hysteresis cannot sit in the steps of a moving electron,** which follows pushes too weak for any threshold. It can
+  sit in the making of a pair, which has a threshold and gives the energy back whole.
+- **A demand from gravity's side:** if ports and store are separate hardware, a squeeze has to change both alike to a
+  part in $10^{21}$ or so. For the row it is a part in $4\times10^8$.
+- **Exclusion by itself is not the stop.** It is a hard stop, but charge would have to push alike at all distances.
+
+**Put in by hand:** the stops, the rail and the row. Nothing on the branch yet gives a voxel a row (question 49).
 
 ## 10. How far to trust it
 
@@ -2795,3 +2818,5 @@ document doesn't have to be one page."
   a row in section 4A and question 48 added.
 - **2026-12-24, 16:01Z by the clock as read now.** Section 9AL added: what holds the balance, at his word. Nine lines
   fixed, none worked by script.
+- **2026-12-24, 16:05Z by the clock as read now.** Section 9AL filled from the result; row 47, a row in section 6,
+  a row in section 4A and question 49 added.

@@ -1,0 +1,24 @@
+{
+ "standing in step, eight patterns": [
+  8,
+  8,
+  8,
+  8,
+  8,
+  8,
+  8,
+  8
+ ],
+ "patterns tried": 390625,
+ "allowed": 12481,
+ "least number of electrons": 4,
+ "counts met": [
+  4,
+  6,
+  8,
+  10,
+  12,
+  16
+ ],
+ "all at the middle, least": 4
+}

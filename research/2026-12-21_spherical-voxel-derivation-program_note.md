@@ -1490,3 +1490,7 @@ Spin one-half is half a unit of turning at each contact, either way round; exclu
 **2026-12-24, 16:01Z, what holds the balance: test note.**
 `research/2026-12-24_what-holds-the-balance-regulate-the-flow-flip-a-direction-a-mirror-rule-two-hard-stops-or-a-row-of-waves-definitions-and-tests_prereg.md`.
 Nine lines fixed, none worked by script; several known by head and said so.
+
+**2026-12-24, 16:05Z, what holds the balance: result.**
+`research/2026-12-24_what-holds-the-balance-not-a-regulator-but-a-flip-hardware-that-only-flips-gives-at-least-four-electrons-and-one-is-held-by-two-hard-stops-on-one-rail-or-some-thirty-waves-side-by-side_result.md`.
+A flip and not a regulator. Hardware that only flips gives at least four electrons; one electron is held by two hard stops on one rail, or by some thirty waves side by side at each port, where its weight is a fixed factor to the power of a count. Stops and row are put in. Nine lines hold.

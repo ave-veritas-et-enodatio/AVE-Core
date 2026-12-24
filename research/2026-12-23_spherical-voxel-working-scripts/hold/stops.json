@@ -1,0 +1,123 @@
+{
+ "1, 3.1": {
+  "four in the middle": 2.7755575615628914e-16,
+  "the next": 1.9999999999999998,
+  "least at the other seven": 1.8983849732869356,
+  "least anywhere else": 0.7050754281229902,
+  "least gap of the ports' own medium": 0.9000000000060738,
+  "speed unevenness": 7.407332613951212e-08
+ },
+ "1, 3.3": {
+  "four in the middle": 2.7755575615628914e-16,
+  "the next": 1.9999999999999998,
+  "least at the other seven": 1.9075123967706815,
+  "least anywhere else": 0.8507394459127906,
+  "least gap of the ports' own medium": 0.700000000011416,
+  "speed unevenness": 7.40739518612088e-08
+ },
+ "1, 3.5": {
+  "four in the middle": 2.7755575615628914e-16,
+  "the next": 1.9999999999999998,
+  "least at the other seven": 1.915554783968873,
+  "least anywhere else": 1.0387661035858233,
+  "least gap of the ports' own medium": 0.5000000000210307,
+  "speed unevenness": 7.407363233902231e-08
+ },
+ "1, 3.7": {
+  "four in the middle": 2.7755575615628914e-16,
+  "the next": 1.9999999999999998,
+  "least at the other seven": 1.9226635058949246,
+  "least anywhere else": 1.2614805833258431,
+  "least gap of the ports' own medium": 0.3000000000434652,
+  "speed unevenness": 7.407312407892164e-08
+ },
+ "1, 3.9": {
+  "four in the middle": 2.7755575615628914e-16,
+  "the next": 1.9999999999999998,
+  "least at the other seven": 1.928967059031843,
+  "least anywhere else": 1.4828794001931176,
+  "least gap of the ports' own medium": 0.10000000015563826,
+  "speed unevenness": 7.406425228673186e-08
+ },
+ "1.5, 3.1": {
+  "four in the middle": 2.7755575615628914e-16,
+  "the next": 1.9999999999999998,
+  "least at the other seven": 1.8258474474950803,
+  "least anywhere else": 0.8902859305057378,
+  "least gap of the ports' own medium": 0.9000000000294435,
+  "speed unevenness": 7.407382707214083e-08
+ },
+ "1.5, 3.3": {
+  "four in the middle": 2.7755575615628914e-16,
+  "the next": 1.9999999999999998,
+  "least at the other seven": 1.838341068938335,
+  "least anywhere else": 1.0174839214718736,
+  "least gap of the ports' own medium": 0.7000000000414628,
+  "speed unevenness": 7.407344915222325e-08
+ },
+ "1.5, 3.5": {
+  "four in the middle": 2.7755575615628914e-16,
+  "the next": 1.9999999999999998,
+  "least at the other seven": 1.8497255556398255,
+  "least anywhere else": 1.1615743840965176,
+  "least gap of the ports' own medium": 0.5000000000630945,
+  "speed unevenness": 7.407325863795222e-08
+ },
+ "1.5, 3.7": {
+  "four in the middle": 2.7755575615628914e-16,
+  "the next": 1.9999999999999998,
+  "least at the other seven": 1.8601046427756824,
+  "least anywhere else": 1.3143419737029627,
+  "least gap of the ports' own medium": 0.30000000011357436,
+  "speed unevenness": 7.407156021876915e-08
+ },
+ "1.5, 3.9": {
+  "four in the middle": 2.7755575615628914e-16,
+  "the next": 1.9999999999999998,
+  "least at the other seven": 1.8695739838057615,
+  "least anywhere else": 1.4606891548293541,
+  "least gap of the ports' own medium": 0.10000000036596222,
+  "speed unevenness": 7.405158375384246e-08
+ },
+ "3, 3.1": {
+  "four in the middle": 2.7755575615628914e-16,
+  "the next": 1.9999999999999998,
+  "least at the other seven": 1.678347647171014,
+  "least anywhere else": 1.1395192285959497,
+  "least gap of the ports' own medium": 0.9000000001556405,
+  "speed unevenness": 7.40727212900083e-08
+ },
+ "3, 3.3": {
+  "four in the middle": 2.7755575615628914e-16,
+  "the next": 1.9999999999999998,
+  "least at the other seven": 1.6911679180495418,
+  "least anywhere else": 1.2148785816071765,
+  "least gap of the ports' own medium": 0.7000000002037132,
+  "speed unevenness": 7.407198854281205e-08
+ },
+ "3, 3.5": {
+  "four in the middle": 2.7755575615628914e-16,
+  "the next": 1.9999999999999998,
+  "least at the other seven": 1.7034727109528813,
+  "least anywhere else": 1.2906885047103462,
+  "least gap of the ports' own medium": 0.5000000002902468,
+  "speed unevenness": 7.407005453430315e-08
+ },
+ "3, 3.7": {
+  "four in the middle": 2.7755575615628914e-16,
+  "the next": 1.9999999999999998,
+  "least at the other seven": 1.7152723660273401,
+  "least anywhere else": 1.3655546381534684,
+  "least gap of the ports' own medium": 0.3000000004921568,
+  "speed unevenness": 7.406353952355005e-08
+ },
+ "3, 3.9": {
+  "four in the middle": 2.7755575615628914e-16,
+  "the next": 1.9999999999999998,
+  "least at the other seven": 1.7265786593864028,
+  "least anywhere else": 1.4379075370770833,
+  "least gap of the ports' own medium": 0.10000000150171708,
+  "speed unevenness": 7.398336143715767e-08
+ },
+ "rails one per cent apart": 0.009999999999999787
+}

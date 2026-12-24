@@ -1,0 +1,28 @@
+{
+ "1.0": {
+  "leftover, hops": 1.7264033740965655e-15,
+  "gain of a regulator, to a hundredth": 444001379041085.94,
+  "gain of a soft stop": 17.342941652769493,
+  "hop, eV": 2.9599047225414975e+20,
+  "ports and store alike to": 4.316008435241414e-22
+ },
+ "1.5": {
+  "leftover, hops": 2.5896050611448486e-15,
+  "gain of a regulator, to a hundredth": 378988649271279.0,
+  "gain of a soft stop": 17.140209098715413,
+  "hop, eV": 1.9732698150276648e+20,
+  "ports and store alike to": 6.474012652862121e-22
+ },
+ "3.0": {
+  "leftover, hops": 5.179210122289697e-15,
+  "gain of a regulator, to a hundredth": 273161642730625.38,
+  "gain of a soft stop": 16.79363550843544,
+  "hop, eV": 9.866349075138324e+19,
+  "ports and store alike to": 1.2948025305724243e-21
+ },
+ "row": {
+  "waves, no field": 28.233807277740322,
+  "alike to": 2.4710603559113375e-09
+ },
+ "threshold a contact, eV": 5e-39
+}
