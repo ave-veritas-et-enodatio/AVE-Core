@@ -1450,3 +1450,7 @@ All one way, the medium holds exactly one electron with the right inertia and ma
 **2026-12-24, 14:45Z, four alike ports balanced against the voxel's own store: test note.**
 `research/2026-12-24_four-alike-ports-balanced-against-the-voxels-own-store-is-there-exactly-one-electron-with-one-speed-in-every-direction-and-nothing-set-for-it-definitions-and-tests_prereg.md`.
 Eight lines fixed, none worked by script; several known by head and said so.
+
+**2026-12-24, 14:50Z, four alike ports balanced against the voxel's own store: result.**
+`research/2026-12-24_four-alike-ports-balanced-against-the-voxels-own-store-give-one-electron-even-in-every-direction-with-light-free-but-the-voxel-needs-two-inside-states-and-nothing-holds-the-balance_result.md`.
+One electron, one speed and $g=2$ in every direction, light even, and no ripple, twist or further hop. Each voxel needs two inside states, and nothing holds the balance that sets the weight. All eight lines hold; most could hardly fail.

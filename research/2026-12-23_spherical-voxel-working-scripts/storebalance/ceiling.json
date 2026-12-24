@@ -1,0 +1,102 @@
+{
+ "electron_energy_eV": 2300000000000000.0,
+ "light_energy_eV": 3320000000000000.0,
+ "0.5": {
+  "cube_axis": {
+   "electron_keeps_its_energy_m": 1.167375426057909e-32,
+   "light_arrives_whole_m": null
+  },
+  "face_diagonal": {
+   "electron_keeps_its_energy_m": 1.2479767252689653e-32,
+   "light_arrives_whole_m": null
+  },
+  "port": {
+   "electron_keeps_its_energy_m": 1.278795632401951e-32,
+   "light_arrives_whole_m": null
+  }
+ },
+ "0.75": {
+  "cube_axis": {
+   "electron_keeps_its_energy_m": 1.9063137186444115e-32,
+   "light_arrives_whole_m": null
+  },
+  "face_diagonal": {
+   "electron_keeps_its_energy_m": 2.334747723320982e-32,
+   "light_arrives_whole_m": null
+  },
+  "port": {
+   "electron_keeps_its_energy_m": 2.5575879761766e-32,
+   "light_arrives_whole_m": null
+  }
+ },
+ "1.0": {
+  "cube_axis": {
+   "electron_keeps_its_energy_m": 2.9532478965424924e-32,
+   "light_arrives_whole_m": null
+  },
+  "face_diagonal": {
+   "electron_keeps_its_energy_m": 6.603662060402254e-32,
+   "light_arrives_whole_m": null
+  },
+  "port": {
+   "electron_keeps_its_energy_m": 1.4214345187494792e-31,
+   "light_arrives_whole_m": null
+  }
+ },
+ "1.5": {
+  "cube_axis": {
+   "electron_keeps_its_energy_m": 1.4856791862920874e-31,
+   "light_arrives_whole_m": null
+  },
+  "face_diagonal": {
+   "electron_keeps_its_energy_m": 8.547678964230938e-31,
+   "light_arrives_whole_m": null
+  },
+  "port": {
+   "electron_keeps_its_energy_m": null,
+   "light_arrives_whole_m": null
+  }
+ },
+ "2.0": {
+  "cube_axis": {
+   "electron_keeps_its_energy_m": 3.1302686739979628e-31,
+   "light_arrives_whole_m": null
+  },
+  "face_diagonal": {
+   "electron_keeps_its_energy_m": null,
+   "light_arrives_whole_m": 6.078996637965729e-31
+  },
+  "port": {
+   "electron_keeps_its_energy_m": null,
+   "light_arrives_whole_m": 2.8916640743240114e-31
+  }
+ },
+ "3.0": {
+  "cube_axis": {
+   "electron_keeps_its_energy_m": 7.570637553625929e-31,
+   "light_arrives_whole_m": null
+  },
+  "face_diagonal": {
+   "electron_keeps_its_energy_m": null,
+   "light_arrives_whole_m": 2.5152766668907595e-31
+  },
+  "port": {
+   "electron_keeps_its_energy_m": null,
+   "light_arrives_whole_m": 1.8296040546033686e-31
+  }
+ },
+ "5.0": {
+  "cube_axis": {
+   "electron_keeps_its_energy_m": 2.1673322736205923e-30,
+   "light_arrives_whole_m": null
+  },
+  "face_diagonal": {
+   "electron_keeps_its_energy_m": null,
+   "light_arrives_whole_m": 1.9907165267683563e-31
+  },
+  "port": {
+   "electron_keeps_its_energy_m": null,
+   "light_arrives_whole_m": 1.5647487031974547e-31
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "0.3": {
+  "levels_at_the_middle": [
+   -8.0,
+   -8.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   8.0,
+   8.0
+  ],
+  "grid_least_places": 1,
+  "searches": 41,
+  "ends_at_nought": 41,
+  "farthest_of_them_from_the_middle": 4.622876708502533e-11,
+  "other_ends": [],
+  "least_other_end": null,
+  "up_and_down_alike": 1.509903313490213e-14,
+  "relation_error": 1.1546319456101628e-14,
+  "least_level_beyond_half_a_unit_of_momentum": 0.26064864274914235,
+  "face_place_level": 2.044749683231335,
+  "face_place_closes_at_M": 1.9078784028338913,
+  "level_there_at_that_M": -1.203727738121312e-17
+ },
+ "1.0": {
+  "levels_at_the_middle": [
+   -8.0,
+   -8.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   8.0,
+   8.0
+  ],
+  "grid_least_places": 1,
+  "searches": 41,
+  "ends_at_nought": 41,
+  "farthest_of_them_from_the_middle": 5.639580769246145e-12,
+  "other_ends": [],
+  "least_other_end": null,
+  "up_and_down_alike": 1.1546319456101628e-14,
+  "relation_error": 9.769962616701378e-15,
+  "least_level_beyond_half_a_unit_of_momentum": 0.6817048221455226,
+  "face_place_level": 2.4721359549995787,
+  "face_place_closes_at_M": null
+ },
+ "1.5": {
+  "levels_at_the_middle": [
+   -8.0,
+   -8.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   8.0,
+   8.0
+  ],
+  "grid_least_places": 1,
+  "searches": 41,
+  "ends_at_nought": 41,
+  "farthest_of_them_from_the_middle": 1.2505718256870309e-12,
+  "other_ends": [],
+  "least_other_end": null,
+  "up_and_down_alike": 1.4210854715202004e-14,
+  "relation_error": 1.3322676295501878e-14,
+  "least_level_beyond_half_a_unit_of_momentum": 1.0046334187292167,
+  "face_place_level": 2.9999999999999987,
+  "face_place_closes_at_M": null
+ },
+ "3.0": {
+  "levels_at_the_middle": [
+   -8.0,
+   -8.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   8.0,
+   8.0
+  ],
+  "grid_least_places": 13,
+  "searches": 53,
+  "ends_at_nought": 13,
+  "farthest_of_them_from_the_middle": 1.4908513137357897e-12,
+  "other_ends": [
+   3.83861
+  ],
+  "least_other_end": 3.8386062118756548,
+  "up_and_down_alike": 1.9539925233402755e-14,
+  "relation_error": 1.1546319456101628e-14,
+  "least_level_beyond_half_a_unit_of_momentum": 1.9851076167160204,
+  "face_place_level": 5.211102550927979,
+  "face_place_closes_at_M": null
+ }
+}

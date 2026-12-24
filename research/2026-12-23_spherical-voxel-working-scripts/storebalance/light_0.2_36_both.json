@@ -1,0 +1,25 @@
+{
+ "leftover": 0.2,
+ "points_a_side": 36,
+ "swap": 1.5,
+ "electric": [
+  0.005388149491800541,
+  0.005388149880309505,
+  0.005388149880309507
+ ],
+ "electric_uneven": 7.210433708403493e-08,
+ "even_angle_does_nothing": [
+  -1.1791607881089794e-10,
+  -1.1791608401506837e-10,
+  -1.1791608661715358e-10
+ ],
+ "magnetic": {
+  "q cube axis, push cube axis": 0.00484660897022133,
+  "q cube axis, push diagonal": 0.004846639791832874,
+  "q port, push diagonal": 0.0048465760885691165,
+  "q port, push other": 0.00484657608857332,
+  "q diagonal, push cube axis": 0.004846611068517726,
+  "q diagonal, push diagonal": 0.004846580064528446
+ },
+ "magnetic_uneven": 1.3143911427546746e-05
+}

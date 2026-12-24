@@ -1,0 +1,62 @@
+{
+ "0.3": {
+  "units_on_each_kind": [
+   2.0000000000000036,
+   2.000000000000003
+  ],
+  "share_in_the_plain_state": 0.021495766423950926,
+  "spin": 4.440892098500626e-16,
+  "mirror_error": 9.992007221626409e-16,
+  "center_error": 0.0,
+  "hands": {
+   "voxel_turns_one_into_other": 4.099999999999999,
+   "left_steered_plus_right_steered": 1.113606002252634e-16,
+   "plain_hop_keeping_hand": 1.113606002252634e-16
+  }
+ },
+ "1.0": {
+  "units_on_each_kind": [
+   1.9999999999999936,
+   1.9999999999999933
+  ],
+  "share_in_the_plain_state": 0.143478653532013,
+  "spin": 2.3314683517128287e-15,
+  "mirror_error": 8.881784197001252e-16,
+  "center_error": 0.0,
+  "hands": {
+   "voxel_turns_one_into_other": 4.099999999999999,
+   "left_steered_plus_right_steered": 3.3306690738754696e-16,
+   "plain_hop_keeping_hand": 3.3306690738754696e-16
+  }
+ },
+ "1.5": {
+  "units_on_each_kind": [
+   2.000000000000002,
+   2.000000000000002
+  ],
+  "share_in_the_plain_state": 0.2261067600920292,
+  "spin": 2.1094237467877974e-15,
+  "mirror_error": 1.4432899320127035e-15,
+  "center_error": 0.0,
+  "hands": {
+   "voxel_turns_one_into_other": 4.099999999999999,
+   "left_steered_plus_right_steered": 2.220446049250313e-16,
+   "plain_hop_keeping_hand": 2.220446049250313e-16
+  }
+ },
+ "3.0": {
+  "units_on_each_kind": [
+   1.9999999999999987,
+   1.9999999999999991
+  ],
+  "share_in_the_plain_state": 0.39694846325106103,
+  "spin": 3.9968028886505635e-15,
+  "mirror_error": 1.7772239894833365e-15,
+  "center_error": 0.0,
+  "hands": {
+   "voxel_turns_one_into_other": 4.099999999999999,
+   "left_steered_plus_right_steered": 1.1102230246251565e-16,
+   "plain_hop_keeping_hand": 1.1102230246251565e-16
+  }
+ }
+}
