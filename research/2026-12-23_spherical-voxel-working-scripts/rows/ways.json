@@ -1,0 +1,437 @@
+[
+ {
+  "evenness": 1.0,
+  "rolling": 0.0,
+  "seed": 0,
+  "turned_by_the_contact": {
+   "share": 1.0000000000000004,
+   "plain_share": 1.1303308925905445e-29,
+   "one_phase": 1.0000000000000002,
+   "hop": 0.653860471958679
+  },
+  "as_the_last_one": {
+   "share": 1.0000000000000002,
+   "plain_share": 6.140295534794446e-29,
+   "one_phase": 1.0,
+   "hop": 0.2179534906528932
+  },
+  "from_the_contact_alone": {
+   "share": 5.776071226994299e-31,
+   "plain_share": 1.0,
+   "one_phase": 1.0,
+   "hop": 0.5276919583942922
+  },
+  "square_to_both": {
+   "share": 1.021133788989851e-30,
+   "plain_share": 1.0,
+   "one_phase": 1.0,
+   "hop": 0.7397083095017415
+  }
+ },
+ {
+  "evenness": 1.0,
+  "rolling": 0.0,
+  "seed": 1,
+  "turned_by_the_contact": {
+   "share": 1.0,
+   "plain_share": 2.750710590180542e-30,
+   "one_phase": 0.9999999999999996,
+   "hop": 0.6538604719586789
+  },
+  "as_the_last_one": {
+   "share": 1.0,
+   "plain_share": 8.465334716944429e-30,
+   "one_phase": 0.9999999999999997,
+   "hop": 0.217953490652893
+  },
+  "from_the_contact_alone": {
+   "share": 1.0281764046401537e-30,
+   "plain_share": 1.0,
+   "one_phase": 1.0,
+   "hop": 0.5276919583942931
+  },
+  "square_to_both": {
+   "share": 8.692922932743508e-31,
+   "plain_share": 1.0,
+   "one_phase": 1.0,
+   "hop": 0.7397083095017429
+  }
+ },
+ {
+  "evenness": 1.0,
+  "rolling": 0.0,
+  "seed": 2,
+  "turned_by_the_contact": {
+   "share": 1.0000000000000004,
+   "plain_share": 2.733840316018462e-29,
+   "one_phase": 0.9999999999999999,
+   "hop": 0.6538604719586777
+  },
+  "as_the_last_one": {
+   "share": 1.0000000000000007,
+   "plain_share": 1.1944897389866952e-29,
+   "one_phase": 1.0000000000000002,
+   "hop": 0.21795349065289255
+  },
+  "from_the_contact_alone": {
+   "share": 5.42763697715864e-30,
+   "plain_share": 1.0,
+   "one_phase": 1.0,
+   "hop": 0.5276919583942923
+  },
+  "square_to_both": {
+   "share": 1.7508965817624936e-30,
+   "plain_share": 1.0,
+   "one_phase": 1.0,
+   "hop": 0.7397083095017422
+  }
+ },
+ {
+  "evenness": 1.0,
+  "rolling": 0.0,
+  "seed": 3,
+  "turned_by_the_contact": {
+   "share": 1.0000000000000002,
+   "plain_share": 4.254394839928376e-30,
+   "one_phase": 1.0000000000000002,
+   "hop": 0.6538604719586781
+  },
+  "as_the_last_one": {
+   "share": 1.0,
+   "plain_share": 4.069880439480011e-29,
+   "one_phase": 0.9999999999999999,
+   "hop": 0.21795349065289216
+  },
+  "from_the_contact_alone": {
+   "share": 9.484375877610575e-30,
+   "plain_share": 1.0,
+   "one_phase": 0.9999999999999998,
+   "hop": 0.527691958394293
+  },
+  "square_to_both": {
+   "share": 1.428346398457179e-29,
+   "plain_share": 1.0,
+   "one_phase": 1.0,
+   "hop": 0.7397083095017422
+  }
+ },
+ {
+  "evenness": 1.0,
+  "rolling": 0.0,
+  "seed": 4,
+  "turned_by_the_contact": {
+   "share": 1.0000000000000007,
+   "plain_share": 3.920956348724958e-29,
+   "one_phase": 1.0000000000000002,
+   "hop": 0.6538604719586838
+  },
+  "as_the_last_one": {
+   "share": 1.0000000000000002,
+   "plain_share": 1.432424797304135e-30,
+   "one_phase": 1.0,
+   "hop": 0.21795349065289407
+  },
+  "from_the_contact_alone": {
+   "share": 4.8418583363898363e-29,
+   "plain_share": 1.0,
+   "one_phase": 0.9999999999999998,
+   "hop": 0.5276919583942936
+  },
+  "square_to_both": {
+   "share": 4.8304322281683394e-29,
+   "plain_share": 1.0,
+   "one_phase": 1.0,
+   "hop": 0.7397083095017432
+  }
+ },
+ {
+  "evenness": 0.9,
+  "rolling": 0.0,
+  "seed": 0,
+  "turned_by_the_contact": {
+   "share": 0.9999902448662579,
+   "plain_share": 2.964829635017757e-10,
+   "one_phase": 1.0000000000000002,
+   "hop": 0.6266264950999744
+  },
+  "as_the_last_one": {
+   "share": 0.9783622992737461,
+   "plain_share": 1.5249300237061633e-06,
+   "one_phase": 1.0,
+   "hop": 0.187867412420607
+  },
+  "from_the_contact_alone": {
+   "share": 4.902241985532997e-09,
+   "plain_share": 0.9987546403342727,
+   "one_phase": 1.0,
+   "hop": 0.545557641478787
+  },
+  "square_to_both": {
+   "share": 4.8285429196957424e-09,
+   "plain_share": 0.9987662788178471,
+   "one_phase": 1.0,
+   "hop": 0.7178523136586055
+  }
+ },
+ {
+  "evenness": 0.9,
+  "rolling": 0.0,
+  "seed": 1,
+  "turned_by_the_contact": {
+   "share": 0.99999362671645,
+   "plain_share": 3.1060618090094785e-08,
+   "one_phase": 1.0,
+   "hop": 0.6281611165662789
+  },
+  "as_the_last_one": {
+   "share": 0.9821052897258266,
+   "plain_share": 2.7731125032484266e-07,
+   "one_phase": 0.9999999999999998,
+   "hop": 0.18811566570975818
+  },
+  "from_the_contact_alone": {
+   "share": 2.1341298923544383e-08,
+   "plain_share": 0.9991283015555265,
+   "one_phase": 1.0,
+   "hop": 0.5471592737291957
+  },
+  "square_to_both": {
+   "share": 2.1108976760496378e-08,
+   "plain_share": 0.9991379034359646,
+   "one_phase": 1.0,
+   "hop": 0.7200671467720603
+  }
+ },
+ {
+  "evenness": 0.9,
+  "rolling": 0.0,
+  "seed": 2,
+  "turned_by_the_contact": {
+   "share": 0.9999926580333415,
+   "plain_share": 2.2773890772346796e-09,
+   "one_phase": 0.9999999999999999,
+   "hop": 0.6287208879744677
+  },
+  "as_the_last_one": {
+   "share": 0.9788827994666786,
+   "plain_share": 5.694407401232767e-11,
+   "one_phase": 0.9999999999999996,
+   "hop": 0.18815846151175636
+  },
+  "from_the_contact_alone": {
+   "share": 7.579831954165056e-10,
+   "plain_share": 0.9990221949322523,
+   "one_phase": 1.0,
+   "hop": 0.5449428123393218
+  },
+  "square_to_both": {
+   "share": 7.551946021469396e-10,
+   "plain_share": 0.9990331329979958,
+   "one_phase": 1.0,
+   "hop": 0.7169738202062134
+  }
+ },
+ {
+  "evenness": 0.9,
+  "rolling": 0.0,
+  "seed": 3,
+  "turned_by_the_contact": {
+   "share": 0.9999922924750703,
+   "plain_share": 1.183677402170534e-08,
+   "one_phase": 1.0,
+   "hop": 0.6281485683152906
+  },
+  "as_the_last_one": {
+   "share": 0.9789687035916241,
+   "plain_share": 3.2911316841241687e-07,
+   "one_phase": 1.0,
+   "hop": 0.187622080524181
+  },
+  "from_the_contact_alone": {
+   "share": 1.0295564383506452e-08,
+   "plain_share": 0.9990008506704611,
+   "one_phase": 1.0,
+   "hop": 0.5416522928911077
+  },
+  "square_to_both": {
+   "share": 1.0243133400075403e-08,
+   "plain_share": 0.9990113480858483,
+   "one_phase": 0.9999999999999998,
+   "hop": 0.7125602718011677
+  }
+ },
+ {
+  "evenness": 0.9,
+  "rolling": 0.0,
+  "seed": 4,
+  "turned_by_the_contact": {
+   "share": 0.9999913494327088,
+   "plain_share": 9.113625772472841e-08,
+   "one_phase": 1.0,
+   "hop": 0.6245866642463186
+  },
+  "as_the_last_one": {
+   "share": 0.9796738731200866,
+   "plain_share": 4.865038014622855e-07,
+   "one_phase": 1.0,
+   "hop": 0.18712445893893148
+  },
+  "from_the_contact_alone": {
+   "share": 1.012058837387924e-07,
+   "plain_share": 0.9988979108192341,
+   "one_phase": 1.0000000000000002,
+   "hop": 0.5459357258822035
+  },
+  "square_to_both": {
+   "share": 1.0029377206088003e-07,
+   "plain_share": 0.998909695336565,
+   "one_phase": 1.0,
+   "hop": 0.7183348405749088
+  }
+ },
+ {
+  "evenness": 2.0,
+  "rolling": 3.0,
+  "seed": 0,
+  "turned_by_the_contact": {
+   "share": 7.198724509610396e-05,
+   "plain_share": 0.99544751392596,
+   "one_phase": 0.9999999999999998,
+   "hop": 1.1350676119840286
+  },
+  "as_the_last_one": {
+   "share": 7.198724509610396e-05,
+   "plain_share": 0.99544751392596,
+   "one_phase": 0.9999999999999998,
+   "hop": 0.5675338059920143
+  },
+  "from_the_contact_alone": {
+   "share": 0.9857106201923679,
+   "plain_share": 1.9479816869628e-06,
+   "one_phase": 1.0,
+   "hop": 0.5704033130515849
+  },
+  "square_to_both": {
+   "share": 0.9874658996283208,
+   "plain_share": 2.3984001756903777e-06,
+   "one_phase": 0.9999999999999999,
+   "hop": 0.584957608951243
+  }
+ },
+ {
+  "evenness": 2.0,
+  "rolling": 3.0,
+  "seed": 1,
+  "turned_by_the_contact": {
+   "share": 6.684406441683458e-05,
+   "plain_share": 0.9991337003187188,
+   "one_phase": 1.0000000000000004,
+   "hop": 1.1445848258143791
+  },
+  "as_the_last_one": {
+   "share": 6.684406441683458e-05,
+   "plain_share": 0.9991337003187188,
+   "one_phase": 1.0000000000000004,
+   "hop": 0.5722924129071896
+  },
+  "from_the_contact_alone": {
+   "share": 0.9989226255130623,
+   "plain_share": 6.910576366842962e-07,
+   "one_phase": 1.0000000000000002,
+   "hop": 0.6376992128032033
+  },
+  "square_to_both": {
+   "share": 0.9991273878589038,
+   "plain_share": 7.69082709073179e-07,
+   "one_phase": 1.0000000000000002,
+   "hop": 0.6662359270348028
+  }
+ },
+ {
+  "evenness": 2.0,
+  "rolling": 3.0,
+  "seed": 2,
+  "turned_by_the_contact": {
+   "share": 0.0005432523820607344,
+   "plain_share": 0.9787966161674555,
+   "one_phase": 1.0,
+   "hop": 0.921043366491373
+  },
+  "as_the_last_one": {
+   "share": 0.0005432523820607344,
+   "plain_share": 0.9787966161674555,
+   "one_phase": 1.0,
+   "hop": 0.4605216832456865
+  },
+  "from_the_contact_alone": {
+   "share": 0.9598130340981702,
+   "plain_share": 1.4348848227514624e-05,
+   "one_phase": 0.9999999999999999,
+   "hop": 0.6042950510689132
+  },
+  "square_to_both": {
+   "share": 0.9623086033168705,
+   "plain_share": 1.7291436670485945e-05,
+   "one_phase": 0.9999999999999999,
+   "hop": 0.6209662979926933
+  }
+ },
+ {
+  "evenness": 2.0,
+  "rolling": 3.0,
+  "seed": 3,
+  "turned_by_the_contact": {
+   "share": 0.00014601697077755657,
+   "plain_share": 0.9957045149343229,
+   "one_phase": 1.0,
+   "hop": 1.135839389752335
+  },
+  "as_the_last_one": {
+   "share": 0.00014601697077755657,
+   "plain_share": 0.9957045149343229,
+   "one_phase": 1.0,
+   "hop": 0.5679196948761674
+  },
+  "from_the_contact_alone": {
+   "share": 0.989368730354553,
+   "plain_share": 1.131816866407401e-05,
+   "one_phase": 0.9999999999999999,
+   "hop": 0.6222120969555981
+  },
+  "square_to_both": {
+   "share": 0.990791806194029,
+   "plain_share": 1.1652775367897598e-05,
+   "one_phase": 1.0,
+   "hop": 0.6441167219872936
+  }
+ },
+ {
+  "evenness": 2.0,
+  "rolling": 3.0,
+  "seed": 4,
+  "turned_by_the_contact": {
+   "share": 0.00011673617508874633,
+   "plain_share": 0.9976677214352736,
+   "one_phase": 0.9999999999999999,
+   "hop": 1.1608539909820943
+  },
+  "as_the_last_one": {
+   "share": 0.00011673617508874633,
+   "plain_share": 0.9976677214352736,
+   "one_phase": 0.9999999999999999,
+   "hop": 0.5804269954910471
+  },
+  "from_the_contact_alone": {
+   "share": 0.994570449844631,
+   "plain_share": 9.120754362911442e-06,
+   "one_phase": 0.9999999999999998,
+   "hop": 0.6362726137272328
+  },
+  "square_to_both": {
+   "share": 0.9953593866491124,
+   "plain_share": 9.24406128340044e-06,
+   "one_phase": 1.0000000000000002,
+   "hop": 0.6631867664237138
+  }
+ }
+]

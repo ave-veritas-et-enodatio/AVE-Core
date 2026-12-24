@@ -1,0 +1,30 @@
+{
+ "evenness": 0.5,
+ "keep": 32,
+ "reads_same_backward": 0.9999972275402855,
+ "backward_twice": -1.0000000000000002,
+ "memory_after_one_repeat": 0.46692150273342137,
+ "memory_length": 10.504282727407162,
+ "standing_unit": 0.002482133709657921,
+ "energy_per_contact": -2.8755646542967597,
+ "largest_weights": [
+  0.694714,
+  0.69287,
+  0.121631,
+  0.121374,
+  0.057919,
+  0.057855
+ ],
+ "unpaired_share": 1.734253632799866e-06,
+ "smallest_weight": 0.00016513449618558084,
+ "ports": [
+  3,
+  1,
+  0,
+  2,
+  1,
+  0,
+  3,
+  0
+ ]
+}

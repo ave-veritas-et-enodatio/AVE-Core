@@ -1,0 +1,172 @@
+{
+ "four_ports_8_voxels": {
+  "ports_of_a_voxel": 4,
+  "product_round_a_voxel": 1,
+  "contacts_through_flat_cuts_voxels": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "contacts_through_flat_cuts_gaps": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "every_cut_even": true
+ },
+ "four_ports_64_voxels": {
+  "ports_of_a_voxel": 4,
+  "product_round_a_voxel": 1,
+  "contacts_through_flat_cuts_voxels": [
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16
+  ],
+  "contacts_through_flat_cuts_gaps": [
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16
+  ],
+  "every_cut_even": true
+ },
+ "four_ports_216_voxels": {
+  "ports_of_a_voxel": 4,
+  "product_round_a_voxel": 1,
+  "contacts_through_flat_cuts_voxels": [
+   36,
+   36,
+   36,
+   36,
+   36,
+   36,
+   36,
+   36,
+   36,
+   36,
+   36,
+   36
+  ],
+  "contacts_through_flat_cuts_gaps": [
+   36,
+   36,
+   36,
+   36,
+   36,
+   36,
+   36,
+   36,
+   36,
+   36,
+   36,
+   36
+  ],
+  "every_cut_even": true
+ },
+ "three_ports": {
+  "ports_of_a_voxel": 3,
+  "product_round_a_voxel": -1
+ },
+ "parted_of_the_last_step": {
+  "columns": [
+   "rule",
+   "fluxoids parked in the neck",
+   "swap",
+   "full turn, real part",
+   "full turn, the part out of line"
+  ],
+  "rows": [
+   [
+    "plain",
+    0.0,
+    1,
+    1.0,
+    0.0
+   ],
+   [
+    "plain",
+    0.16666666666666666,
+    1,
+    0.5,
+    0.866025403784
+   ],
+   [
+    "plain",
+    0.3333333333333333,
+    1,
+    -0.5,
+    0.866025403784
+   ],
+   [
+    "plain",
+    0.5,
+    1,
+    -1.0,
+    0.0
+   ],
+   [
+    "sign",
+    0.0,
+    -1,
+    -1.0,
+    -0.0
+   ],
+   [
+    "sign",
+    0.16666666666666666,
+    -1,
+    -0.5,
+    -0.866025403784
+   ],
+   [
+    "sign",
+    0.3333333333333333,
+    -1,
+    0.5,
+    -0.866025403784
+   ],
+   [
+    "sign",
+    0.5,
+    -1,
+    1.0,
+    -0.0
+   ]
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "directions": 100,
+ "by_wavenumber_times_contact": {
+  "0.05": {
+   "worst_off_four_thirds": 0.014669077403926867,
+   "worst_off_one_hand_each": 4.033704148476147e-09,
+   "without_half_turn_worst_off_parabola": 0.0001617068424268897
+  },
+  "0.03": {
+   "worst_off_four_thirds": 0.008735691353958464,
+   "worst_off_one_hand_each": 5.226060695306955e-10,
+   "without_half_turn_worst_off_parabola": 5.821159861452152e-05
+  },
+  "0.01": {
+   "worst_off_four_thirds": 0.002889847818282276,
+   "worst_off_one_hand_each": 6.451505996096785e-12,
+   "without_half_turn_worst_off_parabola": 6.46779307800216e-06
+  }
+ },
+ "half_turns_round_a_ring_of_six": -0.18518518518518534,
+ "share_of_levels_below": [
+  0.4,
+  0.2,
+  0.1,
+  0.05
+ ],
+ "half_turn_hop": [
+  0.046425,
+  0.013425,
+  0.0038,
+  0.00095
+ ],
+ "half_turn_hop_and_a_minus_round_each_ring": [
+  0.1074,
+  0.0339,
+  0.0113,
+  0.0043
+ ],
+ "plain_hop": [
+  0.04145,
+  0.0131,
+  0.0038,
+  0.00115
+ ]
+}

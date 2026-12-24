@@ -1610,3 +1610,7 @@ Of nine lines six hold, two fail and one holds in its first half only. One elect
 **2026-12-24, 21:52Z, what could hold voxel and gap so nearly at one energy: test note.**
 `research/2026-12-24_what-could-hold-voxel-and-gap-so-nearly-at-one-energy-a-pot-at-the-boil-a-pile-at-its-edge-a-rule-of-the-medium-rare-whole-turns-of-lights-field-or-a-finer-grain-definitions-and-tests_prereg.md`.
 Eight lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant; worked while the card waits.
+
+**2026-12-24, 22:05Z, half a unit at the end of a row of touching voxels: result.**
+`research/2026-12-24_a-row-of-touching-voxels-that-turn-in-whole-units-has-half-a-unit-at-its-end-because-each-shares-its-unit-with-two-neighbors-and-voxels-that-roll-tie-it-to-motion-but-exclusion-does-not-come-with-it_result.md`.
+Seven of eight lines hold; one fails in its second half, on the good side. Every voxel shares its whole unit evenly between two neighbors, so half a unit is left over at an end. A contact on which voxels can roll ties it to the end's motion. Exclusion, and why a voxel on a line carries a unit, are not supplied.

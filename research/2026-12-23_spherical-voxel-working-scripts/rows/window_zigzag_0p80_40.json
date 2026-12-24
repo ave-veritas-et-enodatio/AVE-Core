@@ -1,0 +1,22 @@
+{
+ "evenness": 0.8,
+ "keep": 40,
+ "reads_same_backward": 0.9971845856167825,
+ "backward_twice": -1.0,
+ "memory_after_one_repeat": 0.956881369527972,
+ "memory_length": 45.37631668584321,
+ "standing_unit": 0.26359131797136764,
+ "energy_per_contact": -3.186109199178395,
+ "largest_weights": [
+  0.78147,
+  0.574072,
+  0.176527,
+  0.133164,
+  0.063609,
+  0.052833
+ ],
+ "unpaired_share": 0.02303775740741231,
+ "smallest_weight": 0.00017179075962701028,
+ "shape": "zigzag",
+ "patience": 1
+}

@@ -1,0 +1,22 @@
+{
+ "evenness": 1.2,
+ "keep": 40,
+ "reads_same_backward": 0.9999999938055024,
+ "backward_twice": -1.0000000000000004,
+ "memory_after_one_repeat": 0.7582660404632172,
+ "memory_length": 14.454993720169094,
+ "standing_unit": 0.00016620060879251532,
+ "energy_per_contact": -3.6351848582311446,
+ "largest_weights": [
+  0.693143,
+  0.693018,
+  0.119355,
+  0.11934,
+  0.068076,
+  0.068069
+ ],
+ "unpaired_share": 7.91709286569889e-09,
+ "smallest_weight": 7.92021485274144e-05,
+ "shape": "screw",
+ "patience": 1
+}
