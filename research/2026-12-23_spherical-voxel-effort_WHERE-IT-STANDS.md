@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 03:01Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result of the step on his idea that the surface fills and not the voxel (section 9O, row 26, questions 36 to 38): in kind yes, at one grain, held by the whole turn kept inside and by no supply; not yet the electron. Earlier the same night: the changed aim (sections 1, 2 and 8) and the sort of the electron's behaviors (section 2.2).
+**Last updated:** 2026-12-24, 03:05Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the test note of the step on what makes and holds the background (section 9P: six lines fixed, none worked). Earlier the same night: the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -1690,6 +1690,16 @@ questions, not rulings.
 - **The sign** of the reflection, short or open, is not settled by an opening being filled:
   the push comes back with minus one and the rate with plus one in the same event.
 
+## 9P. What makes the background, and what holds it: the step he chose, and the lines fixed (none worked)
+
+**Status, 2026-12-24, 03:05Z: defined; six lines fixed; none worked.** Test note: `research/2026-12-24_can-the-contact-angles-alone-make-the-background-the-electrons-behaviors-rest-on-and-what-would-hold-it-there-definitions-and-tests_prereg.md`.
+
+By a tap on a card at 00:19Z he chose "Can contacts alone build the phase?". Under the new
+aim it reads: can steady angles on the contacts make the background that the rest rate, the
+inertia and the spin rest on, half a turn through every ring with a ripple on top, and does
+anything in the medium hold it there? Two parties to the bill are weighed: the rings, which
+give light its stiffness, and the filled sea of the charge's hop.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -1893,3 +1903,5 @@ document doesn't have to be one page."
   section 6, questions 36 to 38, the row on stability in section 2.2 and one row of the
   language map brought up to date. One sentence of the test note, on growth pushing through
   the net's hand, was wrong and is corrected in the result.
+- **2026-12-24, 03:05Z by the clock as read now.** Section 9P added: what makes the background and
+  what holds it, six lines fixed and none worked.

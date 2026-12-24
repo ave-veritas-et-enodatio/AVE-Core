@@ -1308,3 +1308,9 @@ or six of them, where the level is at 90; the state rests on all three nets and 
 latch: the pure ratio that decides it is 1/2, 1 and 2, where 4.6 is needed. One whole turn fills at most four openings, so it
 cannot fill a surface of the electron's width. The object is the grain-sized lock of 2026-12-21, not the electron. All seven
 lines hold; two were open.
+
+**2026-12-24, 03:05Z, what makes and holds the background: test note.**
+`research/2026-12-24_can-the-contact-angles-alone-make-the-background-the-electrons-behaviors-rest-on-and-what-would-hold-it-there-definitions-and-tests_prereg.md`.
+His choice by card at 00:19Z, read under the new aim. Six lines fixed, none worked: which ring pattern the charge's filled sea
+asks for on three nets; what it costs in light's rings; whether contact angles alone, of any size, give a rest rate; and when a
+ripple would form by itself.
