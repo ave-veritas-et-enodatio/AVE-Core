@@ -133,3 +133,7 @@ Scripts and saved outputs: `research/2026-12-23_spherical-voxel-working-scripts/
 **One figure in section 4 is withdrawn: voxels closer than $8\times10^{-32}$ m for electrons of 2.3 PeV, under "One wave".** I set light's own slowing against a limit that holds for an electron *faster* than light. An electron made of light's wave would be slower and not faster, so that limit does not apply to it. How a trapped pattern slows at such energies has not been worked, so this reading gives no ceiling of its own yet. The branch's ceilings from light's arrival times and from air showers do not depend on it. No fixed line used the figure, and the answer in section 1 does not change.
 
 For the reading with two kinds of wave, the pair-making step on this branch (section 9BA of the living document) finds that a very fast electron would outrun light along a cube axis, which asks for neighbors closer than about $1.1\times10^{-31}$ m with electrons of 2.3 PeV. By hand, from its figures, I get the same.
+
+## 12. Correction, added 20:32Z
+
+**The needed pull of about 1.3 in section 4, under "Drag", is replaced.** I reckoned it up to the electron's own length. The measurement was made on electrons of 2.31 PeV, whose wave is $8.5\times10^{-23}$ m long over $2\pi$, so the pulling has to be done by there. At $5\times10^{-28}$ m between voxels the pull must be 3.6. The step on a medium that pushes hard on itself (section 9AU of the living document) has the figures.

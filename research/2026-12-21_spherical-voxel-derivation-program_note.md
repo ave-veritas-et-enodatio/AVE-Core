@@ -1578,3 +1578,7 @@ All ten lines hold, about half known by head. A steady one-sided push gives the 
 **2026-12-24, 20:27Z, a medium that pushes hard on itself: test note.**
 `research/2026-12-24_can-a-medium-that-pushes-hard-on-itself-near-a-voxel-pull-the-electrons-top-speed-and-lights-together-definitions-and-tests_prereg.md`.
 Six lines fixed, none worked by script; what is expected by head is said.
+
+**2026-12-24, 20:32Z, a medium that pushes hard on itself: result.**
+`research/2026-12-24_a-medium-that-pushes-hard-on-itself-could-tie-the-electrons-top-speed-to-lights-but-not-with-charge-nor-on-the-surface-as-it-stands-it-takes-another-push-strong-over-a-long-stretch-and-far-closer-voxels_result.md`.
+Five of six lines hold; one has a last clause that is not shown. Such a medium could tie the two top speeds, but charge cannot, and hard pushing by itself can drive speeds apart. It takes another push that stays strong over more than twenty factors of 2.72 in length, with the electron and light both made of it, and voxels thousands of times closer.
