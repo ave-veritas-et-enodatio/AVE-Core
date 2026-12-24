@@ -1,0 +1,36 @@
+{
+ "directions": [
+  [
+   -1,
+   -1,
+   1
+  ],
+  [
+   -1,
+   1,
+   -1
+  ],
+  [
+   1,
+   -1,
+   -1
+  ],
+  [
+   1,
+   1,
+   1
+  ]
+ ],
+ "four_parts_square_to_one_and_anticommute": 3.109120064723846e-15,
+ "with_the_three_ways_of_moving": 1.7308889685617575e-15,
+ "jobs": [
+  {
+   "m": 0.07,
+   "direction": "d",
+   "side": 150,
+   "energy": -0.6806944903825721,
+   "rest_rate": 0.06999999999999917,
+   "middle": -2.000000000000001
+  }
+ ]
+}

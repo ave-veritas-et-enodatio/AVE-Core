@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 05:25Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with nine lines fixed, none worked, on his standing wave that sees narrowed ports (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 05:39Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -370,6 +370,7 @@ The reasoning is in sections 8 and 9 of
 | 36 | On the four-port net with one plain hop, a fast electron outruns light and a fast positron lags, at any grain allowed | exact levels, 25 directions, eight meetings, checked two ways; a further hop of a twelfth cancels it, by hand | `research/2026-12-24_nothing-in-the-medium-sets-the-voxels-size-the-old-figure-is-a-right-ceiling-air-showers-lower-it-energy-is-the-better-handle-and-the-four-port-electron-needs-one-more-hop_result.md` |
 | 37 | A lock of one voxel as the electron: nothing found can pay for its cost, tune it safely, make it light to push, or screen it; a (2,3) round its ports adds to it | an argument for any net, checked at every filling of 1,024 voxels; sums and curvatures on the four-port net | `research/2026-12-24_a-lock-of-one-voxel-can-never-be-the-electron-its-cost-cannot-be-paid-screened-or-pushed-lightly-and-a-2-3-round-its-ports-only-adds-to-it_result.md` |
 | 38 | A winding pattern in the link carries whole charge, p times q units: 1 for (1,1), 2 for (1,2), 6 for (2,3). On the four-port net the link's four parts are alike by symmetry | exact levels on simple cubic, two hands, up to 8,000 voxels; second-order sums on the four-port net | `research/2026-12-24_the-2-3-in-the-link-brings-six-units-of-whole-charge-and-not-one-nothing-holds-its-size-and-the-plain-wave-is-lighter-four-open-ports-make-the-links-four-parts-alike_result.md` |
+| 39 | The vacuum's own lowest state settles into the clean ripple by itself if its ports open with what passes through them, past a threshold; the four ports are the ripple's four parts | second-order sums and fine grids on the four-port net with its twist, his working assumption; that ports open is assumed | `research/2026-12-24_a-standing-wave-can-make-the-ripple-by-itself-if-its-ports-open-where-it-is-strong-not-if-they-narrow-its-size-is-a-very-fine-dial-and-made-by-the-sea-alone-it-would-have-been-seen_result.md` |
 
 ## 6. What failed or is closed
 
@@ -414,6 +415,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | His whole picture: a locked center, turns in it, four neighbors, a constant push | **A consistent lock with a pointlike charge, and not the electron's weight.** Whole numbers keep it shut; two and three are not picked | row 34 above; section 9W |
 | Weight, if the electron is a lock made of the grain's own parts | **No.** It weighs at the grain's level and is as heavy to push. Light things live in the ripple | row 37 above; section 9Y |
 | A (2,3) knotted line as the electron, of the net's own parts or in the link | **No.** The first comes undone at no cost or is nanometers wide; the second brings six units, is not held, is spread over 2.2 electron lengths and is not lighter than the plain wave | row 38 above; section 9AA |
+| Ports that narrow where the vacuum's wave passes hardest, as what makes the ripple; and a ripple made by the sea alone | **No.** Narrowing evens the wave out at any strength; made by the sea alone, the ripple's own wave at 1.02 MeV would move the electron's magnet by a part in a thousand | row 39 above; section 9AC |
 
 ## 7. How the steps fit together
 
@@ -684,6 +686,8 @@ was kept for the parallel step and is unused.
     "Fixed makes sense."* (section 9T) As it was asked: (section 9R) If yes, the three extra waves are
     gone and the twist comes in steps. The branch's medium so far is made of smooth balls that
     touch anywhere. It goes with question 36, contacts on a voxel or openings between gaps.
+44. **When a port is loaded hard, does it pass more, or choke?** (section 9AC) Ports that pass more
+    where the vacuum's standing wave is strong make the ripple. Ports that choke there prevent it.
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -2145,7 +2149,7 @@ to say, and he has not said.
 | A wave needs no lock to be stable. Charge is kept, so the lightest charged thing has nothing to turn into | **Yes**, by the kept count (section 2.2). Not worked: every other thing that could carry the count |
 | The plain wave of charge in the rippled background may already have the electron's form | **For most of the list.** Whole charge, Coulomb's field, light left free and a sharp charge without help; rest rate, inertia, spin one-half with g = 2 on the background. Exclusion fits and does not follow: its sign is put in |
 | Put in by hand: Planck's constant, contacts that act as angles, the exclusion sign, the four ports with their twist, the ripple's size | **Yes, and three more:** that the charge feels the twist; that the charge's wave has light's speed, on every net; and that the ripple is there at all |
-| Missing: what makes the ripple | **Yes, and first.** On four ports also why its arrow points one way, since all four ways are alike (section 9AA) |
+| Missing: what makes the ripple | **Yes, and first.** *Since worked (section 9AC):* the vacuum's own standing wave does, if the ports open where it is strong; the lowest state shares the ripple alike among the four ports, by a small margin |
 | Missing: why four copies of the electron | **Yes** on four ports. Two on simple cubic |
 | Missing: one top speed on four ports | **Yes** (section 9Z). There the electron runs ahead and the positron behind; one more hop would mend it, by hand |
 | Missing: one medium with all of it at once | **Yes.** Simple cubic has no first-order fault in speed and two copies, but its ripple's parts are not alike and nothing there supplies the turn of 120 degrees. Four ports have the twist and the alike parts, and the fault in speed |
@@ -2157,19 +2161,37 @@ of six (grain-sized); a (2,3) in the link (six units, not held, spread charge). 
 each the plain wave was the lighter or the sharper thing.** That is the case for giving the wave the
 main effort (*mine*).
 
-## 9AC. A standing wave that sees narrowed ports at each of its maxima: his idea for what makes the ripple, and the lines fixed (none worked)
+## 9AC. A standing wave and ports that answer to it, as what makes the ripple: his idea, and the step's result
 
-**Status, 2026-12-24, 05:25Z: defined; nine lines fixed; none worked.** Test note:
+**Status, 2026-12-24, 05:39Z: worked.** Nine lines: five hold; Q94 holds only when carried on to the
+electron's rate; Q90 fails, Q91 fails in its last part, Q97 misses by a hair. Test note:
 `research/2026-12-24_a-standing-wave-that-sees-narrowed-ports-at-its-maxima-can-the-vacuums-lowest-state-settle-into-the-ripple-by-itself-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_a-standing-wave-can-make-the-ripple-by-itself-if-its-ports-open-where-it-is-strong-not-if-they-narrow-its-size-is-a-very-fine-dial-and-made-by-the-sea-alone-it-would-have-been-seen_result.md`.
 
 *Grant*, typed. 05:20Z: "A, a standing wave that sees blocked ports at each maxima?" 05:22Z: "Wouldn’t
 the whole vacuum be filled with a standing wave pattern or carrier wave signal already?"
 
-As read here: ports blocked outright are closed by their weight. Ports narrowed a little at each
-maximum, all through space, are the ripple, which is the first thing missing in section 9AB. The wave
-is the vacuum's own lowest state, so it needs no feed. What will be asked: which ripple the sea wants
-most; which kind of port makes it; how its size is set and how finely; what waves of its own it would
-have, and whether those would have been seen; whether light stays free; whether a rest frame shows.
+- **Yes in form, with one thing turned round.** The vacuum's own lowest state is that wave, and it
+  needs no feed. A port that narrows where the wave passes hardest evens it out, at any strength. A
+  port that opens there makes the ripple, once 1 per cent more passing opens it by 0.69 per cent.
+- **What forms first is the clean ripple,** the one that gives a rest rate, 13 per cent ahead of the
+  next pattern. It was not put in.
+- **The four ports are the ripple's four parts,** one each, and the lowest state shares it alike among
+  them. One voxel in sixteen then has all four ports narrowed, each shared with a different neighbor:
+  the arrangement of his locked center (section 9W), all through space, at a part in $10^{15}$. It
+  holds no charge and locks nothing; the electron is the wave that moves through it.
+- **The size is calibrated, not explained.** The dial must match its threshold to
+  $3\times10^{-29}$ at the coarsest grain.
+- **Made by the sea alone, it is ruled out.** It would have a wave of its own at 1.02 MeV that moves
+  the electron's magnet by a part in a thousand; it is known to a part in $10^{12}$. So the ripple
+  needs a stiffness of its own against changing from place to place, and one against changing in size.
+- **Set beside mainstream physics** (*mine*): that too has a steady pattern filling all space that gives
+  the electron its rest energy, the Higgs field, with the electron's value put in by hand. That the
+  ripple could stand for it is a hypothesis and nothing here shows it.
+- **Light stays free. The electric push has the right sense** and is some 300 to 450 times too weak.
+- **A lead:** in the data sheet a loaded inductor shorts and a loaded capacitor grows; in series with a
+  port, either would open it. Whether the charge's way through a port follows them is not known.
+  Question 44 asks him which way a loaded port goes.
 
 ## 10. How far to trust it
 
@@ -2433,3 +2455,5 @@ document doesn't have to be one page."
   the results.
 - **2026-12-24, 05:25Z by the clock as read now.** Section 9AC added: his standing wave that sees narrowed
   ports, as what makes the ripple. Nine lines fixed, none worked.
+- **2026-12-24, 05:39Z by the clock as read now.** Section 9AC filled from the result; row 39, a row in
+  section 6 and question 44 added; one row of section 9AB brought up to date.
