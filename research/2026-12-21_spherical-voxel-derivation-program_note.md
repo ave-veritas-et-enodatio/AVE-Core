@@ -1498,3 +1498,7 @@ A flip and not a regulator. Hardware that only flips gives at least four electro
 **2026-12-24, 16:33Z, whether a voxel's surface carries the row: test note.**
 `research/2026-12-24_does-a-voxels-surface-carry-the-row-of-waves-one-smooth-surface-and-a-coat-with-some-thickness-definitions-and-tests_prereg.md`.
 Eight lines fixed, none worked by script; some known by head and said so.
+
+**2026-12-24, 16:39Z, whether a voxel's surface carries the row: result.**
+`research/2026-12-24_one-smooth-surface-does-not-carry-the-row-of-waves-but-a-coat-with-some-thickness-that-runs-on-through-every-port-does-and-with-sheets-that-grow-outward-it-finds-its-own-balance_result.md`.
+One smooth surface does not. A coat with some thickness that runs on through every port does, and with sheets that grow outward it finds its own balance. The even medium's two states are the two lowest patterns of one wave on the surface, as long as the next patterns are kept out. Eight lines hold.

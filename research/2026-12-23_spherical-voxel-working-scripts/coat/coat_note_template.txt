@@ -1,0 +1,91 @@
+# One smooth surface does not carry the row of waves; a coat with some thickness that runs on through every port does, and with sheets that grow outward it finds its own balance
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, un-audited. Paper only: patterns on a sphere, levels of fixed nets, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* waves that live on the voxels' surfaces, and what the ports pass of them. *Where:* bulk, alike at every voxel. *How fast:* at rest, near one operating frequency. *How strong:* small signal. *Depends on our net:* the numbers do.
+**Inputs, named as his ruling asks.** Planck's constant, light's speed, the unit of charge, the electron's weight.
+**Put in by hand:** a two-part wave on the surface with spin tied to motion; that the surface has a thickness, in sheets; the step from sheet to sheet; exclusion's sign and a half-full sea, as before.
+
+*Grant*, by a tap at 16:29Z: "Look for the row on the surface". Not a ruling. His picture of 04:49Z, also not a ruling: a surface that "would evenly coat every single voxel and port out there, right? So it would be continuous."
+
+## 1. In short
+
+- **One smooth surface does not carry the row.** My lead was that patterns with more and more nodes are the row. They are not. A port joins every pattern to every other, and nothing marks a place in the row that a wave could keep from voxel to voxel.
+- **A coat with some thickness does, if it runs on through every port.** Each sheet has to continue into the like sheet of the next voxel. Then there is one electron, and its leftover falls to <<FACT>> for each sheet. **About <<NS>> sheets reach the electron's weight.**
+- **Coats that only touch do not.** With hops on the outermost sheet alone the leftover stays at 0.26 of a hop, however many sheets there are. So "continuous", his word, is the condition.
+- **The balance need not be set.** Sheets further out are larger and have lower levels, so at some depth the ports and the store balance exactly. One of the electron's two hands sits just there, and the other at the coat's outer face. Raise or lower every store by 2 per cent and the hand moves by three sheets; the electron is still there and still light.
+- **In that picture the electron's weight is a leak through the coat,** from one hand to the other: 34 nepers, or 295 decibels, of isolation. A thicker coat, a lighter electron.
+- **A gain on the way:** the even medium's two inside states need not be inside. They are the two lowest patterns of one wave on the surface, and the steered hop comes with them, at the right strength.
+- **A mark against that gain:** it is exact with those two patterns alone. Let the next ones in, and the balance moves far away or is lost, depending on how wide the ports are.
+
+## 2. The frozen lines
+
+<<FROZEN>>
+
+**All eight hold by their letter.** Q170 I had by hand up to signs. Q172 was expected, and goes against my own lead. Q174 to Q177 could have failed. Q173 holds, but it hides the worst news of the step; see section 3. My first script for Q173 measured the leftover from nought and not from the middle of the two levels; it was mended, and the whole line rerun, before it was read off.
+
+## 3. One smooth surface
+
+**Where the two inside states come from.** *Standard:* such a wave on a sphere has levels at $\pm1,\pm2,\pm3,\dots$ times speed over radius, with 2, 4, 6 ... states. The lowest pair are even and odd under turning inside out. Let two spheres meet at a point and pass the wave with its spin unchanged. The even pattern then hops with one sign and the odd with the other, and the swap between them is steered by spin, at a strength of exactly 1. That is the even medium of section 9AG, where all of this was put in by hand. His
+objection was "we don't know what's inside of the voxel". Here nothing is said of the inside. The store is the time a wave takes to go round the voxel.
+
+**The mark against it.** The balance needs the ports to shift the lowest pattern by a whole level spacing, and that is strong enough to stir the next patterns:
+
+| Patterns up to | 1/2 | 3/2 | 5/2 | 7/2 | 9/2 |
+|---|---|---|---|---|---|
+| balance at a port strength of, patch 30 degrees | <<A1>> | <<A3>> | <<A5>> | <<A7>> | <<A9>> |
+| the same, patch 10 degrees | <<B1>> | <<B3>> | <<B5>> | <<B7>> | <<B9>> |
+
+The row of the table does not settle down as patterns are added. *Added after:* counting how the filled half comes back when the net is turned inside out shows that an electron does pass the balance for narrow ports (10 degrees) and very wide ones (54), and for ports of 20 degrees with patterns up to 5/2, 7/2 or 9/2 it never does, up to a strength of 4. **So a surface gives the even medium's form, but only if something keeps the higher patterns out, or the port is of the right width.** What follows uses the two lowest patterns on each
+sheet and inherits this mark.
+
+**No row on one sheet.** The lowest mark that four alike ports put on a voxel is of third degree. It ties the pattern 1/2 to 5/2 and 7/2 and skips 3/2. A point contact ties 1/2 to all of them, more strongly the further apart they are. And of the 40 patterns up to 7/2, nothing but the total is kept both by the wave's own motion and by the ports.
+
+## 4. The coat
+
+| Sheets | 4 | 8 | 12 | 16 |
+|---|---|---|---|---|
+| leftover in hops, coat runs on through the ports | <<T4>> | <<T8>> | <<T12>> | <<T16>> |
+| the same, coats only touch | <<U4>> | <<U8>> | <<U12>> | <<U16>> |
+
+- **What the steps need.** Every setting tried had a step in which spin outward goes outward and spin inward goes inward. In all 36 the electron is held exactly when there is also a small leak of each port into the next sheet, with the store within eight leaks of the balance. With a leak of a tenth that is a window from 3.2 to 4.8 hops. Without the leak nothing holds.
+- **One electron,** with one speed every way, and no other level within <<TE>> of a hop of the middle.
+- **With sheets that grow outward** (store from 5.4 hops at the inner face to 4.0 at the outer, 48 sheets):
+
+| All stores changed by | -2 per cent | 0 | +2 per cent |
+|---|---|---|---|
+| place of the inner hand, sheet | <<P1>> | <<P2>> | <<P3>> |
+| place of the outer hand, sheet | <<O1>> | <<O2>> | <<O3>> |
+| leftover, hops | <<L1>> | <<L2>> | <<L3>> |
+
+ With this gentle taper it takes about 96 sheets to reach the electron's weight (*added after*).
+
+**In circuit words.** A line whose cutoff changes along its length turns a wave back at the place where the cutoff equals the wave's frequency, wherever that is. Nobody has to tune the place. That is why nothing has to hold the balance here.
+
+## 5. How this sits with his picture and his ruling
+
+- "Pattern, which can only exists on surfaces of voxels": the electron here lives in the coat and nowhere else, and is shared over very many voxels. The coat's thickness is an addition of mine.
+- His coat of 04:49Z was to be broken for a soliton to form. Here nothing is broken. What the electron needs is that the coat runs on unbroken through every port.
+- **A tension to settle next.** Section 9X found that a superconducting coat *in step* across all ports would stop light. A coat can run on as a path for the electron's wave and still be loose in phase at the ports. I think both can be had, and have not worked it.
+- **His question of 16:30Z,** typed: "Are we describing a lossless memristor?" *Mine:* a memristor is a resistor that remembers, so it always loses. The things that remember without loss are its capacitor and inductor cousins, and the nearest real part is a superconducting loop with a weak link. Nothing in this step needs memory: the hand sits where the levels put it.
+
+## 6. What this does not show
+
+- That a voxel's surface has sheets, how many, or why spin outward would go outward.
+- The squeeze. A change of 2 per cent in the stores changes the leftover by 34 to 57 times. So under gravity ports and stores would still have to follow each other to about <<SQ>>, at a limit of $10^{-6}$. That is like the row of section 9AL and no better.
+- Light with the coat in place; the charge's own field in the coat; the higher patterns in the coat.
+
+## 7. Sources
+
+From the branch:
+
+<<SOURCES>>
+
+Looked up on 2026-12-24, after the lines were fixed (as summarized to me, not the full papers):
+
+- A spherical topological insulator has a wave of just this kind on its surface, with spin locked to the surface, levels "inversely proportional to R" and 2, 4, 6 states: <https://arxiv.org/pdf/1205.4878>. This is a material that borders on empty space; I borrow its surface wave and not its atoms.
+- The levels on a sphere are "nonzero whole numbers": <https://arxiv.org/abs/hep-th/0111084v1>.
