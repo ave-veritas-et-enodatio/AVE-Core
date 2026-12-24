@@ -1,0 +1,16 @@
+{
+ "Poisson": 0.2857142857142857,
+ "squeeze times distance over contact length": 0.15593936024673521,
+ "swap 1.0": {
+  "strength": 0.15593936024673521,
+  "over alpha": 21.369306042525537
+ },
+ "swap 1.5": {
+  "strength": 0.10395957349782348,
+  "over alpha": 14.246204028350359
+ },
+ "swap 3.0": {
+  "strength": 0.05197978674891174,
+  "over alpha": 7.1231020141751795
+ }
+}

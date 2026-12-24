@@ -1,0 +1,16 @@
+{
+ "ports flowing in, at the two faulty voxels": [
+  [
+   1,
+   3
+  ]
+ ],
+ "trials that closed again": 300,
+ "farthest apart": 8.0,
+ "steps": 24764,
+ "ways of 16 in order": 6,
+ "three ports, least imbalance": 1,
+ "three-port block ports": [
+  3
+ ]
+}

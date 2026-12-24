@@ -1,0 +1,17 @@
+{
+ "4.1": {
+  "cubic": -9.220076094670473,
+  "hexagonal less cubic, a voxel": -0.0004548091076390648,
+  "one twin sheet, a voxel in it": -0.00045683184431588586
+ },
+ "3.9": {
+  "cubic": -8.881386922771904,
+  "hexagonal less cubic, a voxel": -0.000555127015456236,
+  "one twin sheet, a voxel in it": -0.0005578222562316881
+ },
+ "field sum at the breach": 0.44794134724493107,
+ "breach, hbar c over d": 0.008893382786892627,
+ "breach, hops": 0.011857843715856837,
+ "breach, electrons at 5e-28 m": 6868524364099.925,
+ "least whirl, hbar c over d": 0.11912340097548249
+}

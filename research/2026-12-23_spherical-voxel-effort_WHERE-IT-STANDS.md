@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 15:26Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with seven lines fixed, none worked by script, on defects in the net (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 15:31Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on defects in the net, his idea from crystallography (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -328,6 +328,7 @@ The reasoning is in sections 8 and 9 of
 | Whether a voxel's ports balance (his "3 ports map to 1? Like Kirchhoff current law") | small; at the wave's own rate; one voxel | Kirchhoff's current law with the store counted: what each port brings in is its strength times the wave next door, and the sum feeds the voxel's own store. The law always holds; a balance is where the ports alone sum to nought, and the leftover near it is the rest rate | section 9AF, lines Q116 and Q117 | used: three equal ports against one odd one give one electron and mark an axis; all four alike against the store (section 9AG) give one electron and mark none |
 | Whether a change at one place can hold a wave | the change of any size, the wave small; at the wave's own rate; one place | the driving-point view: the medium's own answer seen from the place (its admittance there), times the change made there. A wave is held where the product is one with nothing leaking away | section 9AH, lines Q134 to Q136 | used: no strength of an odd port holds a charge; one voxel's store turned inside out does, set to a part in $4\times10^{14}$ |
 | What a voxel does, with nothing said of its inside (his "Thevenin equivalent circuit") | small signal about a bias; near one operating frequency; one voxel | port language: what flows in at each of four ports for what is put on them, at each frequency, sorted by the crystal's symmetry into three modes. The large-signal part comes in only through the bias | section 9AI | used: one electron needs the common mode open and the half mode shorted at one frequency |
+| What kinds of defect a net can have (his "how defects form in a lattice") | at rest; large at the defect, small far away; one place, line, sheet or ring | counting: what can be miscounted round a closed loop (a slip) and round a closed surface (a charge). Elasticity for the pull far away, Kirchhoff's current law for the ports | section 9AJ | used: only a breach of the current law counts round a point |
 | A pattern with a fast rate of its own, seen slowly | small; slow against the pattern's rate; bulk | the frame turning at the pattern's rate (the Park step of field-oriented control): what is left is a slow envelope with inertia $\hbar\Omega/v^2$, and that is Schrödinger's equation. In-step drive shifts the rate; drive a quarter turn ahead does work | section 9G | checked as an identity |
 | What links the count's side and the wave's side | any; one machine without loss | one constant both ways (torque constant equals back-EMF constant). For this hardware it is $\hbar/e$: volts for each radian a second (Josephson's relation) and newton-metres for each ampere | section 9G | $\hbar$ is an input; 510,999 volts at the electron's rest rate |
 | Where a rest rate comes from | small; at the rate; bulk | two partner waves with a link: their sum and difference (common and differential) modes sit at plus and minus the link's rate, and the gap is the energy to make a pair. Coupled-mode theory | section 9G | our net lacks the partner |
@@ -394,6 +395,7 @@ The reasoning is in sections 8 and 9 of
 | 42 | With one port of every voxel three times as open as the others, all one way, the four-port net holds exactly one electron; its rest energy is the odd port's distance from three, tied to inertia by the speed squared, with $g=2$ | levels, slopes and curvatures of a fixed net at 0.05 to 0.2 hop from the balance; the odd port, the steered hop, the sign and the filling are put in; the electron's speed is even only at a steered hop of three quarters | `research/2026-12-24_one-odd-port-to-a-voxel-gives-exactly-one-electron-but-it-marks-an-axis-in-space-that-light-would-show-and-no-even-way-to-share-the-odd-ports-was-found_result.md` |
 | 43 | With all four ports alike and balanced against the voxel's own store, the four-port net holds exactly one electron, with one speed, one inertia and $g=2$ in every direction, and light stays even | levels, slopes and curvatures of a fixed net, and static sums; two inside states to a voxel, the balance, the swap's strength, the sign and the filling are put in; built to hold one electron, so most of it could hardly fail; the charge's own field moves the balance $10^{12}$ times more than the rest energy | `research/2026-12-24_four-alike-ports-balanced-against-the-voxels-own-store-give-one-electron-even-in-every-direction-with-light-free-but-the-voxel-needs-two-inside-states-and-nothing-holds-the-balance_result.md` |
 | 44 | A voxel with four like ports that is open to the common mode and shorted to the half mode at one frequency, or the reverse, gives a net with exactly one electron, alike in every direction, whatever is inside | proved for a box without loss, alike under turns and mirrors, whose ports each pass one two-part wave; checked on 200 random boxes and three kinds of inside. That a voxel does this is not shown; the two-part wave, the sign and the filling are put in | `research/2026-12-24_the-voxel-as-a-black-box-open-to-one-mode-and-shorted-to-another-at-one-frequency-gives-exactly-one-electron-whatever-is-inside-and-nothing-at-small-signal-holds-the-balance_result.md` |
+| 45 | On the four-port net with one unit of flow on every contact, a port turned the wrong way leaves two breaches of the flow rule, whole, opposite and of equal weight; they act on each other by Coulomb's law and can be carried any distance apart with everything between in order | counts on a closed block of 128 voxels, static sums; that the medium keeps the flow rule, and in whole units, is put in; its field alone weighs $7\times10^{12}$ electrons while it stands at one voxel | `research/2026-12-24_defects-in-a-four-port-net-no-missing-voxel-slip-or-whirl-is-the-electron-but-a-port-turned-the-wrong-way-makes-a-pair-of-opposite-whole-charges-heavy-until-shared-over-the-net_result.md` |
 
 ## 6. What failed or is closed
 
@@ -444,6 +446,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | One odd port to a voxel, as the electron's medium | **Ruled out as it stands, on evenness.** All one way, light would have two speeds $1.7\times10^{-3}$ apart. Shared four ways on the smallest cubic pattern, it has a hand and never one electron; no cubic pattern with a center was found within 216 voxels | row 42 above; section 9AF |
 | An odd port forming in one place, as the electron | **Closed on the even medium.** It makes no charge, and holds none at any strength from shut to ten times open. A wide hollow holds one only in a medium so soft that positronium would show it $3\times10^{7}$ times over; a balance that answers with a wave of its own is not worked | section 9AH |
 | Holding the balance by anything in the voxel's small-signal response | **No,** for a lossless box whose ports each pass one two-part wave. The one exchange that would do it asks for a perfect absorber | row 44 above; section 9AI |
+| A missing voxel, a slip line, a wrong stacking or a whirl in the net, as the electron | **No.** None carries a whole number that can be read off round a point. Missing voxels act on each other as one over distance cubed; a whirl breaks no rule and can be undone ring by ring | section 9AJ |
 
 ## 7. How the steps fit together
 
@@ -728,6 +731,10 @@ was kept for the parallel step and is unused.
     *His answer, spoken, 2026-12-24, 15:08Z:* "where did that creep in from? Because we don't know what's
     inside of the voxel." So it is not to be assumed. Section 9AI finds it is not needed either: the pair can
     be read as the voltage and the current of one wave at a port. *Proposed for closing.*
+
+47. **What does the second axiom mean by a dislocation?** (section 9AJ) A crystal's slip of one contact length
+    fits neither net, and it is a line with a direction, where charge is a plain number at a point. The same
+    sentence says "localized phase twist". Read as a breach of the flow rule at the ports, that can stand.
 
 ## 9A. The open boundary condition: what sets the level
 
@@ -2413,23 +2420,33 @@ derived from." None is a ruling.
 - **Next: defects.** Which kinds the net allows, what whole numbers they carry, what each costs, and whether any can
   be light and free to move. Section 9AJ.
 
-## 9AJ. Defects in the net, from crystallography: his idea (seven lines fixed, none worked by script)
+## 9AJ. Defects in the net, from crystallography: his idea, and the step's result
 
-**Status, 2026-12-24, 15:26Z: defined; seven lines fixed; none worked by script, some known by head.** Test note:
+**Status, 2026-12-24, 15:31Z: worked.** Seven lines: five hold, two fail as I wrote them. Test note:
 `research/2026-12-24_defects-in-a-four-port-net-what-crystallography-allows-and-whether-any-of-them-is-the-electron-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_defects-in-a-four-port-net-no-missing-voxel-slip-or-whirl-is-the-electron-but-a-port-turned-the-wrong-way-makes-a-pair-of-opposite-whole-charges-heavy-until-shared-over-the-net_result.md`.
 
 *Grant*, spoken, machine-transcribed, 15:10Z: "Is there anything from crystallography we could be using here?
 Around like how defects form in a lattice?" And 15:11Z: "I don't want to let go of the crystallography insight
-either." Not a ruling.
+either." Not a ruling. Recorded the same morning as his words, in speech and not checked: "a self-sustaining
+whirling wave that is surrounding one or more voxels", or "just a loop in the electromagnetic lattice portion
+itself".
 
-Recorded the same morning as his words, in speech and not checked: "a self-sustaining whirling wave that is
-surrounding one or more voxels", or "just a loop in the electromagnetic lattice portion itself".
-
-Three families: defects of *place* (a voxel missing, a line of slip, a wrong stacking), defects of a *rule at the
-ports* (his Kirchhoff law broken at a voxel, as in ice), and *whirls* (his loop: something going round a ring). The older work's second axiom calls charge a dislocation
-with a slip of one $\ell_{node}$, so that sentence is tested too. *Known by head:* no defect of place carries a
-whole number that can be read off round a point; a port turned round leaves two breaches of the flow rule, of
-opposite sign; a whirl breaks no rule and so has no charge.
+- **Defects of place are not the electron.** Missing voxels, slips and wrong stackings carry no charge.
+- **A port turned the wrong way is the right kind of defect.** With one unit of flow on each contact and as much in
+  as out at every voxel, turning one port round leaves a pair of opposite whole charges. They act by Coulomb's law
+  and can wander apart. So his odd port does form the electron's kind of charge, read as a flow and not as a
+  strength. The branch has carried this charge since 22 December; ice and spin ice have faults of the same kind.
+- **Heavy where it stands, light when shared.** Its field alone weighs $7\times10^{12}$ electrons on one voxel. Shared
+  over the electron's own length it is the wave of sections 9AG and 9AI. What holds the balance stays open.
+- **A whirl has no charge and nothing protects it.** It can be undone one ring at a time. Only the ends of lines are
+  counted: charges for flow, poles for whirl.
+- **The electron at rest does not notice slips or wrong stackings,** and there is exactly one on every net tried: the
+  count is not tied to our crystal.
+- **The vacuum has to be nearly free of slips.** Near one the net is squeezed, and the pull on an electron would be 7
+  to 21 times a proton's at the same distance, however fine the grain.
+- **A mark against the even net:** its own sea would rather have the wrong stacking, by $5\times10^{-4}$ hop a voxel.
+- **A conflict with the older work for him to rule on:** question 47.
 
 **After it, at his word:** spin one-half and exclusion treated the same way as the black box. *Grant*, spoken,
 15:25Z: "Okay, let's pursue this same analysis, but for these."
@@ -2726,3 +2743,5 @@ document doesn't have to be one page."
   and a row in section 4A added; question 46 proposed for closing.
 - **2026-12-24, 15:26Z by the clock as read now.** Section 9AJ added: defects in the net, his idea from
   crystallography. Seven lines fixed, none worked by script.
+- **2026-12-24, 15:31Z by the clock as read now.** Section 9AJ filled from the result; row 45, a row in section 6,
+  a row in section 4A and question 47 added.

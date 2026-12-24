@@ -1474,3 +1474,7 @@ A voxel open to the common mode and shorted to the half mode at one frequency gi
 **2026-12-24, 15:26Z, defects in the net: test note.**
 `research/2026-12-24_defects-in-a-four-port-net-what-crystallography-allows-and-whether-any-of-them-is-the-electron-definitions-and-tests_prereg.md`.
 Seven lines fixed, none worked by script; some known by head and said so.
+
+**2026-12-24, 15:31Z, defects in the net: result.**
+`research/2026-12-24_defects-in-a-four-port-net-no-missing-voxel-slip-or-whirl-is-the-electron-but-a-port-turned-the-wrong-way-makes-a-pair-of-opposite-whole-charges-heavy-until-shared-over-the-net_result.md`.
+No missing voxel, slip, wrong stacking or whirl carries a charge. A port turned the wrong way makes a pair of opposite whole charges that act by Coulomb's law, heavy until shared over the net. Five lines hold and two fail as written.
