@@ -1,0 +1,103 @@
+{
+ "by spacing": {
+  "5e-28": {
+   "voxel radius": 2.886751345948129e-28,
+   "share off by": 2.847827024681493e-16,
+   "pot: amount for each unit of space the same to, oldest light": 6.037393292324775e-18,
+   "pot: the same, methanol": 3.1326097271496426e-23,
+   "pile: power of the rate of expansion": 0.28961111735430733,
+   "pile: electron then over today": 18.383547379267153,
+   "pile: changes a year": 9.432508498033076e-12,
+   "pile: that over what clocks allow": 117906.35622541346,
+   "whole turns: exponent asked for, from c/R and from the surface speed over R": [
+    34.829724335871674,
+    35.235189443979834
+   ],
+   "mark in the sea's energy, over the natural hbar c / R^4": 1.3776280080865787e-61,
+   "half grain: electron over the measured one with a grain of the Planck length": 88094733.37978156,
+   "half grain: grain that would give the measured weight": 1.834678349081585e-43
+  },
+  "5.5e-31": {
+   "voxel radius": 3.1754264805429416e-31,
+   "share off by": 3.1326097271496425e-19,
+   "pot: amount for each unit of space the same to, oldest light": 6.641132621557252e-21,
+   "pot: the same, methanol": 3.445870699864607e-26,
+   "pile: power of the rate of expansion": 0.32672130196843235,
+   "pile: electron then over today": 26.69627959201679,
+   "pile: changes a year": 1.0641171117528006e-11,
+   "pile: that over what clocks allow": 133014.63896910008,
+   "whole turns: exponent asked for, from c/R and from the surface speed over R": [
+    41.64216943504948,
+    42.04763454315765
+   ],
+   "mark in the sea's energy, over the natural hbar c / R^4": 2.4114930467790624e-73,
+   "half grain: electron over the measured one with a grain of the Planck length": 72805564776678.98,
+   "half grain: grain that would give the measured weight": 2.2199608023887173e-49
+  },
+  "8e-32": {
+   "voxel radius": 4.6188021535170066e-32,
+   "share off by": 4.556523239490389e-20,
+   "pot: amount for each unit of space the same to, oldest light": 9.65982926771964e-22,
+   "pot: the same, methanol": 5.012175563439428e-27,
+   "pile: power of the rate of expansion": 0.3365296993153535,
+   "pile: electron then over today": 29.462783245385182,
+   "pile: changes a year": 1.096062636555888e-11,
+   "pile: that over what clocks allow": 137007.829569486,
+   "whole turns: exponent asked for, from c/R and from the surface speed over R": [
+    43.570061078602116,
+    43.97552618671028
+   ],
+   "mark in the sea's energy, over the natural hbar c / R^4": 1.1294058316517157e-76,
+   "half grain: electron over the measured one with a grain of the Planck length": 3441200522647716.5,
+   "half grain: grain that would give the measured weight": 4.6967765736488573e-51
+  },
+  "1.62e-35": {
+   "voxel radius": 9.331452593290787e-36,
+   "share off by": 9.205629335553175e-24,
+   "pot: amount for each unit of space the same to, oldest light": 1.951593419137276e-25,
+   "pot: the same, methanol": 1.0126192269108493e-30,
+   "pile: power of the rate of expansion": 0.3766039472181466,
+   "pile: electron then over today": 44.07944961325784,
+   "pile: changes a year": 1.226582724095531e-11,
+   "pile: that over what clocks allow": 153322.84051194138,
+   "whole turns: exponent asked for, from c/R and from the surface speed over R": [
+    52.07714615458413,
+    52.48261126269229
+   ],
+   "mark in the sea's energy, over the natural hbar c / R^4": 2.2489956298052674e-91,
+   "half grain: electron over the measured one with a grain of the Planck length": 8.430827264993982e+22,
+   "half grain: grain that would give the measured weight": 1.9170775882349356e-58
+  }
+ },
+ "measured": {
+  "room for the electron's weight at the oldest light, two errors": 0.02120000000000003,
+  "clocks, two errors, a year": 7.999999999999999e-17,
+  "space grown since the oldest light": 1298596571.0,
+  "space grown since the methanol lines": 6.706573861473369,
+  "expansion then over today's": 23225.00065822001,
+  "expansion slows by, a year": 3.256956633502933e-11
+ },
+ "whole turns: least published, pi over 2 alpha; Maxwell's equations everywhere, pi over alpha": {
+  "measured": [
+   215.25564386786914,
+   430.5112877357383
+  ],
+  "at the Z's level": [
+   200.98339001340702,
+   401.96678002681404
+  ]
+ },
+ "whole turns: least published at the Z's level over the most asked for": 3.829523439819348,
+ "whole turns: on record, smallest loop on an even grid and one contact of the three-port net": [
+  107.62782193393457,
+  193.54
+ ],
+ "the same over the most asked for": [
+  2.0507329826868337,
+  3.6876976077137296
+ ],
+ "charge at which an electron would take on weight by itself, pi/3, over the measured": 143.5037625785794,
+ "slope of the sea's energy at the setting, v/a for each grain and unit of the dial": -1.709574158122118,
+ "one family: electron, down quark, up quark turned the other way": 0.0,
+ "share off at the coarsest spacing, as the last steps had it": 2.842413819128816e-16
+}

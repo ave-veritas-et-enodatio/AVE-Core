@@ -1622,3 +1622,7 @@ Six lines fixed, none worked by script; what is known or expected is said.
 **2026-12-24, 22:11Z, what can be said from the boundary alone: result.**
 `research/2026-12-24_the-boundary-alone-carries-the-results-how-it-connects-gives-lights-two-waves-symmetry-gives-one-speed-every-way-the-electrons-weight-needs-its-shape-and-of-the-inside-light-tells-only-that-one-side-is-open_result.md`.
 Three lines hold and three fail in part. How the surface connects gives light its two waves; symmetry gives one speed every way; the electron's weight needs the shape; of the inside light tells only that at least one side lets its magnetic part through. The day's results are sorted that way.
+
+**2026-12-24, 22:18Z, what could hold voxel and gap so nearly at one energy: result.**
+`research/2026-12-24_a-pot-at-the-boil-holds-the-push-but-not-the-electrons-weight-which-is-the-amount-of-steam-and-for-one-electron-voxel-and-gap-can-be-held-or-be-exactly-alike-but-not-both_result.md`.
+Of eight lines six hold and two fail as worded. Boiling holds the push and not the electron's weight. For a single electron the two sides of the boundary can be held or be exactly alike, not both. What is left is no grain at all, a row, a value set by hand, or a partner.

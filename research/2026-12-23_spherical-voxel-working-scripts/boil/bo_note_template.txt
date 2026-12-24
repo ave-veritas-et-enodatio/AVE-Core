@@ -1,0 +1,146 @@
+# A pot at the boil holds the push but not the electron's weight, which is the amount of steam: for one electron voxel and gap can be held or be exactly alike, but not both, and what is left is no grain at all, a row of waves, a value set by hand, or a partner
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of fixed media, counts, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* the electron's wave on the surface between voxels and gaps, at rest. *Where:* bulk, alike at every voxel. *How fast:* the electron's wave near nought and up to its next level; the pot and the pile over the age of the universe. *How strong:* small signal for the wave; the choice between the two states of the medium is large signal. *Depends on our net:* the numbers do. The argument of section 3 and the table of holders do not.
+**Inputs, named as Grant's ruling asks.** Planck's constant, light's speed, the unit of charge, the electron's weight, and the electron's top speed set equal to light's.
+**Put in by hand:** the two-part wave with spin tied to motion, exclusion's sign, a half-full sea, a medium that has two states, a grain finer than a voxel, *and new in this step* a medium in which time has a direction, one way in voxels and the other way in gaps.
+**Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *Mine*: un-audited. *By head*: worked without a script. *Found after* and *added after*: not in the test note.
+
+*Grant*, by a tap at 22:03Z, on the card of 21:18Z: "What holds both at one energy". Not a ruling. The test note was fixed eleven minutes before that, and only arithmetic, checks and writing were left when it came.
+
+## 1. In short
+
+- **Boiling holds the push, not the weight.** While water boils its temperature is held, because its two states trade into each other. How much of it is steam is not held. That goes with the heat put in. In our medium the push between voxel and gap is like the temperature, and the electron's weight is like the amount of steam.
+- **For one electron the two sides can be held or be alike, not both** (*mine*, by head, from standard pieces). If time has no direction, nothing can move how a side answers the electron's wave, but then the two sides are unlike. If each gap is its voxel with time run backward, the two are exactly alike, but then nothing holds how they answer. No rule that acts place by place does both.
+- **Tried on the four-port net:** two sides that are exactly alike do carry one electron. It weighs nothing at one setting of a dial that the likeness leaves free, and only there. Away from it the grain sets the weight, not the voxel.
+- **The other holders fail against what is measured,** at every spacing now allowed: a pile that steers itself to its own edge, rare whole turns of light's field, and a finer grain.
+- **What is left** is a surface with no grain at all, a row of some thirty waves at each place, a value set by hand and copied with every new voxel, or a partner for the electron. With a partner voxel and gap could be exactly alike after all.
+- **What growth has to do:** every new voxel has to arrive with its own gap, so that the shares stay as they are. If growth made more of one state, as boiling does, the electron's weight would have gone with it.
+- **Two of the eight fixed lines fail as worded,** one of them narrowly. Neither changes the picture; section 5 says why.
+
+In standard words this is the question why the electron is so light against the smallest scale there is. Known physics has no full answer to it either.
+
+![What a boil holds, and the dial that is left when both sides are alike](2026-12-23_spherical-voxel-working-scripts/boil/steam_and_dial.png)
+
+## 2. The fixed lines and what became of them
+
+<<FROZEN>>
+
+Six hold and two fail as worded. *Could have gone otherwise:* Q519 to Q522, of which two hold and two fail. Q523 to Q526 are arithmetic on measured limits, done by head before the note was fixed.
+
+## 3. Held or alike, said five ways
+
+- **As boundary conditions.** *Grant*, typed at 22:01Z in another thread, on whether voxels differ: "What if they don't, and it's just the boundary conditions that differ?" All that this section uses of a voxel or a gap is how each looks from outside, so it can be said of the boundary alone. What a voxel is does not come into it.
+- **As a reflection.** Each side sends the electron's wave back with a phase. The part that has opposite sign for the two senses of spin is the side's *answer*. One electron needs the two answers half a turn apart. With no direction of time an answer can only be nought or half a turn, as with an open and a short: held, but unlike. With a direction of time the two can share the half turn, a quarter turn each: alike, but nothing holds a quarter turn.
+- **As a phasor.** The weight is an arrow with two legs at right angles. A rule of the medium can hold one leg. To hold both, a rule would have to turn the arrow round by half a turn. But the arrow's angle is, up to a fixed amount, something a block of the medium shows on its outside: how much charge a magnetic pole would take on in there, up to whole units. A rule that moves places, trades states at a place, or swaps filled for empty cannot change what a block shows. Running time backward and mirrors only turn the angle's sign.
+- **As a magnet.** With no field from outside, its up and down domains have exactly the same energy, because one is the other with time run backward. That holds the balance between the domains. It says nothing about the wall between them, and the electron lives on the wall.
+- **As a pot.** The temperature is held and the amount of steam is not. In circuit words it is a zener diode: it holds the voltage, and the current is whatever the supply sends through it.
+
+**Where this does not reach:** a sea with no floor, as on the truly smooth surface; rules that do not act place by place; a medium with loose parts of a charge in it; and a second charged wave that shares the rule. Section 7 takes these up. Nor does it say that the electron's weight *cannot* be nearly nought. It says that nothing of this kind keeps it there.
+
+## 4. The medium with both sides exactly alike
+
+R is the voxel radius, a the grain, v the speed the medium is built with. The dial is the leg that the likeness leaves free.
+
+| Grains in a voxel radius | 5 | 7 | 10 |
+|---|---|---|---|
+| Setting of the dial at which the electron weighs nothing, in v/a | <<S5>> | <<S7>> | <<S10>> |
+| Next levels there, in v/R | <<N5>> | <<N7>> | <<N10>> |
+| Weight with the dial at nought, in v/R | <<Z5>> | <<Z7>> | <<Z10>> |
+| The same in v/a | <<A5>> | <<A7>> | <<A10>> |
+| Weight for each unit of the dial | <<P5>> | <<P7>> | <<P10>> |
+| Top speed, over v | <<T5>> | <<T7>> | <<T10>> |
+
+- **The weight follows the grain and not the voxel.** In v/a it is the same at all three sizes. So a likeness of this kind does not make the electron light. It only says that the two seas push equally.
+- **The setting belongs to the skin.** It is the one at which a flat wall of the same medium holds a wave without weight. Along a cube face that depends on where the wall sits between two planes of the grain, from <<FLAT0>> to <<FLAT4>> v/a.
+- **With the two states twice as strong** the setting is <<X5>> and <<X7>> v/a at 5 and 7 grains, and the weight with the dial at nought is three times as large. So the numbers belong to this medium.
+- **The sea does not mark the place.** The two seas have the same energy to the last digit, so the push is nought by rule. But as the dial is turned that energy falls steadily through the setting, by <<SLOPE>> v/a for each unit of the dial in each cell of the grain. The only part of it that marks the place where the weight is nought goes as the fourth power of the weight. At $5\times10^{-28}$ m that is <<MARK>> of what is natural.
+
+## 5. The two lines that fail
+
+- **Q521, the right triangle.** *Found after:* when the share is changed, the setting moves too, by <<MOVE47>> and <<MOVE45>> times the square of the change at the two shares tried. I had taken it to stand still. Read from the setting at each share, the square of the weight is a parabola in the dial to <<PARA>> per cent, and as wide at every share to 0.4 per cent. So the two legs are at right angles, as section 3 has it, and it is the corner of the triangle that moves. The leg from the share is <<LEG47>> and <<LEG45>> v/R for each unit of share.
+- **Q522, media at random.** I asked for one pair in ten and got one in eleven. What the line was there to show does hold: with time run backward between voxel and gap a single electron turns up often, and with no direction of time it never did.
+
+## 6. The other holders, against what is measured
+
+At a spacing of $5\times10^{-28}$ m, the coarsest now allowed. Finer spacings ask for more.
+
+| Holder | What it would need or bring | Measured | So |
+|---|---|---|---|
+| A pot at the boil with a kept amount in it | the amount in each unit of space the same to <<POT>> since the oldest light set out | space grew <<GREW>>-fold in that time | only if each new voxel brings exactly its part |
+| A pot open to large regions of both states | holds the push at nought; the skin's own bend and the half grain stay | | does not hold the weight |
+| A pile at its own edge | the electron <<PILE>> times as heavy when the oldest light set out | the same to about 2 per cent | out |
+| Rare whole turns of light's field | an exponent of 35 to 52; the least published cost is <<COST>>, or <<COSTZ>> with the charge as strong as at the Z's level | | far too rare |
+| A finer grain | a grain of <<GRAIN>> m, a hundred-millionth of the Planck length | | only as "no grain at all" |
+| The charge's own field making the electron heavy | a charge <<CHARGE>> times as strong as it is (*standard*, in the simplest reckoning) | | out |
+
+So the third choice on the card of 21:18Z, "Rare whole turns of light's field", is closed by this too.
+
+## 7. What is left, and what each costs
+
+1. **No grain at all.** This is the smooth surface of the earlier steps, taken at its word. It has an exact likeness of voxel and gap and it has one electron. It is also the reading closest to Grant's question of 22:01Z, because there the boundary is all there is. *Price:* a list of levels with no end. No material known has that, and any grain coarser than <<GRAIN>> m spoils it.
+2. **A row of some thirty waves at each place,** or a coat with some thickness (sections 9AL and 9AM of the living document). It holds the weight itself, by making it fall by the same factor from wave to wave. *Price:* the row has to be there.
+3. **A value set by hand.** It is measured once and copied with every new voxel. *Price:* the new voxels have to match the old ones, on average, to <<POT>> of the difference between the two states. And "almost equal" stays without a cause. *Grant*, at 00:39Z: "we can find the form, but the value has to be calibrated." The form does come from the medium here, once the two states, the stiffness and the electron's kind of wave are put in.
+4. **A partner.** Electrons without weight come in even numbers when voxel and gap are exactly alike and time has no direction. That was a mark against likeness as long as the electron was alone. With a second charged wave the number is even.
+   - *Published:* there is a net on which voxels and gaps take turns and are alike in everything. It has two such waves, and one step from a voxel to the next gap is the rule that keeps both without weight. Catterall, Pradhan and Samlodia (2025) say that such steps "protect the continuum theory from developing bilinear mass terms".
+   - *Added after,* in a few lines on that net: <<PARTNER>> levels at nought, which is two electrons' worth. Making voxel and gap unlike by 0.1 moves all of them to 0.1.
+   - *By head:* the small difference between voxel and gap would then **be** the electron's weight. It would also stay small by itself, because every other cause of weight would have to come through that same difference.
+   - *Price:* the partner. This rule alone gives both waves the same weight, and the electron has no known partner of its own weight. The proton has a charge of the right size but weighs 1,836 times as much, so something else would have to make it heavy.
+   - *Standard, for comparison:* in known physics the electron shares its rule with the down and the up quark, whose charges make the sum nought, $1+\tfrac13-\tfrac43$. That rule is broken at 246 GeV, and what keeps that level low is an open question.
+
+## 8. Checks
+
+- **The levels** at the setting were found by two searches at right angles to each other. At 5 grains they were also found by working out all <<ALL>> even waves at once: the same two at <<NEAR>> v/R and the next at <<NEXT>>.
+- **One pair and no more** passes through nought between the ends of the dial. At 5 grains <<BELOW>> even waves lie below nought at one end and <<ABOVE>> at the other.
+- **One state everywhere** gives the textbook formula to twelve figures.
+- **The medium obeys its rule,** half a repeat with time run backward, to the last digit at equal shares, and breaks it at a share of 0.45, as it should.
+- **The random media** obey theirs to eleven figures, and no level came near enough to nought (<<CLOSE>> at the least) to put a count in doubt.
+- **The arithmetic** was done again in other units, with the same figures.
+
+All of these are my own checks on my own work.
+
+## 9. What counts against it, and where I was wrong
+
+- **The argument of section 3 is un-audited.** Its pieces are standard. That together they leave no holder for a single electron is my putting together.
+- **Q520 passes by little** in two places: <<Z5>> against 0.4, and <<TIGHT>> per cent against 15.
+- **My guess for the setting,** $-0.13\,v/a$, holds only for a wall along a cube face that sits midway between two planes. On the net's own curved wall it is a third smaller.
+- **The boil may be worse than said here.** Where a strongly pushing medium jumps from one such state to the other, it can do so without the electron's weight passing through nought at all (Amaricci and others, 2015). Then even a medium exactly on its boiling line need not have a light electron.
+- **Water in a pot is a picture.** It shows what kind of thing is held. It is not a model of the vacuum.
+- **None of the four ways in section 7 is shown to work.** Each has a price that nothing here pays.
+
+## 10. In the words of cavitation
+
+- **The steady pressure stands.** A push that is always there, with no rate, is still what gives the weight its form. Two states of one medium supply it.
+- **Held just short of cavitating** says how close the medium is to its boiling line. *Mine:* the electron's weight asks for something else as well, namely how much of the space is on one side of the skin. A boil leaves that loose.
+- **New voxels have to come whole.** *Mine:* a voxel that arrives with its own gap leaves the shares as they are, as a crystal does when it grows by one more cell. A gap that opens up, as a bubble does, changes them. If space grows by new voxels, it has gained <<GREW>> times its volume since the oldest light set out, with the electron's weight steady to about 2 per cent. That rules out the bubble and lets the crystal through.
+
+## 11. What it cannot show
+
+Whether the vacuum has two states, or a direction of time in each voxel. What makes the surface stiff. What a voxel is made of. Where the wave, exclusion and the sea come from. Why the weight has the value it has.
+
+## 12. Sources
+
+From the branch:
+
+<<SOURCES>>
+
+Scripts and every output behind the numbers: `research/2026-12-23_spherical-voxel-working-scripts/boil/`. This note is written by `bo_mknote.py` there, which stops if a verdict does not follow from the outputs.
+
+Published:
+
+- Catterall, Pradhan, Samlodia, 2025, on the net with two such waves and the step that keeps them without weight: <https://arxiv.org/abs/2501.10862>
+- Mong, Essin, Moore, 2010, on media that stay as they are under half a repeat with time run backward: <https://arxiv.org/abs/1004.1403>
+- Li, Wang, Qi, Zhang, 2010, on the leg that needs a direction of time and the angle it makes: <https://arxiv.org/abs/0908.1537>
+- Gioia, Thorngren, 2025, on rules that do not act place by place: <https://arxiv.org/abs/2503.07708>
+- Amaricci and others, 2015, on a jump between two such states "without gap closing": <https://arxiv.org/abs/1411.7390>
+- Fan, Fraser, Reece, Stout, 2021, on what a whole turn of light's field costs: <https://arxiv.org/abs/2105.09950>
+- The electron's weight when the oldest light set out, $1.0078\pm0.0067$ of today's: Hart and Chluba, 2020, <https://arxiv.org/abs/1912.03986>
+- The methanol lines at redshift 0.89: <https://arxiv.org/abs/1412.7757>. Clocks: <https://arxiv.org/abs/2010.06620>
+- The strength of charge at which an electron would take on weight by itself: <https://arxiv.org/abs/hep-ph/9604241>
+
+*Standard, from memory:* the angle of such a medium and the charge a pole takes on (Witten 1979; Qi, Hughes and Zhang 2008); the net with two waves (Susskind 1977); the sums over one family; the heat that boils a kilogram of water.

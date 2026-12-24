@@ -1,0 +1,8 @@
+{
+ "radius in grains": 5.0,
+ "even waves": 4000,
+ "below nought at the two ends of the dial": {
+  "-0.4": 2002,
+  "0.4": 2000
+ }
+}

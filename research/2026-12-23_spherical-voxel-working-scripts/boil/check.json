@@ -1,0 +1,17 @@
+{
+ "all even waves at once, 5 grains, at the setting": {
+  "even waves": 4000,
+  "levels nearest nought, v/R": [
+   -6.177878902563986e-08,
+   -6.177883538399162e-08,
+   2.3108507948384176,
+   2.3108507948384416
+  ]
+ },
+ "one state everywhere, largest miss from the textbook formula": 1.2745360322696797e-13,
+ "half a repeat with time run backward changes the medium by, at a share of": {
+  "0.5": 1.304512053934559e-15,
+  "0.45": 0.5547142853744358
+ },
+ "arithmetic in other units, largest difference": 3.0468394474070237e-10
+}

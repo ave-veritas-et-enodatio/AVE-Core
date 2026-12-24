@@ -1,0 +1,53 @@
+{
+ "radius in grains": 7.0,
+ "by share": [
+  {
+   "share": 0.5,
+   "weights": [
+    0.13207411874750366,
+    0.06606062171019267,
+    0.0,
+    0.06610674774807233,
+    0.1322590472117373
+   ],
+   "setting moves by, v/a": -1.1891675819433055e-05,
+   "that over the square of the offset": null,
+   "least weight, the leg from the share": 0.0001684114853632779,
+   "the same for each unit of share": null,
+   "weight for each unit of the dial": 0.9440464745719469,
+   "largest miss of the parabola over the square": 0.0016867594000024677
+  },
+  {
+   "share": 0.47000000000000003,
+   "weights": [
+    0.13949803317087517,
+    0.08725637149216407,
+    0.06675344067635328,
+    0.10003013972521388,
+    0.15582859681667557
+   ],
+   "setting moves by, v/a": -0.001382486825439995,
+   "that over the square of the offset": -1.5360964727111086,
+   "least weight, the leg from the share": 0.06612750069903076,
+   "the same for each unit of share": 2.2042500233010274,
+   "weight for each unit of the dial": 0.9426156059290047,
+   "largest miss of the parabola over the square": 0.001005136715815958
+  },
+  {
+   "share": 0.45,
+   "weights": [
+    0.15642813154080987,
+    0.11959514146455429,
+    0.11307525608042641,
+    0.14120627227190208,
+    0.18916269106203198
+   ],
+   "setting moves by, v/a": -0.0032596984622550325,
+   "that over the square of the offset": -1.3038793849020136,
+   "least weight, the leg from the share": 0.11101995405298772,
+   "the same for each unit of share": 2.220399081059755,
+   "weight for each unit of the dial": 0.9405842408384506,
+   "largest miss of the parabola over the square": 0.0005659112320859258
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "radius in grains": 7.0,
+ "rows": [
+  {
+   "share": 0.47000000000000003,
+   "dial off by": -0.02,
+   "weight": 0.13949803317087517,
+   "from the share alone": 0.06675344067635328,
+   "from the dial alone": 0.13207411874750366,
+   "square over sum of squares": 0.8885872792804286
+  },
+  {
+   "share": 0.47000000000000003,
+   "dial off by": -0.01,
+   "weight": 0.08725637149216407,
+   "from the share alone": 0.06675344067635328,
+   "from the dial alone": 0.06606062171019267,
+   "square over sum of squares": 0.8632256865915944
+  },
+  {
+   "share": 0.47000000000000003,
+   "dial off by": 0.01,
+   "weight": 0.10003013972521388,
+   "from the share alone": 0.06675344067635328,
+   "from the dial alone": 0.06610674774807233,
+   "square over sum of squares": 1.13368324776693
+  },
+  {
+   "share": 0.47000000000000003,
+   "dial off by": 0.02,
+   "weight": 0.15582859681667557,
+   "from the share alone": 0.06675344067635328,
+   "from the dial alone": 0.1322590472117373,
+   "square over sum of squares": 1.1063433299088157
+  },
+  {
+   "share": 0.45,
+   "dial off by": -0.02,
+   "weight": 0.15642813154080987,
+   "from the share alone": 0.11307525608042641,
+   "from the dial alone": 0.13207411874750366,
+   "square over sum of squares": 0.8094639479773267
+  },
+  {
+   "share": 0.45,
+   "dial off by": -0.01,
+   "weight": 0.11959514146455429,
+   "from the share alone": 0.11307525608042641,
+   "from the dial alone": 0.06606062171019267,
+   "square over sum of squares": 0.8339931069318594
+  },
+  {
+   "share": 0.45,
+   "dial off by": 0.01,
+   "weight": 0.14120627227190208,
+   "from the share alone": 0.11307525608042641,
+   "from the dial alone": 0.06610674774807233,
+   "square over sum of squares": 1.162221784498201
+  },
+  {
+   "share": 0.45,
+   "dial off by": 0.02,
+   "weight": 0.18916269106203198,
+   "from the share alone": 0.11307525608042641,
+   "from the dial alone": 0.1322590472117373,
+   "square over sum of squares": 1.1817811383847274
+  }
+ ],
+ "weight for each unit of share": {
+  "0.47": 2.225114689211778,
+  "0.45": 2.2615051216085287
+ }
+}
