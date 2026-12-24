@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-23, 23:53Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result of the step on a phase in the link (section 9M, row 24, questions 32 and 33): on simple cubic and diamond a phase together with a real link parts the two copies by a rule of sum and difference and can leave one with no rest rate; a phase alone, or on the contacts, does not; the ratio is a dial. Section 9L, row 23 and question 31 are kept for the parallel step on a second state.
+**Last updated:** 2026-12-24, 00:06Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the test note of the step he chose by card at 23:56Z on 12-23, whether light would notice the circulation (section 9N: defined, seven lines fixed, none worked, no measured figure looked up yet). Section 9L, row 23 and question 31 are kept for the parallel step on a second state.
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -256,6 +256,7 @@ The reasoning is in sections 8 and 9 of
 | A link between a net and its mirror image: even-handed or uneven | small; at the hop's rate; bulk | exchange the two nets through the point between them and run time backwards. A link left unchanged is even-handed and can be written with real numbers; four real matrices that all anticommute need eight levels, so with one pair it gives no rest rate. The part that changes sign is the uneven part | section 9K, lines J5 to J7 | used: only the uneven part gives a rest rate, and an uneven real link is one that tells our net from its mirror image |
 | Even and odd in time: a link with a phase | small; at the hop's rate; bulk | a change with a phase adds $i\,c$ to a hop one way and $-i\,c$ the other. What is physical is the sum of phases round a closed loop (the flux). Running time backwards reverses it. A hand is not this: a mirror image reads the same forwards and backwards | section 9M, definitions E1 to E3 | used: a phase on the contacts gives no rest rate; a phase on joins beyond the contacts does; with a real link it parts the two copies |
 | The link as a quaternion, and as a quaternion with complex numbers in it | small; at the hop's rate; bulk | with no phase the link between the two hands of two copies is four real numbers with one size, the same for both copies; with a phase it is eight real numbers with two sizes, $\lvert A\rvert^2+\lvert B\rvert^2\pm2\lvert A\rvert\lvert B\rvert\sin\Theta$ | section 9M, lines N1 and N5 | used: the split is 4 and 4 on both nets, and the rule holds to rounding on 200 mixtures on each. The two copies are each other's reverse in time |
+| The link's angle, and what light gets from a filled sea | small; at light's frequencies, far below the rest rate; bulk and the longest paths | between the two hands of two copies a clean link is a two-by-two matrix of complex numbers: two sizes and the angle of its determinant. Standard theory (from memory) gives light one term from that angle; a uniform angle changes nothing, and a change of it turns light's plane by $\alpha/2\pi$ of the change | section 9N, lines V0 to V3 (fixed, not yet worked) | by head only |
 | Gravity's waves; the dragging of frames; the second half of light's bending | small; waves and one instant; bulk | neither: a strain with two directions in it, five numbers that one quaternion or biquaternion does not hold | not worked | open (question 1) |
 
 ## 5. What stands
@@ -1492,6 +1493,29 @@ acting between spheres that do not touch; a hand is not that. Whether light woul
 blind to it. What sets the dial (the parallel step takes that up). A third state.
 Anything on our own net, which has one pair and no second copy.
 
+## 9N. Would light notice the circulation? His choice, and the lines fixed (none worked)
+
+**Status, 2026-12-24, 00:06Z: defined; seven lines fixed; none worked; no measured figure
+looked up yet.** Test note: `research/2026-12-24_would-light-notice-the-circulation-what-a-link-with-a-phase-leaves-in-lights-equations-the-one-angle-it-sets-and-the-measured-limits-definitions-and-tests_prereg.md`.
+
+**His choice.** By a tap on a card at 23:56Z on 12-23 he chose "Would light notice the
+circulation?": check the small circulations of section 9M against how light travels in
+our medium and against measured limits on light's plane being turned. Paper and
+looked-up figures only.
+
+**What is fixed.** By head, declared: a clean link between the two hands of two copies
+is a two-by-two matrix of complex numbers with three numbers that matter, its two sizes
+and the angle of its determinant. Standard theory, held from memory, says the filled
+sea hands light one term from that angle; a uniform angle changes nothing in light's
+equations, and a change of the angle turns light's plane by $\alpha/2\pi$ of the change
+at every wavelength. The lines test the angle against the dials of section 9M on both
+nets; the figure for a sheet across which the angle changes; the family of settings
+that give the muon's ratio; and the measured turning of the oldest light's plane, to be
+looked up after fixing.
+
+**What it would not show, whichever way it falls.** That the medium has any such
+circulation. The lattice's own response away from the meeting. What sets the dials.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -1673,3 +1697,6 @@ document doesn't have to be one page."
   does not; the ratio is a dial. Row 24, a row in section 6, a paragraph in section 8,
   questions 32 and 33, two rows of the language map brought up to date. One line was
   not met as written, for a reason of wording, and is reported.
+- **2026-12-24, 00:06Z by the clock as read now.** Section 9N added: the step he chose by
+  card at 23:56Z on 12-23, whether light would notice the circulation, with seven lines
+  fixed, none worked and no measured figure looked up. One row in the language map.

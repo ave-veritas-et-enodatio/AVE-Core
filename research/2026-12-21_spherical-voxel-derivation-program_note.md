@@ -1272,3 +1272,9 @@ difference checked to rounding, and can leave one with no rest rate. A link with
 phase on the contacts gives no rest rate at all; his ripple of contacts with a phase offset is relabelled away. The
 measured ratio would be a dial (the two kinds matched to 0.9626 per cent). One line, a relabelling check, is not met as
 written on simple cubic for a reason of wording. No value for the muon.
+
+**2026-12-24, 00:06Z, would light notice the circulation: test note.**
+`research/2026-12-24_would-light-notice-the-circulation-what-a-link-with-a-phase-leaves-in-lights-equations-the-one-angle-it-sets-and-the-measured-limits-definitions-and-tests_prereg.md`.
+His choice by card at 23:56Z on 12-23. Seven lines fixed, none worked, no measured figure looked up: the angle of the
+link's determinant against the dials of the last step, the turning of light's plane where that angle changes, the
+family of settings that give the muon's ratio, and the measured turning of the oldest light's plane.
