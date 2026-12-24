@@ -1454,3 +1454,7 @@ Eight lines fixed, none worked by script; several known by head and said so.
 **2026-12-24, 14:50Z, four alike ports balanced against the voxel's own store: result.**
 `research/2026-12-24_four-alike-ports-balanced-against-the-voxels-own-store-give-one-electron-even-in-every-direction-with-light-free-but-the-voxel-needs-two-inside-states-and-nothing-holds-the-balance_result.md`.
 One electron, one speed and $g=2$ in every direction, light even, and no ripple, twist or further hop. Each voxel needs two inside states, and nothing holds the balance that sets the weight. All eight lines hold; most could hardly fail.
+
+**2026-12-24, 14:53Z, an odd port forming in one place on the even medium: test note.**
+`research/2026-12-24_an-odd-port-forming-in-one-place-on-the-even-medium-does-that-form-an-electron-definitions-and-tests_prereg.md`.
+Seven lines fixed, none worked by script; some known by head and said so.
