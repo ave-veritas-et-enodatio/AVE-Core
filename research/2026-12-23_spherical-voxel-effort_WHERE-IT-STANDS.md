@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 04:09Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on his question whether neighboring voxels line up and lock a (2,3) (section 9S: they line up; a (2,3) in that is not what holds the electron), and his answer that a voxel's ports are fixed places, with five lines fixed for that case (section 9T, none worked). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 04:12Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result for a voxel whose four ports are fixed places (section 9T: the voxels lock in step, a two and a three come out of the steps, and no finite pattern is held). Just before it, neighbors line up but a (2,3) wound into that is not what holds the electron (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -362,6 +362,7 @@ The reasoning is in sections 8 and 9 of
 | 28 | Our net is diamond with one contact shut at every sphere, matched sphere by sphere; two patterns do it, mirror images, so the choice of shut ports is what gives our net its hand. The background needs the fourth port open and as open as the other three. A dead-end inside, twisted material, pierced spheres and the wave's own turn do not give our net the background | tested; three of seven lines were open and one of them failed; one passes only by its letter. Complete for blocks of up to 16 spheres | `research/2026-12-24_our-net-is-the-four-port-net-with-one-port-shut-on-every-voxel-an-inside-alone-or-twisted-material-does-not-give-the-background-and-a-half-shut-port-sets-the-two-hands-apart_result.md` |
 | 29 | The three extra waves of the twisted background do not rule it out. A charge that rides its voxel feels none of them. Left free and once hot, they are just outside two of three published totals from the oldest light. Four ports at fixed places on the voxel fit the background as it is and leave no soft wave | tested; two lines were real tests against measurement and one of them, the heat, failed narrowly. Put in: that the charge rides; that ports are places on the voxel | `research/2026-12-24_the-three-extra-waves-do-not-kill-the-twist-a-charge-that-rides-its-voxel-feels-none-the-oldest-light-leans-against-free-ones-and-four-fixed-ports-take-them-away_result.md` |
 | 30 | Neighboring voxels line up: a small turn takes each neighbor 0.44 of the way and fades as one over the distance. This holds the background. A (2,3) wound into the alignment weighs 3.5 x 10^33 electrons at the electron's width, has no width of its own, holds no charge and has whole spin | tested for smooth voxels on the four-port net; the grip is at its least value and not measured | `research/2026-12-24_neighboring-voxels-line-up-but-a-2-3-wound-into-that-is-not-what-locks-the-electron-it-weighs-tons-shrinks-to-the-grain-and-holds-no-charge_result.md` |
+| 31 | With four ports at fixed places every voxel has twelve seats and all lock in step. Two half turns or three third turns make a whole one, and either reverses a spin-half. No finite pattern of seats is held: it comes undone from its edge with no step that costs | tested on the four-port net; needs half a turn off to cost no more than twice a third of a turn off; the charge's own energy is not counted | `research/2026-12-24_with-four-fixed-ports-the-voxels-lock-in-step-and-a-two-and-a-three-come-out-of-the-steps-but-no-finite-pattern-of-seats-is-held_result.md` |
 
 ## 6. What failed or is closed
 
@@ -400,6 +401,7 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | The voxel's inside as the fourth port, with no way out; its material twisting, solid or bent; pierced voxels; the turn a wave picks up as its path bends: each as what gives our net the background. A fourth port that is a little shut, as the ripple that gives the rest rate | **No** to each. The first moves levels only; the second leaves at most two rings of a cell with the half turn; the third and fourth give the rings but not the two hands above a filled sea. The last sets the two hands apart and opens nothing | row 28 above; section 9Q |
 | The three extra waves slower than light, if a charge is left behind when its voxel turns under it | **No.** Electrons of 40 TeV would lose all their energy in a millionth of a millionth of a second | row 29 above; section 9R |
 | A (2,3) wound into the voxels' alignment as what locks the electron | **No, for smooth voxels.** It weighs tons at the electron's width, shrinks to the grain, holds no charge and has whole spin | row 30 above; section 9S |
+| A (2,3), or any finite pattern, locked into the seats of voxels with four fixed ports | **No,** for a contact that charges no more than twice as much for a half turn off as for a third | row 31 above; section 9T |
 
 ## 7. How the steps fit together
 
@@ -1852,19 +1854,35 @@ into the future phase space, is that what's actually blocking the electron?" ("f
 So the alignment holds the stage and the electron is kept by its count. The corpus's own
 (2,3) lives in two phases of a ring of current. It is not tested by this.
 
-## 9T. Ports at fixed places: his answer, and the lines fixed (none worked)
+## 9T. Ports at fixed places: his answer, and the step's result
 
-**Status, 2026-12-24, 04:09Z: defined; five lines fixed; none worked.** Test note:
-`research/2026-12-24_four-ports-at-fixed-places-do-the-voxels-lock-in-step-and-does-that-lock-a-2-3-definitions-and-tests_prereg.md`.
+**Status, 2026-12-24, 04:12Z: worked.** Five lines: four hold, two of them bookkeeping; one fails
+in its last clause (Q39). Test note: `research/2026-12-24_four-ports-at-fixed-places-do-the-voxels-lock-in-step-and-does-that-lock-a-2-3-definitions-and-tests_prereg.md`.
+Result: `research/2026-12-24_with-four-fixed-ports-the-voxels-lock-in-step-and-a-two-and-a-three-come-out-of-the-steps-but-no-finite-pattern-of-seats-is-held_result.md`.
 
 Asked whether a voxel's ports are fixed places on it (question 43), he said at 04:03Z,
 spoken, machine-transcribed: "Are these ports in phase space or real space? Either way, I
 think. Fixed makes sense." Fixed ports are the working model from here. Whether the fourth
-port is open (question 42) he did not say.
+port is open (question 42) he did not say. A port is a real place on the surface. In the
+space of turns it leaves only twelve ways to sit.
 
-A port is a real place on the surface. In the space of turns it leaves only twelve ways to
-sit. Asked now: whether all voxels then fall into step, how far a turn still reaches,
-whether a two and a three come out of the steps, and whether a finite pattern can be locked.
+- **All voxels lock in step.** One of the twelve seats fits a calm neighbor at no cost and
+  eleven do not. The ports give steps of a third of a turn about a contact; the contact's own
+  twist picks the step and the hand.
+- **A two and a three come out of the steps.** Two half turns or three third turns make a
+  whole one, and either brings a spin-half back reversed. Three flat ports give the same
+  pair, so it is a common form and proves little alone.
+- **No finite pattern of seats is held.** Any patch, a (2,3) among them, can be undone one
+  voxel at a time from its edge with no step that costs.
+- **A wrong seat is noticed by a charge** (it flips 6 or 8 of the twelve small rings through
+  its voxel, for the seven seats where the sign has an answer) but nothing here holds one.
+
+At 04:10Z he asked: "So if a voxel has 4 neighbors, is the tetrahedron what locks in an
+electron?" and "Or is it 3 neighbors, 4 ports". From this step: the tetrahedron is the seat
+of every voxel, so it holds the background and singles out no place. Three neighbors and four
+ports is our net, the four-port net with one port shut on every voxel (section 9Q), and that
+one does not hold the background. A port shut in one place only, in a vacuum whose ports are
+open, has not been tried.
 
 ## 10. How far to trust it
 
@@ -2093,3 +2111,5 @@ document doesn't have to be one page."
 - **2026-12-24, 04:09Z by the clock as read now.** Section 9S rewritten from the result. Row 30
   and a row in section 6 added. His answer to question 43 recorded, and section 9T added with
   five lines fixed for ports at fixed places, none worked.
+- **2026-12-24, 04:12Z by the clock as read now.** Section 9T rewritten from the result, with his
+  two questions of 04:10Z. Row 31 and a row in section 6 added.

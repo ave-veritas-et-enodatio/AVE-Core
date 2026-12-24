@@ -1,0 +1,219 @@
+{
+ "Q35": {
+  "turns": 12,
+  "background_seated": true,
+  "off_by": {
+   "0": 1,
+   "120": 8,
+   "180": 3
+  },
+  "levels_differ_by": 4.440892098500626e-15,
+  "steps_about_each_contact": [
+   [
+    -120.0,
+    0.0,
+    120.0
+   ],
+   [
+    -120.0,
+    0.0,
+    120.0
+   ],
+   [
+    -120.0,
+    0.0,
+    120.0
+   ],
+   [
+    -120.0,
+    0.0,
+    120.0
+   ]
+  ],
+  "holds": true
+ },
+ "Q36": {
+  "fade": {
+   "0.05": {
+    "read": 3.6373970336555983,
+    "read_smaller_block": 3.6374157473173625,
+    "formula": 3.651483716701107
+   },
+   "0.02": {
+    "read": 5.741313162561549,
+    "read_smaller_block": 5.744656615393952,
+    "formula": 5.773502691896258
+   }
+  },
+  "reach_at_the_least_hold_in_d": 4082482904638.63,
+  "share_of_the_electrons_length": 0.00528600923098777,
+  "hold_that_reaches_it": 1.1176757436035169e-30,
+  "holds": true
+ },
+ "Q37": {
+  "steps_and_axes_four_ports": {
+   "2": 3,
+   "3": 4
+  },
+  "steps_and_axes_three_flat_ports": {
+   "2": 3,
+   "3": 1
+  },
+  "holds": true
+ },
+ "Q38": {
+  "contacts_ahead_along_cube_axes": [
+   [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  "dearest_case_of_all": {
+   "cosine_law": 0.0,
+   "half_turn_twice": 0.0,
+   "half_turn_2_5_times": 1.0
+  },
+  "patches": {
+   "(1,1)": {
+    "voxels_in_the_ball": 21753,
+    "wrong_seats": 6424,
+    "seats_in_use": 12,
+    "farthest_wrong_seat": 15.088627063675037,
+    "ball_radius": 20.0,
+    "cost_at_start_in_K": 4001.9999999999986,
+    "cost_at_end": -1.3624656958199921e-12,
+    "dearest_step": 0.0,
+    "steps_that_cost_nothing": 4851
+   },
+   "(2,3)": {
+    "voxels_in_the_ball": 37529,
+    "wrong_seats": 4231,
+    "seats_in_use": 12,
+    "farthest_wrong_seat": 16.842406795546378,
+    "ball_radius": 24.0,
+    "cost_at_start_in_K": 4075.5,
+    "cost_at_end": 1.7763568394002505e-15,
+    "dearest_step": 0.0,
+    "steps_that_cost_nothing": 2671
+   }
+  },
+  "holds": true
+ },
+ "Q39": {
+  "rings_flipped_of_twelve_added_after": {
+   "120": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "180": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  "cost_in_K": [
+   5.999999999999999,
+   5.999999999999999,
+   5.999999999999999,
+   5.999999999999999,
+   5.999999999999999,
+   5.999999999999999,
+   5.999999999999999,
+   5.999999999999999,
+   8.0,
+   8.0,
+   8.0
+  ],
+  "weight_in_electrons": [
+   6.7197618855553944e+16,
+   8.959682514073861e+16
+  ],
+  "half_turn_contacts_by_wrong_seat": [
+   [
+    120,
+    3
+   ],
+   [
+    120,
+    3
+   ],
+   [
+    120,
+    3
+   ],
+   [
+    120,
+    3
+   ],
+   [
+    120,
+    0
+   ],
+   [
+    120,
+    0
+   ],
+   [
+    120,
+    0
+   ],
+   [
+    120,
+    0
+   ],
+   [
+    180,
+    0
+   ],
+   [
+    180,
+    0
+   ],
+   [
+    180,
+    0
+   ]
+  ],
+  "total_for_each_voxel": [
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12
+  ],
+  "least_in_a_wrong_seat": 0,
+  "holds": false
+ }
+}

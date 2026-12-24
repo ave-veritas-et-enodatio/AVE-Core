@@ -1,0 +1,85 @@
+# With four ports at fixed places the voxels lock in step and a two and a three come out of the steps, but no finite pattern of seats is held, so the seats do not lock the electron
+
+**Date:** 2026-12-24, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level. Paper only: counts, a static response, sums over fixed arrangements, a list of single changes
+each with its cost. No engine, nothing stepped in time, nothing relaxed, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* which way each voxel sits. *Where:* one contact, then a patch of any width. *How fast:* at rest. *How strong:* small signal for
+Q36; full scale for the rest. *Depends on our net:* yes, on the four-port net (diamond) with the twisted background; one clause of Q37 is on ours.
+**Inputs, named as his ruling asks.** Planck's constant, light's speed, the electron's weight, the grain bound $d<5\times10^{-28}$ m. **Dials of the
+medium:** the contact's grip on twist $K$, at its least value from line Q23; the hold $P$ of a port on its contact.
+**Labels.** *Grant*: his words. *Standard*: textbook, from memory. *Mine*: un-audited. *Bookkeeping*: could not have failed.
+
+---
+
+## 1. The answer
+
+*Grant*, spoken, 04:03Z on 2026-12-24: "Fixed makes sense." With that taken as the model:
+
+- **All voxels lock in step.** A voxel has twelve seats. Beside a calm neighbor one costs nothing and eleven cost. So the whole net settles in one
+  of twelve ways, alike for a charge.
+- **The ports give the steps, not the choice.** About a contact they allow no turn, a third one way and a third the other way, all at the same cost. That the
+  vacuum sits at 120 degrees, and to which hand, is the contact's own twist.
+- **A two and a three do come out.** A whole turn made of equal steps is two half turns or three third turns, and either brings a spin-half
+  back reversed. Four ports or three flat ones, the counts are the same. That is a form the corpus's (2,3) could lean on. It is not shown to be the electron's.
+- **Nothing finite is locked.** Any finite patch of wrong seats, a (2,3) among them, can be undone one voxel at a time from its edge without a single
+  step that costs.
+- **The pull between neighbors no longer reaches far.** Even at the weakest hold that takes the soft waves away, it fades within half a
+  hundredth of the electron's length.
+
+So the tetrahedron of ports is the seat of every voxel in the vacuum. It holds the background, more firmly than smooth voxels do. It does not single out a
+place, and it does not hold a pattern in place.
+
+## 2. The lines
+
+<<FROZEN>>
+
+## 3. What was found
+
+**Seats (Q35).** All sixteen voxels of the background's block sit in seats. Turning every voxel by the same one of the twelve leaves the levels of a riding
+charge as they were, to <<SAME>> hops.
+
+**Reach (Q36).** <<REACH>>
+
+**Two and three (Q37).** Four ports: two half turns about three axes, or three third turns about four axes. Three flat ports: the same counts, about three axes and one.
+*Standard, from memory:* this is the group of turns of a tetrahedron, and the corpus uses it already for spin one-half. The guard of this
+branch applies: any voxel with three ports round an axis has a three, and any with a flip has a two. The pair is common and proves little alone.
+
+**Nothing is held (Q38).** The reason is short. Along a cube axis every voxel of diamond has two contacts ahead and two behind. The foremost voxel
+of a finite patch has two calm neighbors ahead. Put it in the calm seat: two contacts ahead go to nothing, and the two behind cost at most what the two ahead
+saved. This needs one thing of the contact: half a turn off may cost no more than twice a third of a turn off. The cosine law
+gives 4 to 3. *Shown one voxel at a time:*
+
+<<PATCHES>>
+
+Many steps cost and save nothing, so a flat edge is free to drift and is not held. If half a turn cost 2.5 times a third, single steps could cost
+up to one unit, and the proof would not go through; whether something is then held was not worked.
+
+**A wrong seat (Q39) fails in its last clause.** The cost is 6 or 8 $K$, at least <<WL>> electrons, and 12 of the 44 contacts stand at half a turn, as
+fixed. But they are not spread over every wrong seat: four of the eleven have three each, and seven have none. So the short way round fails for four seats and
+works for seven.
+*Added after:* for those seven, one wrong seat flips the ring sign of 6 (a third of a turn off) or 8 (half a turn off) of the twelve six-rings through its voxel. So a
+charge does notice a wrong seat, although it notices neither smooth turning nor the whole net being in another of the twelve.
+
+## 4. What this says about what locks the electron
+
+A tetrahedron is at every voxel, so it cannot be what makes one place different (*mine*). What makes a place different has to be something that is not at every
+voxel: a whole count, a wrong seat, or a port that is shut there and open elsewhere. A wrong seat is seen by a charge but is not held. A count is held and is what
+the branch uses. **A port shut in one place has not been tried:** so far ports were shut on every voxel at once.
+
+## 5. What is not shown
+
+What makes a port. Whether the vacuum's fourth port is open (question 42). Whether a charge is caught by a wrong seat, and whether the
+charge's own energy, which is not counted in Q38, would then hold one. Patches that fill half of space. A hold that is neither weak nor strict.
+
+## 6. Errors and additions
+
+- The first (2,3) patch had 1633 wrong seats, under the 3000 of the line. It was made larger and the line was not changed.
+- The last clause of Q39 was open when fixed, and is wrong.
+
+## 7. Sources
+
+<<SOURCES>>

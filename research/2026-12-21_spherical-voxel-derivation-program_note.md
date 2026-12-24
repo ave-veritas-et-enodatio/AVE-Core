@@ -1359,3 +1359,7 @@ electron's width, its size, whether it holds charge, and a closed line that flip
 Neighbors line up and that holds the background; a (2,3) wound into it is not what locks the electron.
 `research/2026-12-24_four-ports-at-fixed-places-do-the-voxels-lock-in-step-and-does-that-lock-a-2-3-definitions-and-tests_prereg.md`.
 His answer of 04:03Z, "Fixed makes sense", taken as the working model. Five lines fixed, none worked.
+
+**2026-12-24, 04:12Z, ports at fixed places: result.**
+`research/2026-12-24_with-four-fixed-ports-the-voxels-lock-in-step-and-a-two-and-a-three-come-out-of-the-steps-but-no-finite-pattern-of-seats-is-held_result.md`.
+The voxels lock in step, twelve ways; a two and a three come out of the steps; no finite pattern of seats is held.
