@@ -1526,3 +1526,7 @@ Seven lines fixed, none worked by script; what is expected by head is said.
 **2026-12-24, 17:29Z, one smooth surface with a neck at every port: result.**
 `research/2026-12-24_round-voxels-joined-by-smooth-necks-give-no-light-electron-and-a-surface-on-which-voxels-and-gaps-are-alike-gives-exactly-one_result.md`.
 Round voxels joined by smooth necks give no light electron at any neck width; all seven fixed lines fail. A surface on which voxels and gaps are alike gives exactly one, held there by symmetry; that was found after the fixed lines had failed.
+
+**2026-12-24, 18:18Z, the matched surface: test note.**
+`research/2026-12-24_the-matched-surface-does-light-stay-free-on-it-what-does-the-charges-field-do-and-does-the-one-light-electron-survive-definitions-and-tests_prereg.md`.
+Nine lines fixed, none worked by script; what is expected by head is said.
