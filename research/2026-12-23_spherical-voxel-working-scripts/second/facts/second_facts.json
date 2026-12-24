@@ -1,0 +1,370 @@
+{
+ "M1": {
+  "cycles_mu": 5.612865226160765e+16,
+  "cycles_tau": 124730229022.91878
+ },
+ "M2": {
+  "tau_life_pred_s": 2.9149599264595024e-13,
+  "measured_s": 2.903e-13,
+  "rel_diff": 0.004119850657768653,
+  "rel_diff_with_share_17p82": 0.0024322542701085137
+ },
+ "M3": {
+  "limit_1.5e-13": {
+   "rate_per_s": 6.82755076955373e-08,
+   "over_natural_muon": 5.828562357662719e-29,
+   "over_natural_electron": 1.205161829353135e-26,
+   "over_alpha_Delta": 5.856888211778539e-29
+  },
+  "limit_3.1e-13": {
+   "rate_per_s": 1.411027159041104e-07,
+   "over_natural_muon": 1.2045695539169618e-28,
+   "over_natural_electron": 2.4906677806631456e-26,
+   "over_alpha_Delta": 1.2104235637675645e-28
+  }
+ },
+ "M4": {
+  "G_grain_GeV2inv": 5.88765375337325e-25,
+  "life_factor": 3.9245937809850186e+38,
+  "life_with_GF_s": 2.1873472469154494e-06,
+  "life_with_grain_s": 8.584449402099075e+32,
+  "length_that_gives_GF_m": 2.2254543089739827e-18,
+  "electron_length_m": 3.861592673205103e-13,
+  "life_factor_with_electron_length": 1.1030847522578847e-21
+ },
+ "M5": {
+  "F_mu": 1.0185765120590786,
+  "F_tau": 1.0284105100114447,
+  "target_mu": 210.6093161970115,
+  "target_tau": 3576.1589824931866,
+  "corpus_rel": -0.006093349620921118,
+  "attempt_rel": 0.004371524582166497,
+  "running": {
+   "Xing_Zhang_Zhou_2008": {
+    "mu_over_e": 211.10652508755052,
+    "tau_over_e": 3588.8760552252606,
+    "corpus_209p326_rel": -0.00843424942366,
+    "attempt_211p53_rel": 0.0020059773722003182,
+    "rel_to_one_loop_target": 0.0023608114755659937
+   },
+   "Huang_Zhou_2020_full_SM": {
+    "mu_over_e": 210.66512099695697,
+    "tau_over_e": 3578.2805804541786,
+    "corpus_209p326_rel": -0.006356633649745591,
+    "attempt_211p53_rel": 0.004105468427568981,
+    "rel_to_one_loop_target": 0.00026496833546185705
+   },
+   "Huang_Zhou_2020_QED_QCD_EFT": {
+    "mu_over_e": 210.66243472919012,
+    "tau_over_e": 3578.2328248182657,
+    "corpus_209p326_rel": -0.006343963179330614,
+    "attempt_211p53_rel": 0.004118272305763115,
+    "rel_to_one_loop_target": 0.0002522135921514401
+   }
+  }
+ },
+ "M6": {
+  "muon_moment_in_own_magnetons": 1.001165920715,
+  "departure": 0.0011659207150001016,
+  "electron_Dirac_magneton_in_muon_magnetons": 206.7682827,
+  "electron_full_moment_in_muon_magnetons": 207.00806198978788
+ },
+ "M14": {
+  "share_e_mu_in_alpha": 0.662751546743876,
+  "share_mu_tau_in_alpha": 8.148323827084443,
+  "in_alpha_over_4pi": [
+   8.328381561623333,
+   102.39485709695661
+  ],
+  "dressed_shares_in_alpha": [
+   0.6506644703637497,
+   8.07040688692234
+  ],
+  "tables": {
+   "LeeSharpe2002_col_a_unimproved_tadpole_improved": {
+    "min_diff": 3.5115,
+    "max_diff": 38.1044,
+    "no_CF_full": {
+     "lo": 3.5115,
+     "hi": 38.1044,
+     "first_inside": true,
+     "second_over_max": 2.687218722692304
+    },
+    "no_CF_half": {
+     "lo": 1.75575,
+     "hi": 19.0522,
+     "first_inside": true,
+     "second_over_max": 5.374437445384608
+    },
+    "with_CF_4_3_full": {
+     "lo": 4.6819999999999995,
+     "hi": 50.80586666666666,
+     "first_inside": true,
+     "second_over_max": 2.015414042019228
+    },
+    "with_CF_4_3_half": {
+     "lo": 2.3409999999999997,
+     "hi": 25.40293333333333,
+     "first_inside": true,
+     "second_over_max": 4.030828084038456
+    }
+   },
+   "PatelSharpe1993_T6a_gauge_invariant_no_tadpole": {
+    "min_diff": 13.381099999999996,
+    "max_diff": 77.58279999999999,
+    "no_CF_full": {
+     "lo": 13.381099999999996,
+     "hi": 77.58279999999999,
+     "first_inside": false,
+     "second_over_max": 1.3198138904107177
+    },
+    "no_CF_half": {
+     "lo": 6.690549999999998,
+     "hi": 38.791399999999996,
+     "first_inside": true,
+     "second_over_max": 2.6396277808214355
+    },
+    "with_CF_4_3_full": {
+     "lo": 17.841466666666662,
+     "hi": 103.44373333333331,
+     "first_inside": false,
+     "second_over_max": 0.9898604178080384
+    },
+    "with_CF_4_3_half": {
+     "lo": 8.920733333333331,
+     "hi": 51.721866666666656,
+     "first_inside": false,
+     "second_over_max": 1.9797208356160767
+    }
+   },
+   "PatelSharpe1993_T8a_gauge_invariant_Landau_tadpole": {
+    "min_diff": 4.206300000000001,
+    "max_diff": 40.8836,
+    "no_CF_full": {
+     "lo": 4.206300000000001,
+     "hi": 40.8836,
+     "first_inside": true,
+     "second_over_max": 2.5045460061481037
+    },
+    "no_CF_half": {
+     "lo": 2.1031500000000003,
+     "hi": 20.4418,
+     "first_inside": true,
+     "second_over_max": 5.0090920122962075
+    },
+    "with_CF_4_3_full": {
+     "lo": 5.6084000000000005,
+     "hi": 54.511466666666664,
+     "first_inside": true,
+     "second_over_max": 1.8784095046110778
+    },
+    "with_CF_4_3_half": {
+     "lo": 2.8042000000000002,
+     "hi": 27.255733333333332,
+     "first_inside": true,
+     "second_over_max": 3.7568190092221556
+    }
+   },
+   "PatelSharpe1993_T6c_Landau_gauge_no_links_no_tadpole": {
+    "min_diff": 1.1996,
+    "max_diff": 32.1348,
+    "no_CF_full": {
+     "lo": 1.1996,
+     "hi": 32.1348,
+     "first_inside": true,
+     "second_over_max": 3.1864165047536197
+    },
+    "no_CF_half": {
+     "lo": 0.5998,
+     "hi": 16.0674,
+     "first_inside": true,
+     "second_over_max": 6.372833009507239
+    },
+    "with_CF_4_3_full": {
+     "lo": 1.5994666666666666,
+     "hi": 42.846399999999996,
+     "first_inside": true,
+     "second_over_max": 2.389812378565215
+    },
+    "with_CF_4_3_half": {
+     "lo": 0.7997333333333333,
+     "hi": 21.423199999999998,
+     "first_inside": true,
+     "second_over_max": 4.77962475713043
+    }
+   },
+   "LeeSharpe2002_col_b_Fat7": {
+    "min_diff": 0.4352999999999998,
+    "max_diff": 1.9008,
+    "no_CF_full": {
+     "lo": 0.4352999999999998,
+     "hi": 1.9008,
+     "first_inside": false,
+     "second_over_max": 53.86934822020024
+    },
+    "no_CF_half": {
+     "lo": 0.2176499999999999,
+     "hi": 0.9504,
+     "first_inside": false,
+     "second_over_max": 107.73869644040047
+    },
+    "with_CF_4_3_full": {
+     "lo": 0.5803999999999997,
+     "hi": 2.5343999999999998,
+     "first_inside": false,
+     "second_over_max": 40.402011165150185
+    },
+    "with_CF_4_3_half": {
+     "lo": 0.29019999999999985,
+     "hi": 1.2671999999999999,
+     "first_inside": false,
+     "second_over_max": 80.80402233030037
+    }
+   },
+   "LeeSharpe2002_col_c_Fat7_Lepage": {
+    "min_diff": 0.2777000000000003,
+    "max_diff": 3.015,
+    "no_CF_full": {
+     "lo": 0.2777000000000003,
+     "hi": 3.015,
+     "first_inside": false,
+     "second_over_max": 33.961809982406834
+    },
+    "no_CF_half": {
+     "lo": 0.13885000000000014,
+     "hi": 1.5075,
+     "first_inside": false,
+     "second_over_max": 67.92361996481367
+    },
+    "with_CF_4_3_full": {
+     "lo": 0.370266666666667,
+     "hi": 4.02,
+     "first_inside": false,
+     "second_over_max": 25.47135748680513
+    },
+    "with_CF_4_3_half": {
+     "lo": 0.1851333333333335,
+     "hi": 2.01,
+     "first_inside": false,
+     "second_over_max": 50.94271497361026
+    }
+   },
+   "LeeSharpe2002_col_d_plus_Naik": {
+    "min_diff": 0.03229999999999977,
+    "max_diff": 3.4473000000000003,
+    "no_CF_full": {
+     "lo": 0.03229999999999977,
+     "hi": 3.4473000000000003,
+     "first_inside": false,
+     "second_over_max": 29.702914482916082
+    },
+    "no_CF_half": {
+     "lo": 0.016149999999999887,
+     "hi": 1.7236500000000001,
+     "first_inside": false,
+     "second_over_max": 59.405828965832164
+    },
+    "with_CF_4_3_full": {
+     "lo": 0.043066666666666364,
+     "hi": 4.5964,
+     "first_inside": false,
+     "second_over_max": 22.27718586218706
+    },
+    "with_CF_4_3_half": {
+     "lo": 0.021533333333333182,
+     "hi": 2.2982,
+     "first_inside": false,
+     "second_over_max": 44.55437172437412
+    }
+   },
+   "LeeSharpe2002_col_e_HYP": {
+    "min_diff": 1.9456999999999995,
+    "max_diff": 8.5776,
+    "no_CF_full": {
+     "lo": 1.9456999999999995,
+     "hi": 8.5776,
+     "first_inside": true,
+     "second_over_max": 11.93747168170078
+    },
+    "no_CF_half": {
+     "lo": 0.9728499999999998,
+     "hi": 4.2888,
+     "first_inside": false,
+     "second_over_max": 23.87494336340156
+    },
+    "with_CF_4_3_full": {
+     "lo": 2.594266666666666,
+     "hi": 11.4368,
+     "first_inside": true,
+     "second_over_max": 8.953103761275585
+    },
+    "with_CF_4_3_half": {
+     "lo": 1.297133333333333,
+     "hi": 5.7184,
+     "first_inside": false,
+     "second_over_max": 17.90620752255117
+    }
+   },
+   "LeeSharpe2002_col_f_HYP_tree": {
+    "min_diff": 2.4017,
+    "max_diff": 9.7659,
+    "no_CF_full": {
+     "lo": 2.4017,
+     "hi": 9.7659,
+     "first_inside": true,
+     "second_over_max": 10.484938110871155
+    },
+    "no_CF_half": {
+     "lo": 1.20085,
+     "hi": 4.88295,
+     "first_inside": false,
+     "second_over_max": 20.96987622174231
+    },
+    "with_CF_4_3_full": {
+     "lo": 3.2022666666666666,
+     "hi": 13.0212,
+     "first_inside": true,
+     "second_over_max": 7.863703583153366
+    },
+    "with_CF_4_3_half": {
+     "lo": 1.6011333333333333,
+     "hi": 6.5106,
+     "first_inside": false,
+     "second_over_max": 15.727407166306731
+    }
+   }
+  },
+  "cross_check_scheme_constant_by_links": [
+   -7.86740440108936,
+   -7.8673,
+   -7.867395598910644,
+   -7.867391197821284,
+   -7.867386796731923
+  ]
+ },
+ "M17": {
+  "barut_ratios": [
+   1.0,
+   206.5539987655,
+   3495.4179790135004,
+   20145.291879019,
+   72767.115562987
+  ],
+  "muon_rel": -0.001036348185039948,
+  "tau_rel": 0.005191492911290396,
+  "fourth_GeV": 10.294223011522488,
+  "fifth_GeV": 37.18391969742433,
+  "z_over_2alpha": {
+   "3": 205.5539987655,
+   "4": 274.071998354,
+   "6": 411.107997531,
+   "12": 822.215995062
+  },
+  "contacts": {
+   "simple_cubic": 6,
+   "diamond": 4,
+   "face_centred": 12
+  },
+  "pi_over_3_over_alpha": 143.50376276393337
+ }
+}
