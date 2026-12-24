@@ -1,0 +1,28 @@
+{
+ "title": "Alternating sections: a small mismatch opens a stopband",
+ "x_label": "frequency, in units of the sections' quarter-wave frequency",
+ "z_in": 1,
+ "z_out": 1,
+ "sweep": [
+  0.6,
+  1.4,
+  1601
+ ],
+ "sections": [
+  {
+   "repeat": [
+    {
+     "kind": "line",
+     "z": 1.0,
+     "length": 0.25
+    },
+    {
+     "kind": "line",
+     "z": 1.5,
+     "length": 0.25
+    }
+   ],
+   "times": 24
+  }
+ ]
+}

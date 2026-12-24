@@ -1534,3 +1534,7 @@ Nine lines fixed, none worked by script; what is expected by head is said.
 **2026-12-24, 18:31Z, the matched surface: result.**
 `research/2026-12-24_on-the-matched-surface-light-stays-free-the-charge-keeps-coulombs-field-and-the-one-light-electron-survives-but-nothing-ties-its-top-speed-to-lights_result.md`.
 All nine lines hold, five of them known by head. Light is free as two waves if its magnetic part passes through voxels and gaps; the charge has Coulomb's field; the electron's rest rate is the surface speed times the mean bend, and it survives its own push if the two sides are alike. Nothing ties its top speed to light's.
+
+**2026-12-24, 18:40Z, signal tools.**
+`research/2026-12-23_spherical-voxel-working-scripts/signal_tools/README.md`.
+A band map, a steady-state network analyzer and a reader for time records, checked against known answers. No test lines; tools only.

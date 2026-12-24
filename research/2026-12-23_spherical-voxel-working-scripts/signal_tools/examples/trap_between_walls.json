@@ -1,0 +1,31 @@
+{
+ "title": "A trap: a stretch with a low cutoff between two walls",
+ "x_label": "frequency, in units of the walls' cutoff",
+ "z_in": 1,
+ "z_out": 1,
+ "sweep": [
+  0.02,
+  1.6,
+  1581
+ ],
+ "sections": [
+  {
+   "kind": "cutoff",
+   "z": 1,
+   "length": 0.45,
+   "fc": 1.0
+  },
+  {
+   "kind": "cutoff",
+   "z": 1,
+   "length": 0.6,
+   "fc": 0.3
+  },
+  {
+   "kind": "cutoff",
+   "z": 1,
+   "length": 0.45,
+   "fc": 1.0
+  }
+ ]
+}

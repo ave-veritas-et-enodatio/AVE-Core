@@ -1,0 +1,50 @@
+[
+ {
+  "check": "electron: the edge of the first stopband is the surface's bend",
+  "got": 0.09037076129067849,
+  "known": 0.0924448980472779,
+  "off": 0.022436465401678124,
+  "allowed": 0.03,
+  "ok": true
+ },
+ {
+  "check": "electron, no bend: top speed two thirds of the surface speed, default covering",
+  "got": 0.6567887345623131,
+  "known": 0.6666666666666666,
+  "off": 0.014816898156530256,
+  "allowed": 0.02,
+  "ok": true
+ },
+ {
+  "check": "the same, finer covering",
+  "got": 0.6635593087426448,
+  "known": 0.6666666666666666,
+  "off": 0.0046610368860327545,
+  "allowed": 0.01,
+  "ok": true
+ },
+ {
+  "check": "light: scaled to the same speed, first wave",
+  "got": 0.6656645545287018,
+  "known": 0.6666666666666666,
+  "off": 0.0015031682069472918,
+  "allowed": 0.01,
+  "ok": true
+ },
+ {
+  "check": "light: second wave alike",
+  "got": 0.6664866542232724,
+  "known": 0.6666666666666666,
+  "off": 0.00027001866509140937,
+  "allowed": 0.01,
+  "ok": true
+ },
+ {
+  "check": "gaps: two bands with one stopband between them",
+  "got": 0.9,
+  "known": 0.9,
+  "off": 0.0,
+  "allowed": 1e-12,
+  "ok": true
+ }
+]

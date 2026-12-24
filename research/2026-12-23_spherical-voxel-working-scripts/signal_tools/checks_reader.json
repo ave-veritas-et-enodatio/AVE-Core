@@ -1,0 +1,90 @@
+[
+ {
+  "check": "one ringing tone with noise at -60 dB: frequency",
+  "got": 0.21000050245966329,
+  "known": 0.21,
+  "off": 2.392665063299937e-06,
+  "allowed": 0.0001,
+  "ok": true
+ },
+ {
+  "check": "the same: Q",
+  "got": 50.01040611546645,
+  "known": 50.0,
+  "off": 0.00020812230932904186,
+  "allowed": 0.01,
+  "ok": true
+ },
+ {
+  "check": "the same: size at the start",
+  "got": 0.9996471117226332,
+  "known": 1.0,
+  "off": 0.00035288827736679185,
+  "allowed": 0.01,
+  "ok": true
+ },
+ {
+  "check": "two tones closer (0.0030) than the FFT's finest step (0.0033): lower",
+  "got": 0.20000004254325893,
+  "known": 0.2,
+  "off": 2.1271629457864094e-07,
+  "allowed": 0.0001,
+  "ok": true
+ },
+ {
+  "check": "the same: upper",
+  "got": 0.20299997529987063,
+  "known": 0.203,
+  "off": 1.216755142180694e-07,
+  "allowed": 0.0001,
+  "ok": true
+ },
+ {
+  "check": "third harmonic of a cubic, dB",
+  "got": -42.144199392957404,
+  "known": -42.14419939295737,
+  "off": 3.552713678800501e-14,
+  "allowed": 0.01,
+  "ok": true
+ },
+ {
+  "check": "two-tone test, product at 2 f1 - f2, dB",
+  "got": -48.61654533784658,
+  "known": -48.616545337852195,
+  "off": 5.6132876125047915e-12,
+  "allowed": 0.01,
+  "ok": true
+ },
+ {
+  "check": "the same: products a cubic cannot make stay below -200 dB (excess)",
+  "got": 0.0,
+  "known": 0.0,
+  "off": 0.0,
+  "allowed": 0,
+  "ok": true
+ },
+ {
+  "check": "a tone that slides: rate of sliding",
+  "got": 2.0001136854203866e-05,
+  "known": 2e-05,
+  "off": 5.684271019323379e-05,
+  "allowed": 0.02,
+  "ok": true
+ },
+ {
+  "check": "map of waves with a cutoff: the cutoff",
+  "got": 0.10000173561947273,
+  "known": 0.1,
+  "off": 1.7356194727258245e-05,
+  "allowed": 0.01,
+  "ok": true
+ },
+ {
+  "check": "the same: the top speed",
+  "got": 0.7999914653372875,
+  "known": 0.8,
+  "off": 1.0668328390694981e-05,
+  "allowed": 0.01,
+  "ok": true
+ }
+]

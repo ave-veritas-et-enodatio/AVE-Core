@@ -1,0 +1,114 @@
+[
+ {
+  "check": "quarter-wave match from 1 to 2: nothing comes back",
+  "got": 2.164890140588733e-17,
+  "known": 0.0,
+  "off": 2.164890140588733e-17,
+  "allowed": 1e-12,
+  "ok": true
+ },
+ {
+  "check": "no loss: what comes back and what gets through add to one (worst)",
+  "got": 8.881784197001252e-16,
+  "known": 0.0,
+  "off": 8.881784197001252e-16,
+  "allowed": 1e-12,
+  "ok": true
+ },
+ {
+  "check": "it passes alike both ways (worst)",
+  "got": 2.9540215418966884e-14,
+  "known": 0.0,
+  "off": 2.9540215418966884e-14,
+  "allowed": 1e-12,
+  "ok": true
+ },
+ {
+  "check": "just below cutoff, + kind: looks open, comes back as +1",
+  "got": 0.9999838189648194,
+  "known": 1.0,
+  "off": 1.618103518064018e-05,
+  "allowed": 0.01,
+  "ok": true
+ },
+ {
+  "check": "just below cutoff, - kind: looks shorted, comes back as -1",
+  "got": -0.9999838189648194,
+  "known": -1.0,
+  "off": 1.618103518064018e-05,
+  "allowed": 0.01,
+  "ok": true
+ },
+ {
+  "check": "through a wall of cutoff line at nought",
+  "got": 0.08626673833405443,
+  "known": 0.08626673833405443,
+  "off": 0.0,
+  "allowed": 1e-09,
+  "ok": true
+ },
+ {
+  "check": "LC tank with Q = 50: its tone",
+  "got": 0.9999499987499375,
+  "known": 0.9999499987499375,
+  "off": 0.0,
+  "allowed": 1e-09,
+  "ok": true
+ },
+ {
+  "check": "the same: its Q",
+  "got": 49.997499937496876,
+  "known": 49.997499937496876,
+  "off": 0.0,
+  "allowed": 1e-09,
+  "ok": true
+ },
+ {
+  "check": "line of alternating sections: width of its stopband",
+  "got": 0.2563,
+  "known": 0.25637686739589977,
+  "off": 0.0002998218859624882,
+  "allowed": 0.02,
+  "ok": true
+ },
+ {
+  "check": "cutoff that changes sign: a tone held at nought",
+  "got": 5.914140375582434e-20,
+  "known": 0.0,
+  "off": 5.914140375582434e-20,
+  "allowed": 1e-09,
+  "ok": true
+ },
+ {
+  "check": "trap: a stretch with a lower cutoff between walls: its tone",
+  "got": 0.526707623640648,
+  "known": 0.5267076236406465,
+  "off": 2.9509962732866575e-15,
+  "allowed": 1e-06,
+  "ok": true
+ },
+ {
+  "check": "the two tools agree: a pinged trap rings at the analyzer's tone",
+  "got": 0.5278401478495527,
+  "known": 0.5278395152485534,
+  "off": 1.1984722268337414e-06,
+  "allowed": 0.001,
+  "ok": true
+ },
+ {
+  "check": "the same: and with its Q",
+  "got": 142.42644084476694,
+  "known": 142.42180103598577,
+  "off": 3.257793924404697e-05,
+  "allowed": 0.02,
+  "ok": true
+ },
+ {
+  "check": "against scikit-rf, a line with a capacitor (worst)",
+  "got": 2.6003700942950465e-14,
+  "known": 0.0,
+  "off": 2.6003700942950465e-14,
+  "allowed": 1e-09,
+  "ok": true
+ }
+]

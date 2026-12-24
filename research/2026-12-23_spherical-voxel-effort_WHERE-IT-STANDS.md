@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-24, 18:31Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with the result on the matched surface (section 9AQ), the result on one smooth surface with necks (section 9AP), the result on the higher surface patterns in the coat (section 9AO), the result on light with the coat in place (section 9AN), the result on whether a voxel's surface carries the row of waves (section 9AM), the result on what holds the balance (section 9AL), the result on spin one-half and exclusion as black boxes (section 9AK), the result on defects in the net, his idea from crystallography (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-24, 18:40Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), with three signal tools (section 9AR), the result on the matched surface (section 9AQ), the result on one smooth surface with necks (section 9AP), the result on the higher surface patterns in the coat (section 9AO), the result on light with the coat in place (section 9AN), the result on whether a voxel's surface carries the row of waves (section 9AM), the result on what holds the balance (section 9AL), the result on spin one-half and exclusion as black boxes (section 9AK), the result on defects in the net, his idea from crystallography (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -2703,6 +2703,25 @@ against gap; a small mismatch opens a stopband whose edge is the electron's weig
 of stability" and "Let's implement tooling that will help us". A go-ahead for tools as new files. Three are to follow: a
 map of the bands, a steady-state sweep of reflection and transmission, and a reader for time records. No run is meant by it.
 
+## 9AR. Signal tools, at his word
+
+**Status, 2026-12-24, 18:40Z: built and checked; 31 checks against answers known beforehand, all met.** Guide:
+`research/2026-12-23_spherical-voxel-working-scripts/signal_tools/README.md`.
+
+*Grant*, typed at 18:22Z: "Let's implement tooling that will help us". Tools only. No engine and nothing stepped in time.
+
+- **Band map:** which frequencies can travel on a film, at which wavelength, for the electron's wave and for light.
+- **Network analyzer:** what comes back and what gets through a chain of sections against frequency, the tones it holds
+  and their Q, and what a short pulse would show. It writes files that ordinary analyzer software opens.
+- **Record reader:** tones, ring-down Q, harmonics, mixing products and wave maps from a time record. Its ring-down part
+  is the repository's own analyzer. It waits for a record; making one needs his go-ahead.
+
+**First readings, on his "bands of stability".** On the four-port film with 45 per cent of space inside, the electron's
+wave has one stopband, from nought to its rest rate, and no other among the lowest waves looked at. Light has none at
+all there. So the surface as it stands has no range in which something that couples to light could ring without leaking.
+With the two sides alike the electron's stopband closes too. *An example, not a claim:* a stretch with a low cutoff
+between two walls does hold a tone, and thicker walls hold it longer. That is the trap he asked about at 18:12Z.
+
 ## 10. How far to trust it
 
 - **Method.** For each tested step the claim, assumptions and pass tests were committed
@@ -3026,3 +3045,4 @@ document doesn't have to be one page."
   none worked by script. His question on the tank and 376.73 ohms is recorded there with the answer given.
 - **2026-12-24, 18:31Z by the clock as read now.** Section 9AQ filled from the result; row 52, two rows in section 6,
   two rows in section 4A and questions 53 and 54 added. His words on signal tools recorded.
+- **2026-12-24, 18:40Z by the clock as read now.** Section 9AR added: three signal tools, at his word, with first readings.
