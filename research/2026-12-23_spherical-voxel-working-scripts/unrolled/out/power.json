@@ -1,0 +1,226 @@
+{
+ "Q2218": {
+  "triangle_any_wave": 4.144972782616621e-16,
+  "power_factor_is_v": 4.440892098500626e-16,
+  "reactive_factor_is_1_over_gamma": 6.106226635438361e-16,
+  "norm_has_no_direction": 5.721958498152798e-17,
+  "turns_and_boosts_leave_the_norm": 8.67258481100898e-15
+ },
+ "Q2219": {
+  "worst": {
+   "equal_size": 0.0,
+   "product": 3.4021815010030383e-16,
+   "cosine": 3.3306690738754696e-16,
+   "in_step_on_dq": 0.0,
+   "standing_wave_ratio": 2.6978419498391304e-14
+  },
+  "at_0_6c": [
+   {
+    "which": "electron",
+    "angle_between_volts_and_amps_deg": 53.13010235415599,
+    "swr": 3.0000000000000004,
+    "gamma_b_over_f": 0.5
+   },
+   {
+    "which": "positron",
+    "angle_between_volts_and_amps_deg": -53.13010235415599,
+    "swr": 3.0000000000000004,
+    "gamma_b_over_f": -0.5
+   }
+  ]
+ },
+ "Q2220": {
+  "worst": {
+   "flow": 1.6686430015511178e-11,
+   "other_axis": 1.6749268638704962e-11
+  },
+  "rows": [
+   {
+    "v": 0.0,
+    "one_axis_mean_flow": 2.4726887204451486e-14,
+    "one_axis_swing": 0.4999999999990541,
+    "forward_share_from": 3.164188585068352e-26,
+    "to": 1.0,
+    "peaks_in_one_beat": 2
+   },
+   {
+    "v": 0.1,
+    "one_axis_mean_flow": 0.049999999999651386,
+    "one_axis_swing": 0.4999999999991484,
+    "forward_share_from": 3.8690676020593406e-26,
+    "to": 1.0,
+    "peaks_in_one_beat": 2
+   },
+   {
+    "v": 0.6,
+    "one_axis_mean_flow": 0.29999999999777277,
+    "one_axis_swing": 0.49999999999961897,
+    "forward_share_from": 8.281677819813387e-26,
+    "to": 1.0,
+    "peaks_in_one_beat": 2
+   },
+   {
+    "v": 0.9,
+    "one_axis_mean_flow": 0.44999999999657303,
+    "one_axis_swing": 0.49999999999990274,
+    "forward_share_from": 2.3774691556554095e-25,
+    "to": 1.0,
+    "peaks_in_one_beat": 2
+   },
+   {
+    "v": 0.99,
+    "one_axis_mean_flow": 0.49499999999594246,
+    "one_axis_swing": 0.49999999999998945,
+    "forward_share_from": 1.342992263831568e-24,
+    "to": 1.0,
+    "peaks_in_one_beat": 2
+   }
+  ]
+ },
+ "Q2221": {
+  "at_steady_speed": 0.0,
+  "under_a_push": [
+   {
+    "push": 0.01,
+    "v": -6.250010016194297e-07,
+    "sin_delta": 0.0050003519803110755,
+    "want": 0.004999999999998047,
+    "off_per_cent": 0.007039606260583753
+   },
+   {
+    "push": 0.01,
+    "v": 0.5999978239951291,
+    "sin_delta": 0.0031999924319070735,
+    "want": 0.0032000130560055507,
+    "off_per_cent": -0.0006445004478550231
+   },
+   {
+    "push": 0.01,
+    "v": 0.8944274481500424,
+    "sin_delta": 0.0009999043612487731,
+    "want": 0.0009999976999790158,
+    "off_per_cent": -0.009333894492424832
+   },
+   {
+    "push": 0.1,
+    "v": -6.250012036679351e-06,
+    "sin_delta": 0.050330612159321296,
+    "want": 0.049999999998046864,
+    "off_per_cent": 0.6612243225746939
+   },
+   {
+    "push": 0.1,
+    "v": 0.5999927039133915,
+    "sin_delta": 0.03190346531266741,
+    "want": 0.03200043776253487,
+    "off_per_cent": -0.3030347602962724
+   },
+   {
+    "push": 0.1,
+    "v": 0.8944265201728241,
+    "sin_delta": 0.00999108446264934,
+    "want": 0.010000060000576634,
+    "off_per_cent": -0.08975484073872053
+   }
+  ],
+  "a_lone_half": [
+   {
+    "v": 0.0,
+    "handed_over": 1.0,
+    "want": 1.0,
+    "times_in_one_beat": 2
+   },
+   {
+    "v": 0.3,
+    "handed_over": 0.9100000000000003,
+    "want": 0.91,
+    "times_in_one_beat": 2
+   },
+   {
+    "v": 0.6,
+    "handed_over": 0.6400000000000001,
+    "want": 0.64,
+    "times_in_one_beat": 2
+   },
+   {
+    "v": 0.9,
+    "handed_over": 0.18999999999999992,
+    "want": 0.18999999999999995,
+    "times_in_one_beat": 2
+   }
+  ]
+ },
+ "Q2222": {
+  "dB_at_0_6": 6.020599913279624,
+  "decibels_add_worst": 1.8047785488306545e-12,
+  "crab": {
+   "dB": 199.086756478674,
+   "short_of_1_by": 2.4680522391408555e-20
+  },
+  "lep": {
+   "dB": 112.23452556726359,
+   "short_of_1_by": 1.1955766896412743e-11
+  }
+ },
+ "Q2223": {
+  "feeder": {
+   "watts": 8.0,
+   "vars": 4.0,
+   "volt_amps_together": 8.94427190999916,
+   "volt_amps_one_by_one": 10.0
+  },
+  "two_beams_of_1_MeV": {
+   "each": 0.0,
+   "together": 2.0
+  },
+  "together_less_the_parts_never_below": 0.0,
+  "own_two_halves": {
+   "vars_each": [
+    0.0,
+    0.0
+   ],
+   "vars_together": 0.7999999999999998,
+   "want": 0.8
+  }
+ },
+ "Q2224_keV": [
+  {
+   "v": 0.0,
+   "S": 510.99895,
+   "P": 0.0,
+   "Q": 510.99895,
+   "tie": 510.99894999999987,
+   "tie_is_Q_times_reactive_factor": 510.99895,
+   "motion": 0.0,
+   "motion_is_P_times_power_factor": 0.0,
+   "push_paid": 0.0
+  },
+  {
+   "v": 0.6,
+   "S": 638.7486875,
+   "P": 383.2492125,
+   "Q": 510.99895,
+   "tie": 408.79916,
+   "tie_is_Q_times_reactive_factor": 408.79916,
+   "motion": 229.94952749999996,
+   "motion_is_P_times_power_factor": 229.9495275,
+   "push_paid": 127.74973749999998
+  },
+  {
+   "v": 0.9,
+   "S": 1172.3119912133652,
+   "P": 1055.0807920920288,
+   "Q": 510.99895,
+   "tie": 222.73927833053935,
+   "tie_is_Q_times_reactive_factor": 222.7392783305393,
+   "motion": 949.5727128828262,
+   "motion_is_P_times_power_factor": 949.572712882826,
+   "push_paid": 661.3130412133653
+  }
+ ],
+ "Q2225": {
+  "reading_is_v_times_cosine": 2.1094237467877974e-15,
+  "four_add_up_to": 4.996003610813204e-16,
+  "three_quarters_of_the_sum_is_the_speed": 1.8318679906315083e-15
+ }
+}

@@ -1,10 +1,11 @@
 """Fills the result note from the frozen test note (the lines, word for word) and the verdicts below."""
 import glob
+import os
 import re
 import subprocess
 import sys
 
-ROOT = sys.argv[1]
+ROOT = os.path.abspath(sys.argv[1])
 pre = glob.glob(ROOT + '/research/2026-12-25_one-voxel-port-in-the-language-of-a-drive*_prereg.md')[0]
 txt = open(pre).read()
 lines = dict(re.findall(r'^- (Q22\d\d): "(.*)"$', txt, flags=re.M))
@@ -36,7 +37,12 @@ body = open(ROOT + '/research/2026-12-23_spherical-voxel-working-scripts/unrolle
 frozen = '\n'.join(f'- Frozen ({q}): "{lines[q]}" {V[q]}' for q in sorted(lines))
 body = body.replace('@@FROZEN@@', frozen).replace('@@TIME@@', now).replace('@@PRE@@', 'research/' + pre.split('/research/')[1])
 commit = subprocess.run(['git', '-C', ROOT, 'log', '-1', '--format=%h', '--', pre], capture_output=True, text=True).stdout.strip()
+assert commit
 body = body.replace('@@COMMIT@@', commit)
+pre2 = glob.glob(ROOT + '/research/2026-12-25_is-an-electrons-speed-a-power-factor*_prereg.md')[0]
+commit2 = subprocess.run(['git', '-C', ROOT, 'log', '--diff-filter=A', '-1', '--format=%h', '--', pre2], capture_output=True, text=True).stdout.strip()
+assert commit2
+body = body.replace('@@PRE2@@', 'research/' + pre2.split('/research/')[1]).replace('@@COMMIT2@@', commit2)
 assert '@@' not in body
 name = '2026-12-25_one-voxel-port-holds-two-motors-unrolled-into-lines-their-saliency-is-the-electrons-weight-speed-is-an-ideal-transformer-between-out-and-in-and-clarkes-zero-part-is-the-scalar-only-with-four-ports_result.md'
 open(ROOT + '/research/' + name, 'w').write(body)

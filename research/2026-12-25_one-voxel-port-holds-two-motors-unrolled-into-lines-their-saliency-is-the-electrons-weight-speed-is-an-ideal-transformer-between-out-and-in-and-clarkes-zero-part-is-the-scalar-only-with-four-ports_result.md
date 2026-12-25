@@ -1,10 +1,11 @@
 # One voxel port holds two motors, unrolled into lines. Their saliency is the electron's weight, speed is an ideal transformer between what runs out and what runs in, and Clarke's zero part is the biquaternion's scalar only with four ports
 
-**Date:** 2026-12-25, 21:21Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
-**Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: tables of a few numbers, random cases, levels of one small net at fixed wave numbers. In Q2216 two complex numbers are carried through a ramp, with no net and no medium. No engine, no file on `main` edited, no claim minted.
+**Date:** 2026-12-25, 21:24Z by the clock; the row on power factor and section 11 added 21:36Z · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: tables of a few numbers, random cases, levels of one small net at fixed wave numbers. In Q2216, Q2220 and Q2221 a few numbers are carried in time, with no net and no medium. No engine, no file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-25_one-voxel-port-in-the-language-of-a-drive-and-in-biquaternions-which-rows-of-the-dictionary-are-exact-which-only-alike-and-which-wrong-definitions-and-tests_prereg.md`
 Prereg-commit: `c74b80aa`
+For section 11: `research/2026-12-25_is-an-electrons-speed-a-power-factor-the-power-triangle-its-reactive-part-and-where-the-likeness-ends-definitions-and-tests_prereg.md`, `a261eb82`
 
 **Tags.** *Kind:* one electron's wave and light, at one port, in two languages. *Where:* the port law is one voxel; the smooth equation is the bulk, for waves much longer than a voxel; the salient rotor is a machine on a bench. *How fast:* at and near the electron's rest rate, $7.76\times10^{20}$ radians a second. *How strong:* small signal, but for the hard push of Q2216. *Depends on our net:* only what is said of four ports.
 **Inputs, named as Grant's ruling asks.** Planck's constant, light's speed, 377 ohms, the electron's charge and weight.
@@ -22,8 +23,9 @@ Prereg-commit: `c74b80aa`
 - **Of the five rows sent one was wrong and four are exact, each with a limit that has to be said.** The wrong one: Clarke's zero part of three phases is not the scalar part. With four ports it is.
 - **Speed is an ideal transformer between out and in.** Out times $n$, in over $n$. A drive has most of this knob already, as slip. What relativity adds is one factor common to both.
 - **Grant's question: yes, it is equal from both.** The tie is one shared part. Once the electron moves, each half changes the opposite way, by 2 and 1/2 at $0.6c$. What the two have in common is 1.25, and that is the slowed clock and the shorter length.
+- **Speed is a power factor too** (*added 21:36Z, Grant's words, section 11*). Energy is the apparent power, momentum times $c$ the real one, weight the reactive one, and the factor is $v/c$. Nothing sloshes in the whole. On a grid watts and vars add up; weights do not.
 - **Outside stay** color, the weak force, gravity, a second electron, and every size.
-- **Score.** Seventeen of eighteen lines hold and one fails in a clause. Most could hardly have failed: this was a check of a dictionary.
+- **Score.** Seventeen of eighteen lines hold and one fails in a clause. Most could hardly have failed: this was a check of a dictionary. The eight lines of section 11 all hold.
 
 ![One voxel port drawn like a drive, at 0.6 of light's speed](2026-12-23_spherical-voxel-working-scripts/unrolled/one_port_like_a_drive.png)
 
@@ -40,6 +42,7 @@ Prereg-commit: `c74b80aa`
 | Saliency, $L_\Delta e^{2j\theta}\,i^*$ | $\omega_0\,\Phi^\star k$ | weight | **Exact** in form, angle included. The size is put in |
 | Reluctance torque, its mean | the rate at which the tie feeds the forward half from the backward one | the hand is not kept, by as much | **Exact** in form (*added after*) |
 | $V$ and $Z_0I$ on a line | $E+IcB$ | light | **Exact** as a pair. But $V\pm Z_0I$ is the way of travel and $E\pm IcB$ the hand |
+| Power triangle, $S^2=P^2+Q^2$ (*added 21:36Z*) | $S$ the scalar of the flow $\Phi\Phi^\dagger$, $P$ its vector, $Q$ the size of $\Phi$'s norm $\Phi\bar\Phi$ | energy, momentum times $c$, weight; the power factor is $v/c$ | **Exact** at a port along the travel. It adds up like waves on a line and not like loads on a grid. Section 11 |
 
 **Words to change in what was sent.**
 
@@ -152,6 +155,47 @@ So any voxel that somebody proposes can be asked for one figure: how many decibe
 
 Clarke and Park as turns: <https://dspace.mit.edu/bitstream/handle/1721.1/123557/Final_Submission__Open_Access.pdf>. Mean and differential inductance: <https://arxiv.org/abs/1902.02430>. Lanczos's equation and its history: <https://arxiv.org/abs/hep-ph/0112317>. Kron: <https://en.wikipedia.org/wiki/Gabriel_Kron>. The strong push as a crossing of two levels: <https://arxiv.org/abs/1907.12224>. Complex quaternions for spin and boosts, octonions for color: <https://arxiv.org/abs/1603.04078>. The magnet and the wire: <https://en.wikipedia.org/wiki/Moving_magnet_and_conductor_problem>.
 
-Scripts and outputs: `research/2026-12-23_spherical-voxel-working-scripts/unrolled/` (`ur_rows.py`, `ur_equation.py`, `ur_port.py`, `ur_machine.py`; added after: `ur_more.py`, `ur_line.py`). The textbook side is worked with Dirac's four by four tables and the biquaternion side with Hamilton's product written out, so the two share no code but the change of names.
+Scripts and outputs: `research/2026-12-23_spherical-voxel-working-scripts/unrolled/` (`ur_rows.py`, `ur_equation.py`, `ur_port.py`, `ur_machine.py`; added after: `ur_more.py`, `ur_line.py`; for section 11 `ur_power.py`). The textbook side is worked with Dirac's four by four tables and the biquaternion side with Hamilton's product written out, so the two share no code but the change of names.
+
+## 11. Speed as a power factor (*added 21:36Z*)
+
+*Grant*, typed 21:26Z, on the sections above: "power factor in otherwords". The coordinator had answered: apparent power is the total energy, real power is momentum times $c$, reactive power is the weight, power factor is $v/c$. It asked for the row, for where it stops being exact, whether the reactive part really is energy that sloshes between the halves, and how it sits beside the front-to-back ratio. Eight lines were fixed before any script.
+
+**It is right as a triangle.** At a port, in one motor, $S=|f|^2+|b|^2$, $P=|f|^2-|b|^2$ and $Q=2|f||b|$ obey $S^2=P^2+Q^2$ for any wave. For an electron that runs along the port $S:P:Q=E:pc:mc^2$. At rest it is all reactive. Speeding up adds real power and leaves the reactive part as it is. Light is all real. $S$ is what is stored, and $P$ is its flow over $c$. In the biquaternion $S$ is the scalar of the flow, $P$ its vector, and $Q$ the size of $\Phi$'s own norm, one complex number that turns and boosts leave alone.
+
+**Does the reactive part slosh between the halves? One axis does, the whole does not.**
+
+- One axis of the wave by itself is a single-phase feed. Its flow through the port is $\tfrac S2\left(v/c+\cos2(\omega t-kx)\right)$, mean and swing as at a power factor of $v/c$. All of its strength goes from the forward half to the backward half and back, twice in each beat, $2.47\times10^{20}$ times a second at rest.
+- The other axis does the opposite at every instant. Both together carry a strength and a flow that do not change in time. That is how a balanced three-phase machine differs from a single-phase one: its reactive powers add up to nought at each instant (*standard*, Akagi and others 1984). So "nothing changes in time at rest" and "all of it is reactive" are both right.
+- One electron gives no way to pick out one axis, because where its phase starts means nothing.
+- What does pass between the halves is a second component, $2\,\mathrm{Im}f^*b$. At steady speed it is nought. A push opens it, as a load angle: $\sin\delta=\frac{E}{E_c}\frac{1}{2\gamma^2}$ with $E_c=1.32\times10^{18}$ V/m. That is the reluctance torque of section 2, and at about $E_c$ the tie loses step.
+- A lone half does slosh. It hands over the share $1-(v/c)^2$ and takes it back, twice a beat. But a lone half is a mix of electron and positron, and no electron.
+
+**Where the likeness ends.**
+
+1. **Adding up.** On a grid the watts of two loads add and so do the vars, and the volt-amps do not. With particles energy and momentum add, $S$ and $P$, and the weight does not. Two light beams of 1 MeV that run opposite ways have no weight each and 2 MeV together. That is the rule for a forward and a backward wave on one line, and the electron's own two halves follow it: each has a power factor of 1 and no vars, and together they have the weight.
+2. **Which meter.** Volts and amps show the power factor if they are read half-way between the d and the q axis, $V=(f+jb)/\sqrt2$ and $ZI=(f-jb)/\sqrt2$. Then they are equally large and 53.1 degrees apart at $0.6c$, one way round for an electron and the other for a positron. Read on the d and the q axis themselves they are in step, and the speed shows as a mismatch: a standing-wave ratio of 3 to 1 at $0.6c$. On a Smith chart with $\Gamma=b/f$ an electron at rest sits on the rim at the open end, a positron opposite it, light in the center, and speeding up moves either straight in.
+3. **The weight is not what the tie holds** once the electron moves. The tie holds $Q^2/S=mc^2/\gamma$, and the motion $P^2/S=\gamma mv^2$.
+4. **A port at an angle** to the travel reads $v/c$ times the cosine. What it lacks to 1 is then in part a flow to the side.
+5. **Losses.** On a grid a poor power factor costs heat in the copper. Here nothing is lost, and that is put in.
+
+*By head, not worked:* to correct the power factor would be to put a tie of the other sign close by. For long waves a balanced mix of plus and minus voxels does that (Q2212). No weight is left, at the price of a slower line.
+
+**Beside the front-to-back ratio.** They are one number on two scales: front to back is $(1+\mathrm{PF})/(1-\mathrm{PF})$. Near rest the power factor reads well. Near light's speed the decibels do: an electron of 2.3 PeV has 199 dB, and its power factor is short of 1 by $2.5\times10^{-20}$. In decibels speeds add; power factors combine as $(a+b)/(1+ab)$. In radio words the ratio is the return loss, and the power factor is $(1-|\Gamma|^2)/(1+|\Gamma|^2)$.
+
+| Line | What it says | Verdict |
+|---|---|---|
+| Q2218 | the triangle, and its three places in the biquaternion | **Holds** (*identity*), $10^{-14}$ |
+| Q2219 | the two meters, the Smith chart | **Holds** (*identity*), $3\times10^{-14}$ |
+| Q2220 | one axis pulsates, both together do not | **Holds,** $2\times10^{-11}$, with one axis carried in time by its own real equation at 0, 0.1, 0.6, 0.9 and $0.99c$. *Loosely said in the fixed line:* "goes round between the axes". Nothing passes from one axis to the other; each sloshes between the halves, in opposite step |
+| Q2221 | nothing on its way at steady speed, the load angle, the lone half | **Holds.** At $0.01\,E_c$ the angle is 0.0050 at rest, 0.0032 at $0.6c$ and 0.0010 at $0.89c$, within 1 part in 10,000; at $0.1\,E_c$ within 0.7 per cent. *In my first run* the push was still rising where I read the angle, and it came out up to 10 per cent low. The set-up was wrong and not the line |
+| Q2222 | front to back against power factor | **Holds** (*identity*) |
+| Q2223 | adding up | **Holds** (*identity*) |
+| Q2224 | what the tie and the motion hold | **Holds** (*identity*) |
+| Q2225 | a port at an angle, and a voxel's four | **Holds** (*identity*), $2\times10^{-15}$ |
+
+**Energy ledger.** *At rest:* stored 511.0 keV, all reactive, paid once when the electron was made; in nothing, out nothing. *From rest to $0.6c$:* in 127.7 keV, paid by the light field that pushes; stored 638.7 keV, of it 408.8 in the tie and 229.9 in the motion; out nothing. **No gap.** In the triangle $S$ goes from 511.0 to 638.7, $P$ from 0 to 383.2, and $Q$ stays at 511.0 keV. *One axis alone:* what the forward half gives the backward half gets, and nothing goes in or out.
+
+**Known before.** The triangle is $E^2=(pc)^2+(mc^2)^2$. That light in a waveguide behaves as a particle whose weight is the cut-off is published (<https://arxiv.org/abs/0708.3519>), and so is the cancelling of reactive powers between phases (<https://ieeemilestones.ethw.org/w/images/a/a5/Akagi_2_1984.pdf>). One search for the power triangle set beside energy, momentum and weight found none; I have not searched with care. **No support for voxels,** and nobody has checked it.
 
 **Nothing here is a ruling.**
