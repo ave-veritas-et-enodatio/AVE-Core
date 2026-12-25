@@ -1707,3 +1707,7 @@ Twelve lines fixed, ten hold, two fail as worded. Whole units give exact thirds 
 **2026-12-25, 01:08Z, the hard-to-shake boundary put to the test: test note.**
 `research/2026-12-25_the-hard-to-shake-boundary-put-to-the-test-the-two-top-speeds-what-holds-the-voxels-in-place-and-whether-voxel-and-gap-can-be-alike-at-rest-by-their-make-definitions-and-tests_prereg.md`.
 Six lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant.
+
+**2026-12-25, 01:09Z, data sheet of the working medium.**
+`research/2026-12-25_data-sheet-of-the-working-medium-its-parts-what-each-one-carries-the-limits-it-works-within-what-would-break-it-and-the-open-risks_note.md`.
+Parts, what each carries, limits, what would break it, open risks. Nothing new worked. The worst risk: contacts that hold several strips, and the count of one electron.
