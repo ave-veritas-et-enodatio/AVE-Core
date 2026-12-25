@@ -1,6 +1,8 @@
 """The control view as drawings: version 2 as a cascade (light and the electron as the inner loops, what would have to set their parts as the outer ones),
 and three neutrals next to each other. Plain SVG with the classes of the page. No numbers are worked here.
-Ink: known, or it follows from the foam. Amber: put in by hand. Red, dashed: nobody has it."""
+Ink: known, or it follows from the foam. Amber: put in by hand. Red, dashed: nobody has it.
+HOLD is the state of section 9YD, which control-view.png shows; NOW is the page's, brought up to date with sections 9XC, 9XD and 9YG: the bias is a measured
+number, the balance no longer sets the electron's weight, and full shells of charge could hold a gap."""
 import math
 import sys
 from pathlib import Path
@@ -77,16 +79,21 @@ def electron(s, x, y, w):
     return dict(y2=y2, tie=(m - 29, y + 75))
 
 
-def holder(s, x, y, w, name, setp, setkind, what, words, sensor, senskind, to=None):
-    """an outer loop: set point, sum, a controller nobody has, what it would hold, and a sensor back. Returns the middle of what it holds"""
+def small(s, x, y, w, rows, kind, h=BH, step=16):
+    """a block with one or two short rows in it; x its left side, y its middle"""
+    s.add(f'<rect class="blk {kind}" x="{x:g}" y="{y-h/2:g}" width="{w:g}" height="{h:g}" rx="5"/>')
+    for n, r in enumerate(rows):
+        s.text(x + w / 2, y + 5 + step * (n - (len(rows) - 1) / 2), r, 'bs ' + kind, 'middle')
+
+
+def holder(s, x, y, w, name, setp, setkind, what, words, sensor, senskind, control=None, to=None):
+    """an outer loop: set point, sum, what would hold it, what is held, and a sensor back. Returns the middle of what it holds"""
     s.text(x, y - 46, name, 'th')
     sx = x + 100
-    s.add(f'<rect class="blk {setkind}" x="{x:g}" y="{y-BH/2:g}" width="74" height="{BH}" rx="5"/>')
-    for n, r in enumerate(setp):
-        s.text(x + 37, y + 5 + 16 * (n - (len(setp) - 1) / 2), r, 'bs ' + setkind, 'middle')
+    small(s, x, y, 74, setp, setkind)
     run(s, (x + 74, y), (sx - 13, y)); total(s, sx, y)
     cx = sx + 13 + 17
-    run(s, (sx + 13, y), (cx, y)); block(s, cx, y, 50, '?', 'open')
+    run(s, (sx + 13, y), (cx, y)); small(s, cx, y, 50, *control) if control else block(s, cx, y, 50, '?', 'open')
     px = cx + 50 + 17
     pw = w - (px - x)
     run(s, (cx + 50, y), (px, y)); block(s, px, y, pw, what)
@@ -94,21 +101,20 @@ def holder(s, x, y, w, name, setp, setkind, what, words, sensor, senskind, to=No
     yb = y + 62
     bx = sx + 42
     run(s, (px + pw - 18, y + BH / 2), (px + pw - 18, yb), (bx + 74, yb))
-    s.add(f'<rect class="blk {senskind}" x="{bx:g}" y="{yb-19:g}" width="74" height="38" rx="5"/>')
-    for n, r in enumerate(sensor):
-        s.text(bx + 37, yb + 5 + 15 * (n - (len(sensor) - 1) / 2), r, 'bs ' + senskind, 'middle')
+    small(s, bx, yb, 74, sensor, senskind, 38, 15)
     run(s, (bx, yb), (sx, yb), (sx, y + 13))
     s.text(sx - 9, y + 31, '−', 'bt', 'end')
     for n, r in enumerate(words):
         s.text(x, yb + 42 + 18 * n, r, 'ts')
     if to:
-        run(s, (pm, y - BH / 2), (pm, y - BH / 2 - 26), cls='setw', hcls='sethead'); s.text(pm + 9, y - BH / 2 - 14, to, 'ts')
+        run(s, (pm, y - BH / 2), (pm, y - BH / 2 - 26), cls='setw', hcls='sethead'); s.text(pm + (-9 if control else 9), y - BH / 2 - 14, to, 'ts', 'end' if control else 'start')
     return pm, y - BH / 2
 
 
-def cascade(narrow=False):
+def cascade(narrow=False, now=False):
+    held = NOW if now else HOLD
     if narrow:
-        s = Sheet(372, 1326)
+        s = Sheet(372, 1346 if now else 1326)
         s.text(8, 24, 'Inner loop: the electron', 'th'); s.text(8, 45, 'Known in form. Its weight is the tie.', 'ts')
         e = electron(s, 8, 88, 356)
         run(s, (150, e['y2'] + BH / 2), (150, 304)); s.text(160, 290, 'its charge moves', 'ts')
@@ -119,8 +125,8 @@ def cascade(narrow=False):
         s.add('<path class="axis2" d="M8 652 H364"/>')
         s.text(8, 686, 'Outer loops: what sets the parts', 'th')
         y = 776
-        for h, to in zip(HOLD, ('to the tie', 'to the tie', 'to C and L')):
-            holder(s, 8, y, 356, *h, to)
+        for h, to in zip(held, ('to the tie', 'to both halves' if now else 'to the tie', 'to C and L')):
+            holder(s, 8, y, 356, *h, to=to)
             y += 216
         return s
     s = Sheet(1166, 606)
@@ -136,11 +142,15 @@ def cascade(narrow=False):
     run(s, (666 - 22, y + 150), (X + 434, y + 150)); s.text(X + 526, y + 170, 'light pushes it', 'ts', 'middle')
     Y = 470
     s.text(X, 372, 'Outer loops', 'th'); s.text(X + 106, 372, 'what sets the parts', 'ts')
-    (xa, ya), (xb, yb), (xc, yc) = [holder(s, x, Y, 350, *h) for x, h in zip((X, 395 + X, 790), HOLD)]
+    (xa, ya), (xb, yb), (xc, yc) = [holder(s, x, Y, 350, *h) for x, h in zip((X, 395 + X, 790), held)]
     bus = 326
     (tx, ty), (sx, sy), (wx, wy) = e['tie'], l['seam'], l['wall']
-    run(s, (xb, yb), (xb, bus), (8, bus), (8, ty), (tx, ty), cls='setw', hcls='sethead')
-    s.add(f'<path class="setw" d="M{xa:g} {ya:g} V{bus}"/><circle class="sethead" cx="{xa:g}" cy="{bus}" r="3.4"/>'); s.text(X, bus - 9, 'set the tie', 'ts')
+    if now:                                                                             # the bias sets the tie, and the balance only keeps the halves free
+        run(s, (xa, ya), (xa, bus), (8, bus), (8, ty), (tx, ty), cls='setw', hcls='sethead'); s.text(X, bus - 9, 'sets the tie', 'ts')
+        run(s, (xb, yb), (xb, bus - 22), (X + 210, bus - 22), (X + 210, y + 150 + BH / 2), cls='setw', hcls='sethead'); s.text(X + 222, bus - 31, 'has to be exact, or no light electron is left', 'ts')
+    else:
+        run(s, (xb, yb), (xb, bus), (8, bus), (8, ty), (tx, ty), cls='setw', hcls='sethead')
+        s.add(f'<path class="setw" d="M{xa:g} {ya:g} V{bus}"/><circle class="sethead" cx="{xa:g}" cy="{bus}" r="3.4"/>'); s.text(X, bus - 9, 'set the tie', 'ts')
     run(s, (xc, yc), (xc, bus), (sx, bus), (sx, sy), cls='setw', hcls='sethead')
     k = l['between']
     run(s, (k, bus), (k, y + 58), (wx, y + 58), (wx, wy), cls='setw', hcls='sethead')
@@ -151,6 +161,9 @@ def cascade(narrow=False):
 HOLD = [('The level, 174 GeV', ('measured',), 'put', 'the level', ('Its ripple, 125 GeV, dies out by itself.', 'What picks the number is open.'), ('W and Z', 'weights'), ''),
         ('Plus against minus', ('0, if', 'just alike'), 'put', 'the balance', ('Filled electron waves and the pull of the', 'walls push the wrong way.'), ('electron’s', 'weight'), ''),
         ('Gap of every wall', ('one fixed', 'share'), 'put', 'the gap', ('Light’s own hum pushes the wrong way.',), ('?',), 'open')]
+NOW = [('The bias, 174 GeV', ('measured',), 'put', 'the bias', ('A measured number now. Its ripple,', '125 GeV, dies out by itself.'), ('W and Z', 'weights'), '', (('spring',), '')),
+       ('Plus against minus', ('exactly', 'zero'), 'put', 'the balance', ('A mirror in the pattern keeps it exact, with', 'nothing to sense. What holds the pattern?'), ('a light', 'electron'), '', (('mirror',), 'put')),
+       ('Gap of every wall', ('one fixed', 'share'), 'put', 'the gap', ('Light’s noise pulls it shut. Full shells of charge', 'could push back. What holds those in?'), ('tails that', 'meet'), 'maybe', (('full', 'shells'), 'maybe'))]
 
 
 def neutrals():
@@ -215,13 +228,13 @@ def neutrals():
 
 
 STYLE = '''text{font-family:Arial;fill:#10151d}.blk{fill:#fff;stroke:#10151d;stroke-width:1.7}.blk.put{stroke:#b35c00;stroke-width:2.2}.blk.open{stroke:#c1121f;stroke-width:2.2;stroke-dasharray:5 4}
-.bt{font-size:16px;font-weight:500}.bs{font-size:14px}.bt.open,.bs.open{fill:#c1121f;font-weight:700;font-size:19px}.ts{font-size:14.5px;fill:#535e6c}.th{font-size:18px;font-weight:600}
+.bt{font-size:16px;font-weight:500}.bs{font-size:14px}.bt.open,.bs.open{fill:#c1121f;font-weight:700;font-size:19px}.blk.maybe{stroke:#c1121f;stroke-width:2.2;stroke-dasharray:5 4}.bs.maybe{fill:#c1121f}.ts{font-size:14.5px;fill:#535e6c}.th{font-size:18px;font-weight:600}
 .sig{fill:none;stroke:#10151d;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.sigw{fill:none;stroke:#10151d;stroke-width:1.5}.sighead{fill:#10151d}.blk.float{stroke-dasharray:3 3}.setw{fill:none;stroke:#b35c00;stroke-width:2.2}.sethead{fill:#b35c00}.wire{fill:none;stroke:#535e6c;stroke-width:1.7}.dot{fill:#535e6c}.across{fill:none;stroke:#1f6fb5;stroke-width:2.2;stroke-linecap:round}.heavy{stroke-width:3.4}.acrosshead{fill:#1f6fb5}
 .turncoil{fill:none;stroke:#b35c00;stroke-width:2.2}.cell{fill:#f1f5fa;stroke:#535e6c;stroke-width:1.1}.hop{fill:none;stroke:#c1121f;stroke-width:4}.hophead{fill:#c1121f}.axis2{fill:none;stroke:#8a94a2;stroke-width:1.1}'''
 
 if __name__ == '__main__':
     out = Path(sys.argv[1])
     (out / 'neutrals.html').write_text('<body style="margin:10px;background:#fff">' + ''.join(q.svg(STYLE, f'width={q.w} height={q.h} style="margin-right:20px"') for q in neutrals()))
-    for nm, nar in (('ctl_big', False), ('ctl_small', True)):
-        s = cascade(nar)
+    for nm, nar, now in (('ctl_big', False, False), ('ctl_small', True, False), ('ctl_big_now', False, True), ('ctl_small_now', True, True)):
+        s = cascade(nar, now)
         (out / f'{nm}.html').write_text(f'<body style="margin:10px;background:#fff">{s.svg(STYLE, f"width={s.w} height={s.h}")}')

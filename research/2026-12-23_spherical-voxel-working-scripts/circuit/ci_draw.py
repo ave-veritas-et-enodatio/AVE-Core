@@ -191,9 +191,9 @@ def whole(narrow=False):
     s.text(coils[0] + 35, 84, 'ring coil', 'ts', 'middle')
     s.text(caps[0] - 20, m, 'contact', 'ts', 'end'); s.text(caps[0] - 20, m + 17, 'capacitor', 'ts', 'end')
     if narrow:
-        s.text(left, y1 + 32, 'hum', 'ts'); s.text(left, y1 + 49, '½hf', 'ts')
+        s.text(left, y1 + 32, 'noise', 'ts'); s.text(left, y1 + 49, '½hf', 'ts')
     else:
-        s.text(hum, y1 + 33, 'its own hum,', 'ts', 'middle'); s.text(hum, y1 + 50, '½hf a wave', 'ts', 'middle')
+        s.text(hum, y1 + 33, 'its own noise,', 'ts', 'middle'); s.text(hum, y1 + 50, '½hf a wave', 'ts', 'middle')
     # the loads: pairs of charges across the line; the clamp
     x = load
     s.dot(x, y1); s.dot(x, y2)

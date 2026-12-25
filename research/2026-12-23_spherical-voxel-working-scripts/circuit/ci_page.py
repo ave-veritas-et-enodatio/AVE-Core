@@ -6,11 +6,13 @@ import sys
 from pathlib import Path
 import ci_draw
 import ci_foam
+import ci_holders
 sys.path.insert(0, str(Path(__file__).parent.parent / 'version2'))
 import v2_draw
 import v2_control_draw
 
 HERE = Path(__file__).parent
+UPDATED = 'Brought up to date on 25 December 2026.'
 J = {n: json.loads((HERE / 'out' / f'{n}.json').read_text()) for n in ('light', 'tank', 'electron', 'box', 'rest', 'check', 'pace')}
 rest, parts, pace = J['rest'], J['rest']['parts'], J['pace']['at_35e_30_m']
 parts['highest_light_Hz'] = pace['highest_light_Hz']                         # 3.735 PeV; out/rest.json still has the 2.48 PeV of the fixed line Q1911
@@ -93,13 +95,13 @@ typed += [
     ('1.9 to 3.0 × 10³⁹ Hz', 1.93e39, min(ends) * cd, 5e-3), ('1.9 to 3.0 × 10³⁹ Hz', 3.01e39, max(ends) * cd, 5e-3), ('5 to 17% off', .052, min(miss), .01), ('5 to 17% off', .17, max(miss), .01),
     ('800 million times lower', 8.18e8, min(span) * cd / V['parts']['highest_light_Hz'], .01), ('none under 2.2 × 10³⁹ Hz', 2.22e39, V['parts']['all_waves_c_over_d']['others'][0] * cd, 5e-3),
     ('three quarters of it', .75, min(min(v) for v in V['parts']['electric_share_of_large_walls'].values()), 1e-5), ('all six foams', 6, len(V['parts']['long_waves']), 1e-9),
-    ('−375 dB a voxel', -375, vm['tie']['dB'], 1e-3), ('by 133 dB. Without', -133, vm['tie']['amplitude_beside_amplitude_a_full_swing_dB'], 2e-3), ('2.4 × 10⁻⁴ Hz</td></tr>', 2.4e-4, vm['tie']['lights_floor_measured_Hz'], 1e-9),
-    ('9,100 to 36,500 Ω', 9126, vb['shape']['Kelvin, small walls']['ohms_one_and_one'][0], 1e-3), ('9,100 to 36,500 Ω', 36505, vb['shape']['cubes']['ohms_one_and_one'][0], 1e-3),
-    ('97 charges for each flux', 96.9, vb['shape']['cubes']['charges_per_flux_for_377'][0], 1e-3), ('24 to 59 on Kelvin', 24.2, vb['shape']['Kelvin, small walls']['charges_per_flux_for_377'][0], 2e-3),
-    ('24 to 59 on Kelvin', 59.3, vb['shape']['Kelvin, large walls']['charges_per_flux_for_377'][1], 2e-3), ('6 of every 7 ways', 6 / 7, vb['foam'][1]['slack_share'], .004),
-    ('1,200 to 1,900 times', 1212, vb['store']['over_lights_noise']['Kelvin'][0], 1e-3), ('1,200 to 1,900 times', 1886, vb['store']['over_lights_noise']['Kelvin'][1], 1e-3),
+    ('by 133 dB. Without', -133, vm['tie']['amplitude_beside_amplitude_a_full_swing_dB'], 2e-3), ('2.4 × 10⁻⁴ Hz</td></tr>', 2.4e-4, vm['tie']['lights_floor_measured_Hz'], 1e-9),
+    
+    
+    ('6 of every 7 ways', 6 / 7, vb['foam'][1]['slack_share'], .004),
+    
     ('1.1 MJ a voxel', 1.146e6, V['parts']['all_waves_c_over_d']['noise_light_hbar_c_over_d'] * unit, 2e-3), ('1.4 to 2.2 GJ a voxel', 1.389e9, vb['store']['per_voxel_hbar_c_over_d']['Kelvin'][0] * unit, 2e-3),
-    ('1.4 to 2.2 GJ a voxel', 2.161e9, vb['store']['per_voxel_hbar_c_over_d']['Kelvin'][1] * unit, 2e-3), ('at least a third of the ways', .37, min(trade), .01), ('only three in four do', .77, min(runs), .05),
+    ('1.4 to 2.2 GJ a voxel', 2.161e9, vb['store']['per_voxel_hbar_c_over_d']['Kelvin'][1] * unit, 2e-3), ('at least a third of the ways', .37, min(trade), .01), 
 ]
 # the control view: numbers of version2/out/control.json
 even = [r['even_field']['area alone'] for n, r in vc['neutral']['offsets'].items() if 'without' in n]
@@ -109,9 +111,29 @@ typed += [
     ('5.5 × 10²² V', 5.47e22, vc['neutral']['one_charge_neighbours_held_V'], 1e-3), ('exactly one seventh', 1 / 7, (4 * back[0] + 3 * back[1]) / 7, 1e-9), ('it is 20%, for a small one 7%', .1974, back[0], 1e-3),
     ('it is 20%, for a small one 7%', .0701, back[1], 1e-3), ('1.022 MeV apart', 1.022, vc['chart']['d_and_q_apart_MeV'], 1e-4), ('1.8 × 10⁻¹⁹ of it a voxel', 1.813e-19, vc['chart']['one_voxel'], 1e-3),
     ('it is 0.58 of the way out', .577, vc['chart']['out_from_the_middle_by_speed']['0.5'][0], 2e-3), ('about 4,900 swings', 4860, vc['bias']['swings_to_one_over_e_of_the_energy'], 1e-3),
-    ('by about 10% of the spacing', .0976, sum(r['together_rms'] + r['alone_rms'] for r in even) / 2 / len(even), .02), ('up to 10.5% of the spacing', .105, max(r['together_rms'] for r in even), 5e-3),
-    ('Equal, to 4 parts in 10²⁰', 3.74e-20, J['pace']['long_waves_alone']['3.735 PeV']['light_may_lead_by'], 2e-3), ('stiff by about 375 dB', -375, vm['tie']['dB'], 1e-3), ('174 GeV</td><td>Measured, put in', 174, parts['bias']['level_GeV'], 1e-3),
+    ('by about 10% of the spacing', .0976, sum(r['together_rms'] + r['alone_rms'] for r in even) / 2 / len(even), .02), 
+    ('Equal, to 4 parts in 10²⁰', 3.74e-20, J['pace']['long_waves_alone']['3.735 PeV']['light_may_lead_by'], 2e-3), ('174 GeV</td><td>Measured, put in', 174, parts['bias']['level_GeV'], 1e-3),
 ]
+# the nearest real part and what could hold a wall open: numbers of junctions.json, the gap_*.json and the spin_*.json of version2/out
+X = {n: json.loads((HERE.parent / 'version2' / 'out' / f'{n}.json').read_text()) for n in ('junctions', 'gap_rest', 'spin_angles', 'spin_cube', 'spin_light', 'spin_squeeze')}
+nets, least, firm = [X['junctions']['nets'][k] for _, k in ci_holders.ROWS], X['spin_cube']['two halves'], {f"{r['gap']:.3f}": r for r in X['spin_squeeze']['rest_at_eight_reaches'] if r['which'] == 'fewest charges' and r['found']}
+beat, thin = X['spin_squeeze']['beat_J'], X['spin_light']['one_thickness_kelvin'].values()
+flux = [q for r in vb['shape'].values() for q in r['charges_per_flux_for_377']]
+typed += [
+    ('0.15 to 0.19% slower', .0015, min(thin), .01), ('0.15 to 0.19% slower', .0019, max(thin), .025), ('82 to 280 times above', 82, min(r['times'] for r in nets), .005), ('82 to 280 times above', 280, max(r['times'] for r in nets), .01),
+    ('9 to 17 times in ohms', 9, min(r['ohms_times'] for r in nets), .02), ('9 to 17 times in ohms', 17, max(r['ohms_times'] for r in nets), .02), ('to grow 7 to 13 times', 7, X['junctions']['ledger']['gap']['share_must_grow'][0], .02),
+    ('to grow 7 to 13 times', 13, X['junctions']['ledger']['gap']['share_must_grow'][1], .02), ('24 to 97 charges', 24, min(flux), .01), ('24 to 97 charges', 97, max(flux), .01), ('by 95 degrees or more', 95, X['spin_angles']['turn_degrees'], .002),
+    ('8,000 to 2.7 million beats', 8000, firm['0.333']['energy_inside_beats'], .01), ('8,000 to 2.7 million beats', 2.7e6, firm['0.100']['energy_inside_beats'], .02), ('4 × 10⁹ to 1.2 × 10¹² J a voxel', 4e9, firm['0.333']['energy_inside_beats'] * beat, .12),
+    ('4 × 10⁹ to 1.2 × 10¹² J a voxel', 1.2e12, firm['0.100']['energy_inside_beats'] * beat, .04), ('4.5 × 10⁵ J here', 4.5e5, beat, .005), ('noise holds 2.5 of them', 2.5, V['parts']['all_waves_c_over_d']['noise_light_hbar_c_over_d'], .02),
+    ('to 0.41 to 0.74 of its width', .41, min(r['gives_way_at_gap'] for r in firm.values()), 1e-6), ('to 0.41 to 0.74 of its width', .74, max(r['gives_way_at_gap'] for r in firm.values()), 1e-6),
+    ('0.44 to 29 beats', .44, firm['0.333']['out_beats'], .01), ('0.44 to 29 beats', 29, firm['0.100']['out_beats'], .02), ('<td>5.4 beats</td>', 5.4, X['junctions']['ledger']['pays']['tie_up_a_foam_voxel_beats'], .01),
+    ('2.9 in a million', 2.9e-6, parts['bias']['ties']['electron'], .02), ('some 1,400 times less than here', 1400, 7.0e-32 / (3 * 1.616255e-35), .035), ('take more than 320 dB', -320, J['tank']['Q1916']['two one-way lines']['dB'], .005),
+]
+for share, key, few, held in (('1/2', '0.500', '2', None), ('1/3', '0.333', '14', '520'), ('1/4', '0.250', '57', '2,000'), ('1/5', '0.200', '150', '4,900'), ('1/10', '0.100', '3,300', '62,000'), ('1/20', '0.050', '177,000', None)):
+    row = f'<td>{share}</td><td class="num2">{few}</td><td class="num2' + (f'">{held}</td>' if held else ' no">not worked</td>')
+    typed.append((row, float(few.replace(',', '')), least[key]['fewest_charges']['charges'], .03))
+    if held:
+        typed.append((row, float(held.replace(',', '')), firm[key]['charges'], .03))
 src = (HERE / 'ci_page.src.html').read_text()
 for words, said, found, tol in typed:
     assert words in src, words
@@ -120,22 +142,24 @@ for words, said, found, tol in typed:
 pan = ci_draw.panels()
 alts = ('Series coils in a line, and from each node a capacitor and a coil to a shared ground', 'Two one-way lines, one running right and one left, with gyrators between them',
         'A coil and a capacitor in the line, and a coil beside a capacitor to ground, repeated')
-fill['WHOLE'] = ci_draw.whole().svg('', 'class="big" role="img" aria-label="Circuit of the vacuum: above, light’s line of ring coils and contact capacitors with its hum, its charged loads and the pair clamp; '
+fill['WHOLE'] = ci_draw.whole().svg('', 'class="big" role="img" aria-label="Circuit of the vacuum: above, light’s line of ring coils and contact capacitors with its noise, its charged loads and the pair clamp; '
                                     'below, the electron’s two one-way lines tied by a gyrator in each voxel, standing on the vacuum’s bias of 174 GeV"')
 fill['WHOLE1'] = ci_draw.whole(True).svg('', 'class="small" role="img" aria-label="The same circuit, one voxel wide: light’s ring coil and contact capacitor above, the electron’s two one-way lines and gyrator below"')
 for n in range(3):
     fill[f'T{n+1}'] = pan[n].svg('', f'role="img" aria-label="{alts[n]}"')
 
 fill['SLICE'], fill['SEAM'] = ci_foam.slice_svg(), ci_foam.seam_svg()
+fill['TRIO1'], fill['TRIO2'], fill['PUSH'], fill['FAR'], fill['DATE'] = ci_holders.trio_svg(True), ci_holders.trio_svg(False), ci_holders.push_svg(), ci_holders.far_rows(), UPDATED
 v2alt = ('A patch of foam as a circuit. Every voxel is a node joined to its walls, every wall a pair of plates, every seam a ring with a coil. Five red numbers mark what is missing: '
-         '1 arrows that push a wall open and pull it shut, 2 two halves running both ways along one wall, 3 three strokes across a wire for three phases, 4 a rotor that turns by half a turn, 5 arrows up for gravity')
+         '1 arrows that push a wall open and pull it shut, 2 two halves that run both ways, 3 three strokes across a wire for three phases, 4 a rotor that turns by half a turn, 5 arrows up for gravity')
 for key, narrow in (('FOAM', False), ('FOAM1', True)):
     fill[key] = v2_draw.foam_circuit(narrow)[0].svg('', f'class="{"small" if narrow else "big"}" role="img" aria-label="{v2alt}"')
 
 ctlalt = ('Version 2 as a control diagram. The electron is a ring of two halves joined by two ties. Light is a ring of two integrators, one for a wall’s charge and one for a seam’s flux, with the pair clamp as a limiter. '
-          'Three outer loops below would set the parts: the level of 174 GeV and the balance of plus and minus set the tie, the gap of every wall sets C and L. In all three the controller is a red question mark, and the gap’s sensor too')
+          'Three outer loops below set the parts. The bias of 174 GeV, a measured number held by its own spring, sets the tie. The balance of plus and minus has to be exactly zero and is kept by a mirror. '
+          'The gap of every wall sets C and L, and in red stands what might hold it: full shells of charge')
 for key, narrow in (('CTL', False), ('CTL1', True)):
-    fill[key] = v2_control_draw.cascade(narrow).svg('', f'class="{"small" if narrow else "big"}" role="img" aria-label="{ctlalt}"')
+    fill[key] = v2_control_draw.cascade(narrow, now=True).svg('', f'class="{"small" if narrow else "big"}" role="img" aria-label="{ctlalt}"')
 nalt = ('A node V held by six capacitors to six neighbors', 'Three coils, red, green and blue, that meet in one point with no wire leading away', 'A red arrow hops from one voxel through a wall to the next, and blue arrows lead back through that wall and through the voxels around')
 for n, q in enumerate(v2_control_draw.neutrals()):
     fill[f'N{n+1}'] = q.svg('', f'role="img" aria-label="{nalt[n]}"')
@@ -143,7 +167,7 @@ for n, q in enumerate(v2_control_draw.neutrals()):
 cv = J['check']['curves']
 rows = [  # name, from, to, what the dot says, met by a measurement, color
     ('Light: lowest floor it could have', parts['floor_of_light_at_most_Hz'], None, 'under ' + sci(parts['floor_of_light_at_most_Hz']) + ' Hz', 1, '--light'),
-    ('The line’s hum passes the sky’s 2.7 K glow', parts['hum']['corner_Hz'], None, f"{fill['HUM']} GHz", 1, '--light'),
+    ('The line’s noise passes the sky’s 2.7 K glow', parts['hum']['corner_Hz'], None, f"{fill['HUM']} GHz", 1, '--light'),
     ('Electron: cutoff, its rest energy', edge, None, sci(edge, 3) + ' Hz', 1, '--el'),
     ('Pairs: twice that', parts['pair_threshold_Hz'], None, sci(parts['pair_threshold_Hz'], 3) + ' Hz', 1, '--el'),
     ('Ripple of the bias', parts['bias']['ripple_Hz'], None, sci(parts['bias']['ripple_Hz'], 3) + ' Hz', 1, '--mut'),

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vacuum’s ideal circuit</title>
-<meta name="claude:search" content="The vacuum drawn as one ideal circuit, version 2: a foam of voxels, each voxel a node, each wall a capacitor, each seam of three walls a coil, with values, corner frequencies and ranges at 7e-32 m, how a wall stores energy and what it is coupled to, and the missing pieces (what holds a wall open, the electron's two halves, color's three phases, the half turn of spin, gravity) mapped onto a lossless machine. Below it version 1, four ports to a voxel: light as a low-pass filter, the electron as two one-way lines tied by gyrators, tank circuits, a parts list and an energy ledger. Laid out like a blueprint with a data sheet below.">
+<meta name="claude:search" content="The vacuum drawn as one ideal circuit, version 2: a foam of voxels, each voxel a node, each wall a capacitor, each seam of three walls a coil, with values, corner frequencies and ranges at 7e-32 m, how a wall stores energy and what it is coupled to, the nearest real part (a grid of Josephson junctions), everything tried so far to hold a wall open (trapped flux, noise, opposite neighbors, full shells of charge), a control diagram, and the missing pieces (what holds a wall open, the electron's two halves, color's three phases, the half turn of spin, gravity) mapped onto a lossless machine. Below it version 1, four ports to a voxel: light as a low-pass filter, the electron as two one-way lines tied by gyrators, tank circuits, a parts list and an energy ledger. Laid out like a blueprint with a data sheet below.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10151d,#e8edf4);--mut:light-dark(#535e6c,#a5b0be);--rule:light-dark(#d3dae3,#2b343f);--light:light-dark(#1f6fb5,#3987e5);--light2:light-dark(#8ab6db,#27568d);--el:light-dark(#c1121f,#e66767);--el2:light-dark(#e79aa0,#8d3f45);--soft:light-dark(#f1f5fa,#161c25);--blue:light-dark(#0f3a63,#0b2947);--tie:light-dark(#b35c00,#e0a04a)}
@@ -70,6 +70,18 @@ svg text{font-family:"IBM Plex Sans",Arial,sans-serif}
 .ctl3 .wire{fill:none;stroke:var(--mut);stroke-width:1.7}.ctl3 .dot{fill:var(--mut)}.ctl3 .across{fill:none;stroke:var(--light);stroke-width:2.2;stroke-linecap:round}.ctl3 .heavy{stroke-width:3.4}.ctl3 .acrosshead{fill:var(--light)}.ctl3 .turncoil{fill:none;stroke:var(--tie);stroke-width:2.2}
 .ctl3 .cell{fill:var(--bg);stroke:var(--mut);stroke-width:1.1}.ctl3 .hop{fill:none;stroke:var(--el);stroke-width:4}.ctl3 .hophead{fill:var(--el)}.ctl3 svg{max-width:380px}.ctl .key{margin:14px 0 0}.ctl .key .q{border-top-style:dashed}
 @media(min-width:1080px){.ctl .big{display:block}.ctl .small{display:none}}
+.blk.maybe{stroke:var(--el);stroke-width:2.2;stroke-dasharray:5 4}.bs.maybe{fill:var(--el)}
+/* the nearest real part, and what could hold a wall open */
+.real svg,.hold svg{display:block;height:auto}.real .vox{fill:var(--soft);stroke:var(--mut);stroke-width:1.4;stroke-linejoin:round}.hold .vox{fill:var(--bg);stroke:var(--mut);stroke-width:1.4}
+.real .wire{fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round}.real .part{fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round}.real .tie{fill:none;stroke:var(--tie);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.pair svg{width:100%;max-width:260px;margin-inline:auto}.pair p{font-size:15px;margin:8px 0 0}.pair b{display:block}
+.hold svg{width:100%;max-width:440px}.hold .lev{fill:none;stroke:var(--mut);stroke-width:1.3}.hold .up{fill:var(--tie)}.hold .tail{fill:none;stroke:var(--tie);stroke-width:2.6}.hold .tailf{fill:var(--tie);fill-opacity:.18}
+.hold .rule{fill:none;stroke:var(--tie);stroke-width:3.6}.hold .rulehead{fill:var(--tie)}.hold .noise{fill:none;stroke:var(--light);stroke-width:3.6}.hold .noisehead{fill:var(--light)}
+.far{display:grid;grid-template-columns:minmax(0,9.6em) minmax(0,1fr);gap:0 14px;align-items:center;font-size:15px}.far .ln{position:relative;height:40px;border-left:1px solid var(--rule)}.far i{position:absolute}.far b{position:absolute;font-weight:400;font-size:13.5px;white-space:nowrap;color:var(--mut)}
+.far .dead{left:0;top:2px;bottom:2px;background:var(--tie);opacity:.15}.far .span{top:25px;border-top:2px solid var(--mut);opacity:.55}.far .stop{top:20px;width:11px;height:11px;margin-left:-5.5px;background:var(--tie);transform:rotate(45deg)}.far .us{top:19px;width:13px;height:13px;margin-left:-6.5px;border-radius:50%;background:var(--light)}
+.far .l{top:15px;padding-right:12px}.far .r{top:15px;padding-left:12px}.far .m{top:0;transform:translateX(-50%);color:var(--ink);font-size:14px}.far.head .ln{height:22px;border:0}.far.head b{top:0;transform:translateX(-50%)}
+.key .d{width:11px;height:11px;border:0;background:var(--tie);transform:rotate(45deg);vertical-align:-1px;margin-left:3px}.key .o{width:12px;height:12px;border:0;border-radius:50%;background:var(--light);vertical-align:-1px}
+td.num2,th.num2{text-align:right;font-variant-numeric:tabular-nums}
 /* charts */
 .two{display:grid;gap:30px 40px;margin-top:22px}
 figure{margin:0}figcaption{font-size:14.5px;color:var(--mut);margin-top:8px;max-width:64ch}
@@ -103,7 +115,7 @@ td:first-child{font-weight:600}td b{font-weight:600}
 @media(min-width:900px){.three{grid-template-columns:repeat(3,minmax(0,1fr))}.cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:760px){.big{display:block;max-width:800px;margin-inline:auto}.small{display:none}}
 @media(min-width:1240px){.top{grid-template-columns:minmax(0,4.3fr) minmax(0,7.7fr)}}
-@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr)}table{font-size:14.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.4em;text-align:start}.stack td:first-child{padding-inline-start:0;font-size:16px}.stack td:first-child::before{display:none}.stack td::before{content:attr(data-l);float:inline-start;width:7.9em;margin-inline-start:-8.4em;white-space:normal;color:var(--mut);font-weight:400}.stack td:empty{display:none}.stack.duo td{padding-inline-start:0}.stack.duo td::before{display:none}}
+@media(max-width:600px){.row,.far{grid-template-columns:minmax(0,1fr)}.far{margin-top:8px}.far.head{margin:0}table{font-size:14.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.4em;text-align:start}.stack td:first-child{padding-inline-start:0;font-size:16px}.stack td:first-child::before{display:none}.stack td::before{content:attr(data-l);float:inline-start;width:7.9em;margin-inline-start:-8.4em;white-space:normal;color:var(--mut);font-weight:400}.stack td:empty{display:none}.stack.duo td{padding-inline-start:0}.stack.duo td::before{display:none}}
 @media(prefers-reduced-motion:no-preference){.trk i{transition:transform .15s}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -113,16 +125,16 @@ td:first-child{font-weight:600}td b{font-weight:600}
 <header class="band blue" id="top"><div class="in top">
 <div>
 <h1>The vacuum’s ideal circuit</h1>
-<p class="lead">Version 2 is a foam. Every voxel is a node, every wall between two voxels is a capacitor, and every seam where three walls meet is a coil. Light runs in the walls, and no part loses energy.</p>
-<p style="margin:18px 0 0">Five things are marked that this circuit does not explain yet:</p>
+<p class="lead">Version 2 is a foam. Every voxel is a node, every wall between two voxels is a capacitor, and every seam where three walls meet is a coil. Light runs in the walls, and no part loses energy. It is worked on paper, and it is no evidence that voxels exist.</p>
+<p style="margin:18px 0 0">Five things are marked that this circuit doesn’t explain by itself:</p>
 <ol class="marks">
-<li><b>What holds a wall open.</b> Charge pulls its two sides together. Trapped flux can push back, but it can not hold a whole foam.</li>
-<li><b>Where the electron’s two halves sit.</b> Perhaps on the same walls, one running each way, tied by an unevenness of −375 dB a voxel.</li>
+<li><b>What holds a wall open.</b> Light’s own noise pulls its two sides together. Full shells of charge in every voxel could push back, as in solid neon, but nothing known holds those in.</li>
+<li><b>The electron’s two halves.</b> Each comes from a winding of its own, one that the weak force drives and one that it doesn’t. The tie between the two is the electron’s weight, 2.9 in a million of the vacuum’s bias. But two more halves are left over.</li>
 <li><b>Color’s three phases.</b> Three windings on every wall. In step they are light, out of step they are color.</li>
-<li><b>The half turn of spin.</b> A rotor that looks the same after half a turn.</li>
-<li><b>Gravity.</b> Near a mass every coil and capacitor is larger by one and the same share, so the ohms stay.</li>
+<li><b>The half turn of spin.</b> The best lead is two line ends that sit together, like a motor with one pole.</li>
+<li><b>Gravity.</b> Near a mass every coil and capacitor is larger by one and the same share, so the ohms stay. That gravity’s waves keep up with light is set by hand.</li>
 </ol>
-<nav class="jump" aria-label="On this page"><a href="#store">How a wall stores energy</a><a href="#parts2">Parts</a><a href="#machine">Missing pieces as a machine</a><a href="#control">Sensing and feedback</a><a href="#v1">Version 1</a></nav>
+<nav class="jump" aria-label="On this page"><a href="#store">How a wall stores energy</a><a href="#parts2">Parts</a><a href="#junction">The nearest real part</a><a href="#gap">What could hold a wall open</a><a href="#machine">Missing pieces as a machine</a><a href="#control">Sensing and feedback</a><a href="#energy">Energy</a><a href="#v1">Version 1</a></nav>
 </div>
 <div>{{FOAM}}{{FOAM1}}</div>
 </div></header>
@@ -130,15 +142,15 @@ td:first-child{font-weight:600}td b{font-weight:600}
 <section class="band foam" id="store"><div class="in">
 <h2>How a wall stores energy, and what it is coupled to</h2>
 <div class="facts">
-<div><h3>It stores like a plate capacitor</h3><p>Two neighboring voxels sit at different potentials. The field stands in the gap between them, and none is inside the voxels. That is half of light’s energy, three quarters of it in the large six-sided walls. The other half is magnetic. It lies along the gaps and belongs to the seams.</p></div>
+<div><h3>It stores like a plate capacitor</h3><p>The field stands in the gap between two voxels, and none is inside them. That is half of light’s energy, three quarters of it in the large six-sided walls. The other half is magnetic. It lies along the gaps and belongs to the seams.</p></div>
 <div><h3>In the plain mode, which starts at 0 Hz</h3><p>The electric field goes straight across the gap and the magnetic field lies along it, as between the two plates of a parallel-plate line. That mode has no lowest frequency.</p></div>
-<div><h3>Two waves, and they are light</h3><p>Both start at 0 Hz and share one speed, on all six foams tried. On Kelvin’s foam each voxel adds four ringing motions of its walls against its seams, none under 2.2 × 10³⁹ Hz, and one thing that does not move: the charge that sits on it.</p></div>
-<div><h3>It is coupled in two places</h3><p>At a seam, the voltages of three walls add up to the rate at which the seam’s flux changes. At a voxel, the charges on all its walls add up to the voxel’s own charge. Nothing else in this circuit touches a wall.</p></div>
+<div><h3>Two waves, and they are light</h3><p>Both start at 0 Hz and share one speed, on all six foams tried. An independent check agrees, for flat walls that stand halfway between the two points their voxels are built around, here called middles. On Kelvin’s foam each voxel adds four ringing motions of its walls against its seams, none under 2.2 × 10³⁹ Hz, and one thing that doesn’t move: the charge that sits on it.</p></div>
+<div><h3>It is coupled in two places</h3><p>At a seam, the voltages of three walls add up to the rate at which the seam’s flux changes. Light is the part of the voltages that runs round the seams like that. At a voxel, the charges on all its walls add up to the voxel’s own charge. Nothing else in this circuit touches a wall.</p></div>
 </div>
 <div class="two">
 <figure><h3>Light runs in the walls</h3>{{SLICE}}
 <div class="key"><span><i style="border-color:var(--light)"></i>Electric field, across a wall</span><span><i style="border-color:var(--tie)"></i>Magnetic field, along it (dot: toward you, cross: away)</span></div>
-<figcaption>A wave running to the right. There are two such waves from zero up, both at one speed, on every foam tried, with order or without. The ohms are the same everywhere too if each wall is as thick as a fixed share of the distance between its two voxels’ middles. That is what comes out when every voxel shrinks toward its middle by the same share, as drawn here with walls thick enough to see. With walls all equally thick light would fog.</figcaption></figure>
+<figcaption>A wave running to the right. There are two such waves from zero up, both at one speed, on every foam tried, with order or without. The ohms are the same everywhere too if each wall is as thick as a fixed share of the distance between its two voxels’ middles. That is what comes out when every voxel shrinks toward its middle by the same share, as drawn here with walls thick enough to see. With walls all equally thick light would run 0.15 to 0.19% slower in orderly foam, and fog in foam without order.</figcaption></figure>
 <figure><h3>One seam as a circuit</h3>{{SEAM}}
 <div class="key"><span><i style="border-color:var(--light)"></i>Wall: a capacitor</span><span><i style="border-color:var(--tie)"></i>Seam: the coil of the ring round it</span><span><i style="border-color:var(--el);border-top-style:dashed"></i>Only when locked: a coil across each wall</span></div>
 <figcaption>The dashed coils are there only if charge can cross the walls as one shared wave. Then the voxels lock in step, and light below a floor comes back, as from a superconductor. For voxels 7 × 10⁻³² m apart the floor is about 7 × 10³⁶ Hz as soon as they lock.</figcaption></figure>
@@ -147,7 +159,7 @@ td:first-child{font-weight:600}td b{font-weight:600}
 
 <section class="band soft" id="parts2"><div class="in">
 <h2>Parts of version 2, with corners and ranges</h2>
-<p>For Kelvin’s foam with 7 × 10⁻³² m between voxels. That spacing is borrowed: it is the most that the fastest electrons seen allow version 1. Halve it, and every capacitor and coil is halved and every frequency doubled.</p>
+<p>For Kelvin’s foam with 7 × 10⁻³² m between voxels. <b>That spacing is an example, because nobody knows a voxel’s size.</b> Halve it, and every capacitor and coil is halved and every frequency doubled. The fastest electrons seen ask for less, some 4 × 10⁻³² m on a foam that stands still. If voxels have a state of rest, the hardest cosmic ray seen asks for 3 Planck lengths at most, some 1,400 times less than here.</p>
 <div><table class="stack"><thead><tr><th>Part</th><th>Value</th><th>Its own corner</th><th>Good to 1%</th><th>Seen?</th></tr></thead><tbody>
 <tr><td>Voxel: a node</td><td>2.9 × 10⁻⁴² F to its 14 neighbors together</td><td>None. A charge on it stays, at 0 Hz</td><td></td><td>No. One charge on one voxel would cost 5.9 kJ, against 8.2 × 10⁻¹⁴ J for an electron</td></tr>
 <tr><td>Large wall: a capacitor, 8 of the 14</td><td>2.9 × 10⁻⁴³ F, its area over the distance between the two middles</td><td>2.2 × 10³⁹ Hz</td><td>Up to 7.4 × 10³⁸ Hz</td><td>No</td></tr>
@@ -157,81 +169,131 @@ td:first-child{font-weight:600}td b{font-weight:600}
 </tbody></table></div>
 </div></section>
 
+<section class="band real" id="junction"><div class="in">
+<h2>The nearest real part: a grid of Josephson junctions</h2>
+<p>A Josephson junction is two pieces of superconductor with a thin oxide between them. It matches the part of a voxel that carries light, piece by piece, on one condition: the coils have to sit round the seams and not across the walls.</p>
+<div class="two">
+<figure><h3>Where the coil sits</h3>
+<div class="pair"><div>{{TRIO1}}<p><b>Plain grid of junctions</b>Coil across each wall: neighbors lock, and light is thrown back</p></div><div>{{TRIO2}}<p><b>Voxel circuit</b>Coil round each seam: neighbors stay free, and light runs</p></div></div>
+<figcaption>In a chip the coil across a wall is the junction itself. A 3D grid with its coils round closed loops exists on paper only, as far as I found.</figcaption></figure>
+<figure><h3>How far light is from stopping</h3>
+<div class="key"><span><i class="d"></i>Light stops here and to the left</span><span><i class="o"></i>The vacuum’s measured 68 to 1</span></div>
+{{FAR}}
+<figcaption>Coil energy of a ring over capacitor energy of a wall. The vacuum sits 82 to 280 times above the point where light stops, or 9 to 17 times in ohms, on all six nets shown. <b>So 68 to 1 is no sign that the vacuum sits at an edge.</b></figcaption></figure>
+</div>
+<div><table class="stack"><thead><tr><th>Piece</th><th>In a grid of junctions</th><th>In the foam</th></tr></thead><tbody>
+<tr><td>A node with no field inside</td><td>An island of superconductor</td><td>A voxel</td></tr>
+<tr><td>A capacitor to each neighbor</td><td>Across the oxide</td><td>Across the wall</td></tr>
+<tr><td>A coil that repeats with each flux unit</td><td>The junction itself, so it sits across the wall</td><td>Round each seam. What puts it there is open</td></tr>
+<tr><td>Charge in whole units</td><td>Pairs of electrons, so every ohm is a quarter as large</td><td>Single charges</td></tr>
+<tr><td>Voltage as a difference in beat</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>What holds the gap open</td><td>An oxide, matter that keeps out matter</td><td><b class="unk">Open,</b> see the next section</td></tr>
+<tr><td>An electron, and one top speed for everything</td><td>Not there</td><td>The electron is worked in other steps. One top speed is put in by hand</td></tr>
+</tbody></table></div>
+<p style="margin-top:16px"><b>Only gaps that open bring a voxel toward that edge.</b> Twice as wide is four times nearer, and a gap’s share of the spacing would have to grow 7 to 13 times. A stretch hardly matters, and a slower beat near a mass not at all. If what holds the gaps open gave way, they would shut. That leads to the lock and not to this edge.</p>
+</div></section>
+
+<section class="band soft hold" id="gap"><div class="in">
+<h2>What could hold a wall open</h2>
+<p>Something always pulls a wall shut: light’s own noise between two faces that conduct, seen in the lab as the Casimir force. So something has to push back. It also has to be blind to plus and minus, or a foam ends up with two different gaps and slower light. Tried so far:</p>
+<div><table class="stack"><thead><tr><th>What could push</th><th>Does it hold a foam?</th><th>Why</th></tr></thead><tbody>
+<tr><td>Trapped flux, as in a magnetic bearing</td><td>No. One wall, yes</td><td>A wall that thins draws charge from the voxel’s other walls. On Kelvin’s foam 6 of every 7 ways to trade thickness then run away. And 377 Ω would take 24 to 97 charges for each flux unit</td></tr>
+<tr><td>Light’s own noise</td><td>No</td><td>Between the two faces of a wall it pulls. In the coils and capacitors it lets at least a third of the ways to trade thickness run away, on every foam tried</td></tr>
+<tr><td>Neighbors that prefer to be opposite</td><td>No</td><td>That preference pulls the walls it likes shut. With all known waves to help, a voxel has to be 9 depths thick, and a clean electron allows about 1. A depth is how far an electron’s wave reaches into a voxel</td></tr>
+<tr><td>The known particles’ waves, which never share a state</td><td>No</td><td>They push only between voxels that differ by 95 degrees or more. Plus and minus are too few, because three voxels meet at a seam and four at a corner. It takes at least four states, and voxels 2 to 3 depths thick</td></tr>
+<tr><td>Full shells of charge in every voxel</td><td><b>Yes, on paper</b></td><td>As in solid neon: full shells push, and light’s noise pulls. Plus or minus makes no difference. But nothing known holds such charges in</td></tr>
+</tbody></table></div>
+<div class="two" style="margin-top:34px">
+<figure><h3>What pushes in the last row</h3>{{PUSH}}
+<div class="key" style="margin-top:10px"><span><i style="border-color:var(--tie)"></i>Exclusion’s push</span><span><i style="border-color:var(--light)"></i>Light’s pull</span></div>
+<figcaption>All states in a voxel are full, two spins in each. Where the tails of two voxels’ charges meet in the wall, exclusion pushes. What stands high in the wall pushes, and what lies deep pulls.</figcaption></figure>
+<figure><h3>How many charges that takes</h3>
+<table><thead><tr><th>Gap, as a share of the spacing</th><th class="num2">At the very least</th><th class="num2">Held firmly</th></tr></thead><tbody>
+<tr><td>1/2</td><td class="num2">2</td><td class="num2 no">not worked</td></tr>
+<tr><td>1/3</td><td class="num2">14</td><td class="num2">520</td></tr>
+<tr><td>1/4</td><td class="num2">57</td><td class="num2">2,000</td></tr>
+<tr><td>1/5</td><td class="num2">150</td><td class="num2">4,900</td></tr>
+<tr><td>1/10</td><td class="num2">3,300</td><td class="num2">62,000</td></tr>
+<tr><td>1/20</td><td class="num2">177,000</td><td class="num2 no">not worked</td></tr>
+</tbody></table>
+<figcaption>Charges in each voxel. For the least number at a tenth all voxels have to be alike to a hair. It takes twelve times as many if the W, the Z and the gluons pull as light does.</figcaption></figure>
+</div>
+<div class="facts" style="margin-bottom:0">
+<div><h3>It needs something like a nucleus</h3><p>The charges press on their own walls from inside, harder than light’s noise pulls. In an atom the nucleus holds them in. Nobody knows what would do that in a voxel.</p></div>
+<div><h3>Nobody pays for it</h3><p>Packing the charges for a firm hold takes 8,000 to 2.7 million beats a voxel, or 4 × 10⁹ to 1.2 × 10¹² J. A beat is ħc over the spacing, 4.5 × 10⁵ J here, and light’s noise holds 2.5 of them.</p></div>
+<div><h3>It gives one thickness, not one share</h3><p>So does any push between two faces. Light then needs a foam in good order. There it runs 0.15 to 0.19% slower, the same in every direction.</p></div>
+<div><h3>Where it gives way</h3><p>At no level of its own. A gap has to be squeezed to 0.41 to 0.74 of its width. Then charge crosses, and voxels run into one. A slower beat near a mass changes neither push nor pull.</p></div>
+</div>
+</div></section>
+
 <section class="band" id="machine"><div class="in">
 <h2>The missing pieces, as parts of a machine without losses</h2>
-<p>In the gear picture a wall is a rotor and a seam is a gear that adds three rotors. The right-hand columns say which habit from real machines hides the match, and how far the match has been worked.</p>
+<p>In the gear picture a wall is a rotor and a seam is a gear that adds three rotors. Beside each match stands the habit from real machines that hides it, and how far it has been worked.</p>
 <div><table class="stack"><thead><tr><th>Missing here</th><th>The part in a lossless machine</th><th>What the I&sup2;R habit says</th><th>How it stands</th></tr></thead><tbody>
-<tr><td><span class="num">1</span>What holds a wall open</td><td>A magnetic bearing: trapped flux pushes, charge pulls</td><td>A field that holds something up needs a supply. Without loss it needs none, once it is there</td><td>Worked, below. It holds one wall and not a foam</td></tr>
-<tr><td><span class="num">2</span>The electron’s two halves</td><td>The forward and the backward field of a single-phase motor, on the same walls. The tie is the difference between the rotor’s two axes, L<sub>d</sub> − L<sub>q</sub></td><td>An unevenness that small drowns. True of any real machine: a line that loses one part in 10¹¹ a swing would bury this tie by 133 dB. Without loss nothing else is there, and it rules</td><td>Fits what the foam-wall step found on paper. It needs a winding of its own. On light’s winding it would give light a floor at 1.2 × 10²⁰ Hz, and light has none down to 2.4 × 10⁻⁴ Hz</td></tr>
-<tr><td><span class="num">3</span>Color’s three phases</td><td>Three windings on a wall. All in step is light. Out of step is color, two patterns and six ways to mix</td><td>Currents that circulate between phases are waste, so they get designed out. Without loss they cost nothing and are a field of their own</td><td>From the quark step. Each voxel then has three potentials and not one</td></tr>
-<tr><td><span class="num">4</span>The half turn of spin</td><td>Salient poles: the rotor looks the same after half a turn</td><td>A rotor falls into the nearest pole, so a turn leaves no trace. Without loss nothing falls into place, and a turn stays until it is undone</td><td>Being tested in another step</td></tr>
-<tr><td><span class="num">5</span>Gravity</td><td>Every rotor heavier and every spring softer by one share</td><td>Idle power costs nothing, so it does not count. It does: energy that only swings back and forth still has weight</td><td>Worked in the gravity step. It also takes more voxels near a mass</td></tr>
+<tr><td><span class="num">1</span>What holds a wall open</td><td>A magnetic bearing: trapped flux pushes, charge pulls. It holds one wall and not a foam</td><td>A field that holds something up needs a supply. Without loss it needs none, once it is there</td><td>Open. <a href="#gap">Full shells of charge</a> can on paper, and they are no machine part</td></tr>
+<tr><td><span class="num">2</span>The electron’s two halves</td><td>A forward and a backward field, each from a winding of its own. The weak force drives one winding and not the other. The tie is the grip between the two, seen as the difference between the rotor’s two axes, L<sub>d</sub> − L<sub>q</sub></td><td>So faint a tie drowns. True of any real machine: a line that loses one part in 10¹¹ a swing would bury this tie by 133 dB. Without loss nothing else is there, and it rules</td><td>Works on paper, and <b class="unk">leaves two halves over that nobody has seen.</b> That is the model’s one conflict with measurement. Light needs windings of its own, or it would have a floor at 1.2 × 10²⁰ Hz. It has none down to 2.4 × 10⁻⁴ Hz</td></tr>
+<tr><td><span class="num">3</span>Color’s three phases</td><td>Three windings on a wall. All in step is light. Out of step is color, two patterns and six ways to mix</td><td>Currents that circulate between phases are waste, so they get designed out. Without loss they cost nothing and are a field of their own</td><td>Thirds of a charge and two of color’s eight waves come out. The other six are put in, and so is what keeps quarks from coming loose. Each voxel then has three potentials and not one</td></tr>
+<tr><td><span class="num">4</span>The half turn of spin</td><td>A motor with one pole: two line ends that sit together</td><td>A rotor falls into the nearest pole, so a turn leaves no trace. Without loss nothing falls into place, and a turn stays until it is undone</td><td>Half spin and “two never share a place” then come out of one count. What fills the vacuum with such pairs is open. Tried on foam and dropped: a seam that gears by half turns, a voxel that rolls like a ball, and junctions that bring half a turn by themselves</td></tr>
+<tr><td><span class="num">5</span>Gravity</td><td>Every rotor heavier and every spring softer by one share</td><td>Idle power costs nothing, so it does not count. It does: energy that only swings back and forth still has weight</td><td>Works on paper with rules put in. It also takes more voxels near a mass, and a vacuum that flows. The pace of gravity’s waves is set by hand</td></tr>
 <tr><td>Settling</td><td>There are no damper windings</td><td>Wait a little and it settles. Here a swing ends only by leaving as light, or by thinning out as the foam grows</td><td>So “it settles at” always has to say where the energy went</td></tr>
 <tr><td>Whole charge</td><td>The rotor’s spin comes in steps of ħ, and one step is one charge</td><td>Friction smears the steps, so a rotor seems to take any speed</td><td>Known physics. Planck’s constant is put in</td></tr>
 <tr><td>The pair clamp</td><td>All rotors in a row give up one step at once, and a pair stands at the two ends of the row</td><td>An overloaded machine slips and runs hot. Here all the energy goes into the pair</td><td>Known in size, 1.32 × 10¹⁸ V/m</td></tr>
 </tbody></table></div>
-<h3 class="gap" style="margin-top:34px">Can trapped flux hold a wall open?</h3>
-<p>Flux caught in a gap pushes its two sides apart, and charge on them pulls them together. No supply is needed, so it is the natural first candidate. It fails for the vacuum:</p>
-<div class="facts">
-<div><h3>One wall: yes</h3><p>There is exactly one gap where push and pull are even, and it is stable. Both stores are equal there.</p></div>
-<div><h3>377 Ω: no</h3><p>The ohms become flux over charge times a shape. One whole flux against one charge gives 9,100 to 36,500 Ω. For 377 Ω it takes 97 charges for each flux on cubes and 24 to 59 on Kelvin’s foam. That turns 377 into a count and does not explain it.</p></div>
-<div><h3>A foam: no</h3><p>All walls of a voxel share its one potential, so a wall that thins draws charge from the others. On Kelvin’s foam 6 of every 7 ways to trade thickness are then not held at all.</p></div>
-<div><h3>Light: no</h3><p>Gaps that nothing else holds follow every slow signal. Light would run one way only, with the trapped stream. Voxels that are islands have no ring to trap flux in either.</p></div>
-</div>
-<p>It would also cost 1,200 to 1,900 times light’s own hum in every voxel, with nobody to pay. Light’s own hum is no help: it neither pushes nor pulls when all walls thicken alike, and between walls it lets at least a third of the ways to trade thickness run away on every foam tried. <b>So the gap needs a holder of its own, stiffer than light’s own field. What that is stays open.</b></p>
 </div></section>
 
 <section class="band soft" id="control"><div class="in">
 <h2>Sensing and feedback: version 2 as a control diagram</h2>
-<p>Version 2 is all plant and no controller. A controller senses, compares and pushes back with power from a supply. A wall and a coil are springs. They push back at once, just as hard as they are pushed, and give everything back. So light and the electron run as inner loops by themselves, and three outer loops that should set their parts are missing a block or two.</p>
+<p>Version 2 is all plant and no controller. A controller senses, compares and pushes back with power from a supply. A wall and a coil are springs. They push back at once, just as hard as they are pushed, and give everything back. So light and the electron run as inner loops by themselves. Of the three outer loops that should set their parts, the bias is a measured number, the balance needs a mirror and not a controller, and the gap still has nothing known that holds it.</p>
 <div class="ctl">{{CTL}}{{CTL1}}
 <div class="key"><span><i style="border-color:var(--ink)"></i>Known, or it follows from the foam</span><span><i style="border-color:var(--tie)"></i>Put in by hand</span><span><i class="q" style="border-color:var(--el)"></i>Nobody has it yet</span></div></div>
 <h3 class="gap" style="margin-top:34px">PID, loop by loop</h3>
 <div><table class="stack"><thead><tr><th>Loop</th><th>Set point</th><th>P: pushes back at once</th><th>I: adds up the error</th><th>D: calms the swing</th><th>How it stands</th></tr></thead><tbody>
-<tr><td>Light</td><td>None, it swings freely</td><td>1/C of the walls and 1/L of the seams</td><td>A wall’s charge and a seam’s flux, two integrators in a ring</td><td>None</td><td>Phase margin nought, so it rings for good</td></tr>
+<tr><td>Light</td><td>None, it swings freely</td><td>1/C of the walls and 1/L of the seams</td><td>A wall’s charge and a seam’s flux, two integrators in a ring</td><td>None</td><td>Phase margin zero, so it rings for good</td></tr>
 <tr><td>Charge on a voxel</td><td>A whole number, put in</td><td>Not needed</td><td>The count itself</td><td>None</td><td>Kept exactly, by a law and not by a loop</td></tr>
 <tr><td>Strongest field</td><td>1.32 × 10¹⁸ V/m</td><td>The pair clamp, a limiter</td><td>None</td><td>Pairs carry the energy off</td><td>Known physics</td></tr>
-<tr><td>The level, 174 GeV</td><td>Measured, put in</td><td>Known: its ripple swings at 125 GeV</td><td><b class="unk">Unknown</b></td><td>Known: by theory the ripple is gone in about 4,900 swings, into particles</td><td>What picks the number is open</td></tr>
-<tr><td>Plus against minus, which is the electron’s weight</td><td>Nought, if the two are just alike</td><td>On its own it would have to be stiff by about 375 dB</td><td><b class="unk">Unknown</b></td><td>Pairs, and light</td><td>Another step is on it. Its first hand work says that the electron’s filled waves and the walls’ own pull push the wrong way</td></tr>
-<tr><td>Gap of every wall</td><td>One fixed share of the spacing, put in</td><td><b class="unk">Unknown.</b> It has to beat light’s own hum</td><td><b class="unk">Unknown</b></td><td>Light that leaves</td><td>With light’s hum alone it runs away</td></tr>
-<tr><td>One top speed for light and the electron</td><td>Equal, to 4 parts in 10²⁰</td><td><b class="unk">Unknown</b></td><td><b class="unk">Unknown</b></td><td><b class="unk">Unknown</b></td><td>Put in by hand</td></tr>
+<tr><td>The bias, 174 GeV</td><td>Measured, put in</td><td>Known: its ripple swings at 125 GeV</td><td>None. The number is an input</td><td>Known: by theory the ripple is gone in about 4,900 swings, into particles</td><td>One of the model’s measured inputs. It sets the electron’s weight, through a grip of 2.9 in a million</td></tr>
+<tr><td>Plus against minus</td><td>Exactly zero, or no light electron is left</td><td>Stiffness alone would take more than 320 dB</td><td>None found</td><td>Pairs, and light</td><td>No loop in the foam holds it. A mirror in the pattern does, with nothing to sense. What makes neighbors prefer to be opposite is open. It would take 1 to 2 beats a voxel</td></tr>
+<tr><td>Gap of every wall</td><td>One fixed share of the spacing, put in</td><td>Full shells of charge would push back at once, as a spring does</td><td>None. A spring needs none</td><td>Light that leaves while the walls settle</td><td><b class="unk">Open.</b> Nothing known holds such charges in, and they would give one thickness and not one share</td></tr>
+<tr><td>One top speed for light and the electron</td><td>Equal, to 4 parts in 10²⁰</td><td>A voxel would have to hold on to its own last beat by the rule it uses for a neighbor</td><td>None. It has to be a rule and no setting</td><td>None</td><td>Put in by hand. Nothing says why a voxel would do that</td></tr>
 </tbody></table></div>
 <p style="margin-top:16px"><b>Light’s loop has no time to think.</b> If its coils answered late by more than 6 × 10⁻⁷⁴ s, light of 3.7 PeV would have grown almost threefold in strength on its way here from Cygnus X-3. That is under 3 parts in 10³⁴ of the time across a voxel. So nothing in it senses first and pushes later.</p>
 <h3 class="gap" style="margin-top:34px">Do we have a virtual neutral?</h3>
 <p>Yes. Every voxel is one. Two other points look like it and should be kept apart:</p>
 <div class="three ctl3">
 <div>{{N1}}<h3>1. A voxel among its neighbors</h3><p>A floating node. With no charge of its own it sits at the average of its neighbors, each weighted by its wall’s area over distance. It uses capacitors and not resistors, so it loses nothing. One charge of its own lifts it off that average by 5.5 × 10²² V, so it reads charge.</p></div>
-<div>{{N2}}<h3>2. A proton’s star point</h3><p>In the quark step’s picture three lines of color meet, and what flows in them adds up to nought. No wire leads away, so nothing outside can feel that point. The proton’s charge is not in it. That has a way back of its own.</p></div>
+<div>{{N2}}<h3>2. A proton’s star point</h3><p>In the quark step’s picture three lines of color meet, and what flows in them adds up to zero. No wire leads away, so nothing outside can feel that point. The proton’s charge is not in it. That has a way back of its own.</p></div>
 <div>{{N3}}<h3>3. A moving charge’s way back</h3><p>When a charge hops through a wall (red), light’s field closes the current through the walls around (blue). On Kelvin’s foam exactly one seventh comes straight back through the wall it crossed, on average. For a large wall it is 20%, for a small one 7%.</p></div>
 </div>
 <div class="facts">
-<div><h3>What a voxel can’t sense</h3><p>A shift that all voxels share. Uneven walls don’t bother it in an even field, as long as each is as thick as one fixed share of the distance. Walls all equally thick would push it off by about 10% of the spacing.</p></div>
+<div><h3>What a voxel can’t sense</h3><p>A shift that all voxels share. Walls of unlike size don’t bother it in an even field, as long as each is as thick as one fixed share of the distance. Walls all equally thick would push it off by about 10% of the spacing.</p></div>
 <div><h3>Its partner is the seam</h3><p>A voxel adds up what flows into its walls, as a star point does. A seam adds up the voltages round its three walls, as an open-corner delta does. Power engineers find <a href="https://www.basler.com/resource-hub/application-note/PC-59N01.pdf">ground faults</a> that way.</p></div>
 </div>
 <h3 class="gap" style="margin-top:34px">What a motor drive’s chain finds here</h3>
 <div><table class="stack"><thead><tr><th>In a drive</th><th>Here</th><th>Where the match breaks</th></tr></thead><tbody>
-<tr><td>One shunt in the low-side return</td><td>It carries one phase’s current in six switch states and nothing in 000 and 111. Color adds up to nought too, so the shunt is blind to all off (a neutrino) and all on (an electron). It reads color and not charge</td><td>A shunt burns I&sup2;R, and someone has to know which switches are on. A voxel loses nothing and keeps no such record</td></tr>
+<tr><td>One shunt in the low-side return</td><td>It carries one phase’s current in six switch states and nothing in 000 and 111. Color adds up to zero too, so the shunt is blind to all off (a neutrino) and all on (an electron). It reads color and not charge</td><td>A shunt burns I&sup2;R, and someone has to know which switches are on. A voxel loses nothing and keeps no such record</td></tr>
 <tr><td>Clarke: three currents become alpha, beta and zero</td><td>Alpha and beta are color. Zero is charge: 0, 1/3, 2/3 or 1. Together they tell all eight states apart</td><td>With a floating star point the zero part never reaches the shunt. It takes the neutral, so a voxel reads it</td></tr>
 <tr><td>Park: turn with the rotor, and the currents stand still</td><td>Turn with the electron’s own beat, 1.236 × 10²⁰ Hz, and its halves stand still. In step and out of step are its d and q, 1.022 MeV apart</td><td>Nobody hands out the angle. A phase that all voxels share can’t be seen</td></tr>
 <tr><td>Two PI controllers</td><td>Stiffness for P, kept counts for I</td><td>Both belong to the motor. There is no controller and no supply to push with</td></tr>
 <tr><td>Angle at speed, from the back-EMF</td><td>The electron’s halves lean by v/c when it moves. Beta decay shows it</td><td>At rest there is no lean, just as there is no back-EMF</td></tr>
-<tr><td>Angle at standstill, from the echo of an injected signal</td><td>The echo turns backward, in proportion to L<sub>d</sub> − L<sub>q</sub>, at twice the angle. Here one half goes in and the other comes back, 1.8 × 10⁻¹⁹ of it a voxel, at twice the angle between the halves. The formula is the same</td><td>The vacuum’s hum can’t be the injected signal. It runs backward as much as forward, and nobody knows its phase. After half a turn only a minus sign is left, and that is not spin’s half turn in space</td></tr>
+<tr><td>Angle at standstill, from the echo of an injected signal</td><td>The echo turns backward, in proportion to L<sub>d</sub> − L<sub>q</sub>, at twice the angle. Here one half goes in and the other comes back, 1.8 × 10⁻¹⁹ of it a voxel, at twice the angle between the halves. The formula is the same</td><td>The vacuum’s noise can’t be the injected signal. It runs backward as much as forward, and nobody knows its phase. After half a turn only a minus sign is left, and that is not spin’s half turn in space</td></tr>
 <tr><td>Smith predictor: takes the loop’s own delay out</td><td>There is no delay to take out</td><td>See light’s loop above</td></tr>
 <tr><td>Smith chart, if that was meant</td><td>An electron at rest sits on the rim, all echo. At half of light’s speed it is 0.58 of the way out, and what has no weight sits in the middle, matched</td><td>It doesn’t. Half a wave along the line is once round the chart, the same doubling of the angle</td></tr>
 </tbody></table></div>
 </div></section>
 
-<section class="band"><div class="in">
+<section class="band" id="energy"><div class="in">
 <h2>Energy in, stored and out in version 2</h2>
 <div><table class="stack"><thead><tr><th>Case</th><th>In</th><th>Stored</th><th>Out</th><th>Gap</th></tr></thead><tbody>
 <tr><td>Light passing through</td><td>What is sent in</td><td>Half in the walls, half in the seams. What flows is that store times the speed of a pulse</td><td>The same</td><td>None</td></tr>
 <tr><td>A wall that swings about its place</td><td>Whatever started it</td><td>In the wall and its seams</td><td>Leaves as light, if its neighbors are at rest</td><td>None. If all walls swing alike it has nowhere to go</td></tr>
 <tr><td>One charge on one voxel</td><td>5.9 kJ</td><td>In the walls around it</td><td>5.9 kJ when it goes</td><td><span class="pay">Not paid: a real electron has 511 keV</span></td></tr>
-<tr><td>Light’s own hum</td><td>Nothing</td><td>1.1 MJ a voxel</td><td>Nothing</td><td><span class="pay">Not paid by anything here</span></td></tr>
+<tr><td>Light’s own noise</td><td>Nothing</td><td>1.1 MJ a voxel, 2.5 beats</td><td>Nothing</td><td><span class="pay">Not paid by anything here</span></td></tr>
+<tr><td>Walls held open by full shells of charge</td><td>4 × 10⁹ to 1.2 × 10¹² J a voxel to pack the charges</td><td>In the charges, in their tails, and in light’s noise</td><td>0.44 to 29 beats a voxel, once, as light while the walls settle</td><td><span class="pay">Not paid: nobody known packs them or holds them in</span></td></tr>
 <tr><td>Walls held open by trapped flux at 377 Ω</td><td>Nothing</td><td>1.4 to 2.2 GJ a voxel</td><td>Nothing</td><td><span class="pay">Not paid by anything here</span></td></tr>
+<tr><td>Tying up one voxel’s field lines, so that light stops there</td><td>5.4 beats</td><td>In the seams’ rings</td><td>5.4 beats, as light</td><td>None. Whoever does it pays</td></tr>
 <tr><td>A shunt’s reading</td><td>I&sup2;R, out of the supply</td><td>Nothing</td><td>Heat</td><td>None. The supply pays</td></tr>
 <tr><td>A voxel or a seam that feels its walls</td><td>What the walls hand over</td><td>In the walls and in the coil</td><td>The same, given back</td><td>None. But nothing is kept, so nothing is read</td></tr>
-<tr><td>A controller for the balance or the gap</td><td>Unknown</td><td>Unknown</td><td>Unknown</td><td><span class="pay">Not paid: it takes a supply, and version 2 has none</span></td></tr>
+<tr><td>A controller, if a loop needed one</td><td>From a supply</td><td>Nothing</td><td>What it pushes with</td><td><span class="pay">Not paid: version 2 has no supply</span></td></tr>
 </tbody></table></div>
 </div></section>
 
@@ -240,7 +302,7 @@ td:first-child{font-weight:600}td b{font-weight:600}
 <h3 class="gap">Free or locked: what decides</h3>
 <p>Add up the most that all walls of a voxel can hold while the voxels beside them stay in step. If that passes the cost of one charge on the voxel, they lock. The cost is 1.8 times 1/137 of ħc over the spacing on Kelvin’s foam. So the 377 Ω set it, and no number of the voxel’s own does.</p>
 <div><table class="stack"><thead><tr><th>What could cross the walls</th><th>All walls of a voxel, over the cost of one charge</th><th>Light</th></tr></thead><tbody>
-<tr><td>Electrons</td><td>Nothing, because no two of them share a place</td><td>Runs free</td></tr>
+<tr><td>Electrons</td><td>Nothing, because no two of them share a place, and their waves are full with a gap above, or empty. Half full they would be a metal, and a metal mirrors light</td><td>Runs free</td></tr>
 <tr><td>Charge that may share a place and crosses as freely as an electron</td><td>400 to 850 times</td><td>Is mirrored</td></tr>
 <tr><td>The same charge, with walls that hold it back by more than 52 to 59 dB</td><td>Less than 1</td><td>Runs free</td></tr>
 </tbody></table></div>
@@ -252,28 +314,30 @@ td:first-child{font-weight:600}td b{font-weight:600}
 <tr><td>Light’s coils</td><td>In rings of 6</td><td>In rings of 10</td><td>In rings of 3, one round each seam</td></tr>
 <tr><td>What locking has to beat</td><td>Not asked</td><td>A free number</td><td>The cost of one charge, set by 377 Ω</td></tr>
 <tr><td>Order needed for one speed</td><td>Yes</td><td>Yes</td><td>No</td></tr>
-<tr><td>The electron</td><td>Two halves that run through the ports</td><td>One whole charge, far too heavy</td><td>No place for its halves inside, perhaps in the walls. Still open</td></tr>
+<tr><td>The electron</td><td>Two halves that run through the ports</td><td>One whole charge, far too heavy</td><td>Two halves, one from each of two windings. In voxels as thin as a clean electron asks for they fill walls and voxels nearly evenly</td></tr>
 </tbody></table></div>
 </div></section>
 
 <section class="band"><div class="in cols">
 <div><h2>Put in by hand</h2><ul>
-<li>The foam itself, one potential throughout a voxel, and walls that store as plate capacitors.</li>
-<li>Light’s speed and 377 Ω, Planck’s constant and the electron’s charge.</li>
-<li>The spacing, borrowed from version 1.</li>
-<li>Walls as thick as one fixed share of the distance between the middles.</li>
+<li>The foam itself, no field inside a voxel, and walls that store as plate capacitors.</li>
+<li>Planck’s constant, light’s speed, and the measured 68 to 1, which is 1/137 in other words. The 377 Ω follow from it and are no riddle of their own.</li>
+<li>The spacing, as an example.</li>
+<li>Flat walls, halfway between the middles, each as thick as one fixed share of the distance it spans.</li>
 </ul></div>
 <div><h2>What it does not show</h2><ul>
 <li>That there are voxels. Long waves come out right by construction.</li>
-<li>Why 377 Ω, what a wall is made of, and what holds it open.</li>
-<li>What holds the 174 GeV, and plus against minus.</li>
-<li>How an electron runs on this foam. Its halves are marked, not worked.</li>
+<li>What a wall is made of, and what holds it open.</li>
+<li>What puts a coil round a seam and not across a wall.</li>
+<li>Whether the foam stands still, as this circuit takes it, or flows, as gravity asks.</li>
+<li>Where the electron’s two leftover halves go.</li>
+<li>Why light and the electron share one top speed. Another step has run both through such a foam in time. The electron ran true, and its law and light’s were put in.</li>
 </ul></div>
 <div><h2>How it was checked</h2><ul>
-<li>For the circuit, 11 checks were written down before the work, and 8 held in full.</li>
-<li>Three failed in one clause each. If flux may move between the walls of a seam, all free ways should have run away. On foams without order only three in four do. Light’s hum should have let nine of ten ways run away. It is a third to nearly all, by foam. And loss buries the electron’s tie by 133 dB, not 150 to 160.</li>
-<li>For the control view there were 8 more, and 6 held in full. With a wire from the star point, a low-side shunt sees the neutral’s current in 000 and not in 111 as I had it. And walls all equally thick push a voxel off by up to 10.5% of the spacing, not 10%.</li>
-<li>Nobody else has checked it yet.</li>
+<li>The checks were written down before the numbers. Held in full: 8 of 11 for the circuit, 6 of 8 for the control view, 7 of 12 for neighbors that prefer to be opposite, 6 of 10 for the junctions, 8 of 14 for full shells.</li>
+<li>The rest slipped in a number or a clause, and one failed outright. I had said that full shells push at every level. Only what stands high in the wall does.</li>
+<li>Another Claude session, with code of its own, confirmed the two waves and their one speed, and narrowed them to flat walls halfway between the middles. Nobody else has checked the rest yet, and no person has.</li>
+<li>Taken back since the first draft: “any foam” for one speed, that a wall’s voltage is always the difference of two potentials, and that electrons keep light free just by never sharing a place.</li>
 </ul></div>
 </div></section>
 
@@ -310,7 +374,7 @@ td:first-child{font-weight:600}td b{font-weight:600}
 <tr><td>Impedance and matching</td><td>Light’s line is 377 Ω. The electron’s own wave works at 12,906 Ω, 34 times as much. To an electron each voxel is a mismatch of only −321 dB, so it runs as if there were none.</td></tr>
 <tr><td>Scattering table of a four-port</td><td>One lossless box passes two waves of light, one electron, and nothing else below {{HALF}} × 10³⁵ Hz. The electron needs no store inside the voxel. Light needs a third of its store there, and a gyrator for the two patterns it leaves over. Inside a contact a signal has to be three times as fast as the wave that gets on through the net.</td></tr>
 <tr><td>Stored energy is power times delay</td><td>True for both to {{EPD}} parts in 10¹¹, inside the band and outside it.</td></tr>
-<tr><td>Clamp</td><td>Level and rate are one curve. A slow field makes pairs near 1.32 × 10¹⁸ V/m. A field that swings faster than about 1.2 × 10²⁰ Hz × (field ÷ that level) makes them sooner.</td></tr>
+<tr><td>Clamp</td><td>Strength and rate are one curve. A slow field makes pairs near 1.32 × 10¹⁸ V/m. A field that swings faster than about 1.2 × 10²⁰ Hz × (field ÷ that field) makes them sooner.</td></tr>
 </tbody></table></div>
 </div></section>
 
@@ -319,8 +383,8 @@ td:first-child{font-weight:600}td b{font-weight:600}
 <p>Zero ESR everywhere. f₀ is 1.236 × 10²⁰ Hz. The coil beside each Y cap is what makes it ring there.</p>
 <div class="three tank">
 <div>{{T1}}<h3>1. One line, coils to ground</h3><p>For each electron length, at 377 Ω: series coil 4.85 × 10⁻¹⁹ H, Y cap 3.42 × 10⁻²⁴ F, coil to ground 4.85 × 10⁻¹⁹ H. Cut it finer for a fast electron.</p></div>
-<div>{{T2}}<h3>2. Two one-way lines, gyrators between</h3><p>One gyrator of 377 Ω for each electron length. The tie stores nothing. This is the version in the big drawing.</p></div>
-<div>{{T3}}<h3>3. Shop parts on a carrier</h3><p>A pair tuned to f − f₀ in the line and a tank tuned to f + f₀ to ground, with f any much higher carrier. It behaves as version 2 near f.</p></div>
+<div>{{T2}}<h3>2. Two one-way lines, gyrators between</h3><p>One gyrator of 377 Ω for each electron length. The tie stores nothing. This is the one in the big drawing.</p></div>
+<div>{{T3}}<h3>3. Shop parts on a carrier</h3><p>A pair tuned to f − f₀ in the line and a tank tuned to f + f₀ to ground, with f any much higher carrier. It behaves as tank 2 near f.</p></div>
 </div>
 <div><table class="stack"><thead><tr><th>Behavior</th><th>1. One line</th><th>2. Two lines</th><th>3. On a carrier</th></tr></thead><tbody>
 <tr><td>Rest frequency</td><td>Yes</td><td>Yes</td><td>Yes, counted from the carrier</td></tr>
@@ -350,11 +414,11 @@ td:first-child{font-weight:600}td b{font-weight:600}
 <tr><td>Loads on light’s line</td><td>1 part in 137 for each electron charge squared</td><td>A size, not a frequency: {{HSL}} of an electron length</td><td>Near a charge, down to {{ONE}} × 10⁻¹⁶ m ({{GEV}} GeV)</td><td>Yes. The coupling is seen to grow at short range</td><td>1/137 is put in, the rest follows</td></tr>
 <tr><td>Pair clamp</td><td>1.32 × 10¹⁸ V/m</td><td>First pair in a cubic micron and 10 fs at {{FP}} × 10¹⁶ V/m</td><td>Very steep there: 1% more field, 1.7 times the pairs</td><td>Not with a field alone. The strongest laser light is {{RLAS}} times under the clamp</td><td>Follows from weight and charge</td></tr>
 <tr><td>Bend of the capacitor</td><td>Up by {{BEND}} × 10⁻⁴ × (field ÷ clamp)²</td><td>None before the clamp</td><td>As a fixed capacitor: all the way up to the clamp, and along a steady magnet up to {{BT}} × 10¹⁰ T</td><td>Light is seen to scatter off light. This slowing itself is not seen yet</td><td>Follows</td></tr>
-<tr><td>The line’s own hum</td><td>½hf for each wave</td><td>{{HUM}} GHz, where it equals the 2.7 K glow of the sky, −194 dBm/Hz together</td><td></td><td>Yes. Lamb shift and Casimir force</td><td>Planck’s constant, put in</td></tr>
+<tr><td>The line’s own noise</td><td>½hf for each wave</td><td>{{HUM}} GHz, where it equals the 2.7 K glow of the sky, −194 dBm/Hz together</td><td></td><td>Yes. Lamb shift and Casimir force</td><td>Planck’s constant, put in</td></tr>
 <tr><td>Bias rail</td><td>174 GeV</td><td>Its own ripple, 125.2 GeV or 3.03 × 10²⁵ Hz</td><td>As a steady rail, up to a tenth of that</td><td>Yes. Ties to it: electron {{TE}} in a million, W 0.46, Z 0.52, top quark 0.99, light none</td><td>Put in</td></tr>
 <tr><td>Sag (gravity)</td><td>Coils and capacitors up together, by 7 parts in 10¹⁰ at the ground</td><td></td><td>For small sags. The Sun’s edge has 2 in a million</td><td>Yes, at rest</td><td>Section 9WA. It also takes more voxels near a mass</td></tr>
 <tr><td>Voxel’s own ceiling</td><td>Its coil gives way at 27 electron charges a hop. Its capacitor makes a pair at 59 to 86 charges on one voxel</td><td>1.5 × 10²¹ A a port</td><td>Up to a seventh of that</td><td>No</td><td>Sections 9TB and 9TC, for voxels 8.9 × 10⁻³¹ m apart</td></tr>
-<tr><td>Steady level of the supply</td><td>5.25 × 10⁻¹⁰ J/m³</td><td></td><td>Sags by 0.3 to 0.8% since redshift 2</td><td>The level yes, the sag no</td><td>Section 9UA. Its height is put in</td></tr>
+<tr><td>Dark energy</td><td>5.25 × 10⁻¹⁰ J/m³</td><td></td><td>Sags by 0.3 to 0.8% since redshift 2</td><td>The number yes, the sag no</td><td>Section 9UA. Its size is put in</td></tr>
 </tbody></table></div>
 </div></section>
 
@@ -363,17 +427,17 @@ td:first-child{font-weight:600}td b{font-weight:600}
 <div><table class="stack"><thead><tr><th>Case</th><th>In</th><th>Stored</th><th>Out</th><th>Gap</th></tr></thead><tbody>
 <tr><td>Light in its band</td><td>What is sent in</td><td>Power times delay, {{SEC}} × 10⁻³⁷ s for one section</td><td>What passes plus what comes back</td><td>None</td></tr>
 <tr><td>Light above its cutoff</td><td>What is sent in</td><td>About what one section holds in band, however long the stretch</td><td>All of it comes back</td><td>None</td></tr>
-<tr><td>Electron at rest</td><td>511 keV when it is made, and as much for its positron</td><td>511 keV, ringing. Half on each line in version 2, half in the coils to ground in version 1</td><td>Nothing</td><td>None</td></tr>
+<tr><td>Electron at rest</td><td>511 keV when it is made, and as much for its positron</td><td>511 keV, ringing. Half on each line in tank 2, half in the coils to ground in tank 1</td><td>Nothing</td><td>None</td></tr>
 <tr><td>Electron below its cutoff</td><td>What is sent in</td><td>Nine tenths of it within 1.15 fade lengths</td><td>All of it comes back from a thick wall</td><td>None</td></tr>
 <tr><td>A pair at the clamp</td><td>1.022 MeV out of the field</td><td>1.022 MeV in the pair</td><td>1.022 MeV when they meet again</td><td>None. Whatever drives the field pays</td></tr>
-<tr><td>The line’s own hum</td><td>Nothing</td><td>{{NOI}} × 10²¹ eV for each voxel</td><td>Nothing</td><td><span class="pay">Not paid by anything here</span></td></tr>
-<tr><td>Thin foam walls standing open</td><td>Nothing</td><td>The hum between two walls that conduct pulls them together. Closer than a quarter of the spacing that holds more than all of light’s own hum</td><td>Nothing</td><td><span class="pay">Not paid by anything here</span></td></tr>
+<tr><td>The line’s own noise</td><td>Nothing</td><td>{{NOI}} × 10²¹ eV for each voxel</td><td>Nothing</td><td><span class="pay">Not paid by anything here</span></td></tr>
+<tr><td>Thin foam walls standing open</td><td>Nothing</td><td>The noise between two faces that conduct pulls them together. Closer than a quarter of the spacing that holds more than all of light’s own noise</td><td>Nothing</td><td><span class="pay">Not paid by anything here</span></td></tr>
 </tbody></table></div>
 </div></section>
 
 <section class="band"><div class="in cols">
 <div><h2>Put in by hand</h2><ul>
-<li>Planck’s constant. It ties a weight to a frequency and gives the line its hum.</li>
+<li>Planck’s constant. It ties a weight to a frequency and gives the line its noise.</li>
 <li>Light’s speed and 377 Ω.</li>
 <li>The electron’s weight, which is the strength of its tie, and its charge, 1/137.</li>
 <li>One top speed for light and the electron. In this circuit it holds for the fastest particles seen only if voxels are under 7 × 10⁻³² m apart. At {{D}} m an electron of 2.3 PeV would outrun light by 9 parts in 10¹⁵, 370,000 times what is allowed, and no trim mends that in every direction.</li>
@@ -384,19 +448,18 @@ td:first-child{font-weight:600}td b{font-weight:600}
 <li>That there are voxels. The circuit is built so that long waves are the known ones.</li>
 <li>Why the electron has two halves, or why its two resonances sit where they do.</li>
 <li>Whole charge, or why two electrons shut each other out.</li>
-<li>Why 1/137, why 377 Ω, and what pays for the hum.</li>
-<li>Where the electron’s two halves sit if a voxel is even inside.</li>
+<li>What pays for the noise.</li>
 </ul></div>
 <div><h2>How it was checked</h2><ul>
 <li>17 checks were written down before the work. 14 held in full.</li>
 <li>Three failed in one clause each. The electron’s law holds to 10% up to 7 × 10³⁵ Hz for only two of the five settings tried inside the voxel. Its fade is off by 3 parts in 10¹⁷, not by the square of that. And light’s energy splits evenly between capacitors and coils only in a wave that runs, not in a short stretch that sends some back.</li>
 <li>The cell of foam had 12 checks of its own. 8 held in full, and four failed in one clause each. None of those four changes what is said here.</li>
-<li>Corrected on 25 December, after a remark from another thread of this project. The highest light seen is 3.7 PeV and not 2.5. And I had said that a trim could keep voxels {{D}} m apart in line with measurement. It can not.</li>
+<li>Corrected on 25 December, after a remark from another thread of this project. The highest light seen is 3.7 PeV and not 2.5. And I had said that a trim could keep voxels {{D}} m apart in line with measurement. It can’t.</li>
 <li>Nobody else has checked it yet.</li>
 </ul></div>
 </div></section>
 
-<footer class="band soft"><div class="in"><p class="mut">Measured numbers: highest light, <a href="https://arxiv.org/abs/2512.16638">LHAASO on Cygnus X-3</a>. Fastest electrons, <a href="https://arxiv.org/abs/2204.02956">read from the Crab nebula’s light</a>. Burst timing, <a href="https://arxiv.org/abs/2402.06009">GRB 221009A</a>. Lowest floor for light, <a href="https://pdg.lbl.gov">Particle Data Group</a>. Width of the 125 GeV ripple, <a href="https://arxiv.org/abs/2409.13663">4.1 MeV by theory, 3.0 (+2.0/−1.5) measured</a>. How drives read current with <a href="https://www.microchip.com/content/dam/mchp/documents/MCU16/ApplicationNotes/ApplicationNotes/01299A.pdf">one shunt</a>, and the angle <a href="https://arxiv.org/abs/1902.02430">at standstill</a>. <a href="https://arxiv.org/abs/1201.4068">Smith chart</a>. Loads from quarks, <a href="https://arxiv.org/abs/2209.03234">a fit to data</a> and <a href="https://arxiv.org/abs/2511.01623">a lattice calculation</a>, which agree here. Written 2026-12-25. Sections are those of the working notes on the AVE-Core branch analysis/voxel-pitch-kill-tests. This page is sections 9YA to 9YD.</p></div></footer>
+<footer class="band soft"><div class="in"><p class="mut">Measured numbers: highest light, <a href="https://arxiv.org/abs/2512.16638">LHAASO on Cygnus X-3</a>. Fastest electrons, <a href="https://arxiv.org/abs/2204.02956">read from the Crab nebula’s light</a>. Burst timing, <a href="https://arxiv.org/abs/2402.06009">GRB 221009A</a>. Lowest floor for light, <a href="https://pdg.lbl.gov">Particle Data Group</a>. Width of the 125 GeV ripple, <a href="https://arxiv.org/abs/2409.13663">4.1 MeV by theory, 3.0 (+2.0/−1.5) measured</a>. How drives read current with <a href="https://www.microchip.com/content/dam/mchp/documents/MCU16/ApplicationNotes/ApplicationNotes/01299A.pdf">one shunt</a>, and the angle <a href="https://arxiv.org/abs/1902.02430">at standstill</a>. <a href="https://arxiv.org/abs/1201.4068">Smith chart</a>. Loads from quarks, <a href="https://arxiv.org/abs/2209.03234">a fit to data</a> and <a href="https://arxiv.org/abs/2511.01623">a lattice calculation</a>, which agree here. <a href="https://arxiv.org/abs/cond-mat/0011152">Grids of Josephson junctions</a>, and the one 3D net I found worked out that has <a href="https://arxiv.org/abs/cond-mat/0205170">light of its own</a>. Why the atoms of a <a href="https://arxiv.org/abs/1303.6185">rare-gas solid</a> hold together, and why <a href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/pr.html">full shells push</a>. Sections are those of the working notes on the AVE-Core branch analysis/voxel-pitch-kill-tests. This page is sections 9YA to 9YG. {{DATE}}</p></div></footer>
 
 <script>
 {
