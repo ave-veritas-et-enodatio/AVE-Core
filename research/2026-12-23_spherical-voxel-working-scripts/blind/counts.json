@@ -1,0 +1,297 @@
+{
+ "ways that no mixture of families changes, by families and sets": {
+  "1": {
+   "1": {
+    "one mixture for all four strands": 4,
+    "quark strands and the electron's mixed separately": 4
+   }
+  },
+  "2": {
+   "1": {
+    "one mixture for all four strands": 8,
+    "quark strands and the electron's mixed separately": 0
+   },
+   "2": {
+    "one mixture for all four strands": 172,
+    "quark strands and the electron's mixed separately": 70
+   }
+  },
+  "3": {
+   "1": {
+    "one mixture for all four strands": 0,
+    "quark strands and the electron's mixed separately": 0
+   },
+   "2": {
+    "one mixture for all four strands": 0,
+    "quark strands and the electron's mixed separately": 0
+   },
+   "3": {
+    "one mixture for all four strands": 5540,
+    "quark strands and the electron's mixed separately": 816
+   }
+  },
+  "4": {
+   "1": {
+    "one mixture for all four strands": 4,
+    "quark strands and the electron's mixed separately": 0
+   },
+   "2": {
+    "one mixture for all four strands": 204,
+    "quark strands and the electron's mixed separately": 0
+   },
+   "3": {
+    "one mixture for all four strands": 7344,
+    "quark strands and the electron's mixed separately": 0
+   },
+   "4": {
+    "one mixture for all four strands": 155924,
+    "quark strands and the electron's mixed separately": 8370
+   }
+  },
+  "5": {
+   "1": {
+    "one mixture for all four strands": 0,
+    "quark strands and the electron's mixed separately": 0
+   },
+   "2": {
+    "one mixture for all four strands": 0,
+    "quark strands and the electron's mixed separately": 0
+   },
+   "3": {
+    "one mixture for all four strands": 0,
+    "quark strands and the electron's mixed separately": 0
+   },
+   "4": {
+    "one mixture for all four strands": 0,
+    "quark strands and the electron's mixed separately": 0
+   },
+   "5": {
+    "one mixture for all four strands": 3475232,
+    "quark strands and the electron's mixed separately": 69071
+   }
+  },
+  "6": {
+   "1": {
+    "one mixture for all four strands": 0,
+    "quark strands and the electron's mixed separately": 0
+   },
+   "2": {
+    "one mixture for all four strands": 0,
+    "quark strands and the electron's mixed separately": 0
+   },
+   "3": {
+    "one mixture for all four strands": 3204,
+    "quark strands and the electron's mixed separately": 0
+   },
+   "4": {
+    "one mixture for all four strands": 0,
+    "quark strands and the electron's mixed separately": 0
+   },
+   "5": {
+    "one mixture for all four strands": 0,
+    "quark strands and the electron's mixed separately": 0
+   },
+   "6": {
+    "one mixture for all four strands": 62685176,
+    "quark strands and the electron's mixed separately": 479378
+   }
+  }
+ },
+ "least number of sets": {
+  "1": {
+   "one mixture for all four strands": 1,
+   "quark strands and the electron's mixed separately": 1
+  },
+  "2": {
+   "one mixture for all four strands": 1,
+   "quark strands and the electron's mixed separately": 2
+  },
+  "3": {
+   "one mixture for all four strands": 3,
+   "quark strands and the electron's mixed separately": 3
+  },
+  "4": {
+   "one mixture for all four strands": 1,
+   "quark strands and the electron's mixed separately": 4
+  },
+  "5": {
+   "one mixture for all four strands": 5,
+   "quark strands and the electron's mixed separately": 5
+  },
+  "6": {
+   "one mixture for all four strands": 3,
+   "quark strands and the electron's mixed separately": 6
+  }
+ },
+ "family part of a few ends, any mixture": {
+  "1": 0,
+  "3": 1
+ },
+ "family part, by likeness and sets": {
+  "none": {
+   "members": 1,
+   "ways": {
+    "1": 81,
+    "2": 6561,
+    "3": 531441
+   }
+  },
+  "any swap of the three": {
+   "members": 6,
+   "ways": {
+    "1": 14,
+    "2": 1094,
+    "3": 88574
+   }
+  },
+  "three directions, the turns of a voxel with four ports": {
+   "members": 12,
+   "ways": {
+    "1": 7,
+    "2": 547,
+    "3": 44287
+   }
+  },
+  "three directions, the turns of a cube": {
+   "members": 24,
+   "ways": {
+    "1": 4,
+    "2": 274,
+    "3": 22144
+   }
+  },
+  "round the three, and a phase of a third of a turn between them": {
+   "members": 27,
+   "ways": {
+    "1": 0,
+    "2": 0,
+    "3": 59049
+   }
+  },
+  "three directions, all directions alike": {
+   "ways": {
+    "1": 3,
+    "2": 91,
+    "3": 4213
+   }
+  },
+  "any mixture": {
+   "ways": {
+    "1": 0,
+    "2": 0,
+    "3": 462
+   }
+  }
+ },
+ "ways for spin and label of one set": 4,
+ "ways to take twelve ends that treat all twelve kinds alike": 1,
+ "twelve kinds, at most one end each": {
+  "states": 4096,
+  "sorts by strand and family": 35,
+  "ends in the ones that no mixture changes": [
+   0,
+   12
+  ]
+ },
+ "places left empty on a voxel that has let go of twelve lines, by lanes": {
+  "3": [
+   0
+  ],
+  "4": [
+   0,
+   2,
+   4
+  ]
+ },
+ "one voxel, from four ends of the first family on": {
+  "mixing of families only turns the blind rule's phase, difference": 0.0,
+  "the same for a favorite": 2.02617695210675,
+  "blind": {
+   "fillings that can be reached": 81,
+   "numbers of ends among them": [
+    4
+   ],
+   "numbers of ends of the first family among them": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "ends of the first family, long-time average": 1.5011746584243806,
+   "the empty voxel, most it can ever hold": 0.0
+  },
+  "with a favorite of a hundredth": {
+   "fillings that can be reached": 164,
+   "numbers of ends among them": [
+    0,
+    4,
+    8,
+    12
+   ],
+   "numbers of ends of the first family among them": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "ends of the first family, long-time average": 1.5016794670577807,
+   "the empty voxel, most it can ever hold": 0.00013964844156231934
+  }
+ },
+ "what each term does to the number of ends": {
+  "a hop": 0,
+  "a push": 0,
+  "a weight, left half to right half": 0,
+  "a change of family": 0,
+  "a round of the weak push": 12,
+  "a neutrino that is its own opposite": 2,
+  "a favorite": 4
+ },
+ "weights over the electron's": {
+  "electron": 1.0,
+  "muon": 206.76828298766566,
+  "tau": 3477.36526660182
+ },
+ "a favorite": {
+  "5e-28 m": {
+   "life at full strength, years": 4.671724253428811e+18,
+   "largest share": 1.39518879448697e-08
+  },
+  "3.5e-29 m": {
+   "life at full strength, years": 1.9457410468258278e+23,
+   "largest share": 2.847324070381572e-06
+  }
+ },
+ "favorites without a pattern": {
+  "voxels a proton averages over": 2.1695461169972344e+38,
+  "life at full strength, years": 4.2213749328231087e+61,
+  "largest shift from voxel to voxel that lets electrons run ten hours at 100 GeV": 2.5449589426767277e-10,
+  "largest share, if the shift goes as its square": 1.5952927451338604e-05
+ },
+ "neutrinos as their own opposites": {
+  "smallest changes in protons and neutrons, and in leptons": [
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "without them": [
+   [
+    3,
+    3
+   ]
+  ],
+  "a proton that ends with three light ends, years": 1.3640468604517805e+96,
+  "a neutron that turns into its opposite in a nucleus, years": 2.227315963497674e+94
+ }
+}

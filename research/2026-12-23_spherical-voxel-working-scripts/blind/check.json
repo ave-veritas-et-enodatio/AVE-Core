@@ -1,0 +1,219 @@
+{
+ "node, every kind on its own": {
+  "none": {
+   "every kind on its own": -56.92099788303082,
+   "alike kinds sorted, lowest of all that show up there": -56.92099788303082,
+   "fillings": 6946
+  },
+  "5": {
+   "every kind on its own": -42.70162024961377,
+   "alike kinds sorted, lowest of all that show up there": -42.70162024961377,
+   "fillings": 4793
+  },
+  "4": {
+   "every kind on its own": -46.1393346960045,
+   "alike kinds sorted, lowest of all that show up there": -46.13933469600454,
+   "fillings": 3788
+  },
+  "3": {
+   "every kind on its own": -41.129319932501005,
+   "alike kinds sorted, lowest of all that show up there": -41.12931993250108,
+   "fillings": 3476
+  },
+  "2": {
+   "every kind on its own": -46.13933469600465,
+   "alike kinds sorted, lowest of all that show up there": -46.139334696004546,
+   "fillings": 3788
+  },
+  "1": {
+   "every kind on its own": -42.701620249613825,
+   "alike kinds sorted, lowest of all that show up there": -42.70162024961376,
+   "fillings": 4793
+  },
+  "5,5": {
+   "every kind on its own": -27.928480087537864,
+   "alike kinds sorted, lowest of all that show up there": -27.928480087537885,
+   "fillings": 1504
+  },
+  "5,4": {
+   "every kind on its own": -30.364452901377973,
+   "alike kinds sorted, lowest of all that show up there": -30.364452901377955,
+   "fillings": 1419
+  },
+  "5,3": {
+   "every kind on its own": -32.61901286060013,
+   "alike kinds sorted, lowest of all that show up there": -32.61901286060018,
+   "fillings": 1596
+  },
+  "5,2": {
+   "every kind on its own": -31.144823004794866,
+   "alike kinds sorted, lowest of all that show up there": -31.144823004794883,
+   "fillings": 2064
+  },
+  "5,1": {
+   "every kind on its own": -33.466401061363015,
+   "alike kinds sorted, lowest of all that show up there": -33.466401061363015,
+   "fillings": 2976
+  },
+  "4,4": {
+   "every kind on its own": -32.61901286060026,
+   "alike kinds sorted, lowest of all that show up there": -32.61901286060018,
+   "fillings": 718
+  },
+  "4,3": {
+   "every kind on its own": -29.461839725312448,
+   "alike kinds sorted, lowest of all that show up there": -29.46183972531247,
+   "fillings": 894
+  },
+  "4,2": {
+   "every kind on its own": -33.46640106136303,
+   "alike kinds sorted, lowest of all that show up there": -33.466401061363015,
+   "fillings": 1296
+  },
+  "4,1": {
+   "every kind on its own": -31.144823004794862,
+   "alike kinds sorted, lowest of all that show up there": -31.14482300479487,
+   "fillings": 2064
+  },
+  "3,3": {
+   "every kind on its own": -25.922962793631427,
+   "alike kinds sorted, lowest of all that show up there": -25.92296279363144,
+   "fillings": 592
+  },
+  "3,2": {
+   "every kind on its own": -29.461839725312508,
+   "alike kinds sorted, lowest of all that show up there": -29.46183972531246,
+   "fillings": 894
+  },
+  "3,1": {
+   "every kind on its own": -32.61901286060014,
+   "alike kinds sorted, lowest of all that show up there": -32.619012860600186,
+   "fillings": 1596
+  },
+  "2,2": {
+   "every kind on its own": -32.61901286060011,
+   "alike kinds sorted, lowest of all that show up there": -32.619012860600186,
+   "fillings": 718
+  },
+  "2,1": {
+   "every kind on its own": -30.364452901377934,
+   "alike kinds sorted, lowest of all that show up there": -30.364452901377952,
+   "fillings": 1419
+  },
+  "1,1": {
+   "every kind on its own": -27.928480087537885,
+   "alike kinds sorted, lowest of all that show up there": -27.928480087537885,
+   "fillings": 1504
+  }
+ },
+ "four kinds, saved levels and how many states": {
+  "-17.664": 1,
+  "-14.849": 6,
+  "-13.249": 32,
+  "-10.954": 20,
+  "-10.789": 54,
+  "-9.899": 160
+ },
+ "twelve kinds, first square by hand": 2587200.0,
+ "twelve kinds, first square beside one wave": 1940400.0000000007,
+ "twelve kinds, turned": {
+  "(), turn (2, 0)": {
+   "lowest": -1789.7485856957676,
+   "farthest from a level without turn": 6.821210263296962e-13
+  },
+  "(), turn (0, 2)": {
+   "lowest": -1789.7485856957676,
+   "farthest from a level without turn": 6.821210263296962e-13
+  },
+  "(), turn (2, 2)": {
+   "lowest": -1789.7485856957678,
+   "farthest from a level without turn": 9.094947017729282e-13
+  },
+  "(), turn (4, 4)": {
+   "lowest": -1386.333293259597,
+   "farthest from a level without turn": 1.1368683772161603e-12
+  },
+  "(2,), turn (2, 0)": {
+   "lowest": -2187.4449634554676,
+   "farthest from a level without turn": 1.8189894035458565e-12
+  },
+  "(2,), turn (2, 2)": {
+   "lowest": -2187.444963455468,
+   "farthest from a level without turn": 1.8189894035458565e-12
+  },
+  "(2,), turn (4, 0)": {
+   "lowest": -1416.7742955401814,
+   "farthest from a level without turn": 1.3642420526593924e-12
+  },
+  "(1,), turn (3, 1)": {
+   "lowest": -1575.5887788379305,
+   "farthest from a level without turn": 9.094947017729282e-13
+  },
+  "(1,), turn (3, 3)": {
+   "lowest": -1575.5887788379302,
+   "farthest from a level without turn": 1.1368683772161603e-12
+  },
+  "(3,), turn (3, 1)": {
+   "lowest": -1865.2391533056878,
+   "farthest from a level without turn": 1.2505552149377763e-12
+  },
+  "(3,), turn (1, 3)": {
+   "lowest": -1865.2391533056868,
+   "farthest from a level without turn": 1.8189894035458565e-12
+  },
+  "(4,), turn (2, 2)": {
+   "lowest": -2143.4768256996213,
+   "farthest from a level without turn": 2.2737367544323206e-12
+  },
+  "(4,), turn (0, 2)": {
+   "lowest": -2143.4768256996213,
+   "farthest from a level without turn": 2.0463630789890885e-12
+  },
+  "(4,), turn (2, 0)": {
+   "lowest": -2143.476825699621,
+   "farthest from a level without turn": 2.9558577807620168e-12
+  },
+  "(6,), turn (2, 0)": {
+   "lowest": -2127.2061190770787,
+   "farthest from a level without turn": 1.5916157281026244e-12
+  },
+  "(6,), turn (0, 2)": {
+   "lowest": -2127.2061190770787,
+   "farthest from a level without turn": 1.4779288903810084e-12
+  }
+ },
+ "fillings, sum over all marks": 281474976710656,
+ "counting in angles": {
+  "2 families, 1 sets": {
+   "one mixture for all four strands": 8.00000000000001,
+   "quark strands and the electron's mixed separately": 1.588734800793778e-32
+  },
+  "2 families, 2 sets": {
+   "one mixture for all four strands": 172.00000000000026,
+   "quark strands and the electron's mixed separately": 70.0000000000001
+  },
+  "3 families, 1 sets": {
+   "one mixture for all four strands": -5.487770858932273e-15,
+   "quark strands and the electron's mixed separately": -2.247167992939012e-15
+  },
+  "3 families, 2 sets": {
+   "one mixture for all four strands": 4.151041298599712e-14,
+   "quark strands and the electron's mixed separately": -1.193553175440725e-14
+  },
+  "3 families, 3 sets": {
+   "one mixture for all four strands": 5540.000000000005,
+   "quark strands and the electron's mixed separately": 816.0000000000017
+  }
+ },
+ "one set, ways left, by projector": {
+  "none": 81,
+  "any swap of the three": 14,
+  "three directions, the turns of a voxel with four ports": 7,
+  "three directions, the turns of a cube": 4,
+  "round the three, and a phase of a third of a turn between them": 0,
+  "three directions, all directions alike": 3,
+  "any mixture": 0
+ },
+ "life at 3.5e-29 m by the other way, years": 7.142439313035332e+22,
+ "largest share by the other way": 1.7251134398732706e-06
+}
