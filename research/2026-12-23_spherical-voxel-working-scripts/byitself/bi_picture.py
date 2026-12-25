@@ -69,27 +69,26 @@ def together(ax):
 
 
 def the_way(ax):
-    ends = {"star": 5, "block": 4}
-    for system, color, words, at in (("star", ORANGE, "one voxel with\nits four neighbors", (3, .52)), ("block", BLUE, "a tight closed block\nof four, a quarter of it", (6, -.95))):
-        first = read("first_" + system)
-        plain = min(first[a]["level by voxels with both rules"]["none"] for a in AXES)
-        way = [(0, plain)] + [(d, min(read("open_%s_%d" % (system, d))[a]["level"] for a in AXES)) for d in (20, 40, 60, 80, 100)] + [(120, first["both rules"])]
-        share = 1 if system == "star" else 4
-        ax.plot([d for d, _ in way], [(e - plain) / share for _, e in way], "-o", color=color, lw=2.2, ms=7, mec="white", mew=1.2, zorder=3, clip_on=False)
+    """The block of four starts from its best signs round its short closed ways (corrected after an independent check: from signs that are all alike it seemed to have no hill)."""
+    first = read("first_star")
+    star = [(0, min(first[a]["level by voxels with both rules"]["none"] for a in AXES))] + [(d, min(read("open_star_%d" % d)[a]["level"] for a in AXES)) for d in (20, 40, 60, 80, 100)] + [(120, first["both rules"])]
+    block = sorted((int(d), e) for d, e in read(os.path.join("..", "checked", "out", "exclusion", "way"))["level by degrees"].items())
+    for way, color, words, at in ((star, ORANGE, "one voxel with\nits four neighbors", (39, .68)), (block, BLUE, "a closed block of four,\nsigns at their best", (71, 1.5))):
+        ax.plot([d for d, _ in way], [e - way[0][1] for _, e in way], "-o", color=color, lw=2.2, ms=7, mec="white", mew=1.2, zorder=3, clip_on=False)
         ax.text(*at, words, color=INK, fontsize=9.6, ha="left", va="center", linespacing=1.25)
     ax.axhline(0, color=RIM, lw=1, zorder=1)
-    axes(ax, (0, 123), (-1.3, .7))
+    axes(ax, (0, 123), (-.2, 1.9))
     ax.set_xticks((0, 60, 120))
     ax.set_xticklabels(("0\nplain", "60", "120\nexcluding"))
-    ax.set_yticks((-1, -.5, 0, .5))
-    ax.set_yticklabels(("−1", "−0.5", "0", "0.5"))
+    ax.set_yticks((0, .5, 1, 1.5))
+    ax.set_yticklabels(("0", "0.5", "1", "1.5"))
     ax.set_xlabel("turn at each crossing, in degrees", color=SOFT, fontsize=9)
     ax.set_ylabel("level against plain charges, in hops", color=SOFT, fontsize=9, labelpad=3)
 
 
 plt.rcParams["font.family"] = "DejaVu Sans"
 fig, ax = plt.subplots(1, 3, figsize=(13.2, 4.9), gridspec_kw={"wspace": .27, "left": .05, "right": .985, "top": .80, "bottom": .17, "width_ratios": (1.05, .9, 1.0)})
-for a, f, head, sub in zip(ax, (by_strength, together, the_way), ("The vacuum lies lowest if charges exclude", "The two rules pay only together", "There can be a hill on the way"),
+for a, f, head, sub in zip(ax, (by_strength, together, the_way), ("The vacuum lies lowest if charges exclude", "The two rules pay only together", "There is a hill on the way"),
                            ("The endless vacuum at the balance, two ways of weighing", "The endless vacuum, swap 1.5, by closed nets", "Both turns of every voxel opened together, swap 1.5")):
     f(a)
     a.set_title(head + "\n", loc="left", fontsize=12.2, fontweight="bold", color=INK, pad=10)

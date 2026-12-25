@@ -1,0 +1,20 @@
+{
+ "voxels": 8,
+ "charges": 4,
+ "all turn": -8.000000000000028,
+ "one does not": 0.5261724062210478,
+ "none turns": -1.3808315196468346,
+ "two that touch do not, least and most": [
+  0.16275729859788246,
+  0.16275729859794463
+ ],
+ "two that do not touch, least and most": [
+  0.5816706408635648,
+  0.5816706408636083
+ ],
+ "three in a row do not, least and most": [
+  0.40519529999965087,
+  0.405195299999745
+ ],
+ "seconds": 4.2
+}

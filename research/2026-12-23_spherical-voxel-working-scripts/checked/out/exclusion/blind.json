@@ -1,0 +1,85 @@
+{
+ "block of 4 of section 9CG, 1 charges": {
+  "plain charges with the same signs from charges that exclude, over the better pairing of the halves": 1.3322676295501878e-15,
+  "charges on voxels that turn from charges that exclude, signs that multiply to plus": 1.2360679774997898,
+  "to minus": 5.773159728050814e-15
+ },
+ "block of 4 of section 9CG, 2 charges": {
+  "plain charges with the same signs from charges that exclude, over the better pairing of the halves": 1.7763568394002505e-15,
+  "charges on voxels that turn from charges that exclude, signs that multiply to plus": 6.217248937900877e-15,
+  "to minus": 1.9999999999999984
+ },
+ "block of 4 of section 9CG, 3 charges": {
+  "plain charges with the same signs from charges that exclude, over the better pairing of the halves": 1.7763568394002505e-15,
+  "charges on voxels that turn from charges that exclude, signs that multiply to plus": 1.2360679774997898,
+  "to minus": 4.884981308350689e-15
+ },
+ "the other block of 4, 1 charges": {
+  "plain charges with the same signs from charges that exclude, over the better pairing of the halves": 3.1086244689504383e-15,
+  "charges on voxels that turn from charges that exclude, signs that multiply to plus": 3.9968028886505635e-15,
+  "to minus": 1.414213562373094
+ },
+ "the other block of 4, 2 charges": {
+  "plain charges with the same signs from charges that exclude, over the better pairing of the halves": 3.9968028886505635e-15,
+  "charges on voxels that turn from charges that exclude, signs that multiply to plus": 1.9999999999999982,
+  "to minus": 7.993605777301127e-15
+ },
+ "the other block of 4, 3 charges": {
+  "plain charges with the same signs from charges that exclude, over the better pairing of the halves": 3.1086244689504383e-15,
+  "charges on voxels that turn from charges that exclude, signs that multiply to plus": 9.325873406851315e-15,
+  "to minus": 1.414213562373094
+ },
+ "block of 6 of section 9CG, 1 charges": {
+  "plain charges with the same signs from charges that exclude, over the better pairing of the halves": 2.6645352591003757e-15,
+  "charges on voxels that turn from charges that exclude, signs that multiply to plus": 1.5987211554602254e-14,
+  "to minus": 0.5615528128088283
+ },
+ "block of 6 of section 9CG, 2 charges": {
+  "plain charges with the same signs from charges that exclude, over the better pairing of the halves": 0.8618039619242612,
+  "charges on voxels that turn from charges that exclude, signs that multiply to plus": 0.5615528128088378,
+  "to minus": 3.9968028886505635e-14
+ },
+ "block of 6 of section 9CG, 3 charges": {
+  "plain charges with the same signs from charges that exclude, over the better pairing of the halves": 0.7784571182583826,
+  "charges on voxels that turn from charges that exclude, signs that multiply to plus": 4.1744385725905886e-14,
+  "to minus": 0.6858461655543291
+ },
+ "block of 6 of section 9CG, 4 charges": {
+  "plain charges with the same signs from charges that exclude, over the better pairing of the halves": 0.8618039619242657,
+  "charges on voxels that turn from charges that exclude, signs that multiply to plus": 0.5615528128088356,
+  "to minus": 3.6415315207705135e-14
+ },
+ "block of 6 of section 9CG, 5 charges": {
+  "plain charges with the same signs from charges that exclude, over the better pairing of the halves": 3.552713678800501e-15,
+  "charges on voxels that turn from charges that exclude, signs that multiply to plus": 1.9539925233402755e-14,
+  "to minus": 0.5615528128088279
+ },
+ "block of 6, hands [1, -1, 1, 1, 1, 1], 1 charges": {
+  "largest difference from charges that exclude, the better half": 1.554312234475219e-14
+ },
+ "block of 6, hands [1, -1, 1, 1, 1, 1], 2 charges": {
+  "largest difference from charges that exclude, the better half": 3.1530333899354446e-14
+ },
+ "block of 6, hands [1, -1, 1, 1, 1, 1], 3 charges": {
+  "largest difference from charges that exclude, the better half": 3.019806626980426e-14
+ },
+ "block of 6, hands [1, -1, 1, -1, 1, 1], 1 charges": {
+  "largest difference from charges that exclude, the better half": 1.2878587085651816e-14
+ },
+ "block of 6, hands [1, -1, 1, -1, 1, 1], 2 charges": {
+  "largest difference from charges that exclude, the better half": 3.108624468950438e-14
+ },
+ "block of 6, hands [1, -1, 1, -1, 1, 1], 3 charges": {
+  "largest difference from charges that exclude, the better half": 4.263256414560601e-14
+ },
+ "block of 6, hands [1, 1, 1, -1, -1, -1], 1 charges": {
+  "largest difference from charges that exclude, the better half": 1.2434497875801753e-14
+ },
+ "block of 6, hands [1, 1, 1, -1, -1, -1], 2 charges": {
+  "largest difference from charges that exclude, the better half": 3.730349362740526e-14
+ },
+ "block of 6, hands [1, 1, 1, -1, -1, -1], 3 charges": {
+  "largest difference from charges that exclude, the better half": 2.930988785010413e-14
+ },
+ "seconds": 4.0
+}

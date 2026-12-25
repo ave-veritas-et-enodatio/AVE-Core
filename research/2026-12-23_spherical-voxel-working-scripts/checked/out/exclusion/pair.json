@@ -1,0 +1,27 @@
+{
+ "2 charges, with the minus": {
+  "largest difference from charges that exclude, signs that multiply to plus": 1.7319479184152442e-14,
+  "to minus": 1.480552413181649
+ },
+ "3 charges, with the minus": {
+  "largest difference from charges that exclude, signs that multiply to plus": 1.1641079187215624,
+  "to minus": 3.197442310920451e-14
+ },
+ "4 charges, with the minus": {
+  "largest difference from charges that exclude, signs that multiply to plus": 3.4638958368304884e-14,
+  "to minus": 1.6383530353303684
+ },
+ "2 charges, without the minus": {
+  "largest difference from charges that exclude, signs that multiply to plus": 1.9410617177605296,
+  "to minus": 1.0619952766158063
+ },
+ "3 charges, without the minus": {
+  "largest difference from charges that exclude, signs that multiply to plus": 2.1839999374255656,
+  "to minus": 1.2056883265705345
+ },
+ "4 charges, without the minus": {
+  "largest difference from charges that exclude, signs that multiply to plus": 1.7763297906206805,
+  "to minus": 1.364886781269056
+ },
+ "seconds": 1.5
+}

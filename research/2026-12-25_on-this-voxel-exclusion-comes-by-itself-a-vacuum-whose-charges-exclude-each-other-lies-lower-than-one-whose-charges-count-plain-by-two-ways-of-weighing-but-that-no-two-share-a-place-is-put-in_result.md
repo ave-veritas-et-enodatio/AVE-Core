@@ -3,6 +3,8 @@
 **Date:** 2026-12-25, 08:35Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: exact lowest levels of small groups of voxels and of small closed nets, added up or averaged for the endless net. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
+**Corrected on 2026-12-25 after an independent check:** `research/2026-12-25_what-an-independent-check-corrects-in-the-three-steps-on-exclusion_note.md`. Every number comes back, and the answer stands. What does not: that a closed block of four has no hill and that its first voxel gains at once. That was the choice of signs round its short closed ways. The error of the sum is up to 0.133 hop a voxel at a swap of 2, and not 0.055. The text below is left as it was. The picture is corrected.
+
 Prereg-file: `research/2026-12-25_does-exclusion-come-by-itself-a-vacuum-of-charges-that-count-plain-in-every-way-weighed-against-one-whose-charges-exclude-each-other-definitions-and-tests_prereg.md`
 Prereg-commit: `5e878f3eafe598a38ef9a601432fe29867ab6ab8`
 
@@ -29,7 +31,7 @@ Prereg-commit: `5e878f3eafe598a38ef9a601432fe29867ab6ab8`
 
 ![How far a vacuum of plain charges lies above one whose charges exclude each other, for four strengths of the swap and by two ways of weighing; the four vacuums side by side; and the level on the way from plain to excluding, on one voxel with its neighbors and on a closed block of four](2026-12-23_spherical-voxel-working-scripts/byitself/exclusion_by_itself.png)
 
-*From the saved outputs. Left: the endless vacuum at the balance, by all groups of up to four contacts and by closed nets of four voxels. Middle: the four vacuums at a swap of 1.5, by closed nets of six voxels. Right: both turns of every voxel opened together, from no turn to a third of a turn.*
+*From the saved outputs. Left: the endless vacuum at the balance, by all groups of up to four contacts and by closed nets of four voxels. Middle: the four vacuums at a swap of 1.5, by closed nets of six voxels. Right: both turns of every voxel opened together, from no turn to a third of a turn. Drawn anew on 2026-12-25: the closed block now starts from its best signs. Before, it started from signs that are all alike, and showed no hill.*
 
 - **The voxel is that of section 9CH.** Four alike ports at fixed places, a plain and a turned pattern for a charge, a store that costs $M$ for the first and gives $M$ for the second, a plain hop of strength 1 and a steered swap of strength $s$. It has four places for charges and holds two on the average.
 - **Rule between voxels:** at each crossing both voxels turn a third of a turn about the contact, right if their count of charges becomes odd, left if it becomes even. Charges on different voxels then count minus if they change places.

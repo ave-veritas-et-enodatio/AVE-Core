@@ -1,0 +1,7 @@
+{
+ "swap": 4.0,
+ "voxels in a tile": 4,
+ "what runs in step in the tile for each unit around it, strongest": 0.9438759463994443,
+ "level of the tile alone, for one voxel": -11.664281713786618,
+ "seconds": 1.3
+}

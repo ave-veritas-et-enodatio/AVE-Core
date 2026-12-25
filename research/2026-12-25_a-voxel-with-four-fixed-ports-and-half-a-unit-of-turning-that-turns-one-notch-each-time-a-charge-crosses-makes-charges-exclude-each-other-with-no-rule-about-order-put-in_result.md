@@ -3,6 +3,8 @@
 **Date:** 2026-12-25, 04:24Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: turns multiplied out, exact levels of small fixed blocks, sums over the levels of fixed nets, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
+**Corrected on 2026-12-25 after an independent check:** `research/2026-12-25_what-an-independent-check-corrects-in-the-three-steps-on-exclusion_note.md`. Every number comes back, and the verdicts stand. Three sentences do not: that the medium keeps its kind as it grows (only if new voxels come one at a time), that the limit of one charge to a voxel does not do the work (it is needed, and put in), and that any turn from 85 to 165 degrees will do (90 to 150). For two charges with half a unit each on one voxel the script puts in a minus that this note does not name. The text below is left as it was. The picture is corrected.
+
 Prereg-file: `research/2026-12-25_can-a-voxel-with-four-fixed-ports-that-turns-one-notch-each-time-a-charge-crosses-a-contact-make-charges-exclude-each-other-with-no-rule-about-order-or-twist-put-in-definitions-and-tests_prereg.md`
 Prereg-commit: `8dab22ed83dc94122aa6f82d725d4b2fba2a8c92`
 
@@ -31,7 +33,7 @@ Prereg-commit: `8dab22ed83dc94122aa6f82d725d4b2fba2a8c92`
 
 ![How a voxel sits while two charges trade places by way of it, the lowest levels of up to four charges, and how exact the notch has to be](2026-12-23_spherical-voxel-working-scripts/notch/one_swap_one_turn.png)
 
-*From the saved outputs. Left: a voxel seen along an axis on which its four ports stand in a square. Middle: a closed block of eight voxels on which any number of charges may share a voxel; one charge has the level of the block with at most one. Right: four charges on the same block, at most one to a voxel.*
+*From the saved outputs. Left: a voxel seen along an axis on which its four ports stand in a square. Middle: a closed block of eight voxels on which any number of charges may share a voxel; one charge has the level of the block with at most one. Right: four charges on the same block, at most one to a voxel. Drawn anew on 2026-12-25; gray: three other closed blocks of eight.*
 
 - **In and out.** A third of a turn to the right about one port and a third to the left about another come to half a turn about a third direction. For the four ports of a voxel these directions are only three, and they stand at right angles.
 - **There and back.** A charge that comes back out by the port it went in leaves the voxel as it was. The neighbors, too, are as before after a swap. Only the voxel in the middle has gone round once.

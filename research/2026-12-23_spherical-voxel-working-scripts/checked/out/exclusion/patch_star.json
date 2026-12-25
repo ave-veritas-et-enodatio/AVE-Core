@@ -1,0 +1,19 @@
+{
+ "charges 1": {
+  "the voxel in the middle turns": -2.000000000000003,
+  "it does not": -2.0000000000000027
+ },
+ "charges 2": {
+  "the voxel in the middle turns": -2.0000000000000044,
+  "it does not": -2.4494897427831814
+ },
+ "charges 3": {
+  "the voxel in the middle turns": -2.0000000000000036,
+  "it does not": -2.449489742783181
+ },
+ "charges 4": {
+  "the voxel in the middle turns": -2.0000000000000044,
+  "it does not": -2.000000000000004
+ },
+ "seconds": 0.1
+}

@@ -14,6 +14,7 @@ from nt_voxel import NOTCH, PORTS, solid, turned
 
 INK, SOFT, FACE, BACK, RIM, BLUE, ORANGE = "#191919", "#666666", "#EEF1F6", "#D5DBE4", "#A9B3C1", "#257DE0", "#F47230"
 folder, picture = sys.argv[1:3]
+CHECKED = os.path.join(folder, "..", "checked", "out", "exclusion")
 read = lambda name: json.load(open(os.path.join(folder, name + ".json"), encoding="utf-8"))
 
 
@@ -90,12 +91,15 @@ def levels(ax):
 def exact(ax):
     rows = sorted((d["degrees"], d.get("share", d.get("share, with the seats anyhow"))) for d in (json.load(open(f)) for f in glob.glob(os.path.join(folder, "angle_*.json"))))
     x, y = zip(*rows[1:])
-    cross = [a + (.5 - p) / (q - p) * (b - a) for (a, p), (b, q) in zip(rows[1:], rows[2:]) if (p - .5) * (q - .5) < 0]
-    assert len(cross) == 2
-    ax.add_patch(Rectangle((cross[0], 0), cross[1] - cross[0], 1.08, facecolor=FACE, edgecolor="none", zorder=0))
+    others = [json.load(open(os.path.join(CHECKED, "angle_%s.json" % n)))["share of these states by angle"] for n in ("8b", "8c", "8d")]        # three more closed blocks of eight, added after an independent check
+    safe = (90, 150)
+    assert min(share for block in [{str(d): v for d, v in rows}] + others for d, share in block.items() if safe[0] <= float(d) <= safe[1]) > .5
+    ax.add_patch(Rectangle((safe[0], 0), safe[1] - safe[0], 1.08, facecolor=FACE, edgecolor="none", zorder=0))
+    for block in others:
+        ax.plot([float(d) for d in block], list(block.values()), color=RIM, lw=1.2, zorder=2)
     ax.plot(x, y, "-o", color=BLUE, lw=2, ms=5.5, mec="white", mew=.8, zorder=3)
     ax.plot((0, 180), (.5, .5), color=RIM, lw=1, ls=(0, (4, 3)), zorder=1)
-    ax.text(125, .30, "%.0f to %.0f degrees" % tuple(cross), color=INK, fontsize=9.8, ha="center", va="center")
+    ax.text(120, .26, "%d to %d\ndegrees, on all\nfour blocks" % safe, color=INK, fontsize=9.8, ha="center", va="center", linespacing=1.3)
     ax.text(120, 1.045, "a third of a turn", color=INK, fontsize=9.8, ha="center", va="bottom", fontweight="bold")
     axes(ax, (0, 184), (0, 1.14))
     ax.set_xticks((0, 60, 120, 180))
@@ -106,8 +110,8 @@ def exact(ax):
 
 
 shows = [(swap, "Two charges trade places through a\nvoxel, and it turns once all the way round", "The dark arm shows how the voxel sits. If it has half a unit\nof spin, one full turn counts minus, and so does the swap."),
-         (levels, "Such voxels keep charges\nfrom sharing one wave", "Any number may stand on a voxel, at no cost. With at most\none on a voxel every level is exactly that of the rings."),
-         (exact, "The notch need not be exact", "Share of the lowest state of four charges on eight voxels\nthat is the one of the exact notch.")]
+         (levels, "Such voxels keep a few charges\nfrom sharing one wave", "Any number may stand on a voxel, at no cost. Packed closer\nthey do share one. With at most one on a voxel every level\nis exactly that of the rings."),
+         (exact, "The notch need not be exact", "Share of the lowest state of four charges on eight voxels\nthat is the one of the exact notch. Gray: three other\nblocks of eight.")]
 fig = plt.figure(figsize=(12.9, 5.0), dpi=170, facecolor="white")
 for n, (draw, head, foot) in enumerate(shows):
     left = .012 + .338 * n

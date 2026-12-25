@@ -3,6 +3,8 @@
 **Date:** 2026-12-25, 06:21Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: exact levels of small fixed blocks, sums over the levels of fixed nets, a weak swap to second order, best product states, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
+**Corrected on 2026-12-25 after an independent check:** `research/2026-12-25_what-an-independent-check-corrects-in-the-three-steps-on-exclusion_note.md`. Every number comes back, and the main results stand. What does not: that light asks for the turning where the swap is strong (it gives no reason at any swap, as far as tiles of four voxels can tell), the size of what a closed block of four gains (1.04, 1.37 and 1.92 hops come mostly from short ways round that block), and "the rule spreads by itself" (two vacuums are compared; that a voxel's turn can grow is assumed). "Published since 2011" should be 2003. The text below is left as it was.
+
 Prereg-file: `research/2026-12-25_can-one-kind-of-voxel-with-four-fixed-ports-that-turns-when-a-charge-crosses-exclude-hold-one-light-electron-let-light-run-and-gain-by-turning-definitions-and-tests_prereg.md`
 Prereg-commit: `0c3e34900d603e8e1b953d5679b237456fe03fba`
 

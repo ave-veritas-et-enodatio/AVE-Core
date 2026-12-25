@@ -1,0 +1,10 @@
+{
+ "[[0, 1], [2, 3]]": {
+  "share of this net": 1.0,
+  "phases": 64,
+  "plain, for one voxel": -9.946191825667386,
+  "all opened to 60 degrees": -9.883737929957,
+  "climb for one voxel": 0.06245389571038551
+ },
+ "seconds": 1070.1
+}

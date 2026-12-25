@@ -1907,3 +1907,7 @@ Twelve lines: ten hold, three of them with a remark, one fails and one fails in 
 **2026-12-25, 18:15Z, several lanes at a port with one line in each, Grant's choice: result.**
 `research/2026-12-25_one-line-to-a-lane-is-enough-for-one-over-137-and-for-the-electrons-weight-if-some-fifteen-waves-of-each-kind-use-a-port-but-room-at-the-ports-then-no-longer-forces-the-quarks-thirds_result.md`; test note `research/2026-12-25_several-lanes-at-a-port-with-one-line-in-each-do-the-electrons-weight-one-over-137-and-the-quarks-thirds-go-together-and-what-carries-lights-flow-when-a-lane-is-full-definitions-and-tests_prereg.md`.
 Six lines: three hold, three fail in one half each. One line to a lane is enough for 1/137 and for the electron's weight at once, for any number of lanes, because the waves that cross carry light's flow and the lines hardly any. It takes some 15 to 17 waves of each kind on each side of a port, not the trial's six. A lane for each depth is out. The quarks' thirds are no longer forced by room: an electron made so has places of its own on a voxel.
+
+**2026-12-25, 18:18Z, corrections to the three steps on exclusion after an independent check (the coordinator's pick).**
+`research/2026-12-25_what-an-independent-check-corrects-in-the-three-steps-on-exclusion_note.md`.
+The main results and all verdicts stand. Seven sentences do not. The largest: at most one charge on a voxel has to be put in, light gives no reason for voxels to turn, and most of what a closed block of four had seemed to gain comes from short ways round it.

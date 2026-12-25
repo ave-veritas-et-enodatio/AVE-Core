@@ -1,0 +1,43 @@
+{
+ "4 voxels, 2 charges": {
+  "no limit, with the notch": -5.656854249492398,
+  "charges that exclude": -5.65685424949238,
+  "no limit, plain": -8.0
+ },
+ "4 voxels, 3 charges": {
+  "no limit, with the notch": -7.582575694955836,
+  "charges that exclude": -4.000000000000002,
+  "no limit, plain": -12.0
+ },
+ "4 voxels, 4 charges": {
+  "no limit, with the notch": -11.313708498984742,
+  "charges that exclude": -1.3322676295501878e-15,
+  "no limit, plain": -16.0
+ },
+ "6 voxels, 2 charges": {
+  "no limit, with the notch": -5.844150167306171,
+  "charges that exclude": -6.000000000000002,
+  "no limit, plain": -8.0
+ },
+ "6 voxels, 3 charges": {
+  "no limit, with the notch": -7.952405170461947,
+  "charges that exclude": -7.291502622129183,
+  "no limit, plain": -12.0
+ },
+ "6 voxels, 4 charges": {
+  "no limit, with the notch": -9.997517525122516,
+  "charges that exclude": -6.000000000000002,
+  "no limit, plain": -16.0
+ },
+ "6 voxels, 5 charges": {
+  "no limit, with the notch": -12.295585760832662,
+  "charges that exclude": -4.000000000000001,
+  "no limit, plain": -20.0
+ },
+ "6 voxels, 6 charges": {
+  "no limit, with the notch": -14.645161063886093,
+  "charges that exclude": -3.1086244689504383e-15,
+  "no limit, plain": -24.0
+ },
+ "seconds": 1.6
+}
