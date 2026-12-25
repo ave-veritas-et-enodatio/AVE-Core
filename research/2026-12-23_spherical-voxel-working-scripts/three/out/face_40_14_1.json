@@ -1,0 +1,96 @@
+{
+ "medium's grid": 40,
+ "repeat": 10.082432791739118,
+ "energy per volume": -0.19096120148715154,
+ "left": 7.61386260903712e-11,
+ "largest number": 0.9227261410318006,
+ "waves kept": 3328,
+ "R": 1.7823391494740861,
+ "grid": 14,
+ "cut into four, times": 1,
+ "middle": {
+  "value": 0.0,
+  "points": 3212,
+  "last step": 1.3046747409933898e-15,
+  "whole bend over 2 pi": -4.0000000000001235,
+  "level at rest": 0.010022262171702684,
+  "the two, apart": 2.769127701605643e-10,
+  "next level": 1.1895867596391896,
+  "lean": 1.9114892061058417e-11,
+  "left over": 2.6078207737833363e-10,
+  "share of the evenly pointing spin": 0.9999950457053756,
+  "mean bend": 6.996783254275404e-13,
+  "bend, spread": 0.018686952101518932,
+  "bend, least and most": [
+   -0.09400219308348964,
+   0.09400219812323188
+  ],
+  "saddle bend, least and most": [
+   -1.1337815806041684,
+   -0.0004993455855942284
+  ],
+  "lean, from two levels at 0.04/R, four directions": [
+   5.866777197588867e-05,
+   5.672604190549267e-06,
+   1.8070938934581063e-09,
+   0.00013177423234193172
+  ]
+ },
+ "voxels' face": {
+  "value": 0.5714285714285715,
+  "points": 2772,
+  "last step": 3.2277999855463754e-15,
+  "whole bend over 2 pi": -4.000000000000108,
+  "level at rest": 0.2643526628073121,
+  "the two, apart": 1.4110235570667488e-11,
+  "next level": 1.0836522148042227,
+  "lean": 0.0007201971565810438,
+  "left over": 1.0310423593954622e-05,
+  "share of the evenly pointing spin": 0.9993126095508338,
+  "mean bend": 0.264223389434992,
+  "bend, spread": 0.07642335436957765,
+  "bend, least and most": [
+   0.10224072561995257,
+   0.5680242155661864
+  ],
+  "saddle bend, least and most": [
+   -1.2094189616419924,
+   0.009069247798862343
+  ],
+  "lean, from two levels at 0.04/R, four directions": [
+   0.0005457188698113102,
+   0.0008259447921400225,
+   0.0009244896712434459,
+   0.0008382556514222497
+  ]
+ },
+ "gaps' face": {
+  "value": -0.5714285714285715,
+  "points": 2772,
+  "last step": 3.890735663231625e-15,
+  "whole bend over 2 pi": -4.000000000000105,
+  "level at rest": 0.2643526628099289,
+  "the two, apart": 1.616264066746989e-11,
+  "next level": 1.0836522148179795,
+  "lean": -0.0007201971490850161,
+  "left over": 1.0310415927425938e-05,
+  "share of the evenly pointing spin": 0.9993126095507147,
+  "mean bend": -0.26422338944221413,
+  "bend, spread": 0.07642335465160051,
+  "bend, least and most": [
+   -0.5680242306585433,
+   -0.10224072818150272
+  ],
+  "saddle bend, least and most": [
+   -1.209418957136128,
+   0.009069246820816397
+  ],
+  "lean, from two levels at 0.04/R, four directions": [
+   0.0005457191963002556,
+   0.0008259452435675452,
+   0.0009244902167681868,
+   0.0008382966238244952
+  ]
+ },
+ "seconds": 28.8
+}

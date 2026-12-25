@@ -1,0 +1,22 @@
+{
+ "nepers a sheet, full hand": 1.0986122886681098,
+ "a hundredth of it": 0.012500651102708593,
+ "times as thick": 87.88440535149938,
+ "electron's weight with a hundredth of the hand, GeV": 150.60803428720615,
+ "layer of section 9DJ, edge R/20, 4 nepers an edge": {
+  "sheet, in R": 0.013732653608351374,
+  "along over across": 233.02124201647032,
+  "nepers in one R": 80.0
+ },
+ "the same with 3 nepers": {
+  "sheet, in R": 0.018310204811135166,
+  "along over across": 174.76593151235272,
+  "nepers in one R": 60.0
+ },
+ "published medium's layer on three ports": {
+  "face to face, in R": 0.9120753747729018,
+  "nepers in one R": 13.96679838275776
+ },
+ "nepers in all": 12.738772869331344,
+ "seconds": 0.0
+}

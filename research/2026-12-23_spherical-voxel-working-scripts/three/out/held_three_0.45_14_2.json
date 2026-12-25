@@ -1,0 +1,32 @@
+{
+ "net": "three",
+ "voxels' share": 0.45,
+ "grid": 14,
+ "cut into four, times": 2,
+ "points": 12252,
+ "bend put on": 0.049461107943337634,
+ "last step of the search": 3.0737225834989747e-13,
+ "level at rest": 0.049720988918364975,
+ "the two, apart": 1.531066206482011e-11,
+ "next level": 1.1518033567119161,
+ "lean": -4.777841160072258e-05,
+ "left over": 4.988561548642234e-06,
+ "share of the evenly pointing spin": 0.9999959792393227,
+ "mean bend": 0.04946110794333764,
+ "bend, spread": 7.314590396335799e-10,
+ "bend, least and most": [
+  0.04946110793615101,
+  0.04946110795060045
+ ],
+ "saddle bend, least and most": [
+  -0.9136200051061519,
+  -0.00033413451571374806
+ ],
+ "lean, from two levels at 0.04/R, four directions": [
+  0.00026146992479377917,
+  7.480106865408531e-05,
+  0.00018480171376298682,
+  0.00016500320620994435
+ ],
+ "seconds": 4.1
+}

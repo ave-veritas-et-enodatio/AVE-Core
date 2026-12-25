@@ -1,0 +1,407 @@
+{
+ "net": "four",
+ "grid": 14,
+ "cut into four, times": 0,
+ "points": 644,
+ "R": 1.3603495231756633,
+ "last step of the search": 8.094739384395443e-10,
+ "mean of the bend squared, times R squared": 1.2226733069707514,
+ "depth where the sharpest place turns over, in R": 0.5241145950538165,
+ "sheets": [
+  {
+   "depth": 0.05,
+   "smooth": true,
+   "level at rest": 0.06517166957532337,
+   "the two, apart": 0.0008729370987700333,
+   "next level": 1.7839629938061987,
+   "lean": -0.00038859828327121576,
+   "left over": 0.0019562697007139145,
+   "share of the evenly pointing spin": 0.999937027048154,
+   "mean bend": 0.0601720879515796,
+   "bend, spread": 0.03399891708046745,
+   "bend, least and most": [
+    -0.03561986369044608,
+    0.17385309876700314
+   ],
+   "saddle bend, least and most": [
+    -3.660299253489369,
+    -0.0009256719208426245
+   ],
+   "lean, from two levels at 0.04/R, four directions": [
+    0.0162966208624604,
+    0.016150742972384547,
+    0.016584698347402546,
+    0.016536627603596296
+   ]
+  },
+  {
+   "depth": 0.08,
+   "smooth": true,
+   "level at rest": 0.10077350870496135,
+   "the two, apart": 0.0006739983757987529,
+   "next level": 1.757300671346107,
+   "lean": -0.00025325507087382544,
+   "left over": 0.0012754904390179795,
+   "share of the evenly pointing spin": 0.9998598704364253,
+   "mean bend": 0.09672109417759826,
+   "bend, spread": 0.05494406725262924,
+   "bend, least and most": [
+    -0.05929311568915378,
+    0.28064369768895076
+   ],
+   "saddle bend, least and most": [
+    -3.6931450798429823,
+    -0.0009192454525436957
+   ],
+   "lean, from two levels at 0.04/R, four directions": [
+    0.012994477754657303,
+    0.01293129885285507,
+    0.013212356963846442,
+    0.013171054998566321
+   ]
+  },
+  {
+   "depth": 0.1,
+   "smooth": true,
+   "level at rest": 0.12533388529097297,
+   "the two, apart": 0.0006053540650202483,
+   "next level": 1.742151627392924,
+   "lean": -0.0002059167086464129,
+   "left over": 0.0010346826218607817,
+   "share of the evenly pointing spin": 0.9997878787495088,
+   "mean bend": 0.12142039584052146,
+   "bend, spread": 0.06932179887839078,
+   "bend, least and most": [
+    -0.07692888497932658,
+    0.35365864840388117
+   ],
+   "saddle bend, least and most": [
+    -3.7241172911431653,
+    -0.000918837422354215
+   ],
+   "lean, from two levels at 0.04/R, four directions": [
+    0.011738678871721548,
+    0.011706958983539231,
+    0.011931810091914631,
+    0.011894617084380974
+   ]
+  },
+  {
+   "depth": 0.15,
+   "smooth": true,
+   "level at rest": 0.1891200943253521,
+   "the two, apart": 0.000521792521845562,
+   "next level": 1.7135089032544821,
+   "lean": -0.0001431793776438093,
+   "left over": 0.0007114042095688363,
+   "share of the evenly pointing spin": 0.9995311642982379,
+   "mean bend": 0.18488589297341504,
+   "bend, spread": 0.10744125247348253,
+   "bend, least and most": [
+    -0.1306467763070055,
+    0.5458577958898395
+   ],
+   "saddle bend, least and most": [
+    -3.836080634874166,
+    -0.0009111598752407226
+   ],
+   "lean, from two levels at 0.04/R, four directions": [
+    0.0101281683174657,
+    0.010142654812365575,
+    0.010292445384492161,
+    0.010263403589646301
+   ]
+  },
+  {
+   "depth": 0.2,
+   "smooth": true,
+   "level at rest": 0.2569092533114284,
+   "the two, apart": 0.0004962250432066454,
+   "next level": 1.698394619282016,
+   "lean": -0.00011342520982586784,
+   "left over": 0.0005570721556735676,
+   "share of the evenly pointing spin": 0.9991516875693223,
+   "mean bend": 0.251843763523492,
+   "bend, spread": 0.15013884735039676,
+   "bend, least and most": [
+    -0.20506575177963932,
+    0.7589175926871583
+   ],
+   "saddle bend, least and most": [
+    -4.004742380741585,
+    -0.0008939730059087234
+   ],
+   "lean, from two levels at 0.04/R, four directions": [
+    0.009595855759882496,
+    0.00963704683577962,
+    0.009751338553822982,
+    0.009728075304364089
+   ]
+  },
+  {
+   "depth": 0.25,
+   "smooth": true,
+   "level at rest": 0.330076479850937,
+   "the two, apart": 0.0005003837159508624,
+   "next level": 1.6976436959087244,
+   "lean": -9.678551828055442e-05,
+   "left over": 0.0004746028058429984,
+   "share of the evenly pointing spin": 0.9986230882169512,
+   "mean bend": 0.3237908041187011,
+   "bend, spread": 0.19975917125989925,
+   "bend, least and most": [
+    -0.31249228204194274,
+    1.0059631091092203
+   ],
+   "saddle bend, least and most": [
+    -4.244379684816059,
+    -0.000867268006704637
+   ],
+   "lean, from two levels at 0.04/R, four directions": [
+    0.00963574079161347,
+    0.009695113246830027,
+    0.00978937567595018,
+    0.009770095703505862
+   ]
+  },
+  {
+   "depth": 0.3,
+   "smooth": true,
+   "level at rest": 0.41050274392900765,
+   "the two, apart": 0.0005248587767496918,
+   "next level": 1.7126722182146537,
+   "lean": -8.591997004811887e-05,
+   "left over": 0.0004306455012953471,
+   "share of the evenly pointing spin": 0.9979010681816808,
+   "mean bend": 0.40256123915427766,
+   "bend, spread": 0.25960295101387754,
+   "bend, least and most": [
+    -0.4725114643038682,
+    1.3027057291490096
+   ],
+   "saddle bend, least and most": [
+    -4.5783067743950685,
+    -0.0008310237273016194
+   ],
+   "lean, from two levels at 0.04/R, four directions": [
+    0.010069920462656413,
+    0.010141532871895014,
+    0.010222794815569385,
+    0.01020590286283576
+   ]
+  },
+  {
+   "depth": 0.35,
+   "smooth": true,
+   "level at rest": 0.5006677660078216,
+   "the two, apart": 0.0005648664268984473,
+   "next level": 1.7456776616614205,
+   "lean": -7.666122770137355e-05,
+   "left over": 0.0004116661962975462,
+   "share of the evenly pointing spin": 0.996911372039842,
+   "mean bend": 0.49048781353886334,
+   "bend, spread": 0.3346109197351188,
+   "bend, least and most": [
+    -0.7182434949033157,
+    1.6755506096352482
+   ],
+   "saddle bend, least and most": [
+    -5.045365706004288,
+    -0.0007852066630279921
+   ],
+   "lean, from two levels at 0.04/R, four directions": [
+    0.010807228971420956,
+    0.010884234508572593,
+    0.010955921804277916,
+    0.010939802505888715
+   ]
+  },
+  {
+   "depth": 0.4,
+   "smooth": true,
+   "level at rest": 0.6039112008067603,
+   "the two, apart": 0.0006153416622333868,
+   "next level": 1.799431529208297,
+   "lean": -6.492256186469339e-05,
+   "left over": 0.0004131538238344112,
+   "share of the evenly pointing spin": 0.995528002507523,
+   "mean bend": 0.5906314402302455,
+   "bend, spread": 0.4326478293209141,
+   "bend, least and most": [
+    -1.1092463825615089,
+    2.1696599235590646
+   ],
+   "saddle bend, least and most": [
+    -5.7134577584341555,
+    -0.0007297709204422297
+   ],
+   "lean, from two levels at 0.04/R, four directions": [
+    0.011753110197243358,
+    0.011824511228636897,
+    0.011888114832510994,
+    0.011870950515931004
+   ]
+  },
+  {
+   "depth": 0.45,
+   "smooth": true,
+   "level at rest": 0.7248764543156271,
+   "the two, apart": 0.000668315911318762,
+   "next level": 1.8365241190986685,
+   "lean": -4.421365900634792e-05,
+   "left over": 0.0004373627026250119,
+   "share of the evenly pointing spin": 0.9935329104526387,
+   "mean bend": 0.7071046365842866,
+   "bend, spread": 0.5671224302688517,
+   "bend, least and most": [
+    -1.7603016108714888,
+    2.8699511437674112
+   ],
+   "saddle bend, least and most": [
+    -6.715379440882705,
+    0.14311436494321644
+   ],
+   "lean, from two levels at 0.04/R, four directions": [
+    0.012760757138120214,
+    0.012805060641165227,
+    0.01286009996672677,
+    0.012839447954122927
+   ]
+  },
+  {
+   "depth": 0.5,
+   "smooth": true,
+   "level at rest": 0.8702548014435979,
+   "the two, apart": 0.0007162159132094957,
+   "next level": 1.8150886091255851,
+   "lean": -1.4322352712594608e-06,
+   "left over": 0.0004978283330834122,
+   "share of the evenly pointing spin": 0.9905416373236913,
+   "mean bend": 0.845476778156681,
+   "bend, spread": 0.7628954080271012,
+   "bend, least and most": [
+    -2.9117233467759984,
+    3.957372237638463
+   ],
+   "saddle bend, least and most": [
+    -8.366807845022183,
+    0.871818675427628
+   ],
+   "lean, from two levels at 0.04/R, four directions": [
+    0.013694680381537115,
+    0.013661679872006685,
+    0.013704498973739328,
+    0.013676284200265766
+   ]
+  },
+  {
+   "depth": 0.6,
+   "smooth": true,
+   "level at rest": 1.280079688024998,
+   "the two, apart": 0.001058802895121903,
+   "next level": 1.8755343763780798,
+   "lean": 0.00029370651161632723,
+   "left over": 0.001012097086372541,
+   "share of the evenly pointing spin": 0.978412960116788,
+   "mean bend": 1.2162364741617737,
+   "bend, spread": 1.6131681494020687,
+   "bend, least and most": [
+    -9.832212237636316,
+    10.278675000491525
+   ],
+   "saddle bend, least and most": [
+    -18.38847639077436,
+    5.883890254367674
+   ],
+   "lean, from two levels at 0.04/R, four directions": [
+    0.020285085659534526,
+    0.019624461169310416,
+    0.019750199492834613,
+    0.01973667197337391
+   ]
+  },
+  {
+   "depth": 0.7,
+   "smooth": false
+  },
+  {
+   "depth": -0.08,
+   "smooth": true,
+   "level at rest": 0.10067698192735637,
+   "the two, apart": 0.00015035355266793395,
+   "next level": 1.7570799505348604,
+   "lean": -0.0002760522513762817,
+   "left over": 0.0012933936904173827,
+   "share of the evenly pointing spin": 0.9998622687275451,
+   "mean bend": -0.09672524326104745,
+   "bend, spread": 0.0549324521976493,
+   "bend, least and most": [
+    -0.2805630952169527,
+    0.059030872179682024
+   ],
+   "saddle bend, least and most": [
+    -3.693663184791239,
+    -0.0009633345269850789
+   ],
+   "lean, from two levels at 0.04/R, four directions": [
+    0.003487466477195595,
+    0.003178645931913241,
+    0.00374822121047611,
+    0.0038979301695054413
+   ]
+  },
+  {
+   "depth": -0.2,
+   "smooth": true,
+   "level at rest": 0.2567931886147325,
+   "the two, apart": 0.00017042118061234794,
+   "next level": 1.6980583678217662,
+   "lean": -0.0001382922432083274,
+   "left over": 0.0005741200166552813,
+   "share of the evenly pointing spin": 0.9991576294652065,
+   "mean bend": -0.2518739305211197,
+   "bend, spread": 0.1500703142582051,
+   "bend, least and most": [
+    -0.758366836296989,
+    0.2049301795020198
+   ],
+   "saddle bend, least and most": [
+    -4.005718680361295,
+    -0.0009421082062376556
+   ],
+   "lean, from two levels at 0.04/R, four directions": [
+    0.002851843062779675,
+    0.0028602485843048373,
+    0.0028702356451876495,
+    0.003003461175173386
+   ]
+  },
+  {
+   "depth": -0.4,
+   "smooth": true,
+   "level at rest": 0.6037027347597537,
+   "the two, apart": 0.0005477957536676104,
+   "next level": 1.7994127895666436,
+   "lean": -0.00010015348841077575,
+   "left over": 0.00044109731200229265,
+   "share of the evenly pointing spin": 0.9955362353093073,
+   "mean bend": -0.5908611669811734,
+   "bend, spread": 0.43252128318274513,
+   "bend, least and most": [
+    -2.1600188733779686,
+    1.1163607299491531
+   ],
+   "saddle bend, least and most": [
+    -5.716278677232547,
+    -0.000786942334771051
+   ],
+   "lean, from two levels at 0.04/R, four directions": [
+    0.00998343742172034,
+    0.01004692135778626,
+    0.010025267039772433,
+    0.010108185581628456
+   ]
+  }
+ ],
+ "seconds": 0.2
+}

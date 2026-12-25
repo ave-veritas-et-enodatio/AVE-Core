@@ -1,0 +1,78 @@
+{
+ "medium's grid": 40,
+ "repeat": 10.082432791739118,
+ "energy per volume": -0.19096120148715154,
+ "left": 7.61386260903712e-11,
+ "largest number": 0.9227261410318006,
+ "waves kept": 3328,
+ "R": 1.7823391494740861,
+ "grid": 14,
+ "cut into four, times": 2,
+ "middle": {
+  "value": 0.0,
+  "points": 12860,
+  "last step": 1.588048876249522e-15,
+  "whole bend over 2 pi": -4.000000000000517,
+  "level at rest": 0.005125706812524186,
+  "the two, apart": 1.3762188901842463e-10,
+  "next level": 1.1908017502675767,
+  "lean": 8.636069916618331e-12,
+  "left over": 1.2897200760554253e-10,
+  "share of the evenly pointing spin": 0.9999951166849369,
+  "mean bend": 1.7408200164725675e-13,
+  "bend, spread": 0.01124578134892892,
+  "bend, least and most": [
+   -0.07218888549350395,
+   0.07218888490737596
+  ],
+  "saddle bend, least and most": [
+   -0.9451950790138705,
+   -0.0039165143727573565
+  ]
+ },
+ "voxels' face": {
+  "value": 0.5714285714285715,
+  "points": 11100,
+  "last step": 4.883605599617277e-15,
+  "whole bend over 2 pi": -4.000000000000441,
+  "level at rest": 0.26406458735763527,
+  "the two, apart": 3.5556453994570176e-12,
+  "next level": 1.0845667874847305,
+  "lean": 0.0008935253122913596,
+  "left over": 2.8445940961437076e-06,
+  "share of the evenly pointing spin": 0.9993173731725884,
+  "mean bend": 0.2641187227063654,
+  "bend, spread": 0.07306583682439574,
+  "bend, least and most": [
+   0.10210454730593378,
+   0.46966238045168723
+  ],
+  "saddle bend, least and most": [
+   -1.1346189334165084,
+   0.01091659564835044
+  ]
+ },
+ "gaps' face": {
+  "value": -0.5714285714285715,
+  "points": 11100,
+  "last step": 4.72324285018746e-15,
+  "whole bend over 2 pi": -4.000000000000433,
+  "level at rest": 0.2640645873584337,
+  "the two, apart": 4.047029409930848e-12,
+  "next level": 1.0845667874884435,
+  "lean": -0.0008935253104093132,
+  "left over": 2.8445922748186497e-06,
+  "share of the evenly pointing spin": 0.9993173731725578,
+  "mean bend": -0.264118722708181,
+  "bend, spread": 0.07306583689958912,
+  "bend, least and most": [
+   -0.4696623823921691,
+   -0.10210455030444988
+  ],
+  "saddle bend, least and most": [
+   -1.1346189533273634,
+   0.010916594353090671
+  ]
+ },
+ "seconds": 44.4
+}

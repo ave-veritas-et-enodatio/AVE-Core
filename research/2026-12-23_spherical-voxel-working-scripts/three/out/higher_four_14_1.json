@@ -1,0 +1,214 @@
+{
+ "net": "four",
+ "grid": 14,
+ "cut into four, times": 1,
+ "depth": 0.0,
+ "points": 2588,
+ "levels at rest": [
+  {
+   "level": 0.013036431230007951,
+   "level times the root of the repeat's surface": 0.05901072308594296,
+   "waves": 2,
+   "apart by": 0.0008148331386393474
+  },
+  {
+   "level": 1.8491488131984228,
+   "level times the root of the repeat's surface": 8.370358929917483,
+   "waves": 8,
+   "apart by": 0.0016418696990188053,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -0.79814,
+     -0.79795,
+     -0.31262,
+     -0.31248,
+     0.31252,
+     0.31262,
+     0.79797,
+     0.79818
+    ],
+    [
+     -0.71557,
+     -0.71545,
+     -0.47301,
+     -0.47289,
+     0.47295,
+     0.47303,
+     0.71545,
+     0.71562
+    ],
+    [
+     -0.6538,
+     -0.65363,
+     -0.55624,
+     -0.55609,
+     0.55613,
+     0.55633,
+     0.65363,
+     0.65377
+    ]
+   ],
+   "right less left": -1.6174314227169297e-05
+  },
+  {
+   "level": 2.6155057709039253,
+   "level times the root of the repeat's surface": 11.839351127110818,
+   "waves": 4,
+   "apart by": 0.0020409276757824557,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -0.31824,
+     -0.31782,
+     0.31777,
+     0.31804
+    ],
+    [
+     -0.31729,
+     -0.31686,
+     0.31677,
+     0.31711
+    ],
+    [
+     -0.31634,
+     -0.3158,
+     0.31577,
+     0.31614
+    ]
+   ],
+   "right less left": 0.0010461285620857006
+  },
+  {
+   "level": 3.302167968713721,
+   "level times the root of the repeat's surface": 14.947596941752694,
+   "waves": 8,
+   "apart by": 0.00208977677945299,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -0.97111,
+     -0.97063,
+     -0.16497,
+     -0.16449,
+     0.1647,
+     0.16508,
+     0.97052,
+     0.9712
+    ],
+    [
+     -0.92069,
+     -0.92046,
+     -0.35243,
+     -0.35209,
+     0.35214,
+     0.35237,
+     0.92043,
+     0.92089
+    ],
+    [
+     -0.90038,
+     -0.89941,
+     -0.40476,
+     -0.40445,
+     0.40441,
+     0.40474,
+     0.89955,
+     0.90041
+    ]
+   ],
+   "right less left": -0.00021100493427705846
+  },
+  {
+   "level": 4.003062535239767,
+   "level times the root of the repeat's surface": 18.120267011342385,
+   "waves": 4,
+   "apart by": 0.002568154855040028,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -0.53038,
+     -0.52905,
+     0.52947,
+     0.53042
+    ],
+    [
+     -0.53427,
+     -0.53259,
+     0.53301,
+     0.53443
+    ],
+    [
+     -0.53793,
+     -0.5364,
+     0.53668,
+     0.53804
+    ]
+   ],
+   "right less left": 0.0006015956790558206
+  },
+  {
+   "level": 4.078739946872355,
+   "level times the root of the repeat's surface": 18.462828461091913,
+   "waves": 4,
+   "apart by": 0.0029428982799304393,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -0.3085,
+     -0.30711,
+     0.30689,
+     0.30921
+    ],
+    [
+     -0.30557,
+     -0.30489,
+     0.30413,
+     0.30636
+    ],
+    [
+     -0.30272,
+     -0.3024,
+     0.3023,
+     0.30289
+    ]
+   ],
+   "right less left": -0.000349135814959643
+  },
+  {
+   "level": 4.342124461279754,
+   "level times the root of the repeat's surface": 19.65506507635852,
+   "waves": 8,
+   "apart by": 0.007541006900781078,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -0.451,
+     -0.44833,
+     -0.22789,
+     -0.22655,
+     0.22572,
+     0.22701,
+     0.44894,
+     0.4502
+    ],
+    [
+     -0.41156,
+     -0.40877,
+     -0.29129,
+     -0.28897,
+     0.28845,
+     0.29058,
+     0.40929,
+     0.41079
+    ],
+    [
+     -0.37417,
+     -0.37021,
+     -0.33655,
+     -0.33389,
+     0.33369,
+     0.33634,
+     0.37006,
+     0.37366
+    ]
+   ],
+   "right less left": 0.0046145485939800245
+  }
+ ],
+ "seconds": 0.2
+}

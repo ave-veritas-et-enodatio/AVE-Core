@@ -1,0 +1,33 @@
+{
+ "three": {
+  "keep the voxels' side: turns, mirrors": [
+   24,
+   0
+  ],
+  "trade the sides: turns, mirrors": [
+   0,
+   24
+  ]
+ },
+ "four": {
+  "keep the voxels' side: turns, mirrors": [
+   24,
+   24
+  ],
+  "trade the sides: turns, mirrors": [
+   24,
+   24
+  ]
+ },
+ "six": {
+  "keep the voxels' side: turns, mirrors": [
+   24,
+   24
+  ],
+  "trade the sides: turns, mirrors": [
+   24,
+   24
+  ]
+ },
+ "seconds": 3.6
+}

@@ -1,0 +1,361 @@
+{
+ "net": "four",
+ "grid": 14,
+ "cut into four, times": 2,
+ "depth": 0.2,
+ "points": 10364,
+ "levels at rest": [
+  {
+   "level": 0.25827710136736526,
+   "level times the root of the repeat's surface": 1.1396305144465797,
+   "waves": 2,
+   "apart by": 4.072556744733058e-05,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -5e-05,
+     1e-05
+    ],
+    [
+     -5e-05,
+     1e-05
+    ],
+    [
+     -4e-05,
+     2e-05
+    ]
+   ],
+   "right less left": 0.6075040127378877,
+   "lean": 4.4448377074449564e-05,
+   "hand": 1,
+   "least and most by direction": [
+    2.2705334241806867e-05,
+    5.7396853061805335e-05
+   ]
+  },
+  {
+   "level": 1.707237854115836,
+   "level times the root of the repeat's surface": 7.533073368363832,
+   "waves": 4,
+   "apart by": 0.0001866744398413278,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -0.00012,
+     -4e-05,
+     5e-05,
+     0.00015
+    ],
+    [
+     -0.00014,
+     -1e-05,
+     3e-05,
+     0.00015
+    ],
+    [
+     -0.0001,
+     -7e-05,
+     4e-05,
+     0.00015
+    ]
+   ],
+   "right less left": 0.22217001749515242
+  },
+  {
+   "level": 2.1786219545387056,
+   "level times the root of the repeat's surface": 9.613024328099714,
+   "waves": 2,
+   "apart by": 4.5715717548855395e-05,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -0.00012,
+     6e-05
+    ],
+    [
+     -0.00014,
+     9e-05
+    ],
+    [
+     -0.00016,
+     0.00011
+    ]
+   ],
+   "right less left": 0.30830478226704966,
+   "lean": 9.315103576412008e-05,
+   "hand": 1,
+   "least and most by direction": [
+    2.3286630369217593e-05,
+    0.00013572114463122176
+   ]
+  },
+  {
+   "level": 2.224554084128046,
+   "level times the root of the repeat's surface": 9.815696791885314,
+   "waves": 4,
+   "apart by": 0.0004355950191907709,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -0.00017,
+     -0.0001,
+     0.0001,
+     0.00018
+    ],
+    [
+     -0.0001,
+     -9e-05,
+     7e-05,
+     0.00015
+    ],
+    [
+     -6e-05,
+     -2e-05,
+     2e-05,
+     0.0001
+    ]
+   ],
+   "right less left": 0.0026658598023973825
+  },
+  {
+   "level": 2.940441489229031,
+   "level times the root of the repeat's surface": 12.974502305195715,
+   "waves": 2,
+   "apart by": 0.00014403996455314427,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -2e-05,
+     6e-05
+    ],
+    [
+     -2e-05,
+     5e-05
+    ],
+    [
+     -3e-05,
+     9e-05
+    ]
+   ],
+   "right less left": 0.4643070283932962,
+   "lean": 5.466122880032259e-05,
+   "hand": 1,
+   "least and most by direction": [
+    2.864895798316471e-05,
+    8.086934656305121e-05
+   ]
+  },
+  {
+   "level": 3.315195312914674,
+   "level times the root of the repeat's surface": 14.628078602190877,
+   "waves": 4,
+   "apart by": 0.0003397626606980175,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -0.00092,
+     -0.00019,
+     0.00022,
+     0.00065
+    ],
+    [
+     -0.00093,
+     -0.00019,
+     0.00023,
+     0.00075
+    ],
+    [
+     -0.00093,
+     -0.00016,
+     7e-05,
+     0.00088
+    ]
+   ],
+   "right less left": 0.01854733587843996
+  },
+  {
+   "level": 3.4938699342106387,
+   "level times the root of the repeat's surface": 15.416468473023604,
+   "waves": 4,
+   "apart by": 0.0004283084383400748,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -0.00098,
+     -0.00032,
+     0.00042,
+     0.00105
+    ],
+    [
+     -0.00128,
+     -0.00014,
+     0.00031,
+     0.00118
+    ],
+    [
+     -0.00111,
+     -0.00024,
+     0.00034,
+     0.00106
+    ]
+   ],
+   "right less left": -0.17072214443244424
+  },
+  {
+   "level": 3.9314668715687975,
+   "level times the root of the repeat's surface": 17.34733582518733,
+   "waves": 2,
+   "apart by": 0.00016942436396227833,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -6e-05,
+     0.00014
+    ],
+    [
+     -7e-05,
+     0.00012
+    ],
+    [
+     -0.00025,
+     0.00021
+    ]
+   ],
+   "right less left": -0.023997346652932627,
+   "lean": 0.0002058908687981418,
+   "hand": -1,
+   "least and most by direction": [
+    4.396155516111402e-06,
+    0.00031638606845164083
+   ]
+  },
+  {
+   "level": 4.09391903132949,
+   "level times the root of the repeat's surface": 18.06414516453989,
+   "waves": 2,
+   "apart by": 0.0004935054106356418,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -0.00026,
+     0.00032
+    ],
+    [
+     -0.00018,
+     0.00018
+    ],
+    [
+     -0.00029,
+     0.00026
+    ]
+   ],
+   "right less left": -0.7206022137976072,
+   "lean": 0.0003198191543766712,
+   "hand": -1,
+   "least and most by direction": [
+    0.00017670500140669319,
+    0.0004050036363146736
+   ]
+  },
+  {
+   "level": 4.268683489076905,
+   "level times the root of the repeat's surface": 18.83528169904194,
+   "waves": 4,
+   "apart by": 0.0017252014990756237,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -0.00166,
+     -0.00031,
+     0.00067,
+     0.00223
+    ],
+    [
+     -0.00138,
+     -0.00072,
+     0.00139,
+     0.00224
+    ],
+    [
+     -0.00131,
+     -0.00098,
+     0.00095,
+     0.0027
+    ]
+   ],
+   "right less left": 0.4366343326602735
+  },
+  {
+   "level": 4.3645881082251,
+   "level times the root of the repeat's surface": 19.258454445983226,
+   "waves": 2,
+   "apart by": 0.00040453244322513626,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -0.00161,
+     0.00056
+    ],
+    [
+     -0.0015,
+     0.00047
+    ],
+    [
+     -0.00124,
+     0.00037
+    ]
+   ],
+   "right less left": 0.5751521566308135,
+   "lean": 0.0008458297993138633,
+   "hand": 1,
+   "least and most by direction": [
+    0.0004908958169290683,
+    0.001156079516398838
+   ]
+  },
+  {
+   "level": 4.380695106461537,
+   "level times the root of the repeat's surface": 19.329525503344485,
+   "waves": 4,
+   "apart by": 0.002106151703353376,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -0.00175,
+     -0.00092,
+     0.00032,
+     0.00208
+    ],
+    [
+     -0.00202,
+     -0.00105,
+     0.00068,
+     0.00155
+    ],
+    [
+     -0.00155,
+     -0.00109,
+     0.00085,
+     0.00119
+    ]
+   ],
+   "right less left": -0.6341161598283165
+  },
+  {
+   "level": 4.98855323346322,
+   "level times the root of the repeat's surface": 22.011659019316312,
+   "waves": 2,
+   "apart by": 0.0003223292242280351,
+   "speeds over the light electron's: along an edge, a face's and the cube's diagonal": [
+    [
+     -8e-05,
+     0.0002
+    ],
+    [
+     -3e-05,
+     0.00025
+    ],
+    [
+     -3e-05,
+     0.00025
+    ]
+   ],
+   "right less left": 0.04654195125017051,
+   "lean": 0.00012320356851223136,
+   "hand": 1,
+   "least and most by direction": [
+    5.8730635741383086e-06,
+    0.00016606693307978014
+   ]
+  }
+ ],
+ "seconds": 1.2
+}

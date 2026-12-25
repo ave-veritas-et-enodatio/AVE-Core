@@ -11,7 +11,7 @@ Prereg-commit: `<<COMMIT>>` (nine lines, Q578 to Q586)
 **Put in by hand:** the strand of section 9DI with its two steps, a medium that one number describes at each place, an energy with three states of rest, the dials named below, that voxel and gap change places from one repeat to the next, **and that something hides the twins,** or that they never arise. Nobody has shown the last in three dimensions (section 9HC).
 **Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *Mine*: un-audited. *By head*: worked without a script. *Arithmetic*: could hardly have failed. *Added after*: not among the fixed lines.
 
-**Grant has not chosen this step.** It belongs to the option I recommended on a card of 2026-12-25, 06:23Z, which is open. *Grant* can redirect it.
+**Grant has not chosen this step.** It belongs to the option I recommended on a card of 2026-12-25, 06:23Z, which is open. (*Since:* withdrawn at 07:37Z, when the project's coordinator picked the step of section 12 as a side test.) *Grant* can redirect it.
 
 ## 1. In short
 
@@ -115,7 +115,7 @@ I had written in the test note that the published medium holds the four-port net
 
 ## 9. Marks against
 
-- **It moves the question.** Why the electron is light has become why its wave loses four nepers within one edge, and why the state between costs a few per cent and not thirty. These are numbers of order one or a few hundredths, which is easier to believe than 3 in a million. They are still put in.
+- **It moves the question.** Why the electron is light has become why its wave loses four nepers within one edge, and why the state between costs a few per cent and not thirty. These are numbers of order one or a few hundredths, which is easier to believe than 3 in a million. They are still put in. *Added 2026-12-25, 08:41Z:* and a thin layer that holds the halves apart so well is a strong thing. With an edge of $R/20$ the wave crosses it 175 to 233 times more slowly than it runs along the net. Or, if it is to run equally fast in all directions, what parts the halves in it is 60 to 80 times as strong as a voxel's own level (section 9DK).
 - **What the state between is,** and why a medium has just three states, is not said. In a mixture it is oil and water finely mixed. In the vacuum I do not know.
 - **What joins the halves** in the middle of the layer is not said either. Its level of 174 GeV is itself <<LEVELS>> billion times below the voxel's own at $5\times10^{-28}$ m. This step is about how light the electron is beside that level, and not about the level.
 - **What hides the twins.** Everything here takes them out by hand.
@@ -143,7 +143,7 @@ I had written in the test note that the published medium holds the four-port net
 **Put the electron's two halves on the net with three ports.** A medium with a ripple holds it by itself, and its two sides have opposite hands, as the two halves do.
 
 - **Looked ahead, by script** (*added after*). With the hand still put in on each side, a strand cut at the boundary carries one light wave on the voxels' net and one of the other hand on the gaps' net, equally fast and the same in all directions to <<EVENLY>> parts in a million. As before, each cut leaves a twin that has to be hidden. The light waves lie at the top of a half-filled sea, with <<ROOM>> hop free on either side. Section 9K had found that they do not on the bare nets. The sheets mend that.
-- **What has to be asked first:** does the wave feel the hand of its own net, and how strongly must it for the layer to hold the two halves? If that takes a number put in for each voxel again, nothing is gained over four ports.
+- **What has to be asked first:** does the wave feel the hand of its own net, and how strongly must it for the layer to hold the two halves? If that takes a number put in for each voxel again, nothing is gained over four ports. **Asked since, as a side test** (*added 2026-12-25, 08:41Z, section 9DK of the living document*): the electron's wave hardly feels it, by 1 part in 500 at the most, where it takes 0.998. So three ports give nothing here. The hand has to be in the stuff itself, and that can sit on four ports.
 
 It would reopen the fourth port for one paper step. That is *Grant's* to say (question 42).
 

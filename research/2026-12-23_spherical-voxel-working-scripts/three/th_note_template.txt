@@ -1,0 +1,140 @@
+# A boundary with three ports does not give the electron its left and its right half. The wave hardly notices how the net is wound, and what makes the electron light is what makes it blind to that. A side test
+
+**Date:** 2026-12-25, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: waves at rest and in slow motion on fixed surfaces and nets, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<FIRST>>`
+Prereg-commit: `<<COMMIT>>` (nine lines, Q587 to Q595)
+
+**Tags.** *Kind:* the electron's wave on the boundary between voxels and gaps, and on sheets just off it. *Where:* on one sheet, alike at every voxel. *How fast:* at rest, and slowly moving. *How strong:* small signal. *Depends on our net:* that was the question. The answer is: hardly.
+**Inputs, named as Grant's ruling asks.** **Planck's constant, which ties a wave's level to its beat.** Also a wave of spin one half whose spin is tied to the surface it runs on, with one speed $v$ along it; that nothing in the medium has a direction of time; and the electron's weight and the level of 174 GeV, for the last line only.
+**Put in by hand:** in section 8, that the stuff of voxel and gap is wound, and how strongly. **Taken as given:** that something hides the electron's unseen twins, or keeps them from arising (section 9HC, corrected today: a label that is only spread over several voxels does not do it by itself).
+**Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *Mine*: un-audited. *By head*: worked without a script. *Arithmetic*: could hardly have failed. *Added after*: not among the fixed lines.
+
+**Grant has not chosen this step.** It was a lead of mine, picked by the project's coordinator as a side test on 2026-12-25, 07:37Z. *Grant* can redirect it. **Four open ports stay the working assumption** (question 42), and nothing here speaks against them.
+
+## 1. In short
+
+- **For the question what an electron is.** It is a left half and a right half, two weightless waves (*standard*). Something at every voxel has to tell the two apart. **It is not the way the voxels are strung together.** In this picture it has to be in the stuff itself, all over the boundary, as in sugar water, where every molecule has a hand.
+- **Why the net cannot do it.** The electron's wave at rest has the same spin all over the net. That is what makes it light. It is also what makes it blind: it only sees averages over a whole voxel, and there the winding cancels.
+- **In numbers.** A net with three ports is wound left on the voxels' side and right on the gaps' side. At the depth of the layer of section 9DJ the wave on one side is still <<LEFT8>> per cent of one hand and <<RIGHT8>> per cent of the other. Deeper, at 0.4 of a voxel's radius, it is <<LEFT4>> to <<RIGHT4>>. The weak force's W asks for at least 99.9 to 0.1.
+- **By the rule fixed beforehand three ports are out** as what makes the electron's halves. So they give no reason to leave four.
+- **Of the nine fixed lines seven hold,** one fails (Q593) and one fails in its second half (Q594).
+- **Looked ahead** (*added after*), **on four ports: voxel and gap as the left-wound and the right-wound form of one stuff.** A first run gives one light half on each side, of opposite hand and equally fast, and nothing left over. Voxel and gap are then exact mirror images. They need not be *almost* equal any more, and the electron's weight is what leaks from the one to the other. That the stuff is wound is put in.
+
+In standard words: the surface wave is $H=v\,[-i\,\boldsymbol\sigma\cdot(\mathbf n\times\nabla)+h]$ with $h$ the mean curvature. On a surface of constant mean curvature the constant spinors are exact at $\Gamma$, and the term linear in $k$ vanishes there because the normal averages to nought. On sheets parallel to the gyroid it starts at second order in the offset. On the gyroid itself inversion times $\boldsymbol\sigma\cdot\mathbf n$ commutes with $H$, turns $k$ round and anticommutes with time reversal, so left- and right-handed levels come together.
+
+![How far a wave leans to one hand on three ports, and the look ahead on four](2026-12-23_spherical-voxel-working-scripts/three/three_ports_do_not_do_it.png)
+
+**Words.** **Hand:** left or right, for a wave, a net or a stuff; a mirror trades the two. **Left half:** a wave whose spin points against the way it runs. **Lean** $f$: how far a wave is left more than right, 0 for an even mix and 1 for a pure half; the larger share is $(1+f)/2$. **Matched boundary:** the one with voxels and gaps alike. **Sheet:** a copy of it, moved by one depth toward the voxels' middles. $R$: half the way from one voxel to the next. **Strand, store, port step, layer, twin** are as in sections 9DI and 9DJ. The **hand of the strand** is a part of its step from sheet to sheet, 0.5 hop, that turns the wave's spin about the way it goes.
+
+## 2. The fixed lines and what became of them
+
+<<FROZEN>>
+
+*Could have gone otherwise:* Q589, Q590, Q591, Q593 and the second half of Q594. The others tested my scripts, or are arithmetic.
+
+## 3. How far the wave leans
+
+| depth, in $R$ | level at rest, in $v/R$ | lean on three ports, in parts of 10,000 | the same, worked a second way | on four ports, where it should be nought |
+|---|---|---|---|---|
+<<TABLE>>
+
+- **How sure.** On three ports the last cut of the covering moves no lean by as much as 1 per cent. On four ports what is left is the covering's error, and it shrinks to about a third with each cut.
+- **It goes as the square of the depth,** $f\approx<<SQUARE>>\,(s/R)^2$. On the other side of the boundary it is exactly the opposite. So the two sides do have two hands. They are only far too weak.
+- **On the faces of the layer that the published medium makes** (section 9DJ, 0.46 $R$ off the middle) it is <<FACE>> parts in 10,000, about a third of what a plain sheet at that depth has. That medium's faces are bent more evenly.
+- **What the weak force asks.** The W grips the left half only. (The test note said "the weak force". Its Z grips both halves, as corrected today in section 9HB.) *Published:* fewer than 82 in 100,000 muons that decay are right-handed. That is a lean of 0.998. The deepest sheet I tried, at 0.7 $R$, reaches <<DEEP>>.
+
+## 4. Why so little
+
+- **The electron's wave at rest has the same spin all over.** At 0.08 $R$ it does so to <<UNEVEN8>> parts in 100,000, and at 0.4 $R$ to <<UNEVEN4>> in 1,000. The next wave up, whose spin turns within a voxel, sits <<NEXT>> times higher. So the electron is light because its spin takes no part in the windings. For the same reason it does not learn which way they go.
+- **An even bend gives nothing at all.** Where tension and an even push hold the boundary it is bent alike everywhere, and the lean is nought, on any net (Q588). Only an uneven bend gives a lean, and that starts small.
+- **The sheet in the middle has no hand** (*added after*). I had expected shorter waves to feel the winding there, and they do not (Q593). The middle sheet belongs to the left-wound and to the right-wound net alike, so the two windings cancel, for every wave. More than that: it is one and the same sheet for three, four and six ports, only bent differently and not stretched (*published*). At rest a wave on it knows only lengths along the sheet. The levels of the three agree to 1 part in 1,000. So nothing at rest on the matched boundary can tell three ports from four.
+- **Off the middle shorter waves do feel it** (*added after*). At 0.08 $R$ there are twofold levels that lean by <<SHORT8A>> to <<SHORT8B>>, at 0.2 $R$ by <<SHORT2A>> to <<SHORT2B>>. With four ports none leans by more than <<SHORTFOUR>>. So something heavy, with a wave as short as a voxel, could tell the two nets apart. A light electron cannot.
+
+## 5. A strand without the hand that I put in
+
+- **Without it** a stack of like sheets has no gap at rest, and nothing holds the two halves apart.
+- **With the spin turned at each contact** as far as the next voxel is turned, 70.5 degrees, there is a gap after all, <<GAPTURN>> hop. I had said there is none, so Q594 fails there. **By the letter of what I had fixed, this would say that a twist from voxel to voxel is enough. It is not** (*added after*). The gap is the plain kind. It grows without a break into that of voxels that pass nothing on, <<GAP5>> hops at a store of 5 and <<GAP20>> at 20. Twelve such sheets with open ends have no level below <<ENDS>> hop on a net of 216 wave numbers, so no light half sits at an end. With the hand put in, the same twelve sheets have one at <<ENDSHAND>> hop.
+- **The reason** (*by head*): with the twist alone, stepping in is like stepping out. To hold one half at one end a strand has to tell inward from outward and left from right at once.
+- **How strong the hand has to be** (*arithmetic*). A hundredth of what I put in would leave the electron at <<GEV>> GeV, or ask for a layer <<THICKER>> times as thick.
+
+**A debt that section 9DJ did not name** (*added after, arithmetic*). A thin layer that holds the halves apart so well is a strong thing. With an edge of $R/20$ and 4 nepers over an edge, the wave crosses the layer <<SLOW4>> times more slowly than it runs along the net, or <<SLOW3>> times with 3 nepers. If it is to run equally fast in all directions, then what parts the halves in the layer is <<STRONG4>> times as strong as a voxel's own level $v/R$. In the published medium's thicker layer it is <<STRONGM>> times.
+
+## 6. What this says about the electron
+
+- **The hand is in the stuff, at every place of the boundary.** That is what is left when the net is out, if the two halves sit on the two sides of one boundary at all. It can sit on four ports as well as on three.
+- **Wound stuff does sort electrons,** in the laboratory. Electrons that pass through a layer of DNA one molecule thick come out with their spins lined up to about 60 per cent (*published*). Why it is so strong is still debated (*from memory*).
+- ***Grant* asked** on 2026-12-23: "Is the chirality just the direction the first voxel chose as energy started moving through it to the surface?" For the way a net with three ports is wound, that is nearly the answer. For the electron it is not, since its wave does not take the net's hand over. If the stuff itself comes in two forms (section 8), the question comes back in a better place: the first voxel takes one form, the gaps round it the other, and all that grow on to it follow (*by head*).
+- **Stuff of one hand all over would show in light.** It turns the direction in which light swings, and polarized gamma-ray bursts allow that only for voxels under about $10^{-50}$ m, far below the Planck length (derivation 1). Two hands in equal shares cancel, if every left-wound voxel has a right-wound gap as its mirror image (*standard:* a medium with a point of inversion does not turn light).
+
+## 7. The verdict by the rule fixed beforehand
+
+- **It gives the halves** if the lean is 0.998 or more down to 0.4 $R$, or on a face of the published medium's layer. It is <<MOST>> and <<FACEF>>.
+- **It leads that way** from 0.5 on. No.
+- **So the boundary with three ports is out as what makes the electron's halves.** The hand has to be in the stuff itself.
+
+## 8. Looked ahead, on four ports: voxel and gap as the left-wound and the right-wound form of one stuff
+
+*All added after, a first run, not among the fixed lines.*
+
+**What is put in.** One stuff that comes in two forms, like a left and a right glove. Voxels are the one, gaps the other. Both have the same store, 5.4 in the middle and 4 at the boundary. The sheets are counted from each middle outward, and the hand is 0.5 hop, left in the voxel and right in the gap. The step across the boundary is like any other step from sheet to sheet. In circuit words: two coils with equally many turns, one wound left and one wound right. Their inductances are equal without any trimming. Only the sign with which they couple differs.
+
+**What came out.**
+
+- **One light half on each side, of opposite hand,** <<WHERE>> sheets off the boundary, with 16 sheets on each side. Both run equally fast to the last digit, and in all four directions tried alike to <<EVENLY>> parts in a million. There is no other light wave at rest; the next level is at <<NEXTLEVEL>> hop. In motion I found none either, on a net of <<WAVES>> wave numbers with ten sheets on each side.
+- **The two sides are exact mirror images,** to the last digit. **So the question this thread began with changes.** What keeps voxel and gap almost, but not exactly, equal? In this picture nothing has to. They are equal exactly, as a left glove is to a right one, and the electron's weight is not a difference between them but a leak.
+- **The leak falls evenly,** tenfold for every four sheets, from <<LEAK16>> hop with 16 sheets on each side to <<LEAK40>> with 40.
+- **It takes both at once,** the other hand in the gap and sheets that point outward from each middle. If only one of them changes over, both sides hold the same half, and two twins sit at the boundary.
+
+**What it hangs on: how the one form goes over into the other.**
+
+- *If the hand fades to nought at the boundary,* as in the picture above, it still works. But the leak then swings. It passes close to nought about every eight sheets, so the electron's weight would be touchy there. The next level is lower, <<FADENEXT>> hop with 16 sheets on each side.
+- *If everything that has a direction fades there,* waves that hardly move are left in the middle of the boundary, near a tenth of a hop. That is far too heavy to be seen, but it is not a clean gap.
+- *By head* nothing has to fade. The way from left-wound to right-wound stuff is itself a direction, and it is there in the middle too. What a real stuff would do is the first thing to ask.
+
+**Real stuff like it.** *Published:* plain molecules without a hand form the boundary with three ports, and in it wind left in the one net and right in the other. On four ports a material with two alike, interwoven diamond nets of bundled rods is published. I found nothing on how its two nets are wound.
+
+**What stands against it.** What the stuff is, and why it comes in two forms, is not said. The medium that ripples by itself does not hold four ports (section 9DJ), so something else has to. The left half carries the weak force's label and the right half does not. So a strand still has to change the label on its way, and what hides the twins is as open as before. The W still grips one side only, which breaks the mirror, unless the gaps' side has a force of its own or the two speeds are set equal by hand (section 9DI, question 89).
+
+## 9. What stays open
+
+- What hides the twins. Everything on the electron in this lane rests on it.
+- What gives the stuff its two forms, and what makes voxel take the one and gap the other.
+- What the 174 GeV are that join the two halves in the middle of the layer.
+- Nobody independent has checked any of this.
+
+## 10. How it was calculated, and a second way
+
+- **The first way:** the wave on a covering of small triangles, the lean read straight from the two waves at rest. Each covering was cut finer three times (three ports, 704 to 45,308 points) or twice (four ports, 644 to 10,364).
+- **The second way** shares only the points of the sheet with it: the wave as a sum of plain waves in space, no slopes taken on the covering, and the bend from the published formula for this sheet. It gives <<SECOND>> parts in 10,000 at 0.08, 0.2 and 0.4 $R$, within <<WITHIN>> per cent of the first, and nought on four ports to <<SECONDFOUR>>. The levels at rest agree to 2 parts in 1,000.
+- **The split of the two levels in slow motion,** as fixed beforehand, gives <<SPLITA>> to <<SPLITB>> parts in 10,000 in four directions at 0.4 $R$, against <<LEAN4>>. At 0.2 $R$ it scatters from <<SPLIT2A>> to <<SPLIT2B>>, against <<LEAN2>>. Closer to the middle the covering's own error is larger than the lean.
+- **My slips on the way.** My first measure of the lean had no sign, so it took the covering's error for a lean. That showed because the power came out anywhere from 0.2 to 1.8. My first runs of the second way left out the bend. That showed because the two ways did not agree.
+
+## 11. What I would do next
+
+**Voxel and gap as the two forms of one stuff, on four ports,** starting with how the one form goes over into the other and whether the middle stays shut. It keeps *Grant's* working assumption of four open ports. It would also take voxel and gap's near equality off the list of things to explain. *Grant* can redirect it.
+
+## 12. Scripts
+
+In `research/2026-12-23_spherical-voxel-working-scripts/three/`: th_lean.py (Q587 to Q593, and the second way), th_strand.py (Q594, Q595, the debt of section 5 and the look ahead), th_picture.py, th_mknote.py with th_note_template.txt (this note; it checks every verdict against the saved numbers), th_mkprereg.py with its template (the test note). Outputs in `out/`. All of it takes about six minutes on four cores.
+
+## 13. Sources
+
+From the branch:
+
+<<SOURCES>>
+
+Published, looked up before the test note was fixed, through a page reader that works from stored copies:
+
+- The boundary with three ports made of plain molecules, wound left in one net and right in the other: Dressel and others, 2014, <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4501316/>
+- Waves of one hand in crystals with a hand: Chang and others, 2018, <https://arxiv.org/abs/1611.07925v3>
+- Right-handed muons, fewer than 0.00082 at 90 per cent confidence: TWIST, 2011, <https://arxiv.org/pdf/1112.3606>
+
+Looked up after:
+
+- One sheet for three, four and six ports, bent and not stretched: "P and D have the same metric and the same distribution of Gaussian curvature", and the gyroid is "another Bonnet transformation of D": Schwarz and Gompper, 2001, <https://arxiv.org/abs/cond-mat/0102466>
+- Electrons through a layer of DNA, "spin polarization of ~60% for photoelectrons transmitted through helices": Stemer and others, 2020, after Göhler and others, 2011, <https://pmc.ncbi.nlm.nih.gov/articles/PMC7058983>
+- Two diamond nets of bundled rods, "two identical interwoven infinite diamond networks": <https://pmc.ncbi.nlm.nih.gov/articles/PMC5089568>
+
+*Standard, from memory:* that a medium with a point of inversion does not turn light; that a gap which can be joined to that of cut-off places without closing holds nothing at an end; how the lean of the two levels at rest follows from the mirrors.
