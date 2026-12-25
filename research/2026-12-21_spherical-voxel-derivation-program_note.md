@@ -1805,3 +1805,7 @@ Nine lines fixed; all hold, and I had all of them by head. A voxel's own half un
 **2026-12-25, 04:51Z, can one kind of voxel do it all: test note (Grant's choice of 04:32Z).**
 `research/2026-12-25_can-one-kind-of-voxel-with-four-fixed-ports-that-turns-when-a-charge-crosses-exclude-hold-one-light-electron-let-light-run-and-gain-by-turning-definitions-and-tests_prereg.md`.
 Nine lines fixed, none worked by script; what is known or expected by head is said.
+
+**2026-12-25, 05:10Z, do the electron's two halves sit on the two sides of the boundary: test note.**
+`research/2026-12-25_do-the-electrons-two-halves-sit-on-the-two-sides-of-the-boundary-what-sets-the-two-depths-what-keeps-both-equally-fast-and-what-the-weak-force-does-to-that-definitions-and-tests_prereg.md`.
+Nine lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant.
