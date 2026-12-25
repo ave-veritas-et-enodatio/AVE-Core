@@ -1,0 +1,49 @@
+{
+ "own field": {
+  "weight, v/R": 0.011965736576515361,
+  "over the electron's own": 21755884684573.387,
+  "1/137 may follow the level by": 4.4585638049819486e-20,
+  "direct limit": 8.4e-09,
+  "direct over that": 188401475618.98602
+ },
+ "one rail alone": {
+  "store changes in hydrogen by": 1.0353273793839435e-11,
+  "Spec A, over the weight": 1111145.9210914636,
+  "Spec A if only light's store is loaded": 225.24463076658634,
+  "Spec A at 1e7 V/m": 0.0004202488315168945,
+  "Spec B in hydrogen": [
+   1.8600853377580106e-12,
+   4.816563535527486e-12
+  ]
+ },
+ "table: rows 1/137, top speeds, weight; columns stiffness, store, hops, standing cost": [
+  [
+   -0.5,
+   0.5,
+   0.0,
+   0.0
+  ],
+  [
+   -0.5,
+   -0.5,
+   3.4964519624695116,
+   -2.496460654368462
+  ],
+  [
+   -0.0059828682882576804,
+   0.0059828682882576804,
+   -60.025551305422326,
+   60.0255240198823
+  ]
+ ],
+ "rows add up to": [
+  0.0,
+  -8.691898950363708e-06,
+  -2.728554002828787e-05
+ ],
+ "singular values": [
+  84.99464926144388,
+  0.998751322111886,
+  0.7071066511915167
+ ]
+}

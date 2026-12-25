@@ -1,0 +1,115 @@
+# One supply for every part keeps the electron's weight still and leaves exactly one dial for each of the three values set by hand. The charge's own field cannot pay for a line's end, and the corpus's rule for strong electric fields cannot be a change of the medium's own parts
+
+**Date:** 2026-12-25, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of fixed media, a sum over waves, arithmetic, published measurements. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* the electron's wave on the boundary between voxels and gaps, and what a change in one kind of part does to it. *Where:* bulk, alike at every voxel. *How fast:* at rest; the changes are slow. *How strong:* small signal. *Depends on our net:* Q254, Q255 and Q259 are for the four-port net, Grant's working assumption; the rest is not.
+**Inputs, named as Grant's ruling asks.** Planck's constant, light's speed, the unit of charge, the electron's weight, and the electron's top speed set equal to light's.
+**Put in by hand:** the medium of section 9AY with its strengths, and that one full twist counts minus.
+**Labels.** *Grant*: Grant's own words. *Mine*: un-audited. *By head*: worked without a script. *Standard*: textbook or published. *Bookkeeping*: could not have failed. *Added after*: not among the fixed lines.
+
+---
+
+## 1. The answer first
+
+*Grant has not chosen this step.* It was offered on a card and worked while Grant was away.
+
+- **One supply does what was hoped.** If every part of the medium rises and falls together, the electron's weight does not move at all. If what an end costs drifts alone by two per cent, there is no electron left.
+- **It does not take the dials away.** The medium has four kinds of parts: light's stiffness, light's store, what an end's moves are worth, and what it costs that a line ends. Four parts have three ratios. These are the three values set by hand today: 1/137, the equality of the two top speeds, and the electron's weight. Each has a dial of its own. That suits Grant's aim: the medium gives the form, and the values are calibrated.
+- **It does not say why any of the three has its value.**
+- **The end of a line has to be paid for by something that is not electric.** The charge's own field is worth one part in 4,000 of what the end costs, and at most one part in 1,200 for any strengths.
+- **1/137 has to hold still far better than anyone has measured.** The electron's own field feeds into the trim. So on this medium 1/137 may follow the Sun's level by no more than <<ALPHA>> of it. The direct limit is some <<WIDER>> times wider.
+- **A limit on a corpus rule.** For strong electric fields the corpus lets one of light's two constants change alone. Read as a change of the medium's own parts, that would change the electron's weight in hydrogen by a million times itself. The corpus had already ruled the rule out inside atoms, by another road. On this medium it cannot be about the medium's parts in laser and laboratory fields either, where the corpus keeps it.
+
+**The medium still stands.** The count of electrons it rests on came in while this was worked: exactly one (section 9CD).
+
+## 2. The fixed lines and what became of them
+
+<<FROZEN>>
+
+All six hold. Q254 was known from the step before and Q258 is arithmetic with it. Q255, Q257 and Q259 could have failed.
+
+## 3. Four kinds of parts, three ratios
+
+How each ratio answers when one kind of part changes alone, for each factor of $e$:
+
+| | Light's stiffness | Light's store | An end's moves | What an end costs | All together |
+|---|---|---|---|---|---|
+<<TABLE>>
+
+- **No two rows move only together.** The least of the three singular values is <<SING>>. So the three values can be set one by one.
+- The first two columns are *standard* for a medium with a stiffness and a store.
+- **The corpus has half of this already.** For gravity it lets both constants of light change by the same factor, and shows that 1/137 then stays. One supply asks the same of the end's two parts as well.
+- *Added after, by head:* the two top speeds also answer to what an end costs, 2.5 times over. They are measured equal to $5\times10^{-15}$ on Earth and better at the Crab Nebula (section 9AX). So the end's two parts keep step between here and there to about two parts in $10^{15}$ by that alone.
+
+## 4. How close to the edge the electron lives
+
+| What an end costs, changed by | Lowest level, $v/R$ |
+|---|---|
+<<WINDOW>>
+
+- At equal shares of voxel and gap the electron weighs nought at <<ZERO>> per cent. At a share of 0.35 it does at <<Z35>> per cent, and at 0.65 at <<Z65>> per cent.
+- **So the shape is the fine dial and the strengths are the coarse one.** Going from 35 to 65 per cent of voxel makes up for only <<SPAN>> per cent in the strengths.
+- Past about 1.7 per cent either way voxel and gap are of one kind, and the boundary carries nothing.
+- **Why so close:** the end of a line is light because two large things nearly cancel. It costs about 34 that a line ends, and the end gains about 35 by moving, in $v$ over a grain. *These sizes are those chosen in section 9CD.* With other strengths the window is wider or narrower.
+
+Picture, in `research/2026-12-23_spherical-voxel-working-scripts/supply/`: one_supply.png. It is *added after.*
+
+## 5. Who pays for the end of a line
+
+| | In $v$ over a grain |
+|---|---|
+| A unit charge's own steady field at 1/137 | <<FIELD>> |
+| What an end costs in this medium | <<COST>> |
+| The least that any strengths allow | <<LEAST>> |
+| What the same field adds to the end's cost once the filled sea is counted | <<EXCH>> |
+
+- *By head,* the reason is general. If the electron's top speed is light's, its moves are worth a few times $\hbar c$ over a grain. Its field is worth only 1/137 of that. So the field can never balance the moves.
+- **So the medium needs a part beyond light's two rails:** the strip itself, whose end has to be turned round. One supply has to feed that as well.
+- *By head, a lead:* the moves might be fed from light's own stiffness, since sliding by one step changes one contact, as light's wave does. Then two of the four parts are one, two ratios are left, and equal top speeds would fix 1/137 as a pure number of shape. That can be worked, and it can fail.
+
+## 6. What else could upset the weight
+
+- **1/137 by itself.** The field's part of the trim is <<TIMES>> times the electron's weight. The clocks' limit on the weight then holds 1/137 to <<ALPHA>> of the Sun's level. The direct limit is $-2.4(3.0)\times10^{-9}$, which I take as $8.4\times10^{-9}$. *The moving part of the field is left out, so these are sizes.*
+- **A strong electric field, by the corpus's rule.** The store shrinks by $\sqrt{1-(E/E_y)^2}$ with $E_y=1.13\times10^{17}$ V/m. At the electron's place in hydrogen, $5.1\times10^{11}$ V/m, that is one part in $10^{11}$.
+
+| If the rule changes | The electron's weight in hydrogen changes by |
+|---|---|
+| light's store and the end's parts with it (Q258) | <<HA>> times itself |
+| light's store only, *added after* | <<HL>> times itself |
+| Spec B, with like sides and a partner | <<HB>> of itself |
+
+- **Inside atoms this is not news.** The corpus's own check on muonic hydrogen excluded the rule there on 2026-07-05. I found that only after the lines were fixed.
+- **Where the corpus keeps it,** the same reckoning applies. In a field of $10^7$ V/m, which a laboratory can make, the first row would give <<LAB>> of the weight. In the laser fields for which it is kept, with $(E/E_y)^2$ about $6\times10^{-7}$, even the second row gives some <<LASER>> times the weight. *From memory, not looked up:* electrons in such laser fields behave as usual.
+- **What this does not say.** *Standard:* the known answer of empty space to strong fields comes from electrons and positrons that come and go. These are long waves and not a change in the parts of the medium. If the corpus's rule is a statement of that kind, nothing here touches it.
+
+## 7. What it changes
+
+- **On the list of things put in by hand** nothing is added and nothing falls. They are now sorted: Planck's constant, light's speed and the spacing set the units, and three ratios are left to calibrate.
+- **A demand on every later step:** whatever slows clocks near a mass has to slow all four kinds of parts alike, to some $10^{-21}$ of the level (section 9AY). A medium in which it slows only light's two would lose the electron's weight.
+
+## 8. Not shown
+
+- What the supply is. *By head,* two ways are known in which every energy of a medium keeps step: contacts whose law has no length of its own, or a medium in which nothing changes and only motion through it counts.
+- Why the three ratios have their values, and why the trim lies so near the balance.
+- Anything about gravity, which Grant set aside.
+
+## 9. For Grant to say
+
+- May all four kinds of parts be taken to rise and fall together, as the corpus has it for light's two? (Question 100.)
+- May the corpus's rule for strong electric fields be read as what the medium does as a whole, and not as a change of its own parts? (Question 101.)
+
+## 10. Sources
+
+From the branch and the corpus:
+
+<<SOURCES>>
+
+Read today, through a page reader that works from stored copies: the direct limit on 1/137 and the Sun's level, M. Filzinger and others, <https://arxiv.org/pdf/2301.03433>; the limit on the electron's weight, R. Lange and others, <https://arxiv.org/pdf/2010.06620>. The field in hydrogen is *standard*.
+
+*A slip on the way:* my first sum of the table missed nought by 2.5 parts in 100 in the last row, because I had counted the shares from the cost at the balance and not from the cost at hand, and had used too coarse a step for the moves. The table is the mended one.
+
+Scripts and saved outputs: `research/2026-12-23_spherical-voxel-working-scripts/supply/`. They use om_ends.py and saved figures from the folder `onemedium/` beside it.

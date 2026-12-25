@@ -1,0 +1,13 @@
+{
+ "standing cost in voxels and gaps, in v over a grain": [
+  33.580334977123584,
+  34.73684404581254
+ ],
+ "gain by the hops": 34.97056274847714,
+ "share": 0.4168620862558133,
+ "weight": -1.6788464504444991e-12,
+ "for each unit of share of change of the standing cost": 41.56624058243713,
+ "up alone": 42.030213146049874,
+ "all parts 0.1 per cent higher": -6.168971355277206e-15,
+ "seconds": 145
+}

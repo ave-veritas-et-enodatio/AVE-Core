@@ -1,0 +1,11 @@
+{
+ "standing cost in voxels and gaps, in v over a grain": [
+  33.580334977123584,
+  34.73684404581254
+ ],
+ "gain by the hops": 34.97056274847714,
+ "hops": 0.0001,
+ "weight in v/R": 0.019207457010703807,
+ "speed over the old v": 0.7634547952779387,
+ "seconds": 31
+}

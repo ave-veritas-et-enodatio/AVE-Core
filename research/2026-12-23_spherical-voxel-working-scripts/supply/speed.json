@@ -1,0 +1,34 @@
+{
+ "standing cost in voxels and gaps, in v over a grain": [
+  33.580334977123584,
+  34.73684404581254
+ ],
+ "gain by the hops": 34.97056274847714,
+ "change, weight, speed over v": [
+  [
+   0.0003237288135593221,
+   0.0192093908338255,
+   0.7633783914581213
+  ],
+  [
+   0.0004237288135593221,
+   0.025196410599134834,
+   0.7631812687010358
+  ],
+  [
+   0.0005237288135593221,
+   0.031209410883543606,
+   0.7629975024498762
+  ],
+  [
+   "hops 0.1 per cent higher",
+   -0.033587507569120933,
+   0.7665215281006369
+  ]
+ ],
+ "speed for each unit of share of the standing cost": -2.4954032800972343,
+ "speed for each unit of share of the hops": 4.376757575937917,
+ "weight for each unit of share of the standing cost": 60.00010024859052,
+ "weight for each unit of share of the hops": -58.78391816825577,
+ "seconds": 114
+}

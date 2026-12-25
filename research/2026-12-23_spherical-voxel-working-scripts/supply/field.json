@@ -1,0 +1,25 @@
+{
+ "who pays": {
+  "grain's number": 0.2527310098586621,
+  "field, in v over a grain": 0.008511292798751065,
+  "standing cost in voxels and gaps": [
+   33.580334977123584,
+   34.73684404581254
+  ],
+  "field over the lower of them": 0.00025346062820842425,
+  "least standing cost, over D": 3.379226397455093,
+  "at M/D, angle, (L+2W)/D": [
+   1.01,
+   1.5707963267948966,
+   0.6087259643337574
+  ],
+  "field over the least": 0.0008395701459127795
+ },
+ "exchange, cost of the lightest end in v over a grain, by the size of the list of waves": {
+  "16": 0.005986056043982751,
+  "24": 0.005992059309160379,
+  "32": 0.0059941128737722536
+ },
+ "exchange, long list": 0.00599681813966486,
+ "the same as a change of K": 0.006921405362450821
+}
