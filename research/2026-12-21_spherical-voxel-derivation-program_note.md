@@ -1826,3 +1826,7 @@ Six of nine lines hold; three fail in one figure or one part each. On one kind o
 **2026-12-25, 06:37Z, does exclusion come by itself: test note (the coordinator's pick at 06:22Z).**
 `research/2026-12-25_does-exclusion-come-by-itself-a-vacuum-of-charges-that-count-plain-in-every-way-weighed-against-one-whose-charges-exclude-each-other-definitions-and-tests_prereg.md`.
 Eight lines fixed, none worked by script; what is known or expected by head is said.
+
+**2026-12-25, 06:47Z, what sets how thick the coat is, and with it how light the electron is: test note.**
+`research/2026-12-25_what-sets-how-thick-the-coat-is-and-with-it-how-light-the-electron-is-a-layer-between-voxel-and-gap-in-which-the-medium-is-neither-definitions-and-tests_prereg.md`.
+Nine lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant.
