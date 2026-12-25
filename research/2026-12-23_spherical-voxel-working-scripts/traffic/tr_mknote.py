@@ -3,7 +3,10 @@ Usage: tr_mknote.py <clock> <out>"""
 import json, math, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path[:0] = [HERE]
 clock, target = sys.argv[1:3]
+import tr_lanes                                              # noqa: E402
+
 load = lambda name: json.load(open(os.path.join(HERE, "out", name + ".json")))
 tool, scaled, stiff, settle, held, least, mark, tied, stiff_tied, least_tied, fast, count, lanes = map(load, (
     "tool", "scaled", "stiff", "settle", "held", "least", "mark", "tied", "stiff_tied", "least_tied", "fast", "count", "lanes"))
@@ -143,6 +146,9 @@ low, high = sorted((near16["spacing, m"], free[T]["spacing, m"]))
 R.update(LMISS="%.0f" % (100 * free[T]["miss"]), LLOW=power(low, 0), LHIGH=power(high, 0), L16="%.1f" % (100 * near16["miss"]), L16S=power(near16["spacing, m"]), LA="%.1f" % (100 * free[A]["miss"]),
          L1="%.0f" % (100 * cell(FAR, T)["miss"]), L2="%.0f" % (100 * cell(PLANCK, T)["miss"]), LANY1="%.0f" % (100 * lanes[FAR]["least miss with any common value"]["miss"]), LANY2="%.0f" % (100 * lanes[PLANCK]["least miss with any common value"]["miss"]),
          TE="%.4f" % lanes["load of one wave"][T]["electric"], TB="%.4f" % lanes["load of one wave"][T]["magnetic"], TS="%.4f" % tied["light over electron"], AS="%.2f" % math.sqrt(rows[0][1] / rows[0][0]))
+six = 8 / 3 * tr_lanes.put(6, "magnetic", T) / far["one over light's strength at the voxel"]
+R["SIX"] = "%.0f" % (100 * six)
+assert .35 < six < .45
 assert abs(tied["light over electron"] - 1) < 5e-4 and 100 * free[T]["miss"] < 9
 
 sizes = [two["%d pairs" % n][s]["miss"] for n in N for s in (FAR, PLANCK)] + [cell(s, h)["miss"] for s in (FAR, PLANCK) for h in (T, A)]

@@ -1,6 +1,6 @@
 # Light's line can be nothing but its loads. Then 68 to 1 is a count of kinds times octaves. Known particles make 12 to 16 of the 68, and nothing picks the rest yet
 
-**Date:** 2026-12-25, 17:18Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, 17:21Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of fixed nets, sums over them, and the textbook rule for how strengths change with scale. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-25_is-68-to-1-a-count-lights-line-made-of-nothing-but-the-charged-waves-that-load-it-which-counts-are-allowed-and-what-would-rule-it-out-definitions-and-tests_prereg.md`
@@ -8,7 +8,7 @@ Prereg-commit: `3840882f8` (eleven lines, Q1300 to Q1310). What the jitter in Q1
 
 **Tags.** *Kind:* light, and every wave that carries a charge. *Where:* bulk, alike at every port. *How fast:* light far slower than a hop. The jitter through a ring takes in all of light's waves, and section 6 all beats. *How strong:* small signal, first order in one over the number of waves. The end states of Q1303 are large signal. *Depends on our net:* sections 5 and 6 are worked on four ports. The rest holds on any net.
 **Inputs, named as Grant's ruling asks.** **Planck's constant, which ties a wave's level to its beat.** Also: the measured strengths of light, the weak force and the strong force; the weights and charges of the known particles; and that the electron's and light's top speeds are equal, an input that *Grant* has allowed by name.
-**Working assumption** (*Grant*, 2026-12-25): no voxel has a state of its own, only the whole vacuum has one. It is needed here. On a line with nothing of its own every voxel is exactly neutral at every moment while charges run freely through it. A voxel with a state of its own cannot do both.
+**Working assumption** (*Grant*, 2026-12-25): no voxel has a state of its own, only the whole vacuum has one. It is needed here. On a line with nothing of its own every voxel is exactly neutral at every moment while charges run freely through it. A voxel with a state of its own cannot do both. *Against it, as an estimate:* Q1303 gives each contact a definite angle, and Q1304 lets it jitter a little about that. This is the first order in one over the number of waves, good for many waves. No small block has been worked exactly.
 **Put in by hand:** the hop and the row's numbers of section 9DL; one common weight for all unseen particles; and, where it says so, the part of a step that ties spin to its way at 1.39 instead of 1. Section 9DM found that number: with it light is as fast as the electron on such a line.
 **Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *Mine*: un-audited. *By head*: worked without a script. *Arithmetic*: could hardly have failed. *Added after*: not among the fixed lines.
 
@@ -32,7 +32,7 @@ In standard words: this is an induced gauge theory. The bare gauge term is nough
 
 ![Light's 377 ohms as loads side by side, and its 68.5 channels counted from an electron's own length down to the voxel](2026-12-23_spherical-voxel-working-scripts/traffic/what_loads_lights_line.png)
 
-**Words.** **Channel:** one over $h/e^2$, 25,813 ohms. Free space passes 68.5 of them, one over 376.73 ohms. **Load:** what a charged wave adds to light's line. **Pair:** a family and its mirror image, which can be heavy without the vacuum's coat. **Lane:** one way through a port, here one wave of the row of section 9DL. **Lanes a side:** on the voxel's side of the boundary and as many on the gap's. **Miss:** the largest of the three relative errors at 91 GeV after the free numbers are set as well as they can be. **Quiet:** no flux through any ring. **Hop:** the step through a port, size one.
+**Words.** **Channel:** one over $h/e^2$, 25,813 ohms. Free space passes 68.5 of them, one over 376.73 ohms. **Load:** what a charged wave adds to light's line. **Pair:** a family and its mirror image, which can be heavy without the vacuum's coat. **Lanes a side:** waves of one kind side by side at each port, on the voxel's side of the boundary and as many on the gap's, as in the row of section 9DL. What is counted here is waves. Section 9DO keeps the two words apart, a lane as the room for one line and a wave's place in the row as its depth, and there the waves of a row may share few lanes. **Miss:** the largest of the three relative errors at 91 GeV after the free numbers are set as well as they can be. **Quiet:** no flux through any ring. **Hop:** the step through a port, size one.
 
 ## 2. The fixed lines and what became of them
 
@@ -94,6 +94,7 @@ In standard words: this is an induced gauge theory. The bare gauge term is nough
 | 1, as in section 9DL | 14, 16 per cent | 19, 24 per cent | 16, 6.4 per cent, at $1.5\times10^{-31}$ m |
 
 - **Take the first row.** With the numbers of section 9DL light would run 1.20 times as fast as the electron on loads alone. With 1.39 one wave brings 0.4641 on the electric side and 0.4639 on the magnetic one, in units of $1/\alpha$, and light is as fast as the electron to 3 parts in 10,000.
+- **The trial's six a side are not enough.** They fill 39 per cent of light's line at $3.5\times10^{-29}$ m. With six the line would need the rest of its own.
 - **Fifteen and sixteen lie close.** With sixteen lanes the best size is $7.4\times10^{-32}$ m, and the miss is 8.5 per cent.
 - **No number of lanes does better than 15 per cent at $3.5\times10^{-29}$ m,** or 24 at Planck's length, not even one that is not whole. That comes from the three measured strengths alone.
 - How many lanes a side fill each line by itself, with 1.39:
@@ -134,7 +135,7 @@ Worked with new code on the four-port net, with an angle at each of the four con
 
 - **As they stand the two do not go together.** On a line of loads only no voxel ever holds a net charge, and no port holds a field line of the line's own. The electron's field is the lean of all the waves around it. Section 9GI gets four strands, and so thirds, from counting such lines at the four ports of one voxel. Here there are none to count.
 - **The demand of section 9FB drops out too.** It wants room for some three lines either way on a contact. That holds for a line with a store of its own. Here it is the many waves that make light weak.
-- **What could join them** (*a lead, by head*). *Grant* has chosen "Several lanes, one line in each". A lane that can only switch between two states of its line has no store and no stiffness, and yet its jitter is bounded. That may be just the little of its own that section 6 asks for. What it adds to the line is the step of section 9DO.
+- **What could join them** (*a lead, by head*). *Grant* has chosen "Several lanes, one line in each". A lane with room for one line can only switch between two states. So its jitter is bounded, and the hop does not average out to nothing: by the rule in the test note of section 9DO a lane that is half empty weakens a crossing to 0.71. That may be just the little of its own that section 6 asks for. What it adds to the line is worked there.
 
 ## 9. Near a mass, and as space grows
 
@@ -146,6 +147,7 @@ Worked with new code on the four-port net, with an angle at each of the four con
 
 - **Nobody has seen the heavy waves.** Without them the line is not made of loads.
 - **All three forces are off by 5 per cent or more.** That is more than the rule itself leaves out, some 3 per cent.
+- **Equal top speeds do not come by themselves.** With lanes they take one number set by hand, the 1.39. On the cells of section 9SA a line of light loads only runs 0.5 to 0.7 per cent slow.
 - **What picks the count.** A number of lanes could come from a port's geometry. Nothing here says so, and the number moves with the strength of the steps.
 - **The start.** Close to the voxel the lines are so strong that the textbook rule does not hold. That is why starts from 1 and 0.3 were worked as well.
 - **No support for voxels.** With pairs the count is the same on any net, and it is an old condition of particle physics.
