@@ -1,0 +1,71 @@
+{
+ "same as the first stepper, waves": {
+  "value": 6.661338147750939e-15,
+  "limit": 1e-11,
+  "ok": true
+ },
+ "same as the first stepper, what crossed": {
+  "value": 1.0658141036401503e-13,
+  "limit": 1e-11,
+  "ok": true
+ },
+ "walls close every voxel": {
+  "value": 6.42264019745653e-14,
+  "limit": 1e-11,
+  "ok": true
+ },
+ "walls times gaps fill the box evenly in all directions": {
+  "value": 2.0872192862952943e-14,
+  "limit": 1e-11,
+  "ok": true
+ },
+ "at rest it turns by mu a tick, on any foam": {
+  "value": 1.3390828474544048e-14,
+  "limit": 1e-12,
+  "ok": true
+ },
+ "charge whole": {
+  "value": 1.9984014443252818e-15,
+  "limit": 1e-13,
+  "ok": true
+ },
+ "charge booked voxel by voxel": {
+  "value": 1.4230153513872246e-15,
+  "limit": 1e-11,
+  "ok": true
+ },
+ "zero of phase is free": {
+  "value": 4.712441176291333e-15,
+  "limit": 1e-12,
+  "ok": true
+ },
+ "lines end on charge after 41 ticks": {
+  "value": 2.3906282061515203e-11,
+  "limit": 1e-08,
+  "ok": true
+ },
+ "light and work close the books": {
+  "value": 1.2713898124701138e-14,
+  "limit": 1e-11,
+  "ok": true
+ },
+ "light runs at c, wave [1. 0. 0.]": {
+  "value": 0.0004021132666791605,
+  "limit": 0.004,
+  "ok": true
+ },
+ "light runs at c, wave [0. 1. 0.]": {
+  "value": 0.0004400079170652216,
+  "limit": 0.004,
+  "ok": true
+ },
+ "light runs at c, wave [0.58 0.58 0.58]": {
+  "value": 0.0012651686106577298,
+  "limit": 0.004,
+  "ok": true
+ },
+ "raised": [
+  0.056440634068918805,
+  0.000351372125847238
+ ]
+}
