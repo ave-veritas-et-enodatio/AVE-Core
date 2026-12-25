@@ -1843,3 +1843,7 @@ Nine lines: seven hold, two fail in part, each in a size. The boundary is a laye
 **2026-12-25, 07:58Z, a side test, whether a boundary with three ports gives the electron its left and its right half: test note.**
 `research/2026-12-25_a-side-test-does-a-boundary-with-three-ports-give-the-electron-its-left-and-its-right-half-definitions-and-tests_prereg.md`.
 Nine lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant.
+
+**2026-12-25, 08:35Z, does exclusion come by itself: result (the coordinator's pick at 06:22Z).**
+`research/2026-12-25_on-this-voxel-exclusion-comes-by-itself-a-vacuum-whose-charges-exclude-each-other-lies-lower-than-one-whose-charges-count-plain-by-two-ways-of-weighing-but-that-no-two-share-a-place-is-put-in_result.md`.
+Five of eight lines hold, three fail. On the voxel of the last step a vacuum whose charges exclude each other lies lower than one whose charges count plain, by 0.14 to 0.17 hop a voxel and as far as two estimates can tell. The two rules pay only together, and there can be a hill on the way. Not supplied: a proof, the way there, where half a unit of turning comes from, why no two charges share a place, and what is lowest at strong swaps, where plain charges may run in step.

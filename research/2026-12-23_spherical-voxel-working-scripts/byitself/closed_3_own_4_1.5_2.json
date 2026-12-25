@@ -1,0 +1,37 @@
+{
+ "vacuum": "own",
+ "store": 4.0,
+ "swap": 1.5,
+ "cells": 3,
+ "phases": 8,
+ "both rules, endless net, exact": -10.09071678503054,
+ "any direction": {
+  "nets": [
+   [
+    [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    1.0
+   ]
+  ],
+  "largest miss": 8.808626547654062e-05,
+  "mean for each net": [
+   -9.59121507195325
+  ],
+  "from, to": [
+   -9.819952984184258,
+   -9.341272767153113
+  ],
+  "mean": -9.59121507195325,
+  "above both rules by": 0.4995017130772901
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "plain, cube axis, closed net [[0, 1], [2, 3]]": {
+  "for one voxel, here": -9.922957333217296,
+  "saved": -9.92295733318918,
+  "difference": 2.8116176054027164e-11
+ },
+ "plain, cube axis, closed net [[0, 3], [1, 2]]": {
+  "for one voxel, here": -9.984669084767486,
+  "saved": -9.984669084736046,
+  "difference": 3.143973970054503e-11
+ },
+ "plain, port, closed net [[0, 1], [2, 3]]": {
+  "for one voxel, here": -9.946191825667762,
+  "saved": -9.946191825636529,
+  "difference": 3.1233682307174604e-11
+ },
+ "turning, cube axis, closed net [[0, 1], [2, 3]]": {
+  "for one voxel, here": -9.636583244628415,
+  "saved": -9.63658324460456,
+  "difference": 2.3854695996305963e-11
+ },
+ "turning, cube axis, closed net [[0, 3], [1, 2]]": {
+  "for one voxel, here": -9.68477138067318,
+  "saved": -9.684771380642733,
+  "difference": 3.044675622732029e-11
+ },
+ "turning, port, closed net [[0, 1], [2, 3]]": {
+  "for one voxel, here": -9.656287119161767,
+  "saved": -9.656287119125533,
+  "difference": 3.623412681008631e-11
+ },
+ "own, any direction, closed net [[0, 1], [2, 3]]": {
+  "for one voxel, here": -9.661079233195295,
+  "saved": -9.661079233174558,
+  "difference": 2.0737189743158524e-11
+ },
+ "both, any direction, closed net [[0, 1], [2, 3]]": {
+  "for one voxel, here": -10.091004723896523,
+  "saved": -10.09100472387879,
+  "difference": 1.77333703277327e-11
+ },
+ "plain, cube axis, one voxel with its neighbors": {
+  "here": -44.09179055838135,
+  "saved": -44.09179055825748,
+  "difference": 1.2386891512505827e-10
+ },
+ "both, cube axis, one voxel with its neighbors": {
+  "here": -44.18416859016507,
+  "saved": -44.18416859013137,
+  "difference": 3.370104195710155e-11
+ },
+ "plain, port, one voxel with its neighbors": {
+  "here": -44.15095805541716,
+  "saved": -44.15095805536316,
+  "difference": 5.4001247917767614e-11
+ },
+ "both, port, one voxel with its neighbors": {
+  "here": -44.18416859016504,
+  "saved": -44.184168590147344,
+  "difference": 1.7692514120426495e-11
+ },
+ "largest difference": 1.2386891512505827e-10
+}

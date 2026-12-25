@@ -1,0 +1,517 @@
+{
+ "ring of six, 12 charges, half a turn through the ring less rest": {
+  "both rules": 0.06755383772377854,
+  "turning alone": 0.01997020951051809
+ },
+ "both rules on all groups of up to four contacts and on the ring of six, largest difference from the levels of one charge": 2.3305801732931286e-10,
+ "open group 0": {
+  "contacts": [
+   [
+    0,
+    4,
+    1
+   ],
+   [
+    0,
+    2,
+    2
+   ],
+   [
+    1,
+    3,
+    2
+   ],
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  "turning": [
+   false,
+   true,
+   false,
+   true,
+   false
+  ],
+  "own rule": [
+   true,
+   false,
+   false,
+   true,
+   false
+  ],
+  "seats": -29.96840695251296,
+  "signs": -29.968406952512954
+ },
+ "open group 1": {
+  "contacts": [
+   [
+    0,
+    4,
+    0
+   ],
+   [
+    0,
+    3,
+    1
+   ],
+   [
+    0,
+    2,
+    2
+   ],
+   [
+    1,
+    4,
+    1
+   ]
+  ],
+  "turning": [
+   true,
+   true,
+   true,
+   true,
+   false
+  ],
+  "own rule": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "seats": -30.496518042502604,
+  "signs": -30.496518042502572
+ },
+ "open group 2": {
+  "contacts": [
+   [
+    0,
+    4,
+    0
+   ],
+   [
+    0,
+    3,
+    1
+   ],
+   [
+    0,
+    2,
+    2
+   ],
+   [
+    1,
+    4,
+    1
+   ]
+  ],
+  "turning": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ],
+  "own rule": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ],
+  "seats": -30.961523161227905,
+  "signs": -30.961523161227927
+ },
+ "open group 3": {
+  "contacts": [
+   [
+    0,
+    3,
+    1
+   ],
+   [
+    0,
+    2,
+    2
+   ],
+   [
+    1,
+    4,
+    1
+   ],
+   [
+    1,
+    3,
+    2
+   ]
+  ],
+  "turning": [
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "own rule": [
+   false,
+   false,
+   true,
+   true,
+   false
+  ],
+  "seats": -30.744403278478558,
+  "signs": -30.744403278478572
+ },
+ "open group 4": {
+  "contacts": [
+   [
+    0,
+    4,
+    0
+   ],
+   [
+    0,
+    3,
+    1
+   ],
+   [
+    0,
+    2,
+    2
+   ],
+   [
+    0,
+    1,
+    3
+   ]
+  ],
+  "turning": [
+   false,
+   true,
+   true,
+   true,
+   false
+  ],
+  "own rule": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "seats": -28.82033032958263,
+  "signs": -28.82033032958251
+ },
+ "open group 5": {
+  "contacts": [
+   [
+    0,
+    3,
+    1
+   ],
+   [
+    0,
+    2,
+    2
+   ],
+   [
+    1,
+    4,
+    1
+   ],
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  "turning": [
+   false,
+   true,
+   false,
+   true,
+   false
+  ],
+  "own rule": [
+   false,
+   true,
+   true,
+   false,
+   true
+  ],
+  "seats": -31.475330565559215,
+  "signs": -31.47533056555917
+ },
+ "open group 6": {
+  "contacts": [
+   [
+    0,
+    4,
+    0
+   ],
+   [
+    0,
+    3,
+    1
+   ],
+   [
+    1,
+    3,
+    2
+   ],
+   [
+    2,
+    3,
+    3
+   ]
+  ],
+  "turning": [
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "own rule": [
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "seats": -30.61967062332836,
+  "signs": -30.61967062332825
+ },
+ "open group 7": {
+  "contacts": [
+   [
+    0,
+    4,
+    0
+   ],
+   [
+    0,
+    3,
+    1
+   ],
+   [
+    1,
+    3,
+    2
+   ],
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  "turning": [
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "own rule": [
+   true,
+   true,
+   false,
+   false,
+   false
+  ],
+  "seats": -30.082198211112118,
+  "signs": -30.082198211112125
+ },
+ "open group 8": {
+  "contacts": [
+   [
+    0,
+    4,
+    0
+   ],
+   [
+    0,
+    3,
+    1
+   ],
+   [
+    0,
+    2,
+    2
+   ],
+   [
+    0,
+    1,
+    3
+   ]
+  ],
+  "turning": [
+   false,
+   true,
+   false,
+   false,
+   true
+  ],
+  "own rule": [
+   false,
+   true,
+   true,
+   true,
+   false
+  ],
+  "seats": -29.936968726095866,
+  "signs": -29.936968726095774
+ },
+ "open group 9": {
+  "contacts": [
+   [
+    0,
+    4,
+    1
+   ],
+   [
+    0,
+    3,
+    2
+   ],
+   [
+    0,
+    2,
+    3
+   ],
+   [
+    1,
+    3,
+    3
+   ]
+  ],
+  "turning": [
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  "own rule": [
+   true,
+   true,
+   false,
+   true,
+   false
+  ],
+  "seats": -30.69297251934134,
+  "signs": -30.692972519341374
+ },
+ "open group 10": {
+  "contacts": [
+   [
+    0,
+    4,
+    0
+   ],
+   [
+    0,
+    3,
+    1
+   ],
+   [
+    1,
+    3,
+    2
+   ],
+   [
+    2,
+    3,
+    3
+   ]
+  ],
+  "turning": [
+   true,
+   true,
+   true,
+   true,
+   false
+  ],
+  "own rule": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "seats": -31.820956183723915,
+  "signs": -31.82095618372393
+ },
+ "open group 11": {
+  "contacts": [
+   [
+    0,
+    3,
+    0
+   ],
+   [
+    0,
+    2,
+    1
+   ],
+   [
+    1,
+    4,
+    0
+   ],
+   [
+    1,
+    2,
+    2
+   ]
+  ],
+  "turning": [
+   false,
+   true,
+   false,
+   true,
+   false
+  ],
+  "own rule": [
+   false,
+   false,
+   true,
+   false,
+   true
+  ],
+  "seats": -30.481918772080714,
+  "signs": -30.481918772080764
+ },
+ "ring of six, 2 charges, own rule": {
+  "seats": -12.855837321978198,
+  "signs, ring at rest": -12.629503351384415,
+  "signs, half a turn through the ring": -12.855837321978111
+ },
+ "ring of six, 2 charges, no own rule": {
+  "seats": -12.349376067741792,
+  "signs, ring at rest": -12.286743952359819,
+  "signs, half a turn through the ring": -12.349376067742105
+ },
+ "ring of six, 3 charges, own rule": {
+  "seats": -18.680564515483294,
+  "signs, ring at rest": -18.553932252282404,
+  "signs, half a turn through the ring": -18.6805645154833
+ },
+ "ring of six, 3 charges, no own rule": {
+  "seats": -17.5848559627692,
+  "signs, ring at rest": -17.584855962769186,
+  "signs, half a turn through the ring": -17.568178605077723
+ },
+ "ring of six, 4 charges, own rule": {
+  "seats": -24.505291708988295,
+  "signs, ring at rest": -24.47836115318052,
+  "signs, half a turn through the ring": -24.50529170898841
+ },
+ "ring of six, 4 charges, no own rule": {
+  "seats": -22.966410000065178,
+  "signs, ring at rest": -22.96641000006512,
+  "signs, half a turn through the ring": -22.892751668649982
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "1 voxels": {
+  "contacts to plain voxels": 4,
+  "cost after groups of up to 1, 2 ... contacts": [
+   0.4545778118125412,
+   -0.026962927187884844,
+   0.22829568236685205,
+   0.0947253383438742
+  ]
+ },
+ "5 voxels": {
+  "contacts to plain voxels": 12,
+  "cost after groups of up to 1, 2 ... contacts": [
+   1.5595622329686947,
+   -0.4320119273510876,
+   0.5442956351439356,
+   0.05694720013833532
+  ]
+ },
+ "17 voxels": {
+  "contacts to plain voxels": 36,
+  "cost after groups of up to 1, 2 ... contacts": [
+   4.874515496437155,
+   -1.615368488609139,
+   1.4583839962709924,
+   -0.027755162128347166
+  ]
+ },
+ "41 voxels": {
+  "contacts to plain voxels": 60,
+  "cost after groups of up to 1, 2 ... contacts": [
+   9.364441545092042,
+   -4.903228141121982,
+   1.5439714171989003,
+   -1.5113769365378964
+  ]
+ },
+ "83 voxels": {
+  "contacts to plain voxels": 108,
+  "cost after groups of up to 1, 2 ... contacts": [
+   17.756807249808602,
+   -10.383936017633228,
+   2.0866753795657154,
+   -3.7466463183556336
+  ]
+ },
+ "147 voxels": {
+  "contacts to plain voxels": 148,
+  "cost after groups of up to 1, 2 ... contacts": [
+   27.589962901272933,
+   -20.025546662402114,
+   0.5303523108939814,
+   -8.993324688336699
+  ]
+ }
+}

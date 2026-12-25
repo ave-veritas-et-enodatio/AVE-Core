@@ -1,0 +1,35 @@
+{
+ "store": 3.5,
+ "swap": 1.5,
+ "both rules, endless net, exact": -9.354603671568997,
+ "four voxels, cube axis": {
+  "strongest answer": 1.1049256760579413,
+  "level of a tile alone, for one voxel": -7.905159491763151,
+  "gain by running in step, for one voxel": 0.030106449809349733
+ },
+ "four voxels, port": {
+  "strongest answer": 1.1001116139072098,
+  "level of a tile alone, for one voxel": -7.930576703836773,
+  "gain by running in step, for one voxel": 0.029258588192342394
+ },
+ "two voxels, cube axis": {
+  "strongest answer": 1.2182361023949901,
+  "level of a tile alone, for one voxel": -7.633308358484589,
+  "gain by running in step, for one voxel": 0.12229285421186109
+ },
+ "two voxels, port": {
+  "strongest answer": 1.1949856309040332,
+  "level of a tile alone, for one voxel": -7.658892437675229,
+  "gain by running in step, for one voxel": 0.1304413027046154
+ },
+ "one voxel, cube axis": {
+  "strongest answer": 1.4285714285714288,
+  "level of a tile alone, for one voxel": -7.0,
+  "gain by running in step, for one voxel": 0.44999964703609585
+ },
+ "one voxel, port": {
+  "strongest answer": 1.42857142857143,
+  "level of a tile alone, for one voxel": -7.0,
+  "gain by running in step, for one voxel": 0.44999895159046854
+ }
+}
