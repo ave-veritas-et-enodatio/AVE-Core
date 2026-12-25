@@ -1,0 +1,153 @@
+# When the vacuum's coat ripples, the weights of the tau, the muon and the bottom quark follow one to one. So the coat turns a particle's left half into its right half, and something else holds the two apart. For the electron itself this rests on its being made like them
+
+**Date:** 2026-12-25, {CLOCK} by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of waves on fixed stacks of sheets, arithmetic on published measurements. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `{PREREG}`
+Prereg-commit: `2742a959e` (seven lines, Q843 to Q849)
+
+**Tags.** *Kind:* how a weight changes when the vacuum's coat changes. *Where:* bulk, alike at every voxel. *How fast:* the ripple swings $3.0\times10^{25}$ times a second, 240,000 times as quick as the electron's own turning and three billion times slower than what a voxel does at $5\times10^{-28}$ m. *How strong:* small signal. *Depends on our net:* sections 4 and 5 do, the rest does not.
+**Inputs, named as Grant's ruling asks.** **Planck's constant.** Also light's speed, the coat's level of 174 GeV (*standard*, from the measured strength of the weak force), the weights as measured, and how often the Higgs particle is seen to turn into each kind of pair.
+**Put in, not derived:** the coat and its level, the two halves, the sheets, layers and stores of sections 9DH to 9DJ of the living document, and that something hides the twins.
+**Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *Mine*: un-audited. *By head*: worked without a script. *Arithmetic*: could hardly have failed. *Added after*: not among the fixed lines.
+
+**Grant has not chosen this step.** It was the option I recommended on a card. The project's coordinator picked it at 09:18Z, on paper only, and *Grant* can redirect it.
+
+## 1. In short
+
+- **For the question what an electron is.** It is two weightless halves of opposite hand, and its weight says how often the vacuum turns the one into the other (*standard*). What turns them is the coat, which is in step everywhere. The coat can ripple, and the ripple is the Higgs particle. While it ripples, every weight that hangs on it ripples along. How strongly is measured.
+- **Measured, for four kinds of particle: one for one.** One per cent more coat makes the tau heavier by {g_tau} per cent, the muon by {g_muon}, the bottom quark by {g_bottom} and the top quark by {g_top}, each give or take 0.12, and 0.25 for the muon.
+- **For the electron nobody has measured it.** Its answer could be 240 times as strong as expected. **So what follows for the electron is a conclusion from likeness, and not a measurement.**
+- **The coat cannot do both jobs.** An electron is light because its halves hardly meet. In this lane's three pictures something holds them apart: a layer, two depths, or the two sides of a boundary. If that something were also the coat's work, one per cent more coat would change the tau's weight by {tl}, {td} or {ts} per cent, and the muon's by {ml}, {md} or {ms}. That is out by more than {least} times the uncertainty. In the lane's picture of a layer all kinds share the same one, so what the tau and the muon say of it counts for the electron as well. Its own answer then lies between {y0} and {y1}. The one way round is a layer whose thickness follows the coat in exact balance, and faster than at {W_tau} GeV (section 6).
+- *In circuit words:* put a small ripple on the supply rail. A load that follows one to one is a resistor. One that follows four or fourteen times as strongly is a junction with its barrier fed from the same rail. The tau and the muon are resistors. Whatever makes the electron's share so small is not fed from that rail.
+- **One bite at a time.** What the coat gives these particles is neither what a break in it would cost, which goes by the square of its level or by a higher power, nor several of its units at once.
+- **Two more things that are not the coat's work.** It does not hide the twins: twins of the quarks that got their weight from the coat would show the Higgs particle {six} times as often as it is seen, whatever they weigh above the top quark. And it does not set the electron's charge: one per cent more coat changes 1/137 by less than a hundredth of a per cent, and the weights of the W and the top quark account for that by themselves (*standard*).
+- **Of the seven fixed lines five hold.** Q848 and Q849 fail in their last clause, both because I forgot that a rate does not tell the sign. Most of this is arithmetic on published numbers. What could have gone otherwise is Q843, Q844 and the single window of Q846.
+- **This is no support for our layer.** Any medium whose parts take no notice of the coat passes, and so does the textbook. It says what the layer may not be made of.
+
+In standard words: the Yukawa modifiers $\kappa_f=\partial\ln m_f/\partial\ln v$ are 1 within errors for $t$, $b$, $\tau$ and $\mu$. If the overlap of the two chiral modes depended on $v$, $\kappa_f=1+a\ln(v/m_f)$ with $a$ of order one, which is excluded. A lattice wall, a split-fermion or a layered origin of the Yukawa hierarchy has to be blind to $v$ at the level of 3 per cent per unit of $\ln v$. Mirror fermions must not be chiral under $v$. $\kappa_e$ is open below 240.
+
+![By how many per cent each weight changes for one per cent more coat](2026-12-23_spherical-voxel-working-scripts/gain/how_each_weight_answers.png)
+
+**Words and quantities.** The **coat** is what is in step everywhere and takes up the weak force's label when a left half turns into a right one (*standard:* the Higgs field); its **level** is 174.1 GeV. The **layer** is section 9DJ's skin between voxel and gap. This lane has at times called that the coat as well. A **ripple** is a small swing of the coat's level, everywhere alike. The **gain** of a particle is by how many per cent its weight changes when the level changes by one per cent. The **joint** is where the coat takes hold of both halves. **Nepers** are the natural logarithm of level over weight, 12.7 for the electron, 7.4 for the muon, 4.6 for the tau, 3.7 for the bottom quark. A **sheet's store** is what it costs to hold a wave there, in hops.
+
+## 2. The fixed lines and what became of them
+
+{LINES}
+
+*Could have gone otherwise:* Q843, the size of a in Q844, and that Q846 leaves no second window. The rest is a formula or arithmetic.
+
+## 3. What is measured
+
+| | nepers | rate over the expected one | gain | uncertainty from the rate alone | the wider one that I use |
+|---|---|---|---|---|---|
+{MEASURED}
+| electron | 12.7 | under 57,000 | under 240 | | |
+
+- **The rates** are averages as they stand in 2026 (*published*). A rate goes by the square of the gain. So it gives the gain up to its sign, if as many Higgs particles are made and they last as long as expected.
+- **The wider uncertainty** is that of the two experiments when they leave all links free, 5 to 12 per cent for the first three and 20 to 25 for the muon. I use the larger ends.
+- **The W and the Z** follow the coat one for one as well. For the Z that is known to 4 per cent from its rate, 1.02 ± 0.08 of the expected one, and the W lies within the experiments' 5 to 12 (*published*). So it is one coat that gives the W its weight and turns the halves of the tau and the muon.
+- **How much of a weight may be something else's work,** in per cent and at 95 in 100: {o_tau} for the tau, {o_bottom} for the bottom quark and {o_muon} for the muon.
+
+## 4. The link is the slope, also on our sheets
+
+What an experiment sees is a ripple that turns into a pair. The question is whether that goes by the slope of the weight, when the weight comes about by way of many heavy levels. I worked it on the two depths of section 9DH, with both strands, the joint and the twins' partners in one matrix of 1,380 numbers.
+
+| two stores differ by | weight, in hops | ripple, in hops | the coat only joins | it also makes the stores' difference | it also makes the step from sheet to sheet |
+|---|---|---|---|---|---|
+{LINK}
+
+*The last three columns:* the link as the ripple sees it, over the slope of the weight.
+
+- **On the net it departs by {k0} to {k1} of the ripple's square,** the ripple counted in hops. The real ripple is some $3\times10^{-10}$ of a hop. At nearly a whole hop the light levels run into the others and the rule is gone.
+- **In smooth depth it is exact, for a ripple as quick as you like** (*added after,* with scripts that share nothing with the lane's): to {smooth} parts in a million for ripples from a thousandth to {top} times the next level. The reason is simple. Moving along the boundary and being joined across it are at right angles to each other, so a light level and its mirror level keep to themselves.
+- **So my test note asked too much** when it said that what makes a weight has to be quick against the ripple. The heavy levels need not be. Only what has to *move* in the medium needs time, and that is section 6.
+- **A strong coat is not one for one.** With a coat of a tenth of a hop the gain is {strong} and not 1, because such a coat pushes the halves about itself. Ours is at $4\times10^{-10}$.
+
+## 5. If the coat also held the halves apart
+
+Each kind of particle has its own setting in each picture, as the lane's notes have it. Then the dial that decides was tied to the coat, one to one.
+
+| | electron | muon | tau | bottom quark | nepers times |
+|---|---|---|---|---|---|
+{WALLS}
+| **measured** | under 240 in size | {g_muon} ± 0.25 | {g_tau} ± 0.12 | {g_bottom} ± 0.12 | |
+
+- **An exponential gives itself away.** The gain is one, for the joint, plus or minus the nepers, once or twice over. The factors in front of the exponential add 2 to 22 per cent to that.
+- **The top quark says nothing here.** Hardly anything holds its halves apart, so its gain is 1 either way.
+- **A coat that a bend switches on** (section 9DH) answers one for one as well, as long as the bend takes no notice of the coat: the weight there is the coat's level times the bend (*by head*). A bend or a miss by itself has no coat in it and a gain of 0. That is off by {z_tau} uncertainties for the tau, {z_bottom} for the bottom quark and {z_muon} for the muon.
+- **One common share.** If the nepers of the tau, the muon and the bottom quark follow the coat by one share $q$, the measured gains leave $q$ between {q0} and {q1}. There is no second window between $-1$ and 1: the next best place, with the sign of the tau's gain turned round, is worse by {chi} units of chi squared ({chi2} if the bottom quark is taken at 2.8 GeV, its weight at the ripple's own rate). With the uncertainties of the rates alone the window is {n0} to {n1}.
+- **So an electron of the same make** has a gain between {e0} and {e1}, or {en0} to {en1} with the smaller uncertainties.
+
+**For the lane that works on the electron's weight: how far each dial may follow the coat.** In per cent for each per cent of the coat's level, at 95 in 100, from the tau, the muon and the bottom quark together.
+
+| picture | dial | 1 per cent of it changes the weight of tau, muon, electron by, per cent | it may follow the coat by |
+|---|---|---|---|
+{DIALS}
+
+*The layer is taken flat here.* On the net with its necks the electron's weight answers its cost by 7.9 per cent and not by {flat} (section 9DJ), so there the last column is stricter.
+
+## 6. A way round, and why the coat cannot take it
+
+- **If the coat made both the loss and the thickness,** and the one fell as the other rose, the nepers would stay and a slow change would leave the gain at 1. That is so in any medium in which the coat's level is the only scale there is.
+- **But the ripple is not slow for such a thing.** A thickness has to move. If it can follow at a rate $W$, the gain at the ripple's rate $w$ is $1+S\,w^2/(W^2-w^2)$, with $S$ the nepers. To stay within 12 per cent the tau asks for $W$ above {W_tau} GeV, {Wx} times the ripple's own rate. The bottom quark asks for {W_bottom} and the muon for {W_muon}.
+- **A wall that the coat's own stiffness holds is slower than that.** The plain textbook wall has one swing of its own, at 0.87 of the ripple's rate (*published*). It would give the tau {k_tau} and the muon {k_muon}.
+- **What is left open:** a wall whose parts are the voxel's and only tied to the coat's level, in exact balance and quick. I see nothing that would hold such a balance to 3 per cent.
+
+## 7. The twins and the charge
+
+- **The twins.** *Standard:* two gluons make a Higgs particle by way of every heavy quark whose weight hangs on the coat, and each adds the same, whatever it weighs. That is how a fourth family was ruled out in 2012. The ripple does not see a hand, so the unseen twins of the quarks would count alike (*mine*). All six would make 49 times as many. Allowing for the shorter life, the Higgs particle would be seen {six} times as often. One alone gives {onetwin}. Seen are 1.01 ± 0.06 of the expected number.
+- **So section 9HC's verdict holds at any weight.** There the coat could make the twins 360 GeV heavy at most, 522 or 657 if the sum is cut lower, and about 1,000 were asked for. Now it does not matter how heavy: the gains of all heavy twins with color add up to between {x0} and {x1}.
+- **The clause that failed.** A sum near $-2$ gives the same rate, since only the square is seen. I had not said so. Two flashes of light speak against it. They would come {f1} times as often as expected if all six twins share the $-2$, and {f2} times at the least, if only the down kinds have it. Seen are 1.10 ± 0.06. A twin whose weight *is* the coat's work has a gain of 1 and not of $-1/3$.
+- **The charge.** One per cent more coat makes the W and the top quark heavier, and that changes 1/137 by {ppm} parts in a million (*standard*). It is seen as two flashes of light. What is measured leaves {l0} to {l1} parts in a million for any other way in which the coat could have a hold on 1/137. *The clause that failed, again the sign:* {m0} to {m1} parts in a million would do as well, just enough to turn the whole effect round.
+- **So whatever sets 1/137 in a medium, it is not the coat.** On this branch that is light's stiffness and the lanes on a contact. They have to stay as they are while the coat ripples.
+
+## 8. What is measured on the electron itself
+
+- **Its answer is under 240 times the coat's change.** Small as this knowledge is, it says something. The electron's weight is not the small rest of two parts that nearly cancel, one the coat's and one not, if either is heavier than {trim} GeV (*arithmetic*).
+- **The turn's place in its cycle does not shift.** If the ripple also moved the point in the cycle at which left turns into right, the electron would have an electric moment. The published limit on that moment leaves a part of {phase} for a gain that is a quarter of a cycle off (*arithmetic,* from a published count of 2015 and the limit of 2023, all else as in the textbook). So for the electron the place is known {times} times better than the size.
+- **The W grips electron, muon and tau alike,** to 1 or 2 parts in 1,000 (*published*). That is the best sign that they are of one make. It says nothing on where their unlike weights come from.
+- **What would settle it.** A machine built to make Higgs particles out of electron pairs could see an answer of 1.6 (*published* estimate). That would tell 1 from {el}, {ed} and {es} at once.
+
+## 9. What this says about an electron
+
+**The coat turns the electron's left half into its right half, one bite at a time, and it is not what keeps the two apart.** The first half of that sentence is measured for the electron's heavier brothers. The second follows from the same measurement in each of the three pictures this lane has. For the electron both rest on its being made as they are.
+
+- ***Grant's* coat,** 2026-12-24, 04:49Z: "would evenly coat every single voxel and port out there, right? So it would be continuous." This lane has used the word for two things: the stuff in step, and the skin between voxel and gap that keeps the halves apart. **By the measurements they are two stuffs,** but for the way round in section 6, which would need a skin quicker than {W_tau} GeV. That is question 135.
+- **The break in it,** same minute: "for a soliton to form, it would have to be a discontinuity in that. Something has to break that surface of superconduction." What flows round a break of a size that the voxel sets costs the square of the coat's level, and what is missing in it the fourth power, so such a weight would have a gain of 2 to 4. For the tau and the bottom quark that is out by {b2} times the uncertainty and more, for the muon by {m2} for a gain of 2 and by more for the rest. For the electron the ripple does not rule it out. Sections 9GE and 9HD do, on other grounds. The one knot whose size the coat sets by itself would weigh 9.1 TeV (*published*), some 18 million electrons.
+- **What the small number is.** The electron's share of the coat's level, $2.9\times10^{-6}$, is a pure number that does not know the coat's level. So it is made where the coat's level counts for nothing. The voxel's own scale is such a place, $2\times10^{9}$ times above. That fits this lane, and it fits the textbook, which puts the number in by hand.
+
+## 10. What it does not give
+
+- **What holds the halves apart.** Only what it is not made of.
+- **Anything measured on the electron's own answer** below 240.
+- What the coat is, why its level is 174 GeV, why its ripple weighs 125 GeV.
+- A test of the voxel. Everything a voxel does is three billion times too quick for the ripple to notice.
+
+## 11. How it was checked
+
+- **The link,** once on the lane's sheets and once in smooth depth with scripts of their own.
+- **The three pictures,** by hand formulas: the layer from the integral of its loss, the two depths from two bell curves, the two sides from the integral of the loss. The factor before the nepers comes out as {a_l}, {a_d} and {a_s} for the tau, against {b_l}, {b_d} and {b_s}.
+- **The window for q** by least squares on paper: {f0} to {fz}.
+- **Two flashes of light:** the textbook's sum gives a width of {w} keV, the published share {wp}.
+- Nobody independent has checked any of it.
+
+## 12. Question 135, for Grant, and what I would do next
+
+**Which of the two is your coat: the stuff that is in step everywhere, or the skin between voxel and gap?** The measurements say that they are two things. I would keep the word for the stuff in step, since that is what *Grant* described, and call the other one the layer.
+
+**Next** I would ask what the coat at 174 GeV can be made of on this branch's voxels, now that its list of duties is measured: turn left into right one unit at a time, give the W and the Z their weight with the same level, and leave 1/137, the layer and the twins alone. Section 9GH has a coat that voxels make by themselves, but that is the strong one at the voxel's own scale. It says of the faint one that it "is as open as before".
+
+## 13. Files
+
+In `research/2026-12-23_spherical-voxel-working-scripts/gain/`: gn_link.py (Q843), gn_walls.py (Q844), gn_paper.py with sm.json (Q845 to Q849 and the list of dials), gn_check.py (second ways), gn_picture.py, gn_mknote.py with gn_note_template.txt (this note; it checks every verdict before writing it), gn_mkprereg.py with its template. Outputs in `out/`. All of it takes under two minutes.
+
+## 14. Sources
+
+From the branch:
+
+{SOURCES}
+
+Published, through a page reader that works from stored copies:
+
+{PUBLISHED}

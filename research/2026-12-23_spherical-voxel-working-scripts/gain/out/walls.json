@@ -1,0 +1,154 @@
+{
+ "cost of the layer": 0.009005309122427136,
+ "level": 174.1,
+ "kinds": {
+  "electron": {
+   "nepers": 12.738772869331344,
+   "layer": {
+    "setting": 4.000000000000004,
+    "wave's loss": -13.208594086622039,
+    "what the state between costs": 3.330265572085202,
+    "thickness": -13.208594086586512,
+    "second way, wave's loss": -13.20850487073963,
+    "gain if the coat makes it": -12.208594086622039,
+    "a": -1.036881199006365,
+    "a, second way": -1.0368741955152656
+   },
+   "depths": {
+    "setting": 0.24959758430471046,
+    "difference of the stores": -26.72754666123364,
+    "both stores alike": -12.603649977975866,
+    "port step": -0.069414072453975,
+    "step that crosses": 12.25989891753276,
+    "second way, difference of the stores": -27.660664184144114,
+    "gain if the coat makes it": -25.72754666123364,
+    "a": -2.0981256935336634,
+    "a, second way": -2.171375882738069
+   },
+   "sides": {
+    "setting": 0.0035516910618605675,
+    "sheets between half and boundary": 11.731500837474139,
+    "slope of the store": 12.950929364260919,
+    "all stores alike": 134.4092147937283,
+    "port step": -28.096156103208806,
+    "step that crosses": 16.65696418225203,
+    "nepers by the integral": 12.521675629542639,
+    "second way, slope of the store": 13.021683977332012,
+    "gain if the coat makes it": 13.950929364260919,
+    "a": 1.0166543902702232,
+    "a, second way": 1.0222086625535005
+   }
+  },
+  "muon": {
+   "nepers": 7.407173877045991,
+   "layer": {
+    "setting": 2.397789485574026,
+    "wave's loss": -8.062520487814739,
+    "what the state between costs": 2.001902406873687,
+    "thickness": -8.062520487814739,
+    "second way, wave's loss": -8.062310609491446,
+    "gain if the coat makes it": -7.062520487814739,
+    "a": -1.0884745817564232,
+    "a, second way": -1.0884462472894894
+   },
+   "depths": {
+    "setting": 0.19254977328627432,
+    "difference of the stores": -15.414545927919686,
+    "both stores alike": -7.3144310947269355,
+    "port step": -0.03627324898125207,
+    "step that crosses": 7.269958596147096,
+    "second way, difference of the stores": -15.673181399216583,
+    "gain if the coat makes it": -14.414545927919686,
+    "a": -2.0810293080452253,
+    "a, second way": -2.1159461974810707
+   },
+   "sides": {
+    "setting": 0.005967695212912694,
+    "sheets between half and boundary": 6.982036645656728,
+    "slope of the store": 7.8192575472571395,
+    "all stores alike": 76.3900171629508,
+    "port step": -14.980993253901959,
+    "step that crosses": 8.105702984933231,
+    "nepers by the integral": 7.452311457987074,
+    "second way, slope of the store": 7.952316426198713,
+    "gain if the coat makes it": 8.81925754725714,
+    "a": 1.0556330493993331,
+    "a, second way": 1.0735965643849754
+   }
+  },
+  "tau": {
+   "nepers": 4.584742690611626,
+   "layer": {
+    "setting": 1.5631804343857094,
+    "wave's loss": -5.304131784504176,
+    "what the state between costs": 1.3056657624099788,
+    "thickness": -5.304131784504176,
+    "second way, wave's loss": -5.305361877740781,
+    "gain if the coat makes it": -4.304131784504176,
+    "a": -1.1569093714606218,
+    "a, second way": -1.1571776729378505
+   },
+   "depths": {
+    "setting": 0.1527891945547839,
+    "difference of the stores": -9.478077612197168,
+    "both stores alike": -4.514854362113241,
+    "port step": -0.022460989002676523,
+    "step that crosses": 4.548029236352501,
+    "second way, difference of the stores": -9.546883002544012,
+    "gain if the coat makes it": -8.478077612197168,
+    "a": -2.067308516921971,
+    "a, second way": -2.082315987349426
+   },
+   "sides": {
+    "setting": 0.009151859231292038,
+    "sheets between half and boundary": 4.5528089553869,
+    "slope of the store": 5.09710513439394,
+    "all stores alike": 46.008538614029135,
+    "port step": -8.21004509869436,
+    "step that crosses": 3.742199410400096,
+    "nepers by the integral": 4.859463229165652,
+    "second way, slope of the store": 5.359466468811226,
+    "gain if the coat makes it": 6.09710513439394,
+    "a": 1.1117538056893577,
+    "a, second way": 1.1689786822248573
+   }
+  },
+  "bottom": {
+   "nepers": 3.728601154314082,
+   "layer": {
+    "setting": 1.3127204004280915,
+    "wave's loss": -4.551152840441909,
+    "what the state between costs": 1.1278666024459099,
+    "thickness": -4.551152840441909,
+    "second way, wave's loss": -4.554484715365416,
+    "gain if the coat makes it": -3.551152840441909,
+    "a": -1.2206059731478962,
+    "a, second way": -1.2214995723250708
+   },
+   "depths": {
+    "setting": 0.13823306871750796,
+    "difference of the stores": -7.687970617498598,
+    "both stores alike": -3.665679621388005,
+    "port step": -0.01881142407569586,
+    "step that crosses": 3.7108991182041757,
+    "second way, difference of the stores": -7.721832967565164,
+    "gain if the coat makes it": -6.687970617498598,
+    "a": -2.0618913901808535,
+    "a, second way": -2.070973174116737
+   },
+   "sides": {
+    "setting": 0.010876396106722763,
+    "sheets between half and boundary": 3.830925819344907,
+    "slope of the store": 4.32740550687186,
+    "all stores alike": 36.93434183428935,
+    "port step": -6.245921928578052,
+    "step that crosses": 2.4626378922314682,
+    "nepers by the integral": 4.0889576819912605,
+    "second way, slope of the store": 4.588960407965442,
+    "gain if the coat makes it": 5.32740550687186,
+    "a": 1.1605975881504373,
+    "a, second way": 1.230745852946997
+   }
+  }
+ }
+}

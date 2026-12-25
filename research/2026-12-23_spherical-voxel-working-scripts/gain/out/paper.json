@@ -1,0 +1,377 @@
+{
+ "gains": {
+  "tau": {
+   "gain": 0.9539392014169457,
+   "from the rate alone": 0.04717281765248632,
+   "with all links free": 0.12,
+   "off 1, in the wider uncertainty": -0.3838399881921195
+  },
+  "bottom": {
+   "gain": 0.9695359714832658,
+   "from the rate alone": 0.05672816854423364,
+   "with all links free": 0.12,
+   "off 1, in the wider uncertainty": -0.2538669043061187
+  },
+  "muon": {
+   "gain": 1.1445523142259597,
+   "from the rate alone": 0.12668708821585048,
+   "with all links free": 0.25,
+   "off 1, in the wider uncertainty": 0.5782092569038388
+  },
+  "top": {
+   "gain": 0.9539392014169457,
+   "from the rate alone": 0.09958705948858224,
+   "with all links free": 0.12,
+   "off 1, in the wider uncertainty": -0.3838399881921195
+  }
+ },
+ "balance": {
+  "rate at which the thickness has to follow, GeV": {
+   "tau": 783.4995649243792,
+   "muon": 692.5094349857945,
+   "bottom": 708.6344709782344
+  },
+  "over the ripple's": {
+   "tau": 6.26148457543658,
+   "muon": 5.534319787307557,
+   "bottom": 5.663186054329373
+  },
+  "gain with the plain wall's own swing": {
+   "electron": -49.955091477325354,
+   "muon": -28.62869550818395,
+   "tau": -17.338970762446497,
+   "bottom": -13.91440461725632
+  },
+  "gain if the thickness cannot follow at all": {
+   "electron": -11.738772869331344,
+   "muon": -6.407173877045991,
+   "tau": -3.584742690611626,
+   "bottom": -2.728601154314082
+  }
+ },
+ "one common make": {
+  "wide": {
+   "best": 0.0016400000000000858,
+   "least": 0.5372086176083417,
+   "windows": [
+    [
+     -0.032464999999999966,
+     0.035740000000000105
+    ]
+   ],
+   "least a tenth of the range or more away": 26.30794568568175,
+   "electron's gain": [
+    0.5447162576500965,
+    1.4135642612028416
+   ]
+  },
+  "narrow": {
+   "best": 0.003695000000000004,
+   "least": 2.3092049378402253,
+   "windows": [
+    [
+     -0.011259999999999937,
+     0.018645000000000023
+    ]
+   ],
+   "least a tenth of the range or more away": 108.78577837357548,
+   "electron's gain": [
+    0.7624855798513168,
+    1.1434385825086701
+   ]
+  },
+  "bottom quark at 2.8 GeV": {
+   "best": 0.0017800000000001148,
+   "least": 0.5349429852546154,
+   "windows": [
+    [
+     -0.031244999999999967,
+     0.034804999999999975
+    ]
+   ],
+   "least a tenth of the range or more away": 18.42048559602658
+  }
+ },
+ "the electron's own limit": 239.73165074269207,
+ "other gains": {
+  "tau": {
+   "0": -7.949493345141214,
+   "2": 8.717173321525452,
+   "3": 17.05050665485879,
+   "4": 25.383839988192122
+  },
+  "muon": {
+   "0": -4.578209256903839,
+   "2": 3.421790743096161,
+   "3": 7.421790743096161,
+   "4": 11.42179074309616
+  },
+  "bottom": {
+   "0": -8.079466429027216,
+   "2": 8.587200237639452,
+   "3": 16.920533570972786,
+   "4": 25.25386690430612
+  },
+  "top": {
+   "0": -7.949493345141214,
+   "2": 8.717173321525452,
+   "3": 17.05050665485879,
+   "4": 25.383839988192122
+  }
+ },
+ "part of the weight that does not hang on the coat, at 95 in 100": {
+  "tau": [
+   -0.18913488141694565,
+   0.28125647858305436
+  ],
+  "muon": [
+   -0.6345433142259598,
+   0.3454386857740403
+  ],
+  "bottom": [
+   -0.20473165148326575,
+   0.26565970851673426
+  ],
+  "top": [
+   -0.18913488141694565,
+   0.28125647858305436
+  ]
+ },
+ "twins": {
+  "share of gluon fusion": 0.8705,
+  "decays to two gluons": 0.0818,
+  "rate through gluons, one and six": [
+   4,
+   49
+  ],
+  "seen as often, one": 2.8998715272201703,
+  "seen as often, six": 8.68463786943813,
+  "made by the other roads, over the expected, six": 0.2029879831113998,
+  "sum of the gains, windows": [
+   [
+    -2.07537,
+    -1.9392699999999998
+   ],
+   [
+    -0.06073999999999957,
+    0.07536000000000032
+   ]
+  ]
+ },
+ "light": {
+  "W": -8.329178873097153,
+  "top": 1.8354439121391128,
+  "sum": -6.49373496095804,
+  "1 per cent of coat changes 1/137 by, parts in a million": 75.41886991060852,
+  "for a very slow ripple": 60.65139719899506,
+  "width to two flashes of light, keV": 9.1425611588889,
+  "left for another way, parts in a million, at 95 in 100": [
+   -0.5470675413692128,
+   7.909283882631831
+  ],
+  "largest power of the coat's level in 1/137": 0.0007909283882631831
+ },
+ "dials": {
+  "layer: wave's loss": {
+   "slopes": {
+    "tau": -5.304131784504176,
+    "muon": -8.062520487814739,
+    "bottom": -4.551152840441909,
+    "electron": -13.208594086622039
+   },
+   "window": [
+    [
+     -0.02764830183525141,
+     0.031231548543729504
+    ]
+   ],
+   "gain of the tau if it follows one to one": -4.304131784504176,
+   "off by, uncertainties": 27.918271525726926,
+   "gain of the muon": -7.062520487814739,
+   "muon off by": 23.671872694355116
+  },
+  "layer: what the state between costs": {
+   "slopes": {
+    "tau": 1.3056657624099788,
+    "muon": 2.001902406873687,
+    "bottom": 1.1278666024459099,
+    "electron": 3.330265572085202
+   },
+   "window": [
+    [
+     -0.12623242728132889,
+     0.11195101181280553
+    ]
+   ],
+   "gain of the tau if it follows one to one": 2.305665762409979,
+   "off by, uncertainties": 11.264388008275278,
+   "gain of the muon": 3.001902406873687,
+   "muon off by": 7.429400370590909
+  },
+  "layer: thickness": {
+   "slopes": {
+    "tau": -5.304131784504176,
+    "muon": -8.062520487814739,
+    "bottom": -4.551152840441909,
+    "electron": -13.208594086586512
+   },
+   "window": [
+    [
+     -0.02764830183525141,
+     0.031231548543729504
+    ]
+   ],
+   "gain of the tau if it follows one to one": -4.304131784504176,
+   "off by, uncertainties": 27.918271525726926,
+   "gain of the muon": -7.062520487814739,
+   "muon off by": 23.671872694355116
+  },
+  "depths: difference of the stores": {
+   "slopes": {
+    "tau": -9.478077612197168,
+    "muon": -15.414545927919686,
+    "bottom": -7.687970617498598,
+    "electron": -26.72754666123364
+   },
+   "window": [
+    [
+     -0.01570789052964841,
+     0.017252211076702773
+    ]
+   ],
+   "gain of the tau if it follows one to one": -8.478077612197168,
+   "off by, uncertainties": 62.70115342316853,
+   "gain of the muon": -14.414545927919686,
+   "muon off by": 53.079974454774906
+  },
+  "depths: both stores alike": {
+   "slopes": {
+    "tau": -4.514854362113241,
+    "muon": -7.3144310947269355,
+    "bottom": -3.665679621388005,
+    "electron": -12.603649977975866
+   },
+   "window": [
+    [
+     -0.032975907063214294,
+     0.03626939628855769
+    ]
+   ],
+   "gain of the tau if it follows one to one": -3.5148543621132413,
+   "off by, uncertainties": 21.340959672469133,
+   "gain of the muon": -6.3144310947269355,
+   "muon off by": 20.679515122003902
+  },
+  "depths: port step": {
+   "slopes": {
+    "tau": -0.022460989002676523,
+    "muon": -0.03627324898125207,
+    "bottom": -0.01881142407569586,
+    "electron": -0.069414072453975
+   },
+   "window": null,
+   "gain of the tau if it follows one to one": 0.9775390109973234,
+   "off by, uncertainties": 0.19666507983648146,
+   "gain of the muon": 0.9637267510187479,
+   "muon off by": 0.7233022528288471
+  },
+  "depths: step that crosses": {
+   "slopes": {
+    "tau": 4.548029236352501,
+    "muon": 7.269958596147096,
+    "bottom": 3.7108991182041757,
+    "electron": 12.25989891753276
+   },
+   "window": [
+    [
+     -0.03616733115087467,
+     0.03271545454551139
+    ]
+   ],
+   "gain of the tau if it follows one to one": 5.548029236352501,
+   "off by, uncertainties": 38.284083624462966,
+   "gain of the muon": 8.269958596147095,
+   "muon off by": 28.50162512768454
+  },
+  "sides: slope of the store": {
+   "slopes": {
+    "tau": 5.09710513439394,
+    "muon": 7.8192575472571395,
+    "bottom": 4.32740550687186,
+    "electron": 12.950929364260919
+   },
+   "window": [
+    [
+     -0.032481344739577145,
+     0.02886719085997863
+    ]
+   ],
+   "gain of the tau if it follows one to one": 6.09710513439394,
+   "off by, uncertainties": 42.859716108141626,
+   "gain of the muon": 8.81925754725714,
+   "muon off by": 30.69882093212472
+  },
+  "sides: all stores alike": {
+   "slopes": {
+    "tau": 46.008538614029135,
+    "muon": 76.3900171629508,
+    "bottom": 36.93434183428935,
+    "electron": 134.4092147937283
+   },
+   "window": [
+    [
+     -0.0035309587563598435,
+     0.0032405412276836076
+    ]
+   ],
+   "gain of the tau if it follows one to one": 47.008538614029135,
+   "off by, uncertainties": 383.7883284384349,
+   "gain of the muon": 77.3900171629508,
+   "muon off by": 304.98185939489935
+  },
+  "sides: port step": {
+   "slopes": {
+    "tau": -8.21004509869436,
+    "muon": -14.980993253901959,
+    "bottom": -6.245921928578052,
+    "electron": -28.096156103208806
+   },
+   "window": [
+    [
+     -0.01826514406371088,
+     0.019143256734683034
+    ]
+   ],
+   "gain of the tau if it follows one to one": -7.21004509869436,
+   "off by, uncertainties": 52.134215810645124,
+   "gain of the muon": -13.980993253901959,
+   "muon off by": 51.345763758703995
+  },
+  "sides: step that crosses": {
+   "slopes": {
+    "tau": 3.742199410400096,
+    "muon": 8.105702984933231,
+    "bottom": 2.4626378922314682,
+    "electron": 16.65696418225203
+   },
+   "window": [
+    [
+     -0.03899846818808694,
+     0.04027904804887067
+    ]
+   ],
+   "gain of the tau if it follows one to one": 4.7421994104000955,
+   "off by, uncertainties": 31.568835074859585,
+   "gain of the muon": 9.105702984933231,
+   "muon off by": 31.844602682829084
+  }
+ },
+ "the turn's place, electron": {
+  "part a quarter of a cycle off, under": 0.0008011494252873565
+ },
+ "rates": {
+  "ripple, times a second": 3.0256299392967474e+25,
+  "ripple over the electron's turning": 244873.3015987606,
+  "voxel at 5e-28 m over the ripple": 3153951576.7601695
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "from": "Particle Data Group, review of the Higgs boson, 2026, tables 11.1 and 11.2, for 125 GeV and 13 TeV",
+ "made, pb": {"gluon fusion": 48.4, "vector boson fusion": 3.81, "with a W": 1.38, "with a Z": 0.893, "with a top pair": 0.531, "all": 55.6},
+ "share of gluon fusion": 0.8705,
+ "decays to two gluons": 0.0818,
+ "decays to a muon pair": 2.18e-4,
+ "decays to two flashes of light": 2.27e-3
+}
