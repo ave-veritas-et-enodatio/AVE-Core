@@ -1,0 +1,50 @@
+{
+ "Q740": {
+  "start: distance, m, and one over the strands' strength": [
+   3.886234541068673e-30,
+   38.60557770217179
+  ],
+  "no ground, takes hold at, m": 5.3389546795536455e-21,
+  "first order only": 1.6210977126511657e-20,
+  "where the strength reaches 0.5, 2 and 3": [
+   3.508445713240986e-21,
+   6.287526910107469e-21,
+   6.5479138738891844e-21
+  ],
+  "with the ground, the three phases, m": 3.7462063369726637e-16,
+  "with the strong push at the ends of what is measured, 0.1171 and 0.1189": [
+   3.9055884547072345e-16,
+   3.5957611230893663e-16
+  ],
+  "first order only, three phases": 6.889085393541968e-16,
+  "where that strength reaches 0.5, 2 and 3": [
+   2.265315848998452e-16,
+   4.562408401886227e-16,
+   4.792401349940253e-16
+  ]
+ },
+ "Q741": {
+  "voltage on its own grain, for one unit": 0.2527310098587,
+  "in units of hbar c over a": {
+   "two like ends on the neutral, the filling's own pairs": 0.049222121691350214,
+   "of it the strands' and the labels' part": [
+    0.030849605076435194,
+    0.01837251661491502
+   ],
+   "two unlike ends, strands and labels odd": -0.10653355830547037,
+   "like strands, labels odd": -0.024267944768309867,
+   "unlike strands, labels even": -0.0330434918458103,
+   "an end with a mirrored end of the other hand": -0.15424802538217597
+  },
+  "asked for by section 9CE, hbar v over a": {
+   "cheap side": 7.280512969724976,
+   "dear side": 9.722484270635968
+  },
+  "too weak by": {
+   "two unlike ends, strands and labels odd": 68.34009006672905,
+   "like strands, labels odd": 300.00533787402486,
+   "unlike strands, labels even": 220.3312229741875,
+   "an end with a mirrored end of the other hand": 47.20004001144426
+  }
+ }
+}

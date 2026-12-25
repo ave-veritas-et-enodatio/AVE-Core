@@ -1,0 +1,18 @@
+{
+ "bonds": 496,
+ "largest miss between the two reckonings": 1.9539925233402755e-14,
+ "like pairs as an average of the four loads without a direction, with the shares 1/8, 1/8, 3/8, 3/8": [
+  1.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "media tried here": 40,
+ "first": {
+  "loads: strands alike, labels differ, spin 0": 12,
+  "loads: strands differ, labels alike, spin 0": 7,
+  "loads: strands alike, labels alike, spin 0": 10,
+  "loads: strands alike, labels alike, spin 1": 9,
+  "loads: strands alike, labels differ, spin 1": 2
+ }
+}

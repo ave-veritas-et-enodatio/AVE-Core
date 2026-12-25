@@ -1,0 +1,25 @@
+{
+ "points a side": 8,
+ "cheap side": {
+  "cost of an end, counted from the frames' own zero": 33.58033497712358,
+  "the filling no longer holds itself from a pull of": 0.3375645377464112,
+  "ends on a grain there and without a pull": [
+   35.54700368705171,
+   2.6596889692899297
+  ],
+  "a grain with all 384 places taken has less energy from a pull of": 0.17535447149590408,
+  "ends on a grain just before": 3.5098528799023976,
+  "the same for one kind, about": 1.3991806240468156
+ },
+ "dear side": {
+  "cost of an end, counted from the frames' own zero": 34.73684404581253,
+  "the filling no longer holds itself from a pull of": 0.5200553935145296,
+  "ends on a grain there and without a pull": [
+   4.458105871926761,
+   1.7025799805608983
+  ],
+  "a grain with all 384 places taken has less energy from a pull of": 0.18133788865701161,
+  "ends on a grain just before": 1.8792491542578083,
+  "the same for one kind, about": 1.4473685019088556
+ }
+}

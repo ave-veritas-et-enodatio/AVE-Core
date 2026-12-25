@@ -1,0 +1,399 @@
+{
+ "waves held by one partner": [
+  2
+ ],
+ "and both alike, whatever the direction, to": 5.551115123125783e-16,
+ "lowest": {
+  "0.1, size 0.1": {
+   "on each strand": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 9,
+   "labels over strands": 0.1,
+   "size": 0.1,
+   "least cost, hbar c over a": 0.00432978201722054,
+   "a chance direction costs more by, part of it": 6.984268985421593e-05
+  },
+  "0.1, size 1": {
+   "on each strand": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 9,
+   "labels over strands": 0.1,
+   "size": 1.0,
+   "least cost, hbar c over a": 0.42630861931647246,
+   "a chance direction costs more by, part of it": 0.005515696210832699
+  },
+  "0.1, size 5": {
+   "on each strand": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 9,
+   "labels over strands": 0.1,
+   "size": 5.0,
+   "least cost, hbar c over a": 8.814088621391058,
+   "a chance direction costs more by, part of it": 0.06372252940799528
+  },
+  "0.3, size 0.1": {
+   "on each strand": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 9,
+   "labels over strands": 0.3,
+   "size": 0.1,
+   "least cost, hbar c over a": 0.0046628255979151495,
+   "a chance direction costs more by, part of it": 6.835582429665088e-05
+  },
+  "0.3, size 1": {
+   "on each strand": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 9,
+   "labels over strands": 0.3,
+   "size": 1.0,
+   "least cost, hbar c over a": 0.45900700996980504,
+   "a chance direction costs more by, part of it": 0.005298407404006111
+  },
+  "0.3, size 5": {
+   "on each strand": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 9,
+   "labels over strands": 0.3,
+   "size": 5.0,
+   "least cost, hbar c over a": 9.48658257749028,
+   "a chance direction costs more by, part of it": 0.06043795445246691
+  },
+  "0.893, size 0.1": {
+   "on each strand": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 9,
+   "labels over strands": 0.8933266683346816,
+   "size": 0.1,
+   "least cost, hbar c over a": 0.005650712910291357,
+   "a chance direction costs more by, part of it": 7.576474264392452e-05
+  },
+  "0.893, size 1": {
+   "on each strand": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 9,
+   "labels over strands": 0.8933266683346816,
+   "size": 1.0,
+   "least cost, hbar c over a": 0.5550290952580357,
+   "a chance direction costs more by, part of it": 0.005838104961853663
+  },
+  "0.893, size 5": {
+   "on each strand": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 9,
+   "labels over strands": 0.8933266683346816,
+   "size": 5.0,
+   "least cost, hbar c over a": 11.268016672643316,
+   "a chance direction costs more by, part of it": 0.0621081749819119
+  },
+  "0.97, size 0.1": {
+   "on each strand": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 9,
+   "labels over strands": 0.97,
+   "size": 0.1,
+   "least cost, hbar c over a": 0.005778359546625497,
+   "a chance direction costs more by, part of it": 7.686982544208298e-05
+  },
+  "0.97, size 1": {
+   "on each strand": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 9,
+   "labels over strands": 0.97,
+   "size": 1.0,
+   "least cost, hbar c over a": 0.567338256123832,
+   "a chance direction costs more by, part of it": 0.005900180042176517
+  },
+  "0.97, size 5": {
+   "on each strand": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 9,
+   "labels over strands": 0.97,
+   "size": 5.0,
+   "least cost, hbar c over a": 11.480816805765926,
+   "a chance direction costs more by, part of it": 0.06233641815757873
+  },
+  "1.03, size 0.1": {
+   "on each strand": [
+    0.50007,
+    0.49993,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 12,
+   "labels over strands": 1.03,
+   "size": 0.1,
+   "least cost, hbar c over a": 0.005878237961139043,
+   "a chance direction costs more by, part of it": 8.158148681514099e-05
+  },
+  "1.03, size 1": {
+   "on each strand": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 9,
+   "labels over strands": 1.03,
+   "size": 1.0,
+   "least cost, hbar c over a": 0.5769556012290338,
+   "a chance direction costs more by, part of it": 0.00601040740188874
+  },
+  "1.03, size 5": {
+   "on each strand": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 9,
+   "labels over strands": 1.03,
+   "size": 5.0,
+   "least cost, hbar c over a": 11.645060605297092,
+   "a chance direction costs more by, part of it": 0.06347472231503914
+  },
+  "3, size 0.1": {
+   "on each strand": [
+    0.5,
+    0.5,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 12,
+   "labels over strands": 3.0,
+   "size": 0.1,
+   "least cost, hbar c over a": 0.009156196306936506,
+   "a chance direction costs more by, part of it": 0.00023127910963860465
+  },
+  "3, size 1": {
+   "on each strand": [
+    0.5,
+    0.5,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 12,
+   "labels over strands": 3.0,
+   "size": 1.0,
+   "least cost, hbar c over a": 0.8829600089349788,
+   "a chance direction costs more by, part of it": 0.014900208977477902
+  },
+  "3, size 5": {
+   "on each strand": [
+    0.5,
+    0.5,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 12,
+   "labels over strands": 3.0,
+   "size": 5.0,
+   "least cost, hbar c over a": 16.010829581278752,
+   "a chance direction costs more by, part of it": 0.11072176479932949
+  },
+  "10, size 0.1": {
+   "on each strand": [
+    0.5,
+    0.5,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 12,
+   "labels over strands": 10.0,
+   "size": 0.1,
+   "least cost, hbar c over a": 0.02078683341626525,
+   "a chance direction costs more by, part of it": 0.000758503854640491
+  },
+  "10, size 1": {
+   "on each strand": [
+    0.5,
+    0.5,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 12,
+   "labels over strands": 10.0,
+   "size": 1.0,
+   "least cost, hbar c over a": 1.8935233652695198,
+   "a chance direction costs more by, part of it": 0.039178791374466115
+  },
+  "10, size 5": {
+   "on each strand": [
+    0.5,
+    0.5,
+    0.0,
+    0.0
+   ],
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "carriers with weight": 12,
+   "labels over strands": 10.0,
+   "size": 5.0,
+   "least cost, hbar c over a": 26.85518149040977,
+   "a chance direction costs more by, part of it": 0.19114562809841806
+  }
+ },
+ "fixed directions, size 1, as measured": {
+  "one strand, one label, one hand": {
+   "cost": 0.5550290952580368,
+   "carriers with weight": 9
+  },
+  "one hand, two strands with unlike labels": {
+   "cost": 0.5553480250908698,
+   "carriers with weight": 12
+  },
+  "one strand, both hands": {
+   "cost": 0.5567575216625726,
+   "carriers with weight": 12
+  },
+  "two strands, both hands": {
+   "cost": 0.5588856786089638,
+   "carriers with weight": 16
+  }
+ },
+ "sum of the weights' fourth powers, one strand less two strands, in units of the strands' strength squared": {
+  "0.3": 0.5250000000000004,
+  "0.893": 0.08000499874898948,
+  "1": 0.0,
+  "3": -1.5000000000000036
+ },
+ "by head, 3/4 (1 - r)": {
+  "0.3": 0.5249999999999999,
+  "0.893": 0.08000499874898884,
+  "1": 0.0,
+  "3": -1.5
+ },
+ "one strand, one label, one hand whenever the strands push harder than the labels": true,
+ "two strands with unlike labels, on one hand, where the labels push three times as hard or more": true,
+ "one hand in all of them": true,
+ "the two push alike at, m (whole families only, first order)": 7.484396711229527e-32
+}

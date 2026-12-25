@@ -1,0 +1,43 @@
+{
+ "points a side": 10,
+ "cheap side": {
+  "ends on a grain, one kind": 0.33233519719516913,
+  "answer to an even cost": 0.15029207522946544,
+  "the same from the number of ends at two costs": 0.15029206949490614,
+  "largest answer": 0.15029207522946544,
+  "at the wave, over pi": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "smallest answer": 0.019795970837675456,
+  "pile up at a pull of": {
+   "1": 6.653710772661854,
+   "2": 3.326855386330927,
+   "4": 1.6634276931654635,
+   "8": 0.8317138465827317
+  },
+  "even pile-up alone at": 0.8317138465827317,
+  "pairs ask for": 7.280512969724976
+ },
+ "dear side": {
+  "ends on a grain, one kind": 0.21312725276496894,
+  "answer to an even cost": 0.05675505106225742,
+  "the same from the number of ends at two costs": 0.056755062100705134,
+  "largest answer": 0.05675505106225742,
+  "at the wave, over pi": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "smallest answer": 0.004503164799472279,
+  "pile up at a pull of": {
+   "1": 17.619577135135525,
+   "2": 8.809788567567763,
+   "4": 4.404894283783881,
+   "8": 2.2024471418919407
+  },
+  "even pile-up alone at": 2.2024471418919407,
+  "pairs ask for": 9.722484270635968
+ }
+}

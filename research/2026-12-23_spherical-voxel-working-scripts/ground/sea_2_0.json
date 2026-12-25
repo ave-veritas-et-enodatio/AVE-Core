@@ -1,0 +1,29 @@
+{
+ "times": 1.5,
+ "rows": [
+  {
+   "medium": [
+    2,
+    0
+   ],
+   "first": "loads: strands differ, labels alike, spin 0",
+   "energy": -0.6539968167514356,
+   "least without a direction": -0.6539968516031496,
+   "turns": 60,
+   "strands' turns kept on each grain": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "held, least and most": [
+    0.3553155014162559,
+    0.355315504936318
+   ]
+  }
+ ]
+}

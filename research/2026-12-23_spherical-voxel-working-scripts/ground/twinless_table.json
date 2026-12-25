@@ -1,0 +1,100 @@
+{
+ "numbers": [
+  "one hand: like strands, like labels, spin 0",
+  "one hand: unlike, unlike, spin 0",
+  "one hand: like, unlike, spin 1",
+  "one hand: unlike, like, spin 1",
+  "both hands: like strands, spin 0",
+  "both hands: like strands, spin 1",
+  "both hands: unlike strands, spin 0",
+  "both hands: unlike strands, spin 1",
+  "left pair into right pair, unlike, unlike, spin 0",
+  "left pair into right pair, like, unlike, spin 1"
+ ],
+ "strength of an order for a unit of each number": {
+  "like pairs": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "unlike pairs, the hands in step": [
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "unlike pairs, the hands opposed": [
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "links, strands alike, first kind": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.25,
+   -3.75,
+   -0.75,
+   2.25,
+   0.75,
+   3.75
+  ],
+  "links, strands alike, second kind": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.25,
+   -3.75,
+   -0.75,
+   2.25,
+   -0.75,
+   -3.75
+  ],
+  "links, strands differ, first kind": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.25,
+   -0.75,
+   0.25,
+   -0.75,
+   -0.25,
+   0.75
+  ],
+  "links, strands differ, second kind": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.25,
+   -0.75,
+   0.25,
+   -0.75,
+   0.25,
+   -0.75
+  ]
+ }
+}

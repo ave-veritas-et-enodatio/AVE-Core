@@ -1,0 +1,86 @@
+{
+ "Q737": {
+  "free voltages without a bond": 5,
+  "with the ground": 4,
+  "with ground and tie": 3,
+  "between the phases": 2,
+  "common": 1,
+  "terminals in the common voltage": {
+   "strand 1, left hand, label up": "2/3",
+   "strand 1, left hand, label down": "-1/3",
+   "strand 1, right hand, label up": "2/3",
+   "strand 1, right hand, label down": "-1/3",
+   "strand 2, left hand, label up": "2/3",
+   "strand 2, left hand, label down": "-1/3",
+   "strand 2, right hand, label up": "2/3",
+   "strand 2, right hand, label down": "-1/3",
+   "strand 3, left hand, label up": "2/3",
+   "strand 3, left hand, label down": "-1/3",
+   "strand 3, right hand, label up": "2/3",
+   "strand 3, right hand, label down": "-1/3",
+   "strand 4, left hand, label up": "0",
+   "strand 4, left hand, label down": "-1",
+   "strand 4, right hand, label up": "0",
+   "strand 4, right hand, label down": "-1"
+  },
+  "the same with the tie on any strand and label": true,
+  "one more ground": {
+   "strand 1, left hand, label up": "no three phases alike",
+   "strand 1, left hand, label down": "no three phases alike",
+   "strand 1, right hand, label up": "no three phases alike",
+   "strand 1, right hand, label down": "no three phases alike",
+   "strand 2, left hand, label up": "no three phases alike",
+   "strand 2, left hand, label down": "no three phases alike",
+   "strand 2, right hand, label up": "no three phases alike",
+   "strand 2, right hand, label down": "no three phases alike",
+   "strand 3, left hand, label up": "no three phases alike",
+   "strand 3, left hand, label down": "no three phases alike",
+   "strand 3, right hand, label up": "no three phases alike",
+   "strand 3, right hand, label down": "no three phases alike",
+   "strand 4, left hand, label up": "nothing changes",
+   "strand 4, left hand, label down": "light is gone, the three phases stay alike",
+   "strand 4, right hand, label down": "light is gone, the three phases stay alike"
+  }
+ },
+ "Q738": {
+  "circuits": 1920,
+  "as measured": 256,
+  "tie joins the two hands on one strand in all of them": true,
+  "each ground occurs": [
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16
+  ],
+  "tally": {
+   "three alike and one common voltage, other charges; tie on one strand, one hand": 128,
+   "measured charges; tie on one strand, both hands": 256,
+   "no three alike with one common voltage; tie on two strands": 1536
+  },
+  "other charges (sizes)": {
+   "[('0', 8), ('1', 8)]": 64,
+   "[('0', 1), ('1', 1), ('1/2', 2), ('1/3', 3), ('1/6', 6), ('2/3', 3)]": 64
+  }
+ },
+ "Q739": {
+  "tie: W's weight squared beside the Z's": 1.0,
+  "like pairs of left ends": 0.5,
+  "weight itself": 0.7071067811865476,
+  "at most this part of the W's weight squared, for the published limits on such pairs": {
+   "2.5 GeV": 0.00020614548246753782,
+   "4.6 GeV": 0.0006975830875688115
+  }
+ }
+}

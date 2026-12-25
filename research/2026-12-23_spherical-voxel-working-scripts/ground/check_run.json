@@ -1,0 +1,21 @@
+{
+ "Q740 by the closed formula, m": 5.338954679184912e-21,
+ "as run": 5.3389546795536455e-21,
+ "charges multiplied: strands (odd, even), labels (odd, even), an end with a mirrored end": [
+  [
+   -0.625,
+   0.375
+  ],
+  [
+   -0.75,
+   0.25
+  ],
+  -1.875
+ ],
+ "voltage on its own grain, from waves": 0.2527318135694544,
+ "Q741 again": {
+  "two like ends on the neutral": 0.04922227822278884,
+  "two unlike ends": -0.10653389709320585,
+  "an end with a mirrored end of the other hand": -0.15424851590685243
+ }
+}

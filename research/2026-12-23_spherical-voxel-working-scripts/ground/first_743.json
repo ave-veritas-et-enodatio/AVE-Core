@@ -1,0 +1,17 @@
+{
+ "media": 1000000,
+ "comes first in": {
+  "pairs: like strands, like labels, spin 0": 0,
+  "pairs: unlike strands, unlike labels, spin 0": 12281,
+  "pairs: like strands, unlike labels, spin 1": 0,
+  "pairs: unlike strands, like labels, spin 1": 0,
+  "loads: strands alike, labels alike, spin 0": 326601,
+  "loads: strands alike, labels alike, spin 1": 203927,
+  "loads: strands alike, labels differ, spin 0": 203275,
+  "loads: strands alike, labels differ, spin 1": 36532,
+  "loads: strands differ, labels alike, spin 0": 205361,
+  "loads: strands differ, labels alike, spin 1": 6050,
+  "loads: strands differ, labels differ, spin 0": 5973,
+  "loads: strands differ, labels differ, spin 1": 0
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "points a side": 16,
+ "cheap side": {
+  "answer to an even cost": 0.15051487624885995,
+  "eight kinds pile up at a pull of": 0.8304826945698451,
+  "ends on a grain, one kind": 0.33230434532287234
+ },
+ "dear side": {
+  "answer to an even cost": 0.05722194524828512,
+  "eight kinds pile up at a pull of": 2.184476592985907,
+  "ends on a grain, one kind": 0.21324726520853537
+ }
+}
