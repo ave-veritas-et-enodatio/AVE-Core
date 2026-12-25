@@ -1,0 +1,122 @@
+{
+ "Q826": {
+  "voxel_level_GeV": 394653960800.0,
+  "one_family_cut_at_the_voxel": 116.76945802903478,
+  "one_family_cut_at_ten_times": 360.4544217805724,
+  "three_families_cut_at_the_voxel": 66.56978106108164,
+  "three_families_cut_at_ten_times": 208.10845744560427,
+  "check_top_quark_alone_cut_at_1e15": 164.63038950320055
+ },
+ "Q827": {
+  "sum of the four counts": {
+   "label2": "2",
+   "rest2": "-2",
+   "charge2": "0",
+   "alone": "0",
+   "cubed": "0",
+   "squared_with_rest": "0",
+   "color2": "0"
+  },
+  "one quark strand": {
+   "label2": "1/2",
+   "rest2": "-1/2",
+   "charge2": "0",
+   "alone": "0",
+   "cubed": "0",
+   "squared_with_rest": "0"
+  },
+  "lepton strand": {
+   "label2": "1/2",
+   "rest2": "-1/2",
+   "charge2": "0",
+   "alone": "0",
+   "cubed": "0",
+   "squared_with_rest": "0",
+   "color2": "0"
+  },
+  "quarks less three leptons": {
+   "label2": "0",
+   "rest2": "0",
+   "charge2": "0",
+   "alone": "0",
+   "cubed": "0",
+   "squared_with_rest": "0",
+   "color2": "0"
+  },
+  "red less green": {
+   "label2": "0",
+   "rest2": "0",
+   "charge2": "0",
+   "alone": "0",
+   "cubed": "0",
+   "squared_with_rest": "0"
+  },
+  "green less blue": {
+   "label2": "0",
+   "rest2": "0",
+   "charge2": "0",
+   "alone": "0",
+   "cubed": "0",
+   "squared_with_rest": "0"
+  },
+  "red less lepton": {
+   "label2": "0",
+   "rest2": "0",
+   "charge2": "0",
+   "alone": "0",
+   "cubed": "0",
+   "squared_with_rest": "0"
+  },
+  "counts a node keeps, dimension": 3,
+  "pushes on the twins of both halves": {
+   "label2_rest": "0",
+   "rest3": "0",
+   "rest": "0"
+  }
+ },
+ "Q832": {
+  "layerings_by_the_rest_of_the_charge": 720,
+  "with_colors_and_label_values_alike": 1,
+  "layers": [
+   [
+    "Qr+ Qr- ur dr",
+    "Qg+ Qg- ug dg",
+    "Qb+ Qb- ub db",
+    "Ll+ Ll- el nl"
+   ]
+  ],
+  "ab": [
+   {
+    "strand": "r",
+    "a": "1/2",
+    "b": "-1/6",
+    "minus_share": "-1/6",
+    "alike_pair_is_the_label_pair": true
+   },
+   {
+    "strand": "g",
+    "a": "1/2",
+    "b": "-1/6",
+    "minus_share": "-1/6",
+    "alike_pair_is_the_label_pair": true
+   },
+   {
+    "strand": "b",
+    "a": "1/2",
+    "b": "-1/6",
+    "minus_share": "-1/6",
+    "alike_pair_is_the_label_pair": true
+   },
+   {
+    "strand": "l",
+    "a": "1/2",
+    "b": "1/2",
+    "minus_share": "1/2",
+    "alike_pair_is_the_label_pair": true
+   }
+  ],
+  "sum_a2b": "0",
+  "sum_shares": "0",
+  "the_wave_that_completes_the_leptons": "0"
+ }
+}
