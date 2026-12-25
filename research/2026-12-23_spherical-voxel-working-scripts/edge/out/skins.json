@@ -1,0 +1,587 @@
+[
+ {
+  "line": "Q1747",
+  "what": "brought for one more voxel of edge over s^2 c^4/(8 pi G l), l = 3.5e-29 m",
+  "value": 1.0,
+  "second": 1.0,
+  "low": 0.999999,
+  "high": 1.000001,
+  "holds": true
+ },
+ {
+  "line": "Q1747",
+  "what": "brought for one more voxel of edge over s^2 c^4/(8 pi G l), l = 1 m",
+  "value": 1.000000000206477,
+  "second": 1.000000000206477,
+  "low": 0.999999,
+  "high": 1.000001,
+  "holds": true
+ },
+ {
+  "line": "Q1747",
+  "what": "all counted at once, one voxel out, joules a voxel",
+  "value": 337081772070569.56,
+  "second": 337081772070569.56,
+  "low": null,
+  "high": null,
+  "holds": null
+ },
+ {
+  "line": "Q1747",
+  "what": "spacing at one beat a voxel, all at once, Planck lengths",
+  "value": 3.544907701811039,
+  "second": 3.5449077018110318,
+  "low": 3.535,
+  "high": 3.545,
+  "holds": true
+ },
+ {
+  "line": "Q1747",
+  "what": "spacing at one beat a voxel, one by one, Planck lengths",
+  "value": 5.013256549262016,
+  "second": 5.0132565492620005,
+  "low": 5.005,
+  "high": 5.015,
+  "holds": true
+ },
+ {
+  "line": "Q1747",
+  "what": "Planck areas that one beat adds when brought to one spacing out (added)",
+  "value": 25.13274122871834,
+  "second": 25.132741228718345,
+  "low": null,
+  "high": null,
+  "holds": null
+ },
+ {
+  "line": "Q1748",
+  "what": "push that has to stand there over c^4/(8 pi G l)",
+  "value": 1.0,
+  "second": 1.0,
+  "low": 0.999,
+  "high": 1.001,
+  "holds": true
+ },
+ {
+  "line": "Q1748",
+  "what": "push over the skin's energy",
+  "value": 4.05873212221191e+32,
+  "second": 4.05873212221191e+32,
+  "low": 3.5e+32,
+  "high": 4.5e+32,
+  "holds": true
+ },
+ {
+  "line": "Q1748",
+  "what": "most a skin round nothing may hold, beats a voxel",
+  "value": 4.597122373689292e-22,
+  "second": 4.597122373689292e-22,
+  "low": 0,
+  "high": 5e-22,
+  "holds": true
+ },
+ {
+  "line": "Q1748",
+  "what": "the same with voxels 5 Planck lengths apart",
+  "value": 5.6587643410766735e-39,
+  "second": 5.6587643410766735e-39,
+  "low": 5.5e-39,
+  "high": 6.5e-39,
+  "holds": true
+ },
+ {
+  "line": "Q1749",
+  "what": "most an even cost may be, beats a voxel, 9.62 suns",
+  "value": 8.494873956815803e-55,
+  "second": 8.494873956815804e-55,
+  "low": 8.3e-55,
+  "high": 8.7e-55,
+  "holds": true
+ },
+ {
+  "line": "Q1749",
+  "what": "most an even cost may be, beats a voxel, 6.5e+09 suns",
+  "value": 1.8607171915009328e-72,
+  "second": 1.8607171915009325e-72,
+  "low": 1.8e-72,
+  "high": 2e-72,
+  "holds": true
+ },
+ {
+  "line": "Q1749",
+  "what": "squeeze of a skin of one beat a voxel over what the inside may hold",
+  "value": 2.900365108756729e+21,
+  "second": 2.900365108756728e+21,
+  "low": 1e+20,
+  "high": 1e+22,
+  "holds": true
+ },
+ {
+  "line": "Q1757",
+  "what": "brightest an even glow may be, kelvin",
+  "value": 1393.8077421229311,
+  "second": 1393.8077421229316,
+  "low": 1350,
+  "high": 1450,
+  "holds": true
+ },
+ {
+  "line": "Q1757",
+  "what": "voxels a loss of bonds has to be spread over, for each unit of rate",
+  "value": 7.470725784941491e+21,
+  "second": null,
+  "low": 7e+21,
+  "high": 1e+22,
+  "holds": true
+ },
+ {
+  "line": "Q1757",
+  "what": "most rate at which bonds may go within one voxel (added)",
+  "value": 1.3385580314240268e-22,
+  "second": null,
+  "low": null,
+  "high": null,
+  "holds": null
+ },
+ {
+  "line": "Q1757",
+  "what": "that place lies from where the rate stops, meters (added)",
+  "value": 3.3997658884723833e-12,
+  "second": null,
+  "low": null,
+  "high": null,
+  "holds": null
+ },
+ {
+  "line": "Q1755",
+  "what": "cut at once, walls and seams alike: drift from which on nothing can go back, far out (added)",
+  "value": 0.21723362821123926,
+  "second": 0.21723362821098974,
+  "low": null,
+  "high": null,
+  "holds": null
+ },
+ {
+  "line": "Q1758",
+  "what": "voxels from the edge to where the rate stops, one voxel a swing",
+  "value": 19485831420509.87,
+  "second": null,
+  "low": 18500000000000.0,
+  "high": 20000000000000.0,
+  "holds": true
+ },
+ {
+  "line": "Q1758",
+  "what": "the same in meters",
+  "value": 6.820040997178454e-16,
+  "second": null,
+  "low": 6e-16,
+  "high": 7.5e-16,
+  "holds": true
+ },
+ {
+  "line": "Q1758",
+  "what": "beats a voxel that use the hole up in ten billion years",
+  "value": 2.6384915333783954e-31,
+  "second": null,
+  "low": 1e-32,
+  "high": 1e-30,
+  "holds": true
+ },
+ {
+  "line": "Q1759",
+  "what": "rate one voxel from the edge, 9.62 suns",
+  "value": 6.159559006908692e-34,
+  "second": 6.159559006908692e-34,
+  "low": null,
+  "high": null,
+  "holds": null
+ },
+ {
+  "line": "Q1759",
+  "what": "most a skin there may hold, by its own meter, share of the hole's energy",
+  "value": 1.2319118013817382e-33,
+  "second": 1.2319118013817384e-33,
+  "low": 1.2e-33,
+  "high": 1.3e-33,
+  "holds": true
+ },
+ {
+  "line": "Q1759",
+  "what": "one beat a voxel over what may stand there, layer outside a hole",
+  "value": 3.531541509916073e+54,
+  "second": null,
+  "low": 1.8e+21,
+  "high": 2.4e+21,
+  "holds": false
+ },
+ {
+  "line": "Q1759",
+  "what": "the same for a skin with nothing inside",
+  "value": 2.1752738315675464e+21,
+  "second": null,
+  "low": 1.8e+21,
+  "high": 2.4e+21,
+  "holds": true
+ },
+ {
+  "line": "Q1760",
+  "what": "least ohms",
+  "value": 334.7525306893296,
+  "second": null,
+  "low": 334,
+  "high": 336,
+  "holds": true
+ },
+ {
+  "line": "Q1760",
+  "what": "most ohms",
+  "value": 423.9713815090329,
+  "second": null,
+  "low": 423,
+  "high": 425,
+  "holds": true
+ },
+ {
+  "line": "Q1760",
+  "what": "an inside 250 times slower answers after, milliseconds (68.1 suns by far clocks)",
+  "value": 335.4360767787467,
+  "second": null,
+  "low": 300,
+  "high": 1000000000.0,
+  "holds": true
+ },
+ {
+  "line": "Q1761",
+  "what": "most time of its own, microseconds a sun",
+  "value": 15.47435410509681,
+  "second": 15.474354105096806,
+  "low": 15.4,
+  "high": 15.6,
+  "holds": true
+ },
+ {
+  "line": "Q1761",
+  "what": "radius at which free parcels have most room, over the edge's",
+  "value": 0.7499999971858573,
+  "second": 0.75,
+  "low": 0.749,
+  "high": 0.751,
+  "holds": true
+ },
+ {
+  "line": "Q1761",
+  "what": "the same parcels let fall from far away: their room there over that at the edge (added)",
+  "value": 0.649519052838329,
+  "second": 0.649519052838329,
+  "low": null,
+  "high": null,
+  "holds": null
+ },
+ {
+  "line": "Q1761",
+  "what": "seed that grows against a skin of one beat a voxel, over the hole",
+  "value": 2.900365108756729e+21,
+  "second": null,
+  "low": 1e+21,
+  "high": 1e+23,
+  "holds": true
+ },
+ {
+  "line": "Q1762",
+  "what": "watts for one room of radius c/H",
+  "value": 3.728031914282591e+52,
+  "second": 3.728031914282591e+52,
+  "low": 3.6e+52,
+  "high": 3.8e+52,
+  "holds": true
+ },
+ {
+  "line": "Q1762",
+  "what": "most a steadily growing hole takes in, watts",
+  "value": 1.8141274522056401e+52,
+  "second": null,
+  "low": 1.75e+52,
+  "high": 1.85e+52,
+  "holds": true
+ },
+ {
+  "line": "Q1762",
+  "what": "such rooms in what we can see",
+  "value": 32.156685367526414,
+  "second": null,
+  "low": 30,
+  "high": 36,
+  "holds": true
+ },
+ {
+  "line": "Q1762",
+  "what": "11.8 beats of light's noise a voxel over what growth adds, powers of ten",
+  "value": 98.67508034229081,
+  "second": null,
+  "low": 98,
+  "high": 99,
+  "holds": true
+ },
+ {
+  "line": "Q1762",
+  "what": "the same at 5 Planck lengths (added)",
+  "value": 121.22143295098323,
+  "second": null,
+  "low": null,
+  "high": null,
+  "holds": null
+ },
+ {
+  "line": "Q1762",
+  "what": "short for growth alone, one room, times (added)",
+  "value": 2.0550000000000006,
+  "second": 2.055,
+  "low": null,
+  "high": null,
+  "holds": null
+ },
+ {
+  "line": "Q1762",
+  "what": "short for growth alone, all we can see, times (added)",
+  "value": 66.08198843026679,
+  "second": null,
+  "low": null,
+  "high": null,
+  "holds": null
+ },
+ {
+  "line": "Q1767",
+  "what": "a hole's own heat one voxel out, beats",
+  "value": 0.15915494309189532,
+  "second": 0.15915494309189535,
+  "low": 0.155,
+  "high": 0.165,
+  "holds": true
+ },
+ {
+  "line": "Q1767",
+  "what": "swaps a voxel and beat there, hump of 4 beats",
+  "value": 1.216155670940932e-11,
+  "second": null,
+  "low": 0,
+  "high": 1e-10,
+  "holds": true
+ },
+ {
+  "line": "Q1770",
+  "what": "e-folds of distance to raise the strength 8 times under the limit",
+  "value": 13.720707792948184,
+  "second": null,
+  "low": 13.5,
+  "high": 20.5,
+  "holds": true
+ },
+ {
+  "line": "Q1770",
+  "what": "e-folds of distance to raise the strength 21 times under the limit",
+  "value": 20.088567963940875,
+  "second": null,
+  "low": 13.5,
+  "high": 20.5,
+  "holds": true
+ },
+ {
+  "line": "Q1770",
+  "what": "e-folds of distance to raise the strength 13.3 times under the limit",
+  "value": 17.065776102485444,
+  "second": null,
+  "low": 13.5,
+  "high": 20.5,
+  "holds": true
+ },
+ {
+  "line": "Q1770",
+  "what": "e-folds of distance to raise the strength 18.8 times under the limit",
+  "value": 19.360258921784595,
+  "second": null,
+  "low": 13.5,
+  "high": 20.5,
+  "holds": true
+ },
+ {
+  "line": "Q1771",
+  "what": "pull on an electron one voxel out, newtons",
+  "value": 2339173078707358.0,
+  "second": null,
+  "low": 2200000000000000.0,
+  "high": 2400000000000000.0,
+  "holds": true
+ },
+ {
+  "line": "Q1771",
+  "what": "a dead line's pull over that, at K/U = 0.674",
+  "value": 2094120336646398.5,
+  "second": null,
+  "low": 500000000000000.0,
+  "high": 3000000000000000.0,
+  "holds": true
+ },
+ {
+  "line": "Q1771",
+  "what": "a dead line's pull over that, at K/U = 0.699",
+  "value": 1996672290703758.0,
+  "second": null,
+  "low": 500000000000000.0,
+  "high": 3000000000000000.0,
+  "holds": true
+ },
+ {
+  "line": "Q1772",
+  "what": "a freezing front one voxel behind the edge is at the center after, ms",
+  "value": 14.20968934251742,
+  "second": 14.209687207243645,
+  "low": 13,
+  "high": 15,
+  "holds": true
+ },
+ {
+  "line": "Q1773",
+  "what": "pace the inside would need one voxel out",
+  "value": 6.159559006908692e-34,
+  "second": null,
+  "low": 6e-34,
+  "high": 6.3e-34,
+  "holds": true
+ },
+ {
+  "line": "Q1773",
+  "what": "seconds for light to cross such an inside",
+  "value": 3.0771459922216867e+29,
+  "second": null,
+  "low": 1e+29,
+  "high": 1e+31,
+  "holds": true
+ },
+ {
+  "line": "Q1773",
+  "what": "slip of an inside at our own pace, radians a second",
+  "value": 8.5654988e+36,
+  "second": null,
+  "low": 8.5e+36,
+  "high": 8.7e+36,
+  "holds": true
+ },
+ {
+  "line": "Q1773",
+  "what": "difference between neighbors at the edge of a vacuum that runs in, beats",
+  "value": 6.159559006908692e-34,
+  "second": 6.159559045395003e-34,
+  "low": 6e-34,
+  "high": 6.3e-34,
+  "holds": true
+ },
+ {
+  "line": "Q1774",
+  "what": "most a layer one voxel out may add, eV by far meters, 9.62 suns",
+  "value": 4.071218087514042,
+  "second": 4.071218087514043,
+  "low": 4.0,
+  "high": 4.2,
+  "holds": true
+ },
+ {
+  "line": "Q1774",
+  "what": "most a layer one voxel out may add, eV by far meters, 4.3e+06 suns",
+  "value": 9.108166977182576e-06,
+  "second": 9.108166977182579e-06,
+  "low": 8.8e-06,
+  "high": 9.3e-06,
+  "holds": true
+ },
+ {
+  "line": "Q1774",
+  "what": "layer overrun within one unit at 1e-09 suns a year, meters from the edge",
+  "value": 0.6346308051383308,
+  "second": null,
+  "low": 0.55,
+  "high": 0.7,
+  "holds": true
+ },
+ {
+  "line": "Q1774",
+  "what": "layer overrun within one unit at 1e-08 suns a year, meters from the edge",
+  "value": 2.006878817543616,
+  "second": null,
+  "low": 1.8,
+  "high": 2.2,
+  "holds": true
+ },
+ {
+  "line": "Q1774",
+  "what": "a layer that holds a hundredth of the hole's energy lies, share of 2R (added)",
+  "value": 0.1,
+  "second": null,
+  "low": null,
+  "high": null,
+  "holds": null
+ },
+ {
+  "line": "Q1775",
+  "what": "voxels out for falling protons to cross at under a beat",
+  "value": 2.7018469892580062e+20,
+  "second": null,
+  "low": 2.6e+20,
+  "high": 2.8e+20,
+  "holds": true
+ },
+ {
+  "line": "Q1775",
+  "what": "what holding costs there, beats",
+  "value": 3.701171842727573e-21,
+  "second": null,
+  "low": 3.5e-21,
+  "high": 4.1e-21,
+  "holds": true
+ },
+ {
+  "line": "Q1776",
+  "what": "one beat a voxel over the stiffness gravity's waves leave",
+  "value": 1.0534033391285508e+78,
+  "second": null,
+  "low": 9e+77,
+  "high": 1.2e+78,
+  "holds": true
+ },
+ {
+  "line": "Q1776",
+  "what": "a hump of 4 beats lost at a swap a voxel, full drain, over c^5/2G",
+  "value": 1.412616603966429e+55,
+  "second": 1.4126166039664286e+55,
+  "low": 1e+54,
+  "high": 1e+56,
+  "holds": true
+ },
+ {
+  "line": "Q1776",
+  "what": "stretch of a voxel at the edge in free fall, share a beat",
+  "value": 6.159559006908692e-34,
+  "second": null,
+  "low": 6e-34,
+  "high": 6.3e-34,
+  "holds": true
+ },
+ {
+  "line": "Q1776",
+  "what": "meters from the center where walls let go in free fall",
+  "value": 2.0567815853439442e-18,
+  "second": 2.0567815853439492e-18,
+  "low": 2e-18,
+  "high": 2.2e-18,
+  "holds": true
+ },
+ {
+  "line": "Q1776",
+  "what": "meters from the center where a voxel must swap once a beat in the drain (added)",
+  "value": 3.837293038696272e-07,
+  "second": null,
+  "low": null,
+  "high": null,
+  "holds": null
+ }
+]
