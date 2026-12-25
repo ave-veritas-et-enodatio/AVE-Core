@@ -95,7 +95,7 @@ In (f) I had written "about a third" by head in the test note. I had used the no
 
 ## 5. How it was checked a second way
 
-- **Cubes** along an axis have a closed form. The waves meet it to 2e-7 or better.
+- **Cubes** along an axis have a closed form. The waves meet it to 7e-6 at light's end and to 1e-4 in the energy run. *(Corrected 2026-12-25, 23:04Z, after an independent rerun: "to 2e-7 or better" stood here and was wrong.)*
 - **The square of the index** comes from waves and from two steady problems, by different code, on every foam.
 - **The Volume 9 step's result** was worked again with my own code: capacitor on each wall, coil round each seam. It holds. Two waves at light's speed, square 0.999997 to 0.999999 at a thousand voxels to a wave, and one motion at rest for each voxel, on sixteen foams, twelve of them without order.
 - **The two ways to the edge** were first tried on cubes with a store of their own, where the answer is published: 1.196 in these units. Averages give 1, swinging phases 0.88 and 1.30. So the true edge on foam should lie within some 20 or 30 per cent of the cost. That is a guess from one case.
