@@ -1710,6 +1710,7 @@ was kept for the parallel step and is unused.
 180. **Shall anything tie the two top speeds, or do they stay a number set by hand?** (section 9SA) *Grant's* highway ties them only until the charge pushes. Three ways are left. A swap rule, by which every wave with half a spin has a partner without one: at $3.5\times10^{-29}$ m
     the unseen partners would weigh under 4 to 18 TeV, and at Planck's length $10^{10}$ GeV would do. A second strong push (question 57). Or the number set by hand, as *Grant* allowed (question 56). I would leave it set by hand and follow the ohms: in the thread on 68:1
     light's line is made of nothing but what loads it, and that is the one picture in which the clue of 376.73 ohms and equal speeds would have one root. What it misses, 0.5 to 0.7 per cent, needs one of the other two as well.
+    *Worked since, in section 9TA:* the ohms can be such a count, nothing picks the number yet, and light as fast as the electron is set by hand on that line too.
 
 200. **What are the heavy waves that light's line asks for, if it is nothing but its loads: the known kinds again, more waves side by side at each port, or more kinds of particle?** (section 9TA) Known particles bring 12 to 16 of the 68.5 channels. Three or more heavy pairs of
     families, or 15 to 16 waves a side for each known kind, can bring the rest, and nothing measured tells them apart. I lean to the known kinds: *Grant* has chosen several lanes for a port already (question 49), and by the rule of thumb for a line that freezes a few pairs are too few. With it goes a
@@ -6066,7 +6067,7 @@ test that beside light as two halves: "Yes, and in terms of the coupling, I woul
 - **376.73 ohms.** Speed is one over the root of $LC$, ohms are the root of $L/C$, and neither gives the other. Two strips buried in one circuit board show it: in step and against each other they run at one speed and have 52 and 32 ohms.
   - *Right* for the product $LC$, for the field that an electron carries ($E/H=376.73\,c/v$), and for the light it gives off. For the carried field the clue and the equal speeds are one statement.
   - *Wrong* for the electron's own wave: 12,906 ohms, 34.26 times as many.
-  - *Turned round* light's line has the numbers of 34 electron lines side by side. Known charged kinds supply 5 to 8 of them.
+  - *Turned round* light's line has the numbers of 34 electron lines side by side. Known charged kinds supply 6 of them with voxels $3.5\times10^{-29}$ m apart and 8 at Planck's length (counted in section 9TA; my own rough cut had 5.7 and 7.8).
   - *And the ohms are what pulls the speeds apart.* Light's 377 over $\hbar/e^2=4{,}108$ is the strength of the push, and a tenth of it is the 0.93 per cent.
 - **A clock** that ticks about as fast as the waves beat would let the vacuum glow. Time as a fourth direction of space, tick and hop one kind of step, leaves nothing in a sum and helps no net with fixed ports (section 9DI; the same in print).
 - **What could still tie the speeds:** a swap rule with unseen partners, a second push that is hard over a long stretch (section 9AU), or the number set by hand (question 180).
@@ -6737,3 +6738,4 @@ document doesn't have to be one page."
   a row in section 4A, a few lines in section 1, remarks in section 4B and in question 49, and pointers in sections 9DM, 9FB, 9FD, 9GI and 9SA.
 - **2026-12-25, 17:22Z by the clock as read now.** Section 9CK filled from the result, with a new heading: the halves left over on every voxel. Row 129, question 139 and a row in section 6
   added; notes in sections 1, 4B and 9CJ.
+- **2026-12-25, 17:24Z by the clock as read now.** Section 9SA: how many of the 34 electron lines the known charged kinds supply, now by the count of section 9TA. Question 180 points there.
