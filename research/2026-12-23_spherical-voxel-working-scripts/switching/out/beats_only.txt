@@ -1,0 +1,39 @@
+1. three phases on the square windows, one state a voxel: tie of a wave with itself across the six square windows, 2 (cos kx + w cos ky + w^2 cos kz) for wave number k in units of a cube edge
+   k = 0.0 along x: 7.0e-16  (exactly nothing for a wave at rest, so nothing at any order)
+   k = 0.01 along x: 1.0e-04
+   k = 0.1 along x: 1.0e-02
+
+2. running phases, one winding: slow-down of the slow left half (mean of three axes), wrong-hand share, and a level that depends on the spin, against the tie's angle theta for each half beat
+   theta = 0.02: slower by 0.5556 theta^2 (by hand 0.5556), x, y, z apart by 7e-06; wrong-hand share 0.3333 theta^2, slow-down over share 1.667; spin shifts the level by 0.1667 theta^2
+   theta = 0.05: slower by 0.5556 theta^2 (by hand 0.5556), x, y, z apart by 5e-05; wrong-hand share 0.3333 theta^2, slow-down over share 1.667; spin shifts the level by 0.1667 theta^2
+   theta = 0.1: slower by 0.5559 theta^2 (by hand 0.5556), x, y, z apart by 2e-04; wrong-hand share 0.3333 theta^2, slow-down over share 1.668; spin shifts the level by 0.1667 theta^2
+   theta = 0.2: slower by 0.5570 theta^2 (by hand 0.5556), x, y, z apart by 8e-04; wrong-hand share 0.3333 theta^2, slow-down over share 1.671; spin shifts the level by 0.1668 theta^2
+   theta = 0.4: slower by 0.5604 theta^2 (by hand 0.5556), x, y, z apart by 3e-03; wrong-hand share 0.3328 theta^2, slow-down over share 1.684; spin shifts the level by 0.1670 theta^2
+   theta = 0.8: slower by 0.5587 theta^2 (by hand 0.5556), x, y, z apart by 1e-02; wrong-hand share 0.3246 theta^2, slow-down over share 1.721; spin shifts the level by 0.1628 theta^2
+3. running phases, two windings at rest: tie that is left between halves one, two and three crossings apart, and the spin's level of left 1 and right 2
+   theta = 0.05: one crossing 7e-16, two 5e-16, three 0.0965 theta^3; spin level left 1 [0.0963 0.0963 0.0963], right 2 [0.0963 0.0963 0.0963] theta^2
+   theta = 0.1: one crossing 9e-16, two 4e-16, three 0.0972 theta^3; spin level left 1 [0.0967 0.0967 0.0967], right 2 [0.0967 0.0967 0.0967] theta^2
+   theta = 0.2: one crossing 5e-16, two 5e-16, three 0.1001 theta^3; spin level left 1 [0.0981 0.098  0.0981], right 2 [0.0981 0.098  0.0981] theta^2
+   theta = 0.4: one crossing 6e-16, two 3e-16, three 0.1112 theta^3; spin level left 1 [0.1039 0.1025 0.1039], right 2 [0.1039 0.1025 0.1039] theta^2
+
+2. standing phases, one winding: slow-down of the slow left half (mean of three axes), wrong-hand share, and a level that depends on the spin, against the tie's angle theta for each half beat
+   theta = 0.02: slower by 0.5556 theta^2 (by hand 0.5556), x, y, z apart by 4e-06; wrong-hand share 0.3333 theta^2, slow-down over share 1.667; spin shifts the level by 0.0000 theta^2
+   theta = 0.05: slower by 0.5557 theta^2 (by hand 0.5556), x, y, z apart by 2e-05; wrong-hand share 0.3333 theta^2, slow-down over share 1.667; spin shifts the level by 0.0000 theta^2
+   theta = 0.1: slower by 0.5562 theta^2 (by hand 0.5556), x, y, z apart by 9e-05; wrong-hand share 0.3333 theta^2, slow-down over share 1.669; spin shifts the level by 0.0000 theta^2
+   theta = 0.2: slower by 0.5582 theta^2 (by hand 0.5556), x, y, z apart by 4e-04; wrong-hand share 0.3333 theta^2, slow-down over share 1.675; spin shifts the level by 0.0000 theta^2
+   theta = 0.4: slower by 0.5657 theta^2 (by hand 0.5556), x, y, z apart by 2e-03; wrong-hand share 0.3331 theta^2, slow-down over share 1.698; spin shifts the level by 0.0000 theta^2
+   theta = 0.8: slower by 0.5872 theta^2 (by hand 0.5556), x, y, z apart by 6e-03; wrong-hand share 0.3299 theta^2, slow-down over share 1.780; spin shifts the level by 0.0000 theta^2
+3. standing phases, two windings at rest: tie that is left between halves one, two and three crossings apart, and the spin's level of left 1 and right 2
+   theta = 0.05: one crossing 4e-12, two 1e-07, three 0.0681 theta^3; spin level left 1 [0. 0. 0.], right 2 [0. 0. 0.] theta^2
+   theta = 0.1: one crossing 5e-10, two 2e-06, three 0.0682 theta^3; spin level left 1 [0. 0. 0.], right 2 [0. 0. 0.] theta^2
+   theta = 0.2: one crossing 6e-08, two 3e-05, three 0.0686 theta^3; spin level left 1 [0. 0. 0.], right 2 [0. 0. 0.] theta^2
+   theta = 0.4: one crossing 9e-06, two 5e-04, three 0.0700 theta^3; spin level left 1 [0. 0. 0.], right 2 [0. 0. 0.] theta^2
+
+4. waves at which this rule for a right half changes sign at every half beat, and which way they run against a left half there
+   H: U = -1, velocity matrix diag [1. 1. 1.], hand right
+   P: U = -1, velocity matrix diag [ 1. -1.  1.], hand left
+   P': U = +1, velocity matrix diag [ 1. -1.  1.], hand left
+
+real	0m3.514s
+user	0m13.326s
+sys	0m0.090s

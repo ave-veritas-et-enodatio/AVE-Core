@@ -3,6 +3,7 @@
 **Date:** 2026-12-25, 22:03Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` · **Lane class:** result note, paper only, nobody else has checked it. Test note with eleven lines (Q1678 to Q1688): commit `567c367`. Scripts and outputs: `2026-12-23_spherical-voxel-working-scripts/neutral/`.
 **Whose idea.** *Grant's,* typed on 2026-12-25 at 21:39Z: "think through neutral current from single phase supplies, the harmonics cancel right?" and "that could explain the weak coupling for the electron".
 **Outcome.** All eleven lines hold. That says less than it sounds: the size for the smoothest pattern and its slow-down were worked by hand before the lines were fixed. New by script are the window-shaped patterns, the longer rows, the walls of Kelvin's foam and the law that picks three phases.
+**Added 22:41Z the same day: marked as out for the weights.** The cancelling stands. But a tie strong enough to give the weight slows its own particle, the only way out needs a match between beat and wall that has to be put in, and the definition of time does not bring it. See `2026-12-25_a-pattern-at-rest-always-slows-its-own-particle-and-only-walls-that-act-once-a-beat-as-short-as-they-are-wide-slow-none_result.md` and `2026-12-25_once-a-beat-comes-with-the-definition-of-time-but-the-length-of-the-act-does-not-so-the-third-harmonic-is-out-for-the-weights_result.md`.
 
 ## In short
 

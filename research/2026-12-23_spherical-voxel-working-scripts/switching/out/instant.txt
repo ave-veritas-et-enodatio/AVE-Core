@@ -1,0 +1,12 @@
+slow-down over the square of the steady part; minus means faster than light
+   window b = 0.25, across c = 0.25: at an instant -0.23665, d = b/2 -0.04628, d = b -0.00000, d = 2b +0.00844, all the time +0.00844; instant over all the time -28.0; right length d = 0.2500 = 1.000 b
+   window b = 0.2, across c = 0.2: at an instant -0.10616, d = b/2 -0.02160, d = b -0.00000, d = 2b +0.00835, all the time +0.00842; instant over all the time -12.6; right length d = 0.2000 = 1.000 b
+   window b = 0.2, across c = 0.1: at an instant -0.08399, d = b/2 -0.01484, d = b +0.00106, d = 2b +0.00712, all the time +0.00717; instant over all the time -11.7; right length d = 0.1897 = 0.948 b
+   window b = 0.15, across c = 0.15: at an instant -0.05968, d = b/2 -0.01247, d = b +0.00000, d = 2b +0.00758, all the time +0.00813; instant over all the time -7.3; right length d = 0.1500 = 1.000 b
+   window b = 0.1, across c = 0.1: at an instant -0.03741, d = b/2 -0.00821, d = b -0.00000, d = 2b +0.00488, all the time +0.00636; instant over all the time -5.9; right length d = 0.1000 = 1.000 b
+   window b = 0.1, across c = 0.05: at an instant -0.02886, d = b/2 -0.00414, d = b +0.00115, d = 2b +0.00375, all the time +0.00447; instant over all the time -6.5; right length d = 0.0827 = 0.827 b
+   window b = 0.15, across c = 0.02: at an instant -0.02173, d = b/2 -0.00093, d = b +0.00132, d = 2b +0.00243, all the time +0.00251; instant over all the time -8.7; right length d = 0.0957 = 0.638 b
+
+real	0m0.780s
+user	0m0.971s
+sys	0m0.107s

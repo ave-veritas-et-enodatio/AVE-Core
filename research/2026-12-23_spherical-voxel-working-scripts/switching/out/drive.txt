@@ -1,0 +1,18 @@
+1. the smoothest pattern with its changing part at r switches for each time light crosses a cube edge; swing 0.1 and 0.4
+   r = 0.5: slower by 0.03047 x^2 and 0.03018 x^2 (formula 0.03049; at rest, steady part alone 0.00422); slow-down over wrong-hand share 0.884, 0.886   [0 s]
+   r = 0.75: slower by 0.12265 x^2 and 0.12081 x^2 (formula 0.12277; at rest, steady part alone 0.00422); slow-down over wrong-hand share 1.121, 1.146   [1 s]
+   r = 1.25: slower by 0.15598 x^2 and 0.15577 x^2 (formula 0.15600; at rest, steady part alone 0.00422); slow-down over wrong-hand share 1.433, 1.437   [1 s]
+   r = 1.5: slower by 0.04610 x^2 and 0.04614 x^2 (formula 0.04610; at rest, steady part alone 0.00422); slow-down over wrong-hand share 1.412, 1.422   [1 s]
+   r = 2.0: slower by 0.01643 x^2 and 0.01665 x^2 (formula 0.01642; at rest, steady part alone 0.00422); slow-down over wrong-hand share 1.229, 1.240   [2 s]
+   r = 3.0: slower by 0.00792 x^2 and 0.00792 x^2 (formula 0.00792; at rest, steady part alone 0.00422); slow-down over wrong-hand share 0.952, 0.954   [2 s]
+   r = 5.0: slower by 0.00534 x^2 and 0.00533 x^2 (formula 0.00534; at rest, steady part alone 0.00422); slow-down over wrong-hand share 0.773, 0.773   [2 s]
+   r = 10.0: slower by 0.00448 x^2 and 0.00447 x^2 (formula 0.00448; at rest, steady part alone 0.00422); slow-down over wrong-hand share 0.693, 0.694   [2 s]
+2. twenty random ties in space and time (three phases, random rate and swing): slow-down over wrong-hand share between 0.7290 and 1.492; two thirds is 0.6667   [5 s]
+3. once a beat (r = 1): share of a slow left half that is still slow after t beats, from the levels of the drive
+   electron, swing 0.0657: half gone after 24.1 beats, least left 0.000 after 49.0 beats (by hand pi/x = 47.8)   [5 s]
+   muon, swing 0.389: half gone after 4.1 beats, least left 0.000 after 8.4 beats (by hand pi/x = 8.1)   [5 s]
+   tau, swing 0.996: half gone after 1.6 beats, least left 0.002 after 3.4 beats (by hand pi/x = 3.2)   [5 s]
+
+real	0m5.352s
+user	0m20.984s
+sys	0m0.200s
