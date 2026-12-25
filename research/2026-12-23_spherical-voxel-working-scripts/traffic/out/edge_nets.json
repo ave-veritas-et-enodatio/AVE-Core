@@ -1,0 +1,150 @@
+{
+ "cubic": {
+  "voxels in a cell": 1,
+  "ports": [
+   6.0
+  ],
+  "contacts": 3,
+  "rings": 3,
+  "ring sizes": [
+   4
+  ],
+  "pole places in a cell": 1,
+  "rings that touch a ring": [
+   12
+  ],
+  "shape": 0.9999999722222224,
+  "store": 1.0,
+  "speed": 0.9999999722222224
+ },
+ "four": {
+  "voxels in a cell": 2,
+  "ports": [
+   4.0
+  ],
+  "contacts": 4,
+  "rings": 4,
+  "ring sizes": [
+   6
+  ],
+  "pole places in a cell": 2,
+  "rings that touch a ring": [
+   24
+  ],
+  "shape": 0.9999999878472223,
+  "store": 1.0,
+  "speed": 0.9999999878472223
+ },
+ "three": {
+  "voxels in a cell": 4,
+  "ports": [
+   3.0
+  ],
+  "contacts": 6,
+  "rings": 6,
+  "ring sizes": [
+   10
+  ],
+  "pole places in a cell": 4,
+  "rings that touch a ring": [
+   50
+  ],
+  "shape": 0.9999999800347226,
+  "store": 0.5,
+  "speed": 1.9999999600694451
+ },
+ "twelve": {
+  "voxels in a cell": 1,
+  "ports": [
+   12.0
+  ],
+  "contacts": 6,
+  "rings": 8,
+  "ring sizes": [
+   3
+  ],
+  "pole places in a cell": 3,
+  "rings that touch a ring": [
+   9
+  ],
+  "shape": 1.414213554414768,
+  "store": 4.0,
+  "speed": 0.353553388603692
+ },
+ "faces": {
+  "voxels in a cell": 1,
+  "ports": [
+   14.0
+  ],
+  "contacts": 7,
+  "rings": 12,
+  "ring sizes": [
+   3
+  ],
+  "pole places in a cell": 6,
+  "rings that touch a ring": [
+   13
+  ],
+  "shape": 1.9999999856894124,
+  "store": 4.0,
+  "speed": 0.4999999964223531
+ },
+ "faces shaped": {
+  "voxels in a cell": 1,
+  "ports": [
+   14.0
+  ],
+  "contacts": 7,
+  "rings": 12,
+  "ring sizes": [
+   3
+  ],
+  "pole places in a cell": 6,
+  "rings that touch a ring": [
+   13
+  ],
+  "shape": 1.632993147610134,
+  "store": 2.6666666666666665,
+  "speed": 0.6123724303538003
+ },
+ "seams": {
+  "voxels in a cell": 6,
+  "ports": [
+   4.0
+  ],
+  "contacts": 12,
+  "rings": 7,
+  "ring sizes": [
+   4,
+   6
+  ],
+  "pole places in a cell": 1,
+  "rings that touch a ring": [
+   8,
+   12
+  ],
+  "shape": 0.4999999956894854,
+  "store": 1.0000000000000002,
+  "speed": 0.4999999956894853
+ },
+ "seams shaped": {
+  "voxels in a cell": 6,
+  "ports": [
+   4.0
+  ],
+  "contacts": 12,
+  "rings": 7,
+  "ring sizes": [
+   4,
+   6
+  ],
+  "pole places in a cell": 1,
+  "rings that touch a ring": [
+   8,
+   12
+  ],
+  "shape": 0.6123724310902527,
+  "store": 1.0000000000000002,
+  "speed": 0.6123724310902526
+ }
+}

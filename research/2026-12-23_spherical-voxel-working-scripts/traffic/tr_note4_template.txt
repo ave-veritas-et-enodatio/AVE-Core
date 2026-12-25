@@ -1,0 +1,113 @@
+# Right where light's lines tie up, one over light's strength is about 5 and free space would have some 9,500 ohms. Ours is 20 times away from there, on every net and in foam. So the published rule for 1/137 does not pick the 68
+
+**Date:** 2026-12-25, {{clock}} by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: energies of fixed nets and sums over them. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `research/2026-12-25_does-the-vacuum-sit-where-its-phases-meet-the-published-rule-that-gives-one-over-137-put-on-the-four-port-net-what-counts-as-a-hit-and-does-it-hang-on-the-net-or-on-the-number-of-ports-definitions-and-tests_prereg.md`
+Prereg-commit: `4c2affc91` (Q1334 to Q1343), before any of it was worked by a script.
+
+**Tags.** *Kind:* light's lines, and the loads that hold them up. *Where:* **the bulk** in every line, but for the cost of tying up **one voxel** in Q1343. *How fast:* the vacuum at rest, light read slow. *How strong:* **large signal,** the line's own noise is as large as a ring can take. *Depends on our net:* by less than half, and what is missed is a factor of 20.
+**Inputs, named as Grant's ruling asks.** **Planck's constant.** Also: the measured strengths, carried to the voxel's size by the known particles, and charge in whole units.
+**Working assumption** (*Grant*, 2026-12-25): no voxel has a state of its own, only the whole vacuum has one. *Against it, as an estimate:* the even jitter of the free line. The tied line keeps to it: only groups of rings have a state there.
+**Put in by hand.** The rule itself, that the vacuum sits at the edge between its phases, and three sets of lines, one for each family (*published*, Bennett and Nielsen). A plain law for a ring. For the line of loads, what sections 9TA and 9TB put in.
+**Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *Mine*: un-audited. *By head*: worked without a script. *Arithmetic*: could hardly have failed. *Added after*: not among the fixed lines.
+
+*Grant*'s question behind this walk, 16:10Z: "No, we need to keep drilling in on the 68:1 ratio." Trying this rule was the coordinator's pick at 18:52Z, not *Grant*'s, and *Grant* can redirect it.
+
+## 1. In short
+
+- **For the question what an electron is.** In the picture in use it is the end of a field line. An end can only be alone where lines run free. This step says how much room there is for that. Read at a voxel's size, free space could have {{far_lo}} to {{far_hi}} times the ohms it has before every electron would hang on a partner by a line that never lets go. So an electron can be alone with a wide margin. A vacuum right at the edge would leave it none.
+- **The verdict by the rule fixed beforehand: a miss.** At the edge one over light's strength is {{slow_four}} on the four-port net and {{slow_cubic}} on the cubic one, as slow light reads it (*published*; my own readings come down towards them). Three sets of lines give {{three}}, three with all links {{six}}, or {{shared}} with the share worked here. A hit needed 94 to 124.
+- **What the edge does say about the 68: it is a floor.** A line for light needs at least {{floor_lo}} to {{floor_hi}} channels. Ours has 68.5, and {{chan}} at a voxel's size. No count comes out of that.
+- **Net, ports or neither** (the coordinator's question, because *Grant* leans to foam): **not the number of ports.** Nets with three, four and six ports agree to {{same}} per cent, and two nets with four ports each are {{pair_small}} per cent apart, for a small fast signal. By my fixed rule that is "the net". The closer one comes to what slow light reads, the less it matters: with the line's own noise the pair is {{pair_noise}} per cent apart, and the two nets that are published agree to {{pair_slow}} per cent.
+- **So foam or net makes no difference to this question.** Foam moves the edge by {{foam_lo}} to {{foam_hi}} per cent. What is missed is a factor of {{far_lo}}.
+- **A line that is nothing but its loads has no single edge.** The count at the edge falls from {{w_lo}} waves at a port to {{w_hi}} as the line's own store grows from 0.03 to 10 per cent. The 240 waves that our strengths ask for sit on that curve at a store of {{own_lo}} to {{own_hi}} per cent. So there the rule would trade one unknown for another.
+- **How easily a hit could have been an accident.** One of the three allowed multiples would bring light into its window in {{odds_light}} per cent of the draws, and the paper's part of the charge into its own in {{odds_paper}} per cent.
+- **Energy: one gap, and it is the rule's.** At the edge both sides cost the same, so nothing holds a vacuum there unless something is traded back and forth, as heat is in ice water. Nobody has named what (section 7).
+- **Of the ten fixed lines seven hold.** Two miss one of their numbers (Q1334, Q1338) and one fails (Q1336).
+
+In standard words: compact U(1) on six nets, its confinement transition by linked clusters against a self-consistent Gaussian state with the next order, and Bennett and Nielsen's multiple point principle.
+
+![Left: one over light's strength at the edge, on six nets and for two and three linked sets, against the window fixed beforehand. Right: waves at a port at which a line of loads ties up, against the store of its own](2026-12-23_spherical-voxel-working-scripts/traffic/vacuum_at_its_edge.png)
+
+**Words.** **Lines tied:** pulling two opposite charges apart costs an energy that grows with the distance, and there is no light. **Lines free:** there is light, and charges can run apart. **Edge:** both cost the same. **Plain line:** a store $U$ and a spring $K$ of its own, no loads. **Set:** one full set of light's lines on the net. **Linked sets:** a wave on one also moves the others. **Share:** how many times as large one over the strength is for the light that moves all sets alike, against one set. **Gap:** a place between voxels that rings shut in on all sides; a loose pole would sit there. **Small fast signal, with the line's own noise, as slow light reads it:** three readings of one line, each weaker than the one before. The test was fixed on the last. **Channel, line of loads, own store:** as in section 9TA.
+
+## 2. The fixed lines and what became of them
+
+{{lines}}
+
+*Could have gone otherwise:* all but Q1337, which could hardly fail (section 6 of the test note says so).
+
+## 3. The edge, net by net
+
+{{table}}
+
+- **A rule of thumb that holds on every net:** the lines tie up when the flux through a ring jitters by about one radian, {{deg_lo}} to {{deg_hi}} degrees. A phase-locked loop starts to slip at about the same noise (*standard*). In our vacuum it would be {{deg_ours}} degrees if light's line were a plain line.
+- **Foam by its walls** is the case in which each voxel is at one potential and the field sits in the walls between. **Foam by its seams** has four ports at every corner, as our net has.
+- **The last column is not mine.** On the cubic net $e^2=2.31\pm0.01$ (Vettorazzo and de Forcrand 2003, arXiv:hep-lat/0311006). On the four-port net 1/5, for lines that hold half a unit on every contact (Pace and others 2021, arXiv:2009.04499). They note themselves that this is the cubic net's value.
+- **How good my own numbers are.** With a clock in steps I get {{steps}} where 1.0111 is measured. That is luck in the last digits, for the orders before it are off by 2 to 6 per cent. With a smooth clock my energies meet the published ones to {{energy}} per cent on both sides of the edge (table 3 of arXiv:cond-mat/9411012).
+- **What I cannot work out this way** is what loose pole pairs do. They take one over the strength from my {{noise_cubic}} down to the published {{slow_cubic}} on the cubic net.
+
+## 4. Net, ports or neither
+
+| reading | the two nets with four ports | three, four and six ports | all nets worked |
+|---|---|---|---|
+| small fast signal | {{pair_small}} per cent apart | within {{same}} per cent | {{all_small}} |
+| with the line's own noise | {{pair_noise}} per cent apart | within {{same_noise}} per cent | {{all_noise}} |
+| as slow light reads it, published | not known for foam | four and six ports, within {{pair_slow}} per cent | 5.0 and 5.4 |
+
+- **By the letter:** the first reading says "the net". The second is {{pair_noise_1}} per cent, so close to my mark of 20 that the rule does not decide there. Taken as under the mark, the letter would call it "the ports", for there 3, 4, 6, 12 and 14 ports go up step by step. I do not claim that: the two nets with equal ports are still further apart than those with three, four and six. My fixed line Q1336, "neither", fails.
+- **What it goes with is the number of gaps for each voxel,** not the number of ports. In the first reading one over the strength grows as the {{gap_power}} power of the gaps, and the ports add nothing. In the second both count a little, with powers of {{gap_noise}} and {{port_noise}}.
+- **Why it fades.** A small fast signal feels the details of a net. Slow light has the noise and the pole pairs of many voxels behind it, and Cardy held in 1980 that at the edge it then reads one number for all nets (*published*). The two nets that have been measured fit that. It has been shown to fail for other laws of a ring: with partly tied phases next to it the edge can lie at some 25 (*by head*, from figure 18 of arXiv:hep-lat/0311006).
+- **So what the lines do beyond the edge matters more than the net.** On one and the same four-port net the published strength is 0 at one edge, 1/10 at another and 1/5 at a third.
+
+## 5. The published rule itself
+
+- **I have not refuted it.** It gives 137 through two parts of the charge, on a cubic net, at Planck's length. Our net has one light and no weak force's lines yet, so I could only ask it about light alone.
+- **Its factor of 6** needs a choice of signs. Of the {{choices}} ways to pick three shortest arrows that make the closest packing, {{six_ways}} give 6. The others give 1, 2, 3 and 5, and 4 cannot be had. *In its favor, by head:* if the three families are to be alike, all links are alike, and then only 6 is left.
+- **Its table, 50 to 72, takes in every spacing** from Planck's length ({{y_planck}}) to $3.5\times10^{-29}$ m ({{y_big}}). So its match says nothing on how large a voxel is.
+- **A warning from my own numbers.** Had I left the reading open, foam by its walls with three linked sets would have given {{trap}}, right in the window. That is a small fast signal's number, and slow light reads less than half of it.
+
+## 6. The line that is nothing but its loads
+
+- **Its edge is a curve,** as fixed beforehand a sign that no count is picked. {{curve}}
+- **It corrects section 9TA.** There a store of the line's own of 2 to 5 per cent was asked for, by a mark for the cubic net with a clock in steps. With the mark for four ports and a smooth clock 240 waves are already free from {{own_lo}} to {{own_hi}} per cent on.
+- **Such a line is much closer to its edge than a plain one.** With 2 to 5 per cent of its own store 240 waves are only {{over_lo}} to {{over_hi}} times what the edge asks for. Its slow light is as strong as ours, but at fast beats the loads cannot answer, and there it is loose. A ring then jitters by {{deg_loads}} degrees at 3 per cent.
+- **So on a line of loads the edge can lie at any strength, ours included.** The rule is then not wrong, but it says one thing about two unknowns.
+
+## 7. Energy: in, stored, out, and who pays
+
+In units of $\hbar c$ over the length of a contact, for each voxel of the four-port net.
+
+| what | in | stored | out |
+|---|---|---|---|
+| a plain line at its edge, free or tied | nothing, it is at rest | {{e_edge}} above a line with no noise, {{e_rings}} of it in the rings' springs | nothing |
+| from free to tied, right at the edge | nothing, that is what the edge means | the noise of light's waves turns into bent rings | nothing |
+| the lines of **one voxel** of our vacuum tied up | {{cost}}, that is {{cost_big}} J at $3.5\times10^{-29}$ m and {{cost_planck}} J at Planck's length | in its two rings | nothing |
+| our vacuum moved to the edge | $K/U$ would have to fall by a factor of some {{move}} | not known | **gap** |
+
+- **What pays for the gap:** nobody. In our net $U$ and $K$ are hardware, and nothing that I know of trades them (section 9KC). The authors' own reason is that some large total may be fixed beforehand. Then two phases can be forced to stand side by side, as ice and water do in slush.
+- The third row is what a hand from outside would pay. Nothing in nature that we know does it.
+
+## 8. Against the books, and against measurement
+
+- **Measured:** our vacuum is free, with one over the strength at 137. A free line is argued to end at about 5 at the lowest (*published*). There is no conflict anywhere here.
+- **The books have a special point of their own,** $K=2G$ at $p^*=8\pi\alpha$ (`manuscript/ave-kb/common/claim-quality.md`:419), and say themselves that it does not determine $\alpha$ (:426). Nothing here tests it.
+
+## 9. What is not shown
+
+- Why 68. The third attempt to have it picked, after the loads and the ceiling, ends with a floor.
+- What slow light reads at the edge in foam. That takes sampling of a net, which has no GO.
+- The line of loads right at its edge. The mark is the plain line's.
+- That there are three sets of lines, or that the vacuum sits at any edge.
+- **No support for voxels,** and none for foam.
+
+## 10. Next small step
+
+**Close the loop between the loads and the line.** The loads hold the line up, and the line's noise decides whether the loads stay light. Section 9DO found that from some 15 to 17 waves a side on every kind of particle keeps its light half, and section 9TA needs 15 or 16 for the three strengths. But there the noise was put in with the measured strengths, so it is partly a circle. If the strength is taken from the loads themselves, one can ask for the least count at which the loop holds itself up, as for the working point of a circuit that feeds its own supply. That could pick a count with no measured strength put in. I would fix beforehand which least count is meant, and what is a hit.
+
+---
+
+**Scripts:** `research/2026-12-23_spherical-voxel-working-scripts/traffic/`: `tr_edge.py` (all of it, one task for each part), `tr_picture4.py`, and `tr_mknote4.py`, which fills this note and stops if a verdict does not follow from the numbers.
+**Checks.** Each group of rings is worked exactly; the groups that shut in a gap were worked a second way, with the same energies to the last digit. From groups of three to four rings the edge moves by {{last_cubic}} per cent on the cubic net and by {{last_four}} on ours, where the fourth ring shuts in a gap. The next order of the free line moves it by {{next}} per cent. Finer sets of waves move the free line's energy by less than {{finer}} per cent. Every net carries light at one speed in all directions.
+**Published numbers used:** D. L. Bennett and H. B. Nielsen 1996, arXiv:hep-ph/9607278. M. Vettorazzo and P. de Forcrand 2003, arXiv:hep-lat/0311006. S. D. Pace and others 2021, arXiv:2009.04499. R. F. Bishop, N. J. Davidson and Y. Xian 1994, arXiv:cond-mat/9411012, whose table 3 has the energies of Hamer and Aydin and of Aroca and Fort. Phys. Lett. B 198, 525 (1987), only its summary seen. J. B. Kogut and C. G. Strouthos 2005, arXiv:hep-lat/0501003.

@@ -1,0 +1,16 @@
+{
+ "published edge": 1.0111331,
+ "published, one over the strength as slow light reads it": 5.439987278943365,
+ "grid": 12,
+ "edge, tied to order 0, free to order 1": 0.9596690755731857,
+ "edge, tied to order 0, free to order 2": 0.9462533337697158,
+ "edge, tied to order 6, free to order 1": 1.0018751613654704,
+ "edge, tied to order 6, free to order 2": 0.9875227981591399,
+ "edge, tied to order 10, free to order 1": 1.0278161935351906,
+ "edge, tied to order 10, free to order 2": 1.0110347204729317,
+ "one over the strength at the published edge: small signals, line's own noise, next order": [
+  12.706273275045893,
+  8.942090643549477,
+  8.6331188041209
+ ]
+}

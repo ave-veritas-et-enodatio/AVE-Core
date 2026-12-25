@@ -1,0 +1,101 @@
+{
+ "three linked sets: square of the sum over the square of one, and in how many choices": {
+  "1": 24,
+  "2": 24,
+  "3": 48,
+  "5": 24,
+  "6": 8
+ },
+ "mark on four ports with a smooth clock": 1.0210926216752736,
+ "loads, tied part 1": {
+  "own store": [
+   0.0003,
+   0.001,
+   0.003,
+   0.01,
+   0.03,
+   0.1
+  ],
+  "waves at the edge": [
+   1128.1192161913937,
+   632.8992564491016,
+   380.479235150016,
+   223.26623676756148,
+   141.44031084369797,
+   88.58805881064845
+  ],
+  "0.3 to 10 per cent, factor": 4.294926881322313,
+  "own store with 240 waves at the edge": 0.008493903355180688,
+  "waves at the edge with a store of 2 and 5 per cent": [
+   167.3945534505504,
+   115.9737406651211
+  ]
+ },
+ "loads, tied part 1.39": {
+  "own store": [
+   0.0003,
+   0.001,
+   0.003,
+   0.01,
+   0.03,
+   0.1
+  ],
+  "waves at the edge": [
+   842.3262652211199,
+   470.52565123122207,
+   283.61075106975125,
+   167.0200209802216,
+   106.37373023232689,
+   67.20496810907508
+  ],
+  "0.3 to 10 per cent, factor": 4.220086089609402,
+  "own store with 240 waves at the edge": 0.004385313229179968,
+  "waves at the edge with a store of 2 and 5 per cent": [
+   125.64576420449164,
+   87.54236640264871
+  ]
+ },
+ "odds of an accident, light": 0.12029383156253644,
+ "odds of an accident, the paper's part of the charge": 0.39609166988746325,
+ "ohms at the edge, as slow light reads it": [
+  9490.017096147969,
+  10325.114456
+ ],
+ "ohms at the voxel": [
+  456.0562922261484,
+  465.09524576576575,
+  494.49781877394634
+ ],
+ "ours over the edge": [
+  [
+   19.191221347906925,
+   20.880000000000003
+  ],
+  [
+   20.40445947909644,
+   22.2
+  ],
+  [
+   20.80887218949295,
+   22.64
+  ]
+ ],
+ "our line, per voxel, in hbar c over a contact": {
+  "U": 0.049021605034511306,
+  "K": 3.8248442584711637,
+  "rings": 2.0,
+  "its own noise": 0.7389951207225677,
+  "all lines still (tied)": 7.649688516942327,
+  "cost": 6.910693396219759
+ },
+ "the same in joules, for contacts of 3.5e-29 m and of Planck's length": [
+  6242.383480625325,
+  13517880645.188189
+ ],
+ "at the edge, per voxel, in hbar c over a contact": {
+  "U": 0.7496285504060931,
+  "K": 0.52352533829984,
+  "energy of either line above one with no noise": 0.9116648546032559,
+  "of it in the rings": 0.5468029086732368
+ }
+}
