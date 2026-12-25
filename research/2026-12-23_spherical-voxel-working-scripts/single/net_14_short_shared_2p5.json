@@ -1,0 +1,22 @@
+{
+ "radius in grains": 7.0,
+ "share of the voxels": 0.5,
+ "states at a grain": 8,
+ "flow": "shared",
+ "looked within, in v/R": 2.5,
+ "levels there in v/R, each up and down": [
+  -0.1790721572660511,
+  -0.17907215726605916,
+  -2.164594879592431,
+  -2.1645948795924363,
+  -2.164594879592439,
+  -2.164594879592443,
+  2.2343161818249113,
+  2.234316181824914,
+  2.234316181824916,
+  2.2343161818249193
+ ],
+ "miss": 5.789350944706197e-08,
+ "how many within 0.3 v/R, up and down together": 4,
+ "next one in v/R": 2.164594879592431
+}

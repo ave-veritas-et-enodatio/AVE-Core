@@ -1,0 +1,914 @@
+{
+ "places": 100,
+ "wrong": 22,
+ "places by the spin of the lightest minus end": {
+  "one half": 72,
+  "three halves": 28
+ },
+ "wrong by that spin": {
+  "one half": 2,
+  "three halves": 20
+ },
+ "rows": [
+  {
+   "shared": 0.025,
+   "electric": 0.175,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.025,
+   "electric": 0.375,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.025,
+   "electric": 0.575,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.025,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.025,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.075,
+   "electric": 0.175,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.075,
+   "electric": 0.375,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.075,
+   "electric": 0.575,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.075,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.075,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.125,
+   "electric": 0.175,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.125,
+   "electric": 0.375,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.125,
+   "electric": 0.575,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.125,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.125,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.175,
+   "electric": 0.175,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.175,
+   "electric": 0.375,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.175,
+   "electric": 0.575,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.175,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.175,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.225,
+   "electric": 0.175,
+   "rule says one at rest": false,
+   "found": "three with one half wave",
+   "pairs of levels that change": 1,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.225,
+   "electric": 0.375,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.225,
+   "electric": 0.575,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.225,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.225,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.275,
+   "electric": 0.175,
+   "rule says one at rest": false,
+   "found": "three with one half wave",
+   "pairs of levels that change": 1,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.275,
+   "electric": 0.375,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.275,
+   "electric": 0.575,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.275,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.275,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.325,
+   "electric": 0.175,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.325,
+   "electric": 0.375,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.325,
+   "electric": 0.575,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.325,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.325,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.375,
+   "electric": 0.175,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.375,
+   "electric": 0.375,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.375,
+   "electric": 0.575,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.375,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.375,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "three with one half wave",
+   "pairs of levels that change": 1,
+   "one at rest": false,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.425,
+   "electric": 0.175,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.425,
+   "electric": 0.375,
+   "rule says one at rest": false,
+   "found": "three with one half wave",
+   "pairs of levels that change": 1,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.425,
+   "electric": 0.575,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.425,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.425,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "three with one half wave",
+   "pairs of levels that change": 1,
+   "one at rest": false,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.475,
+   "electric": 0.175,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.475,
+   "electric": 0.375,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.475,
+   "electric": 0.575,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.475,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.475,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.525,
+   "electric": 0.175,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.525,
+   "electric": 0.375,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.525,
+   "electric": 0.575,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.525,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.525,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.575,
+   "electric": 0.175,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.575,
+   "electric": 0.375,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.575,
+   "electric": 0.575,
+   "rule says one at rest": false,
+   "found": "none",
+   "pairs of levels that change": 0,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.575,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "three with one half wave",
+   "pairs of levels that change": 1,
+   "one at rest": false,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.575,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.625,
+   "electric": 0.175,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.625,
+   "electric": 0.375,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.625,
+   "electric": 0.575,
+   "rule says one at rest": false,
+   "found": "three with one half wave",
+   "pairs of levels that change": 1,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.625,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "three with one half wave",
+   "pairs of levels that change": 1,
+   "one at rest": false,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.625,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.675,
+   "electric": 0.175,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.675,
+   "electric": 0.375,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.675,
+   "electric": 0.575,
+   "rule says one at rest": true,
+   "found": "three with one half wave",
+   "pairs of levels that change": 1,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.675,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.675,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.725,
+   "electric": 0.175,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.725,
+   "electric": 0.375,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.725,
+   "electric": 0.575,
+   "rule says one at rest": true,
+   "found": "three with one half wave",
+   "pairs of levels that change": 1,
+   "one at rest": false,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.725,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.725,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.775,
+   "electric": 0.175,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.775,
+   "electric": 0.375,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.775,
+   "electric": 0.575,
+   "rule says one at rest": true,
+   "found": "three with one half wave",
+   "pairs of levels that change": 1,
+   "one at rest": false,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.775,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.775,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.825,
+   "electric": 0.175,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.825,
+   "electric": 0.375,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.825,
+   "electric": 0.575,
+   "rule says one at rest": true,
+   "found": "three with one half wave",
+   "pairs of levels that change": 1,
+   "one at rest": false,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.825,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.825,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.875,
+   "electric": 0.175,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.875,
+   "electric": 0.375,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.875,
+   "electric": 0.575,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.875,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.875,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.925,
+   "electric": 0.175,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.925,
+   "electric": 0.375,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.925,
+   "electric": 0.575,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.925,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.925,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.975,
+   "electric": 0.175,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 2
+  },
+  {
+   "shared": 0.975,
+   "electric": 0.375,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.975,
+   "electric": 0.575,
+   "rule says one at rest": true,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.975,
+   "electric": 0.775,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  },
+  {
+   "shared": 0.975,
+   "electric": 0.975,
+   "rule says one at rest": false,
+   "found": "at rest",
+   "pairs of levels that change": 1,
+   "one at rest": true,
+   "states of the lightest minus end": 4
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "radius in grains": 5.0,
+ "share of the voxels": 0.5,
+ "states at a grain": 48,
+ "flow": "electric",
+ "looked within, in v/R": 5,
+ "levels there": 0,
+ "level nearest nought in v/R": 10.960157691478173
+}

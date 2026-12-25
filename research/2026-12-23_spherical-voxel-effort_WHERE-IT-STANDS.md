@@ -5,7 +5,7 @@
 brought up to date in the same commit as every result note, and the log at the end says
 what changed.
 
-**Last updated:** 2026-12-25, 00:33Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), the result on whether a vacuum that flows can still carry light and gravity's waves, which on paper it can if two rules hold (section 9EE), seven lines fixed, none worked by script, on the boundary's own shaking and on which pushes fade or grow with distance (section 9DE), eight lines fixed, none worked by script, on whether an end that reaches into voxel and gap leaves just one light electron (section 9CD), the result on a line as a pair of wires, with one rule for half spin, exclusion and the tie to motion (section 9CC), the result on a partner that lets voxel and gap be exactly alike (section 9DD), the result on what it costs the medium to run in, which need not be a single voxel (section 9ED), the result on half a unit at the end of a row of voxels that turn in whole units (section 9CB), the result on what could hold voxel and gap so nearly at one energy (section 9DC), the result on whether a melted skin keeps a black hole black, which it does not by itself (section 9EC), the result on half spin, exclusion and light out of how lines are linked (section 9CA), the result on what tells a voxel from a gap (section 9DB), the second working of today's main results, all in agreement (section 9AV), the results on where the vacuum gives way, with black holes (section 9EA), and on the books' heat, entropy and growth (section 9EB), the result on a medium that pushes hard on itself (section 9AU), the result on trapping light's own wave (section 9AT), the result on a steady push on the voxels' surface (section 9DA), the result on how a pair is made, with network equations (section 9BA), the result on what would tie the electron's top speed to light's (section 9AS), three signal tools (section 9AR), the result on the matched surface (section 9AQ), the result on one smooth surface with necks (section 9AP), the result on the higher surface patterns in the coat (section 9AO), the result on light with the coat in place (section 9AN), the result on whether a voxel's surface carries the row of waves (section 9AM), the result on what holds the balance (section 9AL), the result on spin one-half and exclusion as black boxes (section 9AK), the result on defects in the net, his idea from crystallography (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
+**Last updated:** 2026-12-25, 00:36Z by the clock as read now (the times of some earlier log entries ran ahead of it by about three hours; their order is right), the result on an end that reaches into voxel and gap, which leaves just one light electron if its wires carry what is the same for both charges (section 9CD), the result on whether a vacuum that flows can still carry light and gravity's waves, which on paper it can if two rules hold (section 9EE), seven lines fixed, none worked by script, on the boundary's own shaking and on which pushes fade or grow with distance (section 9DE), the result on a line as a pair of wires, with one rule for half spin, exclusion and the tie to motion (section 9CC), the result on a partner that lets voxel and gap be exactly alike (section 9DD), the result on what it costs the medium to run in, which need not be a single voxel (section 9ED), the result on half a unit at the end of a row of voxels that turn in whole units (section 9CB), the result on what could hold voxel and gap so nearly at one energy (section 9DC), the result on whether a melted skin keeps a black hole black, which it does not by itself (section 9EC), the result on half spin, exclusion and light out of how lines are linked (section 9CA), the result on what tells a voxel from a gap (section 9DB), the second working of today's main results, all in agreement (section 9AV), the results on where the vacuum gives way, with black holes (section 9EA), and on the books' heat, entropy and growth (section 9EB), the result on a medium that pushes hard on itself (section 9AU), the result on trapping light's own wave (section 9AT), the result on a steady push on the voxels' surface (section 9DA), the result on how a pair is made, with network equations (section 9BA), the result on what would tie the electron's top speed to light's (section 9AS), three signal tools (section 9AR), the result on the matched surface (section 9AQ), the result on one smooth surface with necks (section 9AP), the result on the higher surface patterns in the coat (section 9AO), the result on light with the coat in place (section 9AN), the result on whether a voxel's surface carries the row of waves (section 9AM), the result on what holds the balance (section 9AL), the result on spin one-half and exclusion as black boxes (section 9AK), the result on defects in the net, his idea from crystallography (section 9AJ), the result on the voxel as a black box, his equivalent circuit (section 9AI), the result on his idea of an odd port forming in one place (section 9AH), the result on four alike ports balanced against the voxel's own store (section 9AG), the result on one odd port to a voxel and one electron (section 9AF), the result on whether one medium carries the whole list with the ripple put in (section 9AE), the result on whether a loaded port opens or chokes by Volume 9 (section 9AD), the result on his standing wave and the ports that answer to it, as what makes the ripple (section 9AC), the result on his (2,3) as a knotted line (section 9AA), the check from first principles he asked for (section 9AB), the result on the lock's weight and on whether a (2,3) could take it away (section 9Y), the voxel-size result (section 9Z), his whole picture of the electron as the present candidate, set against the results part by part (section 9W), the result on his superconducting coat with a break in it (section 9X), and the result on his circulating current, his tetrahedron of ports and his three docked voxels (section 9V: the tetrahedron is real, turns are held only round open ports, nothing picks two and three, and the medium's own twist gives one and two), and the corrected circuit drawing. Just before it: one port locked to one neighbor (section 9U), a voxel whose four ports are fixed places (section 9T), and neighbors that line up but do not hold a (2,3) (section 9S). Earlier the same night: the three extra waves (section 9R), our net as the four-port net with one port shut (section 9Q), what makes and holds the background (section 9P), the changed aim (sections 1, 2 and 8), the sort of the electron's behaviors (section 2.2), and the result on his idea that the surface fills (section 9O).
 Branch `analysis/voxel-pitch-kill-tests`, off `main` at `73e324b5ab`. The branch holds
 new notes, scripts and stored outputs only. No file on `main` is edited, there is no
 pull request, and no engine run has been made.
@@ -48,7 +48,7 @@ four fixed ports does not have (section 9R).
 `research/2026-12-24_stock-take-on-the-electrons-list-every-behavior-has-a-form-on-paper-two-half-electrons-carry-them-and-joining-the-two-is-the-biggest-open_note.md`.
 Every behavior on the list has a form somewhere on the branch, stability in part. They sit on two half-electrons: a wave on the
 boundary between voxel and gap (weight, inertia, $g=2$), and the end of a line that is a pair of wires (half spin, exclusion).
-Joining the two is the biggest open. The electron's top speed is set equal to light's by hand, with no reason given: the largest debt. *Read it first;
+Joining the two is the biggest open. (Worked since, section 9CD: an end of a line that reaches into voxel and gap makes that wave, and just one.) The electron's top speed is set equal to light's by hand, with no reason given: the largest debt. *Read it first;
 what follows in this section is older.*
 
 **Since then** (section 9AY, 2026-12-25): the two halves sit on one medium on paper, with voxel and gap unlike and the electron alone. Its
@@ -156,7 +156,7 @@ small-signal answer. The sort says what the branch has found, not what might be.
 | Light left free | bulk; the bias must be one light does not feel | yes (rows 1, 25) | light's speed |
 | Rest rate | bias: half a turn through every ring, and a ripple | on simple cubic and diamond, not on ours (rows 20, 22) | the ripple's size; the background, or on diamond a contact with a twist of its own anywhere in a wide range (row 27) |
 | Inertia tied to it | bias, with the bulk's speed | follows from the rest rate | the charge's wave given light's speed |
-| Spin one-half, $g=2$ | bias: the wave of two parts it makes. Or boundary: a contact on which voxels roll (row 71), or a line that is a pair of currents (row 72) | yes for the wave (section 6 row on spin; row 20) | the background. Or one whole unit of turning on each voxel of a line. Or a current out and back along each line, and the sign in the next row |
+| Spin one-half, $g=2$ | bias: the wave of two parts it makes. Or boundary: a contact on which voxels roll (row 71), or a line with a flow out along one edge and back along the other (rows 72 and 73) | yes for the wave (section 6 row on spin; row 20) | the background. Or one whole unit of turning on each voxel of a line. Or a flow out and back along each line, the same for both charges, and the sign in the next row |
 | Exclusion | boundary | no: fits, does not follow (row 4). On the voxels' surface one rule gives it together with the half unit of spin (row 70) | the sign |
 | Pointlike when struck | boundary | yes: the count sits on one sphere | none |
 | Stability | boundary: the count is kept, and nothing lighter is known to carry it | in part; what else could carry it is not worked. For the grain-sized lock: held by the turn inside, with no supply (row 26) | none for the count; the opening's law for the lock |
@@ -361,6 +361,7 @@ The reasoning is in sections 8 and 9 of
 | How lines are linked, and what sign they count with | whole units, loops at rest; the rule is local, at each crossing, and what follows from it belongs to a whole line | a line on a surface is a ribbon, and its full twists are how often its two edges are linked. In circuit words half a fluxoid beside each line: carry one odd charge round it and the wave comes back upside down. Signs and the order of moves, not equations of motion | section 9CA | used: one sign serves for swap and turn; light's levels do not change; a push or a rate cannot choose a sign |
 | The turning of whole voxels, handed on through contacts | whole units, one to a voxel; at rest; contacts from weak to very strong. The coupling is local, at a contact; the half unit belongs to the end of a row | two flywheels with a third between them that resists slipping, twisting and, if grown together, rolling. What comes in whole units is the turning that includes what the contact has taken up. Exact levels and lowest states, not equations of motion | section 9CB | used: which way two voxels want to turn; what the contacts of a long row pass on; what a step does to the half unit |
 | A current out along one edge of a line and back along the other | whole steps, a piece turned over or not; at rest. Local at a piece; the two states belong to the end of a line | a two-wire line in differential mode that is free to twist. Its twisting is that of a shaft, whose impedance to twist waves has to stay below about one ħ. Exact levels and lowest states, not equations of motion | section 9CC | used: what running time backward does to an end; what one wire stepping over the other does to it |
+| What runs along the two wires of a line, and how deep its end reaches | small signal; at rest; at the end of a line, alike at every voxel | swap plus and minus on a two-wire line: voltage and current change sign, power does not. An end's wave dies off from the surface like a current in a conductor's skin, over its top speed divided by its cost. Exact levels, not equations of motion | section 9CD | used: it decides between one light electron and none |
 | Where the medium gives way: a black hole's edge | large signal; at rest or in steady flow; bulk; if the medium stands still, a skin whose thickness goes by the voxel's strength, a dozen voxels with the books' yield share | a transistor's two limits. Pinch-off comes at a set level, at any length; breakdown comes at a set local field. A flow that reaches the speed of its own signals lets nothing back. Seen from outside, the edge is a matched load of 377 ohms per square (standard) | section 9EA | used: the edge is the pinch-off, not the junction and not a mirror. What it must not do is send waves back: next row |
 | The last stretch before a black hole's edge | a small wave on the medium at large signal; bulk; a line that is even when counted in e-folds of the distance left, some 76 of them; a few hundred hertz for mergers, $2.3\times10^{11}$ for the pictures | a line that ends: mirror, matched load, taper, lossy line, diffuser. An orderly net is a low-pass whose top rate falls to nought toward the edge. The return allowed is 24.6 dB down | section 9EC | used: standing still, losing nothing and good order cannot all hold there. Grant's pick for what gives is standing still (question 93): next row |
 | The medium's own drift into a black hole | the medium in steady motion; bulk near a hole; a small wave of one fixed rate on it | a moving grating: a wave sent back by a net that passes comes back with its pitch lowered by the number of cells that pass in a second, and with less pitch than that it does not come back | section 9ED | used: one voxel for each swing of the wave keeps a hole black |
@@ -451,6 +452,7 @@ The reasoning is in sections 8 and 9 of
 | 70 | On the voxels' surface half spin and exclusion come from one yes-or-no rule, "one full twist in a line counts minus", and light has the same levels with it and without it. New voxels hand the rule on and can neither make it nor choose it | fourteen lines fixed beforehand, thirteen hold, seven of which could hardly fail, and one fails as expected; the rule, whole lines and loops at rest are put in; read off the calculated surface of two nets | Not the signs, as far as tried; the numbers for the two speeds do | `research/2026-12-24_half-spin-and-exclusion-both-come-from-one-yes-or-no-rule-about-a-lines-twist-and-light-does-not-notice-it-new-voxels-hand-the-rule-on-but-can-neither-make-it-nor-choose-it_result.md` |
 | 71 | A row of touching voxels that each turn in whole units has half a unit at each end, with no half put in, because every voxel shares its unit evenly between its two neighbors. If voxels can roll on each other the contact turns that half unit by half a turn at each step of the end, which ties spin to motion; if they are grown together stiffly it does not | eight lines fixed beforehand, seven hold, two and a half of which could hardly fail; one fails in its second half, on the good side: a very strong contact does not spoil it. That a voxel on a line carries one unit is put in, and so is exclusion; contacts of the coil-like kind; one line alone | The half unit does not; how uneven a contact may be depends on the shape of the row; the waves do | `research/2026-12-24_a-row-of-touching-voxels-that-turn-in-whole-units-has-half-a-unit-at-its-end-because-each-shares-its-unit-with-two-neighbors-and-voxels-that-roll-tie-it-to-motion-but-exclusion-does-not-come-with-it_result.md` |
 | 72 | If a line of flow is a pair of wires, with a current out along one edge and back along the other, the one rule "one full twist in a line counts minus" gives half spin, exclusion and the tie of spin to motion together, with no voxel that turns. Running time backward is then the strip turned over | seven lines fixed beforehand, all hold, four of which could hardly fail. The pair of currents and the minus are put in, and so is a surface on which one wire can pass over the other; the strip has to be limp and its wires whole; one line alone; on a flat patch with voxel and gap matched its end has more than one light wave | None of it does | `research/2026-12-24_a-line-with-a-current-out-along-one-edge-and-back-along-the-other-gives-half-spin-exclusion-and-the-tie-to-motion-by-one-rule-if-the-strip-is-limp-and-its-wires-are-whole_result.md` |
+| 73 | An end of a line that may reach a few grains into voxel and gap leaves exactly one light electron on the voxels' surface, with nothing about its wave put in, if an end costs something on one side and less than nothing on the other, and if what runs along the two wires is the same for electron and positron, as power is. An electric current leaves none. A hollow voxel will do | eight lines fixed beforehand, six hold and two fail: a rule for strips that carry both flows, and the count where an end cannot slide. Three of the six that hold could hardly fail, in whole or in part. The minus, the flow and the difference between the two sides are put in; ends one at a time; a grain finer than a voxel | The count needs a surface that balances, as the four-port net's does. What has to run along the wires does not depend on it | `research/2026-12-25_an-end-that-reaches-into-voxel-and-gap-leaves-exactly-one-light-electron-if-what-runs-along-its-two-wires-is-the-same-for-electron-and-positron-as-power-is-and-none-with-an-electric-current_result.md` |
 | 80 | A steady one-sided push on the voxels' surface gives the electron's weight its form, one average bend in step with the push, if the surface resists bending. With tension alone the state in which voxel and gap are alike is a hilltop | ten lines fixed beforehand, all hold, about half of them known by head; the tension, the stiffness, the net that holds the voxels and the push are all put in; what tells a voxel from a gap is open; the eight-port net does worse than the two others; nothing followed in time | The numbers do; the kind of result does not on four or three ports | `research/2026-12-24_a-steady-one-sided-push-gives-the-electrons-weight-its-form-if-the-voxels-surface-resists-bending-tension-alone-cannot-hold-voxel-and-gap-alike-and-that-push-is-neither-the-expansions-nor-a-rate-of-forming_result.md` |
 | 81 | One electron on the voxels' surface means voxel and gap are two unlike states of one medium, which send its wave back half a turn apart. A medium with two such states gives exactly one on the four-port net, alike in every direction, with a weight that follows the voxels' share of space. Sides that are exactly alike give electrons without weight only in even numbers | nine lines fixed beforehand: six hold, two fail, one holds in its first half only; the proof for alike sides is *mine*, tried on 2,000 random media; the two states and the grain are put in; it does not reach a medium with an endless list of states, with a direction of time or with a very strong push on itself | Hardly; the numbers do | `research/2026-12-24_one-electron-on-the-voxels-surface-means-voxel-and-gap-are-two-unlike-states-of-one-medium-a-one-sided-push-then-comes-by-itself-but-likeness-can-no-longer-be-why-they-are-nearly-equal-and-light-cannot-tell-which-is-which_result.md` |
 | 82 | For a single charged wave the two sides of the boundary can be held at what they answer or be exactly alike, not both, by any rule that acts place by place. A medium whose gap is its voxel with time run backward has two sides exactly alike and one electron on the four-port net, and that electron weighs nothing at one setting of a dial that the likeness leaves free. Boiling, a pile at its edge, rare whole turns of light's field and a finer grain do not set it | eight lines fixed beforehand: six hold, two fail as worded, one of them narrowly; the argument is *mine* and by head, from standard pieces; the medium is put in; it does not reach a surface with no grain at all, or a second charged wave that shares the rule | No for the argument; the numbers do | `research/2026-12-24_a-pot-at-the-boil-holds-the-push-but-not-the-electrons-weight-which-is-the-amount-of-steam-and-for-one-electron-voxel-and-gap-can-be-held-or-be-exactly-alike-but-not-both_result.md` |
@@ -574,6 +576,9 @@ Listed so that nobody repeats it. Each line is a result note's own verdict.
 | One whole fluxoid through every square of a two-wire line | **No** (by head, rough). It makes the strip some ten times too stiff to turn over by itself | section 9CC |
 | Voxels packed at random with alike contacts, or a boundary on which light's speed differs at random by a tenth from voxel to voxel | **No,** unless the voxels are at half the Planck length or below. Light from the Crab and from farther off would be scattered | section 9AX |
 | A partner made by changing voxel and gap, as what keeps the electron light | **No.** The two weigh the same, but not nought | section 9AY |
+| An electric current out and back along the two wires of a line, as what gives one light electron | **No,** as long as plus and minus are alike. None in 2,000 random media, none on a flat wall, none on the voxels' surface | section 9CD |
+| An end that cannot slide along its line, as one light electron | **No.** Two or none, never one | section 9CD |
+| The rule that a strip with both flows gives an electron wherever the shared flow is the stronger one | **No** beyond spin one half. Wrong at 60 of 400 places; at 57 of them the lightest end has spin three halves | section 9CD |
 
 ## 7. How the steps fit together
 
@@ -877,7 +882,7 @@ was kept for the parallel step and is unused.
 
 50. **May a voxel's surface have a thickness, so that a wave can sit at a depth in it?** (section 9AM) The row of
     question 49 would then be the sheets of one coat that runs on through every port. The step from sheet to
-    sheet, and that spin outward goes outward, are put in. (A line that is a pair of wires asks for a thickness too, so that one wire can pass over the other: section 9CC.)
+    sheet, and that spin outward goes outward, are put in. (A line that is a pair of wires asks for a thickness too, so that one wire can pass over the other: section 9CC. An end that leaves just one light electron reaches in by a few grains: question 77.)
 
 51. **May a port join two sheets smoothly, so that the wave's spin follows the surface round?** (section 9AO) With all
     surface patterns in, the coat holds a light electron only if it does. One smooth surface would do it by itself.
@@ -925,6 +930,7 @@ was kept for the parallel step and is unused.
     half spin and exclusion together, and light does not notice it. It would take the place of question 48, which asks the same
     for two statements. Nothing in an empty medium can show it or choose it.
     If a line is a pair of currents, the same rule ties spin to motion as well (section 9CC).
+    *By head* (section 9CD): a medium with free light in which lines break by themselves on one side of the surface may need it.
 
 71. **What ties an electron's spin to its motion?** (section 9CA) Linking does not. It takes a second yes or no: that running time
     backward twice counts minus for an end. Rows of voxels that turn in whole units bring it
@@ -946,9 +952,24 @@ was kept for the parallel step and is unused.
     rule of question 70 gives half spin, exclusion and the tie to motion, and questions 73 and 74 are not needed. What drives the two
     currents, and what keeps a piece's current from dying and coming back the other way round, is open. One wire has to be able to
     pass over the other, so the surface needs some thickness (question 50).
+    *Section 9CD:* the flow has to be the same for electron and positron, as power is. An electric current leaves no light electron.
 
 76. **What leaves just one light wave to such an end?** (section 9CC) Where voxel and gap are matched, an end that only walks on the
     surface has others too, about 1.6 strip widths long. A wave on a wall that reaches into voxel and gap (section 9DB) has just one.
+    *Answered on paper in section 9CD:* an end that also reaches into voxel and gap, and costs something on one side and less than
+    nothing on the other.
+
+77. **May an end of a line reach a few grains into voxel and gap, as a current reaches into a conductor's skin?** (section 9CD) One light
+    electron needs it. Light stays on the surface, but the line that leads to the end goes in with it. It asks for a grain finer
+    than a voxel. Nothing is assumed about the voxel further in.
+
+78. **What runs along the two wires?** (section 9CD) It has to be the same for electron and positron and have some turning of its own. A
+    flow of power or of weight fits, an electric current does not, and neither does trapped flux (*by head*). Plus and minus
+    carriers that run the same way together would fit, as electrons and holes do when they carry heat.
+
+79. **What makes an end of a line cost less than nothing on one side of the surface?** (section 9CD) Any strength that differs between the
+    two sides can do it. The pressure of a new voxel starting to form (*Grant*, 2026-12-24, 19:13Z) would be one, if it sits on one
+    side. Why the two sides are so nearly balanced is the question of the electron's weight (question 83).
 
 80. **May the voxels' surface resist bending, as a thin plate or the skin of a cell does?** (section 9DA) Tension alone cannot
     keep voxel and gap alike. A stiff surface can, and a steady push on one side then gives the electron its weight.
@@ -3114,7 +3135,8 @@ Result: `research/2026-12-25_the-whole-list-fits-on-one-medium-if-voxel-and-gap-
 - **A lead, by head:** one supply for every part, as in instruments. Then nothing common can upset the trim, and it and the ratio of the
   two top speeds become pure numbers of shape. It would not say why the trim lies so near the balance.
 - **What it rests on:** I find one electron at the middle of the band. Whether others sit elsewhere is section 9CD's count, which had no
-  result when this was written.
+  result when this was written. (*Worked since:* none found. On a grid of four by four by four places
+  the least level away from the middle is 0.54 $v/R$.)
 
 Picture, in `research/2026-12-23_spherical-voxel-working-scripts/onemedium/`: a_trim_and_a_balance.png.
 
@@ -3230,7 +3252,8 @@ Started while a card with this step as the recommended one was before Grant. Not
 - **In circuit words** a line is a two-wire line in differential mode, and an electron is where the current turns round. One way
   round is spin up, the other is spin down. Random disturbances up to twice as strong as what holds the two states did not part
   them in 50 tries; at four times that strength they mostly did.
-- **It has to be a current.** With a charge to tell the two edges apart no such pair is left.
+- **It has to be a current.** With a charge to tell the two edges apart no such pair is left. (*Section 9CD:* any flow that time running
+  backward reverses will do, and for one light electron it has to be the same for both charges. So it is not an electric current.)
 - **What it asks of the strip.** Whole wires: a cut has to cost more than reversing a piece's current in place gains. And a limp
   strip: its impedance to twist waves has to stay below 0.96 ħ, or 0.49 ħ if lying flat is preferred by one turning unit of a
   piece. *By head, rough:* one electron charge to a strip width at light's speed is far below that, one whole fluxoid to a square of
@@ -3244,23 +3267,47 @@ Started while a card with this step as the recommended one was before Grant. Not
 - **Largest mark against it:** where voxel and gap are matched, an end that only walks on the surface has other light waves too,
   about 1.6 strip widths long. So it is not yet *one* light electron (question 76). They would be twins of the electron, and nature
   has none (section 9DD). Section 9DB met the same trouble. Its way out is a wave on a wall that reaches into voxel and gap.
+  (Worked since in section 9CD: with that, just one is left.)
 - **Still put in:** the minus, the pair of currents, and that one wire can pass over the other (questions 70, 75 and 50).
 
 Picture, in `research/2026-12-23_spherical-voxel-working-scripts/twowire/`: go_and_return.png.
 
-## 9CD. Does an end that reaches into voxel and gap leave just one light electron? Grant's choice (eight lines fixed, none worked by script)
+## 9CD. An end that reaches into voxel and gap leaves just one light electron, if its two wires carry what is the same for both charges: Grant's choice, and the step's result
 
-**Status, 2026-12-24, 23:45Z: defined; eight lines fixed; none worked by script.** Test note:
+**Status, 2026-12-25, 00:36Z: worked. Six of the eight lines hold and two fail; neither failure touches the count.** Test note:
 `research/2026-12-24_does-an-end-that-reaches-into-voxel-and-gap-leave-just-one-light-electron-and-what-then-has-to-run-along-its-two-wires-definitions-and-tests_prereg.md`.
-*Grant*, by a tap at 23:26Z: "Get rid of the extra electrons". It chooses the step and is not a ruling. Paper only.
+Result: `research/2026-12-25_an-end-that-reaches-into-voxel-and-gap-leaves-exactly-one-light-electron-if-what-runs-along-its-two-wires-is-the-same-for-electron-and-positron-as-power-is-and-none-with-an-electric-current_result.md`.
+*Grant*, by a tap at 23:26Z on 2026-12-24: "Get rid of the extra electrons". It chooses the step and is not a ruling. Paper only.
 
-- **The question.** Section 9CC gives an electron half spin, exclusion and the tie to motion by one rule, but an end that only walks on
-  the surface makes twins of the electron, which nature lacks. Let the end reach a little way into voxel and gap, put in nothing
-  about its wave but what the strip gives, and count.
-- **By head, not yet checked:** just one is left if an end of a line costs something on one side of the surface and less than
-  nothing on the other, and if what runs along the two wires is the same for electron and positron, as a flow of weight or power is.
-  With an electric current none is left. The two photons that an electron and a positron give off speak for the first.
-- **To be asked:** the count on a flat wall, on the voxels' surface, and with voxels whose inside does nothing.
+- **Yes, on paper.** The end of a line may stand any way in space and reach a few grains into voxel and gap. Nothing about its wave
+  is put in. On the balanced four-port surface exactly one light electron is left: at 5 grains to a voxel radius its levels lie at
+  ±0.26 $v/R$ and the next at ±2.2. The twins of section 9CC are gone. (*One* means one kind; any number of them can run.)
+- **What it takes.** An end costs something on one side of the surface and less than nothing on the other. On the cheap side lines
+  break by themselves until exclusion stops them. That is the half-full sea, which is no longer put in. Just at the surface an end
+  costs nothing, and there the wave sits. *By head:* the surface is a standing threshold for cavitation.
+- **What runs along the two wires has to be the same for electron and positron,** as power or weight is: swap plus and minus, and
+  voltage and current both change sign, but power does not. An electric current leaves no light electron, as long as plus and minus
+  are alike: none in 2,000 random media, against 994 with a shared flow. **That corrects section 9CC,** which let the wires carry a
+  current.
+- **Measured:** an electron and a positron at rest are together odd when turned inside out (1950, 1975). The strip gives that with a
+  shared flow only.
+- **A hollow voxel will do.** Only a skin has to differ from the gap, a little over two depths of the wave thick.
+- **How much room.** No fine trim: a single wave comes first in 222 of 300 random media. With the strengths used the flow needs at
+  least 0.23 units of turning of its own, and more waves come only where an end costs −2.6 or less.
+- **What failed.** The rule that the shared flow has to be the stronger one, if a strip carries both, is wrong at 60 of 400 places. At
+  57 of them the lightest end has spin three halves and is no electron. And an end that cannot slide along its line leaves no light
+  electron, where two were expected.
+- **Still put in:** the minus, the flow and its turning, and what makes the two sides unlike and so nearly balanced (questions 70, 78
+  and 79). Not given: the size of the weight, and a top speed equal to light's.
+- **Beside it, section 9AY** worked weight, inertia and $g=2$ on this same medium with a script of its own. Where both worked the same
+  thing, the electron's level, they agree to one per cent.
+- **By head: trapped flux is not that flow.** Flux that goes out along one edge and back along the other has no turning beside a
+  charge. A single fluxoid along each line would give both the turning and the minus, but makes the electron a magnetic pole. Plus
+  and minus carriers that run the same way together would fit.
+- **A lead, by head: light may ask for the minus.** Ends that come up by themselves and do not exclude each other pile up, as in a
+  superconductor, and stop light. With the minus they fill up and leave light alone.
+
+Picture, in `research/2026-12-23_spherical-voxel-working-scripts/single/`: one_electron_left.png.
 
 ## 9DA. What keeps voxels and gaps almost alike: a steady push, Grant's idea, and the step's result
 
@@ -3996,3 +4043,6 @@ document doesn't have to be one page."
   section 4A and a pointer in section 1 added.
 - **2026-12-25, 00:33Z by the clock as read now.** Section 9FA added: one supply for every part of the one medium. Six lines fixed, none
   worked by script.
+- **2026-12-25, 00:36Z by the clock as read now.** Section 9CD filled from the result; row 73, three rows in section 6, one row in
+  section 4A and questions 77 to 79 added; section 9CC corrected on what runs along the two wires; pointers added to section 1, to the
+  row on spin in section 2.2 and to questions 50, 70, 75 and 76.

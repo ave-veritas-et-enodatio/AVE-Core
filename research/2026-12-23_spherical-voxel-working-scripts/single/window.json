@@ -1,0 +1,75 @@
+{
+ "as used, full": {
+  "at rest": {
+   "cost without pair-making": -0.8038475772932685,
+   "cost at rest": 8.615330671091215e-14
+  },
+  "three with one half wave": {
+   "cost without pair-making": -4.439181043402957,
+   "cost at rest": -2.6182614212105806
+  },
+  "three with two": {
+   "cost without pair-making": -8.439181043402982,
+   "cost at rest": null
+  },
+  "shortest": {
+   "cost without pair-making": -12.803847577293396,
+   "cost at rest": null
+  }
+ },
+ "as used, short": {
+  "at rest": {
+   "cost without pair-making": -0.8038475772933467,
+   "cost at rest": 1.865174681370263e-14
+  },
+  "three with one half wave": {
+   "cost without pair-making": -4.083920216900339,
+   "cost at rest": -2.4403143769142694
+  },
+  "three with two": {
+   "cost without pair-making": -8.08392021690036,
+   "cost at rest": null
+  },
+  "shortest": {
+   "cost without pair-making": -12.80384757729335,
+   "cost at rest": null
+  }
+ },
+ "no sliding or stepping, full": {
+  "at rest": {
+   "cost without pair-making": -0.803847577293272,
+   "cost at rest": 8.260059303211165e-14
+  },
+  "three with one half wave": {
+   "cost without pair-making": -0.4391810434029857,
+   "cost at rest": 0.31844185444866646
+  },
+  "three with two": {
+   "cost without pair-making": -0.4391810434029715,
+   "cost at rest": 0.3184418544486798
+  },
+  "shortest": {
+   "cost without pair-making": -0.8038475772933111,
+   "cost at rest": 4.973799150320701e-14
+  }
+ },
+ "no sliding or stepping, short": {
+  "at rest": {
+   "cost without pair-making": -0.8038475772933538,
+   "cost at rest": 1.2434497875801753e-14
+  },
+  "three with one half wave": {
+   "cost without pair-making": -0.083920216900367,
+   "cost at rest": 0.6332495807108147
+  },
+  "three with two": {
+   "cost without pair-making": -0.08392021690035989,
+   "cost at rest": 0.6332495807108209
+  },
+  "shortest": {
+   "cost without pair-making": -0.8038475772933467,
+   "cost at rest": 1.865174681370263e-14
+  }
+ },
+ "more sliding strength that takes the cost from plus to minus one half": 0.5782545343444774
+}

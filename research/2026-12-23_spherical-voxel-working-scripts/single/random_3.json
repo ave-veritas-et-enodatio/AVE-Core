@@ -1,0 +1,23 @@
+{
+ "shared flow": {
+  "media": 500,
+  "without a gap": 0,
+  "odd": 240,
+  "least gap of the others at the places used": 0.002457669135822383,
+  "worst miss of a likeness": 8.881784197001252e-16
+ },
+ "electric current": {
+  "media": 500,
+  "without a gap": 0,
+  "odd": 0,
+  "least gap of the others at the places used": 0.07270153561322212,
+  "worst miss of a likeness": 9.036560719766055e-16
+ },
+ "plus and minus not alike": {
+  "media": 500,
+  "without a gap": 238,
+  "odd": 109,
+  "least gap of the others at the places used": 0.0006557089994434495,
+  "worst miss of a likeness": 8.899114524108741e-16
+ }
+}

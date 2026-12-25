@@ -1,0 +1,13 @@
+{
+ "radius in grains": 10.0,
+ "share of the voxels": 0.5240000000000001,
+ "share of the core": 0.2,
+ "looked within, in v/R": 1.2,
+ "levels there in v/R, each up and down": [
+  -0.004455374069798564,
+  -0.004455374069808495,
+  -1.0144756959991623,
+  -1.0144756959991712
+ ],
+ "miss": 2.973679603917009e-08
+}

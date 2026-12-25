@@ -1674,3 +1674,7 @@ All eight lines hold. With voxel and gap unlike and the electron alone, one medi
 **2026-12-25, 00:33Z, one supply for every part of the one medium: test note.**
 `research/2026-12-25_one-supply-for-every-part-of-the-one-medium-what-it-has-to-feed-what-can-still-upset-the-electrons-weight-and-whether-it-leaves-one-dial-for-each-value-that-is-calibrated-definitions-and-tests_prereg.md`.
 Four kinds of parts, three ratios, three values put in by hand. Six lines fixed, none worked by script; what is known or expected is said.
+
+**2026-12-25, 00:36Z, an end that reaches into voxel and gap: result.**
+`research/2026-12-25_an-end-that-reaches-into-voxel-and-gap-leaves-exactly-one-light-electron-if-what-runs-along-its-two-wires-is-the-same-for-electron-and-positron-as-power-is-and-none-with-an-electric-current_result.md`.
+Six of eight lines hold; two fail, and neither touches the count. On the voxels' surface exactly one light electron is left, if what runs along the two wires is the same for electron and positron, as power is. An electric current leaves none. Not supplied: the minus, the flow and its turning, why the two sides are unlike and so nearly balanced, and a top speed equal to light's.

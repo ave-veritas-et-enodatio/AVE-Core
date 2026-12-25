@@ -1,0 +1,29 @@
+{
+ "skins": [
+  {
+   "share of the voxels": 0.5,
+   "share of the core": 0.2,
+   "thickness in grains": 3.545582706766918
+  },
+  {
+   "share of the voxels": 0.524,
+   "share of the core": 0.2,
+   "thickness in grains": 3.7570621468926553
+  },
+  {
+   "share of the voxels": 0.5,
+   "share of the core": 0.3,
+   "thickness in grains": 2.298855633802817
+  },
+  {
+   "share of the voxels": 0.5,
+   "share of the core": 0.35,
+   "thickness in grains": 1.616467576791809
+  },
+  {
+   "share of the voxels": 0.5,
+   "share of the core": 0.4,
+   "thickness in grains": 1.067989864864865
+  }
+ ]
+}

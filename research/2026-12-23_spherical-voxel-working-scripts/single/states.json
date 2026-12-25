@@ -1,0 +1,31 @@
+{
+ "levels of an end that turns freely": [
+  -25.455844123,
+  0.0,
+  25.455844123
+ ],
+ "states at the lowest": 4,
+ "they are the four of spin one half": 3.885780586188048e-16,
+ "worst miss": {
+  "directions of the flow anticommute and square to one": 8.883978277747232e-16,
+  "inside out anticommutes with them and squares to one": 4.440893820638288e-16,
+  "normal is the magnetic moment, beta times spin": 6.739655683809109e-16,
+  "line is an electric moment, i beta times velocity": 2.805052583511994e-16,
+  "a turn of space acts as this spin of one half": 3.1401849173675503e-16,
+  "time backward twice is minus one": 0.0
+ },
+ "two lightest ends at rest, turned inside out": {
+  "shared flow": [
+   -1.0000000000000004,
+   -6.4117646001144945e-19
+  ],
+  "electric current": [
+   1.0000000000000004,
+   0.0
+  ]
+ },
+ "medium against the formulas of the test note, worst of 200 waves and costs": {
+  "shared flow": 3.907985046680551e-14,
+  "electric current": 4.618527782440651e-14
+ }
+}
