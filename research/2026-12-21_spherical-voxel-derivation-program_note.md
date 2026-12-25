@@ -1670,3 +1670,7 @@ Two spec sheets, sides unlike and sides alike. Eight lines fixed, none worked; w
 **2026-12-25, 00:25Z, the whole list on one medium: result.**
 `research/2026-12-25_the-whole-list-fits-on-one-medium-if-voxel-and-gap-are-unlike-and-the-electrons-weight-is-then-a-trim-that-any-one-part-can-upset-like-sides-hold-it-by-their-make-but-lack-a-built-partner_result.md`.
 All eight lines hold. With voxel and gap unlike and the electron alone, one medium carries the list, and the weight is a trim. With like sides the weight is nought by the make, but the partner has not been built. It rests on the count of section 9CD.
+
+**2026-12-25, 00:33Z, one supply for every part of the one medium: test note.**
+`research/2026-12-25_one-supply-for-every-part-of-the-one-medium-what-it-has-to-feed-what-can-still-upset-the-electrons-weight-and-whether-it-leaves-one-dial-for-each-value-that-is-calibrated-definitions-and-tests_prereg.md`.
+Four kinds of parts, three ratios, three values put in by hand. Six lines fixed, none worked by script; what is known or expected is said.
