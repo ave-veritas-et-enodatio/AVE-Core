@@ -1,0 +1,15 @@
+{
+ "repeats a side": 3,
+ "seed": 2,
+ "energy lost for each voxel by turning at random, over the square of the mark": {
+  "one strand built odd": {
+   "0.02": 24.580230377540392,
+   "0.0825": 24.684735321940714
+  },
+  "each port's own strand": {
+   "0.03": 22.603231396180057,
+   "0.1436": 22.21927384824819
+  }
+ },
+ "seconds": 2.5
+}

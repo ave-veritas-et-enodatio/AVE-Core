@@ -1765,3 +1765,8 @@ Seven of eight lines hold; one fails in its middle part. With voxel and gap one 
 **2026-12-25, 02:41Z, why one boundary would have two slightly different sides: test note.**
 `research/2026-12-25_why-would-one-boundary-have-two-slightly-different-sides-its-own-weight-a-little-off-its-middle-whether-its-thickness-can-hold-the-net-and-what-could-put-the-weight-on-one-side-definitions-and-tests_prereg.md`.
 Eight lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant.
+
+**2026-12-25, 03:16Z, an electron as the same thing as a quark on another strand: test note and result.**
+`research/2026-12-25_is-an-electron-the-same-thing-as-a-quark-on-another-strand-four-strands-with-one-odd-as-three-phase-wires-and-a-neutral-definitions-and-tests_prereg.md`,
+`research/2026-12-25_an-electron-and-a-quark-can-be-the-same-thing-the-loose-end-of-one-line-on-four-strands-and-the-odd-strand-is-the-one-the-vacuums-own-filling-sits-on-but-the-filling-is-put-in_result.md`.
+Ten lines fixed, all hold, eight of them known by head. With four strands to a contact every particle of matter is the loose end of one line, and the electron's strand is the odd one because the vacuum's own filling, pairs of right-handed ends, sits on it. That gives the charges, one light, half a unit of spin for every quark and lepton and a reason why the weak push takes hold of left halves only. The four strands and the filling are put in; the electron's weight and the proton's safety are not given. The coordinator picked this step, not Grant.

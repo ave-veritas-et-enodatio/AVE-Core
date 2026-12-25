@@ -1,0 +1,12 @@
+{
+ "found": {
+  "one end: 9 left, as measured": 16,
+  "two alike ends: 9 left, as measured": 16,
+  "two unlike ends: 9 left": 8,
+  "two unlike ends: 5 left": 48,
+  "an end and a mirrored end: 10 left": 32,
+  "an end and a mirrored end: 9 left": 32,
+  "an end and a mirrored end: 5 left": 192
+ },
+ "seconds": 0.1
+}

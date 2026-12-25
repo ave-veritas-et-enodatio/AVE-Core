@@ -1,0 +1,65 @@
+{
+ "Q734": {
+  "10^12 GeV as a spacing, m": 1.973269804e-28,
+  "quark over lepton": {
+   "down over electron": 2.5626188311151528,
+   "strange over muon": 0.24289750431643384,
+   "bottom over tau": 0.689400325646385
+  },
+  "measured to": {
+   "down over electron": 0.07258064516129031,
+   "strange over muon": 0.08764135702746365,
+   "bottom over tau": 0.01256281407035176
+  },
+  "scale where the strengths meet, GeV and m": [
+   50775880435084.91,
+   3.886234541068673e-30
+  ],
+  "a neutrino linked as this quark, leaning on the pairs there, eV": {
+   "top": 0.12158982769003226,
+   "charm": 1.3158761061529262e-06,
+   "up": 5.168925008431611e-12
+  },
+  "measured, at least, eV": {
+   "heaviest": 0.05,
+   "next": 0.008660254037844387
+  },
+  "pairs would have to hold the second family less, by a factor": 16004.527953500652
+ },
+ "marks": {
+  "one over the strength of the strands": 38.60557770217179,
+  "a carrier's load on one voxel, hops": 0.25270655747388954,
+  "pull, one strand built odd": 3.8650875757485217,
+  "pull, each port's own strand": 0.9579653033148177,
+  "Q735, the odd strand's hop differs by": {
+   "1": 0.8085904103883185,
+   "3": 0.46683989110184565,
+   "6": 0.33010565272650444
+  },
+  "the same with the jump": 0.28504038429798956,
+  "if the pull were twice as strong, and half": [
+   0.23341994555092282,
+   0.46683989110184565
+  ],
+  "Q736, w": {
+   "1": 0.3516446435277508,
+   "3": 0.20302212959983693,
+   "6": 0.14355832457097878
+  },
+  "w with the jump": 0.1083185077155013,
+  "w if the pull were twice as strong, and half": [
+   0.10151106479991846,
+   0.20302212959983693
+  ],
+  "the last step's own way, 0.23, with the jump": 0.1995401961561765,
+  "own port against the others at that w": {
+   "way of Q723": 1.6704873370346696,
+   "with the jump": 1.4859067218631532
+  }
+ },
+ "light's stiffness where the strengths meet": {
+  "light": 112.16809448853147,
+  "from the strands": 25.737051801447862,
+  "from the labels of each hand": 43.21552134354099
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "1.12": {
+  "least energy": 6.64220183486239,
+  "with no net load on strands and labels": 6.642201834862385,
+  "on one strand with one label": 9.17064220183486,
+  "on each strand": [
+   0.25,
+   0.25,
+   0.25,
+   0.25
+  ],
+  "labels point one way": 1.86887101964121e-08,
+  "one strand, one label": 0.029826025111119397
+ },
+ "0.3": {
+  "least energy": 5.1538461538461595,
+  "with no net load on strands and labels": 5.153846153846153,
+  "on one strand with one label": 7.384615384615384,
+  "on each strand": [
+   0.25,
+   0.25,
+   0.25,
+   0.25
+  ],
+  "labels point one way": 1.5975974022934954e-08,
+  "one strand, one label": 0.03581080922980312
+ },
+ "3": {
+  "least energy": 7.750000000000006,
+  "with no net load on strands and labels": 7.75,
+  "on one strand with one label": 10.5,
+  "on each strand": [
+   0.25,
+   0.25,
+   0.25,
+   0.25
+  ],
+  "labels point one way": 7.943373833914756e-09,
+  "one strand, one label": 0.028376074416882033
+ },
+ "0": {
+  "least energy": 4.000000000000002,
+  "with no net load on strands and labels": 4.0,
+  "on one strand with one label": 6.0,
+  "on each strand": [
+   0.444751,
+   0.260576,
+   0.152368,
+   0.142305
+  ],
+  "labels point one way": 5.75285848315952e-10,
+  "one strand, one label": 0.17033002471448594
+ },
+ "1e+09": {
+  "least energy": 8.999999995024552,
+  "with no net load on strands and labels": 8.999999995,
+  "on one strand with one label": 11.999999994,
+  "on each strand": [
+   0.25,
+   0.25,
+   0.25,
+   0.25
+  ],
+  "labels point one way": 0.11076400189909028,
+  "one strand, one label": 0.03219924793776387
+ },
+ "two ends, in units of the push between two charges squared": {
+  "strands, even": 0.375,
+  "strands, odd": -0.625,
+  "labels, even": 0.25,
+  "labels, odd": -0.75
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "Q727": {
+  "after the first supply": {
+   "carriers left": 12,
+   "that push on each other": 11,
+   "lights": 1,
+   "as measured": false
+  },
+  "after both": {
+   "carriers left": 9,
+   "that push on each other": 8,
+   "lights": 1,
+   "as measured": true,
+   "strands the eight act on": 3,
+   "charges, the largest set to 1/2": [
+    [
+     0.0,
+     -0.5,
+     -0.0,
+     -0.5
+    ],
+    [
+     0.3333,
+     -0.1667,
+     0.3333,
+     -0.1667
+    ],
+    [
+     0.3333,
+     -0.1667,
+     0.3333,
+     -0.1667
+    ],
+    [
+     0.3333,
+     -0.1667,
+     0.3333,
+     -0.1667
+    ]
+   ],
+   "charges on the odd strand": [
+    0.0,
+    -1.0,
+    0.0,
+    -1.0
+   ],
+   "charges on the three others": [
+    0.666666666667,
+    -0.333333333333,
+    0.666666666667,
+    -0.333333333333
+   ]
+  },
+  "random strengths tried": 1000,
+  "as measured": 1000
+ },
+ "Q728": {
+  "tried": 344,
+  "passed": {
+   "one end": 16,
+   "two alike ends": 16
+  },
+  "tally": {
+   "one end: 8 push on each other, 1 light, as measured": 16,
+   "two alike ends: 8 push on each other, 1 light, as measured": 16,
+   "two unlike ends: 8 push on each other, 1 light, not as measured": 8,
+   "two unlike ends: 3 push on each other, 2 lights, not as measured": 48,
+   "an end with its own mirror: 8 push on each other, 2 lights, not as measured": 16,
+   "an end and a mirrored end: 8 push on each other, 1 light, not as measured": 32,
+   "an end and a mirrored end: 8 push on each other, 2 lights, not as measured": 16,
+   "an end and a mirrored end: 3 push on each other, 2 lights, not as measured": 192
+  },
+  "eight strong carriers and one light, but other charges (sizes)": {
+   "two unlike ends: [0.5] on the odd strand, [0.5] on the three others": 8,
+   "an end and a mirrored end: [0.5] on the odd strand, [0.1667] on the three others": 32
+  }
+ },
+ "Q731": {
+  "steps": {
+   "after a supply of pairs": [
+    1,
+    1,
+    2
+   ],
+   "after a supply of single ends": [
+    1,
+    1,
+    1
+   ],
+   "with the second supply alone": [
+    1,
+    1
+   ]
+  },
+  "sets of up to six ends that strong carriers and light cannot tell from an empty voxel": 1004,
+  "of them with an odd number of ends": 278,
+  "where the yes or no is right": 1004,
+  "particles tried": 14,
+  "fit by the count of ends": 14,
+  "do not fit by charge alone": [
+   "neutrinos",
+   "W",
+   "charged pion",
+   "neutron",
+   "deuterium nucleus",
+   "helium-3 nucleus"
+  ]
+ },
+ "Q732": {
+  "like strands beside the odd one": {
+   "1": {
+    "shares": [
+     "1/2",
+     "-1/2"
+    ],
+    "charges": [
+     "1",
+     "0"
+    ],
+    "made by a weak twist that draws one end of each label": "0"
+   },
+   "2": {
+    "shares": [
+     "1/4",
+     "-1/2"
+    ],
+    "charges": [
+     "3/4",
+     "-1/4"
+    ],
+    "made by a weak twist that draws one end of each label": "0"
+   },
+   "3": {
+    "shares": [
+     "1/6",
+     "-1/2"
+    ],
+    "charges": [
+     "2/3",
+     "-1/3"
+    ],
+    "made by a weak twist that draws one end of each label": "0"
+   },
+   "4": {
+    "shares": [
+     "1/8",
+     "-1/2"
+    ],
+    "charges": [
+     "5/8",
+     "-3/8"
+    ],
+    "made by a weak twist that draws one end of each label": "0"
+   },
+   "5": {
+    "shares": [
+     "1/10",
+     "-1/2"
+    ],
+    "charges": [
+     "3/5",
+     "-2/5"
+    ],
+    "made by a weak twist that draws one end of each label": "0"
+   },
+   "6": {
+    "shares": [
+     "1/12",
+     "-1/2"
+    ],
+    "charges": [
+     "7/12",
+     "-5/12"
+    ],
+    "made by a weak twist that draws one end of each label": "0"
+   },
+   "7": {
+    "shares": [
+     "1/14",
+     "-1/2"
+    ],
+    "charges": [
+     "4/7",
+     "-3/7"
+    ],
+    "made by a weak twist that draws one end of each label": "0"
+   },
+   "8": {
+    "shares": [
+     "1/16",
+     "-1/2"
+    ],
+    "charges": [
+     "9/16",
+     "-7/16"
+    ],
+    "made by a weak twist that draws one end of each label": "0"
+   },
+   "9": {
+    "shares": [
+     "1/18",
+     "-1/2"
+    ],
+    "charges": [
+     "5/9",
+     "-4/9"
+    ],
+    "made by a weak twist that draws one end of each label": "0"
+   }
+  },
+  "electron and neutrino alone": "-1",
+  "three quark strands alone": "1"
+ },
+ "Q733": {
+  "smallest set that can vanish, ends on each strand": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "with the pairs": [
+   0,
+   0,
+   0,
+   2
+  ],
+  "ends of a proton and of a positron": [
+   3,
+   -1
+  ]
+ }
+}

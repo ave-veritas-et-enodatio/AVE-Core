@@ -1,0 +1,121 @@
+{
+ "3 strands, own": {
+  "draws": 6000000,
+  "powers up to 2": {
+   "gives way by itself": 5.996744922854753,
+   "locked state as low": 4.501746430142383,
+   "ratio of the marks": 0.8664284939851483,
+   "lined up there, of what is possible": 0.3880536912751678
+  },
+  "powers up to 4": {
+   "gives way by itself": 5.9967384796312295,
+   "locked state as low": 4.4512165701546005,
+   "ratio of the marks": 0.861552620601905,
+   "lined up there, of what is possible": 0.42060402684563764
+  },
+  "powers up to 5": {
+   "gives way by itself": 5.996735879992384,
+   "locked state as low": 4.45121435987209,
+   "ratio of the marks": 0.8615525934422406,
+   "lined up there, of what is possible": 0.42060402684563764
+  },
+  "powers up to 6": {
+   "gives way by itself": 5.996735633167408,
+   "locked state as low": 4.451214000736405,
+   "ratio of the marks": 0.8615525764167787,
+   "lined up there, of what is possible": 0.42060402684563764
+  },
+  "powers up to 7": {
+   "gives way by itself": 5.996732539218519,
+   "locked state as low": 4.4512121984451465,
+   "ratio of the marks": 0.861552624250218,
+   "lined up there, of what is possible": 0.42060402684563764
+  },
+  "half the draws each, powers up to 5": []
+ },
+ "4 strands, odd": {
+  "draws": 6000000,
+  "powers up to 2": {
+   "gives way by itself": 13.34624010356909,
+   "locked state as low": 10.032865102635101,
+   "ratio of the marks": 0.8670277938182674,
+   "lined up there, of what is possible": 0.3794183445190156
+  },
+  "powers up to 4": {
+   "gives way by itself": 13.346235875336797,
+   "locked state as low": 9.950976522242572,
+   "ratio of the marks": 0.8634823260193696,
+   "lined up there, of what is possible": 0.40554809843400447
+  },
+  "powers up to 5": {
+   "gives way by itself": 13.346235156903012,
+   "locked state as low": 9.950945829138577,
+   "ratio of the marks": 0.8634810175831454,
+   "lined up there, of what is possible": 0.40554809843400447
+  },
+  "powers up to 6": {
+   "gives way by itself": 13.346231674198194,
+   "locked state as low": 9.950938487418036,
+   "ratio of the marks": 0.8634808117115467,
+   "lined up there, of what is possible": 0.40554809843400447
+  },
+  "powers up to 7": {
+   "gives way by itself": 13.346231493730508,
+   "locked state as low": 9.950938455406074,
+   "ratio of the marks": 0.8634808161606387,
+   "lined up there, of what is possible": 0.40554809843400447
+  },
+  "half the draws each, powers up to 5": []
+ },
+ "4 strands, own": {
+  "draws": 12000000,
+  "powers up to 2": {
+   "gives way by itself": 10.003973359708455,
+   "locked state as low": 6.564268858387079,
+   "ratio of the marks": 0.8100408430551765,
+   "lined up there, of what is possible": 0.3140939597315436
+  },
+  "powers up to 4": {
+   "gives way by itself": 10.003969740081228,
+   "locked state as low": 5.714328765741778,
+   "ratio of the marks": 0.7557817956197601,
+   "lined up there, of what is possible": 0.4774049217002237
+  },
+  "powers up to 5": {
+   "gives way by itself": 10.003968483818245,
+   "locked state as low": 5.697176326713451,
+   "ratio of the marks": 0.7546466927239421,
+   "lined up there, of what is possible": 0.49046979865771806
+  },
+  "powers up to 6": {
+   "gives way by itself": 10.003964911394824,
+   "locked state as low": 5.6954686672967725,
+   "ratio of the marks": 0.7545337208791635,
+   "lined up there, of what is possible": 0.49046979865771806
+  },
+  "powers up to 7": {
+   "gives way by itself": 10.003963910603577,
+   "locked state as low": 5.695353569317709,
+   "ratio of the marks": 0.7545261345115933,
+   "lined up there, of what is possible": 0.49046979865771806
+  },
+  "half the draws each, powers up to 5": [
+   0.752537629270686,
+   0.7565530334062681
+  ]
+ },
+ "3 strands, odd, from the known levels": {
+  "by hand": 9.0,
+  "gives way by itself": 9.000000137500013,
+  "locked state as low": 7.978642683182628,
+  "ratio of the marks": 0.9415497013662982,
+  "lined up there, of what is possible": 0.31644295302013425
+ },
+ "4 strands, odd, from the known levels": {
+  "by hand": 13.333333333333334,
+  "gives way by itself": 13.333333192063527,
+  "locked state as low": 9.941355383863389,
+  "ratio of the marks": 0.8634822879999214,
+  "lined up there, of what is possible": 0.40554809843400447
+ }
+}
