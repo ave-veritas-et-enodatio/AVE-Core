@@ -1,0 +1,1 @@
+/tmp/chk/out/oddmove_1 N 10 s 1.5 own 1 odd any move seed 1 free 64 rounds 218 level -45.206365 against exclusion -1.022197 last fall per 8 rounds 8.3e-08

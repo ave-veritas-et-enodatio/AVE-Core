@@ -1,0 +1,1 @@
+/tmp/chk/out/both_1 N 10 s 1.5 own 1 lines+mid+leaf phases seed 1 free 16896 rounds 105 level -44.9322 against exclusion -0.748031 last fall per 8 rounds 7.8e-08

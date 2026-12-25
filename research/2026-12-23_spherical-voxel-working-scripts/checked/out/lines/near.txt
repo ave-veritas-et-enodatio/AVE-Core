@@ -1,0 +1,2 @@
+start next to the rule, moves off by 0.02 -> level against exclusion at round 5,20,60,end [np.float64(-1.1416), np.float64(-1.1627), np.float64(-1.1687)] -1.169091 rounds 248
+start next to the rule, moves off by 0.1 -> level against exclusion at round 5,20,60,end [np.float64(-1.1384), np.float64(-1.1621), np.float64(-1.168)] -1.168979 rounds 269

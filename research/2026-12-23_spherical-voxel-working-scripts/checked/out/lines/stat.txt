@@ -1,0 +1,8 @@
+rule -1.1297629498585593e-12
+size of X 0.79290148630483 part that gives a first-order fall 0.2881056106290392
+sum of eigenvalues of the wrong sign 0.1698070274076347 of the right sign -4.07147008039745
+all moves off by at most 0.01 rad: level -0.0325015
+all moves off by at most 0.02 rad: level -0.0644889
+all moves off by at most 0.05 rad: level -0.1573270
+all moves off by at most 0.1 rad: level -0.3014221
+all moves off by at most 0.2 rad: level -0.5482507

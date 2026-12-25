@@ -1,0 +1,1 @@
+/tmp/chk/out/oddmid_1 N 10 s 1.5 own 1 odd+mid phases seed 1 free 256 rounds 71 level -44.295249 against exclusion -0.111081 last fall per 8 rounds 4.5e-08

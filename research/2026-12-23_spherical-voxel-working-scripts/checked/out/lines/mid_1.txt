@@ -1,0 +1,1 @@
+/tmp/chk/out/mid_1 N 10 s 1.5 own 1 lines+mid phases seed 1 free 4224 rounds 93 level -44.354551 against exclusion -0.170382 last fall per 8 rounds 9.5e-08

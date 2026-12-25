@@ -1,4 +1,4 @@
-"""Draws lines_are_the_pointer.png: how two charges that change places by way of a voxel leave its field lines as they were and count minus, that a voxel among its neighbors settles on just that rule
+"""Draws lines_are_the_pointer.png: how two charges that change places by way of a voxel leave its field lines as they were and count minus, that just that rule lies lowest among all that read only the lines,
 from random phases, and which known particles it fits. The first two from the saved outputs, the third from the list of section 9CA. Usage: fl_picture.py <folder of the outputs> <picture>"""
 import glob, json, math, os, sys
 
@@ -110,6 +110,6 @@ swap([fig.add_subplot(top[0, i]) for i in range(7)])
 downhill(fig.add_subplot(low[0, 0]))
 known(fig.add_subplot(low[0, 1]))
 head(.015, .955, "Two charges change places by way of a voxel: its field lines are as they were, and it counts minus", "A voxel seen along port 4. Thick: an odd number of lines at that port. A crossing counts minus if the lines at the ports before it add up to an odd number. In the middle: the sign so far.")
-head(.015, .485, "Left to itself, a voxel that can read the lines takes up this rule", "One voxel and its four neighbors, ten charges, any phase for a crossing.\nTwo charges on one voxel count minus already.")
+head(.015, .485, "Of all rules that read only the lines, this one lies lowest", "One voxel and its four neighbors, ten charges, any phase for a crossing.\nTwo charges on one voxel count minus already. Rules that know more can lie lower.")
 head(.53, .485, "But light's lines cannot be all of it", "What excludes its like, and which count goes with it")
 fig.savefig(picture, dpi=200, facecolor="white", bbox_inches="tight", pad_inches=.18)
