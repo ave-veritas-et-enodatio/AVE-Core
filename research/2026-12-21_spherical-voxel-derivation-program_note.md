@@ -1723,3 +1723,8 @@ Seven of eight lines hold; one fails in its last words, by one medium of 222. Wh
 **2026-12-25, 01:40Z, one light electron among several lines: result.**
 `research/2026-12-25_several-lines-on-every-contact-leave-one-light-electron-one-over-137-asks-for-some-forty-to-sixty-lanes-and-with-only-two-a-second-electron-wave-comes-close_result.md`.
 The count of one electron stands on crowded contacts. 1/137 asks for some 40 to 60 lanes on a contact. Five of six lines hold; the one on two lanes was set wrongly.
+
+**2026-12-25, 01:45Z, can the patch float free: test note and result.**
+`research/2026-12-25_can-the-patch-float-free-a-flake-with-nothing-in-order-around-it-one-quark-with-one-antiquark-and-what-has-to-be-set-by-hand-definitions-and-tests_prereg.md`,
+`research/2026-12-25_letting-the-patch-float-free-does-not-save-it-a-flake-keeps-its-thirds-in-a-mess-but-cannot-hold-just-one-quark-and-one-antiquark-and-nothing-in-the-net-makes-it-cheap_result.md`.
+Six lines fixed, five hold, one fails in its last part. A flake keeps its thirds with nothing in order around it, but it cannot hold just one quark and one antiquark, and nothing in the net makes it cheap. The corner of a patch is out as a picture of the quark; the rule of corners stays.

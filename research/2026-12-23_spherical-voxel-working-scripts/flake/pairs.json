@@ -1,0 +1,233 @@
+{
+ "pairs": {
+  "no bend": {
+   "flakes counted": 21,
+   "with one third and one third of the other sign and nothing else loose": 0,
+   "the plainest of them": [],
+   "fewest of each where there are as many of one as of the other": [
+    2,
+    {
+     "turns": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "rings": []
+    }
+   ]
+  },
+  "rings that can have their ports up and down in turn, of 4, 8, 10 or 12": {
+   "flakes counted": 508,
+   "with one third and one third of the other sign and nothing else loose": 0,
+   "the plainest of them": [],
+   "fewest of each where there are as many of one as of the other": [
+    2,
+    {
+     "turns": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "rings": []
+    }
+   ]
+  },
+  "a ring of 3 let in": {
+   "flakes counted": 1482,
+   "with one third and one third of the other sign and nothing else loose": 11,
+   "the plainest of them": [
+    {
+     "turns": [
+      2,
+      1
+     ],
+     "rings": [
+      3
+     ]
+    },
+    {
+     "turns": [
+      1
+     ],
+     "rings": [
+      3,
+      4
+     ]
+    },
+    {
+     "turns": [
+      2,
+      -2
+     ],
+     "rings": [
+      3,
+      3
+     ]
+    },
+    {
+     "turns": [
+      1,
+      -1
+     ],
+     "rings": [
+      3,
+      3
+     ]
+    }
+   ],
+   "fewest of each where there are as many of one as of the other": [
+    1,
+    {
+     "turns": [
+      2,
+      1
+     ],
+     "rings": [
+      3
+     ]
+    }
+   ]
+  },
+  "rings of 3, 5, 7 and 9 let in": {
+   "flakes counted": 5667,
+   "with one third and one third of the other sign and nothing else loose": 22,
+   "the plainest of them": [
+    {
+     "turns": [
+      2,
+      1
+     ],
+     "rings": [
+      3
+     ]
+    },
+    {
+     "turns": [
+      1
+     ],
+     "rings": [
+      3,
+      4
+     ]
+    },
+    {
+     "turns": [
+      2
+     ],
+     "rings": [
+      3,
+      5
+     ]
+    },
+    {
+     "turns": [
+      2,
+      -2
+     ],
+     "rings": [
+      3,
+      3
+     ]
+    }
+   ],
+   "fewest of each where there are as many of one as of the other": [
+    1,
+    {
+     "turns": [
+      2,
+      1
+     ],
+     "rings": [
+      3
+     ]
+    }
+   ]
+  },
+  "a ring of 2 let in, two voxels joined twice": {
+   "flakes counted": 1581,
+   "with one third and one third of the other sign and nothing else loose": 2,
+   "the plainest of them": [
+    {
+     "turns": [
+      2
+     ],
+     "rings": [
+      2
+     ]
+    },
+    {
+     "turns": [],
+     "rings": [
+      2,
+      4
+     ]
+    }
+   ],
+   "fewest of each where there are as many of one as of the other": [
+    1,
+    {
+     "turns": [
+      2
+     ],
+     "rings": [
+      2
+     ]
+    }
+   ]
+  }
+ },
+ "set by hand at 5e-28 m": {
+  "the medium's own scale, eV": 3.9465396079999995e+20,
+  "side, m": 1.4564815240846688e-15,
+  "steps to a side": 1783818276899.3035,
+  "units that have passed": 3.1820076450000005e+24,
+  "what a unit may cost more on one side, eV": 2.9486792763503866e-16,
+  "in parts of the own scale": 7.4715562726727534e-37,
+  "an edge's cost for a step, eV, a pair having two": 0.00036334097851283806,
+  "the edge in parts of the own scale": 9.206571189005993e-25,
+  "field of 2/3 within a spacing, eV": 6.399842436860534e+17,
+  "over an up quark": 296289001706.50616,
+  "field of 1/3 within a spacing, eV": 1.5999606092151334e+17,
+  "over a down quark": 34041715089.68369,
+  "field of 2/3 within 4.3e-19 m, eV": 744167725.216341,
+  "that over an up quark": 344.52209500756527,
+  "field of 1/3 within 4.3e-19 m, eV": 186041931.30408525,
+  "and that over a down quark": 39.58338963916707,
+  "the proton in parts of the own scale": 2.3774549179692412e-12,
+  "a pion in parts of the own scale": 3.4207182344335925e-13
+ },
+ "set by hand at 5.5e-31 m": {
+  "the medium's own scale, eV": 3.58776328e+23,
+  "side, m": 1.4564815240846688e-15,
+  "steps to a side": 1621652978999366.5,
+  "units that have passed": 2.6297583842975206e+30,
+  "what a unit may cost more on one side, eV": 3.5679019243839685e-22,
+  "in parts of the own scale": 9.944641398927436e-46,
+  "an edge's cost for a step, eV, a pair having two": 3.996750763641219e-07,
+  "the edge in parts of the own scale": 1.1139951138697253e-30,
+  "field of 2/3 within a spacing, eV": 5.818038578964122e+20,
+  "over an up quark": 269353637915005.66,
+  "field of 1/3 within a spacing, eV": 1.4545096447410305e+20,
+  "over a down quark": 30947013717894.266,
+  "field of 2/3 within 4.3e-19 m, eV": 744167725.216341,
+  "that over an up quark": 344.52209500756527,
+  "field of 1/3 within 4.3e-19 m, eV": 186041931.30408525,
+  "and that over a down quark": 39.58338963916707,
+  "the proton in parts of the own scale": 2.615200409766165e-15,
+  "a pion in parts of the own scale": 3.762790057876951e-16
+ },
+ "the strong push": {
+  "strength at the voxel's scale": 0.029698992212605514,
+  "energy at which it has grown to 0.6, eV": 729217600.6562638,
+  "one per cent less moves that by": -0.20052498661637286,
+  "one per cent more moves it by": 0.244022399271294
+ },
+ "the strong push at 5.5e-31 m": {
+  "strength at the voxel's scale": 0.024200856805830093,
+  "energy at which it has grown to 0.6, eV": 729217600.6562638,
+  "one per cent less moves that by": -0.24057977600922376,
+  "one per cent more moves it by": 0.30760863559158635
+ }
+}

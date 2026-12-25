@@ -1,0 +1,179 @@
+{
+ "corners again": [
+  {
+   "where": "outside",
+   "draw": 1,
+   "against the stored charges": 1.3957590638824513e-10,
+   "charges": [
+    0.3366271500714376,
+    0.33039101169882595,
+    0.33298183912209944
+   ],
+   "charges with a window half as soft again": [
+    0.33488791158733855,
+    0.33142960449531544,
+    0.3336824844988608
+   ]
+  },
+  {
+   "where": "outside",
+   "draw": 2,
+   "against the stored charges": 4.697214839310959e-11,
+   "charges": [
+    0.33256794449723587,
+    0.3340007638446875,
+    0.33343129321850606
+   ],
+   "charges with a window half as soft again": [
+    0.33203790493563834,
+    0.33460807625743577,
+    0.33335401963487554
+   ]
+  },
+  {
+   "where": "outside",
+   "draw": 3,
+   "against the stored charges": 8.197825751565802e-11,
+   "charges": [
+    0.33183639864093173,
+    0.3350602204902299,
+    0.3331033838830475
+   ],
+   "charges with a window half as soft again": [
+    0.333408161167593,
+    0.3346067079700398,
+    0.33198513229708926
+   ]
+  },
+  {
+   "where": "everywhere",
+   "draw": 1,
+   "against the stored charges": 8.162248654741688e-12,
+   "charges": [
+    0.3204045652495843,
+    0.3430995967591779,
+    0.33649584084462886
+   ],
+   "charges with a window half as soft again": [
+    0.32538298566466517,
+    0.3403093472477762,
+    0.3343076693460235
+   ]
+  },
+  {
+   "where": "everywhere",
+   "draw": 2,
+   "against the stored charges": 1.0489664692414635e-11,
+   "charges": [
+    0.3329145971798385,
+    0.33318749291649896,
+    0.33389791156925547
+   ],
+   "charges with a window half as soft again": [
+    0.33475073887330875,
+    0.33245432236264116,
+    0.3327949400344747
+   ]
+  },
+  {
+   "where": "everywhere",
+   "draw": 3,
+   "against the stored charges": 4.013289700566247e-12,
+   "charges": [
+    0.3347508306204188,
+    0.3335742784615956,
+    0.33167489180604115
+   ],
+   "charges with a window half as soft again": [
+    0.33446955003391465,
+    0.33439709552652913,
+    0.33113335483852946
+   ]
+  }
+ ],
+ "cones": {
+  "3": {
+   "voxels": 270,
+   "gaps": 136,
+   "total": -2,
+   "left for the tip": -1.0,
+   "off the rule": 0.0
+  },
+  "4": {
+   "voxels": 360,
+   "gaps": 181,
+   "total": -2,
+   "left for the tip": -0.6666666666666667,
+   "off the rule": 0.0
+  },
+  "5": {
+   "voxels": 450,
+   "gaps": 226,
+   "total": -2,
+   "left for the tip": -0.33333333333333326,
+   "off the rule": 1.1102230246251565e-16
+  },
+  "6": {
+   "voxels": 540,
+   "gaps": 271,
+   "total": -2,
+   "left for the tip": 0.0,
+   "off the rule": 0.0
+  },
+  "7": {
+   "voxels": 630,
+   "gaps": 316,
+   "total": -2,
+   "left for the tip": 0.3333333333333335,
+   "off the rule": 0.0
+  },
+  "8": {
+   "voxels": 720,
+   "gaps": 361,
+   "total": -2,
+   "left for the tip": 0.6666666666666665,
+   "off the rule": 2.220446049250313e-16
+  },
+  "9": {
+   "voxels": 810,
+   "gaps": 406,
+   "total": -2,
+   "left for the tip": 1.0,
+   "off the rule": 0.0
+  }
+ },
+ "powers": {
+  "outside": {
+   "root mean square miss": {
+    "12": 0.0032460523872092765,
+    "24": 0.002127546459370809,
+    "48": 0.0013092242701921847
+   },
+   "largest": {
+    "12": 0.00839993786329879,
+    "24": 0.0055385755808264325,
+    "48": 0.0028980092252861023
+   },
+   "power": -0.6549870155823256,
+   "spread of the power": 0.1240340179025195
+  },
+  "everywhere": {
+   "root mean square miss": {
+    "12": 0.00848260174153457,
+    "24": 0.010957887109098648,
+    "48": 0.010595727055276219
+   },
+   "largest": {
+    "12": 0.01989738682148312,
+    "24": 0.02349824827125485,
+    "48": 0.03159533862035363
+   },
+   "power": 0.16045192579800752,
+   "spread of the power": 0.12806107831542116
+  }
+ },
+ "the strong push in first order": {
+  "strength at the voxel's scale": 0.030064353642926478,
+  "one per cent moves the proton's weight by": 0.23221244304448496
+ }
+}

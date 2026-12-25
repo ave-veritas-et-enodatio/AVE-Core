@@ -13,7 +13,7 @@ from scipy.special import ellipj, ellipk
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "thirds"))
 import th_corner as th
 
-SIZE, SPREAD, HOLES = .3, .3, .3                                                                  # hops up to, levels up and down by, share of the outside voxels left out
+SIZE, ROUGH, SPREAD, HOLES = .3, .15, .3, .3                                                       # hops in order up to, hops out of order up to, levels up and down by, share of the outside voxels left out
 
 
 def matrices(where, n, seed, margin=5):
@@ -24,7 +24,7 @@ def matrices(where, n, seed, margin=5):
     voxel = np.arange(4 * N) >= 2 * N; gone = free & voxel & (r.random(4 * N) < HOLES) if where == "outside" else np.zeros(4 * N, bool); depth = np.where(free, 1 + SPREAD * (2 * r.random(4 * N) - 1), 1.); fixed = np.where(voxel & ~gone, 1., 0.)
     row, col, val = [], [], []; a = np.arange(N)
     for q, p, (i, j), t in th.hops(h):
-        keep = (I + i >= -margin) & (I + i < A - margin); b = at(I + i, J + j); to, fro = (q * N + b)[keep], (p * N + a)[keep]; own_draw = SIZE * np.sqrt(r.random(N)) * np.exp(2j * math.pi * r.random(N))
+        keep = (I + i >= -margin) & (I + i < A - margin); b = at(I + i, J + j); to, fro = (q * N + b)[keep], (p * N + a)[keep]; own_draw = ROUGH * np.sqrt(r.random(N)) * np.exp(2j * math.pi * r.random(N))
         t = np.where(free[to] | free[fro], own_draw[keep], t); t = np.where(gone[to] | gone[fro], 0, t); row += [to, fro]; col += [fro, to]; val += [t, t.conj()]
     hop = sp.csr_matrix((np.concatenate(val), (np.concatenate(row), np.concatenate(col))), (4 * N, 4 * N)); assert abs(hop - hop.conj().T).max() < 1e-12; middle = 0. if where == "everywhere" else th.own_gap(h)[1]; out = []
     for passed in (own, 0 * own):                                                                 # a level of -1 is full: gaps where the units have passed, voxels elsewhere
@@ -75,5 +75,5 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if a[0] == "known": r = known()
     else:
-        with multiprocessing.Pool(4) as p: r = {"where": a[0], "steps to a side": int(a[1]), "hops up to": SIZE, "levels up and down by": SPREAD, "outside voxels left out": HOLES if a[0] == "outside" else 0, "each": p.map(one, [(a[0], int(a[1]), s) for s in range(1, int(a[2]) + 1)], 1)}
+        with multiprocessing.Pool(4) as p: r = {"where": a[0], "steps to a side": int(a[1]), "hops in order up to": SIZE, "hops out of order up to": ROUGH, "levels up and down by": SPREAD, "outside voxels left out": HOLES if a[0] == "outside" else 0, "each": p.map(one, [(a[0], int(a[1]), s) for s in range(1, int(a[2]) + 1)], 1)}
     json.dump(r, open(os.path.join(HERE, "_".join(a) + ".json"), "w"), indent=1)
