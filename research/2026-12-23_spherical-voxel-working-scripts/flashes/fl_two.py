@@ -4,6 +4,9 @@ written down exactly.
 Usage: fl_two.py plain seed          (4,096 points strewn anyhow: Q2031)
        fl_two.py weighed seed        (64 points, foams weighed by the phase's own noise, and beside them
                                       foams strewn anyhow: Q2032)
+
+FAULT in "weighed", found by an independent check on 25 December: a small step puts a point beside ANOTHER
+point drawn anew, with no factor to make up for it. Use fl_two_fair.py. Kept as it ran.
 """
 import json
 import sys

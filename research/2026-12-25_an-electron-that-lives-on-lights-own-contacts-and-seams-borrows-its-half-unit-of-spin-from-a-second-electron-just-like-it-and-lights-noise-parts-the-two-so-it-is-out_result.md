@@ -24,7 +24,7 @@ Prereg-commit: `f5e98397b` (Q2045 to Q2052, none worked by a script before it)
 - **What the second one is: the other half of the half unit.** Parts turn as whole things, so what sits on them has 0 or 1 unit of spin. A half unit only comes out as one of two: one half is the electron's spin, the other is *which of the two electrons it is*. That works as long as the two are exactly alike, like the two wires of a balanced pair.
 - **Light's noise unbalances them.** At rest there is then one level on voxels and three on seams, 2,205 eV apart on a cubic pattern, 2,259 on one with 12 neighbors, 800 to 1,700 on seven foams. A real electron has two levels, alike to $1.5\times10^{-22}$ eV.
 - **If they are kept alike by hand,** an atom's first shell holds four and not two. **If the second is made heavy,** the tie that does it is an arrow in the net, and the first one's spin feels it by 1,102 eV. And a thousandth of the second one's weight lands on the first.
-- **With beats as steps it is worse.** Half of what it consists of has chances under nought, on every net. The cubic pattern has a way to set that right, half steps. The pattern with 24 equal grips, the one orderly pattern that cosmic rays leave, has none.
+- **With beats as steps it is worse.** Half of what it consists of has chances under nought, on every net. The cubic pattern has a way to set that right, half steps. The pattern with 24 equal grips, the one orderly pattern that the hardest cosmic ray leaves at the sizes in use here (section 9PD), has none.
 - **Only light on every half step keeps the two exactly alike,** and only the cubic pattern has half steps. Cosmic rays rule that one out (section 9PD).
 - **So an electron on light's own contacts and seams is out as it stands.** The half unit has to come from elsewhere: put in at each voxel, as in the simplest electron, or from its ties to the rest, as in *Grant*'s belt of 18:39Z.
 - **Of eight fixed lines five hold, two fail in one part, and one fails.**
@@ -97,7 +97,7 @@ I had a rule by head: a net that is its own mirror image loses nothing. **For th
 | leave it to the noise | nothing set by hand | one level and three; positron and electron weigh differently |
 | set the two alike by hand (three numbers with beats as steps, six in smooth time, *by head*) | a true half unit | an atom's first shell would hold four; the numbers have to be right to some 25 digits |
 | make the second one heavy | one electron | the tie is an arrow, 1,102 eV against $1.5\times10^{-22}$; a thousandth of the weight lands on the first |
-| light on every half step | the two exactly alike, all books closed | only the cubic pattern has half steps, and cosmic rays rule it out; and still two alike |
+| light on every half step | the two exactly alike, all books closed | only the cubic pattern has half steps, and the hardest cosmic ray speaks against it at every size in use here; and still two alike |
 | call the second one the neutrino | one family from four strands (*published*) | light grips both alike |
 
 ## 9. What measurement says
