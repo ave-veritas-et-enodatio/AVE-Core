@@ -205,4 +205,6 @@ The thread that checks this branch reran every script of this step and worked th
 
 **The fixed lines.** Q1618 fails in a second clause, the 12.7. Q1620 holds for a wall without thickness only. It stays at nine that hold and one that fails.
 
+**The pictures** of section 2 were drawn again at 23:02Z: the 12.7 depths are gone, the curve with the 174 GeV as what joins the waves is in with its 15.5 depths, and the faces are no longer named by a hand.
+
 **The first step.** Its note says that a wave at the top of the pass is 95 per cent left half at a tenth of W's weight. That is right (0.9456), but the script gave 0.72 to 0.95 from run to run, because a second wave with the same level sits at the edge of the box. `lineend/le_sector.py` now tells the two apart.
