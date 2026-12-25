@@ -1,0 +1,1 @@
+200 patterns, swing 0.33 to 12.5 beats: the pattern lies higher than one sign everywhere in 200 of 200; by 0.2451 to 302.5 beats a voxel; over the square of the swing 0.7291 to 4.520   [8 s]

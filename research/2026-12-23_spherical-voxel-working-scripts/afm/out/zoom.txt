@@ -1,0 +1,4 @@
+one beat 5.64e+12 GeV; shared rest 9.060e-17 of a beat, for a swing of one beat -320.9 dB
+  trembling of a voxel 0.12 of the swing: as large as the rest when averaged over 1.75e+30 voxels, a patch 3.9e-19 m wide (K1), 4.9e-19 m wide (D); over an electron 1.74e+48 voxels, rest 180 dB clear (K1), 8.72e+47 voxels, rest 177 dB clear (D)
+  trembling of a voxel 0.5 of the swing: as large as the rest when averaged over 3.05e+31 voxels, a patch 1.0e-18 m wide (K1), 1.3e-18 m wide (D); over an electron 1.74e+48 voxels, rest 168 dB clear (K1), 8.72e+47 voxels, rest 165 dB clear (D)
+picture: out/zoom.png

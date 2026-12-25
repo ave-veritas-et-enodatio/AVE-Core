@@ -1,0 +1,8 @@
+  cubic net, 6 neighbors: E^2 = hop^2 + swing^2 to 1e-15 (40 draws of hop matrices, wave numbers and swings)
+  four-port net: E^2 = hop^2 + swing^2 to 9e-16 (40 draws of hop matrices, wave numbers and swings)
+  K1, 8 unlike neighbors: E^2 = hop^2 + swing^2 to 9e-16 (40 draws of hop matrices, wave numbers and swings)
+
+  self-made swing on the cubic net: mean of 1/hop 0.910688; threshold coupling 1.0981 hops
+  swing: distance from the threshold 0.02: 4.87e-04 (form 4.87e-04); 0.04: 1.70e-03 (form 1.70e-03); 0.08: 5.81e-03 (form 5.81e-03) ; slope 0.2237, by hand 8/(4 pi^2)/I0 = 0.2225
+  weight of the electron at 3.5e-29 m: swing 9.06e-17 of a beat; the coupling has to sit within 7.0e-32 of the threshold
+  weight of the electron at 1e-31 m: swing 2.59e-19 of a beat; the coupling has to sit within 6.6e-37 of the threshold

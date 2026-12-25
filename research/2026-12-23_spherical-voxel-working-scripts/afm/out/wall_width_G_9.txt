@@ -1,0 +1,3 @@
+order G, grid 9^3, 1 depths, wall 0.31 s (1.5 steps): filled waves gain 0.573 x^2; needed 1.24 beats per s^2, times the width 0.379   [22 s]
+order G, grid 9^3, 1 depths, wall 0.71 s (3.5 steps): filled waves gain 0.710 x^2; needed 1.54 beats per s^2, times the width 1.096   [45 s]
+order G, grid 9^3, 1 depths, wall 1.02 s (5 steps): filled waves gain 0.903 x^2; needed 1.96 beats per s^2, times the width 1.991   [66 s]

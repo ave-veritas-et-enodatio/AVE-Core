@@ -1,0 +1,6 @@
+check at swing 0.01: closed form 3.814205, summed 3.814205
+check at swing 0.0001: closed form 6.746027, summed 6.746027
+swing 9.06e-17 of a beat: on lines it asks for a coupling of 0.0410 hops; one per cent more coupling makes the swing 1.46 times as large
+swing 2.59e-19 of a beat: on lines it asks for a coupling of 0.0356 hops; one per cent more coupling makes the swing 1.55 times as large
+in all directions (hops.py): a threshold at 1.0981 hops, and the same swing asks for a coupling within 7e-32 of it
+a force that grows slowly toward long distance (color is the known case) makes a level exp(-2 pi / (b x strength)) under the grain's: for 9.06e-17 b x strength = 0.17

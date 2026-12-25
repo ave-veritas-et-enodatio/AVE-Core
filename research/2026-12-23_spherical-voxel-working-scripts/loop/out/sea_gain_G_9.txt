@@ -1,0 +1,3 @@
+sponge G, grid 9^3, cut-off about 15 beats
+     1 depths across: offset of 5 %: -0.0168 and -0.0168 (even to 5e-13); second derivative -13.420 a beat; slope in the strength -6.42; gain of the loop for a uniform offset if the filled waves hold the rails up: 1.147
+        walls moved to an imbalance of +0.077: -0.0034, back -0.0034, that is -0.58 x^2; per x^2 as an offset x M0: -6.71; one sign everywhere lies -0.49 from the sponge   [88 s]

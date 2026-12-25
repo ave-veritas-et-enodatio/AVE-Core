@@ -1,0 +1,2 @@
+order K2, grid 7^3, 1 depths, wall 0.31 s (1.5 steps): filled waves gain -0.002 x^2; needed -0.00 beats per s^2, times the width -0.001   [2 s]
+order K2, grid 7^3, 1 depths, wall 0.73 s (3.5 steps): filled waves gain 1.071 x^2; needed 1.54 beats per s^2, times the width 1.120   [5 s]

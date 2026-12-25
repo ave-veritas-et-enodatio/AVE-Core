@@ -1,0 +1,27 @@
+1. what each move does to the parts of H = alpha.p + beta M + (i beta g5) N; p turns round where r does and when time runs backward
+   shift by a voxel (g5): the running part stays: True; in-phase offset -; quarter-turn offset -
+   turning inside out (g5 beta, r -> -r): the running part stays: True; in-phase offset -; quarter-turn offset +
+   time run backward: the running part stays: True; in-phase offset +; quarter-turn offset -
+   the pattern itself changes sign under r -> r + shift (K1, K2) or r -> -r (D, G), so the first two moves put it back; an offset with '-' is forbidden by that move
+
+2. laws drawn at random (contact terms of every angle, a pull along any angle, squares and cubes), their size 0.05 of the neighbors' preference; 40 laws each
+   K1, 8 unlike windows a voxel, exchange = shift; law keeps nothing: size rest 7e-03 (most 2e-02), tilt 1e-02 (most 3e-02) of the swing
+   K1, 8 unlike windows a voxel, exchange = shift; law keeps the exchange: size rest 6e-09 (most 2e-08), tilt 5e-09 (most 2e-08) of the swing
+   K1, 8 unlike windows a voxel, exchange = shift; law keeps the exchange and time run backward: size rest 4e-09 (most 2e-08), tilt 5e-09 (most 2e-08) of the swing
+   K2, 10 unlike windows a voxel, exchange = shift; law keeps nothing: size rest 7e-03 (most 2e-02), tilt 4e-03 (most 2e-02) of the swing
+   K2, 10 unlike windows a voxel, exchange = shift; law keeps the exchange: size rest 5e-09 (most 3e-08), tilt 5e-09 (most 2e-08) of the swing
+   K2, 10 unlike windows a voxel, exchange = shift; law keeps the exchange and time run backward: size rest 4e-09 (most 8e-09), tilt 4e-09 (most 2e-08) of the swing
+   D, 4 unlike windows a voxel, exchange = inside out; law keeps nothing: size rest 9e-03 (most 3e-02), tilt 1e-02 (most 3e-02) of the swing
+   D, 4 unlike windows a voxel, exchange = inside out; law keeps the exchange: size rest 4e-09 (most 3e-02), tilt 9e-03 (most 3e-02) of the swing; in 3 of 40 the size rest is not zero, the swing itself stands there at 113, 104, 87 degrees
+   D, 4 unlike windows a voxel, exchange = inside out; law keeps the exchange and time run backward: size rest 4e-09 (most 9e-09), tilt 3e-09 (most 9e-09) of the swing
+   G, 2 unlike windows a voxel, exchange = inside out; law keeps nothing: size rest 4e-03 (most 4e-02), tilt 6e-03 (most 3e-02) of the swing
+   G, 2 unlike windows a voxel, exchange = inside out; law keeps the exchange: size rest 7e-09 (most 2e-02), tilt 9e-03 (most 4e-02) of the swing; in 4 of 40 the size rest is not zero, the swing itself stands there at 91, 88, 55, 101 degrees
+   G, 2 unlike windows a voxel, exchange = inside out; law keeps the exchange and time run backward: size rest 5e-09 (most 4e-08), tilt 1e-08 (most 4e-08) of the swing
+
+3. the leaning force: every window from a plus voxel to a minus voxel adds D sin(angle of plus - angle of minus), D drawn at random and then made to keep the moves
+   K1: 8 such windows in a repeat; force of one 0.67; sum over all, law keeps the exchange: at most 0e+00; law is also the same when run backward in time: 0
+   K2: 20 such windows in a repeat; force of one 0.68; sum over all, law keeps the exchange: at most 9e-16; law is also the same when run backward in time: 0
+   D: 4 such windows in a repeat; force of one 0.95; sum over all, law keeps the exchange: as a rule 2.1; law is also the same when run backward in time: 0
+   G: 8 such windows in a repeat; force of one 0.96; sum over all, law keeps the exchange: as a rule 2.8; law is also the same when run backward in time: 0
+   hematite itself: every inversion carries each set into itself, so all windows from plus to minus may push the same way; the lean is half the angle whose tangent is D over the preference
+   a tilt of 9.06e-17 asks for D = 1.8e-16 of the preference

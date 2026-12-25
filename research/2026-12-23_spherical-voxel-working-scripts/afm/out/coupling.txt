@@ -1,0 +1,20 @@
+order K1, grid 7^3, wall 0.41 s thick, area 1.727 s^2 a voxel: at depths 0.5: 0.30 beats/s^2, c = 0.503 (to beat one sign everywhere 0.09, c = 0.143); 1: 1.20 beats/s^2, c = 0.494 (to beat one sign everywhere 0.35, c = 0.146); 2: 4.73 beats/s^2, c = 0.488 (to beat one sign everywhere 1.41, c = 0.145); 3: 10.45 beats/s^2, c = 0.479 (to beat one sign everywhere 3.15, c = 0.144); 6: 38.86 beats/s^2, c = 0.445 (to beat one sign everywhere 12.51, c = 0.143); 12: 134.34 beats/s^2, c = 0.385 (to beat one sign everywhere 50.57, c = 0.145)
+order K1, grid 9^3, wall 0.32 s thick, area 1.727 s^2 a voxel: at depths 1: 1.56 beats/s^2, c = 0.502 (to beat one sign everywhere 0.58, c = 0.186); 6: 51.90 beats/s^2, c = 0.462 (to beat one sign everywhere 20.38, c = 0.182)
+order D, grid 7^3, wall 0.52 s thick, area 3.45 s^2 a voxel: at depths 0.5: 0.27 beats/s^2, c = 0.560 (to beat one sign everywhere 0.06, c = 0.133); 1: 1.07 beats/s^2, c = 0.557 (to beat one sign everywhere 0.26, c = 0.134); 2: 4.28 beats/s^2, c = 0.556 (to beat one sign everywhere 1.02, c = 0.133); 3: 9.62 beats/s^2, c = 0.555 (to beat one sign everywhere 2.28, c = 0.131); 6: 38.47 beats/s^2, c = 0.555 (to beat one sign everywhere 8.92, c = 0.129); 12: 147.50 beats/s^2, c = 0.532 (to beat one sign everywhere 34.72, c = 0.125)
+order K2, grid 7^3, wall 0.52 s thick, area 1.364 s^2 a voxel: at depths 1: 1.08 beats/s^2, c = 0.560 (to beat one sign everywhere 0.36, c = 0.187); 3: 9.14 beats/s^2, c = 0.528 (to beat one sign everywhere 3.12, c = 0.180); 6: 32.67 beats/s^2, c = 0.472 (to beat one sign everywhere 12.08, c = 0.174)
+order G, grid 7^3, wall 0.65 s thick, area 1.074 s^2 a voxel: at depths 1: 1.34 beats/s^2, c = 0.879 (to beat one sign everywhere 0.29, c = 0.189); 3: 10.85 beats/s^2, c = 0.789 (to beat one sign everywhere 2.53, c = 0.184); 6: 35.77 beats/s^2, c = 0.650 (to beat one sign everywhere 9.81, c = 0.178)
+
+electric attraction of opposite whole charges on neighbors (1/137)
+  K1: 0.00643 beats a voxel (0.8813 alpha), 0.00372 beats per s^2 of wall; needed at one depth, wall one spacing thick: 0.50, that is 134 times as much; holds mixes under 0.086 depths; charges needed at one depth 12
+  K2: 0.00552 beats a voxel (0.7567 alpha), 0.00405 beats per s^2 of wall; needed at one depth, wall one spacing thick: 0.50, that is 124 times as much; holds mixes under 0.090 depths; charges needed at one depth 11
+  D: 0.00598 beats a voxel (0.8190 alpha), 0.00173 beats per s^2 of wall; needed at one depth, wall one spacing thick: 0.50, that is 289 times as much; holds mixes under 0.059 depths; charges needed at one depth 17
+  G: 0.00314 beats a voxel (0.4306 alpha), 0.00293 beats per s^2 of wall; needed at one depth, wall one spacing thick: 0.50, that is 171 times as much; holds mixes under 0.076 depths; charges needed at one depth 13
+
+exchange of hops between two voxels that hold one wave each: J = (sqrt(U^2 + 16 t^2) - U)/2 with a hop t of one beat, U what a second wave on a voxel costs
+  U = 2 hops: 1.24 beats a window;  U = 4 hops: 0.83 beats a window;  U = 8 hops: 0.47 beats a window;  U = 16 hops: 0.25 beats a window;
+  K1: window 0.433 s^2: 0.5 beats a window hold mixes up to 1.52 depths (wall one spacing thick)
+  K1: window 0.433 s^2: 0.25 beats a window hold mixes up to 1.07 depths (wall one spacing thick)
+  D: window 1.725 s^2: 0.5 beats a window hold mixes up to 0.76 depths (wall one spacing thick)
+  D: window 1.725 s^2: 0.25 beats a window hold mixes up to 0.54 depths (wall one spacing thick)
+
+one beat at 3.5e-29 m = 904 J; needed at one depth 780 J a voxel (K1), at three 7023
