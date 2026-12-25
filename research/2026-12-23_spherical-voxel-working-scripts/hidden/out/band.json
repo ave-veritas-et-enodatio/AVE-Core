@@ -1,0 +1,508 @@
+{
+ "stiffness times speed over weight squared": {
+  "row, own part, D = 0.8": 0.08521213077463173,
+  "empty space, cut at 10": 0.02916258088241989,
+  "empty space, cut at 3": 0.01391408718148382
+ },
+ "smooth, 2 (the lines)": {
+  "lowest level by KD/v": {
+   "1.5874010519681994": 0.06952078744362769,
+   "3.1748021039363987": 0.3061527292719116,
+   "4.762203155904598": 0.49001398977713484,
+   "6.3496042078727974": 0.5734420097199966,
+   "9.524406311809196": 0.657172843279574
+  },
+  "half the weight at KD/v": 4.952208901499398,
+  "pulls": [
+   1.4422476481979725,
+   1.3756805960616247,
+   0.652836794992397
+  ],
+  "forgets over, K": 0.9502490595648425,
+  "row, own part, D = 0.8, slow pointer, families 1": {
+   "pull over the lock's edge": 145.86541587626857,
+   "strip, per cent of the pull": [
+    99.31443653453245,
+    106.8681031958604
+   ],
+   "width": 7.553666661327949
+  },
+  "row, own part, D = 0.8, slow pointer, families 3": {
+   "pull over the lock's edge": 437.5962476288057,
+   "strip, per cent of the pull": [
+    99.77147884484415,
+    102.28936773195348
+   ],
+   "width": 2.5178888871093164
+  },
+  "row, own part, D = 0.8, a pair of leftovers, families 1": {
+   "pull over the lock's edge": 30.99673351743356,
+   "strip, per cent of the pull": [
+    96.773853608034,
+    132.32013877790868
+   ],
+   "width": 35.546285169874686
+  },
+  "row, own part, D = 0.8, a pair of leftovers, families 3": {
+   "pull over the lock's edge": 92.99020055230069,
+   "strip, per cent of the pull": [
+    98.92461786934467,
+    110.77337959263622
+   ],
+   "width": 11.848761723291561
+  },
+  "row, own part, D = 0.8, twice the full weight, families 1": {
+   "pull over the lock's edge": 15.49836675871678,
+   "strip, per cent of the pull": [
+    93.54770721606799,
+    164.64027755581736
+   ],
+   "width": 71.09257033974937
+  },
+  "row, own part, D = 0.8, twice the full weight, families 3": {
+   "pull over the lock's edge": 46.495100276150346,
+   "strip, per cent of the pull": [
+    97.84923573868933,
+    121.54675918527245
+   ],
+   "width": 23.697523446583123
+  },
+  "empty space, cut at 10, slow pointer, families 1": {
+   "pull over the lock's edge": 49.9202631100722,
+   "strip, per cent of the pull": [
+    97.9968054299012,
+    120.06837838046518
+   ],
+   "width": 22.071572950563976
+  },
+  "empty space, cut at 10, slow pointer, families 3": {
+   "pull over the lock's edge": 149.7607893302166,
+   "strip, per cent of the pull": [
+    99.33226847663373,
+    106.68945946015506
+   ],
+   "width": 7.357190983521325
+  },
+  "empty space, cut at 10, a pair of leftovers, families 1": {
+   "pull over the lock's edge": 10.608169753244601,
+   "strip, per cent of the pull": [
+    90.57330318744059,
+    194.43841418911038
+   ],
+   "width": 103.86511100166975
+  },
+  "empty space, cut at 10, a pair of leftovers, families 3": {
+   "pull over the lock's edge": 31.824509259733805,
+   "strip, per cent of the pull": [
+    96.85776772914686,
+    131.47947139637012
+   ],
+   "width": 34.62170366722325
+  },
+  "empty space, cut at 10, twice the full weight, families 1": {
+   "pull over the lock's edge": 5.3040848766223005,
+   "strip, per cent of the pull": [
+    81.14660637488117,
+    288.87682837822075
+   ],
+   "width": 207.7302220033395
+  },
+  "empty space, cut at 10, twice the full weight, families 3": {
+   "pull over the lock's edge": 15.912254629866903,
+   "strip, per cent of the pull": [
+    93.71553545829373,
+    162.95894279274023
+   ],
+   "width": 69.2434073344465
+  },
+  "empty space, cut at 3, slow pointer, families 1": {
+   "pull over the lock's edge": 23.81801857101333,
+   "strip, per cent of the pull": [
+    95.8014979414912,
+    142.06137995729526
+   ],
+   "width": 46.25988201580405
+  },
+  "empty space, cut at 3, slow pointer, families 3": {
+   "pull over the lock's edge": 71.45405571303999,
+   "strip, per cent of the pull": [
+    98.6004993138304,
+    114.02045998576509
+   ],
+   "width": 15.419960671934682
+  },
+  "empty space, cut at 3, a pair of leftovers, families 1": {
+   "pull over the lock's edge": 5.061383262947237,
+   "strip, per cent of the pull": [
+    80.24255528482344,
+    297.9337815176535
+   ],
+   "width": 217.69122623283005
+  },
+  "empty space, cut at 3, a pair of leftovers, families 3": {
+   "pull over the lock's edge": 15.184149788841712,
+   "strip, per cent of the pull": [
+    93.41418509494115,
+    165.97792717255112
+   ],
+   "width": 72.56374207760999
+  },
+  "empty space, cut at 3, twice the full weight, families 1": {
+   "pull over the lock's edge": 2.5306916314736183,
+   "strip, per cent of the pull": [
+    60.48511056964687,
+    495.86756303530694
+   ],
+   "width": 435.3824524656601
+  },
+  "empty space, cut at 3, twice the full weight, families 3": {
+   "pull over the lock's edge": 7.592074894420856,
+   "strip, per cent of the pull": [
+    86.82837018988229,
+    231.95585434510227
+   ],
+   "width": 145.12748415521997
+  }
+ },
+ "smooth, 1": {
+  "lowest level by KD/v": {
+   "3.1748021039363987": 0.38645356002237474,
+   "4.762203155904598": 0.5898465010145622,
+   "6.3496042078727974": 0.6392973134289219,
+   "9.524406311809196": 0.7084743739078544
+  },
+  "half the weight at KD/v": 4.0609869311406515,
+  "pulls": [
+   0.6529804052722465,
+   1.117952235004305,
+   1.0994790830505368
+  ],
+  "forgets over, K": 1.3689372339780699,
+  "row, own part, D = 0.8, slow pointer, families 1": {
+   "pull over the lock's edge": 130.43091308865488,
+   "strip, per cent of the pull": [
+    99.23331058847967,
+    104.18750647225433
+   ],
+   "width": 4.954195883774653
+  },
+  "row, own part, D = 0.8, slow pointer, families 3": {
+   "pull over the lock's edge": 391.2927392659647,
+   "strip, per cent of the pull": [
+    99.74443686282656,
+    101.39583549075144
+   ],
+   "width": 1.6513986279248845
+  },
+  "row, own part, D = 0.8, a pair of leftovers, families 1": {
+   "pull over the lock's edge": 23.462020321420475,
+   "strip, per cent of the pull": [
+    95.73779245648758,
+    123.27933763837589
+   ],
+   "width": 27.5415451818883
+  },
+  "row, own part, D = 0.8, a pair of leftovers, families 3": {
+   "pull over the lock's edge": 70.38606096426143,
+   "strip, per cent of the pull": [
+    98.57926415216252,
+    107.75977921279195
+   ],
+   "width": 9.180515060629435
+  },
+  "row, own part, D = 0.8, twice the full weight, families 1": {
+   "pull over the lock's edge": 11.731010160710237,
+   "strip, per cent of the pull": [
+    91.47558491297517,
+    146.55867527675179
+   ],
+   "width": 55.0830903637766
+  },
+  "row, own part, D = 0.8, twice the full weight, families 3": {
+   "pull over the lock's edge": 35.193030482130716,
+   "strip, per cent of the pull": [
+    97.15852830432506,
+    115.51955842558392
+   ],
+   "width": 18.36103012125887
+  },
+  "empty space, cut at 10, slow pointer, families 1": {
+   "pull over the lock's edge": 44.63803472507657,
+   "strip, per cent of the pull": [
+    97.75975800422454,
+    112.2357602906284
+   ],
+   "width": 14.476002286403864
+  },
+  "empty space, cut at 10, slow pointer, families 3": {
+   "pull over the lock's edge": 133.9141041752297,
+   "strip, per cent of the pull": [
+    99.25325266807484,
+    104.0785867635428
+   ],
+   "width": 4.825334095467955
+  },
+  "empty space, cut at 10, a pair of leftovers, families 1": {
+   "pull over the lock's edge": 8.029526536521006,
+   "strip, per cent of the pull": [
+    87.54596556283036,
+    168.0214817469711
+   ],
+   "width": 80.47551618414073
+  },
+  "empty space, cut at 10, a pair of leftovers, families 3": {
+   "pull over the lock's edge": 24.088579609563016,
+   "strip, per cent of the pull": [
+    95.84865518761012,
+    122.67382724899036
+   ],
+   "width": 26.825172061380243
+  },
+  "empty space, cut at 10, twice the full weight, families 1": {
+   "pull over the lock's edge": 4.014763268260503,
+   "strip, per cent of the pull": [
+    75.09193112566074,
+    236.04296349394218
+   ],
+   "width": 160.95103236828146
+  },
+  "empty space, cut at 10, twice the full weight, families 3": {
+   "pull over the lock's edge": 12.044289804781508,
+   "strip, per cent of the pull": [
+    91.69731037522024,
+    145.34765449798073
+   ],
+   "width": 53.65034412276049
+  },
+  "empty space, cut at 3, slow pointer, families 1": {
+   "pull over the lock's edge": 21.297755136248398,
+   "strip, per cent of the pull": [
+    95.30466946585362,
+    125.64497005654809
+   ],
+   "width": 30.340300590694476
+  },
+  "empty space, cut at 3, slow pointer, families 3": {
+   "pull over the lock's edge": 63.89326540874519,
+   "strip, per cent of the pull": [
+    98.43488982195122,
+    108.54832335218269
+   ],
+   "width": 10.113433530231493
+  },
+  "empty space, cut at 3, a pair of leftovers, families 1": {
+   "pull over the lock's edge": 3.831057775909728,
+   "strip, per cent of the pull": [
+    73.89754844502342,
+    242.56644631549227
+   ],
+   "width": 168.66889787046887
+  },
+  "empty space, cut at 3, a pair of leftovers, families 3": {
+   "pull over the lock's edge": 11.493173327729183,
+   "strip, per cent of the pull": [
+    91.29918281500781,
+    147.52214877183076
+   ],
+   "width": 56.22296595682297
+  },
+  "empty space, cut at 3, twice the full weight, families 1": {
+   "pull over the lock's edge": 1.915528887954864,
+   "strip, per cent of the pull": [
+    47.79509689004684,
+    385.1328926309846
+   ],
+   "width": 337.33779574093774
+  },
+  "empty space, cut at 3, twice the full weight, families 3": {
+   "pull over the lock's edge": 5.7465866638645915,
+   "strip, per cent of the pull": [
+    82.5983656300156,
+    195.04429754366151
+   ],
+   "width": 112.44593191364594
+  }
+ },
+ "grip weaker between patches, 2": {
+  "lowest level by KD/v": {
+   "3.1748021039363987": 0.013884157684969402,
+   "4.762203155904598": 0.03221657003500137,
+   "6.3496042078727974": 0.04026359777158056,
+   "9.524406311809196": 0.05992218820655433
+  }
+ },
+ "thin walls, 4": {
+  "lowest level by KD/v": {
+   "3.1748021039363987": 0.22304448439837887,
+   "4.762203155904598": 0.3754211405671315,
+   "6.3496042078727974": 0.4730671141300771,
+   "9.524406311809196": 0.5348838386579096
+  },
+  "half the weight at KD/v": 7.732831536367232,
+  "pulls": [
+   2.5945950728098786,
+   1.811397304910372,
+   0.0825574613571149
+  ],
+  "forgets over, K": 0.6986237526817615,
+  "row, own part, D = 0.8, slow pointer, families 1": {
+   "pull over the lock's edge": 295.82815176561763,
+   "strip, per cent of the pull": [
+    99.66196591026527,
+    101.69611712882501
+   ],
+   "width": 2.0341512185597295
+  },
+  "row, own part, D = 0.8, slow pointer, families 3": {
+   "pull over the lock's edge": 887.4844552968528,
+   "strip, per cent of the pull": [
+    99.88732197008842,
+    100.56537237627501
+   ],
+   "width": 0.6780504061865765
+  },
+  "row, own part, D = 0.8, a pair of leftovers, families 1": {
+   "pull over the lock's edge": 54.75926421526411,
+   "strip, per cent of the pull": [
+    98.17382498773377,
+    109.16300104811194
+   ],
+   "width": 10.989176060378176
+  },
+  "row, own part, D = 0.8, a pair of leftovers, families 3": {
+   "pull over the lock's edge": 164.27779264579232,
+   "strip, per cent of the pull": [
+    99.39127499591125,
+    103.05433368270398
+   ],
+   "width": 3.6630586867927257
+  },
+  "row, own part, D = 0.8, twice the full weight, families 1": {
+   "pull over the lock's edge": 27.379632107632055,
+   "strip, per cent of the pull": [
+    96.34764997546753,
+    118.32600209622387
+   ],
+   "width": 21.97835212075635
+  },
+  "row, own part, D = 0.8, twice the full weight, families 3": {
+   "pull over the lock's edge": 82.13889632289616,
+   "strip, per cent of the pull": [
+    98.7825499918225,
+    106.10866736540797
+   ],
+   "width": 7.3261173735854515
+  },
+  "empty space, cut at 10, slow pointer, families 1": {
+   "pull over the lock's edge": 101.24277288615772,
+   "strip, per cent of the pull": [
+    99.0122751762988,
+    104.95600012815243
+   ],
+   "width": 5.943724951853609
+  },
+  "empty space, cut at 10, slow pointer, families 3": {
+   "pull over the lock's edge": 303.7283186584731,
+   "strip, per cent of the pull": [
+    99.6707583920996,
+    101.65200004271749
+   ],
+   "width": 1.9812416506178698
+  },
+  "empty space, cut at 10, a pair of leftovers, families 1": {
+   "pull over the lock's edge": 18.740541484204453,
+   "strip, per cent of the pull": [
+    94.6639748865162,
+    126.77399667566776
+   ],
+   "width": 32.11002178915156
+  },
+  "empty space, cut at 10, a pair of leftovers, families 3": {
+   "pull over the lock's edge": 56.22162445261335,
+   "strip, per cent of the pull": [
+    98.22132496217206,
+    108.92466555855592
+   ],
+   "width": 10.703340596383853
+  },
+  "empty space, cut at 10, twice the full weight, families 1": {
+   "pull over the lock's edge": 9.370270742102226,
+   "strip, per cent of the pull": [
+    89.32794977303239,
+    153.54799335133552
+   ],
+   "width": 64.22004357830312
+  },
+  "empty space, cut at 10, twice the full weight, families 3": {
+   "pull over the lock's edge": 28.110812226306674,
+   "strip, per cent of the pull": [
+    96.44264992434412,
+    117.84933111711184
+   ],
+   "width": 21.406681192767707
+  },
+  "empty space, cut at 3, slow pointer, families 1": {
+   "pull over the lock's edge": 48.305078830741394,
+   "strip, per cent of the pull": [
+    97.92982430790777,
+    110.38729689597326
+   ],
+   "width": 12.457472588065492
+  },
+  "empty space, cut at 3, slow pointer, families 3": {
+   "pull over the lock's edge": 144.91523649222418,
+   "strip, per cent of the pull": [
+    99.30994143596925,
+    103.46243229865775
+   ],
+   "width": 4.152490862688498
+  },
+  "empty space, cut at 3, a pair of leftovers, families 1": {
+   "pull over the lock's edge": 8.941510667069513,
+   "strip, per cent of the pull": [
+    88.81620749295891,
+    156.11570729834514
+   ],
+   "width": 67.29949980538623
+  },
+  "empty space, cut at 3, a pair of leftovers, families 3": {
+   "pull over the lock's edge": 26.824532001208542,
+   "strip, per cent of the pull": [
+    96.27206916431965,
+    118.70523576611505
+   ],
+   "width": 22.43316660179541
+  },
+  "empty space, cut at 3, twice the full weight, families 1": {
+   "pull over the lock's edge": 4.470755333534757,
+   "strip, per cent of the pull": [
+    77.63241498591782,
+    212.23141459669029
+   ],
+   "width": 134.59899961077247
+  },
+  "empty space, cut at 3, twice the full weight, families 3": {
+   "pull over the lock's edge": 13.412266000604271,
+   "strip, per cent of the pull": [
+    92.54413832863926,
+    137.4104715322301
+   ],
+   "width": 44.86633320359082
+  }
+ },
+ "thin walls, 8": {
+  "lowest level by KD/v": {
+   "3.1748021039363987": 0.16407819157164572,
+   "4.762203155904598": 0.27293450451424695,
+   "6.3496042078727974": 0.3581829972833437,
+   "9.524406311809196": 0.40717769735233067
+  },
+  "half the weight at KD/v": null,
+  "pulls": [
+   4.383169846558109,
+   2.3435682205839616,
+   -0.12839879491160783
+  ],
+  "forgets over, K": 0.5808857023529623
+ }
+}

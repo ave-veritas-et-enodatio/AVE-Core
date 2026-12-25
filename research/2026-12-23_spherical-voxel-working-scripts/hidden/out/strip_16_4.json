@@ -1,0 +1,71 @@
+{
+ "KD/v": 3.1748021039363987,
+ "found": {
+  "strip with an opposite pull on the nearest patches alone, by area, and with one on the two nearest shells": {
+   "nearest, by area, slow": null,
+   "nearest, by area, twice the full weight": null,
+   "two shells, as the pull itself, slow": null,
+   "two shells, as the pull itself, twice the full weight": null,
+   "three shells, as the pull itself, slow": [
+    0.9833193772870673,
+    1.1671096024428638
+   ],
+   "three shells, as the pull itself, twice the full weight": [
+    0.8993540362089022,
+    2.0082901151867287
+   ]
+  },
+  "weight inside the strip": {
+   "0.9853193772870673": {
+    "lowest level over D": [
+     0.39359475081382056,
+     0.3680168298743552,
+     0.4239626523922734
+    ],
+    "mean": 0.3951914110268164,
+    "agreement of nearest pointers": 0.031566979166843936,
+    "gap": 0.1817854768465598
+   },
+   "1.0": {
+    "lowest level over D": [
+     0.3645652287288357,
+     0.3292805095251678,
+     0.40001472283867284
+    ],
+    "mean": 0.3646201536975588,
+    "agreement of nearest pointers": 0.004071458161018343,
+    "gap": 1.841507054874179
+   },
+   "1.055146168806145": {
+    "lowest level over D": [
+     0.3206598406495786,
+     0.2823830346455736,
+     0.35474828121622887
+    ],
+    "mean": 0.319263718837127,
+    "agreement of nearest pointers": -0.034298980648850355,
+    "gap": 0.9347582049163357
+   },
+   "1.1119634336367188": {
+    "lowest level over D": [
+     0.2976932912676322,
+     0.2687004225402013,
+     0.3301931641266459
+    ],
+    "mean": 0.2988622926448265,
+    "agreement of nearest pointers": -0.04722031581930142,
+    "gap": 0.3425934316128083
+   },
+   "1.1651096024428638": {
+    "lowest level over D": [
+     0.244922948548121,
+     0.22550638362308684,
+     0.2574975186661576
+    ],
+    "mean": 0.24264228361245518,
+    "agreement of nearest pointers": -0.03463115768381053,
+    "gap": 0.0058208002426900505
+   }
+  }
+ }
+}

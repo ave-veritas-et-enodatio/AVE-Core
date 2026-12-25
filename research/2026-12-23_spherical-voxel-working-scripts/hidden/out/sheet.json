@@ -1,0 +1,85 @@
+{
+ "far side": {
+  "3.5e-29": {
+   "the Z at rest": {
+    "13": 2.1026288409464243e-10,
+    "18": 2.9113322411927133e-10
+   },
+   "collisions at 13.6 TeV": {
+    "13": 3.135911719909298e-08,
+    "18": 4.3420315859970514e-08
+   },
+   "light of 1.4 PeV": {
+    "13": 3.2281392577168224e-06,
+    "18": 4.469728505122413e-06
+   },
+   "depth for the Z to miss them": {
+    "share of the strength squared allowed": 0.002466666666666667,
+    "meters": 6.497161528679971e-18,
+    "places": 185633186533.71347
+   },
+   "reach of light at least, meters": 197326980338.39642,
+   "the same in places": 5.637913723954184e+39
+  },
+  "1e-31": {
+   "the Z at rest": {
+    "13": 6.007510974762415e-13,
+    "18": 8.318092118900845e-13
+   },
+   "collisions at 13.6 TeV": {
+    "13": 8.959747911252932e-11,
+    "18": 1.240580479998261e-10
+   },
+   "light of 1.4 PeV": {
+    "13": 9.223269866521561e-09,
+    "18": 1.2770681330993806e-08
+   },
+   "depth for the Z to miss them": {
+    "share of the strength squared allowed": 0.002466666666666667,
+    "meters": 6.497161528679971e-18,
+    "places": 64971615286799.7
+   },
+   "reach of light at least, meters": 197326980338.39642,
+   "the same in places": 1.9732698033839642e+42
+  },
+  "distance of the Sun, meters": 149600000000.0
+ },
+ "Z": {
+  "GeV for a neutrino, charged lepton, up kind, down kind": [
+   0.16588479195548017,
+   0.08341044111261299,
+   0.2961262432892923,
+   0.38169837747728474
+  ],
+  "table, GeV": 2.4852333182147186,
+  "measured": 2.4955,
+  "with leftovers, GeV": 5.27685956150401,
+  "over measured": 2.114550014627935,
+  "neutrino kinds": 6,
+  "measured kinds": 2.9963,
+  "off by, in its errors": 405.40540540540536
+ },
+ "fair weather, 100 V/m": {
+  "pairs a second in a cubic meter, one kind of charge one": 6.207806245563974e+23,
+  "all": 4.966244996451179e+24,
+  "seconds until the field is gone, about": 2.224662399963559e-12
+ },
+ "color": {
+  "runs out at, GeV, five kinds": 0.08782746540439716,
+  "eleven kinds": 4.498971589060548e-05,
+  "ratio": 1952.1675935441244,
+  "at 1.78 GeV, five and eleven kinds": [
+   0.27251815574528904,
+   0.1619043346686465
+  ],
+  "measured there": 0.312
+ },
+ "Higgs out of gluons, over the table": {
+  "six more heavy quarks": 49,
+  "two more": 9
+ },
+ "early universe": {
+  "three more neutrino kinds that were ever warm": 3,
+  "allowed": 0.107
+ }
+}

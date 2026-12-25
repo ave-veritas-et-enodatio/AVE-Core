@@ -1,0 +1,81 @@
+{
+ "tie of a patch over one voxel's, by the rotor's first turn": {
+  "D 0.4, slow": 11128.05822278656,
+  "D 0.4, a pair of leftovers": 2364.7377496993035,
+  "D 0.4, twice the full weight": 1182.3688748496518,
+  "D 0.6, slow": 7446.849269967592,
+  "D 0.6, a pair of leftovers": 1582.472452287674,
+  "D 0.6, twice the full weight": 791.236226143837,
+  "D 0.8, slow": 9897.126125763069,
+  "D 0.8, a pair of leftovers": 2103.161871961033,
+  "D 0.8, twice the full weight": 1051.5809359805164
+ },
+ "all five sorts": {
+  "one voxel's node, middle": 64.53601733367037,
+  "D 0.6, slow, voxels 3.5e-29 m apart": {
+   "middle": 1.1637428712460505e-06,
+   "one in twenty below": 2.661815245566288e-09,
+   "share of draws that break a limit": 0.9998
+  },
+  "D 0.6, slow, voxels 1e-31 m apart": {
+   "middle": 17463.416461636036,
+   "one in twenty below": 39.943865028779086,
+   "share of draws that break a limit": 0.005
+  },
+  "D 0.8, slow, voxels 3.5e-29 m apart": {
+   "middle": 6.588460567104162e-07,
+   "one in twenty below": 1.5069707592324538e-09,
+   "share of draws that break a limit": 0.9999
+  },
+  "D 0.8, slow, voxels 1e-31 m apart": {
+   "middle": 9886.808638510676,
+   "one in twenty below": 22.613979955731995,
+   "share of draws that break a limit": 0.0076
+  },
+  "D 0.8, twice the full weight, voxels 3.5e-29 m apart": {
+   "middle": 5.836019739251346e-05,
+   "one in twenty below": 1.3348658624848907e-07,
+   "share of draws that break a limit": 0.9955
+  },
+  "D 0.8, twice the full weight, voxels 1e-31 m apart": {
+   "middle": 875767.7121214045,
+   "one in twenty below": 2003.1330848913876,
+   "share of draws that break a limit": 0.0002
+  },
+  "largest spacing at which 95 of 100 draws keep every limit, m, D 0.8, slow": 2.1806916002001857e-31
+ },
+ "Q, U and E": {
+  "one voxel's node, middle": 1212708.7065869626,
+  "D 0.6, slow, voxels 3.5e-29 m apart": {
+   "middle": 0.021868115983852146,
+   "one in twenty below": 4.1699096446819235e-05,
+   "share of draws that break a limit": 0.83105
+  },
+  "D 0.6, slow, voxels 1e-31 m apart": {
+   "middle": 328158415.48268104,
+   "one in twenty below": 625747.0660550807,
+   "share of draws that break a limit": 0.0
+  },
+  "D 0.8, slow, voxels 3.5e-29 m apart": {
+   "middle": 0.012380502892550719,
+   "one in twenty below": 2.3607693710688685e-05,
+   "share of draws that break a limit": 0.86365
+  },
+  "D 0.8, slow, voxels 1e-31 m apart": {
+   "middle": 185784921.5313391,
+   "one in twenty below": 354262.95374602184,
+   "share of draws that break a limit": 0.0
+  },
+  "D 0.8, twice the full weight, voxels 3.5e-29 m apart": {
+   "middle": 1.0966576869798557,
+   "one in twenty below": 0.002091155666646655,
+   "share of draws that break a limit": 0.49055
+  },
+  "D 0.8, twice the full weight, voxels 1e-31 m apart": {
+   "middle": 16456719415.24145,
+   "one in twenty below": 31380404.72261635,
+   "share of draws that break a limit": 0.0
+  },
+  "largest spacing at which 95 of 100 draws keep every limit, m, D 0.8, slow": 2.439671960616871e-30
+ }
+}

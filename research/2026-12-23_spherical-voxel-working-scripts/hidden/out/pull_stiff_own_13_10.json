@@ -1,0 +1,60 @@
+{
+ "found": {
+  "speed, hop port lengths": 1.6480432177777935,
+  "of three directions": [
+   1.6480687977286343,
+   1.648019963130455,
+   1.6480408924742913
+  ],
+  "cells a side": 10,
+  "waves in the row": 13,
+  "waves in the row for the weight": 31,
+  "found": {
+   "0.4": {
+    "leftovers' weight, hops": 0.25847899951241887,
+    "stiffness by q": {
+     "0.1": 0.0030954439763223695,
+     "0.2": 0.003052395347080091,
+     "0.4": 0.002910658178589324,
+     "0.8": 0.0021570933225195637
+    },
+    "stiffness times speed over weight squared": 0.07529373673597496,
+    "filled levels lower than without the grip, hops a cell and two-part wave": 0.029171879141756563
+   },
+   "0.6": {
+    "leftovers' weight, hops": 0.35001173064244134,
+    "stiffness by q": {
+     "0.1": 0.005508731051734895,
+     "0.2": 0.0054605307341523395,
+     "0.4": 0.005295187862707888,
+     "0.8": 0.004519293074659638
+    },
+    "stiffness times speed over weight squared": 0.0734578566227199,
+    "filled levels lower than without the grip, hops a cell and two-part wave": 0.06521890445603162
+   },
+   "0.8": {
+    "leftovers' weight, hops": 0.3962107547517675,
+    "stiffness by q": {
+     "0.1": 0.008363416972830877,
+     "0.2": 0.008311317863246952,
+     "0.4": 0.008129990664531034,
+     "0.8": 0.0073103031439980416
+    },
+    "stiffness times speed over weight squared": 0.08725412519308685,
+    "filled levels lower than without the grip, hops a cell and two-part wave": 0.11502423030307796
+   },
+   "1.0": {
+    "leftovers' weight, hops": 0.4093480716640296,
+    "stiffness by q": {
+     "0.1": 0.011499799144230802,
+     "0.2": 0.011444257307167641,
+     "0.4": 0.011249143213349803,
+     "0.8": 0.010372170379967058
+    },
+    "stiffness times speed over weight squared": 0.1125565342713883,
+    "filled levels lower than without the grip, hops a cell and two-part wave": 0.17808561591897387
+   }
+  }
+ },
+ "seconds": 117.0
+}

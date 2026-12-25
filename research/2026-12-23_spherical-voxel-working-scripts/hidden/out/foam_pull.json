@@ -1,0 +1,362 @@
+{
+ "found": {
+  "all walls alike": {
+   "pull without offsets": 14.0,
+   "weakest": -6.0,
+   "bound, share left at least": 0.2857142857142857,
+   "no offsets": {
+    "share left": 1.0,
+    "bend, spacings squared": 0.19045139064557828,
+    "strip at 3 spacings, per cent": 1.0580632813643238,
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "90 degrees between corners and middles": {
+    "share left": 0.42857142857142855,
+    "bend, spacings squared": 0.22217592978377199,
+    "strip at 3 spacings, per cent": 1.2343107210209554,
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "every wall wants the opposite": {
+    "share left": 0.42857142857142855,
+    "bend, spacings squared": 0.22217592978369302,
+    "strip at 3 spacings, per cent": 1.2343107210205169,
+    "at": [
+     3.141592653589793,
+     3.141592653589793,
+     3.141592653589793
+    ]
+   },
+   "best offsets found, 16 voxels a repeat": {
+    "share left": 0.28571428815354805,
+    "bend, spacings squared": 0.16665798657561062,
+    "strip at 3 spacings, per cent": 0.9258777031978368,
+    "offsets, degrees": [
+     0.0,
+     90.0,
+     270.0,
+     180.0,
+     270.0,
+     180.0,
+     360.0,
+     90.0,
+     270.0,
+     0.0,
+     0.0,
+     90.0,
+     180.0,
+     90.0,
+     90.0,
+     180.0
+    ]
+   },
+   "best offsets found, 54 voxels a repeat": {
+    "share left": 0.3664332003160668,
+    "bend, spacings squared": 0.1881323658616358,
+    "strip at 3 spacings, per cent": 1.045179810342421,
+    "offsets, degrees": [
+     0.0,
+     120.0,
+     120.0,
+     60.0,
+     60.0,
+     180.0,
+     240.0,
+     180.0,
+     0.0,
+     120.0,
+     120.0,
+     60.0,
+     120.0,
+     240.0,
+     240.0,
+     180.0,
+     0.0,
+     300.0,
+     60.0,
+     360.0,
+     180.0,
+     300.0,
+     300.0,
+     240.0,
+     300.0,
+     240.0,
+     60.0,
+     180.0,
+     180.0,
+     120.0,
+     0.0,
+     120.0,
+     300.0,
+     240.0,
+     60.0,
+     360.0,
+     300.0,
+     60.0,
+     60.0,
+     180.0,
+     180.0,
+     300.0,
+     180.0,
+     300.0,
+     120.0,
+     240.0,
+     60.0,
+     0.0,
+     240.0,
+     180.0,
+     0.0,
+     300.0,
+     120.0,
+     60.0
+    ]
+   }
+  },
+  "by area": {
+   "pull without offsets": 26.784609690826528,
+   "weakest": -14.784609690826528,
+   "bound, share left at least": 0.22400923773979586,
+   "no offsets": {
+    "share left": 1.0,
+    "bend, spacings squared": 0.17909451849443317,
+    "strip at 3 spacings, per cent": 0.9949695471912955,
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "90 degrees between corners and middles": {
+    "share left": 0.22400923773979586,
+    "bend, spacings squared": 0.22217592978377199,
+    "strip at 3 spacings, per cent": 1.2343107210209554,
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "every wall wants the opposite": {
+    "share left": 0.5519815245204083,
+    "bend, spacings squared": 0.14412728254543247,
+    "strip at 3 spacings, per cent": 0.8007071252524026,
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "best offsets found, 16 voxels a repeat": {
+    "share left": 0.22400923832396438,
+    "bend, spacings squared": 0.2221759296355785,
+    "strip at 3 spacings, per cent": 1.2343107201976582,
+    "offsets, degrees": [
+     0.0,
+     90.0,
+     360.0,
+     270.0,
+     180.0,
+     270.0,
+     180.0,
+     270.0,
+     360.0,
+     270.0,
+     180.0,
+     270.0,
+     360.0,
+     90.0,
+     360.0,
+     270.0
+    ]
+   },
+   "best offsets found, 54 voxels a repeat": {
+    "share left": 0.22400925908476824,
+    "bend, spacings squared": 0.22217592430321995,
+    "strip at 3 spacings, per cent": 1.234310690573444,
+    "offsets, degrees": [
+     0.0,
+     90.0,
+     360.0,
+     270.0,
+     180.0,
+     270.0,
+     360.0,
+     270.0,
+     180.0,
+     270.0,
+     180.0,
+     270.0,
+     180.0,
+     90.0,
+     0.0,
+     270.0,
+     0.0,
+     90.0,
+     360.0,
+     270.0,
+     360.0,
+     90.0,
+     180.0,
+     90.0,
+     180.0,
+     270.0,
+     360.0,
+     90.0,
+     180.0,
+     90.0,
+     360.0,
+     270.0,
+     360.0,
+     270.0,
+     180.0,
+     270.0,
+     0.0,
+     90.0,
+     180.0,
+     90.0,
+     360.0,
+     90.0,
+     360.0,
+     270.0,
+     360.0,
+     90.0,
+     0.0,
+     270.0,
+     180.0,
+     270.0,
+     0.0,
+     270.0,
+     0.0,
+     270.0
+    ]
+   }
+  },
+  "by area squared": {
+   "pull without offsets": 60.0,
+   "weakest": -48.0,
+   "bound, share left at least": 0.1,
+   "no offsets": {
+    "share left": 1.0,
+    "bend, spacings squared": 0.17220978064105769,
+    "strip at 3 spacings, per cent": 0.9567210035614315,
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "90 degrees between corners and middles": {
+    "share left": 0.1,
+    "bend, spacings squared": 0.22217592978377199,
+    "strip at 3 spacings, per cent": 1.2343107210209554,
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "every wall wants the opposite": {
+    "share left": 0.8,
+    "bend, spacings squared": 0.1597182433554186,
+    "strip at 3 spacings, per cent": 0.88732357419677,
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "best offsets found, 16 voxels a repeat": {
+    "share left": 0.10000000100807335,
+    "bend, spacings squared": 0.22217592918335036,
+    "strip at 3 spacings, per cent": 1.23431071768528,
+    "offsets, degrees": [
+     0.0,
+     270.0,
+     360.0,
+     90.0,
+     0.0,
+     270.0,
+     180.0,
+     90.0,
+     180.0,
+     270.0,
+     180.0,
+     270.0,
+     0.0,
+     90.0,
+     0.0,
+     270.0
+    ]
+   },
+   "best offsets found, 54 voxels a repeat": {
+    "share left": 0.10000000981676381,
+    "bend, spacings squared": 0.22217592423729368,
+    "strip at 3 spacings, per cent": 1.2343106902071872,
+    "offsets, degrees": [
+     0.0,
+     90.0,
+     180.0,
+     270.0,
+     360.0,
+     270.0,
+     180.0,
+     90.0,
+     360.0,
+     270.0,
+     180.0,
+     90.0,
+     0.0,
+     270.0,
+     180.0,
+     270.0,
+     180.0,
+     270.0,
+     0.0,
+     270.0,
+     0.0,
+     270.0,
+     0.0,
+     90.0,
+     180.0,
+     90.0,
+     180.0,
+     270.0,
+     360.0,
+     90.0,
+     180.0,
+     90.0,
+     180.0,
+     270.0,
+     180.0,
+     90.0,
+     360.0,
+     90.0,
+     180.0,
+     90.0,
+     0.0,
+     90.0,
+     180.0,
+     90.0,
+     360.0,
+     270.0,
+     360.0,
+     270.0,
+     0.0,
+     270.0,
+     180.0,
+     270.0,
+     0.0,
+     90.0
+    ]
+   }
+  }
+ },
+ "seconds": 13.9
+}

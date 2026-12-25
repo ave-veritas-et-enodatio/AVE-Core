@@ -1,0 +1,32 @@
+{
+ "found": {
+  "box": 24,
+  "cube": 8,
+  "draws": 160,
+  "pulls by pair at spacings 0.866, 1, 1.414 cubes, over stiffness and K": [
+   1.4422476481979725,
+   1.3756805960616247,
+   0.652836794992397
+  ],
+  "cost of a patch in random surroundings": 2.8374047114880603,
+  "share of the spread that pairs explain": 0.8092602884856188,
+  "one pointer turned by 90 degrees among like ones": 0.626709564557098,
+  "length over which the direction is forgotten, over K": 0.9502490595648425,
+  "agreement along an edge": [
+   0.9999999999999974,
+   0.9769170959633265,
+   0.9117579732899198,
+   0.8147343142993662,
+   0.6984039899570581,
+   0.5749285000727609,
+   0.45469328617658006,
+   0.34575191580825726,
+   0.25366079798056806,
+   0.1815561938999004,
+   0.13053149728004812,
+   0.10036181999224333,
+   0.09040804242005061
+  ]
+ },
+ "seconds": 0.8
+}

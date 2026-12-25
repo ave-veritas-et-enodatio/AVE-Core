@@ -1,0 +1,48 @@
+{
+ "2": {
+  "kinds by their labels": {
+   "nn": 1
+  },
+  "one family on one voxel, with spin": {
+   "nn": 1
+  },
+  "independent ties there": 1
+ },
+ "3": {
+  "kinds by their labels": {
+   "QdL": 1,
+   "udd": 1,
+   "LLe": 1,
+   "nnn": 1
+  },
+  "one family on one voxel, with spin": {},
+  "independent ties there": 0
+ },
+ "4": {
+  "kinds by their labels": {
+   "QQQL": 2,
+   "QQud": 2,
+   "QuLe": 1,
+   "QdLn": 1,
+   "uude": 1,
+   "uddn": 1,
+   "LLen": 1,
+   "nnnn": 1
+  },
+  "one family on one voxel, with spin": {
+   "QQdu": 2,
+   "LQQQ": 1,
+   "LQeu": 2,
+   "LQdn": 2,
+   "deuu": 1,
+   "ddnu": 1,
+   "LLen": 1
+  },
+  "independent ties there": 10
+ },
+ "a balanced triple of strands and a lepton": [
+  "QQQL",
+  "uude",
+  "uddn"
+ ]
+}

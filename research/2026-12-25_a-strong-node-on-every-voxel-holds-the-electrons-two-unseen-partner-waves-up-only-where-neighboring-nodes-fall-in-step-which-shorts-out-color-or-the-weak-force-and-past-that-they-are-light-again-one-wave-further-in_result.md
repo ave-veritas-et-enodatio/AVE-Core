@@ -14,6 +14,8 @@ Prereg-commit: `7ea809813` (seven lines, Q943 to Q949)
 **Put in by hand:** the row of waves of section 9DP; the node itself; that its pointer has ten numbers; the row of the estimate, eight waves long.
 **Labels.** *Grant*: Grant's own words. *Standard*: textbook. *Published*: in print, named at the end. *Mine*: un-audited. *By head*: worked without a script. *Arithmetic*: could hardly have failed. *Added after*: not among the fixed lines.
 
+> **Corrected 2026-12-25, 23:03Z, by the step after it** (`research/2026-12-25_nothing-known-hides-the-electrons-two-leftover-halves-for-free-an-offset-in-the-grip-frees-color-and-loses-the-weight-and-rotors-that-turn-freely-keep-it-but-the-vacuum-locks-them-more-than-100-times-too-hard_result.md`). Three things. *The lead in section 11:* the far side of the row is no shelter, because an inside that answers at once lets every field through. *The weight in step:* at most 0.38 and 0.42 of a hop on a long row, and not 0.41 and 0.58 as on the nine waves used here. *The strip of section 7:* where neighbors agree over a patch, a proton feels the grip thousands of times harder than section 8 says.
+
 ## 1. In short
 
 - **Why it matters for the question what an electron is.** An electron is light because a barrier keeps its two halves apart. Where that barrier stops, the weak force's label stops as well, and there two partner waves are left that nobody has seen, the **twins**. If nothing makes them heavy or keeps them out of reach, the barrier is no answer.

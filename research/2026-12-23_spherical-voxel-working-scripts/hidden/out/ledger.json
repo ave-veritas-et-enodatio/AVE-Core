@@ -1,0 +1,54 @@
+{
+ "0.8": {
+  "weight if all pointers were alike, hops": 0.3962107547517675,
+  "patch, port lengths": 20.598770213211868,
+  "voxels in a patch": 5676.959211065197,
+  "leftovers weigh, hops": 0.19810537737588374,
+  "first turn of a slow pointer, hops": 0.08419568893698158,
+  "filled levels lower by, hops a voxel and family": 0.9202194054014399,
+  "a patch": 5224.048029694643,
+  "random pointers cost, hops a patch": 7.590456744747588,
+  "at 3.5e-29 m, GeV": {
+   "hop": 3420974441020.0586,
+   "leftover": 677713432631.5316,
+   "to make a pair": 1355426865263.0632,
+   "first turn": 288031299897.4893,
+   "given off a voxel and family": 3148047066009.0015,
+   "pointers out of step, a voxel": 4574061139.780064
+  },
+  "at 1e-31 m, GeV": {
+   "hop": 1197341054357020.2,
+   "leftover": 237199701421036.03,
+   "to make a pair": 474399402842072.06,
+   "first turn": 100810954964121.23,
+   "given off a voxel and family": 1101816473103150.2,
+   "pointers out of step, a voxel": 1600921398923.022
+  }
+ },
+ "1.0": {
+  "weight if all pointers were alike, hops": 0.4093480716640296,
+  "patch, port lengths": 19.937688383282218,
+  "voxels in a patch": 5147.73648155863,
+  "leftovers weigh, hops": 0.2046740358320148,
+  "first turn of a slow pointer, hops": 0.08698739874027646,
+  "filled levels lower by, hops a voxel and family": 1.424711103376012,
+  "a patch": 7334.037322530346,
+  "random pointers cost, hops a patch": 10.18626498473342,
+  "at 3.5e-29 m, GeV": {
+   "hop": 3420974441020.0586,
+   "leftover": 700184645321.7462,
+   "to make a pair": 1400369290643.4924,
+   "first turn": 297581667781.3062,
+   "given off a voxel and family": 4873900270486.823,
+   "pointers out of step, a voxel": 6769373740.685277
+  },
+  "at 1e-31 m, GeV": {
+   "hop": 1197341054357020.2,
+   "leftover": 245064625862611.12,
+   "to make a pair": 490129251725222.25,
+   "first turn": 104153583723457.16,
+   "given off a voxel and family": 1705865094670388.0,
+   "pointers out of step, a voxel": 2369280809239.846
+  }
+ }
+}

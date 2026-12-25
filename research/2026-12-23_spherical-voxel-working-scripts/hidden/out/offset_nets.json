@@ -1,0 +1,170 @@
+{
+ "found": {
+  "cubic": {
+   "0": {
+    "answer to a weak grip": 0.9104908577381308,
+    "pull at second order over that without offset": 1.0,
+    "weight over D": {
+     "0.1": 1.0,
+     "0.3": 1.0,
+     "0.5": 1.0,
+     "1.0": 1.0
+    },
+    "one family": {
+     "start": 0.2196617333389224,
+     "end": 0.46128822478514164,
+     "nominal stretch": 2.0999935572456163
+    },
+    "three families": {
+     "start": 0.08448528205343168,
+     "end": 0.4107077090861792,
+     "nominal stretch": 4.8612929862319945
+    }
+   },
+   "45": {
+    "answer to a weak grip": 0.7771525587265595,
+    "pull at second order over that without offset": 0.7071067811865476,
+    "weight over D": {
+     "0.1": 0.923879532524646,
+     "0.3": 0.9238795325246462,
+     "0.5": 0.923879532524646,
+     "1.0": 0.9238795325186304
+    },
+    "one family": {
+     "start": 0.257349728511117,
+     "end": 0.39460915329497837,
+     "nominal stretch": 1.533357565900568
+    },
+    "three families": {
+     "start": 0.09898066481196807,
+     "end": 0.34745544450406396,
+     "nominal stretch": 3.5103365406174962
+    }
+   },
+   "90": {
+    "answer to a weak grip": 0.4552454288690655,
+    "pull at second order over that without offset": 6.123233995736766e-17,
+    "weight over D": {
+     "0.1": 0.7071067815322222,
+     "0.3": 0.7071067812185737,
+     "0.5": 0.7071067812028807,
+     "1.0": 0.7071067811970064
+    },
+    "one family": {
+     "start": 0.4393234666778447,
+     "end": 0.0,
+     "nominal stretch": 0.0,
+     "pull over turning, at most": 0.672831860839074
+    },
+    "three families": {
+     "start": 0.16897056410686334,
+     "end": 0.14572039518111862,
+     "nominal stretch": 0.8624010693895746
+    }
+   },
+   "120": {
+    "answer to a weak grip": 0.2276227144345328,
+    "pull at second order over that without offset": -0.4999999999999998,
+    "weight over D": {
+     "0.1": 0.500000001675826,
+     "0.3": 0.5000000001463328,
+     "0.5": 0.500000000040054,
+     "1.0": 0.5000000000053975
+    }
+   },
+   "180": {
+    "answer to a weak grip": 3.4137939272923686e-33,
+    "pull at second order over that without offset": -1.0,
+    "weight over D": {
+     "0.1": 5.232010746444813e-07,
+     "0.3": 5.230168424212111e-07,
+     "0.5": 5.228163240208874e-07,
+     "1.0": 5.228163240208874e-07
+    }
+   }
+  },
+  "four-port": {
+   "0": {
+    "answer to a weak grip": 0.9535455770134759,
+    "pull at second order over that without offset": 1.0,
+    "weight over D": {
+     "0.1": 1.0,
+     "0.3": 1.0,
+     "0.5": 1.0,
+     "1.0": 1.0
+    },
+    "one family": {
+     "start": 0.20974351391404286,
+     "end": 0.7288409461387487,
+     "nominal stretch": 3.4749153026846042
+    },
+    "three families": {
+     "start": 0.08067058227463186,
+     "end": 0.6664600351502514,
+     "nominal stretch": 8.261500244058983
+    }
+   },
+   "45": {
+    "answer to a weak grip": 0.813902060345072,
+    "pull at second order over that without offset": 0.7071067811865476,
+    "weight over D": {
+     "0.1": 0.9238795325927438,
+     "0.3": 0.9238795325927439,
+     "0.5": 0.9238795325927439,
+     "1.0": 0.9238795325201953
+    },
+    "one family": {
+     "start": 0.2457298116621127,
+     "end": 0.6301172444047299,
+     "nominal stretch": 2.564268617399845
+    },
+    "three families": {
+     "start": 0.09451146602388949,
+     "end": 0.5661778361158307,
+     "nominal stretch": 5.990572995373059
+    }
+   },
+   "90": {
+    "answer to a weak grip": 0.47677278850673804,
+    "pull at second order over that without offset": 6.123233995736766e-17,
+    "weight over D": {
+     "0.1": 0.7071067827292074,
+     "0.3": 0.7071067812285852,
+     "0.5": 0.7071067813262716,
+     "1.0": 0.7071067811901867
+    },
+    "one family": {
+     "start": 0.41948702782808567,
+     "end": 0.34000104227774675,
+     "nominal stretch": 0.8105162251097932
+    },
+    "three families": {
+     "start": 0.1613411645492637,
+     "end": 0.26838887370175546,
+     "nominal stretch": 1.663486652346593
+    }
+   },
+   "120": {
+    "answer to a weak grip": 0.23838639425336908,
+    "pull at second order over that without offset": -0.4999999999999998,
+    "weight over D": {
+     "0.1": 0.5000000020829439,
+     "0.3": 0.5000000000770753,
+     "0.5": 0.5000000001686924,
+     "1.0": 0.5000000000111384
+    }
+   },
+   "180": {
+    "answer to a weak grip": 3.575223268349765e-33,
+    "pull at second order over that without offset": -1.0,
+    "weight over D": {
+     "0.1": 5.9351786953394656e-05,
+     "0.3": 4.933255911225089e-06,
+     "0.5": 5.9504350085145325e-06,
+     "1.0": 5.9504350085145325e-06
+    }
+   }
+  }
+ },
+ "seconds": 6.7
+}

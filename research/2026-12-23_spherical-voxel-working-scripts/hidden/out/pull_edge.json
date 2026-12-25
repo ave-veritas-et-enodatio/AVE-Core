@@ -1,0 +1,406 @@
+{
+ "found": {
+  "first turn over the middle-field pull, plain": 0.1661789026170558,
+  "own, D 0.4, KD/v 1.587, families 1": {
+   "pull over the lock's edge": 12.270397315694046,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.4, KD/v 1.587, families 3": {
+   "pull over the lock's edge": 36.811191947082115,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.4, KD/v 3.175, families 1": {
+   "pull over the lock's edge": 49.112521412166295,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.4, KD/v 3.175, families 3": {
+   "pull over the lock's edge": 147.33756423649896,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.4, KD/v 4.762, families 1": {
+   "pull over the lock's edge": 110.47997162934564,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.4, KD/v 4.762, families 3": {
+   "pull over the lock's edge": 331.4399148880368,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.4, KD/v 6.35, families 1": {
+   "pull over the lock's edge": 196.45008564866518,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.4, KD/v 6.35, families 3": {
+   "pull over the lock's edge": 589.3502569459957,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.4, KD/v 9.524, families 1": {
+   "pull over the lock's edge": 441.9198865173825,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.4, KD/v 9.524, families 3": {
+   "pull over the lock's edge": 1325.7596595521475,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.6, KD/v 1.587, families 1": {
+   "pull over the lock's edge": 12.431613004774224,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.6, KD/v 1.587, families 3": {
+   "pull over the lock's edge": 37.29483901432267,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.6, KD/v 3.175, families 1": {
+   "pull over the lock's edge": 49.7577905732391,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.6, KD/v 3.175, families 3": {
+   "pull over the lock's edge": 149.27337171971732,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.6, KD/v 4.762, families 1": {
+   "pull over the lock's edge": 111.93152240618996,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.6, KD/v 4.762, families 3": {
+   "pull over the lock's edge": 335.7945672185698,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.6, KD/v 6.35, families 1": {
+   "pull over the lock's edge": 199.0311622929564,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.6, KD/v 6.35, families 3": {
+   "pull over the lock's edge": 597.0934868788693,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.6, KD/v 9.524, families 1": {
+   "pull over the lock's edge": 447.72608962475977,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.6, KD/v 9.524, families 3": {
+   "pull over the lock's edge": 1343.1782688742799,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.8, KD/v 1.587, families 1": {
+   "pull over the lock's edge": 14.97987795801393,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.8, KD/v 1.587, families 3": {
+   "pull over the lock's edge": 44.93963387404178,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.8, KD/v 3.175, families 1": {
+   "pull over the lock's edge": 59.95727424601203,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.8, KD/v 3.175, families 3": {
+   "pull over the lock's edge": 179.87182273803606,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.8, KD/v 4.762, families 1": {
+   "pull over the lock's edge": 134.87554226917305,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.8, KD/v 4.762, families 3": {
+   "pull over the lock's edge": 404.62662680751913,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.8, KD/v 6.35, families 1": {
+   "pull over the lock's edge": 239.8290969840481,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.8, KD/v 6.35, families 3": {
+   "pull over the lock's edge": 719.4872909521443,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.8, KD/v 9.524, families 1": {
+   "pull over the lock's edge": 539.5021690766921,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 0.8, KD/v 9.524, families 3": {
+   "pull over the lock's edge": 1618.506507230076,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 1.0, KD/v 1.587, families 1": {
+   "pull over the lock's edge": 19.457580957584025,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 1.0, KD/v 1.587, families 3": {
+   "pull over the lock's edge": 58.37274287275208,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 1.0, KD/v 3.175, families 1": {
+   "pull over the lock's edge": 77.87937397805877,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 1.0, KD/v 3.175, families 3": {
+   "pull over the lock's edge": 233.6381219341762,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 1.0, KD/v 4.762, families 1": {
+   "pull over the lock's edge": 175.19179997701553,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 1.0, KD/v 4.762, families 3": {
+   "pull over the lock's edge": 525.5753999310467,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 1.0, KD/v 6.35, families 1": {
+   "pull over the lock's edge": 311.5174959122351,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 1.0, KD/v 6.35, families 3": {
+   "pull over the lock's edge": 934.5524877367052,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 1.0, KD/v 9.524, families 1": {
+   "pull over the lock's edge": 700.7671999080619,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "own, D 1.0, KD/v 9.524, families 3": {
+   "pull over the lock's edge": 2102.3015997241873,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.4, KD/v 1.587, families 1": {
+   "pull over the lock's edge": 22.60783282284259,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.4, KD/v 1.587, families 3": {
+   "pull over the lock's edge": 67.82349846852775,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.4, KD/v 3.175, families 1": {
+   "pull over the lock's edge": 90.48832283323092,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.4, KD/v 3.175, families 3": {
+   "pull over the lock's edge": 271.46496849969276,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.4, KD/v 4.762, families 1": {
+   "pull over the lock's edge": 203.55597823014438,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.4, KD/v 4.762, families 3": {
+   "pull over the lock's edge": 610.6679346904328,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.4, KD/v 6.35, families 1": {
+   "pull over the lock's edge": 361.95329133292364,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.4, KD/v 6.35, families 3": {
+   "pull over the lock's edge": 1085.8598739987708,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.4, KD/v 9.524, families 1": {
+   "pull over the lock's edge": 814.2239129205774,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.4, KD/v 9.524, families 3": {
+   "pull over the lock's edge": 2442.6717387617323,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.6, KD/v 1.587, families 1": {
+   "pull over the lock's edge": 24.444255156947012,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.6, KD/v 1.587, families 3": {
+   "pull over the lock's edge": 73.33276547084107,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.6, KD/v 3.175, families 1": {
+   "pull over the lock's edge": 97.83864156252983,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.6, KD/v 3.175, families 3": {
+   "pull over the lock's edge": 293.5159246875893,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.6, KD/v 4.762, families 1": {
+   "pull over the lock's edge": 220.09072296182933,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.6, KD/v 4.762, families 3": {
+   "pull over the lock's edge": 660.2721688854881,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.6, KD/v 6.35, families 1": {
+   "pull over the lock's edge": 391.3545662501192,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.6, KD/v 6.35, families 3": {
+   "pull over the lock's edge": 1174.0636987503574,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.6, KD/v 9.524, families 1": {
+   "pull over the lock's edge": 880.3628918473175,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.6, KD/v 9.524, families 3": {
+   "pull over the lock's edge": 2641.0886755419524,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.8, KD/v 1.587, families 1": {
+   "pull over the lock's edge": 33.790519971261006,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.8, KD/v 1.587, families 3": {
+   "pull over the lock's edge": 101.37155991378302,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.8, KD/v 3.175, families 1": {
+   "pull over the lock's edge": 135.2472615939023,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.8, KD/v 3.175, families 3": {
+   "pull over the lock's edge": 405.7417847817068,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.8, KD/v 4.762, families 1": {
+   "pull over the lock's edge": 304.2424455963588,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.8, KD/v 4.762, families 3": {
+   "pull over the lock's edge": 912.7273367890766,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.8, KD/v 6.35, families 1": {
+   "pull over the lock's edge": 540.9890463756091,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.8, KD/v 6.35, families 3": {
+   "pull over the lock's edge": 1622.9671391268273,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.8, KD/v 9.524, families 1": {
+   "pull over the lock's edge": 1216.9697823854349,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 0.8, KD/v 9.524, families 3": {
+   "pull over the lock's edge": 3650.909347156306,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 1.0, KD/v 1.587, families 1": {
+   "pull over the lock's edge": 55.14687816394493,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 1.0, KD/v 1.587, families 3": {
+   "pull over the lock's edge": 165.44063449183477,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 1.0, KD/v 3.175, families 1": {
+   "pull over the lock's edge": 220.7265310942115,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 1.0, KD/v 3.175, families 3": {
+   "pull over the lock's edge": 662.1795932826349,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 1.0, KD/v 4.762, families 1": {
+   "pull over the lock's edge": 496.5304201850942,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 1.0, KD/v 4.762, families 3": {
+   "pull over the lock's edge": 1489.5912605552828,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 1.0, KD/v 6.35, families 1": {
+   "pull over the lock's edge": 882.9061243768464,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 1.0, KD/v 6.35, families 3": {
+   "pull over the lock's edge": 2648.7183731305386,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 1.0, KD/v 9.524, families 1": {
+   "pull over the lock's edge": 1986.121680740377,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  },
+  "whole, D 1.0, KD/v 9.524, families 3": {
+   "pull over the lock's edge": 5958.365042221133,
+   "band of the opposite pull, in the pull of the filled levels itself": null,
+   "top over bottom": null
+  }
+ },
+ "seconds": 20.0
+}

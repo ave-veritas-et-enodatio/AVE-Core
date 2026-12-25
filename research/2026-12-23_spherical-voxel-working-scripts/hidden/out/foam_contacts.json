@@ -1,0 +1,38 @@
+{
+ "found": {
+  "branches of the pull, least and most": [
+   [
+    -5.996423602985207,
+    -2.0045881591366768
+   ],
+   [
+    -1.995411840863323,
+    1.9964236029852085
+   ],
+   [
+    1.9999999999999971,
+    2.000000000000001
+   ],
+   [
+    1.9999999999999991,
+    2.0000000000000027
+   ]
+  ],
+  "balanced": {
+   "largest sum round a voxel": 4.041741840740479e-08,
+   "mean length of the grip that the wave feels": 0.2742405625371701,
+   "lowest level over D at D = v per hop": 0.0007320350985787783
+  },
+  "by chance": {
+   "largest sum round a voxel": 2.932095343744438,
+   "mean length of the grip that the wave feels": 0.46854050189547886,
+   "lowest level over D at D = v per hop": 0.005091925388651803
+  },
+  "all alike": {
+   "largest sum round a voxel": 4.0,
+   "mean length of the grip that the wave feels": 1.0,
+   "lowest level over D at D = v per hop": 1.0000000315962085
+  }
+ },
+ "seconds": 24.0
+}
