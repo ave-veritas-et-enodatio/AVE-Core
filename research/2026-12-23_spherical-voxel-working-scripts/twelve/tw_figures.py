@@ -71,7 +71,7 @@ def values(root):
     return {
         "LOWEST": f(n["lowest"], 1), "COST": f(n["least change costs"], 1), "SHARE": f(n["of the lowest, per cent"], 1), "WAVE": f(n["one wave more or less costs"], 0), "WAVE SHARE": f(100 * n["one wave more or less costs"] / -n["lowest"], 0),
         "ONE COST": f(2.8146639, 2), "ONE SHARE": f(100 * 2.8146639 / 17.6635217, 0), "LADDERS": n["one family"]["ladders of one family, up to turns"], "TABLES": f(n["tables worked"], 0), "SIDE": f(side["states"] / 1e6, 1),
-        "LIFE": power(life["life at 5e-28 m, years"]), "SPACING": power(life["spacing for the known life, m"]), "LIFE PLANCK": power(life["life at the Planck length, years"], 0),
+        "LIFE": power(life["life at 5e-28 m, years"]), "SPACING": power(life["spacing for the known life, m"]), "LIFE FINE": power(life["life at 5e-28 m, years"] * (5e-28 / 3.5e-29) ** 4), "LIFE PLANCK": power(life["life at the Planck length, years"], 0),
         "LIFE TWO": power(k["one at a time, life at 5e-28 m from the strength per proton, years"]), "SPACING TWO": power(k["spacing for the known life from that, m"]),
         "THREE FROM": power(far[0]), "THREE TO": power(far[-1]), "THREE NUCLEUS": power(k["three at once, largest spacing from a nucleus, m"]), "THREE LIFE": "$10^{%d}$" % (10 * math.floor(min(powers) / 10)),
         "LOW": f(low, 3), "HIGH": f(high, 2), "LOW SHARE": f(100 * edge[0], 0), "HIGH SHARE": f(100 * edge[1], 0), "TABLE": table, "GO ONE": "5 in 100,000", "GO SHARE": power(go(1.)), "REACH ONE": f(reach(1.), 0),
@@ -84,6 +84,7 @@ def more_sources(note):
     living = "research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md"
     return [
         (living, "light at 1/137 asks for some 50 lines to a contact"),
+        (living, r"than $2.1\times10^{-29}$ m on our net and $3.5\times10^{-29}$ m on the four-port net."),
     ]
 
 

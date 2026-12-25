@@ -3,13 +3,13 @@ Node: built anew from four-vectors in place of label and spin, and the three fam
 Net: worked in angles in place of flows (four angles on a grid of 16 steps each, which is exact here). Reach: from the charges that the letting-go voxels carry. Life: three at once from the density of a nucleus."""
 import itertools, json, os, sys
 from collections import Counter, defaultdict
-from math import factorial, pi, sqrt
+from math import pi, sqrt
 import numpy as np
 import scipy.sparse as sp
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 load = lambda n: json.load(open(os.path.join(HERE, n)))
-node, tree, counts = load("node.json"), load("tree.json"), load("counts.json")
+node, tree = load("node.json"), load("tree.json")
 out = {}
 
 
@@ -82,9 +82,10 @@ def lowest(names, steps=90, want=3):
 
 
 out["three families side by side"] = {" + ".join(n): lowest(n) for n in (("nothing turned",) * 3, ("nothing turned", "nothing turned", "a pair of strands"), ("nothing turned", "nothing turned", "one wave more"))}
-first = {round(l["level"], 3) for l in node["levels"]}
-want = [("nothing turned",) * 3, [node["lowest"], node["next"]]], [("nothing turned", "nothing turned", "a pair of strands"), [-1645.325649, -1590.999495]], [("nothing turned", "nothing turned", "one wave more"), [-node["one wave more or less costs"] * -1 + node["lowest"]]]
-for names, levels in want:
+want = {("nothing turned",) * 3: [node["lowest"], node["next"]],
+        ("nothing turned", "nothing turned", "a pair of strands"): [l["level"] for l in node["levels"][2:4]],
+        ("nothing turned", "nothing turned", "one wave more"): [node["lowest"] + node["one wave more or less costs"]]}
+for names, levels in want.items():
     got = out["three families side by side"][" + ".join(names)]["levels"]
     for l, g in zip(levels, got):
         assert abs(l - g) < 2e-3, (names, levels, got)
@@ -105,8 +106,6 @@ def listed(lanes, x):
 # ---- the net in angles
 G = 16
 grid = np.indices((G,) * 4)
-flow = np.where(grid > G // 2, grid - G, grid)
-total = sum(np.exp(2j * pi * grid[i] / G) for i in range(4))         # not used for flows, only its angles
 angle_sum = 2 * pi * grid.sum(0) / G
 
 
@@ -161,8 +160,7 @@ for v in tree["looks"][name[3, 3]]:
         assert abs(far / v["reach of the second light, contacts"] - 1) < .02
 out["reach, from charges and from flows"] = reach
 
-# ---- push on another strand's end: cost of steady flows of one strand and of two, from the two ways a flow can go
-k1, k2 = next(v for v in tree["looks"][name[3, 3]] if v["x"] == 1.)["flow driven by a push: apart, all alike"]
+# ---- push on another strand's end
 far = np.eye(4) - .25                                                # beyond the reach only the parts in which strands differ are left
 out["beyond the reach, push between ends of two strands over that between two of one"] = float(far[0, 1] / far[0, 0])
 

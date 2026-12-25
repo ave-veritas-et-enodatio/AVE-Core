@@ -21,7 +21,7 @@ Prereg-commit: `@@TEST COMMIT@@`
 - **What it says of an electron.** In this picture an electron is one of twelve line ends that can go back into the vacuum only all together: one on each of the four strands, for each of nature's three families. *By itself it cannot vanish, because its line has to lead somewhere. Beside a proton that reason is gone, since the two charges add to nought. What keeps it then is a count and not a force.*
 - **Why a hydrogen atom lasts.** Three quark ends and the electron are one end on each strand, one set of four. Known physics has one way of ending lines, a round of the weak push. With three families it takes three sets at once (*standard*, never seen). So one atom cannot go and two cannot. Three together could.
 - **What that asks of a voxel.** Twelve lines need twelve places. With four ports that is **three lanes at a port at the least, one for each family.** *Grant's* choice of several lanes fits that. It holds if an electron is a line's end and nothing besides.
-- **One line to a port has room for one set only.** Then a hydrogen atom can vanish by itself. It would take @@LIFE@@ years with voxels $5\times10^{-28}$ m apart, and it is known to last more than $2.4\times10^{34}$. So voxels would have to be closer than @@SPACING@@ m.
+- **One line to a port has room for one set only.** Then a hydrogen atom can vanish by itself. It would take @@LIFE@@ years with voxels $5\times10^{-28}$ m apart, and a proton is known not to turn into a positron within $2.4\times10^{34}$. So voxels would have to be closer than @@SPACING@@ m.
 - **The thirds stay.** With three or four lanes there is room for twelve lines of four strands and not of six. The electron keeps exactly three partners. With five lanes or more it could have five.
 - **A lone electron still runs free** on such a net, by averages, unless the net is nearly bare or nearly full.
 - **This puts right my section 9GI** of today. There I let a round of the weak push end one line of every strand. That is so for one family. For three it is three of every strand.
@@ -64,9 +64,9 @@ If it never did, the number of line ends would be kept for good. A number that l
 
 - **The rule is** strands times families, no more than ports times lanes. The number of strands is even and at least four (section 9HB).
 - **There are two ways to have exactly four strands.** *Either* one line to a port, voxels that let go of one set at a time, and a spacing under @@SPACING@@ m. That is section 9GI as it stood. *Or* three or four lanes, and voxels that let go of three sets at a time, at any spacing.
-- **It hangs on what an electron is.** If a voxel can hold charges of its own, so that half of the change lies before and half after, two lanes do (four strands with two lanes, four or six with three). If waves can sit on a voxel without their lines, the count of places does not bind at all. The thread on lanes looks at that (its line Q935).
+- **It hangs on what an electron is.** If a voxel can hold charges of its own, so that half of the change lies before and half after, two lanes do (four strands with two lanes, four or six with three, if all strands are set alike). If waves can sit on a voxel without their lines, the count of places does not bind at all. The thread on lanes looks at that (its line Q935).
 - *If neighbors let go together,* one set here and two next door, fewer lanes might do. Not looked at.
-- **"Full" would single out three** (*by head, added after, a lead*). *Grant's* saturation idea is "the surface or the pores saturating". Suppose a voxel lets go of lines just when every place on it is taken, all lines the same way. Then it lets go of as many sets as a port has lanes. For the weak push to fit and hydrogen to last, that number has to be three. There would be as many lanes at a port as families, and as many ports as strands.
+- **"Full" would tie lanes to strands** (*by head, added after, a lead*). *Grant's* saturation idea is "the surface or the pores saturating". Suppose a voxel lets go of lines just when every place on it is taken, all lines the same way. For the weak push to fit and hydrogen to last, those have to be three sets. Then ports times lanes is just strands times families. With four strands that is three lanes, one for each family. It does not force the four by itself: six lanes with eight strands would do it too, and any number between does not.
 - **A lone electron sits beside an empty place** with any number of lanes. The number of empty places on its voxel is always odd (*counting*).
 
 ## 5. One voxel, worked exactly
@@ -86,8 +86,10 @@ Section 9HB brought in a node, a voxel on which waves of all four strands end to
 | one set at a time | @@LIFE@@ years | more than $2.4\times10^{34}$ | @@SPACING@@ m |
 | three sets at a time | over @@THREE LIFE@@ years, for three in one nucleus | more than $1.2\times10^{26}$ | @@THREE FROM@@ to @@THREE TO@@ m |
 
-- **Three at a time asks for nothing new.** Today's ceiling of $5\times10^{-28}$ m is more than a billion times finer than that.
-- **One at a time is not ruled out for good.** At Planck's length, $1.6\times10^{-35}$ m, a hydrogen atom would last some @@LIFE PLANCK@@ years. So fine voxels may let go of four. Voxels between @@SPACING@@ and $5\times10^{-28}$ m may not.
+- *Known,* in the first row, is that a proton does not turn into a positron and a pion within that time.
+- *On four open ports* the ceiling is $8.6\times10^{-28}$ m by far light and $3.5\times10^{-29}$ m by showers in our air (section 9Z). At the finer one a hydrogen atom would last @@LIFE FINE@@ years with one set at a time. That is still far too short.
+- **Three at a time asks for nothing new.** Those ceilings are more than a billion times finer than what it needs.
+- **One at a time is not ruled out for good.** At Planck's length, $1.6\times10^{-35}$ m, a hydrogen atom would last some @@LIFE PLANCK@@ years. So voxels closer than @@SPACING@@ m may let go of four. Coarser ones may not.
 - *Soft:* to a factor of three or so in the spacing. A second way gives @@LIFE TWO@@ years and @@SPACING TWO@@ m for one at a time, and @@THREE NUCLEUS@@ m for three.
 
 ## 7. The endless net with three lanes, by averages
@@ -148,11 +150,11 @@ Section 9HB brought in a node, a voxel on which waves of all four strands end to
 
 ## 11. What could be measured
 
-**One single proton that is seen to end,** in any way, would say that voxels let go of one set at a time. They would then be closer than some $10^{-31}$ m. A neutron that turns into its opposite would say the same. Neither has been seen. If matter ends only three protons or neutrons at a time, no search for one alone will ever find anything.
+**One single proton that is seen to turn into a positron** would say, in this picture, that voxels let go of one set at a time. They would then be closer than some $10^{-31}$ m. A neutron that turns into its opposite would speak against three at a time as well. It would ask for more than single sets, though, because two ends would go on each quark strand and none on the fourth. Neither has been seen. If matter ends only three protons or neutrons at a time, no search for one alone will ever find anything.
 
 ## 12. For Grant to say, and what is next
 
-- Question 139: **does a voxel let go of lines only when every place on it is taken?** I would try it as the working rule. It is close to what *Grant* wrote on saturation, and it ties the number of lanes to the number of families.
+- Question 140: **does a voxel let go of lines only when every place on it is taken?** I would try it as the working rule. It is close to what *Grant* wrote on saturation, and with four strands it makes the lanes at a port as many as the families.
 - *Next, on paper:* does anything in the medium make a full voxel, and only a full one, let go?
 
 Picture, in `research/2026-12-23_spherical-voxel-working-scripts/twelve/`: `twelve_lines.png`.
