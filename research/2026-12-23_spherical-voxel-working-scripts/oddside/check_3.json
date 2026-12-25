@@ -1,0 +1,59 @@
+{
+ "Kelvin": {
+  "one book": 0,
+  "two books": 4,
+  "phases and labels": 10
+ },
+ "random 1": {
+  "one book": 0,
+  "two books": 1,
+  "phases and labels": 4
+ },
+ "random 3": {
+  "one book": 0,
+  "two books": 1,
+  "phases and labels": 4
+ },
+ "fewest units, by the program and by looking through all pairs, foam 1": [
+  [
+   5,
+   "more than 4"
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   5,
+   "more than 4"
+  ]
+ ],
+ "fewest units, by the program and by looking through all pairs, foam 2": [
+  [
+   5,
+   "more than 4"
+  ],
+  [
+   5,
+   "more than 4"
+  ],
+  [
+   5,
+   "more than 4"
+  ]
+ ],
+ "fewest units, by the program and by looking through all pairs, foam 3": [
+  [
+   3,
+   3
+  ],
+  [
+   5,
+   "more than 4"
+  ],
+  [
+   5,
+   "more than 4"
+  ]
+ ]
+}

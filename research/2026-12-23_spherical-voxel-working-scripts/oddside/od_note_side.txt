@@ -1,0 +1,213 @@
+# An electron can be alone because its three phases are alike. A quark's odd side is held where walls stay shut to a weak field: saturation cannot do that, and phases that mix can. Thirds go together with one potential per voxel
+
+**Date:** @@CLOCK@@ by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: lines through the walls of a foam at rest, a published recursion, counting on lists of voxels, one wave equation. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `@@TEST NOTE@@`
+Prereg-commit: `d328863`
+
+**Tags.** *Kind:* lines of the strong push and of light through walls; whole units on seams. *Where:* rules of one wall, one seam and one voxel, and what the bulk makes of them (section 9 sorts them). *How fast:* at rest. *How strong:* both ends of the scale, on purpose. *Depends on our net:* no.
+**Inputs, named as Grant's ruling asks.** Planck's constant. *Ratios this note gives, each with its measured inputs:*
+
+| ratio | what is measured and put in |
+|---|---|
+| cost of a further voxel far out against close in, for each sort of wall | nothing |
+| stiffness that mixing phases lose at a doubling, 3/32 | nothing |
+| stiffness of color's walls at a voxel, @@VOXEL STIFF@@ | the strong push's strength at the weight of the Z, 0.118; the voxel's largest spacing, $3.5\times10^{-29}$ m; six quarks |
+| start of the recursion, @@START@@ | the pull between quarks, 0.9 GeV per femtometer; the same spacing |
+| bundled against spreading part between two bottom quarks | three levels of the bottom pair |
+| charges $-1/3$ and $+1/2$ | nothing |
+
+**On the spacing.** $3.5\times10^{-29}$ m is what light alone allows on four ports. Section 9UB finds that an electron that hops from voxel to voxel needs voxels closer than about $10^{-31}$ m. Then there are @@FINE DOUBLINGS@@ doublings to half a femtometer in place of @@DOUBLINGS@@, and color's walls start with a stiffness of @@FINE STIFF@@. Nothing else here changes.
+**Put in by hand:** foam (*Grant's* lean); whole units on seams; that a voxel keeps its counts; three phases and two labels; for sections 3 and 6, that a voxel cannot tell its phases apart.
+**The working assumption of section 4B** (*Grant*, 2026-12-25: no voxel has a state of its own, only the whole vacuum has one) is what sections 3 and 6 stand on. If a voxel has no state of its own, it has no phase that it could call the first one. Without it both fall. The rest holds either way.
+**Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *Mine*: un-audited. *By head*: worked without a script. *Counting*, *arithmetic*: could hardly have failed. *Added after*: not among the fixed lines.
+
+---
+
+## 1. The answer first
+
+*Grant*, project chat, typed 2026-12-25. 19:22Z: "is a loose third stable? The quark confinement problem seems like we are misclassifying quarks as a pattern that could be stable". 19:25Z: "that last point sounds like screening".
+
+- **An electron can be alone because its three phases are alike.** Its field is the part in step, and the walls stay plain to that part at every size. Its lines spread, and beyond a few voxels a further step costs next to nothing.
+- **A loose third is not a pattern that could stand by itself.** A quark's phases differ. Some $10^{13}$ voxels out the walls are shut to that part, its lines stay in one bundle, and every further femtometer costs the same 0.9 GeV. So there is no lowest cost for a quark alone. *Grant's* "misclassified" fits: it is one phase of a load, and only the whole load is a thing.
+- **Having to run on is not enough.** An electron's lines cannot stop either. What counts is whether they spread. That corrects a first answer that *Grant* got the same hour, by which running on would hold a quark by itself.
+- **Saturation cannot hold a quark.** Whether walls close or open at a strong flow, they are plain to a weak one, and far out the flow is weak. It takes a wall that stays shut to a *weak* flow, like a diode or a neon tube.
+- **Such a wall can come from phases that mix.** Four walls in a row and four side by side leave a plain wall as it was. Turns that mix do not add up in a row like numbers, and a little stiffness is lost at every doubling. After @@DOUBLINGS@@ doublings from a voxel color's is used up. Light's is not touched, since mixing cannot get at the part in step. *This is the known theory of the strong push, read in walls.*
+- **Foam by itself only counts to three.** The smooth turning of one color into another comes if a voxel cannot tell its three phases apart.
+- **Thirds go together with one potential per voxel,** *Grant's* lean of 18:56Z. A seam touches five voxels, three round it and one at each end. If each keeps a book for sides and one for ends, thirds and halves come out as before, charge sits in voxels, and light's lines go through walls. **An electron is then one voxel with its three phases alike.**
+- *What is put in, and does not come out:* how strong color is at a voxel. *What failed:* three of the eleven lines have a number wrong (section 10). None of them turns an answer round.
+
+![Lines through plain walls and through walls that stay shut to a weak field, what a further voxel costs, and how color's walls lose their channels with size while light's do not](2026-12-23_spherical-voxel-working-scripts/oddside/walls_shut_to_a_weak_field.png)
+
+## 2. Which wall holds an odd side's lines
+
+Two uneven foams of 13,824 voxels, one load in one voxel and its opposite 2 to 8 voxels away. The share is the cost of a further voxel at 6 to 8 voxels against that at 2 to 4.
+
+| wall | share, two foams | the same law without foam | by head | can a load be alone? |
+|---|---|---|---|---|
+@@WALLS@@
+
+- **The rule, by head:** what a load sends out thins as one over the distance squared. If the voltage goes as the flow to the power $s$, two opposite loads cost $R^{1-2s}$ more with distance. Above $s=1/2$ the cost comes to an end. At $1/2$ and below it goes on growing. *Known* ('t Hooft's reading of quark confinement as a medium with a voltage that stays at a weak field).
+- **Shut walls:** a further voxel costs @@SHUT STEPS@@ at 2 to 4, 4 to 6 and 6 to 8 voxels. Without foam and farther out it is @@SHUT FAR@@ at 12 to 24. It settles at the wall's own voltage, 0.050. Plain walls go on falling: @@PLAIN STEPS@@, then @@PLAIN FAR@@.
+- **For the measured pull** a wall of a voxel $3.5\times10^{-29}$ m across would have to keep back @@WALL VOLT@@ millionths of an electronvolt for a whole load (*arithmetic*). That is as small as it is because the pull is a rule of the bulk and not of one wall, as the next section says.
+- **AVE's saturation** (Axiom 4) is at work at a strong field, close in. It can shape what a charge does there. It cannot hold a quark at a distance. The strong threshold in another note of today's, a price for every bit of volume that the lines fill, does hold and is of the shut sort.
+
+## 3. Where a shut wall can come from
+
+Put walls together to blocks twice as wide: four in a row have a quarter of the stiffness, four side by side four times as much. *By a published recursion (Migdal and Kadanoff), for blocks and not for foam.*
+
+| phases | stiffness lost at each doubling | by head |
+|---|---|---|
+| one by itself, or the three in step (light) | none, to $10^{-13}$ | 0 |
+| two labels that mix | @@LOST TWO@@ | 2/32 = 0.0625 |
+| three phases that mix | @@LOST THREE@@ | 3/32 = 0.0938; exact law of long waves 0.0966 |
+
+- **Light's part** is the same after 44 doublings to better than a part in $10^{13}$, and two lines still cost four times one. So its lines can always spread.
+- **Color's part** gets used up. For a pull of 0.9 GeV per femtometer the recursion without quarks has to start at @@START@@, one over the strength @@START STRENGTH@@. Then:
+
+| size of a block, fm | cost of one line round it | two alike against one | one and its opposite against one | phase left after one trip round |
+|---|---|---|---|---|
+@@BLOCKS@@
+
+- A plain wall has 2.50 and 2.25 in the third and fourth columns: two lines cost more than two single ones, so they push each other apart. From about one femtometer on two lines cost just twice as much as one. **There the walls are shut.**
+- **In circuit words:** feeders can share a load only while they are in sync. Round a ring of any size the part in step keeps 0.955 of its phase. The odd parts keep @@SYNC START@@ round one voxel and almost nothing round a femtometer. Paths that are out of sync cannot share a load, and it stays on one.
+- **The pull hangs steeply on the start,** a factor of some 1,500 for half a unit of stiffness:
+
+| stiffness at the voxel | one over the strength | pull, GeV per fm |
+|---|---|---|
+@@PULLS@@
+
+## 4. How strong color is at a voxel
+
+- **Measured strength run inward** gives a stiffness of @@VOXEL STIFF@@ at $3.5\times10^{-29}$ m, one over the strength @@VOXEL STRONG@@. That is less than the @@START@@ of the recursion because six quarks take back a part of the loss.
+- **As channels,** one over twice the strength: @@CHANNELS COLOR@@ for color and @@CHANNELS LIGHT@@ for light. Color loses @@CHANNELS LOST QUARKS@@ of one at each doubling with six quarks, @@CHANNELS LOST@@ without.
+- **The coordinator's floor** (light needs some 2.5 channels, so perhaps color has too few): *no, if phases mix.* There is no fixed floor then, only a size at which the channels are used up. *Yes, if they do not mix:* then nothing changes with size, the walls are plain or shut from the first voxel on, and shut ones pull with @@OWN@@ GeV per femtometer. The measured pull is @@OWN SHARE@@ of that.
+- **One per cent more strength at the voxel makes the pull @@ONE PER CENT@@ times as large.** That is steep, and still no fine setting. For a count in threes alone, without smooth turning, the strength would have to be set to @@THIRDS FINE@@. So smooth turning is what makes $10^{13}$ voxels possible without fine setting.
+
+## 5. Measured: spread close in, bundled farther out
+
+- The levels of a bottom quark and its antiquark stand at 9,460.4, 10,023.4 and 10,355.1 MeV. The second step is 0.589 of the first. Lines that only spread give 0.185, a bundle alone 0.819.
+- With both parts, the two steps give a pull of @@RUNG PULLS@@ GeV per femtometer for quark weights of 4.7 to 5.2 GeV. *0.9 was not put in here.* The two are @@RUNG SIZES@@ fm apart in the three levels, and both parts pull alike at @@ALIKE AT@@ fm.
+- So within a third of a femtometer color's lines behave like light's, and beyond it they do not. That is what section 3 has.
+
+## 6. Can foam blend one color into another?
+
+- **By itself it only counts to three.** A step from voxel to voxel hands a phase on or does not.
+- **It can, if no voxel can tell its three phases apart.** Then a wall can only compare, and it passes any mixture. The odd parts have 8 directions then in place of 2.
+- **What a whole unit must be like:** it hands one phase to each of its three voxels, in all six orders, with the sign of the order. Then no mixture leaves a mark. With all orders alike it does. *If marks exclude one another, as an electron does another, the right one is just the one that stays as it is when two of its voxels change places.* So nothing extra is asked of the seam.
+- **Three sides take three phases, two ends two labels.** A blind whole unit exists only if the number of places is a multiple of the number of phases. This is the one thing foam would add: why three, and why two.
+- **All turns that a whole unit does not notice** have 8 + 3 + 1 directions, those of the known pushes. The one has $-1/3$ for a side and $+1/2$ for an end. In which order it is done with any of the others makes no difference, so none of them carries its charge. That is light's family. *Known* (arXiv 0904.1556). If a voxel could mix a side with an end there would be 24.
+- **Measured:** the number that tells separate phases (0) from mixing ones (3) is 2.89 ± 0.21 (*published*, events with several jets in electron-positron collisions). So the three phases do mix.
+
+## 7. Grant's word screening
+
+- *Grant's* word fits one part in twelve. The strong push's own waves carry color. As charges they screen, with 1/3. As little magnets they line up, with 4, and since the speed of light is fixed that counts the other way. The balance is 11/3 against screening.
+- **An electron's two halves** give 2/3 for screening, and nothing in light works against it. So light gets weaker with distance until the electron's own size and then stays, and color gets stronger.
+
+## 8. Thirds on seams and one potential per voxel
+
+Section 9GN had halves on corners, and then field lines run along seams. That is not needed. At each end of a seam a fourth voxel closes it off.
+
+| foam | seams | of them touch five different voxels | free numbers with two books | with phases and labels | with one book, a count in |
+|---|---|---|---|---|---|
+@@FIVES@@
+
+- **Two books on every voxel** are enough: one for the units round which it lies, one for those that end on it. Corners keep nothing. On all five foams without a special pattern one free number is left, $-1/3$ for a side and $+1/2$ for an end, the same at every voxel.
+- **So charge sits in voxels and light's lines go through the walls,** as sections 9PA and 9YB want it. The whole unit on a seam is then no field line. It is what the vacuum can take back or let go of.
+- **An electron is one voxel** with its three phases alike. The 32 ways to fill a voxel's five places are one family with its opposites. What holds the five together on one voxel is not said.
+- **It cannot be the other partner count.** The coordinator had asked whether thirds on seams could be the magnet-like partner of a charge in voxels. A partner count does not pull a charge at rest, and a hydrogen atom holds.
+- **What it costs:** "a voxel's four ports are the four seams at a corner" loses its footing, since charge no longer sits at corners. A voxel of an uneven foam has some 15 walls. In exchange three phases come from three sides, not from room at a port.
+
+**When voxels swap neighbors** a seam shrinks to a point, and two voxels that did not touch get a wall with three sides between them. They are the seam's own two end voxels, so the same five voxels are touched before and after.
+
+- **The lost seam's unit can always be handed on** to other seams without a mark on any voxel: in all @@SWAPS@@ swaps tried on three random foams, with phases and labels too.
+- **It takes few units:** @@SHIFT@@ swaps for which it was counted, and fewer will not do.
+- Units on neighboring seams whose end moves to another voxel can be mended the same way.
+
+## 9. One voxel or the bulk
+
+*Grant*, 18:26Z: "a single voxel's rules in a silo can lead to different emergent rules in bulk, are we conflating these?"
+
+| put in at one voxel, wall or seam | comes out in the bulk |
+|---|---|
+| walls are plain, and phases mix | walls of large blocks are shut to the odd parts, plain to the part in step |
+| how stiff a wall is (from measurement) | the size of a proton and the pull |
+| a voxel keeps two books | exact thirds and halves, the same everywhere; one light |
+| a voxel cannot tell its phases apart | 8 + 3 + 1 kinds of wave |
+
+**A shut wall is no rule of one voxel here.** At $3.5\times10^{-29}$ m color's walls are as plain as light's, and @@VOXEL STIFF@@ stiff.
+
+## 10. The eleven lines
+
+@@Q1513@@
+*Holds in what it says, fails in two of its numbers.* Plain walls gave @@PLAIN SHARES@@, the first just under my range. Shut walls gave @@SHUT SHARES@@ and not 0.85 or more: I had left out that a shut wall passes a strong flow like a plain one, and near the loads that shows out to eight voxels. Farther out the cost settles, as section 2 says. *Could have failed.*
+
+@@Q1514@@
+*Fails in one number:* used up are @@START@@ and not 5.1. The recursion goes on losing stiffness below one before the walls are shut, and I had not reckoned with that. All else holds. *That the recursion ends in shut walls is published.*
+
+@@Q1515@@
+*Holds.* *Arithmetic* on a measured strength.
+
+@@Q1516@@
+*Holds.* *Could have failed.*
+
+@@Q1524@@
+*Holds.* Known.
+
+@@Q1518@@
+*Holds.* *Counting,* and known.
+
+@@Q1519@@
+*Holds.* *Counting,* and known.
+
+@@Q1520@@
+*Holds.* *Counting.* Kelvin's foam has four free numbers, as I had expected.
+
+@@Q1521@@
+*Holds.* *Counting.*
+
+@@Q1522@@
+*Holds.* *Counting.*
+
+@@Q1523@@
+*Holds,* and my guess at its end was wrong: 3 or 5 units, not some tens. *Could have failed.*
+
+**Second ways,** all of which agree. The six laws of section 2 were solved without any foam, from the stream function in a round box. One doubling of the recursion was done with whole numbers only, and the loss of two labels by adding up over the turn. The strength at a voxel comes from the closed form as well. The bottom levels were found by stepping outward. The free numbers were counted with another arithmetic, and the fewest units in a swap by looking through all pairs of units. The turns of section 6 were tried with finite turns drawn at random.
+
+## 11. What is put in, and what speaks against it
+
+- **Nothing here speaks for voxels against known physics.** Mixing phases, 8 + 3 + 1 and the running are the standard theory. New would be only that three and two are a foam's, and that a voxel's having no state of its own is why phases mix.
+- **How strong color is at a voxel is put in,** and with it the size of a proton.
+- **The recursion is for blocks,** not for foam, and it is an approximation. It leaves out quarks.
+- **That seams hold whole units** is still put in, and so are the two books.
+- **It gives no spin, no hand, no weight and no three families.**
+
+## 12. Energy ledger
+
+- **In:** the work of pulling, 0.9 GeV for each femtometer, 14.7 tonnes of force.
+- **Stored:** all of it in the bundle, about 0.4 fm wide. A shut wall stores nothing while nothing flows, so it asks for no walls that pull like a soap film, which section 9WB rules out.
+- **Out:** at about 1.2 fm (*published*) a new pair of quarks costs less than more bundle, and the bundle breaks. What was stored is then the weight and the motion of whole particles.
+- **Gap:** none. *Not paid here:* what one charge costs on one voxel (section 9YB, 11.8 J at $3.5\times10^{-29}$ m for light's part). It is not counted a second time.
+
+## 13. What it changes in earlier sections
+
+- **Section 9GN:** "nothing holds the thirds in" has an answer, by known physics and not by foam. "It pulls against one potential to a voxel" is solved by the end voxels. "Our four ports are then the four seams at a corner" holds only if charge sits at corners.
+- **Section 9GC:** "what holds the thirds in is missing there" has the same answer.
+- **Question 143:** through the walls. Thirds need not be put in again for that.
+- **Section 9GM:** that a voxel cannot tell three families apart must be the same turn at every voxel. If each voxel could turn its families by itself, families would have a push of their own, and none is seen (*by head*).
+
+## 14. For Grant to say, and what is next
+
+- A question, named 144: **may I take it that a voxel cannot tell its three phases apart?** It follows from *Grant's* own assumption that no voxel has a state of its own, and it is what makes color blend and hold. I would allow it.
+- *Next, on paper:* the three-phase tools that *Grant* named at 19:49Z and 19:51Z. They have their own test note and result.
+
+Pictures, in `research/2026-12-23_spherical-voxel-working-scripts/oddside/`: `walls_shut_to_a_weak_field.png`.
+
+## 15. Sources
+
+@@SOURCES@@
+- *From other threads of this project, un-audited:* that light's lines go through walls and what a voxel at one potential is (sections 9PA and 9YB); that walls have no pull (9WB); the spacing for hopping electrons (9UB); what AVE's own books say of quarks (a note in the project's shared folder, 19:42Z, with the color number of section 6).
+- *Published:* a medium that keeps a voltage at a weak field, <https://arxiv.org/abs/hep-th/0207179>. The recursion for mixing phases ends in shut walls, <https://arxiv.org/abs/0707.2179>. Where the bundle breaks, <https://arxiv.org/abs/1902.04006>. How wide it is, <https://arxiv.org/abs/1701.03371>. Magnets against charges in the strong push, <https://arxiv.org/abs/hep-th/9809060>, section 3.4. The turns that leave a five-fold whole alone, <https://arxiv.org/abs/0904.1556>. A count in threes on a cubic net, <https://www.osti.gov/biblio/5866743>. The number that shows mixing, <https://arxiv.org/abs/hep-ex/0603011>. Levels of the bottom pair: Particle Data Group, 2025.
+
+**Nothing here is a ruling.** Foam and one potential per voxel are *Grant's* leans.

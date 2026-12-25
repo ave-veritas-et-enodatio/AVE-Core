@@ -1,0 +1,73 @@
+{
+ "the strong push at the voxel": {
+  "GeV": 5637913725714.285,
+  "one over the strength": 36.65873383254243,
+  "stiffness of a wall for the odd parts": 2.917209348469615,
+  "for 0.1189 and 0.1171 at the Z": [
+   36.5963198756365,
+   36.722123525716334
+  ],
+  "doublings to half a femtometer": 43.699638406365466
+ },
+ "the strong push at 1e-31 m": {
+  "one over the strength": 43.2333652690761,
+  "stiffness": 3.440401894535466,
+  "channels": 21.61668263453805,
+  "doublings to half a femtometer": 52.150849518197795
+ },
+ "one per cent more strength at the voxel": {
+  "pull grows by": 1.6090400286463993,
+  "measured strength at the Z comes back": 0.11800000000249988
+ },
+ "the voxel's own pull": {
+  "GeV per fm": 1.6108324930612242e+26,
+  "measured over own": 5.587173116241535e-27
+ },
+ "the three pushes at the voxel, one over the strength": {
+  "count": 42.61257669830736,
+  "weak": 41.853902828744,
+  "strong": 36.53484447075722,
+  "light": 112.8748639925896,
+  "channels, light and color": [
+   56.4374319962948,
+   18.26742223537861
+  ]
+ },
+ "five alike places, nothing mutual": {
+  "one over the strength at the voxel": 42.370656866671474,
+  "color at the Z": 0.06935030419386226,
+  "measured": 0.118,
+  "weak angle's sine squared at the Z": 0.23485757505201527,
+  "measured ": 0.23122,
+  "color softer than alike by": 0.13773240321191882,
+  "pull against the measured one, quark weights as they are": 0.00040260438691646565
+ },
+ "a mutual part between the three sides": {
+  "sides' common part over their odd parts": 1.1975030450087372,
+  "mutual over self": 0.06176789896010794
+ },
+ "where the pushes meet, two at a time": {
+  "count and weak": {
+   "GeV": 10871506946174.701,
+   "m": 1.8150839748065688e-29
+  },
+  "count and strong": {
+   "GeV": 171909846719775.47,
+   "m": 1.1478515289566638e-30
+  },
+  "weak and strong": {
+   "GeV": 2.9129412783501708e+16,
+   "m": 6.774148928665047e-33
+  }
+ },
+ "screening, from the sum over levels": {
+  "as charges alone, two spin directions": 0.3333336452035235,
+  "a wave like the strong push's own": 3.6666688942734558,
+  "of it as magnets": 4.000002539476979,
+  "an electron's two halves, filled levels count the other way": -0.6666669886035577,
+  "of it as charges and as magnets": [
+   -0.3333336452035235,
+   -1.000000633807081
+  ]
+ }
+}

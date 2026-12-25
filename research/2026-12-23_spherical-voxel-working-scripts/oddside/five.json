@@ -1,0 +1,236 @@
+{
+ "Kelvin": {
+  "voxels": 16,
+  "seams": 192,
+  "three at each seam and four at each corner": true,
+  "seams that touch five different voxels": 192,
+  "of these the two ends touch each other through a wall of their own": 0,
+  "two books": {
+   "free numbers": 4,
+   "counts in": [],
+   "charges": null
+  },
+  "one book": {
+   "free numbers": 0,
+   "counts in": [
+    5
+   ]
+  },
+  "phases and labels": {
+   "free numbers": 10,
+   "counts in": []
+  }
+ },
+ "Weaire-Phelan": {
+  "voxels": 64,
+  "seams": 736,
+  "three at each seam and four at each corner": true,
+  "seams that touch five different voxels": 736,
+  "of these the two ends touch each other through a wall of their own": 0,
+  "two books": {
+   "free numbers": 1,
+   "counts in": [],
+   "charges": {
+    "a side": [
+     -0.3333333333333346,
+     -0.3333333333333243
+    ],
+    "an end": [
+     0.4999999999999879,
+     0.4999999999999962
+    ]
+   }
+  },
+  "one book": {
+   "free numbers": 0,
+   "counts in": [
+    5
+   ]
+  },
+  "phases and labels": {
+   "free numbers": 4,
+   "counts in": []
+  }
+ },
+ "cubes, shaken": {
+  "voxels": 64,
+  "seams": 900,
+  "three at each seam and four at each corner": true,
+  "seams that touch five different voxels": 900,
+  "of these the two ends touch each other through a wall of their own": 296,
+  "two books": {
+   "free numbers": 1,
+   "counts in": [],
+   "charges": {
+    "a side": [
+     -0.3333333333333348,
+     -0.33333333333332893
+    ],
+    "an end": [
+     0.49999999999999695,
+     0.5000000000000011
+    ]
+   }
+  },
+  "one book": {
+   "free numbers": 0,
+   "counts in": [
+    5
+   ]
+  },
+  "phases and labels": {
+   "free numbers": 4,
+   "counts in": []
+  }
+ },
+ "random 1": {
+  "voxels": 60,
+  "seams": 780,
+  "three at each seam and four at each corner": true,
+  "seams that touch five different voxels": 780,
+  "of these the two ends touch each other through a wall of their own": 170,
+  "two books": {
+   "free numbers": 1,
+   "counts in": [],
+   "charges": {
+    "a side": [
+     -0.3333333333333333,
+     -0.33333333333332354
+    ],
+    "an end": [
+     0.4999999999999863,
+     0.4999999999999921
+    ]
+   }
+  },
+  "one book": {
+   "free numbers": 0,
+   "counts in": [
+    5
+   ]
+  },
+  "phases and labels": {
+   "free numbers": 4,
+   "counts in": []
+  }
+ },
+ "random 2": {
+  "voxels": 60,
+  "seams": 824,
+  "three at each seam and four at each corner": true,
+  "seams that touch five different voxels": 824,
+  "of these the two ends touch each other through a wall of their own": 261,
+  "two books": {
+   "free numbers": 1,
+   "counts in": [],
+   "charges": {
+    "a side": [
+     -0.3333333333333373,
+     -0.3333333333333315
+    ],
+    "an end": [
+     0.4999999999999987,
+     0.5000000000000032
+    ]
+   }
+  },
+  "one book": {
+   "free numbers": 0,
+   "counts in": [
+    5
+   ]
+  },
+  "phases and labels": {
+   "free numbers": 4,
+   "counts in": []
+  }
+ },
+ "random 3": {
+  "voxels": 60,
+  "seams": 818,
+  "three at each seam and four at each corner": true,
+  "seams that touch five different voxels": 818,
+  "of these the two ends touch each other through a wall of their own": 210,
+  "two books": {
+   "free numbers": 1,
+   "counts in": [],
+   "charges": {
+    "a side": [
+     -0.3333333333333382,
+     -0.3333333333333324
+    ],
+    "an end": [
+     0.5000000000000011,
+     0.5000000000000043
+    ]
+   }
+  },
+  "one book": {
+   "free numbers": 0,
+   "counts in": [
+    5
+   ]
+  },
+  "phases and labels": {
+   "free numbers": 4,
+   "counts in": []
+  }
+ },
+ "squashed balls, fcc": {
+  "voxels": 32,
+  "seams": 256,
+  "three at each seam and four at each corner": false
+ },
+ "squashed balls, hcp": {
+  "voxels": 36,
+  "seams": 288,
+  "three at each seam and four at each corner": false
+ },
+ "cubes": {
+  "voxels": 64,
+  "seams": 192,
+  "three at each seam and four at each corner": false
+ },
+ "four-port net, swollen": {
+  "voxels": 64,
+  "seams": 640,
+  "three at each seam and four at each corner": false
+ },
+ "three-port net, swollen": {
+  "voxels": 64,
+  "seams": 960,
+  "three at each seam and four at each corner": true,
+  "seams that touch five different voxels": 960,
+  "of these the two ends touch each other through a wall of their own": 0,
+  "two books": {
+   "free numbers": 2,
+   "counts in": [],
+   "charges": null
+  },
+  "one book": {
+   "free numbers": 0,
+   "counts in": [
+    5
+   ]
+  },
+  "phases and labels": {
+   "free numbers": 6,
+   "counts in": []
+  }
+ },
+ "one voxel": {
+  "ways": 32,
+  "the same list as one family with its opposites": true,
+  "ways with the three phases alike, by charge in thirds": {
+   "-3": 2,
+   "0": 4,
+   "3": 2
+  },
+  "charges in thirds with a phase odd": [
+   -2,
+   -1,
+   1,
+   2
+  ]
+ }
+}

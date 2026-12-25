@@ -1,0 +1,30 @@
+{
+ "one doubling, cost of one line and of two alike, two ways": [
+  [
+   2.7426931279116644,
+   2.7426931319935255
+  ],
+  [
+   6.793043643927178,
+   6.79304372418551
+  ]
+ ],
+ "two labels, stiffness lost at a doubling from 12, by adding up over the turn": 0.06260917142335565,
+ "one over the strong push's strength at the voxel, closed form": 36.65873383265548,
+ "the three at the voxel to first order": [
+  42.80529468229872,
+  42.10756535920018,
+  36.15692295994474
+ ],
+ "mutual over self to first order": 0.06624126928969465,
+ "five alike places, color at the Z to first order": 0.06728886664160152,
+ "bottom steps by stepping outward, MeV": [
+  563.003009185195,
+  331.70101046562195
+ ],
+ "screening in closed form, two spin directions: charge, strong wave, halves": [
+  -0.3333333333333333,
+  3.6666666666666665,
+  -0.6666666666666667
+ ]
+}

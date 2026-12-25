@@ -1,0 +1,104 @@
+{
+ "measured steps, MeV": [
+  563.0000000000006,
+  331.69999999999965
+ ],
+ "ratio": 0.5891651865008869,
+ "spreading alone": {
+  "ratio": 0.1851869477992718,
+  "by head": 0.1851851851851852
+ },
+ "bundled alone": {
+  "ratio": 0.8187077680623006,
+  "by head": 0.8187084069098314
+ },
+ "both": [
+  {
+   "quark weight, GeV": 4.7,
+   "strength close in": 0.3937712382479254,
+   "pull, GeV per fm": 0.8390270429815812,
+   "steps, MeV": [
+    563.0000001560145,
+    331.7000062317086
+   ],
+   "distance apart in each level, fm": [
+    0.21725758438582016,
+    0.5112758002037536,
+    0.7559818916004607
+   ],
+   "spreading part and bundled part of the pull at each distance, GeV per fm": [
+    [
+     2.194923079746079,
+     0.8390270429815812
+    ],
+    [
+     0.3963316212653358,
+     0.8390270429815812
+    ],
+    [
+     0.18127854741990868,
+     0.8390270429815812
+    ]
+   ],
+   "distance at which both pull alike, fm": 0.35139584304235005
+  },
+  {
+   "quark weight, GeV": 4.9,
+   "strength close in": 0.3856514616393634,
+   "pull, GeV per fm": 0.8566927880901258,
+   "steps, MeV": [
+    563.000000143902,
+    331.70000590681406
+   ],
+   "distance apart in each level, fm": [
+    0.2127775491150465,
+    0.5007328202270539,
+    0.7403928328829861
+   ],
+   "spreading part and bundled part of the pull at each distance, GeV per fm": [
+    [
+     2.2411379212239995,
+     0.8566927880901258
+    ],
+    [
+     0.40467658150749897,
+     0.8566927880901258
+    ],
+    [
+     0.18509546415966133,
+     0.8566927880901258
+    ]
+   ],
+   "distance at which both pull alike, fm": 0.34414981368989106
+  },
+  {
+   "quark weight, GeV": 5.2,
+   "strength close in": 0.3743617785915602,
+   "pull, GeV per fm": 0.8825286320940601,
+   "steps, MeV": [
+    563.0000001381694,
+    331.7000054692508
+   ],
+   "distance apart in each level, fm": [
+    0.20654853571805537,
+    0.48607392439793,
+    0.7187178990869411
+   ],
+   "spreading part and bundled part of the pull at each distance, GeV per fm": [
+    [
+     2.3087263927717685,
+     0.8825286320940601
+    ],
+    [
+     0.41688096074809766,
+     0.8825286320940601
+    ],
+    [
+     0.1906776484008685,
+     0.8825286320940601
+    ]
+   ],
+   "distance at which both pull alike, fm": 0.3340749808900834
+  }
+ ]
+}

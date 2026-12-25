@@ -1,0 +1,64 @@
+{
+ "with the sign of the order": {
+  "largest change under twenty turns drawn at random": 7.216449660063518e-16,
+  "directions of small turns that leave it alone, of 9": 8,
+  "two voxels change places, marks that exclude": "stays as it is"
+ },
+ "all orders alike": {
+  "largest change under twenty turns drawn at random": 1.7499163729706049,
+  "directions of small turns that leave it alone, of 9": 2,
+  "two voxels change places, marks that exclude": "changes its sign"
+ },
+ "blind units by phases and sides": {
+  "2": {
+   "1": 0,
+   "2": 1,
+   "3": 0,
+   "4": 2,
+   "5": 0,
+   "6": 5
+  },
+  "3": {
+   "1": 0,
+   "2": 0,
+   "3": 1,
+   "4": 0,
+   "5": 0,
+   "6": 5
+  },
+  "4": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 1,
+   "5": 0,
+   "6": 0
+  },
+  "5": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 1,
+   "6": 0
+  }
+ },
+ "turns of the five places that a whole unit does not notice": {
+  "directions": 12,
+  "of them mix a side with an end": false,
+  "directions that turn with all the others": 1,
+  "its charges, for the three sides and the two ends": [
+   -0.3333333333333333,
+   -0.3333333333333327,
+   -0.3333333333333336,
+   0.49999999999999956,
+   0.49999999999999983
+  ],
+  "parts": [
+   8,
+   3,
+   1
+  ],
+  "if a voxel could mix a side with an end": 24
+ }
+}

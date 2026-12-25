@@ -1,0 +1,116 @@
+{
+ "foam": "random 3",
+ "seams": 818,
+ "seams whose ends do not touch": 608,
+ "swaps": [
+  {
+   "length of the seam": 0.0024,
+   "seams after": 820,
+   "two books": {
+    "free numbers after": 1,
+    "counts in": [],
+    "the unit of the lost seam can be handed on": true,
+    "an end that moves to another voxel can be mended": true
+   },
+   "units that shift to hand it on, fewest found and proven lower bound": [
+    3,
+    3.0
+   ],
+   "phases and labels": {
+    "free numbers after": 4,
+    "counts in": [],
+    "the unit of the lost seam can be handed on": true,
+    "an end that moves to another voxel can be mended": true
+   }
+  },
+  {
+   "length of the seam": 0.0048,
+   "seams after": 820,
+   "two books": {
+    "free numbers after": 1,
+    "counts in": [],
+    "the unit of the lost seam can be handed on": true,
+    "an end that moves to another voxel can be mended": true
+   },
+   "units that shift to hand it on, fewest found and proven lower bound": [
+    5,
+    5.000000000000002
+   ],
+   "phases and labels": {
+    "free numbers after": 4,
+    "counts in": [],
+    "the unit of the lost seam can be handed on": true,
+    "an end that moves to another voxel can be mended": true
+   }
+  },
+  {
+   "length of the seam": 0.0058,
+   "seams after": 820,
+   "two books": {
+    "free numbers after": 1,
+    "counts in": [],
+    "the unit of the lost seam can be handed on": true,
+    "an end that moves to another voxel can be mended": true
+   },
+   "units that shift to hand it on, fewest found and proven lower bound": [
+    5,
+    4.9999999999999405
+   ],
+   "phases and labels": {
+    "free numbers after": 4,
+    "counts in": [],
+    "the unit of the lost seam can be handed on": true,
+    "an end that moves to another voxel can be mended": true
+   }
+  },
+  {
+   "length of the seam": 0.0059,
+   "seams after": 820,
+   "two books": {
+    "free numbers after": 1,
+    "counts in": [],
+    "the unit of the lost seam can be handed on": true,
+    "an end that moves to another voxel can be mended": true
+   },
+   "phases and labels": {
+    "free numbers after": 4,
+    "counts in": [],
+    "the unit of the lost seam can be handed on": true,
+    "an end that moves to another voxel can be mended": true
+   }
+  },
+  {
+   "length of the seam": 0.0065,
+   "seams after": 820,
+   "two books": {
+    "free numbers after": 1,
+    "counts in": [],
+    "the unit of the lost seam can be handed on": true,
+    "an end that moves to another voxel can be mended": true
+   },
+   "phases and labels": {
+    "free numbers after": 4,
+    "counts in": [],
+    "the unit of the lost seam can be handed on": true,
+    "an end that moves to another voxel can be mended": true
+   }
+  },
+  {
+   "length of the seam": 0.0067,
+   "seams after": 820,
+   "two books": {
+    "free numbers after": 1,
+    "counts in": [],
+    "the unit of the lost seam can be handed on": true,
+    "an end that moves to another voxel can be mended": true
+   },
+   "phases and labels": {
+    "free numbers after": 4,
+    "counts in": [],
+    "the unit of the lost seam can be handed on": true,
+    "an end that moves to another voxel can be mended": true
+   }
+  }
+ ],
+ "seconds": 5.0
+}

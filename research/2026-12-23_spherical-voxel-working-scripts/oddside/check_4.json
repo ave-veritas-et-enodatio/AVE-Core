@@ -1,0 +1,15 @@
+{
+ "largest change of a whole unit under finite turns": {
+  "three with three, two with two, no turn of all in all": 1.159106867033638e-15,
+  "the same with a turn of all left in": 1.9989680218385393,
+  "sides mixed with ends": 0.9961780119787027
+ },
+ "directions reached, from long products": {
+  "three swaps": 4,
+  "three swaps and one side's phase": 8,
+  "three couplers": 8,
+  "two couplers": 3,
+  "two couplers and one side's phase": 8
+ },
+ "wye at equal sides, by search": 1.7320508075688774
+}
