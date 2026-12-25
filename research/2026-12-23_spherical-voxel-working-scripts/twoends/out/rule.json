@@ -1,0 +1,213 @@
+{
+ "fillings": {
+  "p and q up to": 50,
+  "bundles": 1549,
+  "loose end excludes": 511,
+  "share": 0.3298902517753389,
+  "just where both are odd": true,
+  "classes": {
+   "(1, 0)": 519,
+   "(0, 1)": 519,
+   "(1, 1)": 511
+  },
+  "one unit of gyrator takes": {
+   "(1, 0)": "(1, 0)",
+   "(0, 1)": "(1, 1)",
+   "(1, 1)": "(0, 1)"
+  },
+  "two units take": {
+   "(1, 0)": "(1, 0)",
+   "(0, 1)": "(0, 1)",
+   "(1, 1)": "(1, 1)"
+  }
+ },
+ "tables": {
+  "3": {
+   "tables": 4,
+   "got from 'every pair counts minus' by new names": 4,
+   "all of these pass": true,
+   "2^(z-1)": 4,
+   "found by trying every table": 4
+  },
+  "4": {
+   "tables": 8,
+   "got from 'every pair counts minus' by new names": 8,
+   "all of these pass": true,
+   "2^(z-1)": 8,
+   "found by trying every table": 8
+  },
+  "5": {
+   "tables": 16,
+   "got from 'every pair counts minus' by new names": 16,
+   "all of these pass": true,
+   "2^(z-1)": 16,
+   "found by trying every table": 16
+  },
+  "6": {
+   "tables": 32,
+   "got from 'every pair counts minus' by new names": 32,
+   "all of these pass": true,
+   "2^(z-1)": 32,
+   "found by trying every table": 32
+  },
+  "7": {
+   "tables": 64,
+   "got from 'every pair counts minus' by new names": 64,
+   "all of these pass": true,
+   "2^(z-1)": 64
+  }
+ },
+ "changes": {
+  "a wall opens": {
+   "times": 117,
+   "ways to go on": [
+    2
+   ],
+   "names of the new crossings make": [
+    2
+   ],
+   "the same ones": true,
+   "all corners in order": true
+  },
+  "a wall shuts": {
+   "times": 101,
+   "ways to go on": [
+    1
+   ],
+   "names of the new crossings make": [
+    1
+   ],
+   "the same ones": true,
+   "all corners in order": true
+  },
+  "a voxel comes in": {
+   "times": 46,
+   "ways to go on": [
+    8
+   ],
+   "names of the new crossings make": [
+    8
+   ],
+   "the same ones": true,
+   "all corners in order": true
+  },
+  "a voxel goes": {
+   "times": 36,
+   "ways to go on": [
+    1
+   ],
+   "names of the new crossings make": [
+    1
+   ],
+   "the same ones": true,
+   "all corners in order": true
+  }
+ },
+ "the last foam": {
+  "voxels": 15,
+  "corners": 51,
+  "kinds of settings in all": 1
+ },
+ "voxels, least and most": [
+  6,
+  15
+ ],
+ "loose ends as lines, against electrons": [
+  {
+   "voxels": 5,
+   "walls": 10,
+   "no loose end to begin with": true,
+   "rings that clash": 0,
+   "levels differ from electrons by at most": 8.881784197001252e-16,
+   "without the rule they differ by": 2.9999999999999964
+  },
+  {
+   "voxels": 6,
+   "walls": 15,
+   "no loose end to begin with": true,
+   "rings that clash": 0,
+   "levels differ from electrons by at most": 2.886579864025407e-15,
+   "without the rule they differ by": 4.000000000000001
+  },
+  {
+   "voxels": 7,
+   "walls": 18,
+   "no loose end to begin with": true,
+   "rings that clash": 0,
+   "levels differ from electrons by at most": 1.0658141036401503e-14,
+   "without the rule they differ by": 4.489155595884855
+  },
+  {
+   "voxels": 8,
+   "walls": 23,
+   "no loose end to begin with": true,
+   "rings that clash": 0,
+   "levels differ from electrons by at most": 1.1546319456101628e-14,
+   "without the rule they differ by": 6.20950946013027
+  },
+  {
+   "voxels": 5,
+   "walls": 10,
+   "no loose end to begin with": true,
+   "rings that clash": 0,
+   "levels differ from electrons by at most": 8.881784197001252e-16,
+   "without the rule they differ by": 2.9999999999999964
+  },
+  {
+   "voxels": 6,
+   "walls": 14,
+   "no loose end to begin with": true,
+   "rings that clash": 0,
+   "levels differ from electrons by at most": 3.552713678800501e-15,
+   "without the rule they differ by": 3.7961943295645795
+  },
+  {
+   "voxels": 7,
+   "walls": 19,
+   "no loose end to begin with": true,
+   "rings that clash": 0,
+   "levels differ from electrons by at most": 7.549516567451064e-15,
+   "without the rule they differ by": 5.011117946788655
+  },
+  {
+   "voxels": 8,
+   "walls": 22,
+   "no loose end to begin with": true,
+   "rings that clash": 0,
+   "levels differ from electrons by at most": 1.1102230246251565e-14,
+   "without the rule they differ by": 5.757621735771917
+  },
+  {
+   "voxels": 5,
+   "walls": 10,
+   "no loose end to begin with": true,
+   "rings that clash": 0,
+   "levels differ from electrons by at most": 8.881784197001252e-16,
+   "without the rule they differ by": 2.9999999999999964
+  },
+  {
+   "voxels": 6,
+   "walls": 14,
+   "no loose end to begin with": true,
+   "rings that clash": 0,
+   "levels differ from electrons by at most": 2.886579864025407e-15,
+   "without the rule they differ by": 3.79619432956458
+  },
+  {
+   "voxels": 7,
+   "walls": 19,
+   "no loose end to begin with": true,
+   "rings that clash": 0,
+   "levels differ from electrons by at most": 7.549516567451064e-15,
+   "without the rule they differ by": 5.011117946788655
+  },
+  {
+   "voxels": 8,
+   "walls": 23,
+   "no loose end to begin with": true,
+   "rings that clash": 0,
+   "levels differ from electrons by at most": 7.993605777301127e-15,
+   "without the rule they differ by": 6.3096484494957235
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "voxels": 600,
+ "opposite walls: a table and its mirror differ by at most": 0.0,
+ "neighboring walls: a table and its mirror add to at most": 0.0,
+ "left in light's equations with the same value at all corners, in units e^2/h": {
+  "1": 0.0,
+  "2": 0.0,
+  "0.3": 0.0,
+  "3.142": 0.0
+ },
+ "for comparison, one corner alone gives up to": 0.16666666666666666,
+ "a rough border where the value changes by one unit": [
+  {
+   "corners inside": 1969,
+   "seams in the border": 496,
+   "passes sideways, in units e^2/h": 0.9999999999999999,
+   "both borders together": 9.460269675745046e-18
+  },
+  {
+   "corners inside": 1992,
+   "seams in the border": 486,
+   "passes sideways, in units e^2/h": 1.0,
+   "both borders together": 5.676161805447028e-17
+  },
+  {
+   "corners inside": 1974,
+   "seams in the border": 466,
+   "passes sideways, in units e^2/h": 0.9999999999999999,
+   "both borders together": 0.0
+  },
+  {
+   "corners inside": 1953,
+   "seams in the border": 434,
+   "passes sideways, in units e^2/h": 0.9999999999999997,
+   "both borders together": 0.0
+  },
+  {
+   "corners inside": 1972,
+   "seams in the border": 468,
+   "passes sideways, in units e^2/h": 1.0,
+   "both borders together": 6.14917528923428e-17
+  },
+  {
+   "corners inside": 1987,
+   "seams in the border": 464,
+   "passes sideways, in units e^2/h": 1.0,
+   "both borders together": 1.3244377546043065e-16
+  },
+  {
+   "corners inside": 1953,
+   "seams in the border": 472,
+   "passes sideways, in units e^2/h": 1.0,
+   "both borders together": -2.838080902723514e-17
+  },
+  {
+   "corners inside": 1997,
+   "seams in the border": 488,
+   "passes sideways, in units e^2/h": 0.9999999999999999,
+   "both borders together": 3.07458764461714e-17
+  }
+ ],
+ "a closed bubble with one unit more passes, all round": [
+  -9.460269675745046e-18,
+  3.7841078702980185e-17,
+  0.0
+ ],
+ "light turned at one border, degrees": 0.4181000821959099,
+ "light sent back there, share of its power": 5.324851889255134e-05,
+ "average turn of a patchwork of both kinds, degrees": 0.20905004109795494
+}

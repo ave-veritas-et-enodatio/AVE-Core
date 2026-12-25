@@ -1,0 +1,76 @@
+{
+ "voxels": 250,
+ "corners": 1500,
+ "walls each": 7.0,
+ "seams each": 12.0,
+ "whole turn at each corner, off by at most": 3.3306690738754696e-16,
+ "a seam's share of the turn, least and most": [
+  0.24999999999999914,
+  0.2500000000000006
+ ],
+ "corners where one seam takes more than half": 0,
+ "crossings alike": {
+  "two lowest alike to 1e-10 at": 1500,
+  "split, least, middle, mean, most": [
+   0.0,
+   1.3322676295501878e-15,
+   1.3424816813767393e-15,
+   4.6629367034256575e-15
+  ],
+  "lowest level, middle": -1.7320508075688779,
+  "without the partner's end, middle": -3.0,
+  "corners with three half turns": 1500,
+  "their count in the two orders, least and most": [
+   -1.0,
+   -1.0
+  ],
+  "pull 0.05 hops a distance: whole turns gathered": {
+   "1": 400
+  },
+  "pull 0.05: off a whole number by at most": 2.886579864025407e-15,
+  "pull 1000 hops a distance: whole turns gathered": {
+   "1": 400
+  },
+  "pull 1000: off a whole number by at most": 2.220446049250313e-15,
+  "pull 1e+06 hops a distance: whole turns gathered": {
+   "1": 400
+  },
+  "pull 1e+06: off a whole number by at most": 1.887379141862766e-15,
+  "same as told by the seams' shares at": [
+   400,
+   400
+  ]
+ },
+ "crossings by wall area": {
+  "two lowest alike to 1e-10 at": 1500,
+  "split, least, middle, mean, most": [
+   0.0,
+   3.3306690738754696e-15,
+   3.4733697399739565e-15,
+   1.1546319456101628e-14
+  ],
+  "lowest level, middle": -1.990337449617782,
+  "without the partner's end, middle": -3.2386558893035713,
+  "corners with three half turns": 1500,
+  "their count in the two orders, least and most": [
+   -1.0,
+   -1.0
+  ],
+  "pull 0.05 hops a distance: whole turns gathered": {
+   "1": 400
+  },
+  "pull 0.05: off a whole number by at most": 3.1086244689504383e-15,
+  "pull 1000 hops a distance: whole turns gathered": {
+   "1": 400
+  },
+  "pull 1000: off a whole number by at most": 1.7763568394002505e-15,
+  "pull 1e+06 hops a distance: whole turns gathered": {
+   "1": 400
+  },
+  "pull 1e+06: off a whole number by at most": 2.4424906541753444e-15,
+  "same as told by the seams' shares at": [
+   400,
+   400
+  ]
+ }
+}

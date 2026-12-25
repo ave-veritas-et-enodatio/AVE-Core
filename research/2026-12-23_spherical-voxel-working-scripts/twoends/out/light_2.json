@@ -1,0 +1,70 @@
+{
+ "voxels": 600,
+ "opposite walls: a table and its mirror differ by at most": 0.0,
+ "neighboring walls: a table and its mirror add to at most": 0.0,
+ "left in light's equations with the same value at all corners, in units e^2/h": {
+  "1": 0.0,
+  "2": 0.0,
+  "0.3": 0.0,
+  "3.142": 0.0
+ },
+ "for comparison, one corner alone gives up to": 0.16666666666666666,
+ "a rough border where the value changes by one unit": [
+  {
+   "corners inside": 1901,
+   "seams in the border": 514,
+   "passes sideways, in units e^2/h": 0.9999999999999999,
+   "both borders together": 1.5383882764128763e-17
+  },
+  {
+   "corners inside": 1902,
+   "seams in the border": 448,
+   "passes sideways, in units e^2/h": 1.0,
+   "both borders together": 9.467004777925393e-18
+  },
+  {
+   "corners inside": 1905,
+   "seams in the border": 466,
+   "passes sideways, in units e^2/h": 0.9999999999999999,
+   "both borders together": 7.100253583444044e-17
+  },
+  {
+   "corners inside": 1907,
+   "seams in the border": 480,
+   "passes sideways, in units e^2/h": 1.0,
+   "both borders together": -5.2068526278589664e-17
+  },
+  {
+   "corners inside": 1918,
+   "seams in the border": 490,
+   "passes sideways, in units e^2/h": 0.9999999999999997,
+   "both borders together": -6.153553105651505e-17
+  },
+  {
+   "corners inside": 1904,
+   "seams in the border": 500,
+   "passes sideways, in units e^2/h": 0.9999999999999999,
+   "both borders together": 4.970177508410831e-17
+  },
+  {
+   "corners inside": 1894,
+   "seams in the border": 500,
+   "passes sideways, in units e^2/h": 0.9999999999999999,
+   "both borders together": 1.4910532525232495e-16
+  },
+  {
+   "corners inside": 1900,
+   "seams in the border": 458,
+   "passes sideways, in units e^2/h": 1.0,
+   "both borders together": -1.8934009555850787e-17
+  }
+ ],
+ "a closed bubble with one unit more passes, all round": [
+  -3.7868019111701574e-17,
+  9.467004777925393e-18,
+  -3.7868019111701574e-17
+ ],
+ "light turned at one border, degrees": 0.4181000821959099,
+ "light sent back there, share of its power": 5.324851889255134e-05,
+ "average turn of a patchwork of both kinds, degrees": 0.20905004109795494
+}

@@ -1,0 +1,116 @@
+{
+ "voxels": 4000,
+ "side": 12.894790284749314,
+ "crossings": "area",
+ "lowest level of the foam alone": -15.88723607112777,
+ "corners": [
+  {
+   "with a partner's end and its opposite in the box, lowest level higher by": 0.02354877233686281,
+   "hold needed": {
+    "radius 4": 8.001200010536222,
+    "radius 5": 7.867875115709549,
+    "radius 6": 7.820135395821919,
+    "endless foam": 7.631612115416077
+   },
+   "hold needed without a partner's end": {
+    "radius 4": 5.545463802209686,
+    "radius 5": 5.247426703829572,
+    "radius 6": 5.123181855741778,
+    "endless foam": 4.249231166424796
+   },
+   "cost, in what holds a ring": {
+    "pair in the box": 12.093514223107398,
+    "small turns only, pair in the box": 18.553684127724836,
+    "small turns only, each alone": [
+     8.322151959929776,
+     9.637723187659356
+    ],
+    "one end alone": 5.7498526214858465,
+    "both stay at their corners": false,
+    "ends found": 2,
+    "rest force": 6.497237827814844e-08
+   }
+  },
+  {
+   "with a partner's end and its opposite in the box, lowest level higher by": 0.02136527092265439,
+   "hold needed": {
+    "radius 4": 9.365989959492058,
+    "radius 5": 9.322362180503427,
+    "radius 6": 9.291042233442253,
+    "endless foam": 9.219786125492393
+   },
+   "hold needed without a partner's end": {
+    "radius 4": 8.292763473488534,
+    "radius 5": 8.171964099370939,
+    "radius 6": 8.06998246617299,
+    "endless foam": 7.63288705040488
+   },
+   "cost, in what holds a ring": {
+    "pair in the box": 13.849005668953247,
+    "small turns only, pair in the box": 17.239141715990733,
+    "small turns only, each alone": [
+     7.1514539125579955,
+     9.488009506790366
+    ],
+    "one end alone": 6.624663686155436,
+    "both stay at their corners": false,
+    "ends found": 2,
+    "rest force": 9.129807344723295e-08
+   }
+  },
+  {
+   "with a partner's end and its opposite in the box, lowest level higher by": 0.01961392602931511,
+   "hold needed": {
+    "radius 4": 10.498738928880874,
+    "radius 5": 10.34989447851834,
+    "radius 6": 10.163788626716515,
+    "endless foam": 9.872391920771934
+   },
+   "hold needed without a partner's end": {
+    "radius 4": 9.180864580533964,
+    "radius 5": 8.867390304621585,
+    "radius 6": 8.531430185102911,
+    "endless foam": 7.28268400038966
+   },
+   "cost, in what holds a ring": {
+    "pair in the box": 13.884904412038548,
+    "small turns only, pair in the box": 16.258685141675773,
+    "small turns only, each alone": [
+     6.839686838415831,
+     8.855655210761238
+    ],
+    "one end alone": 6.660780659769922,
+    "both stay at their corners": false,
+    "ends found": 2,
+    "rest force": 7.384850689897684e-08
+   }
+  },
+  {
+   "with a partner's end and its opposite in the box, lowest level higher by": 0.05395493557797337,
+   "hold needed": {
+    "radius 4": 9.130796017582611,
+    "radius 5": 8.76313409337219,
+    "radius 6": 8.480632375165097,
+    "endless foam": 7.868829519368054
+   },
+   "hold needed without a partner's end": {
+    "radius 4": 7.600029239702687,
+    "radius 5": 6.983775272054306,
+    "radius 6": 6.459609367192466,
+    "endless foam": 4.223505119446859
+   },
+   "cost, in what holds a ring": {
+    "pair in the box": 13.754461781603016,
+    "small turns only, pair in the box": 17.132464839405635,
+    "small turns only, each alone": [
+     7.910849611977341,
+     8.637697110408373
+    ],
+    "one end alone": 6.585271832291548,
+    "both stay at their corners": false,
+    "ends found": 2,
+    "rest force": 9.931069921538608e-08
+   }
+  }
+ ]
+}

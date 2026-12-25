@@ -1,0 +1,37 @@
+{
+ "voxels": 5488,
+ "side": 15.16065276116665,
+ "crossings": "area",
+ "lowest level of the foam alone": -13.999999999999998,
+ "corners": [
+  {
+   "with a partner's end and its opposite in the box, lowest level higher by": 0.047038467153305064,
+   "hold needed": {
+    "radius 4": 9.281076274643446,
+    "radius 5": 9.18414464996731,
+    "radius 6": 9.13291318583746,
+    "radius 7": 9.097795728380428,
+    "endless foam": 8.986026648587508
+   },
+   "hold needed without a partner's end": {
+    "radius 4": 6.886182554853795,
+    "radius 5": 6.688304493356659,
+    "radius 6": 6.573799451195298,
+    "radius 7": 6.489291749613937,
+    "endless foam": 5.9572627055835365
+   },
+   "cost, in what holds a ring": {
+    "pair in the box": 17.48035443002268,
+    "small turns only, pair in the box": 19.45327212577876,
+    "small turns only, each alone": [
+     9.42622540068335,
+     9.426225400683315
+    ],
+    "one end alone": 8.439766552805292,
+    "both stay at their corners": true,
+    "ends found": 2,
+    "rest force": 5.973572283178574e-08
+   }
+  }
+ ]
+}

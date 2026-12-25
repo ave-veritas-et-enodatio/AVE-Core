@@ -1,0 +1,215 @@
+{
+ "left over long ways": {
+  "crossings alike, every corner alike": {
+   "foams": 11,
+   "left over": 0.15671344774865484,
+   "give or take": 0.008174189085795522,
+   "split, root of the mean square, hops": 0.863251075979976,
+   "corners in a cube of side d": 12.122662003910387
+  },
+  "crossings alike, corners by the room they have": {
+   "foams": 11,
+   "left over": 0.04334224042664557,
+   "give or take": 0.004635266036924246,
+   "split, root of the mean square, hops": 0.863251075979976,
+   "corners in a cube of side d": 12.122662003910387
+  },
+  "crossings by wall area, every corner alike": {
+   "foams": 11,
+   "left over": 0.09941757020173521,
+   "give or take": 0.008235467011631952,
+   "split, root of the mean square, hops": 2.297336669226711,
+   "corners in a cube of side d": 12.122662003910387
+  },
+  "crossings by wall area, corners by the room they have": {
+   "foams": 11,
+   "left over": 0.16583785780600904,
+   "give or take": 0.011782665760665436,
+   "split, root of the mean square, hops": 2.297336669226711,
+   "corners in a cube of side d": 12.122662003910387
+  }
+ },
+ "spins": {
+  "a nucleon, the Planck length": {
+   "seen, s": 216000.0,
+   "a foam that stands still, s": [
+    1.4111573744643816e-05,
+    0.000382404333000351
+   ],
+   "a new pattern after 10 beats, s": [
+    7.07431738925002e+16,
+    1.9170431814493704e+18
+   ],
+   "the pattern may last at most, beats": [
+    3275146939467.6025,
+    88751999141174.56
+   ],
+   "and in steps of our way through it, a foam that stands still lasts, beats": 5.013131431875305e+22
+  },
+  "a nucleon, 1e-31 m": {
+   "seen, s": 216000.0,
+   "a foam that stands still, s": [
+    2.2807901967306216e-09,
+    6.180629245732133e-08
+   ],
+   "a new pattern after 10 beats, s": [
+    1848009998.0004773,
+    50078541447.69518
+   ],
+   "the pattern may last at most, beats": [
+    85556.018425948,
+    2318450.992948851
+   ],
+   "and in steps of our way through it, a foam that stands still lasts, beats": 8.102498864864864e+18
+  },
+  "a nucleon, 3.5e-29 m": {
+   "seen, s": 216000.0,
+   "a foam that stands still, s": [
+    6.516543419230346e-12,
+    1.7658940702091806e-10
+   ],
+   "a new pattern after 10 beats, s": [
+    15085.795902044712,
+    408804.41998118523
+   ],
+   "the pattern may last at most, beats": [
+    0.6984164769465145,
+    18.9261305546845
+   ],
+   "and in steps of our way through it, a foam that stands still lasts, beats": 2.314999675675676e+16
+  },
+  "an electron in an atom, the Planck length": {
+   "seen, s": 60.0,
+   "a foam that stands still, s": [
+    141115.7374464381,
+    3824043.3300035098
+   ],
+   "a new pattern after 10 beats, s": [
+    7.074317389250018e+31,
+    1.9170431814493703e+33
+   ],
+   "the pattern may last at most, beats": [
+    1.1790528982083364e+31,
+    3.1950719690822837e+32
+   ],
+   "and in steps of our way through it, a foam that stands still lasts, beats": 5.013131431875304e+27
+  },
+  "an electron in an atom, 1e-31 m": {
+   "seen, s": 60.0,
+   "a foam that stands still, s": [
+    22.807901967306215,
+    618.0629245732132
+   ],
+   "a new pattern after 10 beats, s": [
+    1.848009998000477e+24,
+    5.007854144769518e+25
+   ],
+   "the pattern may last at most, beats": [
+    3.080016663334128e+23,
+    8.346423574615863e+24
+   ],
+   "and in steps of our way through it, a foam that stands still lasts, beats": 8.102498864864863e+23
+  },
+  "an electron in an atom, 3.5e-29 m": {
+   "seen, s": 60.0,
+   "a foam that stands still, s": [
+    0.06516543419230345,
+    1.76589407020918
+   ],
+   "a new pattern after 10 beats, s": [
+    1.5085795902044707e+19,
+    4.0880441998118506e+20
+   ],
+   "the pattern may last at most, beats": [
+    2.514299317007451e+18,
+    6.813406999686418e+19
+   ],
+   "and in steps of our way through it, a foam that stands still lasts, beats": 2.3149996756756757e+21
+  }
+ },
+ "one hop, GeV": {
+  "the Planck length": 6.104450642919478e+18,
+  "1e-31 m": 986634902296512.4,
+  "3.5e-29 m": 2818956863704.322
+ },
+ "one beat, s": {
+  "the Planck length": 5.391246448313604e-44,
+  "1e-31 m": 3.335640951981521e-40,
+  "3.5e-29 m": 1.1674743331935321e-37
+ },
+ "a partner's end costs, in what holds a ring": {
+  "1_alike": [
+   5.7498526214858465,
+   6.624663686155436,
+   6.660780659769922,
+   6.585271832291548
+  ],
+  "1_area": [
+   5.7498526214858465,
+   6.624663686155436,
+   6.660780659769922,
+   6.585271832291548
+  ],
+  "2_alike": [
+   6.277914686979518,
+   6.204979617635497,
+   6.537139465469552,
+   6.271460346767906
+  ],
+  "2_area": [
+   6.277914686979518,
+   6.204979617635497,
+   6.537139465469552,
+   6.271460346767906
+  ],
+  "3_alike": [
+   6.655170252041023,
+   6.4274468313750015,
+   6.341321716421261,
+   6.514120502386893
+  ],
+  "3_area": [
+   6.655170252041023,
+   6.4274468313750015,
+   6.341321716421261,
+   6.514120502386893
+  ],
+  "Kelvin_alike": [
+   8.439766552805292
+  ],
+  "Kelvin_area": [
+   8.439766552805292
+  ]
+ },
+ "with the strands' hold, hops": {
+  "3.5e-29 m": [
+   28.09662619712655,
+   41.240877225111205
+  ],
+  "1e-31 m": [
+   33.26879549434347,
+   48.83270684470544
+  ]
+ },
+ "a pair of double ends at least, hops": {
+  "3.5e-29 m": 56.1932523942531,
+  "1e-31 m": 66.53759098868694
+ },
+ "one-pole motor, volts for a turn each second": 4.135667696923859e-15,
+ "gyrator of one unit, ohm": 25812.807459304513,
+ "times light's 377 ohm": 68.51799957935668,
+ "dipole of a pair for light's charge, e cm": {
+  "the Planck length": [
+   2.5213578381009806e-34,
+   3.5719236039763892e-34
+  ],
+  "1e-31 m": [
+   1.56e-30,
+   2.21e-30
+  ],
+  "3.5e-29 m": [
+   5.459999999999999e-28,
+   7.734999999999999e-28
+  ]
+ }
+}

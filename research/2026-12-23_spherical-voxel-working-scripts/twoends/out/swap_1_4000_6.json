@@ -1,0 +1,157 @@
+{
+ "voxels": 4000,
+ "side of the box": 12.894790284749314,
+ "arm at least": 6.0,
+ "swaps": [
+  {
+   "arms": [
+    6.274082862809791,
+    6.029538959944096,
+    6.073457032064356
+   ],
+   "off half a turn, mean over the voxels, in shares of half a turn": -0.01269665592467923,
+   "one choice of voxels: middle and most": [
+    0.0113823212969148,
+    0.031927413347167075
+   ]
+  },
+  {
+   "arms": [
+    6.262262026454066,
+    6.252679808512209,
+    6.243451939318881
+   ],
+   "off half a turn, mean over the voxels, in shares of half a turn": 0.015344984210854989,
+   "one choice of voxels: middle and most": [
+    0.01623540413285884,
+    0.035358668691705425
+   ]
+  },
+  {
+   "arms": [
+    6.072249937821797,
+    6.244840552562233,
+    6.1577700044618116
+   ],
+   "off half a turn, mean over the voxels, in shares of half a turn": 0.008724953963675123,
+   "one choice of voxels: middle and most": [
+    0.010473966824878085,
+    0.028999256416476146
+   ]
+  },
+  {
+   "arms": [
+    6.074951972931959,
+    6.023031210563914,
+    6.084440918506603
+   ],
+   "off half a turn, mean over the voxels, in shares of half a turn": 0.009608115266345902,
+   "one choice of voxels: middle and most": [
+    0.008990074623111263,
+    0.02817169605387265
+   ]
+  },
+  {
+   "arms": [
+    6.5019320778723255,
+    6.143251378702437,
+    6.171139306417576
+   ],
+   "off half a turn, mean over the voxels, in shares of half a turn": 0.0028065386362981,
+   "one choice of voxels: middle and most": [
+    0.005399472065234165,
+    0.02098619088258086
+   ]
+  },
+  {
+   "arms": [
+    6.126820553768047,
+    6.147961193615085,
+    6.0394529708532625
+   ],
+   "off half a turn, mean over the voxels, in shares of half a turn": -0.009698171665706527,
+   "one choice of voxels: middle and most": [
+    0.010887825126650168,
+    0.03227178862871326
+   ]
+  },
+  {
+   "arms": [
+    6.124656639594262,
+    6.0258750902422085,
+    6.056670937699667
+   ],
+   "off half a turn, mean over the voxels, in shares of half a turn": 0.004151123353679391,
+   "one choice of voxels: middle and most": [
+    0.006400184877959906,
+    0.017743677594444576
+   ]
+  },
+  {
+   "arms": [
+    6.402504957141084,
+    6.093918773608359,
+    6.1163713300017815
+   ],
+   "off half a turn, mean over the voxels, in shares of half a turn": -0.03230555734310601,
+   "one choice of voxels: middle and most": [
+    0.031656847667581284,
+    0.05375001177963679
+   ]
+  },
+  {
+   "arms": [
+    6.033282691497862,
+    6.10526932322317,
+    6.068181391696214
+   ],
+   "off half a turn, mean over the voxels, in shares of half a turn": 0.007687273007853501,
+   "one choice of voxels: middle and most": [
+    0.010082468545920282,
+    0.024861967212173146
+   ]
+  },
+  {
+   "arms": [
+    6.158184536228458,
+    6.012145545667515,
+    6.084179122080161
+   ],
+   "off half a turn, mean over the voxels, in shares of half a turn": 0.00990633895939859,
+   "one choice of voxels: middle and most": [
+    0.009321859776220515,
+    0.03404201733223461
+   ]
+  },
+  {
+   "arms": [
+    6.366630545247137,
+    6.054118641046998,
+    6.110110177151516
+   ],
+   "off half a turn, mean over the voxels, in shares of half a turn": -0.012305941648849364,
+   "one choice of voxels: middle and most": [
+    0.013036550577141204,
+    0.026450264129149272
+   ]
+  },
+  {
+   "arms": [
+    6.204913491399413,
+    6.219875891082634,
+    6.102402573421321
+   ],
+   "off half a turn, mean over the voxels, in shares of half a turn": -0.007035276041825784,
+   "one choice of voxels: middle and most": [
+    0.008060450774641036,
+    0.029823140104305878
+   ]
+  }
+ ],
+ "mean off, all swaps": -0.0013176896021717763,
+ "worst swap": 0.03230555734310601,
+ "line ends alone, partner ends alone": [
+  0.0,
+  0.0
+ ]
+}
