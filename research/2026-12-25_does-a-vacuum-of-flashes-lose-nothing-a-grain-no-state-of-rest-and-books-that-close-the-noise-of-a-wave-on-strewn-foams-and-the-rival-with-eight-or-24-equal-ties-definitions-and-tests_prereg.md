@@ -1,7 +1,7 @@
 # Does a vacuum of flashes lose nothing? A grain, no state of rest, and books that close: the noise of a wave on strewn foams, and the rival with eight or 24 equal ties. Definitions and tests
 
 **Date:** 2026-12-25, 20:56Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
-**Lane class:** test note, hypothesis level, *mine*. Eight lines, Q2029 to Q2036. **None is worked by a script at this commit;** section 4 says what I have by head. Paper only: levels of small tables of numbers, and points strewn by chance and then only measured. No engine, nothing stepped in time, no file on `main` edited, no claim minted. No black holes.
+**Lane class:** test note, hypothesis level, *mine*. Ten lines, Q2029 to Q2038, the last two added at 20:58Z, before any script ran (section 7). **None is worked by a script at this commit;** section 4 says what I have by head. Paper only: levels of small tables of numbers, and points strewn by chance and then only measured. No engine, nothing stepped in time, no file on `main` edited, no claim minted. No black holes.
 
 **Tags.** *Where:* the bulk vacuum. *How fast:* waves from far longer than a voxel down to far shorter; that is the point of it. *How strong:* small signal. *Depends on our net:* the rule of section 4 on no net at all. The numbers on foams strewn anyhow, and on two nets in good order.
 **Inputs, named as Grant's ruling asks.** **Planck's constant.** Light's speed. The Crab nebula's electrons of 2.3 PeV, as in section 9PC.
@@ -62,5 +62,18 @@ A vacuum loses nothing if each thing that can happen in it has a chance of nough
 | Q2036's last clause holds | Hiding the state of rest better costs the electron closed books at a voxel's beat, unless a better hop is found |
 
 Nothing here is a ruling. The energy ledger goes into the result.
+
+## 7. Added before any script ran: the same in dB
+
+*Grant,* 20:55Z, on a framing of the coordinator's: "I like this framing a lot, feels more natural. Apply this to any existing contentions we have". The framing, as the coordinator hands it to me: **speed is an ideal transformer between the electron's forward and backward halves, so ratios multiply, and there is no absolute 0 dB. A voxel that lasts puts an absolute 0 dB in, its state of rest.** I am to say how far up in dB that reference stays hidden, for flashes and for lasting voxels with equal grips, against the 199 dB of the Crab's electrons of 2.3 PeV and against light seen up to 3.7 PeV.
+
+- **Level of an electron:** $20\log_{10}(2E/mc^2)$, which is the transformer's ratio against an electron that rests on the voxels. 2.3 PeV is 199 dB. Light of 3.7 PeV has 203 dB on the same scale.
+- **The reference shows** at the level where the voxels change the electron's speed by as much as its own weight does, $\frac12(mc^2/E)^2$. From there on it is no transformer any more: one more dB of push no longer does what the last one did. That is what the Crab's 1 part in $4\times10^{19}$ is. By head the level falls by 10 dB for each factor of ten in the spacing with eight ties, since the deviation goes with the second power, and by 13.3 with 24 ties, where it goes with the fourth.
+- **With flashes** no direction is marked, so one electron alone has no level that means anything. Only the level *between two things* that meet counts, $40\log_{10}$ of their shared energy over an electron's weight. The books fail where that shared energy is a few of a voxel's beats.
+
+The lines:
+
+- Q2037: "with eight ties the voxels' state of rest shows at 165 dB if tied voxels are 3.5e-29 m apart, at 190 dB at 1e-31 m and at 228 dB at a Planck length; with 24 ties at 224, 258 and 308 dB, along the worst direction, all within 3 dB; so against 199 and 203 dB eight ties are hidden only below 1.4e-32 m, and 24 ties at all three sizes"
+- Q2038: "with flashes nothing shows for one electron at any level; between two things that meet the books fail from some 660 dB on at 3.5e-29 m, 760 at 1e-31 m and 910 at a Planck length, within 20 dB, where the hardest known collisions, cosmic rays of 3.2e20 eV on air, reach 370"
 
 **Sources.** *Published, opened:* M. Lüscher, Commun. Math. Phys. 54 (1977) 283; C. B. Lang and U. Winkler, hep-lat/9209012, on nets with 24 neighbors ("There are no $O(a^2)$ corrections for $F_4$."); S. D. Katz and D. Nogradi, arXiv 2512.10604, light and quarks on that net; S. Necco, hep-lat/0208052, on nets whose books fail only near the grain ("positivity is only lost at energies of the order of the cutoff"), after Lüscher and Weisz, 1984; Pierre Auger Collaboration, arXiv 2112.06773; M. Asorey, L. Rachwał and I. Shapiro, arXiv 1802.01036, on softened waves and lost chances. *From memory:* K. Osterwalder and R. Schrader, 1973; G. Källén, 1952, and H. Lehmann, 1954; S. Weinberg, The Quantum Theory of Fields I, section 10.7; H. Neuberger, Phys. Lett. B199 (1987) 536.
