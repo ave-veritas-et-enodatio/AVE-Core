@@ -21,7 +21,7 @@ Prereg-commit: `d364c0e8d` (Q1344 to Q1351), before any of it was worked by a sc
 - **The verdict by the rule fixed beforehand: a miss.** The least count for all 24 kinds is {{need_still}} with a noise that stands still, and {{need_moving}} with motion allowed for. A hit was {{win_lo}} to {{win_hi}}, around the {{asked}} that 1/137 asks for.
 - **The miss is not sharp.** Color's own pull on its line is left out. On the usual net, where numbers are in print, quarks feel {{short_lo}} to {{short_hi}} times what draws like mine say (section 6). Put in by hand to the full, that lifts the least count to {{pushed}}, right around the {{asked}}. If it goes with color's strength, which is low here, it adds only some {{small}} of a wave. I saw this afterwards and have not worked it. So it is a lead and no hit.
 - **A match would not set the count either.** Weaker steps along the row need more waves, and 1/137 then asks for fewer. So the two counts always meet at one strength of a step: at {{meet}} of a hop as worked, near {{meet_pull}} with color's pull in full. As worked they are {{part_half}} per cent apart at half a hop and {{part_2}} at two. By rule 4 of the test note that is an accident of a dial. **The loop is one equation for two unknowns,** the count and the strength of a step.
-- **What it does give is a ceiling.** With the least count, one over light's strength at the voxel would be {{s_lo}} to {{s_hi}}. Ours is {{line}}. So with the dials as put in here, light can be at most {{cap_lo}} to {{cap_hi}} times as strong as ours, and the 68 not under some {{r_lo}} to {{r_hi}}. Color's pull would bring that closer to ours. Nothing here holds the count from above.
+- **What it does give is a ceiling.** With the least count, one over light's strength at the voxel would be {{s_lo}} to {{s_hi}}. Ours is {{line}}. So with the dials as put in here, light read at a voxel can be at most {{cap_lo}} to {{cap_hi}} times as strong as ours. The 68 is read far out, behind the known particles' screen, and can't be under some {{r_lo}} to {{r_hi}}. Color's pull would bring that closer to ours. Nothing here holds the count from above.
 - **In circuit words** it is a supply rail held up by nothing but its loads. Ripple softens the loads, and softer loads let in more ripple. At our count that loop has a gain of {{gain_ours}}: a small extra jitter comes back as less than a third, some {{margin}} dB of margin. At the least count the gain is {{gain_need}}. Under {{away}} waves it passes one and the rail runs away.
 - **Energy: one gap, and it is the old one.** Nobody pays for the filled levels (section 7).
 - **Of the eight fixed lines one holds whole,** Q1345. In the others the sense mostly stands and the numbers do not. By head I had taken the way back round the loop as small, and it is not.
@@ -106,7 +106,7 @@ For each voxel and its gap, main case. One hop is {{hop_gev}} GeV at $3.5\\times
 
 ## 9. Against the books, and against measurement
 
-- **Measured:** no conflict. One over light's strength at 137 lies above the floor that the loop sets.
+- **Measured:** no conflict. One over light's strength lies above the floor that the loop sets, at a voxel and far out.
 - **The books** put 1/137 in as one of three calibration constants (`manuscript/ave-kb/common/form-deriving-value-importing.md`:65 to 71). Nothing here gives a reason to change that.
 
 ## 10. What is not shown

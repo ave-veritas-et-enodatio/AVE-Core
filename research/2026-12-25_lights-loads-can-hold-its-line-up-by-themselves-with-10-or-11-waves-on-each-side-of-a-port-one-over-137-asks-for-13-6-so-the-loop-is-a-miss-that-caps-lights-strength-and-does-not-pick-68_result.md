@@ -1,6 +1,6 @@
 # Light's loads can hold its line up by themselves once there are 10 or 11 waves on each side of a port. 1/137 asks for 13.6. A miss by the rule fixed beforehand, though not a sharp one. The loop caps light's strength and does not pick it
 
-**Date:** 2026-12-25, 21:15Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, 21:17Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of fixed nets, sums over them, one small ring solved exactly, chance draws of a field that stands still. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-25_closing-the-loop-what-is-the-least-count-of-waves-that-hold-lights-line-up-and-stay-light-on-it-what-is-put-in-and-which-count-would-be-a-miss-definitions-and-tests_prereg.md`
@@ -21,7 +21,7 @@ Prereg-commit: `d364c0e8d` (Q1344 to Q1351), before any of it was worked by a sc
 - **The verdict by the rule fixed beforehand: a miss.** The least count for all 24 kinds is 10.6 with a noise that stands still, and 10.2 with motion allowed for. A hit was 11.5 to 15.6, around the 13.6 that 1/137 asks for.
 - **The miss is not sharp.** Color's own pull on its line is left out. On the usual net, where numbers are in print, quarks feel 1.3 to 1.5 times what draws like mine say (section 6). Put in by hand to the full, that lifts the least count to 12.0 to 13.9, right around the 13.6. If it goes with color's strength, which is low here, it adds only some 0.3 of a wave. I saw this afterwards and have not worked it. So it is a lead and no hit.
 - **A match would not set the count either.** Weaker steps along the row need more waves, and 1/137 then asks for fewer. So the two counts always meet at one strength of a step: at 0.68 of a hop as worked, near 0.8 to 1.0 hop with color's pull in full. As worked they are 28 per cent apart at half a hop and 45 at two. By rule 4 of the test note that is an accident of a dial. **The loop is one equation for two unknowns,** the count and the strength of a step.
-- **What it does give is a ceiling.** With the least count, one over light's strength at the voxel would be 72 to 86. Ours is 113. So with the dials as put in here, light can be at most 1.3 to 1.6 times as strong as ours, and the 68 not under some 48 to 55. Color's pull would bring that closer to ours. Nothing here holds the count from above.
+- **What it does give is a ceiling.** With the least count, one over light's strength at the voxel would be 72 to 86. Ours is 113. So with the dials as put in here, light read at a voxel can be at most 1.3 to 1.6 times as strong as ours. The 68 is read far out, behind the known particles' screen, and can't be under some 48 to 55. Color's pull would bring that closer to ours. Nothing here holds the count from above.
 - **In circuit words** it is a supply rail held up by nothing but its loads. Ripple softens the loads, and softer loads let in more ripple. At our count that loop has a gain of 0.26 to 0.32: a small extra jitter comes back as less than a third, some 10 to 12 dB of margin. At the least count the gain is 0.45 to 0.55. Under 8.4 to 9.4 waves it passes one and the rail runs away.
 - **Energy: one gap, and it is the old one.** Nobody pays for the filled levels (section 7).
 - **Of the eight fixed lines one holds whole,** Q1345. In the others the sense mostly stands and the numbers do not. By head I had taken the way back round the loop as small, and it is not.
@@ -128,7 +128,7 @@ For each voxel and its gap, main case. One hop is $2.8\times10^{12}$ GeV at $3.5
 
 ## 9. Against the books, and against measurement
 
-- **Measured:** no conflict. One over light's strength at 137 lies above the floor that the loop sets.
+- **Measured:** no conflict. One over light's strength lies above the floor that the loop sets, at a voxel and far out.
 - **The books** put 1/137 in as one of three calibration constants (`manuscript/ave-kb/common/form-deriving-value-importing.md`:65 to 71). Nothing here gives a reason to change that.
 
 ## 10. What is not shown
