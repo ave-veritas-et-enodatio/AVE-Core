@@ -1,6 +1,6 @@
 # Neighbors that prefer to be opposite can make the pattern of plus and minus, but not the tiny shared rest. The antiferromagnet. Result
 
-**Date:** 2026-12-25, 21:55Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` · **Lane class:** result note, paper only, nobody else has checked it. Test note with ten lines (Q1668 to Q1677): commit `54753aa`. Scripts and outputs: `2026-12-23_spherical-voxel-working-scripts/afm/`.
+**Date:** 2026-12-25, 21:49Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` · **Lane class:** result note, paper only, nobody else has checked it. Test note with ten lines (Q1668 to Q1677): commit `54753aa`. Scripts and outputs: `2026-12-23_spherical-voxel-working-scripts/afm/`.
 **Whose ideas.** *Grant's,* typed on 2026-12-25: "Is it the mismatch we are looking for between the minus voxel and it's positive voxel neighbors? and the antiferromagnet view could drive this no? And if you zoom out, the mismatch could be a bulk property on average? meaning it would look slightly different at a single voxel view view how many voxels and electron would actually encompass?" and "would it be geared to do that? topological defined/locked into this behavior?" How strong, who supplies it and whether tilting can leave 1 part in 1e16 are the coordinator's questions.
 **Outcome.** Seven of the ten lines hold (Q1668, Q1672 to Q1677). Three fail: the law in Q1669, the numbers in Q1670, one clause in Q1671.
 

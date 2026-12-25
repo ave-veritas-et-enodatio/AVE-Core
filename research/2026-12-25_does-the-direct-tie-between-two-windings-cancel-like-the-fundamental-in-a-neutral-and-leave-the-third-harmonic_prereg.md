@@ -1,6 +1,6 @@
 # Does the direct tie between two windings cancel like the fundamental in a neutral and leave the third harmonic? Definitions and tests
 
-**Date:** 2026-12-25, 22:20Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` · **Lane class:** test note, lines fixed before any script of this step. Paper only.
+**Date:** 2026-12-25, 21:59Z by the clock (first written as 22:20Z, corrected) · **Branch:** `analysis/voxel-pitch-kill-tests` · **Lane class:** test note, lines fixed before any script of this step. Paper only.
 **Whose idea.** *Grant's,* typed on 2026-12-25 at 21:39Z: "think through neutral current from single phase supplies, the harmonics cancel right?" and "that could explain the weak coupling for the electron". The coordinator asks: is there a reason in the foam for the first-order tie to cancel exactly, how big is the third-order part, which swing would it need, what would muon and tau need, and does it agree with the Higgs measurements.
 **Known before the lines were fixed.** The power engineer's rule: with three balanced phases the fundamental cancels in the neutral and the harmonics that are multiples of three add. The number for the smoothest pattern (0.0098) and its slow-down (0.011) I have worked by hand, not by script. Everything about window-shaped patterns is a guess.
 
