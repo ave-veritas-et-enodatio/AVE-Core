@@ -144,8 +144,8 @@ one works, and an electron does not run on light's line, it is a part of it. Kno
 of families, or 15 to 16 waves a side at each port for each known kind. Both come within 5 to 9 per cent of all three forces, and nothing picks one. On four ports traffic does hold a line up by itself if there is enough of it, but for a little store of
 the line's own at fast beats. More charged traffic near a mass is ruled out by clocks, and a slow-down that all steps share is not. It is no support for voxels.
 *Since, on paper* (section 9UA), on *Grant's* "New voxels appearing feels like cavitation": **voxels that form under tension can hold the vacuum's level steady, as a liquid's skin does, if they swell in slowly and do not pop.** It takes no clamp.
-A clamp, as in a Zener diode, would let the level sag by under one per cent since redshift 2, too little for any survey. If the surveys' hint of a rise and then a fall firms up, all of it is out. Voxels that pop in at once would blur far light, by nearly
-five powers of ten. A hard pattern that is kept can take in new voxels only as sheets, and at $3.5\times10^{-29}$ m the edges of those sheets take 6 to 27 times what the pull pays. The height of the level is put in, and nothing found pays for a new voxel's
+A clamp, as in a Zener diode, would let the level sag by under one per cent since redshift 2, too little for any survey. If the surveys' hint of a rise and then a fall firms up, all of it is out. Voxels that pop in at once would blur far light: by chance
+they come only in clumps some 100,000 times wider than far light allows. A hard pattern that is kept can take in new voxels only as sheets, and at $3.5\times10^{-29}$ m the edges of those sheets take 6 to 27 times what the pull pays. The height of the level is put in, and nothing found pays for a new voxel's
 own noise. It is no support for voxels.
 
 **Status under the new aim.** Of the behaviors on the working list (section 2.2), the
