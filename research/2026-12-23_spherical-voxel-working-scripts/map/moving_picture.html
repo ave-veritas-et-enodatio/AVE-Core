@@ -474,7 +474,7 @@ function readout() {
 function words() {
   if (!beam) return;
   const n = +$('wave').value, side = document.querySelector('[name=side]:checked').value;
-  $('waveout').textContent = `${n} hops to a wave. On the net this pulse runs ${num(100 * beam.lag)} per cent slower than c. At 1 PeV it would be 5 parts in 10¹⁵.`;
+  $('waveout').textContent = `${n} hops to a wave. On the net the pulse runs ${num(100 * beam.lag)} per cent slower than c, its crests ${num(100 * beam.crest)}. At 1 PeV the pulse would be 5 parts in 10¹⁵ slow.`;
   $('say').textContent = look ? (tries.length > 1 ? `${tries.length} electrons, all sent the same way, and each found whole on one voxel. They pile up to the blue curve. The net shows the last one.`
     : 'Found, whole, on one voxel. All four contacts lead into it, a quarter each. The next electron sent the same way will most likely turn up on another voxel.')
     : side === 'v' ? 'Orange beads slide along the contacts as the pattern passes. Voxels fill in by the odds of finding the charge there.'

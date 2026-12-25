@@ -6002,7 +6002,7 @@ the question of 15:29:31Z, whether an electron's influence reaches beyond its vo
   smooth wave is the curve through those samples. Each side is worked on its own from exact waves, with nothing stepped in time, and laid over the other.
   - *The electron,* a round cloud of odds 1.6 hops wide (one sigma) that glides at a third of light's speed: the contacts read the smooth field to 4.1 per cent of its peak at worst, 0.8 in the mean. A look finds one whole charge on one voxel, with a quarter on each
     of its four contacts. Many electrons sent the same way and looked at once each pile up to the smooth odds, and their fields average to the cloud's field at rest to 0.02 per cent. The motion adds up to 3.6.
-  - *Light:* a pulse of 16 hops to a wave falls 2.6 per cent behind on the net, one of 6 hops 17.7. That is the same lag that caps the spacing.
+  - *Light,* along a cube axis, where it loses least: a pulse of 16 hops to a wave falls 2.6 per cent behind on the net and its crests 0.9; at 6 hops it is 17.7 and 6.0. That is the same lag that caps the spacing.
   - *Put in for the picture:* one top speed for both and the electron's speed; the size of its cloud; Planck's constant and the rule of odds; an electron as the end of a line (*Grant's* choice of 16:59Z); four open ports; and no state of its own for any
     voxel before a look (*working assumption*, section 4B). *Not to scale:* an electron's wave covers more than $3\times10^{48}$ voxels.
 
