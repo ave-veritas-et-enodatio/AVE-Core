@@ -1761,3 +1761,7 @@ Nine lines fixed, all hold, seven of them known by head. Three strands that noth
 **2026-12-25, 02:37Z, new voxels that keep starting in every gap: result.**
 `research/2026-12-25_new-voxels-that-keep-starting-in-the-gaps-pull-every-voxel-alike-so-lines-break-in-the-voxels-only-and-one-light-electron-is-left-if-the-stuff-resists-changes-of-shape-for-good_result.md`.
 Seven of eight lines hold; one fails in its middle part. With voxel and gap one and the same stuff, the push of new voxels in the gaps makes lines break in the voxels only and leaves one light electron at the surface. Not supplied: why an end costs just nothing where nothing pushes, what holds the new voxels back, and what makes a medium count a full twist as minus.
+
+**2026-12-25, 02:41Z, why one boundary would have two slightly different sides: test note.**
+`research/2026-12-25_why-would-one-boundary-have-two-slightly-different-sides-its-own-weight-a-little-off-its-middle-whether-its-thickness-can-hold-the-net-and-what-could-put-the-weight-on-one-side-definitions-and-tests_prereg.md`.
+Eight lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant.
