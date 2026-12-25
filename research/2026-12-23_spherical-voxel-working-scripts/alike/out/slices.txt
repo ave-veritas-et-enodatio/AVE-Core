@@ -1,0 +1,12 @@
+check: one whole beat, symmetric and positive
+   second half of the beat minus the first half read backward: 5e-15 of the largest entry; so a beat is U^+ U: symmetric, no negative factor
+
+speed of slow waves at p = 0.05 along z (one winding), by slices
+   acts once a beat, smoothest, swing 0.4: 1.000103, 1.000026, 1.000006, 1.000006, 1.000006 with 8, 16, 32 slices and 57 waves, then 147 and 251 waves with 32; slices sent to none 1.000000; by four directions 1.000000   [11 s]
+   acts once a beat, smoothest, swing 1.0: 1.000626, 1.000156, 1.000038, 1.000040, 1.000040 with 8, 16, 32 slices and 57 waves, then 147 and 251 waves with 32; slices sent to none 0.999998; by four directions 1.000000   [22 s]
+   at rest, its steady part alone, swing 0.4: 0.999377, 0.999339, 0.999329, 0.999329, 0.999329 with 8, 16, 32 slices and 57 waves, then 147 and 251 waves with 32; slices sent to none 0.999326; by four directions 0.999326   [31 s]
+   at rest, its steady part alone, swing 1.0: 0.996142, 0.995901, 0.995840, 0.995842, 0.995842 with 8, 16, 32 slices and 57 waves, then 147 and 251 waves with 32; slices sent to none 0.995820; by four directions 0.995822   [42 s]
+
+the weight between left 1 and right 2 at rest (two windings), by slices, over x^3
+   swing 0.4: 0.01101, 0.01042, 0.01027, 0.01041; slices sent to none 0.01022; by four directions 0.01021; the partners 3e-13   [47 s]
+   swing 1.0: 0.01033, 0.00982, 0.00970, 0.00974; slices sent to none 0.00965; by four directions 0.00958; the partners 4e-13   [51 s]

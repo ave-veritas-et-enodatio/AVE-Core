@@ -1,0 +1,6 @@
+acts once a beat (smoothest), electron, swing 0.0657: wrong-hand share 5.431e-05 and 5.431e-05 at the two moments (1 in 18413); the four waves at rest lie at 1e-13 beats   [0 s]
+acts once a beat (smoothest), muon, swing 0.389: wrong-hand share 1.892e-03 and 1.892e-03 at the two moments (1 in 529); the four waves at rest lie at 6e-13 beats   [0 s]
+acts once a beat (smoothest), tau, swing 0.996: wrong-hand share 1.198e-02 and 1.198e-02 at the two moments (1 in 83); the four waves at rest lie at 2e-12 beats   [1 s]
+at rest (its steady part), electron, swing 0.0657: wrong-hand share 2.716e-05 and 2.716e-05 at the two moments (1 in 36822); the four waves at rest lie at 3e-13 beats   [1 s]
+at rest (its steady part), muon, swing 0.389: wrong-hand share 9.501e-04 and 9.501e-04 at the two moments (1 in 1053); the four waves at rest lie at 3e-13 beats   [1 s]
+at rest (its steady part), tau, swing 0.996: wrong-hand share 6.156e-03 and 6.156e-03 at the two moments (1 in 162); the four waves at rest lie at 4e-13 beats   [1 s]

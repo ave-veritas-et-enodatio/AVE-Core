@@ -1,0 +1,30 @@
+313 waves (shells: 24, 24, 96, 24, 144)
+smoothest pattern, small swings: load on the beat 0.006333 x^2, on the crossing 0.006333 x^2; at rest only: 0.006333 and 0.002111
+
+1. which ties cancel, how big the third is, how fast each half runs (four halves in a row)
+   smoothest, swing 0.05: one crossing 3e-22, two 2e-20, three / x^3 = 0.01034; load on the beat +0.000016; speed off by at most 9e-16   [1 s]
+   smoothest, swing 0.1: one crossing 2e-21, two 8e-20, three / x^3 = 0.01033; load on the beat +0.000063; speed off by at most 4e-16   [1 s]
+   smoothest, swing 0.4: one crossing 8e-20, two 1e-18, three / x^3 = 0.01021; load on the beat +0.001007; speed off by at most 7e-16   [2 s]
+   smoothest, swing 1.0: one crossing 1e-18, two 5e-18, three / x^3 = 0.00958; load on the beat +0.006114; speed off by at most 9e-16   [2 s]
+   smoothest, swing 1.6: one crossing 5e-18, two 1e-17, three / x^3 = 0.00860; load on the beat +0.014882; speed off by at most 7e-16   [3 s]
+   round, width .15, swing 0.05: one crossing 4e-18, two 3e-20, three / x^3 = 0.01144; load on the beat +0.000015; speed off by at most 9e-16   [4 s]
+   round, width .15, swing 0.1: one crossing 8e-18, two 9e-20, three / x^3 = 0.01143; load on the beat +0.000059; speed off by at most 7e-16   [4 s]
+   round, width .15, swing 0.4: one crossing 3e-17, two 1e-18, three / x^3 = 0.01123; load on the beat +0.000931; speed off by at most 1e-15   [5 s]
+   round, width .15, swing 1.0: one crossing 8e-17, two 6e-18, three / x^3 = 0.01020; load on the beat +0.005522; speed off by at most 7e-16   [5 s]
+   round, width .15, swing 1.6: one crossing 1e-16, two 3e-17, three / x^3 = 0.00871; load on the beat +0.013004; speed off by at most 9e-16   [6 s]
+   round, width .1, swing 0.05: one crossing 2e-18, two 1e-20, three / x^3 = 0.00982; load on the beat +0.000010; speed off by at most 1e-15   [7 s]
+   round, width .1, swing 0.1: one crossing 4e-18, two 4e-20, three / x^3 = 0.00981; load on the beat +0.000038; speed off by at most 7e-16   [7 s]
+   round, width .1, swing 0.4: one crossing 1e-17, two 6e-19, three / x^3 = 0.00960; load on the beat +0.000606; speed off by at most 1e-15   [8 s]
+   round, width .1, swing 1.0: one crossing 3e-17, two 4e-18, three / x^3 = 0.00857; load on the beat +0.003477; speed off by at most 1e-15   [8 s]
+   round, width .1, swing 1.6: one crossing 6e-17, two 1e-17, three / x^3 = 0.00710; load on the beat +0.007796; speed off by at most 1e-15   [9 s]
+
+2. swings that the three weights ask for, smoothest pattern, C = 0.01034: electron 0.0657 (-23.6 dB), muon 0.3886 (-8.2 dB), tau 0.9956 (-0.0 dB)
+
+3. the part that changes with time off by a share eps (two halves, smoothest)
+   eps = -1.00: slower by +0.004221 x^2 (swing 0.1), +0.004178 x^2 (swing 1); over eps -0.00422
+   eps = -0.30: slower by +0.002153 x^2 (swing 0.1), +0.002122 x^2 (swing 1); over eps -0.00718
+   eps = -0.10: slower by +0.000802 x^2 (swing 0.1), +0.000788 x^2 (swing 1); over eps -0.00802
+   eps = -0.01: slower by +0.000084 x^2 (swing 0.1), +0.000082 x^2 (swing 1); over eps -0.00840
+   eps = +0.01: slower by -0.000085 x^2 (swing 0.1), -0.000083 x^2 (swing 1); over eps -0.00848
+   eps = +0.10: slower by -0.000886 x^2 (swing 0.1), -0.000868 x^2 (swing 1); over eps -0.00886
+   allowed: electron eps under 2.7e-15, muon eps under 7.8e-09, tau eps under 1.2e-06

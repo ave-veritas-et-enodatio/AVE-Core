@@ -1,0 +1,29 @@
+1. where the decibels come from (smoothest pattern; the electron's weight over 174 GeV is -110.65 dB)
+   smooth: swing 0.0670 = -23.5 dB, three times -70.4; geometry -40.2 = two in-between waves of 7.70 beats, -17.7 each, and the shape -4.8
+   inside voxels: swing 0.0748 = -22.5 dB, three times -67.6; geometry -43.1
+   windows .2 .2: swing 0.0654 = -23.7 dB, three times -71.1; geometry -39.6
+   windows .2 .1: swing 0.0712 = -23.0 dB, three times -68.9; geometry -41.8
+   windows .15 .05: swing 0.0746 = -22.5 dB, three times -67.6; geometry -43.0
+   windows .1 .1: swing 0.0661 = -23.6 dB, three times -70.8; geometry -39.9
+
+2. wrong-hand share P of the light left half, its slow-down, and their ratio; 201 waves
+   smooth: P/x^2 = 0.01689, 0.01688, 0.01686, 0.01678, 0.01649, 0.01601, 0.01538; slow-down over P = 0.6667, 0.6667, 0.6669, 0.6677, 0.6708, 0.6760, 0.6831; directions differ by 5e-15   [1 s]
+   inside voxels: P/x^2 = 0.01195, 0.01195, 0.01194, 0.01190, 0.01176, 0.01153, 0.01122; slow-down over P = 0.6667, 0.6667, 0.6668, 0.6671, 0.6684, 0.6706, 0.6736; directions differ by 5e-15   [2 s]
+   windows .2 .2: P/x^2 = 0.01670, 0.01669, 0.01667, 0.01659, 0.01625, 0.01573, 0.01505; slow-down over P = 0.6667, 0.6667, 0.6669, 0.6675, 0.6698, 0.6737, 0.6791; directions differ by 5e-15   [3 s]
+   windows .2 .1: P/x^2 = 0.01386, 0.01386, 0.01384, 0.01376, 0.01348, 0.01303, 0.01244; slow-down over P = 0.6667, 0.6668, 0.6670, 0.6681, 0.6722, 0.6791, 0.6886; directions differ by 4e-15   [4 s]
+   windows .15 .05: P/x^2 = 0.00891, 0.00891, 0.00889, 0.00885, 0.00867, 0.00839, 0.00802; slow-down over P = 0.6667, 0.6667, 0.6668, 0.6671, 0.6684, 0.6706, 0.6736; directions differ by 6e-15   [5 s]
+   windows .1 .1: P/x^2 = 0.01091, 0.01090, 0.01088, 0.01079, 0.01045, 0.00994, 0.00929; slow-down over P = 0.6667, 0.6667, 0.6667, 0.6667, 0.6668, 0.6670, 0.6672; directions differ by 6e-15   [6 s]
+
+3. the three particles, on two windings, middle crossing as faint as nature's (174 GeV over a beat, 3.1e-11, times the swing)
+   smooth, electron, swing 0.067: left half on L1 R1 L2 R2 = 1.00e+00, 7.58e-05, 3.11e-30, 2.44e-34; wrong hand 1 in 13186; label felt by the left half 1 - 3e-30, by the right half 3e-30; slower by 5.06e-05
+   smooth, muon, swing 0.396: left half on L1 R1 L2 R2 = 9.97e-01, 2.64e-03, 3.75e-27, 1.03e-29; wrong hand 1 in 379; label felt by the left half 1 - 4e-27, by the right half 4e-27; slower by 1.76e-03
+   smooth, tau, swing 1.015: left half on L1 R1 L2 R2 = 9.83e-01, 1.68e-02, 1.51e-25, 2.68e-27; wrong hand 1 in 60; label felt by the left half 1 - 2e-25, by the right half 2e-25; slower by 1.13e-02
+   windows .2 .1, electron, swing 0.071: left half on L1 R1 L2 R2 = 1.00e+00, 7.02e-05, 3.25e-30, 5.31e-34; wrong hand 1 in 14244; label felt by the left half 1 - 3e-30, by the right half 3e-30; slower by 4.68e-05
+   windows .2 .1, muon, swing 0.421: left half on L1 R1 L2 R2 = 9.98e-01, 2.44e-03, 3.90e-27, 2.23e-29; wrong hand 1 in 410; label felt by the left half 1 - 4e-27, by the right half 4e-27; slower by 1.63e-03
+   windows .2 .1, tau, swing 1.078: left half on L1 R1 L2 R2 = 9.85e-01, 1.53e-02, 1.52e-25, 5.61e-27; wrong hand 1 in 65; label felt by the left half 1 - 2e-25, by the right half 2e-25; slower by 1.04e-02
+   windows .15 .05, electron, swing 0.075: left half on L1 R1 L2 R2 = 1.00e+00, 4.96e-05, 1.97e-30, 5.17e-34; wrong hand 1 in 20154; label felt by the left half 1 - 2e-30, by the right half 2e-30; slower by 3.31e-05
+   windows .15 .05, muon, swing 0.441: left half on L1 R1 L2 R2 = 9.98e-01, 1.72e-03, 2.35e-27, 2.16e-29; wrong hand 1 in 581; label felt by the left half 1 - 2e-27, by the right half 2e-27; slower by 1.15e-03
+   windows .15 .05, tau, swing 1.131: left half on L1 R1 L2 R2 = 9.89e-01, 1.08e-02, 9.02e-26, 5.42e-27; wrong hand 1 in 93; label felt by the left half 1 - 1e-25, by the right half 1e-25; slower by 7.23e-03
+
+4. twenty random patterns with the three phases (any real f, turned about the body diagonal): slow-down over share, mean of the three axes, swing 0.1 / 1.0; slow-down at the electron's and at the tau's swing
+   smallest ratio 0.6667, largest at swing 0.1 0.6668 (two thirds is 0.6667); slow-down at swing 1 over that at 0.067: 220 to 222   [10 s]

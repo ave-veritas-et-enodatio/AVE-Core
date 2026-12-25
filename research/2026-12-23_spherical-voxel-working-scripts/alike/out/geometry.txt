@@ -1,0 +1,9 @@
+voxels as events: corners at whole beats, middles at half beats. Nearest to one of them: 24, all at distance 1 (a cube edge, or a beat); next at 1.414214
+   across a square window at the same moment: 6
+   across a six-sided window, half a beat before or after: 16
+   itself a beat before or after: 2
+farthest points from all events, at distance 0.7071: 24 round one voxel
+   the smoothest tie there: size 4.0; phases 0 degrees at 8, 120 degrees at 8, 240 degrees at 8; on the voxels themselves 7e-16
+   of these, 12 lie half a beat before or after in the middle of the voxel's own square windows, 12 at the voxel's own moment in the middle of the square windows between its neighbors
+waves of the pattern: 24 shortest of one length, the net's own symmetry: sum over them of (n.q)^4 / |q|^4 for n along an axis, a face diagonal, a random direction: 3.000000, 3.000000, 3.000000
+twelve even swaps of the four directions carry one plane into 6 of 6 planes, so light's electric (three planes with time) and magnetic side (three without) get one load

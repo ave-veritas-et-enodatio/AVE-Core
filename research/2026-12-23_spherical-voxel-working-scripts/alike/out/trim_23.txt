@@ -1,0 +1,3 @@
+409 waves; a window with bumps of width b inside it, c across it, and a duration d (in beats) that is trimmed so that the electron's half runs at light's speed at its own swing
+   b = 0.2, c = 0.1: d = 0.189714; there electron off by -6e-13, muon +1.9e-07, tau +7.9e-06; one per cent more duration slows by 1.0e-04 x^2   [11 s]
+   b = 0.15, c = 0.2: d = 0.150619; there electron off by -8e-13, muon +4.9e-08, tau +2.1e-06; one per cent more duration slows by 7.7e-05 x^2   [23 s]
