@@ -1703,3 +1703,7 @@ No. With equal speeds 137 is light's stiffness in the electron's own moves. Ligh
 `research/2026-12-25_can-the-boundary-between-voxel-and-gap-carry-thirds-as-a-twist-a-slip-a-corner-or-a-knot-and-does-anything-force-a-three-definitions-and-tests_prereg.md`,
 `research/2026-12-25_whole-units-give-exact-thirds-at-the-corners-of-a-patch-because-a-layer-of-the-four-port-net-hangs-by-three-ports-and-leaves-one-out-while-a-twist-a-slip-a-closed-line-and-the-protons-knot-do-not_result.md`.
 Twelve lines fixed, ten hold, two fail as worded. Whole units give exact thirds at the corners of a patch in one layer of the four-port net. A twist, a slip, a closed line and AVE-Core's proton knot do not. In a fixed net such a patch points somewhere, which rules it out as a proton; a flake that floats free is not worked.
+
+**2026-12-25, 01:08Z, the hard-to-shake boundary put to the test: test note.**
+`research/2026-12-25_the-hard-to-shake-boundary-put-to-the-test-the-two-top-speeds-what-holds-the-voxels-in-place-and-whether-voxel-and-gap-can-be-alike-at-rest-by-their-make-definitions-and-tests_prereg.md`.
+Six lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant.
