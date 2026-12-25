@@ -1,0 +1,152 @@
+{
+ "soft hand": {
+  "8 voxels a side": {
+   "share_with_a_hand_under_one_half": 0.875,
+   "pull_on_right_over_left": 0.5639597215942115,
+   "pull_on_right_over_left_by_squares": 0.33720776954757964
+  },
+  "endless net": {
+   "share_with_a_hand_under_one_half": 0.8217205,
+   "pull_on_right_over_left": 0.5898698620592076,
+   "pull_on_right_over_left_by_squares": 0.37119922970818925
+  }
+ },
+ "twins in step, GeV": {
+  "one family, cut at 2 times their weight": 656.9698986545806,
+  "one family, cut at 3 times their weight": 521.8383298499465,
+  "one family, cut at 5 times their weight": 431.14275058714634,
+  "one family, cut at 10 times their weight": 360.4544217805724
+ },
+ "rings": {
+  "as saved, 4 voxels, node 2": {
+   "least_cost": 1.554972549616373,
+   "cost": {
+    "1000": 1.554972549616373,
+    "1100": 1.7785577283005338,
+    "1110": 1.5549725522664364,
+    "next of the same kind": 2.37452921974894
+   },
+   "ripple_filling": 0.6808388039134904,
+   "ripple_filling_odd": 0.19380859785657026,
+   "ripple_hops": 1.0722852803243508
+  },
+  "as saved, 4 voxels, node 4": {
+   "least_cost": 2.9183855416319453,
+   "cost": {
+    "1000": 3.2729113917663994,
+    "1100": 2.9183855416319453,
+    "1110": 3.272911393382742,
+    "next of the same kind": 4.190229766425196
+   },
+   "ripple_filling": 1.0145490042086922,
+   "ripple_filling_odd": 0.027947898706685008,
+   "ripple_hops": 0.7848786366434225
+  },
+  "as saved, 6 voxels, node 2": {
+   "least_cost": 1.189617733515373,
+   "cost": {
+    "1000": 1.2029573283450539,
+    "1100": 1.189617733515373,
+    "1110": 1.2029572927512682,
+    "next of the same kind": 1.6346319482090834
+   },
+   "ripple_filling": 0.5076275665964051,
+   "ripple_filling_odd": 0.11404696156072618,
+   "ripple_hops": 0.7608384002954326
+  },
+  "as saved, 6 voxels, node 4": {
+   "least_cost": 2.9278605083040894,
+   "cost": {
+    "1000": 3.2395297203342395,
+    "1100": 2.9278605083040894,
+    "1110": 3.2395297142048065,
+    "next of the same kind": 4.518455424400695
+   },
+   "ripple_filling": 0.6778964383298891,
+   "ripple_filling_odd": 0.0170309745519199,
+   "ripple_hops": 0.5129102064721527
+  },
+  "as described, 4 voxels, node 2": {
+   "least_cost": 1.1470399206165371,
+   "cost": {
+    "1000": 1.2880221225734765,
+    "1100": 1.1470399206165371,
+    "1110": 1.2880221182013987,
+    "next of the same kind": 1.969581468521156
+   },
+   "ripple_filling": 0.9026538687888577,
+   "ripple_filling_odd": 0.09671001747078348,
+   "ripple_hops": 0.92763977116864
+  },
+  "as described, 4 voxels, node 4": {
+   "least_cost": 2.9738828714332524,
+   "cost": {
+    "1000": 3.2346079595898125,
+    "1100": 2.9738828714332524,
+    "1110": 3.234607957082275,
+    "next of the same kind": 4.586617321875039
+   },
+   "ripple_filling": 1.0158981984826916,
+   "ripple_filling_odd": 0.024391713860192142,
+   "ripple_hops": 0.7499518962445563
+  },
+  "as described, 6 voxels, node 2": {
+   "least_cost": 0.9306190744984093,
+   "cost": {
+    "1000": 1.067478905031491,
+    "1100": 0.9306190744984093,
+    "1110": 1.0674788942442373,
+    "next of the same kind": 1.4826498438827471
+   },
+   "ripple_filling": 0.5863617584183236,
+   "ripple_filling_odd": 0.08170683318663302,
+   "ripple_hops": 0.7376859003312346
+  },
+  "as described, 6 voxels, node 4": {
+   "least_cost": 2.93104532981981,
+   "cost": {
+    "1000": 3.235279629717816,
+    "1100": 2.93104532981981,
+    "1110": 3.2352796341501318,
+    "next of the same kind": 4.563249998570612
+   },
+   "ripple_filling": 0.6778902183027048,
+   "ripple_filling_odd": 0.016957531418673122,
+   "ripple_hops": 0.5121861861329484
+  }
+ },
+ "partners": {
+  "sets of three in twelfths": 444,
+  "of these all alike": [
+   [
+    2,
+    2,
+    2
+   ]
+  ],
+  "one partner of share +1/2: shares add to": 0.0,
+  "and light's cubes on the labelled waves": 0.0,
+  "three of -1/2 and one of 3/2: shares add to": 0.0,
+  "their cubes": 6.0,
+  "family without a label, wave numbers by charge squared": 0.0
+ },
+ "widest spacing, m": {
+  "section 9HB, 0.13 GeV^2": 5.432643233045716e-32,
+  "section 9DD, 0.11 GeV^2": 5.90590584590964e-32,
+  "0.13 GeV^2 with the growth on the way out": 3.4359052663050767e-32
+ },
+ "sheets of the coat": {
+  "electron, 0.511 MeV": 44.14571443508162,
+  "neutrino, 0.45 eV": 62.100786673423926,
+  "more for the neutrino": 17.955072238342304
+ },
+ "Z": {
+  "left": -0.26878,
+  "right": 0.23122,
+  "ratio": 0.8602574596324131,
+  "share_of_the_right_half": 0.4253015245724954,
+  "ratio_from_the_asymmetry": 0.8584083869286561,
+  "low": 0.8567402259777421,
+  "high": 0.8600788104556759
+ }
+}

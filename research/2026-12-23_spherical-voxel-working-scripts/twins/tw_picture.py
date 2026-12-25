@@ -12,7 +12,7 @@ RAMP = {'step': '#3b2591', '0.9': '#6a4ce2', '0.2': '#a08df0'}
 plt.rcParams.update({'font.family': ['Liberation Sans', 'DejaVu Sans'], 'font.size': 11.5})
 fig = plt.figure(figsize=(14.4, 8.1), dpi=150, facecolor='white')
 bg = fig.add_axes([0, 0, 1, 1]); bg.set_xlim(0, 14.4); bg.set_ylim(0, 8.1); bg.axis('off')
-bg.text(.45, 7.68, 'What hides the electron\u2019s twins? Not the supply that gives it its weight. A label spread over several voxels never makes them', fontsize=15.2, fontweight='bold', color=INK, va='center')
+bg.text(.45, 7.68, 'What hides the electron\u2019s twins? Not the supply that gives it its weight. A spread label makes none only while the push is smooth', fontsize=15.2, fontweight='bold', color=INK, va='center')
 
 # 1. the seam
 bg.text(.45, 7.13, '1.  Hiding them with the supply, one quaternion a voxel', fontsize=13, fontweight='bold', color=INK, va='center')
@@ -37,7 +37,7 @@ for x, y, kind, t in ((2.05, .97, 'step', 'supply in step'), (1.12, .285, '0.9',
 
 # 2. the round
 bg.text(6.75, 7.13, '2.  Not making them: one full round of the weak push', fontsize=13, fontweight='bold', color=INK, va='center')
-bg.text(6.75, 6.82, 'Two left-handed waves go down in both. With the label on the voxel two twins come up.\nWith the label spread none does. (Net of 12 voxels a side.)', fontsize=11.2, color=SOFT, va='top', linespacing=1.4)
+bg.text(6.75, 6.82, 'Two left-handed waves go down in both. With the label on the voxel two twins come up.\nSpread, none does in a push as smooth as this. Rough turns spoil that. (Net of 12 voxels a side.)', fontsize=11.2, color=SOFT, va='top', linespacing=1.4)
 T, D = J('..', 'grip', 'out', 'twist_12.json'), J('out', 'spread_12.json')
 def frame(ax, top, bot, lam, title):
     ax.fill_between(lam, top, .56, color=FILL, lw=0); ax.fill_between(lam, -.56, bot, color=FILL, lw=0)
@@ -83,19 +83,19 @@ for a in (ax, a1, a2):
 
 # 3. the ways that are left
 y0 = 2.98
-bg.text(.45, y0, '3.  Three ways are left, and all of them ask for the whole family: electron, neutrino and three strands of quarks', fontsize=13, fontweight='bold', color=INK, va='center')
+bg.text(.45, y0, '3.  Three ways are left, and all of them ask for partners beside electron and neutrino: in nature, three strands of quarks', fontsize=13, fontweight='bold', color=INK, va='center')
 X = [.45, 4.85, 9.35]
 for x, h in zip(X, ('way', 'what becomes of the twins', 'where it stands')):
     bg.text(x, y0 - .36, h, fontsize=11, color=SOFT, va='center')
 bg.plot([.45, 13.95], [y0 - .54] * 2, color=LINE, lw=1)
 R = [('Hide them: one wave of each of four strands\nends in one voxel', 'They are bound at the voxel\u2019s level', 'Open. Tried since 1986. Nobody has shown it\nin three dimensions'),
      ('Keep the push away from them, on the far side\nof a coat', 'They stay weightless, and the weak push\ndoes not reach them', 'Published in November 2026, tested with the push\nheld still. The inside of the coat has to answer at once'),
-     ('Do not make them: a label read off several voxels\nand not off one', 'There are none. The electron\u2019s right half is\nthe partner its left half needs', 'Published in January 2026 for pushes of light\u2019s kind.\nOne step in three dimensions is a conjecture')]
+     ('Do not make them: a label read off several voxels\nand not off one, and kept exactly', 'There are none, as long as something\nkeeps the label', 'Published in January 2026 for pushes of light\u2019s kind.\nOne step in three dimensions is a conjecture')]
 for i, r in enumerate(R):
     y = y0 - .86 - .6 * i
     if i == 2:
         bg.fill_between([.33, 14.07], y - .285, y + .285, color=FILL, lw=0)
     for j, (x, c) in enumerate(zip(X, r)):
         bg.text(x, y, c, fontsize=11.6, color=INK, va='center', linespacing=1.3, fontweight='bold' if j == 0 else 'normal')
-bg.text(.45, .34, 'Panels 1 and 2 are worked on cubic nets, with the quaternions standing still. Panel 3 is published work, read and not repeated here. In panel 1 a band shows the range of three draws.', fontsize=10.3, color=SOFT, va='center')
+bg.text(.45, .34, 'Panels 1 and 2 are worked on cubic nets, with the quaternions standing still. Panel 3 is published work, read and not repeated here. The band in panel 1: three draws. Wording corrected on 2026-12-25.', fontsize=10.3, color=SOFT, va='center')
 fig.savefig(os.path.join(HERE, 'hidden_or_never_made.png'))

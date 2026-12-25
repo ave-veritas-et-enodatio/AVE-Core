@@ -1,0 +1,225 @@
+{
+"N": 6,
+"states": 432,
+"rest": {
+"below": 216,
+"lowest": 0.6123724356957789,
+"within_a_quarter": 0,
+"within_a_tenth": 0,
+"sea": -141.12011292926377
+},
+"rough": {
+"0.25": [
+{
+"below": 216,
+"lowest": 0.5499322542594578,
+"within_a_quarter": 0,
+"within_a_tenth": 0,
+"sea": -139.91351080179479,
+"label_on_the_voxel_changes_by": 4.218847493575595e-15
+},
+{
+"below": 216,
+"lowest": 0.5483359015445395,
+"within_a_quarter": 0,
+"within_a_tenth": 0,
+"sea": -139.9731016858551,
+"label_on_the_voxel_changes_by": 8.43769498715119e-15
+},
+{
+"below": 216,
+"lowest": 0.5489591318423499,
+"within_a_quarter": 0,
+"within_a_tenth": 0,
+"sea": -140.01112489616912,
+"label_on_the_voxel_changes_by": 7.438494264988549e-15
+}
+],
+"0.5": [
+{
+"below": 216,
+"lowest": 0.4777918745718107,
+"within_a_quarter": 0,
+"within_a_tenth": 0,
+"sea": -136.37993468171754,
+"label_on_the_voxel_changes_by": 3.4416913763379853e-15
+},
+{
+"below": 216,
+"lowest": 0.4755727511142338,
+"within_a_quarter": 0,
+"within_a_tenth": 0,
+"sea": -136.61314371527527,
+"label_on_the_voxel_changes_by": 7.993605777301127e-15
+},
+{
+"below": 216,
+"lowest": 0.47591978225895193,
+"within_a_quarter": 0,
+"within_a_tenth": 0,
+"sea": -136.76024395003986,
+"label_on_the_voxel_changes_by": 7.549516567451064e-15
+}
+],
+"1": [
+{
+"below": 216,
+"lowest": 0.31351133559802563,
+"within_a_quarter": 0,
+"within_a_tenth": 0,
+"sea": -123.56003577520804,
+"label_on_the_voxel_changes_by": 1.0880185641326534e-14
+},
+{
+"below": 216,
+"lowest": 0.31467199458451467,
+"within_a_quarter": 0,
+"within_a_tenth": 0,
+"sea": -124.40532946135774,
+"label_on_the_voxel_changes_by": 4.218847493575595e-15
+},
+{
+"below": 216,
+"lowest": 0.31428571339330225,
+"within_a_quarter": 0,
+"within_a_tenth": 0,
+"sea": -124.91334377275672,
+"label_on_the_voxel_changes_by": 7.771561172376096e-15
+}
+],
+"1.5": [
+{
+"below": 216,
+"lowest": 0.11425300642984523,
+"within_a_quarter": 60,
+"within_a_tenth": 0,
+"sea": -107.14514533740537,
+"label_on_the_voxel_changes_by": 6.439293542825908e-15
+},
+{
+"below": 216,
+"lowest": 0.13506707331325013,
+"within_a_quarter": 52,
+"within_a_tenth": 0,
+"sea": -108.65146466132721,
+"label_on_the_voxel_changes_by": 7.549516567451064e-15
+},
+{
+"below": 216,
+"lowest": 0.13667895518683296,
+"within_a_quarter": 52,
+"within_a_tenth": 0,
+"sea": -109.48675385636616,
+"label_on_the_voxel_changes_by": 4.9960036108132044e-15
+}
+],
+"any": [
+{
+"below": 216,
+"lowest": 0.0035480297218738266,
+"within_a_quarter": 100,
+"within_a_tenth": 34,
+"sea": -99.4448336461999,
+"label_on_the_voxel_changes_by": 6.328271240363392e-15
+},
+{
+"below": 216,
+"lowest": 0.006603136909603976,
+"within_a_quarter": 110,
+"within_a_tenth": 44,
+"sea": -96.16257514274875,
+"label_on_the_voxel_changes_by": 6.439293542825908e-15
+},
+{
+"below": 218,
+"lowest": 0.0018623962565658277,
+"within_a_quarter": 112,
+"within_a_tenth": 44,
+"sea": -95.27967876934846,
+"label_on_the_voxel_changes_by": 3.6637359812630166e-15
+}
+]
+},
+"round": {
+"as in the note": {
+"start": {
+"below": 216,
+"lowest": 0.6123724356957789,
+"within_a_quarter": 0,
+"within_a_tenth": 0,
+"sea": -141.12011292926377
+},
+"end": {
+"below": 218,
+"lowest": 0.22843166940742016,
+"within_a_quarter": 2,
+"within_a_tenth": 0,
+"sea": -138.0103051697143
+}
+},
+"soft 0.1": {
+"start": {
+"below": 216,
+"lowest": 0.6123724356957879,
+"within_a_quarter": 0,
+"within_a_tenth": 0,
+"sea": -156.49989692715195
+},
+"end": {
+"below": 218,
+"lowest": 0.23570501615928213,
+"within_a_quarter": 2,
+"within_a_tenth": 0,
+"sea": -153.47129609658757
+}
+},
+"soft 0.05": {
+"start": {
+"below": 216,
+"lowest": 0.6123724356957901,
+"within_a_quarter": 0,
+"within_a_tenth": 0,
+"sea": -156.97832626940192
+},
+"end": {
+"below": 218,
+"lowest": 0.23580888825451574,
+"within_a_quarter": 2,
+"within_a_tenth": 0,
+"sea": -153.9463907377434
+}
+},
+"soft 0.03": {
+"start": {
+"below": 216,
+"lowest": 0.6123724356957897,
+"within_a_quarter": 0,
+"within_a_tenth": 0,
+"sea": -157.08258808730972
+},
+"end": {
+"below": 218,
+"lowest": 0.2358319113416091,
+"within_a_quarter": 2,
+"within_a_tenth": 0,
+"sea": -154.04989197880948
+}
+},
+"sharp": {
+"start": {
+"below": 216,
+"lowest": 0.003674870929326395,
+"within_a_quarter": 37,
+"within_a_tenth": 16,
+"sea": -185.77659687893856
+},
+"end": {
+"below": 216,
+"lowest": 6.684620040342664e-17,
+"within_a_quarter": 106,
+"within_a_tenth": 66,
+"sea": -172.18003372887318
+}
+}
+}
+}

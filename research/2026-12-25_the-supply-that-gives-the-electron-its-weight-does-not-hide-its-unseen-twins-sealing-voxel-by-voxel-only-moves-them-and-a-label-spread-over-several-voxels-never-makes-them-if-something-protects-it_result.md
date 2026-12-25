@@ -3,6 +3,8 @@
 **Date:** 2026-12-25, 05:07Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of fixed networks with fixed quaternions, the lowest states of one voxel, counts, arithmetic on published figures. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
+**Corrected on 2026-12-25 after an independent check:** `research/2026-12-25_what-an-independent-check-corrects-in-the-four-steps-on-what-an-electron-is_note.md`. Every number below comes back. What does not stand as worded is that with a spread label the twins "never arise", in the title and in sections 1 and 6. None comes up only while the push is smooth. The rest of this note is left as it was, but for the words in its picture.
+
 Prereg-file: `research/2026-12-25_what-could-hide-the-electrons-unseen-twins-sealing-a-face-voxel-by-voxel-the-supply-in-step-and-out-of-step-what-the-strands-counts-forbid-and-a-label-that-is-spread-so-that-no-twin-is-needed-definitions-and-tests_prereg.md`
 Prereg-commit: `3963e2bb6`
 
