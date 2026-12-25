@@ -1,0 +1,8 @@
+{
+ "foam": "face:0.3",
+ "grid": 6,
+ "one_over_strength": 16.704210892249336,
+ "rings": 12,
+ "let_go": 0,
+ "voxels": 1
+}

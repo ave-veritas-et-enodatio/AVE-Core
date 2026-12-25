@@ -1,0 +1,8 @@
+{
+ "foam": "wp:2",
+ "grid": 2,
+ "one_over_strength": 13.73740992697272,
+ "rings": 92,
+ "let_go": 0,
+ "voxels": 8
+}

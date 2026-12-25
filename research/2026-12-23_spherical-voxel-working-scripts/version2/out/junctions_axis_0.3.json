@@ -1,0 +1,8 @@
+{
+ "foam": "axis:0.3",
+ "grid": 6,
+ "one_over_strength": 11.941845175293034,
+ "rings": 12,
+ "let_go": 4,
+ "voxels": 1
+}
