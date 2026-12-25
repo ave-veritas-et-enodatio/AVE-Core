@@ -237,6 +237,7 @@ Without any push of its own, only from the noise of the waves it makes heavy:
 - **The cavity:** one integral for each length, and plain sums over all waves for one to four contacts, for loads for two and four, to 1 part in 10,000.
 - **The push on itself:** the script of section 9HF, and once more with fixed steps by another rule, to 9 digits.
 - **The small grid:** with up to five counts more or less on a voxel, and all its states one by one for up to two, to 12 digits.
+- **Which energy belongs to a voxel** (*added after*): I carry the strengths up to $\hbar c$ over the length of a contact. The usual bookkeeping fits the four-port net at 3.6 times that, to first order (the correction note on section 9HF). With that the needed 0.56 and 0.78 become 0.58 and 0.81, the sizes of the push move by up to 6 per cent and the known strengths by up to 4. No verdict hangs on it.
 - **What it leans on:** no net of this branch carries the weak label on one half only. The four-port and the six-port net are stand-ins in sections 3 and 9.
 - Nobody independent has checked any of it.
 
