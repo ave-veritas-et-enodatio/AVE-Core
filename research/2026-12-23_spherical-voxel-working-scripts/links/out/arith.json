@@ -1,0 +1,27 @@
+{
+ "tag_per_link": {
+  "electron": "-1/2",
+  "red quark": "1/6",
+  "green quark": "1/6",
+  "blue quark": "1/6"
+ },
+ "tag_per_link_family": "0",
+ "charge_per_link": {
+  "electron": "0",
+  "red quark": "0",
+  "green quark": "0",
+  "blue quark": "0"
+ },
+ "hand_per_link_electron_strand_and_family": [
+  "2",
+  "16/3"
+ ],
+ "least_level_GeV": 3930761153.846154,
+ "largest_voxel_m": 5.020070481945217e-26,
+ "level_at_5e-28_m_GeV": 394653960800.0,
+ "grip_at_5e-28_m": 1.2948025378084588e-15,
+ "below_the_limit_by": 100.40140963890434,
+ "weight_from_the_strong_force_micro_eV": 14.443032545386277,
+ "cost_of_a_ring_as_long_as_2_pi_r_and_as_wide_as_its_radius_in_hbar_c_over_r": 430.5112877357383,
+ "the_same_MeV_at_the_electrons_length": 219.99081599611011
+}

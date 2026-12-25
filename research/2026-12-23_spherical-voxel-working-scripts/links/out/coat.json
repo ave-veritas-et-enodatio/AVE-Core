@@ -1,0 +1,150 @@
+{
+ "coats": {
+  "N": 24,
+  "tried": 177,
+  "too_steep": 77,
+  "steepest": 74.91254716738901,
+  "wraps": {
+   "-4": 1,
+   "-3": 2,
+   "-2": 9,
+   "-1": 13,
+   "0": 34,
+   "1": 24,
+   "2": 13,
+   "3": 2,
+   "4": 2
+  },
+  "two_points_differ": 0,
+  "link_is_wraps": 34,
+  "link_is_minus_wraps": 100,
+  "contacts_on_first_lines": [
+   0,
+   502
+  ]
+ },
+ "round": {
+  "8 once round": {
+   "steepest": 62.63319321816796,
+   "wraps_and_link": {
+    "(-1, 1)": 20
+   }
+  },
+  "8 other way about": {
+   "steepest": 62.63319321816796,
+   "wraps_and_link": {
+    "(1, -1)": 20
+   }
+  },
+  "8 folded": {
+   "steepest": 62.63319321816796,
+   "wraps_and_link": {
+    "(0, 0)": 20
+   }
+  },
+  "10 once round": {
+   "steepest": 49.76349749262325,
+   "wraps_and_link": {
+    "(-1, 1)": 20
+   }
+  },
+  "10 other way about": {
+   "steepest": 49.76349749262325,
+   "wraps_and_link": {
+    "(1, -1)": 20
+   }
+  },
+  "10 folded": {
+   "steepest": 49.76349749262325,
+   "wraps_and_link": {
+    "(0, 0)": 20
+   }
+  },
+  "12 once round": {
+   "steepest": 43.55895582289633,
+   "wraps_and_link": {
+    "(-1, 1)": 20
+   }
+  },
+  "12 other way about": {
+   "steepest": 43.55895582289633,
+   "wraps_and_link": {
+    "(1, -1)": 20
+   }
+  },
+  "12 folded": {
+   "steepest": 43.55895582289633,
+   "wraps_and_link": {
+    "(0, 0)": 20
+   }
+  },
+  "16 once round": {
+   "steepest": 33.14203444334039,
+   "wraps_and_link": {
+    "(-1, 1)": 20
+   }
+  },
+  "16 other way about": {
+   "steepest": 33.14203444334039,
+   "wraps_and_link": {
+    "(1, -1)": 20
+   }
+  },
+  "16 folded": {
+   "steepest": 33.14203444334039,
+   "wraps_and_link": {
+    "(0, 0)": 20
+   }
+  },
+  "24 once round": {
+   "steepest": 22.31983972205039,
+   "wraps_and_link": {
+    "(-1, 1)": 20
+   }
+  },
+  "24 other way about": {
+   "steepest": 22.31983972205039,
+   "wraps_and_link": {
+    "(1, -1)": 20
+   }
+  },
+  "24 folded": {
+   "steepest": 22.31983972205039,
+   "wraps_and_link": {
+    "(0, 0)": 20
+   }
+  }
+ },
+ "p_and_q": {
+  "1,1": {
+   "steepest": 13.794411110617588,
+   "wraps_and_link": {
+    "(-1, 1)": 6
+   }
+  },
+  "2,1": {
+   "steepest": 20.121840248069514,
+   "wraps_and_link": {
+    "(-2, 2)": 6
+   }
+  },
+  "2,2": {
+   "steepest": 28.29845455605001,
+   "wraps_and_link": {
+    "(-4, 4)": 6
+   }
+  },
+  "2,3": {
+   "steepest": 40.13956405379055,
+   "wraps_and_link": {
+    "(-6, 6)": 6
+   }
+  },
+  "3,2": {
+   "steepest": 33.054090990515725,
+   "wraps_and_link": {
+    "(-6, 6)": 6
+   }
+  }
+ }
+}
