@@ -1,0 +1,444 @@
+{
+ "states": {
+  "000": {
+   "low_side_floating": 1.1102230246251565e-15,
+   "low_side_with_neutral_wire_is_the_whole_neutral_current_to": 0.0,
+   "shunt_floating": 0.0,
+   "equals_one_phase_to": 2.615186218532131,
+   "shunt_with_neutral_wire": 0.0,
+   "whole_neutral_current_to": 6.304592577375535,
+   "alpha_beta": 0.0,
+   "zero": 0.0
+  },
+  "001": {
+   "low_side_floating": 2.953802320522282,
+   "low_side_with_neutral_wire_is_the_whole_neutral_current_to": 3.681039295045543,
+   "shunt_floating": 2.9538023205222816,
+   "equals_one_phase_to": 0.0,
+   "shunt_with_neutral_wire": 3.6810392950455424,
+   "whole_neutral_current_to": 5.143263834046402,
+   "alpha_beta": 0.6666666666666667,
+   "zero": 0.3333333333333333
+  },
+  "010": {
+   "low_side_floating": 2.6151862185321315,
+   "low_side_with_neutral_wire_is_the_whole_neutral_current_to": 3.240412631206407,
+   "shunt_floating": 2.615186218532131,
+   "equals_one_phase_to": 0.0,
+   "shunt_with_neutral_wire": 3.240412631206407,
+   "whole_neutral_current_to": 5.261175364440753,
+   "alpha_beta": 0.6666666666666667,
+   "zero": 0.3333333333333333
+  },
+  "011": {
+   "low_side_floating": 3.3119415034404565,
+   "low_side_with_neutral_wire_is_the_whole_neutral_current_to": 5.271357330790183,
+   "shunt_floating": 3.3119415034404565,
+   "equals_one_phase_to": 8.881784197001252e-16,
+   "shunt_with_neutral_wire": 5.271357330790182,
+   "whole_neutral_current_to": 3.769112260475189,
+   "alpha_beta": 0.6666666666666666,
+   "zero": 0.6666666666666666
+  },
+  "100": {
+   "low_side_floating": 3.3119415034404565,
+   "low_side_with_neutral_wire_is_the_whole_neutral_current_to": 3.769112260475189,
+   "shunt_floating": 3.3119415034404565,
+   "equals_one_phase_to": 0.0,
+   "shunt_with_neutral_wire": 3.769112260475189,
+   "whole_neutral_current_to": 5.271357330790183,
+   "alpha_beta": 0.6666666666666666,
+   "zero": 0.3333333333333333
+  },
+  "101": {
+   "low_side_floating": 2.615186218532131,
+   "low_side_with_neutral_wire_is_the_whole_neutral_current_to": 5.261175364440753,
+   "shunt_floating": 2.6151862185321315,
+   "equals_one_phase_to": 1.1102230246251565e-15,
+   "shunt_with_neutral_wire": 5.261175364440753,
+   "whole_neutral_current_to": 3.240412631206407,
+   "alpha_beta": 0.6666666666666667,
+   "zero": 0.6666666666666666
+  },
+  "110": {
+   "low_side_floating": 2.9538023205222816,
+   "low_side_with_neutral_wire_is_the_whole_neutral_current_to": 5.143263834046402,
+   "shunt_floating": 2.953802320522282,
+   "equals_one_phase_to": 1.1102230246251565e-15,
+   "shunt_with_neutral_wire": 5.143263834046402,
+   "whole_neutral_current_to": 3.681039295045543,
+   "alpha_beta": 0.6666666666666667,
+   "zero": 0.6666666666666666
+  },
+  "111": {
+   "low_side_floating": 0.0,
+   "low_side_with_neutral_wire_is_the_whole_neutral_current_to": 6.304592577375535,
+   "shunt_floating": 1.1102230246251565e-15,
+   "equals_one_phase_to": 2.6151862185321306,
+   "shunt_with_neutral_wire": 6.304592577375535,
+   "whole_neutral_current_to": 0.0,
+   "alpha_beta": 0.0,
+   "zero": 1.0
+  }
+ },
+ "told_apart": {
+  "by_alpha_beta": 7,
+  "by_zero": 4,
+  "by_both": 8
+ },
+ "chart": {
+  "out_from_the_middle_by_speed": {
+   "0.0": [
+    0.9999996837723003,
+    1.0
+   ],
+   "0.5": [
+    0.5773502691896256,
+    0.5773502691896257
+   ],
+   "0.9": [
+    0.22941573387056174,
+    0.22941573387056174
+   ],
+   "0.999999": [
+    0.0007071069579773863,
+    0.0007071069579734758
+   ]
+  },
+  "under_its_own_beat": {
+   "0.1": 0.9999999999999997,
+   "0.5": 0.9999999999999998,
+   "0.99": 1.0
+  },
+  "one_voxel": 1.8127235559516901e-19,
+  "d_and_q_apart_MeV": 1.0219979013835063
+ },
+ "echo": {
+  "tie_a_voxel": 1.8127235559516901e-19,
+  "over_N_ties": [
+   [
+    1.01,
+    0.031104877758314785,
+    0.9995133575691719
+   ],
+   [
+    2,
+    0.015707963267948967,
+    0.9997533329206202
+   ],
+   [
+    10,
+    0.0031415926535897933,
+    0.9998322271277469
+   ],
+   [
+    100.0,
+    0.00031415926535897936,
+    0.9998354818345927
+   ],
+   [
+    10000.0,
+    3.1415926535897933e-06,
+    0.9998355147072613
+   ]
+  ],
+  "turned": [
+   [
+    0.0,
+    -0.0
+   ],
+   [
+    0.39269908169872414,
+    -0.7853981633974508
+   ],
+   [
+    0.7853981633974483,
+    -1.5707963267948966
+   ],
+   [
+    1.1780972450961724,
+    -2.3561944901923466
+   ],
+   [
+    1.5707963267948966,
+    -3.1415926535897913
+   ],
+   [
+    1.9634954084936207,
+    2.356194490192342
+   ],
+   [
+    2.356194490192345,
+    1.5707963267948986
+   ],
+   [
+    2.748893571891069,
+    0.7853981633974497
+   ],
+   [
+    3.141592653589793,
+    -1.9889804219504083e-15
+   ]
+  ],
+  "drive": [
+   {
+    "Ld": 1,
+    "Lq": 2,
+    "ratio": 0.33333333333333337,
+    "said": 0.3333333333333333,
+    "phase": -0.5999999999999999,
+    "said_phase": 0.6,
+    "half_turn": 1.2412670766236366e-16
+   },
+   {
+    "Ld": 1,
+    "Lq": 1.1,
+    "ratio": 0.0476190476190476,
+    "said": 0.04761904761904766,
+    "phase": -2.3999999999999995,
+    "said_phase": 2.4,
+    "half_turn": 3.471140604459642e-18
+   },
+   {
+    "Ld": 3,
+    "Lq": 0.5,
+    "ratio": 0.7142857142857144,
+    "said": 0.7142857142857143,
+    "phase": 2.2831853071795862,
+    "said_phase": -2.2831853071795867,
+    "half_turn": 2.42434975903054e-19
+   }
+  ]
+ },
+ "neutral": {
+  "charges_on_a_voxels_walls_in_a_wave": {
+   "Kelvin": {
+    "plain_solver": 1.903496822331027e-15,
+    "by_singular_vectors": 7.264329320467944e-16,
+    "voltages_round_a_seam_from_potentials": 7.447602459741819e-16
+   },
+   "Weaire and Phelan": {
+    "plain_solver": 2.4066686003295774e-15,
+    "by_singular_vectors": 7.889533823420744e-15,
+    "voltages_round_a_seam_from_potentials": 1.1205628874621032e-15
+   },
+   "without order 1": {
+    "plain_solver": 3.246328609784608e-12,
+    "by_singular_vectors": 1.017463421946866e-14,
+    "voltages_round_a_seam_from_potentials": 1.837746106097754e-15
+   },
+   "without order 2": {
+    "plain_solver": 3.637041404019794e-13,
+    "by_singular_vectors": 8.056854331381258e-15,
+    "voltages_round_a_seam_from_potentials": 2.277987190955421e-15
+   },
+   "without order 3": {
+    "plain_solver": 2.9668951797315388e-12,
+    "by_singular_vectors": 1.0728185245537574e-14,
+    "voltages_round_a_seam_from_potentials": 1.8906416838689214e-15
+   }
+  },
+  "offsets": {
+   "Kelvin": {
+    "even_field": {
+     "area over distance": {
+      "alone_rms": 0.0,
+      "together_rms": 0.0,
+      "alone_most": 0.0
+     },
+     "area alone": {
+      "alone_rms": 0.0,
+      "together_rms": 0.0,
+      "alone_most": 0.0
+     }
+    },
+    "random_signs_rms": null
+   },
+   "Weaire and Phelan": {
+    "even_field": {
+     "area over distance": {
+      "alone_rms": 2.3781221034488557e-17,
+      "together_rms": 2.0894422071932938e-17,
+      "alone_most": 5.573653073182373e-17
+     },
+     "area alone": {
+      "alone_rms": 2.5808497827249215e-17,
+      "together_rms": 2.3588931514188328e-17,
+      "alone_most": 7.766009420775752e-17
+     }
+    },
+    "random_signs_rms": 0.4068998056891183
+   },
+   "without order 1": {
+    "even_field": {
+     "area over distance": {
+      "alone_rms": 6.047785345000594e-17,
+      "together_rms": 6.736939385200875e-17,
+      "alone_most": 2.386687703155405e-16
+     },
+     "area alone": {
+      "alone_rms": 0.09697113849914853,
+      "together_rms": 0.09984580526486046,
+      "alone_most": 0.2812561804847168
+     }
+    },
+    "random_signs_rms": 0.44784554071647276
+   },
+   "without order 2": {
+    "even_field": {
+     "area over distance": {
+      "alone_rms": 1.3877486406328432e-16,
+      "together_rms": 1.5265535586895363e-16,
+      "alone_most": 9.181396888325786e-16
+     },
+     "area alone": {
+      "alone_rms": 0.08885187429521459,
+      "together_rms": 0.09154293363901697,
+      "alone_most": 0.24096947707272273
+     }
+    },
+    "random_signs_rms": 0.434491762026011
+   },
+   "without order 3": {
+    "even_field": {
+     "area over distance": {
+      "alone_rms": 7.717154926532915e-17,
+      "together_rms": 9.256162173801325e-17,
+      "alone_most": 2.5637232396165946e-16
+     },
+     "area alone": {
+      "alone_rms": 0.09561831081342703,
+      "together_rms": 0.10469285583289391,
+      "alone_most": 0.2809740138449062
+     }
+    },
+    "random_signs_rms": 0.44709650988148253
+   }
+  },
+  "random_signs_rms_on_Kelvins": 0.29439202887759497,
+  "neighbours_of_a_plus_voxel_in_an_ordered_sponge": -0.6000000000000002,
+  "at_rest_off_by": 2.1649348980190553e-15,
+  "one_charge_neighbours_held_V": 5.471281045435148e+22,
+  "one_charge_neighbours_follow_V": 7.349160613432116e+22,
+  "share_of_large_walls": 0.800000000000001,
+  "weight_large_over_small": 3.0000000000000107,
+  "area_large_over_small": 2.5980762113533165,
+  "block_of_ten": {
+   "walls_that_see_it": 102,
+   "walls_inside": 19
+  },
+  "bend_at_an_electron_length": 3.285966686194339e-38
+ },
+ "return": {
+  "Kelvin, 54 voxels": {
+   "average": 0.1402116402116402,
+   "rule": 0.1402116402116402,
+   "range": [
+    0.06828110161443474,
+    0.19415954415954448
+   ],
+   "large": 0.19415954415954417,
+   "small": 0.06828110161443494
+  },
+  "Kelvin, 128 voxels": {
+   "average": 0.14174096148198173,
+   "rule": 0.14174107142857142,
+   "range": [
+    0.06936332928498368,
+    0.19606483196034036
+   ],
+   "large": 0.19601605636360803,
+   "small": 0.06937416830647992
+  },
+  "without order 1": {
+   "average": 0.1270358306188925,
+   "rule": 0.1270358306188925,
+   "range": [
+    1.7766074144665507e-08,
+    0.8027896226261045
+   ],
+   "large": null,
+   "small": null
+  },
+  "without order 2": {
+   "average": 0.12580645161290321,
+   "rule": 0.12580645161290321,
+   "range": [
+    1.9207353294030355e-06,
+    0.7156255331843914
+   ],
+   "large": null,
+   "small": null
+  },
+  "without order 3": {
+   "average": 0.12225705329153605,
+   "rule": 0.12225705329153605,
+   "range": [
+    9.496802426445345e-07,
+    0.7723646833847148
+   ],
+   "large": null,
+   "small": null
+  },
+  "Kelvin, endless": {
+   "by_grid": {
+    "24": [
+     0.19743290472815403,
+     0.07008946036246173,
+     1.0000000000000013
+    ],
+    "48": [
+     0.19743288569450929,
+     0.07008948574065711,
+     1.0000000000000084
+    ]
+   }
+  }
+ },
+ "loop": {
+  "poles_off_the_axis_by": 4.628425930771443e-16,
+  "gain_at_its_beat": 1.0,
+  "phase_margin_deg": 0.0
+ },
+ "lag": {
+  "growth": [
+   [
+    0.001,
+    0.0004999996666670041,
+    0.0005
+   ],
+   [
+    0.01,
+    0.004999666700412605,
+    0.005
+   ],
+   [
+    0.1,
+    0.049670001562510384,
+    0.05
+   ]
+  ],
+  "beat_rad_per_s": 5.674463921303522e+30,
+  "time_on_the_way_s": 995305299275.458,
+  "tau_for_one_e_fold_s": 6.240566294544523e-74,
+  "shortest_waves_e_fold_s": 1.3416895893324147e-07,
+  "swings_without_loss_Q": 2.8239120057103954e+42,
+  "over_time_across_a_voxel": 2.672678155362078e-34
+ },
+ "expansion": {
+  "67.4": {
+   "rate_per_s": 6.552855723256507e-18,
+   "e_fold_Gyr": 4.835767664098857,
+   "per_swing_of_a_large_wall": 3.028106546183044e-57
+  },
+  "73.0": {
+   "rate_per_s": 7.097306643883159e-18,
+   "e_fold_Gyr": 4.464804665209083,
+   "per_swing_of_a_large_wall": 3.2796999684178364e-57
+  }
+ },
+ "bias": {
+  "damping_ratio": 1.637380191693291e-05,
+  "swings_to_one_over_e_of_the_energy": 4860.048506123243
+ }
+}

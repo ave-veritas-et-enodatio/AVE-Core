@@ -8,6 +8,7 @@ import ci_draw
 import ci_foam
 sys.path.insert(0, str(Path(__file__).parent.parent / 'version2'))
 import v2_draw
+import v2_control_draw
 
 HERE = Path(__file__).parent
 J = {n: json.loads((HERE / 'out' / f'{n}.json').read_text()) for n in ('light', 'tank', 'electron', 'box', 'rest', 'check', 'pace')}
@@ -77,8 +78,8 @@ typed = [
     ('About what one section holds in band', 1, max(r[3] for r in light1), .08), ('174 GeV', 174, parts['bias']['level_GeV'], 1e-3),
 ]
 # version 2, a foam of voxels: numbers of version2/out/*.json
-V = {n: json.loads((HERE.parent / 'version2' / 'out' / f'{n}.json').read_text()) for n in ('parts', 'bearing', 'marks')}
-vp, vb, vm = V['parts']['parts'], V['bearing'], V['marks']
+V = {n: json.loads((HERE.parent / 'version2' / 'out' / f'{n}.json').read_text()) for n in ('parts', 'bearing', 'marks', 'control')}
+vp, vb, vm, vc = V['parts']['parts'], V['bearing'], V['marks'], V['control']
 cd, unit = vp['c_over_d_Hz'], vp['hbar_c_over_d_J']
 span = [r[k] for r in V['parts']['range'].values() for k in ('lumps_1_per_cent_c_over_d',)]
 ends = [e for n, r in V['parts']['range'].items() if n != 'oblique' for e in r['end_c_over_d']]
@@ -100,6 +101,17 @@ typed += [
     ('1.1 MJ a voxel', 1.146e6, V['parts']['all_waves_c_over_d']['noise_light_hbar_c_over_d'] * unit, 2e-3), ('1.4 to 2.2 GJ a voxel', 1.389e9, vb['store']['per_voxel_hbar_c_over_d']['Kelvin'][0] * unit, 2e-3),
     ('1.4 to 2.2 GJ a voxel', 2.161e9, vb['store']['per_voxel_hbar_c_over_d']['Kelvin'][1] * unit, 2e-3), ('at least a third of the ways', .37, min(trade), .01), ('only three in four do', .77, min(runs), .05),
 ]
+# the control view: numbers of version2/out/control.json
+even = [r['even_field']['area alone'] for n, r in vc['neutral']['offsets'].items() if 'without' in n]
+back = vc['return']['Kelvin, endless']['by_grid']['48']
+typed += [
+    ('6 × 10⁻⁷⁴ s', 6.2e-74, vc['lag']['tau_for_one_e_fold_s'], .01), ('under 3 parts in 10³⁴', 2.7e-34, vc['lag']['over_time_across_a_voxel'], .015), ('light of 3.7 PeV would have grown almost', 3.735e15, J['pace']['energies_eV']['cygnus_x3_light'], 1e-6),
+    ('5.5 × 10²² V', 5.47e22, vc['neutral']['one_charge_neighbours_held_V'], 1e-3), ('exactly one seventh', 1 / 7, (4 * back[0] + 3 * back[1]) / 7, 1e-9), ('it is 20%, for a small one 7%', .1974, back[0], 1e-3),
+    ('it is 20%, for a small one 7%', .0701, back[1], 1e-3), ('1.022 MeV apart', 1.022, vc['chart']['d_and_q_apart_MeV'], 1e-4), ('1.8 × 10⁻¹⁹ of it a voxel', 1.813e-19, vc['chart']['one_voxel'], 1e-3),
+    ('it is 0.58 of the way out', .577, vc['chart']['out_from_the_middle_by_speed']['0.5'][0], 2e-3), ('about 4,900 swings', 4860, vc['bias']['swings_to_one_over_e_of_the_energy'], 1e-3),
+    ('by about 10% of the spacing', .0976, sum(r['together_rms'] + r['alone_rms'] for r in even) / 2 / len(even), .02), ('up to 10.5% of the spacing', .105, max(r['together_rms'] for r in even), 5e-3),
+    ('Equal, to 4 parts in 10²⁰', 3.74e-20, J['pace']['long_waves_alone']['3.735 PeV']['light_may_lead_by'], 2e-3), ('stiff by about 375 dB', -375, vm['tie']['dB'], 1e-3), ('174 GeV</td><td>Measured, put in', 174, parts['bias']['level_GeV'], 1e-3),
+]
 src = (HERE / 'ci_page.src.html').read_text()
 for words, said, found, tol in typed:
     assert words in src, words
@@ -119,6 +131,14 @@ v2alt = ('A patch of foam as a circuit. Every voxel is a node joined to its wall
          '1 arrows that push a wall open and pull it shut, 2 two halves running both ways along one wall, 3 three strokes across a wire for three phases, 4 a rotor that turns by half a turn, 5 arrows up for gravity')
 for key, narrow in (('FOAM', False), ('FOAM1', True)):
     fill[key] = v2_draw.foam_circuit(narrow)[0].svg('', f'class="{"small" if narrow else "big"}" role="img" aria-label="{v2alt}"')
+
+ctlalt = ('Version 2 as a control diagram. The electron is a ring of two halves joined by two ties. Light is a ring of two integrators, one for a wall’s charge and one for a seam’s flux, with the pair clamp as a limiter. '
+          'Three outer loops below would set the parts: the level of 174 GeV and the balance of plus and minus set the tie, the gap of every wall sets C and L. In all three the controller is a red question mark, and the gap’s sensor too')
+for key, narrow in (('CTL', False), ('CTL1', True)):
+    fill[key] = v2_control_draw.cascade(narrow).svg('', f'class="{"small" if narrow else "big"}" role="img" aria-label="{ctlalt}"')
+nalt = ('A node V held by six capacitors to six neighbors', 'Three coils, red, green and blue, that meet in one point with no wire leading away', 'A red arrow hops from one voxel through a wall to the next, and blue arrows lead back through that wall and through the voxels around')
+for n, q in enumerate(v2_control_draw.neutrals()):
+    fill[f'N{n+1}'] = q.svg('', f'role="img" aria-label="{nalt[n]}"')
 
 cv = J['check']['curves']
 rows = [  # name, from, to, what the dot says, met by a measurement, color
