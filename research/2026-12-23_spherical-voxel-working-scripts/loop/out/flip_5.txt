@@ -1,0 +1,8 @@
+sponge K1, 16 voxels, 10^3 points, cut-off about 14 beats, mean square of the pattern 0.298
+     1 depths: the voxel's own minus from +1 to -1: +0.6: waves +0.65, holding -0.68, sum -0.029; +0.2: waves +0.50, holding -0.61, sum -0.119; -0.2: waves -0.47, holding +0.20, sum -0.270; -0.6: waves -2.25, holding +1.77, sum -0.480; -1.0: waves -4.84, holding +4.09, sum -0.746 beats   [46 s]
+     3 depths: the voxel's own minus from +1 to -1: +0.6: waves +5.83, holding -6.04, sum -0.217; +0.2: waves +4.46, holding -5.44, sum -0.985; -0.2: waves -4.17, holding +1.80, sum -2.363; -0.6: waves -19.94, holding +15.69, sum -4.247; -1.0: waves -42.62, holding +36.22, sum -6.395 beats   [44 s]
+     6 depths: the voxel's own minus from +1 to -1: +0.6: waves +22.63, holding -23.02, sum -0.383; +0.2: waves +17.69, holding -20.73, sum -3.036; -0.2: waves -15.69, holding +6.87, sum -8.822; -0.6: waves -76.18, holding +59.77, sum -16.410; -1.0: waves -161.01, holding +137.99, sum -23.026 beats   [50 s]
+
+real	2m20.755s
+user	8m37.048s
+sys	0m3.997s

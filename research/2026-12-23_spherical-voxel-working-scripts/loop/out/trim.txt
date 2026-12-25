@@ -1,0 +1,4 @@
+sponge G, 2 depths: 5 % offset, walls moved by -0.0166795 s: weight 9.2e-06 beats
+sponge G, 6 depths: 5 % offset, walls moved by -0.0103718 s: weight 7.9e-05 beats
+sponge D, 6 depths: 5 % offset, walls moved by -0.0073410 s: weight 7.4e-11 beats
+real	2m47.454s

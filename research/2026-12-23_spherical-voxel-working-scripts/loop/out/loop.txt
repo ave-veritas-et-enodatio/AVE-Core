@@ -1,0 +1,46 @@
+/home/user/ave-core/research/2026-12-23_spherical-voxel-working-scripts/loop/loop.py:34: RuntimeWarning: divide by zero encountered in scalar divide
+  f = z + k * np.exp(-z); z = z - f / (1 - k * np.exp(-z))
+/home/user/ave-core/research/2026-12-23_spherical-voxel-working-scripts/loop/loop.py:34: RuntimeWarning: invalid value encountered in scalar divide
+  f = z + k * np.exp(-z); z = z - f / (1 - k * np.exp(-z))
+/home/user/ave-core/research/2026-12-23_spherical-voxel-working-scripts/loop/loop.py:36: RuntimeWarning: overflow encountered in exp
+  if np.isfinite(z.real) and abs(z + k * np.exp(-z)) < 1e-9: best = max(best, z.real)
+/home/user/ave-core/research/2026-12-23_spherical-voxel-working-scripts/loop/loop.py:36: RuntimeWarning: invalid value encountered in scalar multiply
+  if np.isfinite(z.real) and abs(z + k * np.exp(-z)) < 1e-9: best = max(best, z.real)
+voxels 3.5e-29 m apart: a beat in GeV and in s; electron in beats; imbalance asked for (step before); dB against a full-size push; 174 GeV in beats; dB from there 
+     [5637913725714.286, 1.1674743331935321e-37, 9.063617764659211e-17, [3e-17, 9.1e-17], [320.8191721535781, 330.45757490560675], 3.0880926610479874e-11, [110.61297861883443, 120.25138137086304]]
+voxels 1e-31 m apart: a beat in GeV and in s; electron in beats; imbalance asked for (step before); dB against a full-size push; 174 GeV in beats; dB from there 
+     [1973269803999999.8, 3.335640951981521e-40, 2.589605075616918e-19, [9e-20, 2.6e-19], [371.70053304058365, 380.9151498112135], 8.823121888708536e-14, [110.61297861883443, 119.82759538946428]]
+P with one beat of dead time: gain, error after 400 beats, least that is ever left when it settles 
+     [[0.5, 0.6666666666666666, 0.6666666666666666], [0.9, 0.5263157894736838, 0.5263157894736842], [0.99, 0.4934921842838971, 0.5025125628140703], [1.01, -26.131401596166455, 0.49751243781094534], [1.5, -1.0928576925920396e+70, 0.4]]
+I with one beat of dead time: strength k, slowest fading (real part of the rightmost root), beats for 16 powers of ten 
+     [[0.1, np.float64(-0.11183255915896298), np.float64(329.4332327273048)], [0.2, np.float64(-0.25917110181907377), np.float64(142.15073065369583)], [0.36787944117144233, np.float64(-0.9999999891560348), np.float64(36.84136188741118)], [0.6, np.float64(-0.670288277483285), np.float64(54.9634578516457)], [1.0, np.float64(-0.3181315052047641), np.float64(115.80544801493942)], [1.5, np.float64(-0.03278373591557253), np.float64(1123.7694685798394)], [1.6, np.float64(0.013113669474158015), None]]
+integrator without loss, 2,000 draws: least growth over the smaller of ki/K and ki^(1/3) 
+     0.3419343808060552
+loss at which it stops growing, over ki/K, 300 draws: least and largest 
+     [0.999999999867463, 1.000000000072721]
+1,000 networks without loss or supply: all shift the way they are pushed; least shift over that of the stiffest way in the network (1 is the bound) 
+     [True, np.float64(1.0003776625105025)]
+a part that slides for nothing, constant offset 0.3: where the sum ends if the reading's energy is least at balance, and if it is greatest 
+     [1.2212453270876722e-15, np.float64(1.0204081632653061)]
+pairs: sum over free waves over the standard formula, at 1 and 5 beats 
+     [np.float64(1.0001999999999998), np.float64(1.0002000000000002)]
+swings until the energy has fallen by e: sponge's room, rate in beats, stiffness, mu, swings 
+     [['D', 1.0, 10.0, 1.0, 25.980774227071965], ['D', 1.0, 10.0, 3.0, 2.886752691896885], ['D', 1.0, 200.0, 1.0, 519.6154845414393], ['D', 1.0, 200.0, 3.0, 57.735053837937706], ['D', 5.0, 10.0, 1.0, 1.0392309690828785], ['D', 5.0, 10.0, 3.0, 0.11547010767587539], ['D', 5.0, 200.0, 1.0, 20.78461938165757], ['D', 5.0, 200.0, 3.0, 2.3094021535175084], ['K1, K2, G', 1.0, 10.0, 1.0, 51.96154845414393], ['K1, K2, G', 1.0, 10.0, 3.0, 5.77350538379377], ['K1, K2, G', 1.0, 200.0, 1.0, 1039.2309690828786], ['K1, K2, G', 1.0, 200.0, 3.0, 115.47010767587541], ['K1, K2, G', 5.0, 10.0, 1.0, 2.078461938165757], ['K1, K2, G', 5.0, 10.0, 3.0, 0.23094021535175077], ['K1, K2, G', 5.0, 200.0, 1.0, 41.56923876331514], ['K1, K2, G', 5.0, 200.0, 3.0, 4.618804307035017]]
+least and most of these 
+     [0.11547010767587539, 1039.2309690828786]
+twice an electron's rate, in GeV and in beats at 3.5e-29 m 
+     [0.0010219979, 1.8127235529318423e-16]
+rails of 1 and 12 beats that carry the weak label, voxels 3.5e-29 m: W's weight in GeV, over the measured one 
+     [[2602551439396.433, 32382447994.95868], [31230617272757.2, 388589375939.50415]]
+to stop at 174 GeV by its own saturation the loop's gain must be one within (x^2), 3.5e-29 m; and the reach that is missing beyond 1e8 GeV 
+     [9.53631628321844e-22, 56379.13725714286]
+rails of 1 and 12 beats that carry the weak label, voxels 1e-31 m: W's weight in GeV, over the measured one 
+     [[910893003788751.5, 11333856798235.535], [1.0930716045465016e+16, 136006281578826.42]]
+to stop at 174 GeV by its own saturation the loop's gain must be one within (x^2), 1e-31 m; and the reach that is missing beyond 1e8 GeV 
+     [7.784747986300769e-27, 19732698.04]
+share of 174.1 GeV: weight over bias 
+     {'top': 0.9911891742866331, 'bottom': 0.024025869595184483, 'tau': 0.010206141157009602, 'charm': 0.0073117217295409626, 'muon': 0.0006068694573358452, 'strange': 0.0005370353352019482, 'down': 2.6995359095712907e-05, 'up': 1.2406377797178696e-05, 'electron': 2.9350213091026053e-06}
+
+real	0m1.988s
+user	0m0.823s
+sys	0m0.016s

@@ -1,0 +1,4 @@
+sponge D, 3 depths: offset +0.1 and -0.1 beats: -0.126626, -0.126626; +0.5 and -0.5: -3.161973, -3.161973 beats a voxel; differ by 9e-13
+sponge K1, 3 depths: offset +0.1 and -0.1 beats: -0.103529, -0.103529; +0.5 and -0.5: -2.587149, -2.587149 beats a voxel; differ by 2e-12
+sponge K2, 3 depths: offset +0.1 and -0.1 beats: -0.062532, -0.062532; +0.5 and -0.5: -1.561822, -1.561822 beats a voxel; differ by 0e+00
+sponge G, 3 depths: offset +0.1 and -0.1 beats: -0.037890, -0.037890; +0.5 and -0.5: -0.946635, -0.946635 beats a voxel; differ by 2e-13

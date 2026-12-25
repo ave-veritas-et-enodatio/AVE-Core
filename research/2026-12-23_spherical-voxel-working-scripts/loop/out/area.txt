@@ -1,0 +1,12 @@
+sponge D: area of unlike walls 3.450 s^2 a voxel; walls moved by 0.04, 0.08, 0.12, 0.16, 0.20 s: -1.69 %, -7.46 %, -17.07 %, -30.48 %, -45.73 % (give or take 0.10); the two senses differ by at most 0.4 %
+          bend -39.66 a voxel; for smooth walls 2 pi x Euler number / voxels = -31.42. An imbalance x of room is a move of x / 4.48 s, so the tension's energy goes as -0.57 x^2 of the walls' own energy
+sponge K1: area of unlike walls 1.727 s^2 a voxel; walls moved by 0.04, 0.08, 0.12, 0.16, 0.20 s: -1.74 %, -7.43 %, -17.07 %, -30.62 %, -45.75 % (give or take 0.10); the two senses differ by at most 0.3 %
+          bend -19.87 a voxel; for smooth walls 2 pi x Euler number / voxels = -12.57. An imbalance x of room is a move of x / 4.49 s, so the tension's energy goes as -0.57 x^2 of the walls' own energy
+sponge K2: area of unlike walls 1.364 s^2 a voxel; walls moved by 0.04, 0.08, 0.12, 0.16, 0.20 s: -0.85 %, -3.89 %, -9.04 %, -16.18 %, -25.26 % (give or take 0.11); the two senses differ by at most 0.2 %
+          bend -8.65 a voxel; for smooth walls 2 pi x Euler number / voxels = -6.28. An imbalance x of room is a move of x / 3.54 s, so the tension's energy goes as -0.51 x^2 of the walls' own energy
+sponge G: area of unlike walls 1.074 s^2 a voxel; walls moved by 0.04, 0.08, 0.12, 0.16, 0.20 s: -0.44 %, -2.00 %, -5.08 %, -8.83 %, -13.26 % (give or take 0.12); the two senses differ by at most 0.4 %
+          bend -3.61 a voxel; for smooth walls 2 pi x Euler number / voxels = -3.14. An imbalance x of room is a move of x / 2.79 s, so the tension's energy goes as -0.43 x^2 of the walls' own energy
+
+real	0m28.183s
+user	0m34.426s
+sys	0m0.534s

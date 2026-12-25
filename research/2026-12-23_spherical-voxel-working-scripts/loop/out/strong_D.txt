@@ -1,0 +1,2 @@
+sponge D, grid 35^3, step 0.0416 s
+    12 depths across (0.50 depths a step): f = 0.07073, f x depths^2 = 10.18; walls moved by the lean (1.073 offset/M0^2) instead: 0.07338, ratio 1.038; weight per shift of the walls 9.848 beats per s   [109 s]

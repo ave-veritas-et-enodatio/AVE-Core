@@ -1,0 +1,13 @@
+sponge D, grid 7^3, cut-off about 15 beats
+   0.5 depths across: offset of 5 %: -0.0082 and -0.0082 (even to 9e-13); second derivative -26.151 a beat; slope in the strength -3.63; gain of the loop for a uniform offset if the filled waves hold the rails up: 1.246
+        walls moved to an imbalance of +0.092: -0.0045, back -0.0045, that is -0.53 x^2; per x^2 as an offset x M0: -3.27; one sign everywhere lies -0.22 from the sponge   [18 s]
+     1 depths across: offset of 5 %: -0.0326 and -0.0326 (even to 9e-13); second derivative -26.059 a beat; slope in the strength -7.24; gain of the loop for a uniform offset if the filled waves hold the rails up: 1.243
+        walls moved to an imbalance of +0.092: -0.0179, back -0.0179, that is -2.11 x^2; per x^2 as an offset x M0: -13.03; one sign everywhere lies -0.89 from the sponge   [36 s]
+     2 depths across: offset of 5 %: -0.1285 and -0.1285 (even to 2e-12); second derivative -25.709 a beat; slope in the strength -14.38; gain of the loop for a uniform offset if the filled waves hold the rails up: 1.236
+        walls moved to an imbalance of +0.092: -0.0717, back -0.0717, that is -8.42 x^2; per x^2 as an offset x M0: -51.42; one sign everywhere lies -3.52 from the sponge   [45 s]
+     3 depths across: offset of 5 %: -0.2833 and -0.2833 (even to 0e+00); second derivative -25.186 a beat; slope in the strength -21.31; gain of the loop for a uniform offset if the filled waves hold the rails up: 1.225
+        walls moved to an imbalance of +0.092: -0.1611, back -0.1611, that is -18.91 x^2; per x^2 as an offset x M0: -113.34; one sign everywhere lies -7.85 from the sponge   [55 s]
+     6 depths across: offset of 5 %: -1.0402 and -1.0402 (even to 0e+00); second derivative -23.115 a beat; slope in the strength -40.41; gain of the loop for a uniform offset if the filled waves hold the rails up: 1.186
+        walls moved to an imbalance of +0.092: -0.6444, back -0.6444, that is -75.65 x^2; per x^2 as an offset x M0: -416.07; one sign everywhere lies -30.78 from the sponge   [72 s]
+    12 depths across: offset of 5 %: -3.3983 and -3.3983 (even to 2e-12); second derivative -18.879 a beat; slope in the strength -70.36; gain of the loop for a uniform offset if the filled waves hold the rails up: 1.113
+        walls moved to an imbalance of +0.092: -2.4707, back -2.4707, that is -290.05 x^2; per x^2 as an offset x M0: -1359.32; one sign everywhere lies -119.80 from the sponge   [86 s]

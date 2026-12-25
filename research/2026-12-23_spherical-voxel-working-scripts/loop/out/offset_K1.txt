@@ -1,0 +1,25 @@
+sponge K1, grid 17^3, step 0.0679 s, walls 0.102 s wide
+   0.5 depths across: four at rest within 8e-18; offset gives f = 0.9886 (1 % of M0), 0.9886 (5 %), not straight by 0.00 %, minus the offset gives -1.0000 times, four alike to 5e-17; f x depths^2 = 0.25
+        the wave on a wall leans 1.000 offset/M0^2 to the weaker side; all walls moved by that much instead: weight 8.5007 of the offset, ratio 8.599
+        5 % offset trimmed away by moving the walls -0.01100 s: weight -8.4e-10 beats, plus has 0.4751 of the room, average of the bias +0.0001 = +0.0002 M0
+        rooms unequal by 0.0889: weight 0.04411; the same with the average brought to nought by an offset: +0.00015, +0.33 % left   [5 s]
+     1 depths across: four at rest within 2e-17; offset gives f = 0.9558 (1 % of M0), 0.9558 (5 %), not straight by 0.00 %, minus the offset gives -1.0000 times, four alike to 3e-17; f x depths^2 = 0.96
+        the wave on a wall leans 1.002 offset/M0^2 to the weaker side; all walls moved by that much instead: weight 4.3059 of the offset, ratio 4.505
+        5 % offset trimmed away by moving the walls -0.01090 s: weight -7.8e-10 beats, plus has 0.4753 of the room, average of the bias +0.0007 = +0.0007 M0
+        rooms unequal by 0.0889: weight 0.08617; the same with the average brought to nought by an offset: +0.00113, +1.31 % left   [10 s]
+     2 depths across: four at rest within 5e-17; offset gives f = 0.8412 (1 % of M0), 0.8412 (5 %), not straight by 0.00 %, minus the offset gives -1.0000 times, four alike to 2e-16; f x depths^2 = 3.36
+        the wave on a wall leans 1.006 offset/M0^2 to the weaker side; all walls moved by that much instead: weight 1.9701 of the offset, ratio 2.342
+        5 % offset trimmed away by moving the walls -0.01054 s: weight -5.0e-09 beats, plus has 0.4763 of the room, average of the bias +0.0050 = +0.0025 M0
+        rooms unequal by 0.0889: weight 0.15775; the same with the average brought to nought by an offset: +0.00787, +4.99 % left   [17 s]
+     3 depths across: four at rest within 7e-17; offset gives f = 0.6957 (1 % of M0), 0.6957 (5 %), not straight by 0.01 %, minus the offset gives -1.0000 times, four alike to 3e-16; f x depths^2 = 6.26
+        the wave on a wall leans 1.014 offset/M0^2 to the weaker side; all walls moved by that much instead: weight 1.1779 of the offset, ratio 1.693
+        5 % offset trimmed away by moving the walls -0.01001 s: weight -2.5e-10 beats, plus has 0.4776 of the room, average of the bias +0.0157 = +0.0052 M0
+        rooms unequal by 0.0889: weight 0.20782; the same with the average brought to nought by an offset: +0.02160, +10.39 % left   [29 s]
+     6 depths across: four at rest within 1e-16; offset gives f = 0.3381 (1 % of M0), 0.3384 (5 %), not straight by 0.10 %, minus the offset gives -1.0000 times, four alike to 2e-16; f x depths^2 = 12.17
+        the wave on a wall leans 1.051 offset/M0^2 to the weaker side; all walls moved by that much instead: weight 0.3696 of the offset, ratio 1.092
+        5 % offset trimmed away by moving the walls -0.00810 s: weight -1.3e-08 beats, plus has 0.4825 of the room, average of the bias +0.0901 = +0.0150 M0
+        rooms unequal by 0.0889: weight 0.25820; the same with the average brought to nought by an offset: +0.07636, +29.57 % left   [46 s]
+    12 depths across: four at rest within 2e-16; offset gives f = 0.0990 (1 % of M0), 0.0992 (5 %), not straight by 0.26 %, minus the offset gives -1.0000 times, four alike to 2e-16; f x depths^2 = 14.25
+        the wave on a wall leans 1.173 offset/M0^2 to the weaker side; all walls moved by that much instead: weight 0.0945 of the offset, ratio 0.952
+        5 % offset trimmed away by moving the walls -0.00512 s: weight -1.8e-12 beats, plus has 0.4890 of the room, average of the bias +0.3363 = +0.0280 M0
+        rooms unequal by 0.0889: weight 0.23944; the same with the average brought to nought by an offset: +0.13215, +55.19 % left   [70 s]

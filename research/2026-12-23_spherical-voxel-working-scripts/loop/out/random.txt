@@ -1,0 +1,2 @@
+200 patterns drawn at random, pushed evenly (100) or in a random shape (100): second difference of the filled waves' energy per push squared, largest -4.411, smallest -21.899: never upward: True
+real	0m23.195s
