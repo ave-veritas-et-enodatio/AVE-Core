@@ -14,3 +14,6 @@ Run in this order (numpy, scipy, matplotlib). Each part a minute or two on four 
   picture.py sponge | charts                                the two pictures
 waves.py holds the four sponges and the block method for the lowest levels. Random draws have fixed seeds.
 D: four-port net with its voxels grown. K1, K2: the two patterns of Kelvin's foam. G: three-port net and its mirror image.
+Grids (points along an edge) behind the saved outputs: rest D as it stands, K1 21, K2 25, G 29; weight G 23, K1 also 23; weight layer 27, but for its first line, 21; pace D 21, K1 17, K2 21, G 21.
+2026-12-25, 22:50Z: lines 1 to 4 of out/pace.txt come from pace.py as it is now (mean of the four levels). The lines before that had taken the lowest of the four: -0.0039 and -0.0337 where now -0.0026 and -0.0293 stand (D, 12 depths).
+Free path with 5 per cent misfits, by hand: 2 pi / (c g^2 k^2) voxels with c = 0.05, k = 0.7 radian a voxel, g = 3.9 to 4.1 beats times a voxel's room, that is 15 to 17.

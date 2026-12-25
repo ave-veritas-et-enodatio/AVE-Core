@@ -11,6 +11,8 @@
 3. **"Imbalance and nothing else" needs a likeness** that turns plus into minus. Without one a pattern has weight at equal shares too.
 4. **The whole range worked here is too slow,** unless something slows light and all matter by the same factor.
 
+*Added 22:49Z, from the check's full rerun of the scripts:* all saved numbers came back but for four small things, now put right: four lines of `out/pace.txt` that an older version of the script had written (section 9 is not changed), the grids, which were not written down, a formula's figure without its source (section 6), and one small kind of wall left out in Q1629.
+
 **Whose ideas.** *Grant's:* a wall may have a thickness (18:51Z, a yes to testing it); plus and minus displacement (18:53Z); a sponge of voxels, each at one potential (18:56Z); plus and minus relative to the neighbors, "due to port coupling?" (18:59Z); opposite in the bulk, with exceptions by the number of neighbors (19:01Z). The model is mine.
 
 **Tags.** *Kind:* an electron's wave in a vacuum whose bias has a sign from voxel to voxel. *Where:* bulk; misfits are local, one voxel. *How fast:* from rest to one beat a voxel. *How strong:* the wave is small signal, the bias large signal and held fixed. *Depends on our net:* the count and the balance do not, on four sponges; the numbers do.
@@ -102,7 +104,7 @@ The wave leaks through each voxel's body from wall to wall. With voxels 1 depth 
 ## 6. How many misfits can the sponge take?
 
 - **One misfit is a small spot of weight:** 3.3 to 4.0 beats times one voxel's room, 2.9 at 8 depths. It is the same in boxes of 16 and of 54 voxels, to half a per cent. A plus misfit and a minus one are exactly opposite, and a swapped pair of neighbors leaves nothing at rest.
-- **What scatters** is the square of that, and it grows with the square of the wave number. Checked with 5 per cent misfits: 19 to 23 voxels between two scatterings, against 15 to 17 by the formula.
+- **What scatters** is the square of that, and it grows with the square of the wave number. Checked with 5 per cent misfits: 19 to 23 voxels between two scatterings, against 15 to 17 by the formula (by hand, given in `README_run.txt`).
 - **Signs at random:** 10 to 11 voxels at half a radian a voxel, 6 to 8 at 0.7. There are about twice as many slow waves as in the ordered sponge *(corrected, I had said three times)*, about what the lower speed, 0.7 of $v$, gives. So an electron is left. My line said there would be none.
 
 | misfits that stay put | voxels $3.5\times10^{-29}$ m apart | $10^{-31}$ m |
@@ -125,7 +127,7 @@ The wave leaks through each voxel's body from wall to wall. With voxels 1 depth 
 - **Q1626 holds.** 73.9 per cent (Weaire-Phelan, 64 voxels), 68 to 70 per cent (300 voxels, four foams). The same search finds 100 per cent in Kelvin's foam.
 - **Q1627 holds.** Four at zero to $2\times10^{-17}$ of $M_0$; the next at 2.9 to 5.4 beats; elsewhere in the zone nothing under 0.50.
 - **Q1628 holds.** Speed over $v$ at 1, 3, 6, 12 depths: four-port 0.98, 0.88, 0.74, 0.66; foam, first kind 0.98, 0.89, 0.77, 0.69; second kind 0.98, 0.86, 0.73, 0.68; three-port 0.97, 0.82, 0.71, 0.67. *(Corrected:)* the script made for this line gives 1.05, 1.27 and 2.45 per cent between three directions at 12 depths on three of the four sponges, more than the line's 1. That is an effect of the grid. The 0.3 per cent I had quoted comes from a later script with softer walls (`pace.py`), and the check finds 0.06 on a finer grid.
-- **Q1629 holds.** The two densities agree to $10^{-9}$. Walls of different kinds carry 0.97 to 1.08 of their share by area.
+- **Q1629 holds.** The two densities agree to $10^{-9}$. Walls of different kinds carry 0.97 to 1.08 of their share by area. *(Corrected:)* but for one very small kind of wall on the four-port sponge, which carries 0.85, 0.43 and 0.08 of its share at 3, 6 and 12 depths.
 - **Q1630 holds.**
 - **Q1631 holds but for one number.** Straight to 4.4 per cent up to an imbalance of 4 to 11 per cent. $\mu$ is 1.0 to 3.0 for unequal room and 0.3 to 2.1 for unequal strength *(corrected: with sudden walls; I had 0.6 from walls more than a depth thick)*. I had said at most 2.5.
 - **Q1632 holds but for one number.** 39.7 per cent of space at 12 depths. I had said 40 to 60.
