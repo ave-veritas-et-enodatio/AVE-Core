@@ -110,7 +110,7 @@ for n, color in ((3, ORANGE), (10, AQUA)):
 label = dict(color=INK, fontsize=9.6, va="center", linespacing=1.3)
 line = dict(arrowstyle="-", color=SOFT, lw=.8, shrinkA=2, shrinkB=3)
 ax.text(2.2e-35, 47.2, "known particles\nonly", ha="right", **label)
-ax.annotate("%d lanes a side for\neach known kind" % N, (d, 8), (3e-27, 8), ha="right", arrowprops=line, **label)
+ax.annotate("%d waves side by side\nfor each known kind" % N, (d, 8), (3e-27, 8), ha="right", arrowprops=line, **label)
 ax.annotate("three heavy pairs\nof families", (at[3](41), 41), (4.5e-23, 35), ha="right", arrowprops=line, **label)
 ax.annotate("ten pairs,\nfar heavier", (at[10](20), 20), (1.2e-33, 29), ha="center", arrowprops=line, **label)
 ax.text(2e-12, 2.6, "0: nothing left, the line is all loads", color=SOFT, fontsize=9.2, va="center")

@@ -1,6 +1,6 @@
 # Light's line can be nothing but its loads. Then 68 to 1 is a count of kinds times octaves. Known particles make 12 to 16 of the 68, and nothing picks the rest yet
 
-**Date:** 2026-12-25, 17:21Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, 17:21Z by the clock, one word changed at 17:24Z: what it counts is called waves a side, no longer lanes, because *Grant* uses lane for the room for one line · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of fixed nets, sums over them, and the textbook rule for how strengths change with scale. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-25_is-68-to-1-a-count-lights-line-made-of-nothing-but-the-charged-waves-that-load-it-which-counts-are-allowed-and-what-would-rule-it-out-definitions-and-tests_prereg.md`
@@ -19,11 +19,11 @@ Prereg-commit: `3840882f8` (eleven lines, Q1300 to Q1310). What the jitter in Q1
 - **For the question what an electron is.** If light's line has nothing of its own, charged waves do not run on that line, they are what it is made of. Then 1/137 says how many kinds of charged wave there are, and over how many octaves each one works, from its own length down to the voxel. The electron's own kind works over 53 octaves if voxels are $3.5\times10^{-29}$ m apart, and over 74 at Planck's length, and brings 3.9 or 5.5 of the 68.5 channels. So 1/137 would be no number of its own. It would hang on how light the electron is, if weakly: one half as heavy would add 0.07 of a channel.
 - **By the rule fixed beforehand, 68 to 1 can be a count, and nothing picks it yet.** Several entries of the closed list come within 10 per cent of all three forces at once. None comes within 3 per cent.
 - **With known particles only it is not enough.** They bring 11.9 channels at $3.5\times10^{-29}$ m and 16.3 at Planck's length. In circuit words, 377 ohms is 2,167 ohms of known particles beside 456 ohms of something else, or 1,588 beside 494. If that is loads as well, it is heavy charged waves that nobody has seen.
-- **With heavy waves put in, two kinds of entry are left.** Three to ten heavy pairs of families miss by 5 to 6 per cent. The other is 15 or 16 lanes a side at each port for each known kind, with a miss of some 8 per cent.
-- **The voxel's size comes out between the two that were asked for.** Pairs want voxels $3.8\times10^{-33}$ to $1.7\times10^{-32}$ m apart, lanes $7\times10^{-32}$ to $9\times10^{-31}$ m. At the two sizes themselves every entry misses by 16 per cent or more, and most by some 20.
+- **With heavy waves put in, two kinds of entry are left.** Three to ten heavy pairs of families miss by 5 to 6 per cent. The other is 15 or 16 waves side by side at each port, on each side, for each known kind, with a miss of some 8 per cent.
+- **The voxel's size comes out between the two that were asked for.** Pairs want voxels $3.8\times10^{-33}$ to $1.7\times10^{-32}$ m apart, waves side by side $7\times10^{-32}$ to $9\times10^{-31}$ m. At the two sizes themselves every entry misses by 16 per cent or more, and most by some 20.
 - **Traffic alone does hold a line up, and it settles quiet.** Worked on the four-port net: with nothing of the line's own every twist costs energy, however short, and 39 of 40 random starts end with no flux in any ring.
-- **It takes enough of it.** By a rule of thumb the line freezes with fewer than some 42 to 92 waves of unit charge at a port. The known kinds are worth 8, three pairs make it 24, 15 lanes a side 240. So a line with nothing of its own speaks for lanes rather than for a few pairs.
-- **"Nothing" is too strict by a few per cent.** At beats faster than the traffic can answer, a line without any store jitters without bound. With 15 lanes a side a store of its own of 2 to 5 per cent of the whole is enough. Or the hop itself comes out of neighbors that trade what they hold, as in published models. So the lean "no highway without traffic" holds to within a few per cent.
+- **It takes enough of it.** By a rule of thumb the line freezes with fewer than some 42 to 92 waves of unit charge at a port. The known kinds are worth 8, three pairs make it 24, 15 waves a side 240. So a line with nothing of its own speaks for many waves side by side rather than for a few pairs.
+- **"Nothing" is too strict by a few per cent.** At beats faster than the traffic can answer, a line without any store jitters without bound. With 15 waves a side a store of its own of 2 to 5 per cent of the whole is enough. Or the hop itself comes out of neighbors that trade what they hold, as in published models. So the lean "no highway without traffic" holds to within a few per cent.
 - **Near a mass.** If a mass slows all steps alike, the 377 ohms stay as they are by themselves. That fits *Grant's* common mode. If the common mode came from more charged traffic near a mass instead, 1/137 would shift $3\times10^{7}$ times as much as clocks allow. And as space grows, voxels have to be added. If they stretched, 1/137 would drift.
 - **It does not go together with the one line to a port of section 9GI,** as the two stand (section 8).
 - **Of the eleven fixed lines eight hold.** Q1300 holds for long light only, Q1304 fails in its number, and Q1308 fails for three pairs. Two of the eight are arithmetic.
@@ -32,7 +32,7 @@ In standard words: this is an induced gauge theory. The bare gauge term is nough
 
 ![Light's 377 ohms as loads side by side, and its 68.5 channels counted from an electron's own length down to the voxel](2026-12-23_spherical-voxel-working-scripts/traffic/what_loads_lights_line.png)
 
-**Words.** **Channel:** one over $h/e^2$, 25,813 ohms. Free space passes 68.5 of them, one over 376.73 ohms. **Load:** what a charged wave adds to light's line. **Pair:** a family and its mirror image, which can be heavy without the vacuum's coat. **Lanes a side:** waves of one kind side by side at each port, on the voxel's side of the boundary and as many on the gap's, as in the row of section 9DL. What is counted here is waves. Section 9DO keeps the two words apart, a lane as the room for one line and a wave's place in the row as its depth, and there the waves of a row may share few lanes. **Miss:** the largest of the three relative errors at 91 GeV after the free numbers are set as well as they can be. **Quiet:** no flux through any ring. **Hop:** the step through a port, size one.
+**Words.** **Channel:** one over $h/e^2$, 25,813 ohms. Free space passes 68.5 of them, one over 376.73 ohms. **Load:** what a charged wave adds to light's line. **Pair:** a family and its mirror image, which can be heavy without the vacuum's coat. **Waves a side:** waves of one kind side by side at each port, on the voxel's side of the boundary and as many on the gap's, as in the row of section 9DL. They are not lanes. In section 9DO a lane is the room for one line, a wave's place in the row is its depth, and the waves of a row may share few lanes. **Miss:** the largest of the three relative errors at 91 GeV after the free numbers are set as well as they can be. **Quiet:** no flux through any ring. **Hop:** the step through a port, size one.
 
 ## 2. The fixed lines and what became of them
 
@@ -86,7 +86,7 @@ In standard words: this is an induced gauge theory. The bare gauge term is nough
 - **For three pairs the size is loose.** The strong force's line alone puts the voxel at $2.0\times10^{16}$ GeV in second order and at $1.5\times10^{15}$ in third. Fourth order does not get to a strength of one. From four pairs on second and third order agree within a factor of 2.5.
 - **As a check on the script** a published case comes back: a strength of 0.3 at $2\times10^{16}$ GeV with three pairs at 10 TeV gives errors of -5.4, +8.3 and +0.3 per cent, where 8 is in print.
 
-**Lanes.** Each of the 24 known kinds has $N$ lanes a side, at the voxel's own level. Nothing is free but the whole number $N$ and, in the last column, the size.
+**Waves side by side.** Each of the 24 known kinds has $N$ waves a side, at the voxel's own level. Nothing is free but the whole number $N$ and, in the last column, the size.
 
 | part of a step that ties spin to its way | best at $3.5\times10^{-29}$ m | best at Planck's length | best at any size |
 |---|---|---|---|
@@ -95,16 +95,16 @@ In standard words: this is an induced gauge theory. The bare gauge term is nough
 
 - **Take the first row.** With the numbers of section 9DL light would run 1.20 times as fast as the electron on loads alone. With 1.39 one wave brings 0.4641 on the electric side and 0.4639 on the magnetic one, in units of $1/\alpha$, and light is as fast as the electron to 3 parts in 10,000.
 - **The trial's six a side are not enough.** They fill 39 per cent of light's line at $3.5\times10^{-29}$ m. With six the line would need the rest of its own.
-- **Fifteen and sixteen lie close.** With sixteen lanes the best size is $7.4\times10^{-32}$ m, and the miss is 8.5 per cent.
-- **No number of lanes does better than 15 per cent at $3.5\times10^{-29}$ m,** or 24 at Planck's length, not even one that is not whole. That comes from the three measured strengths alone.
-- How many lanes a side fill each line by itself, with 1.39:
+- **Fifteen and sixteen lie close.** With sixteen the best size is $7.4\times10^{-32}$ m, and the miss is 8.5 per cent.
+- **No number of waves does better than 15 per cent at $3.5\times10^{-29}$ m,** or 24 at Planck's length, not even one that is not whole. That comes from the three measured strengths alone.
+- How many waves a side fill each line by itself, with 1.39:
 
 | voxels apart by | light | the strong force | the weak force | the rest of the charge |
 |---|---|---|---|---|
 | $3.5\times10^{-29}$ m | 15.4 | 13.2 | 15.2 | 15.5 |
 | Planck's length | 14.2 | 19.1 | 17.8 | 12.0 |
 
-- **The lanes' own steps are a dial.** Section 9DM found 6 to 17 a side, by how strong the steps from lane to lane are. So 15 is no number of the net's own yet.
+- **The steps along the row are a dial.** Section 9DM found 6 to 17 a side, by how strong the steps from wave to wave are. So 15 is no number of the net's own yet.
 
 **A coincidence that I do not count.** Known particles and their twins near 1.5 TeV, down to Planck's length, give 137.2 of 137.0 if the W is left out. The W cannot be left out. With it the sum is 95, and the strong force's line stays empty.
 
@@ -122,7 +122,7 @@ Worked with new code on the four-port net, with an angle at each of the four con
 - **The mark.** The plain line of the usual cubic net freezes when the flux through a square jitters by some 0.49 square radian. Frozen means that charges cannot run apart, and there is no light. I take the same jitter through a ring of six as the mark. That is a rule of thumb, good to a factor of two at best.
 - **It takes 92 waves of unit charge, or 58 if the mark is worked in the same way as the jitter** (*added after*). With 1.39 it is 71 or 45. A published bound for free light on the four-port net asks for 13 at the least.
 - **For the strong force it is published on the cubic net:** 52 kinds of light quark. Known are 6, and three pairs make it 18.
-- **So a few pairs are too few at the voxel.** By these marks it takes 9 to 16 pairs, or 12 for the strong force, but only 3 to 6 lanes a side. Fifteen lanes are well over. If a few pairs are what is there, the line at the voxel needs something of its own.
+- **So a few pairs are too few at the voxel.** By these marks it takes 9 to 16 pairs, or 12 for the strong force, but only 3 to 6 waves a side. Fifteen are well over. If a few pairs are what is there, the line at the voxel needs something of its own.
 - **Beats faster than the traffic** (*added after*). Q1304 counts only the jitter that the traffic can answer. A given hop between voxels also feels faster beats. Without any store of the line's own that jitter has no bound, and the hop averages out to nothing. With 240 waves, a store of 2 per cent of the whole brings the full jitter down to the mark, or 5 per cent with the numbers of section 9DL.
 - **In EE words:** the loads are slow capacitors. For fast transients the line needs a small capacitor of its own, as a supply rail does.
 - **The way without any store is published:** nothing hops by itself. Neighbors trade the kinds they hold, each voxel's count stays fixed, and both the hop and light come out of the trading (Wen, 2001; Diamantini and others, 1993). I have not worked it on our net.
@@ -147,8 +147,8 @@ Worked with new code on the four-port net, with an angle at each of the four con
 
 - **Nobody has seen the heavy waves.** Without them the line is not made of loads.
 - **All three forces are off by 5 per cent or more.** That is more than the rule itself leaves out, some 3 per cent.
-- **Equal top speeds do not come by themselves.** With lanes they take one number set by hand, the 1.39. On the cells of section 9SA a line of light loads only runs 0.5 to 0.7 per cent slow.
-- **What picks the count.** A number of lanes could come from a port's geometry. Nothing here says so, and the number moves with the strength of the steps.
+- **Equal top speeds do not come by themselves.** With waves side by side they take one number set by hand, the 1.39. On the cells of section 9SA a line of light loads only runs 0.5 to 0.7 per cent slow.
+- **What picks the count.** A number of waves could come from a port's geometry. Nothing here says so, and the number moves with the strength of the steps.
 - **The start.** Close to the voxel the lines are so strong that the textbook rule does not hold. That is why starts from 1 and 0.3 were worked as well.
 - **No support for voxels.** With pairs the count is the same on any net, and it is an old condition of particle physics.
 - **Not worked:** how the loads answer a hard drive. On such a line saturation is no rule by itself. It has to follow from the same waves, its sign and its curve with it. That is the nonlinear portion that *Grant* asked for, and I would take it next.
@@ -169,7 +169,7 @@ Worked with new code on the four-port net, with an angle at each of the four con
 
 ## 13. Scripts and sources
 
-In `research/2026-12-23_spherical-voxel-working-scripts/traffic/`: `tr_net.py` (the net), `tr_settle.py` (random starts), `tr_count.py` (the three strengths), `tr_lanes.py` (lanes), `tr_picture.py`, `tr_mknote.py` with `tr_note_template.txt` (fills this note and stops if a verdict does not follow), and the saved numbers in `out/`.
+In `research/2026-12-23_spherical-voxel-working-scripts/traffic/`: `tr_net.py` (the net), `tr_settle.py` (random starts), `tr_count.py` (the three strengths), `tr_lanes.py` (waves side by side), `tr_picture.py`, `tr_mknote.py` with `tr_note_template.txt` (fills this note and stops if a verdict does not follow), and the saved numbers in `out/`.
 
 - X.-G. Wen, 2001, light and electrons out of a model of spins: https://arxiv.org/abs/hep-th/0109120
 - M. C. Diamantini, E. Langmann, G. W. Semenoff, P. Sodano, 1993, magnets and electricity at endless strength: https://arxiv.org/abs/hep-lat/9301014
