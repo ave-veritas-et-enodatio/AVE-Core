@@ -98,4 +98,10 @@ That whole charges with a fixed count in every cell come apart into equal shares
 
 *By head,* all three: a unit may hand its phases round in any order, so the difference between two phases is the same on every voxel. What is left is one number for each phase, and they add to nought. The pushes follow from that and from the phases being alike. *The script* reduces the whole list once more, with one entry for each voxel and phase, and one row for each order. **None of the three could fail except by an error in the count,** and that is why they are fixed as an addendum and not as a test of their own.
 
+**One line more, 19:04Z, also before any script for it.** The ends can be treated as the sides were: a unit hands out two labels, one to each end, in either order, and every corner balances each label by itself.
+
+- Q1512: "with two labels on the ends as well as three phases on the sides, four free numbers are left in Weaire and Phelan's foam and in random ones: the two of the star, the one of the label, and the one of the half and the third; and if each of a seam's five places, two ends and three sides, is marked or not, the 32 patterns carry just the numbers of one family of particles with their opposites, each as often as in nature, with a right half of the neutrino counted in"
+
+*By head:* the free numbers go as in Q1509, so there are three for the phases and two for the labels, and one tie, that a whole unit comes to nought. The second half **is known, and cannot count as a success of the foam:** that five yes-or-no places, two of one sort and three of another, give one family is the pattern of the unified theories of 1974 and 1975, told in this way in arXiv 0904.1556. *What the foam would add is only where a two and a three come from:* a line in space has two ends, and in a foam it has three voxels around it. *The script* writes the family down by hand, from the tables, and compares lists.
+
 **Nothing here is a ruling.**
