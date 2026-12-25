@@ -1,0 +1,6 @@
+foam 7, 150 voxels, width 4.87 hops
+                                        in 100 seams near a quarter, near none or a half | mean turn | in 100 corners with a pole | net field a voxel | rim
+   turns thrown at random     |        |   20.2  20.0 | 0.249 | 33.0 | 0.036 | 0.603
+   none                       | 0.8004 |    0.0 100.0 | 0.000 |  0.0 | 0.000 | 1.000 | levels near the middle 0.03932, 1267 times what light electrons have on squares; next level 0.000 hops off
+   signs                      | 0.9161 |    0.0 100.0 | 0.249 | 28.9 | 0.052 | 0.383 | levels near the middle 0.00355, 114 times what light electrons have on squares; next level 0.000 hops off
+   free, from chance          | 0.9424 |   27.2  15.0 | 0.251 | 28.5 | 0.027 | 0.310 | levels near the middle 0.00000, 0 times what light electrons have on squares; next level 1.321 hops off

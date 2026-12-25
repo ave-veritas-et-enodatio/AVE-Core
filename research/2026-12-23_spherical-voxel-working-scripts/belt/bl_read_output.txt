@@ -1,0 +1,54 @@
+foam 1, 48 voxels, width 4.81 hops
+                                        in 100 seams near a quarter, near none or a half | mean turn | in 100 corners with a pole | net field a voxel | rim
+   turns thrown at random     |        |   20.1  19.9 | 0.249 | 33.1 | 0.057 | 0.602
+   none                       | 0.8019 |    0.0 100.0 | 0.000 |  0.0 | 0.000 | 1.000 | levels near the middle 0.03415, 1101 times what light electrons have on squares; next level 0.000 hops off
+   signs                      | 0.9262 |    0.0 100.0 | 0.252 | 29.1 | 0.030 | 0.371 | levels near the middle 0.00121, 39 times what light electrons have on squares; next level 0.000 hops off
+   quarters                   | 0.9277 |  100.0   0.0 | 0.250 | 28.5 | 0.030 | 0.353 | levels near the middle 0.00069, 22 times what light electrons have on squares; next level 0.023 hops off
+   free, from an even field   | 0.9428 |   24.9  17.3 | 0.246 | 28.5 | 0.028 | 0.303 | levels near the middle 0.00000, 0 times what light electrons have on squares; next level 1.063 hops off
+   free, from chance          | 0.9432 |   23.0  17.3 | 0.250 | 34.3 | 0.036 | 0.300 | levels near the middle 0.00000, 0 times what light electrons have on squares; next level 1.303 hops off
+foam 2, 56 voxels, width 5.07 hops
+                                        in 100 seams near a quarter, near none or a half | mean turn | in 100 corners with a pole | net field a voxel | rim
+   turns thrown at random     |        |   20.0  20.0 | 0.251 | 32.9 | 0.052 | 0.628
+   none                       | 0.8054 |    0.0 100.0 | 0.000 |  0.0 | 0.000 | 1.000 | levels near the middle 0.04018, 1295 times what light electrons have on squares; next level 0.000 hops off
+   signs                      | 0.9275 |    0.0 100.0 | 0.257 | 23.1 | 0.068 | 0.368 | levels near the middle 0.00152, 49 times what light electrons have on squares; next level 0.001 hops off
+   quarters                   | 0.9275 |  100.0   0.0 | 0.250 | 32.7 | 0.105 | 0.364 | levels near the middle 0.00282, 91 times what light electrons have on squares; next level 0.005 hops off
+   free, from an even field   | 0.9431 |   25.5  15.4 | 0.251 | 26.3 | 0.038 | 0.325 | levels near the middle 0.00000, 0 times what light electrons have on squares; next level 1.069 hops off
+   free, from chance          | 0.9431 |   26.4  16.8 | 0.249 | 30.0 | 0.028 | 0.337 | levels near the middle 0.00000, 0 times what light electrons have on squares; next level 1.105 hops off
+foam 3, 64 voxels, width 4.82 hops
+                                        in 100 seams near a quarter, near none or a half | mean turn | in 100 corners with a pole | net field a voxel | rim
+   turns thrown at random     |        |   19.8  20.1 | 0.250 | 33.2 | 0.044 | 0.595
+   none                       | 0.7999 |    0.0 100.0 | 0.000 |  0.0 | 0.000 | 1.000 | levels near the middle 0.03751, 1209 times what light electrons have on squares; next level 0.000 hops off
+   signs                      | 0.9235 |    0.0 100.0 | 0.254 | 31.4 | 0.052 | 0.358 | levels near the middle 0.00310, 100 times what light electrons have on squares; next level 0.071 hops off
+   quarters                   | 0.9280 |  100.0   0.0 | 0.250 | 24.2 | 0.074 | 0.376 | levels near the middle 0.00000, 0 times what light electrons have on squares; next level 0.550 hops off
+   free, from an even field   | 0.9437 |   25.1  15.1 | 0.250 | 30.9 | 0.039 | 0.298 | levels near the middle 0.00000, 0 times what light electrons have on squares; next level 1.045 hops off
+   free, from chance          | 0.9445 |   25.5  18.5 | 0.251 | 30.9 | 0.065 | 0.305 | levels near the middle 0.00000, 0 times what light electrons have on squares; next level 1.265 hops off
+foam 4, 72 voxels, width 4.73 hops
+                                        in 100 seams near a quarter, near none or a half | mean turn | in 100 corners with a pole | net field a voxel | rim
+   turns thrown at random     |        |   20.1  20.1 | 0.250 | 33.7 | 0.045 | 0.595
+   none                       | 0.7973 |    0.0 100.0 | 0.000 |  0.0 | 0.000 | 1.000 | levels near the middle 0.04100, 1322 times what light electrons have on squares; next level 0.000 hops off
+   signs                      | 0.9250 |    0.0 100.0 | 0.252 | 28.5 | 0.039 | 0.363 | levels near the middle 0.00143, 46 times what light electrons have on squares; next level 0.092 hops off
+   quarters                   | 0.9271 |  100.0   0.0 | 0.250 | 28.9 | 0.060 | 0.375 | levels near the middle 0.00053, 17 times what light electrons have on squares; next level 0.139 hops off
+   free, from an even field   | 0.9455 |   28.0  15.2 | 0.250 | 28.9 | 0.022 | 0.310 | levels near the middle 0.00000, 0 times what light electrons have on squares; next level 1.246 hops off
+   free, from chance          | 0.9457 |   27.9  15.0 | 0.251 | 28.9 | 0.053 | 0.306 | levels near the middle 0.00000, 0 times what light electrons have on squares; next level 1.301 hops off
+foam 5, 80 voxels, width 4.89 hops
+                                        in 100 seams near a quarter, near none or a half | mean turn | in 100 corners with a pole | net field a voxel | rim
+   turns thrown at random     |        |   20.2  20.0 | 0.250 | 32.9 | 0.043 | 0.609
+   none                       | 0.8021 |    0.0 100.0 | 0.000 |  0.0 | 0.000 | 1.000 | levels near the middle 0.03910, 1260 times what light electrons have on squares; next level 0.000 hops off
+   signs                      | 0.9240 |    0.0 100.0 | 0.253 | 27.5 | 0.031 | 0.372 | levels near the middle 0.00179, 58 times what light electrons have on squares; next level 0.037 hops off
+   quarters                   | 0.9251 |  100.0   0.0 | 0.250 | 27.5 | 0.084 | 0.369 | levels near the middle 0.00000, 0 times what light electrons have on squares; next level 0.324 hops off
+   free, from an even field   | 0.9446 |   24.2  17.3 | 0.252 | 31.3 | 0.024 | 0.313 | levels near the middle 0.00000, 0 times what light electrons have on squares; next level 1.160 hops off
+   free, from chance          | 0.9445 |   23.4  16.3 | 0.249 | 30.9 | 0.038 | 0.309 | levels near the middle 0.00000, 0 times what light electrons have on squares; next level 1.314 hops off
+foam 6, 96 voxels, width 4.99 hops
+                                        in 100 seams near a quarter, near none or a half | mean turn | in 100 corners with a pole | net field a voxel | rim
+   turns thrown at random     |        |   20.1  20.0 | 0.249 | 33.0 | 0.036 | 0.616
+   none                       | 0.8068 |    0.0 100.0 | 0.000 |  0.0 | 0.000 | 1.000 | levels near the middle 0.03742, 1206 times what light electrons have on squares; next level 0.000 hops off
+   signs                      | 0.9211 |    0.0 100.0 | 0.257 | 27.7 | 0.035 | 0.392 | levels near the middle 0.00258, 83 times what light electrons have on squares; next level 0.001 hops off
+   quarters                   | 0.9225 |  100.0   0.0 | 0.250 | 28.0 | 0.083 | 0.377 | levels near the middle 0.01351, 436 times what light electrons have on squares; next level 0.000 hops off
+   free, from an even field   | 0.9423 |   23.1  17.2 | 0.251 | 32.8 | 0.032 | 0.333 | levels near the middle 0.00000, 0 times what light electrons have on squares; next level 1.364 hops off
+   free, from chance          | 0.9414 |   23.9  17.1 | 0.250 | 28.9 | 0.041 | 0.330 | levels near the middle 0.00000, 0 times what light electrons have on squares; next level 1.154 hops off
+foam 7, 150 voxels, width 4.87 hops
+                                        in 100 seams near a quarter, near none or a half | mean turn | in 100 corners with a pole | net field a voxel | rim
+   turns thrown at random     |        |   20.2  20.0 | 0.249 | 33.0 | 0.036 | 0.603
+   none                       | 0.8004 |    0.0 100.0 | 0.000 |  0.0 | 0.000 | 1.000 | levels near the middle 0.03932, 1267 times what light electrons have on squares; next level 0.000 hops off
+   signs                      | 0.9161 |    0.0 100.0 | 0.249 | 28.9 | 0.052 | 0.383 | levels near the middle 0.00355, 114 times what light electrons have on squares; next level 0.000 hops off
+   free, from chance          | 0.9424 |   27.2  15.0 | 0.251 | 28.5 | 0.027 | 0.310 | levels near the middle 0.00000, 0 times what light electrons have on squares; next level 1.321 hops off

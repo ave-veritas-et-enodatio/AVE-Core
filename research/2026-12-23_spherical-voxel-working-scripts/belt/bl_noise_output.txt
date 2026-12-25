@@ -1,0 +1,4 @@
+weight 0.05, light as it is: four states at rest at 0.050000, apart by 1.0e-15; noise moves them by 0.000993 on average (still field 0.000575, waves 0.000418) and parts them by 4.8e-15 of that
+weight 0.05, each wall gripped by light unevenly, 0.7 to 1.3, for comparison: four states at rest at 0.050000, apart by 1.0e-15; noise moves them by 0.001003 on average (still field 0.000575, waves 0.000428) and parts them by 1.5e-02 of that
+weight 0.20, light as it is: four states at rest at 0.200000, apart by 7.5e-16; noise moves them by 0.003083 on average (still field 0.001942, waves 0.001141) and parts them by 7.0e-16 of that
+weight 0.20, each wall gripped by light unevenly, 0.7 to 1.3, for comparison: four states at rest at 0.200000, apart by 7.5e-16; noise moves them by 0.003113 on average (still field 0.001942, waves 0.001171) and parts them by 2.4e-03 of that

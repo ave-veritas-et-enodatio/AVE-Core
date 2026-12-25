@@ -1,0 +1,11 @@
+cubic net without end: filled levels -1.0024 hops a voxel with no turn, -1.1938 with half turns; a hop is half a beat; they give off 0.0957 beats a voxel, 0.0319 for each square
+   light's own rings at 1/137: half a turn costs 21.8 beats a square by the cosine, 53.8 by the square; 684 and 1687 times what the levels give
+foam voxels | hop in beats | given off by the filled levels, beats a voxel and state: free turns | light's own rings for them, cosine, square | times too dear | gap: weight of a carrier with one plain state, beats | facings against the best, beats a voxel, two states
+   1    48   | 0.229 | 0.0780 | 144 231 | 1844 | 0.307 | 0.0638
+   2    56   | 0.226 | 0.0790 | 149 231 | 1888 | 0.258 | 0.0596
+   3    64   | 0.227 | 0.0792 | 144 229 | 1824 | 0.290 | 0.0636
+   4    72   | 0.231 | 0.0812 | 145 226 | 1790 | 0.302 | 0.0632
+   5    80   | 0.226 | 0.0788 | 145 227 | 1836 | 0.264 | 0.0634
+   6    96   | 0.229 | 0.0773 | 149 232 | 1929 | 0.314 | 0.0616
+at 3.5e-29 m a beat is 5.64e+21 eV: squares give off 5.4e+20 eV a voxel, foam 4.4e+20; a carrier with one plain state on foam weighs 1.6e+21 eV; the facings on foam ask for 3.5e+20 eV a voxel
+at 1.0e-31 m a beat is 1.97e+24 eV: squares give off 1.9e+23 eV a voxel, foam 1.6e+23; a carrier with one plain state on foam weighs 5.7e+23 eV; the facings on foam ask for 1.2e+23 eV a voxel

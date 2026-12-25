@@ -1,0 +1,10 @@
+kelvin, 16 voxels, width 4.05: evenness none 0.7481, best of 40 starts 0.9871, next 0.9871, middle 0.9871; in 100 seams near a quarter 0, near none or a half 0; corners with a pole 25 in 100, rim 0.000; levels near the middle 0.00000, next level 1.667 hops off
+   turns round the seams, from none to a half in ten steps, in 100: 0 0 0 50 0 0 50 0 0 0
+kelvin, 54 voxels, width 4.05: evenness none 0.7249, best of 6 starts 0.9780, next 0.9780, middle 0.9780; in 100 seams near a quarter 19, near none or a half 19; corners with a pole 39 in 100, rim 0.089; levels near the middle 0.00000, next level 1.836 hops off
+   turns round the seams, from none to a half in ten steps, in 100: 10 7 12 11 10 10 11 12 7 10
+weaire, 8 voxels, width 3.80: evenness none 0.7760, best of 40 starts 0.9755, next 0.9755, middle 0.9755; in 100 seams near a quarter 17, near none or a half 17; corners with a pole 61 in 100, rim 0.243; levels near the middle 0.00000, next level 1.228 hops off
+   turns round the seams, from none to a half in ten steps, in 100: 9 0 26 9 17 0 0 17 13 9
+weaire, 64 voxels, width 3.80: evenness none 0.7508, best of 5 starts 0.9683, next 0.9665, middle 0.9654; in 100 seams near a quarter 32, near none or a half 21; corners with a pole 29 in 100, rim 0.132; levels near the middle 0.00000, next level 1.666 hops off
+   turns round the seams, from none to a half in ten steps, in 100: 11 7 7 9 16 16 9 7 7 11
+alike, 64 voxels, width 3.86: evenness none 0.7167, best of 8 starts 0.9585, next 0.9585, middle 0.9580; in 100 seams near a quarter 23, near none or a half 15; corners with a pole 30 in 100, rim 0.182; levels near the middle 0.00000, next level 1.217 hops off
+   turns round the seams, from none to a half in ten steps, in 100: 8 8 10 12 12 11 12 10 10 7

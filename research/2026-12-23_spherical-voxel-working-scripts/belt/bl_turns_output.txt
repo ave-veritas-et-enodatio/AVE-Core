@@ -1,0 +1,8 @@
+cubic net: best rotations of 5 starts -1.194945 hops a voxel and state, the facings' turn -1.194945; round every square a minus sign within 2.2e-05
+foam voxels | evenness: facings' turn, best rotations, best phases, none | the facings lie higher by, in 100 of the best, and in hops a voxel | cosine of the turn round a seam, best rotations: mean, spread | the facings pulled down from where they are
+   1    48   | 0.8867 0.9445 0.9432 0.8019 | 6.1  0.279 | -0.000 0.599 | 0.0236
+   2    56   | 0.8918 0.9438 0.9431 0.8054 | 5.5  0.264 | -0.011 0.532 | 0.0241
+   3    64   | 0.8882 0.9463 0.9445 0.7999 | 6.1  0.280 | -0.004 0.612 | 0.0233
+   4    72   | 0.8889 0.9466 0.9457 0.7973 | 6.1  0.273 | 0.004 0.600 | 0.0232
+   5    80   | 0.8885 0.9458 0.9445 0.8021 | 6.1  0.280 | -0.007 0.555 | 0.0242
+   6    96   | 0.8885 0.9425 0.9414 0.8068 | 5.7  0.269 | 0.003 0.568 | 0.0236

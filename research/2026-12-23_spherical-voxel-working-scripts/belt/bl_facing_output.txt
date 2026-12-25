@@ -1,0 +1,6 @@
+cubic net, loops of four: best of 12 starts -1.1949 hops a voxel (evenness 0.9757), none -1.0096 (0.8244); the turn differs from 0.5 by at most 1.3e-07; 12 of 12 starts end there
+four-port net, loops of six: best of 12 starts -0.9041 hops a voxel (evenness 0.9041), none -0.9041 (0.9041); the turn differs from 0 by at most 3.1e-07; 12 of 12 starts end there
+cubic net, facings: round every square both states come back times -1, within 0.0e+00
+   seen that way each wall only gives a plain sign, the same to both states, within 0.0e+00; round every square the signs make half a turn: True
+   and the levels at five waves thrown at random are those of the belt's sign, each twice, within 1.1e-14
+six foams, 5410 seams of three: one state comes back a quarter turn to the left, the other a quarter turn to the right, within 1.1e-16 turns; the line of the turn lies in the plane of the three voxels, within 6.8e-16
