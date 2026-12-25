@@ -1,0 +1,44 @@
+{
+ "points a side": 8,
+ "one contact's hop energy": -1.990107817944399,
+ "unlike strands": {
+  "pull in second order alone": [
+   1.8682126826186856,
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "with the product of the roots": [
+   3.8583205005630843,
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "at rest, the same everywhere": 3.8583205005630843,
+  "a voxel on itself": [
+   1.4321495145846608,
+   1.4321495145846608
+  ]
+ },
+ "own way": {
+  "pull": [
+   0.3043858263087007,
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "at rest, the same everywhere": 0.3043858263087007,
+  "a voxel on itself": 0.3443134453091752
+ },
+ "hop between second neighbors, one strand": [
+  0.027189263243257066,
+  0.027191616548197316
+ ],
+ "seconds": 0.5
+}

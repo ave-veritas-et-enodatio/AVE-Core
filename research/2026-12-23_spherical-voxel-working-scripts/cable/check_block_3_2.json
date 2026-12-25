@@ -1,0 +1,15 @@
+{
+ "repeats a side": 3,
+ "seed": 2,
+ "energy lost for each voxel by turning at random, over the square of the mark": {
+  "unlike strands": {
+   "0.03": 3.9965125918368156,
+   "0.1378": 3.9302863629625104
+  },
+  "own way": {
+   "0.05": 3.2793871157200214,
+   "0.2316": 4.055234140169612
+  }
+ },
+ "seconds": 1.0
+}

@@ -1,0 +1,144 @@
+{
+ "at the voxel's scale, one over": {
+  "strong push": 33.19428230103262,
+  "light": 115.00258255579485,
+  "weak push": 40.76755437635899
+ },
+ "energy of the scale, GeV": 394653960800.0,
+ "Q720": {
+  "light over the strong push": 0.2886394510743098,
+  "without mutual help": 1.5,
+  "mutual coupling needed": -0.36834702221004234,
+  "least that three strands allow": -0.5,
+  "without help the two would fit at a spacing of, m": 1.9393491146750597e-58,
+  "own cost of a unit on one strand, over hbar c / 4 pi": 0.13833126033380785
+ },
+ "Q721": {
+  "one kind with a unit of charge, all, and at the grain alone": {
+   "0.2": [
+    0.7383705234096323,
+    0.24974679082334705
+   ],
+   "0.1": [
+    0.9218836971673282,
+    0.28616956447927533
+   ],
+   "0.05": [
+    1.0931199591086953,
+    0.31031542631887465
+   ],
+   "0.025": [
+    1.255077512230098,
+    0.3251825793385096
+   ],
+   "0.0125": [
+    1.4109339685650177,
+    0.33394863557166166
+   ]
+  },
+  "six kinds, strong push, at the grain alone": {
+   "0.2": 0.7492403724700412,
+   "0.1": 0.858508693437826,
+   "0.05": 0.930946278956624,
+   "0.025": 0.9755477380155287,
+   "0.0125": 1.001845906714985
+  },
+  "six kinds, strong push, all the way down to that leftover": {
+   "0.2": 2.215111570228897,
+   "0.1": 2.7656510915019847,
+   "0.05": 3.279359877326086,
+   "0.025": 3.7652325366902937,
+   "0.0125": 4.232801905695053
+  },
+  "asked for": 33.19428230103262,
+  "the proton would weigh too much by": 3542533752853.4453,
+  "and with the larger figure at a leftover of 0.2": 1192220467570.3389
+ },
+ "Q722": {
+  "push on a quark's end over light on the electron's": 5.504401742334082,
+  "shift in voxels and gaps": [
+   0.1816452574970247,
+   0.21467166795102918
+  ],
+  "with its own light as well": {
+   "up": [
+    0.19912191996842235,
+    0.2353259054172264
+   ],
+   "down": [
+    0.18601442311487412,
+    0.21983522731757849
+   ]
+  }
+ },
+ "marks": {
+  "cost factor on one voxel": 0.09704355915281998,
+  "a quark's load on one voxel, hops": 0.0979675008678939,
+  "a carrier's load on one voxel, hops": 0.22042687695276125,
+  "Q723 delta": {
+   "1": 0.337728415340922,
+   "2": 0.2388100526869528,
+   "3": 0.19498759151006706,
+   "6": 0.1378770482040009
+  },
+  "delta, second order alone": 0.19795800442730282,
+  "delta if the pull were twice as strong, and half": [
+   0.09749379575503353,
+   0.19498759151006706
+  ],
+  "Q724 w": {
+   "1": 0.5673149265639579,
+   "2": 0.40115223164172287,
+   "3": 0.3275394255669939,
+   "6": 0.23160534892436782
+  },
+  "w if the pull were twice as strong, and half": [
+   0.16376971278349695,
+   0.3275394255669939
+  ],
+  "w if the hop skipped the contacts' turns": {
+   "1": 0.33773907036315853,
+   "6": 0.056289845060526415
+  },
+  "Q726 kappa": 0.07347562565092042,
+  "the same at other spacings": {
+   "5e-28": {
+    "one over the strong push": 33.19428230103262,
+    "delta": 0.1378770482040009,
+    "w": 0.23160534892436782,
+    "kappa": 0.07347562565092042
+   },
+   "1e-30": {
+    "one over the strong push": 40.11788148873233,
+    "delta": 0.12541648450387863,
+    "w": 0.21067414071275056,
+    "kappa": 0.06079510107697649
+   },
+   "1e-35": {
+    "one over the strong push": 52.94425446912232,
+    "delta": 0.10917273742089921,
+    "w": 0.18338795523084045,
+    "kappa": 0.04606676748133419
+   }
+  }
+ },
+ "Q725": {
+  "all stiffness from whole families: spacing, m, and GeV": [
+   2.904129079659112e-31,
+   679470419486871.9
+  ],
+  "the lepton as a fourth strand, both hands alike: spacing, m, and GeV": [
+   3.886234541068673e-30,
+   50775880435084.91
+  ],
+  "one over the strengths at the first": [
+   110.65438165106696,
+   41.49539311914952
+  ],
+  "and at the second": [
+   112.16809448853147,
+   43.21552134354099,
+   38.60557770217179
+  ]
+ }
+}

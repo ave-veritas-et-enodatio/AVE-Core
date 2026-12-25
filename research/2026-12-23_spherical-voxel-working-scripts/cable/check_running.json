@@ -1,0 +1,25 @@
+{
+ "order 1": {
+  "strong push, light, weak push, one over": [
+   33.19428230103115,
+   115.00258255576937,
+   40.76755437635602
+  ],
+  "light over the strong push": 0.288639451074361,
+  "mutual coupling": -0.368347022210021,
+  "whole families, m": 2.9041290797383512e-31,
+  "fourth strand, m": 3.886234541154827e-30
+ },
+ "order 2": {
+  "strong push, light, weak push, one over": [
+   33.55173234349151,
+   114.4676536675413,
+   40.53089930406268
+  ],
+  "light over the strong push": 0.29311103415239753,
+  "mutual coupling": -0.3664889988011715,
+  "whole families, m": 4.713293089019518e-31,
+  "fourth strand, m": 4.483543834392573e-30
+ },
+ "seconds": 2.3
+}

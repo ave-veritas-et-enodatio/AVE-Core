@@ -80,7 +80,7 @@ At a spacing of $5\times10^{-28}$ m, where the medium's own scale is $3.9\times1
 | without order and still | fog | could turn freely | out, if the other lane's result stands |
 | without order, and flowing so that its pull stays even | clear on paper (section 9EE) | could turn freely | out by sections 4 and 5 |
 
-The other lane's note was not out when this one was written. Its status of 01:38Z says that light on 96 sheets with no pattern is fog and stays fog when they come to rest. Sections 3 to 5 do not lean on it.
+The other lane's note was not out when this one was written. Its status of 01:38Z says that light on 96 sheets with no pattern is fog and stays fog when they come to rest. Sections 3 to 5 do not lean on it. *Entered 02:32Z:* it is out and says the same, so the third row stands: `research/2026-12-25_light-does-not-survive-on-a-voxel-surface-with-no-pattern-though-the-one-light-electron-does-so-the-vacuum-keeps-a-pattern-and-a-hard-one-since-an-electric-field-pulls-on-the-surface-that-carries-it_result.md`.
 
 ## 7. What is left for quarks
 

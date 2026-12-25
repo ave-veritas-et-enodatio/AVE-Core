@@ -1,0 +1,13 @@
+{
+ "at 32, 64 and 128 waves a side": [
+  0.443875009713362,
+  0.4460475325320007,
+  0.4471339422890463
+ ],
+ "run out to none left": 0.4482203520460919,
+ "used": 0.448225,
+ "ways to add up to a charge": {
+  "on one voxel, times g squared C, hbar c / d": 0.09704255284127998
+ },
+ "seconds": 2.5
+}
