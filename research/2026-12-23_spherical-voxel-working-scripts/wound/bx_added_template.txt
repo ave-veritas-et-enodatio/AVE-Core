@@ -1,0 +1,43 @@
+> **Mark, added @CLOCK@.** This note puts sheets into the voxel and into the gap. *Grant* on 2026-12-24, 15:08Z, spoken and machine-transcribed: "where did that creep in from? Because we don't know what's inside of the voxel." So nothing about a voxel's inside is to be assumed, and the sheets go against that. **They are *Grant's* to allow. Until *Grant* has said, nothing more is built on them.** Section 15 says what is left of this note without sheets.
+=====
+## 15. Added at @CLOCK@: the same without sheets
+
+The coordinator asked for this at 10:07Z, and not *Grant*: can the result be said as what the boundary and the ports must do? Test note: `@FIRST@` (commit `@COMMIT@`), seven lines. **All seven hold.** Script: bx_ports.py, under half a minute.
+
+**In short: yes, as a demand on the ports, if each port passes some six waves side by side on each side of the boundary. With one wave a port only the form is left, and the electron is light only because a number is set by hand.** Nothing is then said of a voxel's inside. But ports that pass several waves are an assumption too, and *Grant* has not allowed it either (question 49, open since 2026-12-24).
+
+### One wave a port, whatever is inside
+
+- **At one beat such a voxel is two numbers that count,** with all voxels in step: how far store and ports miss the balance, $\delta$, and a hand of its own, $r$. A third only says where that beat lies. The gap has $\delta$ and $-r$. The step across the boundary has three: a plain part $\alpha$, a preference for one hand $\gamma$, and a part $\eta$ that is blind to the two modes of a voxel.
+- **The electron's weight is again a miss,** as in section 9AI: $|\,|\alpha|-\tfrac12(R_++R_-)\,|$ with $R_\pm=\sqrt{(\delta\pm\eta)^2+(\gamma\pm r)^2}$ (*arithmetic*). To be as light as the electron it takes one number set by hand to 3 parts in a million.
+- **A hand holds nothing down.** Of random numbers between −1 and 1 hop one set in @HANDED@ leaves a weight under a thousandth of a hop, and one in @PLAIN@ without any hand.
+- **What keeps the two halves apart is a step across that takes one hand only,** $\gamma=\pm\alpha$. That voxel and gap have opposite hands does not do it by itself. Set by hand it works: one electron, its left half on the voxel's side and its right half on the gap's, equally fast, and at 511 other wave numbers no level under @ONELOW@ hop.
+- **Two surfaces that just touch do not make such a step** (*added after,* by script). If the wave passes with its spin unchanged the step is plain. If the touch turned the spin, the boundary would have a hand of its own, and between mirror images it cannot. From one place to the next on the same side it is different: there a step that turns the spin has just the preference that is needed. So wound stuff can act only where a port passes at least two waves.
+- **No inside gets round this,** as long as a port passes one wave. An inside that takes one hand out altogether needs no balance. But then a second wave is light at rest, of the other hand, in which neighboring voxels beat against each other, and others in motion on whole lines of wave numbers.
+
+### A row of waves at each port
+
+A port passes $N$ waves side by side on the voxel's side and as many on the gap's, each into its own place, and the box steps one hand up the row and the other down. That is the row of section 9AL, cut into two mirror halves that meet at the boundary.
+
+| waves a port, on each side | the most that a step may give to the wrong hand | the same as an angle: how far its turn of the spin may miss a quarter turn | the most that the balance may be off, in steps |
+|---|---|---|---|
+@TABLE@
+
+*Each kind of number off by itself, all steps alike, for a weight of 2.9 millionths of a step.*
+
+- **Six waves do it with ordinary numbers.** The steps of this note give 0.9 hop to the one hand and 0.1 to the other. With them, a plain step across of one hop and nothing else the weight is @SIX@ hop. The next level at rest is @SIXNEXT@, and at 511 other wave numbers none is under @SIXLOW@. The edge of seven sheets and the three sheets of voxel are not needed.
+- **It takes no fine setting.** With every store off by up to 0.2 hop and every step by up to a fifth, at random, @RANDOM@ per cent of 1,000 draws leave a weight under 1e-4 hop, and the middle one leaves @MIDDLE@. With one wave a port it is @RANDOMONE@ per cent.
+- **The row has to be wound as well.** Without the turning part of its steps the lowest level is @BARE@ hop, some @BARETIMES@ times the electron's.
+
+### What this comes to
+
+- **By the rule fixed beforehand:** the form alone with one wave a port (Q909 and Q910 hold), and all of it as a demand on the ports with a row (Q912 to Q914 hold).
+- **The sheets are one way to build such a row,** and the statement does not need them. *Known so far:* the patterns of one smooth surface are no such row, and a surface with a thickness is (section 9AM). On that thickness *Grant* has not ruled (question 50). On 2026-12-24, after the step that had given the surface one, *Grant* picked "Check light with the coat" and "Let the complicated patterns in". Those were go-aheads to test and no rulings.
+- **The same mark belongs to sections 9DH to 9DK.** They use such sheets too, or a layer with a depth.
+- **For *Grant* to say:** may a port pass several waves side by side? If not, the electron's lightness goes back to being a number set by hand, and what holds that number is open again.
+
+In circuit words: one wave a port is one pair of wires, and the electron's lightness is a trim to 3 parts in a million. A row is a cable with six pairs, and the trim is spread over six sections that each need only a tenth. In standard words: a row is a domain-wall fermion with $N$ sites in its extra direction, read as $N$ flavors of one site, as Narayanan and Neuberger read it in 1993 (*standard, from memory*).
+
+*A remark on signs.* In the scripts of sections 4 to 7 the winding has the sign that puts the right half on the voxel's side. That is the mirror image of what the text says and changes no number. bx_ports.py has the other sign.
+
+@FROZEN@

@@ -1,7 +1,9 @@
 # Voxel and gap can be the left-wound and the right-wound form of one stuff, like a left and a right glove, if the wall between them is wound too. An unwound state between them leaves the electron hundreds of times too heavy. And the steps through the wall have to turn the electron's spin, which ordinary wound stuffs mostly do not do
 
-**Date:** 2026-12-25, 10:04Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, 10:04Z by the clock, the mark below and section 15 at 10:26Z · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of fixed strands on fixed nets, waves on a fixed surface, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+> **Mark, added 10:26Z.** This note puts sheets into the voxel and into the gap. *Grant* on 2026-12-24, 15:08Z, spoken and machine-transcribed: "where did that creep in from? Because we don't know what's inside of the voxel." So nothing about a voxel's inside is to be assumed, and the sheets go against that. **They are *Grant's* to allow. Until *Grant* has said, nothing more is built on them.** Section 15 says what is left of this note without sheets.
 
 Prereg-file: `research/2026-12-25_voxel-and-gap-as-the-left-wound-and-the-right-wound-form-of-one-stuff-what-has-to-be-wound-how-the-two-forms-meet-and-what-kind-of-stuff-it-takes-definitions-and-tests_prereg.md`
 Prereg-commit: `c01857e6` (eight lines, Q900 to Q907)
@@ -134,7 +136,7 @@ The coordinator asked for this before anything else. The argument is in section 
 - What the stuff is, and why it should keep the positron rule.
 - What holds a net of the two forms with four ports in shape. The medium that ripples by itself holds three (section 9DJ).
 - That there are sheets inside a voxel at all (question 46).
-- **Next I would ask what makes the two waves in the middle of the wall heavy when one of them carries the weak force's label and the other does not.** It is the question of the twins once more (section 9HC), now with a place where both of them sit together, away from the electron. *Grant* can redirect it.
+- **Next I would ask what makes the two waves in the middle of the wall heavy when one of them carries the weak force's label and the other does not.** It is the question of the twins once more (section 9HC), now with a place where both of them sit together, away from the electron. *Grant* can redirect it. **On hold since 10:26Z:** it would build on the sheets (section 15).
 
 ## 13. Scripts
 
@@ -167,3 +169,56 @@ Published, looked up after the lines were worked, through a page reader that wor
 - Quartz: "In Nature, Dauphiné and Brazil twinnings are common", and "Brazil and Leydolt twins occur between different enantiomorphs": <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10915867/>
 
 *Standard, from memory:* that a half turns its hand on coming back from a wall that keeps its spin; the theorem of Nielsen and Ninomiya; domain-wall fermions (Kaplan 1992, Shamir 1993); the tanh between two equal states of a medium; how well the weak force keeps the rule that trades left for right and electron for positron at once.
+
+## 15. Added at 10:26Z: the same without sheets
+
+The coordinator asked for this at 10:07Z, and not *Grant*: can the result be said as what the boundary and the ports must do? Test note: `research/2026-12-25_can-the-wound-wall-be-said-without-sheets-as-what-the-two-sides-of-one-boundary-and-their-ports-must-do-definitions-and-tests_prereg.md` (commit `2cee8a52`), seven lines. **All seven hold.** Script: bx_ports.py, under half a minute.
+
+**In short: yes, as a demand on the ports, if each port passes some six waves side by side on each side of the boundary. With one wave a port only the form is left, and the electron is light only because a number is set by hand.** Nothing is then said of a voxel's inside. But ports that pass several waves are an assumption too, and *Grant* has not allowed it either (question 49, open since 2026-12-24).
+
+### One wave a port, whatever is inside
+
+- **At one beat such a voxel is two numbers that count,** with all voxels in step: how far store and ports miss the balance, $\delta$, and a hand of its own, $r$. A third only says where that beat lies. The gap has $\delta$ and $-r$. The step across the boundary has three: a plain part $\alpha$, a preference for one hand $\gamma$, and a part $\eta$ that is blind to the two modes of a voxel.
+- **The electron's weight is again a miss,** as in section 9AI: $|\,|\alpha|-\tfrac12(R_++R_-)\,|$ with $R_\pm=\sqrt{(\delta\pm\eta)^2+(\gamma\pm r)^2}$ (*arithmetic*). To be as light as the electron it takes one number set by hand to 3 parts in a million.
+- **A hand holds nothing down.** Of random numbers between −1 and 1 hop one set in 1,210 leaves a weight under a thousandth of a hop, and one in 500 without any hand.
+- **What keeps the two halves apart is a step across that takes one hand only,** $\gamma=\pm\alpha$. That voxel and gap have opposite hands does not do it by itself. Set by hand it works: one electron, its left half on the voxel's side and its right half on the gap's, equally fast, and at 511 other wave numbers no level under 0.75 hop.
+- **Two surfaces that just touch do not make such a step** (*added after,* by script). If the wave passes with its spin unchanged the step is plain. If the touch turned the spin, the boundary would have a hand of its own, and between mirror images it cannot. From one place to the next on the same side it is different: there a step that turns the spin has just the preference that is needed. So wound stuff can act only where a port passes at least two waves.
+- **No inside gets round this,** as long as a port passes one wave. An inside that takes one hand out altogether needs no balance. But then a second wave is light at rest, of the other hand, in which neighboring voxels beat against each other, and others in motion on whole lines of wave numbers.
+
+### A row of waves at each port
+
+A port passes $N$ waves side by side on the voxel's side and as many on the gap's, each into its own place, and the box steps one hand up the row and the other down. That is the row of section 9AL, cut into two mirror halves that meet at the boundary.
+
+| waves a port, on each side | the most that a step may give to the wrong hand | the same as an angle: how far its turn of the spin may miss a quarter turn | the most that the balance may be off, in steps |
+|---|---|---|---|
+| 1 | 3 in a million | only the step across is left, no turn | 0.0017 |
+| 2 | 0.17 per cent | 0.2° | 0.041 |
+| 3 | 1.4 per cent | 1.6° | 0.12 |
+| 4 | 4.1 per cent | 4.7° | 0.2 |
+| 5 | 7.8 per cent | 8.9° | 0.28 |
+| 6 | 12 per cent | 14° | 0.35 |
+
+*Each kind of number off by itself, all steps alike, for a weight of 2.9 millionths of a step.*
+
+- **Six waves do it with ordinary numbers.** The steps of this note give 0.9 hop to the one hand and 0.1 to the other. With them, a plain step across of one hop and nothing else the weight is $1.5\times10^{-6}$ hop. The next level at rest is 0.52, and at 511 other wave numbers none is under 0.77. The edge of seven sheets and the three sheets of voxel are not needed.
+- **It takes no fine setting.** With every store off by up to 0.2 hop and every step by up to a fifth, at random, 99.7 per cent of 1,000 draws leave a weight under 1e-4 hop, and the middle one leaves $4.0\times10^{-6}$. With one wave a port it is 0.1 per cent.
+- **The row has to be wound as well.** Without the turning part of its steps the lowest level is 0.05 hop, some 17,000 times the electron's.
+
+### What this comes to
+
+- **By the rule fixed beforehand:** the form alone with one wave a port (Q909 and Q910 hold), and all of it as a demand on the ports with a row (Q912 to Q914 hold).
+- **The sheets are one way to build such a row,** and the statement does not need them. *Known so far:* the patterns of one smooth surface are no such row, and a surface with a thickness is (section 9AM). On that thickness *Grant* has not ruled (question 50). On 2026-12-24, after the step that had given the surface one, *Grant* picked "Check light with the coat" and "Let the complicated patterns in". Those were go-aheads to test and no rulings.
+- **The same mark belongs to sections 9DH to 9DK.** They use such sheets too, or a layer with a depth.
+- **For *Grant* to say:** may a port pass several waves side by side? If not, the electron's lightness goes back to being a number set by hand, and what holds that number is open again.
+
+In circuit words: one wave a port is one pair of wires, and the electron's lightness is a trim to 3 parts in a million. A row is a cable with six pairs, and the trim is spread over six sections that each need only a tenth. In standard words: a row is a domain-wall fermion with $N$ sites in its extra direction, read as $N$ flavors of one site, as Narayanan and Neuberger read it in 1993 (*standard, from memory*).
+
+*A remark on signs.* In the scripts of sections 4 to 7 the winding has the sign that puts the right half on the voxel's side. That is the mirror image of what the text says and changes no number. bx_ports.py has the other sign.
+
+- Frozen (Q908): "one wave a port, whatever is inside: for 1,000 random sets of the five numbers the levels at rest are plus or minus the plain crossing plus or minus the two roots; and with the weight set to nought the electron's speed is the cosine of half the sum of the two roots' angles, and the share of its left half on the voxel's side is one half plus or minus half the sine of half their difference, each to 1e-6" **Holds.** The largest misses are $4\times10^{-15}$ hop, $3\times10^{-11}$ and $2\times10^{-14}$.
+- Frozen (Q909): "a hand holds nothing down: with one wave a port and all numbers drawn between -1 and 1 hop, between 1 in 400 and 1 in 3,000 draws leave a weight under a thousandth of a hop, with a hand and without one, and between 7 and 13 times fewer leave one ten times smaller" **Holds.** One in 1,209 with a hand and one in 501 without, and 10.2 and 10.0 times fewer.
+- Frozen (Q910): "set by hand, one wave a port has the form: with no miss of the balance, no hand of its own, no blind step and a crossing that takes one hand only, of 0.5 plus 0.5 hop, there is one electron, its left half on the voxel's side and its right half on the gap's to 99.9 per cent, equally fast to 1e-9, and at 511 other wave numbers over the whole zone no level under 0.3 hop" **Holds.** The lowest is 0.78 hop with the part in motion and 0.75 without it, and each half sits on its side to the last digit.
+- Frozen (Q911): "an inside that takes one hand out at every voxel alike needs no balance and brings company: on the voxel's side by itself there are then at rest two waves at the electron's level, of opposite hand, whatever the store, and others in motion on whole lines of wave numbers" **Holds,** for stores of 2, 4 and 6. On the line I tried, 28 wave numbers all have a level at nought.
+- Frozen (Q912): "with N waves a port on each side, all steps alike, the crossing too, and one kind of number off at a time, a weight of 2.9 millionths of a step allows a wrong-hand share of each step of 3e-6, 0.0017, 0.014, 0.041, 0.078 and 0.12 for N = 1 to 6, and a miss of the balance of 0.0017, 0.041, 0.12, 0.20, 0.28 and 0.35 of a step, each to a factor of 1.5" **Holds,** to 3 per cent.
+- Frozen (Q913): "the wound wall in port words: six waves a port on each side, steps of 0.9 hop for the one hand and 0.1 for the other, a plain crossing of one hop and nothing else give a weight between 1 and 2.5 millionths of a hop, and at 511 other wave numbers no level under 0.5 hop" **Holds.** The weight is $1.5\times10^{-6}$ hop, and the lowest other level 0.78.
+- Frozen (Q914): "it takes no fine setting: with six waves a port, every store off by up to 0.2 hop and both parts of every step and the crossing by up to a fifth, at random, nine in ten of 1,000 draws leave a weight under 1e-4 hop; with one wave a port, set as in Q910 and off by as much, fewer than one in 200" **Holds:** 99.7 per cent with six waves a port, and 0.1 with one.

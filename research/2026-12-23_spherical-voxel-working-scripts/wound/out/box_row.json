@@ -1,0 +1,123 @@
+{
+ "Q912: what may be off": {
+  "1": {
+   "wrong-hand share": 2.8999999999999998e-06,
+   "by the rule": 2.9e-06,
+   "miss of the balance": 0.001702941105851873,
+   "by its rule": 0.0017029386365926401,
+   "missing from a quarter turn, degrees": 0.00033231552117494583
+  },
+  "2": {
+   "wrong-hand share": 0.0017029411058518728,
+   "by the rule": 0.0017029386365926401,
+   "miss of the balance": 0.04128427947265304,
+   "by its rule": 0.041266677072338165,
+   "missing from a quarter turn, degrees": 0.1951424876111678
+  },
+  "3": {
+   "wrong-hand share": 0.014261398400175386,
+   "by the rule": 0.014260431471424091,
+   "miss of the balance": 0.11970464913698942,
+   "by its rule": 0.11941704849569885,
+   "missing from a quarter turn, degrees": 1.6341250957133189
+  },
+  "4": {
+   "wrong-hand share": 0.04128427947265304,
+   "by the rule": 0.041266677072338165,
+   "miss of the balance": 0.20422671328004252,
+   "by its rule": 0.20314201208105173,
+   "missing from a quarter turn, degrees": 4.728144964118485
+  },
+  "5": {
+   "wrong-hand share": 0.07816492472929783,
+   "by the rule": 0.07806917672930105,
+   "miss of the balance": 0.2817288625429545,
+   "by its rule": 0.2794086196403058,
+   "missing from a quarter turn, degrees": 8.938865391242485
+  },
+  "6": {
+   "wrong-hand share": 0.11970464913698942,
+   "by the rule": 0.11941704849569885,
+   "miss of the balance": 0.34933606821284663,
+   "by its rule": 0.345567719116961,
+   "missing from a quarter turn, degrees": 13.652181390091462
+  },
+  "7": {
+   "wrong-hand share": 0.1623948077327584,
+   "by the rule": 0.16177596522879037,
+   "miss of the balance": 0.40746376143949725,
+   "by its rule": 0.40221383023062546,
+   "missing from a quarter turn, degrees": 18.44802826180279
+  },
+  "8": {
+   "wrong-hand share": 0.20422671328004252,
+   "by the rule": 0.20314201208105173,
+   "miss of the balance": 0.4573728301116445,
+   "by its rule": 0.45071278224724415,
+   "missing from a quarter turn, degrees": 23.08520113405216
+  }
+ },
+ "Q914: random settings": {
+  "2": {
+   "under 1e-4 hop": 0.003,
+   "middle one": 0.014175421794096275,
+   "nine in ten between": [
+    0.001280310909408749,
+    0.04299979338492376
+   ]
+  },
+  "3": {
+   "under 1e-4 hop": 0.012,
+   "middle one": 0.009030820666144135,
+   "nine in ten between": [
+    0.0004984263605137785,
+    0.04011533815142116
+   ]
+  },
+  "4": {
+   "under 1e-4 hop": 0.276,
+   "middle one": 0.0002469411363778074,
+   "nine in ten between": [
+    1.1429693701569024e-05,
+    0.0015559417391758667
+   ]
+  },
+  "5": {
+   "under 1e-4 hop": 0.575,
+   "middle one": 7.7636996356095e-05,
+   "nine in ten between": [
+    1.8741996574383649e-06,
+    0.0007462159791634987
+   ]
+  },
+  "6": {
+   "under 1e-4 hop": 0.997,
+   "middle one": 3.963835652105804e-06,
+   "nine in ten between": [
+    1.2736356445989263e-07,
+    3.623445967996939e-05
+   ]
+  },
+  "7": {
+   "under 1e-4 hop": 0.998,
+   "middle one": 7.149488054678063e-07,
+   "nine in ten between": [
+    1.6147882234503247e-08,
+    1.2342210637186566e-05
+   ]
+  },
+  "8": {
+   "under 1e-4 hop": 1.0,
+   "middle one": 5.296441365341567e-08,
+   "nine in ten between": [
+    1.2459313657034448e-09,
+    8.761392596558512e-07
+   ]
+  },
+  "1, set as in Q910 and off by as much": {
+   "under 1e-4 hop": 0.001,
+   "middle one": 0.05663891312513236
+  }
+ },
+ "seconds": 0.3
+}

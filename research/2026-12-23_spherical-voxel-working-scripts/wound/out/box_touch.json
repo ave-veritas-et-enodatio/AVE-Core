@@ -1,0 +1,15 @@
+{
+ "voxel to gap, spin alone": {
+  "plain a": 1.0
+ },
+ "voxel to gap, spin turned": {
+  "a hand of the boundary's own": -1.0
+ },
+ "sheet to sheet on one side, spin alone": {
+  "blind b": 1.0
+ },
+ "sheet to sheet on one side, spin turned": {
+  "preference g": -1.0
+ },
+ "seconds": 0.0
+}

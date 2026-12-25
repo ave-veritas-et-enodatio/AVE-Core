@@ -1,0 +1,22 @@
+{
+ "Q908: largest miss in 1,000 sets": {
+  "levels": 3.9968028886505635e-15,
+  "speed": 2.6155966281748988e-11,
+  "place": 1.5487611193520934e-14
+ },
+ "Q909: share of draws under a limit": {
+  "with a hand": {
+   "draws": 40000000,
+   "one in, under 1e-3 hop": 1208.9705615668258,
+   "one in, under 1e-4 hop": 12338.062924120914,
+   "times fewer": 10.205428747686613
+  },
+  "without": {
+   "draws": 40000000,
+   "one in, under 1e-3 hop": 500.70098137392347,
+   "one in, under 1e-4 hop": 4990.642545227698,
+   "times fewer": 9.967311291328759
+  }
+ },
+ "seconds": 10.7
+}

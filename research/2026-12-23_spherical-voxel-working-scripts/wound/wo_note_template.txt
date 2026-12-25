@@ -1,7 +1,9 @@
 # Voxel and gap can be the left-wound and the right-wound form of one stuff, like a left and a right glove, if the wall between them is wound too. An unwound state between them leaves the electron hundreds of times too heavy. And the steps through the wall have to turn the electron's spin, which ordinary wound stuffs mostly do not do
 
-**Date:** 2026-12-25, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, <<CLOCK>> by the clock, the mark below and section 15 at <<LATER>> · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of fixed strands on fixed nets, waves on a fixed surface, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+<<MARK>>
 
 Prereg-file: `<<FIRST>>`
 Prereg-commit: `<<COMMIT>>` (eight lines, Q900 to Q907)
@@ -121,7 +123,7 @@ The coordinator asked for this before anything else. The argument is in section 
 - What the stuff is, and why it should keep the positron rule.
 - What holds a net of the two forms with four ports in shape. The medium that ripples by itself holds three (section 9DJ).
 - That there are sheets inside a voxel at all (question 46).
-- **Next I would ask what makes the two waves in the middle of the wall heavy when one of them carries the weak force's label and the other does not.** It is the question of the twins once more (section 9HC), now with a place where both of them sit together, away from the electron. *Grant* can redirect it.
+- **Next I would ask what makes the two waves in the middle of the wall heavy when one of them carries the weak force's label and the other does not.** It is the question of the twins once more (section 9HC), now with a place where both of them sit together, away from the electron. *Grant* can redirect it. **On hold since <<LATER>>:** it would build on the sheets (section 15).
 
 ## 13. Scripts
 
@@ -141,3 +143,5 @@ Published, looked up after the lines were worked, through a page reader that wor
 - Quartz: "In Nature, Dauphiné and Brazil twinnings are common", and "Brazil and Leydolt twins occur between different enantiomorphs": <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10915867/>
 
 *Standard, from memory:* that a half turns its hand on coming back from a wall that keeps its spin; the theorem of Nielsen and Ninomiya; domain-wall fermions (Kaplan 1992, Shamir 1993); the tanh between two equal states of a medium; how well the weak force keeps the rule that trades left for right and electron for positron at once.
+
+<<ADDED>>
