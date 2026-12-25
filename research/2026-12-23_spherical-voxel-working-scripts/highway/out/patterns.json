@@ -1,0 +1,110 @@
+{
+ "rows": [
+  {
+   "patterns": 1,
+   "halves": 0.3333333333333333,
+   "light": 0.5,
+   "plain voltage, one more pattern": 0.5773502691896258,
+   "difference": 0.16666666666666669
+  },
+  {
+   "patterns": 2,
+   "halves": 0.6898979485566356,
+   "light": 0.7549703546891172,
+   "plain voltage, one more pattern": 0.7745966692414832,
+   "difference": 0.06507240613248166
+  },
+  {
+   "patterns": 3,
+   "halves": 0.8228240809745921,
+   "light": 0.8540119518537006,
+   "plain voltage, one more pattern": 0.861136311594053,
+   "difference": 0.03118787087910846
+  },
+  {
+   "patterns": 4,
+   "halves": 0.8857916077709647,
+   "light": 0.9029989011060054,
+   "plain voltage, one more pattern": 0.906179845938664,
+   "difference": 0.017207293335040785
+  },
+  {
+   "patterns": 5,
+   "halves": 0.920380285897062,
+   "light": 0.9308421201635699,
+   "plain voltage, one more pattern": 0.9324695142031523,
+   "difference": 0.01046183426650793
+  },
+  {
+   "patterns": 6,
+   "halves": 0.94136714568043,
+   "light": 0.9481908898126653,
+   "plain voltage, one more pattern": 0.9491079123427582,
+   "difference": 0.006823744132235299
+  },
+  {
+   "patterns": 8,
+   "halves": 0.9644401697052731,
+   "light": 0.9678044808961578,
+   "plain voltage, one more pattern": 0.9681602395076261,
+   "difference": 0.00336431119088465
+  },
+  {
+   "patterns": 10,
+   "halves": 0.9761647731351688,
+   "light": 0.9780630950876517,
+   "plain voltage, one more pattern": 0.9782286581460571,
+   "difference": 0.001898321952482851
+  },
+  {
+   "patterns": 12,
+   "halves": 0.9829218900231452,
+   "light": 0.9840959085947233,
+   "plain voltage, one more pattern": 0.9841830547185881,
+   "difference": 0.0011740185715780616
+  },
+  {
+   "patterns": 20,
+   "halves": 0.9934477866619001,
+   "light": 0.9937386325185127,
+   "plain voltage, one more pattern": 0.9937521706203897,
+   "difference": 0.0002908458566125427
+  },
+  {
+   "patterns": 40,
+   "halves": 0.9982801602070965,
+   "light": 0.9983206136043884,
+   "plain voltage, one more pattern": 0.9983215885747714,
+   "difference": 4.0453397291861926e-05
+  },
+  {
+   "patterns": 80,
+   "halves": 0.9995592967478335,
+   "light": 0.9995646381484516,
+   "plain voltage, one more pattern": 0.999564703690319,
+   "difference": 5.341400618141812e-06
+  },
+  {
+   "patterns": 160,
+   "halves": 0.9998884472893637,
+   "light": 0.9998891337526664,
+   "plain voltage, one more pattern": 0.9998891380032654,
+   "difference": 6.864633027570122e-07
+  },
+  {
+   "patterns": 320,
+   "halves": 0.9999719375381225,
+   "light": 0.9999720245530316,
+   "plain voltage, one more pattern": 0.9999720248236854,
+   "difference": 8.7014909055938e-08
+  }
+ ],
+ "power": {
+  "20 to 40": -2.8459219807516956,
+  "40 to 80": -2.920970866761508,
+  "80 to 160": -2.9599635906030315,
+  "160 to 320": -2.979848080918982
+ },
+ "patterns for 2.45e-20": 4882315.498680583,
+ "ports for that": 23837004628656.633
+}

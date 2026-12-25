@@ -1,0 +1,26 @@
+{
+ "law of long waves: w over |k|": [
+  0.577239247715157,
+  0.5774613227584017
+ ],
+ "quickest beat of a half, turns a tick": 0.4959492171756295,
+ "quickest beat of light by its pair law": 0.49598424050011425,
+ "share past a whole turn, both of one hand": 0.080225,
+ "share within 0.05 of a whole turn, both of one hand": 0.0159725,
+ "share past a whole turn, hand and other hand": 0.05421,
+ "share within 0.05 of a whole turn, hand and other hand": 0.0193475,
+ "share past a whole turn, both of the other hand": 0.0609125,
+ "share within 0.05 of a whole turn, both of the other hand": 0.0217275,
+ "quanta to a whole turn, voxels 5e-28 m": {
+  "rate allowed for each voxel and tick, log10": -151.29528737989895,
+  "powers of 1/137": 70.80345966476293
+ },
+ "quanta to a whole turn, voxels 3.5e-29 m": {
+  "rate allowed for each voxel and tick, log10": -157.06979717982765,
+  "powers of 1/137": 73.50582587050206
+ },
+ "quanta to a whole turn, voxels Planck m": {
+  "rate allowed for each voxel and tick, log10": -188.74758799452178,
+  "powers of 1/137": 88.33045936080457
+ }
+}

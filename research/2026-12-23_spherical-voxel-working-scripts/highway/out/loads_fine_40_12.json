@@ -1,0 +1,79 @@
+{
+ "fine": {
+  "rows m, electric, magnetic per four-part wave, in 1/alpha": [
+   [
+    0.2,
+    0.4792270341164204,
+    0.3793618763522563,
+    9.018156004181321e-07,
+    2.2070436402028468e-17
+   ],
+   [
+    0.1,
+    0.6317703524005113,
+    0.5270640166892494,
+    1.0291571583831427e-06,
+    4.25821756655439e-19
+   ],
+   [
+    0.05,
+    0.7808097357752644,
+    0.6745885052081683,
+    1.0643613743699376e-06,
+    -3.7012272636148216e-17
+   ],
+   [
+    0.025,
+    0.9285283994636004,
+    0.8218571306946503,
+    1.073392072448165e-06,
+    1.570839908805192e-17
+   ],
+   [
+    0.0125,
+    1.0758105937794227,
+    0.9690094284748411,
+    1.0756644510667712e-06,
+    2.704063175463245e-17
+   ]
+  ],
+  "per factor of 2 in m": [
+   [
+    0.15254331828409085,
+    0.14770214033699308
+   ],
+   [
+    0.1490393833747531,
+    0.14752448851891886
+   ],
+   [
+    0.14771866368833608,
+    0.147268625486482
+   ],
+   [
+    0.14728219431582223,
+    0.1471522977801908
+   ]
+  ],
+  "surplus of the magnetic side": -0.10680116530458161,
+  "electric side = 0.2122 ln(1/m d) +": 0.14591566088783436,
+  "pull of the sea of one four-part wave on light's speed at 1/137": -0.0003897588352326231,
+  "pull of all the waves of the net": -0.0031223375298877754,
+  "waves": 8,
+  "light made of nothing else, spacing 5e-28 m": {
+   "electric load per wave": 7.42044633598567,
+   "waves needed for 137": 18.467352608621393,
+   "light's speed over the electron's free one, less 1": -0.007222493341833225
+  },
+  "light made of nothing else, spacing 3.5e-29 m": {
+   "electric load per wave": 7.98475884244512,
+   "waves needed for 137": 17.16219634230511,
+   "light's speed over the electron's free one, less 1": -0.006710328338261018
+  },
+  "light made of nothing else, spacing 1.616e-35 m": {
+   "electric load per wave": 11.08049640296582,
+   "waves needed for 137": 12.367315868928108,
+   "light's speed over the electron's free one, less 1": -0.004831000539601615
+  }
+ }
+}

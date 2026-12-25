@@ -1,0 +1,179 @@
+{
+ "check: one wide strip against the plate formula": 1.0238908592596125,
+ "rows": [
+  {
+   "strip width": 2.0,
+   "gap": 0.25,
+   "grid": 0.02,
+   "one filling, 4.3 all round": {
+    "even": {
+     "speed over c": 0.48224282217040876,
+     "ohm of one strip": 53.268705034937426
+    },
+    "odd": {
+     "speed over c": 0.4822428221704115,
+     "ohm of one strip": 27.90835038656886
+    },
+    "speeds part by": 5.551115123125783e-15,
+    "ohms, even over odd": 1.908701313302038
+   },
+   "board 4.3 below, air above": {
+    "even": {
+     "speed over c": 0.5341083257293974,
+     "ohm of one strip": 58.99778607783987
+    },
+    "odd": {
+     "speed over c": 0.5917094247392434,
+     "ohm of one strip": 34.24340019896125
+    },
+    "speeds part by": 0.10784534940769541,
+    "ohms, even over odd": 1.7228950902962472
+   }
+  },
+  {
+   "strip width": 2.0,
+   "gap": 0.5,
+   "grid": 0.02,
+   "one filling, 4.3 all round": {
+    "even": {
+     "speed over c": 0.4822428221704129,
+     "ohm of one strip": 51.56218485010325
+    },
+    "odd": {
+     "speed over c": 0.4822428221704118,
+     "ohm of one strip": 31.654925203477816
+    },
+    "speeds part by": -2.3314683517128287e-15,
+    "ohms, even over odd": 1.6288834839653417
+   },
+   "board 4.3 below, air above": {
+    "even": {
+     "speed over c": 0.5336078495796601,
+     "ohm of one strip": 57.05421690604188
+    },
+    "odd": {
+     "speed over c": 0.5867480676063277,
+     "ohm of one strip": 38.51475924466964
+    },
+    "speeds part by": 0.09958664976260723,
+    "ohms, even over odd": 1.4813598221813644
+   }
+  },
+  {
+   "strip width": 2.0,
+   "gap": 1.0,
+   "grid": 0.02,
+   "one filling, 4.3 all round": {
+    "even": {
+     "speed over c": 0.4822428221704138,
+     "ohm of one strip": 49.0804333670033
+    },
+    "odd": {
+     "speed over c": 0.48224282217041137,
+     "ohm of one strip": 35.522346950634116
+    },
+    "speeds part by": -5.10702591327572e-15,
+    "ohms, even over odd": 1.381677664350586
+   },
+   "board 4.3 below, air above": {
+    "even": {
+     "speed over c": 0.5341669283520524,
+     "ohm of one strip": 54.36502759303938
+    },
+    "odd": {
+     "speed over c": 0.5795271500999669,
+     "ohm of one strip": 42.688379270243765
+    },
+    "speeds part by": 0.08491769022064788,
+    "ohms, even over odd": 1.2735322474736095
+   }
+  },
+  {
+   "strip width": 2.0,
+   "gap": 0.25,
+   "grid": 0.01,
+   "one filling, 4.3 all round": {
+    "even": {
+     "speed over c": 0.4822428221704142,
+     "ohm of one strip": 53.34341770748381
+    },
+    "odd": {
+     "speed over c": 0.4822428221704124,
+     "ohm of one strip": 28.10556628125061
+    },
+    "speeds part by": -3.6637359812630166e-15,
+    "ohms, even over odd": 1.8979663022505802
+   },
+   "board 4.3 below, air above": {
+    "even": {
+     "speed over c": 0.5341579607115932,
+     "ohm of one strip": 59.08602452966555
+    },
+    "odd": {
+     "speed over c": 0.5915779318029577,
+     "ohm of one strip": 34.477719539675704
+    },
+    "speeds part by": 0.10749623765762273,
+    "ohms, even over odd": 1.7137451466786109
+   }
+  },
+  {
+   "strip width": 2.0,
+   "gap": 0.5,
+   "grid": 0.01,
+   "one filling, 4.3 all round": {
+    "even": {
+     "speed over c": 0.48224282217041703,
+     "ohm of one strip": 51.63952909575844
+    },
+    "odd": {
+     "speed over c": 0.482242822170412,
+     "ohm of one strip": 31.793297267841975
+    },
+    "speeds part by": -1.0436096431476471e-14,
+    "ohms, even over odd": 1.6242269136391327
+   },
+   "board 4.3 below, air above": {
+    "even": {
+     "speed over c": 0.5336728318434152,
+     "ohm of one strip": 57.1467577341256
+    },
+    "odd": {
+     "speed over c": 0.5866718492964,
+     "ohm of one strip": 38.678092541445494
+    },
+    "speeds part by": 0.09930994101744961,
+    "ohms, even over odd": 1.47749679415783
+   }
+  },
+  {
+   "strip width": 2.0,
+   "gap": 1.0,
+   "grid": 0.01,
+   "one filling, 4.3 all round": {
+    "even": {
+     "speed over c": 0.4822428221704152,
+     "ohm of one strip": 49.16218897179995
+    },
+    "odd": {
+     "speed over c": 0.4822428221704126,
+     "ohm of one strip": 35.63091811520355
+    },
+    "speeds part by": -5.440092820663267e-15,
+    "ohms, even over odd": 1.3797620598168834
+   },
+   "board 4.3 below, air above": {
+    "even": {
+     "speed over c": 0.5342524269374967,
+     "ohm of one strip": 54.464302140431684
+    },
+    "odd": {
+     "speed over c": 0.5794987745062373,
+     "ohm of one strip": 42.816756275111615
+    },
+    "speeds part by": 0.08469095372782287,
+    "ohms, even over odd": 1.2720324209167269
+   }
+  }
+ ]
+}

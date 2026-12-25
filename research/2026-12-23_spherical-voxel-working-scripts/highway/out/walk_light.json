@@ -1,0 +1,31 @@
+{
+ "hand +1": {
+  "light, first order, least and most over all ways": [
+   -0.11110442577801138,
+   0.11110408510778269
+  ],
+  "a half, the same": [
+   -0.22216793494522546,
+   0.22216690577155251
+  ],
+  "along (1,1,1)": 0.11110408510778269,
+  "along a cube axis": -2.3175461549840293e-10,
+  "by head, h sqrt3 u_x u_y u_z /2 * 2": 1.969625844665257e-06
+ },
+ "hand -1": {
+  "light, first order, least and most over all ways": [
+   -0.11110442577801138,
+   0.11110408510778269
+  ],
+  "a half, the same": [
+   -0.22216793494522546,
+   0.22216690577155251
+  ],
+  "along (1,1,1)": -0.11110442577801138,
+  "along a cube axis": -2.3175461549840293e-10,
+  "by head, h sqrt3 u_x u_y u_z /2 * 2": 1.7917242693746283e-06
+ },
+ "spacing allowed by arrival times, m, the worst way": 1.454717202167034e-35,
+ "spacing allowed by arrival times, m, a middling way": 2.8852329174380924e-35,
+ "Planck's length, m": 1.6162551941616363e-35
+}

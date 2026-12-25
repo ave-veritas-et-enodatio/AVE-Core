@@ -1,0 +1,47 @@
+{
+ "m = 0.4": {
+  "all, Coulomb": {
+   "weight of the upper part, of m": 0.017184533518343852,
+   "weight of the lower part, of m": 0.017184533518343852,
+   "speed off light's": -0.009291800346045796
+  }
+ },
+ "m = 0.2": {
+  "all, Coulomb": {
+   "weight of the upper part, of m": 0.020372965272862677,
+   "weight of the lower part, of m": 0.020372965272862677,
+   "speed off light's": -0.009303849679077348
+  },
+  "all, Feynman": {
+   "weight of the upper part, of m": 0.020372965272862677,
+   "weight of the lower part, of m": 0.020372965272862677,
+   "speed off light's": -0.009303849679077348
+  }
+ },
+ "m = 0.1": {
+  "all, Coulomb": {
+   "weight of the upper part, of m": 0.02304146124149683,
+   "weight of the lower part, of m": 0.02304146124149683,
+   "speed off light's": -0.009324320601074682
+  }
+ },
+ "m = 0.05": {
+  "all, Coulomb": {
+   "weight of the upper part, of m": 0.025528387527760828,
+   "weight of the lower part, of m": 0.025528387527760828,
+   "speed off light's": -0.00933278662811162
+  },
+  "all, Feynman": {
+   "weight of the upper part, of m": 0.02552838752776082,
+   "weight of the lower part, of m": 0.02552838752776082,
+   "speed off light's": -0.009332786628111515
+  }
+ },
+ "m = 0.025": {
+  "all, Coulomb": {
+   "weight of the upper part, of m": 0.027962819351464014,
+   "weight of the lower part, of m": 0.027962819351464014,
+   "speed off light's": -0.009334915314431147
+  }
+ }
+}

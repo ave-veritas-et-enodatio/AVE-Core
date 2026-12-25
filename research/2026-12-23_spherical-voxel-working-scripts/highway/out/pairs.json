@@ -1,0 +1,118 @@
+{
+ "pairs without charge or color": [
+  [
+   "nu L",
+   "anti nu L",
+   0.0,
+   0.0
+  ],
+  [
+   "nu L",
+   "anti nu R",
+   -1.0,
+   0.5
+  ],
+  [
+   "e L",
+   "anti e L",
+   0.0,
+   0.0
+  ],
+  [
+   "e L",
+   "anti e R",
+   -1.0,
+   -0.5
+  ],
+  [
+   "e R",
+   "anti e L",
+   1.0,
+   0.5
+  ],
+  [
+   "e R",
+   "anti e R",
+   0.0,
+   0
+  ],
+  [
+   "nu R",
+   "anti nu L",
+   1.0,
+   -0.5
+  ],
+  [
+   "nu R",
+   "anti nu R",
+   0.0,
+   0
+  ],
+  [
+   "u L",
+   "anti u L",
+   0.0,
+   0.0
+  ],
+  [
+   "u L",
+   "anti u R",
+   -1.0,
+   0.5
+  ],
+  [
+   "d L",
+   "anti d L",
+   0.0,
+   0.0
+  ],
+  [
+   "d L",
+   "anti d R",
+   -1.0,
+   -0.5
+  ],
+  [
+   "u R",
+   "anti u L",
+   1.0,
+   -0.5
+  ],
+  [
+   "u R",
+   "anti u R",
+   0.0,
+   0
+  ],
+  [
+   "d R",
+   "anti d L",
+   1.0,
+   0.5
+  ],
+  [
+   "d R",
+   "anti d R",
+   0.0,
+   0
+  ]
+ ],
+ "with one unit of spin along the way": 8,
+ "of these with half a unit of the weak label": 8,
+ "without the label": 8,
+ "of these with any spin along the way": 0,
+ "with the label and without spin": [],
+ "light's limit 1e-18 eV asks for halves farther apart than, m": 197326980399.99997,
+ "that is, distances to the sun": 1.3190493920579578,
+ "held within 1e-10 m, eV": 1973.2698039999998,
+ "held in a ball of 1e-10 m across, walls that let nothing out, both in the lowest state, eV": 16123.878823107068,
+ "miss allowed": 5.067730717679396e-22,
+ "a filled accelerator cavity, 1.3 GHz": {
+  "energy stored, J": 79.57776697760622,
+  "light quanta in the one mode": 9.238306495419601e+25,
+  "volume, m^3": 0.03479748603725285,
+  "energy of the highest filled half, eV": 1065.0049700484176,
+  "energy of one quantum, eV": 5.3763680060010165e-06,
+  "cancel to 1 part in": 198090043.103388
+ }
+}

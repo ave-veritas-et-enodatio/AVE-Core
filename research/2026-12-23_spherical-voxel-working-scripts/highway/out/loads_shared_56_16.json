@@ -1,0 +1,79 @@
+{
+ "shared": {
+  "rows m, electric, magnetic per four-part wave, in 1/alpha": [
+   [
+    0.2,
+    0.6317702673335256,
+    0.5270608818009094,
+    1.0221290036582786e-08,
+    2.0959480208248554e-18
+   ],
+   [
+    0.1,
+    0.7808109438443127,
+    0.6745864126659041,
+    1.0694186536319705e-08,
+    -1.2277764595606237e-17
+   ],
+   [
+    0.05,
+    0.9285299322424391,
+    0.8218552630409667,
+    1.0816331941221335e-08,
+    5.626158365673544e-18
+   ],
+   [
+    0.025,
+    1.0758122082407622,
+    0.9690075812160402,
+    1.0847119980006426e-08,
+    -8.518302739013873e-18
+   ],
+   [
+    0.0125,
+    1.2229592154632296,
+    1.1161177759575562,
+    1.0854833032425404e-08,
+    -2.4553050463844917e-17
+   ]
+  ],
+  "per factor of 2 in m": [
+   [
+    0.14904067651078712,
+    0.14752553086499476
+   ],
+   [
+    0.14771898839812636,
+    0.14726885037506254
+   ],
+   [
+    0.1472822759983231,
+    0.14715231817507357
+   ],
+   [
+    0.14714700722246743,
+    0.147110194741516
+   ]
+  ],
+  "surplus of the magnetic side": -0.10684143950567337,
+  "electric side = 0.2122 ln(1/m d) +": 0.2930642825716413,
+  "pull of the sea of one four-part wave on light's speed at 1/137": -0.0003899058400623767,
+  "pull of all the waves of the net": -0.0007799638253449537,
+  "waves": 2,
+  "light made of nothing else, spacing 5e-28 m": {
+   "electric load per wave": 7.567594957669476,
+   "waves needed for 137": 18.108262898124472,
+   "light's speed over the electron's free one, less 1": -0.007084234175796955
+  },
+  "light made of nothing else, spacing 3.5e-29 m": {
+   "electric load per wave": 8.131907464128927,
+   "waves needed for 137": 16.851642693240976,
+   "light's speed over the electron's free one, less 1": -0.006590993550058322
+  },
+  "light made of nothing else, spacing 1.616e-35 m": {
+   "electric load per wave": 11.227645024649629,
+   "waves needed for 137": 12.20523081190629,
+   "light's speed over the electron's free one, less 1": -0.004769336297578808
+  }
+ }
+}

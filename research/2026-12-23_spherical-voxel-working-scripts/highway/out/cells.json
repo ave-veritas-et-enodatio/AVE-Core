@@ -1,0 +1,137 @@
+{
+ "six ports: border of a border": [
+  0.0,
+  0.0
+ ],
+ "four ports: border of a border": [
+  2.398063534179981e-15,
+  2.3795121606273624e-15
+ ],
+ "six ports: all eight against one law, largest miss": 5.773159728050814e-15,
+ "six ports: light's two against the same law, largest miss": 1.3322676295501878e-15,
+ "six ports: with a weight m, plus on voxels and windows, minus on contacts and gaps: miss of sqrt(law^2 + m^2)": 6.661338147750939e-15,
+ "four ports, one rate for all: speeds": {
+  "slow four": [
+   0.8164965806518857,
+   0.8164965808233232
+  ],
+  "fast four": [
+   2.309401075031307,
+   2.3094010754837537
+  ],
+  "ratio": 2.8284271235671232
+ },
+ "four ports, contact to window at 0.353553 of voxel to contact: speeds": [
+  0.8164965803063553,
+  0.8164965808261161
+ ],
+ "four ports: with a weight m by the same sign: miss of sqrt(w^2 + m^2)": 4.884981308350689e-15,
+ "four ports, from light's own parts": {
+  "contact to window, c/d": 0.43301270189221924,
+  "voxel to contact from a contact's capacitor over a voxel's share of space, c/d": 1.2247448713915892,
+  "ratio": 0.3535533905932737
+ },
+ "half a unit of spin": {
+  "equal": {
+   "label": 0.0,
+   "turn": 8.333556067476074e-12,
+   "free": 8,
+   "levels of S": [
+    -0.5,
+    0.5
+   ]
+  },
+  "crosswise 2.828 times as fast": {
+   "label": 0.0,
+   "turn": 0.4309644062711509,
+   "free": 2,
+   "levels of S": [
+    -0.5,
+    0.5
+   ]
+  },
+  "crosswise 1.01 times as fast": {
+   "label": 0.0,
+   "turn": 0.004975062807455005,
+   "free": 2,
+   "levels of S": [
+    -0.5,
+    0.5
+   ]
+  },
+  "all three unlike": {
+   "label": 0.010475049341148443,
+   "turn": 0.007807640798222493,
+   "free": 1,
+   "levels of S": [
+    -0.5,
+    0.5
+   ]
+  }
+ },
+ "six ports: energy left over if an electron sheds light, least of all tries": 1.6753108367240088e-07,
+ "six ports: energy missing if light parts into a pair, least of all tries": 3.4636062051784933e-07,
+ "four ports: second order": {
+  "rows": [
+   {
+    "way": "cube axis",
+    "lengthwise": [
+     0.013888744184509246,
+     0.01388831020131542
+    ],
+    "light": [
+     [
+      0.055553240786609934,
+      0.055553240786609934
+     ],
+     [
+      0.05554629703112822,
+      0.05554629703112822
+     ]
+    ]
+   },
+   {
+    "way": "contact",
+    "lengthwise": [
+     0.03241125026747226,
+     0.03242279348608656
+    ],
+    "light": [
+     [
+      0.07406995895662404,
+      0.07406995895649081
+     ],
+     [
+      0.07405761491050543,
+      0.07405761491049433
+     ]
+    ]
+   },
+   {
+    "way": "face diagonal",
+    "lengthwise": [
+     0.027777199080425412,
+     0.027775463054047204
+    ],
+    "light": [
+     [
+      0.06943735558588847,
+      0.06943735558584406
+     ],
+     [
+      0.06941609215395105,
+      0.06941609215390664
+     ]
+    ]
+   }
+  ],
+  "lengthwise faster than crosswise by, of (kd)^2, all ways": [
+   0.041658711326020274,
+   0.041664494396087534
+  ]
+ },
+ "four ports: spacing for 2.31 PeV, m": [
+  6.550500353885041e-32,
+  6.550955008946503e-32
+ ]
+}

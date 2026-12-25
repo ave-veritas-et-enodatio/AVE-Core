@@ -1,0 +1,84 @@
+{
+ "1/alpha": 137.0359991769702,
+ "Z0": 376.7303134115803,
+ "light's line": {
+  "L, uH/m": 1.2566370612685003,
+  "C, pF/m": 8.8541878188,
+  "ohm": 376.7303134115803
+ },
+ "electron's own line": {
+  "L, uH/m": 43.0511288234351,
+  "C, pF/m": 0.2584485207384253,
+  "ohm": 12906.403729652255,
+  "over light's": 34.258999794242534,
+  "1/(4 alpha)": 34.25899979424255,
+  "speed over c": 1.0
+ },
+ "charge if both had one ohm value, over e": 5.85311880916854,
+ "light's strength then": 0.25,
+ "known lines in between": {
+  "50 ohm cable, polythene (v = 0.659 c)": [
+   0.25308353201680733,
+   101.23341280672292
+  ],
+  "nanotube, own line at 8e5 m/s": [
+   16133.004662065323,
+   96.85114662329562
+  ]
+ },
+ "E sideways over H, times v/c": [
+  1.0,
+  0.9999999999999999,
+  1.0,
+  1.0,
+  0.9999999999999999,
+  0.9999999999999999,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "LEP 104.5 GeV": {
+  "gamma": 204501.39868193466,
+  "1 - v/c": 1.1955766896412745e-11,
+  "ohm less Z0, of Z0": 1.1955766896412745e-11
+ },
+ "a top speed lower by 1 in n": {
+  "least ohms over Z0 less one, times n": 1.0,
+  "n measured, electron the faster": 4.081632653061224e+19
+ },
+ "Larmor from ohms": {
+  "Z0 e^2/(6 pi c^2)": 5.708326761161288e-54,
+  "e^2/(6 pi eps0 c^3)": 5.708326761161286e-54
+ },
+ "load on light's line down to 5e-28 m, of 137": {
+  "electron alone": 7.274530675097835,
+  "all known, W's part taken off": 21.317088648217176,
+  "in electron lines, of 34.26": 5.329272162054294
+ },
+ "load on light's line down to 3.5e-29 m, of 137": {
+  "electron alone": 7.838843181557285,
+  "all known, W's part taken off": 22.868948040980666,
+  "in electron lines, of 34.26": 5.717237010245166
+ },
+ "load on light's line down to 1.62e-35 m, of 137": {
+  "electron alone": 10.93454725914996,
+  "all known, W's part taken off": 31.382134254360516,
+  "in electron lines, of 34.26": 7.845533563590129
+ },
+ "swap rule: M d / (hbar c) at most": {
+  "without the logarithm": 3.2476955773512407e-09,
+  "with it": 7.075494748160375e-10
+ },
+ "unseen partners under, GeV, voxels 5e-28 m": [
+  279.237202698109,
+  1281.71592307431
+ ],
+ "unseen partners under, GeV, voxels 3.5e-29 m": [
+  3989.1028956872724,
+  18310.227472490144
+ ],
+ "unseen partners under, GeV, voxels 1.62e-35 m": [
+  8638401820.81754,
+  39650795297.59567
+ ]
+}

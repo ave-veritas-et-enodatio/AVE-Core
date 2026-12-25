@@ -1,0 +1,117 @@
+{
+ "m = 0.4": {
+  "voxel to contact, Coulomb": {
+   "weight of the upper part, of m": 0.01211080577182248,
+   "weight of the lower part, of m": 0.009585022725755668,
+   "speed off light's": -0.0013584124200113762
+  },
+  "window to gap, Coulomb": {
+   "weight of the upper part, of m": 0.007944338159138213,
+   "weight of the lower part, of m": 0.006842839539313199,
+   "speed off light's": -0.0003016082998338731
+  },
+  "contact to window, Coulomb": {
+   "weight of the upper part, of m": 0.007944338159138213,
+   "weight of the lower part, of m": 0.009585022725755668,
+   "speed off light's": -0.0006804438410740966
+  }
+ },
+ "m = 0.2": {
+  "voxel to contact, Coulomb": {
+   "weight of the upper part, of m": 0.014596204518304304,
+   "weight of the lower part, of m": 0.012012339289122539,
+   "speed off light's": -0.0013199632706374063
+  },
+  "window to gap, Coulomb": {
+   "weight of the upper part, of m": 0.01032405961477227,
+   "weight of the lower part, of m": 0.009182325001747657,
+   "speed off light's": -0.00027974450737449724
+  },
+  "contact to window, Coulomb": {
+   "weight of the upper part, of m": 0.01032405961477227,
+   "weight of the lower part, of m": 0.012012339289122539,
+   "speed off light's": -0.0006363820872605599
+  },
+  "voxel to contact, Feynman": {
+   "weight of the upper part, of m": 0.014596204518304304,
+   "weight of the lower part, of m": 0.012012339289122539,
+   "speed off light's": -0.0013199632706373935
+  },
+  "window to gap, Feynman": {
+   "weight of the upper part, of m": 0.01032405961477227,
+   "weight of the lower part, of m": 0.009182325001747656,
+   "speed off light's": -0.00027974450737449855
+  },
+  "contact to window, Feynman": {
+   "weight of the upper part, of m": 0.01032405961477227,
+   "weight of the lower part, of m": 0.012012339289122539,
+   "speed off light's": -0.0006363820872605472
+  }
+ },
+ "m = 0.1": {
+  "voxel to contact, Coulomb": {
+   "weight of the upper part, of m": 0.017034386426098176,
+   "weight of the lower part, of m": 0.014432314575177798,
+   "speed off light's": -0.0013077742231851833
+  },
+  "window to gap, Coulomb": {
+   "weight of the upper part, of m": 0.012728538821682227,
+   "weight of the lower part, of m": 0.011573222714555458,
+   "speed off light's": -0.0002718700214481295
+  },
+  "contact to window, Coulomb": {
+   "weight of the upper part, of m": 0.012728538821682227,
+   "weight of the lower part, of m": 0.014432314575177798,
+   "speed off light's": -0.0006200730847143512
+  }
+ },
+ "m = 0.05": {
+  "voxel to contact, Coulomb": {
+   "weight of the upper part, of m": 0.019456585787278192,
+   "weight of the lower part, of m": 0.016849068121928414,
+   "speed off light's": -0.001303936567172178
+  },
+  "window to gap, Coulomb": {
+   "weight of the upper part, of m": 0.015140531108993032,
+   "weight of the lower part, of m": 0.013980938406137277,
+   "speed off light's": -0.0002691247279661141
+  },
+  "contact to window, Coulomb": {
+   "weight of the upper part, of m": 0.015140531108993032,
+   "weight of the lower part, of m": 0.016849068121928414,
+   "speed off light's": -0.0006144748085832046
+  },
+  "voxel to contact, Feynman": {
+   "weight of the upper part, of m": 0.01945658578727819,
+   "weight of the lower part, of m": 0.016849068121928414,
+   "speed off light's": -0.0013039365671717567
+  },
+  "window to gap, Feynman": {
+   "weight of the upper part, of m": 0.015140531108993032,
+   "weight of the lower part, of m": 0.013980938406137277,
+   "speed off light's": -0.0002691247279661141
+  },
+  "contact to window, Feynman": {
+   "weight of the upper part, of m": 0.015140531108993032,
+   "weight of the lower part, of m": 0.016849068121928414,
+   "speed off light's": -0.0006144748085827808
+  }
+ },
+ "m = 0.025": {
+  "voxel to contact, Coulomb": {
+   "weight of the upper part, of m": 0.021873780165431757,
+   "weight of the lower part, of m": 0.01926467986173305,
+   "speed off light's": -0.001302618311324152
+  },
+  "window to gap, Coulomb": {
+   "weight of the upper part, of m": 0.017554731864239254,
+   "weight of the lower part, of m": 0.016393849800872128,
+   "speed off light's": -0.0002680806462800029
+  },
+  "contact to window, Coulomb": {
+   "weight of the upper part, of m": 0.01755473186423925,
+   "weight of the lower part, of m": 0.01926467986173305,
+   "speed off light's": -0.000612529559799582
+  }
+ }
+}
