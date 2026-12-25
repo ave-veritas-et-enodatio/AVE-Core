@@ -1,0 +1,638 @@
+{
+ "load of one wave": {
+  "electric": 0.31228924185803064,
+  "magnetic": 0.44970708496650347
+ },
+ "ends": {
+  "electric": 0.10321174785558118,
+  "magnetic": 0.19969856740583247
+ },
+ "light on loads alone": 1.2000141116889576,
+ "Q915: added by each halving": {
+  "electric": {
+   "0.4 to 0.2": 0.1482311629339237,
+   "0.2 to 0.1": 0.14731762400292958,
+   "0.1 to 0.05": 0.14710251664743657,
+   "0.05 to 0.025": 0.14705622134406815
+  },
+  "magnetic": {
+   "0.4 to 0.2": 0.1563238428219471,
+   "0.2 to 0.1": 0.14998513998488694,
+   "0.1 to 0.05": 0.14798642530729655,
+   "0.05 to 0.025": 0.14759887787820758
+  }
+ },
+ "Q915: expected": 0.14709040010176774,
+ "Q916: added by each wave, third to eighth": {
+  "electric": [
+   0.3089355585108825,
+   0.31604007124696887,
+   0.3117429872776232,
+   0.3117897381261028,
+   0.31175920161868165,
+   0.3117596600711696
+  ],
+  "magnetic": [
+   0.44415480319206746,
+   0.45426911203991516,
+   0.44887634013609023,
+   0.44896513626950973,
+   0.44892115445073033,
+   0.4489221665152212
+  ]
+ },
+ "Q916: spread": {
+  "electric": 0.02299674653941164,
+  "magnetic": 0.022772035279496672
+ },
+ "second ways": {
+  "electric, steady field": 0.3122946783681796,
+  "magnetic, by energy": 0.4491980248781426,
+  "three directions": {
+   "electric": [
+    0.31228924185803064,
+    0.31228279623463506,
+    0.31228563640376383
+   ],
+   "magnetic": [
+    0.44970708496650347,
+    0.44969792734423253,
+    0.4497041685072573
+   ]
+  }
+ },
+ "5.5e-31 m": {
+  "one over the strength": {
+   "rest of the charge": 40.07597153423848,
+   "weak force": 44.18611954672638,
+   "strong force": 40.78931689276358,
+   "light": 110.97940543712386
+  },
+  "waves a side at most": {
+   "light": {
+    "electric": 22.328743498283167,
+    "magnetic": 15.39842977893477
+   },
+   "strong force": {
+    "electric": 21.886866740467376,
+    "magnetic": 15.091578136374466
+   },
+   "weak force": {
+    "electric": 23.699717456336213,
+    "magnetic": 16.350472635896605
+   },
+   "rest of the charge": {
+    "electric": 21.506159123451333,
+    "magnetic": 14.827204064757664
+   }
+  },
+  "three forces, most over least": 0.10273471414341362,
+  "light's line taken up by six": {
+   "electric": 0.2648306726837335,
+   "magnetic": 0.39065588718920136
+  },
+  "own part with six": {
+   "electric": 81.58865484116956,
+   "magnetic": 67.62464734635415
+  },
+  "its speed against the electron's": 0.9104112594585032,
+  "ohms": {
+   "whole line": 465.1815539708295,
+   "own part with six": 695.0202939910005
+  },
+  "steps at the ceiling": {
+   "nepers for the weight": 12.738772869331344,
+   "right hand to wrong, at least": 2.287083430405157,
+   "coat alone joins the two in the middle": {
+    "nepers": 69.44695371270888,
+    "waves at nine to one": 31.60667071952295,
+    "right to wrong, at least": 90.92202759153668
+   }
+  }
+ },
+ "5e-28 m": {
+  "one over the strength": {
+   "rest of the charge": 44.52133221375133,
+   "weak force": 40.75271089181808,
+   "strong force": 33.19967670822945,
+   "light": 114.9549312480703
+  },
+  "waves a side at most": {
+   "light": {
+    "electric": 23.1243852620078,
+    "magnetic": 15.95094578655484
+   },
+   "strong force": {
+    "electric": 17.83632685241468,
+    "magnetic": 12.278769370308641
+   },
+   "weak force": {
+    "electric": 21.867330364121898,
+    "magnetic": 15.078011527438257
+   },
+   "rest of the charge": {
+    "electric": 23.878618200739343,
+    "magnetic": 16.474706342024792
+   }
+  },
+  "three forces, most over least": 0.34172292394890724,
+  "light's line taken up by six": {
+   "electric": 0.25567194270709176,
+   "magnetic": 0.3771457006677778
+  },
+  "own part with six": {
+   "electric": 85.56418065211601,
+   "magnetic": 71.60017315730059
+  },
+  "its speed against the electron's": 0.9147681567237196,
+  "ohms": {
+   "whole line": 449.09402075664866,
+   "own part with six": 659.5714439213964
+  },
+  "steps at the ceiling": {
+   "nepers for the weight": 12.738772869331344,
+   "right hand to wrong, at least": 2.222475777460643,
+   "coat alone joins the two in the middle": {
+    "nepers": 55.82206351435325,
+    "waves at nine to one": 25.405715961009548,
+    "right to wrong, at least": 33.10248576386339
+   }
+  }
+ },
+ "lowest line, any spacing": {
+  "least": 12.278769370308641,
+  "most": 14.913687184140915,
+  "most at, m": 8.46202695912672e-31,
+  "at Planck's length": 12.303600922444742
+ },
+ "one setting changed": {
+  "ports .05": {
+   "load of one wave": {
+    "electric": 0.33971838540925964,
+    "magnetic": 0.4454601840795239
+   },
+   "ends": {
+    "electric": 0.024441794894705327,
+    "magnetic": 0.19625108347536036
+   },
+   "waves a side at most": {
+    "electric": 20.64183646332196,
+    "magnetic": 15.549103956897898
+   },
+   "light on loads alone": 1.1451039702365715,
+   "the same with the ends, at the ceiling": 1.1518549339425426,
+   "level at rest": 0.0024866153510192486
+  },
+  "ports .2": {
+   "load of one wave": {
+    "electric": 0.28954074911354644,
+    "magnetic": 0.5098396713798807
+   },
+   "ends": {
+    "electric": 0.14645996444329268,
+    "magnetic": 0.09234184133318313
+   },
+   "waves a side at most": {
+    "electric": 24.008372886060883,
+    "magnetic": 13.687560469932203
+   },
+   "light on loads alone": 1.326972632084051,
+   "the same with the ends, at the ceiling": 1.3192226961953852,
+   "level at rest": 0.0002416252112006813
+  },
+  "wound .25": {
+   "load of one wave": {
+    "electric": 0.37950130998777504,
+    "magnetic": 0.5502545828097107
+   },
+   "ends": {
+    "electric": -0.02024788088231566,
+    "magnetic": 0.03182489031568392
+   },
+   "waves a side at most": {
+    "electric": 18.536842977740555,
+    "magnetic": 12.737231140726342
+   },
+   "light on loads alone": 1.2041350400771873,
+   "the same with the ends, at the ceiling": 1.206765578194483,
+   "level at rest": 6.041785576129187e-05
+  },
+  "wound 1": {
+   "load of one wave": {
+    "electric": 0.22756661399623457,
+    "magnetic": 0.303893573333627
+   },
+   "ends": {
+    "electric": 0.18915933540492147,
+    "magnetic": 0.319448823761846
+   },
+   "waves a side at most": {
+    "electric": 30.452852741664817,
+    "magnetic": 22.589842113020165
+   },
+   "light on loads alone": 1.1555972085749853,
+   "the same with the ends, at the ceiling": 1.1583561458480074,
+   "level at rest": 0.009859743643603836
+  },
+  "store 3.7": {
+   "load of one wave": {
+    "electric": 0.3512829204269301,
+    "magnetic": 0.5648999280645166
+   },
+   "ends": {
+    "electric": 0.12875815336859664,
+    "magnetic": 0.2671401955971222
+   },
+   "waves a side at most": {
+    "electric": 19.813810382541973,
+    "magnetic": 12.198730806111007
+   },
+   "light on loads alone": 1.268110920024018,
+   "the same with the ends, at the ceiling": 1.270831270094898,
+   "level at rest": 0.0007007653958619129
+  },
+  "store 4.3": {
+   "load of one wave": {
+    "electric": 0.28002381173758556,
+    "magnetic": 0.3571112322993689
+   },
+   "ends": {
+    "electric": 0.029658105911970045,
+    "magnetic": 0.09780930952964284
+   },
+   "waves a side at most": {
+    "electric": 25.0328825830786,
+    "magnetic": 19.533766980581692
+   },
+   "light on loads alone": 1.1292868569161463,
+   "the same with the ends, at the ceiling": 1.1317054835730496,
+   "level at rest": 0.0007007653958625139
+  },
+  "ports .025": {
+   "load of one wave": {
+    "electric": 0.36127076427148364,
+    "magnetic": 0.45604650746254805
+   },
+   "ends": {
+    "electric": -0.07223669097569707,
+    "magnetic": 0.13541123824083656
+   },
+   "waves a side at most": {
+    "electric": 19.5442069949258,
+    "magnetic": 15.25486221183259
+   },
+   "light on loads alone": 1.1235390155348783,
+   "the same with the ends, at the ceiling": 1.1327108105684018,
+   "level at rest": 0.01874972700959642
+  },
+  "wound .08": {
+   "load of one wave": {
+    "electric": 0.4405813600166877,
+    "magnetic": 0.6267530924577773
+   },
+   "ends": {
+    "electric": -0.21284439362517626,
+    "magnetic": -0.1826985271305357
+   },
+   "waves a side at most": {
+    "electric": 16.185556395739393,
+    "magnetic": 11.353723821783495
+   },
+   "light on loads alone": 1.1927108860452642,
+   "the same with the ends, at the ceiling": 1.1978411092209624,
+   "level at rest": 0.01211088372226979
+  },
+  "tied 1.2": {
+   "load of one wave": {
+    "electric": 0.38877657291448336,
+    "magnetic": 0.4580945158765892
+   },
+   "ends": {
+    "electric": 0.08378216764959956,
+    "magnetic": 0.13161440532643298
+   },
+   "waves a side at most": {
+    "electric": 17.960807454208975,
+    "magnetic": 15.190806282999826
+   },
+   "light on loads alone": 1.0854941886678755,
+   "the same with the ends, at the ceiling": 1.086767178821334,
+   "level at rest": 1.505341675173651e-06
+  },
+  "tied 1.35": {
+   "load of one wave": {
+    "electric": 0.44811818874172105,
+    "magnetic": 0.4628965819910814
+   },
+   "ends": {
+    "electric": 0.06772527115734417,
+    "magnetic": 0.09158027975578009
+   },
+   "waves a side at most": {
+    "electric": 15.600280891743994,
+    "magnetic": 15.076460670227291
+   },
+   "light on loads alone": 1.0163556388692783,
+   "the same with the ends, at the ceiling": 1.0171386172990278,
+   "level at rest": 1.505341675173651e-06
+  },
+  "tied 1.4": {
+   "load of one wave": {
+    "electric": 0.46816123162319934,
+    "magnetic": 0.4641849786281374
+   },
+   "ends": {
+    "electric": 0.06226338744004978,
+    "magnetic": 0.07970562680092574
+   },
+   "waves a side at most": {
+    "electric": 14.938230862648153,
+    "magnetic": 15.047405152772459
+   },
+   "light on loads alone": 0.9957442738849008,
+   "the same with the ends, at the ceiling": 0.9963863734473609,
+   "level at rest": 1.505341675173651e-06
+  },
+  "tied 1.5": {
+   "load of one wave": {
+    "electric": 0.5085658554172166,
+    "magnetic": 0.46635196196346673
+   },
+   "ends": {
+    "electric": 0.051318684115896795,
+    "magnetic": 0.05770484454720859
+   },
+   "waves a side at most": {
+    "electric": 13.762176198103814,
+    "magnetic": 15.00107301129679
+   },
+   "light on loads alone": 0.9575981640056058,
+   "the same with the ends, at the ceiling": 0.9579937364866853,
+   "level at rest": 1.505341675173651e-06
+  },
+  "j .5": {
+   "load of one wave": {
+    "electric": 0.31228924185803064,
+    "magnetic": 0.44970708496650347
+   },
+   "ends": {
+    "electric": 0.16124488240468193,
+    "magnetic": 0.18386767731854836
+   },
+   "waves a side at most": {
+    "electric": 22.23582781824914,
+    "magnetic": 15.416031113910917
+   },
+   "light on loads alone": 1.2000141116889576,
+   "the same with the ends, at the ceiling": 1.1979553572486972,
+   "level at rest": 3.010669586536463e-06
+  },
+  "j 2": {
+   "load of one wave": {
+    "electric": 0.31228924185803064,
+    "magnetic": 0.44970708496650347
+   },
+   "ends": {
+    "electric": 0.12690599848224982,
+    "magnetic": 0.3991161413732611
+   },
+   "waves a side at most": {
+    "electric": 22.290807111993175,
+    "magnetic": 15.176710374644884
+   },
+   "light on loads alone": 1.2000141116889576,
+   "the same with the ends, at the ceiling": 1.2093627048997266,
+   "level at rest": 7.526716964525451e-07
+  }
+ },
+ "Q921: electric load against the trial's": {
+  "ports .025": 1.1568466531924926,
+  "wound .08": 1.4108118403162275
+ },
+ "all steps weaker or stronger": {
+  "4": {
+   "load of one wave": {
+    "electric": 0.14872964930236374,
+    "magnetic": 0.3259032495587718
+   },
+   "waves a side at most": {
+    "electric": 46.05595074128961,
+    "magnetic": 20.62909974415258
+   },
+   "taken up by six": {
+    "electric": 0.14110082204756066,
+    "magnetic": 0.312640592951833
+   },
+   "light on loads alone": 1.4802857842262602
+  },
+  "2": {
+   "load of one wave": {
+    "electric": 0.21893146727445892,
+    "magnetic": 0.36510508939650727
+   },
+   "waves a side at most": {
+    "electric": 31.536238524655516,
+    "magnetic": 18.688074742302334
+   },
+   "taken up by six": {
+    "electric": 0.19398578186965149,
+    "magnetic": 0.33213112543733364
+   },
+   "light on loads alone": 1.2913823595025906
+  },
+  "1": {
+   "load of one wave": {
+    "electric": 0.31240022260462175,
+    "magnetic": 0.4499501591189182
+   },
+   "waves a side at most": {
+    "electric": 22.32294213181001,
+    "magnetic": 15.39332343600809
+   },
+   "taken up by six": {
+    "electric": 0.26483069748592675,
+    "magnetic": 0.3906577735874611
+   },
+   "light on loads alone": 1.2001251515262292
+  },
+  ".5": {
+   "load of one wave": {
+    "electric": 0.4277517951999742,
+    "magnetic": 0.5646717232351305
+   },
+   "waves a side at most": {
+    "electric": 16.486031018912,
+    "magnetic": 12.446594929569846
+   },
+   "taken up by six": {
+    "electric": 0.3533331954417841,
+    "magnetic": 0.47518769219697143
+   },
+   "light on loads alone": 1.1489525668839262
+  },
+  ".25": {
+   "load of one wave": {
+    "electric": 0.5595690345325525,
+    "magnetic": 0.6969279036926532
+   },
+   "waves a side at most": {
+    "electric": 12.744523082291673,
+    "magnetic": 10.218160750291926
+   },
+   "taken up by six": {
+    "electric": 0.45589526205509656,
+    "magnetic": 0.576173050477533
+   },
+   "light on loads alone": 1.116007439952562
+  },
+  ".1": {
+   "load of one wave": {
+    "electric": 0.7467803316987176,
+    "magnetic": 0.8845915384967523
+   },
+   "waves a side at most": {
+    "electric": 9.685501839308339,
+    "magnetic": 8.172899609203359
+   },
+   "taken up by six": {
+    "electric": 0.6032041764585986,
+    "magnetic": 0.7228850018457615
+   },
+   "light on loads alone": 1.0883659715110345
+  },
+  ".05": {
+   "load of one wave": {
+    "electric": 0.8922053182301319,
+    "magnetic": 1.0302368293481399
+   },
+   "waves a side at most": {
+    "electric": 8.190684415147919,
+    "magnetic": 7.091717760235812
+   },
+   "taken up by six": {
+    "electric": 0.7182121813595483,
+    "magnetic": 0.8378469822333848
+   },
+   "light on loads alone": 1.074573513635588
+  },
+  ".03": {
+   "load of one wave": {
+    "electric": 1.0000886000973006,
+    "magnetic": 1.1382528730087558
+   },
+   "waves a side at most": {
+    "electric": 7.361935624169393,
+    "magnetic": 6.467466946178138
+   },
+   "taken up by six": {
+    "electric": 0.8036311279292416,
+    "magnetic": 0.9232873029112981
+   },
+   "light on loads alone": 1.066842084203619
+  },
+  ".02": {
+   "load of one wave": {
+    "electric": 1.085896919753032,
+    "magnetic": 1.2241590837235015
+   },
+   "waves a side at most": {
+    "electric": 6.819724346999629,
+    "magnetic": 6.048959466134433
+   },
+   "taken up by six": {
+    "electric": 0.8716682771982915,
+    "magnetic": 0.9913592364325037
+   },
+   "light on loads alone": 1.0617557684674508
+  },
+  ".01": {
+   "load of one wave": {
+    "electric": 1.2327376284353153,
+    "magnetic": 1.3711595303697057
+   },
+   "waves a side at most": {
+    "electric": 6.067122635994412,
+    "magnetic": 5.454257728497421
+   },
+   "taken up by six": {
+    "electric": 0.988070637245292,
+    "magnetic": 1.1078830384789295
+   },
+   "light on loads alone": 1.0546507527105162
+  }
+ },
+ "a line of loads alone, light as fast as the electron": {
+  "wound 2 9": {
+   "tied": 1.4928833758497497,
+   "waves a side": {
+    "electric": 19.391097896398374,
+    "magnetic": 19.42455731731334
+   },
+   "nepers over the row": 42.68011474147698
+  },
+  "wound 1 9": {
+   "tied": 1.3904727363495795,
+   "waves a side": {
+    "electric": 15.05833891598514,
+    "magnetic": 15.048253896854302
+   },
+   "nepers over the row": 33.064393308163815
+  },
+  "wound 1 2.25": {
+   "tied": 1.301131211755814,
+   "waves a side": {
+    "electric": 16.768350588028753,
+    "magnetic": 16.657331404724548
+   },
+   "nepers over the row": 13.50793335762032
+  },
+  "ports 1 9": {
+   "tied": 1.4492171566607033,
+   "waves a side": {
+    "electric": 14.143922303614989,
+    "magnetic": 14.178446311858504
+   },
+   "nepers over the row": 31.153230704857584
+  },
+  "ports 1 2.5": {
+   "tied": 1.5224896427325443,
+   "waves a side": {
+    "electric": 13.213589861006788,
+    "magnetic": 13.295948808191143
+   },
+   "nepers over the row": 12.182954664418762
+  },
+  "wound .25 9": {
+   "tied": 1.344472076369347,
+   "waves a side": {
+    "electric": 9.758331014861698,
+    "magnetic": 9.753247276425764
+   },
+   "nepers over the row": 21.430074624600234
+  },
+  "wound .1 9": {
+   "tied": 1.3404444322315732,
+   "waves a side": {
+    "electric": 7.846454927942379,
+    "magnetic": 7.844594564734042
+   },
+   "nepers over the row": 17.23633597687176
+  },
+  "wound .03 9": {
+   "tied": 1.3400236096182112,
+   "waves a side": {
+    "electric": 6.26191177229094,
+    "magnetic": 6.261251840717313
+   },
+   "nepers over the row": 13.757376429315725
+  },
+  "wound .02 9": {
+   "tied": 1.3401680575923347,
+   "waves a side": {
+    "electric": 5.87055395618096,
+    "magnetic": 5.870129965600658
+   },
+   "nepers over the row": 12.897993832575581
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "six a side": {
+  "electron's top speed": 1.3333355672940377,
+  "level at rest": 7.526716964525451e-07,
+  "wave numbers": 2824,
+  "magnetic sum at q = 0": 0.0002143657436108136,
+  "q = 0.2": {
+   "electric": 4.181655069598037,
+   "magnetic": 6.0829570238249415
+  },
+  "q = 0.1": {
+   "electric": 4.35531024587724,
+   "magnetic": 6.271906680706378
+  }
+ },
+ "seconds": 10.4
+}

@@ -1,0 +1,57 @@
+{
+ "along (1, 0, 0), field (0, 1, 0)": {
+  "wave numbers": 864,
+  "magnetic sum at q = 0": -5.121686634568654e-10,
+  "electric, steady field": 0.3122946783681796,
+  "q = 0.2": {
+   "electric": 0.30972577936214296,
+   "magnetic": 0.44560101401609997
+  },
+  "q = 0.1": {
+   "electric": 0.3116483762340587,
+   "magnetic": 0.4486805672289026
+  },
+  "long waves": {
+   "electric": 0.31228924185803064,
+   "magnetic": 0.44970708496650347
+  },
+  "light's speed on such a line": 1.2000141116889576
+ },
+ "along (1, 1, 1), field (1, -1, 0)": {
+  "wave numbers": 864,
+  "magnetic sum at q = 0": 1.3435613524798835e-07,
+  "electric, steady field": 0.31228934670201397,
+  "q = 0.2": {
+   "electric": 0.3094758301630048,
+   "magnetic": 0.44536842805156307
+  },
+  "q = 0.1": {
+   "electric": 0.3115810547167275,
+   "magnetic": 0.44861555252106516
+  },
+  "long waves": {
+   "electric": 0.31228279623463506,
+   "magnetic": 0.44969792734423253
+  },
+  "light's speed on such a line": 1.2000142775272244
+ },
+ "along (1, 1, 0), field (0, 0, 1)": {
+  "wave numbers": 864,
+  "magnetic sum at q = 0": -5.121686565556078e-10,
+  "electric, steady field": 0.3122920125350964,
+  "q = 0.2": {
+   "electric": 0.3095399371394638,
+   "magnetic": 0.4452566276893619
+  },
+  "q = 0.1": {
+   "electric": 0.31159921158768883,
+   "magnetic": 0.44859228330278345
+  },
+  "long waves": {
+   "electric": 0.31228563640376383,
+   "magnetic": 0.4497041685072573
+  },
+  "light's speed on such a line": 1.200017147754749
+ },
+ "seconds": 1.2
+}

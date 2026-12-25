@@ -1,0 +1,37 @@
+{
+ "six a side": {
+  "electron's top speed": 1.233334473088124,
+  "level at rest": 0.0007007653958619129,
+  "wave numbers": 2824,
+  "magnetic sum at q = 0": 0.00020428401922122295,
+  "q = 0.2": {
+   "electric": 4.653460969721781,
+   "magnetic": 7.330772236090148
+  },
+  "q = 0.1": {
+   "electric": 4.824575282156762,
+   "magnetic": 7.520806703730518
+  }
+ },
+ "middle": {
+  "along (1, 0, 0), field (0, 1, 0)": {
+   "wave numbers": 864,
+   "magnetic sum at q = 0": -2.8161265827356125e-08,
+   "electric, steady field": 0.35128947582480086,
+   "q = 0.2": {
+    "electric": 0.3485490374531697,
+    "magnetic": 0.5603144743221539
+   },
+   "q = 0.1": {
+    "electric": 0.35059944968349,
+    "magnetic": 0.5637535646289259
+   },
+   "long waves": {
+    "electric": 0.3512829204269301,
+    "magnetic": 0.5648999280645166
+   },
+   "light's speed on such a line": 1.268110920024018
+  }
+ },
+ "seconds": 11.8
+}

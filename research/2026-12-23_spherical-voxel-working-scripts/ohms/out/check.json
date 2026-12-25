@@ -1,0 +1,9 @@
+{
+ "largest difference": 9.305364597889227e-16,
+ "zone's volume times the cell's over (2 pi)^3": 0.9999999999999994,
+ "finer covering over the usual one, less 1": {
+  "electric": 3.5984749441553276e-05,
+  "magnetic": -0.00024504207675191125
+ },
+ "seconds": 7.4
+}

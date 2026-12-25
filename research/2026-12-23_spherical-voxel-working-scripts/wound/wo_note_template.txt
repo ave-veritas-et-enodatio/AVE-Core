@@ -1,6 +1,6 @@
 # Voxel and gap can be the left-wound and the right-wound form of one stuff, like a left and a right glove, if the wall between them is wound too. An unwound state between them leaves the electron hundreds of times too heavy. And the steps through the wall have to turn the electron's spin, which ordinary wound stuffs mostly do not do
 
-**Date:** 2026-12-25, <<CLOCK>> by the clock, the mark below and section 15 at <<LATER>>, the trial in them at <<TRIAL>> · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, <<CLOCK>> by the clock, the mark below and section 15 at <<LATER>>, the trial in them at <<TRIAL>>, two dated remarks there at 11:45Z · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of fixed strands on fixed nets, waves on a fixed surface, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
 <<MARK>>
