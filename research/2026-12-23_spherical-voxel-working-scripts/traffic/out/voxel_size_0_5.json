@@ -1,0 +1,67 @@
+{
+ "5": {
+  "voxels": 5,
+  "waves": [
+   8,
+   8
+  ],
+  "warmth": 0.0,
+  "one over the last shell's distance": 1.0,
+  "voltage of a small charge over that with all others at nought": 1.0794789757461525,
+  "ceiling": 3.8841932800182652,
+  "crossing met to": -0.00011821918862620073,
+  "charge there": 0.38267137488399794
+ },
+ "17": {
+  "voxels": 17,
+  "waves": [
+   8,
+   8
+  ],
+  "warmth": 0.0,
+  "one over the last shell's distance": 0.6123724356957945,
+  "voltage of a small charge over that with all others at nought": 1.1150605486727023,
+  "ceiling": 3.813413302995279,
+  "crossing met to": -9.760462839314421e-05,
+  "charge there": 0.34867545330260424
+ },
+ "29": {
+  "voxels": 29,
+  "waves": [
+   8,
+   8
+  ],
+  "warmth": 0.0,
+  "one over the last shell's distance": 0.5222329678670935,
+  "voltage of a small charge over that with all others at nought": 1.1390374861860262,
+  "ceiling": 3.772613845167532,
+  "crossing met to": -8.585989300258223e-05,
+  "charge there": 0.3280676152657968
+ },
+ "35": {
+  "voxels": 35,
+  "waves": [
+   8,
+   8
+  ],
+  "warmth": 0.0,
+  "one over the last shell's distance": 0.43301270189221924,
+  "voltage of a small charge over that with all others at nought": 1.1445030963304883,
+  "ceiling": 3.763279226558741,
+  "crossing met to": -8.32206838384808e-05,
+  "charge there": 0.3236759727519025
+ },
+ "47": {
+  "voxels": 47,
+  "waves": [
+   8,
+   8
+  ],
+  "warmth": 0.0,
+  "one over the last shell's distance": 0.3973597071195131,
+  "voltage of a small charge over that with all others at nought": 1.1525836981383935,
+  "ceiling": 3.747650428250414,
+  "crossing met to": -7.89385271624532e-05,
+  "charge there": 0.3173327807658091
+ }
+}

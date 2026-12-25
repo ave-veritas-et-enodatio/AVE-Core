@@ -1,0 +1,22 @@
+{
+ "voltage of a small charge in the cage over that with all others at nought": 1.1815808296343553,
+ "store in the cage, charges a hop": 0.0734931971043018,
+ "ceiling in the cage": 4.272199542182706,
+ "crossing met to": -0.00017721982050433738,
+ "voltages of the shells there": [
+  0.9999677608548382,
+  0.40925729957251,
+  0.272263654334813,
+  0.14686285433036297
+ ],
+ "charge there, share of the room": 0.1929932991447546,
+ "charge there over a straight line": 1.2293443690688914,
+ "energy up to there, hops": 0.9054981032088921,
+ "every other voxel neutral": {
+  "far voltage": 0.7101506346017271,
+  "ceiling": 3.7883609299347047,
+  "charge there, share of the room": 0.12568965353167727,
+  "left over": 0.0005539808334972252,
+  "energy up to there, hops": 0.4960211474365248
+ }
+}

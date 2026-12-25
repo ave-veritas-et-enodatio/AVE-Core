@@ -1,0 +1,26 @@
+{
+ "row, tied part 1": {
+  "store with all others at nought, charges a hop": 0.07447520964247913,
+  "voltage of a small charge, every other voxel neutral, over that with all others at nought": 1.368822749788645,
+  "store with every other voxel neutral": 0.05440822024179433,
+  "long light: wave number, and twice the charge of a cell over voltage and wave number squared": [
+   0.014543040347159697,
+   0.018599505777009716
+  ],
+  "own store of 0.03: jitter of a voxel's charge, electron charges": 4.227594885584567,
+  "own store of 0.1: jitter of a voxel's charge, electron charges": 5.481185013661612,
+  "capacitor on each contact for one wave, by long light": 0.043043519357273415
+ },
+ "row, tied part 1.39": {
+  "store with all others at nought, charges a hop": 0.08683815280698212,
+  "voltage of a small charge, every other voxel neutral, over that with all others at nought": 1.4270913957854399,
+  "store with every other voxel neutral": 0.0608497487010552,
+  "long light: wave number, and twice the charge of a cell over voltage and wave number squared": [
+   0.014543040347159697,
+   0.019798063587566028
+  ],
+  "own store of 0.03: jitter of a voxel's charge, electron charges": 4.803114187592915,
+  "own store of 0.1: jitter of a voxel's charge, electron charges": 6.251463487941903,
+  "capacitor on each contact for one wave, by long light": 0.046024814432741014
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "35/10/12/0": {
+  "voxels": 35,
+  "waves": [
+   10,
+   12
+  ],
+  "warmth": 0.0,
+  "one over the last shell's distance": 0.43301270189221924,
+  "voltage of a small charge over that with all others at nought": 1.1444743823208483,
+  "ceiling": 3.7633555356262423,
+  "crossing met to": -8.864737081570873e-05,
+  "charge there": 0.323879942499983
+ },
+ "35/8/8/.015": {
+  "voxels": 35,
+  "waves": [
+   8,
+   8
+  ],
+  "warmth": 0.015,
+  "one over the last shell's distance": 0.43301270189221924,
+  "voltage of a small charge over that with all others at nought": 1.1445323553293802,
+  "ceiling": 3.7833650467449362,
+  "crossing met to": -0.0001272083592077644,
+  "charge there": 0.3678922398225951
+ }
+}

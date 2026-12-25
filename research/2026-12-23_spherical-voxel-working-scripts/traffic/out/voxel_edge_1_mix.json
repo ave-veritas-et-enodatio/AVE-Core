@@ -1,0 +1,31 @@
+{
+ "voltage of a small charge in the cage over that with all others at nought": 1.181582871766663,
+ "store in the cage, charges a hop": 0.07349307008584563,
+ "ceiling in the cage": 4.287382169954588,
+ "crossing met to": -0.0001869538506424906,
+ "voltages of the shells there": [
+  0.9718226170971292,
+  0.3875722408003638,
+  0.2548578461418675,
+  0.1371543963187798
+ ],
+ "charge there, share of the room": 0.11946855263563982,
+ "charge there over a straight line": 1.1374603572100677,
+ "energy up to there, hops": 196.00106607445514,
+ "every other voxel neutral": {
+  "far voltage": 0.6939195777146656,
+  "ceiling": 3.8175864713722354,
+  "charge there, share of the room": 0.08181882551429834,
+  "left over": 3.412027383398186e-05,
+  "energy up to there, hops": 115.48189994799301
+ },
+ "electron charges at the ceiling, 15 waves a side": {
+  "in the cage": 86.01735789766067,
+  "every other voxel neutral": 58.909554370294806
+ },
+ "voltage of one electron charge, share of the ceiling, 15 waves a side": {
+  "in the cage": 0.013223614221717474,
+  "every other voxel neutral": 0.017936639779821007
+ },
+ "one electron charge: how far from a straight line": 2.1173342658276084e-05
+}
