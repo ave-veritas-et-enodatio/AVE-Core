@@ -1,0 +1,72 @@
+{
+ "star, 1 places on a voxel, 2 charges": {
+  "turning": -2.0,
+  "not turning": -2.4494897427831774,
+  "gain by turning": -0.44948974278317744
+ },
+ "star, 2 places on a voxel, 5 charges": {
+  "turning": -4.0,
+  "not turning": -3.4641016151377584,
+  "gain by turning": 0.5358983848622416
+ },
+ "star, 3 places on a voxel, 7 charges": {
+  "turning": -6.0,
+  "not turning": -4.47213595499958,
+  "gain by turning": 1.5278640450004204
+ },
+ "star, 4 places on a voxel, 10 charges": {
+  "turning": -8.0,
+  "not turning": -5.477225575051662,
+  "gain by turning": 2.522774424948338
+ },
+ "star of three ports, 1 places on a voxel, 2 charges": {
+  "turning": -1.7320508075688772,
+  "not turning": -1.9999999999999993,
+  "gain by turning": -0.26794919243112214
+ },
+ "star of three ports, 2 places on a voxel, 4 charges": {
+  "turning": -3.4641016151377544,
+  "not turning": -3.000000000000001,
+  "gain by turning": 0.4641016151377535
+ },
+ "star of three ports, 3 places on a voxel, 6 charges": {
+  "turning": -5.196152422706632,
+  "not turning": -4.0000000000000036,
+  "gain by turning": 1.1961524227066285
+ },
+ "star of three ports, 4 places on a voxel, 8 charges": {
+  "turning": -6.928203230275509,
+  "not turning": -5.000000000000001,
+  "gain by turning": 1.9282032302755079
+ },
+ "block of 4, 1 places on a voxel, 2 charges": {
+  "turning": -5.65685424949238,
+  "not turning": -5.656854249492381,
+  "gain by turning": -8.881784197001252e-16
+ },
+ "block of 4, 2 places on a voxel, 4 charges": {
+  "turning": -11.313708498984761,
+  "not turning": -9.797958971132704,
+  "gain by turning": 1.5157495278520567
+ },
+ "block of 4, 3 places on a voxel, 6 charges": {
+  "turning": -16.970562748477143,
+  "not turning": -13.856406460551044,
+  "gain by turning": 3.1141562879260984
+ },
+ "block of 4, 4 places on a voxel, 8 charges": {
+  "turning": -22.62741699796952,
+  "not turning": -17.888543819998315,
+  "gain by turning": 4.738873177971204
+ },
+ "block of 8, 1 places on a voxel, 4 charges": {
+  "turning": -8.0,
+  "not turning": -9.380831519646863,
+  "gain by turning": -1.380831519646863
+ },
+ "block of 8, 2 places on a voxel, 8 charges": {
+  "turning": -16.0,
+  "not turning": -13.564659966250524,
+  "gain by turning": 2.435340033749476
+ }
+}

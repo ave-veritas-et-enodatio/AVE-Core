@@ -1,0 +1,164 @@
+{
+ "by hand, a voxel of the endless net": {
+  "store 4": {
+   "48 points a side": {
+    "voxels turn": -1.2453601312008507,
+    "voxels do not turn": -1.087973202132483
+   },
+   "96 points a side": {
+    "voxels turn": -1.2453601320130772,
+    "voxels do not turn": -1.087973201320257
+   }
+  },
+  "store 4.5": {
+   "48 points a side": {
+    "voxels turn": -1.0225698472683593,
+    "voxels do not turn": -0.9449271849532667
+   },
+   "96 points a side": {
+    "voxels turn": -1.0225698472683593,
+    "voxels do not turn": -0.9449271849532667
+   }
+  },
+  "store 5": {
+   "48 points a side": {
+    "voxels turn": -0.8872342125598501,
+    "voxels do not turn": -0.8386080478750212
+   },
+   "96 points a side": {
+    "voxels turn": -0.8872342125598501,
+    "voxels do not turn": -0.8386080478750214
+   }
+  },
+  "store 6": {
+   "48 points a side": {
+    "voxels turn": -0.7116998151679881,
+    "voxels do not turn": -0.6876121075308056
+   },
+   "96 points a side": {
+    "voxels turn": -0.7116998151679881,
+    "voxels do not turn": -0.6876121075308056
+   }
+  }
+ },
+ "closed nets, a voxel": {
+  "store 4": {
+   "6 cells a side": {
+    "both rules": -1.2390856057522728,
+    "turning alone": -1.2390856057522728,
+    "own rule alone": -1.0880748880748885,
+    "neither": -1.0880748880748885
+   },
+   "8 cells a side": {
+    "both rules": -1.2427366824590034,
+    "turning alone": -1.2427366824590034,
+    "own rule alone": -1.0879924842076638,
+    "neither": -1.0879924842076638
+   },
+   "12 cells a side": {
+    "both rules": -1.2445864021454665,
+    "turning alone": -1.2445864021454665,
+    "own rule alone": -1.0879753262495953,
+    "neither": -1.0879753262495953
+   }
+  },
+  "store 4.5": {
+   "6 cells a side": {
+    "both rules": -1.0224849897843598,
+    "turning alone": -1.0224849897843598,
+    "own rule alone": -0.944936228383813,
+    "neither": -0.944936228383813
+   },
+   "8 cells a side": {
+    "both rules": -1.0225660156347192,
+    "turning alone": -1.0225660156347192,
+    "own rule alone": -0.944927510967491,
+    "neither": -0.944927510967491
+   },
+   "12 cells a side": {
+    "both rules": -1.0225698375072838,
+    "turning alone": -1.0225698375072838,
+    "own rule alone": -0.9449271856464425,
+    "neither": -0.9449271856464425
+   }
+  },
+  "store 5": {
+   "6 cells a side": {
+    "both rules": -0.8872268163934833,
+    "turning alone": -0.8872268163934833,
+    "own rule alone": -0.8386093073593075,
+    "neither": -0.8386093073593075
+   },
+   "8 cells a side": {
+    "both rules": -0.8872340997553234,
+    "turning alone": -0.8872340997553234,
+    "own rule alone": -0.8386080638872193,
+    "neither": -0.8386080638872193
+   },
+   "12 cells a side": {
+    "both rules": -0.8872342125268009,
+    "turning alone": -0.8872342125268009,
+    "own rule alone": -0.8386080478790725,
+    "neither": -0.8386080478790725
+   }
+  },
+  "store 6": {
+   "6 cells a side": {
+    "both rules": -0.7116995584699233,
+    "turning alone": -0.7116995584699233,
+    "own rule alone": -0.687612174352138,
+    "neither": -0.687612174352138
+   },
+   "8 cells a side": {
+    "both rules": -0.7116998142416694,
+    "turning alone": -0.7116998142416694,
+    "own rule alone": -0.6876121077395081,
+    "neither": -0.6876121077395081
+   },
+   "12 cells a side": {
+    "both rules": -0.7116998151679722,
+    "turning alone": -0.7116998151679722,
+    "own rule alone": -0.6876121075308087,
+    "neither": -0.6876121075308087
+   }
+  }
+ },
+ "small systems, all together": {
+  "one voxel with its four neighbors": {
+   "both rules": {
+    "second order": -2.133333333333334,
+    "exact, at a swap of 0.1": -2.131723975521282
+   },
+   "turning alone": {
+    "second order": -2.2068965517241383,
+    "exact, at a swap of 0.1": -2.200649621334349
+   },
+   "own rule alone": {
+    "second order": -2.064516129032258,
+    "exact, at a swap of 0.1": -2.059930941151577
+   },
+   "neither": {
+    "second order": -2.133333333333334,
+    "exact, at a swap of 0.1": -2.1313507622636503
+   }
+  },
+  "closed block of 4": {
+   "both rules": {
+    "second order": -5.333333333333335,
+    "exact, at a swap of 0.1": -5.328896280908423
+   },
+   "turning alone": {
+    "second order": -5.333333333333335,
+    "exact, at a swap of 0.1": -5.313506695045333
+   },
+   "own rule alone": {
+    "second order": -2.6666666666666674,
+    "exact, at a swap of 0.1": -2.6629007727095195
+   },
+   "neither": {
+    "second order": -2.6666666666666674,
+    "exact, at a swap of 0.1": -2.665832682751556
+   }
+  }
+ }
+}

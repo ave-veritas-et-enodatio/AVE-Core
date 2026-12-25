@@ -1,0 +1,8 @@
+{
+ "turning, own rule": -44.18416859016489,
+ "turning, no own rule, up and down along (0, 0, 1)": -43.475705213468665,
+ "turning, no own rule, up and down along (1, 1, 1)": -43.51491394813796,
+ "not turning, own rule": -43.43024360907439,
+ "not turning, no own rule, up and down along (0, 0, 1)": -44.091790558381206,
+ "not turning, no own rule, up and down along (1, 1, 1)": -44.150958055417114
+}

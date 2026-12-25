@@ -1,0 +1,15 @@
+{
+ "swap": 1.5,
+ "places where the least level is lowest": [
+  {
+   "phases": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "least level": 0.0,
+   "levels at nought there": 4
+  }
+ ],
+ "places where levels meet": 1
+}

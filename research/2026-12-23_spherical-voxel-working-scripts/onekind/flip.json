@@ -1,0 +1,23 @@
+{
+ "endless net at the balance, swap 1.5, by grid of wave numbers": {
+  "12": 0.37201040392017753,
+  "16": 0.37186678199050155,
+  "24": 0.3718134369633207
+ },
+ "the same with more rates": 0.3720104039225657,
+ "check: sum on a grid of 5^3 and all levels of a block of 5^3 cells with the same wave numbers": [
+  0.37887433756226707,
+  0.37887433756031896
+ ],
+ "other stores and swaps": {
+  "store 3.5, swap 1.5": 0.562075221038656,
+  "store 4.5, swap 1.5": 0.23204492088140904,
+  "store 3, swap 1.5": 0.7543660231042841,
+  "store 5, swap 1.5": 0.14820102483032452,
+  "store 4, swap 0.5": 0.0886854490667513,
+  "store 4, swap 1": 0.23553060081285904,
+  "store 4, swap 2": 0.4730976494468217,
+  "store 4, swap 3": 0.6127542192025939,
+  "store 4, swap 4": 0.7602790402450463
+ }
+}

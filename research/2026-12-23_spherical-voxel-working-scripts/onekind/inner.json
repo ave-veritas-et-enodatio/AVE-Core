@@ -1,0 +1,34 @@
+{
+ "two voxels, 1 charges": {
+  "levels": 128,
+  "largest difference from the voxels with their own rule, each level four times": 9.769962616701378e-15
+ },
+ "two voxels, 2 charges": {
+  "levels": 448,
+  "largest difference from the voxels with their own rule, each level four times": 8.171241461241152e-14
+ },
+ "two voxels, 3 charges": {
+  "levels": 896,
+  "largest difference from the voxels with their own rule, each level four times": 6.483702463810914e-14
+ },
+ "two voxels, 4 charges": {
+  "levels": 1120,
+  "largest difference from the voxels with their own rule, each level four times": 1.0480505352461478e-13
+ },
+ "two voxels, 5 charges": {
+  "levels": 896,
+  "largest difference from the voxels with their own rule, each level four times": 5.3290705182007514e-14
+ },
+ "two voxels, 6 charges": {
+  "levels": 448,
+  "largest difference from the voxels with their own rule, each level four times": 5.861977570020827e-14
+ },
+ "two voxels, 7 charges": {
+  "levels": 128,
+  "largest difference from the voxels with their own rule, each level four times": 8.881784197001252e-15
+ },
+ "block of 4, two charges, lowest": [
+  -16.000000000000007,
+  -16.0
+ ]
+}

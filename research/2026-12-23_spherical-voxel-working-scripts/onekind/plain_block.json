@@ -1,0 +1,58 @@
+{
+ "swap 0": {
+  "both": -32.00000000000001,
+  "neither": {
+   "up and down along (0, 0, 1)": -32.00000000000003,
+   "up and down along (1, 1, 1)": -32.00000000000003
+  },
+  "neither lies higher by": -2.1316282072803006e-14
+ },
+ "swap 0.5": {
+  "both": -33.306655991458115,
+  "neither": {
+   "up and down along (0, 0, 1)": -32.66137477576577,
+   "up and down along (1, 1, 1)": -32.6584356828285
+  },
+  "neither lies higher by": 0.6452812156923429
+ },
+ "swap 1": {
+  "both": -36.950417228136054,
+  "neither": {
+   "up and down along (0, 0, 1)": -34.58057800339557,
+   "up and down along (1, 1, 1)": -34.53712525625943
+  },
+  "neither lies higher by": 2.369839224740481
+ },
+ "swap 1.25": {
+  "both": -39.463062898529984,
+  "neither": {
+   "up and down along (0, 0, 1)": -35.95753956905873,
+   "up and down along (1, 1, 1)": -35.85904286611393
+  },
+  "neither lies higher by": 3.5055233294712522
+ },
+ "swap 1.5": {
+  "both": -42.33202097703345,
+  "neither": {
+   "up and down along (0, 0, 1)": -37.573393094255785,
+   "up and down along (1, 1, 1)": -37.38737936572389
+  },
+  "neither lies higher by": 4.758627882777667
+ },
+ "swap 2": {
+  "both": -48.880807412862296,
+  "neither": {
+   "up and down along (0, 0, 1)": -41.40046427874891,
+   "up and down along (1, 1, 1)": -40.93092509873132
+  },
+  "neither lies higher by": 7.480343134113383
+ },
+ "swap 3": {
+  "both": -64.00000000000001,
+  "neither": {
+   "up and down along (0, 0, 1)": -50.73825463372434,
+   "up and down along (1, 1, 1)": -49.298716597903834
+  },
+  "neither lies higher by": 13.261745366275676
+ }
+}

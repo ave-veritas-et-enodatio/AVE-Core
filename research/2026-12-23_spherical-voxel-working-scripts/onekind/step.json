@@ -1,0 +1,304 @@
+{
+ "swap 0.5": {
+  "strongest wave the ports can carry": 4.000000000000001,
+  "by hand": 4,
+  "phases on ports 1 to 3": [
+   2.0034997246920758e-08,
+   2.5439910440158354e-09,
+   1.3119929315813946e-08
+  ],
+  "1 per cent below": {
+   "store": 3.960000000000001,
+   "gain for each voxel": 9.999999887178035e-05,
+   "by hand": 0.00010000000000000015,
+   "share in the wave": 0.004975524359526524,
+   "charges on the two voxels": [
+    2.0016021845544225,
+    2.0016021811323736
+   ]
+  },
+  "1 per cent above": {
+   "store": 4.040000000000001,
+   "gain for each voxel": -2.4726887204451486e-12,
+   "by hand": 0.0,
+   "share in the wave": 6.141944376160587e-11,
+   "charges on the two voxels": [
+    1.9999999999933666,
+    1.9999999999935014
+   ]
+  },
+  "at the balance": {
+   "store": 4.0,
+   "gain for each voxel": -5.940208325228014e-10,
+   "by hand": 4.9303806576313227e-32,
+   "share in the wave": 1.2185886712660865e-05,
+   "charges on the two voxels": [
+    2.000002796551316,
+    2.000002796414984
+   ]
+  }
+ },
+ "swap 1": {
+  "strongest wave the ports can carry": 4.000000000000001,
+  "by hand": 4,
+  "phases on ports 1 to 3": [
+   -0.3141884937095593,
+   -0.3141885022139654,
+   -0.31418848920211023
+  ],
+  "1 per cent below": {
+   "store": 3.960000000000001,
+   "gain for each voxel": 9.999999803156356e-05,
+   "by hand": 0.00010000000000000015,
+   "share in the wave": 0.004974998393271438,
+   "charges on the two voxels": [
+    1.9999999580697523,
+    2.0000000328786984
+   ]
+  },
+  "1 per cent above": {
+   "store": 4.040000000000001,
+   "gain for each voxel": -2.396305376350938e-12,
+   "by hand": 0.0,
+   "share in the wave": 5.961349895401267e-11,
+   "charges on the two voxels": [
+    1.9999999999999987,
+    2.0000000000000013
+   ]
+  },
+  "at the balance": {
+   "store": 4.0,
+   "gain for each voxel": -5.857518914353932e-10,
+   "by hand": 4.9303806576313227e-32,
+   "share in the wave": 1.2100756203224823e-05,
+   "charges on the two voxels": [
+    1.9999999999999512,
+    2.0000000000000435
+   ]
+  }
+ },
+ "swap 1.25": {
+  "strongest wave the ports can carry": 4.500000000000001,
+  "by hand": 4.5,
+  "phases on ports 1 to 3": [
+   0.0,
+   3.141592653589793,
+   0.0
+  ],
+  "1 per cent below": {
+   "store": 4.455000000000001,
+   "gain for each voxel": 0.00011249999891660423,
+   "by hand": 0.00011249999999999963,
+   "share in the wave": 0.004975483748440515,
+   "charges on the two voxels": [
+    2.000000000000001,
+    1.9999999999999993
+   ]
+  },
+  "1 per cent above": {
+   "store": 4.545000000000001,
+   "gain for each voxel": -2.446043367854145e-12,
+   "by hand": 0.0,
+   "share in the wave": 5.410641794861093e-11,
+   "charges on the two voxels": [
+    2.0000000000000004,
+    1.9999999999999996
+   ]
+  },
+  "at the balance": {
+   "store": 4.0,
+   "gain for each voxel": 0.013888888888860862,
+   "by hand": 0.013888888888888935,
+   "share in the wave": 0.05246920445922866,
+   "charges on the two voxels": [
+    2.0000000000000018,
+    1.9999999999999991
+   ]
+  },
+  "stiffness for each voxel along its three axes": [
+   0.022009707432657004,
+   0.026211393585658327,
+   0.026211393585777093
+  ],
+  "light's rest rate in c/d": {
+   "mean over all directions": 0.02977692380320601,
+   "along the axes": [
+    0.02804570131366609,
+    0.030605834503948708,
+    0.030605834504018044
+   ]
+  },
+  "check: gain at another wave number, by product state and by hand": [
+   0.013856581875383966,
+   0.01385658187541272
+  ]
+ },
+ "swap 1.5": {
+  "strongest wave the ports can carry": 5.000000000000003,
+  "by hand": 5.0,
+  "phases on ports 1 to 3": [
+   3.0932517882580856e-05,
+   -1.4278404802815889e-05,
+   -3.1415870669695356
+  ],
+  "1 per cent below": {
+   "store": 4.950000000000003,
+   "gain for each voxel": 0.0001249999988957029,
+   "by hand": 0.00012499999999999905,
+   "share in the wave": 0.004975462281528587,
+   "charges on the two voxels": [
+    1.9999999870746388,
+    2.0000000129253355
+   ]
+  },
+  "1 per cent above": {
+   "store": 5.0500000000000025,
+   "gain for each voxel": -2.3359092438113294e-12,
+   "by hand": 0.0,
+   "share in the wave": 4.644356063037729e-11,
+   "charges on the two voxels": [
+    1.9999999999999998,
+    1.9999999999999987
+   ]
+  },
+  "at the balance": {
+   "store": 4.0,
+   "gain for each voxel": 0.049999999999998934,
+   "by hand": 0.05000000000000024,
+   "share in the wave": 0.09000002713692809,
+   "charges on the two voxels": [
+    2.000002697521295,
+    1.9999973024791098
+   ]
+  },
+  "stiffness for each voxel along its three axes": [
+   -1.3863343159216598e-05,
+   -1.3863316960842241e-05,
+   0.07197901247266361
+  ],
+  "light's rest rate in c/d": {
+   "mean over all directions": 0.026725583688132923,
+   "along the axes": [
+    0.0,
+    0.0,
+    0.04629898696438248
+   ]
+  },
+  "check: gain at another wave number, by product state and by hand": [
+   0.04999413613865222,
+   0.049994136138657386
+  ]
+ },
+ "swap 2": {
+  "strongest wave the ports can carry": 6.53197264742181,
+  "by hand": 6.531972647421808,
+  "phases on ports 1 to 3": [
+   1.5707962615859565,
+   -1.5707963619083671,
+   3.1415925959287243
+  ],
+  "1 per cent below": {
+   "store": 6.466652920947592,
+   "gain for each voxel": 0.0001632993149591755,
+   "by hand": 0.00016329931618554598,
+   "share in the wave": 0.004975426196433709,
+   "charges on the two voxels": [
+    2.0012666732488693,
+    1.998733328943253
+   ]
+  },
+  "1 per cent above": {
+   "store": 6.597292373896028,
+   "gain for each voxel": -2.403410803708539e-12,
+   "by hand": 0.0,
+   "share in the wave": 3.6612205297127344e-11,
+   "charges on the two voxels": [
+    1.999999999965254,
+    2.0000000000340616
+   ]
+  },
+  "at the balance": {
+   "store": 4.0,
+   "gain for each voxel": 0.24536559755126497,
+   "by hand": 0.24536559755124687,
+   "share in the wave": 0.15625000605364855,
+   "charges on the two voxels": [
+    2.0773184518919665,
+    1.9226815516931912
+   ]
+  },
+  "stiffness for each voxel along its three axes": [
+   0.04255287735286843,
+   0.04255288551181096,
+   0.3401373458973742
+  ],
+  "light's rest rate in c/d": {
+   "mean over all directions": 0.05626744475203355,
+   "along the axes": [
+    0.030829298599715088,
+    0.030829301555266853,
+    0.0871618295484524
+   ]
+  },
+  "check: gain at another wave number, by product state and by hand": [
+   0.24516135030132524,
+   0.2451613503013187
+  ]
+ },
+ "swap 3": {
+  "strongest wave the ports can carry": 9.797958971132715,
+  "by hand": 9.797958971132712,
+  "phases on ports 1 to 3": [
+   -1.5707963836378367,
+   3.1415926108928858,
+   1.5707963407108594
+  ],
+  "1 per cent below": {
+   "store": 9.699979381421388,
+   "gain for each voxel": 0.00024494897322924203,
+   "by hand": 0.000244948974278319,
+   "share in the wave": 0.004975324180698485,
+   "charges on the two voxels": [
+    2.0003242497106024,
+    1.9996757507162322
+   ]
+  },
+  "1 per cent above": {
+   "store": 9.895938560844042,
+   "gain for each voxel": -2.533084852984757e-12,
+   "by hand": 0.0,
+   "share in the wave": 2.559181350722041e-11,
+   "charges on the two voxels": [
+    1.9999999999979674,
+    2.0000000000019895
+   ]
+  },
+  "at the balance": {
+   "store": 4.0,
+   "gain for each voxel": 0.8577380332470472,
+   "by hand": 0.8577380332470416,
+   "share in the wave": 0.20833333365744983,
+   "charges on the two voxels": [
+    2.047629711836848,
+    1.9523702883457306
+   ]
+  },
+  "stiffness for each voxel along its three axes": [
+   0.22681064976333126,
+   0.2268106498676274,
+   0.6803472821741867
+  ],
+  "light's rest rate in c/d": {
+   "mean over all directions": 0.07502282825886832,
+   "along the axes": [
+    0.05811460230901661,
+    0.058114602322378264,
+    0.10065118119155694
+   ]
+  },
+  "check: gain at another wave number, by product state and by hand": [
+   0.857247200638156,
+   0.8572472006381484
+  ]
+ }
+}

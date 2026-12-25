@@ -1,0 +1,23 @@
+{
+ "1 charges": {
+  "levels": 256,
+  "lowest": -7.605705877066118,
+  "highest": 7.6057058770661,
+  "largest difference, signs that multiply to plus": 1.4714708800098406,
+  "to minus": 3.197442310920451e-14
+ },
+ "2 charges": {
+  "levels": 1920,
+  "lowest": -16.000000000000007,
+  "highest": 15.999999999999954,
+  "largest difference, signs that multiply to plus": 1.9895196601282805e-13,
+  "to minus": 1.7431644887391953
+ },
+ "8 charges": {
+  "ways": 205920,
+  "lowest": -42.33202097703346,
+  "excluding, lowest, signs that multiply to plus": -42.33202097703345,
+  "to minus": -40.93363771250328
+ },
+ "check: two charges on the star, with seats on two of the neighbors as well, turns of 100 degrees": 1.6697754290362354e-13
+}

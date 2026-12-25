@@ -1,0 +1,18 @@
+{
+ "6": {
+  "cost of half a turn, whole block": -0.2114836426499096,
+  "stiffness for each voxel": -0.006348969776083564
+ },
+ "12": {
+  "cost of half a turn, whole block": -0.01969020959950285,
+  "stiffness for each voxel": -0.0002955607915240519
+ },
+ "18": {
+  "cost of half a turn, whole block": -0.0021305833652149886,
+  "stiffness for each voxel": -2.132081268269214e-05
+ },
+ "24": {
+  "cost of half a turn, whole block": -0.00023686239728704095,
+  "stiffness for each voxel": -1.777716922480344e-06
+ }
+}
