@@ -1,0 +1,98 @@
+{
+ "kinds": 16,
+ "do not fit, by rule (electric, quarks, leptons)": {
+  "000": [
+   "electron",
+   "muon",
+   "neutrinos",
+   "proton",
+   "neutron",
+   "helium-3 nucleus",
+   "up quark",
+   "down quark"
+  ],
+  "001": [
+   "proton",
+   "neutron",
+   "helium-3 nucleus",
+   "up quark",
+   "down quark"
+  ],
+  "010": [
+   "electron",
+   "muon",
+   "neutrinos"
+  ],
+  "011": [],
+  "100": [
+   "neutrinos",
+   "W",
+   "charged pion",
+   "neutron",
+   "deuterium nucleus",
+   "helium-3 nucleus",
+   "up quark"
+  ],
+  "101": [
+   "electron",
+   "muon",
+   "W",
+   "charged pion",
+   "neutron",
+   "deuterium nucleus",
+   "helium-3 nucleus",
+   "up quark"
+  ],
+  "110": [
+   "neutrinos",
+   "W",
+   "charged pion",
+   "proton",
+   "deuterium nucleus",
+   "down quark"
+  ],
+  "111": [
+   "electron",
+   "muon",
+   "W",
+   "charged pion",
+   "proton",
+   "deuterium nucleus",
+   "down quark"
+  ]
+ },
+ "trades with one electron, up to six waves (electrons, ups, downs)": [
+  [
+   1,
+   0,
+   -3
+  ],
+  [
+   1,
+   1,
+   -1
+  ],
+  [
+   1,
+   2,
+   1
+  ]
+ ],
+ "of these keep odd or even": [
+  [
+   1,
+   0,
+   -3
+  ],
+  [
+   1,
+   2,
+   1
+  ]
+ ],
+ "change of the number of quarks in those": [
+  -3,
+  3
+ ],
+ "all trades that change electrons by an odd number, keep odd or even, and leave the quarks' number": []
+}

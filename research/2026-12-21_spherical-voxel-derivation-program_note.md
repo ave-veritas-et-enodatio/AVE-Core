@@ -1666,3 +1666,7 @@ Seven lines fixed, none worked by script; what is expected by head is said. Gran
 **2026-12-25, 00:05Z, the whole list on one medium: test note.**
 `research/2026-12-25_the-whole-list-on-one-medium-can-voxel-and-gap-be-unlike-for-the-electron-and-alike-for-the-medium-and-which-of-two-spec-sheets-carries-the-list-definitions-and-tests_prereg.md`.
 Two spec sheets, sides unlike and sides alike. Eight lines fixed, none worked; what is known or expected is said.
+
+**2026-12-25, 00:25Z, the whole list on one medium: result.**
+`research/2026-12-25_the-whole-list-fits-on-one-medium-if-voxel-and-gap-are-unlike-and-the-electrons-weight-is-then-a-trim-that-any-one-part-can-upset-like-sides-hold-it-by-their-make-but-lack-a-built-partner_result.md`.
+All eight lines hold. With voxel and gap unlike and the electron alone, one medium carries the list, and the weight is a trim. With like sides the weight is nought by the make, but the partner has not been built. It rests on the count of section 9CD.
