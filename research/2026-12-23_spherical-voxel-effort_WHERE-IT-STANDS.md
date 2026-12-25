@@ -5997,7 +5997,16 @@ the question of 15:29:31Z, whether an electron's influence reaches beyond its vo
 - **What failed.** The voxel of section 9HA leaves light's miss at first order. Near the electron's voxel a net is no even solid, so three figures for the solid came out of their ranges. And three ports are coarser than I had said.
 - **What it does not show.** That there are voxels, what an electron's knot is, or anything at full strength.
 
-Picture, in `research/2026-12-23_spherical-voxel-working-scripts/map/`: is_the_field_a_squeeze.png.
+- **Both coordinate systems in one moving picture** (*added after,* 17:32Z). *Grant*, 17:05:47Z: "can we show yet the two coordinate systems on top of eachother with a light wave and an electron moving across them? or is that even a logical ask? really the
+  only thing that would make sense is the virtual em lattice". It is a logical ask, and he has the right layer. The voxels stay where they are. What travels is the shift on the contacts between them, and that net of contacts is the virtual lattice. The
+  smooth wave is the curve through those samples. Each side is worked on its own from exact waves, with nothing stepped in time, and laid over the other.
+  - *The electron,* a round cloud of odds 1.6 hops wide (one sigma) that glides at a third of light's speed: the contacts read the smooth field to 4.1 per cent of its peak at worst, 0.8 in the mean. A look finds one whole charge on one voxel, with a quarter on each
+    of its four contacts. Many electrons sent the same way and looked at once each pile up to the smooth odds, and their fields average to the cloud's field at rest to 0.02 per cent. The motion adds up to 3.6.
+  - *Light:* a pulse of 16 hops to a wave falls 2.6 per cent behind on the net, one of 6 hops 17.7. That is the same lag that caps the spacing.
+  - *Put in for the picture:* one top speed for both and the electron's speed; the size of its cloud; Planck's constant and the rule of odds; an electron as the end of a line (*Grant's* choice of 16:59Z); four open ports; and no state of its own for any
+    voxel before a look (*working assumption*, section 4B). *Not to scale:* an electron's wave covers more than $3\times10^{48}$ voxels.
+
+Pictures, in `research/2026-12-23_spherical-voxel-working-scripts/map/`: is_the_field_a_squeeze.png, and moving_picture.html, which opens in a browser.
 
 ## 9KA. Can the vacuum's own noise, shaped by voxel edges, set its bias, and is the vacuum linked or locked? Grant's questions, and the step's result
 
@@ -6751,3 +6760,4 @@ document doesn't have to be one page."
   the window for the common share is at 95 in 100, and at five uncertainties, the only level fixed beforehand, it is more than twice as wide, so four of seven lines hold and not five; what holds the halves apart may also be a bare number, or a coat
   with two effects that cancel; and for a layer made of voxels 783 GeV is no hurdle. With it row 124, a paragraph in section 1, a row in section 4A, two rows in section 6, question 135, pointers in sections 9O, 9DH to 9DJ and 9DL, and the
   lines on trust in the head and in section 10. The correction note extended, its figures from `gain/gn_audit.py`. The picture has the other sign as well.
+- **2026-12-25, 17:32Z by the clock as read now.** Section 9JA: a moving picture of both coordinate systems with light and an electron crossing, on *Grant's* question of 17:05:47Z, with its figures and what was put in. No new test lines, and nothing else changed.

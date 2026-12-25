@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Voxels and waves overlaid</title>
+<meta name="claude:search" content="A moving picture of a light wave and an electron crossing a net of round voxels, drawn in two coordinate systems on top of each other: orange beads on the contacts between voxels, and a smooth blue wave with arrows. Play, pause or drag through time, show either side alone, shorten the light wave, tap a voxel to read its four ports, and look for the electron's charge. Also: physics animation, vacuum lattice, sampled wave.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#191919);--ink:light-dark(#191919,#efefef);--soft:light-dark(#5c5c5c,#a9a9a9);--line:light-dark(#d9d9d9,#3d3d3d);--body:light-dark(#ececec,#2b2b2b);--rim:light-dark(#a8a8a8,#6a6a6a);--v:light-dark(#f47230,#e76624);--w:light-dark(#257de0,#338ced);--vt:light-dark(#b8450b,#f08a55);--wt:light-dark(#1a62b5,#6fb0f5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Barlow,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:auto;padding:28px max(4vw,16px) 56px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:600;margin:0 0 12px;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:22px;line-height:1.2;font-weight:600;margin:0 0 8px}
+p{margin:0 0 12px;max-width:66ch}
+b,strong{font-weight:600}
+a{color:var(--wt)}
+.lead{font-size:19px;margin-bottom:18px}
+.dot{display:inline-block;width:.72em;height:.72em;border-radius:50%;margin-right:.35em}
+.key{white-space:nowrap}.dot.v{background:var(--v)}.dot.w{background:var(--w)}
+.bar{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:0 0 10px}
+.seg{display:flex;border:1.5px solid var(--ink);border-radius:8px;overflow:hidden}
+.seg label{position:relative;display:flex;align-items:center;min-height:44px;padding:0 14px;font-weight:500;cursor:pointer}
+.seg label+label{border-left:1.5px solid var(--ink)}
+.seg input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.seg label:has(:checked){background:var(--ink);color:var(--bg)}
+.seg label:has(:focus-visible),button:focus-visible,canvas:focus-visible,input[type=range]:focus-visible,.tick:has(:focus-visible){outline:3px solid var(--w);outline-offset:2px}
+.tick{display:flex;align-items:center;gap:7px;min-height:44px;padding:0 6px;font-weight:500;cursor:pointer}
+.tick input{width:20px;height:20px;margin:0;accent-color:var(--ink)}
+button{font:500 17px/1 Barlow,"Helvetica Neue",Arial,sans-serif;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);border-radius:8px;background:none;color:var(--ink);cursor:pointer}
+button.go{background:var(--v);border-color:var(--v);color:#191919}
+#play{min-width:104px;margin-left:auto}
+.work{display:grid;grid-template-columns:minmax(0,1fr);gap:22px 34px}
+canvas{display:block;width:100%;touch-action:pan-y;cursor:crosshair}
+.say{min-height:3em;margin:10px 0 4px}
+.slide{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:0 0 10px;align-content:start}
+.slide label{font-weight:500}
+input[type=range]{width:100%;height:36px;margin:0;accent-color:var(--ink);cursor:pointer}
+.slide small{font-size:15px;color:var(--soft)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:7px 0 7px 10px;text-align:right;border-top:1px solid var(--line);font-weight:400;vertical-align:baseline}
+th:first-child{text-align:left;padding-left:0;white-space:nowrap}
+thead th{border-top:0;font-weight:600;font-size:15px;line-height:1.2;vertical-align:bottom}
+.vt{color:var(--vt)}.wt{color:var(--wt)}
+.ports{display:grid;gap:5px;margin:10px 0 14px}
+.ports div{display:grid;grid-template-columns:52px minmax(0,1fr) 58px;align-items:center;gap:8px;font-variant-numeric:tabular-nums}
+.ports i{display:block;position:relative;height:14px;background:linear-gradient(var(--rim),var(--rim)) center/1.5px 100% no-repeat}
+.ports i span{position:absolute;top:2px;bottom:2px;background:var(--v);border-radius:2px}
+.ports em{font-style:normal;text-align:right}
+.note{font-size:15px;color:var(--soft)}
+.text{display:grid;grid-template-columns:minmax(0,1fr);gap:26px 40px;margin-top:34px;padding-top:28px;border-top:1.5px solid var(--ink)}
+ul{margin:0;padding-left:1.1em;max-width:66ch}li{margin:0 0 8px}
+footer{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
+#ink>span{display:none}[hidden]{display:none!important}
+@media(min-width:700px){.text{grid-template-columns:repeat(2,minmax(0,1fr))}.slides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}}
+@media(min-width:1020px){.work{grid-template-columns:minmax(0,1fr) 350px}.text{grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 32px}}
+</style>
+</head>
+<body>
+<main>
+<h1>The voxels stay put. The pattern moves.</h1>
+<p class="lead">Light and an electron cross the same stretch of vacuum, drawn in both coordinate systems at once. <span class="key"><span class="dot v"></span><b>Orange</b></span> is what the contacts between voxels read, which is the virtual EM lattice. <span class="key"><span class="dot w"></span><b>Blue</b></span> is the smooth wave. Each side is worked on its own.</p>
+<div class="work">
+<section aria-label="Moving picture">
+<div class="bar">
+<div class="seg" role="radiogroup" aria-label="What to show">
+<label><input type="radio" name="side" id="side-v" value="v">Voxel side</label>
+<label><input type="radio" name="side" id="side-b" value="b" checked>Both</label>
+<label><input type="radio" name="side" id="side-w" value="w">Wave side</label>
+</div>
+<label class="tick"><input type="checkbox" id="light" checked>Light</label>
+<label class="tick"><input type="checkbox" id="electron" checked>Electron</label>
+<button id="play" type="button">Pause</button>
+</div>
+<canvas id="stage" tabindex="0" role="img" aria-label="Voxels seen as a square net with beads on their contacts. A light wave passes from left to right and overtakes an electron. Tap a voxel, or move with the arrow keys, to read its four ports."></canvas>
+<div class="bar" style="margin-top:10px">
+<button id="look" class="go" type="button">Look for the charge</button>
+<button id="more" type="button" hidden>Try 50 more</button>
+<label class="tick" id="slower"><input type="checkbox" id="slow">Slow motion</label>
+</div>
+<p class="say" id="say" aria-live="polite"></p>
+<p class="note">Not to scale. Light of 1 PeV has 35 million hops to a wave, and an electron’s wave covers at least 3.6 × 10⁴⁸ voxels.</p>
+<div class="slides">
+<div class="slide"><label for="time">Time</label><input type="range" id="time" min="0" max="1000" value="0"><small id="timeout"></small></div>
+<div class="slide"><label for="wave">Length of the light wave</label><input type="range" id="wave" min="5" max="24" step="1" value="16"><small id="waveout"></small></div>
+</div>
+</section>
+<section aria-labelledby="probe">
+<h2 id="probe">One voxel, read both ways</h2>
+<p class="note" id="place"></p>
+<div class="ports" id="ports"></div>
+<table>
+<thead><tr><th></th><th class="vt">Its four ports</th><th class="vt">With its neighbors</th><th class="wt">Smooth wave</th></tr></thead>
+<tbody id="sums"></tbody>
+</table>
+<p class="note" style="margin-top:10px">In thousandths of one charge, counted outward for the ports. A field of 10 would shift 10 along a contact that points its way.</p>
+</section>
+</div>
+<div class="text">
+<section>
+<h2>What moves</h2>
+<p>The voxels are the material, and they stay where they are. What travels is a shift along the contacts between them. That net of contacts is the virtual EM lattice.</p>
+<p>The voxel side is a sampled signal, and the wave side is the smooth curve through the samples. At about two hops to a wave the sampling runs out, and so does the map.</p>
+</section>
+<section>
+<h2>The electron on each side</h2>
+<p>On the wave side it is a packet, which gives the odds of finding the charge at each place.</p>
+<p>On the voxel side a look finds one whole charge on one voxel, and the field lines end there. Many looks, each at an electron sent the same way, average out to the blue picture.</p>
+</section>
+<section>
+<h2>Where the two part</h2>
+<p>Shorten the light wave, and the net’s light falls behind the smooth one. Short waves run slower on a net, and that is what limits how far apart real voxels can be.</p>
+<p>One voxel alone misreads a field that changes from place to place. Its reading toward you swings even where the smooth field has none. Its four neighbors cancel most of that.</p>
+</section>
+<section>
+<h2>Put in by hand</h2>
+<ul>
+<li>One top speed for light and the electron, and the electron’s speed here.</li>
+<li>An electron as the end of a field line, the choice made on 25 December. A closed loop would look different.</li>
+<li>No voxel has a state of its own before a look. That is a working assumption.</li>
+<li>Planck’s constant and the rule of odds, the charge, and four open ports.</li>
+</ul>
+</section>
+</div>
+<footer>Four open ports to a voxel, seen along a cube axis with one layer of voxels drawn: two of the four ports point toward you and two away. One hop is 3.5 × 10⁻²⁹ m, an estimate of the largest spacing that light from the sky allows. Every frame is written down from exact waves, and nothing is stepped in time. Left out are the magnetic half of light, the spreading of the packet and the small shake that light gives an electron. A charge that has been found is drawn at rest, which changes its field by up to 4 per cent. The rules for going from one side to the other are on @@MAP@@. Nobody has checked this independently yet.</footer>
+<div id="ink" aria-hidden="true"></div>
+</main>
+<script id="core">
+// The numbers behind the picture. No drawing in here.
+// Units: one hop = 1, light's speed = 1, charge in units of the electron's.
+// Places on the net are counted in U, a quarter of the cube's edge: voxels A sit at even (X, Y), voxels B at odd.
+const Core = (() => {
+  const U = 1 / Math.sqrt(3), KAPPA = 4 * U, SIGMA = 1.6, BETA = 1 / 3, LIGHT = 0.013;
+  const PEAK = 8 / (3 * Math.sqrt(3)) / Math.pow(2 * Math.PI * SIGMA * SIGMA, 1.5);
+  const PORT = [[1, 1, 1], [1, -1, -1], [-1, 1, -1], [-1, -1, 1]];
+  const YC = 1;                                   // the electron runs along this row of voxels B
+  const bytes = s => Uint8Array.from(atob(s), c => c.charCodeAt(0)).buffer;
+  const F0 = new Int16Array(bytes("@@F0@@")), F0S = @@F0S@@ / 32767;   // [height][row][ahead], port 1
+  const G0 = new Float32Array(bytes("@@G0@@"));                         // [X/2][Y/2][height], port 1
+  const sheet = z => z === 0.5 ? 0 : z === -1.5 ? 1 : z === 2.5 ? 2 : z === -3.5 ? 3 : -1;
+
+  // Kind and height of the voxel drawn at a column (X, Y).
+  function site(X, Y) {
+    const odd = ((X + Y) / 2) & 1;
+    return X & 1 ? { kind: 'B', Z: odd ? 1 : -1 } : { kind: 'A', Z: odd ? 2 : 0 };
+  }
+  // Port and height of the contact drawn at (Xm, Ym), its middle.
+  function contact(Xm, Ym) {
+    const a = v => (Math.floor(v) & 1) ? Math.floor(v) + 1 : Math.floor(v);
+    const XA = a(Xm), YA = a(Ym);
+    const j = Xm > XA ? (Ym > YA ? 0 : 1) : (Ym > YA ? 2 : 3), up = j === 0 || j === 3;
+    const odd = ((XA + YA) / 2) & 1;
+    return { j, Z: (odd ? (up ? -2 : 2) : 0) + (up ? 0.5 : -0.5) };
+  }
+  const far = (x, y, z, j) => {                   // a point charge seen from afar
+    const r2 = x * x + y * y + z * z, p = PORT[j];
+    return KAPPA * U * (x * p[0] + y * p[1] + z * p[2]) / (4 * Math.PI * r2 * Math.sqrt(r2));
+  };
+  // The electron's own field, running: x in hops ahead of its middle, Y and Z in U.
+  function cloud(j, x, Y, Z) {
+    const p = PORT[j], f = (p[0] * x + 20) * 4, i = Math.floor(f), iy = p[1] * Y + 11.5, iz = sheet(p[2] * Z);
+    if (i < 1 || i > 158 || iy < 0 || iy > 23 || iz < 0) return -far(x, Y * U, Z * U, j);
+    const o = (iz * 24 + iy) * 161 + i, t = f - i, a = F0[o - 1], b = F0[o], c = F0[o + 1], d = F0[o + 2];
+    return -F0S * (b + .5 * t * (c - a + t * (2 * a - 5 * b + 4 * c - d + t * (3 * (b - c) + d - a))));
+  }
+  // One whole charge on a voxel A at the origin: reading at a contact middle, all in U.
+  function whole(j, X, Y, Z) {
+    const p = PORT[j], ix = (p[0] * X - .5) / 2 + 9, iy = (p[1] * Y - .5) / 2 + 9, iz = sheet(p[2] * Z);
+    if (ix < 0 || ix > 18 || iy < 0 || iy > 18 || iz < 0) return -far(X * U, Y * U, Z * U, j);
+    return -G0[(ix * 19 + iy) * 4 + iz];
+  }
+  // Light. Both sides are alike at the left edge. Each of the net's waves then keeps its own rate.
+  function light(lambda, half) {
+    const k0 = 2 * Math.PI / lambda, s = Math.min(9, Math.max(4, lambda / 2)), dk = 2 * Math.PI / (2 * half + 16 * s);
+    const waves = [];
+    for (let n = Math.ceil((k0 - 4 / s) / dk); n * dk <= k0 + 4 / s; n++) {
+      const k = n * dk, h = k * U / 2;
+      waves.push({ k, w: Math.sqrt(3) * Math.sin(k * U), a: dk * s / Math.sqrt(2 * Math.PI) * Math.exp(-(((k - k0) * s) ** 2) / 2) * (Math.abs(h) < 1e-9 ? 1 : Math.sin(h) / h) });
+    }
+    const start = -half;                         // the two sides are alike when the pulse's middle enters the picture
+    return {
+      s, start, born: -3.2 * s, gone: 2 * half + 4 * s, lag: 1 - Math.cos(k0 * U), crest: 1 - Math.sin(k0 * U) / (k0 * U),
+      smooth: (x, age) => { const u = x - start - age; return Math.exp(-u * u / (2 * s * s)) * Math.cos(k0 * u); },
+      net: (x, age) => { let v = 0; for (const m of waves) v += m.a * Math.cos(m.k * (x - start) - m.w * age); return v; }
+    };
+  }
+  // The smooth side of the electron: Maxwell's field of a gliding round cloud, by a 24-point sum.
+  const GL = (() => {
+    const n = 24, out = [];
+    for (let i = 0; i < n; i++) {
+      let x = Math.cos(Math.PI * (i + .75) / (n + .5)), d = 1;
+      for (let q = 0; q < 50; q++) {
+        let a = 1, b = x;
+        for (let m = 2; m <= n; m++) [a, b] = [b, ((2 * m - 1) * x * b - (m - 1) * a) / m];
+        d = n * (x * b - a) / (x * x - 1);
+        const step = b / d; x -= step; if (Math.abs(step) < 1e-15) break;
+      }
+      const th = (x + 1) * Math.PI / 4, u = Math.tan(th) / SIGMA;
+      out.push([u * u, 2 / ((1 - x * x) * d * d) * Math.PI / 4 / Math.cos(th) ** 2 / SIGMA]);
+    }
+    return out;
+  })();
+  const GAM = 1 / Math.sqrt(1 - BETA * BETA);
+  function smoothCloud(x, y, z) {
+    const X = GAM * x, sx = 2 * (SIGMA * GAM) ** 2, s = 2 * SIGMA * SIGMA; let a = 0, b = 0;
+    for (const [u2, w] of GL) {
+      const dx = 1 + sx * u2, d = 1 + s * u2;
+      const e = w * u2 * Math.exp(-X * X * u2 / dx - (y * y + z * z) * u2 / d) / Math.sqrt(dx) / d;
+      a += e / dx; b += e / d;
+    }
+    const c = -KAPPA * GAM / Math.pow(Math.PI, 1.5);
+    return [c * X * a / GAM, c * y * b, c * z * b];
+  }
+  const chance = (x, y, z) => PEAK * Math.exp(-(x * x + y * y + z * z) / (2 * SIGMA * SIGMA));
+
+  // Odds of finding the charge on each of these voxels, and the one that a number r from 0 to 1 falls on.
+  const odds = (voxels, xe, edge) => voxels.map(v => Math.abs(v.X * U) < edge ? chance(v.X * U - xe, (v.Y - YC) * U, v.Z * U) : 0);
+  function find(o, r) {
+    let i = 0; r *= o.reduce((a, b) => a + b, 0);
+    while (i < o.length - 1 && (r -= o[i]) > 0) i++;
+    return i;
+  }
+
+  // Four readings of the voxel at column (X, Y), from A to B. st = { xe, look, f(Xm) }
+  function ports(X, Y, st, Z) {
+    const flip = st.look && st.look.kind === 'B' ? -1 : 1;
+    const rx = st.look ? flip * (X - st.look.X) : X, ry = st.look ? flip * (Y - st.look.Y) : Y;
+    const v = site(rx, ry), z = Z === undefined ? v.Z : Z, g = v.kind === 'A' ? .5 : -.5;
+    return PORT.map((p, j) => {
+      let q = 0;
+      if (st.light) q += p[1] * U * LIGHT * st.f(X + (flip > 0 ? g : -g) * p[0]);
+      if (st.electron) q += st.look ? flip * whole(j, rx + g * p[0], ry + g * p[1], z + g * p[2])
+        : cloud(j, (X + g * p[0]) * U - st.xe, Y + g * p[1] - YC, z + g * p[2]);
+      return q;
+    });
+  }
+  const field = q => [0, 1, 2].map(c => Math.sqrt(3) / 4 * q.reduce((s, v, j) => s + PORT[j][c] * v, 0));
+  function read(X, Y, st) {
+    const flip = st.look && st.look.kind === 'B' ? -1 : 1;
+    const rx = st.look ? flip * (X - st.look.X) : X, ry = st.look ? flip * (Y - st.look.Y) : Y;
+    const v = site(rx, ry), dir = v.kind === 'A' ? 1 : -1, real = X & 1 ? 'B' : 'A', out = real === 'A' ? 1 : -1;
+    const q = ports(X, Y, st), own = field(q), near = [0, 0, 0];
+    PORT.forEach(p => {
+      const f = field(ports(X + flip * dir * p[0], Y + flip * dir * p[1], st, v.Z + dir * p[2]));
+      f.forEach((a, c) => near[c] += a / 4);
+    });
+    return { kind: real, Z: st.look ? null : v.Z, out: q.map(a => out * a), charge: out * q.reduce((a, b) => a + b, 0), own, both: own.map((a, c) => (a + near[c]) / 2) };
+  }
+  return { U, KAPPA, SIGMA, BETA, LIGHT, PEAK, PORT, YC, site, contact, cloud, whole, light, smoothCloud, chance, odds, find, ports, field, read };
+})();
+</script>
+<script>
+{
+const $ = id => document.getElementById(id), { U, YC, PORT, LIGHT, PEAK, SIGMA, BETA } = Core;
+const stage = $('stage'), ctx = stage.getContext('2d'), base = document.createElement('canvas');
+const HOP = 3.5e-29, TICK = 1e-28 / HOP, still = matchMedia('(prefers-reduced-motion: reduce)');
+const FONT = px => `500 ${px}px Barlow, "Helvetica Neue", Arial, sans-serif`;
+const sup = n => String(n).replace(/[-0-9]/g, c => '⁻⁰¹²³⁴⁵⁶⁷⁸⁹'['-0123456789'.indexOf(c)]);
+const num = (v, d = 1) => { const s = Math.abs(v).toFixed(d); return (+s === 0 ? '' : v < 0 ? '−' : '') + s; };
+let W = 0, S, half, dpr, col, g = {}, links = [], balls = [], beam, t, playing = !still.matches, probe = { X: 9, Y: -3 }, look = null, tries = [], hits, top1, last = 0, seen = true;
+
+// ---- layout ----------------------------------------------------------------------------------
+function colors() {
+  const names = ['ink', 'soft', 'line', 'body', 'rim', 'v', 'w', 'vt', 'wt', 'bg'];
+  $('ink').innerHTML = names.map(n => `<span style="color:var(--${n})"></span>`).join('');
+  col = {}; [...$('ink').children].forEach((e, i) => col[names[i]] = getComputedStyle(e).color);
+}
+const fade = (c, a) => c.replace(/^rgba?\(([^)]+)\)$/, (_, v) => `rgba(${v.split(/[ ,/]+/).slice(0, 3).join(',')},${a})`);
+const px = x => W / 2 + x * S, py = y => g.mid - y * S;
+function layout() {
+  W = stage.clientWidth; if (!W) return;            // not laid out yet, the size watcher calls again
+  dpr = Math.min(3, devicePixelRatio || 1);
+  S = Math.min(37, Math.max(23, W / 22)); half = W / 2 / S;
+  g.top = 40; g.net = Math.round(10.4 * S); g.mid = g.top + g.net / 2;
+  g.a0 = g.top + g.net + 34; g.a = 84; g.b0 = g.a0 + g.a + 34; g.b = 94; g.end = g.b0 + g.b + 26;
+  stage.style.height = g.end + 'px';
+  for (const c of [stage, base]) { c.width = Math.round(W * dpr); c.height = Math.round(g.end * dpr); }
+  const nx = Math.ceil(half / U) + 1, ny = Math.ceil(5.2 / U) + 1; links = []; balls = [];
+  for (let X = -nx; X <= nx; X++) for (let Y = -ny; Y <= ny; Y++) {
+    if ((X & 1) === (Y & 1) && Math.abs(Y * U) < 5.45) balls.push({ X, Y, ...Core.site(X, Y) });
+    const c = Core.contact(X + .5, Y + .5), p = PORT[c.j];
+    if (Math.abs((Y + .5) * U) < 5.6) links.push({ X: X + .5, Y: Y + .5, ...c, sx: p[0], sy: p[1] });
+  }
+  g.nx = nx; newBeam(); drawBase();
+}
+function drawBase() {
+  const c = base.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, g.end);
+  c.save(); c.beginPath(); c.rect(0, g.top, W, g.net); c.clip();
+  c.strokeStyle = col.line; c.lineWidth = Math.max(1.5, S * .07); c.beginPath();
+  for (const l of links) { const x = px(l.X * U), y = py(l.Y * U), h = U * S / 2; c.moveTo(x - h * l.sx, y + h * l.sy); c.lineTo(x + h * l.sx, y - h * l.sy); }
+  c.stroke();
+  c.fillStyle = col.body; c.strokeStyle = col.rim; c.lineWidth = 1.2; c.beginPath();
+  for (const b of balls) { const x = px(b.X * U), y = py(b.Y * U); c.moveTo(x + S * .21, y); c.arc(x, y, S * .21, 0, 7); }
+  c.fill(); c.stroke(); c.restore();
+}
+const span = () => 6 * (half + 5);               // hops of light in one round
+function newBeam() { beam = Core.light(+$('wave').value, half); if (t === undefined) t = span() / 2 - 4; t = Math.min(t, span()); }
+const electronAt = () => -(half + 5) + t * BETA;
+function ages() {                                // one pulse meets the electron in the middle, the others keep its distance
+  const T = span() / 2, out = [];
+  for (let n = -4; n <= 3; n++) { const a = t - (T - half) - n * T; if (a >= beam.born && a <= beam.gone) out.push(a); }
+  return out;
+}
+
+// ---- one frame ---------------------------------------------------------------------------------
+function state() {
+  const on = ages(), sum = (k, x) => on.reduce((s, a) => s + beam[k](x, a), 0), memo = new Map();
+  return {
+    light: $('light').checked, electron: $('electron').checked, look, xe: electronAt(),
+    f: Xm => { if (!memo.has(Xm)) memo.set(Xm, sum('net', Xm * U)); return memo.get(Xm); }, smooth: x => sum('smooth', x)
+  };
+}
+const squash = q => .205 * Math.tanh(q / .0085);  // shift of a bead in hops, small ones true, large ones drawn short
+function text(s, x, y, c, px = 14, align = 'left') {
+  ctx.font = FONT(px); ctx.textAlign = align; ctx.lineWidth = 4; ctx.lineJoin = 'round';
+  ctx.strokeStyle = fade(col.bg, .85); ctx.strokeText(s, x, y); ctx.fillStyle = c; ctx.fillText(s, x, y);
+}
+function arrow(x, y, dx, dy) {
+  const n = Math.hypot(dx, dy); if (n < 2) return; const ux = dx / n, uy = dy / n, h = Math.min(7, n * .5);
+  ctx.moveTo(x - dx / 2, y - dy / 2); ctx.lineTo(x + dx / 2, y + dy / 2);
+  ctx.moveTo(x + dx / 2 - h * (ux + uy * .62), y + dy / 2 - h * (uy - ux * .62)); ctx.lineTo(x + dx / 2, y + dy / 2);
+  ctx.lineTo(x + dx / 2 - h * (ux - uy * .62), y + dy / 2 - h * (uy + ux * .62));
+}
+function draw() {
+  const st = state(), side = document.querySelector('[name=side]:checked').value, V = side !== 'w', B = side !== 'v';
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, stage.width, stage.height);
+  if (V) ctx.drawImage(base, 0, 0);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.save(); ctx.beginPath(); ctx.rect(0, g.top, W, g.net); ctx.clip();
+  const ex = px(st.xe), ey = py(YC * U);
+  if (B) {                                       // the wave side's own grid, in meters
+    ctx.strokeStyle = fade(col.w, .28); ctx.lineWidth = 1; ctx.beginPath();
+    for (let m = -12; m <= 12; m++) { const x = Math.round(px(m * TICK)) + .5, y = Math.round(py(m * TICK)) + .5; ctx.moveTo(x, g.top); ctx.lineTo(x, g.top + g.net); ctx.moveTo(0, y); ctx.lineTo(W, y); }
+    ctx.stroke();
+    if (st.electron) {
+      const r = 2.6 * SIGMA * S, gr = ctx.createRadialGradient(ex, ey, 0, ex, ey, r);
+      for (let i = 0; i <= 8; i++) gr.addColorStop(i / 8, fade(col.w, (.34 * Math.exp(-((i / 8 * 2.6) ** 2) / 2)).toFixed(3)));
+      ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(ex, ey, r, 0, 7); ctx.fill();
+      ctx.strokeStyle = col.w; ctx.lineWidth = 1.5; ctx.beginPath();
+      for (const q of [1, 2]) { ctx.moveTo(ex + q * SIGMA * S, ey); ctx.arc(ex, ey, q * SIGMA * S, 0, 7); }
+      ctx.stroke();
+    }
+  }
+  if (V) {
+    if (st.electron) for (const b of balls) {    // odds on each voxel, or what the tries found there
+      const a = !st.look ? Core.chance(b.X * U - st.xe, (b.Y - YC) * U, b.Z * U) / PEAK
+        : Math.min(1, (hits.get(b.X + ' ' + b.Y) || 0) / Math.max(3, tries.length * top1));
+      if (a < .02) continue;
+      ctx.fillStyle = fade(col.v, a.toFixed(3)); ctx.beginPath(); ctx.arc(px(b.X * U), py(b.Y * U), S * .21, 0, 7); ctx.fill();
+    }
+    const bins = Array.from({ length: 7 }, () => []);   // contacts sorted by how much they carry
+    for (const l of links) {
+      const q = shift(l, st), k = Math.min(6, Math.round(Math.abs(q) / .0085 * 6)); if (!k) continue;
+      const d = squash(q); bins[k].push(px(l.X * U), py(l.Y * U), d * S * l.sx, -d * S * l.sy, U * S * .3 * l.sx, U * S * .3 * l.sy);
+    }
+    ctx.lineCap = 'butt';
+    bins.forEach((b, k) => {
+      if (!k) return; const r = S * (.05 + .011 * k);
+      ctx.strokeStyle = fade(col.v, (.09 * k).toFixed(2)); ctx.lineWidth = S * (.05 + .035 * k); ctx.beginPath();
+      for (let i = 0; i < b.length; i += 6) { ctx.moveTo(b[i] - b[i + 4], b[i + 1] + b[i + 5]); ctx.lineTo(b[i] + b[i + 4], b[i + 1] - b[i + 5]); }
+      ctx.stroke(); ctx.fillStyle = fade(col.v, (.4 + .1 * k).toFixed(2)); ctx.beginPath();
+      for (let i = 0; i < b.length; i += 6) { const x = b[i] + b[i + 2], y = b[i + 1] + b[i + 3]; ctx.moveTo(x + r, y); ctx.arc(x, y, r, 0, 7); }
+      ctx.fill();
+    });
+  }
+  if (B) {
+    ctx.strokeStyle = col.w; ctx.lineWidth = 2.4; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.beginPath();
+    for (let m = -12; m <= 12; m++) for (let n = -2; n <= 2; n++) {
+      const x = m * TICK, y = n * TICK; if (Math.abs(x) > half + 1) continue;
+      let e = [0, 0]; if (st.light) e[1] += LIGHT * st.smooth(x);
+      if (st.electron) { const c = Core.smoothCloud(x - st.xe, y - YC * U, 0); e[0] += c[0]; e[1] += c[1]; }
+      const k = 1.3 * S / LIGHT; arrow(px(x), py(y), e[0] * k, -e[1] * k);
+    }
+    ctx.stroke();
+  }
+  if (V && st.electron && st.look) { ctx.fillStyle = col.v; ctx.beginPath(); ctx.arc(px(st.look.X * U), py(st.look.Y * U), S * .29, 0, 7); ctx.fill(); }
+  if (V) marks();
+  ctx.restore(); axes(V, B); strips(st, V, B); tags(st, V, B);
+}
+function shift(l, st) {
+  let q = 0;
+  if (st.light) q += l.sy * U * LIGHT * st.f(l.X);
+  if (st.electron) q += st.look ? st.look.q.get(l) : Core.cloud(l.j, l.X * U - st.xe, l.Y - YC, l.Z);
+  return q;
+}
+function marks() {                               // the voxel being read, with its ports numbered
+  const x = px(probe.X * U), y = py(probe.Y * U), s = probe.X & 1 ? -1 : 1;
+  ctx.strokeStyle = col.ink; ctx.lineWidth = 2.4; ctx.beginPath(); ctx.arc(x, y, S * .31, 0, 7); ctx.stroke();
+  PORT.forEach((p, j) => text(j + 1, x + s * p[0] * S * .62, y - s * p[1] * S * .62 + 5, col.ink, 14, 'center'));
+}
+function axes(V, B) {
+  ctx.lineWidth = 1.5;
+  if (V) {
+    text(W < 560 ? 'Voxel side: cell number' : 'Voxel side: cell number, five to a mark', 0, 14, col.vt, 14);
+    ctx.strokeStyle = col.vt; ctx.beginPath();
+    for (let i = -40; i <= 40; i += 5) { const x = px(2 * i * U); if (x < 8 || x > W - 8) continue; ctx.moveTo(x, g.top - 7); ctx.lineTo(x, g.top); }
+    ctx.stroke();
+    for (let i = -40; i <= 40; i += 5) { const x = px(2 * i * U); if (x > 12 && x < W - 12) text(num(i, 0), x, g.top - 11, col.vt, 13, 'center'); }
+  }
+  if (B) {
+    ctx.strokeStyle = col.wt; ctx.beginPath();
+    for (let m = -12; m <= 12; m++) { const x = px(m * TICK); if (x < 8 || x > W - 8) continue; ctx.moveTo(x, g.b0 + g.b); ctx.lineTo(x, g.b0 + g.b + 6); }
+    ctx.stroke();
+    for (let m = -12; m <= 12; m++) { const x = px(m * TICK); if (x > 12 && x < W - 90) text(num(m, 0), x, g.b0 + g.b + 21, col.wt, 13, 'center'); }
+    text('× 10⁻²⁸ m', W, g.b0 + g.b + 21, col.wt, 13, 'right');
+  }
+}
+function strips(st, V, B) {
+  const mid = g.a0 + g.a / 2, amp = g.a / 2 - 4, low = g.b0 + g.b, tall = g.b - 24;
+  ctx.strokeStyle = col.rim; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(0, mid + .5); ctx.lineTo(W, mid + .5); ctx.moveTo(0, low + .5); ctx.lineTo(W, low + .5); ctx.stroke();
+  if (B) {
+    ctx.strokeStyle = col.w; ctx.lineWidth = 2.4; ctx.beginPath();
+    if (st.light) for (let x = 0; x <= W; x += 2) ctx[x ? 'lineTo' : 'moveTo'](x, mid - amp * st.smooth((x - W / 2) / S));
+    ctx.stroke(); ctx.beginPath();
+    if (st.electron) for (let x = 0; x <= W; x += 2) ctx[x ? 'lineTo' : 'moveTo'](x, low - tall * Core.chance((x - W / 2) / S - st.xe, 0, U) / PEAK);
+    ctx.stroke();
+  }
+  if (V) {
+    ctx.fillStyle = col.v; const r = Math.max(2.6, S * .12); ctx.beginPath();
+    for (let X = -g.nx; X <= g.nx; X++) {
+      const x = px(X * U);
+      if (st.light) { const y = mid - amp * (st.f(X - .5) + st.f(X + .5)) / 2; ctx.moveTo(x + r, y); ctx.arc(x, y, r, 0, 7); }
+      if (st.electron && (X & 1) && !st.look) { const y = low - tall * Core.chance(X * U - st.xe, 0, U) / PEAK; ctx.moveTo(x + r, y); ctx.arc(x, y, r, 0, 7); }
+    }
+    ctx.fill();
+    if (st.electron && st.look) {
+      const gap = Math.min(6.6, tall * SIGMA * Math.sqrt(2 * Math.PI) / U / tries.length), pile = new Map(), q = Math.min(3, gap * .46);
+      if (tries.length > 1) {                    // one dot a try, piled as high as the odds call for, and bars once dots get too small
+        ctx.beginPath();
+        for (const b of tries) { const n = pile.get(b.X) || 0, y = low - (n + .5) * gap; pile.set(b.X, n + 1); if (gap > 3.4) { ctx.moveTo(px(b.X * U) + q, y); ctx.arc(px(b.X * U), y, q, 0, 7); } }
+        if (gap <= 3.4) for (const [X, n] of pile) ctx.rect(px(X * U) - S * .15, low - n * gap, S * .3, n * gap);
+        ctx.fill();
+      }
+      const x = px(st.look.X * U); ctx.strokeStyle = col.v; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(x, low); ctx.lineTo(x, g.b0 - 2); ctx.stroke();
+      const right = x > W - 150; text(tries.length > 1 ? 'the last one' : 'one whole charge', x + (right ? -9 : 9), g.b0 + 11, col.vt, 14, right ? 'right' : 'left');
+    }
+  }
+  text('Light: shift on the contacts, up or down', 0, g.a0 - 10, col.ink, 14);
+  text(W < 560 ? 'Electron: odds of finding its charge' : 'Electron: odds of finding its charge on a voxel, 2.4 in 100 at the top', 0, g.b0 - 10, col.ink, 14);
+}
+function tags(st, V, B) {
+  const inside = x => x > -half + 2 && x < half - 5;
+  if (st.light) for (const a of ages()) { const x = beam.start + a; if (inside(x)) text('light', px(x), g.top + 18, col.ink, 16, 'center'); }
+  if (st.electron && inside(st.xe) && !st.look) text('electron, a third as fast', px(st.xe), py(YC * U - 2 * SIGMA) + 20, col.ink, 16, 'center');
+  if (st.electron && st.look && V) {
+    const y = py(st.look.Y * U), up = y - S * 1.05; text('found here', px(st.look.X * U), up > g.top + 40 ? up : y + S * 1.05 + 14, col.ink, 16, 'center');
+  }
+}
+
+// ---- the reading beside the picture ------------------------------------------------------------
+$('ports').innerHTML = PORT.map((p, j) => `<div><span>Port ${j + 1}</span><i><span></span></i><em></em></div>`).join('');
+$('sums').innerHTML = ['Charge on it', 'Field right', 'Field up', 'Field toward you'].map(n => `<tr><th scope="row">${n}</th><td class="vt"></td><td class="vt"></td><td class="wt"></td></tr>`).join('');
+function readout() {
+  const st = state(), r = Core.read(probe.X, probe.Y, st), v = Core.site(probe.X, probe.Y), big = st.look && Math.abs(r.charge) > .5 ? .3 : .02;
+  [...$('ports').children].forEach((d, j) => {
+    const q = r.out[j], bar = d.children[1].firstChild, w = Math.min(50, Math.abs(q) / big * 50);
+    bar.style.width = w + '%'; bar.style.left = (q < 0 ? 50 - w : 50) + '%'; d.children[2].textContent = num(q * 1e3);
+  });
+  const x = probe.X * U, y = probe.Y * U, z = v.Z * U, e = st.electron ? Core.smoothCloud(x - st.xe, y - YC * U, z) : [0, 0, 0];
+  const smooth = [st.electron ? -Core.chance(x - st.xe, y - YC * U, z) : 0, e[0], e[1] + (st.light ? LIGHT * st.smooth(x) : 0), e[2]];
+  [...$('sums').rows].forEach((row, i) => {
+    row.cells[1].textContent = num((i ? r.own[i - 1] : r.charge) * 1e3);
+    row.cells[2].textContent = i ? num(r.both[i - 1] * 1e3) : '';
+    row.cells[3].textContent = num(smooth[i] * 1e3);
+  });
+  const o = v.kind === 'A' ? 0 : 1, cell = [probe.X - o, probe.Y - o, v.Z - o].map(n => num(n / 2, 0)).join(', '), m = [x, y, z].map(a => num(a * HOP * 1e28, 2)).join(', ');
+  $('place').innerHTML = `<b class="vt">Cell (${cell}), voxel ${v.kind}</b> is the same place as <b class="wt">x, y, z = ${m} × 10⁻²⁸ m</b>. Tap another voxel to read it.`;
+  const s = t * HOP / 299792458, p = Math.floor(Math.log10(Math.max(s, 1e-40)));
+  $('timeout').textContent = `${Math.round(t)} hops of light, ${(s / 10 ** p).toFixed(1)} × 10${sup(p)} s`;
+}
+function words() {
+  if (!beam) return;
+  const n = +$('wave').value, side = document.querySelector('[name=side]:checked').value;
+  $('waveout').textContent = `${n} hops to a wave. On the net this pulse runs ${num(100 * beam.lag)} per cent slower than c. At 1 PeV it would be 5 parts in 10¹⁵.`;
+  $('say').textContent = look ? (tries.length > 1 ? `${tries.length} electrons, all sent the same way, and each found whole on one voxel. They pile up to the blue curve. The net shows the last one.`
+    : 'Found, whole, on one voxel. All four contacts lead into it, a quarter each. The next electron sent the same way will most likely turn up on another voxel.')
+    : side === 'v' ? 'Orange beads slide along the contacts as the pattern passes. Voxels fill in by the odds of finding the charge there.'
+    : side === 'w' ? 'Arrows are the smooth electric field. They end on the electron. The rings mark where its charge is likely to be found.'
+    : 'Beads and arrows move together, because they are the same shift read in two ways. The light falls a little behind on the net.';
+  $('look').textContent = look ? 'Try the next electron' : 'Look for the charge'; $('play').textContent = look ? 'Let it run' : playing ? 'Pause' : 'Play';
+  $('more').hidden = !look; $('slower').hidden = !!look;
+}
+
+// ---- running and handling ----------------------------------------------------------------------
+let wait = 0, loop = 0, count = 0;
+function paint() { if (!W) return; draw(); readout(); $('time').value = 1000 * t / span(); }
+function ask() { if (!wait && !loop) wait = requestAnimationFrame(() => { wait = 0; paint(); }); }
+function step(now) {
+  loop = 0; if (!playing || !seen || document.hidden) { last = 0; return; }
+  if (last) t = (t + Math.min(.06, (now - last) / 1000) * (W < 560 ? 4.5 : 6) * ($('slow').checked ? .25 : 1)) % span();
+  last = now; if (W) draw(); if (W && ++count % 5 === 0) { readout(); $('time').value = 1000 * t / span(); }
+  loop = requestAnimationFrame(step);
+}
+function go() { if (playing && seen && !document.hidden && !loop) { last = 0; loop = requestAnimationFrame(step); } }
+function run(on) { playing = on; words(); if (on) go(); else { cancelAnimationFrame(loop); loop = 0; ask(); } }
+const forget = () => { look = null; tries = []; };
+$('play').onclick = () => { if (look) { forget(); run(true); } else run(!playing); };
+function seek(n) {                               // n more electrons, all looked at in the same moment
+  $('electron').checked = true; if (Math.abs(electronAt()) > half - 4) t = span() / 2 - 4;
+  const o = Core.odds(balls, electronAt(), half - 1);
+  while (n--) tries.push(balls[Core.find(o, Math.random())]);
+  top1 = Math.max(...o) / o.reduce((a, b) => a + b, 0); hits = new Map(); for (const b of tries) { const k = b.X + ' ' + b.Y; hits.set(k, (hits.get(k) || 0) + 1); }
+  place(tries[tries.length - 1]); probe = { X: look.X, Y: look.Y }; run(false);
+}
+$('look').onclick = () => seek(1);
+$('more').onclick = () => seek(50);
+function place(b) {                              // readings of every contact with the charge on voxel b
+  const f = b.kind === 'B' ? -1 : 1, q = new Map();
+  for (const l of links) { const X = f * (l.X - b.X), Y = f * (l.Y - b.Y), c = Core.contact(X, Y); q.set(l, f * Core.whole(c.j, X, Y, c.Z)); }
+  look = { X: b.X, Y: b.Y, kind: b.kind, q };
+}
+function pick(e) {
+  const b = stage.getBoundingClientRect(), x = (e.clientX - b.left - W / 2) / S / U, y = (g.mid - (e.clientY - b.top)) / S / U;
+  if (Math.abs(y * U) > 5.4) return;
+  let best = 1e9; for (const v of balls) { const d = (v.X - x) ** 2 + (v.Y - y) ** 2; if (d < best) { best = d; probe = { X: v.X, Y: v.Y }; } }
+  ask();
+}
+stage.addEventListener('click', pick);
+stage.addEventListener('keydown', e => {
+  const m = { ArrowLeft: [-2, 0], ArrowRight: [2, 0], ArrowUp: [0, 2], ArrowDown: [0, -2] }[e.key]; if (!m) return; e.preventDefault();
+  const n = { X: probe.X + m[0] / (e.shiftKey ? 2 : 1), Y: probe.Y + (m[1] || (e.shiftKey ? 1 : 0)) }; if (balls.some(b => b.X === n.X && b.Y === n.Y && Math.abs(b.X * U) < half)) probe = n;
+  ask();
+});
+$('time').oninput = () => { forget(); t = $('time').value / 1000 * span() * .9999; run(false); };
+$('wave').oninput = () => { newBeam(); words(); ask(); };
+for (const id of ['light', 'electron']) $(id).onchange = () => { if (id === 'electron' && look) forget(); words(); ask(); };
+document.querySelectorAll('[name=side]').forEach(e => e.onchange = () => { words(); ask(); });
+const fresh = () => { colors(); layout(); if (look) place(balls.find(b => b.X === look.X && b.Y === look.Y) || balls[0]); words(); paint(); };
+const sizes = new ResizeObserver(() => { if (stage.clientWidth !== W) fresh(); }); 
+new MutationObserver(fresh).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', fresh);
+const view = new IntersectionObserver(([e]) => { seen = e.isIntersecting; go(); }); view.observe(stage);
+document.addEventListener('visibilitychange', go);
+colors(); layout(); sizes.observe(stage); words(); paint();
+document.fonts?.ready.then(() => { if (!playing) paint(); });
+go();
+}
+</script>
+</body>
+</html>

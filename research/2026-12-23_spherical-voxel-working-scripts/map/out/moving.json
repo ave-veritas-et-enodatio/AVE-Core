@@ -1,0 +1,55 @@
+{
+ "light_pattern_is_exact_to": 9.162639872691685e-16,
+ "light_4_hops": {
+  "crest_speed": 0.8684501240936245,
+  "pulse_speed": 0.6161905084795575
+ },
+ "light_6_hops": {
+  "crest_speed": 0.9401803751539037,
+  "pulse_speed": 0.8227296571200546
+ },
+ "light_8_hops": {
+  "crest_speed": 0.9660811391267097,
+  "pulse_speed": 0.8989411850837511
+ },
+ "light_12_hops": {
+  "crest_speed": 0.9848385716070798,
+  "pulse_speed": 0.9546542979319934
+ },
+ "light_20_hops": {
+  "crest_speed": 0.9945258987424649,
+  "pulse_speed": 0.9835957067077883
+ },
+ "port_2_from_port_1_to": 1.4892340359977203e-16,
+ "port_3_from_port_1_to": 7.438205460654881e-15,
+ "port_4_from_port_1_to": 4.923439200407323e-15,
+ "sum_of_four_ports_is_the_charge_to_share_of_peak": 0.0001410719958716526,
+ "net_against_smooth": {
+  "peak": 0.01452366819272459,
+  "worst_share_of_peak": 0.04105886190837085,
+  "rms_share_of_peak": 0.007994899942297885
+ },
+ "motion_changes_the_field_by_share_of_peak": 0.03561645856157308,
+ "average_of_looks_against_field_at_rest_share_of_peak": 0.00018824887830201975,
+ "whole_count_four_contacts": [
+  0.2500008232596015,
+  0.2499997255801328,
+  0.2499997255801328,
+  0.2499997255801328
+ ],
+ "whole_count_against_coulomb_far_out": {
+  "r_hops": "7 to 11",
+  "worst": 0.051269239878202866
+ },
+ "table": {
+  "shape": [
+   4,
+   24,
+   161
+  ],
+  "peak": 0.015465463442531156,
+  "sigma": 1.6,
+  "beta": 0.3333333333333333,
+  "peak_chance_per_voxel": 0.023865929556290442
+ }
+}

@@ -1,0 +1,17 @@
+ELECTRON, RUNNING
+  net, page against direct sum: 0.0011 at most, largest value 13.8
+  smooth, page against direct sum: 3.7e-10 at most
+LIGHT: does the net's side keep the net's law f'' = 3/4 (f(x+2U) - 2 f(x) + f(x-2U))?
+  5 hops to a wave: kept to 2e-7 | the two sides at the left edge differ by 2.3 per cent of the peak at most | on the net the pulse is 25.18 per cent slow and the crest 8.54
+  6 hops to a wave: kept to 9e-8 | the two sides at the left edge differ by 1.6 per cent of the peak at most | on the net the pulse is 17.73 per cent slow and the crest 5.98
+  8 hops to a wave: kept to 4e-8 | the two sides at the left edge differ by 0.9 per cent of the peak at most | on the net the pulse is 10.11 per cent slow and the crest 3.39
+  16 hops to a wave: kept to 4e-9 | the two sides at the left edge differ by 0.2 per cent of the peak at most | on the net the pulse is 2.56 per cent slow and the crest 0.85
+  24 hops to a wave: kept to 1e-9 | the two sides at the left edge differ by 0.1 per cent of the peak at most | on the net the pulse is 1.14 per cent slow and the crest 0.38
+ONE VOXEL READ, light of 16 hops and the electron together
+  charge from four ports against the odds: 0.0024 at most | field off by 13.1 per cent of the peak at most from its own four ports, 7.3 with its neighbors
+A LOOK: one whole charge on one voxel
+  voxel B at 1, 1: ports -250.0 -250.0 -250.0 -250.0 | charge -1000.00 | any other voxel 0.003 at most
+  voxel A at 2, 0: ports -250.0 -250.0 -250.0 -250.0 | charge -1000.00 | any other voxel 0.003 at most
+  voxel A at 4, 2: ports -250.0 -250.0 -250.0 -250.0 | charge -1000.00 | any other voxel 0.003 at most
+  voxel B at -3, 1: ports -250.0 -250.0 -250.0 -250.0 | charge -1000.00 | any other voxel 0.003 at most
+MANY LOOKS: 200000 tries on 170 voxels, chi-square 0.92 for each degree of freedom | the bars they pile up to stay within 2.9 per cent of the peak of the smooth curve
