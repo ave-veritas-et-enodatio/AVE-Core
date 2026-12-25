@@ -1,0 +1,11 @@
+{
+ "electron_bulk_worst": 1.3140823273776593e-15,
+ "electron_bulk_if_no_star": 0.6033329007277155,
+ "electron_bulk_if_phase_from_the_left": 1.165363296932,
+ "port_biquaternion_worst": 6.082312266449471e-16,
+ "port_two_motors_worst": 1.3061679101736469e-15,
+ "runs_out_is_R_up_and_L_down": 7.549516567451064e-15,
+ "runs_in_is_R_down_and_L_up": 9.769962616701378e-15,
+ "light_worst": 9.820297636185406e-16,
+ "light_rank": 8
+}

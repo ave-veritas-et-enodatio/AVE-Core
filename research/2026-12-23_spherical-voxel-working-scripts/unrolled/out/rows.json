@@ -1,0 +1,309 @@
+{
+ "Q2200": {
+  "largest_scalar_part": 0.0,
+  "zero_part_is_share_along_111": 4.440892098500626e-16,
+  "largest_zero_part": 3.042858521959759
+ },
+ "Q2201": {
+  "table": [
+   {
+    "ports": 3,
+    "scalar_and_vector_parts": 3,
+    "left_over": 0,
+    "vector_parts": 2,
+    "rows_at_right_angles": 2.3744492676161393e-16
+   },
+   {
+    "ports": 4,
+    "scalar_and_vector_parts": 4,
+    "left_over": 0,
+    "vector_parts": 3,
+    "rows_at_right_angles": 0.0
+   },
+   {
+    "ports": 6,
+    "scalar_and_vector_parts": 4,
+    "left_over": 2,
+    "vector_parts": 3,
+    "rows_at_right_angles": 2.220446049250313e-16
+   },
+   {
+    "ports": 8,
+    "scalar_and_vector_parts": 4,
+    "left_over": 4,
+    "vector_parts": 3,
+    "rows_at_right_angles": 2.220446049250313e-16
+   },
+   {
+    "ports": 12,
+    "scalar_and_vector_parts": 4,
+    "left_over": 8,
+    "vector_parts": 3,
+    "rows_at_right_angles": 2.220446049250313e-16
+   }
+  ],
+  "there_and_back": 9.155133597044475e-16,
+  "power_kept": 1.7763568394002505e-14
+ },
+ "Q2202": {
+  "park_is_the_turn": 2.7755575615628914e-15,
+  "half_angle_number_after_one_turn": -1.0,
+  "after_two": 1.0,
+  "currents_after_one_turn": 2.220446049250313e-16,
+  "two_parks_commute": 0.0,
+  "turns_about_two_ports_miss": 0.5259335658366651
+ },
+ "Q2203": {
+  "left_and_right_commute": 0.0,
+  "strength_kept": 0.0,
+  "changes_tried": 7,
+  "let_through": 4,
+  "share_of_each": {
+   "left i": 1.0,
+   "left j": 1.0,
+   "left k": 1.0,
+   "right i": 0.0,
+   "right j": 0.0,
+   "right k": 1.0,
+   "I": 0.0
+  }
+ },
+ "Q2204": {
+  "boost_is_n_and_1_over_n": 2.27447295813247e-16,
+  "gives_the_moving_electron": 4.262930526994735e-16,
+  "strengths_are_E_plus_and_minus_pc": 4.138191183783128e-15,
+  "product_of_strengths_off_one": 2.6645352591003757e-15,
+  "share_is_half_1_plus_v": 2.220446049250313e-16,
+  "examples": {
+   "0.0": {
+    "n": 1.0,
+    "forward_strength": 1.0,
+    "backward_strength": 1.0,
+    "mean": 1.0,
+    "gamma": 1.0,
+    "shares": [
+     0.5,
+     0.5
+    ],
+    "product_of_shares": 0.25,
+    "front_to_back_dB": 0.0
+   },
+   "0.1": {
+    "n": 1.0514473818433014,
+    "forward_strength": 1.1055415967851334,
+    "backward_strength": 0.9045340337332908,
+    "mean": 1.005037815259212,
+    "gamma": 1.005037815259212,
+    "shares": [
+     0.55,
+     0.45
+    ],
+    "product_of_shares": 0.2475,
+    "front_to_back_dB": 0.8715017571890028
+   },
+   "0.6": {
+    "n": 1.4142135623730951,
+    "forward_strength": 2.0,
+    "backward_strength": 0.5,
+    "mean": 1.25,
+    "gamma": 1.25,
+    "shares": [
+     0.8,
+     0.2
+    ],
+    "product_of_shares": 0.16,
+    "front_to_back_dB": 6.020599913279624
+   },
+   "0.9": {
+    "n": 2.087797629929844,
+    "forward_strength": 4.358898943540674,
+    "backward_strength": 0.22941573387056174,
+    "mean": 2.294157338705618,
+    "gamma": 2.294157338705618,
+    "shares": [
+     0.95,
+     0.04999999999999999
+    ],
+    "product_of_shares": 0.04749999999999999,
+    "front_to_back_dB": 12.78753600952829
+   },
+   "0.999": {
+    "n": 6.686566967601259,
+    "forward_strength": 44.710177812216294,
+    "backward_strength": 0.02236627204212923,
+    "mean": 22.36627204212921,
+    "gamma": 22.36627204212937,
+    "shares": [
+     0.9995,
+     0.0005000000000000004
+    ],
+    "product_of_shares": 0.0004997499999999933,
+    "front_to_back_dB": 33.008127941181165
+   }
+  },
+  "front_to_back_at_2_3_PeV_dB": 199.08675646694547
+ },
+ "Q2205": {
+  "slip": [
+   {
+    "b": 0.001,
+    "slip": [
+     0.999,
+     1.001
+    ],
+    "slip_sum": 2.0,
+    "slip_product": 0.9999989999999999,
+    "boost": [
+     0.9990004995003746,
+     1.0010005005003753
+    ],
+    "boost_product": 0.9999999999999999,
+    "one_common_factor": 2.220446049250313e-16,
+    "miss": 5.005003753666415e-07
+   },
+   {
+    "b": 0.01,
+    "slip": [
+     0.99,
+     1.01
+    ],
+    "slip_sum": 2.0,
+    "slip_product": 0.9999,
+    "boost": [
+     0.9900495037128094,
+     1.0100505037878156
+    ],
+    "boost_product": 1.0,
+    "one_common_factor": 2.220446049250313e-16,
+    "miss": 5.050378781557008e-05
+   },
+   {
+    "b": 0.1,
+    "slip": [
+     0.9,
+     1.1
+    ],
+    "slip_sum": 2.0,
+    "slip_product": 0.9900000000000001,
+    "boost": [
+     0.9045340337332909,
+     1.1055415967851334
+    ],
+    "boost_product": 1.0000000000000002,
+    "one_common_factor": 0.0,
+    "miss": 0.005541596785133329
+   },
+   {
+    "b": 0.6,
+    "slip": [
+     0.4,
+     1.6
+    ],
+    "slip_sum": 2.0,
+    "slip_product": 0.6400000000000001,
+    "boost": [
+     0.5,
+     2.0
+    ],
+    "boost_product": 1.0,
+    "one_common_factor": 0.0,
+    "miss": 0.3999999999999999
+   }
+  ],
+  "back_emf": [
+   {
+    "b": 0.001,
+    "sign": -1,
+    "off": 8.778818329049384e-07,
+    "off_over_b2": 0.8778818329049385,
+    "scalar": 1.0842021724855044e-19
+   },
+   {
+    "b": 0.01,
+    "sign": -1,
+    "off": 8.741930016220292e-05,
+    "off_over_b2": 0.8741930016220292,
+    "scalar": 4.336808689942018e-19
+   },
+   {
+    "b": 0.1,
+    "sign": -1,
+    "off": 0.00844196769049763,
+    "off_over_b2": 0.8441967690497628,
+    "scalar": 6.938893903907228e-18
+   }
+  ]
+ },
+ "Q2206": {
+  "tie_between_opposite_spins": 0.0,
+  "at_rest_halves_alike_up_to_sign": 1.1102230246251565e-16,
+  "sum_of_two_opposite_spins_at_rest": 0.0
+ },
+ "Q2208": {
+  "straight, running up": {
+   "V_plus_ZI": 2.0,
+   "V_minus_ZI": 0.0,
+   "E_plus_iB": 1.4142135623730951,
+   "E_minus_iB": 1.4142135623730951
+  },
+  "circular, running up": {
+   "V_plus_ZI": 1.414213562373095,
+   "V_minus_ZI": 0.0,
+   "E_plus_iB": 1.9999999999999998,
+   "E_minus_iB": 0.0
+  }
+ },
+ "Q2209": {
+  "strength_lost_or_made_if_unequal": 0.7590781801172657,
+  "if_equal": 7.105427357601002e-15,
+  "weight_one_lifted": 0.18499999999999997,
+  "weight_both_by_half": 0.18499999999999997,
+  "after_taking_off_half_the_offset": 6.661338147750939e-16,
+  "lone_half_at_no_momentum": 0.0
+ },
+ "Q2210": {
+  "run_lengths_and_mean": 7.310408377761807e-15,
+  "light_in_a_moving_box": [
+   {
+    "b": 0.1,
+    "forward_wave_length": 0.9045340337332908,
+    "backward_wave_length": 1.1055415967851334,
+    "pattern_spacing": 0.99498743710662,
+    "one_over_gamma": 0.99498743710662,
+    "pattern_speed": 0.10000000000000012
+   },
+   {
+    "b": 0.6,
+    "forward_wave_length": 0.5,
+    "backward_wave_length": 2.0,
+    "pattern_spacing": 0.8,
+    "one_over_gamma": 0.8,
+    "pattern_speed": 0.6
+   },
+   {
+    "b": 0.9,
+    "forward_wave_length": 0.22941573387056174,
+    "backward_wave_length": 4.358898943540674,
+    "pattern_spacing": 0.4358898943540673,
+    "one_over_gamma": 0.4358898943540673,
+    "pattern_speed": 0.8999999999999999
+   }
+  ]
+ },
+ "Q2211": {
+  "real_part_is_out_of_step": 5.329070518200751e-15,
+  "imaginary_part_is_in_step": 3.552713678800501e-15,
+  "flow_scalar_is_charge": 7.108770413673543e-15,
+  "flow_vector_is_current": 3.5596458096434965e-15,
+  "voltage_and_weight_as_two_levels": 4.577566798522237e-16,
+  "scalar_part_of_the_wave_itself_over_its_size": 0.4384841906632899
+ },
+ "Q2217": {
+  "numbers_that_leave_turns_and_boosts_alone": 4,
+  "of_them_that_keep_the_strength": 4,
+  "color_needs": 8,
+  "three_alike_copies_let_color_through_the_tie": 0.0,
+  "and_through_turns": 4.440892098500626e-16,
+  "tie_after_a_phase_on_the_left_half_only_misses": 0.926687948441646
+ }
+}

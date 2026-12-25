@@ -1,0 +1,30 @@
+{
+ "volts_and_amps_form_worst": 3.972054645195637e-15,
+ "amps_over_volts_is_tanh_half_rapidity": 1.6653345369377348e-15,
+ "port_against_electron": [
+  {
+   "electron": "LEP 104.5 GeV",
+   "gamma": 204501.39840579717,
+   "front_to_back_dB": 112.23452555553507,
+   "spacing_where_the_port_is_as_good": 2.770098117590739e-23,
+   "port_dB": {
+    "3.5e-29": 230.20306771172153,
+    "7e-32": 284.1824677984419,
+    "1.616e-35": 356.91560146995573
+   }
+  },
+  {
+   "electron": "Crab 2.3 PeV",
+   "gamma": 4500987716.108455,
+   "front_to_back_dB": 199.08675646694547,
+   "spacing_where_the_port_is_as_good": 5.718367479890409e-32,
+   "port_dB": {
+    "3.5e-29": 143.35083680031113,
+    "7e-32": 197.3302368870315,
+    "1.616e-35": 270.0633705585453
+   }
+  }
+ ],
+ "decibels_add_worst": 2.0179413695586845e-12,
+ "mean_torque_is_the_ties_feed_worst": 8.881784197001252e-16
+}
