@@ -1728,3 +1728,7 @@ The count of one electron stands on crowded contacts. 1/137 asks for some 40 to 
 `research/2026-12-25_can-the-patch-float-free-a-flake-with-nothing-in-order-around-it-one-quark-with-one-antiquark-and-what-has-to-be-set-by-hand-definitions-and-tests_prereg.md`,
 `research/2026-12-25_letting-the-patch-float-free-does-not-save-it-a-flake-keeps-its-thirds-in-a-mess-but-cannot-hold-just-one-quark-and-one-antiquark-and-nothing-in-the-net-makes-it-cheap_result.md`.
 Six lines fixed, five hold, one fails in its last part. A flake keeps its thirds with nothing in order around it, but it cannot hold just one quark and one antiquark, and nothing in the net makes it cheap. The corner of a patch is out as a picture of the quark; the rule of corners stays.
+
+**2026-12-25, 01:46Z, can new voxels that start in every gap make lines break on one side: test note.**
+`research/2026-12-25_if-voxel-and-gap-are-the-same-stuff-can-the-steady-push-of-a-new-voxel-starting-in-every-gap-make-lines-break-on-one-side-and-leave-one-light-electron-definitions-and-tests_prereg.md`.
+Eight lines fixed, none worked by script; what is expected by head is said.
