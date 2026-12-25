@@ -1,0 +1,18 @@
+{
+ "at random, difference 0.02": {
+  "by the rule": 67.05426352313036,
+  "from all rates": 67.07381465076878
+ },
+ "all on one side, difference 0.02": {
+  "by the rule": 66.7105630799616,
+  "from all rates": 66.7301348165239
+ },
+ "at random, difference 0.05": {
+  "by the rule": 67.05426352313039,
+  "from all rates": 67.1773348946317
+ },
+ "all on one side, difference 0.05": {
+  "by the rule": 66.71056307996163,
+  "from all rates": 66.83288797528347
+ }
+}

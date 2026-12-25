@@ -1,0 +1,219 @@
+{
+ "lined": {
+  "0, 1.50": {
+   "one side": [
+    144.05842666638654,
+    144.06058430988708
+   ],
+   "least by lot, over one side": -0.048939805903557954,
+   "mean by lot, over one side": -0.0283562462627458,
+   "voxels opposite ways, over one side": -0.02927615659027083,
+   "least for one piece turned": null,
+   "neighbors": [
+    6,
+    8
+   ]
+  },
+  "0, 0.25": {
+   "one side": [
+    103.43284593733325,
+    103.44155048748063
+   ],
+   "least by lot, over one side": 0.030339309229020728,
+   "mean by lot, over one side": 0.04690671538085667,
+   "voxels opposite ways, over one side": 0.042961305538568695,
+   "least for one piece turned": 0.002420295230606939,
+   "neighbors": [
+    6,
+    8
+   ]
+  },
+  "1, 1.50": {
+   "one side": [
+    144.0455958446133,
+    144.01583370445013
+   ],
+   "least by lot, over one side": -0.022634154381336202,
+   "mean by lot, over one side": -0.02195294099138323,
+   "voxels opposite ways, over one side": -0.0073615922670171585,
+   "least for one piece turned": null,
+   "neighbors": [
+    5,
+    8
+   ]
+  },
+  "1, 0.25": {
+   "one side": [
+    103.39314008199928,
+    103.41578602955293
+   ],
+   "least by lot, over one side": 0.021032675585288985,
+   "mean by lot, over one side": 0.042485878968150814,
+   "voxels opposite ways, over one side": 0.03871759795912055,
+   "least for one piece turned": 0.0033019935851683613,
+   "neighbors": [
+    5,
+    8
+   ]
+  },
+  "2, 1.50": {
+   "one side": [
+    143.90361947195842,
+    143.84284169378597
+   ],
+   "least by lot, over one side": -0.007063938244016299,
+   "mean by lot, over one side": -0.02307550943871206,
+   "voxels opposite ways, over one side": -0.02848723880771331,
+   "least for one piece turned": null,
+   "neighbors": [
+    5,
+    9
+   ]
+  },
+  "2, 0.25": {
+   "one side": [
+    103.31786302539201,
+    103.30900771039146
+   ],
+   "least by lot, over one side": 0.029904167501328516,
+   "mean by lot, over one side": 0.04534895707780606,
+   "voxels opposite ways, over one side": 0.044904499435375556,
+   "least for one piece turned": 0.0020936737173684605,
+   "neighbors": [
+    5,
+    9
+   ]
+  },
+  "3, 1.50": {
+   "one side": [
+    144.12807343763671,
+    144.13513144826712
+   ],
+   "least by lot, over one side": -0.03477881700962371,
+   "mean by lot, over one side": -0.024615525671663363,
+   "voxels opposite ways, over one side": -0.011249427603956974,
+   "least for one piece turned": null,
+   "neighbors": [
+    5,
+    8
+   ]
+  },
+  "3, 0.25": {
+   "one side": [
+    103.48721539040622,
+    103.48861627162287
+   ],
+   "least by lot, over one side": 0.0386176526355797,
+   "mean by lot, over one side": 0.043928300888737226,
+   "voxels opposite ways, over one side": 0.047813946174102284,
+   "least for one piece turned": 0.0031579945936925924,
+   "neighbors": [
+    5,
+    8
+   ]
+  },
+  "4, 1.50": {
+   "one side": [
+    143.99093647018861,
+    143.95559010875627
+   ],
+   "least by lot, over one side": -0.024252302204928355,
+   "mean by lot, over one side": -0.020962668088856162,
+   "voxels opposite ways, over one side": -0.018765811310117897,
+   "least for one piece turned": null,
+   "neighbors": [
+    5,
+    9
+   ]
+  },
+  "4, 0.25": {
+   "one side": [
+    103.37528683698632,
+    103.38645186088539
+   ],
+   "least by lot, over one side": 0.03287611858178252,
+   "mean by lot, over one side": 0.04532511361506408,
+   "voxels opposite ways, over one side": 0.047376074319828376,
+   "least for one piece turned": 0.0027891115696832003,
+   "neighbors": [
+    5,
+    9
+   ]
+  }
+ },
+ "bend": {
+  "0, 0.25, 32 phases": {
+   "C, heavy on the voxels' side": 0.017140117227377644,
+   "on the gaps' side": 0.011361215191429496,
+   "half and half": 0.0136716999230692,
+   "half the difference": 0.002889451017974074,
+   "outward pushes, half the difference": 0.289567320807707
+  },
+  "1, 0.25, 32 phases": {
+   "C, heavy on the voxels' side": 0.11298819883470097,
+   "on the gaps' side": 0.09181518104885147,
+   "half and half": 0.09833754405691646,
+   "half the difference": 0.01058650889292475,
+   "outward pushes, half the difference": 0.09664714536272889
+  },
+  "1, 0.25, 108 phases": {
+   "C, heavy on the voxels' side": 0.11298708734084519,
+   "on the gaps' side": 0.09181407962589438,
+   "half and half": 0.0983364390901484,
+   "half the difference": 0.0105865038574754,
+   "outward pushes, half the difference": 0.0966476675113137
+  },
+  "2, 0.25, 32 phases": {
+   "C, heavy on the voxels' side": 0.0670995232606607,
+   "on the gaps' side": 0.050902549852760354,
+   "half and half": 0.05698082080292042,
+   "half the difference": 0.008098486703950171,
+   "outward pushes, half the difference": 0.34620140197812077
+  },
+  "3, 0.25, 32 phases": {
+   "C, heavy on the voxels' side": -0.004448371725962964,
+   "on the gaps' side": -0.007344009170651635,
+   "half and half": -0.0056309226662153425,
+   "half the difference": 0.0014478187223443354,
+   "outward pushes, half the difference": 0.5032796415851685
+  },
+  "3, 0.25, 108 phases": {
+   "C, heavy on the voxels' side": -0.004449439562844517,
+   "on the gaps' side": -0.007345073831903745,
+   "half and half": -0.0056319866876811545,
+   "half the difference": 0.0014478171345296141,
+   "outward pushes, half the difference": 0.5032800207532124
+  },
+  "4, 0.25, 32 phases": {
+   "C, heavy on the voxels' side": 0.09835202016482604,
+   "on the gaps' side": 0.08230307154869929,
+   "half and half": 0.08689522329686426,
+   "half the difference": 0.008024474308063377,
+   "outward pushes, half the difference": 0.14686551887957355
+  }
+ },
+ "spread afresh": {
+  "walls": 20,
+  "push": 0.1813520604510298,
+  "its uncertainty": 0.0005257133070597233,
+  "at the level boundary": 0.0010528261226454615,
+  "scatter": 0.0031710279616382737,
+  "C if the wall flows": 0.828569155071082
+ },
+ "pieces that keep their neighbors": {
+  "share of the bend that an even push leaves": [
+   0.11280532014550727,
+   0.12570475991000982,
+   0.11703456627981611,
+   0.11079635345812136,
+   0.12348446570067889
+  ],
+  "outward pushes over those of a wall that flows": [
+   0.03176560990664051,
+   0.010602216816522465,
+   0.03797838324329424,
+   0.05520990671169276,
+   0.016111185365985926
+  ]
+ }
+}

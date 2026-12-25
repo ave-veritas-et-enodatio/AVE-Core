@@ -1,0 +1,37 @@
+{
+ "grid": 28,
+ "line": "port",
+ "points": 2796,
+ "rows": {
+  "0": {
+   "sum of K^2": 25.200859707782755,
+   "sum of (g over L)^2": 0.26967763685358564,
+   "largest move for k2 of one": 0.02185184543881151,
+   "root mean square": 0.011684411761689755
+  },
+  "1": {
+   "sum of K^2": 25.222399117215996,
+   "sum of (g over L)^2": 0.5663555275923775,
+   "largest move for k2 of one": 0.13506875958626394,
+   "root mean square": 0.07896084029537628
+  },
+  "-1": {
+   "sum of K^2": 25.228609837717556,
+   "sum of (g over L)^2": 0.5506006156038018,
+   "largest move for k2 of one": 0.1069555207588785,
+   "root mean square": 0.06424263848387005
+  },
+  "2": {
+   "sum of K^2": 25.32199971338454,
+   "sum of (g over L)^2": 2.427603223283705,
+   "largest move for k2 of one": 0.4085245939578867,
+   "root mean square": 0.2442809338255462
+  },
+  "-2": {
+   "sum of K^2": 25.288313023970982,
+   "sum of (g over L)^2": 1.0409267010154575,
+   "largest move for k2 of one": 0.15900879074532814,
+   "root mean square": 0.09624442007979787
+  }
+ }
+}

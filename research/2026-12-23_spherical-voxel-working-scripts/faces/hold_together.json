@@ -1,0 +1,54 @@
+{
+ "20_edge": {
+  "second change of the sum of K^2, exact and on the covering": [
+   154.14825229816742,
+   151.01915132555396
+  ],
+  "second change of the sum of (g over L)^2": 17.615387715876754,
+  "k2 needed, film kept, over kappa R^2": 0.09958684985289881,
+  "faces off the middle by": 0.15778692107784062,
+  "k2 needed, film free to give way": 0.10074673657204193,
+  "faces then off by": 0.15870313211468287,
+  "share taken off the hold there": 0.01151289618511564,
+  "move of the film there, largest and root mean square": [
+   0.0017431123683201279,
+   0.0009876221081648107
+  ]
+ },
+ "28_edge": {
+  "second change of the sum of K^2, exact and on the covering": [
+   154.14825229816742,
+   153.4692408298947
+  ],
+  "second change of the sum of (g over L)^2": 19.0074323435066,
+  "k2 needed, film kept, over kappa R^2": 0.09958684985289881,
+  "faces off the middle by": 0.15778692107784062,
+  "k2 needed, film free to give way": 0.10084073232080923,
+  "faces then off by": 0.15877714911221422,
+  "share taken off the hold there": 0.01243428562102633,
+  "move of the film there, largest and root mean square": [
+   0.0022035560966108874,
+   0.0011782646387866716
+  ]
+ },
+ "20_port": {
+  "second change of the sum of K^2, exact and on the covering": [
+   502.536448339832,
+   448.300795140509
+  ],
+  "second change of the sum of (g over L)^2": 4848.746952315132,
+  "k2 needed, film kept, over kappa R^2": 0.030547314343900896,
+  "faces off the middle by": 0.08738895002215798,
+  "film free to give way": "never holds to this order; see the search (thick)"
+ },
+ "28_port": {
+  "second change of the sum of K^2, exact and on the covering": [
+   502.536448339832,
+   483.3660900822838
+  ],
+  "second change of the sum of (g over L)^2": 5260.366051026782,
+  "k2 needed, film kept, over kappa R^2": 0.030547314343900896,
+  "faces off the middle by": 0.08738895002215798,
+  "film free to give way": "never holds to this order; see the search (thick)"
+ }
+}

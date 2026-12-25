@@ -1,0 +1,17 @@
+{
+ "cross": 0.25,
+ "weights": 2,
+ "rows": {
+  "all on one side": 4.7160558824215215,
+  "by turns": 4.718946058728825,
+  "stripes 1 wide": 4.71834881572004,
+  "stripes 2 wide": 4.717284982920379,
+  "stripes 4 wide": 4.716675741542147,
+  "stripes 8 wide": 4.7163658679817,
+  "stripes on the slant": 4.717993889274581,
+  "at random 0": 4.71797253653133,
+  "at random 1": 4.717925675477144,
+  "at random 2": 4.718060362848131,
+  "at random 3": 4.717880876420429
+ }
+}

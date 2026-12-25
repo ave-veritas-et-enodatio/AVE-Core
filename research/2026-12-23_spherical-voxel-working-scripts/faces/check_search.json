@@ -1,0 +1,72 @@
+{
+ "20": {
+  "rows": {
+   "edge": {
+    "5": {
+     "speed squared over X squared": 0.48928923721802847,
+     "taken off the hold by the film": 0.005268289160191619
+    },
+    "10": {
+     "speed squared over X squared": 0.9742382569969769,
+     "taken off the hold by the film": 0.009680149865671561
+    },
+    "20": {
+     "speed squared over X squared": 1.9347372695712364,
+     "taken off the hold by the film": 0.01666316781838706
+    }
+   },
+   "port": {
+    "5": {
+     "speed squared over X squared": 0.941334360906995,
+     "taken off the hold by the film": 0.3553162431207746
+    },
+    "10": {
+     "speed squared over X squared": 1.3747853275079127,
+     "taken off the hold by the film": 0.5292311602296831
+    },
+    "20": {
+     "speed squared over X squared": 1.747100044953093,
+     "taken off the hold by the film": 0.7008695668086034
+    }
+   }
+  },
+  "k2 for the slowest wave to reach X, over kappa R^2": 0.1026669048607785,
+  "faces off the middle by": 0.1602083837231829,
+  "speed squared along a port there": 1.384714606804852
+ },
+ "28": {
+  "rows": {
+   "edge": {
+    "5": {
+     "speed squared over X squared": 0.49708275166544497,
+     "taken off the hold by the film": 0.005557505060130863
+    },
+    "10": {
+     "speed squared over X squared": 0.9895673559825388,
+     "taken off the hold by the film": 0.010156933531421775
+    },
+    "20": {
+     "speed squared over X squared": 1.9625018000862504,
+     "taken off the hold by the film": 0.01847570657850406
+    }
+   },
+   "port": {
+    "5": {
+     "speed squared over X squared": 1.0090536687635534,
+     "taken off the hold by the film": 0.35907027829357463
+    },
+    "10": {
+     "speed squared over X squared": 1.4740561793490605,
+     "taken off the hold by the film": 0.5318552193722748
+    },
+    "20": {
+     "speed squared over X squared": 1.8872416200229625,
+     "taken off the hold by the film": 0.7003159287364085
+    }
+   }
+  },
+  "k2 for the slowest wave to reach X, over kappa R^2": 0.10106393026191025,
+  "faces off the middle by": 0.1589527683479516,
+  "speed squared along a port there": 1.4784521842901974
+ }
+}

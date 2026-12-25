@@ -1,0 +1,51 @@
+{
+ "seed": 1,
+ "crossed": 0.25,
+ "rows": [
+  {
+   "moved outward by": -0.08,
+   "M over the surface, a voxel": 2.0106192982975246,
+   "half quanta, heavy on the voxels' side and on the gaps' side": [
+    103.65303753357216,
+    102.93134741940122
+   ],
+   "half the difference": 0.36084505708547
+  },
+  {
+   "moved outward by": -0.04,
+   "M over the surface, a voxel": 1.0053096491487623,
+   "half quanta, heavy on the voxels' side and on the gaps' side": [
+    103.63116829514128,
+    103.2627596247535
+   ],
+   "half the difference": 0.1842043351938898
+  },
+  {
+   "moved outward by": 0.0,
+   "M over the surface, a voxel": 0.0,
+   "half quanta, heavy on the voxels' side and on the gaps' side": [
+    103.38444326168872,
+    103.38867074777907
+   ],
+   "half the difference": -0.002113743045178751
+  },
+  {
+   "moved outward by": 0.04,
+   "M over the surface, a voxel": -1.0053096491487623,
+   "half quanta, heavy on the voxels' side and on the gaps' side": [
+    103.15894956013597,
+    103.53271212680426
+   ],
+   "half the difference": -0.1868812833341451
+  },
+  {
+   "moved outward by": 0.08,
+   "M over the surface, a voxel": -2.0106192982975246,
+   "half quanta, heavy on the voxels' side and on the gaps' side": [
+    103.01343471033637,
+    103.74212414489439
+   ],
+   "half the difference": -0.3643447172790104
+  }
+ ]
+}

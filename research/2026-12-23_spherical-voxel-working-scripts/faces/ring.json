@@ -1,0 +1,662 @@
+[
+ {
+  "wall": {
+   "thickness": 0.5,
+   "rung": 1.0,
+   "cross": 1.0,
+   "weights": 2.0
+  },
+  "weight off the middle by": 0.08333333333333333,
+  "rows": {
+   "40": {
+    "distances from the ring's middle": [
+     6.62920696562524,
+     6.133942757791495
+    ],
+    "energy at rest": 0.06101842229465881,
+    "half quanta": {
+     "heavy outside": 116.92583624979898,
+     "heavy inside": 117.75352692656296,
+     "alike": 111.93824079617514
+    },
+    "flat wall, half quanta": 117.54793077576538,
+    "outside less inside": -0.8276906767639787,
+    "the same times radius for each piece": -0.13204925040268484,
+    "ripples alone, half quanta": 9.069323913258547,
+    "over ripples alone with lambda = z": 6.988794401821668,
+    "share of all half quanta that ripples have": 0.07715426254979514
+   },
+   "80": {
+    "distances from the ring's middle": [
+     12.98952392594315,
+     12.490713650720082
+    ],
+    "energy at rest": 0.030758715675897177,
+    "half quanta": {
+     "heavy outside": 234.62603455889354,
+     "heavy inside": 235.4670759266287,
+     "alike": 224.22435806976074
+    },
+    "flat wall, half quanta": 235.12048258815784,
+    "outside less inside": -0.8410413677351585,
+    "the same times radius for each piece": -0.13393708663558518,
+    "ripples alone, half quanta": 18.138647826517012,
+    "over ripples alone with lambda = z": 7.08870939002357,
+    "share of all half quanta that ripples have": 0.07714618321147743
+   },
+   "160": {
+    "distances from the ring's middle": [
+     25.71850802269858,
+     25.218805815450146
+    ],
+    "energy at rest": 0.015410767317932835,
+    "half quanta": {
+     "heavy outside": 469.80985817462704,
+     "heavy inside": 470.6551612615399,
+     "alike": 448.5783229724722
+    },
+    "flat wall, half quanta": 470.2532729418129,
+    "outside less inside": -0.8453030869128497,
+    "the same times radius for each piece": -0.13455458945761167,
+    "ripples alone, half quanta": 36.277295653033875,
+    "over ripples alone with lambda = z": 7.121391137572544,
+    "share of all half quanta that ripples have": 0.07714416409287314
+   }
+  },
+  "in proportion to the bend, largest departure from the longest ring": 0.018619499082311752
+ },
+ {
+  "wall": {
+   "thickness": 0.25,
+   "rung": 1.0,
+   "cross": 1.0,
+   "weights": 2.0
+  },
+  "weight off the middle by": 0.041666666666666664,
+  "rows": {
+   "40": {
+    "distances from the ring's middle": [
+     6.499088502510432,
+     6.2519191589362775
+    ],
+    "energy at rest": 0.015218719504089581,
+    "half quanta": {
+     "heavy outside": 113.82414834427503,
+     "heavy inside": 114.39545157551973,
+     "alike": 108.79870146006714
+    },
+    "flat wall, half quanta": 114.13888827229331,
+    "outside less inside": -0.5713032312446984,
+    "the same times radius for each piece": -0.09105864848263014,
+    "ripples alone, half quanta": 4.869108105598011,
+    "over ripples alone with lambda = z": 17.953247421806566,
+    "share of all half quanta that ripples have": 0.042659501764044816
+   },
+   "80": {
+    "distances from the ring's middle": [
+     12.861707918833819,
+     12.612421811829112
+    ],
+    "energy at rest": 0.007685083433001066,
+    "half quanta": {
+     "heavy outside": 228.03158564200953,
+     "heavy inside": 228.6170286366945,
+     "alike": 217.69733661964938
+    },
+    "flat wall, half quanta": 228.30443285779575,
+    "outside less inside": -0.5854429946849677,
+    "the same times radius for each piece": -0.09321031747820423,
+    "ripples alone, half quanta": 9.738216211195944,
+    "over ripples alone with lambda = z": 18.37747341781126,
+    "share of all half quanta that ripples have": 0.04265452093635693
+   },
+   "160": {
+    "distances from the ring's middle": [
+     25.59203821321719,
+     25.34221707997695
+    ],
+    "energy at rest": 0.00385211390318042,
+    "half quanta": {
+     "heavy outside": 456.35527177566576,
+     "heavy inside": 456.94490964707114,
+     "alike": 435.39377051009535
+    },
+    "flat wall, half quanta": 456.62219126884696,
+    "outside less inside": -0.5896378714053867,
+    "the same times radius for each piece": -0.09385239335217983,
+    "ripples alone, half quanta": 19.476432422391618,
+    "over ripples alone with lambda = z": 18.50406597350111,
+    "share of all half quanta that ripples have": 0.04265327615434357
+   }
+  },
+  "in proportion to the bend, largest departure from the longest ring": 0.029767433410741173
+ },
+ {
+  "wall": {
+   "thickness": 1.0,
+   "rung": 1.0,
+   "cross": 1.0,
+   "weights": 2.0
+  },
+  "weight off the middle by": 0.16666666666666666,
+  "rows": {
+   "40": {
+    "distances from the ring's middle": [
+     6.889280599018904,
+     5.895453289688097
+    ],
+    "energy at rest": 0.24509289476437054,
+    "half quanta": {
+     "heavy outside": 119.90523552389404,
+     "heavy inside": 120.88514578439234,
+     "alike": 114.8985692615866
+    },
+    "flat wall, half quanta": 120.82976976619501,
+    "outside less inside": -0.9799102604983005,
+    "the same times radius for each piece": -0.1565986489410541,
+    "ripples alone, half quanta": 14.755541568742611,
+    "over ripples alone with lambda = z": 2.5470888730691073,
+    "share of all half quanta that ripples have": 0.12211842824243155
+   },
+   "80": {
+    "distances from the ring's middle": [
+     13.2447130167632,
+     12.24625541796406
+    ],
+    "energy at rest": 0.12316399860868056,
+    "half quanta": {
+     "heavy outside": 240.99764199069017,
+     "heavy inside": 241.98219773078415,
+     "alike": 230.46119304586736
+    },
+    "flat wall, half quanta": 241.6814982640102,
+    "outside less inside": -0.9845557400939811,
+    "the same times radius for each piece": -0.15685799558103253,
+    "ripples alone, half quanta": 29.511083137485215,
+    "over ripples alone with lambda = z": 2.551307165790175,
+    "share of all half quanta that ripples have": 0.1221073327890728
+   },
+   "160": {
+    "distances from the ring's middle": [
+     25.971142993716096,
+     24.9715285444164
+    ],
+    "energy at rest": 0.06165926575375187,
+    "half quanta": {
+     "heavy outside": 482.79870764738934,
+     "heavy inside": 483.7855546231722,
+     "alike": 461.2168831188204
+    },
+    "flat wall, half quanta": 483.37397355998996,
+    "outside less inside": -0.9868469757828393,
+    "the same times radius for each piece": -0.15710194170532682,
+    "ripples alone, half quanta": 59.02216627497039,
+    "over ripples alone with lambda = z": 2.555274967958458,
+    "share of all half quanta that ripples have": 0.12210455983030981
+   }
+  },
+  "in proportion to the bend, largest departure from the longest ring": 0.0032036062623385098
+ },
+ {
+  "wall": {
+   "thickness": 0.5,
+   "rung": 0.25,
+   "cross": 1.0,
+   "weights": 2.0
+  },
+  "weight off the middle by": 0.08333333333333333,
+  "rows": {
+   "40": {
+    "distances from the ring's middle": [
+     6.635934851054887,
+     6.148225112655114
+    ],
+    "energy at rest": 0.060147202513090005,
+    "half quanta": {
+     "heavy outside": 103.02401345887135,
+     "heavy inside": 104.38138437960933,
+     "alike": 98.98480731538393
+    },
+    "flat wall, half quanta": 104.2161277046034,
+    "outside less inside": -1.3573709207379778,
+    "the same times radius for each piece": -0.21691058726003293,
+    "ripples alone, half quanta": 9.06932391325855,
+    "over ripples alone with lambda = z": 11.480137095181465,
+    "share of all half quanta that ripples have": 0.08702418822320092
+   },
+   "80": {
+    "distances from the ring's middle": [
+     12.993908004836317,
+     12.4969895551285
+    ],
+    "energy at rest": 0.030648789185271124,
+    "half quanta": {
+     "heavy outside": 207.54220205269036,
+     "heavy inside": 208.91002127903414,
+     "alike": 198.74838830780112
+    },
+    "flat wall, half quanta": 208.45472455832328,
+    "outside less inside": -1.3678192263437836,
+    "the same times radius for each piece": -0.21791837362049823,
+    "ripples alone, half quanta": 18.1386478265171,
+    "over ripples alone with lambda = z": 11.53347485857485,
+    "share of all half quanta that ripples have": 0.08701480796345352
+   },
+   "160": {
+    "distances from the ring's middle": [
+     25.72094587352442,
+     25.221716775843994
+    ],
+    "energy at rest": 0.015396995214665964,
+    "half quanta": {
+     "heavy outside": 416.1353144545204,
+     "heavy inside": 417.50696814290427,
+     "alike": 397.84448412703836
+    },
+    "flat wall, half quanta": 416.9206777996338,
+    "outside less inside": -1.3716536883838444,
+    "the same times radius for each piece": -0.21836153474718775,
+    "ripples alone, half quanta": 36.27729565303416,
+    "over ripples alone with lambda = z": 11.556929455945678,
+    "share of all half quanta that ripples have": 0.08701246444406031
+   }
+  },
+  "in proportion to the bend, largest departure from the longest ring": 0.006644702735006391
+ },
+ {
+  "wall": {
+   "thickness": 0.5,
+   "rung": 4.0,
+   "cross": 1.0,
+   "weights": 2.0
+  },
+  "weight off the middle by": 0.08333333333333333,
+  "rows": {
+   "40": {
+    "distances from the ring's middle": [
+     6.626174865291383,
+     6.12754970528588
+    ],
+    "energy at rest": 0.0614089155955816,
+    "half quanta": {
+     "heavy outside": 146.1259292460981,
+     "heavy inside": 146.47748674189722,
+     "alike": 139.33059941638862
+    },
+    "flat wall, half quanta": 146.41532889487198,
+    "outside less inside": -0.35155749579911344,
+    "the same times radius for each piece": -0.056045843401797066,
+    "ripples alone, half quanta": 9.069323913258634,
+    "over ripples alone with lambda = z": 2.9662635374103234,
+    "share of all half quanta that ripples have": 0.061942448114640516
+   },
+   "80": {
+    "distances from the ring's middle": [
+     12.987560680331,
+     12.48790531992758
+    ],
+    "energy at rest": 0.030807913385642646,
+    "half quanta": {
+     "heavy outside": 292.6523431644497,
+     "heavy inside": 293.01249541294544,
+     "alike": 278.87437050096867
+    },
+    "flat wall, half quanta": 292.8564687033205,
+    "outside less inside": -0.36015224849575134,
+    "the same times radius for each piece": -0.057344039759188704,
+    "ripples alone, half quanta": 18.13864782651742,
+    "over ripples alone with lambda = z": 3.0349714430389643,
+    "share of all half quanta that ripples have": 0.06193698881513474
+   },
+   "160": {
+    "distances from the ring's middle": [
+     25.717417209874284,
+     25.21750342836456
+    ],
+    "energy at rest": 0.015416929125691243,
+    "half quanta": {
+     "heavy outside": 585.549462748169,
+     "heavy inside": 585.9124792877897,
+     "alike": 557.8069384975474
+    },
+    "flat wall, half quanta": 585.7258407862373,
+    "outside less inside": -0.36301653962061664,
+    "the same times radius for each piece": -0.05778193323732561,
+    "ripples alone, half quanta": 36.27729565303526,
+    "over ripples alone with lambda = z": 3.0581472466066506,
+    "share of all half quanta that ripples have": 0.061935624360262405
+   }
+  },
+  "in proportion to the bend, largest departure from the longest ring": 0.030045547773522308
+ },
+ {
+  "wall": {
+   "thickness": 0.5,
+   "rung": 1.0,
+   "cross": 0.25,
+   "weights": 2.0
+  },
+  "weight off the middle by": 0.08333333333333333,
+  "rows": {
+   "40": {
+    "distances from the ring's middle": [
+     6.623714369359139,
+     6.129228301041224
+    ],
+    "energy at rest": 0.06089769352685747,
+    "half quanta": {
+     "heavy outside": 95.86430597501044,
+     "heavy inside": 96.57471630923858,
+     "alike": 91.76167037147053
+    },
+    "flat wall, half quanta": 96.53787932609882,
+    "outside less inside": -0.7104103342281434,
+    "the same times radius for each piece": -0.11324777831089343,
+    "ripples alone, half quanta": 5.164545637535525,
+    "over ripples alone with lambda = z": 10.52540482828775,
+    "share of all half quanta that ripples have": 0.053497608126339906
+   },
+   "80": {
+    "distances from the ring's middle": [
+     12.986854959746386,
+     12.488244939416226
+    ],
+    "energy at rest": 0.0307432514487623,
+    "half quanta": {
+     "heavy outside": 192.60611673236275,
+     "heavy inside": 193.32460568738222,
+     "alike": 184.0279583803689
+    },
+    "flat wall, half quanta": 193.09711230160002,
+    "outside less inside": -0.7184889550194669,
+    "the same times radius for each piece": -0.11439736190978671,
+    "ripples alone, half quanta": 10.329091275071093,
+    "over ripples alone with lambda = z": 10.63224871470016,
+    "share of all half quanta that ripples have": 0.053491692091894145
+   },
+   "160": {
+    "distances from the ring's middle": [
+     25.717196265234204,
+     25.21754448502459
+    ],
+    "energy at rest": 0.015408822416241778,
+    "half quanta": {
+     "heavy outside": 385.7926298376435,
+     "heavy inside": 386.51374693513105,
+     "alike": 368.26750607796987
+    },
+    "flat wall, half quanta": 386.2048983495266,
+    "outside less inside": -0.7211170974875358,
+    "the same times radius for each piece": -0.11478097628470856,
+    "ripples alone, half quanta": 20.658182550142286,
+    "over ripples alone with lambda = z": 10.667902364195271,
+    "share of all half quanta that ripples have": 0.05349021371408405
+   }
+  },
+  "in proportion to the bend, largest departure from the longest ring": 0.013357596558615237
+ },
+ {
+  "wall": {
+   "thickness": 0.5,
+   "rung": 1.0,
+   "cross": 4.0,
+   "weights": 2.0
+  },
+  "weight off the middle by": 0.08333333333333333,
+  "rows": {
+   "40": {
+    "distances from the ring's middle": [
+     6.634157816253195,
+     6.138191263617804
+    ],
+    "energy at rest": 0.06112727950055352,
+    "half quanta": {
+     "heavy outside": 167.47382347102752,
+     "heavy inside": 168.83516663772681,
+     "alike": 160.24531345058307
+    },
+    "flat wall, half quanta": 168.35667313941153,
+    "outside less inside": -1.3613431666992994,
+    "the same times radius for each piece": -0.21734437678225588,
+    "ripples alone, half quanta": 13.916597555291215,
+    "over ripples alone with lambda = z": 7.4964660320882395,
+    "share of all half quanta that ripples have": 0.08266139557038683
+   },
+   "80": {
+    "distances from the ring's middle": [
+     12.991920022700162,
+     12.492929904079249
+    ],
+    "energy at rest": 0.030772600197398792,
+    "half quanta": {
+     "heavy outside": 335.9859124014272,
+     "heavy inside": 337.36810355389974,
+     "alike": 320.82574810164135
+    },
+    "flat wall, half quanta": 336.74268981313935,
+    "outside less inside": -1.3821911524725579,
+    "the same times radius for each piece": -0.22015583806803388,
+    "ripples alone, half quanta": 27.832825979799964,
+    "over ripples alone with lambda = z": 7.593537382754531,
+    "share of all half quanta that ripples have": 0.0826530963307461
+   },
+   "160": {
+    "distances from the ring's middle": [
+     25.719684505472927,
+     25.219937070856865
+    ],
+    "energy at rest": 0.015412511655144411,
+    "half quanta": {
+     "heavy outside": 672.7919983615693,
+     "heavy inside": 674.1809527061732,
+     "alike": 641.7670029996177
+    },
+    "flat wall, half quanta": 673.5000449225247,
+    "outside less inside": -1.388954344603917,
+    "the same times radius for each piece": -0.2211025271903834,
+    "ripples alone, half quanta": 55.66564972738795,
+    "over ripples alone with lambda = z": 7.626190555298062,
+    "share of all half quanta that ripples have": 0.08265129326575084
+   }
+  },
+  "in proportion to the bend, largest departure from the longest ring": 0.01699732000300258
+ },
+ {
+  "wall": {
+   "thickness": 0.5,
+   "rung": 1.0,
+   "cross": 1.0,
+   "weights": 1.1
+  },
+  "weight off the middle by": 0.011904761904761918,
+  "rows": {
+   "40": {
+    "distances from the ring's middle": [
+     6.62920696562524,
+     6.133942757791495
+    ],
+    "energy at rest": 0.06101842229465881,
+    "half quanta": {
+     "heavy outside": 111.98423145288386,
+     "heavy inside": 112.09483568416262,
+     "alike": 111.93824079617514
+    },
+    "flat wall, half quanta": 112.23510167482198,
+    "outside less inside": -0.11060423127875652,
+    "the same times radius for each piece": -0.017645729548177273,
+    "ripples alone, half quanta": 9.069323913258547,
+    "over ripples alone with lambda = z": 6.5373838059967575,
+    "share of all half quanta that ripples have": 0.08080648369290955
+   },
+   "80": {
+    "distances from the ring's middle": [
+     12.98952392594315,
+     12.490713650720082
+    ],
+    "energy at rest": 0.030758715675897177,
+    "half quanta": {
+     "heavy outside": 224.3710896226446,
+     "heavy inside": 224.48352442719698,
+     "alike": 224.22435806976074
+    },
+    "flat wall, half quanta": 224.49482237033692,
+    "outside less inside": -0.11243480455237886,
+    "the same times radius for each piece": -0.017905409574251942,
+    "ripples alone, half quanta": 18.138647826517012,
+    "over ripples alone with lambda = z": 6.633589972625739,
+    "share of all half quanta that ripples have": 0.08079762212330523
+   },
+   "160": {
+    "distances from the ring's middle": [
+     25.71850802269858,
+     25.218805815450146
+    ],
+    "energy at rest": 0.015410767317932835,
+    "half quanta": {
+     "heavy outside": 448.9278929466325,
+     "heavy inside": 449.04091726479635,
+     "alike": 448.5783229724722
+    },
+    "flat wall, half quanta": 449.0019522599789,
+    "outside less inside": -0.11302431816386616,
+    "the same times radius for each piece": -0.017991109892673822,
+    "ripples alone, half quanta": 36.277295653033875,
+    "over ripples alone with lambda = z": 6.665340197080377,
+    "share of all half quanta that ripples have": 0.08079540739285866
+   }
+  },
+  "in proportion to the bend, largest departure from the longest ring": 0.01919727835341556
+ },
+ {
+  "wall": {
+   "thickness": 0.5,
+   "rung": 1.0,
+   "cross": 1.0,
+   "weights": 10.0
+  },
+  "weight off the middle by": 0.20454545454545453,
+  "rows": {
+   "40": {
+    "distances from the ring's middle": [
+     6.62920696562524,
+     6.133942757791495
+    ],
+    "energy at rest": 0.06101842229465881,
+    "half quanta": {
+     "heavy outside": 175.2113545458513,
+     "heavy inside": 178.76531053697212,
+     "alike": 111.93824079617514
+    },
+    "flat wall, half quanta": 177.33507655662825,
+    "outside less inside": -3.55395599112083,
+    "the same times radius for each piece": -0.5669959053138635,
+    "ripples alone, half quanta": 9.069323913258547,
+    "over ripples alone with lambda = z": 12.225740344247953,
+    "share of all half quanta that ripples have": 0.051142301282749596
+   },
+   "80": {
+    "distances from the ring's middle": [
+     12.98952392594315,
+     12.490713650720082
+    ],
+    "energy at rest": 0.030758715675897177,
+    "half quanta": {
+     "heavy outside": 352.7499492791715,
+     "heavy inside": 356.3516450993059,
+     "alike": 224.22435806976074
+    },
+    "flat wall, half quanta": 354.69478460573384,
+    "outside less inside": -3.6016958201344096,
+    "the same times radius for each piece": -0.5735754073493731,
+    "ripples alone, half quanta": 18.138647826517012,
+    "over ripples alone with lambda = z": 12.367609593614219,
+    "share of all half quanta that ripples have": 0.05113874974699527
+   },
+   "160": {
+    "distances from the ring's middle": [
+     25.71850802269858,
+     25.218805815450146
+    ],
+    "energy at rest": 0.015410767317932835,
+    "half quanta": {
+     "heavy outside": 707.5380300754805,
+     "heavy inside": 711.1539237021285,
+     "alike": 448.5783229724722
+    },
+    "flat wall, half quanta": 709.4018782834886,
+    "outside less inside": -3.615893626648017,
+    "the same times radius for each piece": -0.5755747139560369,
+    "ripples alone, half quanta": 36.277295653033875,
+    "over ripples alone with lambda = z": 12.410719258450527,
+    "share of all half quanta that ripples have": 0.05113786242124506
+   }
+  },
+  "in proportion to the bend, largest departure from the longest ring": 0.014904769848573807
+ },
+ {
+  "wall": {
+   "thickness": 0.5,
+   "rung": 1.0,
+   "cross": 1.0,
+   "weights": 1836.0
+  },
+  "weight off the middle by": 0.24972781709308656,
+  "rows": {
+   "40": {
+    "distances from the ring's middle": [
+     6.62920696562524,
+     6.133942757791495
+    ],
+    "energy at rest": 0.06101842229465881,
+    "half quanta": {
+     "heavy outside": 1840.1385132638063,
+     "heavy inside": 1900.1891799563073,
+     "alike": 111.93824079617514
+    },
+    "flat wall, half quanta": 1874.1577114443971,
+    "outside less inside": -60.050666692500954,
+    "the same times radius for each piece": -9.580445624842302,
+    "ripples alone, half quanta": 9.069323913258547,
+    "over ripples alone with lambda = z": 169.20136705510603,
+    "share of all half quanta that ripples have": 0.004839146597896981
+   },
+   "80": {
+    "distances from the ring's middle": [
+     12.98952392594315,
+     12.490713650720082
+    ],
+    "energy at rest": 0.030758715675897177,
+    "half quanta": {
+     "heavy outside": 3716.0164155711677,
+     "heavy inside": 3776.68104850269,
+     "alike": 224.22435806976074
+    },
+    "flat wall, half quanta": 3748.3400605905867,
+    "outside less inside": -60.66463293152219,
+    "the same times radius for each piece": -9.660932872476584,
+    "ripples alone, half quanta": 18.138647826517012,
+    "over ripples alone with lambda = z": 170.62286171866504,
+    "share of all half quanta that ripples have": 0.0048391147903637894
+   },
+   "160": {
+    "distances from the ring's middle": [
+     25.71850802269858,
+     25.218805815450146
+    ],
+    "energy at rest": 0.015410767317932835,
+    "half quanta": {
+     "heavy outside": 7465.300241116389,
+     "heavy inside": 7526.119496702555,
+     "alike": 448.5783229724722
+    },
+    "flat wall, half quanta": 7496.69243102325,
+    "outside less inside": -60.81925558616604,
+    "the same times radius for each piece": -9.681154716234747,
+    "ripples alone, half quanta": 36.277295653033875,
+    "over ripples alone with lambda = z": 170.98000205871253,
+    "share of all half quanta that ripples have": 0.004839106844360995
+   }
+  },
+  "in proportion to the bend, largest departure from the longest ring": 0.010402590842140125
+ }
+]

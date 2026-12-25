@@ -1,0 +1,249 @@
+{
+ "rule": {
+  "at random, difference 0.02": {
+   "by the rule": 67.05426352313036,
+   "from all rates": 67.07381465076878
+  },
+  "all on one side, difference 0.02": {
+   "by the rule": 66.7105630799616,
+   "from all rates": 66.7301348165239
+  },
+  "at random, difference 0.05": {
+   "by the rule": 67.05426352313039,
+   "from all rates": 67.1773348946317
+  },
+  "all on one side, difference 0.05": {
+   "by the rule": 66.71056307996163,
+   "from all rates": 66.83288797528347
+  }
+ },
+ "walls": 165,
+ "best on one side": 120,
+ "last cross spring for which one side is best": {
+  "thickness 1.0, rung 0.1": 0.6,
+  "thickness 1.0, rung 0.3": 0.6,
+  "thickness 1.0, rung 1.0": 0.8,
+  "thickness 1.0, rung 3.0": 1.0,
+  "thickness 1.0, rung 10.0": 1.0,
+  "thickness 0.25, rung 0.1": 0.8,
+  "thickness 0.25, rung 0.3": 0.8,
+  "thickness 0.25, rung 1.0": 0.8,
+  "thickness 0.25, rung 3.0": 0.8,
+  "thickness 0.25, rung 10.0": 1.0,
+  "thickness 0.5, rung 0.1": 0.6,
+  "thickness 0.5, rung 0.3": 0.6,
+  "thickness 0.5, rung 1.0": 0.8,
+  "thickness 0.5, rung 3.0": 0.8,
+  "thickness 0.5, rung 10.0": 1.0
+ },
+ "full_100_10": {
+  "all on one side": 8.382188050989473,
+  "next best, over it": [
+   "by turns",
+   -0.008409893959528958
+  ],
+  "by turns, over it": -0.008409893959528958,
+  "at random, over it": -0.0012212332943812854
+ },
+ "full_100_2": {
+  "all on one side": 5.629858826755145,
+  "next best, over it": [
+   "by turns",
+   -0.0006381197819385065
+  ],
+  "by turns, over it": -0.0006381197819385065,
+  "at random, over it": -9.691782750120836e-05
+ },
+ "full_10_10": {
+  "all on one side": 6.670770591057149,
+  "next best, over it": [
+   "stripes 8 wide",
+   0.005429104195682655
+  ],
+  "by turns, over it": 0.04917915376976545,
+  "at random, over it": 0.03243066147170581
+ },
+ "full_10_2": {
+  "all on one side": 4.467462452968693,
+  "next best, over it": [
+   "stripes 8 wide",
+   0.000400581820053425
+  ],
+  "by turns, over it": 0.0036715289870272727,
+  "at random, over it": 0.002410499079945838
+ },
+ "full_125_2": {
+  "all on one side": 5.881130635887742,
+  "next best, over it": [
+   "by turns",
+   -0.0017910777467076144
+  ],
+  "by turns, over it": -0.0017910777467076144,
+  "at random, over it": -0.0007080234164578147
+ },
+ "full_150_2": {
+  "all on one side": 6.116669747784222,
+  "next best, over it": [
+   "by turns",
+   -0.0029358913325108205
+  ],
+  "by turns, over it": -0.0029358913325108205,
+  "at random, over it": -0.0013044493896205989
+ },
+ "full_15_2": {
+  "all on one side": 4.55647366287919,
+  "next best, over it": [
+   "stripes 8 wide",
+   0.0003664405251297964
+  ],
+  "by turns, over it": 0.0033994326023520927,
+  "at random, over it": 0.0022288476574408023
+ },
+ "full_20_2": {
+  "all on one side": 4.638649352284138,
+  "next best, over it": [
+   "stripes 8 wide",
+   0.00033678793163716136
+  ],
+  "by turns, over it": 0.0031407106459226952,
+  "at random, over it": 0.0020616537448256977
+ },
+ "full_25_10": {
+  "all on one side": 7.024839263839439,
+  "next best, over it": [
+   "stripes 8 wide",
+   0.0041919891005406384
+  ],
+  "by turns, over it": 0.03879230272032608,
+  "at random, over it": 0.025626158314274727
+ },
+ "full_25_2": {
+  "all on one side": 4.7160558824215215,
+  "next best, over it": [
+   "stripes 8 wide",
+   0.0003099855601789159
+  ],
+  "by turns, over it": 0.0028901763073037046,
+  "at random, over it": 0.0019039803977367598
+ },
+ "full_30_2": {
+  "all on one side": 4.789808042655306,
+  "next best, over it": [
+   "stripes 8 wide",
+   0.00028516842141712573
+  ],
+  "by turns, over it": 0.002644974984272075,
+  "at random, over it": 0.0017530460276609094
+ },
+ "full_3_2": {
+  "all on one side": 4.319482994701115,
+  "next best, over it": [
+   "stripes 8 wide",
+   0.0004652649065146619
+  ],
+  "by turns, over it": 0.004100074352075822,
+  "at random, over it": 0.002712735885518791
+ },
+ "full_40_2": {
+  "all on one side": 4.928905950691551,
+  "next best, over it": [
+   "stripes 8 wide",
+   0.0002395958399201703
+  ],
+  "by turns, over it": 0.002164311615250547,
+  "at random, over it": 0.0014650470684280936
+ },
+ "full_50_10": {
+  "all on one side": 7.5282113515756794,
+  "next best, over it": [
+   "stripes 8 wide",
+   0.002672295530914859
+  ],
+  "by turns, over it": 0.022776749470548197,
+  "at random, over it": 0.01602837654702638
+ },
+ "full_50_2": {
+  "all on one side": 5.059346912109374,
+  "next best, over it": [
+   "stripes 8 wide",
+   0.00019767624115907267
+  ],
+  "by turns, over it": 0.0016910422872280506,
+  "at random, over it": 0.0011895094111495919
+ },
+ "full_60_2": {
+  "all on one side": 5.183031572119033,
+  "next best, over it": [
+   "stripes 8 wide",
+   0.00015822288145450614
+  ],
+  "by turns, over it": 0.001221727826497876,
+  "at random, over it": 0.0009223405007501295
+ },
+ "full_70_2": {
+  "all on one side": 5.301178125157894,
+  "next best, over it": [
+   "stripes 8 wide",
+   0.0001205613903545455
+  ],
+  "by turns, over it": 0.0007547328188097779,
+  "at random, over it": 0.0006612520764941454
+ },
+ "full_75_2": {
+  "all on one side": 5.358450036949314,
+  "next best, over it": [
+   "stripes 8 wide",
+   0.0001022663431733406
+  ],
+  "by turns, over it": 0.0005218433528497712,
+  "at random, over it": 0.0005325370704218901
+ },
+ "full_80_2": {
+  "all on one side": 5.414636626857643,
+  "next best, over it": [
+   "stripes 8 wide",
+   8.427678007194572e-05
+  ],
+  "by turns, over it": 0.00028928313379950055,
+  "at random, over it": 0.000404874540471889
+ },
+ "full_90_2": {
+  "all on one side": 5.524035451178611,
+  "next best, over it": [
+   "by turns",
+   -0.00017496327408483836
+  ],
+  "by turns, over it": -0.00017496327408483836,
+  "at random, over it": 0.00015234113607776045
+ },
+ "tube_100_50": [
+  6.8059808365294465,
+  6.857750597434059,
+  6.871611518131034
+ ],
+ "tube_10_50": [
+  21.84664232678567,
+  22.01149498988635,
+  22.058590378905055
+ ],
+ "tube_25_100": [
+  7.4859690824613,
+  7.4660955941390865,
+  7.462167282808906
+ ],
+ "tube_25_25": [
+  27.646748356183124,
+  28.15895934350528,
+  28.296764262187526
+ ],
+ "tube_25_50": [
+  13.470187408976505,
+  13.588745301722046,
+  13.62017235560469
+ ],
+ "tube_50_50": [
+  9.453589233771286,
+  9.533760150553297,
+  9.554914717042935
+ ]
+}

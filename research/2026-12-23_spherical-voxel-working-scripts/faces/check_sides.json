@@ -1,0 +1,30 @@
+{
+ "crossed 0.25": {
+  "by turns": {
+   "by the rule": 5.329779019018454e-05,
+   "from all rates": 5.340280275234477e-05
+  },
+  "stripes 2 wide": {
+   "by the rule": 2.2655365587788936e-05,
+   "from all rates": 2.2700379195050857e-05
+  },
+  "at random 0": {
+   "by the rule": 3.5332668751830056e-05,
+   "from all rates": 3.540293540904571e-05
+  }
+ },
+ "crossed 1.00": {
+  "by turns": {
+   "by the rule": -1.1798074813830222e-05,
+   "from all rates": -1.1821061463912486e-05
+  },
+  "stripes 2 wide": {
+   "by the rule": 1.1561693139083675e-06,
+   "from all rates": 1.1582001455678892e-06
+  },
+  "at random 0": {
+   "by the rule": -2.0091757234450547e-06,
+   "from all rates": -2.0130582161215216e-06
+  }
+ }
+}

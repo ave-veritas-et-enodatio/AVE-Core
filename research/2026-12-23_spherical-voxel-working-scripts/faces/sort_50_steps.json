@@ -1,0 +1,114 @@
+{
+ "cL over X": 0.5,
+ "slopes": "steps",
+ "rows": [
+  {
+   "cT over cL": 0.0,
+   "z over R": 0.04,
+   "half quanta": {
+    "all on one side": 6.206747056313998,
+    "by turns": 6.206785654707122,
+    "stripes 1 wide": 6.206703142474406,
+    "stripes 2 wide": 6.206722382282406,
+    "stripes 4 wide": 6.2067344237066,
+    "stripes 8 wide": 6.206740712477324,
+    "stripes on the slant": 6.206732046295299,
+    "at random 0": 6.206734597787502,
+    "at random 1": 6.206734194949553,
+    "at random 2": 6.206733057452309,
+    "at random 3": 6.206731692940702
+   },
+   "weight in the middle": 6.206591158836827
+  },
+  {
+   "cT over cL": 0.0,
+   "z over R": 0.16,
+   "half quanta": {
+    "all on one side": 6.209084591479462,
+    "by turns": 6.209700453899327,
+    "stripes 1 wide": 6.208382037618433,
+    "stripes 2 wide": 6.208689847663076,
+    "stripes 4 wide": 6.208882482281892,
+    "stripes 8 wide": 6.208983100999249,
+    "stripes on the slant": 6.208844089706336,
+    "at random 0": 6.208884937809985,
+    "at random 1": 6.20887851562458,
+    "at random 2": 6.208860269868052,
+    "at random 3": 6.208838532364374
+   },
+   "weight in the middle": 6.206591158836827
+  },
+  {
+   "cT over cL": 0.5,
+   "z over R": 0.04,
+   "half quanta": {
+    "all on one side": 6.399632961030371,
+    "by turns": 6.399686236250708,
+    "stripes 1 wide": 6.39961522401647,
+    "stripes 2 wide": 6.399622032972233,
+    "stripes 4 wide": 6.399627267318315,
+    "stripes 8 wide": 6.399630090322012,
+    "stripes on the slant": 6.399635272968771,
+    "at random 0": 6.399637399321179,
+    "at random 1": 6.399636705223272,
+    "at random 2": 6.399636823511568,
+    "at random 3": 6.399634332953258
+   },
+   "weight in the middle": 6.399460041362724
+  },
+  {
+   "cT over cL": 0.5,
+   "z over R": 0.16,
+   "half quanta": {
+    "all on one side": 6.402225731573794,
+    "by turns": 6.403075640113358,
+    "stripes 1 wide": 6.401941500810958,
+    "stripes 2 wide": 6.402050713078504,
+    "stripes 4 wide": 6.4021345546459205,
+    "stripes 8 wide": 6.402179762059966,
+    "stripes on the slant": 6.402261923739181,
+    "at random 0": 6.402295996204224,
+    "at random 1": 6.402284929569115,
+    "at random 2": 6.402286746187528,
+    "at random 3": 6.402247039326608
+   },
+   "weight in the middle": 6.399460041362724
+  },
+  {
+   "cT over cL": 0.7,
+   "z over R": 0.04,
+   "half quanta": {
+    "all on one side": 6.5283609093308685,
+    "by turns": 6.528427343994651,
+    "stripes 1 wide": 6.528366196703602,
+    "stripes 2 wide": 6.5283620944542635,
+    "stripes 4 wide": 6.528361328525779,
+    "stripes 8 wide": 6.528361097430989,
+    "stripes on the slant": 6.52837851390703,
+    "at random 0": 6.528380260750395,
+    "at random 1": 6.528379308263059,
+    "at random 2": 6.528380529828262,
+    "at random 3": 6.528377038127642
+   },
+   "weight in the middle": 6.528171957170785
+  },
+  {
+   "cT over cL": 0.7,
+   "z over R": 0.16,
+   "half quanta": {
+    "all on one side": 6.531194020324437,
+    "by turns": 6.532253698252734,
+    "stripes 1 wide": 6.531277636127176,
+    "stripes 2 wide": 6.531212593481738,
+    "stripes 4 wide": 6.531200573588909,
+    "stripes 8 wide": 6.531196963251673,
+    "stripes on the slant": 6.531474426104096,
+    "at random 0": 6.531502472251411,
+    "at random 1": 6.531487293431955,
+    "at random 2": 6.531506726296927,
+    "at random 3": 6.53145104948819
+   },
+   "weight in the middle": 6.528171957170785
+  }
+ ]
+}

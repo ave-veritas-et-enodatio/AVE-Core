@@ -1,0 +1,30 @@
+{
+ "seed": 0,
+ "crossed": 0.25,
+ "phases": 32,
+ "kappa": 0.06241301037703544,
+ "sigma": 5.211318984835062,
+ "softest move at rest": 0.08838616829773228,
+ "share of the bend that an even push leaves": 0.11280532014550727,
+ "heavy on the voxels' side": {
+  "average bend": 0.03005400775092658,
+  "C": 0.017140117227377644,
+  "average move outward": -0.0540473183846169,
+  "all outward pushes together": -0.9800552202449797,
+  "left over of the pushes": 3.3306690738754696e-15
+ },
+ "heavy on the gaps' side": {
+  "average bend": 0.019921103507843808,
+  "C": 0.011361215191429496,
+  "average move outward": -0.030265431287456655,
+  "all outward pushes together": -1.5591898618603937,
+  "left over of the pushes": 4.218847493575595e-15
+ },
+ "half and half in each piece": {
+  "average bend": 0.02397237836856546,
+  "C": 0.0136716999230692,
+  "average move outward": -0.04040670062269405,
+  "all outward pushes together": -1.2235430114728758,
+  "left over of the pushes": 5.551115123125783e-15
+ }
+}

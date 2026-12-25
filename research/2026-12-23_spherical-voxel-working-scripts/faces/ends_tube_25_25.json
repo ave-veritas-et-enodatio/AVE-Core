@@ -1,0 +1,48 @@
+{
+ "cross": 0.25,
+ "thickness": 0.25,
+ "rows": {
+  "40": {
+   "distances from the axis, step along it": [
+    6.495879589446417,
+    6.250173244662804,
+    1.0001586026000016
+   ],
+   "half quanta": {
+    "heavy outside": 4.623310623698478,
+    "heavy inside": 4.643380778449268
+   },
+   "ripples alone, half quanta": 0.11103595238610865,
+   "outside less inside, times radius": -0.12790762642116155,
+   "over ripples alone with lambda = z": 27.646748356183124
+  },
+  "80": {
+   "distances from the axis, step along it": [
+    12.860264397024503,
+    12.611352248780975,
+    1.0000405212791184
+   ],
+   "half quanta": {
+    "heavy outside": 4.631049346913025,
+    "heavy inside": 4.641278565682251
+   },
+   "ripples alone, half quanta": 0.11103595238616941,
+   "outside less inside, times radius": -0.13027736953789718,
+   "over ripples alone with lambda = z": 28.15895934350528
+  },
+  "160": {
+   "distances from the axis, step along it": [
+    25.591360697729453,
+    25.34163357728983,
+    1.0000101855231012
+   ],
+   "half quanta": {
+    "heavy outside": 4.6338662203293755,
+    "heavy inside": 4.639006892916339
+   },
+   "ripples alone, half quanta": 0.11103595238616976,
+   "outside less inside, times radius": -0.1309149237207885,
+   "over ripples alone with lambda = z": 28.296764262187526
+  }
+ }
+}

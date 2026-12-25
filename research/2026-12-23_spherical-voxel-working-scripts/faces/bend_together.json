@@ -1,0 +1,483 @@
+{
+ "level_four_14_3_240_0": {
+  "points": 644,
+  "surface for each voxel": 7.708337057034395,
+  "phases": 56,
+  "10": {
+   "C over lambda": 0.9327471176319861,
+   "spread from point to point": 0.04116981766388957,
+   "furthest off": [
+    -0.10377177070156585,
+    0.10805461020191065
+   ],
+   "by the formula of the test note": 1.330540856970688,
+   "with the surface's own curvature counted": 0.9252019514300737,
+   "left if the share is held": 0.002938981523081564,
+   "the same for a source alike everywhere": 0.00532460333605844
+  },
+  "15": {
+   "C over lambda": 2.317467686350553,
+   "spread from point to point": 0.043082762173800755,
+   "furthest off": [
+    -0.09699188212345888,
+    0.12306820043795152
+   ],
+   "by the formula of the test note": 2.993716928184048,
+   "with the surface's own curvature counted": 2.367350120679005,
+   "left if the share is held": 0.0039857084732825105,
+   "the same for a source alike everywhere": 0.0053246033360583485
+  },
+  "20": {
+   "C over lambda": 4.313903105293989,
+   "spread from point to point": 0.05518839234164849,
+   "furthest off": [
+    -0.11736702235525243,
+    0.15578555077864809
+   ],
+   "by the formula of the test note": 5.322163427882752,
+   "with the surface's own curvature counted": 4.474768718413282,
+   "left if the share is held": 0.004242756574723639,
+   "the same for a source alike everywhere": 0.005324603336058296
+  },
+  "30": {
+   "C over lambda": 10.073583679331893,
+   "spread from point to point": 0.08616400116200759,
+   "furthest off": [
+    -0.16863934836747718,
+    0.27208469718620054
+   ],
+   "by the formula of the test note": 11.974867712736192,
+   "with the surface's own curvature counted": 10.685417199337865,
+   "left if the share is held": 0.004197340448647015,
+   "the same for a source alike everywhere": 0.005324603336058441
+  },
+  "40": {
+   "C over lambda": 18.090904136935702,
+   "spread from point to point": 0.12597236615175642,
+   "furthest off": [
+    -0.22477402530564095,
+    0.43126444744391557
+   ],
+   "by the formula of the test note": 21.28865371153101,
+   "with the surface's own curvature counted": 19.55714739420383,
+   "left if the share is held": 0.0038086910197515614,
+   "the same for a source alike everywhere": 0.005324603336058361
+  }
+ },
+ "level_four_20_2_110_2": {
+  "points": 1380,
+  "surface for each voxel": 7.6916083046315915,
+  "phases": 16,
+  "10": {
+   "C over lambda": 0.9456176389546265,
+   "spread from point to point": 0.02919856219648346,
+   "furthest off": [
+    -0.07215477744530163,
+    0.051877663041862254
+   ],
+   "by the formula of the test note": 1.330540856970688,
+   "with the surface's own curvature counted": 0.9244003960027052,
+   "left if the share is held": 0.0035060107346782405,
+   "the same for a source alike everywhere": 0.005507044978783746
+  },
+  "15": {
+   "C over lambda": 2.3602515357051055,
+   "spread from point to point": 0.018580493701528523,
+   "furthest off": [
+    -0.04686240748200099,
+    0.04248158627220011
+   ],
+   "by the formula of the test note": 2.993716928184048,
+   "with the surface's own curvature counted": 2.366067843808262,
+   "left if the share is held": 0.004655321940825457,
+   "the same for a source alike everywhere": 0.0055070449787839055
+  },
+  "20": {
+   "C over lambda": 4.4152514631562765,
+   "spread from point to point": 0.020437120945344084,
+   "furthest off": [
+    -0.04794507951559146,
+    0.04880258260235637
+   ],
+   "by the formula of the test note": 5.322163427882752,
+   "with the surface's own curvature counted": 4.473005720099165,
+   "left if the share is held": 0.0050281919642355954,
+   "the same for a source alike everywhere": 0.005507044978784072
+  }
+ },
+ "level_four_20_3_240_0": {
+  "points": 1380,
+  "surface for each voxel": 7.690346679250448,
+  "phases": 56,
+  "10": {
+   "C over lambda": 0.9447172936297773,
+   "spread from point to point": 0.029002250788613432,
+   "furthest off": [
+    -0.07194643944103474,
+    0.05132134957285084
+   ],
+   "by the formula of the test note": 1.330540856970688,
+   "with the surface's own curvature counted": 0.924339818136482,
+   "left if the share is held": 0.0032604215727112347,
+   "the same for a source alike everywhere": 0.00523483554773608
+  },
+  "15": {
+   "C over lambda": 2.359318996582961,
+   "spread from point to point": 0.018497901019204344,
+   "furthest off": [
+    -0.04685677801120269,
+    0.04238777549031436
+   ],
+   "by the formula of the test note": 2.993716928184048,
+   "with the surface's own curvature counted": 2.3659709267608435,
+   "left if the share is held": 0.004391613200750158,
+   "the same for a source alike everywhere": 0.005234835547735761
+  },
+  "20": {
+   "C over lambda": 4.414269051375539,
+   "spread from point to point": 0.02040303724482091,
+   "furthest off": [
+    -0.047928136119308795,
+    0.04858114275164627
+   ],
+   "by the formula of the test note": 5.322163427882752,
+   "with the surface's own curvature counted": 4.472872463870551,
+   "left if the share is held": 0.004755767892062552,
+   "the same for a source alike everywhere": 0.005234835547736044
+  },
+  "30": {
+   "C over lambda": 10.410811153691423,
+   "spread from point to point": 0.030018806019684468,
+   "furthest off": [
+    -0.06316451632643583,
+    0.07274416190710098
+   ],
+   "by the formula of the test note": 11.974867712736192,
+   "with the surface's own curvature counted": 10.682486823545991,
+   "left if the share is held": 0.005016212002167566,
+   "the same for a source alike everywhere": 0.0052348355477361145
+  },
+  "40": {
+   "C over lambda": 18.867621927309674,
+   "spread from point to point": 0.04165326391732011,
+   "furthest off": [
+    -0.08378373020444774,
+    0.10448114989422552
+   ],
+   "by the formula of the test note": 21.28865371153101,
+   "with the surface's own curvature counted": 19.553182897162817,
+   "left if the share is held": 0.005118692765922634,
+   "the same for a source alike everywhere": 0.005234835547736117
+  }
+ },
+ "level_four_28_2_180_0": {
+  "points": 2796,
+  "surface for each voxel": 7.683216185722226,
+  "phases": 16,
+  "10": {
+   "C over lambda": 0.9505539672788635,
+   "spread from point to point": 0.027353145918730188,
+   "furthest off": [
+    -0.06635168812504555,
+    0.04916579224036477
+   ],
+   "by the formula of the test note": 1.330540856970688,
+   "with the surface's own curvature counted": 0.9239971056920901,
+   "left if the share is held": 0.0032571742207697114,
+   "the same for a source alike everywhere": 0.0051709727490890965
+  },
+  "15": {
+   "C over lambda": 2.3778944558825086,
+   "spread from point to point": 0.01379467115311062,
+   "furthest off": [
+    -0.03501052689604456,
+    0.0340096517157944
+   ],
+   "by the formula of the test note": 2.993716928184048,
+   "with the surface's own curvature counted": 2.3654226070702458,
+   "left if the share is held": 0.004382941040605178,
+   "the same for a source alike everywhere": 0.005170972749088779
+  },
+  "20": {
+   "C over lambda": 4.458039778607164,
+   "spread from point to point": 0.01222708569556538,
+   "furthest off": [
+    -0.030260296290432587,
+    0.0353861859000042
+   ],
+   "by the formula of the test note": 5.322163427882752,
+   "with the surface's own curvature counted": 4.472118536933746,
+   "left if the share is held": 0.004743182729520611,
+   "the same for a source alike everywhere": 0.005170972749088785
+  },
+  "30": {
+   "C over lambda": 10.558522843602034,
+   "spread from point to point": 0.015822215448853563,
+   "furthest off": [
+    -0.034440053749059896,
+    0.046810841020642924
+   ],
+   "by the formula of the test note": 11.974867712736192,
+   "with the surface's own curvature counted": 10.681321682116778,
+   "left if the share is held": 0.004996336170091666,
+   "the same for a source alike everywhere": 0.005170972749088783
+  },
+  "40": {
+   "C over lambda": 19.21513213625338,
+   "spread from point to point": 0.020983412113956042,
+   "furthest off": [
+    -0.04232995538916828,
+    0.06270810825585094
+   ],
+   "by the formula of the test note": 21.28865371153101,
+   "with the surface's own curvature counted": 19.551606541241192,
+   "left if the share is held": 0.005093105393769746,
+   "the same for a source alike everywhere": 0.005170972749088789
+  }
+ },
+ "level_six_21_2_100_0": {
+  "points": 1380,
+  "surface for each voxel": 9.398968112400409,
+  "phases": 4,
+  "10": {
+   "C over lambda": 0.779253914640936,
+   "spread from point to point": 0.07672227722064567,
+   "furthest off": [
+    -0.17171291306323566,
+    0.11480928159181869
+   ],
+   "by the formula of the test note": 1.330540856970688,
+   "with the surface's own curvature counted": 0.7042421343114607,
+   "left if the share is held": -0.00027402210543082516,
+   "the same for a source alike everywhere": 0.005265656515915878
+  },
+  "15": {
+   "C over lambda": 2.0506934994036126,
+   "spread from point to point": 0.03452913350995366,
+   "furthest off": [
+    -0.08296081167702163,
+    0.0563495106903249
+   ],
+   "by the formula of the test note": 2.993716928184048,
+   "with the surface's own curvature counted": 2.0048767973668045,
+   "left if the share is held": 0.002831057122053797,
+   "the same for a source alike everywhere": 0.00526565651591578
+  },
+  "20": {
+   "C over lambda": 3.989837888970687,
+   "spread from point to point": 0.023789853010971553,
+   "furthest off": [
+    -0.060609124669333436,
+    0.04875888677350382
+   ],
+   "by the formula of the test note": 5.322163427882752,
+   "with the surface's own curvature counted": 3.970781888907493,
+   "left if the share is held": 0.0037235410882330345,
+   "the same for a source alike everywhere": 0.005265656515915955
+  },
+  "30": {
+   "C over lambda": 9.78728321508968,
+   "spread from point to point": 0.020819606171301807,
+   "furthest off": [
+    -0.05347313795110553,
+    0.05361483934491362
+   ],
+   "by the formula of the test note": 11.974867712736192,
+   "with the surface's own curvature counted": 9.898403357444899,
+   "left if the share is held": 0.004379493830421618,
+   "the same for a source alike everywhere": 0.005265656515916023
+  },
+  "40": {
+   "C over lambda": 18.11688223100711,
+   "spread from point to point": 0.025659438920605578,
+   "furthest off": [
+    -0.07293690764060312,
+    0.06847710428538312
+   ],
+   "by the formula of the test note": 21.28865371153101,
+   "with the surface's own curvature counted": 18.487106539923687,
+   "left if the share is held": 0.004529394658436029,
+   "the same for a source alike everywhere": 0.0052656565159160205
+  }
+ },
+ "level_six_27_2_100_0": {
+  "points": 2412,
+  "surface for each voxel": 9.390970396139357,
+  "phases": 4,
+  "10": {
+   "C over lambda": 0.7817720315179477,
+   "spread from point to point": 0.07461012012906511,
+   "furthest off": [
+    -0.1663166157290692,
+    0.1136006755623189
+   ],
+   "by the formula of the test note": 1.330540856970688,
+   "with the surface's own curvature counted": 0.7037929539484692,
+   "left if the share is held": -0.00016060760100811066,
+   "the same for a source alike everywhere": 0.005201185431433817
+  },
+  "15": {
+   "C over lambda": 2.0595545788607184,
+   "spread from point to point": 0.03207248829251921,
+   "furthest off": [
+    -0.07524671900847457,
+    0.04331125567557548
+   ],
+   "by the formula of the test note": 2.993716928184048,
+   "with the surface's own curvature counted": 2.0041188626160316,
+   "left if the share is held": 0.002920808848807916,
+   "the same for a source alike everywhere": 0.0052011854314340375
+  },
+  "20": {
+   "C over lambda": 4.012099196704776,
+   "spread from point to point": 0.020284063850576652,
+   "furthest off": [
+    -0.050588923149636034,
+    0.02908399143972895
+   ],
+   "by the formula of the test note": 5.322163427882752,
+   "with the surface's own curvature counted": 3.96971519976894,
+   "left if the share is held": 0.0038160105315904686,
+   "the same for a source alike everywhere": 0.005201185431433972
+  },
+  "30": {
+   "C over lambda": 9.86430920691321,
+   "spread from point to point": 0.013355296140207374,
+   "furthest off": [
+    -0.035497212993548244,
+    0.02828531636074816
+   ],
+   "by the formula of the test note": 11.974867712736192,
+   "with the surface's own curvature counted": 9.896719159530782,
+   "left if the share is held": 0.0044959116368838824,
+   "the same for a source alike everywhere": 0.005201185431434046
+  },
+  "40": {
+   "C over lambda": 18.303366827736674,
+   "spread from point to point": 0.014255793853696892,
+   "furthest off": [
+    -0.03886525320252654,
+    0.03434316305470042
+   ],
+   "by the formula of the test note": 21.28865371153101,
+   "with the surface's own curvature counted": 18.48480483323401,
+   "left if the share is held": 0.0046745606247947805,
+   "the same for a source alike everywhere": 0.0052011854314339325
+  }
+ },
+ "level_three_20_2_200_0": {
+  "points": 1556,
+  "surface for each voxel": 6.193361625719354,
+  "phases": 4,
+  "10": {
+   "C over lambda": 1.0662237646805446,
+   "spread from point to point": 0.015789959280579698,
+   "furthest off": [
+    -0.03501150106763751,
+    0.03601390891566547
+   ],
+   "by the formula of the test note": 1.330540856970688,
+   "with the surface's own curvature counted": 1.069665883178939,
+   "left if the share is held": 0.004587507991349354,
+   "the same for a source alike everywhere": 0.005190560991233671
+  },
+  "15": {
+   "C over lambda": 2.5545365208368125,
+   "spread from point to point": 0.019871894358470626,
+   "furthest off": [
+    -0.04041710511920915,
+    0.04777494431685669
+   ],
+   "by the formula of the test note": 2.993716928184048,
+   "with the surface's own curvature counted": 2.595294878158632,
+   "left if the share is held": 0.005017169057196922,
+   "the same for a source alike everywhere": 0.00519056099123374
+  },
+  "20": {
+   "C over lambda": 4.67254725640849,
+   "spread from point to point": 0.026828341052643104,
+   "furthest off": [
+    -0.05926195657527711,
+    0.06205160205111171
+   ],
+   "by the formula of the test note": 5.322163427882752,
+   "with the surface's own curvature counted": 4.786194301623671,
+   "left if the share is held": 0.005200350555262964,
+   "the same for a source alike everywhere": 0.005190560991233696
+  }
+ },
+ "bent_14_3_180": {
+  "10": {
+   "C over lambda": 0.9235981656194726,
+   "uneven film: change of the half quanta, and foretold": [
+    0.09958838255939284,
+    0.09907204517907497
+   ]
+  },
+  "15": {
+   "C over lambda": 2.297731574940383,
+   "uneven film: change of the half quanta, and foretold": [
+    0.24731064706504924,
+    0.24601139157863
+   ]
+  },
+  "20": {
+   "C over lambda": 4.273654439821411,
+   "uneven film: change of the half quanta, and foretold": [
+    0.46007330680691894,
+    0.4577500789795132
+   ]
+  },
+  "30": {
+   "C over lambda": 9.983754554731593,
+   "uneven film: change of the half quanta, and foretold": [
+    1.0744624445995328,
+    1.0692760972792354
+   ]
+  },
+  "40": {
+   "C over lambda": 17.91893605346041,
+   "uneven film: change of the half quanta, and foretold": [
+    1.927083087752635,
+    1.9185752422167677
+   ]
+  }
+ },
+ "bent_20_2_180": {
+  "10": {
+   "C over lambda": 0.9433695566446252,
+   "uneven film: change of the half quanta, and foretold": [
+    0.10203465108788379,
+    0.10149232123489542
+   ]
+  },
+  "15": {
+   "C over lambda": 2.356213630253797,
+   "uneven film: change of the half quanta, and foretold": [
+    0.2544751020868432,
+    0.25311908997011867
+   ]
+  },
+  "20": {
+   "C over lambda": 4.407712720335748,
+   "uneven film: change of the half quanta, and foretold": [
+    0.47576421404789926,
+    0.4732707343431013
+   ]
+  },
+  "30": {
+   "C over lambda": 10.396691107018915,
+   "uneven film: change of the half quanta, and foretold": [
+    1.121814636203169,
+    1.1159227918623544
+   ]
+  },
+  "40": {
+   "C over lambda": 18.83953832500096,
+   "uneven film: change of the half quanta, and foretold": [
+    2.032567590117992,
+    2.0218467137597314
+   ]
+  }
+ }
+}

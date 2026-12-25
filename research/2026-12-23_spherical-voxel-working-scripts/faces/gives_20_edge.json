@@ -1,0 +1,37 @@
+{
+ "grid": 20,
+ "line": "edge",
+ "points": 1380,
+ "rows": {
+  "0": {
+   "sum of K^2": 25.071486632879427,
+   "sum of (g over L)^2": 0.20539634657467667,
+   "largest move for k2 of one": 0.017301923889848917,
+   "root mean square": 0.009803018358401935
+  },
+  "1": {
+   "sum of K^2": 25.079013762645324,
+   "sum of (g over L)^2": 0.20623352362534803,
+   "largest move for k2 of one": 0.01758901674139691,
+   "root mean square": 0.00987484142695627
+  },
+  "-1": {
+   "sum of K^2": 25.07906178092694,
+   "sum of (g over L)^2": 0.2063224274090091,
+   "largest move for k2 of one": 0.017383644519002674,
+   "root mean square": 0.009748680973743746
+  },
+  "2": {
+   "sum of K^2": 25.101309468237584,
+   "sum of (g over L)^2": 0.20912755624928553,
+   "largest move for k2 of one": 0.01787165500019659,
+   "root mean square": 0.009967872523277993
+  },
+  "-2": {
+   "sum of K^2": 25.102077260945194,
+   "sum of (g over L)^2": 0.20873879780107668,
+   "largest move for k2 of one": 0.017817243734460458,
+   "root mean square": 0.009708429083594018
+  }
+ }
+}

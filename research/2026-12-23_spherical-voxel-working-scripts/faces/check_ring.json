@@ -1,0 +1,62 @@
+{
+ "base": {
+  "40": {
+   "half quanta, heavy outside and inside": [
+    116.9258362497989,
+    117.75352694470511
+   ],
+   "outside less inside, times radius for each piece": -0.1320492532970849
+  },
+  "160": {
+   "half quanta, heavy outside and inside": [
+    469.8098581746274,
+    470.6551612661026
+   ],
+   "outside less inside, times radius for each piece": -0.13455459018384508
+  },
+  "640": {
+   "half quanta, heavy outside and inside": [
+    1880.6081648012585,
+    1881.455172097385
+   ],
+   "outside less inside, times radius for each piece": -0.1348066775311494
+  },
+  "2560": {
+   "half quanta, heavy outside and inside": [
+    7523.697083644198,
+    7524.544237730743
+   ],
+   "outside less inside, times radius for each piece": -0.1348288403644194
+  }
+ },
+ "crossed springs a quarter": {
+  "40": {
+   "half quanta, heavy outside and inside": [
+    95.86430597501047,
+    96.57471631299441
+   ],
+   "outside less inside, times radius for each piece": -0.11324777890961235
+  },
+  "160": {
+   "half quanta, heavy outside and inside": [
+    385.79262983764283,
+    386.5137469351352
+   ],
+   "outside less inside, times radius for each piece": -0.1147809762854776
+  },
+  "640": {
+   "half quanta, heavy outside and inside": [
+    1544.4661904991892,
+    1545.188368435955
+   ],
+   "outside less inside, times radius for each piece": -0.11493891626923117
+  },
+  "2560": {
+   "half quanta, heavy outside and inside": [
+    6178.974362601881,
+    6179.696632857069
+   ],
+   "outside less inside, times radius for each piece": -0.11495292682821576
+  }
+ }
+}

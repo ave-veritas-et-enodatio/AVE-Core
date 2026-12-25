@@ -1,0 +1,827 @@
+[
+ {
+  "thickness": 1.0,
+  "rung": 0.1,
+  "cross": 0.03,
+  "J on one side": 0.007761537339430724,
+  "J by turns": 0.041175930337721364,
+  "J at random": 0.03007481154349213,
+  "J next to one side": 0.009186473759282884,
+  "least": 0.007761537339430724,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.1,
+  "cross": 0.1,
+  "J on one side": 0.006433960928036478,
+  "J by turns": 0.03545363095505902,
+  "J at random": 0.02604146502140065,
+  "J next to one side": 0.007612872418668793,
+  "least": 0.006433960928036478,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.1,
+  "cross": 0.2,
+  "J on one side": 0.008981198286707893,
+  "J by turns": 0.03230058436100272,
+  "J at random": 0.02526087679129862,
+  "J next to one side": 0.009933645102374876,
+  "least": 0.008981198286707893,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.1,
+  "cross": 0.3,
+  "J on one side": 0.012355289742937987,
+  "J by turns": 0.03039698160894927,
+  "J at random": 0.025652569365148554,
+  "J next to one side": 0.013131265768564632,
+  "least": 0.012355289742937987,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.1,
+  "cross": 0.4,
+  "J on one side": 0.01597595269224309,
+  "J by turns": 0.029002846345908384,
+  "J at random": 0.026500918998719876,
+  "J next to one side": 0.01660054328104054,
+  "least": 0.01597595269224309,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.1,
+  "cross": 0.5,
+  "J on one side": 0.01970345111597962,
+  "J by turns": 0.027899087051114213,
+  "J at random": 0.02760174995442309,
+  "J next to one side": 0.02019229172087041,
+  "least": 0.01970345111597962,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.1,
+  "cross": 0.6,
+  "J on one side": 0.023484141973024744,
+  "J by turns": 0.026987465123394,
+  "J at random": 0.02886531152188299,
+  "J next to one side": 0.023848130869072677,
+  "least": 0.023484141973024744,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.1,
+  "cross": 0.8,
+  "J on one side": 0.03111064120921437,
+  "J by turns": 0.025544967016502787,
+  "J at random": 0.0317035006915808,
+  "J next to one side": 0.031247609022229672,
+  "least": 0.025544967016502787,
+  "least at": [
+   8,
+   8
+  ],
+  "all on one side is best": false
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.1,
+  "cross": 1.0,
+  "J on one side": 0.03874845491001381,
+  "J by turns": 0.024437330612430377,
+  "J at random": 0.03480038546444235,
+  "J next to one side": 0.03860034508600366,
+  "least": 0.024437330612430377,
+  "least at": [
+   8,
+   8
+  ],
+  "all on one side is best": false
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.1,
+  "cross": 1.5,
+  "J on one side": 0.05764598073888263,
+  "J by turns": 0.02249791301793904,
+  "J at random": 0.04310059508831356,
+  "J next to one side": 0.056590054441298165,
+  "least": 0.02249791301793904,
+  "least at": [
+   8,
+   8
+  ],
+  "all on one side is best": false
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.1,
+  "cross": 3.0,
+  "J on one side": 0.11148488775629242,
+  "J by turns": 0.01958345070691287,
+  "J at random": 0.06904938942662138,
+  "J next to one side": 0.1081993170965257,
+  "least": 0.01958345070691287,
+  "least at": [
+   8,
+   8
+  ],
+  "all on one side is best": false
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.3,
+  "cross": 0.03,
+  "J on one side": 0.02105422047519994,
+  "J by turns": 0.05484742826815754,
+  "J at random": 0.04355383928804025,
+  "J next to one side": 0.022486306404952746,
+  "least": 0.02105422047519994,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.3,
+  "cross": 0.1,
+  "J on one side": 0.013551101081412057,
+  "J by turns": 0.04384432380901487,
+  "J at random": 0.0337607566499733,
+  "J next to one side": 0.014752396544146465,
+  "least": 0.013551101081412057,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.3,
+  "cross": 0.2,
+  "J on one side": 0.01253853284839302,
+  "J by turns": 0.037911495816953814,
+  "J at random": 0.02975152359511728,
+  "J next to one side": 0.013524593056161894,
+  "least": 0.01253853284839302,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.3,
+  "cross": 0.3,
+  "J on one side": 0.014118991368169246,
+  "J by turns": 0.034709145629664595,
+  "J at random": 0.02854199359607455,
+  "J next to one side": 0.014934609225527272,
+  "least": 0.014118991368169246,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.3,
+  "cross": 0.4,
+  "J on one side": 0.016635272127875633,
+  "J by turns": 0.03256468211020342,
+  "J at random": 0.028414416047956723,
+  "J next to one side": 0.017303264479771423,
+  "least": 0.016635272127875633,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.3,
+  "cross": 0.5,
+  "J on one side": 0.01960359576503242,
+  "J by turns": 0.030974693208573923,
+  "J at random": 0.028849730124665775,
+  "J next to one side": 0.020138417078624325,
+  "least": 0.01960359576503242,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.3,
+  "cross": 0.6,
+  "J on one side": 0.022824103948007764,
+  "J by turns": 0.02972392733014488,
+  "J at random": 0.029625548653818473,
+  "J next to one side": 0.02323595931177111,
+  "least": 0.022824103948007764,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.3,
+  "cross": 0.8,
+  "J on one side": 0.029666869873529882,
+  "J by turns": 0.027842176133850184,
+  "J at random": 0.03178696742617776,
+  "J next to one side": 0.029854288656571956,
+  "least": 0.027842176133850184,
+  "least at": [
+   8,
+   8
+  ],
+  "all on one side is best": false
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.3,
+  "cross": 1.0,
+  "J on one side": 0.03677119523265478,
+  "J by turns": 0.026464487224994587,
+  "J at random": 0.034427448759432946,
+  "J next to one side": 0.0367279804641893,
+  "least": 0.026464487224994587,
+  "least at": [
+   8,
+   8
+  ],
+  "all on one side is best": false
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.3,
+  "cross": 1.5,
+  "J on one side": 0.05483470363309985,
+  "J by turns": 0.02416131706943089,
+  "J at random": 0.042021468485429085,
+  "J next to one side": 0.053888769804553316,
+  "least": 0.02416131706943089,
+  "least at": [
+   8,
+   8
+  ],
+  "all on one side is best": false
+ },
+ {
+  "thickness": 1.0,
+  "rung": 0.3,
+  "cross": 3.0,
+  "J on one side": 0.10753659809143645,
+  "J by turns": 0.020885831448952702,
+  "J at random": 0.06701661099612466,
+  "J next to one side": 0.10436643943888502,
+  "least": 0.020885831448952702,
+  "least at": [
+   8,
+   8
+  ],
+  "all on one side is best": false
+ },
+ {
+  "thickness": 1.0,
+  "rung": 1.0,
+  "cross": 0.03,
+  "J on one side": 0.05482985095452893,
+  "J by turns": 0.0887857502273793,
+  "J at random": 0.07741113881797743,
+  "J next to one side": 0.05626524021624242,
+  "least": 0.05482985095452893,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 1.0,
+  "cross": 0.1,
+  "J on one side": 0.039119394998079704,
+  "J by turns": 0.07028827573949102,
+  "J at random": 0.05976347466286328,
+  "J next to one side": 0.04033819107221703,
+  "least": 0.039119394998079704,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 1.0,
+  "cross": 0.2,
+  "J on one side": 0.03131688762238481,
+  "J by turns": 0.05861156738683093,
+  "J at random": 0.04946710827750758,
+  "J next to one side": 0.03234006609498718,
+  "least": 0.03131688762238481,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 1.0,
+  "cross": 0.3,
+  "J on one side": 0.02853374498132682,
+  "J by turns": 0.051968596716005316,
+  "J at random": 0.04432329779292192,
+  "J next to one side": 0.029402558182229876,
+  "least": 0.02853374498132682,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 1.0,
+  "cross": 0.4,
+  "J on one side": 0.027922651639713737,
+  "J by turns": 0.04749970124855962,
+  "J at random": 0.041430908294855844,
+  "J next to one side": 0.028656900052656184,
+  "least": 0.027922651639713737,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 1.0,
+  "cross": 0.5,
+  "J on one side": 0.028502840852906643,
+  "J by turns": 0.04422597120890188,
+  "J at random": 0.039787736944619616,
+  "J next to one side": 0.029114681367242337,
+  "least": 0.028502840852906643,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 1.0,
+  "cross": 0.6,
+  "J on one side": 0.02982038706356456,
+  "J by turns": 0.04169703670544703,
+  "J at random": 0.03892862421079809,
+  "J next to one side": 0.030318276117165272,
+  "least": 0.02982038706356456,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 1.0,
+  "cross": 0.8,
+  "J on one side": 0.033783400076705175,
+  "J by turns": 0.03800175804951471,
+  "J at random": 0.038653164611131816,
+  "J next to one side": 0.03407110773471865,
+  "least": 0.033783400076705175,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 1.0,
+  "cross": 1.0,
+  "J on one side": 0.038778488034494435,
+  "J by turns": 0.03539946214490698,
+  "J at random": 0.03953776962660416,
+  "J next to one side": 0.03887275205524353,
+  "least": 0.03539946214490698,
+  "least at": [
+   8,
+   8
+  ],
+  "all on one side is best": false
+ },
+ {
+  "thickness": 1.0,
+  "rung": 1.0,
+  "cross": 1.5,
+  "J on one side": 0.05332083142390188,
+  "J by turns": 0.03127646045560578,
+  "J at random": 0.04425343505159779,
+  "J next to one side": 0.052634615743953506,
+  "least": 0.03127646045560578,
+  "least at": [
+   8,
+   8
+  ],
+  "all on one side is best": false
+ },
+ {
+  "thickness": 1.0,
+  "rung": 1.0,
+  "cross": 3.0,
+  "J on one side": 0.10093993909146513,
+  "J by turns": 0.025945410957685107,
+  "J at random": 0.06518345368936311,
+  "J next to one side": 0.09807963381835784,
+  "least": 0.025945410957685107,
+  "least at": [
+   8,
+   8
+  ],
+  "all on one side is best": false
+ },
+ {
+  "thickness": 1.0,
+  "rung": 3.0,
+  "cross": 0.03,
+  "J on one side": 0.11565499515801889,
+  "J by turns": 0.14965767867355076,
+  "J at random": 0.13826011826486362,
+  "J next to one side": 0.11709140461065054,
+  "least": 0.11565499515801889,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 3.0,
+  "cross": 0.1,
+  "J on one side": 0.09334018390673227,
+  "J by turns": 0.12486363564567163,
+  "J at random": 0.11416482426840871,
+  "J next to one side": 0.09456671842676798,
+  "least": 0.09334018390673227,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 3.0,
+  "cross": 0.2,
+  "J on one side": 0.07860444835662328,
+  "J by turns": 0.1069086663103318,
+  "J at random": 0.09726642944334826,
+  "J next to one side": 0.07964933437392267,
+  "least": 0.07860444835662328,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 3.0,
+  "cross": 0.3,
+  "J on one side": 0.07046297893723588,
+  "J by turns": 0.09566270874692004,
+  "J at random": 0.08714209282135266,
+  "J next to one side": 0.07136905718396014,
+  "least": 0.07046297893723588,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 3.0,
+  "cross": 0.4,
+  "J on one side": 0.06547514320180953,
+  "J by turns": 0.08760469179832633,
+  "J at random": 0.08026226795718809,
+  "J next to one side": 0.06626230766846022,
+  "least": 0.06547514320180953,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 3.0,
+  "cross": 0.5,
+  "J on one side": 0.0623619112253384,
+  "J by turns": 0.0814270274835997,
+  "J at random": 0.07531126836349646,
+  "J next to one side": 0.06304182003010332,
+  "least": 0.0623619112253384,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 3.0,
+  "cross": 0.6,
+  "J on one side": 0.060492400775327027,
+  "J by turns": 0.07648751485339292,
+  "J at random": 0.07163989925535616,
+  "J next to one side": 0.06107277428712235,
+  "least": 0.060492400775327027,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 3.0,
+  "cross": 0.8,
+  "J on one side": 0.059175115341052034,
+  "J by turns": 0.06899997132914858,
+  "J at random": 0.06679032095480525,
+  "J next to one side": 0.059571686171380714,
+  "least": 0.059175115341052034,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 3.0,
+  "cross": 1.0,
+  "J on one side": 0.05991971269005553,
+  "J by turns": 0.06353446293635705,
+  "J at random": 0.06406869055048812,
+  "J next to one side": 0.06014606223372679,
+  "least": 0.05991971269005553,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 3.0,
+  "cross": 1.5,
+  "J on one side": 0.06657725345153359,
+  "J by turns": 0.05456809327945553,
+  "J at random": 0.06226478604533568,
+  "J next to one side": 0.06624929450565403,
+  "least": 0.05456809327945553,
+  "least at": [
+   8,
+   8
+  ],
+  "all on one side is best": false
+ },
+ {
+  "thickness": 1.0,
+  "rung": 3.0,
+  "cross": 3.0,
+  "J on one side": 0.10100626766648466,
+  "J by turns": 0.042564685104492544,
+  "J at random": 0.07270979521600206,
+  "J next to one side": 0.09867260010276951,
+  "least": 0.042564685104492544,
+  "least at": [
+   8,
+   8
+  ],
+  "all on one side is best": false
+ },
+ {
+  "thickness": 1.0,
+  "rung": 10.0,
+  "cross": 0.03,
+  "J on one side": 0.239387637747943,
+  "J by turns": 0.2734068251489876,
+  "J at random": 0.26200127450222854,
+  "J next to one side": 0.240824427339681,
+  "least": 0.239387637747943,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 10.0,
+  "cross": 0.1,
+  "J on one side": 0.2118299812565385,
+  "J by turns": 0.24350496660586202,
+  "J at random": 0.2327328580704659,
+  "J next to one side": 0.21305998632327877,
+  "least": 0.2118299812565385,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 10.0,
+  "cross": 0.2,
+  "J on one side": 0.19078798587092802,
+  "J by turns": 0.2195975888523265,
+  "J at random": 0.20971055086153917,
+  "J next to one side": 0.19184429271657993,
+  "least": 0.19078798587092802,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 10.0,
+  "cross": 0.3,
+  "J on one side": 0.17718610917351357,
+  "J by turns": 0.20337229689992942,
+  "J at random": 0.19437272664873761,
+  "J next to one side": 0.1781141808702412,
+  "least": 0.17718610917351357,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 10.0,
+  "cross": 0.4,
+  "J on one side": 0.16732788375889177,
+  "J by turns": 0.19101171107317527,
+  "J at random": 0.18291258045406422,
+  "J next to one side": 0.16814925926868945,
+  "least": 0.16732788375889177,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 10.0,
+  "cross": 0.5,
+  "J on one side": 0.15979531682162654,
+  "J by turns": 0.18104347525157355,
+  "J at random": 0.17386182939540934,
+  "J next to one side": 0.16052269726755797,
+  "least": 0.15979531682162654,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 10.0,
+  "cross": 0.6,
+  "J on one side": 0.15386897989418635,
+  "J by turns": 0.1727191664306464,
+  "J at random": 0.16647344331971892,
+  "J next to one side": 0.15451073194127599,
+  "least": 0.15386897989418635,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 10.0,
+  "cross": 0.8,
+  "J on one side": 0.1452953985960531,
+  "J by turns": 0.15940198850649281,
+  "J at random": 0.15508329778371915,
+  "J next to one side": 0.1457820938950233,
+  "least": 0.1452953985960531,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 10.0,
+  "cross": 1.0,
+  "J on one side": 0.13967411769959948,
+  "J by turns": 0.14905635490563185,
+  "J at random": 0.14673349158352936,
+  "J next to one side": 0.14001956336926827,
+  "least": 0.13967411769959948,
+  "least at": [
+   0,
+   0
+  ],
+  "all on one side is best": true
+ },
+ {
+  "thickness": 1.0,
+  "rung": 10.0,
+  "cross": 1.5,
+  "J on one side": 0.13314235346272302,
+  "J by turns": 0.13065741042699658,
+  "J at random": 0.13357326608384867,
+  "J next to one side": 0.13316780180909132,
+  "least": 0.13065741042699658,
+  "least at": [
+   8,
+   8
+  ],
+  "all on one side is best": false
+ },
+ {
+  "thickness": 1.0,
+  "rung": 10.0,
+  "cross": 3.0,
+  "J on one side": 0.1408648043578136,
+  "J by turns": 0.10221101803242741,
+  "J at random": 0.1221043978307865,
+  "J next to one side": 0.13924992923654156,
+  "least": 0.10221101803242741,
+  "least at": [
+   8,
+   8
+  ],
+  "all on one side is best": false
+ }
+]
