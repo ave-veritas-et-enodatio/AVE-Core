@@ -1,0 +1,303 @@
+{
+ "Q819_ways": {
+  "1": {
+   "alike": 0,
+   "unlike": 0
+  },
+  "2": {
+   "alike": 1,
+   "unlike": 1
+  },
+  "3": {
+   "alike": 0,
+   "unlike": 0
+  },
+  "4": {
+   "alike": 1,
+   "unlike": 4
+  },
+  "5": {
+   "alike": 0,
+   "unlike": 0
+  },
+  "6": {
+   "alike": 1,
+   "unlike": 25
+  },
+  "7": {
+   "alike": 0,
+   "unlike": 0
+  },
+  "8": {
+   "alike": 1,
+   "unlike": 196
+  }
+ },
+ "Q819_partners": {
+  "1": {
+   "share": "1/2",
+   "charges": [
+    "1",
+    "0"
+   ],
+   "adds_to": "0",
+   "ways_to_end_together": 1,
+   "plain_terms": 1
+  },
+  "2": {
+   "share": "1/4",
+   "charges": [
+    "3/4",
+    "-1/4"
+   ],
+   "adds_to": "0",
+   "ways_to_end_together": 0,
+   "plain_terms": 0
+  },
+  "3": {
+   "share": "1/6",
+   "charges": [
+    "2/3",
+    "-1/3"
+   ],
+   "adds_to": "0",
+   "ways_to_end_together": 1,
+   "plain_terms": 0
+  },
+  "4": {
+   "share": "1/8",
+   "charges": [
+    "5/8",
+    "-3/8"
+   ],
+   "adds_to": "0",
+   "ways_to_end_together": 0,
+   "plain_terms": 0
+  },
+  "5": {
+   "share": "1/10",
+   "charges": [
+    "3/5",
+    "-2/5"
+   ],
+   "adds_to": "0",
+   "ways_to_end_together": 1,
+   "plain_terms": 0
+  },
+  "6": {
+   "share": "1/12",
+   "charges": [
+    "7/12",
+    "-5/12"
+   ],
+   "adds_to": "0",
+   "ways_to_end_together": 0,
+   "plain_terms": 0
+  },
+  "7": {
+   "share": "1/14",
+   "charges": [
+    "4/7",
+    "-3/7"
+   ],
+   "adds_to": "0",
+   "ways_to_end_together": 1,
+   "plain_terms": 0
+  },
+  "8": {
+   "share": "1/16",
+   "charges": [
+    "9/16",
+    "-7/16"
+   ],
+   "adds_to": "0",
+   "ways_to_end_together": 0,
+   "plain_terms": 0
+  },
+  "9": {
+   "share": "1/18",
+   "charges": [
+    "5/9",
+    "-4/9"
+   ],
+   "adds_to": "0",
+   "ways_to_end_together": 1,
+   "plain_terms": 0
+  }
+ },
+ "Q819_even_count_and_no_plain_term": [
+  3,
+  5,
+  7,
+  9
+ ],
+ "Q820_whole_two_strands": 0,
+ "Q820_whole_four_strands": 10,
+ "Q820_whole_first": [
+  {
+   "shares": [
+    "-1/2",
+    "-1/2",
+    "-1/2",
+    "3/2"
+   ],
+   "charges": [
+    [
+     "0",
+     "-1"
+    ],
+    [
+     "0",
+     "-1"
+    ],
+    [
+     "0",
+     "-1"
+    ],
+    [
+     "2",
+     "1"
+    ]
+   ],
+   "load": "8"
+  },
+  {
+   "shares": [
+    "-1/2",
+    "-3/2",
+    "-1/2",
+    "5/2"
+   ],
+   "charges": [
+    [
+     "0",
+     "-1"
+    ],
+    [
+     "-1",
+     "-2"
+    ],
+    [
+     "0",
+     "-1"
+    ],
+    [
+     "3",
+     "2"
+    ]
+   ],
+   "load": "20"
+  },
+  {
+   "shares": [
+    "-1/2",
+    "-5/2",
+    "3/2",
+    "3/2"
+   ],
+   "charges": [
+    [
+     "0",
+     "-1"
+    ],
+    [
+     "-2",
+     "-3"
+    ],
+    [
+     "2",
+     "1"
+    ],
+    [
+     "2",
+     "1"
+    ]
+   ],
+   "load": "24"
+  }
+ ],
+ "Q820_twelfths": 444,
+ "Q820_twelfths_first": [
+  {
+   "shares": [
+    "-1/2",
+    "1/6",
+    "1/6",
+    "1/6"
+   ],
+   "charges": [
+    [
+     "0",
+     "-1"
+    ],
+    [
+     "2/3",
+     "-1/3"
+    ],
+    [
+     "2/3",
+     "-1/3"
+    ],
+    [
+     "2/3",
+     "-1/3"
+    ]
+   ],
+   "load": "8/3"
+  },
+  {
+   "shares": [
+    "-1/2",
+    "1/12",
+    "1/6",
+    "1/4"
+   ],
+   "charges": [
+    [
+     "0",
+     "-1"
+    ],
+    [
+     "7/12",
+     "-5/12"
+    ],
+    [
+     "2/3",
+     "-1/3"
+    ],
+    [
+     "3/4",
+     "-1/4"
+    ]
+   ],
+   "load": "97/36"
+  },
+  {
+   "shares": [
+    "-1/2",
+    "0",
+    "1/4",
+    "1/4"
+   ],
+   "charges": [
+    [
+     "0",
+     "-1"
+    ],
+    [
+     "1/2",
+     "-1/2"
+    ],
+    [
+     "3/4",
+     "-1/4"
+    ],
+    [
+     "3/4",
+     "-1/4"
+    ]
+   ],
+   "load": "11/4"
+  }
+ ]
+}
