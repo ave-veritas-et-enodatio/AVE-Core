@@ -1,0 +1,17 @@
+{
+ "box": 16,
+ "cube": 4,
+ "sharp": 2.0,
+ "K": 3.1748021039363987,
+ "rotors": 128,
+ "draws": 160,
+ "g a rotor in chance surroundings": 159.8254117139882,
+ "pulls by pair at spacings 0.866, 1, 1.414 cubes": [
+  119.33374883029757,
+  85.8464758573166,
+  14.14994775600611
+ ],
+ "share of the spread that pairs explain": 0.9072601026450231,
+ "over the lock's edge": 29.441901175666146,
+ "middle-field pull that locks": 55.687579721021784
+}

@@ -1,0 +1,128 @@
+{
+ "1.587": {
+  "leftovers' weight, share of the full one": 0.06952078744362769,
+  "voxels": 186.97299973877892,
+  "first turn at most, full weights": 0.8423471972381993,
+  "pull at rest over the edge, first turn of one full weight": 9.933307958247294,
+  "pull at rest over the edge at that pace": 11.792415278184096,
+  "pull in turning over the edge, box": 3.1368387782483476,
+  "pull in turning over the edge, row": 43.88793535421884,
+  "both, row": 55.680350632402934,
+  "energy of turning, hops a patch, by chance": 9.202510764453573,
+  "in step": 1.0489186049282218,
+  "set free by the lock, GeV a voxel": 149183199816.05667,
+  "set free by the lock, GeV a patch": 27893230380237.77
+ },
+ "3.175": {
+  "leftovers' weight, share of the full one": 0.30617565065000796,
+  "voxels": 1495.7839979102305,
+  "first turn at most, full weights": 0.106939793295941,
+  "pull at rest over the edge, first turn of one full weight": 19.87287508975121,
+  "pull at rest over the edge at that pace": 185.83236863714328,
+  "pull in turning over the edge, box": 29.44190117566615,
+  "pull in turning over the edge, row": 411.9256190222457,
+  "both, row": 597.757987659389,
+  "energy of turning, hops a patch, by chance": 10.841141750445706,
+  "in step": 1.270046077047576,
+  "set free by the lock, GeV a voxel": 21889840857.368034,
+  "set free by the lock, GeV a patch": 32742473671252.668
+ },
+ "4.762": {
+  "leftovers' weight, share of the full one": 0.48999045917618667,
+  "voxels": 5048.270992947031,
+  "first turn at most, full weights": 0.0316853952796875,
+  "pull at rest over the edge, first turn of one full weight": 29.806183047998513,
+  "pull at rest over the edge at that pace": 940.691532641422,
+  "pull in turning over the edge, box": 99.40518464182796,
+  "pull in turning over the edge, row": 1390.7913749621891,
+  "both, row": 2331.4829076036112,
+  "energy of turning, hops a patch, by chance": 11.304920257135443,
+  "in step": 1.3463980152733712,
+  "set free by the lock, GeV a voxel": 6748419430.600361,
+  "set free by the lock, GeV a patch": 34067850059739.92
+ },
+ "6.350": {
+  "leftovers' weight, share of the full one": 0.5734524481673838,
+  "voxels": 11966.271983281858,
+  "first turn at most, full weights": 0.012846020617781437,
+  "pull at rest over the edge, first turn of one full weight": 39.74575017950242,
+  "pull at rest over the edge at that pace": 3094.0126411198835,
+  "pull in turning over the edge, box": 240.1891945137983,
+  "pull in turning over the edge, row": 3360.5194869115767,
+  "both, row": 6454.53212803146,
+  "energy of turning, hops a patch, by chance": 9.69813756469284,
+  "in step": 1.254554896128151,
+  "set free by the lock, GeV a voxel": 2413891355.649906,
+  "set free by the lock, GeV a patch": 28885280499799.734
+ },
+ "4.952": {
+  "leftovers' weight, share of the full one": 0.5,
+  "voxels": 5677.442434872379,
+  "first turn at most, full weights": 0.028021935420628356,
+  "pull at rest over the edge, first turn of one full weight": 30.99673351743358,
+  "pull at rest over the edge at that pace": 1106.1596228865521,
+  "pull in turning over the edge, box": 112.08629996617644,
+  "pull in turning over the edge, row": 1568.2145735765546,
+  "both, row": 2674.3741964631067,
+  "energy of turning, hops a patch, by chance": 11.07150107744934,
+  "in step": 1.3335140492054345,
+  "set free by the lock, GeV a voxel": 5867678116.115698,
+  "set free by the lock, GeV a patch": 33313404730607.28
+ },
+ "the row's pull in turning over the box's": 13.991135170398028,
+ "hop, GeV": 3420974441020.0586,
+ "empty space, cut at 3 full weights, half the weight": {
+  "first turn at most, full weights": 0.1966680898911558,
+  "pull at rest over the edge at that pace": 25.735660857582005,
+  "pull in turning over the edge": 77.91778607548045
+ },
+ "empty space, cut at 10 full weights, half the weight": {
+  "first turn at most, full weights": 0.08539131166734967,
+  "pull at rest over the edge at that pace": 124.23008320295838,
+  "pull in turning over the edge": 379.5363915645653
+ },
+ "reach in ports": {
+  "steps cut off at once, grip fades at 3 full weights": {
+   "levels at one energy, 1 part in 31 left": 12.992546800246787,
+   "levels at one energy, 1 part in 150 left": 17.72563619310748,
+   "levels at one energy, 1 part in 1100 left": 24.444136203156102,
+   "waves carried along, pull in turning at the edge": 9.591535290873324,
+   "pull in turning over the edge without it": 43.97917481521124
+  },
+  "steps cut off at once, grip fades at 5 full weights": {
+   "levels at one energy, 1 part in 31 left": 11.526486618381787,
+   "levels at one energy, 1 part in 150 left": 16.435121179632908,
+   "levels at one energy, 1 part in 1100 left": 23.84739822275162,
+   "waves carried along, pull in turning at the edge": 9.15184027152526,
+   "pull in turning over the edge without it": 91.38584289586902
+  },
+  "steps cut off fading, grip fades at 3 full weights": {
+   "levels at one energy, 1 part in 31 left": 17.880817478865985,
+   "levels at one energy, 1 part in 150 left": 24.79229307030744,
+   "levels at one energy, 1 part in 1100 left": null,
+   "waves carried along, pull in turning at the edge": 12.40980331354984,
+   "pull in turning over the edge without it": 43.97917481521124
+  },
+  "steps cut off fading, grip fades at 5 full weights": {
+   "levels at one energy, 1 part in 31 left": 15.604549440654665,
+   "levels at one energy, 1 part in 150 left": 22.50819542929801,
+   "levels at one energy, 1 part in 1100 left": 31.95410436076216,
+   "waves carried along, pull in turning at the edge": 11.776747017676023,
+   "pull in turning over the edge without it": 91.38584289586902
+  },
+  "steps cut off at once, box of 60, grip fades at 3 full weights": {
+   "levels at one energy, 1 part in 31 left": 13.597554182844314,
+   "levels at one energy, 1 part in 150 left": 19.004284716049533,
+   "levels at one energy, 1 part in 1100 left": 26.456328443440036,
+   "waves carried along, pull in turning at the edge": 9.59152079471837,
+   "pull in turning over the edge without it": 43.97917768698311
+  },
+  "steps cut off at once, box of 60, grip fades at 5 full weights": {
+   "levels at one energy, 1 part in 31 left": 11.920576720390482,
+   "levels at one energy, 1 part in 150 left": 17.207067939518375,
+   "levels at one energy, 1 part in 1100 left": 24.474111026393974,
+   "waves carried along, pull in turning at the edge": 9.151829780317032,
+   "pull in turning over the edge without it": 91.38585239174007
+  }
+ }
+}

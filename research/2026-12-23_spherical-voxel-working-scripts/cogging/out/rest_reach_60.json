@@ -1,0 +1,266 @@
+{
+ "found": {
+  "speed": 1.6480432177777935,
+  "full weight": 0.3962107547517675,
+  "own length, ports": 4.159511568055035,
+  "net": [
+   60,
+   1.0
+  ],
+  "found": {
+   "grip fades at 3 full weights": {
+    "stiffness of h itself, times v over m^2": [
+     0.013487150610306276,
+     0.012889167525363225
+    ],
+    "g a volume and two-part wave, over (m/v)^3": 0.012516864803113906,
+    "by reach": {
+     "2.01": {
+      "left of the pull at rest": [
+       0.2070066228070966,
+       0.19690157088210694
+      ],
+      "lowest level over the one energy": 0.06494154507868855,
+      "left of the change in turning": 0.9300390026528509,
+      "voxels in reach": 22.09371139649962
+     },
+     "4.01": {
+      "left of the pull at rest": [
+       0.4575164531537288,
+       0.46149337549794034
+      ],
+      "lowest level over the one energy": 0.13751650165111645,
+      "left of the change in turning": 0.5448698740240744,
+      "voxels in reach": 175.43394206828816
+     },
+     "6.01": {
+      "left of the pull at rest": [
+       0.3291919001331136,
+       0.34617767647850195
+      ],
+      "lowest level over the one energy": 0.20522472906215866,
+      "left of the change in turning": 0.18524181661500502,
+      "voxels in reach": 590.6142489609283
+     },
+     "8.01": {
+      "left of the pull at rest": [
+       0.1779538511413073,
+       0.19727097114052106
+      ],
+      "lowest level over the one energy": 0.274234371865551,
+      "left of the change in turning": 0.05976611145128269,
+      "voxels in reach": 1398.2281862992838
+     },
+     "10.01": {
+      "left of the pull at rest": [
+       0.0858060907096324,
+       0.10248294020128641
+      ],
+      "lowest level over the one energy": 0.3420189033122165,
+      "left of the change in turning": 0.017607487230518575,
+      "voxels in reach": 2728.8693083082185
+     },
+     "12.01": {
+      "left of the pull at rest": [
+       0.04162438257317466,
+       0.054431377371717264
+      ],
+      "lowest level over the one energy": 0.409479179238277,
+      "left of the change in turning": 0.005444608029040232,
+      "voxels in reach": 4713.131169212595
+     },
+     "14.01": {
+      "left of the pull at rest": [
+       0.019236396046619572,
+       0.02815846603344161
+      ],
+      "lowest level over the one energy": 0.4766773226681824,
+      "left of the change in turning": 0.001613990494751439,
+      "voxels in reach": 7481.607323237278
+     },
+     "16.01": {
+      "left of the pull at rest": [
+       0.009610859069530069,
+       0.01576142383228013
+      ],
+      "lowest level over the one energy": 0.5433152180093306,
+      "left of the change in turning": 0.0005098742683375818,
+      "voxels in reach": 11164.891324607137
+     },
+     "18.01": {
+      "left of the pull at rest": [
+       0.004727350300411421,
+       0.008775865232631942
+      ],
+      "lowest level over the one energy": 0.6097906155951945,
+      "left of the change in turning": 0.0001577603244584625,
+      "voxels in reach": 15893.576727547024
+     },
+     "20.01": {
+      "left of the pull at rest": [
+       0.002408861082537849,
+       0.005048415572589659
+      ],
+      "lowest level over the one energy": 0.6761590439489491,
+      "left of the change in turning": 5.022812722576734e-05,
+      "voxels in reach": 21798.257086281807
+     },
+     "22.01": {
+      "left of the pull at rest": [
+       0.0012153663657726514,
+       0.0029305696089394345
+      ],
+      "lowest level over the one energy": 0.7427361355008001,
+      "left of the change in turning": 1.5936084324919952e-05,
+      "voxels in reach": 29009.52595503635
+     },
+     "24.01": {
+      "left of the pull at rest": [
+       0.0005929475857938258,
+       0.0016980557153909483
+      ],
+      "lowest level over the one energy": 0.8092729043305734,
+      "left of the change in turning": 5.061092273403769e-06,
+      "voxels in reach": 37657.976888035526
+     },
+     "28.01": {
+      "left of the pull at rest": [
+       0.00015705202849946253,
+       0.0006113295916385326
+      ],
+      "lowest level over the one energy": 0.9417916711381038,
+      "left of the change in turning": 4.917209222839779e-07,
+      "voxels in reach": 59788.799163667194
+     }
+    }
+   },
+   "grip fades at 5 full weights": {
+    "stiffness of h itself, times v over m^2": [
+     0.018402731251707292,
+     0.01790362062664892
+    ],
+    "g a volume and two-part wave, over (m/v)^3": 0.026009225716907697,
+    "by reach": {
+     "2.01": {
+      "left of the pull at rest": [
+       0.41063837264338576,
+       0.4042083977616597
+      ],
+      "lowest level over the one energy": 0.06806461767627786,
+      "left of the change in turning": 0.7658353399244762,
+      "voxels in reach": 22.09371139649962
+     },
+     "4.01": {
+      "left of the pull at rest": [
+       0.3840671644567922,
+       0.3901363560287241
+      ],
+      "lowest level over the one energy": 0.1376157238134806,
+      "left of the change in turning": 0.24449279786317277,
+      "voxels in reach": 175.43394206828816
+     },
+     "6.01": {
+      "left of the pull at rest": [
+       0.20451681551210615,
+       0.214225231057215
+      ],
+      "lowest level over the one energy": 0.2054056679108488,
+      "left of the change in turning": 0.06542138516244086,
+      "voxels in reach": 590.6142489609283
+     },
+     "8.01": {
+      "left of the pull at rest": [
+       0.10387575829906917,
+       0.11363711748070014
+      ],
+      "lowest level over the one energy": 0.2742891019865561,
+      "left of the change in turning": 0.021112877984373536,
+      "voxels in reach": 1398.2281862992838
+     },
+     "10.01": {
+      "left of the pull at rest": [
+       0.050419682695178235,
+       0.05847759463260583
+      ],
+      "lowest level over the one energy": 0.3420148281061533,
+      "left of the change in turning": 0.006677314118754794,
+      "voxels in reach": 2728.8693083082185
+     },
+     "12.01": {
+      "left of the pull at rest": [
+       0.02525642498690569,
+       0.03137229928328157
+      ],
+      "lowest level over the one energy": 0.40945711877474295,
+      "left of the change in turning": 0.0022686594401904996,
+      "voxels in reach": 4713.131169212595
+     },
+     "14.01": {
+      "left of the pull at rest": [
+       0.012269992658297603,
+       0.016518366238860056
+      ],
+      "lowest level over the one energy": 0.47667661141471734,
+      "left of the change in turning": 0.0007494175555603059,
+      "voxels in reach": 7481.607323237278
+     },
+     "16.01": {
+      "left of the pull at rest": [
+       0.006434886635039889,
+       0.009381417050608867
+      ],
+      "lowest level over the one energy": 0.543314168413832,
+      "left of the change in turning": 0.0002636052402780423,
+      "voxels in reach": 11164.891324607137
+     },
+     "18.01": {
+      "left of the pull at rest": [
+       0.0033537512063502133,
+       0.005301473891898884
+      ],
+      "lowest level over the one energy": 0.609790379780604,
+      "left of the change in turning": 9.11915400458283e-05,
+      "voxels in reach": 15893.576727547024
+     },
+     "20.01": {
+      "left of the pull at rest": [
+       0.0018084732202359973,
+       0.003081368468667136
+      ],
+      "lowest level over the one energy": 0.6761607246633858,
+      "left of the change in turning": 3.242209185020444e-05,
+      "voxels in reach": 21798.257086281807
+     },
+     "22.01": {
+      "left of the pull at rest": [
+       0.0009607240800859952,
+       0.0017928826881661686
+      ],
+      "lowest level over the one energy": 0.7427433034034692,
+      "left of the change in turning": 1.1499283192908476e-05,
+      "voxels in reach": 29009.52595503635
+     },
+     "24.01": {
+      "left of the pull at rest": [
+       0.0004888130941915983,
+       0.0010290391670241053
+      ],
+      "lowest level over the one energy": 0.8092749328888317,
+      "left of the change in turning": 4.0841577317936935e-06,
+      "voxels in reach": 37657.976888035526
+     },
+     "28.01": {
+      "left of the pull at rest": [
+       0.0001266614929332156,
+       0.0003536208126469432
+      ],
+      "lowest level over the one energy": 0.9417924193755238,
+      "left of the change in turning": 4.968768396421956e-07,
+      "voxels in reach": 59788.799163667194
+     }
+    }
+   }
+  }
+ },
+ "seconds": 52.3
+}

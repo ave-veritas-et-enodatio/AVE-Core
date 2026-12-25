@@ -14,6 +14,8 @@ Prereg-commit: `50c9e410d` (twelve lines, Q950 to Q961)
 **Put in by hand:** the row of waves of section 9DP; the grip; a rotor of ten numbers; that one rotor looks after a patch, with a grip that stays even where two patches meet; how slowly a rotor turns.
 **Labels.** *Grant*: Grant's own words. *Standard*: textbook. *Published*: in print, named at the end. *Mine*: un-audited. *By head*: worked without a script. *Arithmetic*: could hardly have failed. *Added after*: not among the fixed lines.
 
+> **Corrected 2026-12-25, 23:52Z, by the step after it** (`research/2026-12-25_a-large-rotor-without-cogging-takes-two-rules-put-in-by-hand-levels-at-one-energy-and-waves-carried-along-since-the-turning-itself-locks-slow-rotors-and-their-own-waves-make-them-slow_result.md`). *How hard the vacuum locks such rotors:* "some 150 times" lets a rotor's first turn cost a fifth of the full weight. In the row its own waves hold it to 0.03 at most, so there it is some 1,100 times, and no rotor of the quicker kinds in section 5 exists. In empty space it is 26 and 120 times. *The strip:* the turning itself pulls neighbors into step as well, so an opposite wish would have to be right to 1 part in 2,700. *Section 9* gets one demand more: waves that a rotor carries along. *The paper of section 14* is worked there.
+
 ## 1. In short
 
 - **Why it matters for the question what an electron is.** In both pictures that this branch has of a light electron, the row of waves and the two balanced mixes of plus and minus voxels, two halves too many come out. Nobody has seen them. Until something hides these **leftovers**, the picture explains one particle with two that are not there.
