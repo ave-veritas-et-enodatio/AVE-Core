@@ -1,6 +1,6 @@
 # Does a line that ends inside a closed layer with two faces bring two halves near nought without their being asked for? What joins them, what spin have they, and what does the end cost?
 
-**Date:** 2026-12-25, 18:31Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, 18:21Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** test note, hypothesis level, *mine*. Paper only: levels of fixed fields, counts and sums. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 **Comes after:** `research/2026-12-25_what-stays-trapped-round-a-lines-end-is-an-atom-and-not-an-electron-a-trap-that-sits-at-nought-by-itself-needs-a-bias-with-three-numbers-and-ours-has-four-and-every-trap-that-stays-put-costs-far-more-than-an-electron-weighs_result.md`, commit `c35f36c`. Its section 7 says: with only a line's end put in, no wave near nought appears. This note asks what has to be put in to get two.
 **Whose question.** *Grant* agreed at 18:11Z ("yes that sounds right") to the question that now leads the project, in the coordinator's words: "Why does a line's end have two halves that are almost isolated?" The coordinator asked this lane for a yes or a no, and "what had to be put in to get them". The closed layer is my pick and not *Grant's*.
