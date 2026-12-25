@@ -1,0 +1,50 @@
+{
+ "chain, four voxels": {
+  "8 kinds, store 0.3": {
+   "put in, hops for each contact": 0.14209183440659956,
+   "crossings the waves lose": 0.020470471729328032,
+   "their store": 0.1216213626772743,
+   "the lines themselves": 0.0,
+   "crossings without the flow": 4.5379251621799215
+  },
+  "8 kinds, store 0.1": {
+   "put in, hops for each contact": 0.0857356661212334,
+   "crossings the waves lose": 0.07154408742610574,
+   "their store": 0.014191578695129006,
+   "the lines themselves": 0.0,
+   "crossings without the flow": 4.822221688879266
+  },
+  "20 kinds, store 0.3": {
+   "put in, hops for each contact": 0.0806690469684419,
+   "crossings the waves lose": 0.023913643876793955,
+   "their store": 0.05675540309165594,
+   "the lines themselves": 0.0,
+   "crossings without the flow": 10.467166792272645
+  },
+  "20 kinds, store 0.1": {
+   "put in, hops for each contact": 0.05706085686090212,
+   "crossings the waves lose": 0.05163569825489667,
+   "their store": 0.005425158605999791,
+   "the lines themselves": 0.0,
+   "crossings without the flow": 11.169626614304775
+  }
+ },
+ "one line through one contact": {
+  "hops": 0.04136217915571059,
+  "GeV": 135261472603.96371,
+  "one over light's strength": 113.4030718553068,
+  "a hop, GeV": 3270172785016.0693
+ },
+ "filled levels under nought, for a voxel and its gap": {
+  "one kind, one wave, hops": 19.721663953143686,
+  "24 kinds, both sides, hops": 8166.1285501152925,
+  "GeV": 2.6704651343529764e+16,
+  "waves a side": 17.252872630991476
+ },
+ "electron": {
+  "coat, GeV": 174.1,
+  "nepers over the row": 12.749366337896218,
+  "GeV": 0.0005056142702606105,
+  "measured, GeV": 0.00051099895
+ }
+}

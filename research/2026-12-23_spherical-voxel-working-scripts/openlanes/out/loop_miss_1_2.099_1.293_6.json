@@ -1,0 +1,18 @@
+{
+ "N = 5": {
+  "waves of light": 1.1618542254000204,
+  "still push": 1.3720327649567932,
+  "blur": 1.941382176086582,
+  "together": 4.475269166443395,
+  "standing still, with the blur": 4.07950809755969
+ },
+ "N = 7": {
+  "waves of light": 1.168251412392791,
+  "still push": 1.3725842614274402,
+  "blur": 1.9413821760865813,
+  "together": 4.482217849906813,
+  "standing still, with the blur": 4.092598232823394
+ },
+ "most for the full loss": 0.8415058668465589,
+ "most for a light half": 0.8999999999999999
+}

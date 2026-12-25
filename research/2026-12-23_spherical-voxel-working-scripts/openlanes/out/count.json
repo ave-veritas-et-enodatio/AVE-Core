@@ -1,0 +1,180 @@
+{
+ "1 lanes, 2 strands, line ends and nothing besides": {
+  "ways": 12,
+  "fewest lanes used": 2
+ },
+ "1 lanes, 2 strands, places of their own": {
+  "ways": 32,
+  "fewest lanes used": 0
+ },
+ "1 lanes, 3 strands, line ends and nothing besides": {
+  "ways": 24,
+  "fewest lanes used": 3
+ },
+ "1 lanes, 3 strands, places of their own": {
+  "ways": 152,
+  "fewest lanes used": 0
+ },
+ "1 lanes, 4 strands, line ends and nothing besides": {
+  "ways": 24,
+  "fewest lanes used": 4
+ },
+ "1 lanes, 4 strands, places of their own": {
+  "ways": 648,
+  "fewest lanes used": 0
+ },
+ "1 lanes, 5 strands, line ends and nothing besides": {
+  "ways": 0,
+  "fewest lanes used": null
+ },
+ "1 lanes, 5 strands, places of their own": {
+  "ways": 2512,
+  "fewest lanes used": 0
+ },
+ "1 lanes, 6 strands, line ends and nothing besides": {
+  "ways": 0,
+  "fewest lanes used": null
+ },
+ "1 lanes, 6 strands, places of their own": {
+  "ways": 8992,
+  "fewest lanes used": 0
+ },
+ "1 lanes, 7 strands, line ends and nothing besides": {
+  "ways": 0,
+  "fewest lanes used": null
+ },
+ "1 lanes, 7 strands, places of their own": {
+  "ways": 30144,
+  "fewest lanes used": 0
+ },
+ "1 lanes, 8 strands, line ends and nothing besides": {
+  "ways": 0,
+  "fewest lanes used": null
+ },
+ "1 lanes, 8 strands, places of their own": {
+  "ways": 95744,
+  "fewest lanes used": 0
+ },
+ "2 lanes, 2 strands, line ends and nothing besides": {
+  "ways": 56,
+  "fewest lanes used": 2
+ },
+ "2 lanes, 2 strands, places of their own": {
+  "ways": 92,
+  "fewest lanes used": 0
+ },
+ "2 lanes, 3 strands, line ends and nothing besides": {
+  "ways": 336,
+  "fewest lanes used": 3
+ },
+ "2 lanes, 3 strands, places of their own": {
+  "ways": 776,
+  "fewest lanes used": 0
+ },
+ "2 lanes, 4 strands, line ends and nothing besides": {
+  "ways": 1680,
+  "fewest lanes used": 4
+ },
+ "2 lanes, 4 strands, places of their own": {
+  "ways": 5984,
+  "fewest lanes used": 0
+ },
+ "2 lanes, 5 strands, line ends and nothing besides": {
+  "ways": 6720,
+  "fewest lanes used": 5
+ },
+ "2 lanes, 5 strands, places of their own": {
+  "ways": 42112,
+  "fewest lanes used": 0
+ },
+ "2 lanes, 6 strands, line ends and nothing besides": {
+  "there is a way": true,
+  "fewest lanes used": 6
+ },
+ "2 lanes, 6 strands, places of their own": {
+  "there is a way": true,
+  "fewest lanes used": 0
+ },
+ "2 lanes, 7 strands, line ends and nothing besides": {
+  "there is a way": true,
+  "fewest lanes used": 7
+ },
+ "2 lanes, 7 strands, places of their own": {
+  "there is a way": true,
+  "fewest lanes used": 0
+ },
+ "2 lanes, 8 strands, line ends and nothing besides": {
+  "there is a way": true,
+  "fewest lanes used": 8
+ },
+ "2 lanes, 8 strands, places of their own": {
+  "there is a way": true,
+  "fewest lanes used": 0
+ },
+ "4 lanes, 2 strands, line ends and nothing besides": {
+  "ways": 240,
+  "fewest lanes used": 2
+ },
+ "4 lanes, 2 strands, places of their own": {
+  "ways": 308,
+  "fewest lanes used": 0
+ },
+ "4 lanes, 3 strands, line ends and nothing besides": {
+  "ways": 3360,
+  "fewest lanes used": 3
+ },
+ "4 lanes, 3 strands, places of their own": {
+  "ways": 5000,
+  "fewest lanes used": 0
+ },
+ "4 lanes, 4 strands, line ends and nothing besides": {
+  "ways": 43680,
+  "fewest lanes used": 4
+ },
+ "4 lanes, 4 strands, places of their own": {
+  "ways": 76848,
+  "fewest lanes used": 0
+ },
+ "4 lanes, 5 strands, line ends and nothing besides": {
+  "there is a way": true,
+  "fewest lanes used": 5
+ },
+ "4 lanes, 5 strands, places of their own": {
+  "there is a way": true,
+  "fewest lanes used": 0
+ },
+ "4 lanes, 6 strands, line ends and nothing besides": {
+  "there is a way": true,
+  "fewest lanes used": 6
+ },
+ "4 lanes, 6 strands, places of their own": {
+  "there is a way": true,
+  "fewest lanes used": 0
+ },
+ "4 lanes, 7 strands, line ends and nothing besides": {
+  "there is a way": true,
+  "fewest lanes used": 7
+ },
+ "4 lanes, 7 strands, places of their own": {
+  "there is a way": true,
+  "fewest lanes used": 0
+ },
+ "4 lanes, 8 strands, line ends and nothing besides": {
+  "there is a way": true,
+  "fewest lanes used": 8
+ },
+ "4 lanes, 8 strands, places of their own": {
+  "there is a way": true,
+  "fewest lanes used": 0
+ },
+ "strands with three whole families, line ends and nothing besides, by lanes": {
+  "1": 1,
+  "2": 2,
+  "3": 4,
+  "4": 5,
+  "5": 6,
+  "6": 8,
+  "7": 9,
+  "8": 10
+ }
+}

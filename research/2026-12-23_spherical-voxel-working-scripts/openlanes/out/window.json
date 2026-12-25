@@ -1,0 +1,215 @@
+{
+ "strengths far away": {
+  "strong": 0.02765309506709428,
+  "weak": 0.023756945675709296,
+  "rest": 0.014023255288025824,
+  "light": 0.008818103280975665
+ },
+ "strength on its own net": {
+  "quark, left": 0.09350697044792586,
+  "up quark, right": 0.08153228422782131,
+  "down quark, right": 0.07568926119114389,
+  "electron, left": 0.035346778366814255,
+  "electron, right": 0.01752906911003228
+ },
+ "rows": {
+  ".02": {
+   "waves a side": 5.989912255977722,
+   "R": 8.35756123859001,
+   "jitter through a ring, open lanes": 0.7088753472017064,
+   "a lane for each depth": 4.245978704100775,
+   "shift for strength one": 15.505958227951641,
+   "shift": {
+    "quark, left": 1.449915177787847,
+    "up quark, right": 1.2642361934660777,
+    "down quark, right": 1.1736345223343985,
+    "electron, left": 0.5480856688484865,
+    "electron, right": 0.271805013395038
+   },
+   "most for the full loss": 0.01112191589482736,
+   "most for a light half": 0.018000000000000002,
+   "change over the joint, for strength one": 71.25270287498645,
+   "loss given up, nepers": {
+    "electron": 2.068532773027327,
+    "up quark": 3.9546579014364918,
+    "down quark": 3.891568254971154
+   }
+  },
+  ".1": {
+   "waves a side": 8.015069581096522,
+   "R": 4.915409173091135,
+   "jitter through a ring, open lanes": 0.5301960237452342,
+   "a lane for each depth": 4.246154986819256,
+   "shift for strength one": 11.347228138275929,
+   "shift": {
+    "quark, left": 1.06104492619164,
+    "up quark, right": 0.9251654297678448,
+    "down quark, right": 0.8588633143534642,
+    "electron, left": 0.4010879580813176,
+    "electron, right": 0.19890634624314169
+   },
+   "most for the full loss": 0.06746329554989089,
+   "most for a light half": 0.09000000000000001,
+   "change over the joint, for strength one": 39.858462087814054,
+   "loss given up, nepers": {
+    "electron": 1.4090095223685783,
+    "up quark": 3.0001605689138584,
+    "down quark": 2.9437999601020444
+   }
+  },
+  ".25": {
+   "waves a side": 10.010418042952592,
+   "R": 3.574767002871164,
+   "jitter through a ring, open lanes": 0.42702872238532524,
+   "a lane for each depth": 4.251487626220509,
+   "shift for strength one": 9.047545084341168,
+   "shift": {
+    "quark, left": 0.8460085308277665,
+    "up quark, right": 0.7376670173805316,
+    "down quark, right": 0.6848020030273486,
+    "electron, left": 0.3198015708599671,
+    "electron, right": 0.15859504305954916
+   },
+   "most for the full loss": 0.18598049705413994,
+   "most for a light half": 0.22499999999999998,
+   "change over the joint, for strength one": 27.7552168264508,
+   "loss given up, nepers": {
+    "electron": 1.080070704427035,
+    "up quark": 2.4622597102893486,
+    "down quark": 2.411280238642915
+   }
+  },
+  ".5": {
+   "waves a side": 12.461682358863097,
+   "R": 2.778366337895414,
+   "jitter through a ring, open lanes": 0.35194055608054586,
+   "a lane for each depth": 4.285454373687036,
+   "shift for strength one": 7.43662479006428,
+   "shift": {
+    "quark, left": 0.6953762544768535,
+    "up quark, right": 0.6063250060791828,
+    "down quark, right": 0.5628726361157108,
+    "electron, left": 0.2628607282515587,
+    "electron, right": 0.13035710989041605
+   },
+   "most for the full loss": 0.3970390292145846,
+   "most for a light half": 0.45,
+   "change over the joint, for strength one": 20.05701467113317,
+   "loss given up, nepers": {
+    "electron": 0.8371545131875042,
+    "up quark": 2.0252112095371477,
+    "down quark": 1.9797212709475427
+   }
+  },
+  ".75": {
+   "waves a side": 14.753804695163673,
+   "R": 2.3727643198267985,
+   "jitter through a ring, open lanes": 0.3123261345820308,
+   "a lane for each depth": 4.371537949701945,
+   "shift for strength one": 6.605136663187993,
+   "shift": {
+    "quark, left": 0.6176263187692314,
+    "up quark, right": 0.5385318797866467,
+    "down quark, right": 0.4999379141032366,
+    "electron, left": 0.23347030171622504,
+    "electron, right": 0.11578189705023034
+   },
+   "most for the full loss": 0.6165596155484896,
+   "most for a light half": 0.675,
+   "change over the joint, for strength one": 17.635725534446113,
+   "loss given up, nepers": {
+    "electron": 0.7538706138961209,
+    "up quark": 1.8653353070904033,
+    "down quark": 1.8221473334694753
+   }
+  },
+  "1": {
+   "waves a side": 17.252872630991476,
+   "R": 2.0991729596074884,
+   "jitter through a ring, open lanes": 0.2879009159986852,
+   "a lane for each depth": 4.5280952946115685,
+   "shift for strength one": 6.087420468846712,
+   "shift": {
+    "quark, left": 0.5692162458845486,
+    "up quark, right": 0.4963212958802674,
+    "down quark, right": 0.46075235784685437,
+    "electron, left": 0.21517070213793327,
+    "electron, right": 0.10670681410023912
+   },
+   "most for the full loss": 0.8414935716207478,
+   "most for a light half": 0.9,
+   "change over the joint, for strength one": 15.792074203608983,
+   "loss given up, nepers": {
+    "electron": 0.6879035268082174,
+    "up quark": 1.7344019631550722,
+    "down quark": 1.6932288703312985
+   }
+  },
+  "2": {
+   "waves a side": 32.792901726121656,
+   "R": 1.4818846250569817,
+   "jitter through a ring, open lanes": 0.2599646813423767,
+   "a lane for each depth": 6.121326107502473,
+   "shift for strength one": 5.382582630502901,
+   "shift": {
+    "quark, left": 0.5033089949639538,
+    "up quark, right": 0.4388542569098966,
+    "down quark, right": 0.40740370260304837,
+    "electron, left": 0.1902569552814501,
+    "electron, right": 0.09435166292054468
+   },
+   "most for the full loss": 1.7657455002078397,
+   "most for a light half": 1.8,
+   "change over the joint, for strength one": 13.369155459603306,
+   "loss given up, nepers": {
+    "electron": 0.597543640914083,
+    "up quark": 1.54815133371517,
+    "down quark": 1.5100590537707914
+   }
+  },
+  "1, most of the step through the ports": {
+   "waves a side": 13.563156804665788,
+   "R": 2.556209937975399,
+   "jitter through a ring, open lanes": 0.28658048295888466,
+   "a lane for each depth": 3.768871525427507,
+   "shift for strength one": 6.33320254846552,
+   "shift": {
+    "quark, left": 0.5921985835400941,
+    "up quark, right": 0.5163604702538531,
+    "down quark, right": 0.47935542186722485,
+    "electron, left": 0.22385830683275396,
+    "electron, right": 0.11101514515988466
+   },
+   "most for the full loss": 0.8092512395641976,
+   "most for a light half": 0.9,
+   "change over the joint, for strength one": -15.992428145542188,
+   "loss given up, nepers": {
+    "electron": -1.1620208139013015,
+    "up quark": null,
+    "down quark": null
+   }
+  }
+ },
+ "from here on": {
+  "light's line holds, by the mark": {
+   "step": 0.13671935336762092,
+   "waves a side": 8.64691616503059
+  },
+  "every half has its full loss with one trim for all": {
+   "step": 0.3914082682961353,
+   "waves a side": 11.533831256153483
+  },
+  "the electron's halves have their full loss untrimmed": {
+   "step": 0.37156089101833956,
+   "waves a side": 11.34572021065438
+  },
+  "every half has its full loss untrimmed": {
+   "step": 0.7509828092196845,
+   "waves a side": 14.764317578138549
+  },
+  "every half is light untrimmed": {
+   "step": 0.7008579365288767,
+   "waves a side": 14.343276045034846
+  }
+ }
+}

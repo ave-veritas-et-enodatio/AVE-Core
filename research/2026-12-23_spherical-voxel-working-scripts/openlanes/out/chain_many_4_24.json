@@ -1,0 +1,12 @@
+{
+ "rule": {
+  "cost for each contact": 0.04249413350090434,
+  "the lines' own share": 0.01101186150767479,
+  "waves alone": 0.04392052305789416,
+  "lines alone": 6.324555320336753
+ },
+ "states with room": 1999,
+ "cost for each contact": 0.04728265538327984,
+ "the lines' own share": 0.013881265757311563,
+ "seconds": 2.0
+}

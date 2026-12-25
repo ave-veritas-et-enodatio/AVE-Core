@@ -1,0 +1,13 @@
+{
+ "4 voxels, 2 kinds, store 0.3": {
+  "largest difference": 3.1086244689504383e-15
+ },
+ "4 voxels, 4 kinds, store 0.3": {
+  "largest difference": 4.796163466380676e-14
+ },
+ "6 voxels, 2 kinds, store 0.1": {
+  "largest difference": 1.5987211554602254e-14
+ },
+ "with room for any number of lines, less the free levels' sum": -8.881784197001252e-15,
+ "seconds": 0.6
+}

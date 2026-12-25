@@ -1,0 +1,98 @@
+{
+ "least loss for each place": {
+  "least": 0.4166607614852094,
+  "a tenth of the wave numbers under": 1.2596622720476005,
+  "middle": 1.5932469221637964
+ },
+ "N = 3": {
+  "joint without light": 4.0045546500825264e-17,
+  "waves of light": 0.8499940210298996,
+  "still push": 1.0137510075827938,
+  "blur": 1.435537043166106,
+  "together": 3.2992820717787996,
+  "standing still, with the blur": 2.9981131988873235,
+  "crooked part": 5.684682615768113e-17
+ },
+ "N = 4": {
+  "joint without light": 0.17156940202102533,
+  "waves of light": 0.31956020968691556,
+  "still push": 0.19405391937899988,
+  "blur": 0.09466631457507023,
+  "together": 0.6082804436409857,
+  "standing still, with the blur": 0.6926946181140528,
+  "crooked part": 1.2331613045577236e-16
+ },
+ "N = 5": {
+  "joint without light": 1.2952994296759023e-17,
+  "waves of light": -0.5626358631458892,
+  "still push": -0.6644162598884773,
+  "blur": -0.9401276102106954,
+  "together": -2.167179733245062,
+  "standing still, with the blur": -1.9755297261073252,
+  "crooked part": 5.671004186665935e-17
+ },
+ "N = 6": {
+  "joint without light": 0.07720894405952516,
+  "waves of light": 0.18951742229614157,
+  "still push": 0.10219544374447516,
+  "blur": 0.06784880460899419,
+  "together": 0.3595616706496109,
+  "standing still, with the blur": 0.42256658702353606,
+  "crooked part": 9.238971868116849e-17
+ },
+ "N = 7": {
+  "joint without light": 6.8481195430615675e-18,
+  "waves of light": 0.33378648328710203,
+  "still push": 0.3921673612178351,
+  "blur": 0.5546812290557948,
+  "together": 1.280635073560732,
+  "standing still, with the blur": 1.1693150610819316,
+  "crooked part": 6.845399848901306e-17
+ },
+ "N = 8": {
+  "joint without light": 0.036119874291237655,
+  "waves of light": 0.11162887574287626,
+  "still push": 0.05517589978487146,
+  "blur": 0.0447552973289314,
+  "together": 0.21156007285667913,
+  "standing still, with the blur": 0.2533234447571951,
+  "crooked part": 3.3488891632072194e-17
+ },
+ "N = 9": {
+  "joint without light": 4.909585734058821e-18,
+  "waves of light": -0.2220595263329737,
+  "still push": -0.26009781354198325,
+  "blur": -0.3677924995845398,
+  "together": -0.8499498394594968,
+  "standing still, with the blur": -0.7768503552383572,
+  "crooked part": 1.3103831013698144e-17
+ },
+ "N = 10": {
+  "joint without light": 0.017113192558232265,
+  "waves of light": 0.0642881386131317,
+  "still push": 0.02978866701741472,
+  "blur": 0.02769867803126321,
+  "together": 0.12177548366180965,
+  "standing still, with the blur": 0.1476317210978403,
+  "crooked part": 5.724778326258151e-17
+ },
+ "N = 11": {
+  "joint without light": 2.208057865809097e-18,
+  "waves of light": -2.11215195466613e-15,
+  "still push": -3.0135445560435597e-15,
+  "blur": -4.370371245362508e-15,
+  "together": -9.496067756072197e-15,
+  "standing still, with the blur": -8.17701161491717e-15,
+  "crooked part": 2.960347021392931e-17
+ },
+ "N = 12": {
+  "joint without light": 0.00814000253612563,
+  "waves of light": 0.03612222748658966,
+  "still push": 0.015941473960116467,
+  "blur": 0.0163364898880817,
+  "together": 0.06840019133478782,
+  "standing still, with the blur": 0.0836479951815958,
+  "crooked part": 3.0998126942917765e-17
+ },
+ "seconds": 3.9
+}

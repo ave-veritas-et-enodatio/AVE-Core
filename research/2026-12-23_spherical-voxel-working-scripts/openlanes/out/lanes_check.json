@@ -1,0 +1,25 @@
+{
+ "steady answer to angles that are no field, over the largest entry": 5.304443696547579e-15,
+ "gain at each contact": [
+  -1.1700470270442385,
+  -1.1699600840115305,
+  -1.1699600840115294,
+  -1.1699600840115296
+ ],
+ "light's speed at the smallest q of a grid of 16": [
+  0.0,
+  1.6186492436272409e-06,
+  1.6102684754305086,
+  1.6102693365000647
+ ],
+ "a plain net at strength one: square of the angle through a ring; its two speeds": [
+  10.72082064962332,
+  [
+   2.309349757076708,
+   2.309349757076708,
+   3.2582485104521704e-17,
+   3.2582485104521704e-17
+  ]
+ ],
+ "seconds": 0.8
+}
