@@ -1,0 +1,21 @@
+{
+ "string's energy for each contact length, in t, one spin state, by cells across": {
+  "28": 0.05842315120212145,
+  "24": 0.057449451153262936,
+  "20": 0.05570033127519273,
+  "16": 0.05350228498537107
+ },
+ "the same for strings far apart": 0.06533642298540704,
+ "hop strength, in hbar c/d": 0.4332446665124678,
+ "G mu/c^2 by contact length in m": {
+  "5e-28": 5.915593580989889e-17,
+  "1e-28": 1.4788983952474727e-15,
+  "1e-29": 1.4788983952474727e-13,
+  "1e-30": 1.4788983952474725e-11,
+  "1e-31": 1.4788983952474723e-09,
+  "1e-32": 1.4788983952474727e-07
+ },
+ "in units of (Planck length/contact length)^2": 0.056613313574860415,
+ "contact length in m at which it is 1e-10": 3.8456448032124246e-31,
+ "at which it is 1e-17": 1.2160996650141274e-27
+}

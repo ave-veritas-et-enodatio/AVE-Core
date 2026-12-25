@@ -1,0 +1,92 @@
+{
+ "3 in a plane": {
+  "turns that a port allows": [
+   0.0,
+   180.0
+  ],
+  "ways to choose": 8,
+  "ways that make every swap one full turn": 0,
+  "these": [],
+  "steps of the search": 14
+ },
+ "4": {
+  "turns that a port allows": [
+   0.0,
+   120.0,
+   240.0
+  ],
+  "ways to choose": 81,
+  "ways that make every swap one full turn": 2,
+  "these": [
+   [
+    240.0,
+    240.0,
+    240.0,
+    240.0
+   ],
+   [
+    120.0,
+    120.0,
+    120.0,
+    120.0
+   ]
+  ],
+  "steps of the search": 45
+ },
+ "6": {
+  "turns that a port allows": [
+   0.0,
+   90.0,
+   180.0,
+   270.0
+  ],
+  "ways to choose": 4096,
+  "ways that make every swap one full turn": 0,
+  "these": [],
+  "steps of the search": 100
+ },
+ "8": {
+  "turns that a port allows": [
+   0.0,
+   120.0,
+   240.0
+  ],
+  "ways to choose": 6561,
+  "ways that make every swap one full turn": 0,
+  "these": [],
+  "steps of the search": 51
+ },
+ "12, icosahedron": {
+  "turns that a port allows": [
+   0.0,
+   72.0,
+   144.0,
+   216.0,
+   288.0
+  ],
+  "ways to choose": 244140625,
+  "ways that make every swap one full turn": 0,
+  "these": [],
+  "steps of the search": 155
+ },
+ "12, as in close packing": {
+  "turns that a port allows": [
+   0.0,
+   180.0
+  ],
+  "ways to choose": 4096,
+  "ways that make every swap one full turn": 0,
+  "these": [],
+  "steps of the search": 14
+ },
+ "4 in a plane (added)": {
+  "turns that a port allows": [
+   0.0,
+   180.0
+  ],
+  "ways to choose": 16,
+  "ways that make every swap one full turn": 0,
+  "these": [],
+  "steps of the search": 18
+ }
+}

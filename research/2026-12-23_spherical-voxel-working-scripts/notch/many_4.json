@@ -1,0 +1,48 @@
+{
+ "2": {
+  "notch": -5.656854249492398,
+  "plain": -7.999999999999998,
+  "screw thread": -6.418884254489443,
+  "excluding, plus": -5.65685424949238,
+  "excluding, minus": -4.47213595499958
+ },
+ "3": {
+  "notch": -7.582575694955836,
+  "plain": -12.000000000000016,
+  "screw thread": -9.264464328829593,
+  "excluding, plus": -4.000000000000002,
+  "excluding, minus": -3.23606797749979
+ },
+ "4": {
+  "notch": -11.313708498984742,
+  "plain": -15.99999999999999,
+  "screw thread": -12.23809818930602,
+  "excluding, plus": -8.881784197001252e-16,
+  "excluding, minus": -1.3322676295501878e-15
+ },
+ "screw thread, charges with half a unit of their own, at most two on a voxel: 0": {
+  "lowest": 0.0,
+  "largest difference from excluding, plus": 0.0,
+  "minus": 0.0
+ },
+ "screw thread, charges with half a unit of their own, at most two on a voxel: 1": {
+  "lowest": -3.0944231665310613,
+  "largest difference from excluding, plus": 0.6600414244752737,
+  "minus": 6.661338147750939e-15
+ },
+ "screw thread, charges with half a unit of their own, at most two on a voxel: 2": {
+  "lowest": -5.894514098935394,
+  "largest difference from excluding, plus": 1.355948197357817,
+  "minus": 1.0836190511636579
+ },
+ "screw thread, charges with half a unit of their own, at most two on a voxel: 3": {
+  "lowest": -7.240874514285698,
+  "largest difference from excluding, plus": 1.2354878585317932,
+  "minus": 1.555539639949739
+ },
+ "screw thread, charges with half a unit of their own, at most two on a voxel: 4": {
+  "lowest": -8.86514605000745,
+  "largest difference from excluding, plus": 1.514777336896369,
+  "minus": 1.7492164177231633
+ }
+}

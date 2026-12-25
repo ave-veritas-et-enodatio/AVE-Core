@@ -1,0 +1,56 @@
+{
+ "0": {
+  "levels": 16,
+  "lowest": 0.0,
+  "largest difference, signs that multiply to plus": 0.0,
+  "to minus": 0.0
+ },
+ "1": {
+  "levels": 128,
+  "lowest": -3.0944231665310613,
+  "largest difference, signs that multiply to plus": 0.6600414244752737,
+  "to minus": 6.661338147750939e-15
+ },
+ "2": {
+  "levels": 448,
+  "lowest": -7.25046229629321,
+  "largest difference, signs that multiply to plus": 1.7319479184152442e-14,
+  "to minus": 1.480552413181649
+ },
+ "3": {
+  "levels": 896,
+  "lowest": -7.402097705312207,
+  "largest difference, signs that multiply to plus": 1.1641079187215624,
+  "to minus": 3.197442310920451e-14
+ },
+ "4": {
+  "levels": 1120,
+  "lowest": -10.25370211289261,
+  "largest difference, signs that multiply to plus": 3.4638958368304884e-14,
+  "to minus": 1.6383530353303684
+ },
+ "5": {
+  "levels": 896,
+  "lowest": -7.40209770531221,
+  "largest difference, signs that multiply to plus": 1.1641079187215668,
+  "to minus": 4.085620730620576e-14
+ },
+ "6": {
+  "levels": 448,
+  "lowest": -7.250462296293197,
+  "largest difference, signs that multiply to plus": 2.1316282072803006e-14,
+  "to minus": 1.48055241318165
+ },
+ "7": {
+  "levels": 128,
+  "lowest": -3.0944231665310595,
+  "largest difference, signs that multiply to plus": 0.6600414244752728,
+  "to minus": 4.440892098500626e-15
+ },
+ "8": {
+  "levels": 16,
+  "lowest": 0.0,
+  "largest difference, signs that multiply to plus": 2.6645352591003757e-15,
+  "to minus": 4.884981308350689e-15
+ }
+}

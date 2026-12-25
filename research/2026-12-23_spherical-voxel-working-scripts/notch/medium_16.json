@@ -1,0 +1,123 @@
+{
+ "cost at which an end costs just nothing": -0.8038475772933467,
+ "cost +0.5": {
+  "half turns through squares that face x, y, z: energy above rest for each grain": {
+   "(0, 0, 0)": {
+    "energy for each grain": -47.466802890380066,
+    "level nearest nought": 0.6150018061201767,
+    "share of levels below nought": 0.5,
+    "above": 0.0
+   },
+   "(0, 0, 1)": {
+    "energy for each grain": -47.438092724908245,
+    "level nearest nought": 1.3845483488384223,
+    "share of levels below nought": 0.5,
+    "above": 0.02871016547182137
+   },
+   "(0, 1, 0)": {
+    "energy for each grain": -47.438092724908245,
+    "level nearest nought": 1.3845483488384227,
+    "share of levels below nought": 0.5,
+    "above": 0.02871016547182137
+   },
+   "(0, 1, 1)": {
+    "energy for each grain": -47.418785767697955,
+    "level nearest nought": 1.6561993402180895,
+    "share of levels below nought": 0.5,
+    "above": 0.048017122682111335
+   },
+   "(1, 0, 0)": {
+    "energy for each grain": -47.438092724908245,
+    "level nearest nought": 1.3845483488384203,
+    "share of levels below nought": 0.5,
+    "above": 0.02871016547182137
+   },
+   "(1, 0, 1)": {
+    "energy for each grain": -47.418785767697955,
+    "level nearest nought": 1.6561993402180957,
+    "share of levels below nought": 0.5,
+    "above": 0.048017122682111335
+   },
+   "(1, 1, 0)": {
+    "energy for each grain": -47.418785767697955,
+    "level nearest nought": 1.6561993402180932,
+    "share of levels below nought": 0.5,
+    "above": 0.048017122682111335
+   },
+   "(1, 1, 1)": {
+    "energy for each grain": -47.39829839496878,
+    "level nearest nought": 2.4783921760482595,
+    "share of levels below nought": 0.5,
+    "above": 0.06850449541128256
+   }
+  },
+  "one contact flipped": {
+   "6": 0.11693591440291162,
+   "16": 0.1243456704195419
+  },
+  "the same, closed block of 6^3 grains": {
+   "with half of all levels filled": 0.11693591440780438,
+   "with all levels below nought filled": 0.11693591440780438
+  }
+ },
+ "cost -0.5": {
+  "half turns through squares that face x, y, z: energy above rest for each grain": {
+   "(0, 0, 0)": {
+    "energy for each grain": -43.62475684323746,
+    "level nearest nought": 0.49388247255859635,
+    "share of levels below nought": 0.5,
+    "above": 0.0
+   },
+   "(0, 0, 1)": {
+    "energy for each grain": -43.558064857936046,
+    "level nearest nought": 0.5020320396864203,
+    "share of levels below nought": 0.5,
+    "above": 0.06669198530141784
+   },
+   "(0, 1, 0)": {
+    "energy for each grain": -43.558064857936046,
+    "level nearest nought": 0.5020320396864207,
+    "share of levels below nought": 0.5,
+    "above": 0.06669198530141784
+   },
+   "(0, 1, 1)": {
+    "energy for each grain": -43.52429693536807,
+    "level nearest nought": 0.7326749369233638,
+    "share of levels below nought": 0.5,
+    "above": 0.10045990786939285
+   },
+   "(1, 0, 0)": {
+    "energy for each grain": -43.558064857936046,
+    "level nearest nought": 0.5020320396864214,
+    "share of levels below nought": 0.5,
+    "above": 0.06669198530141784
+   },
+   "(1, 0, 1)": {
+    "energy for each grain": -43.52429693536807,
+    "level nearest nought": 0.7326749369233668,
+    "share of levels below nought": 0.5,
+    "above": 0.10045990786939285
+   },
+   "(1, 1, 0)": {
+    "energy for each grain": -43.52429693536807,
+    "level nearest nought": 0.7326749369233643,
+    "share of levels below nought": 0.5,
+    "above": 0.10045990786939285
+   },
+   "(1, 1, 1)": {
+    "energy for each grain": -43.487422851726095,
+    "level nearest nought": 1.5063880164936798,
+    "share of levels below nought": 0.5,
+    "above": 0.13733399151136894
+   }
+  },
+  "one contact flipped": {
+   "6": 0.2987540632763033,
+   "16": 0.29784938397533395
+  },
+  "the same, closed block of 6^3 grains": {
+   "with half of all levels filled": 0.29875406327846576,
+   "with all levels below nought filled": 0.29875406327846576
+  }
+ }
+}

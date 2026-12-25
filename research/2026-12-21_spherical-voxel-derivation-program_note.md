@@ -1788,3 +1788,7 @@ Eight lines fixed; six hold, two fail. In the picture of four strands an electro
 **2026-12-25, 04:05Z, can a bend still turn the electron's halves into each other: test note.**
 `research/2026-12-25_can-a-bend-of-the-boundary-still-turn-the-electrons-left-half-into-its-right-half-if-the-weak-force-grips-only-the-left-one-the-bend-alone-a-coat-alone-both-together-and-two-depths-of-a-coat-definitions-and-tests_prereg.md`.
 Nine lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant.
+
+**2026-12-25, 04:24Z, voxels that turn one notch each time a charge crosses a contact: result.**
+`research/2026-12-25_a-voxel-with-four-fixed-ports-and-half-a-unit-of-turning-that-turns-one-notch-each-time-a-charge-crosses-makes-charges-exclude-each-other-with-no-rule-about-order-put-in_result.md`.
+Seven of nine lines hold; one fails in its first figure, one on how loosely voxels have to sit. With half a unit of turning on every voxel, charges have the levels of charges that exclude each other, and no rule about order is put in. Not supplied: why a crossing turns a voxel, why a voxel has half a unit, the electron's own half unit, and one medium for this and for the one light electron.

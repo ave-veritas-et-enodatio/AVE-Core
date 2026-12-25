@@ -1,0 +1,32 @@
+{
+ "0": {
+  "levels": 0
+ },
+ "1": {
+  "levels": 224,
+  "lowest": -1.1815307876221477,
+  "largest difference": 7.549516567451064e-15,
+  "states of charges and lines": 7
+ },
+ "2": {
+  "levels": 640,
+  "lowest": -2.7274857835241377,
+  "largest difference": 2.6645352591003757e-14,
+  "states of charges and lines": 20
+ },
+ "3": {
+  "levels": 704,
+  "lowest": -2.8190263317170476,
+  "largest difference": 2.1760371282653068e-14,
+  "states of charges and lines": 22
+ },
+ "4": {
+  "levels": 288,
+  "lowest": -1.398635398265817,
+  "largest difference": 7.438494264988549e-15,
+  "states of charges and lines": 9
+ },
+ "5": {
+  "levels": 0
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "energy for each voxel, rest": {
+  "16": -0.899662751373616,
+  "24": -0.8995847606379186
+ },
+ "energy for each voxel, half a turn through every six-ring": {
+  "8": -0.8491276965683937,
+  "12": -0.8490402279061029
+ },
+ "different rings in the block solved": 32,
+ "one contact flipped, endless net, by grid of wave numbers": {
+  "32": 0.19808693604045477,
+  "64": 0.1974525598471212,
+  "96": 0.19734919299752116
+ },
+ "the same with more rates": 0.1974525598467512,
+ "one contact flipped, by the sum on a grid of 6^3 and by all levels of a block of 6^3 cells with the same wave numbers": [
+  0.21801145115068712,
+  0.21801145115142617
+ ],
+ "one contact flipped, closed block of L^3 cells": {
+  "6": -0.0104353684500893,
+  "8": 0.06276270309808751,
+  "10": 0.1026636451917966
+ },
+ "added: other shares of filled levels, energy for each voxel with half a turn through every six-ring, less that at rest": {
+  "0.05": 0.0298884290579835,
+  "0.1": 0.030122815339843845,
+  "0.2": -0.019329759719390438,
+  "0.3": -0.032505205223198774,
+  "0.4": 0.02180731025411209,
+  "0.5": 0.05054121837064718
+ },
+ "1024 voxels, energy for each voxel": {
+  "rest": -0.8963203873560133,
+  "random signs, lowest of 100": -0.8731525055654218,
+  "highest": -0.8698712144748938
+ },
+ "top speed of a charge, in t d/hbar": 2.3081645944999125
+}

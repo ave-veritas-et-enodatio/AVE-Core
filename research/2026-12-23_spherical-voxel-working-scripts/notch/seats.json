@@ -1,0 +1,122 @@
+{
+ "one voxel turns the other way": {
+  "1": {
+   "levels": 64,
+   "largest difference, signs that multiply to plus": 3.9968028886505635e-15,
+   "to minus": 1.2360679774997887
+  },
+  "2": {
+   "levels": 96,
+   "largest difference, signs that multiply to plus": 1.9999999999999993,
+   "to minus": 6.217248937900877e-15
+  },
+  "3": {
+   "levels": 64,
+   "largest difference, signs that multiply to plus": 4.884981308350689e-15,
+   "to minus": 1.2360679774997887
+  }
+ },
+ "two turn the other way": {
+  "1": {
+   "levels": 64,
+   "largest difference, signs that multiply to plus": 1.2360679774997916,
+   "to minus": 4.884981308350689e-15
+  },
+  "2": {
+   "levels": 96,
+   "largest difference, signs that multiply to plus": 6.661338147750939e-15,
+   "to minus": 1.9999999999999982
+  },
+  "3": {
+   "levels": 64,
+   "largest difference, signs that multiply to plus": 1.2360679774997894,
+   "to minus": 4.884981308350689e-15
+  }
+ },
+ "3/2 units on each seat": {
+  "1": {
+   "levels": 1024,
+   "largest difference, signs that multiply to plus": 1.236067977499791,
+   "to minus": 2.731148640577885e-14
+  },
+  "2": {
+   "levels": 1536,
+   "largest difference, signs that multiply to plus": 3.1530333899354446e-14,
+   "to minus": 1.9999999999999947
+  },
+  "3": {
+   "levels": 1024,
+   "largest difference, signs that multiply to plus": 1.2360679774997891,
+   "to minus": 2.90878432451791e-14
+  }
+ },
+ "control: 110 degrees": {
+  "1": {
+   "levels": 64,
+   "largest difference, signs that multiply to plus": 1.3533063610874312,
+   "to minus": 0.3662488995771228
+  },
+  "2": {
+   "levels": 96,
+   "largest difference, signs that multiply to plus": 0.6410236494752622,
+   "to minus": 1.9999999999999976
+  },
+  "3": {
+   "levels": 64,
+   "largest difference, signs that multiply to plus": 1.3533063610874323,
+   "to minus": 0.3662488995771245
+  }
+ },
+ "twelve ways to sit, a full turn of a voxel counts minus": {
+  "2 voxels, 1 charges": {
+   "lowest": -4.000000000000001,
+   "excluding, plus": -4.0,
+   "excluding, minus": -2.0,
+   "plain": -4.0
+  },
+  "4 voxels, 1 charges": {
+   "lowest": -3.2360679774997916,
+   "excluding, plus": -4.0,
+   "excluding, minus": -3.23606797749979,
+   "plain": -4.000000000000001
+  },
+  "4 voxels, 2 charges": {
+   "lowest": -5.656854249492389,
+   "excluding, plus": -5.65685424949238,
+   "excluding, minus": -4.47213595499958,
+   "plain": -5.6568542494923815
+  },
+  "4 voxels, 3 charges": {
+   "lowest": -3.236067977499794,
+   "excluding, plus": -4.000000000000002,
+   "excluding, minus": -3.23606797749979,
+   "plain": -4.000000000000001
+  }
+ },
+ "twelve ways to sit, a full turn of a voxel counts plus": {
+  "2 voxels, 1 charges": {
+   "lowest": -4.000000000000002,
+   "excluding, plus": -4.0,
+   "excluding, minus": -2.0,
+   "plain": -4.0
+  },
+  "4 voxels, 1 charges": {
+   "lowest": -4.000000000000003,
+   "excluding, plus": -4.0,
+   "excluding, minus": -3.23606797749979,
+   "plain": -4.000000000000001
+  },
+  "4 voxels, 2 charges": {
+   "lowest": -5.656854249492382,
+   "excluding, plus": -5.65685424949238,
+   "excluding, minus": -4.47213595499958,
+   "plain": -5.6568542494923815
+  },
+  "4 voxels, 3 charges": {
+   "lowest": -4.000000000000003,
+   "excluding, plus": -4.000000000000002,
+   "excluding, minus": -3.23606797749979,
+   "plain": -4.000000000000001
+  }
+ }
+}

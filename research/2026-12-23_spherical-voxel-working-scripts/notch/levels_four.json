@@ -1,0 +1,32 @@
+{
+ "0": {
+  "levels": 16,
+  "lowest": 0.0,
+  "largest difference, signs that multiply to plus": 0.0,
+  "to minus": 0.0
+ },
+ "1": {
+  "levels": 64,
+  "lowest": -3.2360679774997956,
+  "largest difference, signs that multiply to plus": 1.2360679774997898,
+  "to minus": 5.773159728050814e-15
+ },
+ "2": {
+  "levels": 96,
+  "lowest": -5.656854249492379,
+  "largest difference, signs that multiply to plus": 6.217248937900877e-15,
+  "to minus": 1.9999999999999984
+ },
+ "3": {
+  "levels": 64,
+  "lowest": -3.236067977499791,
+  "largest difference, signs that multiply to plus": 1.2360679774997898,
+  "to minus": 4.884981308350689e-15
+ },
+ "4": {
+  "levels": 16,
+  "lowest": 0.0,
+  "largest difference, signs that multiply to plus": 8.881784197001252e-16,
+  "to minus": 1.3322676295501878e-15
+ }
+}

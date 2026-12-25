@@ -1,0 +1,83 @@
+{
+ "0": {
+  "notch, half a unit": 0.0,
+  "how often": "256 or more",
+  "plain": 0.0,
+  "notch, a whole unit": 0.0,
+  "excluding, signs that multiply to plus": 0.0,
+  "to minus": 0.0,
+  "miss": 0.0
+ },
+ "1": {
+  "notch, half a unit": -3.6457513110645947,
+  "how often": "14 or more",
+  "plain": -4.0,
+  "notch, a whole unit": -3.999999999999995,
+  "excluding, signs that multiply to plus": -3.9999999999999996,
+  "to minus": -3.6457513110645925,
+  "miss": 2.5309162191375615e-09
+ },
+ "2": {
+  "notch, half a unit": -5.656854249492385,
+  "how often": 9,
+  "plain": -6.928203230275506,
+  "notch, a whole unit": -6.92820323027551,
+  "excluding, signs that multiply to plus": -5.6568542494923815,
+  "to minus": -5.351915587226192,
+  "miss": 3.854895401080825e-12
+ },
+ "3": {
+  "notch, half a unit": -6.732050807568887,
+  "how often": "14 or more",
+  "plain": -8.74456264653803,
+  "notch, a whole unit": -8.744562646538023,
+  "excluding, signs that multiply to plus": -6.828427124746192,
+  "to minus": -6.732050807568879,
+  "miss": 4.788149644636958e-10
+ },
+ "4": {
+  "notch, half a unit": -8.000000000000016,
+  "how often": 6,
+  "plain": -9.380831519646861,
+  "notch, a whole unit": -9.380831519646863,
+  "excluding, signs that multiply to plus": -8.0,
+  "to minus": -7.464101615137757,
+  "miss": 2.3870229048157246e-13
+ },
+ "5": {
+  "notch, half a unit": -6.732050807568886,
+  "how often": "14 or more",
+  "plain": -8.744562646538029,
+  "notch, a whole unit": -8.744562646538032,
+  "excluding, signs that multiply to plus": -6.8284271247461925,
+  "to minus": -6.73205080756888,
+  "miss": 1.9152466179253782e-10
+ },
+ "6": {
+  "notch, half a unit": -5.656854249492385,
+  "how often": 9,
+  "plain": -6.928203230275508,
+  "notch, a whole unit": -6.928203230275507,
+  "excluding, signs that multiply to plus": -5.6568542494923815,
+  "to minus": -5.351915587226193,
+  "miss": 5.803773001644841e-12
+ },
+ "7": {
+  "notch, half a unit": -3.645751311064597,
+  "how often": "14 or more",
+  "plain": -4.0,
+  "notch, a whole unit": -4.000000000000003,
+  "excluding, signs that multiply to plus": -3.9999999999999996,
+  "to minus": -3.6457513110645925,
+  "miss": 7.182031709018501e-09
+ },
+ "8": {
+  "notch, half a unit": 0.0,
+  "how often": "256 or more",
+  "plain": 0.0,
+  "notch, a whole unit": 0.0,
+  "excluding, signs that multiply to plus": -4.440892098500626e-15,
+  "to minus": -4.884981308350689e-15,
+  "miss": 0.0
+ }
+}

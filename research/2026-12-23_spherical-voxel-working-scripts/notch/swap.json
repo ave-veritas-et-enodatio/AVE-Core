@@ -1,0 +1,194 @@
+{
+ "120 degrees, 0 units": {
+  "ways": 96,
+  "farthest from plus": 0.0,
+  "farthest from minus": 2.0,
+  "nearest to plus": 0.0,
+  "nearest to minus": 2.0,
+  "neighbors, farthest from as before": 0.0
+ },
+ "120 degrees, 0.5 units": {
+  "ways": 96,
+  "farthest from plus": 2.000000000000001,
+  "farthest from minus": 1.1443916996305594e-15,
+  "nearest to plus": 2.0,
+  "nearest to minus": 6.479604369685061e-16,
+  "neighbors, farthest from as before": 2.7755575615628914e-16
+ },
+ "120 degrees, 1 units": {
+  "ways": 96,
+  "farthest from plus": 2.014668760953861e-15,
+  "farthest from minus": 2.000000000000001,
+  "nearest to plus": 1.7661250359649728e-15,
+  "nearest to minus": 2.000000000000001,
+  "neighbors, farthest from as before": 4.518416710814713e-16
+ },
+ "120 degrees, 1.5 units": {
+  "ways": 96,
+  "farthest from plus": 1.9999999999999998,
+  "farthest from minus": 4.256148128913756e-15,
+  "nearest to plus": 1.9999999999999993,
+  "nearest to minus": 3.835030314957217e-15,
+  "neighbors, farthest from as before": 8.94198413491151e-16
+ },
+ "120 degrees, 2 units": {
+  "ways": 96,
+  "farthest from plus": 2.5291255364924134e-15,
+  "farthest from minus": 2.0000000000000027,
+  "nearest to plus": 2.010822127015267e-15,
+  "nearest to minus": 2.0000000000000018,
+  "neighbors, farthest from as before": 8.894712255312673e-16
+ },
+ "120 degrees, 2.5 units": {
+  "ways": 96,
+  "farthest from plus": 2.0000000000000027,
+  "farthest from minus": 3.6963667443839765e-15,
+  "nearest to plus": 2.0000000000000018,
+  "nearest to minus": 3.425104218000542e-15,
+  "neighbors, farthest from as before": 8.903256791066278e-16
+ },
+ "60 degrees, 0 units": {
+  "ways": 96,
+  "farthest from plus": 0.0,
+  "farthest from minus": 2.0,
+  "nearest to plus": 0.0,
+  "nearest to minus": 2.0,
+  "neighbors, farthest from as before": 0.0
+ },
+ "60 degrees, 0.5 units": {
+  "ways": 96,
+  "farthest from plus": 0.9041893048691632,
+  "farthest from minus": 1.6563466499998452,
+  "nearest to plus": 0.7554102983100424,
+  "nearest to minus": 1.4888704623882805,
+  "neighbors, farthest from as before": 2.323573293914476e-16
+ },
+ "60 degrees, 1 units": {
+  "ways": 96,
+  "farthest from plus": 1.497650926085727,
+  "farthest from minus": 1.561042524005488,
+  "nearest to plus": 1.1412894375857334,
+  "nearest to minus": 1.119344925893981,
+  "neighbors, farthest from as before": 6.663312810644959e-16
+ },
+ "60 degrees, 1.5 units": {
+  "ways": 96,
+  "farthest from plus": 1.6844553822343653,
+  "farthest from minus": 1.1916263795359046,
+  "nearest to plus": 1.3795597316832608,
+  "nearest to minus": 0.8554200834209298,
+  "neighbors, farthest from as before": 1.1116099371267112e-15
+ },
+ "60 degrees, 2 units": {
+  "ways": 96,
+  "farthest from plus": 1.4791671151099592,
+  "farthest from minus": 1.1023984340252986,
+  "nearest to plus": 1.4446112363094936,
+  "nearest to minus": 0.9721530706136708,
+  "neighbors, farthest from as before": 8.895735812225294e-16
+ },
+ "60 degrees, 2.5 units": {
+  "ways": 96,
+  "farthest from plus": 1.2483715947274303,
+  "farthest from minus": 1.3840726702407427,
+  "nearest to plus": 1.1500513852659617,
+  "nearest to minus": 1.2514478225605201,
+  "neighbors, farthest from as before": 1.1244434216492267e-15
+ },
+ "90 degrees, 0 units": {
+  "ways": 96,
+  "farthest from plus": 0.0,
+  "farthest from minus": 2.0,
+  "nearest to plus": 0.0,
+  "nearest to minus": 2.0,
+  "neighbors, farthest from as before": 0.0
+ },
+ "90 degrees, 0.5 units": {
+  "ways": 96,
+  "farthest from plus": 1.6223960889764064,
+  "farthest from minus": 0.8403827363767131,
+  "nearest to plus": 1.5257950089091457,
+  "nearest to minus": 0.7554102983100427,
+  "neighbors, farthest from as before": 2.40572099128272e-16
+ },
+ "90 degrees, 1 units": {
+  "ways": 96,
+  "farthest from plus": 1.363433664740869,
+  "farthest from minus": 1.3384122131259484,
+  "nearest to plus": 1.141289437585735,
+  "nearest to minus": 1.1193449258939796,
+  "neighbors, farthest from as before": 6.6624860167187905e-16
+ },
+ "90 degrees, 1.5 units": {
+  "ways": 96,
+  "farthest from plus": 1.0036807259364886,
+  "farthest from minus": 1.5297071306977996,
+  "nearest to plus": 0.8554200834209286,
+  "nearest to minus": 1.3795597316832617,
+  "neighbors, farthest from as before": 8.881784197001252e-16
+ },
+ "90 degrees, 2 units": {
+  "ways": 96,
+  "farthest from plus": 1.4700559422400614,
+  "farthest from minus": 1.1023984340252984,
+  "nearest to plus": 1.3882421503731284,
+  "nearest to minus": 1.0062127590551777,
+  "neighbors, farthest from as before": 8.88510394574245e-16
+ },
+ "90 degrees, 2.5 units": {
+  "ways": 96,
+  "farthest from plus": 1.3840726702407422,
+  "farthest from minus": 1.317438529130652,
+  "nearest to plus": 1.2577088203187559,
+  "nearest to minus": 1.0801489298712965,
+  "neighbors, farthest from as before": 8.448156758745971e-16
+ },
+ "180 degrees, 0 units": {
+  "ways": 96,
+  "farthest from plus": 0.0,
+  "farthest from minus": 2.0,
+  "nearest to plus": 0.0,
+  "nearest to minus": 2.0,
+  "neighbors, farthest from as before": 0.0
+ },
+ "180 degrees, 0.5 units": {
+  "ways": 96,
+  "farthest from plus": 1.4814814814814818,
+  "farthest from minus": 1.2058385626740526,
+  "nearest to plus": 1.2216609261089364,
+  "nearest to minus": 0.936971158568409,
+  "neighbors, farthest from as before": 2.2314136406868523e-16
+ },
+ "180 degrees, 1 units": {
+  "ways": 96,
+  "farthest from plus": 1.7864275002578567,
+  "farthest from minus": 1.6488340192043909,
+  "nearest to plus": 1.7558299039780523,
+  "nearest to minus": 0.9528425232818793,
+  "neighbors, farthest from as before": 4.449488408478604e-16
+ },
+ "180 degrees, 1.5 units": {
+  "ways": 96,
+  "farthest from plus": 1.1661560705570408,
+  "farthest from minus": 1.5574144305911661,
+  "nearest to plus": 0.9575880420574933,
+  "nearest to minus": 1.3895864874021555,
+  "neighbors, farthest from as before": 1.1110033759434665e-15
+ },
+ "180 degrees, 2 units": {
+  "ways": 96,
+  "farthest from plus": 1.2289000134089225,
+  "farthest from minus": 1.545228432505657,
+  "nearest to plus": 1.009249003158526,
+  "nearest to minus": 1.356918265621207,
+  "neighbors, farthest from as before": 8.899114524108741e-16
+ },
+ "180 degrees, 2.5 units": {
+  "ways": 96,
+  "farthest from plus": 1.5610940453637043,
+  "farthest from minus": 1.0554530654413437,
+  "nearest to plus": 1.4035456644021607,
+  "nearest to minus": 0.9982331186370282,
+  "neighbors, farthest from as before": 8.537941695458976e-16
+ }
+}
