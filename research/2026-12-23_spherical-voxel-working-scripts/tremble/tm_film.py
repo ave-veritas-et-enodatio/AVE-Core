@@ -76,7 +76,8 @@ class Bent:
 def settle(film, share, tension=0., rounds=80):
     """The shape of least energy with the given share of space in voxels, for stiffness 1 and the given tension. The film passed in
     should be close to it. Each round first finds M and the push on the present shape, then moves the shape so that it has that M.
-    Returns the bent film and the push that holds it there."""
+    Only half of each step is taken: with whole steps the search runs away further than 0.08 off level. Returns the bent film and
+    the push that holds it there."""
     s = copy.copy(film)
     s.f = f = Surface(s.normals(), s.T, s.X(), None, None)
     M = np.full(f.n, 2 * f.H.sum() / f.A.sum())
@@ -90,9 +91,9 @@ def settle(film, share, tension=0., rounds=80):
         push = ((share - s.share) * s.V - f.mass @ a) / (f.mass @ b)
         u = a + push * b
         top = abs(u).max()
-        s.move((u * min(1, .1 * s.R / max(top, 1e-12)))[:, None] * f.D)
+        s.move((u / 2 * min(1, .1 * s.R / max(top, 1e-12)))[:, None] * f.D)
         change = abs(push * y - M).max()
-        M = push * y
+        M = (M + push * y) / 2
         s.f = f = Surface(s.normals(), s.T, s.X(), None, None)
         if top < 1e-9 * s.R and change * s.R < 1e-9:
             break

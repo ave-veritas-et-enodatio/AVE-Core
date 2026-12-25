@@ -1,0 +1,157 @@
+{
+ "Planck's length, m": 1.61625502392855e-35,
+ "voxel radius at 5e-28 m": 2.886751345948129e-28,
+ "electron's weight, in v/R": 4.981204828052764e-16,
+ "as a share": 2.8464027588872934e-16,
+ "rows": {
+  "10": {
+   "average bend left over, times S": 0.09444054340613083,
+   "electron's lost speed against light, times S": 0.09044660560261944,
+   "at 5.0e-28 m": {
+    "stillness": 189593776337539.62,
+    "swing of a neck, in R": 1.3051362163943978e-08,
+    "least weight of the boundary for each voxel, kg": 1.7750107640163935,
+    "over a black hole of the voxel's radius": 9.132421073604558,
+    "its energy density, over that of dark energy": 1.56404199342586e+108,
+    "electron slowed against light": 4.770547185135158e-16,
+    "over what is allowed": 1192.6367962837896,
+    "stillness over (R over Planck's length)^2": 0.5943265048551708
+   },
+   "at 3.5e-29 m": {
+    "stillness": 2708482519107709.5,
+    "swing of a neck, in R": 3.453065855643357e-09,
+    "least weight of the boundary for each voxel, kg": 362.2470946972232,
+    "over a black hole of the voxel's radius": 26625.134325377727,
+    "its energy density, over that of dark energy": 9.305896313594696e+113,
+    "electron slowed against light": 3.33938302959461e-17,
+    "over what is allowed": 83.48457573986525,
+    "stillness over (R over Planck's length)^2": 1732.7303348547264
+   },
+   "spacing at which the slowing is allowed, m": 4.192391192003977e-31,
+   "spacing at which the stillness is (R over Planck's length)^2, m": 4.203828955469022e-28
+  },
+  "20": {
+   "average bend left over, times S": 0.1747740178625275,
+   "electron's lost speed against light, times S": 0.23685286354606336,
+   "at 5.0e-28 m": {
+    "stillness": 350866956681340.9,
+    "swing of a neck, in R": 9.790220052201091e-09,
+    "least weight of the boundary for each voxel, kg": 3.284879054986894,
+    "over a black hole of the voxel's radius": 16.900685513661188,
+    "its energy density, over that of dark energy": 2.8944550024582877e+108,
+    "electron slowed against light": 6.750503546595707e-16,
+    "over what is allowed": 1687.6258866489268,
+    "stillness over (R over Planck's length)^2": 1.0998754076312105
+   },
+   "at 3.5e-29 m": {
+    "stillness": 5012385095447727.0,
+    "swing of a neck, in R": 2.590248753872188e-09,
+    "least weight of the boundary for each voxel, kg": 670.3834806095701,
+    "over a black hole of the voxel's radius": 49273.135608341654,
+    "its energy density, over that of dark energy": 1.722172310619556e+114,
+    "electron slowed against light": 4.725352482616994e-17,
+    "over what is allowed": 118.13381206542486,
+    "stillness over (R over Planck's length)^2": 3206.633841490411
+   },
+   "spacing at which the slowing is allowed, m": 2.9627419439081763e-31,
+   "spacing at which the stillness is (R over Planck's length)^2, m": 5.161205699886369e-28
+  },
+  "30": {
+   "average bend left over, times S": 0.23653821355478458,
+   "electron's lost speed against light, times S": 0.3928984007214831,
+   "at 5.0e-28 m": {
+    "stillness": 474861447621400.7,
+    "swing of a neck, in R": 8.466464736983181e-09,
+    "least weight of the boundary for each voxel, kg": 4.4457376039801035,
+    "over a black hole of the voxel's radius": 22.873296661275436,
+    "its energy density, over that of dark energy": 3.917339796094402e+108,
+    "electron slowed against light": 8.273958702891682e-16,
+    "over what is allowed": 2068.4896757229203,
+    "stillness over (R over Planck's length)^2": 1.4885654471739833
+   },
+   "at 3.5e-29 m": {
+    "stillness": 6783734966020011.0,
+    "swing of a neck, in R": 2.2400160177955375e-09,
+    "least weight of the boundary for each voxel, kg": 907.2933885673681,
+    "over a black hole of the voxel's radius": 66685.99609701295,
+    "its energy density, over that of dark energy": 2.3307787208272764e+114,
+    "electron slowed against light": 5.791771092024176e-17,
+    "over what is allowed": 144.79427730060442,
+    "stillness over (R over Planck's length)^2": 4339.840953860012
+   },
+   "spacing at which the slowing is allowed, m": 2.4172226038558986e-31,
+   "spacing at which the stillness is (R over Planck's length)^2, m": 5.708990438202798e-28
+  },
+  "40": {
+   "average bend left over, times S": 0.2742319032568925,
+   "electron's lost speed against light, times S": 0.5442868241755798,
+   "at 5.0e-28 m": {
+    "stillness": 550533280046013.2,
+    "swing of a neck, in R": 7.881966364285192e-09,
+    "least weight of the boundary for each voxel, kg": 5.154190801554483,
+    "over a black hole of the voxel's radius": 26.51828464802493,
+    "its energy density, over that of dark energy": 4.541589842260839e+108,
+    "electron slowed against light": 9.886538087762627e-16,
+    "over what is allowed": 2471.6345219406567,
+    "stillness over (R over Planck's length)^2": 1.7257766919188422
+   },
+   "at 3.5e-29 m": {
+    "stillness": 7864761143514475.0,
+    "swing of a neck, in R": 2.085372284207455e-09,
+    "least weight of the boundary for each voxel, kg": 1051.8756737866295,
+    "over a black hole of the voxel's radius": 77312.78323039341,
+    "its energy density, over that of dark energy": 2.702201369822599e+114,
+    "electron slowed against light": 6.920576661433838e-17,
+    "over what is allowed": 173.01441653584595,
+    "stillness over (R over Planck's length)^2": 5031.418926877093
+   },
+   "spacing at which the slowing is allowed, m": 2.022952809412187e-31,
+   "spacing at which the stillness is (R over Planck's length)^2, m": 5.997425622345844e-28
+  }
+ },
+ "cells of a sponge of cell skin with such a stillness, radius in m": {
+  "10": 0.00016815416074116303,
+  "20": 0.00022875300838599808,
+  "30": 0.0002661209317766946,
+  "40": 0.0002865413931279212
+ },
+ "stillness of cells of 1e-8 m of that skin": 670515.5303676655,
+ "one-sided push of section 9DB, times too strong, at such a stillness": {
+  "10": [
+   2.6372173689384963,
+   105488.69475753985
+  ],
+  "20": [
+   1.425041573390744,
+   57001.662935629756
+  ],
+  "30": [
+   1.052938709816346,
+   42117.548392653836
+  ],
+  "40": [
+   0.9082103083000003,
+   36328.41233200001
+  ]
+ },
+ "stillness below which the level is lost, off by 0.05": {
+  "10": 0.2883441333008875,
+  "15": 0.515108447567966,
+  "20": 1.0440617878146043,
+  "25": 1.6039604056847347,
+  "30": 2.203125960417438,
+  "35": 2.8414247701491284,
+  "40": 3.5164736716430753
+ },
+ "stillness below which the level is lost, off by 0.1": {
+  "10": 0.2507214294069302,
+  "15": 0.6135054784006349,
+  "20": 1.0611947921417404,
+  "25": 1.575371882613226,
+  "30": 2.093043387300657,
+  "35": 2.646611506565141,
+  "40": 3.2168128219131575
+ },
+ "slowest ripple with the voxels held, over the root of stiffness over mass, times R^2": 1.5023080930778154,
+ "the electron's own length, m": 3.8615926719863036e-13
+}

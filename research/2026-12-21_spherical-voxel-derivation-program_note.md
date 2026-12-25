@@ -1678,3 +1678,7 @@ Four kinds of parts, three ratios, three values put in by hand. Six lines fixed,
 **2026-12-25, 00:36Z, an end that reaches into voxel and gap: result.**
 `research/2026-12-25_an-end-that-reaches-into-voxel-and-gap-leaves-exactly-one-light-electron-if-what-runs-along-its-two-wires-is-the-same-for-electron-and-positron-as-power-is-and-none-with-an-electric-current_result.md`.
 Six of eight lines hold; two fail, and neither touches the count. On the voxels' surface exactly one light electron is left, if what runs along the two wires is the same for electron and positron, as power is. An electric current leaves none. Not supplied: the minus, the flow and its turning, why the two sides are unlike and so nearly balanced, and a top speed equal to light's.
+
+**2026-12-25, 00:40Z, the boundary has to tremble: result.**
+`research/2026-12-25_the-boundarys-own-shaking-loosens-the-hold-on-voxel-and-gap-but-if-the-net-holds-only-the-voxels-it-leaves-a-small-steady-offset-which-is-the-electrons-weight-if-the-boundary-is-very-hard-to-shake_result.md`.
+Of seven lines four hold and three fail as worded. The shaking loosens the hold on voxel and gap, so the boundary has to be hard to shake. Between like sides it leaves no offset; if the net holds only the voxels it leaves a small steady one, which would be the electron's weight for a boundary some $10^{14}$ times harder to shake than Planck's constant alone would make it. Screening creeps on through waves without weight, which the boundary does not have.
