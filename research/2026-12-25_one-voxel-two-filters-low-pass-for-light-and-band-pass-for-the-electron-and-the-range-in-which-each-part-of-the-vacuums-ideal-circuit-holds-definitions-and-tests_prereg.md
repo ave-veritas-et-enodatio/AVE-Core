@@ -117,3 +117,22 @@ For each of the two lanes, in the band and out of it, for each part that takes o
 ## 10. Not asked here
 
 Why the electron's two resonances sit where they do. Why 1/137. How the coil gives way at the voxel (section 9TB) and whether the capacitor fills (question 201). Black holes. Whether there are voxels.
+
+---
+
+## 11. Added at 18:21Z, on *Grant*'s question about the electron's tank
+
+*Grant*, 2026-12-25, 18:16Z, in the project chat: "ok, can we draw an equivalent circuit with these standard components (but things like 0 ESR) to model an electron tank?" The coordinator drew a first sketch: a line of coils $L$ and capacitors $C$ with one more coil from each node to a shared ground, and asked me to check it and to draw the version it leaves out, two one-way lines with a weak lossless tie between them. Which behaviors has each version, and can a capacitor be the tie?
+
+**What was worked before this was written:** Q1900 to Q1903 and Q1912 (`out/light.json`). **For what follows here I have done the sums by head and no script.**
+
+**Words.** *One-way line:* a line on which a signal runs in one direction only. *Tie:* the part between the two lines, or from a line to ground, the same in every section. *Gyrator:* the ideal lossless part whose current on each side goes by the voltage on the other side, with one sign turned. It stores nothing. *Lean:* the share of a moving wave that sits on each of the two lines. *Carrier:* a middle beat $\omega_m$, high above $\omega_0$, from which the electron's own beat is counted. Its charge allows that, and light has none.
+
+**Lines, fixed now:**
+
+- Q1913: "one line with a coil to ground, and two one-way lines with a coil between them, are one and the same circuit, and both give w^2 = w0^2 + c^2 k^2; a capacitor in the coil's place gives no floor in either, it only slows the line"
+- Q1914: "the lean tells the ties apart: with a coil a wave of speed v has (1 + v/c)^2/4 and (1 - v/c)^2/4 of its energy on the two lines and the rest in the coil, with a gyrator (1 + v/c)/2 and (1 - v/c)/2 and nothing in the tie; the electrons of beta decay show a polarization of v/c, measured to a few per cent, which fits the gyrator, and the coil would give twice that for slow ones"
+- Q1915: "on a carrier any lossless tie will do: a capacitor or a coil between the lines, or one line with a tank in series and a tank to ground tuned 2 w0 apart, gives the electron's law and the gyrator's lean, with a miss of the order of w0 over the carrier"
+- Q1916: "a tank at 377 ohms that holds one electron's energy sloshes 4.7 electron charges, and one at h/2e^2 = 12,906 ohms 0.8; for each voxel at 3.5e-29 m the coil to ground is 0.18 henry beside a line coil of 1.5e-33 henry, and the two-line tie passes -321 dB a voxel"
+
+**Known before:** the two one-way lines with a gyrator are the electron's equation in one dimension (*standard*, Dirac), and one line with a coil to ground is a waveguide (*standard*). None of the four can speak for voxels.
