@@ -1,0 +1,48 @@
+{
+ "foam x": {
+  "gap_end_keV": 0.11814787024528134,
+  "gap_worst_keV": 0.11826500779718607,
+  "energy_read_short_by_keV": 0.14114443258840817,
+  "shaken_loose_by_dirac": 0.000594633168448112,
+  "reactive_dirac": -0.013503859317206213,
+  "reactive_from_levels": -0.04955359404810944,
+  "reactive_from_levels_and_shake": -0.05417756104941085,
+  "reactive_run": -0.05666467714294543
+ },
+ "foam diagonal": {
+  "gap_end_keV": 0.1221361537148622,
+  "gap_worst_keV": 0.1222078387832587,
+  "energy_read_short_by_keV": 0.1409098414366798,
+  "shaken_loose_by_dirac": 0.0005971888719042555,
+  "reactive_dirac": -0.013035696027670407,
+  "reactive_from_levels": -0.04902071175833622,
+  "reactive_from_levels_and_shake": -0.05366325230123259,
+  "reactive_run": -0.05621400603942239
+ },
+ "foam third": {
+  "gap_end_keV": 0.12209602657145857,
+  "gap_worst_keV": 0.12217199188888239,
+  "energy_read_short_by_keV": 0.14086582573376483,
+  "shaken_loose_by_dirac": 0.0005981441854889298,
+  "reactive_dirac": -0.012955051757121083,
+  "reactive_from_levels": -0.048924058048229746,
+  "reactive_from_levels_and_shake": -0.05357379633769699,
+  "reactive_run": -0.05583188014094087
+ },
+ "at rest": {
+  "swing_of_the_share_in_step": 0.003809900574741993,
+  "beat_over_rest_rate": 2.127724797154607,
+  "twice_the_clouds_own_beat": 2.0757622762026986,
+  "trace_of_the_other_sign_needed_for_it": 0.00021134524447933304
+ },
+ "finer x": {
+  "gap_end_keV": 0.023020028783121982,
+  "gap_worst_keV": 0.04101728101599486,
+  "energy_read_short_by_keV": 0.03079081389396638,
+  "shaken_loose_by_dirac": 0.0005950189537502938,
+  "reactive_dirac": -0.01350658771384805,
+  "reactive_from_levels": -0.027874671958885378,
+  "reactive_from_levels_and_shake": -0.032449576640750544,
+  "reactive_run": -0.035077069999750465
+ }
+}
