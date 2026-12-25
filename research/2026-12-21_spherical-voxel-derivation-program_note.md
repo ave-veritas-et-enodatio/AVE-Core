@@ -1686,3 +1686,7 @@ Of seven lines four hold and three fail as worded. The shaking loosens the hold 
 **2026-12-25, 00:44Z, one supply for every part of the one medium: result.**
 `research/2026-12-25_one-supply-for-every-part-keeps-the-electrons-weight-still-and-leaves-one-dial-for-each-of-the-three-values-set-by-hand-but-the-charges-own-field-cannot-pay-for-a-lines-end_result.md`.
 All six lines hold. With one supply the electron's weight keeps still, and three ratios are left to calibrate: 1/137, the equal top speeds, the weight. The charge's own field cannot pay for the end of a line.
+
+**2026-12-25, 00:55Z, do equal top speeds fix 1/137: test note.**
+`research/2026-12-25_do-equal-top-speeds-fix-one-over-137-what-light-and-the-electrons-end-could-share-and-what-that-would-give-definitions-and-tests_prereg.md`.
+With equal speeds 137 is light's stiffness in the electron's own moves. Two ways for the two to have one source. Six lines fixed, none worked by script.
