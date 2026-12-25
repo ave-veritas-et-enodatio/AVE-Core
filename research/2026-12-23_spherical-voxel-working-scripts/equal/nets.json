@@ -1,0 +1,60 @@
+{
+ "cubic": {
+  "places, contacts, rings in a cell": [
+   1,
+   3,
+   3
+  ],
+  "largest entry of places against rings": 0,
+  "entries of one contact's move": [
+   -1,
+   1
+  ],
+  "light's two speeds over d sqrt(UJ)": [
+   0.9999920086908585,
+   0.9999920086908588
+  ],
+  "formula": 1.0,
+  "next rate squared over the second": null,
+  "4 pi alpha over sqrt(U/J)": 1.0000239743105954
+ },
+ "four-port": {
+  "places, contacts, rings in a cell": [
+   8,
+   16,
+   16
+  ],
+  "largest entry of places against rings": 0,
+  "entries of one contact's move": [
+   -1,
+   1
+  ],
+  "light's two speeds over d sqrt(UJ)": [
+   2.3093364009262105,
+   2.309336400926963
+  ],
+  "formula": 2.3094010767585034,
+  "next rate squared over the second": 7499.780108591847,
+  "4 pi alpha over sqrt(U/J)": 1.0004840500555863
+ },
+ "three-port": {
+  "places, contacts, rings in a cell": [
+   8,
+   12,
+   12
+  ],
+  "largest entry of places against rings": 0,
+  "entries of one contact's move": [
+   -1,
+   1
+  ],
+  "light's two speeds over d sqrt(UJ)": [
+   5.656475203131459,
+   5.656475203132914
+  ],
+  "formula": 5.656854249492381,
+  "next rate squared over the second": 3750.0026028145403,
+  "4 pi alpha over sqrt(U/J)": 1.0005844366611067
+ },
+ "seconds": 0.3
+}

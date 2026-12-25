@@ -1,0 +1,116 @@
+# Equal top speeds do not fix 1/137. They make 137 light's stiffness measured in the electron's own moves. Light's parts can never move a line's end, and moving ends give light a small part of that stiffness
+
+**Date:** 2026-12-25, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of fixed media, sums over waves, whole-number tables, arithmetic, published figures. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* light's two parts and the moves of a line's end. *Where:* bulk, alike at every voxel; the electron's wave on the boundary. *How fast:* long waves, slow against the grain. *How strong:* small signal. *Depends on our net:* Q262 and Q264 are for the four-port net, Grant's working assumption; Q260, Q261 and section 5 are worked on three nets and come out alike; Q263 is for the cubic grain of section 9CD; Q265 for no net.
+**Inputs, named as Grant's ruling asks.** Planck's constant, light's speed, the unit of charge, the electron's weight. **The equality of the two top speeds is put in on purpose:** the question was what it then forces.
+**Labels.** *Grant*: Grant's own words. *Mine*: un-audited. *By head*: worked without a script. *Standard*: textbook or published. *Bookkeeping*: could not have failed. *Added after*: not among the fixed lines.
+
+---
+
+## 1. The answer first
+
+*Grant has not chosen this step.* It was offered on a card and worked while Grant was away.
+
+- **No. Equal top speeds do not fix 1/137.** They turn it into one ratio: light's stiffness over the strength of the electron's own moves. On the medium of section 9FA that ratio has to be <<NEED>>. One value put in by hand is traded for another, and three are left as before.
+- **My lead is dead.** I had hoped that the end of a line is moved by light's own stiffness. It cannot be. Light's stiffness shifts lines round closed rings, and that never changes where a line ends. Its store only weighs the lines. *In circuit words:* the inductance and the capacitance of a cable never move the end of the cable. Something has to switch.
+- **The other way round gives too little.** Moving ends do make a stiffness for light. The electron's sea gives about <<ALL>> of the 137. All known charged matter gives <<W>> with the W counted and <<NOW>> without. So most of light's stiffness is a part of its own.
+- **What is new, and a demand on the medium** (*added after*): at 1/137 the number of lines on any contact jitters by about <<SPREAD>> either way, on all three nets. So a contact has to be able to hold several lines side by side. A published medium on the four-port net has contacts that are either empty or hold one line. Its strength reaches about 1/10, and it comes down only by a further trim of its own.
+
+**So 1/137 stays a calibrated value,** as Grant's aim allows. What the medium gives is the form: a whole charge, and one ratio of two of its parts that sets the strength.
+
+## 2. The fixed lines and what became of them
+
+<<FROZEN>>
+
+Five hold and one fails. *Could hardly fail:* Q260, Q261 and Q265. *Could have gone otherwise:* Q262, Q263 and the figure in Q264.
+
+**On the rule I had fixed.** The lead was to be dead if Q260, Q263, Q264 and Q265 all held. Q263 fails, so by the letter the rule does not speak. It fails by a tenth in one figure of about 1, where 137 is needed. I judge by the size.
+
+## 3. What equal speeds do
+
+With a store $U$ and a stiffness $J$ light's speed goes as $\sqrt{UJ}$ and $\alpha$ as $\sqrt{U/J}$. If the electron's top speed $u$ is light's, the store drops out:
+$$\frac1\alpha=\frac{4\pi\,g\,d\,J}{\hbar\,u}+\text{what the sea adds}.$$
+
+| Net | $g$, by the formula | $g$, from the longest waves | $4\pi\alpha$ over $\sqrt{U/J}$ |
+|---|---|---|---|
+<<NETS>>
+
+- **The net drops out of 1/137** but not out of light's speed. I had not seen that before today. It holds for the three nets tried.
+- **The electron's side.** With 5, 6 and 7 grains to a voxel radius the top speed is <<SPEEDS>> of $v$. A straight line in one over the square of the number goes to <<FINE>> for fine grains. That fits the two thirds of section 9AR.
+- **Then 1/137 needs $J$ to be <<NEED>> times $D$,** the strength with which a strip one step long appears. The sea's shares are taken off. The store is then about 0.02 $D$. The ratio is not far from one because $12\pi/u$ is already about 57. *I draw nothing from that:* no reason for the ratio was found, and other media give other numbers.
+
+| If one simply set light's stiffness equal to the end's move | $1/\alpha$, own part only |
+|---|---|
+| cubic net, plainest wave | 6.3 |
+| four-port net, plainest wave | 21.8 |
+| the medium of section 9FA | <<EQUAL>> |
+
+*Added after, by head from the formulas.* Three media, three numbers, and nothing says why the two should be equal.
+
+## 4. How much stiffness moving ends can make
+
+| Supply | Its share of $1/\alpha$ |
+|---|---|
+| once round the smallest ring, four-port net, at the least cost of an end | <<SMALL>> |
+| all rings of the grain, voxels and gaps, all 24 ways to stand | <<BULK>> |
+| from a voxel up to the electron's length, on the boundary (section 9AS) | 7.7 |
+| the same for all known charged matter, without the W | <<NOW>> |
+| with the W, which works the other way | <<W>> |
+| **needed** | **137** |
+
+- **Both of light's parts get a share, and they are not equal.** In the grain the stiffness gets <<ST>> and the store <<SO>>. Light fed by the grain's sea alone would run <<FAST>> times as fast as the medium's own speed. So a sea that feeds light does not make the speeds equal by itself. Section 9AS found the same for the boundary, where the miss is half a per cent.
+- **Why Q263 fails.** I had taken the growth for each halving of the cost, 0.147, as valid from one half downwards. It is not. The two sides start far apart and the rule sets in only near the balance. *Added after,* the mean of the two sides:
+
+| Halving of the cost | store | stiffness |
+|---|---|---|
+<<HALF>>
+| textbook, for one spin-half wave | 0.147 | 0.147 |
+
+ So the sums are right and the line was wrong.
+- **All 24 ways to stand hardly matter.** The heavy ways add under a tenth.
+- *Added after:* a light that is only just free does not reach 137 either. Light on a square net is only just free at a strength of 0.20 (published), so $1/\alpha=5$. With all known charged matter added that is <<EDGE>>. Contacts with two states start from 10 (published) and go up only by a trim, which is again a value put in by hand.
+
+## 5. How many lines a contact has to hold
+
+*Added after.* In the medium's lowest state the number of lines on a contact is not sharp. For small swings its mean square is $\frac12\sqrt{J/U}$ times the mean of the waves' rates, and $\sqrt{J/U}=\frac{1}{4\pi\alpha}=10.9$.
+
+| Net | Jitter at 1/137, lines | At 1/10 |
+|---|---|---|
+<<JIT>>
+
+- **A weak charge means a crowded contact.** One line more or less then hardly matters, and that is what a small $\alpha$ is.
+- **This is for the plain medium,** with a store and a stiffness and no more. With contacts of two states a small $\alpha$ needs a third part that nearly cancels the store.
+- *By head:* several lines help the medium of section 9FA. There an end was let move freely, as if a contact always had room for one line more. With several lines that is a fair picture. With one line or none it is not.
+- *Not worked:* whether several strips can lie side by side on one contact, each with its own twist, and the count of one electron survives.
+
+## 6. What it changes
+
+- **Nothing falls on the list of things put in by hand,** and nothing is added. Three ratios stay: 1/137, the equality of the speeds, the weight.
+- **1/137 can be read off the hardware in two ways that agree:** as light's stiffness in the electron's moves, and as how crowded a contact is.
+- **The one thing light's parts do move** is a twist of light's own pattern (the note on whole turns). Its strength times the charge's is one quarter. With the charge at 1/137 it has 34. *By head:* it is heavy and is no electron.
+- *By head:* "equal top speeds" is one demand for each kind of charged thing and not one demand in all. That speaks for a cause in the medium and not in the electron. None is known here.
+
+## 7. Not shown
+
+- Why light's stiffness has the size it has, and why the speeds are equal.
+- What strong pushing between ends would do. The sums are first order.
+- The 7.7 is taken over from section 9AS, where the film was plain and the grain infinitely fine.
+
+## 8. For Grant to say
+
+- May a contact hold several strips side by side? (Question 102.) If it may hold only one or none, 1/137 needs one more trim on this medium.
+
+## 9. Sources
+
+From the branch and the corpus:
+
+<<SOURCES>>
+
+Read today after the lines were fixed, through a page reader that works from stored copies: the published medium with contacts of two states on the four-port net, S. Pace and others, <https://arxiv.org/abs/2009.04499>, whose strength they tune from nought up to 0.1; the strength at which light on a square net stops being free, $0.20\pm0.015$, as given in <https://arxiv.org/pdf/hep-ph/0503138>. The weights of the known particles are *standard*.
+
+Picture and scripts with their saved outputs: `research/2026-12-23_spherical-voxel-working-scripts/equal/`, equal_speeds.png. They use the folders `onemedium/`, `single/` and `supply/` beside it.

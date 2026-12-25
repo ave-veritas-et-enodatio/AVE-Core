@@ -1694,3 +1694,7 @@ With equal speeds 137 is light's stiffness in the electron's own moves. Two ways
 **2026-12-25, 00:56Z, does free light need the rule that a full twist counts minus: test note.**
 `research/2026-12-25_if-lines-break-by-themselves-on-one-side-does-free-light-need-the-rule-that-a-full-twist-counts-minus-definitions-and-tests_prereg.md`.
 Eight lines fixed, none worked by script; what is expected by head is said.
+
+**2026-12-25, 01:04Z, do equal top speeds fix 1/137: result.**
+`research/2026-12-25_equal-top-speeds-do-not-fix-one-over-137-they-make-it-lights-stiffness-in-the-electrons-own-moves-lights-parts-never-move-a-lines-end-and-moving-ends-give-light-too-little_result.md`.
+No. With equal speeds 137 is light's stiffness in the electron's own moves. Light's parts never move a line's end, and moving ends give light too little. Five of six lines hold.

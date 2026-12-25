@@ -1,0 +1,15 @@
+{
+ "cubic": {
+  "sum over orders": 20.0,
+  "stiffness over the move at V = ports t": 0.023148148148148147,
+  "one over the strength at equal speeds": 0.14544410433286079,
+  "for 1/137 the stiffness has to be, over the move": 21.809956781540972
+ },
+ "four-port": {
+  "sum over orders": 252.0,
+  "stiffness over the move at V = ports t": 0.015380859375,
+  "one over the strength at equal speeds": 0.33477351546901096,
+  "for 1/137 the stiffness has to be, over the move": 6.29599220941839
+ },
+ "seconds": 0.0
+}

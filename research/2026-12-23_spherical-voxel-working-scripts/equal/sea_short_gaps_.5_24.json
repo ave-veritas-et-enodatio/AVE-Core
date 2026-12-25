@@ -1,0 +1,20 @@
+{
+ "balance at a cost of": 34.16671517118377,
+ "cost": 34.66671517118377,
+ "least level": 0.5228934083388402,
+ "even push left over": 3.923991645064744e-06,
+ "store share": 0.15193732479940222,
+ "stiffness share": 0.36280005362677814,
+ "at the two wave numbers": [
+  [
+   0.1487127631774327,
+   0.13903907831152415
+  ],
+  [
+   0.3583812135616468,
+   0.34512469336625284
+  ]
+ ],
+ "speed of light fed by this sea alone, over v": 1.5452595403829132,
+ "seconds": 2.0
+}
