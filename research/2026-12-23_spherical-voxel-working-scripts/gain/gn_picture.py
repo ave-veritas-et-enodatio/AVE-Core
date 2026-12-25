@@ -41,10 +41,13 @@ for name, col in (('layer', ORANGE), ('depths', VIOLET), ('sides', AQUA)):
     ax.plot(x[:-1], y[:-1], 'o', ms=9, mfc='white', mec=col, mew=2.2, zorder=3)
 for k, g in P['gains'].items():
     ax.errorbar([KIND[k]], [g['gain']], yerr=[g['with all links free']], fmt='o', ms=10.5, color=INK, ecolor=INK, elinewidth=2, capsize=0, mec='white', mew=1.6, zorder=6)
+    if k != 'top':                                           # a rate gives the size only; for the top quark the other sign is ruled out against the W's
+        ax.plot([KIND[k]], [-g['gain']], 'o', ms=10.5, mfc='#a3a3a3', mec='white', mew=1.6, zorder=6)
 
 ax.text(1.35e-3, 1.75, "measured, and also what follows if the coat only turns the halves", color=INK, fontsize=13, fontweight='bold', ha='left', va='bottom', zorder=5)
+ax.text(.0125, -2.35, "the same size the other way,\nwhich the rates do not rule out", color=INK, fontsize=12.5, ha='center', va='center', linespacing=1.3)
 ax.text(.0165, 12.2, "if the coat also set how steeply the store\nchanges from one side to the other", color=INK, fontsize=12.5, ha='left', va='center', linespacing=1.3)
 ax.text(.0012, -7.0, "if the coat also\nset how fast a wave\ndies out in the layer", color=INK, fontsize=12.5, ha='left', va='center', linespacing=1.3, bbox=dict(fc='white', ec='none', pad=1.), zorder=1)
 ax.text(.85, -12.9, "if the coat also set how far the stores\nof the two halves differ (two depths)", color=INK, fontsize=12.5, ha='left', va='center', linespacing=1.3)
-fig.text(.03, .038, "Black: measured. The uncertainty is 12 per cent, 25 for the muon, and mostly smaller than the dot.\nRings: worked on this branch's three pictures of what holds the halves apart.", fontsize=12, color=SOFT, va='center', linespacing=1.4)
+fig.text(.03, .038, "Black: measured, as a size and taken as upward. The uncertainty is 12 per cent, 25 for the muon, and mostly smaller than the dot.\nRings: worked on this branch's three pictures of what holds the halves apart.", fontsize=12, color=SOFT, va='center', linespacing=1.4)
 fig.savefig(os.path.join(HERE, 'how_each_weight_answers.png'), dpi=150)

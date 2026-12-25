@@ -1,15 +1,15 @@
 # What an independent check corrects in the steps on the vacuum's coat and on its noise
 
-**Date:** 2026-12-25, 16:17Z by the clock for the part on the coat, @CLOCK@ for the part on the noise · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
-**Lane class:** correction note, hypothesis level. *Mine*, on faults found by another session of this project. Paper only: the known growth of measured strengths, sums over the waves of a fixed net, levels of one place, sums over light's waves to first order in its strength, arithmetic, published pages. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+**Date:** 2026-12-25, 16:17Z by the clock for the part on the coat, 16:36Z for the part on the noise, @CLOCK@ for the part on the coat's ripple · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** correction note, hypothesis level. *Mine*, on faults found by another session of this project. Paper only: the known growth of measured strengths, sums over the waves of a fixed net, levels of one place, sums over light's waves to first order in its strength, levels of small matrices, arithmetic, published pages. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
-**What it covers.** Two sections of the living document: 9HF, on what the vacuum's coat is made of (sections 2 to 8 here), and 9HG, on the electron in the vacuum's noise (sections 9 to 14). Also what the one-page answer to *Grant's* question takes from them. The same check is still to come for section 9HE (how weights answer when the coat ripples). What it finds there will be added here.
+**What it covers.** Three sections of the living document: 9HF, on what the vacuum's coat is made of (sections 2 to 8 here), 9HG, on the electron in the vacuum's noise (sections 9 to 14), and 9HE, on how weights answer when the coat ripples (sections 15 to 19). They are in the order in which they were checked. Also what the one-page answer to *Grant's* question takes from them.
 **Whose choice.** The project's coordinator picked the check, on my recommendation. *Grant* has not chosen it and can redirect it.
-**What kind of check.** Another Claude session wrote its own code from the test note before it opened mine, reran my saved scripts, and gave its larger faults to a second pass that tried to refute them. *On the coat:* ten faults, seven of them tried again. None fell, two were narrowed, and three were then called small. *On the noise:* twelve faults, six of them tried again. None fell, and five were narrowed. By its count five of the ten lines fixed beforehand could have failed in each step, at least in part. The rest is identity, arithmetic or published. No person has checked these steps. I tested each fault again with my own code before I changed anything, and all hold.
-**Tags.** *Kind, where, how fast, how strong:* as in the note that is corrected. *Depends on our net:* section 4 is about the net with four ports, section 5 is by factors of a few, and so are the pulls on the two top speeds in section 11. The rest is not.
-**Inputs, named as Grant's ruling asks.** Planck's constant, light's speed, the coat's level, the weights of the W, the Z, the top quark and the Higgs particle, the strengths of the known pushes. For the part on the noise also light's strength, 1/137, the electron's weight and its half unit of spin. Nothing new is put in.
-**Working assumption (*Grant*, 2026-12-25): no voxel has a state of its own, only the whole vacuum has one.** The coat's noise is worked that way. The self-push of one voxel is not: there neighbors act by their averages, so those figures are estimates (section 7). The electron's own field and light's noise are sums over the whole medium at its lowest level, in line with it.
-**Nothing is said of what is inside a voxel.**
+**What kind of check.** Another Claude session wrote its own code from the test note before it opened mine, reran my saved scripts, and gave its larger faults to a second pass that tried to refute them. *On the coat:* ten faults, seven of them tried again. None fell, two were narrowed, and three were then called small. *On the noise:* twelve faults, six of them tried again. None fell, and five were narrowed. *On the ripple:* ten faults, four of them tried again. None fell, and three were narrowed. By its count five of the ten lines fixed beforehand could have failed in each of the first two steps, and five of the seven in the third, at least in part. The rest is identity, arithmetic or published. No person has checked these steps. I tested each fault again with my own code before I changed anything, and all hold.
+**Tags.** *Kind, where, how fast, how strong:* as in the note that is corrected. *Depends on our net:* section 4 is about the net with four ports, section 5 is by factors of a few, and so are the pulls on the two top speeds in section 11. The rest is not. The sizes in sections 15 and 16 are measured, and what they are held against are this lane's three pictures of what keeps the halves apart.
+**Inputs, named as Grant's ruling asks.** Planck's constant, light's speed, the coat's level, the weights of the W, the Z, the top quark and the Higgs particle, the strengths of the known pushes. For the part on the noise also light's strength, 1/137, the electron's weight and its half unit of spin. For the part on the ripple also the weights of the tau, the muon and the bottom quark, and how often the Higgs particle is seen to turn into each kind of pair. Nothing new is put in.
+**Working assumption (*Grant*, 2026-12-25): no voxel has a state of its own, only the whole vacuum has one.** The coat's noise is worked that way. The self-push of one voxel is not: there neighbors act by their averages, so those figures are estimates (section 7). The electron's own field and light's noise are sums over the whole medium at its lowest level, in line with it. The part on the ripple does not ask for it either way.
+**Nothing is said of what is inside a voxel** by the parts on the coat and on the noise. The three pictures that the part on the ripple tests do put sheets or a depth into one. That is *Grant's* to allow (question 46). The measured sizes do not need them.
 
 ## 1. In short
 
@@ -30,6 +30,16 @@
 - **That mark is not deaf to everything underneath.** It takes no notice of how voxels are built, once they are fine. But light and the electron have to share one top speed, to some @speed@ parts in ten billion, after all pulls. I had left that out.
 - **That short waves count negative is in print since 1984.** Only the summed formula is mine, as far as I know.
 - **Three numbers that stood side by side come from two sums.** The own field makes 13.5 per cent of the weight on my net. The 12.05 and 11.93 per cent of inertia and moment are a smooth vacuum's. On the net they are @inet@ and @mnet@. What is left of the two is 0.116 in both.
+
+**On how a weight answers the coat's ripple (section 9HE):**
+
+- **Every saved number comes back,** worked again before my results were opened. And the main result stands: a barrier that the coat makes by itself is out for the tau, the muon and the bottom quark, in each of the lane's three pictures.
+- **By how much is measured, up or down is not.** I wrote that one per cent more coat makes these three *heavier*. A rate tells only the size of the answer. The way it goes is known for the W, the Z and the top quark among each other, and for nothing lighter. The pictures stay out all the same, since I had tried both ways there.
+- **"It is one coat" said too much** (*my own find, at the check*). It is one ripple. A second, lower coat that falls while the first one rises would give the same sizes, and so would two that swing as one.
+- **How sure.** The only level that my test note had fixed is five uncertainties. I drew the window for the common share at 95 in 100 and did not say so where it matters. At five it is more than twice as wide, and by most ways of counting a second window opens, near two fifths. So of the seven lines four hold, one holds at the lower level only, and two fail in their last clause.
+- **"Something else holds the halves apart" needs its conditions.** Something else, or a coat with two effects that cancel to some 3 per cent. And that anything *holds* them apart is our picture. What is measured, if the answers go upward, is that the small share takes no notice of the coat. A bare number passes as well.
+- **For the electron itself** only a limit of 240 is measured. Two sentences had lost their "by likeness".
+- **For *Grant's* question** the answer stays as it was: the coat turns an electron's two halves into each other. That is measured in size for its heavier brothers, and by likeness for the electron.
 
 ## 2. The noise does not stop the turning
 
@@ -186,16 +196,88 @@ Dupont-Roc and Cohen-Tannoudji worked the weight, the inertia and the moment for
 - No support for voxels: a smooth vacuum gives the same.
 - *Working assumption:* the noise is that of the whole medium at its lowest level, and what one port shows is an average over it. Nothing in this step gives a voxel a state of its own.
 
-## 15. What I ran
+## 15. By how much is measured, up or down is not
+
+How often a ripple turns into a pair goes by the square of the answer. *In circuit words:* a power meter at the load tells how large the ripple is there, and not its phase. My note says so in its section 3, and it lost two clauses of the fixed lines over it. Its headline and section 9HE still say "heavier".
+
+| one per cent more coat changes its weight by | size, as in the note | downward in place of upward would be off by | size by ATLAS alone, 2026 | downward would be off by |
+|---|---|---|---|---|
+| tau | 0.95 ± 0.12 per cent | @ut@ uncertainties | 0.96 (+0.10, −0.08) | @vt@ |
+| bottom quark | 0.97 ± 0.12 | @ub@ | 0.95 (+0.13, −0.12) | @vb@ |
+| muon | 1.14 ± 0.25 | @um@ | 1.08 (+0.28, −0.32) | @vm@ |
+
+- **Published, August 2026:** for these three ATLAS's data is "sensitive to the absolute values of the modifiers" and "has almost no sensitivity to their signs". CMS has $-1.11$ to $-0.89$ for the bottom quark inside its 68 per cent range too. The W's sign is a convention. For the Z and the top quark the other sign than the W's is "experimentally excluded".
+- **I take it as upward,** as the textbook does and as the top quark goes. That is likeness and not a measurement.
+- **What it does not touch:** a barrier made by the coat would give the tau $-4.3$, $-8.5$ or 6.1 and the muon $-7.1$, $-14.4$ or 8.8. That is off by more than 23 uncertainties, whichever way the measured ones go.
+
+**What could turn the way round.** Two things that the rates do not rule out, and one that they do:
+
+- **A second coat.** Say that the tau, the muon and the bottom quark hang on a second coat with a lower level, and that the ripple lifts the first and lowers the second. Then all three go down by one per cent (*published,* 2014, as the case of the wrong sign). By how often a pair of Z is seen, the second one's level would lie at @low95@ GeV at most (*mine, arithmetic,* at 95 in 100, and at @low5@ by five uncertainties).
+- **Two roads of one coat that work against each other.** One goes as the level and makes twice the weight. The other goes as its cube and takes one weight away. The answer is then $2-3=-1$. For the tau, with links of strength one, this takes heavy partners at some @road@ TeV, and what they add to two flashes of light cancels as well (*mine, on one small matrix*).
+- **Not: a share that by itself falls as the square of the level.** It would have the right size, $-1$ for all three. But it needs a charged partner that owes all its weight to the coat. One of that kind leaves @flash@ of the expected two flashes of light, and 1.10 ± 0.06 are seen. For the bottom quark the Higgs particle would be seen @glue@ times as often as it is (*mine, on the smallest matrix that does it, with the textbook's sum*).
+
+**One coat or two.** My note concludes: "So it is one coat that gives the W its weight and turns the halves of the tau and the muon." What is measured is one *ripple* that reaches all of them. Behind it there may be two coats that swing as one (*published as a possibility,* and it gives one for one everywhere), or the pair above. So the coat that turns the halves may have a lower level than 174 GeV. Neither the check nor I have worked that out. Section 6 here has two coats on its list of what was not looked at, and that holds for this step too.
+
+## 16. How sure: 95 in 100, and five uncertainties
+
+My test note fixed one level: a way to make the weight is out if it misses by more than five uncertainties. For the window of Q846 it fixed none. My script took 95 in 100, and the headline does not say so.
+
+| | at 95 in 100 | at five uncertainties |
+|---|---|---|
+| the share of the nepers that may follow the coat, all three kinds together (*the note's*) | @q95@ | @q5@ |
+| the same, with the bottom quark's weight at the ripple's own rate, 2.8 GeV | @b95@ | @b5@ |
+| the same, with ATLAS's sizes of 2026 | @a95@ | @a5@ |
+| each kind held to it by itself | @e95@ | @e5@ |
+| an electron made like them, by the first row | @x95@ per cent | @x5@ |
+| the layer's thickness, which all kinds share | @t95@ | @t5@ |
+| an electron in that layer | @y95@ per cent | @y5@ |
+
+- **So Q846 holds at 95 in 100 and fails at five,** the only level fixed beforehand. The window is wider than 0.04, and by four of these five ways of counting there is a second one. *The count becomes: four of seven lines hold, Q846 at the lower level only, Q848 and Q849 fail in their last clause.* Of the bounds on the dials in the note's section 5 all are at 95 in 100. At five they are some two and a half times as wide.
+- **What the second window would mean.** The coat would make two fifths of what holds the halves apart. Then the tau would answer by @st@, the bottom quark by @sb@ and the muon by @sm@, all of them the other way round. At 95 in 100 that is out. The muon decides. Its size known to 0.1 would close nearly all of that window at five.
+- **783 GeV,** the rate at which a balanced thickness would have to follow, is counted from an answer of exactly 1 and at one uncertainty. From the measured size it is @w1@ GeV at one uncertainty, @w95@ at 95 in 100 and @w5@ at five. The plain wall's own swing, 108 GeV, is too slow by any of them.
+- **"One bite at a time"** is measured to five uncertainties for the tau and the bottom quark. For the muon two bites are off by @two@ uncertainties only. The fixed line said so, the headline and section 9HE did not.
+
+## 17. "Something else holds the halves apart"
+
+- **What is measured,** if the answers go upward, is that the small share of the coat's level which a tau, a muon or a bottom quark takes does not change with the level. **That something holds its halves apart** is this lane's picture of that share. The textbook puts the share in as a bare number, and no measurement speaks against that.
+- **The other way out is a balance.** If the coat fed both the loss in the layer and its thickness, and the one fell as the other rose, the nepers would stay as they are. The two have to cancel to 3 per cent of the coat's change (at 95 in 100). My note says so in its section 6. Its title and its question to *Grant* do not.
+- **For a layer made of voxels the balance is the only hurdle.** I had put "and faster than at 783 GeV" beside it. That stops a wall that the coat's own stiffness holds. A layer whose parts are the voxel's follows at $4\times10^{11}$ GeV, for voxels $5\times10^{-28}$ m apart. That is 500 million times as quick as it has to be. But the lead below may give it away (*by head*).
+- **On the electron** I wrote that what makes its share so small "is not fed from that rail", and that its share "is a pure number that does not know the coat's level". Both hold by likeness only. Answers of $-12$, $-26$ and 14 all lie under the measured limit of 240.
+- **And the likeness goes as far as what is shared.** In the lane's picture of a layer all kinds have one thickness, but each has a loss of its own. What the muon says of its loss is no word on the electron's.
+- **A lead, not built on** (*added now, on small matrices*): **the electron itself can be asked, by way of light.** In all three pictures its halves are held apart by heavy waves of the electron's own kind, and those carry its charge. Say the coat feeds the stores that hold them up. Then one per cent more coat makes them heavier too, and two flashes of light tell. For three small chains of sheets they would come @f1@, @f2@ and @f3@ times as often as expected, where 1.10 ± 0.06 is seen. If the coat feeds the steps from sheet to sheet instead, next to nothing shows (@h1x@ to @h2x@).
+
+## 18. Smaller conditions, on the ripple
+
+| what I wrote | what holds |
+|---|---|
+| "One per cent more coat makes the W and the top quark heavier, and that changes 1/137 by 75 parts in a million" | At the ripple's own rate. A slow change gives @slow@ by the W and the top quark, and @all@ the other way if every charged weight went along one for one. "Less than a hundredth of a per cent" stands |
+| Two flashes of light "1.3 times at the least", if the gains of heavy twins add up to $-2$ | If none of the twins goes the other way. With $+2/3$ for the up kinds and $-8/3$ for the down kinds nothing at all would show. So the flashes speak against that window and do not close it |
+| $-4.3$ for the tau, if the coat makes the loss in the layer | With the cost that the electron asks of the state in the layer, 0.009. At 0.001 it is $@c3@$ and at 0.0001 it is $@c4@$. That stays out by 16 uncertainties or more |
+| "I use the larger ends" of the published uncertainties | ATLAS has 0.32 downward for the muon since August 2026, where I took 0.25. No verdict turns on it |
+| The sizes as roots of the rates | That takes the ripple to last as long as expected. With the bottom quark's own size put into that they are @rt@, @rb@ and @rm@ for tau, bottom quark and muon, in place of 0.95, 0.97 and 1.14 |
+| The black dots of the picture `gain/how_each_weight_answers.png`, all above nought | Sizes. The picture now has them the other way round as well, but for the top quark |
+
+## 19. What stands on how a weight answers
+
+- The coat turns the left half of a tau, a muon and a bottom quark into the right one. By size it does all of the turning, to 12 per cent, and to 25 for the muon.
+- A layer, two depths or two sides that the coat makes by itself are out for these three, at five uncertainties and far beyond.
+- What makes their share of the coat so small takes no notice of the coat, if the answers go upward: to some 3 per cent of its change at 95 in 100, and to 9 at five, the second window of section 16 left aside.
+- For the electron all of this is a conclusion from likeness.
+- The coat gives no weight to unseen twins of the quarks, however heavy, and it has no hold on 1/137 but the known one, both but for the case in which the sign is turned round.
+- No support for the layer, and none for voxels: the textbook passes as well.
+
+## 20. What I ran
 
 - `stuff/st_audit.py`, in `research/2026-12-23_spherical-voxel-working-scripts/`: sections 2 to 8, some four minutes, output in `stuff/out/audit.json`.
 - `noise/nz_audit.py`, there too: sections 9 to 13, half a minute, output in `noise/out/audit.json`. For it `noise/nz_core.py` has a new switch, light's speed. The old figures are unchanged to the last digit.
-- `checked/ck_coat_mknote.py` fills the figures of this note from these two files.
-- The picture `stuff/what_the_coat_is_made_of.png` is corrected in its words: that its right half is for one example of a spacing, and that the noise does not stop the turning. The picture `noise/an_electron_in_the_noise.png` has the second way of sorting waves beside the first, and says which sum its figures are from.
+- `gain/gn_audit.py`, there too: sections 15 to 18, a second, output in `gain/out/audit.json`.
+- `checked/ck_coat_mknote.py` fills the figures of this note from these three files.
+- The picture `stuff/what_the_coat_is_made_of.png` is corrected in its words: that its right half is for one example of a spacing, and that the noise does not stop the turning. The picture `noise/an_electron_in_the_noise.png` has the second way of sorting waves beside the first, and says which sum its figures are from. The picture `gain/how_each_weight_answers.png` has the other sign of the measured sizes.
+- The dated paragraph at the head of the result notes on the coat and on the noise moves their lines down by two. Where another note quotes them by line and was written before it, the words stand two lines further on. In the note on the ripple the numbers are kept.
 
 The check's own reports and code are with the project's files and not on this branch.
 
-## 16. Sources
+## 21. Sources
 
 - The top quark's pull, and the growth of the strengths: Buttazzo and others, 2013, <https://arxiv.org/abs/1307.3536>.
 - A boundless self-push on grids worked as one whole: Gerhold and Jansen, "Upper Higgs boson mass bounds from a chirally invariant lattice Higgs-Yukawa model", 2010, <https://arxiv.org/abs/1002.4336>, read through a page reader and not in print. It has a top quark of 175 GeV and a bottom quark of the same weight.
@@ -207,4 +289,6 @@ The check's own reports and code are with the project's files and not on this br
 - The electron's magnet as a test of equal top speeds, used before, with "a new upper bound of order" $10^{-8}$: Carone, Sher and Vanderhaeghen, 2006, <https://arxiv.org/abs/hep-ph/0609150>. They count the shift in another way, so I do not compare the 7/3.
 - The two shapes of a ring's energy: `research/2026-12-21_contact-pattern-medium-lock-and-mass_prereg.md`:43 and `research/2026-12-22_contact-pattern-medium-the-sign-that-gives-exclusion_prereg.md`:116.
 - The limit on unequal top speeds: section 9AV of the living document.
-- *Standard, from memory:* what light with a weight adds to the excess; the sum of the squares of the known charges, eight.
+- The sizes of the answers and what is known of their signs: ATLAS, "Combination of Higgs boson measurements at √s = 13 TeV and their interpretations by the ATLAS experiment", August 2026, table 5 (the row with every link free) and section 6.2, <https://arxiv.org/abs/2608.07332>; CMS, 2026, "-1.11 < κb < -0.89", <https://cms-results.web.cern.ch/cms-results/public-results/publications/HIG-21-018/index.html>. Both through a page reader.
+- The wrong sign with two coats: Ferreira, Gunion, Haber and Santos, "Probing wrong-sign Yukawa couplings at the LHC and a future linear collider", 2014, <https://arxiv.org/abs/1403.4736>. It is on the bottom quark. That tau and muon can go with it is the textbook's second type of two coats.
+- *Standard, from memory:* what light with a weight adds to the excess; the sum of the squares of the known charges, eight; that 58 per cent of the ripple's decays go by the bottom quark; two coats that swing as one.
