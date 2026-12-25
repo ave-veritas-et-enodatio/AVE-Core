@@ -1,0 +1,54 @@
+{
+ "ratio of hops 1": [
+  {
+   "mean turn of a hop, radians": 0.1,
+   "electron-like wave": 0.0007942675321883641,
+   "partner": -0.0007942675321883641,
+   "both": 0.0,
+   "both over the one": 0.0,
+   "left over per share d if the partner's hop is off by d": 0.9999999999998896
+  },
+  {
+   "mean turn of a hop, radians": 0.5,
+   "electron-like wave": 0.01628694012531451,
+   "partner": -0.016286940125311844,
+   "both": 2.6645352591003757e-15,
+   "both over the one": 1.635994998814378e-13,
+   "left over per share d if the partner's hop is off by d": 0.9999999998362284
+  },
+  {
+   "mean turn of a hop, radians": 3.0,
+   "electron-like wave": 0.024706777555961956,
+   "partner": -0.02470677755596018,
+   "both": 1.7763568394002505e-15,
+   "both over the one": 7.189755261999355e-14,
+   "left over per share d if the partner's hop is off by d": 0.9999999999278799
+  }
+ ],
+ "ratio of hops 2": [
+  {
+   "mean turn of a hop, radians": 0.1,
+   "electron-like wave": 0.0008417442202688363,
+   "partner": -0.0008417442202697245,
+   "both": -8.881784197001252e-16,
+   "both over the one": 1.0551642628641499e-12,
+   "left over per share d if the partner's hop is off by d": 1.000000001056103
+  },
+  {
+   "mean turn of a hop, radians": 0.5,
+   "electron-like wave": 0.01261130887344386,
+   "partner": -0.012611308873445637,
+   "both": -1.7763568394002505e-15,
+   "both over the one": 1.4085428064812498e-13,
+   "left over per share d if the partner's hop is off by d": 1.0000000001409521
+  },
+  {
+   "mean turn of a hop, radians": 3.0,
+   "electron-like wave": 0.026192381994787794,
+   "partner": -0.026192381994787794,
+   "both": 0.0,
+   "both over the one": 0.0,
+   "left over per share d if the partner's hop is off by d": 0.9999999999998664
+  }
+ ]
+}

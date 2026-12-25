@@ -1,0 +1,73 @@
+{
+ "small net on points of space: mean energy of exp(-W), and how far it is from a level": {
+  "push 4, hop ratio 1": [
+   -1.5237605095723872e-07,
+   0.0005463891484262829
+  ],
+  "push 4, hop ratio 2": [
+   -4.451838635320954e-05,
+   0.010374475230410221
+  ],
+  "push 4, hop ratio 0.5": [
+   -1.4606056109525496e-08,
+   0.00017230439527230707
+  ]
+ },
+ "push of one wave on the bias, per voxel, over h^2, by grid": {
+  "ratio of hops 1": [
+   0.3786808182999479,
+   0.37869726099595263
+  ],
+  "ratio of hops 2": [
+   0.5535363825916128,
+   0.5535528230692143
+  ]
+ },
+ "beats of electron and partner at 4,000 random waves: largest difference": 9.769962616701378e-15,
+ "the fixed matrix turns the electron's hop round: largest miss": 0.0,
+ "capacitor for each neper and unit charge, over e^2: two cuts, smooth vacuum": [
+  0.025321536886040264,
+  0.02532826170971051,
+  0.025330295910584444
+ ],
+ "smooth vacuum, coil and capacitor for each neper and unit charge, over e^2": [
+  0.025330295910584444,
+  0.025330295910584444
+ ],
+ "with partners from 1.3 TeV: the first two strengths meet at, GeV; one over the strength; the third there": [
+  1.041223256048308e+16,
+  26.208169320825842,
+  25.755287485714415
+ ],
+ "short stretch, 1.3 to 3 TeV: what comes back, steps and formula": {
+  "no mixing": [
+   9.56614212447707,
+   9.7123887191082
+  ],
+  "strongest mixing": [
+   39.56448104637401,
+   38.84955487643279
+  ]
+ },
+ "short stretch, gluon's partner, 2.4 to 5 TeV": [
+  0.657207119723471,
+  0.6985622277620747
+ ],
+ "self-push of an electron at 1/100 and 1/1000 of light's speed, times 6 pi^2 c": [
+  0.9999960788158047,
+  0.9999999960079897
+ ],
+ "mismatch left, charge alone, known kinds, 3.5e-29 m: in steps, plain formula": [
+  0.6725705354980701,
+  0.6722472652541819
+ ],
+ "mismatch left, charge alone, known kinds, Planck length: in steps, plain formula": [
+  0.5067811898125769,
+  0.5066431390199129
+ ],
+ "Z into electron pairs, MeV: measured hands (83.91 measured), both halves in light's family": [
+  83.39511667553212,
+  783.7009897864654,
+  788.5395773092815
+ ]
+}

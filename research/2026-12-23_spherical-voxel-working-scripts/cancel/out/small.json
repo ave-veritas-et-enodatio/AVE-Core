@@ -1,0 +1,558 @@
+{
+ "quanta": 24,
+ "cases": [
+  {
+   "push": 0.0,
+   "hop of the one kind over that of the other": 1.0,
+   "push over store in the lowest state": 0.0,
+   "least level, by the cut of the basis": {
+    "16": -1.3877787807814457e-17,
+    "20": 0.0,
+    "24": 6.938893903907228e-18
+   },
+   "least level": 6.938893903907228e-18,
+   "least level without partners": 3.0000000000000004,
+   "levels by oscillators, no partner in": [
+    -2.0816681711721685e-17,
+    1.999999999999998,
+    2.000000000000001,
+    2.999999999999998,
+    3.000000000000001,
+    3.9999999999999964
+   ],
+   "levels by oscillators, one partner in": [
+    1.9999999999999993,
+    2.0000000000000013,
+    2.999999999999994,
+    2.9999999999999996,
+    3.0,
+    3.0
+   ],
+   "worst miss of a pair by oscillators, share": 6.661338147750946e-16,
+   "levels by the closed state, no partner in": [
+    -3.552713678800501e-15,
+    2.0000000000000036,
+    2.0000000000000355,
+    2.999999999999989,
+    3.000000000000014,
+    3.999999999999995
+   ],
+   "levels by the closed state, one partner in": [
+    2.000000000000021,
+    2.0000000000000355,
+    2.9999999999999836,
+    2.9999999999999947,
+    3.0000000000000036,
+    3.0000000000000226
+   ],
+   "worst miss of a pair, lowest three, share": 8.659739592076205e-15
+  },
+  {
+   "push": 0.5,
+   "hop of the one kind over that of the other": 1.0,
+   "push over store in the lowest state": 0.11410330849254847,
+   "least level, by the cut of the basis": {
+    "16": 3.5001151629798777e-09,
+    "20": 1.5729739732961434e-10,
+    "24": 7.249999212088909e-12
+   },
+   "least level": 7.249999212088909e-12,
+   "least level without partners": 3.170007204052753,
+   "levels by oscillators, no partner in": [
+    1.5729741814629605e-10,
+    2.050623919525788,
+    2.220637040738601,
+    3.000000030113478,
+    3.255527948412354,
+    4.098062310376919
+   ],
+   "levels by oscillators, one partner in": [
+    2.0506238830407235,
+    2.220637021076866,
+    3.000000004972025,
+    3.1449127281092184,
+    3.14985823212189,
+    3.2555279275258115
+   ],
+   "worst miss of a pair by oscillators, share": 1.779217727623633e-08,
+   "levels by the closed state, no partner in": [
+    7.105427357601002e-15,
+    2.0506238771956844,
+    2.220637015615003,
+    3.000000000000052,
+    3.2555279257118577,
+    4.0980622727909015
+   ],
+   "levels by the closed state, one partner in": [
+    2.0506238773262413,
+    2.2206370279182477,
+    2.9999999999999845,
+    3.144912727105859,
+    3.149858230544136,
+    3.255527956130709
+   ],
+   "worst miss of a pair, lowest three, share": 5.540412304569253e-09
+  },
+  {
+   "push": 1.0,
+   "hop of the one kind over that of the other": 1.0,
+   "push over store in the lowest state": 0.21498101277471338,
+   "least level, by the cut of the basis": {
+    "16": 2.5313671053045494e-07,
+    "20": 2.0342034799669673e-08,
+    "24": 1.9667353232111218e-09
+   },
+   "least level": 1.9667353232111218e-09,
+   "least level without partners": 3.3173464066501315,
+   "levels by oscillators, no partner in": [
+    2.0342034702525158e-08,
+    2.087062977523997,
+    2.3531354444198214,
+    3.0000023110204728,
+    3.3992343174197917,
+    4.164398894490959
+   ],
+   "levels by oscillators, one partner in": [
+    2.0870602496238444,
+    2.353132934371837,
+    3.0000004199571606,
+    3.2455705445308323,
+    3.257501884299745,
+    3.3992318817621663
+   ],
+   "worst miss of a pair by oscillators, share": 1.3070521502273993e-06,
+   "levels by the closed state, no partner in": [
+    3.1974423094657396e-14,
+    2.087059726115384,
+    2.3531322158176176,
+    3.00000000000008,
+    3.3992312024432483,
+    4.164391737842155
+   ],
+   "levels by the closed state, one partner in": [
+    2.087059732333871,
+    2.3531325355326365,
+    3.000000000000033,
+    3.2455702017576407,
+    3.2575015719138074,
+    3.399231880390623
+   ],
+   "worst miss of a pair, lowest three, share": 1.3586785168921467e-07
+  },
+  {
+   "push": 2.0,
+   "hop of the one kind over that of the other": 0.5,
+   "push over store in the lowest state": 0.38789328793940764,
+   "least level, by the cut of the basis": {
+    "16": 5.6851164364907225e-06,
+    "20": 7.59970765477902e-07,
+    "24": 1.1745792505291064e-07
+   },
+   "least level": 1.1745792505291064e-07,
+   "least level without partners": 3.5619904363218957,
+   "levels by oscillators, no partner in": [
+    7.599707655195354e-07,
+    2.258219079904735,
+    2.900907485193194,
+    3.0000672623114806,
+    3.576183917424557,
+    3.8542309413852287
+   ],
+   "levels by oscillators, one partner in": [
+    2.2581509320196975,
+    2.9008446632086766,
+    3.000011470570828,
+    3.388888481545764,
+    3.4190665724479166,
+    3.5761001491282207
+   ],
+   "worst miss of a pair by oscillators, share": 3.0177712004877297e-05,
+   "levels by the closed state, no partner in": [
+    3.023528150937482e-14,
+    2.258135113275208,
+    2.9008238863103584,
+    2.9999999999999925,
+    3.5760740554945665,
+    3.854162163619634
+   ],
+   "levels by the closed state, one partner in": [
+    2.25813565854235,
+    2.9008265927482646,
+    3.0000000000000777,
+    3.3888755492146507,
+    3.4190538623521527,
+    3.5760796910187285
+   ],
+   "worst miss of a pair, lowest three, share": 9.329893893257546e-07
+  },
+  {
+   "push": 2.0,
+   "hop of the one kind over that of the other": 1.0,
+   "push over store in the lowest state": 0.3968120601557961,
+   "least level, by the cut of the basis": {
+    "16": 7.934330260923883e-06,
+    "20": 1.146547285030275e-06,
+    "24": 1.896482414373568e-07
+   },
+   "least level": 1.896482414373568e-07,
+   "least level without partners": 3.573971986191098,
+   "levels by oscillators, no partner in": [
+    1.1465472849678249e-06,
+    2.1395337025278187,
+    2.5184086272677444,
+    3.000093466563137,
+    3.563640432124976,
+    4.249875333345481
+   ],
+   "levels by oscillators, one partner in": [
+    2.1394211819568545,
+    2.518286634686389,
+    3.0000175769168083,
+    3.389971800901682,
+    3.4146053910411025,
+    3.5635205946427475
+   ],
+   "worst miss of a pair by oscillators, share": 5.2591165463429835e-05,
+   "levels by the closed state, no partner in": [
+    -2.8033131371785203e-15,
+    2.1393979492739668,
+    2.5182463623463205,
+    3.000000000000005,
+    3.563477777902483,
+    4.2492281904151215
+   ],
+   "levels by the closed state, one partner in": [
+    2.1393981037906467,
+    2.5182505793756396,
+    3.000000000000057,
+    3.3899496658799997,
+    3.4145855252865163,
+    3.5634852103718413
+   ],
+   "worst miss of a pair, lowest three, share": 1.6745896597450558e-06
+  },
+  {
+   "push": 2.0,
+   "hop of the one kind over that of the other": 2.0,
+   "push over store in the lowest state": 0.4545129370751704,
+   "least level, by the cut of the basis": {
+    "16": 3.518983300031947e-05,
+    "20": 7.234078962303769e-06,
+    "24": 1.6491637561261152e-06
+   },
+   "least level": 1.6491637561261152e-06,
+   "least level without partners": 3.6312614126182314,
+   "levels by oscillators, no partner in": [
+    7.234078962282953e-06,
+    1.231934458194506,
+    2.239264390941871,
+    2.5035509753998113,
+    3.0004708469200785,
+    3.4875316184963716
+   ],
+   "levels by oscillators, one partner in": [
+    1.23052853394281,
+    2.226617515515298,
+    2.48980180093363,
+    3.0001380546058543,
+    3.3078033745716575,
+    3.4613007203506374
+   ],
+   "worst miss of a pair by oscillators, share": 0.0056477812435776036,
+   "levels by the closed state, no partner in": [
+    -4.315102491286781e-15,
+    1.2301861789776183,
+    2.21786185705382,
+    2.4806921766296512,
+    2.9999999999992495,
+    3.4864358569217773
+   ],
+   "levels by the closed state, one partner in": [
+    1.2301897331933926,
+    2.2178834684057653,
+    2.480783474473217,
+    2.999999999999382,
+    3.3075902615979738,
+    3.335346017304246
+   ],
+   "worst miss of a pair, lowest three, share": 3.680337464912401e-05
+  },
+  {
+   "push": 4.0,
+   "hop of the one kind over that of the other": 0.5,
+   "push over store in the lowest state": 0.7090657578756279,
+   "least level, by the cut of the basis": {
+    "16": 9.21703144696473e-05,
+    "20": 1.908212222500455e-05,
+    "24": 4.39174513967161e-06
+   },
+   "least level": 4.39174513967161e-06,
+   "least level without partners": 3.9877486245987868,
+   "levels by oscillators, no partner in": [
+    1.9082122225039244e-05,
+    2.3441177401756965,
+    3.001481781268982,
+    3.071154416317679,
+    3.743367835511678,
+    4.010244257932281
+   ],
+   "levels by oscillators, one partner in": [
+    2.342410896411155,
+    3.0002650380809035,
+    3.069506276469504,
+    3.586228395514252,
+    3.634511026749012,
+    3.7415688988084455
+   ],
+   "worst miss of a pair by oscillators, share": 0.0007281390927118708,
+   "levels by the closed state, no partner in": [
+    -5.4518889402999093e-14,
+    2.3419879835917468,
+    2.999999999999993,
+    3.068895194239229,
+    3.7408163305251874,
+    4.0082839573265465
+   ],
+   "levels by the closed state, one partner in": [
+    2.341992456010047,
+    2.9999999999999147,
+    3.0689199557175897,
+    3.5857924090205158,
+    3.6341746046419265,
+    3.740855592968999
+   ],
+   "worst miss of a pair, lowest three, share": 8.068531765794452e-06
+  },
+  {
+   "push": 4.0,
+   "hop of the one kind over that of the other": 1.0,
+   "push over store in the lowest state": 0.7211394486699448,
+   "least level, by the cut of the basis": {
+    "16": 0.00012078840621911752,
+    "20": 2.6359197253550404e-05,
+    "24": 6.3717663694173865e-06
+   },
+   "least level": 6.3717663694173865e-06,
+   "least level without partners": 4.002437725851902,
+   "levels by oscillators, no partner in": [
+    2.6359197253543465e-05,
+    2.2090139753934777,
+    2.6994604651233187,
+    3.0018695951585572,
+    3.7175820601562584,
+    4.3475269655265585
+   ],
+   "levels by oscillators, one partner in": [
+    2.206698377267601,
+    2.696616649318949,
+    3.0003685253324055,
+    3.5782026987055855,
+    3.6221731692288643,
+    3.7152057436409573
+   ],
+   "worst miss of a pair by oscillators, share": 0.001053475626374788,
+   "levels by the closed state, no partner in": [
+    1.4121697071918206e-14,
+    2.2061708275948764,
+    2.695552219354351,
+    2.999999999999189,
+    3.7140969989945374,
+    4.330291932300091
+   ],
+   "levels by the closed state, one partner in": [
+    2.206173106162446,
+    2.6955855215364903,
+    2.999999999999452,
+    3.577587715959764,
+    3.6215798378611197,
+    3.7141436136073978
+   ],
+   "worst miss of a pair, lowest three, share": 1.2354493413397743e-05
+  },
+  {
+   "push": 4.0,
+   "hop of the one kind over that of the other": 2.0,
+   "push over store in the lowest state": 0.8021473290187009,
+   "least level, by the cut of the basis": {
+    "16": 0.0004598560232839527,
+    "20": 0.00013428576086415428,
+    "24": 4.27622584576251e-05
+   },
+   "least level": 4.27622584576251e-05,
+   "least level without partners": 4.067452286047833,
+   "levels by oscillators, no partner in": [
+    0.00013428576086411959,
+    1.3191604028130552,
+    2.3773924599201512,
+    2.7806558626992133,
+    3.005718923805701,
+    3.5906179966720395
+   ],
+   "levels by oscillators, one partner in": [
+    1.3029391872955984,
+    2.3236334786641386,
+    2.6947999080053653,
+    3.001806102227411,
+    3.4252336382773105,
+    3.582092548424653
+   ],
+   "worst miss of a pair by oscillators, share": 0.030876152581681457,
+   "levels by the closed state, no partner in": [
+    -3.0131469151359336e-14,
+    1.2974109694754719,
+    2.2586219375357057,
+    2.6184826833209995,
+    2.999999997892073,
+    3.573987330338778
+   ],
+   "levels by the closed state, one partner in": [
+    1.2974351910505078,
+    2.2587236278961487,
+    2.6188602705236637,
+    2.9999999986173607,
+    3.4026107263811376,
+    3.4202557352623626
+   ],
+   "worst miss of a pair, lowest three, share": 0.00014420076369771123
+  },
+  {
+   "push": 6.0,
+   "hop of the one kind over that of the other": 0.5,
+   "push over store in the lowest state": 1.0052715807356043,
+   "least level, by the cut of the basis": {
+    "16": 0.0004485948948996926,
+    "20": 0.00011575119191249011,
+    "24": 3.262645196683289e-05
+   },
+   "least level": 3.262645196683289e-05,
+   "least level without partners": 4.350641419325177,
+   "levels by oscillators, no partner in": [
+    0.00011575119191251787,
+    2.400854334985868,
+    3.006732053811996,
+    3.178258870133615,
+    3.830968131780366,
+    4.120625181517376
+   ],
+   "levels by oscillators, one partner in": [
+    2.3931934029079884,
+    3.0013204144167607,
+    3.169883969289574,
+    3.7216947555506743,
+    3.7848378215163847,
+    3.8219523095727914
+   ],
+   "worst miss of a pair by oscillators, share": 0.003190919151671424,
+   "levels by the closed state, no partner in": [
+    8.348877145099836e-14,
+    2.391037108444574,
+    2.999999999964308,
+    3.166324953748605,
+    3.8177629009272858,
+    4.110765883480385
+   ],
+   "levels by the closed state, one partner in": [
+    2.3910508077334276,
+    2.9999999999954885,
+    3.166400399404588,
+    3.7190416605563748,
+    3.7829075015109344,
+    3.8178633746529536
+   ],
+   "worst miss of a pair, lowest three, share": 2.3827515206148703e-05
+  },
+  {
+   "push": 6.0,
+   "hop of the one kind over that of the other": 1.0,
+   "push over store in the lowest state": 1.0192372414156077,
+   "least level, by the cut of the basis": {
+    "16": 0.0005584475659896546,
+    "20": 0.00015083049307817314,
+    "24": 4.433539888026167e-05
+   },
+   "least level": 4.433539888026167e-05,
+   "least level without partners": 4.366225823885318,
+   "levels by oscillators, no partner in": [
+    0.00015083049307818008,
+    2.2619056063266347,
+    2.813457443874858,
+    3.0080219846517218,
+    3.8002348017160883,
+    4.426271171026313
+   ],
+   "levels by oscillators, one partner in": [
+    2.2523537200947206,
+    2.800419330584929,
+    3.0017197026978244,
+    3.7068637606357426,
+    3.7648184678349716,
+    3.789172919556214
+   ],
+   "worst miss of a pair by oscillators, share": 0.004634196020385517,
+   "levels by the closed state, no partner in": [
+    6.225776187986881e-14,
+    2.2498367884799886,
+    2.794793379974019,
+    2.9999999998323226,
+    3.783467689182282,
+    4.365440948721899
+   ],
+   "levels by the closed state, one partner in": [
+    2.249845935056676,
+    2.79488883474168,
+    2.999999999924553,
+    3.70337900544348,
+    3.7614775658392205,
+    3.7835819900921477
+   ],
+   "worst miss of a pair, lowest three, share": 3.4154498985433395e-05
+  },
+  {
+   "push": 6.0,
+   "hop of the one kind over that of the other": 2.0,
+   "push over store in the lowest state": 1.1184209220517887,
+   "least level, by the cut of the basis": {
+    "16": 0.0016066914353513595,
+    "20": 0.0005571279401218251,
+    "24": 0.00020853119562587452,
+    "28": 8.214551166210726e-05
+   },
+   "least level": 8.214551166210726e-05,
+   "least level without partners": 4.43286314647541,
+   "levels by oscillators, no partner in": [
+    0.0005571279401219084,
+    1.3997639852216537,
+    2.5040178540302467,
+    3.01837611418259,
+    3.063726964346509,
+    3.6650566253363603
+   ],
+   "levels by oscillators, one partner in": [
+    1.3550141756742484,
+    2.4195441086450784,
+    2.8776173984316356,
+    3.0060125026945004,
+    3.5047305697865325,
+    3.638458058428289
+   ],
+   "worst miss of a pair by oscillators, share": 0.03373528078052909,
+   "levels by the closed state, no partner in": [
+    -3.220834608066536e-14,
+    1.3359766900539276,
+    2.280926438103558,
+    2.688467393579862,
+    2.9999999193804174,
+    3.611353275996215
+   ],
+   "levels by the closed state, one partner in": [
+    1.3360391693178064,
+    2.281005055717715,
+    2.6890363585478667,
+    2.999999949942111,
+    3.438640571402187,
+    3.4844212122569918
+   ],
+   "worst miss of a pair, lowest three, share": 0.00021163171603390832
+  }
+ ]
+}

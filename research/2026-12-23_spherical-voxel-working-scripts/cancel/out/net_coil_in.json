@@ -1,0 +1,35 @@
+{
+ "ratio of hops 1": {
+  "q": [
+   0.05,
+   0.0125
+  ],
+  "load on the coil over r^2, for each electron": [
+   -0.12283142660141849,
+   -0.15794899831265036
+  ],
+  "for each neper": -0.025331973277928382,
+  "the fixed matrix turns H round: largest miss": 0.0
+ },
+ "ratio of hops 2": {
+  "q": [
+   0.05,
+   0.0125
+  ],
+  "load on the coil over r^2, for each electron": [
+   -0.1514063404617823,
+   -0.18649695204549885
+  ],
+  "for each neper": -0.025312525656794337,
+  "the fixed matrix turns H round: largest miss": 0.0
+ },
+ "by the long waves alone, for each neper": -0.025330295910584444,
+ "smooth vacuum, one electron alone, over the capacitor's load, by r": {
+  "0.0": 0.0,
+  "0.5": 0.75,
+  "1.0": 1.0,
+  "1.5": 0.75
+ },
+ "light's top speed falls by, per cent, near equal speeds, for each electron, 3.5e-29 m": 5.215375430764078,
+ "light's top speed falls by, per cent, near equal speeds, for each electron, Planck length": 8.60394204849568
+}

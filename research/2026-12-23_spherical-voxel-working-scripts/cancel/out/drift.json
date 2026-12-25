@@ -1,0 +1,34 @@
+{
+ "electron's part, in e^2/(6 pi^2) for each neper: with light, with light's partner": [
+  2.0000000100019246,
+  0.25000001437595326
+ ],
+ "light's part for each unit of charge squared": 1.0,
+ "with partners": 1.5,
+ "check: self-push at equal speeds": [
+  0.0,
+  0.0
+ ],
+ "3.5e-29 m": {
+  "nepers down to 1 TeV": 22.45277992723574,
+  "charge alone, known kinds": 0.6725705354980701,
+  "charge alone, with partners": 0.5201728664524171,
+  "all three pushes, known kinds": 0.6409212121886478,
+  "all three pushes, with partners": 0.5110528622086106,
+  "digits saved, from and to": [
+   0.17226216252077461,
+   0.291534175054898
+  ]
+ },
+ "Planck length": {
+  "nepers down to 1 TeV": 37.040941588884856,
+  "charge alone, known kinds": 0.5067811898125769,
+  "charge alone, with partners": 0.2745839480369199,
+  "all three pushes, known kinds": 0.4680702079889708,
+  "all three pushes, with partners": 0.27735265756637295,
+  "digits saved, from and to": [
+   0.29517951318916225,
+   0.5613248548733103
+  ]
+ }
+}
