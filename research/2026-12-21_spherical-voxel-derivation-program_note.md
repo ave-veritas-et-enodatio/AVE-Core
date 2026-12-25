@@ -1822,3 +1822,7 @@ Nine lines: seven hold, two fail in part, each in a size. One strand through the
 **2026-12-25, 06:21Z, can one kind of voxel do it all: result (Grant's choice of 04:32Z).**
 `research/2026-12-25_one-kind-of-voxel-with-four-fixed-ports-can-exclude-hold-one-light-electron-and-let-light-run-and-its-vacuum-gains-when-its-voxels-turn-but-what-sits-on-the-voxel-and-the-balance-are-put-in_result.md`.
 Six of nine lines hold; three fail in one figure or one part each. On one kind of voxel charges exclude each other, one light electron is left and light runs, and the vacuum gains when its voxels turn. Where the swap is weak even plain charges would take up the turning by themselves. Not supplied: why the store balances the ports, where half a unit comes from, a reason for the voxel's own rule for two charges on it, and whether a vacuum of plain charges would take up both rules at stronger swaps.
+
+**2026-12-25, 06:37Z, does exclusion come by itself: test note (the coordinator's pick at 06:22Z).**
+`research/2026-12-25_does-exclusion-come-by-itself-a-vacuum-of-charges-that-count-plain-in-every-way-weighed-against-one-whose-charges-exclude-each-other-definitions-and-tests_prereg.md`.
+Eight lines fixed, none worked by script; what is known or expected by head is said.
