@@ -1,4 +1,6 @@
-# One voxel port holds two motors, unrolled into lines. Their saliency is the electron's weight, speed is an ideal transformer between what runs out and what runs in, and Clarke's zero part is the biquaternion's scalar only with four ports
+# One voxel port holds two motors, unrolled into lines. Their saliency is the electron's weight, and speed is a Doppler shift between what runs out and what runs in
+
+**Corrected 2026-12-25, 23:16Z, after an independent check** by another Claude thread with its own code (no person has checked it). The equation with all its signs, the answer to *Grant's* question and the energy ledger stand. Nineteen points do not hold as written. They are in section 12, and where section 12 and an earlier line differ, section 12 counts. The two that change most: speed is a **Doppler shift** and no ideal transformer, and one port grades a voxel only for waves that run straight along it. The title used to say "an ideal transformer" and "Clarke's zero part is the scalar only with four ports"; the file's name still does.
 
 **Date:** 2026-12-25, 21:24Z by the clock; the row on power factor and section 11 added 21:36Z · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: tables of a few numbers, random cases, levels of one small net at fixed wave numbers. In Q2216, Q2220 and Q2221 a few numbers are carried in time, with no net and no medium. No engine, no file on `main` edited, no claim minted.
@@ -20,8 +22,8 @@ For section 11: `research/2026-12-25_is-an-electrons-speed-a-power-factor-the-po
 - **The two views are one, for one electron and for light.** The motor's equations and the biquaternion's are the same equations term by term, with nothing left over on either side. *This is known physics in other words* and no support for voxels.
 - **One port is two motors, each unrolled into a line.** A biquaternion is four complex numbers. At a port they are a forward and a backward line for spin up, and the same again for spin down.
 - **Three parts and no more.** The lines carry. Park's angle is set by light's potential, and that is what charge does. Saliency turns forward into backward, and that is the weight.
-- **Of the five rows sent one was wrong and four are exact, each with a limit that has to be said.** The wrong one: Clarke's zero part of three phases is not the scalar part. With four ports it is.
-- **Speed is an ideal transformer between out and in.** Out times $n$, in over $n$. A drive has most of this knob already, as slip. What relativity adds is one factor common to both.
+- **Of the five rows sent one was wrong and four are exact, each with a limit that has to be said.** The wrong one: Clarke's zero part of three phases is not the scalar part. With four ports it is. (*Corrected, section 12:* three exact, slip only alike, and the zero part is a matter of writing.)
+- **Speed is an ideal transformer between out and in** (*corrected, section 12:* a Doppler shift; a transformer leaves net power alone and this does not). Out times $n$, in over $n$. A drive has most of this knob already, as slip. What relativity adds is one factor common to both.
 - **Grant's question: yes, it is equal from both.** The tie is one shared part. Once the electron moves, each half changes the opposite way, by 2 and 1/2 at $0.6c$. What the two have in common is 1.25, and that is the slowed clock and the shorter length.
 - **Speed is a power factor too** (*added 21:36Z, Grant's words, section 11*). Energy is the apparent power, momentum times $c$ the real one, weight the reactive one, and the factor is $v/c$. Nothing sloshes in the whole. On a grid watts and vars add up; weights do not.
 - **Outside stay** color, the weak force, gravity, a second electron, and every size.
@@ -115,7 +117,7 @@ $A$ is Clarke's sum and $B$ its differences, taken on a two-part wave. $\mu$ is 
 
 ## 6. What it is good for: one number for any voxel (*added after*)
 
-At a port ahead of the electron the power in over the power out is $(1-v/c)/(1+v/c)$. So **a port's front-to-back ratio is the electron's speed, read in decibels.** 6 dB is $0.6c$. In decibels speeds simply add: 6 and 6 make 12, and that is $0.88c$. An electron of 104.5 GeV has 112 dB and one of 2.3 PeV, as the Crab makes them, 199 dB.
+At a port ahead of the electron the power in over the power out is $(1-v/c)/(1+v/c)$. So **a port's front-to-back ratio is the electron's speed, read in decibels** (*corrected, section 12:* only for long waves that run straight along that port, and the limit from the speed itself is $3.3\times10^{-32}$ m). 6 dB is $0.6c$. In decibels speeds simply add: 6 and 6 make 12, and that is $0.88c$. An electron of 104.5 GeV has 112 dB and one of 2.3 PeV, as the Crab makes them, 199 dB.
 
 A voxel has a ratio of its own, for a half without weight. On the voxel above, along a port, it lets in $(kd/6)^2$ of what it sends out, so it has $20\log_{10}(6/kd)$ dB. That is half of what the half lacks in speed, which is the same rule once more. For the Crab's electrons it is 143 dB at $3.5\times10^{-29}$ m and 197 dB at $7\times10^{-32}$ m. It reaches the needed 199 dB at $3\hbar/(mc\gamma^2)=5.7\times10^{-32}$ m. Section 9YA has $7\times10^{-32}$ m from comparing top speeds. It is the same physics, read at one port.
 
@@ -199,3 +201,31 @@ Scripts and outputs: `research/2026-12-23_spherical-voxel-working-scripts/unroll
 **Known before.** The triangle is $E^2=(pc)^2+(mc^2)^2$. That light in a waveguide behaves as a particle whose weight is the cut-off is published (<https://arxiv.org/abs/0708.3519>), and so is the cancelling of reactive powers between phases (<https://ieeemilestones.ethw.org/w/images/a/a5/Akagi_2_1984.pdf>). One search for the power triangle set beside energy, momentum and weight found none; I have not searched with care. **No support for voxels,** and nobody has checked it.
 
 **Nothing here is a ruling.**
+
+## 12. What the independent check corrects (*added 23:16Z*)
+
+The check was the coordinator's pick, not *Grant's*. Its settled list is `/mnt/project-files/independent-audit/motor-biquaternion-2026-12-25/CHECK.md`. I have read it against the text above and disagree with none of its nineteen points. Weightiest first; the numbers are the list's.
+
+| No. | Where above | Read instead |
+|---|---|---|
+| M1 | title, sections 1, 2, 9 | Speed is a **Doppler shift**, $n$ being the square root of its factor. Out times $n$ and in over $n$ is right. But an ideal transformer does that to volts and amps and leaves net power as it was. Here it is done to the two waves, and net power goes from 0 to 383 keV between rest and $0.6c$. No transformer turns a full standing wave into a running one |
+| M2 | section 6 | One port's front-to-back ratio is the speed only for long waves that run straight along that port. Along no port's direction the best port shows some 8 dB near light's speed. A voxel is graded by net flow over stored energy, **summed over all its ports, in all directions.** By the speed itself electrons of 2.3 PeV ask for $3.3\times10^{-32}$ m and not $5.7\times10^{-32}$ |
+| M3 | sections 3, 6 | The third phase, $\delta$, is **put in**, and all figures are for 90 degrees, the best case: there electron and positron run alike. At other values their speeds part in the first power of the spacing, and one port does not show it. At 0 and 180 degrees the voxel fails |
+| M4 | section 3 | The two motors of a port are separate lines only if the wave runs along that port. Otherwise the slope across it ties the forward half of one to the backward half of the other, by 0.71 of the weight's own tie at $0.6c$ for a port at 70.5 degrees. The voxel's rule has this in it, since it adds over all ports; a model of one port has to carry it |
+| M5 | section 1 | "Nothing left over on either side" is right for the equations as written, which are Dirac's with a motor's names. A machine also has resistance, a rotor with an inertia and a law of its own, and no line along which waves run. Its mean inductance does have a partner here: a voltage common to both halves |
+| M6 | sections 1, 2 | Three rows are exact: Park as a turn, saliency as the tie, volts and amps as the pair of light's fields. Slip is only alike, to first order in the speed |
+| M7 | title, sections 1, 2 | Clarke's zero part is the scalar for three phases too, if the winding axes are drawn as they lie in the machine. It is nought only if the phases are put on $i$, $j$, $k$. That row is a **matter of writing.** Four is special because one sum and three directions use up all four numbers |
+| M8 | section 2 | The scalar is the charge if what is added is the electric flux that leaves. For four currents it is how fast the charge changes. For the electron's own wave it is the part in which both halves are in step; its charge density is the sum of the squares of the two halves |
+| M9 | sections 1, 2, Q2203 | **Two angles stand under the one name "Park".** A voltage turns both halves the same way, as the electrical time phase does, and that is charge. The rotor's angle in the saliency turns them opposite ways and belongs to the weight |
+| M10 | section 11 | Weight is reactive power on **one kind of line.** On an even cable vars swing between plus and minus along it, with a mean of nought. On a lossless line whose impedance climbs by the same factor in every step, $e^{2ax}$, plain volts and amps read power factor $v/c$ and the weight's share as vars at every tap, and its cut-off is the weight. One axis of the electron obeys exactly that line's equation, in one direction. It stays a likeness: light sees 377 ohms on both sides |
+| M11 | section 2 | "Slip is speed" and "saliency is weight" are each right by themselves and not both in one machine. On the salient machine the rotor's speed over half the split of the two resonances is momentum over $mc$ |
+| M12 | section 2, "light" | For light's own fields it is $n^2$: 12 dB front to back at $0.6c$, where the electron has 6 |
+| M13 | (framing 52) | At rest the two fields hand nothing over on balance, as section 11 says |
+| M14 | section 8, Q2216 | The chance $e^{-\pi E_c/E}$ is for a push that first brakes the wave and then drives it far the other way. From rest it is 6.4 per cent at $1.32\times10^{18}$ V/m, and not 4.3. The pair comes out of the vacuum, not out of the electron that is there |
+| M15 | section 5, Q2212 | One factor for speed and weight holds in one direction. In three the weight falls three times as much as the speed, and the electron gets harder to push along a line |
+| M16 | section 11 | One axis hands over all its strength only at rest. At speed $v$ it is the share $1-(v/c)^2$, 64 per cent at $0.6c$. And no axis can be picked out on one electron |
+| M17 | (framing 60) | A drive has the electron's sign only in one way of writing Park's turn |
+| M18 | Q2217 | Gravity changes only the rates in front if its mass stands still and pulls alike in all directions. A mass that turns also turns the spin. No script tests that sentence |
+| M19 | several | "A lone half has no weight" is a typed constant, and it holds only if the half carries charge. Back EMF is the electric half of the first-order boost. Decibels add only for speeds along one line. The $j$ of a phasor and the $I$ of the biquaternion are two different roots. Of the seventeen lines that hold only four could have failed |
+
+*A lead from the check, in one direction only:* a line whose impedance climbs and falls by turns has no cut-off, as the balanced mix of plus and minus voxels has no weight, and any lean to one side brings the cut-off back. **Energy:** nothing in the ledger of section 8 changes.
