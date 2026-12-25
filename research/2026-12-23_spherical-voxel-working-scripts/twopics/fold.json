@@ -1,0 +1,287 @@
+{
+ "drawn": {
+  "tried": 60,
+  "tied": 60,
+  "table": {
+   "1": [
+    0
+   ],
+   "2": [
+    1,
+    3
+   ],
+   "3": [
+    2,
+    4,
+    6
+   ],
+   "4": [
+    3,
+    5,
+    7
+   ],
+   "5": [
+    6
+   ]
+  }
+ },
+ "frame": {
+  "1": -1,
+  "2": 1,
+  "3": -1,
+  "4": 1,
+  "5": -1,
+  "6": 1,
+  "7": -1
+ },
+ "round": {
+  "1": {
+   "starts": false,
+   "edges": [
+    4.547473508864641e-16,
+    1.8615554986812257
+   ]
+  },
+  "2": {
+   "starts": false,
+   "edges": [
+    1.1513878188659978,
+    2.8600766272276377
+   ]
+  },
+  "3": {
+   "starts": false,
+   "edges": [
+    2.147180859844728,
+    3.859339966191589
+   ]
+  },
+  "4": {
+   "starts": false,
+   "edges": [
+    3.1457513110645903,
+    4.858898943540673
+   ]
+  },
+  "5": {
+   "starts": false,
+   "edges": [
+    4.145031960082182,
+    5.858605353864581
+   ]
+  }
+ },
+ "agree": true,
+ "round, ever two odd ones at once": false,
+ "straight, three loops steady": false,
+ "strip": {
+  "1.0": {
+   "one": {
+    "starts": false,
+    "edges": [
+     4.547473508864641e-16,
+     1.7849926616065428
+    ]
+   },
+   "three": {
+    "starts": false,
+    "edges": [
+     2.2345845907204267,
+     3.7799226068520837
+    ]
+   },
+   "straight_three": false
+  },
+  "1.1": {
+   "one": {
+    "starts": true,
+    "edges": [
+     1.8980246245941164
+    ]
+   },
+   "three": {
+    "starts": false,
+    "edges": [
+     2.1344128200212045,
+     3.889488995406053
+    ]
+   },
+   "straight_three": false
+  },
+  "1.2": {
+   "one": {
+    "starts": true,
+    "edges": [
+     2.009962279742543
+    ]
+   },
+   "three": {
+    "starts": false,
+    "edges": [
+     2.039191740417508,
+     3.9967928523106395
+    ]
+   },
+   "straight_three": false
+  },
+  "1.3": {
+   "one": {
+    "starts": true,
+    "edges": [
+     2.120005826867199
+    ]
+   },
+   "three": {
+    "starts": false,
+    "edges": [
+     1.94965255809616,
+     4.100974815347422
+    ]
+   },
+   "straight_three": false
+  },
+  "1.5": {
+   "one": {
+    "starts": true,
+    "edges": [
+     2.332279197966702
+    ]
+   },
+   "three": {
+    "starts": false,
+    "edges": [
+     1.7886753190588003,
+     4.297826643790357
+    ]
+   },
+   "straight_three": false
+  },
+  "2.0": {
+   "one": {
+    "starts": true,
+    "edges": [
+     2.8065414279033933
+    ]
+   },
+   "three": {
+    "starts": false,
+    "edges": [
+     1.483385454647972,
+     4.71489816503019
+    ]
+   },
+   "straight_three": false
+  },
+  "5.0": {
+   "one": {
+    "starts": true,
+    "edges": [
+     4.318322659394084
+    ]
+   },
+   "three": {
+    "starts": false,
+    "edges": [
+     0.8663068777531566,
+     5.806626166343348
+    ]
+   },
+   "straight_three": false
+  },
+  "20.0": {
+   "one": {
+    "starts": true,
+    "edges": [
+     5.296441546629403
+    ]
+   },
+   "three": {
+    "starts": false,
+    "edges": [
+     0.5826908713312329,
+     6.368021402939082
+    ]
+   },
+   "straight_three": false
+  }
+ },
+ "strip holds both from": 1.2143974216586897,
+ "strip, three loops without a bend of its own": null,
+ "rope": {
+  "twisted 1": {
+   "lines": 1,
+   "signs": 2,
+   "linked": [],
+   "polynomial": {
+    "0": 1
+   },
+   "determinant": 1,
+   "name": "one line laid in three, with two turns of twist to make up"
+  },
+  "twisted 2": {
+   "lines": 1,
+   "signs": 4,
+   "linked": [],
+   "polynomial": {
+    "0": 1,
+    "1": -1,
+    "2": 1
+   },
+   "determinant": 3,
+   "name": "the trefoil, (2,3)"
+  },
+  "twisted 3": {
+   "lines": 3,
+   "signs": 0,
+   "linked": [
+    1
+   ],
+   "polynomial": {
+    "0": 1,
+    "1": -1,
+    "3": -1,
+    "4": 1
+   },
+   "determinant": 4,
+   "name": "three loops, each threaded once by the two others"
+  },
+  "plaited 1": {
+   "lines": 1,
+   "signs": 0,
+   "linked": [],
+   "polynomial": {
+    "0": 1
+   },
+   "determinant": 1,
+   "name": "one line laid in three without a twist: the window shade"
+  },
+  "plaited 2": {
+   "lines": 1,
+   "signs": 0,
+   "linked": [],
+   "polynomial": {
+    "0": -1,
+    "1": 3,
+    "2": -1
+   },
+   "determinant": 5,
+   "name": "the figure-eight knot"
+  },
+  "plaited 3": {
+   "lines": 3,
+   "signs": 0,
+   "linked": [
+    0
+   ],
+   "polynomial": {
+    "0": 1,
+    "1": -4,
+    "2": 6,
+    "3": -4,
+    "4": 1
+   },
+   "determinant": 16,
+   "name": "three loops of which no two are linked: AVE-Core's proton"
+  }
+ }
+}

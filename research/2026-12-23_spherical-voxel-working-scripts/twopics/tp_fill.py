@@ -42,6 +42,8 @@ if rest:
     import tp_figures
     values.update(tp_figures.values(root))
     values.update({"TEST NOTE": os.path.relpath(rest[0], root), "TEST COMMIT": rest[1]})
+    before = dict(re.findall(r'^- (Q\d+): "([^"]*)"', open(rest[0], encoding="utf-8").read(), re.M))
+    values.update({q: '- Frozen (%s): "%s"' % (q, line) for q, line in before.items()})
     listed += tp_figures.more_sources(note)
 values["SOURCES"] = "\n".join(quote(*x) for x in listed)
 for name, value in values.items():
@@ -50,7 +52,6 @@ assert "@@" not in text, re.findall(r"@@[^@]*@@", text)
 fixed = dict(re.findall(r'^- (?:Frozen \()?(Q\d+)\)?: "([^"]*)"', text, re.M))
 assert sorted(fixed) == LINES, sorted(fixed)
 if rest:                                                    # the lines have to stand in the result word for word as they were fixed
-    before = dict(re.findall(r'^- (Q\d+): "([^"]*)"', open(rest[0], encoding="utf-8").read(), re.M))
     assert before == fixed
 open(out, "w", encoding="utf-8").write(text.rstrip("\n") + "\n")
 print("written", out, len(text.split("\n")), "lines")
