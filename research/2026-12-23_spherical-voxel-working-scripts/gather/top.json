@@ -1,0 +1,96 @@
+{
+ "top quark's pull at the ground's scale": 0.4573372933976286,
+ "over the strands' strength": 0.8015981626079823,
+ "strength of the coat in the medium of section 9CE": {
+  "cheap side": {
+   "v": 0.5908323524431248,
+   "push of plain ends on each other, energy a grain": 1.7357827094794953
+  },
+  "dear side": {
+   "v": 0.5747216050157625,
+   "push of plain ends on each other, energy a grain": 1.2650390659915116
+  }
+ },
+ "weights joined, one strand": [
+  1.0,
+  1.0,
+  1.0,
+  0.866025,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "two strands": [
+  0.707107,
+  0.707107,
+  0.707107,
+  0.707107,
+  0.707107,
+  0.707107,
+  0.707107,
+  0.5
+ ],
+ "coats": {
+  "0.300": {
+   "weight squared of a left-hand plain end over M_X^2: carriers, twisted ends, sum": [
+    0.06397086642020561,
+    -0.10330109886431882,
+    -0.03933023244411321
+   ],
+   "pull at which the two are equal": 0.40269839572928495,
+   "two strands less one, energy a grain: carriers, twisted ends, sum": [
+    3.509587633461486e-06,
+    -3.2679216678752065e-05,
+    -2.916962904529058e-05
+   ],
+   "sum over v^4": -0.0036011887710235284
+  },
+  "0.591": {
+   "weight squared of a left-hand plain end over M_X^2: carriers, twisted ends, sum": [
+    0.05305010424501428,
+    -0.08654410074476657,
+    -0.033493996499752286
+   ],
+   "pull at which the two are equal": 0.4009164186593441,
+   "two strands less one, energy a grain: carriers, twisted ends, sum": [
+    4.621728524986657e-05,
+    -0.0004099728025543231,
+    -0.00036375551730445654
+   ],
+   "sum over v^4": -0.0029850562322468006
+  },
+  "1.000": {
+   "weight squared of a left-hand plain end over M_X^2: carriers, twisted ends, sum": [
+    0.044258165751926516,
+    -0.07316293692929808,
+    -0.028904771177371568
+   ],
+   "pull at which the two are equal": 0.39858904151184527,
+   "two strands less one, energy a grain: carriers, twisted ends, sum": [
+    0.0003379570096522233,
+    -0.002828677108559441,
+    -0.0024907200989072176
+   ],
+   "sum over v^4": -0.0024907200989072176
+  },
+  "3.000": {
+   "weight squared of a left-hand plain end over M_X^2: carriers, twisted ends, sum": [
+    0.024401712640820715,
+    -0.042891852987079065,
+    -0.018490140346258347
+   ],
+   "pull at which the two are equal": 0.3866909848869714,
+   "two strands less one, energy a grain: carriers, twisted ends, sum": [
+    0.020480439899079883,
+    -0.13039695111416405,
+    -0.10991651121508417
+   ],
+   "sum over v^4": -0.001356993965618323
+  }
+ },
+ "in that medium: how much better like ends have to get on than unlike ones, over their push on each other": {
+  "to stay on one strand": 0.0004191256374636143,
+  "to stay on one hand": 0.0003827000313515454
+ }
+}

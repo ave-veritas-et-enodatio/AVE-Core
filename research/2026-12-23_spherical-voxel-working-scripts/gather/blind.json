@@ -1,0 +1,187 @@
+{
+ "carriers alone": {
+  "lowest filling": {
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "on the two best strands of the right hand, and of the left": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0
+    ]
+   ],
+   "free waves": 12,
+   "lights": 1
+  },
+  "energy a grain, lowest less one strand, one label, one hand": -7.463610285363131e-11
+ },
+ "with the top quark": {
+  "lowest filling": {
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "on the two best strands of the right hand, and of the left": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "free waves": 9,
+   "lights": 0
+  },
+  "energy a grain, lowest less one strand, one label, one hand": -0.0003637555435978129
+ },
+ "preference for like ends at which one kind comes first": {
+  "p": 0.005970112896031508,
+  "over the ends' own push in the medium of section 9CE": 0.00041912566775929156
+ },
+ "with the top quark and a preference, in units of that one": {
+  "0.5": {
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "on the two best strands of the right hand, and of the left": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.5001,
+     0.4999
+    ]
+   ],
+   "free waves": 9,
+   "lights": 0
+  },
+  "0.9": {
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "on the two best strands of the right hand, and of the left": [
+    [
+     0.5004,
+     0.4996
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "free waves": 9,
+   "lights": 0
+  },
+  "1.1": {
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "on the two best strands of the right hand, and of the left": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0
+    ]
+   ],
+   "free waves": 12,
+   "lights": 1
+  },
+  "3.0": {
+   "on each hand": [
+    1.0,
+    0.0
+   ],
+   "on the two best strands of the right hand, and of the left": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0
+    ]
+   ],
+   "free waves": 12,
+   "lights": 1
+  }
+ },
+ "other strengths of the coat, with the top quark": {
+  "0.3": {
+   "lowest filling": {
+    "on each hand": [
+     1.0,
+     0.0
+    ],
+    "on the two best strands of the right hand, and of the left": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.5003,
+      0.4997
+     ]
+    ],
+    "free waves": 9,
+    "lights": 0
+   },
+   "p needed": 0.007202365094745637
+  },
+  "1.0": {
+   "lowest filling": {
+    "on each hand": [
+     1.0,
+     0.0
+    ],
+    "on the two best strands of the right hand, and of the left": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "free waves": 9,
+    "lights": 0
+   },
+   "p needed": 0.004981440167618589
+  },
+  "1.6": {
+   "lowest filling": {
+    "on each hand": [
+     1.0,
+     0.0
+    ],
+    "on the two best strands of the right hand, and of the left": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "free waves": 9,
+    "lights": 0
+   },
+   "p needed": 0.004051514543921798
+  }
+ }
+}

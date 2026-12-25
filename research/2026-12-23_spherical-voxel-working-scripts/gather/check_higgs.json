@@ -1,0 +1,10 @@
+{
+ "Higgs particle asked for, GeV, from the fit": 127.20109171638383,
+ "where the measured push vanishes, from the fit": 11.482222222222195,
+ "at the fit's own point: fit, mine with the last part, mine without": [
+  12.3,
+  11.971922135769763,
+  11.320431418214508
+ ],
+ "from the 2013 fit, push nought": 10.484601424235397
+}

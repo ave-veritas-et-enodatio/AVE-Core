@@ -1,0 +1,205 @@
+{
+ "strengths": {
+  "strands": 0.5705318633836329,
+  "labels": 0.539243667439618,
+  "ratio squared": 0.8933266683346819
+ },
+ "a wave at rest, <1/w>": 0.45534405164442926,
+ "coats": {
+  "0.1": {
+   "M_X": 0.04034269494815637,
+   "weight over M_X": {
+    "neutral, up": 0.2851756348271432,
+    "neutral, down": 0.2851756348271432,
+    "phase, up": 0.42428411373102776,
+    "phase, down": 0.42428411373102776
+   },
+   "y over the strands' strength where the left hand comes in": 0.990280423973203,
+   "y over the strands' strength where equal shares cost the same as one hand": 0.9912183926326059,
+   "own mirror image, y = 3 times": 0.2851756348271432,
+   "cost of equal shares, no twist": 3.2583626432495377e-07
+  },
+  "0.3": {
+   "M_X": 0.12102808484446911,
+   "weight over M_X": {
+    "neutral, up": 0.2529246259663254,
+    "neutral, down": 0.2529246259663254,
+    "phase, up": 0.3770552672749537,
+    "phase, down": 0.3770552672749537
+   },
+   "y over the strands' strength where the left hand comes in": 0.9910723794525647,
+   "y over the strands' strength where equal shares cost the same as one hand": 0.9923143918743508,
+   "own mirror image, y = 3 times": 0.2529246259663254,
+   "cost of equal shares, no twist": 2.0672755873890614e-05
+  },
+  "0.5": {
+   "M_X": 0.20171347474078186,
+   "weight over M_X": {
+    "neutral, up": 0.23615670005546582,
+    "neutral, down": 0.23615670005546582,
+    "phase, up": 0.3525849742513692,
+    "phase, down": 0.3525849742513692
+   },
+   "y over the strands' strength where the left hand comes in": 0.9916572306852135,
+   "y over the strands' strength where equal shares cost the same as one hand": 0.9931303050681721,
+   "own mirror image, y = 3 times": 0.23615670005546582,
+   "cost of equal shares, no twist": 0.00013865000509658
+  },
+  "1.0": {
+   "M_X": 0.4034269494815637,
+   "weight over M_X": {
+    "neutral, up": 0.21037624806980118,
+    "neutral, down": 0.21037624806980118,
+    "phase, up": 0.31516311665243374,
+    "phase, down": 0.31516311665243374
+   },
+   "y over the strands' strength where the left hand comes in": 0.9930027326258648,
+   "y over the strands' strength where equal shares cost the same as one hand": 0.9950330217758415,
+   "own mirror image, y = 3 times": 0.21037624806980118,
+   "cost of equal shares, no twist": 0.0017494435888971704
+  },
+  "1.5": {
+   "M_X": 0.6051404242223456,
+   "weight over M_X": {
+    "neutral, up": 0.19277322919225434,
+    "neutral, down": 0.19277322919225434,
+    "phase, up": 0.2897768227919505,
+    "phase, down": 0.2897768227919505
+   },
+   "y over the strands' strength where the left hand comes in": 0.9944876176127596,
+   "y over the strands' strength where equal shares cost the same as one hand": 0.9971891610021308,
+   "own mirror image, y = 3 times": 0.19277322919225434,
+   "cost of equal shares, no twist": 0.007389821721154988
+  },
+  "2.0": {
+   "M_X": 0.8068538989631274,
+   "weight over M_X": {
+    "neutral, up": 0.1786868887269672,
+    "neutral, down": 0.1786868887269672,
+    "phase, up": 0.26952980600213694,
+    "phase, down": 0.26952980600213694
+   },
+   "y over the strands' strength where the left hand comes in": 0.996241681902027,
+   "y over the strands' strength where equal shares cost the same as one hand": 0.9998294920998473,
+   "own mirror image, y = 3 times": 0.1786868887269672,
+   "cost of equal shares, no twist": 0.019927705193607537
+  },
+  "3.0": {
+   "M_X": 1.2102808484446912,
+   "weight over M_X": {
+    "neutral, up": 0.15621047545161854,
+    "neutral, down": 0.15621047545161854,
+    "phase, up": 0.2372039368778742,
+    "phase, down": 0.2372039368778742
+   },
+   "y over the strands' strength where the left hand comes in": 1.0006533226656769,
+   "y over the strands' strength where equal shares cost the same as one hand": 1.0069615408309875,
+   "own mirror image, y = 3 times": 0.15621047545161854,
+   "cost of equal shares, no twist": 0.0758151062224286
+  },
+  "5.0": {
+   "M_X": 2.0171347474078187,
+   "weight over M_X": {
+    "neutral, up": 0.12416124093641753,
+    "neutral, down": 0.12416124093641753,
+    "phase, up": 0.19059523083962315,
+    "phase, down": 0.19059523083962315
+   },
+   "y over the strands' strength where the left hand comes in": 1.0120031214253016,
+   "y over the strands' strength where equal shares cost the same as one hand": 1.0287857773711375,
+   "own mirror image, y = 3 times": 0.12416124093641753,
+   "cost of equal shares, no twist": 0.35321918802259944
+  }
+ },
+ "sum of the carriers' fourth powers, one hand and two": [
+  3.3310194035194685,
+  2.696759701759733
+ ],
+ "limit from the fourth powers alone": 0.9876193596091964,
+ "added after: other strengths of the labels, squared, over that of the strands": {
+  "0.0": {
+   "0.3": {
+    "neutral": 0.0,
+    "phase": 0.28225220490277825
+   },
+   "1.0": {
+    "neutral": 0.0,
+    "phase": 0.23800851392030592
+   },
+   "3.0": {
+    "neutral": 0.0,
+    "phase": 0.18325751996476097
+   }
+  },
+  "0.3": {
+   "0.3": {
+    "neutral": 0.12332464985675895,
+    "phase": 0.30708955138316296
+   },
+   "1.0": {
+    "neutral": 0.10339220854369946,
+    "phase": 0.25831528790471997
+   },
+   "3.0": {
+    "neutral": 0.0784345904545787,
+    "phase": 0.19763780332136832
+   }
+  },
+  "0.9": {
+   "0.3": {
+    "neutral": 0.25426661857852156,
+    "phase": 0.3779451746657339
+   },
+   "1.0": {
+    "neutral": 0.21147098631605363,
+    "phase": 0.31587983756972854
+   },
+   "3.0": {
+    "neutral": 0.15697866719066972,
+    "phase": 0.23768925073322
+   }
+  },
+  "1.0": {
+   "0.3": {
+    "neutral": 0.27421116762864534,
+    "phase": 0.39147700039402616
+   },
+   "1.0": {
+    "neutral": 0.22771036130823777,
+    "phase": 0.32676015158723876
+   },
+   "3.0": {
+    "neutral": 0.1683099606441151,
+    "phase": 0.24501850043906231
+   }
+  },
+  "1.1": {
+   "0.3": {
+    "neutral": 0.29388059683133483,
+    "phase": 0.40534514541749483
+   },
+   "1.0": {
+    "neutral": 0.24367063169640235,
+    "phase": 0.3378769429066176
+   },
+   "3.0": {
+    "neutral": 0.17933151050986382,
+    "phase": 0.2524358713988353
+   }
+  },
+  "3.0": {
+   "0.3": {
+    "neutral": 0.6418707561809244,
+    "phase": 0.6987125841872527
+   },
+   "1.0": {
+    "neutral": 0.5182281898233208,
+    "phase": 0.566945481823853
+   },
+   "3.0": {
+    "neutral": 0.35407974154127636,
+    "phase": 0.393737044797881
+   }
+  }
+ }
+}

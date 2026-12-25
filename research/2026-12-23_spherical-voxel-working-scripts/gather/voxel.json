@@ -1,0 +1,220 @@
+{
+ "one grain": {
+  "1": {
+   "lowest": -0.75,
+   "by hand": -0.75,
+   "states": 1,
+   "spin left over": 0.0,
+   "share of each kind": [
+    0.9999999999999999
+   ]
+  },
+  "2": {
+   "lowest": -1.0,
+   "by hand": -1.0,
+   "states": 2,
+   "spin left over": 0.5,
+   "share of each kind": [
+    0.5,
+    0.4999999999999999
+   ]
+  },
+  "3": {
+   "lowest": -1.2500000000000002,
+   "by hand": -1.25,
+   "states": 3,
+   "spin left over": 0.9999999999999998,
+   "share of each kind": [
+    0.33333333333333304,
+    0.33333333333333315,
+    0.33333333333333304
+   ]
+  },
+  "4": {
+   "lowest": -1.4999999999999996,
+   "by hand": -1.5,
+   "states": 4,
+   "spin left over": 1.4999999999999998,
+   "share of each kind": [
+    0.25,
+    0.25000000000000006,
+    0.25000000000000006,
+    0.25000000000000006
+   ]
+  },
+  "5": {
+   "lowest": -1.7500000000000013,
+   "by hand": -1.75,
+   "states": 5,
+   "spin left over": 1.9999999999999996,
+   "share of each kind": [
+    0.19999999999999982,
+    0.19999999999999982,
+    0.19999999999999982,
+    0.19999999999999982,
+    0.19999999999999982
+   ]
+  },
+  "6": {
+   "lowest": -2.0000000000000018,
+   "by hand": -2.0,
+   "states": 6,
+   "spin left over": 2.5,
+   "share of each kind": [
+    0.16666666666666652,
+    0.16666666666666652,
+    0.16666666666666652,
+    0.16666666666666652,
+    0.16666666666666652,
+    0.1666666666666665
+   ]
+  },
+  "7": {
+   "lowest": -2.250000000000003,
+   "by hand": -2.25,
+   "states": 7,
+   "spin left over": 3.0000000000000004,
+   "share of each kind": [
+    0.14285714285714268,
+    0.14285714285714268,
+    0.14285714285714268,
+    0.14285714285714268,
+    0.14285714285714268,
+    0.14285714285714268,
+    0.14285714285714268
+   ]
+  },
+  "8": {
+   "lowest": -2.500000000000003,
+   "by hand": -2.5,
+   "states": 8,
+   "spin left over": 3.4999999999999996,
+   "share of each kind": [
+    0.12499999999999985,
+    0.12499999999999985,
+    0.12499999999999985,
+    0.12499999999999985,
+    0.12499999999999985,
+    0.12499999999999985,
+    0.12499999999999985,
+    0.12499999999999985
+   ]
+  }
+ },
+ "a net, energy a grain": {
+  "0.1": {
+   "all eight in a pattern": -9.552685879290152,
+   "one of eight held alone": -9.550410472588906,
+   "V": 0.0,
+   "kinds at which both cost the same": 0.0
+  },
+  "0.3": {
+   "all eight in a pattern": -9.57084322182557,
+   "one of eight held alone": -9.550410472588906,
+   "V": 0.0,
+   "kinds at which both cost the same": 0.0
+  },
+  "0.5": {
+   "all eight in a pattern": -9.606943086550238,
+   "one of eight held alone": -9.550410472588906,
+   "V": 0.0,
+   "kinds at which both cost the same": 0.0
+  },
+  "0.7": {
+   "all eight in a pattern": -9.660624842706067,
+   "one of eight held alone": -9.550410472588906,
+   "V": 0.0,
+   "kinds at which both cost the same": 0.0
+  },
+  "1": {
+   "all eight in a pattern": -9.773076574301824,
+   "one of eight held alone": -9.592477740116614,
+   "V": 0.4691289946217333,
+   "kinds at which both cost the same": 1.511402668088016
+  },
+  "1.5": {
+   "all eight in a pattern": -10.040843039762095,
+   "one of eight held alone": -9.810813913850392,
+   "V": 0.9511150889095608,
+   "kinds at which both cost the same": 4.247734896765597
+  },
+  "2": {
+   "all eight in a pattern": -10.400269503258361,
+   "one of eight held alone": -10.104871286486263,
+   "V": 1.372162917102674,
+   "kinds at which both cost the same": 5.2193203238480095
+  },
+  "2.5": {
+   "all eight in a pattern": -10.840761565577536,
+   "one of eight held alone": -10.430719905242846,
+   "V": 1.7735923568122216,
+   "kinds at which both cost the same": 5.457797881133412
+  },
+  "3": {
+   "all eight in a pattern": -11.351975066842149,
+   "one of eight held alone": -10.772761323896985,
+   "V": 2.165865635654794,
+   "kinds at which both cost the same": 5.42795237076581
+  },
+  "3.5": {
+   "all eight in a pattern": -11.92432309508209,
+   "one of eight held alone": -11.124142332277891,
+   "V": 2.5530720069821973,
+   "kinds at which both cost the same": 5.303419661794239
+  },
+  "4": {
+   "all eight in a pattern": -12.549221285679895,
+   "one of eight held alone": -11.481392135886615,
+   "V": 2.9371675842362204,
+   "kinds at which both cost the same": 5.151326398766376
+  },
+  "5": {
+   "all eight in a pattern": -13.92766694685158,
+   "one of eight held alone": -12.206498049523201,
+   "V": 3.699831032730467,
+   "kinds at which both cost the same": 4.854342152535988
+  },
+  "6": {
+   "all eight in a pattern": -15.439162037094988,
+   "one of eight held alone": -12.939878195633122,
+   "V": 4.458235942416212,
+   "kinds at which both cost the same": 4.604667302963062
+  },
+  "8": {
+   "all eight in a pattern": -18.732302126176606,
+   "one of eight held alone": -14.419082036671867,
+   "V": 5.9687091029579005,
+   "kinds at which both cost the same": 4.241976923942981
+  },
+  "10": {
+   "all eight in a pattern": -22.253590539641493,
+   "one of eight held alone": -15.906595274603898,
+   "V": 7.47497909884249,
+   "kinds at which both cost the same": 4.00289361779614
+  },
+  "15": {
+   "all eight in a pattern": -31.553352080986116,
+   "one of eight held alone": -19.63993838162097,
+   "V": 11.233327151602118,
+   "kinds at which both cost the same": 3.6684287359764634
+  },
+  "20": {
+   "all eight in a pattern": -41.1797704937757,
+   "one of eight held alone": -23.381607427404006,
+   "V": 14.9874975113719,
+   "kinds at which both cost the same": 3.498318510535864
+  }
+ },
+ "pattern lower with eight kinds at every pull": true,
+ "most kinds for which one alone can come first": {
+  "value": 5.465901127219751,
+  "at a pull of": 2.640696190468512,
+  "highest on the grid": 5.465897983918023
+ },
+ "gain of a wave at rest, <s>": {
+  "32": 1.1938041726910438,
+  "64": 1.1938013090736133,
+  "96": 1.1938011583852621
+ },
+ "pull at which one kind alone first gains": 0.7322479909077422
+}

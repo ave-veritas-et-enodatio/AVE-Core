@@ -1,0 +1,47 @@
+{
+ "inputs": {
+  "top quark, GeV": 172.52,
+  "Higgs particle, GeV": 125.2,
+  "strong push": 0.118,
+  "the ground's scale, GeV": 50775880435084.91
+ },
+ "check: where the push vanishes with the 2013 values, power of ten (published: 9.8)": 9.678033097204652,
+ "Higgs particle asked for, GeV": {
+  "push nought at the scale": 127.6937120981973,
+  "with the published last part": 127.32861110893224,
+  "one loop only": 132.83592587847394,
+  "top quark +0.33": 128.3333223809901,
+  "top quark -0.33": 127.05729754722593,
+  "strong push +0.0009": 127.03899529144105,
+  "strong push -0.0009": 128.35327544897564,
+  "scale three times lower": 127.44541992176387,
+  "scale three times higher": 127.9069708746929
+ },
+ "where the measured push vanishes, power of ten of GeV": {
+  "as measured": 10.57420715674922,
+  "with the published last part": 11.210617254917814,
+  "top quark +0.33": 10.121920739930252,
+  "top quark -0.33": 11.108135916821361,
+  "strong push +0.0009": 11.101622145299439,
+  "strong push -0.0009": 10.134032103455569
+ },
+ "at the ground's scale": {
+  "one over the strengths: rest of the charge, label, strong": [
+   68.92153430538258,
+   43.02103751907281,
+   39.06773619886603
+  ],
+  "top quark's pull": 0.4573372933976286,
+  "Higgs field's own push": -0.008305864637988486,
+  "last part": -0.0012485171066314764
+ },
+ "added after: the scale at which both hands' labels push alike, two loops, GeV": 47733214864083.02,
+ "added after: Higgs particle asked for at that scale, GeV": {
+  "push nought": 127.68071065137696,
+  "with the published last part": 127.31285723869883
+ },
+ "added after: the top quark that would fit the measured Higgs particle, GeV": {
+  "with the last part": 171.39478521149164,
+  "push nought": 171.2173096887266
+ }
+}

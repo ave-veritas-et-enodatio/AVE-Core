@@ -1,0 +1,39 @@
+{
+ "plain, one, two and three kinds": [
+  -6.732396525018043,
+  -6.732396525018035,
+  -6.732396525018039
+ ],
+ "twisted, one, two and three kinds": [
+  -5.000000000000002,
+  -5.657995197140665,
+  -6.7323965250180455
+ ],
+ "twisted, one kind, from the levels of one end": -5.000000000000001,
+ "how often each kind of state comes: twisted end with a bare twist, plain end": {
+  "A1": [
+   2.0,
+   1.0
+  ],
+  "A2": [
+   2.0,
+   1.0
+  ],
+  "E": [
+   4.0,
+   2.0
+  ],
+  "T1": [
+   6.0,
+   3.0
+  ],
+  "T2": [
+   6.0,
+   3.0
+  ]
+ },
+ "section 9CE's own run: in step at a cost of 2.9, at 3.1": [
+  "in step",
+  "empty"
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "no label": {
+  "1": {
+   "waves": 1,
+   "free": 0,
+   "lights": 0
+  },
+  "2": {
+   "waves": 3,
+   "free": 0,
+   "lights": 0
+  },
+  "3": {
+   "waves": 8,
+   "free": 3,
+   "lights": 0
+  },
+  "4": {
+   "waves": 15,
+   "free": 8,
+   "lights": 0
+  },
+  "5": {
+   "waves": 24,
+   "free": 15,
+   "lights": 0
+  },
+  "6": {
+   "waves": 35,
+   "free": 24,
+   "lights": 0
+  }
+ },
+ "a label": {
+  "1": {
+   "waves": 4,
+   "free": 1,
+   "lights": 1,
+   "the neutral, label up and down": [
+    -0.0,
+    -1.0
+   ],
+   "a phase, label up and down": null,
+   "all phases alike": true,
+   "by hand": null
+  },
+  "2": {
+   "waves": 6,
+   "free": 1,
+   "lights": 1,
+   "the neutral, label up and down": [
+    -0.0,
+    -1.0
+   ],
+   "a phase, label up and down": [
+    1.0,
+    -0.0
+   ],
+   "all phases alike": true,
+   "by hand": [
+    1.0,
+    0.0
+   ]
+  },
+  "3": {
+   "waves": 11,
+   "free": 4,
+   "lights": 1,
+   "the neutral, label up and down": [
+    0.0,
+    -1.0
+   ],
+   "a phase, label up and down": [
+    0.75,
+    -0.25
+   ],
+   "all phases alike": true,
+   "by hand": [
+    0.75,
+    -0.25
+   ]
+  },
+  "4": {
+   "waves": 18,
+   "free": 9,
+   "lights": 1,
+   "the neutral, label up and down": [
+    0.0,
+    -1.0
+   ],
+   "a phase, label up and down": [
+    0.666666666667,
+    -0.333333333333
+   ],
+   "all phases alike": true,
+   "by hand": [
+    0.6666666666666666,
+    -0.33333333333333337
+   ]
+  },
+  "5": {
+   "waves": 27,
+   "free": 16,
+   "lights": 1,
+   "the neutral, label up and down": [
+    0.0,
+    -1.0
+   ],
+   "a phase, label up and down": [
+    0.625,
+    -0.375
+   ],
+   "all phases alike": true,
+   "by hand": [
+    0.625,
+    -0.375
+   ]
+  },
+  "6": {
+   "waves": 38,
+   "free": 25,
+   "lights": 1,
+   "the neutral, label up and down": [
+    -0.0,
+    -1.0
+   ],
+   "a phase, label up and down": [
+    0.6,
+    -0.4
+   ],
+   "all phases alike": true,
+   "by hand": [
+    0.6,
+    -0.4
+   ]
+  }
+ },
+ "four strands, a right-hand coat": {
+  "waves": 21,
+  "free": 12,
+  "lights": 1,
+  "of the free ones, wholly on the three phases": 8,
+  "of the free ones, the left hand's label": 3.0,
+  "the same free waves as with pairs on that terminal": 1.6653345369377348e-16
+ },
+ "four strands, both coats": {
+  "free": 9,
+  "lights": 1,
+  "voltages: phase, left up, left down, right up, right down": [
+   0.666666666667,
+   -0.333333333333,
+   0.666666666667,
+   -0.333333333333
+  ],
+  "the neutral": [
+   0.0,
+   -1.0,
+   0.0,
+   -1.0
+  ],
+  "phases alike": true
+ },
+ "W beside Z": {
+  "single units on the left": {
+   "weightless waves": 9,
+   "W over Z over cos": 1.0000001963961302,
+   "the two W alike, to": 1.5448531343054128e-11
+  },
+  "like pairs on the left": {
+   "weightless waves": 9,
+   "W over Z over cos": 0.7071069200595176,
+   "the two W alike, to": 7.126743639673805e-11
+  }
+ }
+}

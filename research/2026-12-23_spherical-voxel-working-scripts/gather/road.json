@@ -1,0 +1,22 @@
+{
+ "roads": {
+  "electron": {
+   "even": 1.0,
+   "odd": 0.0
+  },
+  "down quark": {
+   "even": 0.5000000000000001,
+   "odd": 0.5000000000000001
+  }
+ },
+ "odd road over even road that the measured weights at 10^12 GeV ask for": {
+  "down over electron": 4.125237662230305,
+  "strange over muon": -0.5142049913671324,
+  "bottom over tau": 0.37880065129276963
+ },
+ "measured, quark over lepton": {
+  "down over electron": 2.5626188311151528,
+  "strange over muon": 0.24289750431643384,
+  "bottom over tau": 0.689400325646385
+ }
+}

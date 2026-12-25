@@ -1,0 +1,104 @@
+{
+ "three ends on a cube": {
+  "plain": {
+   "1": {
+    "lowest": -6.732396525018043,
+    "how often": 1,
+    "part that no swap changes": 0.999999999999999
+   },
+   "2": {
+    "lowest": -6.732396525018051,
+    "how often": 1,
+    "part that no swap changes": 0.9999999999999999
+   },
+   "3": {
+    "lowest": -6.73239652501805,
+    "how often": 1,
+    "part that no swap changes": 1.0000000000000018
+   }
+  },
+  "twisted": {
+   "1": {
+    "lowest": -4.999999999999999,
+    "how often": 3,
+    "part that no swap changes": 3.6480693681823865e-31
+   },
+   "2": {
+    "lowest": -5.657995197140663,
+    "how often": 3,
+    "part that no swap changes": 5.8168792135218595e-34
+   },
+   "3": {
+    "lowest": -6.73239652501805,
+    "how often": 1,
+    "part that no swap changes": 1.0000000000000018
+   }
+  }
+ },
+ "two ends on a cube": {
+  "plain": {
+   "1": {
+    "lowest": -5.291502622129178,
+    "how often": 1,
+    "part that no swap changes": 1.0000000000000002
+   },
+   "2": {
+    "lowest": -5.291502622129183,
+    "how often": 1,
+    "part that no swap changes": 1.0000000000000009
+   }
+  },
+  "twisted": {
+   "1": {
+    "lowest": -3.9999999999999987,
+    "how often": 3,
+    "part that no swap changes": 0.0
+   },
+   "2": {
+    "lowest": -5.291502622129183,
+    "how often": 1,
+    "part that no swap changes": 1.0000000000000009
+   }
+  }
+ },
+ "traces: twisted end times bare twist less twice a plain end, largest": 0.0,
+ "states: twisted end, bare twist, plain end": [
+  24,
+  2,
+  24
+ ],
+ "a grain of the medium of section 9CE": {
+  "cheap side": {
+   "K": -4.904946397115026,
+   "bare twist may cost up to": 7.904946397115026,
+   "energy a grain for a bare twist that costs 0, 2, 4, 6": [
+    -1.7357827094794953,
+    -0.9685664431333814,
+    -0.4235723990094895,
+    -0.10080057710781995
+   ],
+   "ends to a grain": [
+    0.43916368872861256,
+    0.32805257761750145,
+    0.21694146650639035,
+    0.10583035539527923
+   ]
+  },
+  "dear side": {
+   "K": -3.7484373284260712,
+   "bare twist may cost up to": 6.748437328426071,
+   "energy a grain for a bare twist that costs 0, 2, 4, 6": [
+    -1.2650390659915114,
+    -0.6263238072775035,
+    -0.20983077078571777,
+    -0.0155599565161543
+   ],
+   "ends to a grain": [
+    0.37491318491255954,
+    0.2638020738014484,
+    0.1526909626903373,
+    0.04157985157922618
+   ]
+  }
+ }
+}

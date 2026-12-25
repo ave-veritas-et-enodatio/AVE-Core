@@ -1,0 +1,21 @@
+{
+ "pattern on a block, largest difference a grain": 1.3322676295501878e-15,
+ "most kinds for which one alone can come first": [
+  5.465864535915225,
+  2.6500000000000004
+ ],
+ "strong pull on a ring: J times what the hops gain, exact and - <s^2>/3": {
+  "10.0": [
+   -0.166813196815232,
+   -0.16666666666666666
+  ],
+  "20.0": [
+   -0.16670360246962446,
+   -0.16666666666666666
+  ],
+  "40.0": [
+   -0.16667591960029426,
+   -0.16666666666666666
+  ]
+ }
+}

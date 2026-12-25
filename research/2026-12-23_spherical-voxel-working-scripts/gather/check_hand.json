@@ -1,0 +1,26 @@
+{
+ "0.3": {
+  "neutral": 0.251246998350122,
+  "phase": 0.3742513854295135,
+  "limit for a bare twist, over the strands' strength": 0.9904120745688538,
+  "top quark: pull at which the two are equal": 0.40345401402061526,
+  "with the top quark, weight squared over M_X^2": -0.038499255868169435,
+  "two strands less one, energy a grain": -2.908825588574665e-05
+ },
+ "1.0": {
+  "neutral": 0.210183332669998,
+  "phase": 0.31484327235013193,
+  "limit for a bare twist, over the strands' strength": 0.9929167486266853,
+  "top quark: pull at which the two are equal": 0.39868347982147234,
+  "with the top quark, weight squared over M_X^2": -0.028826479134116675,
+  "two strands less one, energy a grain": -0.002490638334322115
+ },
+ "3.0": {
+  "neutral": 0.1561704560566808,
+  "phase": 0.23713782795249502,
+  "limit for a bare twist, over the strands' strength": 1.0006450789683008,
+  "top quark: pull at which the two are equal": 0.3867070272940046,
+  "with the top quark, weight squared over M_X^2": -0.018478366232315753,
+  "two strands less one, energy a grain": -0.10991642945125335
+ }
+}
