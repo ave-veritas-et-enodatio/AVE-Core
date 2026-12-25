@@ -1,0 +1,197 @@
+[
+ {
+  "foam": "Kelvin, 16 voxels",
+  "voxels": 16,
+  "walls": 112,
+  "alike_walls": 48,
+  "alike_share": 0.42857142857142855,
+  "alike_share_of_area": 0.22400923773979592,
+  "plus": 8,
+  "seams": 192,
+  "opposite_walls_round_a_seam": {
+   "0": 0,
+   "1": 0,
+   "2": 192,
+   "3": 0
+  },
+  "walls_each_by_itself_running_away": 48,
+  "stiff_voxels": {
+   "ways": 51,
+   "ways_no_opposite_wall_resists": 8,
+   "of_them_pushed_by_alike_walls": 8,
+   "most_push_over_hold": 0.0,
+   "stretch": {
+    "opposite_walls_feel": 3.3306690738754696e-16,
+    "alike_walls_feel": 1.2599210498948734
+   }
+  }
+ },
+ {
+  "foam": "Weaire and Phelan",
+  "voxels": 8,
+  "walls": 54,
+  "alike_walls": 22,
+  "alike_share": 0.4074074074074074,
+  "alike_share_of_area": 0.3887492068829657,
+  "plus": 4,
+  "seams": 92,
+  "opposite_walls_round_a_seam": {
+   "0": 10,
+   "1": 0,
+   "2": 82,
+   "3": 0
+  },
+  "walls_each_by_itself_running_away": 22,
+  "stiff_voxels": {
+   "ways": 27,
+   "ways_no_opposite_wall_resists": 0,
+   "of_them_pushed_by_alike_walls": 0,
+   "most_push_over_hold": 0.004653148828731315,
+   "stretch": null
+  }
+ },
+ {
+  "foam": "without order 1",
+  "voxels": 20,
+  "walls": 149,
+  "alike_walls": 70,
+  "alike_share": 0.4697986577181208,
+  "alike_share_of_area": 0.3091103970700367,
+  "plus": 10,
+  "seams": 258,
+  "opposite_walls_round_a_seam": {
+   "0": 34,
+   "1": 0,
+   "2": 224,
+   "3": 0
+  },
+  "walls_each_by_itself_running_away": 70,
+  "stiff_voxels": {
+   "ways": 63,
+   "ways_no_opposite_wall_resists": 0,
+   "of_them_pushed_by_alike_walls": 0,
+   "most_push_over_hold": 0.005148303440247286,
+   "stretch": null
+  }
+ },
+ {
+  "foam": "without order 2",
+  "voxels": 20,
+  "walls": 153,
+  "alike_walls": 70,
+  "alike_share": 0.45751633986928103,
+  "alike_share_of_area": 0.28834280818114294,
+  "plus": 10,
+  "seams": 266,
+  "opposite_walls_round_a_seam": {
+   "0": 27,
+   "1": 0,
+   "2": 239,
+   "3": 0
+  },
+  "walls_each_by_itself_running_away": 70,
+  "stiff_voxels": {
+   "ways": 63,
+   "ways_no_opposite_wall_resists": 0,
+   "of_them_pushed_by_alike_walls": 0,
+   "most_push_over_hold": 0.010304392283542048,
+   "stretch": null
+  }
+ },
+ {
+  "foam": "without order 3",
+  "voxels": 20,
+  "walls": 154,
+  "alike_walls": 69,
+  "alike_share": 0.44805194805194803,
+  "alike_share_of_area": 0.30223664132942624,
+  "plus": 10,
+  "seams": 268,
+  "opposite_walls_round_a_seam": {
+   "0": 31,
+   "1": 0,
+   "2": 237,
+   "3": 0
+  },
+  "walls_each_by_itself_running_away": 69,
+  "stiff_voxels": {
+   "ways": 63,
+   "ways_no_opposite_wall_resists": 0,
+   "of_them_pushed_by_alike_walls": 0,
+   "most_push_over_hold": 0.015148198171290442,
+   "stretch": null
+  }
+ },
+ {
+  "foam": "without order 1 evened",
+  "voxels": 20,
+  "walls": 152,
+  "alike_walls": 71,
+  "alike_share": 0.46710526315789475,
+  "alike_share_of_area": 0.3267466859290589,
+  "plus": 11,
+  "seams": 264,
+  "opposite_walls_round_a_seam": {
+   "0": 36,
+   "1": 0,
+   "2": 228,
+   "3": 0
+  },
+  "walls_each_by_itself_running_away": 71,
+  "stiff_voxels": {
+   "ways": 63,
+   "ways_no_opposite_wall_resists": 0,
+   "of_them_pushed_by_alike_walls": 0,
+   "most_push_over_hold": 0.01292928880736454,
+   "stretch": null
+  }
+ },
+ {
+  "foam": "without order 2 evened",
+  "voxels": 20,
+  "walls": 147,
+  "alike_walls": 67,
+  "alike_share": 0.4557823129251701,
+  "alike_share_of_area": 0.3073042165162026,
+  "plus": 10,
+  "seams": 254,
+  "opposite_walls_round_a_seam": {
+   "0": 27,
+   "1": 0,
+   "2": 227,
+   "3": 0
+  },
+  "walls_each_by_itself_running_away": 67,
+  "stiff_voxels": {
+   "ways": 63,
+   "ways_no_opposite_wall_resists": 0,
+   "of_them_pushed_by_alike_walls": 0,
+   "most_push_over_hold": 0.015171519664088976,
+   "stretch": null
+  }
+ },
+ {
+  "foam": "without order 3 evened",
+  "voxels": 20,
+  "walls": 151,
+  "alike_walls": 71,
+  "alike_share": 0.47019867549668876,
+  "alike_share_of_area": 0.326297082589767,
+  "plus": 10,
+  "seams": 262,
+  "opposite_walls_round_a_seam": {
+   "0": 32,
+   "1": 0,
+   "2": 230,
+   "3": 0
+  },
+  "walls_each_by_itself_running_away": 71,
+  "stiff_voxels": {
+   "ways": 63,
+   "ways_no_opposite_wall_resists": 0,
+   "of_them_pushed_by_alike_walls": 0,
+   "most_push_over_hold": 0.010991732049357678,
+   "stretch": null
+  }
+ }
+]
