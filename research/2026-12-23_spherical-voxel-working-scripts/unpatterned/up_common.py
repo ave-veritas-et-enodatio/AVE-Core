@@ -14,6 +14,12 @@ import scipy.sparse as sp
 import scipy.sparse.linalg as sl
 from skimage.measure import marching_cubes
 
+try:
+    from pypardiso import PyPardisoSolver               # not needed, but five times faster in `settle`
+    from pypardiso.pardiso_wrapper import PyPardisoError
+except ImportError:
+    PyPardisoSolver = None
+
 HERE = pathlib.Path(__file__).resolve().parent
 PI = np.pi
 
@@ -67,6 +73,22 @@ def random_film(side, seed, width=0.06):
     return Film(n, a, np.eye(3), name="random %g %d" % (side, seed))
 
 
+def mixed_film(side, seed, spread=0.3):
+    """Waves of many lengths, strongest at `side` to a box side, their power falling off as a bell of the given relative spread:
+    such a sheet forgets its direction within a voxel or two."""
+    top = int(side * (1 + 3.2 * spread)) + 1
+    r = np.arange(-top, top + 1)
+    n = np.stack(np.meshgrid(r, r, r, indexing="ij"), -1).reshape(-1, 3)
+    l = np.linalg.norm(n, axis=1)
+    n, l = n[(l > 0) & (abs(l / side - 1) < 3.2 * spread)], l[(l > 0) & (abs(l / side - 1) < 3.2 * spread)]
+    k = (n[:, 0] > 0) | ((n[:, 0] == 0) & ((n[:, 1] > 0) | ((n[:, 1] == 0) & (n[:, 2] > 0))))
+    n, l = n[k], l[k]
+    g = np.random.default_rng(70000 + seed)
+    w = np.exp(-(l / side - 1) ** 2 / (4 * spread ** 2)) / l                         # like power for each length of wave
+    a = (g.normal(size=len(n)) + 1j * g.normal(size=len(n))) * w / np.sqrt((w ** 2).sum())
+    return Film(n, a, np.eye(3), name="mixed %g %d" % (side, seed))
+
+
 def ordered_film(kind):
     """The usual formulas: 'four' ports (two voxels to the repeat), 'six' (one), 'three' (four)."""
     if kind == "four":
@@ -87,6 +109,18 @@ def ordered_film(kind):
     y = np.linalg.lstsq(M, f(x), rcond=None)[0]
     assert abs(M @ y - f(x)).max() < 1e-12
     return Film(np.rint(q @ A.T / (2 * PI)), y[:len(q)] - 1j * y[len(q):], A, voxels=vox, name=kind)
+
+
+def repeat(F, times):
+    """the same film with its box repeated `times` along each side (for films whose formula is a sum of waves)"""
+    return Film(F.n * times, F.a, F.A * times, F.cut, None if F.voxels is None else F.voxels * times ** 3, F.name)
+
+
+def cube_of_four(times=1):
+    """the four-port film in the cube's own box: eight voxels to a repeat"""
+    F = ordered_film("four")
+    B = 2 * PI * np.eye(3)
+    return Film(np.rint(F.q @ B.T / (2 * PI)) * times, F.a, B * times, voxels=8 * times ** 3, name="four, cube %d" % times)
 
 
 # ------------------------------------------------------------------ meshes
@@ -171,6 +205,22 @@ def area_slopes(s, t, A, V, fc=None):
 
 def factor(K):
     return sl.splu(K.tocsc(), permc_spec="MMD_AT_PLUS_A", diag_pivot_thresh=0.0, options=dict(SymmetricMode=True))
+
+
+def solve_firm(K, b):
+    """K x = b for a symmetric K whose levels are all above nought."""
+    if PyPardisoSolver is None:
+        return factor(K).solve(b)
+    U = sp.triu((K + K.T) / 2, format="csr")
+    U.sort_indices()
+    P = PyPardisoSolver(mtype=2)
+    try:
+        P.factorize(U)
+        return P.solve(U, b)
+    except PyPardisoError:                                                               # a level at nought to rounding
+        return factor(K).solve(b)
+    finally:
+        P.free_memory(everything=True)
 
 
 def even_out(s, t, A, rounds=3):
@@ -266,17 +316,35 @@ def turn_edges(s, t, A, rounds=4):
     return t
 
 
-def settle(s, t, A, R, rounds=60, goal=0.02, hold=1.0, talk=False):
+def tightness(s, t, A, fc, M, g):
+    """The sum of the squares of the two bends at each corner (1/length^2), from the turning left at the corner and the mean bend,
+    evened out over the neighbors."""
+    e = fc[0]
+    l = np.linalg.norm(e, axis=2)
+    turn = np.full(len(s), 2 * np.pi)
+    for c in range(3):
+        p, q = (c + 1) % 3, (c + 2) % 3
+        turn -= np.bincount(t[:, c], np.arccos(np.clip(-(e[:, p] * e[:, q]).sum(1) / (l[:, p] * l[:, q]), -1, 1)), minlength=len(s))
+    k2 = np.maximum((g / M) ** 2 - 2 * turn / M, 0)
+    for _ in range(2):
+        face = (k2 * M)[t].sum(1) / M[t].sum(1)
+        k2 = np.maximum(k2 * 0, np.bincount(t.ravel(), np.repeat(face * fc[2], 3), minlength=len(s)) / np.bincount(t.ravel(), np.repeat(fc[2], 3), minlength=len(s)))
+    return k2
+
+
+def settle(s, t, A, R, rounds=60, goal=0.02, hold=.03, talk=False, keep_shape=True):
     """Lets a film that resists bending come to rest in a box of fixed shape: steps that lower the bend squared over the film,
-    by least squares with a hold that eases as the steps succeed. Corners move only across the film, so nothing is cut or joined;
-    between steps the triangles are kept well shaped. Stops when the root mean square bend times R is under `goal`."""
+    by least squares with a hold that eases as the steps succeed and is firmer where the film is tightly bent. Corners move only
+    across the film, so nothing is cut or joined; between steps the triangles are kept well shaped, which by itself leaves a bend
+    of about 0.03 over R, so the last stretch is done without (keep_shape false). Stops when the root mean square bend times R is
+    under `goal`."""
     Ai = np.linalg.inv(A)
 
     def look(s, t):
         fc = faces(s, t, A)
         N, M = corner_normals(s, t, A, fc), corner_areas(s, t, A, fc)
         g, H = area_slopes(s, t, A, N, fc)
-        return N, M, g, H, (g ** 2 / M).sum() / 4
+        return N, M, g, H, (g ** 2 / M).sum() / 4, fc
 
     def tidy(s, t):
         t = turn_edges(s, t, A)
@@ -284,39 +352,73 @@ def settle(s, t, A, R, rounds=60, goal=0.02, hold=1.0, talk=False):
         t = turn_edges(s, t, A, 2)
         return s, t
 
-    s, t = tidy(s, t)
-    mu, tried = hold / R ** 4, 0
-    N, M, g, H, W = look(s, t)
+    if keep_shape:
+        s, t = tidy(s, t)
+    mu, tried = hold, 0
+    N, M, g, H, W, fc = look(s, t)
     story = [float(np.sqrt(W / M.sum()) * R)]
-    while len(story) < rounds and story[-1] > goal and tried < 8:
-        K = (H @ sp.diags(1 / M) @ H + mu * sp.diags(M)).tocsc()
-        w = -factor(K).solve(H @ (g / M))
-        step = min(1.0, .35 * R / abs(w).max())
-        s2 = (s + (step * w)[:, None] * N @ Ai) % 1
-        W2 = look(s2, t)[-1]
-        if np.isfinite(W2) and W2 < W:
-            s, t = tidy(s2, t)
-            N, M, g, H, W = look(s, t)
-            tried, mu = 0, max(mu / 4, 1e-7 / R ** 4)
+    while len(story) < rounds and story[-1] > goal and tried < 9:
+        if tried == 0:
+            k2 = tightness(s, t, A, fc, M, g)
+            firm = M * (k2 ** 2 + 1 / R ** 4)
+            HH = H @ sp.diags(1 / M) @ H
+            push = H @ (g / M)
+        w = -solve_firm((HH + mu * sp.diags(firm)).tocsc(), push)
+        w *= np.minimum(1, .4 / np.maximum(abs(w) * np.sqrt(k2 + 1 / R ** 2), 1e-12))
+        s2 = (s + w[:, None] * N @ Ai) % 1
+        W2 = look(s2, t)[4]
+        won = np.isfinite(W2) and W2 < W
+        if won:
+            s, t = tidy(s2, t) if keep_shape else (s2, t)
+            N, M, g, H, W, fc = look(s, t)
+            mu = max(mu / (4 if tried == 0 else 1.5), 1e-9)
+            tried = 0
             story.append(float(np.sqrt(W / M.sum()) * R))
         else:
-            mu *= 8
+            mu *= 5
             tried += 1
         if talk:
-            print("   bend left %.4f hold %.1e step %.2f" % (story[-1], mu * R ** 4, step), flush=True)
+            print("   %s bend left %.4f hold %.1e longest step %.2f R" % ("+" if won else "-", story[-1], mu, abs(w).max() / R), flush=True)
     return s, t, story
 
 
-def repeat(F, times):
-    """the same film with its box repeated `times` along each side (for films whose formula is a sum of waves)"""
-    return Film(F.n * times, F.a, F.A * times, F.cut, None if F.voxels is None else F.voxels * times ** 3, F.name)
-
-
-def cube_of_four(times=1):
-    """the four-port film in the cube's own box: eight voxels to a repeat"""
-    F = ordered_film("four")
-    B = 2 * PI * np.eye(3)
-    return Film(np.rint(F.q @ B.T / (2 * PI)) * times, F.a, B * times, voxels=8 * times ** 3, name="four, cube %d" % times)
+def runs_through_itself(s, t, m=71):
+    """Straight lines through the box, m x m along each side, must meet the sheet from its two faces in turn. Returns how many of the
+    lines do not, and how many meet it at all. Nought means that the sheet nowhere passes through itself (as finely as m can see)."""
+    wrong = met = 0
+    for d in range(3):
+        o = [(d + 1) % 3, (d + 2) % 3, d]
+        a = s[t[:, 0]][:, o]
+        b, c = a + wrap(s[t[:, 1]] - s[t[:, 0]])[:, o], a + wrap(s[t[:, 2]] - s[t[:, 0]])[:, o]
+        off = np.array([.377, .613])
+        lo = np.ceil((np.minimum(np.minimum(a, b), c)[:, :2]) * m - off).astype(int)
+        hi = np.floor((np.maximum(np.maximum(a, b), c)[:, :2]) * m - off).astype(int)
+        L, Z, G = [], [], []
+        span = (hi - lo).max(0) + 1
+        det = (b[:, 0] - a[:, 0]) * (c[:, 1] - a[:, 1]) - (b[:, 1] - a[:, 1]) * (c[:, 0] - a[:, 0])
+        for i in range(span[0]):
+            for j in range(span[1]):
+                q = lo + [i, j]
+                k = np.nonzero((q <= hi).all(1) & (det != 0))[0]
+                p = (q[k] + off) / m
+                u = ((p[:, 0] - a[k, 0]) * (c[k, 1] - a[k, 1]) - (p[:, 1] - a[k, 1]) * (c[k, 0] - a[k, 0])) / det[k]
+                v = ((b[k, 0] - a[k, 0]) * (p[:, 1] - a[k, 1]) - (b[k, 1] - a[k, 1]) * (p[:, 0] - a[k, 0])) / det[k]
+                g = (u > 0) & (v > 0) & (u + v < 1)
+                k, u, v = k[g], u[g], v[g]
+                w = q[k] % m
+                L.append(w[:, 0] * m + w[:, 1])
+                Z.append((a[k, 2] + u * (b[k, 2] - a[k, 2]) + v * (c[k, 2] - a[k, 2])) % 1)
+                G.append(np.sign(det[k]))
+        L, Z, G = np.concatenate(L), np.concatenate(Z), np.concatenate(G)
+        o = np.lexsort((Z, L))
+        L, G = L[o], G[o]
+        same = (L[1:] == L[:-1]) & (G[1:] == G[:-1])
+        ends = np.nonzero(np.r_[True, L[1:] != L[:-1]])[0]
+        last = np.r_[ends[1:] - 1, len(L) - 1]
+        bad = set(L[1:][same]) | set(L[ends][(G[ends] == G[last])])
+        wrong += len(bad)
+        met += len(ends)
+    return wrong, met
 
 
 # ------------------------------------------------------------------ light's store
@@ -424,5 +526,82 @@ def electron(X, N, w, bend, A, R, cap=4.0, k=(0, 0, 0), many=40):
     return np.sqrt(np.clip(lev, 0, None)) * R, len(G)
 
 
+def electron_direct(X, N, w, bend, A, R, cap=5.0, many=24, below=.33):
+    """The same levels from the rate itself and not from its square: how strongly it leads from spin along the film's direction to
+    spin against it, both laid out in waves of open space. For a film with much bend this closes in far faster on the low levels.
+
+    Laid out in a limited set of waves the rate also has some false levels, in pairs. What the rate makes of such a wave falls
+    outside the set, so it misses by a lot. Below `below` over R there is nothing but the lowest pair and false levels. The pair is
+    cleared of them on both sides: the two waves that miss least on the way there, the two that miss least on the way back, and the
+    rate between them. The two levels of a pair must be alike; how nearly they are is a check.
+    Returns all levels as laid out, by how much each misses, the count of waves, and the cleared pair with its misses."""
+    import scipy.linalg as la
+    B0 = 2 * PI * np.linalg.inv(A).T
+    top = int(np.ceil(cap / R / np.linalg.norm(B0, axis=1).min() * 1.8)) + 1
+    r = np.arange(-top, top + 1)
+    G = np.stack(np.meshgrid(r, r, r, indexing="ij"), -1).reshape(-1, 3) @ B0
+    G = G[np.linalg.norm(G, axis=1) * R < cap]
+    n = 2 * len(G)
+    Ou, Od, B, C, E = (np.zeros((n, n), complex) for _ in range(5))
+    for i in range(0, len(X), 8000):
+        x, nn, ww, hh = X[i:i + 8000], N[i:i + 8000], w[i:i + 8000], bend[i:i + 8000]
+        F = np.exp(1j * x @ G.T) * np.sqrt(ww)[:, None]
+        th, ph = np.arccos(np.clip(nn[:, 2], -1, 1)) / 2, np.arctan2(nn[:, 1], nn[:, 0])
+        u = np.stack([np.cos(th), np.sin(th) * np.exp(1j * ph)], 1)
+        d = np.stack([-np.sin(th) * np.exp(-1j * ph), np.cos(th) + 0j], 1)
+        bu, bd = ((F[:, :, None] * a.conj()[:, None]).reshape(len(x), -1) for a in (u, d))
+
+        def rate(a, b):
+            out = b * hh[:, None]
+            for c in range(3):
+                row = np.einsum("pa,jab,pj->pb", a.conj(), SIGMA, np.cross(nn, np.eye(3)[c]))
+                out += ((F * G[:, c])[:, :, None] * row[:, None]).reshape(len(x), -1)
+            return out
+
+        there, back = rate(d, bd), rate(u, bu)
+        Ou += bu.conj().T @ bu
+        Od += bd.conj().T @ bd
+        B += bd.conj().T @ there
+        C += there.conj().T @ there
+        E += back.conj().T @ back
+
+    def even(O):
+        e, U = la.eigh(O)
+        k = e > 1e-7 * e[-1]
+        return U[:, k] / np.sqrt(e[k])
+
+    Tu, Td = even(Ou), even(Od)
+    left, lev, right = la.svd(Td.conj().T @ B @ Tu)
+    left, lev, right = left[:, ::-1], lev[::-1], right[::-1].conj().T
+    Z = Tu @ right[:, :many]
+    miss = np.sqrt(np.clip(np.einsum("ij,ij->j", Z.conj(), C @ Z).real - lev[:many] ** 2, 0, None))
+    k = int((lev * R < below).sum())
+
+    def least(T, L, full):
+        z = T @ L[:, :k]
+        m, W = la.eigh(z.conj().T @ full @ z - np.diag(lev[:k] ** 2))
+        return np.sqrt(np.clip(m, 0, None)), W[:, :2]
+
+    mu, Wu = least(Tu, right, C)
+    md, Wd = least(Td, left, E)
+    pair = la.svdvals(Wd.conj().T @ np.diag(lev[:k]) @ Wu)
+    return lev[:many] * R, miss * R, len(G), dict(levels=np.sort(pair) * R, misses=[mu * R, md * R])
+
+
 def save(name, data):
     (HERE / name).write_text(json.dumps(data, indent=1, default=lambda z: z.tolist() if hasattr(z, "tolist") else float(z)))
+
+
+def rest_rows(kind):
+    """What up_rest.py measured on each sheet, sheets in order. Where a sheet had a second go, the one of the two with less bend
+    left; the first go's bend is kept under first_go."""
+    rows = {}
+    for what in ("rest", "again"):
+        for p in sorted(HERE.glob("%s_%s_*.json" % (what, kind))):
+            for r in json.loads(p.read_text()):
+                old = rows.get(r["seed"])
+                if old and r["bend"] > old["bend"]:
+                    old["first_go"] = r["first_go"]
+                else:
+                    rows[r["seed"]] = r
+    return [rows[k] for k in sorted(rows)]

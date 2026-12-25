@@ -1,0 +1,75 @@
+{
+ "store_along_changes_by_a_times_the_stretch": {
+  "side": 0.833767009311698,
+  "port": -1.5423223328247124
+ },
+ "pull_at_hydrogens_radius_Pa": {
+  "side": 976028522619.3583,
+  "port": 1805481112946.0044
+ },
+ "least_hold_Pa": {
+  "side": 7.099809668841282e+30,
+  "port": 2.429447883652404e+31
+ },
+ "least_hold_by_the_older_limit_Pa": {
+  "side": 1.7788363124114678e+33,
+  "port": 6.086909813256148e+33
+ },
+ "how_near_the_proton_m": 1.1579072127970596e-15,
+ "and_for_how_long_s": 3.1294789535055664e-21,
+ "loads_near_M87s_hole_Pa": {
+  "stays_in_the_middle": 17.0,
+  "loosest": 8597578.40559119
+ },
+ "its_edge_m": 19196126742933.72,
+ "passes_in_s": 51881423.62955059,
+ "hold_over_the_loosest_load": {
+  "side": 8.257917908866202e+23,
+  "port": 2.8257350721832114e+24
+ },
+ "least_drag_Pa_s": {
+  "side": 22218704932.534115,
+  "port": 76029060205.28839
+ },
+ "most_drag_Pa_s": {
+  "stays_in_the_middle": 881984201.70236,
+  "loosest": 446054607448752.6
+ },
+ "electron": {
+  "wave_number": 1.165578065066261e+22,
+  "length_of_gain_m": 4281235596851281.5,
+  "most_g_times_space_m3": 1.590286135710725e-103,
+  "voxel_m": 8.093157756717237e-35,
+  "over_planck": 5.007352030909254
+ },
+ "natural_hold_Pa": {
+  "5e-28": 8.09350853771919e+84,
+  "3.5e-29": 3.370890686263721e+89
+ },
+ "next_order_second_change": {
+  "four, side": [
+   6.419549723371974,
+   6.147266796510277
+  ],
+  "four, diagonal": [
+   23.301620545254348,
+   21.577887502373393
+  ],
+  "six, side": [
+   301.4457640105917,
+   308.73416670092377
+  ],
+  "six, diagonal": [
+   2.6003724856337365,
+   2.1868347763641958
+  ],
+  "three, side": [
+   28.016523388697024,
+   17.97107704486224
+  ],
+  "three, diagonal": [
+   19.043858474146038,
+   13.436758545693726
+  ]
+ }
+}
