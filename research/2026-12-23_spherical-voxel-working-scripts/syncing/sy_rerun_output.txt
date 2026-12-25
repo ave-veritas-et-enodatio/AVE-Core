@@ -1,0 +1,5 @@
+step in time 0.5 of the one in space: parting -7.332e-02 times light's strength, -6.72e-03
+step in time 0.99 of the one in space: parting -1.598e-03 times light's strength, -1.47e-04
+step in time 1.0 of the one in space: parting -3.389e-09 times light's strength, -3.11e-10
+step in time 1.01 of the one in space: parting +1.599e-03 times light's strength, +1.47e-04
+slope 0.01466 for each unit of difference; a match to 2.5e-20 asks for steps equal to 1.7e-18

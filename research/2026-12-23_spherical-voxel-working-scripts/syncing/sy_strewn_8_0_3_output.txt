@@ -1,0 +1,6 @@
+4096 points, 130052 corners, 31.75 for each point; largest empty ball 1.34; 5 s
+corners passed by a cut: 4096 voxels come, 4096 go, 60930 walls open by a swap, 60930 shut by one, anything else 0
+seen at a moment: 1.5909 voxels for each unit of room, spacing 0.8566; a voxel lasts 1.857 beat times on the average, one in twenty under 1.47, one in twenty over 2.23; one seen at a moment 1.886
+swaps for each voxel and beat time: 16.02; voxels that come 0.538
+a new wall widens at 5.28 times light's speed in the middle, one in twenty under 1.34; slowest 0.012; under 0.04 of light's speed 8.2e-05 of 60930; under light's speed 0.028
+evenness: lines [1. 1. 1. 1.], rings [1. 1. 1. 1. 1. 1.]; largest miss 7.1e-15; 9 s

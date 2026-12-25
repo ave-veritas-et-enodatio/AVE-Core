@@ -1,0 +1,11 @@
+24^3 waves: the electron's table has numbers from 0.1429 to 7.000, all above nought: True; light's rates from 0.000 to 2.634, all real: True
+   levels come as +E and -E to 2.6e-14, twice each for the two spins to 1.6e-15
+   at a wave number of 0.001, 200 directions: electron over light 2.5e-07 off one, light over the wave number 8.3e-08 off one
+   at a wave number of 0.01, 200 directions: electron over light 2.5e-05 off one, light over the wave number 8.3e-06 off one
+electron: strength by distance along an axis 1.43e+00 1.54e-01 2.94e-02 6.02e-03 1.31e-03 3.03e-04 7.38e-05 1.88e-05 4.94e-06 | factor for each further spacing 5.24 4.89 4.59 4.32 4.11 3.94 3.80
+light, lines: strength by distance along an axis 5.54e-01 4.26e-02 4.00e-03 4.18e-04 4.72e-05 5.68e-06 7.19e-07 9.50e-08 1.30e-08 | factor for each further spacing 10.65 9.57 8.85 8.31 7.90 7.57 7.31
+light, flux: strength by distance along an axis 8.17e+00 1.55e+00 3.08e-02 1.29e-03 8.38e-05 6.77e-06 6.30e-07 6.49e-08 7.22e-09 | factor for each further spacing 50.26 23.86 15.40 12.37 10.74 9.71 8.99
+   of the electron's hops, by the sum of their squares, 0.9911 reach no further than the next voxel
+light: rate over wave number, less one, over the wave number squared, along an edge, a face's and the body's diagonal: at 0.05 [-0.0833 -0.0625 -0.0555], at 0.1 [-0.0832 -0.0624 -0.0555]
+electron: rate over wave number, less one, over the wave number squared, along an edge, a face's and the body's diagonal: at 0.05 [-0.3329 -0.2497 -0.222 ], at 0.1 [-0.3317 -0.2488 -0.2212]
+the Crab's electrons of 2.3 PeV, one part in 4e19 slower than long light at most: a wave number of 1.58e-10 per spacing, so a spacing of 1.36e-32 m at most

@@ -1,0 +1,7 @@
+light's rest noise, two swings: 2.388 beats a voxel with time running on smoothly, 2.000 with equal steps
+light faster by 0.93 per cent: above 7.51 MeV it falls apart into pairs
+no two nearer than 0: 3 foams, a voxel lasts 1.864 beat times, swaps a beat 15.97, walls widen at 5.26, under 0.04 4.9e-05 of 182924, under light's speed 0.028, largest miss 7.1e-15
+no two nearer than 0.8: 3 foams, a voxel lasts 1.796 beat times, swaps a beat 15.65, walls widen at 5.57, under 0.04 3.5e-05 of 172671, under light's speed 0.021, largest miss 5.9e-15
+corners for each point, strewn anyhow: 31.77 31.80 31.75 | in print 31.778 = 286/9
+no two nearer than 0.0: 390424 corners in all, 31.77 for each point, so a flash touches 37.8 others
+no two nearer than 0.8: 369918 corners in all, 30.10 for each point, so a flash touches 36.1 others
