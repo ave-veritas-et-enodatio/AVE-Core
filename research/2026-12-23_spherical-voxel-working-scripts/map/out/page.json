@@ -1,0 +1,94 @@
+{
+ "by_wavelength_in_hops": {
+  "4": {
+   "light_too_slow_by": [
+    0.13154987590637568,
+    0.17300665686731198
+   ],
+   "one_voxel_misreads_the_field_by_up_to": 0.4811973747370409,
+   "with_its_four_neighbours": 0.28619546824067316
+  },
+  "6": {
+   "light_too_slow_by": [
+    0.05981962484609615,
+    0.07927457104147095
+   ],
+   "one_voxel_misreads_the_field_by_up_to": 0.30964142512092396,
+   "with_its_four_neighbours": 0.13261359429143435
+  },
+  "10": {
+   "light_too_slow_by": [
+    0.021788595787206932,
+    0.028987790768237542
+   ],
+   "one_voxel_misreads_the_field_by_up_to": 0.18271616463676424,
+   "with_its_four_neighbours": 0.048764543479357186
+  },
+  "30": {
+   "light_too_slow_by": [
+    0.0024351583763735363,
+    0.0032460866550185763
+   ],
+   "one_voxel_misreads_the_field_by_up_to": 0.06045077064718985,
+   "with_its_four_neighbours": 0.005475879618552433
+  },
+  "100": {
+   "light_too_slow_by": [
+    0.00021931011172204862,
+    0.000292407068997802
+   ],
+   "one_voxel_misreads_the_field_by_up_to": 0.018137745011667584,
+   "with_its_four_neighbours": 0.0004934215969982209
+  },
+  "1000": {
+   "light_too_slow_by": [
+    2.1932439794314362e-06,
+    2.924324664754785e-06
+   ],
+   "one_voxel_misreads_the_field_by_up_to": 0.001813799115602531,
+   "with_its_four_neighbours": 4.9347963379355575e-06
+  }
+ },
+ "parts_at_3.5e-29": {
+  "capacitor_F": 7.156754808895561e-40,
+  "coil_H": 1.015727643837053e-34,
+  "root_L_over_C_ohm": 376.7303134118051,
+  "rate_of_one_coil_and_one_capacitor": 3.708969778440348e+36,
+  "in_c_over_d": 0.4330127018922192
+ },
+ "voxel_units_at_3.5e-29": {
+  "time_s": 1.1674743331935321e-37,
+  "energy_J": 903.293363302732,
+  "current_A": 1.372344203591504e+18,
+  "force_N": 2.580838180864949e+31,
+  "temperature_K": 6.542527197736224e+25,
+  "weight_kg": 1.0050494113116464e-14
+ },
+ "most_energetic_light_seen": {
+  "1e+15 eV": {
+   "kd": 1.7737057517415217e-07,
+   "hops_to_a_wave": 35424056.673495084,
+   "too_slow_by_up_to": 2.3303941435266343e-15
+  },
+  "2.5e+15 eV": {
+   "kd": 4.434264379353805e-07,
+   "hops_to_a_wave": 14169622.669398032,
+   "too_slow_by_up_to": 1.456496339704147e-14
+  }
+ },
+ "sign_table": {
+  "turns_itself_back": true,
+  "common_part_of_a_field": 0.0,
+  "field_from_the_three_differences": [
+   0.3000000000000001,
+   -1.1,
+   0.7000000000000002
+  ],
+  "field_put_in": [
+   0.3,
+   -1.1,
+   0.7
+  ],
+  "factor": 0.4330127018922193
+ }
+}

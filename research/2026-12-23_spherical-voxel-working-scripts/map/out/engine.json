@@ -1,0 +1,103 @@
+{
+ "long_wave_k_dx_0.001": {
+  "running_waves": [
+   1,
+   1
+  ],
+  "speed_over_c": [
+   1.4142134838055487,
+   1.4142135623730652
+  ],
+  "along_cube_axis": 1.4142135623730652,
+  "along_a_contact": 1.4142134838055487,
+  "along_a_face_diagonal": 1.4142135034473995
+ },
+ "long_wave_k_dx_0.05": {
+  "running_waves": [
+   1,
+   1
+  ],
+  "speed_over_c": [
+   1.4140169554321762,
+   1.4142135623730965
+  ],
+  "along_cube_axis": 1.4142135623730965,
+  "along_a_contact": 1.4140169554321762,
+  "along_a_face_diagonal": 1.4140662162320747
+ },
+ "long_wave_k_dx_0.6283": {
+  "running_waves": [
+   1,
+   1
+  ],
+  "speed_over_c": [
+   1.3778232139468793,
+   1.4142135623730947
+  ],
+  "along_cube_axis": 1.4142135623730947,
+  "along_a_contact": 1.3778232139468793,
+  "along_a_face_diagonal": 1.3901344687224482
+ },
+ "speed_with_the_clock_dx_over_c": [
+  0.9999999444443551,
+  0.9999999999999788
+ ],
+ "at_rest_or_flat": [
+  -3.141592653589793,
+  -2.769680658175723,
+  -0.37191199541407105,
+  1.3674125950221487e-17,
+  2.7201143747815934e-17,
+  0.3719119954140707,
+  2.769680658175723,
+  3.141592653589793
+ ],
+ "front_over_c": {
+  "cube_axis": 1.4142135623730951,
+  "contact": 1.6329931618554525,
+  "face_diagonal": 2.0
+ },
+ "front_by_walking_40_hops": {
+  "cube_axis": 1.4142135623730951,
+  "contact": 1.6329931618554525,
+  "face_diagonal": 2.0
+ },
+ "record": {
+  "cube_axis": {
+   "recorded": 1.4505,
+   "distance_in_dx": 40.0,
+   "steps": 38.99933987929942,
+   "nearest_whole": 39,
+   "speed_from_whole_steps": 1.4504754485877898,
+   "steps_for_the_long_wave": 40.0,
+   "steps_for_the_front": 40.0
+  },
+  "diagonal_T2": {
+   "recorded": 1.633,
+   "distance_in_dx": 17.320508075688775,
+   "steps": 14.99993718789454,
+   "nearest_whole": 15,
+   "speed_from_whole_steps": 1.6329931618554525,
+   "steps_for_the_long_wave": 17.320508075688775,
+   "steps_for_the_front": 15.0
+  },
+  "diagonal_raw": {
+   "recorded": 1.3608,
+   "distance_in_dx": 17.320508075688775,
+   "steps": 18.000365540734702,
+   "nearest_whole": 18,
+   "speed_from_whole_steps": 1.3608276348795436,
+   "steps_for_the_long_wave": 17.320508075688775,
+   "steps_for_the_front": 15.0
+  }
+ },
+ "grid": {
+  "places": 4096,
+  "in_use": 1024,
+  "separate_nets": 2,
+  "sizes": [
+   512,
+   512
+  ]
+ }
+}

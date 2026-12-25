@@ -1,0 +1,144 @@
+{
+ "electron_units_in_SI": {
+  "length_m": 3.8615926743523754e-13,
+  "time_s": 1.2880886664441624e-21,
+  "rate_per_s": 7.763440716861157e+20,
+  "energy_J": 8.18710578796845e-14,
+  "energy_eV": 510998.9506917531,
+  "weight_kg": 9.1093837139e-31,
+  "charge_C": 1.602176634e-19,
+  "voltage_V": 510998.9506917531,
+  "current_A": 124.38403315999155,
+  "impedance_ohm": 4108.235902227661,
+  "field_V_per_m": 1.3232854777399647e+18,
+  "magnetic_field_T": 4414005230.711857,
+  "force_N": 0.21201370725464985,
+  "temperature_K": 5929896583.395526,
+  "energy_per_volume_J_per_m3": 1.4217754674949436e+24,
+  "flux_per_radian_Wb": 6.582119569509067e-16
+ },
+ "seen_in_electron_units": {
+  "impedance_of_free_space": 0.09170123682663807,
+  "four_pi_alpha": 0.09170123682663807,
+  "eps0": 10.904978325325184,
+  "hydrogen_radius": 137.03599917759013,
+  "hydrogen_binding": 2.6625677223847893e-05,
+  "muon": 206.7682827,
+  "proton": 1836.152673426,
+  "tau": 3477.23,
+  "coat_174_GeV": 340705.20059643197,
+  "gravity_G_m2_over_hbar_c": 1.7518093987907706e-45,
+  "planck_length": 4.1854622191470934e-23,
+  "ave_core_V_yield": 0.08542454310267045,
+  "ave_core_V_snap": 1.0,
+  "ave_core_xi_topo": 1.0
+ },
+ "the_same_in_SI": {
+  "V_yield": 43651.85188878704,
+  "V_snap": 510998.9506917531,
+  "xi_topo_C_per_m": 4.1490047478109526e-07,
+  "Z0_ohm": 376.7303134098759
+ },
+ "voxel_units_four ports, 3.5e-29 m": {
+  "time_s": 1.1674743331935321e-37,
+  "energy_J": 903.2933638561973,
+  "energy_eV": 5.637913727408644e+21,
+  "energy_GeV": 5637913727408.644,
+  "weight_kg": 1.0050494119274595e-14,
+  "voltage_V": 5.637913727408644e+21,
+  "electrons_weight": 9.063617774204997e-17,
+  "own_length_in_hops": 1.1033121926721074e+16,
+  "nepers_from_voxel_to_electron": 36.93967822772188,
+  "decibels_from_voxel_to_electron": 320.8539683516261,
+  "electrons_rate_turns_in_hops": 6.9323149582294776e+16
+ },
+ "voxel_units_three ports, 5e-28 m": {
+  "time_s": 1.6678204759907602e-36,
+  "energy_J": 63.230535469933805,
+  "energy_eV": 3.94653960918605e+20,
+  "energy_GeV": 394653960918.605,
+  "weight_kg": 7.035345883492216e-16,
+  "voltage_V": 3.94653960918605e+20,
+  "electrons_weight": 1.2948025391721425e-15,
+  "own_length_in_hops": 772318534870475.0,
+  "nepers_from_voxel_to_electron": 34.2804181907891,
+  "decibels_from_voxel_to_electron": 297.75592915191123,
+  "electrons_rate_turns_in_hops": 4852620470760633.0
+ },
+ "sets_of_units": {
+  "e = 1": {
+   "e": 1.0,
+   "Z0": 0.09170123682663807,
+   "V_snap": 1.0,
+   "V_yield": 0.08542454310267045,
+   "one_over_alpha_that_follows": 137.03599917759013,
+   "off_by": 1.0
+  },
+  "Z0 = 1": {
+   "e": 0.3028221207683449,
+   "Z0": 1.0,
+   "V_snap": 3.3022686634078076,
+   "V_yield": 0.2820947917738782,
+   "one_over_alpha_that_follows": 137.03599917759013,
+   "off_by": 1.0
+  },
+  "e = sqrt(alpha)": {
+   "e": 0.08542454310267045,
+   "Z0": 12.566370614359172,
+   "V_snap": 11.706237618363557,
+   "V_yield": 1.0,
+   "one_over_alpha_that_follows": 137.0359991775901,
+   "off_by": 0.9999999999999999
+  },
+  "as printed in the cheat sheet: e = sqrt(alpha) and Z0 = 1": {
+   "e": 0.08542454310267045,
+   "Z0": 1.0,
+   "V_snap": 11.706237618363557,
+   "V_yield": 1.0,
+   "one_over_alpha_that_follows": 1722.0451531746162,
+   "off_by": 12.56637061435917
+  }
+ },
+ "neper": {
+  "one_neper_in_dB": 8.685889638065035,
+  "dB_110_6": 12.733295564257073,
+  "dB_176": 20.262748818347603,
+  "dB_199": 22.910721675290755,
+  "dB_21_7": 2.49830482589854
+ },
+ "Q1011": {
+  "own_length_in_hops": 1.1033121926721074e+16,
+  "voxels_in_own_length_cubed": 8.723427335554046e+47,
+  "voxels_in_a_ball_of_own_length": 3.654060697533463e+48,
+  "voxels_in_a_ball_of_the_hydrogen_radius": 9.403288685058549e+54,
+  "contacts_in_a_ball_of_own_length": 7.308121395066926e+48,
+  "largest_share_on_a_contact_at_own_length": 1.5097069862808476e-33,
+  "field_outside_own_length_over_weight": 0.00364867628215,
+  "field_outside_a_tenth_of_it": 0.0364867628215,
+  "hold_on_one_voxel_in_electron_weights": 98185470431551.61,
+  "share_over_jitter": 4.949858971412615e-34
+ },
+ "second_order": {
+  "energy_per_volume_at_own_length_J_per_m3": 4.128159661998058e+20,
+  "over_voxels_own": 1.959439231929794e-68,
+  "one_hop_from_a_held_charge": 0.00029035243302316573
+ },
+ "common_part_with_background_off": {
+  "cells": 110592,
+  "out_of_the_electrons_voxel": 0.9999999999999999,
+  "largest_on_other_A": 8.494724021423927e-17,
+  "largest_on_B": 9.329559694237766e-17,
+  "without_taking_it_off": 4.521081804084547e-06,
+  "one_over_N": 4.521122685185185e-06
+ },
+ "swollen_ball_K_2G": {
+  "left_of_the_swelling": 0.6,
+  "share_of_energy_outside": 0.6,
+  "of_that_within_twice_the_radius": 0.875
+ },
+ "side_push_over_pull_and_power_of_stress": {
+  "solid, 1/2": -3.0,
+  "ropes, 0": -2.0,
+  "lines of force, 1": -4.0
+ }
+}

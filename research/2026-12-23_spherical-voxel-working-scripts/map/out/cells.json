@@ -1,0 +1,216 @@
+{
+ "ladder": {
+  "cells": {
+   "0.0": {
+    "series": 0.5,
+    "shunt": 0.5,
+    "turn_per_cell_nought_at": [
+     0.5,
+     0.5
+    ],
+    "half_the_distance": 0.0,
+    "worst_miss_of_the_electrons_form": 4.166665062088626e-06,
+    "cos_in_the_middle": 1.0
+   },
+   "0.001": {
+    "series": 0.50025,
+    "shunt": 0.49975,
+    "turn_per_cell_nought_at": [
+     0.50025,
+     0.49975
+    ],
+    "half_the_distance": 0.00024999999999997247,
+    "worst_miss_of_the_electrons_form": 4.156272183752918e-06,
+    "cos_in_the_middle": 1.0000001249999921
+   },
+   "0.01": {
+    "series": 0.5025,
+    "shunt": 0.4975,
+    "turn_per_cell_nought_at": [
+     0.5025,
+     0.4975
+    ],
+    "half_the_distance": 0.0024999999999999745,
+    "worst_miss_of_the_electrons_form": 3.333298625562975e-06,
+    "cos_in_the_middle": 1.000012499921875
+   },
+   "0.1": {
+    "series": 0.525,
+    "shunt": 0.475,
+    "turn_per_cell_nought_at": [
+     0.525,
+     0.475
+    ],
+    "half_the_distance": 0.025000000000000022,
+    "worst_miss_of_the_electrons_form": 1.6025587035173317e-07,
+    "cos_in_the_middle": 1.00124921875
+   }
+  },
+  "note": "gap edges are the zeros of the series impedance and of the shunt admittance, exactly"
+ },
+ "trim": {
+  "distance_of_the_two_over_c_per_hop": 1.8127235548409993e-16,
+  "at_5e_28": 2.589605078344285e-15
+ },
+ "hidden_parts_200_draws": {
+  "least_extra": 3.3448476414177364e-06,
+  "most_over_plain": 7.566470099023767,
+  "worst_long_wave": 4.3952557063686726e-05,
+  "plain_miss_at_0.05_over_kd2": [
+   0.0555532403867076,
+   0.07406995855658847
+  ]
+ },
+ "no_store": {
+  "both left-over patterns kept": {
+   "real_answer": true,
+   "alike_both_ways_through": true,
+   "at": {
+    "0.02": {
+     "waves_each_way": 3.0,
+     "slowest": 0.0767160893866105,
+     "fastest": 0.7071048169634142,
+     "split": 0.5888282471941632
+    },
+    "0.04": {
+     "waves_each_way": 3.0,
+     "slowest": 0.07671600782222977,
+     "fastest": 0.7070989238421541,
+     "split": 0.5888240374813654
+    },
+    "0.08": {
+     "waves_each_way": 3.0,
+     "slowest": 0.07671568146823511,
+     "fastest": 0.7070753445783386,
+     "split": 0.5888071832181329
+    }
+   },
+   "power_of_miss": 6.951617093383248e-07
+  },
+  "both turned over": {
+   "real_answer": true,
+   "alike_both_ways_through": true,
+   "at": {
+    "0.02": {
+     "waves_each_way": 3.0,
+     "slowest": 0.07671608938660071,
+     "fastest": 0.7071048169634423,
+     "split": 0.5888282471941568
+    },
+    "0.04": {
+     "waves_each_way": 3.0,
+     "slowest": 0.07671600782222185,
+     "fastest": 0.7070989238421627,
+     "split": 0.5888240374813695
+    },
+    "0.08": {
+     "waves_each_way": 3.0,
+     "slowest": 0.07671568146822931,
+     "fastest": 0.7070753445783332,
+     "split": 0.5888071832181468
+    }
+   },
+   "power_of_miss": 6.951617024054345e-07
+  },
+  "one kept, one turned over, the other way about on the neighbour": {
+   "real_answer": true,
+   "alike_both_ways_through": true,
+   "at": {
+    "0.02": {
+     "waves_each_way": 2.0,
+     "slowest": 0.4989115198963906,
+     "fastest": 0.5010765879139671,
+     "split": 0.0021650680175749892
+    },
+    "0.04": {
+     "waves_each_way": 2.0,
+     "slowest": 0.497811135137345,
+     "fastest": 0.5021412981623653,
+     "split": 0.004330163025020317
+    },
+    "0.08": {
+     "waves_each_way": 2.0,
+     "slowest": 0.49557461296533406,
+     "fastest": 0.5042351531731484,
+     "split": 0.008660540207807765
+    }
+   },
+   "power_of_miss": 1.0117442995016976
+  },
+  "each turned into the other, neighbours each other's image through the contact": {
+   "real_answer": true,
+   "alike_both_ways_through": false,
+   "at": {
+    "0.02": {
+     "waves_each_way": 2.0,
+     "slowest": 0.4999935182844516,
+     "fastest": 0.49999722211576475,
+     "split": 5.029310301551959e-14
+    },
+    "0.04": {
+     "waves_each_way": 2.0,
+     "slowest": 0.4999740703288704,
+     "fastest": 0.4999888871849708,
+     "split": 2.5757174171303632e-14
+    },
+    "0.08": {
+     "waves_each_way": 2.0,
+     "slowest": 0.4998962363570586,
+     "fastest": 0.4999555282818334,
+     "split": 1.426636586643326e-14
+    }
+   },
+   "power_of_miss": 2.000390758285165
+  },
+  "each turned into the other, all voxels of one hand": {
+   "real_answer": true,
+   "alike_both_ways_through": false,
+   "at": {
+    "0.02": {
+     "waves_each_way": 3.0,
+     "slowest": 0.07671608938661031,
+     "fastest": 0.7071048169633863,
+     "split": 0.588828247194169
+    },
+    "0.04": {
+     "waves_each_way": 3.0,
+     "slowest": 0.07671600782221906,
+     "fastest": 0.7070989238421596,
+     "split": 0.5888240374813608
+    },
+    "0.08": {
+     "waves_each_way": 3.0,
+     "slowest": 0.07671568146822969,
+     "fastest": 0.7070753445783381,
+     "split": 0.5888071832181446
+    }
+   },
+   "power_of_miss": 6.951617182114233e-07
+  },
+  "the answer i of section 9HA": {
+   "real_answer": false,
+   "alike_both_ways_through": true,
+   "at": {
+    "0.02": {
+     "waves_each_way": 2.0,
+     "slowest": 0.4987439202816177,
+     "fastest": 0.5012439272236312,
+     "split": 0.0025000069419882642
+    },
+    "0.04": {
+     "waves_each_way": 2.0,
+     "slowest": 0.4974756689703005,
+     "fastest": 0.5024757244472475,
+     "split": 0.005000055476930165
+    },
+    "0.08": {
+     "waves_each_way": 2.0,
+     "slowest": 0.49490259304916406,
+     "fastest": 0.5049030349785125,
+     "split": 0.010000441929337578
+    }
+   },
+   "power_of_miss": 1.0104177529833656
+  }
+ }
+}
