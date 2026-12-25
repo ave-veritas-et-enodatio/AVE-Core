@@ -1,0 +1,202 @@
+{
+ "moments": [
+  [
+   {
+    "voxel": 0,
+    "ports of the ring": [
+     0,
+     1
+    ],
+    "pointer at": 1,
+    "charges": 3,
+    "sign": 1
+   },
+   {
+    "voxel": 64,
+    "ports of the ring": [
+     0,
+     3
+    ],
+    "pointer at": 2,
+    "charges": 4,
+    "sign": -1
+   },
+   {
+    "voxel": 1,
+    "ports of the ring": [
+     1,
+     3
+    ],
+    "pointer at": 1,
+    "charges": 4,
+    "sign": -1
+   },
+   {
+    "voxel": 113,
+    "ports of the ring": [
+     0,
+     1
+    ],
+    "pointer at": 1,
+    "charges": 1,
+    "sign": 1
+   },
+   {
+    "voxel": 49,
+    "ports of the ring": [
+     0,
+     3
+    ],
+    "pointer at": 0,
+    "charges": 2,
+    "sign": 1
+   },
+   {
+    "voxel": 112,
+    "ports of the ring": [
+     1,
+     3
+    ],
+    "pointer at": 2,
+    "charges": 4,
+    "sign": -1
+   }
+  ],
+  {
+   "from": 64,
+   "to": 0,
+   "port": 0,
+   "over a contact of the ring": true
+  },
+  [
+   {
+    "voxel": 0,
+    "ports of the ring": [
+     0,
+     1
+    ],
+    "pointer at": 3,
+    "charges": 4,
+    "sign": -1
+   },
+   {
+    "voxel": 64,
+    "ports of the ring": [
+     0,
+     3
+    ],
+    "pointer at": 3,
+    "charges": 3,
+    "sign": 1
+   },
+   {
+    "voxel": 1,
+    "ports of the ring": [
+     1,
+     3
+    ],
+    "pointer at": 1,
+    "charges": 4,
+    "sign": -1
+   },
+   {
+    "voxel": 113,
+    "ports of the ring": [
+     0,
+     1
+    ],
+    "pointer at": 1,
+    "charges": 1,
+    "sign": 1
+   },
+   {
+    "voxel": 49,
+    "ports of the ring": [
+     0,
+     3
+    ],
+    "pointer at": 0,
+    "charges": 2,
+    "sign": 1
+   },
+   {
+    "voxel": 112,
+    "ports of the ring": [
+     1,
+     3
+    ],
+    "pointer at": 2,
+    "charges": 4,
+    "sign": -1
+   }
+  ],
+  {
+   "from": 0,
+   "to": 76,
+   "port": 2,
+   "over a contact of the ring": false
+  },
+  [
+   {
+    "voxel": 0,
+    "ports of the ring": [
+     0,
+     1
+    ],
+    "pointer at": 0,
+    "charges": 3,
+    "sign": -1
+   },
+   {
+    "voxel": 64,
+    "ports of the ring": [
+     0,
+     3
+    ],
+    "pointer at": 3,
+    "charges": 3,
+    "sign": 1
+   },
+   {
+    "voxel": 1,
+    "ports of the ring": [
+     1,
+     3
+    ],
+    "pointer at": 1,
+    "charges": 4,
+    "sign": -1
+   },
+   {
+    "voxel": 113,
+    "ports of the ring": [
+     0,
+     1
+    ],
+    "pointer at": 1,
+    "charges": 1,
+    "sign": 1
+   },
+   {
+    "voxel": 49,
+    "ports of the ring": [
+     0,
+     3
+    ],
+    "pointer at": 0,
+    "charges": 2,
+    "sign": 1
+   },
+   {
+    "voxel": 112,
+    "ports of the ring": [
+     1,
+     3
+    ],
+    "pointer at": 2,
+    "charges": 4,
+    "sign": -1
+   }
+  ]
+ ]
+}

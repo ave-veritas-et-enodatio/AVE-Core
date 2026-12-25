@@ -1,0 +1,15 @@
+{
+ "voxels": 128,
+ "store": 4.8,
+ "swap": 1.5,
+ "weight of the electron": 0.7999999999999998,
+ "gap of the vacuum": 1.5999999999999872,
+ "second order in the drift": {
+  "k": -5.462189945181039e-12,
+  "largest part of any kind": 1.635929364396076e-11
+ },
+ "third order in the drift": {
+  "k": 7.643243132476758,
+  "not alike in all directions by": 1.8357484680471941e-10
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "c": 0.00029,
+ "at the spacing of the fixed line": {
+  "spacing in m": 5e-28,
+  "hop in GeV": 197326980400.0,
+  "12 K over T": 103.69691138099395,
+  "K in MeV": 51.84845569049698,
+  "K in hops": 2.627540115669706e-13,
+  "least grip in hops": 0.0009676473667978325,
+  "least cost of a turned contact in GeV": 0.6221814682859638
+ },
+ "at the most that four ports allow": {
+  "spacing in m": 3.5e-29,
+  "hop in GeV": 2818956862857.143,
+  "12 K over T": 111.74947873005067,
+  "K in MeV": 55.87473936502533,
+  "K in hops": 1.9821069311572827e-14,
+  "least grip in hops": 0.0004088616347728373,
+  "least cost of a turned contact in GeV": 0.670496872380304
+ },
+ "if they may hold as much as light itself": {
+  "spacing in m": 5e-28,
+  "hop in GeV": 197326980400.0,
+  "12 K over T": 99.04585175635778,
+  "K in MeV": 49.52292587817889,
+  "K in hops": 2.50968852702207e-13,
+  "least grip in hops": 0.0009529583997943627,
+  "least cost of a turned contact in GeV": 0.5942751105381466
+ },
+ "if they may hold a millionth": {
+  "spacing in m": 5e-28,
+  "hop in GeV": 197326980400.0,
+  "12 K over T": 112.9931062324123,
+  "K in MeV": 56.49655311620615,
+  "K in hops": 2.863093176700035e-13,
+  "least grip in hops": 0.0009957397121243363,
+  "least cost of a turned contact in GeV": 0.6779586373944738
+ },
+ "other spacings": [
+  {
+   "spacing in m": 1.5e-31,
+   "hop in GeV": 657756601333333.4,
+   "12 K over T": 128.24456238489552,
+   "K in MeV": 64.12228119244776,
+   "K in hops": 9.748633622599297e-17,
+   "least grip in hops": 6.953155098968524e-05,
+   "least cost of a turned contact in GeV": 0.7694673743093731
+  },
+  {
+   "spacing in m": 1e-33,
+   "hop in GeV": 9.86634902e+16,
+   "12 K over T": 143.38808401114682,
+   "K in MeV": 71.69404200557341,
+   "K in hops": 7.266521978924824e-19,
+   "least grip in hops": 1.3582390043002379e-05,
+   "least cost of a turned contact in GeV": 0.8603285040668809
+  },
+  {
+   "spacing in m": 1.616e-35,
+   "hop in GeV": 6.105413997524752e+18,
+   "12 K over T": 155.84705295680797,
+   "K in MeV": 77.92352647840399,
+   "K in hops": 1.2763020904069017e-20,
+   "least grip in hops": 3.5306269142742165e-06,
+   "least cost of a turned contact in GeV": 0.9350823177408478
+  }
+ ],
+ "cost of a turned contact in GeV at the most that four ports allow, for grips of": {
+  "0.001": 9.809969882742859,
+  "0.01": 9809.96988274286,
+  "0.1": 9809969.882742861,
+  "0.2": 78479759.06194289
+ }
+}

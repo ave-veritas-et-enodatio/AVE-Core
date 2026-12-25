@@ -1,0 +1,16 @@
+{
+ "voxels": 16,
+ "states of the charges": 12870,
+ "level": -15.999999999999998,
+ "gap": 3.9999999999999982,
+ "ring": {
+  "chains": 12,
+  "largest": 0.022702285510422773,
+  "largest difference between the two ways": 6.263843610493301e-13
+ },
+ "join": {
+  "chains": 216,
+  "largest": 0.5087890625000013,
+  "largest difference between the two ways": 3.2616326306467163e-10
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "rings of two and of four": [
+  4,
+  16
+ ],
+ "1 charges": {
+  "states": 1024,
+  "sets of signs": 16,
+  "change of a sign under H, an energy at random for every way to stand": 0.0,
+  "the same with a strength at random for every single crossing": 0.0,
+  "largest mean of a left-over half": 0.0,
+  "largest matrix element of a left-over half between states of the same signs": 0.0,
+  "change of a sign with a drift of 0.1": 0.2,
+  "lowest level of each set of signs, smallest and largest": [
+   -4.717521338158129,
+   -3.8411273206281162
+  ]
+ },
+ "2 charges": {
+  "states": 1536,
+  "sets of signs": 16,
+  "change of a sign under H, an energy at random for every way to stand": 0.0,
+  "the same with a strength at random for every single crossing": 0.0,
+  "largest mean of a left-over half": 0.0,
+  "largest matrix element of a left-over half between states of the same signs": 0.0,
+  "change of a sign with a drift of 0.1": 0.2,
+  "lowest level of each set of signs, smallest and largest": [
+   -6.14381360158804,
+   -5.654909294096934
+  ]
+ },
+ "3 charges": {
+  "states": 1024,
+  "sets of signs": 16,
+  "change of a sign under H, an energy at random for every way to stand": 0.0,
+  "the same with a strength at random for every single crossing": 0.0,
+  "largest mean of a left-over half": 0.0,
+  "largest matrix element of a left-over half between states of the same signs": 0.0,
+  "change of a sign with a drift of 0.1": 0.2,
+  "lowest level of each set of signs, smallest and largest": [
+   -4.838802858370495,
+   -3.548051674381316
+  ]
+ }
+}

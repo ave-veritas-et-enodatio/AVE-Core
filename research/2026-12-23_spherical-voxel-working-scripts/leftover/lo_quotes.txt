@@ -1,0 +1,9 @@
+9CJ|Four places to stand are two halves times two halves. The click turns one of the two halves and leaves the other alone.
+9CJ|The exact click does not touch it, so nothing holds it, and every voxel could store heat in it.
+9CJ|So the halves that are left over would be tied to each other round such rings and in no other way.
+9CJ|If a pointer can also go from port to port by itself
+TEST|So as long as the ring's signs are sharp, it points nowhere.
+TEST|If the number comes out far below its range, the picture needs a fine trim here.
+LIVING|electron”. What does standard physics say that we aren’t looking at through a physical vacuum lens?"
+LIVING|around the expansion of the universe. And if the way that the new voxels are being permutated throughout the material could
+LIVING|No voxel has a state of its own. Only the whole vacuum has one.

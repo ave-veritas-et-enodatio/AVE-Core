@@ -1,0 +1,13 @@
+{
+ "states": 896,
+ "states at the lowest level": 32,
+ "store": 4.4,
+ "second order": {
+  "join along the same axis": -1.628044319924445e-17,
+  "largest other part": 2.1099454386220807e-16
+ },
+ "third order": {
+  "join along the same axis": -0.0009930177437481099,
+  "largest other part": 1.181960176265147e-16
+ }
+}

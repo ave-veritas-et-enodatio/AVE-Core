@@ -1,0 +1,26 @@
+{
+ "voxels": 54,
+ "store": 4.4,
+ "swap": 1.5,
+ "weight of the electron": 0.40000000000000036,
+ "gap of the vacuum": 0.8000000000000035,
+ "second order in the drift": {
+  "k": -1.3865863687723437e-12,
+  "largest part of any kind": 4.234014649588697e-12
+ },
+ "third order in the drift": {
+  "k": 9.177205283522209,
+  "not alike in all directions by": 3.280127047291303e-11
+ },
+ "third order, drift once and grip twice, one contact, drift on voxel 0": {
+  "along the contact": 0.0002056651237888957,
+  "across it": -0.0006358662313735544
+ },
+ "third order, drift once and grip twice, one contact, drift on voxel 1": {
+  "along the contact": 0.00020566512378866278,
+  "across it": -0.0006358662313738152
+ },
+ "third order, drift once and grip twice": {
+  "k": -0.15351369681003701
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "which sets of ports have a table": {
+  "": true,
+  "0": false,
+  "1": false,
+  "2": false,
+  "3": false,
+  "01": true,
+  "02": true,
+  "03": true,
+  "12": true,
+  "13": true,
+  "23": true,
+  "012": false,
+  "013": false,
+  "023": false,
+  "123": false,
+  "0123": true
+ },
+ "voxels": 128,
+ "rings of six": 256,
+ "rings of six through one voxel": 12,
+ "crossings": 200000,
+ "times a ring's sign was found changed": 0,
+ "all rings at the end as at the start": true,
+ "rings with a minus": 132,
+ "rings changed after so many moves of a pointer by itself": {
+  "1": 8,
+  "10": 58,
+  "100": 118,
+  "400": 132
+ }
+}
