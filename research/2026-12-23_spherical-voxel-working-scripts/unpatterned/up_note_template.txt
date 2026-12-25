@@ -6,6 +6,8 @@
 Prereg-file: `research/2026-12-25_do-light-and-the-one-light-electron-survive-on-a-voxel-surface-that-has-no-pattern-definitions-and-tests_prereg.md`
 Prereg-commit: `4274bec`
 
+**Changed at 02:13Z, the same day.** The first version let a pattern that creeps pass a moving black hole by the loosest count. It had looked at hydrogen only. Two sharper measurements rule that out. Sections 1, 7 to 9 and 10 to 14 now say so, and section 9 has a new point on the space round the Sun.
+
 **Tags.** *Kind:* a thin sheet between voxels and gaps, and small waves on it. *Where:* the bulk, away from particles; boxes of 30 to 160 voxels stand for it. Section 7 is about the field round a proton. *How fast:* waves far longer than a voxel, so far below the voxel's own rate; the sheet itself stands still. *How strong:* small signal; the slow stretches of section 6 are up to 6 per cent. *Depends on our net:* sections 3 to 5 do not, they are for sheets with no net at all. Sections 6 to 9 are for the ordered nets with four, six and three ports, four being the working assumption.
 **Inputs, named as Grant's ruling asks.** Light's speed and measured energies, distances and beam times. Planck's constant enters Q664, the trembling of section 5 and the natural hold in sections 8 and 9.
 **Put in by hand:** the sheet stores light's electric part alike on every piece of itself; the electron's wave on it, with its spin tied to its motion; the same rule for both sides; a sheet that resists bending and nothing else.
@@ -21,8 +23,8 @@ Prereg-commit: `4274bec`
 - **The one light electron does, at rest.** On every surface at rest its lowest level is nought, pattern or none. In flight it meets the same fog. *By head, added after:* electrons of 2.3 PeV in the Crab nebula ask for a voxel under five Planck lengths, whatever carries light.
 - **So on this medium the vacuum keeps a pattern,** if light rides the voxels' surfaces, as Grant has ruled, and if a surface stores light alike on every piece of itself, which I put in. The vacuum of section 9EE of the living document, whose voxels change neighbors freely, is then out. The books' vacuum, a crystal, stands on this point.
 - **On paper a pattern can still be soft.** An ordered surface that resists only bending follows any slow change of shape at no cost and stays in order. The four-port one does so up to a stretch of 5.4 per cent along a port. There it has no shape at rest left and has to snap.
-- **An electric field would show it** (*added after*). Light's store changes with the stretch, so a field pulls on the pattern that carries it. Hydrogen's lowest level leaves room for that only if the pattern holds with some $10^{31}$ pascals. Section 9ED lets it resist near moving black holes with $10^7$ at the most.
-- **What is left is time.** We go through the medium at 370 km/s, so nothing in a laboratory is a slow load for it. A pattern that is hard to a quick pull and gives to a slow one, as the ice of a glacier does, would pass by my loosest count and fail by the strictest. That is the next step I recommend.
+- **An electric field would show it** (*added after*). Light's store changes with the stretch, so a field pulls on the pattern that carries it. Hydrogen's lowest level leaves room for that only if the pattern holds with some $10^{31}$ pascals, and light against light at the LHC with some $10^{45}$. Section 9ED lets it resist near moving black holes with $10^7$ at the most.
+- **What is left is the level** (*added after*). We go through the medium at 370 km/s, so nothing in a laboratory is a slow load for it, and I had hoped that a pattern could hold against a quick pull and creep under a slow one, as the ice of a glacier does. Neither honey nor ice passes the LHC. A creep that hardly asks how great the load is does, but not a laboratory magnet, if that pulls on the pattern as an electric field does. What can still pass is a pattern that is hard everywhere and lets go only where clocks have slowed enough, or a creep that has to get going first.
 - **What could hold it straight.** A pull or a push along the surface can hold only the net with three ports. The next order of a surface's resistance to bending holds the nets with four, six and three ports alike (*added after*). So this step does not speak against four open ports.
 - **Five of the twelve lines hold, one of them only after a second go, and seven fail in part.** Four could hardly have failed, nor could the first halves of three more.
 
@@ -125,17 +127,29 @@ A fifth way would be a surface that stores light by its place and not by its are
 - **Light's store changes with the stretch,** so a field that is there has something to gain by stretching the pattern. A stretch $e$ along a side raises the store along it by $0.83\,e$. Along a port it lowers it by $1.54\,e$. A field of energy density $w$ then pulls with 0.83 or 1.54 times $w$. That is bookkeeping and holds for any store that feels a shape.
 - **In hydrogen,** at the electron's usual distance, that is 1.0 to $1.8\times10^{12}$ Pa. Section 9ED lets the medium resist near M87*'s hole with 17 Pa, or $8.6\times10^6$ by my loosest count. A pattern that soft would go to its end and snap inside every atom.
 - **How hard it has to be.** A pattern that holds with $C$ pascals raises its store by $0.7$ to $2.4$ times $w/C$. [Hydrogen's lowest level](https://arxiv.org/pdf/1712.05486) says how much such a change may be: the limiting field of one well-known rule has to be over $1.07\times10^{21}$ V/m. That gives $C$ of at least 0.7 to $2.4\times10^{31}$ Pa, felt at $10^{-15}$ m from the proton. *By head:* good to a factor of ten, since round one proton part of the pull only presses and does not stretch.
-- **Hardness of that order is cheap.** Planck's constant, light's speed and a voxel's radius give $8\times10^{84}$ Pa at a spacing of $5\times10^{-28}$ m. The odd thing would be softness.
+- **Light against light asks for far more.** At the LHC flashes of light have been seen to turn each other aside, and no more than expected. [That puts the scale of the same rule over 100 GeV](https://ar5iv.labs.arxiv.org/html/1703.08450), where hydrogen has 0.026. The pattern then has to hold with at least 1.4 to $5\times10^{45}$ Pa for $2\times10^{-25}$ s.
+- **Hardness of that order is cheap.** Planck's constant, light's speed and a voxel's radius give $8\times10^{84}$ Pa at a spacing of $5\times10^{-28}$ m, and more than the LHC asks for any spacing under $4\times10^{-18}$ m. The odd thing would be softness.
 - **The rule of section 9EE from the other side:** a store that does not feel the medium's shape makes no fog on any net, and leaves a field nothing to pull on. A surface that stores alike on each piece fails on both counts together.
 
 ## 8. What this does to the yield point
 
-- **Not a stretch at no load.** That was where section 6 would have led, and section 9ED would have liked it. Section 7 stops it, by a factor of $10^{24}$.
-- **What is left is time.** Section 9ED had one load for all places. But we go through a medium at rest at 370 km/s. What stays put in a laboratory passes a given voxel in no time: hydrogen's strongest field in $3\times10^{-21}$ s. M87*'s hole takes 1.6 years for its own radius. A crystal can be hard to the first and give to the second, as the ice of a glacier does.
-- **There is little room.** Say it drags as a thick liquid does. Hydrogen asks for a drag of at least $2\times10^{10}$ Pa s. The hole allows $9\times10^{8}$ by its place in the middle of its galaxy and $4\times10^{14}$ by the loosest count. So it fails by the strictest count and passes by the loosest.
-- **And it may not creep under small loads.** *By head, with a guessed load:* the uneven part of starlight's push, some $10^{-14}$ Pa, would shear such a pattern by $4\times10^{-14}$ or more in the sixty million years that our galaxy takes to pass. Light's speed allows a part in $10^{18}$.
+*Added after, and changed since the first version;* `up_creep.py`.
+
+- **Not a stretch at no load.** That was where section 6 would have led, and section 9ED would have liked it. Section 7 stops it, by a factor of $10^{24}$ with hydrogen and $10^{38}$ with the LHC.
+- **Time does not save it.** Section 9ED had one load for all places. But we go through a medium at rest at 370 km/s. What stays put in a laboratory passes a given voxel in no time, and M87*'s hole takes 1.6 years for its own radius. A pattern could hold against the first and creep under the second, as the ice of a glacier does. I tried every law in which a load $w$ stretches the pattern at a rate that goes as $w^n$, whatever the power $n$. It has to pass all three:
+
+| What happens | Load, Pa | For how long | The stretch has to be |
+|---|---|---|---|
+| M87*'s hole goes by | 17, or $8.6\times10^6$ by the loosest count | 1.6 years | of order one |
+| [two flashes of light](https://ar5iv.labs.arxiv.org/html/1703.08450) of 3 GeV each meet at the LHC | $2\times10^{39}$, *by head* | $2\times10^{-25}$ s | under $10^{-6}$ |
+| a voxel crosses the 2 cm of [a magnet of 2.5 tesla](https://arxiv.org/pdf/2005.12913) | $2.5\times10^6$ | $5\times10^{-8}$ s | under $7\times10^{-22}$ |
+
+- **Honey, $n=1$,** needs a drag of at least $3\times10^{20}$ Pa s for the LHC. The hole allows $9\times10^{8}$, or $4\times10^{14}$ by the loosest count. **Ice, with $n$ near 3,** is further off still.
+- **The LHC leaves only powers under about 0.8,** a creep that hardly asks how great the load is. The magnet rules that out too, by 500,000 times at the least, *if a magnetic field pulls on the pattern as an electric one does.* How light's magnetic store feels a stretch is not worked here. A threshold between the two loads does not help: [a pulsed magnet of 6.5 tesla](https://arxiv.org/abs/1302.5389) presses with twice the hole's loosest load and shows nothing either.
+- **Nor does weight.** *By head:* a stuff too heavy for those flashes to shift has at least $10^{28}$ kg in a cubic meter. The hole would have to push aside some $10^{28}$ times its own weight.
+- **What is left is the level:** a pattern that is hard everywhere and lets go only where clocks have slowed enough. On the heaviest measured pulsar they have slowed to 0.72 and nothing is seen to give. *By head:* a hole could then go through the pattern as [a loaded wire goes through a block of ice](https://en.wikipedia.org/wiki/Regelation). The ice melts on one side of the wire and freezes on the other, and the block stays whole. What it costs to melt would have to come back to within 17 joules for each cubic meter, or 9 million by the loosest count. Not worked.
+- **Or a creep that has to get going first,** as in a metal, where line faults breed under a load. Neither a flash nor a magnet lasts long enough to start it. Starlight's uneven push must not start it either, in the sixty million years that our galaxy takes to pass.
 - **Section 9ED turned pitch down** because gravity's waves need a stiff medium where holes circle. That holds only if those waves are a stretch of this pattern, and *by head* they are not. Waves of a few nanohertz stretch space by about $10^{-15}$. If light's electric part alone felt that, the polarization of far visible light would be turned over some $10^{13}$ times on the way, each color differently.
-- **The level** is the other way left: a pattern that is hard everywhere and gives only where clocks have slowed enough. On the heaviest measured pulsar they have slowed to 0.72 and nothing is seen to give.
 
 ## 9. What could hold it straight
 
@@ -154,6 +168,7 @@ Light's speed is alike in all directions to [about a part in $10^{18}$](https://
 
 - **So four ports can be held straight.** Without section 7 I would have written here that this step speaks for three.
 - **A pattern that holds carries sound.** The test note of section 9DF finds, *by head*, that sound slower than light would brake everything fast. So whatever holds the pattern has to make its sound at least as fast as light, or the voxels never move at all. Not worked here.
+- **Equal voxels in good order do not fit the space round the Sun.** *Added after,* `up_creep.py`. By our rulers space there is not flat. A pattern in good order whose voxels all have one size by our rulers would be stretched along the line to the Sun, here at the Earth, by 0.5 to 1.5 parts in $10^8$, by how hard it resists squeezing against shearing. Light would show that ten thousand million times over. So if the vacuum is in good order, its voxels are not alike by our rulers: the pattern stands straight, and our rulers shrink toward the Sun. The "each keeps its size" of section 9ED can then not be meant by our rulers. Round a star the pattern still stands still, and only the values of its parts differ. *By head:* the books' index in "a flat dielectric" goes with that. The strain that they give the crystal itself, $7GM/rc^2$ along the line to a mass, does not. It is $7\times10^{-8}$ here, and on a surface that stores alike on every piece light would show it too.
 - **The sheet's own trembling** is the third candidate. *By head:* if each voxel's surface has a fixed number of ripples, all of them slow down as the area grows, so they push. The filled sea of the electron's wave pulls. Which wins is not worked.
 
 ## 10. What I had wrong
@@ -161,6 +176,7 @@ Light's speed is alike in all directions to [about a part in $10^{18}$](https://
 - **In the test note:** the fog's strength and how it thins out with the box; how evenly the running electron would go on so small a box; how closely its lowest level follows the mean bend; how strongly light's store feels a stretch along a port; and which number of the table is the electron's speed along a side.
 - **In how I meant to work it.** The note says that the last stretch to rest goes by Newton's rule. On sheets with no order that rule throws the sheet off wherever one place gives easily: a bend of 0.026 went up to 0.2. The same least squares steps were used to the end instead. The goal was not changed.
 - **In section 9ED** I took loads in a laboratory for slow ones. For a medium at rest they are quick.
+- **In the first version of this note,** committed at 01:56Z, I let a creeping pattern pass by the loosest count. I had not looked for anything sharper than hydrogen.
 
 ## 11. What this does not show
 
@@ -169,12 +185,15 @@ Light's speed is alike in all directions to [about a part in $10^{18}$](https://
 - Anything at large signal. No sheet was followed in time, or through a snap.
 - The end of the stretch is worked along a port only. Along a cube's side I went to 4 per cent, and other directions not at all.
 - Light is taken by its electric store. The unevenness of its magnetic part counts as the square of voxel over wave, *by head*, and is left out.
+- How a magnetic field pulls on the pattern. The magnet's line in section 8 hangs on it. Without it a creep that hardly asks how great the load is would still pass.
 - The boxes are three to five waves wide, so the fog of the longest waves is read off by going on with the trend.
 - Section 7 uses a limit worked out for one rule of how a field's store may change. The rule here differs from it in the way it points.
 
 ## 12. For Grant
 
-**Question 96, the next step: can the vacuum's pattern creep, like the ice of a glacier?** It has to be hard to the quick pull inside an atom, give next to a moving black hole, and not creep at all under starlight. I recommend working that on paper: what lets a crystal of voxels slip, at what load, and how fast, with its sound no slower than light. It can fail, and then letting the medium run in, your choice of 22:03Z, does not go together with light on the voxels' surfaces. The other ways on: work out how hard the pattern is and at what stretch and load it breaks, for four, six and three ports, or stop on black holes here.
+**Question 96, can the vacuum's pattern creep, like the ice of a glacier?** Not like ice or honey, nor by any other law in which the creep goes by the load, if magnets pull on the pattern too. So letting the medium run in, your choice of 22:03Z, goes together with light on the voxels' surfaces only if the pattern lets go at the level, close to the hole, or by a creep that has to get going first, or if a surface may store light by its place (below).
+
+**Question 97, what next?** I recommend stopping on black holes here. What you asked at the start has its answer on paper: the vacuum's yield point is a level and not a load. What is open after that is about the medium, and you have since put the electron first. The other ways on, both on paper: can a hole melt its way through a hard pattern, as a wire does through ice? Or how hard is the pattern and where does it break, for four, six and three ports?
 
 **One reading that I took for granted.** I read "light rides the surface of the voxels" as: every piece of surface stores light alike. If a piece may store by its place, as a plate capacitor does by its gap, then light sees no fog and a field has nothing to pull on. Fast electrons would then need the same.
 
@@ -182,7 +201,7 @@ Question 95 is answered by this step. Questions 91 and 92 wait as before.
 
 ## 13. How it was worked and checked
 
-- Scripts and stored numbers: `research/2026-12-23_spherical-voxel-working-scripts/unpatterned/`. `up_light.py` does the sheets as they fell, `up_rest.py` takes them to rest, `up_fell.py` finds the electron's lowest level on sheets that are not at rest, `up_ordered.py` does the ordered nets, and `up_lines.py` puts the twelve lines together. *Added after:* `up_shear.py` for section 5, `up_straight.py` for section 9, `up_pull.py` for sections 1, 7 and 8. `up_second.py` holds the second ways.
+- Scripts and stored numbers: `research/2026-12-23_spherical-voxel-working-scripts/unpatterned/`. `up_light.py` does the sheets as they fell, `up_rest.py` takes them to rest, `up_fell.py` finds the electron's lowest level on sheets that are not at rest, `up_ordered.py` does the ordered nets, and `up_lines.py` puts the twelve lines together. *Added after:* `up_shear.py` for section 5, `up_straight.py` for section 9, `up_pull.py` for sections 1, 7 and 8, `up_creep.py` for sections 7 to 9. `up_second.py` holds the second ways.
 - **Codes against known answers:** section 5 of the test note.
 - **A finer mesh.** Light's $g$ on four sheets as they fell is 0.257, 0.265, 0.411 and 0.560, and with half the spacing 0.268, 0.268, 0.415 and 0.541. Two sheets that had come to rest well were done again on a mesh 1.4 times as fine. It decided a neck the other way on each, so they are other sheets: 43 voxels for 44 and 41 for 42. Their $g$ is 0.40 for 0.28 and 0.21 for 0.35, their lowest level nought, and the next at 0.80 and 0.84 of the even rate.
 - **Light's store from random walkers,** which stay on the sheet and are not told of triangles. On two sheets as they fell, how fast they spread along the three sides gives the store to between $-7$ and $+2$ per cent, 2 per cent low on the average. The pull is 6 to 25 per cent more than what the walkers give.
@@ -190,6 +209,7 @@ Question 95 is answered by this step. Questions 91 and 92 wait as before.
 - **The electron as it fell.** Its rate laid out in waves has false levels at nought. My first way of leaving them out gave wrong levels on five of the 26 sheets, which I saw when more waves were used. Now the pair is cleared of them from both sides. Its two levels, which must be alike, differ by 0.7 to 9 per cent, 3 on the average. With waves up to 5 over $R$ in place of 4, the level of eight sheets moves by 4 per cent at the most.
 - **The same by the square of the rate,** which has no false levels but closes in slowly from above. In three boxes of 12 and 13 voxels it comes down to 0.133, 0.084 and 0.078 with the most waves that I could use. Carried on by its own trend it ends at 0.062, 0.060 and 0.065, where the first way has 0.067, 0.072 and 0.067.
 - **The ordered nets' second changes** come out alike from stretched boxes and from the straight one alone, with nothing stretched: $+0.83$ and $-1.56$, $-4.96$ and $+0.61$, $-1.36$ and $-0.74$.
+- **The stretch round the Sun** comes out of a least energy on 6,600 shells as $(1+\nu)/2(1-\nu)$ times $GM/rc^2$, to four digits, as the closed formula has it; $\nu$ is the pattern's own Poisson's ratio.
 - **Nothing passes through itself** but the one sheet left out: straight lines through the box, 71 by 71 along each side, meet the two faces in turn. On the others up to four lines of 15,000 do not, where they graze the sheet.
 - Not checked by anyone else.
 
@@ -198,6 +218,8 @@ Question 95 is answered by this step. Questions 91 and 92 wait as before.
 The books, on `main` @ `f16a83e`:
 
 - `manuscript/ave-kb/common/vocabulary-register.md`:100: "contradicts Axiom 1 **chiral Laves K4 Cosserat crystal** + **LC network**"
+- `manuscript/ave-kb/vol3/gravity/ch03-macroscopic-relativity/index.md`:11: "reproduces curved-spacetime geodesics in a flat dielectric"
+- `manuscript/vol_3_macroscopic/chapters/03_macroscopic_relativity.tex`:46: "\epsilon_{11}(r)=\frac{7GM}{c^{2}r}"
 
 From the branch, beyond section 7 of the test note:
 
@@ -215,6 +237,9 @@ Published, beyond those in section 7 of the test note, read on 2026-12-24 and 25
 - Light's speed alike in all directions, $(9.2\pm10.7)\times10^{-19}$: Nagel and others, <https://arxiv.org/abs/1412.6954v2>. Polarizations in step: Kostelecký and Mewes, <https://arxiv.org/pdf/hep-ph/0607084>.
 - Gravity's slowest measured waves, $2.4^{+0.7}_{-0.6}\times10^{-15}$ at one a year: <https://arxiv.org/abs/2306.16213>.
 - The least limiting field that hydrogen allows, $5.37\times10^{20}\times2$ V/m for Born and Infeld's rule: Akmansoy and Medeiros, <https://arxiv.org/pdf/1712.05486>. They doubt an older limit from heavy atoms, $1.7\times10^{22}$ V/m, which would ask for $2$ to $6\times10^{33}$ Pa.
+- Light against light at the LHC, pairs of 6 GeV and more: the scale of Born and Infeld's rule is over 100 GeV. Ellis, Mavromatos and You, <https://ar5iv.labs.arxiv.org/html/1703.08450>.
+- Light in a magnet: its two polarizations are alike to $(12\pm17)\times10^{-23}$ in 2.5 T, over two magnets of 0.82 m with a bore of about 2 cm. Ejlli and others, <https://arxiv.org/pdf/2005.12913>. In a pulsed magnet of up to 6.5 T, to $8\times10^{-21}$ for each tesla squared: Cadène and others, <https://arxiv.org/abs/1302.5389>. How wide that one is I did not find; 1 cm is put in.
+- A loaded wire through ice: <https://en.wikipedia.org/wiki/Regelation>.
 - Electrons of 2.3 PeV in about 112 microgauss, sped up at 0.16 of the greatest rate: LHAASO, <https://arxiv.org/pdf/2111.06545>.
 - Even without a pattern: Leseur, Pierrat and Carminati, <https://ar5iv.labs.arxiv.org/html/1510.05807>.
 - The spread of the product of the two bends over ordered sheets: Schwarz and Gompper, <https://ar5iv.labs.arxiv.org/html/cond-mat/0009025>.

@@ -1,0 +1,125 @@
+{
+ "LHC": {
+  "limit_Pa": 2.085215688357256e+45,
+  "least_hold_Pa": {
+   "side": 1.4495740223476473e+45,
+   "port": 4.960223872261557e+45
+  },
+  "for_s": 2.194039855158692e-25,
+  "load_Pa": 1.6890247075693768e+39,
+  "hydrogens_limit_as_a_scale_GeV": 0.02645462302190063,
+  "natural_hold_reaches_it_below_a_spacing_of_m": 4.322093046950097e-18
+ },
+ "honey": {
+  "least_drag_Pa_s": {
+   "side": 3.1804231780334345e+20,
+   "port": 1.0882928866251432e+21
+  },
+  "most_drag_Pa_s": {
+   "stays_in_the_middle": 881984201.70236,
+   "loosest": 446054607448752.6
+  },
+  "short_by": {
+   "stays_in_the_middle": 360598656063.7648,
+   "loosest": 713012.0673394982
+  }
+ },
+ "any_power": {
+  "rate_near_the_hole_per_s": 1.9274721664160747e-08,
+  "stretch_the_LHC_allows": {
+   "side": 9.714944234465229e-07,
+   "port": 5.25182047073462e-07
+  },
+  "greatest_power_the_LHC_allows": {
+   "stays_in_the_middle": 0.6937673472498984,
+   "loosest": 0.8163068021186675
+  }
+ },
+ "magnet_2.5T": {
+  "load_Pa": 2486795.9844571133,
+  "for_s": 5.4054054054054056e-08,
+  "stretch_allowed": {
+   "side": 7.356171766014825e-22,
+   "port": 3.976687105412223e-22
+  },
+  "rate_allowed_per_s": {
+   "side": 1.3608917767127427e-14,
+   "port": 7.356871145012613e-15
+  },
+  "times_too_much": {
+   "stays_in_the_middle": {
+    "power 0.00": 1416330.232424445,
+    "power 0.69": 5427571425.798709,
+    "power 1.00": 207183784391.66586,
+    "power 3.00": 4.4334134414213094e+21
+   },
+   "loosest": {
+    "power 0.00": 1416330.232424445,
+    "power 0.82": 514506.2731258967,
+    "power 1.00": 409664.69492942415,
+    "power 3.00": 34273.350521771594
+   }
+  },
+  "least_power_that_passes": {
+   "stays_in_the_middle": null,
+   "loosest": 11.417771722470379
+  }
+ },
+ "pulsed_magnet_6.5T, one centimeter put in": {
+  "load_Pa": 16810740.854930088,
+  "for_s": 2.7027027027027028e-08,
+  "stretch_allowed": {
+   "side": 5.405187080245676e-19,
+   "port": 2.922000525281155e-19
+  },
+  "rate_allowed_per_s": {
+   "side": 1.9999192196909e-11,
+   "port": 1.0811401943540273e-11
+  },
+  "times_too_much": {
+   "stays_in_the_middle": {
+    "power 0.00": 963.775010229652,
+    "power 0.69": 13906140.10915717,
+    "power 1.00": 953045408.2016631,
+    "power 3.00": 9.319432287711948e+20
+   },
+   "loosest": {
+    "power 0.00": 963.775010229652,
+    "power 0.82": 1666.0688450971888,
+    "power 1.00": 1884.4575966753514,
+    "power 3.00": 7204.565368897069
+   }
+  },
+  "least_power_that_passes": {
+   "stays_in_the_middle": null,
+   "loosest": null
+  }
+ },
+ "by_weight": {
+  "least_weight_kg_m3": 1.612868617218979e+28,
+  "weight_in_the_holes_own_room_over_the_holes": 3.6975080806764863e+28
+ },
+ "round_the_Sun": {
+  "level_at_the_earth": 9.870629355634436e-09,
+  "along_less_across_over_the_level": {
+   "0.0": 0.4999934948198194,
+   "0.2857142857142857": 0.8999883030293865,
+   "0.4": 1.1666515146010874,
+   "0.499": 1.4959885715592667
+  },
+  "by_formula": {
+   "0.0": 0.5,
+   "0.2857142857142857": 0.8999999999999999,
+   "0.4": 1.1666666666666667,
+   "0.499": 1.4960079840319362
+  },
+  "stretch_at_the_earth": {
+   "0.0": 4.935250467594764e-09,
+   "0.2857142857142857": 8.883450963609483e-09,
+   "0.4": 1.151558468781687e-08,
+   "0.499": 1.4766348710126525e-08
+  },
+  "the_books_stretch_7GM_over_rc2": 6.909440548944106e-08,
+  "light_is_alike_to": 1e-18
+ }
+}
