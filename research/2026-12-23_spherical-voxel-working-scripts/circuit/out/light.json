@@ -42,31 +42,31 @@
     "1": {
      "contacts": 6,
      "rings": 2,
-     "worst_against_the_formula": 0.49999999983577875,
+     "worst_against_the_formula": 2.3187363140664274e-10,
      "what_is_lost": 5.551115123125783e-16
     },
     "2": {
      "contacts": 10,
      "rings": 6,
-     "worst_against_the_formula": 0.19999999989489842,
+     "worst_against_the_formula": 2.391654652100783e-10,
      "what_is_lost": 6.661338147750939e-16
     },
     "3": {
      "contacts": 14,
      "rings": 10,
-     "worst_against_the_formula": 0.09999999994088013,
+     "worst_against_the_formula": 2.0464058225755366e-10,
      "what_is_lost": 8.881784197001252e-16
     },
     "5": {
      "contacts": 22,
      "rings": 18,
-     "worst_against_the_formula": 0.03846153843724514,
+     "worst_against_the_formula": 2.4632917927647213e-10,
      "what_is_lost": 8.881784197001252e-16
     },
     "8": {
      "contacts": 34,
      "rings": 30,
-     "worst_against_the_formula": 0.015384615374664637,
+     "worst_against_the_formula": 2.491361561496319e-10,
      "what_is_lost": 8.881784197001252e-16
     },
     "one section at the hard edge, dB": -3.010299945037386,
@@ -76,31 +76,31 @@
     "1": {
      "contacts": 7,
      "rings": 3,
-     "worst_against_the_formula": 0.4999999998749995,
+     "worst_against_the_formula": 1.7649526284913009e-10,
      "what_is_lost": 8.881784197001252e-16
     },
     "2": {
      "contacts": 11,
      "rings": 6,
-     "worst_against_the_formula": 0.19999999991999914,
+     "worst_against_the_formula": 1.8204582286074356e-10,
      "what_is_lost": 8.881784197001252e-16
     },
     "3": {
      "contacts": 15,
      "rings": 9,
-     "worst_against_the_formula": 0.09999999995499922,
+     "worst_against_the_formula": 1.5576662182326118e-10,
      "what_is_lost": 1.1102230246251565e-15
     },
     "5": {
      "contacts": 23,
      "rings": 15,
-     "worst_against_the_formula": 0.038461538443046506,
+     "worst_against_the_formula": 1.8749890529079494e-10,
      "what_is_lost": 1.1102230246251565e-15
     },
     "8": {
      "contacts": 35,
      "rings": 24,
-     "worst_against_the_formula": 0.015384615377040571,
+     "worst_against_the_formula": 1.896350854124762e-10,
      "what_is_lost": 1.5543122344752192e-15
     },
     "one section at the hard edge, dB": -3.010299944696719,
@@ -109,7 +109,7 @@
   },
   "minus_3dB_over_hard_edge": {
    "1": 1.0,
-   "2": 0.9112547456694532,
+   "2": 0.9112547456694533,
    "3": 0.9343409779290075,
    "4": 0.9543590086536103,
    "5": 0.9672159319453096,
@@ -118,14 +118,14 @@
    "50": 0.9109578362565971,
    "100": 0.9141138075726608,
    "200": 0.9128091736527189,
-   "1000": 0.9104187505834503,
+   "1000": 0.9104187505834502,
    "10000": 0.9102031917507517
   },
   "least": 0.9101812059597494,
   "at_N": 160,
   "most": 1.0,
   "bound": 0.9101797211244548,
-  "worst_dB_below_0p9": -2.7024474411604835,
+  "worst_dB_below_0p9": -2.702447441160486,
   "worst_dB_at_half": {
    "1": -0.06733382658968379,
    "10": -0.06733382658968379,

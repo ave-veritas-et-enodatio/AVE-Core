@@ -111,14 +111,21 @@ def slab(u, e, N, w, cut='contact'):
     return np.array(res), len(con), len(rows)
 
 
+def through(N, x):
+    """share of the power through N alike sections against x = beat over the hard edge, at the edge and past it too"""
+    th = np.arccos(1 - 2 * np.asarray(x) ** 2 + 0j)
+    s = np.sin(th)
+    u = np.where(abs(s) < 1e-9, N, np.sin(N * th) / np.where(abs(s) < 1e-9, 1, s))
+    return 1 / (1 + x ** 6 * (u ** 2).real)
+
+
 x = np.linspace(0.02, 1.3, 65)
 res = {}
 for nm, u, e, hard in (('cube axis', cube, np.array([0, 1, 1]) / np.sqrt(2), RT3), ('contact', contact, np.array([1, -1, 0]) / np.sqrt(2), 1.5)):
     rr = {}
     for N in (1, 2, 3, 5, 8):
         s, nc, nr = slab(u, e, N, x * hard)
-        th = np.arccos(np.clip(1 - 2 * x ** 2 + 0j, None, None))
-        form = 1 / (1 + (x ** 4 / (4 * (1 - x ** 2)) * np.sin(N * th) ** 2).real)
+        form = through(N, x)
         rr[N] = dict(contacts=nc, rings=nr, worst_against_the_formula=float(abs(abs(s[:, 1]) ** 2 - form).max()),
                      what_is_lost=float(abs(abs(s ** 2).sum(1) - 1).max()))
     one, _, _ = slab(u, e, 1, [hard * (1 - 1e-9)])
@@ -126,11 +133,6 @@ for nm, u, e, hard in (('cube axis', cube, np.array([0, 1, 1]) / np.sqrt(2), RT3
     one, _, _ = slab(u, e, 1, [2 * hard, 4 * hard])
     rr['one section, dB lost from twice to four times the hard edge'] = float(20 * np.log10(abs(one[0, 1]) / abs(one[1, 1])))
     res[nm] = rr
-
-
-def through(N, x):
-    th = np.arccos(1 - 2 * x ** 2)
-    return 1 / (1 + x ** 4 / (4 * (1 - x ** 2)) * np.sin(N * th) ** 2)
 
 
 pts = {}

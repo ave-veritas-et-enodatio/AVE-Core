@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 612" width="1040" height="1224"><style>
+text{font-family:'Helvetica Neue',Arial,sans-serif;fill:#1c1f24}
+.t{font-size:14px}.th{font-size:14.5px;font-weight:600}.ts{font-size:12.2px;fill:#525a66}.tp{font-size:12.2px;fill:#0b5fb0;font-weight:600}.tq{font-size:12.2px;fill:#a04a00;font-weight:600}
+.wire{fill:none;stroke:#444b56;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+.part{fill:none;stroke:#1c1f24;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.tie{fill:none;stroke:#c05a00;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+.hot{fill:none;stroke:#1267b8;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+.dot{fill:#444b56}.head{fill:#444b56}.hothead{fill:#1267b8}.tiehead{fill:#c05a00}
+.rail{fill:none;stroke:#444b56;stroke-width:2.6}
+.shade{fill:#fbe9d8;stroke:#c05a00;stroke-width:1;stroke-dasharray:4 3}
+.bg{fill:#ffffff}
+</style>
+<rect class="bg" x="0" y="0" width="520" height="612"/>
+<text class="th" x="16" y="26" text-anchor="start">1. One line, tied to ground by coils</text>
+<rect class="shade" x="207" y="60" width="106" height="150" rx="8"/>
+<text class="ts" x="260" y="53" text-anchor="middle">the tank: 1.24 × 10<tspan dy="-0.38em" font-size="76%">20</tspan><tspan dy="0.29em">&#8203;</tspan> Hz</text>
+<path class="wire" d="M12 74 L24 74"/>
+<path class="part" d="M24 74 a8 9.2 0 0 1 16 0 a8 9.2 0 0 1 16 0"/>
+<path class="wire" d="M56 74 L120 74"/>
+<path class="part" d="M120 74 a10 11.5 0 0 1 20 0 a10 11.5 0 0 1 20 0 a10 11.5 0 0 1 20 0 a10 11.5 0 0 1 20 0"/>
+<path class="wire" d="M200 74 L320 74"/>
+<path class="part" d="M320 74 a10 11.5 0 0 1 20 0 a10 11.5 0 0 1 20 0 a10 11.5 0 0 1 20 0 a10 11.5 0 0 1 20 0"/>
+<path class="wire" d="M400 74 L464 74"/>
+<path class="part" d="M464 74 a8 9.2 0 0 1 16 0 a8 9.2 0 0 1 16 0"/>
+<path class="wire" d="M496 74 L508 74"/>
+<text class="ts" x="160" y="94" text-anchor="middle">series coil</text>
+<path class="rail" d="M12 196 H508"/>
+<circle class="dot" cx="63" cy="74" r="2.6"/>
+<circle class="dot" cx="115" cy="74" r="2.6"/>
+<circle class="dot" cx="63" cy="196" r="2.6"/>
+<circle class="dot" cx="115" cy="196" r="2.6"/>
+<path class="wire" d="M63 74 L63 131.5"/>
+<path class="part" d="M50 131.5 H76"/>
+<path class="part" d="M50 138.5 H76"/>
+<path class="wire" d="M63 138.5 L63 196"/>
+<path class="wire" d="M115 74 L115 103"/>
+<path class="tie" d="M115 103 a9.2 8 0 0 1 0 16 a9.2 8 0 0 1 0 16 a9.2 8 0 0 1 0 16 a9.2 8 0 0 1 0 16"/>
+<path class="wire" d="M115 167 L115 196"/>
+<circle class="dot" cx="233" cy="74" r="2.6"/>
+<circle class="dot" cx="285" cy="74" r="2.6"/>
+<circle class="dot" cx="233" cy="196" r="2.6"/>
+<circle class="dot" cx="285" cy="196" r="2.6"/>
+<path class="wire" d="M233 74 L233 131.5"/>
+<path class="part" d="M220 131.5 H246"/>
+<path class="part" d="M220 138.5 H246"/>
+<path class="wire" d="M233 138.5 L233 196"/>
+<path class="wire" d="M285 74 L285 103"/>
+<path class="tie" d="M285 103 a9.2 8 0 0 1 0 16 a9.2 8 0 0 1 0 16 a9.2 8 0 0 1 0 16 a9.2 8 0 0 1 0 16"/>
+<path class="wire" d="M285 167 L285 196"/>
+<circle class="dot" cx="403" cy="74" r="2.6"/>
+<circle class="dot" cx="455" cy="74" r="2.6"/>
+<circle class="dot" cx="403" cy="196" r="2.6"/>
+<circle class="dot" cx="455" cy="196" r="2.6"/>
+<path class="wire" d="M403 74 L403 131.5"/>
+<path class="part" d="M390 131.5 H416"/>
+<path class="part" d="M390 138.5 H416"/>
+<path class="wire" d="M403 138.5 L403 196"/>
+<path class="wire" d="M455 74 L455 103"/>
+<path class="tie" d="M455 103 a9.2 8 0 0 1 0 16 a9.2 8 0 0 1 0 16 a9.2 8 0 0 1 0 16 a9.2 8 0 0 1 0 16"/>
+<path class="wire" d="M455 167 L455 196"/>
+<path class="wire" d="M249 208 H271 M253 212.5 H267 M257 217 H263"/>
+<path class="wire" d="M260 196 L260 208"/>
+<text class="ts" x="12" y="218" text-anchor="start">shared ground: the vacuum’s bias</text>
+<text class="ts" x="351" y="129" text-anchor="middle">capacitor</text>
+<text class="ts" x="351" y="145" text-anchor="middle">(the Y cap)</text>
+<text class="ts" x="168" y="129" text-anchor="middle">coil to</text>
+<text class="ts" x="168" y="145" text-anchor="middle">ground</text>
+<text class="ts" x="12" y="246" text-anchor="start">For each 3.86 × 10<tspan dy="-0.38em" font-size="76%">−13</tspan><tspan dy="0.29em">&#8203;</tspan> m of line, at 377 Ω, no resistance anywhere:</text>
+<text class="ts" x="12" y="265" text-anchor="start">series coil 4.85 × 10<tspan dy="-0.38em" font-size="76%">−19</tspan><tspan dy="0.29em">&#8203;</tspan> H, capacitor 3.42 × 10<tspan dy="-0.38em" font-size="76%">−24</tspan><tspan dy="0.29em">&#8203;</tspan> F, coil to ground 4.85 × 10<tspan dy="-0.38em" font-size="76%">−19</tspan><tspan dy="0.29em">&#8203;</tspan> H.</text>
+<text class="ts" x="12" y="284" text-anchor="start">At rest the series coils carry nothing and every tank rings in step.</text>
+<path class="wire" d="M12 308 H508" stroke-opacity=".25"/>
+<text class="th" x="16" y="334" text-anchor="start">2. Two one-way lines, tied by gyrators</text>
+<text class="ts" x="12" y="366" text-anchor="start">half that runs right</text>
+<text class="ts" x="508" y="532" text-anchor="end">half that runs left</text>
+<path class="hot" d="M12 380 H508"/>
+<path class="hot" d="M12 510 H508"/>
+<path class="hothead" d="M59 380 L46.4 374.05 L46.4 385.95 Z"/>
+<path class="hothead" d="M182 380 L169.4 374.05 L169.4 385.95 Z"/>
+<path class="hothead" d="M352 380 L339.4 374.05 L339.4 385.95 Z"/>
+<path class="hothead" d="M487 380 L474.4 374.05 L474.4 385.95 Z"/>
+<path class="hothead" d="M33 510 L45.6 504.05 L45.6 515.95 Z"/>
+<path class="hothead" d="M168 510 L180.6 504.05 L180.6 515.95 Z"/>
+<path class="hothead" d="M338 510 L350.6 504.05 L350.6 515.95 Z"/>
+<path class="hothead" d="M461 510 L473.6 504.05 L473.6 515.95 Z"/>
+<circle class="dot" cx="97" cy="380" r="2.6"/>
+<circle class="dot" cx="97" cy="510" r="2.6"/>
+<path class="wire" d="M97 380 L97 428"/>
+<path class="wire" d="M97 462 L97 510"/>
+<path class="wire" d="M123 428 L139 428 L139 462 L123 462"/>
+<circle class="dot" cx="139" cy="445" r="2.6"/>
+<path class="wire" d="M139 445 L153 445 L153 451"/>
+<path class="wire" d="M142 451 H164 M146 455.5 H160 M150 460 H156"/>
+<path class="tie" d="M97 428 a13 13 0 0 0 26 0 M97 462 a13 13 0 0 1 26 0"/>
+<path class="tie" d="M83 430.0 V453.0"/>
+<path class="tiehead" d="M83 462 L78.75 453 L87.25 453 Z"/>
+<circle class="dot" cx="247" cy="380" r="2.6"/>
+<circle class="dot" cx="247" cy="510" r="2.6"/>
+<path class="wire" d="M247 380 L247 428"/>
+<path class="wire" d="M247 462 L247 510"/>
+<path class="wire" d="M273 428 L289 428 L289 462 L273 462"/>
+<circle class="dot" cx="289" cy="445" r="2.6"/>
+<path class="wire" d="M289 445 L303 445 L303 451"/>
+<path class="wire" d="M292 451 H314 M296 455.5 H310 M300 460 H306"/>
+<path class="tie" d="M247 428 a13 13 0 0 0 26 0 M247 462 a13 13 0 0 1 26 0"/>
+<path class="tie" d="M233 430.0 V453.0"/>
+<path class="tiehead" d="M233 462 L228.75 453 L237.25 453 Z"/>
+<circle class="dot" cx="397" cy="380" r="2.6"/>
+<circle class="dot" cx="397" cy="510" r="2.6"/>
+<path class="wire" d="M397 380 L397 428"/>
+<path class="wire" d="M397 462 L397 510"/>
+<path class="wire" d="M423 428 L439 428 L439 462 L423 462"/>
+<circle class="dot" cx="439" cy="445" r="2.6"/>
+<path class="wire" d="M439 445 L453 445 L453 451"/>
+<path class="wire" d="M442 451 H464 M446 455.5 H460 M450 460 H456"/>
+<path class="tie" d="M397 428 a13 13 0 0 0 26 0 M397 462 a13 13 0 0 1 26 0"/>
+<path class="tie" d="M383 430.0 V453.0"/>
+<path class="tiehead" d="M383 462 L378.75 453 L387.25 453 Z"/>
+<text class="ts" x="200" y="425" text-anchor="middle">gyrator</text>
+<text class="ts" x="12" y="560" text-anchor="start">For each 3.86 × 10<tspan dy="-0.38em" font-size="76%">−13</tspan><tspan dy="0.29em">&#8203;</tspan> m of line, at 377 Ω: one gyrator of 377 Ω, which is one neper.</text>
+<text class="ts" x="12" y="579" text-anchor="start">The tie stores nothing and loses nothing. At rest the pair beats at 1.24 × 10<tspan dy="-0.38em" font-size="76%">20</tspan><tspan dy="0.29em">&#8203;</tspan> Hz,</text>
+<text class="ts" x="12" y="598" text-anchor="start">and each line holds half the energy on average.</text>
+</svg>
