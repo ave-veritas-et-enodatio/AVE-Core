@@ -165,11 +165,11 @@ for b in (1., -1.):
 out['electron_hard_edge_c_over_d'] = tops
 
 # ---------------------------------------------------------------- curves for the page
-gx = np.logspace(-1, np.log10(4), 241)
+gx = np.logspace(-1, 1, 361)
 gy = np.logspace(-1, 1, 361)
 dB = lambda p: [round(float(v), 3) for v in 10 * np.log10(np.maximum(p, 1e-30))]
 out['curves'] = dict(light_x=[round(float(v), 5) for v in gx], light={N: dB(through(N, gx)) for N in (1, 10)},
-                     electron_x=[round(float(v), 5) for v in gy], electron={ell: dB(band(gy, ell)) for ell in (1, 5)})
+                     electron_x=[round(float(v), 5) for v in gy], electron={ell: dB(band(gy, ell)) for ell in (3, 10)})
 os.makedirs(os.path.join(HERE, 'out'), exist_ok=True)
 json.dump(out, open(os.path.join(HERE, 'out', 'check.json'), 'w'), indent=1, default=float)
 out.pop('curves')

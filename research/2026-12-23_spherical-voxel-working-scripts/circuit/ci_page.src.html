@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vacuum’s ideal circuit</title>
+<meta name="claude:search" content="The vacuum drawn as one ideal circuit: light's line of coils and capacitors as a low-pass filter, the electron as two one-way lines tied by gyrators, a band-pass filter. It has two filter curves, the electron tank in three versions, a parts list with values, corners and ranges, and an energy ledger. Laid out like a blueprint with a data sheet below.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10151d,#e8edf4);--mut:light-dark(#535e6c,#a5b0be);--rule:light-dark(#d3dae3,#2b343f);--light:light-dark(#1f6fb5,#3987e5);--light2:light-dark(#8ab6db,#27568d);--el:light-dark(#c1121f,#e66767);--el2:light-dark(#e79aa0,#8d3f45);--soft:light-dark(#f1f5fa,#161c25);--blue:light-dark(#0f3a63,#0b2947);--tie:light-dark(#b35c00,#e0a04a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(30px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin-inline:auto}
+h1,h2,h3{font-family:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,56px)}h2{font-size:clamp(26px,3vw,36px);margin-bottom:12px}h3{font-size:20px;margin-bottom:8px}
+p{margin:0 0 12px;max-width:68ch}a{color:inherit;text-underline-offset:3px}
+sup{font-size:.7em;line-height:0;vertical-align:baseline;position:relative;top:-.45em}
+.mut{color:var(--mut);font-size:14.5px}
+.scroll{overflow-x:auto}
+svg text{font-family:"IBM Plex Sans",Arial,sans-serif}
+/* the blueprint */
+.blue{background:var(--blue);color:#fff}
+.top{display:grid;gap:28px 44px;align-items:center}
+.blue p{color:#dbe8f5}.lead{font-size:19px;line-height:1.45;margin-top:16px}
+.keys{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px}
+.keys li{padding-top:10px;border-top:1px solid rgba(255,255,255,.28);color:#dbe8f5}
+.keys b{color:#fff;font-weight:600}
+.big{width:100%;height:auto;display:none}.small{width:100%;max-width:440px;height:auto;display:block;margin-inline:auto}
+.blue text{fill:#fff}.blue .ts{font-size:14.5px;fill:#dbe8f5}.blue .small .ts{font-size:15px}.blue .th{font-size:20px;font-weight:600}.blue .lt{fill:#a9d3f7}.blue .el{fill:#ffab97}
+.blue .wire{fill:none;stroke:#c9d9e8;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.blue .part,.blue .light,.blue .elec,.blue .tie{fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.blue .light{stroke:#a9d3f7;stroke-width:2.4}.blue .elec{stroke:#ffab97;stroke-width:2.4}.blue .tie{stroke:#ffd9a0;stroke-width:2.4}
+.blue .elechead,.blue .linkhead{fill:#ffab97}.blue .tiehead{fill:#ffd9a0}.blue .dot{fill:#c9d9e8}.blue .rail{fill:none;stroke:#fff;stroke-width:3}
+.blue .voxel{fill:#fff;fill-opacity:.08;stroke:#fff;stroke-opacity:.6;stroke-dasharray:5 4}.blue .voxel.plain{stroke:none;fill-opacity:.12}
+.blue .link{fill:none;stroke:#ffab97;stroke-width:1.6;stroke-dasharray:2 5;stroke-linecap:round}
+/* small circuits */
+.tank text{fill:var(--ink)}.tank .ts{font-size:15px;fill:var(--mut)}
+.tank .wire,.tank .part,.tank .rail,.tank .tie,.tank .hot{fill:none;stroke:var(--mut);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tank .part{stroke:var(--ink);stroke-width:2.1}.tank .rail{stroke-width:2.8}.tank .tie{stroke:var(--tie);stroke-width:2.6}.tank .hot{stroke:var(--el);stroke-width:2.6}
+.tank .dot{fill:var(--mut)}.tank .hothead{fill:var(--el)}.tank .tiehead{fill:var(--tie)}
+.tank .shade{fill:var(--soft);stroke:var(--tie);stroke-dasharray:4 3}
+.three{display:grid;gap:26px 34px}.three svg{width:100%;height:auto;display:block;margin-bottom:10px}
+.three p{font-size:15px}
+/* charts */
+.two{display:grid;gap:30px 40px;margin-top:22px}
+figure{margin:0}figcaption{font-size:14.5px;color:var(--mut);margin-top:8px;max-width:64ch}
+.plot{position:relative}.plot svg{display:block;width:100%;height:300px;touch-action:pan-y;outline-offset:4px}
+.plot .grid{stroke:var(--rule);stroke-width:1}.plot .ref{stroke:var(--mut);stroke-width:1.5;stroke-dasharray:6 4}
+.plot text{font-size:13px;fill:var(--mut)}.plot .nm{fill:var(--ink);font-weight:500}
+.plot path{fill:none;stroke-width:2;stroke-linejoin:round}.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--rule);border-radius:6px;padding:7px 10px;font-size:13px;line-height:1.4;display:none;white-space:nowrap}
+.tip i{display:inline-block;width:14px;height:0;border-top:3px solid;vertical-align:4px;margin-right:7px}
+.key{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--mut);margin:2px 0 4px}.key i{display:inline-block;width:20px;border-top:3px solid;vertical-align:4px;margin-right:7px}
+details{margin-top:14px;font-size:14.5px}summary{cursor:pointer;padding:11px 0;color:var(--mut)}
+/* where things sit */
+.rows{display:grid;gap:0;margin-top:18px}
+.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:4px 22px;padding:9px 0;border-top:1px solid var(--rule);align-items:center}
+.row>span:first-child{font-size:15px}.trk{position:relative;height:26px}.trk::before{content:"";position:absolute;inset:12.5px 0 auto;border-top:1px solid var(--rule)}
+.trk i{position:absolute;top:7px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--c)}
+.trk i.w{border-radius:6px;margin-left:0;min-width:12px}
+.trk b{position:absolute;top:1px;font-weight:500;font-size:14px;white-space:nowrap;background:var(--soft);padding:0 5px}
+.unseen i{background:var(--soft);border:2.5px solid var(--c)}
+.axis{border-top:0;padding-bottom:4px}.axis .trk::before{top:auto;inset-block-end:0}.axis b{color:var(--mut);transform:translateX(-50%)}.axis b::after{content:"";position:absolute;left:50%;top:20px;height:5px;border-left:1px solid var(--mut)}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:15px;margin-top:14px}
+th{text-align:left;font-weight:600;color:var(--mut);font-size:14px;vertical-align:bottom;padding:8px 14px 8px 0;border-bottom:2px solid var(--ink)}
+td{vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid var(--rule)}
+td:first-child{font-weight:600}td b{font-weight:600}
+.no{color:var(--mut)}
+.soft{background:var(--soft)}
+.cols{display:grid;gap:28px 44px}
+.cols ul{margin:0;padding-left:18px}.cols li{margin-bottom:8px;font-size:15.5px}
+.pay{border-left:0;font-weight:600;color:var(--el)}
+@media(min-width:640px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:900px){.three{grid-template-columns:repeat(3,minmax(0,1fr))}.cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:760px){.big{display:block;max-width:800px;margin-inline:auto}.small{display:none}}
+@media(min-width:1240px){.top{grid-template-columns:minmax(0,4.3fr) minmax(0,7.7fr)}}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr)}table{font-size:14.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.4em;text-align:start}.stack td:first-child{padding-inline-start:0;font-size:16px}.stack td:first-child::before{display:none}.stack td::before{content:attr(data-l);float:inline-start;width:7.9em;margin-inline-start:-8.4em;white-space:normal;color:var(--mut);font-weight:400}.stack td:empty{display:none}.stack.duo td{padding-inline-start:0}.stack.duo td::before{display:none}}
+@media(prefers-reduced-motion:no-preference){.trk i{transition:transform .15s}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band blue"><div class="in top">
+<div>
+<h1>The vacuum’s ideal circuit</h1>
+<p class="lead">The same voxels are a low-pass filter for light and a band-pass filter for the electron. One lossless box does both.</p>
+<ul class="keys">
+<li><b>Light runs from zero up to at least 2 × 10³⁶ Hz.</b> One section of voxels is a textbook three-pole Butterworth filter, with −3 dB right at its cutoff.</li>
+<li><b>An electron does not run below 1.236 × 10²⁰ Hz,</b> which is its rest energy, 511 keV. Each voxel ties its two halves by only −321 dB, so it takes some 10¹⁶ voxels in a row to turn half of it back.</li>
+<li><b>Both are one kind of ladder, with two resonances.</b> Light’s two sit together at zero, so nothing holds it back. The electron’s two sit 2.47 × 10²⁰ Hz apart, and that gap is what gives it weight.</li>
+</ul>
+</div>
+<div>{{WHOLE}}{{WHOLE1}}</div>
+</div></header>
+
+<section class="band"><div class="in">
+<h2>Two cutoffs, one from above and one from below</h2>
+<p>In both, what does not pass comes back, and nothing is lost at any frequency. The curves are closed formulas, checked against waves sent through the voxels themselves and against a network analyzer.</p>
+<div class="two">
+<figure><h3>Light through voxels</h3><div class="key" id="k1"></div><div class="plot" id="p1"></div>
+<figcaption>Between lines of 377 Ω. The cutoff is 2.04 × 10³⁶ Hz along a contact and 2.36 × 10³⁶ Hz along a cube axis, for voxels {{D}} m apart, the most that four ports allow. Smaller voxels push it up. However long the stretch, half the power is through up to 0.91 of the cutoff.</figcaption></figure>
+<figure><h3>An electron through voxels</h3><div class="key" id="k2"></div><div class="plot" id="p2"></div>
+<figcaption>Between stretches where its two halves run free. One electron length is 3.86 × 10⁻¹³ m, and a stretch that long is −3 dB right at the cutoff. Well below it the wave fades by 8.69 dB a length, alike in every direction. The band goes on up to the voxels’ own frequency, over 10³⁶ Hz.</figcaption></figure>
+</div>
+<details><summary>Show the numbers behind the curves</summary><div class="scroll"><table id="nums"><thead><tr><th>Frequency over cutoff</th><th>Light, 1 section</th><th>Light, 10 sections</th><th>Electron, 3 lengths</th><th>Electron, 10 lengths</th></tr></thead><tbody></tbody></table></div></details>
+</div></section>
+
+<section class="band soft"><div class="in">
+<h2>The standard rules, and what each one gave</h2>
+<div><table class="stack duo"><thead><tr><th>Rule</th><th>What it gives here</th></tr></thead><tbody>
+<tr><td>Small signal around a stiff bias</td><td>It holds, and by a wide margin. A steady field as strong as the strongest laser light so far, {{ILAS}} V/m, raises the line’s capacitance by {{CLAS}} parts in 10 billion. Even at the clamp it is up by only {{CES}} parts in 10,000.</td></tr>
+<tr><td>Cutoff and −3 dB</td><td>Light from above, the electron from below, sixteen powers of ten apart.</td></tr>
+<tr><td>Impedance and matching</td><td>Light’s line is 377 Ω. The electron’s own wave works at 12,906 Ω, 34 times as much. To an electron each voxel is a mismatch of only −321 dB, so it runs as if there were none.</td></tr>
+<tr><td>Scattering table of a four-port</td><td>One lossless box passes two waves of light, one electron, and nothing else below {{HALF}} × 10³⁵ Hz. The electron needs no store inside the voxel. Light needs a third of its store there, and a gyrator for the two patterns it leaves over. Inside a contact a signal has to be three times as fast as the wave that gets on through the net.</td></tr>
+<tr><td>Stored energy is power times delay</td><td>True for both to {{EPD}} parts in 10¹¹, inside the band and outside it.</td></tr>
+<tr><td>Clamp</td><td>Level and rate are one curve. A slow field makes pairs near 1.32 × 10¹⁸ V/m. A field that swings faster than about 1.2 × 10²⁰ Hz × (field ÷ that level) makes them sooner.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>The electron as a tank, in standard ideal parts</h2>
+<p>Zero ESR everywhere. f₀ is 1.236 × 10²⁰ Hz. The coil beside each Y cap is what makes it ring there.</p>
+<div class="three tank">
+<div>{{T1}}<h3>1. One line, coils to ground</h3><p>For each electron length, at 377 Ω: series coil 4.85 × 10⁻¹⁹ H, Y cap 3.42 × 10⁻²⁴ F, coil to ground 4.85 × 10⁻¹⁹ H. Cut it finer for a fast electron.</p></div>
+<div>{{T2}}<h3>2. Two one-way lines, gyrators between</h3><p>One gyrator of 377 Ω for each electron length. The tie stores nothing. This is the version in the big drawing.</p></div>
+<div>{{T3}}<h3>3. Shop parts on a carrier</h3><p>A pair tuned to f − f₀ in the line and a tank tuned to f + f₀ to ground, with f any much higher carrier. It behaves as version 2 near f.</p></div>
+</div>
+<div><table class="stack"><thead><tr><th>Behavior</th><th>1. One line</th><th>2. Two lines</th><th>3. On a carrier</th></tr></thead><tbody>
+<tr><td>Rest frequency</td><td>Yes</td><td>Yes</td><td>Yes, counted from the carrier</td></tr>
+<tr><td>Inertia</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Lean to one half when it moves</td><td>Wrong: up to twice what is measured</td><td>Right: v/c</td><td>Right: v/c</td></tr>
+<tr><td>A capacitor as the tie</td><td>No, it only slows the line</td><td>No, it only slows the line</td><td>Yes, as good as a coil</td></tr>
+<tr><td>Sign of the charge</td><td>Takes a second copy, a quarter cycle behind</td><td>Takes a second copy, a quarter cycle behind</td><td>Yes: electron above f, positron below</td></tr>
+<tr><td>Spin</td><td>None</td><td>Only a label: one pair of lines for each way it can point</td><td>Only a label, as in 2</td></tr>
+<tr><td>Whole charge</td><td>None</td><td>None</td><td>None</td></tr>
+</tbody></table></div>
+<p style="margin-top:16px">The lean is measured: electrons from tritium decay show <a href="https://arxiv.org/abs/nucl-ex/0605029">1.005 ± 0.026 times v/c</a>. Coils, capacitors and gyrators pass any amount of charge, so a whole charge takes a part that passes it only in whole units. That part is not in this circuit.</p>
+</div></section>
+
+<section class="band soft"><div class="in">
+<h2>Where things sit, from slow to fast</h2>
+<p>Full dots have been met by a measurement, open ones have not.</p>
+<div class="rows" id="map"></div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>Parts list, with corners and ranges</h2>
+<p>“Good to 1%” says how far the part’s simple law can be trusted. Values for a voxel are for a spacing of {{D}} m.</p>
+<div><table class="stack" id="parts"><thead><tr><th>Part</th><th>Value</th><th>Corner</th><th>Good to 1%</th><th>Measured?</th><th>Source</th></tr></thead><tbody>
+<tr><td>Contact capacitor and ring coil</td><td>{{CC}} × 10⁻⁴⁰ F and {{LR}} × 10⁻³⁴ H, which make 377 Ω</td><td>2.04 to 2.36 × 10³⁶ Hz</td><td>Up to {{PLS}} × 10³⁵ Hz, where a pulse runs 1% late</td><td>Corner not seen. Light is seen up to {{FHI}} × 10²⁹ Hz. Burst timing allows voxels up to {{TIM}} m apart.</td><td>Put in</td></tr>
+<tr><td>Coil from light’s line to ground</td><td>None. If there is one, over {{LG}} × 10⁴⁴ H on a contact</td><td>Under {{FLO}} × 10⁻⁴ Hz</td><td></td><td>Light has no lowest frequency down to there</td><td>Charge is kept and flux lines do not end</td></tr>
+<tr><td>Electron’s tie</td><td>−321 dB a voxel. As a coil to ground on a 12,906 Ω line, {{LT}} H a voxel</td><td>1.236 × 10²⁰ Hz</td><td>Up to about {{EPC}} × 10³⁵ Hz, depending on the box</td><td>Yes. Its rest energy, and tunneling: 8.9 to 10 dB an ångström at 4 to 5 eV below the corner, against 8.7 to 10.4 measured over copper</td><td>Put in: it is the electron’s weight</td></tr>
+<tr><td>Loads on light’s line</td><td>1 part in 137 for each electron charge squared</td><td>A size, not a frequency: {{HSL}} of an electron length</td><td>Near a charge, down to {{ONE}} × 10⁻¹⁶ m ({{GEV}} GeV)</td><td>Yes. The coupling is seen to grow at short range</td><td>1/137 is put in, the rest follows</td></tr>
+<tr><td>Pair clamp</td><td>1.32 × 10¹⁸ V/m</td><td>First pair in a cubic micron and 10 fs at {{FP}} × 10¹⁶ V/m</td><td>Very steep there: 1% more field, 1.7 times the pairs</td><td>Not with a field alone. The strongest laser light is {{RLAS}} times under the clamp</td><td>Follows from weight and charge</td></tr>
+<tr><td>Bend of the capacitor</td><td>Up by {{BEND}} × 10⁻⁴ × (field ÷ clamp)²</td><td>None before the clamp</td><td>As a fixed capacitor: all the way up to the clamp, and along a steady magnet up to {{BT}} × 10¹⁰ T</td><td>Light is seen to scatter off light. This slowing itself is not seen yet</td><td>Follows</td></tr>
+<tr><td>The line’s own hum</td><td>½hf for each wave</td><td>{{HUM}} GHz, where it equals the 2.7 K glow of the sky, −194 dBm/Hz together</td><td></td><td>Yes. Lamb shift and Casimir force</td><td>Planck’s constant, put in</td></tr>
+<tr><td>Bias rail</td><td>174 GeV</td><td>Its own ripple, 125.2 GeV or 3.03 × 10²⁵ Hz</td><td>As a steady rail, up to a tenth of that</td><td>Yes. Ties to it: electron {{TE}} in a million, W 0.46, Z 0.52, top quark 0.99, light none</td><td>Put in</td></tr>
+<tr><td>Sag (gravity)</td><td>Coils and capacitors up together, by 7 parts in 10¹⁰ at the ground</td><td></td><td>For small sags. The Sun’s edge has 2 in a million</td><td>Yes, at rest</td><td>Section 9WA. It also takes more voxels near a mass</td></tr>
+<tr><td>Voxel’s own ceiling</td><td>Its coil gives way at 27 electron charges a hop. Its capacitor makes a pair at 59 to 86 charges on one voxel</td><td>1.5 × 10²¹ A a port</td><td>Up to a seventh of that</td><td>No</td><td>Sections 9TB and 9TC, for voxels 8.9 × 10⁻³¹ m apart</td></tr>
+<tr><td>Steady level of the supply</td><td>5.25 × 10⁻¹⁰ J/m³</td><td></td><td>Sags by 0.3 to 0.8% since redshift 2</td><td>The level yes, the sag no</td><td>Section 9UA. Its height is put in</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band soft"><div class="in">
+<h2>Energy in, stored and out</h2>
+<div><table class="stack"><thead><tr><th>Case</th><th>In</th><th>Stored</th><th>Out</th><th>Gap</th></tr></thead><tbody>
+<tr><td>Light in its band</td><td>What is sent in</td><td>Power times delay, {{SEC}} × 10⁻³⁷ s for one section</td><td>What passes plus what comes back</td><td>None</td></tr>
+<tr><td>Light above its cutoff</td><td>What is sent in</td><td>About what one section holds in band, however long the stretch</td><td>All of it comes back</td><td>None</td></tr>
+<tr><td>Electron at rest</td><td>511 keV when it is made, and as much for its positron</td><td>511 keV, ringing. Half on each line in version 2, half in the coils to ground in version 1</td><td>Nothing</td><td>None</td></tr>
+<tr><td>Electron below its cutoff</td><td>What is sent in</td><td>Nine tenths of it within 1.15 fade lengths</td><td>All of it comes back from a thick wall</td><td>None</td></tr>
+<tr><td>A pair at the clamp</td><td>1.022 MeV out of the field</td><td>1.022 MeV in the pair</td><td>1.022 MeV when they meet again</td><td>None. Whatever drives the field pays</td></tr>
+<tr><td>The line’s own hum</td><td>Nothing</td><td>{{NOI}} × 10²¹ eV for each voxel</td><td>Nothing</td><td><span class="pay">Not paid by anything here</span></td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band"><div class="in cols">
+<div><h2>Put in by hand</h2><ul>
+<li>Planck’s constant. It ties a weight to a frequency and gives the line its hum.</li>
+<li>Light’s speed and 377 Ω.</li>
+<li>The electron’s weight, which is the strength of its tie, and its charge, 1/137.</li>
+<li>One top speed for light and the electron. The tie itself shifts the electron’s by 3 parts in 10¹⁷, so the two have to be trimmed finer than that.</li>
+<li>Four open ports, and voxels {{D}} m apart at most.</li>
+</ul></div>
+<div><h2>What it does not show</h2><ul>
+<li>That there are voxels. The circuit is built so that long waves are the known ones.</li>
+<li>Why the electron has two halves, or why its two resonances sit where they do.</li>
+<li>Whole charge, or why two electrons shut each other out.</li>
+<li>Why 1/137, and what pays for the hum.</li>
+</ul></div>
+<div><h2>How it was checked</h2><ul>
+<li>17 checks were written down before the work. 14 held in full.</li>
+<li>Three failed in one clause each. The electron’s law holds to 10% up to 7 × 10³⁵ Hz for only two of the five settings tried inside the voxel. Its fade is off by 3 parts in 10¹⁷, not by the square of that. And light’s energy splits evenly between capacitors and coils only in a wave that runs, not in a short stretch that sends some back.</li>
+<li>Nobody else has checked it yet.</li>
+</ul></div>
+</div></section>
+
+<footer class="band soft"><div class="in"><p class="mut">Measured numbers: highest light, <a href="https://arxiv.org/abs/2310.10100">LHAASO</a>. Burst timing, <a href="https://arxiv.org/abs/2402.06009">GRB 221009A</a>. Lowest floor for light, <a href="https://pdg.lbl.gov">Particle Data Group</a>. Loads from quarks, <a href="https://arxiv.org/abs/2209.03234">a fit to data</a> and <a href="https://arxiv.org/abs/2511.01623">a lattice calculation</a>, which agree here. Written 2026-12-25. Sections are those of the working notes on the AVE-Core branch analysis/voxel-pitch-kill-tests. This page is section 9YA.</p></div></footer>
+
+<script>
+{
+const D={{DATA}};
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n);
+const N=(t,a,p)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',t);for(const k in a)e.setAttribute(k,a[k]);p&&p.append(e);return e};
+const H=(t,c,x,p)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;p&&p.append(e);return e};
+function chart(id,key,x,series,xmax){
+ const box=document.getElementById(id),k=document.getElementById(key),lo=-60,svg=N('svg',{role:'img',tabindex:0,'aria-label':series.map(s=>s.name).join(' and ')+': share of the power that passes, in decibels, against frequency over the cutoff'},box),tip=H('div','tip',null,box);
+ for(const s of series){const q=H('span','',null,k),i=H('i','',null,q);i.style.borderColor=`var(${s.c})`;q.append(s.name)}
+ let W=0,h=300,L=42,R=12,T=10,B=44,at=-1;
+ const X=v=>L+(W-L-R)*(Math.log10(v)+1)/(Math.log10(xmax)+1),Y=v=>T+(h-T-B)*(-Math.max(v,lo-5))/-lo;
+ function draw(){
+  W=box.clientWidth;svg.replaceChildren();svg.setAttribute('viewBox',`0 0 ${W} ${h}`);
+  const cp=N('clipPath',{id:id+'c'},svg);N('rect',{x:L,y:T-2,width:W-L-R,height:h-T-B+2},cp);
+  for(const v of[0,-20,-40,-60]){N('line',{class:'grid',x1:L,x2:W-R,y1:Y(v),y2:Y(v)},svg);N('text',{x:L-8,y:Y(v)+4,'text-anchor':'end'},svg).textContent=v?'−'+-v:'0'}
+  for(const v of[.1,.3,1,3,10])if(v<=xmax){N('line',{class:'grid',x1:X(v),x2:X(v),y1:h-B,y2:h-B+5},svg);N('text',{x:X(v),y:h-B+20,'text-anchor':'middle'},svg).textContent=v}
+  N('text',{x:L+(W-L-R)/2,y:h-4,'text-anchor':'middle'},svg).textContent='frequency over cutoff';
+  N('line',{class:'ref',x1:L,x2:W-R,y1:Y(-3.01),y2:Y(-3.01)},svg);
+  const left=id==='p1';N('text',{x:left?L+6:W-R-4,y:Y(-3.01)+17,'text-anchor':left?'start':'end'},svg).textContent='−3 dB';
+  for(const s of series){N('path',{'clip-path':`url(#${id}c)`,style:`stroke:var(${s.c})`,d:'M'+x.map((v,i)=>v<=xmax?X(v).toFixed(1)+' '+Y(s.v[i]).toFixed(1):'').filter(Boolean).join('L')},svg)}
+  for(const s of series)N('text',{class:'nm',x:X(s.at[0]),y:Y(s.at[1]),'text-anchor':s.at[2]},svg).textContent=s.name;
+  if(at>=0)show(at)
+ }
+ let mark;
+ function show(i){at=i;mark&&mark.remove();mark=N('g',{},svg);N('line',{x1:X(x[i]),x2:X(x[i]),y1:T,y2:h-B,stroke:'var(--mut)'},mark);
+  tip.replaceChildren();H('div','',x[i].toPrecision(3)+' × cutoff',tip);
+  for(const s of series){if(s.v[i]>lo)N('circle',{cx:X(x[i]),cy:Y(s.v[i]),r:4.5,style:`fill:var(${s.c});stroke:var(--bg);stroke-width:2`},mark);const r=H('div','',null,tip),b=H('i','',null,r);b.style.borderColor=`var(${s.c})`;H('b','',(s.v[i]<=-200?'under −200':s.v[i]>-.005?'0.00':'−'+(-s.v[i]).toFixed(2))+' dB',r);r.append(' '+s.name)}
+  tip.style.display='block';const w=tip.offsetWidth,p=X(x[i]);tip.style.left=Math.max(0,Math.min(W-w,p>W/2?p-w-12:p+12))+'px';tip.style.top=(id==='p1'?90:120)+'px'}
+ const hide=()=>{at=-1;mark&&mark.remove();tip.style.display='none'};
+ const last=()=>x.filter(v=>v<=xmax).length-1;
+ svg.addEventListener('pointermove',e=>{const r=svg.getBoundingClientRect(),v=10**((e.clientX-r.left-L)/(W-L-R)*(Math.log10(xmax)+1)-1);let b=0;x.forEach((q,i)=>{if(q<=xmax&&Math.abs(Math.log(q/v))<Math.abs(Math.log(x[b]/v)))b=i});show(b)});
+ svg.addEventListener('pointerleave',hide);svg.addEventListener('blur',hide);
+ svg.addEventListener('focus',()=>{if(at<0)show(Math.round(last()/2))});
+ svg.addEventListener('keydown',e=>{const d={ArrowLeft:-4,ArrowRight:4}[e.key];if(d){e.preventDefault();show(Math.max(0,Math.min(last(),(at<0?0:at)+d)))}});
+ const ro=new ResizeObserver(draw);ro.observe(box);draw();
+}
+chart('p1','k1',D.lx,[{name:'1 section',v:D.l1,c:'--light2',at:[2.35,-19,'start']},{name:'10 sections',v:D.l10,c:'--light',at:[1.02,-52,'end']}],10);
+chart('p2','k2',D.ex,[{name:'3 lengths',v:D.e3,c:'--el2',at:[.105,-15.5,'start']},{name:'10 lengths',v:D.e10,c:'--el',at:[.86,-50,'start']}],10);
+const near=(x,v)=>x.reduce((b,q,i)=>Math.abs(q-v)<Math.abs(x[b]-v)?i:b,0),tb=document.querySelector('#nums tbody'),f=v=>v<=-200?'under −200 dB':(v>-.005?'0.00':'−'+(-v).toFixed(2))+' dB';
+for(const v of[.1,.3,.5,.9,1,1.2,1.5,2,4,10]){const r=H('tr','',null,tb);H('td','',v,r);for(const[x,s]of[[D.lx,D.l1],[D.lx,D.l10],[D.ex,D.e3],[D.ex,D.e10]])H('td','',f(s[near(x,v)]),r)}
+const map=document.getElementById('map');
+{const r=H('div','row axis',null,map);H('span','',null,r);const k=H('span','trk',null,r);for(const[e,t]of[[0,'1 Hz'],[10,'10<sup>10</sup>'],[20,'10<sup>20</sup>'],[30,'10<sup>30</sup>']]){const b=H('b','',null,k);b.innerHTML=t;b.style.left=(e+6)/46*100+'%'}}
+for(const[n,a,b,t,seen,c]of D.map){const r=H('div','row'+(seen?'':' unseen'),null,map);H('span','',n,r);const k=H('span','trk',null,r),pc=v=>(Math.log10(v)+6)/46*100,i=H('i',b?'w':'',null,k);k.style.setProperty('--c',`var(${c})`);i.style.left=pc(a)+'%';if(b)i.style.width=pc(b)-pc(a)+'%';const l=H('b','',null,k),end=pc(b||a);l.innerHTML=t;if(end>56){l.style.right=`calc(${100-pc(a)}% + 9px)`}else l.style.left=`calc(${end}% + 9px)`}
+}
+</script>
+</body></html>

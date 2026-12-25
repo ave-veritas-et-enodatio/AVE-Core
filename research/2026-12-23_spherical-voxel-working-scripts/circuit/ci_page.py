@@ -1,0 +1,98 @@
+"""Builds the page 'The vacuum's ideal circuit' from ci_page.src.html, the drawings of ci_draw.py and the numbers in out/*.json, and checks every number that is
+typed into the page's text against those files. Usage: ci_page.py <where to write index.html>"""
+import json
+import re
+import sys
+from pathlib import Path
+import ci_draw
+
+HERE = Path(__file__).parent
+J = {n: json.loads((HERE / 'out' / f'{n}.json').read_text()) for n in ('light', 'tank', 'electron', 'box', 'rest', 'check')}
+rest, parts = J['rest'], J['rest']['parts']
+D, C, HOP = 3.5e-29, 299792458.0, 299792458.0 / 3.5e-29 / 6.283185307179586   # spacing, light's speed, c/d as a frequency
+UP = str.maketrans('0123456789-', '⁰¹²³⁴⁵⁶⁷⁸⁹⁻')
+DOWN = str.maketrans('⁰¹²³⁴⁵⁶⁷⁸⁹⁻', '0123456789−')
+
+
+def sci(v, n=2):
+    m, e = f'{v:.{n-1}e}'.split('e')
+    return f'{m} × 10{str(int(e)).translate(UP)}'
+
+
+def man(v, power, n=2):
+    """v as so many times ten to a power that the page types itself; n figures"""
+    q = v / 10.0 ** power
+    assert .1 < abs(q) < 1000, (v, power)
+    return f'{float(f"{q:.{n-1}e}"):.{max(0, n - 1 - int(__import__("math").floor(__import__("math").log10(abs(q)))))}f}'
+
+
+def raised(s):
+    """raised figures as marked-up text, and no line break between a figure and what belongs to it"""
+    s = re.sub(r'(?<=\d) × (?=10)', '\u00a0×\u00a0', s)
+    s = re.sub(r'(?<=[\d⁰¹²³⁴⁵⁶⁷⁸⁹]) (?=(Hz|GHz|V/m|m|dB|dBm/Hz|Ω|H|F|K|eV|keV|MeV|GeV|T|s|A|fs|J/m³)\b|Ω)', '\u00a0', s)
+    return re.sub('[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+', lambda m: f'<sup>{m[0].translate(DOWN)}</sup>', s)
+
+
+light1 = [r for r in J['box']['Q1908']['light']['rows'] if r[1] == 1.3]
+fill = {
+    'D': sci(D), 'ILAS': sci(parts['strongest_light']['V_per_m']), 'CLAS': man(parts['strongest_light']['capacitance_up'], -10),
+    'CES': man(rest['Q1910']['capacitance_up']['1.0'], -4), 'HALF': man(.5 * HOP, 35),
+    'EPD': f"{max(J['box']['Q1908'][q]['worst'] for q in ('light', 'electron')) / 1e-11:.0f}",
+    'CC': man(parts['contact_capacitor_F'], -40, 3), 'LR': man(parts['ring_coil_H'], -34, 3), 'PLS': man(rest['Q1911']['pulse_1_per_cent_Hz'][0], 35),
+    'FHI': man(parts['highest_light_Hz'], 29), 'TIM': sci(rest['Q1911']['spacing_allowed_m'][0]), 'LG': man(parts['coil_to_ground_on_a_contact_at_least_H'], 44, 1),
+    'FLO': man(parts['floor_of_light_at_most_Hz'], -4), 'LT': f"{J['tank']['Q1916']['h/2e^2']['for_one_voxel']['L_tie']:.2f}",
+    'EPC': man(.27 * HOP, 35), 'HSL': f"{rest['Q1909']['half_slope_at_of_electron_length']:.2f}", 'ONE': man(rest['Q1909']['one_per_cent_at_m'], -16),
+    'GEV': f"{rest['Q1909']['one_per_cent_at_GeV']['fit to data']:.2f}", 'FP': man(rest['Q1910']['first_pair_V_per_m'], 16),
+    'RLAS': f"{round(1 / parts['strongest_light']['over_E_S'], -2):,.0f}", 'BEND': man(rest['Q1910']['weak_field_law'], -4),
+    'BT': man(rest['Q1910']['along_flux_1_per_cent_at_T'], 10), 'HUM': f"{parts['hum']['corner_Hz'] / 1e9:.0f}", 'TE': man(parts['bias']['ties']['electron'], -6),
+    'SEC': man(2 * D / 3 ** .5 / C, -37, 3), 'NOI': man(parts['noise_per_voxel_eV']['half_a_quantum_eV'], 21),
+}
+
+# ---------------------------------------------------------------- numbers typed into the text: what the page says, and what the files say
+edge, hard = parts['electron']['edge_Hz'], rest['Q1911']['hard_edge_Hz']
+typed = [
+    ('1.236 × 10²⁰ Hz', 1.236e20, edge, 5e-4), ('2.47 × 10²⁰ Hz', 2.47e20, parts['pair_threshold_Hz'], 2e-3), ('−321 dB', -321, J['tank']['Q1916']['two one-way lines']['dB'], 1e-3),
+    ('some 10¹⁶ voxels', 1e16, parts['electron']['length_m'] / D, .15), ('2.04 × 10³⁶ Hz along a contact', 2.04e36, hard[0], 3e-3), ('2.36 × 10³⁶ Hz along a cube axis', 2.36e36, hard[1], 2e-3),
+    ('up to 0.91 of the cutoff', .91, J['light']['Q1902']['least'], 1e-3), ('3.86 × 10⁻¹³ m', 3.86e-13, parts['electron']['length_m'], 1e-3), ('8.69 dB', 8.69, J['electron']['Q1906']['dB_for_a_fade_length'], 1e-3),
+    ('1.32 × 10¹⁸ V/m', 1.32e18, rest['Q1910']['E_S'], 3e-3), ('4.85 × 10⁻¹⁹ H', 4.85e-19, J['tank']['Q1916']['377 ohms']['for_one_electron_length']['L'], 1e-3),
+    ('3.42 × 10⁻²⁴ F', 3.42e-24, J['tank']['Q1916']['377 ohms']['for_one_electron_length']['C'], 1e-3), ('12,906 Ω', 12906, J['tank']['Q1916']['h/2e^2']['ohm'], 1e-4),
+    ('34 times as much', 34.26, J['tank']['Q1916']['h/2e^2']['ohm'] / 376.7303, 1e-3), ('3.03 × 10²⁵ Hz', 3.03e25, parts['bias']['ripple_Hz'], 2e-3), ('W 0.46, Z 0.52, top quark 0.99', .4616, parts['bias']['ties']['W'], 1e-3),
+    ('−194 dBm/Hz', -194, parts['hum']['dBm_per_Hz'], 1e-3), ('1.15 fade lengths', 1.15, J['box']['Q1908']['under_the_edge']['depth_with_nine_tenths'], 1e-3), ('3 parts in 10¹⁷', 3e-17, parts['electron']['mismatch_at_a_voxel'], .01),
+    ('1.7 times the pairs', 1.7, 10 ** rest['Q1910']['powers_of_ten_in_the_rate_for_one_per_cent_in_field'], .02), ('8.9 to 10 dB', 8.9, J['electron']['Q1906']['tunnel']['4.0'][1], 1e-3),
+    ('About what one section holds in band', 1, max(r[3] for r in light1), .08), ('174 GeV', 174, parts['bias']['level_GeV'], 1e-3),
+]
+src = (HERE / 'ci_page.src.html').read_text()
+for words, said, found, tol in typed:
+    assert words in src, words
+    assert abs(said / found - 1) <= tol, (words, said, found)
+
+pan = ci_draw.panels()
+alts = ('Series coils in a line, and from each node a capacitor and a coil to a shared ground', 'Two one-way lines, one running right and one left, with gyrators between them',
+        'A coil and a capacitor in the line, and a coil beside a capacitor to ground, repeated')
+fill['WHOLE'] = ci_draw.whole().svg('', 'class="big" role="img" aria-label="Circuit of the vacuum: above, light’s line of ring coils and contact capacitors with its hum, its charged loads and the pair clamp; '
+                                    'below, the electron’s two one-way lines tied by a gyrator in each voxel, standing on the vacuum’s bias of 174 GeV"')
+fill['WHOLE1'] = ci_draw.whole(True).svg('', 'class="small" role="img" aria-label="The same circuit, one voxel wide: light’s ring coil and contact capacitor above, the electron’s two one-way lines and gyrator below"')
+for n in range(3):
+    fill[f'T{n+1}'] = pan[n].svg('', f'role="img" aria-label="{alts[n]}"')
+
+cv = J['check']['curves']
+rows = [  # name, from, to, what the dot says, met by a measurement, color
+    ('Light: lowest floor it could have', parts['floor_of_light_at_most_Hz'], None, 'under ' + sci(parts['floor_of_light_at_most_Hz']) + ' Hz', 1, '--light'),
+    ('The line’s hum passes the sky’s 2.7 K glow', parts['hum']['corner_Hz'], None, f"{fill['HUM']} GHz", 1, '--light'),
+    ('Electron: cutoff, its rest energy', edge, None, sci(edge, 3) + ' Hz', 1, '--el'),
+    ('Pairs: twice that', parts['pair_threshold_Hz'], None, sci(parts['pair_threshold_Hz'], 3) + ' Hz', 1, '--el'),
+    ('Ripple of the bias', parts['bias']['ripple_Hz'], None, sci(parts['bias']['ripple_Hz'], 3) + ' Hz', 1, '--mut'),
+    ('Highest light seen', parts['highest_light_Hz'], None, sci(parts['highest_light_Hz']) + ' Hz', 1, '--light'),
+    ('Light: a pulse runs 1% late', rest['Q1911']['pulse_1_per_cent_Hz'][0], None, 'from ' + sci(rest['Q1911']['pulse_1_per_cent_Hz'][0]) + ' Hz', 0, '--light'),
+    ('Light: cutoff', hard[0], hard[1], f'at least {hard[0]/1e36:.2f} to {hard[1]/1e36:.2f} × 10³⁶ Hz', 0, '--light'),
+]
+rows = [(r[0], r[1], r[2], raised(r[3]), *r[4:]) for r in rows]
+fill['DATA'] = json.dumps(dict(lx=cv['light_x'], l1=cv['light']['1'], l10=cv['light']['10'], ex=cv['electron_x'], e3=cv['electron']['3'], e10=cv['electron']['10'], map=rows), ensure_ascii=False, separators=(',', ':'))
+
+html = re.sub(r'\{\{(\w+)\}\}', lambda m: fill[m[1]], src)
+assert '{{' not in html and '—' not in html
+cut = re.split(r'(<script.*?</script>|<style.*?</style>|<title>.*?</title>|<svg.*?</svg>|<[^>]+>)', html, flags=re.S)
+html = ''.join(q if n % 2 else raised(q) for n, q in enumerate(cut))
+Path(sys.argv[1]).write_text(html)
+print(len(html), 'characters;', len(typed), 'typed numbers agree with the files')
+print({k: v for k, v in fill.items() if len(v) < 30})

@@ -1,4 +1,4 @@
-"""Shared parts for the step 'one voxel, two filters' (section 9XA, lines Q1900 to Q1912).
+"""Shared parts for the step 'one voxel, two filters' (section 9YA, lines Q1900 to Q1916).
 
 Lengths in contacts d, beats in c/d, impedances in units of free space, unless a name says otherwise.
 Waves of fixed nets, one wave number or one beat at a time. Nothing is stepped in time.
