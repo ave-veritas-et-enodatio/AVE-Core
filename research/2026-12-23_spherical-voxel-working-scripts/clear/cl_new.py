@@ -122,78 +122,83 @@ def beside(a, b, top):
     return float(d)
 
 
-t0 = time.time()
-out = dict(ways=[])
-for n, seed in ((27, 1), (27, 2), (27, 3), (64, 4)):
-    base = cl.fn.no_order(n, 1000 * n + seed)
-    side = base["side"]
-    pts0, _ = cl.fn.throw(n, 1000 * n + seed)
-    # a voxel whose ball's middle lies well inside it
-    x, c = base["x"], base["cen"]
-    a = x[:, 1:] - x[:, :1]
-    bary = np.linalg.solve(np.transpose(a, (0, 2, 1)), (c - x[:, 0])[..., None])[..., 0]
-    inside = np.minimum(bary.min(1), 1 - bary.sum(1))
-    v = int(np.argmax(inside))
-    rho2 = ((c[v] - x[v, 0]) ** 2).sum()
-    pts = np.vstack([pts0, c[v] % side])
+def main():
+    t0 = time.time()
+    out = dict(ways=[])
+    for n, seed in ((27, 1), (27, 2), (27, 3), (64, 4)):
+        base = cl.fn.no_order(n, 1000 * n + seed)
+        side = base["side"]
+        pts0, _ = cl.fn.throw(n, 1000 * n + seed)
+        # a voxel whose ball's middle lies well inside it
+        x, c = base["x"], base["cen"]
+        a = x[:, 1:] - x[:, :1]
+        bary = np.linalg.solve(np.transpose(a, (0, 2, 1)), (c - x[:, 0])[..., None])[..., 0]
+        inside = np.minimum(bary.min(1), 1 - bary.sum(1))
+        v = int(np.argmax(inside))
+        rho2 = ((c[v] - x[v, 0]) ** 2).sum()
+        pts = np.vstack([pts0, c[v] % side])
 
-    def at(size):
-        return nets(pts, np.append(np.zeros(n), size), side)
-    old = at(-2 * rho2)
-    s_ports, s_foam = old[0]["s"], old[1]["s"]
-    # every change of neighbors on the way from -rho^2 to 0
-    grid = -rho2 * (1 - np.linspace(-0.02, 1, 60))
-    sets = [at(g)[2] for g in grid]
-    marks = []
+        def at(size):
+            return nets(pts, np.append(np.zeros(n), size), side)
+        old = at(-2 * rho2)
+        s_ports, s_foam = old[0]["s"], old[1]["s"]
+        # every change of neighbors on the way from -rho^2 to 0
+        grid = -rho2 * (1 - np.linspace(-0.02, 1, 60))
+        sets = [at(g)[2] for g in grid]
+        marks = []
 
-    def split(lo, hi, A, B):
-        if A == B:
-            return
-        if hi - lo < 1e-9 * rho2:
-            marks.append((lo, hi, A, B))
-            return
-        m = 0.5 * (lo + hi)
-        M = at(m)[2]
-        split(lo, m, A, M), split(m, hi, M, B)
-    for lo, hi, A, B in zip(grid[:-1], grid[1:], sets[:-1], sets[1:]):
-        split(lo, hi, A, B)
-    way = dict(n=n, seed=seed, voxels_before=old[0]["N"], voxels_after=at(0.0)[0]["N"], rho2=float(rho2), changes=[])
-    for lo, hi, A, B in marks:
-        rec = dict(at=float(1 + hi / rho2), gone=len(A - B), come=len(B - A), step=[], rule2=[], rule1=[], rule2_foam=[], rule1_foam=[], gap=[], sea=[])
-        near = min([abs(lo - m[0]) for m in marks if m[0] != lo] + [0.02 * rho2])
-        for f in (0.3, 0.03, 0.003, 0.0003):
-            h = f * near
-            (p0, f0, _), (p1, f1, _) = at(lo - h), at(hi + h)
-            rec["step"].append(h / rho2)
-            l0, l1 = levels(p0, 1.0, s_ports), levels(p1, 1.0, s_ports)
-            rec["rule2"].append(float(np.abs(l0[:16] - l1[:16]).max() * s_ports))
-            rec["rule1"].append(beside(levels(p0, 0, s_ports), levels(p1, 0, s_ports), 0.5 / s_ports) * s_ports)
-            m0, m1 = levels(f0, 1.0, s_foam), levels(f1, 1.0, s_foam)
-            rec["rule2_foam"].append(float(np.abs(m0[:16] - m1[:16]).max() * s_foam))
-            rec["rule1_foam"].append(beside(levels(f0, 0, s_foam), levels(f1, 0, s_foam), 0.5 / s_foam) * s_foam)
-            rec["gap"].append([float(p0["gap"].min() / s_ports), float(p1["gap"].min() / s_ports)])
-            rec["sea"].append([float(-l0.sum() * s_ports), float(-l1.sum() * s_ports)])
-        rec["power"] = float(np.polyfit(np.log(rec["step"][1:]), np.log(np.maximum(rec["rule2"][1:], 1e-14)), 1)[0])
-        way["changes"].append(rec)
-        print(f"n {n} seed {seed} change at {rec['at']:.4f}: {rec['gone']} voxels into {rec['come']}; rule 2 apart {rec['rule2'][0]:.1e} to {rec['rule2'][-1]:.1e}"
-              f" beats, power {rec['power']:.2f}; rule 1 {rec['rule1'][0]:.4f} to {rec['rule1'][-1]:.4f}; foam rule 2 {rec['rule2_foam'][-1]:.1e} rule 1 {rec['rule1_foam'][-1]:.1e}", flush=True)
-    # the new bubble's own levels, close to its birth
-    lone = []
-    for f in (1e-4, 3e-4, 1e-3, 3e-3, 1e-2, 3e-2):
-        g = -rho2 * (1 - f)
-        foam = at(g)[1]
-        k = foam["N"] - 1
-        P = cl.bare(foam).toarray()
-        w, vec = np.linalg.eigh(P)
-        own = (np.abs(vec[2 * k:2 * k + 2]) ** 2).sum(0)
-        top = np.argsort(-own)[:2]
-        L = levels(foam, 1.0, s_foam)
-        lone.append(dict(step=f, width=float(foam["room"][k] ** (1 / 3) / s_foam), rule1=float(np.sqrt((w[top] ** 2 * own[top]).sum() / own[top].sum()) * s_foam),
-                         rule1_share=float(own[top].mean()), rule2=float(L[-1] * s_foam)))
-    W = np.log([q["width"] for q in lone])
-    way["lone"] = lone
-    way["lone_power"] = [float(np.polyfit(W[:4], np.log([q[z] for q in lone[:4]]), 1)[0]) for z in ("rule1", "rule2")]
-    print("   new bubble:", [(round(q["width"], 4), round(q["rule1"], 4), round(q["rule1_share"], 3), round(q["rule2"], 1)) for q in lone], "powers", np.round(way["lone_power"], 3))
-    out["ways"].append(way)
-json.dump(out, open(os.path.join(HERE, "out", "new.json"), "w"), indent=1)
-print(f"{time.time()-t0:.0f} s")
+        def split(lo, hi, A, B):
+            if A == B:
+                return
+            if hi - lo < 1e-9 * rho2:
+                marks.append((lo, hi, A, B))
+                return
+            m = 0.5 * (lo + hi)
+            M = at(m)[2]
+            split(lo, m, A, M), split(m, hi, M, B)
+        for lo, hi, A, B in zip(grid[:-1], grid[1:], sets[:-1], sets[1:]):
+            split(lo, hi, A, B)
+        way = dict(n=n, seed=seed, voxels_before=old[0]["N"], voxels_after=at(0.0)[0]["N"], rho2=float(rho2), changes=[])
+        for lo, hi, A, B in marks:
+            rec = dict(at=float(1 + hi / rho2), gone=len(A - B), come=len(B - A), step=[], rule2=[], rule1=[], rule2_foam=[], rule1_foam=[], gap=[], sea=[])
+            near = min([abs(lo - m[0]) for m in marks if m[0] != lo] + [0.02 * rho2])
+            for f in (0.3, 0.03, 0.003, 0.0003):
+                h = f * near
+                (p0, f0, _), (p1, f1, _) = at(lo - h), at(hi + h)
+                rec["step"].append(h / rho2)
+                l0, l1 = levels(p0, 1.0, s_ports), levels(p1, 1.0, s_ports)
+                rec["rule2"].append(float(np.abs(l0[:16] - l1[:16]).max() * s_ports))
+                rec["rule1"].append(beside(levels(p0, 0, s_ports), levels(p1, 0, s_ports), 0.5 / s_ports) * s_ports)
+                m0, m1 = levels(f0, 1.0, s_foam), levels(f1, 1.0, s_foam)
+                rec["rule2_foam"].append(float(np.abs(m0[:16] - m1[:16]).max() * s_foam))
+                rec["rule1_foam"].append(beside(levels(f0, 0, s_foam), levels(f1, 0, s_foam), 0.5 / s_foam) * s_foam)
+                rec["gap"].append([float(p0["gap"].min() / s_ports), float(p1["gap"].min() / s_ports)])
+                rec["sea"].append([float(-l0.sum() * s_ports), float(-l1.sum() * s_ports)])
+            rec["power"] = float(np.polyfit(np.log(rec["step"][1:]), np.log(np.maximum(rec["rule2"][1:], 1e-14)), 1)[0])
+            way["changes"].append(rec)
+            print(f"n {n} seed {seed} change at {rec['at']:.4f}: {rec['gone']} voxels into {rec['come']}; rule 2 apart {rec['rule2'][0]:.1e} to {rec['rule2'][-1]:.1e}"
+                  f" beats, power {rec['power']:.2f}; rule 1 {rec['rule1'][0]:.4f} to {rec['rule1'][-1]:.4f}; foam rule 2 {rec['rule2_foam'][-1]:.1e} rule 1 {rec['rule1_foam'][-1]:.1e}", flush=True)
+        # the new bubble's own levels, close to its birth
+        lone = []
+        for f in (1e-4, 3e-4, 1e-3, 3e-3, 1e-2, 3e-2):
+            g = -rho2 * (1 - f)
+            foam = at(g)[1]
+            k = foam["N"] - 1
+            P = cl.bare(foam).toarray()
+            w, vec = np.linalg.eigh(P)
+            own = (np.abs(vec[2 * k:2 * k + 2]) ** 2).sum(0)
+            top = np.argsort(-own)[:2]
+            L = levels(foam, 1.0, s_foam)
+            lone.append(dict(step=f, width=float(foam["room"][k] ** (1 / 3) / s_foam), rule1=float(np.sqrt((w[top] ** 2 * own[top]).sum() / own[top].sum()) * s_foam),
+                             rule1_share=float(own[top].mean()), rule2=float(L[-1] * s_foam)))
+        W = np.log([q["width"] for q in lone])
+        way["lone"] = lone
+        way["lone_power"] = [float(np.polyfit(W[:4], np.log([q[z] for q in lone[:4]]), 1)[0]) for z in ("rule1", "rule2")]
+        print("   new bubble:", [(round(q["width"], 4), round(q["rule1"], 4), round(q["rule1_share"], 3), round(q["rule2"], 1)) for q in lone], "powers", np.round(way["lone_power"], 3))
+        out["ways"].append(way)
+    json.dump(out, open(os.path.join(HERE, "out", "new.json"), "w"), indent=1)
+    print(f"{time.time()-t0:.0f} s")
+
+
+if __name__ == "__main__":
+    main()
