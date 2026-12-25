@@ -1,0 +1,60 @@
+{
+ "twice the total spin": {
+  "1": [
+   1
+  ],
+  "2": [
+   0,
+   2
+  ],
+  "3": [
+   1,
+   3
+  ],
+  "4": [
+   0,
+   2,
+   4
+  ],
+  "5": [
+   1,
+   3,
+   5
+  ],
+  "6": [
+   0,
+   2,
+   4,
+   6
+  ],
+  "7": [
+   1,
+   3,
+   5,
+   7
+  ]
+ },
+ "with an antineutrino": [
+  -2.1826937207425603,
+  2.9676674362213253
+ ],
+ "box energy": 480.12245893466184,
+ "moment in nuclear units": 1.6153867267821196,
+ "rms over R": 0.7288628538871581,
+ "pull, even ball": 1.7798858698617641,
+ "pull, thinning out": 1.992859580212502,
+ "2S MHz, small well scaled to 480": 77.38438024328995,
+ "2S MHz, 480": 115.3113354244035,
+ "what one swap leads to": {
+  "all": 3,
+  "a neutron and a neutrino": 2
+ },
+ "label swap over strand swap, left halves": [
+  5.1441547432706525e-15
+ ],
+ "the same with one right half: from, to": [
+  0.00486065917266028,
+  29.922274363314134
+ ],
+ "recoil keV": 0.7511923255378861
+}

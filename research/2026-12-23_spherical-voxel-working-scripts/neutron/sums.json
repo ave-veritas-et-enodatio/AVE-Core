@@ -1,0 +1,497 @@
+{
+ "spin": {
+  "1": [
+   "1/2"
+  ],
+  "2": [
+   "0",
+   "1"
+  ],
+  "3": [
+   "1/2",
+   "3/2"
+  ],
+  "4": [
+   "0",
+   "1",
+   "2"
+  ],
+  "5": [
+   "1/2",
+   "3/2",
+   "5/2"
+  ],
+  "6": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "7": [
+   "1/2",
+   "3/2",
+   "5/2",
+   "7/2"
+  ],
+  "8": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "9": [
+   "1/2",
+   "3/2",
+   "5/2",
+   "7/2",
+   "9/2"
+  ],
+  "10": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "11": [
+   "1/2",
+   "3/2",
+   "5/2",
+   "7/2",
+   "9/2",
+   "11/2"
+  ],
+  "12": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "13": [
+   "1/2",
+   "3/2",
+   "5/2",
+   "7/2",
+   "9/2",
+   "11/2",
+   "13/2"
+  ],
+  "14": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "15": [
+   "1/2",
+   "3/2",
+   "5/2",
+   "7/2",
+   "9/2",
+   "11/2",
+   "13/2",
+   "15/2"
+  ],
+  "16": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "17": [
+   "1/2",
+   "3/2",
+   "5/2",
+   "7/2",
+   "9/2",
+   "11/2",
+   "13/2",
+   "15/2",
+   "17/2"
+  ],
+  "18": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "19": [
+   "1/2",
+   "3/2",
+   "5/2",
+   "7/2",
+   "9/2",
+   "11/2",
+   "13/2",
+   "15/2",
+   "17/2",
+   "19/2"
+  ],
+  "20": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "21": [
+   "1/2",
+   "3/2",
+   "5/2",
+   "7/2",
+   "9/2",
+   "11/2",
+   "13/2",
+   "15/2",
+   "17/2",
+   "19/2",
+   "21/2"
+  ]
+ },
+ "a half is possible": [
+  1,
+  3,
+  5,
+  7,
+  9,
+  11,
+  13,
+  15,
+  17,
+  19,
+  21
+ ],
+ "nuclei": {
+  "deuteron": {
+   "halves with electrons inside": 3,
+   "allowed": false,
+   "halves with neutrons": 2,
+   "allowed so": true,
+   "neutrons": 1
+  },
+  "helium-3": {
+   "halves with electrons inside": 4,
+   "allowed": false,
+   "halves with neutrons": 3,
+   "allowed so": true,
+   "neutrons": 1
+  },
+  "helium-4": {
+   "halves with electrons inside": 6,
+   "allowed": true,
+   "halves with neutrons": 4,
+   "allowed so": true,
+   "neutrons": 2
+  },
+  "lithium-6": {
+   "halves with electrons inside": 9,
+   "allowed": false,
+   "halves with neutrons": 6,
+   "allowed so": true,
+   "neutrons": 3
+  },
+  "carbon-13": {
+   "halves with electrons inside": 20,
+   "allowed": false,
+   "halves with neutrons": 13,
+   "allowed so": true,
+   "neutrons": 7
+  },
+  "nitrogen-14": {
+   "halves with electrons inside": 21,
+   "allowed": false,
+   "halves with neutrons": 14,
+   "allowed so": true,
+   "neutrons": 7
+  }
+ },
+ "threading changes odd or even": 0,
+ "box": {
+  "x without weight": 2.0427869427384113,
+  "x": 2.04382916246736,
+  "energy": 480.12245893436955,
+  "moment eR": 0.202220370344105,
+  "moment by the published formula": 0.20229588309765206,
+  "moment in nuclear units": 1.615386726781855,
+  "rms over R": 0.7288628538872182
+ },
+ "free electron in nuclear units": 1838.2819678729961,
+ "proton and electron only": {
+  "0": 0.0,
+  "1": 1.1774605732181451
+ },
+ "with an antineutrino": {
+  "pair 0": 2.7928473,
+  "pair 1": -2.0078735845212368,
+  "least": -2.1826937207425607,
+  "most": 2.967667436221324
+ },
+ "pull": {
+  "dot": 2.8485812458090893,
+  "even ball": 1.780148865388535,
+  "thinning out": 1.9920561428879946
+ },
+ "weight": {
+  "loop": 234.91307190476192,
+  "neutron over proton and electron": 0.7823334100000222,
+  "neutron over proton": 1.2933323600000222,
+  "wave: one part in": 613.052509139749,
+  "loop: one part in": 299.6191520885645
+ },
+ "hydrogen": {
+  "inside 1S": 5.332892831853472e-15,
+  "inside 2S": 6.666116039564887e-16,
+  "2S MHz, time times depth": 77.36926497403941,
+  "scattering length": -0.0036766579637536076,
+  "2S MHz, matched": 114.28708019666658,
+  "1S MHz, time times depth": 618.9541198157093,
+  "1S MHz, matched": 914.2966415733326,
+  "just holds an electron at MeV": 736.4676588265143,
+  "proton's size MHz": 0.13845550419442276,
+  "off by, 0.833 against 0.8409 MHz": 0.0025892746603208283,
+  "share that could hide": 0.00012925029084036684
+ },
+ "layout": {
+  "electron in the very middle": 0.7071128099999999,
+  "spread needed": 0.9069800493946931,
+  "electron spread in the ball": 0.3322691182216166,
+  "energy at that spread": 323.9348150066144
+ },
+ "squares": {
+  "thirds": "1/3",
+  "proton with an electron": "-1",
+  "whole loops": {
+   "(1, 1, -1) to (1, 0, -1)": "1",
+   "(1, 0, 0) to (0, 0, 0)": "1",
+   "(1, 0, 0) to (1, 0, -1)": "-1"
+  },
+  "trading": "1/3",
+  "measured": [
+   0.235,
+   0.026
+  ]
+ },
+ "swaps": [
+  {
+   "end": 1,
+   "what": "label",
+   "ends": [
+    [
+     1,
+     "down"
+    ],
+    [
+     2,
+     "up"
+    ],
+    [
+     3,
+     "down"
+    ],
+    [
+     4,
+     "up"
+    ]
+   ],
+   "neutron": true,
+   "lepton charge": "0",
+   "crosses over": "1",
+   "charge kept": true,
+   "ends kept": true
+  },
+  {
+   "end": 1,
+   "what": "strand",
+   "ends": [
+    [
+     1,
+     "down"
+    ],
+    [
+     2,
+     "up"
+    ],
+    [
+     3,
+     "down"
+    ],
+    [
+     4,
+     "up"
+    ]
+   ],
+   "neutron": true,
+   "lepton charge": "0",
+   "crosses over": "2/3",
+   "charge kept": true,
+   "ends kept": true
+  },
+  {
+   "end": 2,
+   "what": "label",
+   "ends": [
+    [
+     1,
+     "up"
+    ],
+    [
+     2,
+     "down"
+    ],
+    [
+     3,
+     "down"
+    ],
+    [
+     4,
+     "up"
+    ]
+   ],
+   "neutron": true,
+   "lepton charge": "0",
+   "crosses over": "1",
+   "charge kept": true,
+   "ends kept": true
+  },
+  {
+   "end": 2,
+   "what": "strand",
+   "ends": [
+    [
+     1,
+     "up"
+    ],
+    [
+     2,
+     "down"
+    ],
+    [
+     3,
+     "down"
+    ],
+    [
+     4,
+     "up"
+    ]
+   ],
+   "neutron": true,
+   "lepton charge": "0",
+   "crosses over": "2/3",
+   "charge kept": true,
+   "ends kept": true
+  },
+  {
+   "end": 3,
+   "what": "label",
+   "ends": [
+    [
+     1,
+     "up"
+    ],
+    [
+     2,
+     "up"
+    ],
+    [
+     3,
+     "down"
+    ],
+    [
+     4,
+     "down"
+    ]
+   ],
+   "neutron": false,
+   "lepton charge": "-1",
+   "crosses over": "0",
+   "charge kept": true,
+   "ends kept": true
+  },
+  {
+   "end": 3,
+   "what": "strand",
+   "ends": [
+    [
+     1,
+     "up"
+    ],
+    [
+     2,
+     "up"
+    ],
+    [
+     3,
+     "down"
+    ],
+    [
+     4,
+     "down"
+    ]
+   ],
+   "neutron": false,
+   "lepton charge": "-1",
+   "crosses over": "2/3",
+   "charge kept": true,
+   "ends kept": true
+  }
+ ],
+ "label and strand give the same": true,
+ "magnets": {
+  "thirds": -0.6666666666666666,
+  "loops +,+,- to +,0,-": -0.6,
+  "loops +,0,0 to 0,0,0": 0.0,
+  "loops +,0,0 to +,0,-": -1.5,
+  "measured": -0.6849793399016123
+ },
+ "three loops with charge 0": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   -1
+  ]
+ ],
+ "three charged loops with charge 0": 0,
+ "decay": {
+  "over": 0.7823334100000222,
+  "electron alone MeV": 0.7815822176744532,
+  "recoil keV": 0.7511923255689723,
+  "shared: mean": 0.30112973432013135,
+  "shared: below half": 0.6993875714124984,
+  "shared: within 1 per cent of the top": 4.222160691338598e-06
+ },
+ "squeezing electrons onto protons": {
+  "electrons apart fm": 513.8141443758277,
+  "grams per cm3": 12330469.640625516
+ }
+}
