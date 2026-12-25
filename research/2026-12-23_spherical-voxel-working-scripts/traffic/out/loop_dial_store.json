@@ -1,0 +1,28 @@
+{
+ "0.0": {
+  "all": 10.3828125,
+  "runs away below": 9.38580322265625,
+  "ring for one wave at N = 8": 26.71154368486282
+ },
+ "0.3": {
+  "all": 8.06414794921875,
+  "runs away below": 7.74444580078125,
+  "ring for one wave at N = 8": 22.617626124805216
+ },
+ "0.6": {
+  "all": 6.4112548828125,
+  "runs away below": 6.4112548828125,
+  "ring for one wave at N = 8": 19.366296637406062
+ },
+ "0.9": {
+  "all": 5.3763427734375,
+  "runs away below": 5.3763427734375,
+  "ring for one wave at N = 8": 16.792029981570373
+ },
+ "0.95": {
+  "all": 5.2313232421875,
+  "runs away below": 5.2313232421875,
+  "ring for one wave at N = 8": 16.421044025058535
+ },
+ "seconds": 65.4
+}

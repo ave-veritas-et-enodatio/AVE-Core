@@ -1,0 +1,51 @@
+{
+ "5.7": {
+  "mean of a ring": 0.549214,
+  "off by, in print": 1.04,
+  "in print over drawn": {
+   "one light": 1.5266367829986023,
+   "three real colors": 1.492037871566259
+  },
+  "one light": {
+   "square through a ring": 1.1915283203125,
+   "off by": 0.6812360422478778
+  },
+  "three real colors": {
+   "square through a ring": 1.1573486328125,
+   "off by": 0.6970332454820771
+  }
+ },
+ "6.0": {
+  "mean of a ring": 0.593678,
+  "off by, in print": 0.8,
+  "in print over drawn": {
+   "one light": 1.3325182503144768,
+   "three real colors": 1.3053852671907484
+  },
+  "one light": {
+   "square through a ring": 1.0364990234375,
+   "off by": 0.6003670117172493
+  },
+  "three real colors": {
+   "square through a ring": 1.0108642578125,
+   "off by": 0.6128458931681053
+  }
+ },
+ "6.2": {
+  "mean of a ring": 0.613647,
+  "off by, in print": 0.7379958246346554,
+  "in print over drawn": {
+   "one light": 1.305831344473223,
+   "three real colors": 1.2803701818476156
+  },
+  "one light": {
+   "square through a ring": 0.9705810546875,
+   "off by": 0.565154013003391
+  },
+  "three real colors": {
+   "square through a ring": 0.9486083984375,
+   "off by": 0.5763925426392729
+  }
+ },
+ "seconds": 22.3
+}

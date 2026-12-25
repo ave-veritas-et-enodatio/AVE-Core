@@ -1,0 +1,16 @@
+{
+ "grids": [
+  12,
+  24
+ ],
+ "square through a ring, one field": 13.540916336562328,
+ "the same for a plain line of strength one, exact 1/2": 0.499975887345679,
+ "answer to an angle that is no field": 2.220446049250313e-16,
+ "at 30 kinds": {
+  "square through a ring": 1.8054555115416437,
+  "over the edge of a plain line, 0.4945": 3.6510728241489256,
+  "one over light's strength, wave of eight steps": 9.276006495153608,
+  "of four": 5.926107367337159
+ },
+ "seconds": 11.2
+}

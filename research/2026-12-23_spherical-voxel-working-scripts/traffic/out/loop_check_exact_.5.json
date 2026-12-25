@@ -1,0 +1,30 @@
+{
+ "rule, over the number of kinds": 0.27950849718228593,
+ "solved": [
+  {
+   "kinds": 8,
+   "states": 6821,
+   "mean of the ring": 0.25465217560844167,
+   "energy for each kind": -2.573440867310637
+  },
+  {
+   "kinds": 16,
+   "states": 113719,
+   "mean of the ring": 0.242676767506583,
+   "energy for each kind": -2.4301814624464804
+  },
+  {
+   "kinds": 24,
+   "states": 661977,
+   "mean of the ring": 0.24255793879936566,
+   "energy for each kind": -2.370905269410121
+  },
+  {
+   "kinds": 28,
+   "states": 1317130,
+   "mean of the ring": 0.2430310991959737,
+   "energy for each kind": -2.3529153666004663
+  }
+ ],
+ "seconds": 15.6
+}
