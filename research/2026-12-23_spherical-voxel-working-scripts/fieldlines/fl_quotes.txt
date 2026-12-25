@@ -1,0 +1,13 @@
+TEST|If two electrons change places by way of a voxel, their lines are left as they were, and the whole counts minus.
+LINKS|Six of the fourteen do not fit: the neutrinos, the W, the charged pion, the neutron, and the nuclei of deuterium and helium-3.
+LINKS|If one counts baryons plus leptons in place of charge, all fourteen fit
+LINKS|Of 720 angles tried on each block only those two let every pair rest.
+LINKS|All 1,592 swaps and all 404 full turns count minus
+LINKS|if every move gains, the lowest state has no minus anywhere in it
+LIVING|Without a pointer the level lies 0.754 hop higher, and with a sign or a phase in its place still 0.306.
+LIVING|The pairs leave one thing over that nothing can undo: whether the number of ends is odd or even.
+LIVING|the number of line ends would have a light of its own, and tests on falling bodies leave no room for one
+LIVING|Four ports are the most that turning can serve.
+LIVING|So 1/137 asks for waves and not for lines. The number of lanes is free, down to one.
+LIVING|there are no lines at a port to count
+LIVING|What does standard physics say that we aren’t looking at through a physical vacuum lens?

@@ -1,0 +1,19 @@
+{
+ "balancing charges on": [
+  "T0",
+  "T1"
+ ],
+ "most lines on a contact": 5,
+ "states": 28015,
+ "plain ends, rule in crossings and rings": 0.09704548733751377,
+ "charges that exclude, no rule": 0.09704548733750129,
+ "plain ends, no rule": -0.538984122611504,
+ "rule against charges that exclude": 1.2476131239225197e-14,
+ "distance to plain ends": 0.6360296099490053,
+ "without lines": {
+  "exclude": -3.863703305156275,
+  "plain": -4.520396125568711,
+  "distance": 0.6566928204124358
+ },
+ "distance with lines over distance without": 0.9685344352471327
+}

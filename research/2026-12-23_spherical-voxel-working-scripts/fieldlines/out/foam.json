@@ -1,0 +1,44 @@
+{
+ "five voxels, each touching all others": {
+  "ports": 4,
+  "shortest ring": 3,
+  "contacts": 10,
+  "levels": 640,
+  "plain crossings": {
+   "largest difference of any level, if every odd ring holds a quarter of a turn": 3.552713678800501e-14,
+   "largest difference of any level, if every ring counts plus or minus": 1.086299496504276
+  },
+  "crossings that count a quarter of a turn": {
+   "largest difference of any level, if every odd ring holds a quarter of a turn": 1.0862994965042787,
+   "largest difference of any level, if every ring counts plus or minus": 2.5757174171303632e-14
+  }
+ },
+ "ten voxels, no ring shorter than five": {
+  "ports": 3,
+  "shortest ring": 5,
+  "contacts": 15,
+  "levels": 2880,
+  "plain crossings": {
+   "largest difference of any level, if every odd ring holds a quarter of a turn": 6.306066779870889e-14,
+   "largest difference of any level, if every ring counts plus or minus": 0.33121178298634835
+  },
+  "crossings that count a quarter of a turn": {
+   "largest difference of any level, if every odd ring holds a quarter of a turn": 0.331211782986335,
+   "largest difference of any level, if every ring counts plus or minus": 5.773159728050814e-14
+  }
+ },
+ "six voxels, each touching all others": {
+  "ports": 5,
+  "shortest ring": 3,
+  "contacts": 15,
+  "levels": 15360,
+  "plain crossings": {
+   "largest difference of the lowest and the highest level, if every odd ring holds a quarter of a turn": 3.552713678800501e-15,
+   "largest difference of the lowest and the highest level, if every ring counts plus or minus": 0.6480844127738106
+  },
+  "crossings that count a quarter of a turn": {
+   "largest difference of the lowest and the highest level, if every odd ring holds a quarter of a turn": 0.6480844127738017,
+   "largest difference of the lowest and the highest level, if every ring counts plus or minus": 1.2434497875801753e-14
+  }
+ }
+}

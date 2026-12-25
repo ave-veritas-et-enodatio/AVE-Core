@@ -1,0 +1,239 @@
+{
+ "one voxel": {
+  "the charges alone": {
+   "a third of a turn three times": [
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "a half turn twice": [
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "a third and a half, three times": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "a mirror twice": [
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "a mirror and a third, twice": [
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "a mirror and a half turn, twice": [
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "two half turns about axes at right angles, one order against the other": [
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "a film run backwards, twice": [
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "a film run backwards and a third of a turn, one order against the other": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "a film run backwards and a half turn, one order against the other": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "a film run backwards and a mirror, one order against the other": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "a film run backwards with charges exchanged, twice": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "a film run backwards with charges exchanged and a third of a turn, one order against the other": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "a film run backwards with charges exchanged and a half turn, one order against the other": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "a film run backwards with charges exchanged and a mirror, one order against the other": [
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ]
+  },
+  "with a number at the end of an odd line": {
+   "turns and mirror": {
+    "whole": true,
+    "ways back that do not count plus": [],
+    "numbers": [
+     "1",
+     "1",
+     "1"
+    ],
+    "each": {}
+   },
+   "and the film with charges exchanged": {
+    "whole": true,
+    "ways back that do not count plus": [],
+    "numbers": [
+     "1",
+     "1",
+     "1"
+    ],
+    "each": {}
+   },
+   "and the film alone": {
+    "whole": false,
+    "ways back that do not count plus": [
+     "a film run backwards and a mirror, one order against the other",
+     "a film run backwards, twice"
+    ],
+    "numbers": [
+     "1",
+     "1",
+     "1"
+    ],
+    "each": {
+     "a film run backwards and a mirror, one order against the other": [
+      1,
+      -1,
+      1,
+      -1,
+      1
+     ],
+     "a film run backwards, twice": [
+      1,
+      -1,
+      1,
+      -1,
+      1
+     ]
+    }
+   },
+   "and both films": {
+    "whole": false,
+    "ways back that do not count plus": [
+     "a film run backwards and a mirror, one order against the other",
+     "a film run backwards, twice"
+    ],
+    "numbers": [
+     "1",
+     "1",
+     "1"
+    ],
+    "each": {
+     "a film run backwards and a mirror, one order against the other": [
+      1,
+      -1,
+      1,
+      -1,
+      1
+     ],
+     "a film run backwards, twice": [
+      1,
+      -1,
+      1,
+      -1,
+      1
+     ]
+    }
+   }
+  },
+  "with half a unit at the end of an odd line": {
+   "turns and mirror": {
+    "whole": true,
+    "ways back that do not count plus": [],
+    "numbers": [
+     "1",
+     "1",
+     "1"
+    ],
+    "each": {}
+   },
+   "and the film with charges exchanged": {
+    "whole": true,
+    "ways back that do not count plus": [],
+    "numbers": [
+     "1j",
+     "1j",
+     "1j"
+    ],
+    "each": {}
+   },
+   "and the film alone": {
+    "whole": true,
+    "ways back that do not count plus": [],
+    "numbers": [
+     "1",
+     "1",
+     "1"
+    ],
+    "each": {}
+   },
+   "and both films": {
+    "whole": true,
+    "ways back that do not count plus": [],
+    "numbers": [
+     "1j",
+     "1j",
+     "1j"
+    ],
+    "each": {}
+   }
+  }
+ },
+ "two voxels joined by all four ports, how much their rules change": {
+  "states": 5756,
+  "third": 2.1316282072803006e-14,
+  "half": 1.5700924586837752e-16,
+  "mirror": 4.263256414560601e-14,
+  "a film run backwards": 1.0658141036401503e-14,
+  "a film run backwards with charges exchanged": 1.3323138880397957e-14
+ }
+}

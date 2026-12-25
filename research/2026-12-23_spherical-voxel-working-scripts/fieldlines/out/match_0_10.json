@@ -1,0 +1,11 @@
+{
+ "balancing charge on": "T0",
+ "most lines on a contact": 10,
+ "states": 45591,
+ "rule in both": 1.219205728958044,
+ "rule in neither": 1.2192057289580434,
+ "rule in the crossings only": 2.2142009395556923,
+ "rule in the rings only": 2.214200939555695,
+ "higher by, if light's ring currents lack the rule": 0.9949952105976483,
+ "one end without lines": -2.4494897427831788
+}

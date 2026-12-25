@@ -1,0 +1,51 @@
+{
+ "none": {
+  "a line's store U, in hops": 0.0,
+  "with the rule": -44.18416859016658,
+  "without": -43.430243609074495,
+  "the rule gains": 0.7539249810920836,
+  "lines on a contact, root mean square, with the rule": 0.3389197688212149,
+  "without the rule": 0.25827933221388866
+ },
+ "1/137": {
+  "a line's store U, in hops": 0.07941560075323935,
+  "with the rule": -44.16600929240323,
+  "without": -43.419679817875775,
+  "the rule gains": 0.7463294745274567,
+  "lines on a contact, root mean square, with the rule": 0.3373398366999412,
+  "without the rule": 0.25751057831334945
+ },
+ "3/137": {
+  "a line's store U, in hops": 0.23824680225971803,
+  "with the rule": -44.13019236752432,
+  "without": -43.39873925491324,
+  "the rule gains": 0.731453112611085,
+  "lines on a contact, root mean square, with the rule": 0.33424099138185087,
+  "without the rule": 0.2559942656480975
+ },
+ "10/137": {
+  "a line's store U, in hops": 0.7941560075323935,
+  "with the rule": -44.00981066953548,
+  "without": -43.327335357731435,
+  "the rule gains": 0.6824753118040476,
+  "lines on a contact, root mean square, with the rule": 0.32397807562301667,
+  "without the rule": 0.250891333119124
+ },
+ "30/137": {
+  "a line's store U, in hops": 2.3824680225971804,
+  "with the rule": -43.70265953199164,
+  "without": -43.137931442155605,
+  "the rule gains": 0.5647280898360378,
+  "lines on a contact, root mean square, with the rule": 0.2986064967242861,
+  "without the rule": 0.2377173464989942
+ },
+ "100/137": {
+  "a line's store U, in hops": 7.9415600753239355,
+  "with the rule": -42.918729898813915,
+  "without": -42.605383616118864,
+  "the rule gains": 0.3133462826950506,
+  "lines on a contact, root mean square, with the rule": 0.2364177809145042,
+  "without the rule": 0.20148773414452706
+ },
+ "charges that exclude, no lines' energy": -44.18416859016502
+}

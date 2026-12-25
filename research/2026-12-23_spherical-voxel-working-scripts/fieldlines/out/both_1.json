@@ -1,0 +1,7 @@
+{
+ "swap": 1.0,
+ "crossings read the lines, with the own rule": -41.99312430503821,
+ "crossings read nothing, with the own rule": -41.743959011564684,
+ "crossings read the lines, without the own rule": -41.79975233048945,
+ "crossings read nothing, without the own rule": -41.967263837260546
+}

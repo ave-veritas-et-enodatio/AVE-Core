@@ -1,0 +1,19 @@
+{
+ "room for one, 2 charges": {
+  "levels": 192,
+  "patterns of half turns": 32,
+  "levels of charges that exclude, over all patterns": 192,
+  "largest difference": 8.881784197001252e-15
+ },
+ "room for one, 4 charges": {
+  "levels": 32,
+  "patterns of half turns": 32,
+  "levels of charges that exclude, over all patterns": 32,
+  "largest difference": 1.3322676295501878e-15
+ },
+ "the voxel of section 9CH, 8 charges": {
+  "states": 411840,
+  "states of the charges alone": 12870,
+  "lowest level": -42.33202097703351
+ }
+}
