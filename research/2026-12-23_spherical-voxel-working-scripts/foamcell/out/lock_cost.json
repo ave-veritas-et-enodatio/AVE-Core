@@ -1,0 +1,290 @@
+[
+ {
+  "net": "cubes",
+  "walls": "share",
+  "z": 6.0,
+  "cost_a": 1.5879681868580207,
+  "coarser": 1.5879902551674137,
+  "kinds": [
+   1.588
+  ],
+  "pair_a": [
+   2.0943
+  ],
+  "pair_over_two": 0.6594274720946611
+ },
+ {
+  "net": "cubes",
+  "walls": "equal",
+  "z": 6.0,
+  "cost_a": 1.5879681868580207,
+  "coarser": 1.5879902551674137,
+  "kinds": [
+   1.588
+  ],
+  "pair_a": [
+   2.0943
+  ],
+  "pair_over_two": 0.6594274720946611
+ },
+ {
+  "net": "Kelvin",
+  "walls": "share",
+  "z": 14.0,
+  "cost_a": 1.786284640897467,
+  "coarser": 1.786263943777624,
+  "kinds": [
+   1.7863
+  ],
+  "pair_a": [
+   2.6255,
+   2.7962
+  ],
+  "pair_over_two": 0.7444657334731113
+ },
+ {
+  "net": "Kelvin",
+  "walls": "equal",
+  "z": 14.0,
+  "cost_a": 1.7930894299710587,
+  "coarser": 1.7930701358885515,
+  "kinds": [
+   1.7931
+  ],
+  "pair_a": [
+   2.6439,
+   2.8033
+  ],
+  "pair_over_two": 0.7472049244792359
+ },
+ {
+  "net": "rhombic dodecahedra",
+  "walls": "share",
+  "z": 12.0,
+  "cost_a": 1.774092055393485,
+  "coarser": 1.7740435208206404,
+  "kinds": [
+   1.7741
+  ],
+  "pair_a": [
+   2.6386
+  ],
+  "pair_over_two": 0.7436512131345646
+ },
+ {
+  "net": "rhombic dodecahedra",
+  "walls": "equal",
+  "z": 12.0,
+  "cost_a": 1.7740920553934825,
+  "coarser": 1.7740435208206398,
+  "kinds": [
+   1.7741
+  ],
+  "pair_a": [
+   2.6386
+  ],
+  "pair_over_two": 0.7436512131345653
+ },
+ {
+  "net": "Weaire and Phelan",
+  "walls": "share",
+  "z": 13.5,
+  "cost_a": 1.7918999038554053,
+  "coarser": 1.7918439207152999,
+  "kinds": [
+   1.7903,
+   1.7966
+  ],
+  "pair_a": [
+   2.5317,
+   2.6744,
+   2.7709
+  ],
+  "pair_over_two": 0.7467413536790359
+ },
+ {
+  "net": "Weaire and Phelan",
+  "walls": "equal",
+  "z": 13.5,
+  "cost_a": 1.8001978421213234,
+  "coarser": 1.8001379662812254,
+  "kinds": [
+   1.7932,
+   1.8213
+  ],
+  "pair_a": [
+   2.578,
+   2.7013,
+   2.7659
+  ],
+  "pair_over_two": 0.7503357069397925
+ },
+ {
+  "net": "three contacts",
+  "walls": "share",
+  "z": 3.0,
+  "cost_a": 1.2286338695582883,
+  "coarser": 1.2285441188295971,
+  "kinds": [
+   1.2286
+  ],
+  "pair_a": [
+   1.0471
+  ],
+  "pair_over_two": 0.4261325627606944
+ },
+ {
+  "net": "four ports",
+  "walls": "share",
+  "z": 4.0,
+  "cost_a": 1.408087682645648,
+  "coarser": 1.4079967404090912,
+  "kinds": [
+   1.4081
+  ],
+  "pair_a": [
+   1.5707
+  ],
+  "pair_over_two": 0.5577361118723941
+ },
+ {
+  "net": "without order 1",
+  "walls": "share",
+  "cost_a": 1.5548885202156284,
+  "least": 1.3856818908044979,
+  "most": 1.8556923017701243
+ },
+ {
+  "net": "without order 1",
+  "walls": "equal",
+  "cost_a": 1.8203785183058112,
+  "least": 1.3511622618869794,
+  "most": 2.8682013662866974
+ },
+ {
+  "net": "without order 2",
+  "walls": "share",
+  "cost_a": 1.5291278037224487,
+  "least": 1.4004544756245723,
+  "most": 1.7312511439200233
+ },
+ {
+  "net": "without order 2",
+  "walls": "equal",
+  "cost_a": 1.7784319001717364,
+  "least": 1.3759842348078013,
+  "most": 2.54454267179414
+ },
+ {
+  "net": "without order 3",
+  "walls": "share",
+  "cost_a": 1.5349939631257499,
+  "least": 1.4013613514228513,
+  "most": 1.8038975932551156
+ },
+ {
+  "net": "without order 3",
+  "walls": "equal",
+  "cost_a": 1.7573410081504086,
+  "least": 1.3028881034326487,
+  "most": 2.7090550077304942
+ },
+ {
+  "net": "without order 4",
+  "walls": "share",
+  "cost_a": 1.5322451411999025,
+  "least": 1.3505992283940005,
+  "most": 1.7054827159441965
+ },
+ {
+  "net": "without order 4",
+  "walls": "equal",
+  "cost_a": 1.7473212561511986,
+  "least": 1.1653297528730149,
+  "most": 2.253523182781133
+ },
+ {
+  "net": "without order 5",
+  "walls": "share",
+  "cost_a": 1.5313685412582256,
+  "least": 1.3899831214451537,
+  "most": 1.7234424448798582
+ },
+ {
+  "net": "without order 5",
+  "walls": "equal",
+  "cost_a": 1.7776872424999328,
+  "least": 1.2919559474787567,
+  "most": 2.6898779138699545
+ },
+ {
+  "net": "without order 6 evened",
+  "walls": "share",
+  "cost_a": 1.676272916820593,
+  "least": 1.5989643539387832,
+  "most": 1.7836823130564496
+ },
+ {
+  "net": "without order 6 evened",
+  "walls": "equal",
+  "cost_a": 1.72712601884476,
+  "least": 1.5380051952060538,
+  "most": 1.979646043377609
+ },
+ {
+  "net": "without order 7 evened",
+  "walls": "share",
+  "cost_a": 1.6855408387409283,
+  "least": 1.591999335606928,
+  "most": 1.7973292891438457
+ },
+ {
+  "net": "without order 7 evened",
+  "walls": "equal",
+  "cost_a": 1.7308854577252917,
+  "least": 1.5327794556411238,
+  "most": 1.9041784826607322
+ },
+ {
+  "net": "without order 8 evened",
+  "walls": "share",
+  "cost_a": 1.6837063344411543,
+  "least": 1.5910099098183288,
+  "most": 1.8525193465873389
+ },
+ {
+  "net": "without order 8 evened",
+  "walls": "equal",
+  "cost_a": 1.743346082346561,
+  "least": 1.499486081584122,
+  "most": 2.143376989302226
+ },
+ {
+  "net": "without order 9 evened",
+  "walls": "share",
+  "cost_a": 1.681162321142618,
+  "least": 1.6066354372137983,
+  "most": 1.8064949844633216
+ },
+ {
+  "net": "without order 9 evened",
+  "walls": "equal",
+  "cost_a": 1.7474825446301694,
+  "least": 1.4821656885745331,
+  "most": 2.2294445648263945
+ },
+ {
+  "net": "without order 10 evened",
+  "walls": "share",
+  "cost_a": 1.6743666374696757,
+  "least": 1.5856994474586052,
+  "most": 1.8475637832834173
+ },
+ {
+  "net": "without order 10 evened",
+  "walls": "equal",
+  "cost_a": 1.7329640221564873,
+  "least": 1.512630087648959,
+  "most": 2.1120171361688014
+ }
+]

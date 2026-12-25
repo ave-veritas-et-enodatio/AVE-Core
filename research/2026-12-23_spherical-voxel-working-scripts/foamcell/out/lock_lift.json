@@ -1,0 +1,92 @@
+[
+ {
+  "foam": "cubes",
+  "walls": "share",
+  "waves": 109,
+  "worst_of_lowest": 7.942595530223755e-13,
+  "worst_of_all": 2.2399499672487676e-13,
+  "at_rest_before": 1,
+  "those_after": 1.0000000000007667
+ },
+ {
+  "foam": "cubes",
+  "walls": "equal",
+  "waves": 109,
+  "worst_of_lowest": 7.942595530223755e-13,
+  "worst_of_all": 2.2399499672487676e-13,
+  "at_rest_before": 1,
+  "those_after": 1.0000000000007667
+ },
+ {
+  "foam": "Kelvin",
+  "walls": "share",
+  "waves": 313,
+  "worst_of_lowest": 5.389382633862821e-12,
+  "worst_of_all": 2.5910204912595685e-12,
+  "at_rest_before": 1,
+  "those_after": 0.9999999999976869
+ },
+ {
+  "foam": "Kelvin",
+  "walls": "equal",
+  "waves": 313,
+  "worst_of_lowest": 6.8392738919678905e-12,
+  "worst_of_all": 2.8783282063990592e-12,
+  "at_rest_before": 1,
+  "those_after": 1.0000000000037836
+ },
+ {
+  "foam": "rhombic dodecahedra",
+  "walls": "share",
+  "waves": 209,
+  "worst_of_lowest": 4.851224527196545e-12,
+  "worst_of_all": 7.306467743139553e-13,
+  "at_rest_before": 1,
+  "those_after": 1.0000000000002296
+ },
+ {
+  "foam": "rhombic dodecahedra",
+  "walls": "equal",
+  "waves": 209,
+  "worst_of_lowest": 4.352224286669076e-12,
+  "worst_of_all": 6.788863765439999e-13,
+  "at_rest_before": 1,
+  "those_after": 1.0000000000006437
+ },
+ {
+  "foam": "Weaire and Phelan",
+  "walls": "share",
+  "waves": 652,
+  "worst_of_lowest": 3.0664660000423745e-12,
+  "worst_of_all": 4.1397069008033115e-13,
+  "at_rest_before": 8,
+  "those_after": 1.0000000000008682
+ },
+ {
+  "foam": "Weaire and Phelan",
+  "walls": "equal",
+  "waves": 652,
+  "worst_of_lowest": 1.1484807099331854e-12,
+  "worst_of_all": 2.4514924624824195e-13,
+  "at_rest_before": 8,
+  "those_after": 1.000000000000578
+ },
+ {
+  "foam": "without order 11",
+  "walls": "share",
+  "waves": 708,
+  "worst_of_lowest": 5.446544116617169e-12,
+  "worst_of_all": 4.560316088624162e-12,
+  "at_rest_before": 8,
+  "those_after": 1.0000000000203713
+ },
+ {
+  "foam": "without order 11",
+  "walls": "equal",
+  "waves": 708,
+  "worst_of_lowest": 4.078869374389747e-12,
+  "worst_of_all": 4.078869374372989e-12,
+  "at_rest_before": 8,
+  "those_after": 1.0000000000041085
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "sum_over_cost": 1.0,
+  "voxels": 3,
+  "states": 19,
+  "feels": 0.050954975766816867,
+  "against_last": null
+ },
+ {
+  "sum_over_cost": 1.0,
+  "voxels": 4,
+  "states": 85,
+  "feels": 0.009203227799130098,
+  "against_last": 0.18061489895013288
+ },
+ {
+  "sum_over_cost": 1.0,
+  "voxels": 5,
+  "states": 381,
+  "feels": 0.0017187360390984207,
+  "against_last": 0.18675361260327358
+ },
+ {
+  "sum_over_cost": 1.0,
+  "voxels": 6,
+  "states": 1751,
+  "feels": 0.0003259384882029369,
+  "against_last": 0.1896384789684814
+ },
+ {
+  "sum_over_cost": 1.0,
+  "voxels": 7,
+  "states": 8135,
+  "feels": 6.219402579743645e-05,
+  "against_last": 0.19081522449325775
+ },
+ {
+  "sum_over_cost": 0.5,
+  "voxels": 3,
+  "states": 19,
+  "feels": 0.013193813544084276,
+  "against_last": null
+ },
+ {
+  "sum_over_cost": 0.5,
+  "voxels": 4,
+  "states": 85,
+  "feels": 0.0012010770760649775,
+  "against_last": 0.09103335226406209
+ },
+ {
+  "sum_over_cost": 0.5,
+  "voxels": 5,
+  "states": 381,
+  "feels": 0.00011316686821448569,
+  "against_last": 0.09422115405386643
+ },
+ {
+  "sum_over_cost": 0.5,
+  "voxels": 6,
+  "states": 1751,
+  "feels": 1.0829901481645838e-05,
+  "against_last": 0.09569851717659868
+ },
+ {
+  "sum_over_cost": 0.5,
+  "voxels": 7,
+  "states": 8135,
+  "feels": 1.0428903937557507e-06,
+  "against_last": 0.0962973112473098
+ }
+]

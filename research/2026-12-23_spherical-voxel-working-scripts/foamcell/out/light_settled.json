@@ -1,0 +1,24 @@
+[
+ {
+  "cuts": 5,
+  "triangles": 900,
+  "skin": 5.306652886305239,
+  "flat_skin": 5.314739699971957,
+  "share_of_two_thirds": 0.999999999999684,
+  "flat_share_of_two_thirds": 0.999128776484756,
+  "square": 2.0138782327330094,
+  "leftover_pull": 2.623230536550128e-07,
+  "steps": 4000
+ },
+ {
+  "cuts": 10,
+  "triangles": 3600,
+  "skin": 5.306372145475723,
+  "flat_skin": 5.314739699971957,
+  "share_of_two_thirds": 0.999999999799238,
+  "flat_share_of_two_thirds": 0.999128776484756,
+  "square": 2.014078880708982,
+  "leftover_pull": 4.13347912497572e-06,
+  "steps": 4000
+ }
+]

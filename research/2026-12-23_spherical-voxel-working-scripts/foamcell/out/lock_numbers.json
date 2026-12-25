@@ -1,0 +1,160 @@
+{
+ "plain": [
+  {
+   "foam": "cubes",
+   "sum": 6.0,
+   "cost_a": 1.5879681868580207,
+   "over_by_averages": 517.7786317573468,
+   "ohms_needed": 195062.90621888198,
+   "hold_back_db": 54.28288247078508,
+   "over_if_lies_lower": 577.7076157546296,
+   "over_if_can_stand": 850.1070193772235,
+   "ohms_most": 320261.0838419168,
+   "hold_back_most_db": 58.589472043681745
+  },
+  {
+   "foam": "Kelvin",
+   "sum": 5.314739699971957,
+   "cost_a": 1.786284640897467,
+   "over_by_averages": 407.72374596948,
+   "ohms_needed": 153601.89460373085,
+   "hold_back_db": 52.207320112938056,
+   "over_if_lies_lower": 403.069685735047,
+   "over_if_can_stand": 592.9242818756384,
+   "ohms_most": 223372.5505393349,
+   "hold_back_most_db": 55.459984725187816
+  },
+  {
+   "foam": "rhombic dodecahedra",
+   "sum": 5.345392308842036,
+   "cost_a": 1.774092055393485,
+   "over_by_averages": 412.8935552196622,
+   "ohms_needed": 155549.51846282123,
+   "hold_back_db": 52.31676208208199,
+   "over_if_lies_lower": 408.48660430243353,
+   "over_if_can_stand": 601.0952948672182,
+   "ohms_most": 226450.81882452883,
+   "hold_back_most_db": 55.57886656997951
+  },
+  {
+   "foam": "Weaire and Phelan",
+   "sum": 5.295025413757975,
+   "cost_a": 1.7918999038554053,
+   "over_by_averages": 404.93841016669234,
+   "ohms_needed": 152552.57417379486,
+   "hold_back_db": 52.14777946879728
+  },
+  {
+   "foam": "without order 1",
+   "sum": 5.786782402645973,
+   "cost_a": 1.5548885202156284,
+   "over_by_averages": 510.00280615610666,
+   "ohms_needed": 192133.51700310624,
+   "hold_back_db": 54.15145131391009
+  },
+  {
+   "foam": "without order 2",
+   "sum": 5.879919138823523,
+   "cost_a": 1.5291278037224487,
+   "over_by_averages": 526.9413009891028,
+   "ohms_needed": 198514.76147023248,
+   "hold_back_db": 54.43524478712153
+  },
+  {
+   "foam": "without order 3",
+   "sum": 5.88549019242173,
+   "cost_a": 1.5349939631257499,
+   "over_by_averages": 525.4248867051386,
+   "ohms_needed": 197943.48224177543,
+   "hold_back_db": 54.410212785169534
+  },
+  {
+   "foam": "without order 4",
+   "sum": 5.883191763050766,
+   "cost_a": 1.5322451411999025,
+   "over_by_averages": 526.1619305718187,
+   "ohms_needed": 198221.14900866666,
+   "hold_back_db": 54.42238844699319
+  },
+  {
+   "foam": "without order 5",
+   "sum": 5.899033908603893,
+   "cost_a": 1.5313685412582256,
+   "over_by_averages": 527.8807707410695,
+   "ohms_needed": 198868.68820432993,
+   "hold_back_db": 54.450716842476155
+  },
+  {
+   "foam": "without order 6 evened",
+   "sum": 5.591456131752269,
+   "cost_a": 1.676272916820593,
+   "over_by_averages": 457.1038344553429,
+   "ohms_needed": 172204.87081521735,
+   "hold_back_db": 53.20029728843426
+  },
+  {
+   "foam": "without order 7 evened",
+   "sum": 5.564091823904932,
+   "cost_a": 1.6855408387409283,
+   "over_by_averages": 452.36571258293156,
+   "ohms_needed": 170419.87667724967,
+   "hold_back_db": 53.10979359614048
+  },
+  {
+   "foam": "without order 8 evened",
+   "sum": 5.572143971600802,
+   "cost_a": 1.6837063344411543,
+   "over_by_averages": 453.5139537638823,
+   "ohms_needed": 170852.45393721934,
+   "hold_back_db": 53.13181308037771
+  },
+  {
+   "foam": "without order 9 evened",
+   "sum": 5.572093684957234,
+   "cost_a": 1.681162321142618,
+   "over_by_averages": 454.1961332504061,
+   "ohms_needed": 171109.45162897927,
+   "hold_back_db": 53.14486865160829
+  },
+  {
+   "foam": "without order 10 evened",
+   "sum": 5.59083358692204,
+   "cost_a": 1.6743666374696757,
+   "over_by_averages": 457.5732994640294,
+   "ohms_needed": 172381.73251507478,
+   "hold_back_db": 53.20921348730102
+  }
+ ],
+ "slope": 1.1412540394298456,
+ "floor": {
+  "cubes": {
+   "walls_together": 6.0,
+   "floor_at_second_edge": 0.0012162254273833566,
+   "floor_twice_past": null,
+   "floor_plain": 0.04819563739785299,
+   "floor_at_second_edge_Hz": 1.041757743878163e+34,
+   "floor_at_second_edge_eV": 4.308363849377197e+19,
+   "floor_plain_Hz": 4.1281967429654496e+35,
+   "nearness": 1.5564613447312763e-76,
+   "nearness_planck": 3.319112809679457e-89
+  },
+  "Kelvin": {
+   "walls_together": 4.724703937105774,
+   "floor_at_second_edge": 0.0015442507816962343,
+   "floor_twice_past": null,
+   "floor_plain": 0.0511165374725318,
+   "floor_at_second_edge_Hz": 1.3227278217518158e+34,
+   "floor_at_second_edge_eV": 5.470362724241445e+19,
+   "floor_plain_Hz": 4.378386403811262e+35,
+   "nearness": 1.089634073632942e-76,
+   "nearness_planck": 2.3236159535222617e-89
+  }
+ },
+ "charge_on_one_voxel_electron_weights": 143818386227894.9,
+ "charge_on_one_voxel_GeV": 73491044340.49565,
+ "wall_cap_F": [
+  4.880561138539842e-41,
+  1.4641683415619525e-40
+ ],
+ "leak_ohms": 2.9709698512942073e+57
+}

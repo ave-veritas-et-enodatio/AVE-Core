@@ -1,0 +1,44 @@
+[
+ {
+  "foam": "cubes",
+  "walls": 6.0,
+  "together": 6.0,
+  "opposite": 6.0,
+  "more": 1.0
+ },
+ {
+  "foam": "Kelvin",
+  "walls": 14.0,
+  "together": 14.0,
+  "opposite": 6.0,
+  "more": 2.3333333333333335
+ },
+ {
+  "foam": "rhombic dodecahedra",
+  "walls": 12.0,
+  "together": 12.0,
+  "opposite": 4.000000000000002,
+  "more": 2.9999999999999987
+ },
+ {
+  "foam": "Weaire and Phelan",
+  "walls": 13.5,
+  "together": 13.544003745317537,
+  "opposite": 4.000000000000002,
+  "more": 3.386000936329383
+ },
+ {
+  "foam": "without order 3 evened",
+  "walls": 15.1,
+  "together": 15.381420038838048,
+  "opposite": 4.61269462411398,
+  "more": 3.3345845091127306
+ },
+ {
+  "foam": "without order 3",
+  "walls": 15.95,
+  "together": 16.511351429304717,
+  "opposite": 5.160436962199373,
+  "more": 3.1996033572838365
+ }
+]

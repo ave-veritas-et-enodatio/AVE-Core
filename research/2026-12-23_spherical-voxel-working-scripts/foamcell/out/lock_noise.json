@@ -1,0 +1,38 @@
+[
+ {
+  "foam": "cubes",
+  "degrees": [
+   6.756
+  ],
+  "coupling_lost": 0.006927486724494725,
+  "light_noise": 2.387608345382115,
+  "all_noise": 2.387608345382115,
+  "pull_times_share_cubed": 0.05815720166365733,
+  "share_where_equal": 0.28987680846312847
+ },
+ {
+  "foam": "Kelvin",
+  "degrees": [
+   9.244,
+   14.482
+  ],
+  "coupling_lost": 0.03143887264844347,
+  "light_noise": 2.5365709925322313,
+  "all_noise": 11.819221154104948,
+  "pull_times_share_cubed": 0.03654285956058146,
+  "share_where_equal": 0.2433241242961446
+ },
+ {
+  "foam": "Weaire and Phelan",
+  "degrees": [
+   7.988,
+   9.965,
+   12.4
+  ],
+  "coupling_lost": 0.02314820738716894,
+  "light_noise": 2.574177972713866,
+  "all_noise": 10.83062338801085,
+  "pull_times_share_cubed": 0.036323009198785956,
+  "share_where_equal": 0.24164681962736506
+ }
+]
