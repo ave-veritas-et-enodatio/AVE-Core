@@ -1,0 +1,165 @@
+{
+ "wound up to the meeting": {
+  "4": {
+   "step rule": "6.52836119022e-06",
+   "levels of the matrix": 6.528361189868241e-06
+  },
+  "6": {
+   "step rule": "8.05977774166e-08",
+   "levels of the matrix": 8.059777655802713e-08
+  },
+  "8": {
+   "step rule": "9.95034399706e-10",
+   "levels of the matrix": 9.950343288495581e-10
+  },
+  "10": {
+   "step rule": "1.22843753219e-11",
+   "levels of the matrix": 1.2284243069130316e-11
+  },
+  "15": {
+   "step rule": "3.45806916363e-16",
+   "levels of the matrix": 6.769891289867489e-16
+  },
+  "20": {
+   "step rule": "3.52312443481e-21",
+   "levels of the matrix": 0.0
+  },
+  "30": {
+   "step rule": "1.01042221991e-30",
+   "levels of the matrix": 1.789860139383705e-15
+  },
+  "37": {
+   "step rule": "3.51154685416e-37",
+   "levels of the matrix": 1.0127225222917695e-15
+  },
+  "38": {
+   "step rule": "2.34726872672e-38",
+   "levels of the matrix": 1.7231148916260258e-15
+  },
+  "39": {
+   "step rule": "4.33524302982e-39",
+   "levels of the matrix": 3.505352678587724e-16
+  },
+  "40": {
+   "step rule": "2.89786262558e-40",
+   "levels of the matrix": 8.614940890833781e-16
+  },
+  "80": {
+   "step rule": "1.96054771360e-78",
+   "levels of the matrix": null
+  },
+  "120": {
+   "step rule": "1.32640771283e-116",
+   "levels of the matrix": null
+  }
+ },
+ "only the layer wound": {
+  "4": {
+   "step rule": "6.48134317598e-06",
+   "levels of the matrix": 6.481343175642232e-06
+  },
+  "6": {
+   "step rule": "8.00172976392e-08",
+   "levels of the matrix": 8.001729680036356e-08
+  },
+  "8": {
+   "step rule": "9.87867981105e-10",
+   "levels of the matrix": 9.878677987691537e-10
+  },
+  "10": {
+   "step rule": "1.21959010179e-11",
+   "levels of the matrix": 1.2195279840909511e-11
+  },
+  "15": {
+   "step rule": "3.43089604539e-16",
+   "levels of the matrix": 6.906402615976011e-16
+  },
+  "20": {
+   "step rule": "3.49775025225e-21",
+   "levels of the matrix": 7.85652737818742e-16
+  },
+  "30": {
+   "step rule": "1.00314497542e-30",
+   "levels of the matrix": 3.4000517151761787e-16
+  },
+  "37": {
+   "step rule": "3.48395351425e-37",
+   "levels of the matrix": 1.608820498696928e-16
+  },
+  "38": {
+   "step rule": "2.33036327070e-38",
+   "levels of the matrix": 5.178819525912488e-16
+  },
+  "39": {
+   "step rule": "4.30117717809e-39",
+   "levels of the matrix": 2.931140573314561e-16
+  },
+  "40": {
+   "step rule": "2.87699169222e-40",
+   "levels of the matrix": 1.3591727840867734e-15
+  },
+  "80": {
+   "step rule": "1.94642749260e-78",
+   "levels of the matrix": null
+  },
+  "120": {
+   "step rule": "1.31685468339e-116",
+   "levels of the matrix": null
+  }
+ },
+ "layer not wound": {
+  "4": {
+   "step rule": "2.36154531854e-02",
+   "levels of the matrix": 0.023615453185385736
+  },
+  "6": {
+   "step rule": "2.12082177231e-02",
+   "levels of the matrix": 0.021208217723126498
+  },
+  "8": {
+   "step rule": "1.93556268605e-02",
+   "levels of the matrix": 0.019355626860458393
+  },
+  "10": {
+   "step rule": "1.78646818842e-02",
+   "levels of the matrix": 0.01786468188420465
+  },
+  "15": {
+   "step rule": "2.74117353667e-03",
+   "levels of the matrix": 0.0027411735366666933
+  },
+  "20": {
+   "step rule": "1.31684316802e-02",
+   "levels of the matrix": 0.013168431680196806
+  },
+  "30": {
+   "step rule": "1.05571072620e-02",
+   "levels of the matrix": 0.010557107262025273
+  },
+  "37": {
+   "step rule": "1.67209512221e-03",
+   "levels of the matrix": 0.0016720951222090968
+  },
+  "38": {
+   "step rule": "9.13898032826e-03",
+   "levels of the matrix": 0.009138980328260974
+  },
+  "39": {
+   "step rule": "1.61529396478e-03",
+   "levels of the matrix": 0.001615293964780188
+  },
+  "40": {
+   "step rule": "8.84397105440e-03",
+   "levels of the matrix": 0.008843971054401706
+  },
+  "80": {
+   "step rule": "5.39400916534e-03",
+   "levels of the matrix": null
+  },
+  "120": {
+   "step rule": "3.88323628375e-03",
+   "levels of the matrix": null
+  }
+ },
+ "seconds": 0.5
+}

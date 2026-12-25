@@ -1,0 +1,19 @@
+{
+ "4 sheets a side": {
+  "weight": 6.528361189868241e-06,
+  "wound step": 18.21344451681756,
+  "step through a port with a change of sheet": -22.576862143707828,
+  "contact": 1.317962694762039,
+  "what the store has above 4": 4.045538958428795
+ },
+ "5 sheets a side": {
+  "weight": 1.2057522705150247e-06,
+  "wound step": 21.334176714604617,
+  "step through a port with a change of sheet": -26.17422219861165,
+  "contact": 1.1255017153221456,
+  "what the store has above 4": 4.714631552687227
+ },
+ "loss from sheet to sheet in the layer, both sides together, nepers": 2.1972245773362196,
+ "the same: per cent for one per cent of wound step": -2.022753836948528,
+ "seconds": 0.0
+}

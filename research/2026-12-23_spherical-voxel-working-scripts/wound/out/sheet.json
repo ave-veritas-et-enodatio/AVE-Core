@@ -1,0 +1,153 @@
+{
+ "matched": {
+  "points": 2588,
+  "plain waves": 59,
+  "at rest": {
+   "plain levels": [
+    0.00022543311353237456,
+    0.00022543323845672185,
+    0.00022689114219552348,
+    0.00022689128338966642,
+    1.8492456683791734,
+    1.8492456683792036,
+    1.8494702878028575,
+    1.8494702878028697,
+    1.8496494515690773,
+    1.8496494515691915,
+    1.8497729867780712,
+    1.8497729867781436
+   ],
+   "left and right apart, over the light electron's speed": null,
+   "winding 0.3 times the tie": {
+    "levels over the plain ones, over the root of 1 + q squared, less 1: largest": 3.774758283725532e-15,
+    "levels that are nought: largest": 0.00023688142223072107,
+    "left and right apart, over the light electron's speed": null
+   },
+   "winding 1 times the tie": {
+    "levels over the plain ones, over the root of 1 + q squared, less 1: largest": 3.9968028886505635e-15,
+    "levels that are nought: largest": 0.0003208726134079245,
+    "left and right apart, over the light electron's speed": null
+   },
+   "winding 3 times the tie": {
+    "levels over the plain ones, over the root of 1 + q squared, less 1: largest": 7.105427357601002e-15,
+    "levels that are nought: largest": 0.0007174933973835349,
+    "left and right apart, over the light electron's speed": null
+   }
+  },
+  "in motion, 0.3/R": {
+   "plain levels": [
+    0.19848741267123102,
+    0.19848800973141323,
+    0.19850004872134555,
+    0.1985013009342937,
+    1.6971712445018143,
+    1.697209616448604,
+    1.697243571911312,
+    1.697298414849145,
+    1.7592814178889773,
+    1.75932440108832,
+    1.75953852769327,
+    1.7596156696163177
+   ],
+   "left and right apart, over the light electron's speed": 6.944131531336217e-05,
+   "winding 0.3 times the tie": {
+    "levels over the plain ones, over the root of 1 + q squared, less 1: largest": 1.326050380612287e-12,
+    "levels that are nought: largest": 0.0,
+    "left and right apart, over the light electron's speed": 6.944131650861539e-05
+   },
+   "winding 1 times the tie": {
+    "levels over the plain ones, over the root of 1 + q squared, less 1: largest": 1.822542117224657e-12,
+    "levels that are nought: largest": 0.0,
+    "left and right apart, over the light electron's speed": 6.944131555571241e-05
+   },
+   "winding 3 times the tie": {
+    "levels over the plain ones, over the root of 1 + q squared, less 1: largest": 1.7839063559677015e-12,
+    "levels that are nought: largest": 0.0,
+    "left and right apart, over the light electron's speed": 6.944131638207013e-05
+   }
+  },
+  "in motion, 1/R": {
+   "plain levels": [
+    0.605481026399892,
+    0.6054873024163605,
+    0.6055218572482133,
+    0.6055432262654888,
+    1.3179788236930232,
+    1.3180111038208258,
+    1.3181029712147596,
+    1.3181295543448928,
+    1.6396761368665047,
+    1.639727132748862,
+    1.6401781516192584,
+    1.640248448077751
+   ],
+   "left and right apart, over the light electron's speed": 9.329979839528549e-05,
+   "winding 0.3 times the tie": {
+    "levels over the plain ones, over the root of 1 + q squared, less 1: largest": 1.4654943925052066e-14,
+    "levels that are nought: largest": 0.0,
+    "left and right apart, over the light electron's speed": 9.329979840451522e-05
+   },
+   "winding 1 times the tie": {
+    "levels over the plain ones, over the root of 1 + q squared, less 1: largest": 8.404388296412435e-14,
+    "levels that are nought: largest": 0.0,
+    "left and right apart, over the light electron's speed": 9.329979834346297e-05
+   },
+   "winding 3 times the tie": {
+    "levels over the plain ones, over the root of 1 + q squared, less 1: largest": 1.3311574065255627e-13,
+    "levels that are nought: largest": 0.0,
+    "left and right apart, over the light electron's speed": 9.329979831684356e-05
+   }
+  }
+ },
+ "bent": {
+  "points": 10364,
+  "depth": 0.2,
+  "at rest, plain levels": [
+   0.25804720277073323,
+   0.2580472027707354,
+   0.26311145151993987,
+   0.26311145151994364,
+   1.7079119771978357,
+   1.7080248470151227,
+   1.7080435280484494,
+   1.7083926386906696
+  ],
+  "the same by the scheme of section 9DK": [
+   0.25825673858364073,
+   0.2582974641510882,
+   1.7071411794569664,
+   1.7071791786434871
+  ],
+  "winding 0.3 times the tie: levels over the plain ones, over the root": [
+   0.9999999999999643,
+   0.999999999999977,
+   0.9999999999999605,
+   0.9999999999999819,
+   1.000000000000002,
+   0.9999999999999998,
+   1.0000000000000004,
+   1.0000000000000002
+  ],
+  "winding 1 times the tie: levels over the plain ones, over the root": [
+   1.0000000000002254,
+   1.0000000000002192,
+   1.0000000000002156,
+   1.000000000000212,
+   1.0000000000000062,
+   1.000000000000007,
+   1.0000000000000067,
+   1.0000000000000078
+  ],
+  "winding 3 times the tie: levels over the plain ones, over the root": [
+   1.0000000000008231,
+   1.0000000000008422,
+   1.0000000000007914,
+   1.000000000000811,
+   1.0000000000000189,
+   1.000000000000019,
+   1.0000000000000178,
+   1.0000000000000204
+  ]
+ },
+ "seconds": 9.7
+}

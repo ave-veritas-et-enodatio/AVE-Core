@@ -1,0 +1,91 @@
+{
+ "0.5": {
+  "weight with 20 sheets": 4.4933500295701124e-21,
+  "with 18, 19 and 21": [
+   3.6396135239517914e-19,
+   6.23122014455534e-20,
+   7.692864375994247e-22
+  ],
+  "next level": 0.47079398334798767,
+  "as with a sharp change and this many sheets fewer": 0.1107079884626351
+ },
+ "1": {
+  "weight with 20 sheets": 3.0050313568521363e-21,
+  "with 18, 19 and 21": [
+   2.4340753990502303e-19,
+   4.2679798214650925e-20,
+   5.269110890697645e-22
+  ],
+  "next level": 0.39204017677886915,
+  "as with a sharp change and this many sheets fewer": -0.07239142427527333
+ },
+ "2": {
+  "weight with 20 sheets": 1.2678863819584519e-23,
+  "with 18, 19 and 21": [
+   1.0269865157488387e-21,
+   3.996769742402015e-21,
+   4.9342834476156275e-23
+  ],
+  "next level": 0.29617736459081745,
+  "as with a sharp change and this many sheets fewer": -1.9425920250274906
+ },
+ "3": {
+  "weight with 20 sheets": 1.1008909221716841e-21,
+  "with 18, 19 and 21": [
+   8.917447472774358e-20,
+   1.6053162265302793e-20,
+   1.9818292464499077e-22
+  ],
+  "next level": 0.24350587820403433,
+  "as with a sharp change and this many sheets fewer": -0.5294080769867894
+ },
+ "4": {
+  "weight with 20 sheets": 3.271339417461975e-22,
+  "with 18, 19 and 21": [
+   2.651450809064795e-20,
+   5.8488734544374145e-21,
+   7.216258938641805e-23
+  ],
+  "next level": 0.21060698535787398,
+  "as with a sharp change and this many sheets fewer": -1.0816981696415449
+ },
+ "6": {
+  "weight with 20 sheets": 3.8920476651896963e-22,
+  "with 18, 19 and 21": [
+   3.219098311163609e-20,
+   5.7990306680166285e-21,
+   7.030304423887276e-23
+  ],
+  "next level": 0.17090410578162993,
+  "as with a sharp change and this many sheets fewer": -1.0026275529294588
+ },
+ "8": {
+  "weight with 20 sheets": 3.414032878149991e-22,
+  "with 18, 19 and 21": [
+   3.107374568492406e-20,
+   5.1417128014090615e-21,
+   5.730616756783423e-23
+  ],
+  "next level": 0.14710583847564468,
+  "as with a sharp change and this many sheets fewer": -1.0622669534033409
+ },
+ "12": {
+  "weight with 20 sheets": 3.9664942831148857e-22,
+  "with 18, 19 and 21": [
+   6.700362652085753e-20,
+   9.331416142951792e-21,
+   5.887643531777707e-23
+  ],
+  "next level": 0.11893614400883774,
+  "as with a sharp change and this many sheets fewer": -0.9940042918172539
+ },
+ "layer not wound: largest weight of 37 to 40 sheets, by contact": {
+  "0.1": 0.010999329160032293,
+  "0.2": 0.008077901946856115,
+  "0.4": 0.0038331186214672773,
+  "1.0": 0.009138980328260894,
+  "2.0": 0.011629875778579568,
+  "5.0": 0.013259354409463561
+ },
+ "seconds": 0.4
+}

@@ -1,0 +1,13 @@
+{
+ "plain steps of 0 inside": {
+  "mirror": 0.0,
+  "time run backward": 0.0,
+  "positron for electron": 0.0
+ },
+ "plain steps of 0.1 inside": {
+  "mirror": 0.0,
+  "time run backward": 0.0,
+  "positron for electron": 0.2
+ },
+ "seconds": 0.1
+}

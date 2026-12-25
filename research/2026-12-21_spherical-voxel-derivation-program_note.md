@@ -1859,3 +1859,7 @@ Eight lines fixed, none worked by script; what is expected by head is said. Not 
 **2026-12-25, 09:36Z, where does half a unit come from: test note (the coordinator's pick at 08:38Z).**
 `research/2026-12-25_where-does-half-a-unit-come-from-a-pointer-on-each-voxel-that-stands-at-one-of-its-four-ports-and-has-whole-units-only-definitions-and-tests_prereg.md`.
 Nine lines fixed, none worked by script; what is known by hand, by a small script or by head is said.
+
+**2026-12-25, 10:04Z, voxel and gap as the left-wound and the right-wound form of one stuff: result.**
+`research/2026-12-25_voxel-and-gap-can-be-the-left-wound-and-the-right-wound-form-of-one-stuff-if-the-wall-between-them-is-wound-too-and-the-steps-through-it-turn-the-electrons-spin_result.md`.
+Eight lines: seven hold, one fails in its numbers. They can be, and are then exactly alike, if the wall between them is wound too, left on the one side and right on the other. A third state between them that is not wound leaves the electron 550 to 9,200 times too heavy at any thickness tried. The steps through the wall have to turn the electron's spin; plain ones may be 41 per cent as strong, or six tenths with one more setting, where a real wound crystal has four to five times as many. The twins sit in the middle of the wall and are as open as before. Not chosen by Grant.

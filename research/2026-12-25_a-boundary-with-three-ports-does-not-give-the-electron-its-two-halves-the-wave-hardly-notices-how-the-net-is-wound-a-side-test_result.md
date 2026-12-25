@@ -1,6 +1,6 @@
 # A boundary with three ports does not give the electron its left and its right half. The wave hardly notices how the net is wound, and what makes the electron light is what makes it blind to that. A side test
 
-**Date:** 2026-12-25, 08:41Z by the clock, amended 08:43Z (what sections 5 and 8 take for granted about the inside of a voxel, and what makes the electron light in section 8) · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, 08:41Z by the clock, amended 08:43Z (what sections 5 and 8 take for granted about the inside of a voxel, and what makes the electron light in section 8) and 10:04Z (dated remarks in sections 6 and 8 on what the next step found) · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: waves at rest and in slow motion on fixed surfaces and nets, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-25_a-side-test-does-a-boundary-with-three-ports-give-the-electron-its-left-and-its-right-half-definitions-and-tests_prereg.md`
@@ -78,10 +78,10 @@ In standard words: the surface wave is $H=v\,[-i\,\boldsymbol\sigma\cdot(\mathbf
 
 ## 6. What this says about the electron
 
-- **The hand is in the stuff, at every place of the boundary.** That is what is left when the net is out, if the two halves sit on the two sides of one boundary at all. It can sit on four ports as well as on three.
+- **The hand is in the stuff, at every place of the boundary.** That is what is left when the net is out, if the two halves sit on the two sides of one boundary at all. It can sit on four ports as well as on three. **That is not enough** (*added 2026-12-25, 10:04Z, section 9DL of the living document*). On one thin surface the electron cannot tell how the stuff is wound either: the winding only turns its spin by one fixed angle. The hand counts only in steps in depth, through a wall several sheets thick.
 - **Wound stuff does sort electrons,** in the laboratory. Electrons that pass through a layer of DNA one molecule thick come out with their spins lined up to about 60 per cent (*published*). Why it is so strong is still debated (*from memory*).
 - ***Grant* asked** on 2026-12-23: "Is the chirality just the direction the first voxel chose as energy started moving through it to the surface?" For the way a net with three ports is wound, that is nearly the answer. For the electron it is not, since its wave does not take the net's hand over. If the stuff itself comes in two forms (section 8), the question comes back in a better place: the first voxel takes one form, the gaps round it the other, and all that grow on to it follow (*by head*).
-- **Stuff of one hand all over would show in light.** It turns the direction in which light swings, and polarized gamma-ray bursts allow that only for voxels under about $10^{-50}$ m, far below the Planck length (derivation 1). Two hands in equal shares cancel, if every left-wound voxel has a right-wound gap as its mirror image (*standard:* a medium with a point of inversion does not turn light).
+- **Stuff of one hand all over would show in light.** It turns the direction in which light swings, and polarized gamma-ray bursts allow that only for voxels under about $10^{-50}$ m, far below the Planck length (derivation 1). Two hands in equal shares cancel, if every left-wound voxel has a right-wound gap as its mirror image (*standard:* a medium with a point of inversion does not turn light). **Too strong as I wrote it** (*added 2026-12-25, 10:04Z, section 9DL of the living document*): in the strand of section 8 one side alone turns light only if its stuff also makes steps in depth that leave the spin alone.
 
 ## 7. The verdict by the rule fixed beforehand
 
@@ -106,8 +106,8 @@ In standard words: the surface wave is $H=v\,[-i\,\boldsymbol\sigma\cdot(\mathbf
 **What it hangs on: how the one form goes over into the other.**
 
 - *If the hand fades to nought at the boundary,* as in the picture above, it still works. But the leak then swings. It passes close to nought about every eight sheets, so the electron's weight would be touchy there. The next level is lower, 0.13 hop with 16 sheets on each side.
-- *If everything that has a direction fades there,* waves that hardly move are left in the middle of the boundary, near a tenth of a hop. That is far too heavy to be seen, but it is not a clean gap.
-- *By head* nothing has to fade. The way from left-wound to right-wound stuff is itself a direction, and it is there in the middle too. What a real stuff would do is the first thing to ask.
+- *If everything that has a direction fades there,* waves that hardly move are left in the middle of the boundary, near a tenth of a hop. That is far too heavy to be seen, but it is not a clean gap. *Remark* (*added 2026-12-25, 10:04Z, section 9DL of the living document*): this was worked with a contact that had, in motion, a part with a direction of time, a slip of mine. Worked again with the right one the levels move by less than half a per cent, and the sentence stands.
+- *By head* nothing has to fade. The way from left-wound to right-wound stuff is itself a direction, and it is there in the middle too. What a real stuff would do is the first thing to ask. **Asked since** (*added 2026-12-25, 10:04Z, section 9DL of the living document*): the change may be sharp or spread over a dozen sheets, but a thick stretch that is not wound at all holds nothing back.
 
 **Real stuff like it.** *Published:* plain molecules without a hand form the boundary with three ports, and in it wind left in the one net and right in the other. On four ports a material with two alike, interwoven diamond nets of bundled rods is published. I found nothing on how its two nets are wound.
 

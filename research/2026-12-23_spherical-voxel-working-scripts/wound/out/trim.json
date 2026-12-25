@@ -1,0 +1,57 @@
+{
+ "plain steps of 0.05: least and largest shift that leave the electron alone, and how many of 40 do": [
+  0.09,
+  0.24,
+  6,
+  {
+   "shift tried over the zone": 0.18,
+   "wave numbers tried": 259,
+   "of them with another wave at the electron's level": 0,
+   "electron's own level": 0.17349400165926882
+  }
+ ],
+ "plain steps of 0.1: least and largest shift that leave the electron alone, and how many of 40 do": [
+  0.18,
+  0.48,
+  11,
+  {
+   "shift tried over the zone": 0.32999999999999996,
+   "wave numbers tried": 259,
+   "of them with another wave at the electron's level": 0,
+   "electron's own level": 0.3312177347863786
+  }
+ ],
+ "plain steps of 0.2: least and largest shift that leave the electron alone, and how many of 40 do": [
+  0.32999999999999996,
+  0.9299999999999999,
+  21,
+  {
+   "shift tried over the zone": 0.63,
+   "wave numbers tried": 259,
+   "of them with another wave at the electron's level": 0,
+   "electron's own level": 0.6324292955848718
+  }
+ ],
+ "plain steps of 0.3: least and largest shift that leave the electron alone, and how many of 40 do": [
+  0.57,
+  1.17,
+  21,
+  {
+   "shift tried over the zone": 0.87,
+   "wave numbers tried": 259,
+   "of them with another wave at the electron's level": 0,
+   "electron's own level": 0.8919503161237591
+  }
+ ],
+ "stop band of an endless layer at rest, by plain step": {
+  "0.0": 1.6,
+  "0.1": 1.2000000000000002,
+  "0.2": 0.8,
+  "0.3": 0.40000000000000013,
+  "0.35": 0.20000000000000018,
+  "0.4": 0.0,
+  "0.45": -0.19999999999999996,
+  "0.5": -0.3999999999999999
+ },
+ "seconds": 29.0
+}

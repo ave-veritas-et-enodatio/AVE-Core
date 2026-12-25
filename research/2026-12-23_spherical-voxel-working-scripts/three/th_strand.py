@@ -126,7 +126,10 @@ def both(k, M, w, hand=-1, joint=1., tied=None):
     The gaps' net is the image of the voxels' net about a point of the boundary. hand = -1: the gaps' stuff is wound the other way, so the whole
     is its own mirror image. hand = +1: the same stuff on both sides. A place on the boundary in the direction f from a voxel's middle lies in the
     direction -f from the gap's: a plain step reads TZ + i TY s.f between the two middles' waves. joint = None: the step across the boundary is
-    like any other step from sheet to sheet, with the hand of the outermost sheet. Its direction is then the way from voxel to gap."""
+    like any other step from sheet to sheet, with the hand of the outermost sheet. Its direction is then the way from voxel to gap.
+
+    Remark, 2026-12-25, 10:04Z: a slip. The plain step should read TZ + i TX s.f. With TY it is right at rest only; in motion it has a part with a
+    direction of time. Left as it was run. The right one, and what it changes (next to nothing), is in ../wound/wo_strand.py, `fades`."""
     n = 8 * len(M)
     H = np.zeros((2 * n, 2 * n), complex)
     H[:n, :n], H[n:, n:] = one_side(k, M, w, E4, 1, tied=tied), one_side(k, M, w, -E4, hand, tied=tied)

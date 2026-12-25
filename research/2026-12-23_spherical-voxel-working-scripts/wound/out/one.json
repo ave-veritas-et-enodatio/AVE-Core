@@ -1,0 +1,273 @@
+{
+ "contact 0.4 hop": {
+  "4": {
+   "weight": 0.012354958115812881,
+   "per cent of weight for one per cent of width": -9.739897295847452,
+   "next level": 0.3166392372822506,
+   "sheets from face to face": 7.8931756883586734
+  },
+  "6": {
+   "weight": 0.001445091051262206,
+   "per cent of weight for one per cent of width": -22.375088268930103,
+   "next level": 0.267055654918103,
+   "sheets from face to face": 11.83976353253801
+  },
+  "8": {
+   "weight": 0.00011216942733470269,
+   "per cent of weight for one per cent of width": -64.60433634579421,
+   "next level": 0.23841874019567483,
+   "sheets from face to face": 15.786351376717347
+  },
+  "10": {
+   "weight": 6.710965901894417e-06,
+   "per cent of weight for one per cent of width": 212.51033302134763,
+   "next level": 0.2188688626343378,
+   "sheets from face to face": 19.732939220896682
+  },
+  "12": {
+   "weight": 5.875919181129169e-06,
+   "per cent of weight for one per cent of width": 39.29785086148425,
+   "next level": 0.2025406252737815,
+   "sheets from face to face": 23.67952706507602
+  },
+  "14": {
+   "weight": 1.8131915727865798e-06,
+   "per cent of weight for one per cent of width": 15.945093918253786,
+   "next level": 0.1894598591650368,
+   "sheets from face to face": 27.626114909255357
+  },
+  "16": {
+   "weight": 4.361404469315618e-07,
+   "per cent of weight for one per cent of width": 2.858658668996219,
+   "next level": 0.17846863751697184,
+   "sheets from face to face": 31.572702753434694
+  },
+  "18": {
+   "weight": 9.157544916392757e-08,
+   "per cent of weight for one per cent of width": -8.412889842255408,
+   "next level": 0.16915468233316788,
+   "sheets from face to face": 35.51929059761403
+  },
+  "20": {
+   "weight": 1.732800451054456e-08,
+   "per cent of weight for one per cent of width": -20.557329915941885,
+   "next level": 0.16112943115738773,
+   "sheets from face to face": 39.465878441793365
+  },
+  "22": {
+   "weight": 2.9617685120878886e-09,
+   "per cent of weight for one per cent of width": -35.9065398799208,
+   "next level": 0.15413050728971442,
+   "sheets from face to face": 43.412466285972705
+  },
+  "24": {
+   "weight": 4.4666610979730793e-10,
+   "per cent of weight for one per cent of width": -58.97570554028225,
+   "next level": 0.14795953888050928,
+   "sheets from face to face": 47.35905413015204
+  },
+  "26": {
+   "weight": 5.487844819595404e-11,
+   "per cent of weight for one per cent of width": -105.04557156408215,
+   "next level": 0.14246740822299722,
+   "sheets from face to face": 51.30564197433138
+  },
+  "28": {
+   "weight": 3.770543369814558e-12,
+   "per cent of weight for one per cent of width": -306.5356948807374,
+   "next level": 0.13753944523019204,
+   "sheets from face to face": 55.25222981851071
+  },
+  "30": {
+   "weight": 6.092136008415639e-13,
+   "per cent of weight for one per cent of width": 338.1992366252253,
+   "next level": 0.13308607534327246,
+   "sheets from face to face": 59.198817662690054
+  }
+ },
+ "contact 0.4 hop: widths where the weight dips toward nought": [
+  15.4,
+  17.2,
+  19.0,
+  20.8,
+  22.7,
+  24.5,
+  26.3,
+  28.1
+ ],
+ "contact 0.4 hop: tops between the dips": [
+  [
+   14.2,
+   2.0352529378271227e-06
+  ],
+  [
+   16.0,
+   4.361404469315621e-07
+  ],
+  [
+   17.9,
+   9.441907022470395e-08
+  ],
+  [
+   19.7,
+   2.0554529903831995e-08
+  ],
+  [
+   21.5,
+   4.490285735947716e-09
+  ],
+  [
+   23.3,
+   9.837102337944467e-10
+  ],
+  [
+   25.1,
+   2.1600179948252443e-10
+  ],
+  [
+   26.9,
+   4.751818341242304e-11
+  ],
+  [
+   28.7,
+   1.0469437888027036e-11
+  ]
+ ],
+ "contact 1 hop": {
+  "4": {
+   "weight": 0.0008405878304135022,
+   "per cent of weight for one per cent of width": -135.6207840744585,
+   "next level": 0.2098159580322477,
+   "sheets from face to face": 7.8931756883586734
+  },
+  "6": {
+   "weight": 0.004955011279885794,
+   "per cent of weight for one per cent of width": -12.127206712473086,
+   "next level": 0.17167341367132918,
+   "sheets from face to face": 11.83976353253801
+  },
+  "8": {
+   "weight": 0.0003380787786233541,
+   "per cent of weight for one per cent of width": 20.61889894492575,
+   "next level": 0.14535673582560252,
+   "sheets from face to face": 15.786351376717347
+  },
+  "10": {
+   "weight": 7.957600911416523e-05,
+   "per cent of weight for one per cent of width": -35.23190345646307,
+   "next level": 0.12957928267778218,
+   "sheets from face to face": 19.732939220896682
+  },
+  "12": {
+   "weight": 2.4428124643943256e-05,
+   "per cent of weight for one per cent of width": 7.021166451797834,
+   "next level": 0.11815177323655733,
+   "sheets from face to face": 23.67952706507602
+  },
+  "14": {
+   "weight": 2.752486869379564e-07,
+   "per cent of weight for one per cent of width": -283.9044576352122,
+   "next level": 0.10914077704751013,
+   "sheets from face to face": 27.626114909255357
+  },
+  "16": {
+   "weight": 1.1640010382896484e-06,
+   "per cent of weight for one per cent of width": -4.609392949523637,
+   "next level": 0.1018761522503366,
+   "sheets from face to face": 31.572702753434694
+  },
+  "18": {
+   "weight": 3.4374601479548944e-08,
+   "per cent of weight for one per cent of width": 11.070550920304994,
+   "next level": 0.09583994473726809,
+   "sheets from face to face": 35.51929059761403
+  },
+  "20": {
+   "weight": 4.342927267126272e-08,
+   "per cent of weight for one per cent of width": -18.95428515878204,
+   "next level": 0.0907324700482708,
+   "sheets from face to face": 39.465878441793365
+  },
+  "22": {
+   "weight": 8.745111361013802e-10,
+   "per cent of weight for one per cent of width": -104.6114475188134,
+   "next level": 0.08633984828412974,
+   "sheets from face to face": 43.412466285972705
+  },
+  "24": {
+   "weight": 1.2902077136894782e-09,
+   "per cent of weight for one per cent of width": -39.56478795430419,
+   "next level": 0.08251203196167727,
+   "sheets from face to face": 47.35905413015204
+  },
+  "26": {
+   "weight": 4.131883178885875e-11,
+   "per cent of weight for one per cent of width": 139.35662077221036,
+   "next level": 0.07913895908818541,
+   "sheets from face to face": 51.30564197433138
+  },
+  "28": {
+   "weight": 2.8329996797707022e-11,
+   "per cent of weight for one per cent of width": -76.55148022772079,
+   "next level": 0.07613821340955025,
+   "sheets from face to face": 55.25222981851071
+  },
+  "30": {
+   "weight": 5.2087051645964375e-12,
+   "per cent of weight for one per cent of width": 34.078310631025154,
+   "next level": 0.07344671086444297,
+   "sheets from face to face": 59.198817662690054
+  }
+ },
+ "contact 1 hop: widths where the weight dips toward nought": [
+  14.1,
+  14.9,
+  17.7,
+  18.6,
+  21.3,
+  22.2,
+  24.9,
+  25.8,
+  28.6,
+  29.4
+ ],
+ "contact 1 hop: tops between the dips": [
+  [
+   14.4,
+   7.482540882076007e-07
+  ],
+  [
+   15.9,
+   1.1861795837217497e-06
+  ],
+  [
+   18.0,
+   3.4374601479548885e-08
+  ],
+  [
+   19.5,
+   5.577620864462577e-08
+  ],
+  [
+   21.7,
+   1.6509927111348686e-09
+  ],
+  [
+   23.1,
+   2.664085714486212e-09
+  ],
+  [
+   25.3,
+   7.97558261464589e-11
+  ],
+  [
+   26.8,
+   1.2863772783507765e-10
+  ],
+  [
+   28.9,
+   3.8569543854318055e-12
+  ]
+ ],
+ "seconds": 10.5
+}

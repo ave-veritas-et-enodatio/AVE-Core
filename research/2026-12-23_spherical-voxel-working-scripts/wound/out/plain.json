@@ -1,0 +1,475 @@
+{
+ "no plain steps, contact 1": {
+  "electron's own level": 0.0,
+  "likeness on the way there": 1.0,
+  "counts along two directions": [
+   144
+  ],
+  "half of all": 144,
+  "changes at": [],
+  "counts over the zone": {
+   "144": 511
+  },
+  "alone": true
+ },
+ "plain steps of 0.02 inside and across": {
+  "electron's own level": 0.03797871590145847,
+  "likeness on the way there": 0.9998503820991556,
+  "counts along two directions": [
+   144,
+   146
+  ],
+  "half of all": 144,
+  "changes at": [
+   [
+    "edge",
+    0.024999999999999998,
+    -2
+   ],
+   [
+    "diagonal",
+    0.024999999999999998,
+    -2
+   ]
+  ],
+  "alone": false,
+  "pair at the meeting, level at rest without plain steps inside": 0.019752973845335833
+ },
+ "plain steps of 0.05 inside and across": {
+  "electron's own level": 0.09494585529837102,
+  "likeness on the way there": 0.9999968282584993,
+  "counts along two directions": [
+   144,
+   146
+  ],
+  "half of all": 144,
+  "changes at": [
+   [
+    "edge",
+    0.0625,
+    -2
+   ],
+   [
+    "diagonal",
+    0.0625,
+    -2
+   ]
+  ],
+  "alone": false,
+  "pair at the meeting, level at rest without plain steps inside": 0.04938083185710757
+ },
+ "plain steps of 0.1 inside and across": {
+  "electron's own level": 0.18988498929106715,
+  "likeness on the way there": 0.9999967629182427,
+  "counts along two directions": [
+   144,
+   146
+  ],
+  "half of all": 144,
+  "changes at": [
+   [
+    "edge",
+    0.14,
+    -2
+   ],
+   [
+    "diagonal",
+    0.14,
+    -2
+   ]
+  ],
+  "alone": false,
+  "pair at the meeting, level at rest without plain steps inside": 0.09875019682810801
+ },
+ "plain steps of 0.2 inside and across": {
+  "electron's own level": 0.379700532473785,
+  "likeness on the way there": 0.9999585774408372,
+  "counts along two directions": [
+   144,
+   146
+  ],
+  "half of all": 144,
+  "changes at": [
+   [
+    "edge",
+    0.30000000000000004,
+    -2
+   ],
+   [
+    "diagonal",
+    0.30000000000000004,
+    -2
+   ]
+  ],
+  "alone": false,
+  "pair at the meeting, level at rest without plain steps inside": 0.19740434807029186
+ },
+ "plain steps of 0.3 inside and across": {
+  "electron's own level": 0.5694543487029307,
+  "likeness on the way there": 0.9998583421462897,
+  "counts along two directions": [
+   144,
+   146,
+   148,
+   150,
+   152,
+   154
+  ],
+  "half of all": 144,
+  "changes at": [
+   [
+    "edge",
+    0.3400000000000001,
+    -2
+   ],
+   [
+    "edge",
+    0.42000000000000004,
+    -2
+   ],
+   [
+    "edge",
+    0.5000000000000001,
+    -2
+   ],
+   [
+    "edge",
+    0.56,
+    -2
+   ],
+   [
+    "edge",
+    0.5800000000000001,
+    -2
+   ],
+   [
+    "diagonal",
+    0.3400000000000001,
+    -2
+   ],
+   [
+    "diagonal",
+    0.42000000000000004,
+    -2
+   ],
+   [
+    "diagonal",
+    0.5000000000000001,
+    -2
+   ],
+   [
+    "diagonal",
+    0.56,
+    -2
+   ],
+   [
+    "diagonal",
+    0.6000000000000001,
+    -2
+   ]
+  ],
+  "alone": false,
+  "pair at the meeting, level at rest without plain steps inside": 0.29584054203091065
+ },
+ "contact 1 hop, plain steps inside only": {
+  "0.05": {
+   "electron's own level": 0.0949458525496503,
+   "alone": true,
+   "changes at": []
+  },
+  "0.1": {
+   "electron's own level": 0.1898849868923687,
+   "alone": true,
+   "changes at": []
+  },
+  "0.15": {
+   "electron's own level": 0.2848096546812441,
+   "alone": true,
+   "changes at": []
+  },
+  "0.2": {
+   "electron's own level": 0.37969763249033195,
+   "alone": true,
+   "changes at": []
+  },
+  "0.25": {
+   "electron's own level": 0.47461236014751207,
+   "alone": false,
+   "changes at": [
+    [
+     "edge",
+     0.22000000000000003,
+     -2
+    ],
+    [
+     "edge",
+     0.3400000000000001,
+     -2
+    ],
+    [
+     "edge",
+     0.38,
+     -2
+    ],
+    [
+     "diagonal",
+     0.22000000000000003,
+     -2
+    ],
+    [
+     "diagonal",
+     0.3400000000000001,
+     -2
+    ],
+    [
+     "diagonal",
+     0.38,
+     -2
+    ]
+   ]
+  },
+  "0.3": {
+   "electron's own level": 0.5694558892588457,
+   "alone": false,
+   "changes at": [
+    [
+     "edge",
+     0.2,
+     -2
+    ],
+    [
+     "edge",
+     0.38,
+     -2
+    ],
+    [
+     "edge",
+     0.4800000000000001,
+     -2
+    ],
+    [
+     "edge",
+     0.56,
+     -2
+    ],
+    [
+     "edge",
+     0.5800000000000001,
+     -2
+    ],
+    [
+     "diagonal",
+     0.2,
+     -2
+    ],
+    [
+     "diagonal",
+     0.38,
+     -2
+    ],
+    [
+     "diagonal",
+     0.4800000000000001,
+     -2
+    ],
+    [
+     "diagonal",
+     0.56,
+     -2
+    ],
+    [
+     "diagonal",
+     0.5800000000000001,
+     -2
+    ]
+   ]
+  },
+  "0.35": {
+   "electron's own level": 0.6641946100962475,
+   "alone": false,
+   "changes at": [
+    [
+     "edge",
+     0.32000000000000006,
+     -2
+    ],
+    [
+     "edge",
+     0.4600000000000001,
+     -2
+    ],
+    [
+     "edge",
+     0.6000000000000001,
+     -2
+    ],
+    [
+     "edge",
+     0.6400000000000001,
+     -2
+    ],
+    [
+     "edge",
+     0.7400000000000001,
+     -4
+    ],
+    [
+     "diagonal",
+     0.3400000000000001,
+     -2
+    ],
+    [
+     "diagonal",
+     0.4600000000000001,
+     -2
+    ],
+    [
+     "diagonal",
+     0.6000000000000001,
+     -2
+    ],
+    [
+     "diagonal",
+     0.66,
+     -2
+    ],
+    [
+     "diagonal",
+     0.7400000000000001,
+     -2
+    ],
+    [
+     "diagonal",
+     0.7600000000000001,
+     -2
+    ]
+   ]
+  },
+  "0.4": {
+   "electron's own level": 0.7589833067498931,
+   "alone": false,
+   "changes at": [
+    [
+     "edge",
+     0.24000000000000002,
+     -2
+    ],
+    [
+     "edge",
+     0.4,
+     -2
+    ],
+    [
+     "edge",
+     0.54,
+     -2
+    ],
+    [
+     "edge",
+     0.6400000000000001,
+     -2
+    ],
+    [
+     "edge",
+     0.7600000000000001,
+     -2
+    ],
+    [
+     "edge",
+     0.8000000000000002,
+     -2
+    ],
+    [
+     "edge",
+     0.8800000000000001,
+     -2
+    ],
+    [
+     "edge",
+     0.9000000000000001,
+     -2
+    ],
+    [
+     "diagonal",
+     0.24000000000000002,
+     -2
+    ],
+    [
+     "diagonal",
+     0.4,
+     -2
+    ],
+    [
+     "diagonal",
+     0.56,
+     -2
+    ],
+    [
+     "diagonal",
+     0.6400000000000001,
+     -2
+    ],
+    [
+     "diagonal",
+     0.7800000000000001,
+     -2
+    ],
+    [
+     "diagonal",
+     0.8400000000000001,
+     -2
+    ],
+    [
+     "diagonal",
+     0.9200000000000002,
+     -2
+    ],
+    [
+     "diagonal",
+     0.9400000000000002,
+     -2
+    ]
+   ]
+  }
+ },
+ "contact 1 hop: the most plain step it bears": 0.20546875000000003,
+ "just below that, over the whole zone": {
+  "electron's own level": 0.3885515647967682,
+  "likeness on the way there": 0.9880262323130474,
+  "counts along two directions": [
+   144
+  ],
+  "half of all": 144,
+  "changes at": [],
+  "counts over the zone": {
+   "144": 511
+  },
+  "alone": true
+ },
+ "just above that": {
+  "electron's own level": 0.3916204424549282,
+  "likeness on the way there": 0.9704505602741462,
+  "counts along two directions": [
+   144,
+   146
+  ],
+  "half of all": 144,
+  "changes at": [
+   [
+    "edge",
+    0.0425,
+    -2
+   ],
+   [
+    "diagonal",
+    0.0425,
+    -2
+   ]
+  ],
+  "counts over the zone": {
+   "144": 511
+  },
+  "alone": false
+ },
+ "seconds": 41.6
+}
