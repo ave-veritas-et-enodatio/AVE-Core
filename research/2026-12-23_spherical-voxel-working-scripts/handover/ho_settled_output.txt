@@ -1,0 +1,5 @@
+share of the lowest state on the less likely side, 30 swaps, sorted:
+  4.9e-01 4.5e-01 4.1e-01 3.7e-01 3.5e-01 3.5e-01 3.4e-01 2.3e-01 9.8e-02 9.6e-02 7.8e-02 7.2e-02 6.9e-02 3.8e-02 3.0e-02 2.7e-02 2.2e-02 1.6e-02 1.2e-02 1.0e-02 7.3e-03 7.2e-03 6.2e-03 3.1e-03 2.1e-03 2.7e-04 1.0e-04 4.0e-05 1.5e-05 1.0e-05
+both sides hold more than a tenth in 8 of 30, more than a thousandth in 25
+the two sides differ in level by 8.5 beats in the middle (from 0.0 to 154.1)
+the pair of bubbles quivers by 0.079 of the spacing in the middle

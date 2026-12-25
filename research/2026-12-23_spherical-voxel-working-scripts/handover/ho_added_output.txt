@@ -1,0 +1,26 @@
+regular corner: alpha 0.0648, beta 61.69, E* 6.272, s* 0.1017
+Q2011  side, level, gap, mean cosine of the six rings, chance of any line
+       0.01        3.7       1296  0.0004764  6.801e-07
+       0.02      7.388      321.8   0.003849  4.411e-05
+       0.03      11.03      140.5    0.01335  0.0005208
+       0.05      17.89       46.4    0.07108    0.01335
+       0.06      20.81      30.33     0.1385    0.04597
+       0.07      23.03      21.63     0.2499     0.1317
+       0.08      24.23      17.95     0.3964     0.2938
+       0.09      24.41      15.92     0.5289      0.483
+        0.1         24      14.72     0.6193     0.6307
+       0.12      22.67      13.81     0.7213     0.7917
+       0.15      20.77      13.02     0.8021     0.8887
+        0.2      18.35      11.79     0.8717     0.9467
+        0.3      15.22      9.957     0.9302     0.9799
+        0.4      13.26      8.738     0.9547     0.9898
+        0.5       11.9      7.869     0.9676     0.9939
+  hump 24.41 beats; mean cosine one half at a side of 0.0878
+corners of random foams that lie inside their own four: 40; hump at 5, 50, 95 of 100: [18.5 23.2 29.5]; between 12 and 45: 1.00; least gap 10.27; 4 s
+
+Q2012  distance of the two middles, light's rest noise less that before the split (beats)
+  foam 1: 0.0003: 871.6  0.001: 477.5  0.003: 276.0  0.01: 151.6  0.03: 88.3  0.1: 49.8  0.3: 31.4   power -0.500, 15.08 beats times d^-1/2 plus 0.7
+  foam 2: 0.0003: 970.1  0.001: 531.8  0.003: 308.2  0.01: 173.0  0.03: 142.2  0.1: 40.3  0.3: 24.1   power -0.499, 16.72 beats times d^-1/2 plus 4.2
+  foam 3: 0.0003: 880.8  0.001: 482.4  0.003: 278.4  0.01: 151.9  0.03: 86.5  0.1: 58.5  0.3: 30.4   power -0.500, 15.27 beats times d^-1/2 plus -0.5
+  one ring of the split with whole lines, over a plain spring: 0.001: 0.9995  0.01: 0.9985  0.1: 0.9951  
+6 s

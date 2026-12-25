@@ -1,0 +1,7 @@
+change  52: hump   4.70 by the formula,   6.09 on the five (+0.297); at s*: +0.160; gap 2.304 shut, least 2.304; loosest old ring's cosine 0.293, largest move of one up to 0.1: 0.0262
+change 142: hump   8.27 by the formula,   8.39 on the five (+0.015); at s*: +0.015; gap 1.917 shut, least 1.917; loosest old ring's cosine 0.839, largest move of one up to 0.1: 0.0017
+change 232: hump   5.68 by the formula,   5.80 on the five (+0.020); at s*: +0.020; gap 2.077 shut, least 2.077; loosest old ring's cosine 0.884, largest move of one up to 0.1: 0.0005
+change 322: hump   4.89 by the formula,   5.05 on the five (+0.033); at s*: +0.033; gap 2.514 shut, least 2.514; loosest old ring's cosine 0.799, largest move of one up to 0.1: 0.0014
+change 412: hump   8.20 by the formula,   8.33 on the five (+0.016); at s*: +0.016; gap 1.908 shut, least 1.908; loosest old ring's cosine 0.782, largest move of one up to 0.1: 0.0016
+change 502: hump   4.60 by the formula,   4.98 on the five (+0.083); at s*: +0.073; gap 1.171 shut, least 1.171; loosest old ring's cosine 0.065, largest move of one up to 0.1: 0.0126
+change 592: hump   8.77 by the formula,   8.86 on the five (+0.010); at s*: +0.010; gap 2.540 shut, least 2.540; loosest old ring's cosine 0.888, largest move of one up to 0.1: 0.0006

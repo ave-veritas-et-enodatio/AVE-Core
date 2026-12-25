@@ -1,0 +1,24 @@
+2 electrons: 640 states; all ten rings right at once: rule 10.000000, real 10.000000; the rule's rings square to one: True
+   largest difference of any level, rule against real electrons, 12 settings: 7.96e-13 hop
+4 electrons: 320 states; all ten rings right at once: rule 10.000000, real 10.000000; the rule's rings square to one: True
+   largest difference of any level, rule against real electrons, 12 settings: 9.66e-13 hop
+
+Q2010  side, chance of the wrong sign (0, 2, 4 electrons), gap above the lowest level (beats)
+  an odd line costs what a line of light costs
+        0.01      0.499      0.499      0.499   |   35.939    1.096    0.411
+        0.03      0.481      0.481      0.481   |   35.940    1.096    0.411
+        0.05      0.414      0.414      0.414   |   35.940    1.095    0.410
+         0.1     0.0934     0.0935     0.0935   |   18.196    1.089    0.403
+         0.2    0.00199      0.002      0.002   |   29.712    1.064    0.374
+         0.3   0.000177   0.000178   0.000178   |   35.942    1.024    0.327
+         0.5   9.63e-06   9.62e-06   9.67e-06   |   35.942    0.903    0.175
+           1   8.98e-07   8.78e-07    8.9e-07   |   35.942    0.441    0.594
+  an odd line costs nothing
+        0.01        0.5        0.5        0.5   |    1.480    1.095    0.411
+        0.03        0.5        0.5        0.5   |    4.439    1.095    0.410
+        0.05        0.5        0.5        0.5   |    7.399    1.094    0.408
+         0.1        0.5        0.5        0.5   |   14.797    1.088    0.402
+         0.2        0.5        0.5        0.5   |   29.594    1.064    0.374
+         0.3        0.5        0.5        0.5   |   35.942    1.024    0.327
+         0.5        0.5        0.5        0.5   |   35.942    0.903    0.175
+           1        0.5        0.5        0.5   |   35.942    0.441    0.594

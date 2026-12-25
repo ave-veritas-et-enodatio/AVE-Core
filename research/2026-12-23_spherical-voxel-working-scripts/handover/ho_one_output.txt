@@ -1,0 +1,69 @@
+alpha 0.1059  beta 65.43  E* 7.682  s* 0.1174
+
+Q2001  side, mean cosine, rms angle (deg), most over least likely phase, rms lines, level
+       0.01  0.0006179      103.9      1.002  0.0004369     0.6541       1059
+       0.02   0.004943      103.6       1.02   0.003495      1.305      264.7
+       0.03    0.01668      102.9      1.069     0.0118      1.947      117.7
+       0.05    0.07684      98.99      1.361     0.0544      3.145      42.46
+       0.07     0.2041       90.4      2.315     0.1457      4.104      22.01
+       0.08      0.292       84.1      3.454     0.2106       4.44       17.2
+       0.09     0.3876      76.84       5.65     0.2842      4.662      14.08
+        0.1     0.4805      69.28      10.06     0.3606      4.776      12.02
+       0.11      0.562      62.18      19.24     0.4338      4.799      10.66
+       0.15       0.75      43.77      405.4     0.6559      4.478      8.447
+        0.2     0.8406      33.82   3.45e+04     0.8478      3.989      7.599
+        0.3     0.9134       24.4  1.322e+09      1.174      3.323      6.488
+        0.5     0.9598      16.42  4.827e+20      1.745      2.605      5.156
+        0.6     0.9694      14.29  2.885e+27      2.005      2.384      4.731
+        0.8     0.9801      11.48  5.338e+31      2.495      2.071       4.12
+          1     0.9858      9.698  5.785e+28      2.954      1.855      3.696
+mean cosine one half at a side of 0.1022, 0.9 at 0.2726; for all shapes at 0.8708 s*
+on the real changes of Q2000 at [0.082 0.113 0.137]
+
+Q2004  side, chance of a line on the wall, power from one side to the next
+   0.005  2.983e-09  nan
+   0.010  1.909e-07  6.000
+   0.020  1.222e-05  6.000
+   0.030  1.391e-04  5.999
+   0.050  2.959e-03  5.985
+   0.100  1.279e-01  5.434
+   0.200  5.226e-01  2.030
+   0.500  7.707e-01  0.424
+   1.000  8.648e-01  0.166
+
+Q2005  beat times for the whole opening, energy left behind (beats), pace at the hump (c)
+     2  6.237e-01  0.5514
+     3  2.658e-01  0.3676
+     5  4.395e-02  0.2205
+     7  6.081e-03  0.1575
+    10  2.512e-04  0.1103
+    15  1.667e-06  0.0735
+    20  6.061e-09  0.0551
+    25  3.783e-10  0.0441
+    40  4.152e-12  0.0276
+    80  2.240e-10  0.0138
+  at once: 63.58 (a phase open to all values on a full wall), level 1.855
+
+Q2007  a wall cut at full size: no line in 0.135 of cases, 2.33 lines on the average, rms 2.95
+       with a wall of area 0.2: none in 0.181, 1.73 lines
+       with a wall of area 0.4: none in 0.139, 2.26 lines
+       with a wall of area 0.8: none in 0.107, 2.95 lines
+
+Q2008  side, level on the corners' reading, as a plain spring, its mean cosine | on bubbles
+      0.001      62.04      62.04          1    0.06543
+      0.003      35.82      35.82          1     0.1963
+       0.01      19.62      19.62          1     0.6541
+       0.03      11.33      11.33     0.9998      1.947
+        0.1      6.202      6.204     0.9988      4.776
+        0.3      3.576      3.582     0.9936      3.323
+          1      1.943      1.962      0.961      1.855
+  power of the side below 0.01: -0.5000
+
+Q2013  exponent for one contact, from the hump down to the level of a wall of side ...
+  0.3  level 3.32 beats  S = 0.493  e^-S = 0.611
+  0.4  level 2.90 beats  S = 0.650  e^-S = 0.522
+  0.5  level 2.61 beats  S = 0.769  e^-S = 0.463
+  0.6  level 2.38 beats  S = 0.867  e^-S = 0.420
+  0.8  level 2.07 beats  S = 1.019  e^-S = 0.361
+  1.0  level 1.85 beats  S = 1.137  e^-S = 0.321
+  light's own inertia at the hump: 0.909 hbar^2/(E* s*^2) = 8.58 hbar/(c d)

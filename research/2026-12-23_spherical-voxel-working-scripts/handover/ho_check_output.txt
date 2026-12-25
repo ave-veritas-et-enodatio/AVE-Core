@@ -1,0 +1,10 @@
+side: rise over the smallest wall and light's own inertia, five bubbles whole | springs and one contact put right
+       0.03          0    0.01445          0    0.03783    0.01507
+       0.06      2.073     0.8649       2.12     0.9201     0.9042
+       0.09       3.39      5.579      3.447      5.732      5.722
+       0.12       3.68      5.799      3.714      5.681      5.675
+       0.17       3.25      1.555      3.258      1.503      1.504
+       0.25      2.627     0.6007       2.62     0.5898     0.5991
+        0.4      2.072     0.2489      2.049     0.2453     0.2646
+        0.7      1.843    0.08203      1.806    0.08121     0.1082
+the spin lane's switch, u 0.04, K 9.4, both by the area: least gap 2.124 (sqrt(12 u K) = 2.124); with the rings by the seam's length, as light has it: 6.91

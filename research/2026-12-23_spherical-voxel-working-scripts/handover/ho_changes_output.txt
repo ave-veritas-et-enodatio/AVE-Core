@@ -1,0 +1,10 @@
+one contact in its own units: hump 0.6249 E*, at a side of 0.9204 s*
+foam 1: 314 changes, 0 not single, 22 s
+foam 2: 323 changes, 0 not single, 44 s
+637 single changes, 0 that were not; opened 327, shut 310
+the area goes with the way to the power [1.9995 2.0003] and the rim to the power [0.9995 1.0003]
+hump in beats, at 5, 25, 50, 75, 95 of 100: [ 4.74  5.38  6.08  7.39 10.84] | between 4 and 11: 0.951
+at a side of: [0.087 0.119 0.145]
+gap: [1.335 1.582 1.835] ring areas: [0.359 0.623 0.952]
+equal sides, gap 1, rings of 0.5: hump 4.801 at 0.1081
+44 s

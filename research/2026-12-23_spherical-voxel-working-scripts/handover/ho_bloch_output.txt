@@ -1,0 +1,7 @@
+wave number (1/d), over one bubble's share: a swap, its lines, its rings, a plain dent; speed
+        0.05    0.004124    0.002064    0.002063      0.1395           1
+         0.1    0.008274    0.004152    0.004146      0.1395      0.9998
+         0.2     0.01676    0.008497    0.008457      0.1395      0.9993
+         0.4     0.03525     0.01849     0.01822      0.1395      0.9971
+         0.8     0.08658     0.04864     0.04813      0.1391       0.988
+power of the wave number below 0.2: a swap 1.012, its lines 1.021, its rings 1.018, a plain dent 0.000   (16 places, 14 s)

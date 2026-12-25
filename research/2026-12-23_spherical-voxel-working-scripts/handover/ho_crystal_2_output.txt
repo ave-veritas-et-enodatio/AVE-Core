@@ -1,0 +1,7 @@
+springs done, 8 s
+inertia done, 10 s; one bubble alone: spring 41.82 hbar c / d^3, light's own inertia 0.891 hbar / (c d)
+all moved together: spring 5.0e-09, inertia 2.3e-07 (both should be nought)
+slowest and fastest sway of the bubbles: 5.446, 8.93 beats; light's own: 2.34 to 5.50
+16 bubbles: a bubble strays by 0.529 of the spacing, 0.485 of the way to its nearest neighbor (solid helium melts at about 0.29)
+   one bubble by itself in the cage of the others: 0.454; 10 s
+second ways: spring 41.82, inertia 0.891; light's rest noise 11.78 beats a bubble

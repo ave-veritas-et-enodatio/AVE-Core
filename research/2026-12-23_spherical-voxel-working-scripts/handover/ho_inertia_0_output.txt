@@ -1,0 +1,10 @@
+foam 1 swap 0: hump   8.64 over the shut foam, at a side of 0.093; over the higher of the two sides  16.52; light's inertia there  156.0; S = 4.55; 8 s
+foam 1 swap 3: hump   5.97 over the shut foam, at a side of 0.125; over the higher of the two sides  37.02; light's inertia there   30.3; S = 6.30; 13 s
+foam 1 swap 6: hump   3.25 over the shut foam, at a side of 0.093; over the higher of the two sides   4.20; light's inertia there   18.7; S = 2.51; 18 s
+foam 1 swap 9: hump   7.23 over the shut foam, at a side of 0.102; over the higher of the two sides  17.63; light's inertia there   36.3; S = 6.40; 24 s
+foam 2 swap 2: hump  10.85 over the shut foam, at a side of 0.124; over the higher of the two sides  12.17; light's inertia there   24.5; S = 3.56; 31 s
+foam 2 swap 5: hump   7.49 over the shut foam, at a side of 0.107; over the higher of the two sides   7.49; light's inertia there   67.7; S = 4.03; 36 s
+foam 2 swap 8: hump   0.84 over the shut foam, at a side of 0.087; over the higher of the two sides  22.23; light's inertia there   29.8; S = 11.05; 42 s
+foam 3 swap 1: hump   1.26 over the shut foam, at a side of 0.225; over the higher of the two sides  -0.71; light's inertia there    7.0; S = 0.00; 49 s
+foam 3 swap 4: hump   6.05 over the shut foam, at a side of 0.242; over the higher of the two sides   2.57; light's inertia there    6.9; S = 3.14; 55 s
+foam 3 swap 7: hump   9.13 over the shut foam, at a side of 0.120; over the higher of the two sides  10.82; light's inertia there   30.4; S = 3.94; 60 s

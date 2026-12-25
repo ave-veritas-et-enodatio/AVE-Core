@@ -1,0 +1,23 @@
+way 2, strength 0.5000, shape regular: E* 5.329, s* 0.3753
+  q 0 s -0.3000  rise      nan  one contact  0.0000  gap 2.4589  old [0.7319 0.7319 0.7319 0.7319 0.7319 0.7319]  line 8.88e-16  edge 0e+00  0 s
+  q 0 s -0.1000  rise      nan  one contact  0.0000  gap 2.4241  old [0.7259 0.7259 0.7259 0.7259 0.7259 0.7259]  line 1.55e-15  edge 0e+00  0 s
+  q 0 s -0.0010  rise   0.0000  one contact  0.0000  gap 2.2021  old [0.7219 0.7219 0.7219 0.7219 0.7219 0.7219]  line 1.11e-15  edge 0e+00  0 s
+  q 0 s  0.0188  rise   0.2651  one contact  0.2665  gap 2.1999  old [0.7219 0.7218 0.7219 0.7219 0.7218 0.7219]  line 5.86e-09  edge 3e-09  0 s
+  q 0 s  0.1126  rise   1.5814  one contact  1.5772  gap 2.2002  old [0.722 0.722 0.722 0.722 0.722 0.722]  line 2.69e-04  edge 1e-21  2 s
+  q 0 s  0.2252  rise   2.9479  one contact  2.8590  gap 2.2051  old [0.7244 0.7244 0.7245 0.7244 0.7244 0.7245]  line 1.58e-02  edge 3e-19  3 s
+  q 0 s  0.3002  rise   3.5328  one contact  3.2739  gap 2.2139  old [0.7288 0.7288 0.7288 0.7288 0.7288 0.7288]  line 7.26e-02  edge 1e-15  3 s
+  q 0 s  0.3453  rise   3.7268  one contact  3.3305  gap 2.2205  old [0.7321 0.7321 0.7322 0.7321 0.7321 0.7322]  line 1.33e-01  edge 4e-18  4 s
+  q 0 s  0.4128  rise   3.8577  one contact  3.2528  gap 2.2297  old [0.7369 0.7368 0.7369 0.7369 0.7368 0.7369]  line 2.39e-01  edge 9e-16  5 s
+  q 0 s  0.5254  rise   3.9079  one contact  3.0016  gap 2.2410  old [0.7428 0.7428 0.7429 0.7428 0.7428 0.7429]  line 3.84e-01  edge 3e-16  5 s
+  q 0 s  0.7506  rise   4.0015  one contact  2.5785  gap 2.2556  old [0.7509 0.7509 0.751  0.7509 0.7509 0.751 ]  line 5.38e-01  edge 9e-15  6 s
+  q 1 s -0.3000  rise   0.7551  one contact  0.0000  gap 2.4589  old [0.7319 0.7319 0.7319 0.7319 0.7319 0.7319]  line -2.22e-16  edge 0e+00  6 s
+  q 1 s -0.1000  rise   0.5150  one contact  0.0000  gap 2.4241  old [0.7259 0.7259 0.7259 0.7259 0.7259 0.7259]  line 2.33e-15  edge 0e+00  6 s
+  q 1 s -0.0010  rise   0.3830  one contact  0.0000  gap 2.2021  old [0.7219 0.7219 0.7219 0.7219 0.7219 0.7219]  line 1.22e-15  edge 0e+00  6 s
+  q 1 s  0.0188  rise   0.6481  one contact  0.2665  gap 2.1999  old [0.7219 0.7218 0.7219 0.7219 0.7218 0.7219]  line 5.86e-09  edge 3e-09  7 s
+  q 1 s  0.1126  rise   1.9644  one contact  1.5772  gap 2.2002  old [0.722 0.722 0.722 0.722 0.722 0.722]  line 2.69e-04  edge 1e-21  10 s
+  q 1 s  0.2252  rise   3.3304  one contact  2.8590  gap 2.2051  old [0.7244 0.7244 0.7245 0.7244 0.7244 0.7245]  line 1.60e-02  edge 2e-19  11 s
+  q 1 s  0.3002  rise   3.9112  one contact  3.2739  gap 2.2140  old [0.7288 0.7288 0.7289 0.7288 0.7288 0.7289]  line 7.39e-02  edge 7e-16  12 s
+  q 1 s  0.3453  rise   4.0994  one contact  3.3305  gap 2.2206  old [0.7322 0.7322 0.7322 0.7322 0.7322 0.7322]  line 1.37e-01  edge 2e-18  13 s
+  q 1 s  0.4128  rise   4.2177  one contact  3.2528  gap 2.2298  old [0.7369 0.7369 0.737  0.7369 0.7369 0.737 ]  line 2.46e-01  edge 4e-16  13 s
+  q 1 s  0.5254  rise   4.2456  one contact  3.0016  gap 2.2411  old [0.7429 0.7429 0.7429 0.7429 0.7429 0.7429]  line 3.96e-01  edge 1e-16  14 s
+  q 1 s  0.7506  rise   4.2990  one contact  2.5785  gap 2.2556  old [0.7509 0.7509 0.751  0.7509 0.7509 0.751 ]  line 5.54e-01  edge 2e-15  15 s

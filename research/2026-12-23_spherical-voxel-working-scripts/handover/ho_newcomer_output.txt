@@ -1,0 +1,17 @@
+side, level, light's own inertia (hbar / c d)
+  0.020    7.388    0.006
+  0.035   12.817    0.212
+  0.050   17.886    2.581
+  0.060   20.806   10.546
+  0.070   23.027   31.673
+  0.080   24.226   50.239
+  0.090   24.412   37.422
+  0.100   23.997   19.648
+  0.120   22.669    7.164
+  0.150   20.774    3.720
+  0.200   18.347    2.075
+  0.270   15.990    1.214
+  0.350   14.142    0.786
+  0.500   11.902    0.444
+exponent from the hump to a side of 0.3, level 15.3 beats on both sides: 2.01
+exponent from the hump to a side of 0.5, level 11.9 beats on both sides: 2.91
