@@ -1,0 +1,168 @@
+{
+ "edge by averages, J/U, for 4, 6, 3 ports": [
+  0.125,
+  0.08333333333333333,
+  0.16666666666666666
+ ],
+ "block of eight, by J over the edge by averages": {
+  "0.02": {
+   "uncertainty of one voxel, bits": 0.0002341774094957726,
+   "odds of a count other than nought": 1.2502726101870643e-05,
+   "cost of one more count, U": 0.49499054042442536,
+   "spread of the count": 1.250276884403747e-05
+  },
+  "0.05": {
+   "uncertainty of one voxel, bits": 0.001258327857337291,
+   "odds of a count other than nought": 7.8231544657692e-05,
+   "cost of one more count, U": 0.4874401171379635,
+   "spread of the count": 7.82332172992441e-05
+  },
+  "0.1": {
+   "uncertainty of one voxel, bits": 0.004423712564007199,
+   "odds of a count other than nought": 0.00031420792344916126,
+   "cost of one more count, U": 0.4747557552987131,
+   "spread of the count": 0.0003142348646741878
+  },
+  "0.2": {
+   "uncertainty of one voxel, bits": 0.015401759511773793,
+   "odds of a count other than nought": 0.0012775313407497046,
+   "cost of one more count, U": 0.44899106751621737,
+   "spread of the count": 0.0012779740174172379
+  },
+  "0.35": {
+   "uncertainty of one voxel, bits": 0.04246018912046549,
+   "odds of a count other than nought": 0.004091538738324796,
+   "cost of one more count, U": 0.40931453947550955,
+   "spread of the count": 0.004096003056479226
+  },
+  "0.5": {
+   "uncertainty of one voxel, bits": 0.08271663839738104,
+   "odds of a count other than nought": 0.00894179917318727,
+   "cost of one more count, U": 0.3684623450515826,
+   "spread of the count": 0.00896255909139785
+  },
+  "0.7": {
+   "uncertainty of one voxel, bits": 0.16084936972353325,
+   "odds of a count other than nought": 0.019858280603390233,
+   "cost of one more count, U": 0.3127479607919283,
+   "spread of the count": 0.019955588151892217
+  },
+  "1": {
+   "uncertainty of one voxel, bits": 0.3446148484030368,
+   "odds of a count other than nought": 0.051217682150223154,
+   "cost of one more count, U": 0.23075183575277278,
+   "spread of the count": 0.05180355512283228
+  },
+  "1.4": {
+   "uncertainty of one voxel, bits": 0.696023511585645,
+   "odds of a count other than nought": 0.12977274199578426,
+   "cost of one more count, U": 0.14335947065012541,
+   "spread of the count": 0.13319912890314933
+  },
+  "2": {
+   "uncertainty of one voxel, bits": 1.1224478593457312,
+   "odds of a count other than nought": 0.2596421029325522,
+   "cost of one more count, U": 0.0850558026663989,
+   "spread of the count": 0.2751581387770063
+  },
+  "3": {
+   "uncertainty of one voxel, bits": 1.4298772977787753,
+   "odds of a count other than nought": 0.37763408619205574,
+   "cost of one more count, U": 0.06651932527333382,
+   "spread of the count": 0.4258046367204807
+  },
+  "4": {
+   "uncertainty of one voxel, bits": 1.584449777249777,
+   "odds of a count other than nought": 0.4395743456085006,
+   "cost of one more count, U": 0.06358967357639012,
+   "spread of the count": 0.5272494045855702
+  },
+  "6": {
+   "uncertainty of one voxel, bits": 1.7712265108449723,
+   "odds of a count other than nought": 0.5094830575984224,
+   "cost of one more count, U": 0.06263283752742055,
+   "spread of the count": 0.6825940010366716
+  },
+  "8": {
+   "uncertainty of one voxel, bits": 1.894296983639758,
+   "odds of a count other than nought": 0.5509204725945405,
+   "cost of one more count, U": 0.06252267585227322,
+   "spread of the count": 0.8093965194521131
+  },
+  "12": {
+   "uncertainty of one voxel, bits": 2.061218509819833,
+   "odds of a count other than nought": 0.6012575010161699,
+   "cost of one more count, U": 0.06250467716286146,
+   "spread of the count": 1.0199760274057217
+  },
+  "16": {
+   "uncertainty of one voxel, bits": 2.1764742292800827,
+   "odds of a count other than nought": 0.6324948918318241,
+   "cost of one more count, U": 0.06251871086491079,
+   "spread of the count": 1.1966098380671137
+  }
+ },
+ "check: up to 4 in place of 5 counts at 8 times the edge, bits": [
+  1.8941397375798692,
+  1.894296983639758
+ ],
+ "check: all 1,107 states one by one, up to 1 count, energy and bits": [
+  [
+   -0.03259135650446324,
+   0.08177446801729316
+  ],
+  [
+   -0.032591356504464146,
+   0.08177446801729389
+  ]
+ ],
+ "no hop at all, bits": 0.0,
+ "at half the edge, to the second order, by hand: odds and bits": [
+  0.0078125,
+  0.07372691234324169
+ ],
+ "mean square rate of plain waves, (c/a)^2": {
+  "six ports": 6.0,
+  "four ports": 6.0,
+  "three ports": 6.0
+ },
+ "bound for voxels with a state of their own: rate over c k at one metre": {
+  "5e-28 m": 1.2825498301618644e-27,
+  "3.5e-29 m": 8.97784881113305e-29,
+  "Planck length": 4.145855151496528e-35
+ },
+ "check on the joint state, six ports, longest wave of 24: rate, and bound from the joint state's own noise": [
+  0.26105238444010315,
+  0.26105238444010315
+ ],
+ "check, a turn in a plane: -1 and 7/4": [
+  -0.9999999988914757,
+  1.7499854392051493
+ ],
+ "check: order squared over distance from the edge, 8/7 close to it": 1.1412344220601873,
+ "self-push at the edge: a turn in a plane, in four directions": [
+  19.79898987322333,
+  14.14213562373095
+ ],
+ "how close to the edge for 246.2 GeV, by averages": {
+  "5e-28 m": {
+   "a turn in four directions": 9.174368916069886e-19,
+   "a turn in a plane": 1.2844116482497843e-18,
+   "from the ripple's weight, for any stuff": 8.3773895655184e-21
+  },
+  "3.5e-29 m": {
+   "a turn in four directions": 4.495440768874243e-21,
+   "a turn in a plane": 6.2936170764239404e-21,
+   "from the ripple's weight, for any stuff": 4.1049208871040155e-23
+  },
+  "Planck length": {
+   "a turn in four directions": 9.586408998613364e-34,
+   "a turn in a plane": 1.342097259805871e-33,
+   "from the ripple's weight, for any stuff": 8.753635639733795e-36
+  }
+ },
+ "reach of the weak push, m, and of light at the least (rest weight under 1e-18 eV)": [
+  2.455256247418165e-18,
+  197326980399.99997
+ ]
+}

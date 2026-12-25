@@ -1,0 +1,155 @@
+{
+ "bowl": {
+  "known kinds, sum of n m^4, GeV^4": {
+   "W": 250328231.84642413,
+   "Z": 207430214.74168146,
+   "ripple": 245157835.47378558,
+   "top quark": -10642470192.095325
+  },
+  "top quark over the rest": 15.140451948100214,
+  "sum": -9939553910.033434,
+  "flat bottom at nought": {
+   "second slope = k B v^2, k": 8,
+   "unknown plain waves, (sum of n m^4)^(1/4), GeV": 539.7722506096896,
+   "one more coat of four numbers would weigh, GeV": 381.6766187024361,
+   "first slope": -1.6000382037824796e-08,
+   "second slope": 8.000000005333787,
+   "depth against nought": -0.5,
+   "bend by itself over the textbook's": 1.6666666632233467
+  },
+  "boiling point": {
+   "second slope = k B v^2, k": 4,
+   "unknown plain waves, (sum of n m^4)^(1/4), GeV": 632.2922645647203,
+   "one more coat of four numbers would weigh, GeV": 447.0981479655123,
+   "first slope": -1.6000377874488454e-08,
+   "second slope": 4.000000005333348,
+   "depth against nought": 0.0,
+   "bend by itself over the textbook's": 2.3333333255477324
+  }
+ },
+ "bowl, inputs moved": {
+  "top 172.28": {
+   "flat bottom at nought": 539.658779437319,
+   "boiling point": 632.2216816854994
+  },
+  "top 172.86": {
+   "flat bottom at nought": 539.8862232238868,
+   "boiling point": 632.3631803721222
+  },
+  "ripple 125.02": {
+   "flat bottom at nought": 539.564118142769,
+   "boiling point": 632.03243369972
+  },
+  "ripple 125.24": {
+   "flat bottom at nought": 539.9803229133256,
+   "boiling point": 632.5520020978365
+  }
+ },
+ "ripple if only W and Z made the bowl, flat bottom, GeV": 9.77913913411516,
+ "slide of a push with level f": {
+  "1067 GeV": {
+   "top quark's pull there as a weight, GeV": 145.12229997132255,
+   "partners if alike, GeV": 1668.7103385379512,
+   "over f": 1.5639272151246029,
+   "other partner 1.5 times as heavy: lighter one, GeV": 1381.1885282284986,
+   "other partner 3 times as heavy: lighter one, GeV": 1061.3716210775272,
+   "answer of the W and Z": 0.9730109845472172,
+   "trim, 1 in": 18.779475342970095,
+   "least f for partners alike at 1,630 GeV": 1042.247992257193
+  },
+  "1382 GeV": {
+   "top quark's pull there as a weight, GeV": 143.4684552956923,
+   "partners if alike, GeV": 2186.262525227434,
+   "over f": 1.5819555175307047,
+   "other partner 1.5 times as heavy: lighter one, GeV": 1809.5655368119035,
+   "other partner 3 times as heavy: lighter one, GeV": 1390.5570948489194,
+   "answer of the W and Z": 0.9840012015577053,
+   "trim, 1 in": 31.50436294504981,
+   "least f for partners alike at 1,630 GeV": 1030.3703118936548
+  },
+  "2000 GeV": {
+   "top quark's pull there as a weight, GeV": 141.2038655742274,
+   "partners if alike, GeV": 3214.6529915970323,
+   "over f": 1.607326495798516,
+   "other partner 1.5 times as heavy: lighter one, GeV": 2660.7624652936543,
+   "other partner 3 times as heavy: lighter one, GeV": 2044.657708468718,
+   "answer of the W and Z": 0.9923930532906645,
+   "trim, 1 in": 65.98034884121003,
+   "least f for partners alike at 1,630 GeV": 1014.1063463215165
+  },
+  "5000 GeV": {
+   "top quark's pull there as a weight, GeV": 136.0328421541717,
+   "partners if alike, GeV": 8342.129402449875,
+   "over f": 1.668425880489975,
+   "other partner 1.5 times as heavy: lighter one, GeV": 6904.765414084108,
+   "other partner 3 times as heavy: lighter one, GeV": 5305.95346755884,
+   "answer of the W and Z": 0.9987867818283994,
+   "trim, 1 in": 412.3771802575627,
+   "least f for partners alike at 1,630 GeV": 976.9687818084612
+  }
+ },
+ "charged pion's extra weight, MeV": {
+  "measured": 4.593590000000006,
+  "rho 775.3 and a1 1230": 5.841510404862968,
+  "rho 775.3 and a1 at root 2 of it (1967)": 5.287553104096337,
+  "a1 1190": 5.678963962255655,
+  "a1 1270": 6.00128738375937
+ },
+ "self-push at its lowest point": {
+  "as measured": {
+   "power of ten of the scale, GeV": 17.544302868685026,
+   "value": -0.011506415102629931
+  },
+  "top 172.28": {
+   "power of ten of the scale, GeV": 17.575962840048984,
+   "value": -0.009611690493584136
+  },
+  "top 172.85999999999999": {
+   "power of ten of the scale, GeV": 17.509662085030055,
+   "value": -0.01340825479002667
+  },
+  "top 171.5": {
+   "power of ten of the scale, GeV": 17.644065779284215,
+   "value": -0.0045501383571007374
+  },
+  "top 172.7": {
+   "power of ten of the scale, GeV": 17.529126529456935,
+   "value": -0.012358078059358953
+  },
+  "strong push 0.1171": {
+   "power of ten of the scale, GeV": 17.577516826238078,
+   "value": -0.013869972625661179
+  },
+  "strong push 0.1189": {
+   "power of ten of the scale, GeV": 17.50627686487002,
+   "value": -0.009173467830103688
+  },
+  "ripple 125.02": {
+   "power of ten of the scale, GeV": 17.51712229680903,
+   "value": -0.011834264199540884
+  },
+  "ripple 125.24": {
+   "power of ten of the scale, GeV": 17.571492439088118,
+   "value": -0.0111776017569914
+  },
+  "top 171.5, strong push 0.1189": {
+   "power of ten of the scale, GeV": 17.588480198236688,
+   "value": -0.0022759699292274876
+  },
+  "top 172.86, strong push 0.1171": {
+   "power of ten of the scale, GeV": 17.53921073250863,
+   "value": -0.01578814386203994
+  }
+ },
+ "the same as a length for the measured values, m": 5.634866112778623e-34,
+ "ripple for two phases equally deep, GeV": {
+  "as measured": 128.78701513489585,
+  "top 172.28": 128.1814498804651,
+  "top 172.86": 129.39608696309847,
+  "top 171.5": 126.57011648422478,
+  "top 172.7": 129.05961395570205,
+  "strong push 0.1171": 129.5365172818747,
+  "strong push 0.1189": 128.04660322102222,
+  "top 173.34, strong push 0.1184": 130.07501298766445
+ }
+}

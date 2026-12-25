@@ -1,0 +1,84 @@
+{
+ "1. mean of 1/rate, four ports: sum over waves, heat": [
+  0.480187329392374,
+  0.4801873532978135
+ ],
+ "1. second slope of the sea on four ports, 1/hop: sum over pairs of levels, energies": [
+  0.20223378981225676,
+  0.20223310115345208
+ ],
+ "8. what the sea leaves on one voxel, four ports: sum, energies": [
+  -1.693725650026054,
+  -1.6937256341304534
+ ],
+ "2. six ports, one copy and all, over a plain wave: worked, by likeness": [
+  0.250000015143515,
+  0.25,
+  2.00000012114812,
+  2.0
+ ],
+ "3. crowd up to 1 hop, gap 0.05: in bins, wave by wave": [
+  3.135832370751044,
+  3.1358406600263518
+ ],
+ "3. empty net, gap 0.05: closed form in one direction, wave by wave": [
+  0.9083805729636972,
+  0.9083805718056397
+ ],
+ "3. lines joined by 0.3 hop, gap 0.05: closed form, wave by wave": [
+  1.679298548989396,
+  1.679298544655055
+ ],
+ "3. crowd: pull weaker by 1 in 21.24, gap falls by a factor of (2.718 to first order)": 2.8559287610966697,
+ "3. crowd, by head: trim is 1 in P/N, N the levels at the mark": [
+  21.239797315590128,
+  21.23979731558896
+ ],
+ "4. speed of a crowd's slides over that of a light load, by the mark (0.577 at most)": {
+  "0.1 hop": 0.575436038708375,
+  "0.3 hop": 0.5616174827148818,
+  "1 hop": 0.33243516207878737
+ },
+ "5. loads' bowl, six ports, N = 2 and 4: heat, plain sums": [
+  [
+   -1.4993446959386156,
+   -1.4994064210263394
+  ],
+  [
+   -0.11938171647260311,
+   -0.11938544639160321
+  ]
+ ],
+ "6. lowest self-push, power of ten and value: as used, fixed steps": [
+  [
+   17.544302868685026,
+   -0.011506415102629931
+  ],
+  [
+   17.544303303816793,
+   -0.011506415112820266
+  ]
+ ],
+ "7. eight voxels, up to 2 counts: energy and bits, by likeness and one by one": {
+  "1.0": [
+   [
+    -0.15108091423172076,
+    0.344545872711618
+   ],
+   [
+    -0.1510809142317255,
+    0.3445458727116221
+   ]
+  ],
+  "8.0": [
+   [
+    -8.819538297222762,
+    1.8017992995615029
+   ],
+   [
+    -8.81953829722276,
+    1.8017992995615106
+   ]
+  ]
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "part with the logarithm": {
+  "six ports": {
+   "weights": [
+    0.05,
+    0.1
+   ],
+   "values": [
+    -11.00217584999758,
+    -9.612227351347988
+   ],
+   "slope against ln m^2 (1 for a smooth vacuum)": 1.0026359030464127
+  },
+  "four ports": {
+   "weights": [
+    0.05,
+    0.1
+   ],
+   "values": [
+    -10.061361180702495,
+    -8.671955987394213
+   ],
+   "slope against ln m^2 (1 for a smooth vacuum)": 1.0022439910856147
+  }
+ },
+ "one voxel of the four-port net: uncertainty in bits (of 4 at the most), filling of its places, charges": {
+  "0.0": [
+   1.559885630598964,
+   [
+    0.07656857461534007,
+    0.07656857461534014,
+    0.923431425384659,
+    0.9234314253846629
+   ],
+   2.0000000000000027
+  ],
+  "0.001": [
+   1.5591595675258652,
+   [
+    0.0765180510629611,
+    0.07651805106296142,
+    0.9234819489370343,
+    0.9234819489370436
+   ],
+   2.0000000000000004
+  ],
+  "-0.001": [
+   1.560612105338737,
+   [
+    0.07661914132966405,
+    0.07661914132966444,
+    0.9233808586703351,
+    0.9233808586703359
+   ],
+   1.9999999999999991
+  ],
+  "0.1": [
+   1.4895280037188827,
+   [
+    0.07173954111714921,
+    0.07173954111714925,
+    0.9282604588828506,
+    0.9282604588828545
+   ],
+   2.000000000000003
+  ],
+  "1.0": [
+   1.0404256274897334,
+   [
+    0.04394727594996983,
+    0.04394727594996992,
+    0.9560527240500353,
+    0.9560527240500395
+   ],
+   2.0000000000000147
+  ]
+ },
+ "change of that by the electron's weight at 5e-28 m, bits": -1.2534777462096904e-15,
+ "balance of the known kinds": {
+  "5e-28 m, level 1 hbar c/a": {
+   "G, G'": [
+    0.7986533077780347,
+    1.4859639444891712
+   ],
+   "ratio above which noise pushes the bias on": 0.5374647956566585,
+   "four ports, one electron wave: G I - G' I'": 0.18311962601289133,
+   "six ports, one copy": 0.19450581412432047,
+   "six ports, all copies": -0.9895877458883631,
+   "size over the bias's own stiffness: four ports, six ports with all copies": [
+    1.18314188759509e+18,
+    9.8438355821637e+18
+   ],
+   "strengths g^2/4pi there: weak, strong": [
+    0.024629746328147337,
+    0.029745642887386667
+   ]
+  },
+  "5e-28 m, level 3.6 hbar c/a": {
+   "G, G'": [
+    0.7809603956657578,
+    1.4191774130381916
+   ],
+   "ratio above which noise pushes the bias on": 0.5502908857560442,
+   "four ports, one electron wave: G I - G' I'": 0.18362993756618204,
+   "six ports, one copy": 0.1940521647498561,
+   "six ports, all copies": -0.9368224042637724,
+   "size over the bias's own stiffness: four ports, six ports with all copies": [
+    1.1864390272167022e+18,
+    9.31895706628951e+18
+   ],
+   "strengths g^2/4pi there: weak, strong": [
+    0.024248864346616546,
+    0.02852565714390427
+   ]
+  },
+  "3.5e-29 m, level 1 hbar c/a": {
+   "G, G'": [
+    0.7639796002433312,
+    1.3526317901884735
+   ],
+   "ratio above which noise pushes the bias on": 0.5648097329849682,
+   "four ports, one electron wave: G I - G' I'": 0.18444971178966643,
+   "six ports, one copy": 0.1938953494011196,
+   "six ports, all copies": -0.883952197149678,
+   "size over the bias's own stiffness: four ports, six ports with all copies": [
+    2.432113500536654e+20,
+    1.7944970225181333e+21
+   ],
+   "strengths g^2/4pi there: weak, strong": [
+    0.02385181557485542,
+    0.027320381559013424
+   ]
+  },
+  "3.5e-29 m, level 3.6 hbar c/a": {
+   "G, G'": [
+    0.7499433963241896,
+    1.2951891962627786
+   ],
+   "ratio above which noise pushes the bias on": 0.5790222760413104,
+   "four ports, one electron wave: G I - G' I'": 0.18545588991436168,
+   "six ports, one copy": 0.19404308370034798,
+   "six ports, all copies": -0.8380312085328818,
+   "size over the bias's own stiffness: four ports, six ports with all copies": [
+    2.4453807449105924e+20,
+    1.701273568116813e+21
+   ],
+   "strengths g^2/4pi there: weak, strong": [
+    0.02349417949264717,
+    0.026288461779775483
+   ]
+  },
+  "Planck length, level 1 hbar c/a": {
+   "G, G'": [
+    0.677728897475907,
+    0.8683941824531487
+   ],
+   "ratio above which noise pushes the bias on": 0.7804392419596519,
+   "four ports, one electron wave: G I - G' I'": 0.20833309362967836,
+   "six ports, one copy": 0.20974528702369952,
+   "six ports, all copies": -0.48223648198802227,
+   "size over the bias's own stiffness: four ports, six ports with all copies": [
+    1.2881915509007739e+33,
+    4.590820906069144e+33
+   ],
+   "strengths g^2/4pi there: weak, strong": [
+    0.020323703467440887,
+    0.01888741734387241
+   ]
+  },
+  "Planck length, level 3.6 hbar c/a": {
+   "G, G'": [
+    0.6762728932437589,
+    0.8385823816552108
+   ],
+   "ratio above which noise pushes the bias on": 0.8064477719039576,
+   "four ports, one electron wave: G I - G' I'": 0.2116540869674875,
+   "six ports, one copy": 0.21247596093326465,
+   "six ports, all copies": -0.45575021059701604,
+   "size over the bias's own stiffness: four ports, six ports with all copies": [
+    1.3087263372077825e+33,
+    4.3386754691988733e+33
+   ],
+   "strengths g^2/4pi there: weak, strong": [
+    0.02006279634350907,
+    0.018389593986197546
+   ]
+  }
+ },
+ "strength g^2/4pi at hbar c/d in the usual way of counting, for a coat of its own at that level": {
+  "5e-28 m": {
+   "no loads": {
+    "level 246.22 GeV": 0.03947459820052267,
+    "level 1067 GeV": 0.042397788766647265
+   },
+   "two kinds of load": {
+    "level 246.22 GeV": 0.05091178365238974,
+    "level 1067 GeV": 0.054857687486866584
+   }
+  },
+  "3.5e-29 m": {
+   "no loads": {
+    "level 246.22 GeV": 0.03509471322540987,
+    "level 1067 GeV": 0.03738064810415747
+   },
+   "two kinds of load": {
+    "level 246.22 GeV": 0.04504138032420233,
+    "level 1067 GeV": 0.048098936254798205
+   }
+  },
+  "Planck length": {
+   "no loads": {
+    "level 246.22 GeV": 0.02185617683885838,
+    "level 1067 GeV": 0.022715284199356884
+   },
+   "two kinds of load": {
+    "level 246.22 GeV": 0.027613116211282495,
+    "level 1067 GeV": 0.028729254673219337
+   }
+  }
+ },
+ "one more charge over the voxel's level": {
+  "5e-28 m": 1.2948025378084588e-15,
+  "3.5e-29 m": 9.063617764659211e-17,
+  "Planck length": 4.185462151491221e-23
+ },
+ "the strong force's own coat gives the W, MeV": 29.923659999999998
+}

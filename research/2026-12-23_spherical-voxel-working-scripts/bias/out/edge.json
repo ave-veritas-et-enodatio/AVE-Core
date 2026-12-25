@@ -1,0 +1,170 @@
+{
+ "mean of 1/rate, plain waves, six ports": {
+  "endless net": 0.4553440566032763,
+  "grids": {
+   "48": 0.4552886111329969,
+   "72": 0.4553194224467733,
+   "96": 0.45533019989024337
+  }
+ },
+ "mean of 1/rate, plain waves, four ports": {
+  "endless net": 0.480187329392374,
+  "grids": {
+   "48": 0.48017133995670624,
+   "72": 0.4801802226475844,
+   "96": 0.4801833318484299
+  }
+ },
+ "mean of 1/rate, plain waves, three ports": {
+  "endless net": 0.5215148523591897,
+  "grids": {
+   "24": 0.5214083148629627,
+   "36": 0.5214675158918526,
+   "48": 0.5214882255963126
+  }
+ },
+ "the same for six ports, second way": 0.4553440516443637,
+ "loads": {
+  "four ports, second slope per voxel in 1/hop, by grid": {
+   "16": 0.20206119722980742,
+   "24": 0.20218059250810713,
+   "36": 0.20223378981225676
+  },
+  "endless": 0.20227634765557645,
+  "six ports, mean of 1/energy": 0.9106881683706289,
+  "answers I'": {
+   "six ports, one copy of eight": 0.11383602104632862,
+   "six ports, all eight copies": 0.9106881683706289,
+   "four ports, one electron wave": 0.13485089843705098
+  }
+ },
+ "balance at 5e-28 m": {
+  "G, plain waves": 0.7986533077780347,
+  "G', top quark's sea": 1.485963944489171,
+  "ratio I'/I above which noise pushes the bias on": 0.5374647956566586,
+  "six ports, one copy of eight": {
+   "I'/I": 0.250000015143515,
+   "G I - G' I'": 0.1945058141243205,
+   "noise": "holds the bias off",
+   "size over the bias's own stiffness": 1.9348291871741742e+18
+  },
+  "six ports, all eight copies": {
+   "I'/I": 2.00000012114812,
+   "G I - G' I'": -0.9895877458883628,
+   "noise": "pushes the bias on",
+   "size over the bias's own stiffness": 9.843835582163698e+18
+  },
+  "four ports, one electron wave": {
+   "I'/I": 0.280829772430044,
+   "G I - G' I'": 0.18311962601289136,
+   "noise": "holds the bias off",
+   "size over the bias's own stiffness": 1.1831418875950902e+18
+  }
+ },
+ "balance at 3.5e-29 m": {
+  "G, plain waves": 0.7639796002433311,
+  "G', top quark's sea": 1.3526317901884735,
+  "ratio I'/I above which noise pushes the bias on": 0.5648097329849682,
+  "six ports, one copy of eight": {
+   "I'/I": 0.250000015143515,
+   "G I - G' I'": 0.19389534940111955,
+   "noise": "holds the bias off",
+   "size over the bias's own stiffness": 3.9362380488716104e+20
+  },
+  "six ports, all eight copies": {
+   "I'/I": 2.00000012114812,
+   "G I - G' I'": -0.883952197149678,
+   "noise": "pushes the bias on",
+   "size over the bias's own stiffness": 1.7944970225181335e+21
+  },
+  "four ports, one electron wave": {
+   "I'/I": 0.280829772430044,
+   "G I - G' I'": 0.18444971178966638,
+   "noise": "holds the bias off",
+   "size over the bias's own stiffness": 2.4321135005366534e+20
+  }
+ },
+ "a row: energy of a step, hbar/delay per pair of pieces": {
+  "0.01": -1.1032132671700286e-05,
+  "0.1": -0.0011067231092161513,
+  "0.3": -0.01022858675951168,
+  "0.6": -0.045418187945655816,
+  "0.9": -0.13580580787357918,
+  "1.0": -0.2617993877991498
+ },
+ "a row: that over r squared, r = 0.01, and ln 2/(2 pi)": [
+  -0.11032132671700286,
+  -0.1103178000763258
+ ],
+ "a row with a full step, and -pi/12": [
+  -0.26179938779914963,
+  -0.2617993877991494
+ ],
+ "four-port net of lines, gap of 1 piece": {
+  "energy less that without a step, hbar/delay per voxel": {
+   "-0.9": -0.3181042484461025,
+   "-0.6": -0.13121439339279972,
+   "-0.3": -0.04465882527938271,
+   "-0.1": -0.011276520629568614,
+   "-0.02": -0.001989564543097986,
+   "-0.01": -0.0009784865477832257,
+   "0.0": 0.0,
+   "0.01": 0.0009460711032951707,
+   "0.02": 0.0018598913458671672,
+   "0.1": 0.00802550817959671,
+   "0.3": 0.014677104302013605,
+   "0.6": -0.0008137496098715655,
+   "0.9": -0.06853368001424459
+  },
+  "first slope in r": 0.09622504433051682,
+  "second slope in r": -0.3241449288150962,
+  "check, r = 0.3: closed trips and imaginary rates": [
+   -0.01535769514434095,
+   -0.015328954523188255,
+   -0.01535640666113333
+  ]
+ },
+ "four-port net of lines, gap of 2 pieces": {
+  "energy less that without a step, hbar/delay per voxel": {
+   "-0.9": -0.2633093605318036,
+   "-0.6": -0.12151882723259737,
+   "-0.3": -0.047324603140079066,
+   "-0.1": -0.013520092110602972,
+   "-0.02": -0.0025400085881016853,
+   "-0.01": -0.0012599803381064464,
+   "0.0": 0.0,
+   "0.01": 0.0012400613304352735,
+   "0.02": 0.0024603248052458664,
+   "0.1": 0.011521763179786986,
+   "0.3": 0.028848560363770374,
+   "0.6": 0.03935644996572376,
+   "0.9": 0.016633018217855046
+  },
+  "first slope in r": 0.12499999962488506,
+  "second slope in r": -0.1991836165690768,
+  "check, r = 0.3: closed trips and imaginary rates": [
+   0.006322460779004105,
+   0.006350874454824881,
+   0.00632342231687962
+  ]
+ },
+ "four-port net of lines, gap of 1 piece, finer grid: first slope": 0.09622504433051722,
+ "stiffness, in hbar/delay, that keeps the step at 1e-9": 96225044.33051682,
+ "what the sea leaves on one voxel, four ports": {
+  "by grid": {
+   "16": -1.6937259639845383,
+   "24": -1.6937257015386382,
+   "36": -1.693725650026054
+  },
+  "shift of the weight for a push of 0.01 hop, hops": -0.01693725650026054,
+  "over the electron's weight": {
+   "5e-28 m": 9810717854087.617,
+   "3.5e-29 m": 140153112201251.69
+  }
+ },
+ "what the sea leaves on one voxel, six ports, over the weight": {
+  "0.01": 1.8211600200270652,
+  "0.001": 1.821374147418564,
+  "0.0001": 1.8213763148453062
+ }
+}
