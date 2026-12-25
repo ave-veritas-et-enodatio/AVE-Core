@@ -1732,3 +1732,7 @@ Six lines fixed, five hold, one fails in its last part. A flake keeps its thirds
 **2026-12-25, 01:46Z, can new voxels that start in every gap make lines break on one side: test note.**
 `research/2026-12-25_if-voxel-and-gap-are-the-same-stuff-can-the-steady-push-of-a-new-voxel-starting-in-every-gap-make-lines-break-on-one-side-and-leave-one-light-electron-definitions-and-tests_prereg.md`.
 Eight lines fixed, none worked by script; what is expected by head is said.
+
+**2026-12-25, 01:47Z, lines that change lanes: test note.**
+`research/2026-12-25_how-easily-may-lines-on-a-contact-change-lanes-before-the-electron-or-one-over-137-is-lost-definitions-and-tests_prereg.md`.
+How fast may lines on a contact swap lanes before the electron or 1/137 is lost? Five lines fixed, none worked by script.
