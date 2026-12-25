@@ -69,3 +69,29 @@ The line's own noise:
 - **By head.** For Q1311 the muon's part is the fourth power of the ratio of weights, $5\times10^{-10}$. For Q1312 the known limit for strong magnets gives 0.04 of a channel. These two are *standard* and could hardly fail.
 - **Measured, and known to me before this note.** The books' electric law gives way at $1.13\times10^{17}$ V/m. An x-ray laser experiment of this autumn (BIREF@HIBEF, arXiv 2610.39867 and 2611.04531) allows at most $7\times10^4$ times the count of flipped photons that the electron's load gives, and that law asks for $4.9\times10^{10}$ times. So at the electron's level the kernel is out for a laser's field, and what is asked here is whether it has a place at the voxel's.
 - **Not asked here:** the electric side on the net, which needs beats and not only steady angles; a drive by strong light; what the ceiling means for a black hole.
+
+---
+
+## 7. Added at 17:46Z, on *Grant*'s question about harmonics and power
+
+*Grant*, 17:41Z: "did we do any FFT or 3rd order harmonics/power type analysis or apply any of that theory here? Might help with the 68 and the thevenin equivalent". The project's coordinator asked me to take it into this step.
+
+**What was worked before this was written:** Q1313 to Q1316 (`out/drive_port.json`, `out/drive_all.json`) and the shape of light's own noise (`out/noise_shape.json`). I have seen the port's curves and the sizes of their cosines. **Not worked:** Q1311, Q1312, Q1317, Q1318, and all that follows here.
+
+**Three tools, and what each can say.**
+
+- **Harmonics (FFT) of one port.** The port's angle is swung slowly as $A\cos\omega t$ and the current is read off its own curve, moment by moment. No time stepping: the drive is taken far slower than the loads' threshold. Even harmonics are nought because plus and minus charges answer alike. The *third-order intercept* is the swing at which the third-order product would be as large as the first-order one.
+- **Power spectrum, first order.** Whatever a load takes out of a wave at one beat, over that beat squared, summed over all beats, is what it adds to the capacitance at rest (*standard*, Kramers and Kronig). In channels: $68.5=\frac{1}{3\pi}\int R\;d\ln E$, with $R$ the pairs made at the level $E$ in units of what a wave of charge one makes there. **So 68.5 is an area under a power spectrum.** The step before had used that without saying so: of its 4.0 channels seen directly, the quarks' part is read off measured pair making.
+- **Power spectrum, third order** (*published*, Pascalutsa and Vanderhaeghen, arXiv:1008.1088). The same holds one order up. The two numbers that say how light bends light are the pairs made by two photons, over the fourth power of the level, summed over all levels.
+
+**Lines, fixed now:**
+
+- Q1319: "the electron's first-order load is spread evenly over the octaves above 1.022 MeV; of its third-order load at least nine tenths comes from the first two octaves, so from pairs of 1.0 to 4.1 MeV; the sum over the two-photon spectrum gives the known 4 and 7 to one per cent"
+- Q1320: "on the four-port net the row's waves take no power from long light below 1.7 hops, and at least nine tenths of the store that they give comes from beats between there and 8 hops: one band at the voxel's own beat"
+- Q1321: "one port of known charges, swung just to its ceiling, gives back a third harmonic of 8 to 16 per cent of the first"
+- Q1322: "with 240 waves of unit charge and an own store of 3 per cent, more than half of the jitter through a ring lies at beats above 1.7 hops, so noise that is held frozen is too harsh a drive"
+- Q1323: "if the steps are made stronger so that their average is as before, frozen noise of one square radian through a ring changes the line's stiffness by less than 15 per cent"
+
+**How Q1318 is read, fixed now, before it is worked.** The strength of a line is taken from the product of its two sides, which is its ohms. With weaker steps the rows of quarks run slower than the rows of leptons, and that goes against the input of equal top speeds. If each row's steps are made stronger by hand until all run alike again, the average step drops out of everything, by construction. What is left then is Q1323. So I give the count both ways, and if the two give unlike answers to "sharp or not", the verdict is that this estimate does not decide it.
+
+**Known to me before this:** light has been seen to bend light in lead-lead collisions, at pair levels of 5 to about 30 GeV. The average of the measured rates is $115\pm19$ nb where the known loads give 77 to 80 (arXiv:2204.02845). That is third order far above most thresholds, where all light kinds count by the fourth power of their charge and none by its weight. A single beam of light makes no harmonics in empty space: both of the field's invariants are nought in it. Two beams have to cross.

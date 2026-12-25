@@ -1,0 +1,14 @@
+{
+ "60 degrees": {
+  "in the block": 0.05215587826944912,
+  "endless net": 0.05213569949414968
+ },
+ "120 degrees": {
+  "in the block": 0.1648942089753973,
+  "endless net": 0.1648532221425029
+ },
+ "180 degrees": {
+  "in the block": 0.2264392583682806,
+  "endless net": 0.22640263953594014
+ }
+}
