@@ -1,0 +1,41 @@
+a pattern at rest in the common highway (light and electron at the same local speed, 377 ohms everywhere)
+  K1, plus and minus voxels, 0.03: electron 1.000000 (mean of 1/speed gives 1.000000; its wave at rest exact to 0e+00), light 1.000269; light faster by 2.685e-04 = 1.000 of a third of the mean square
+  K1, plus and minus voxels, 0.10: electron 1.000000 (mean of 1/speed gives 1.000000; its wave at rest exact to 0e+00), light 1.002995; light faster by 2.995e-03 = 1.004 of a third of the mean square
+  K1, plus and minus voxels, 0.30: electron 1.000000 (mean of 1/speed gives 1.000000; its wave at rest exact to 0e+00), light 1.027947; light faster by 2.795e-02 = 1.041 of a third of the mean square
+  K1, walls and insides, 0.03: electron 1.000000 (mean of 1/speed gives 1.000000; its wave at rest exact to 0e+00), light 1.000027; light faster by 2.652e-05 = 0.979 of a third of the mean square
+  K1, walls and insides, 0.10: electron 1.000000 (mean of 1/speed gives 1.000000; its wave at rest exact to 0e+00), light 1.000281; light faster by 2.810e-04 = 0.934 of a third of the mean square
+  K1, walls and insides, 0.30: electron 1.000000 (mean of 1/speed gives 1.000000; its wave at rest exact to 0e+00), light 1.002242; light faster by 2.242e-03 = 0.828 of a third of the mean square
+  D, plus and minus voxels, 0.03: electron 1.000000 (mean of 1/speed gives 1.000000; its wave at rest exact to 0e+00), light 1.000258; light faster by 2.576e-04 = 1.000 of a third of the mean square
+  D, plus and minus voxels, 0.10: electron 1.000000 (mean of 1/speed gives 1.000000; its wave at rest exact to 0e+00), light 1.002875; light faster by 2.875e-03 = 1.005 of a third of the mean square
+  D, plus and minus voxels, 0.30: electron 1.000000 (mean of 1/speed gives 1.000000; its wave at rest exact to 0e+00), light 1.026969; light faster by 2.697e-02 = 1.047 of a third of the mean square
+  D, walls and insides, 0.03: electron 1.000000 (mean of 1/speed gives 1.000000; its wave at rest exact to 0e+00), light 1.000032; light faster by 3.205e-05 = 0.984 of a third of the mean square
+  D, walls and insides, 0.10: electron 1.000000 (mean of 1/speed gives 1.000000; its wave at rest exact to 0e+00), light 1.000343; light faster by 3.434e-04 = 0.949 of a third of the mean square
+  D, walls and insides, 0.30: electron 1.000000 (mean of 1/speed gives 1.000000; its wave at rest exact to 0e+00), light 1.002818; light faster by 2.818e-03 = 0.865 of a third of the mean square
+
+allowed: electron slower than light by at most 2 (m/E)^2 (or a photon falls apart into a pair), faster by at most (m/E)^2/2
+  Crab, 1.1 PeV light: slower by 4.32e-19: rms unevenness of a common highway 1.1e-09; depths of a mix (0.0153 to 0.0339 m^2) 3.6e-09 to 5.3e-09
+  1.42 PeV light: slower by 2.59e-19: rms unevenness of a common highway 8.8e-10; depths of a mix (0.0153 to 0.0339 m^2) 2.8e-09 to 4.1e-09
+  Crab, 2.3 PeV electrons: faster by 2.47e-20: rms unevenness of a common highway 2.7e-10; depths of a mix (0.0153 to 0.0339 m^2) 8.5e-10 to 1.3e-09
+
+pull of the two speeds on each other
+  3.5e-29 m: 36.9 e-folds; one electron closes 16 per cent of the gap, all known charges 45; as many kinds as the 137 allows (17 electrons' worth, strength 1 at the voxel) a factor 242
+  1e-31 m: 42.8 e-folds; one electron closes 18 per cent of the gap, all known charges 53; as many kinds as the 137 allows (15 electrons' worth, strength 1 at the voxel) a factor 264
+  Planck length: 51.5 e-folds; one electron closes 21 per cent of the gap, all known charges 64; as many kinds as the 137 allows (12 electrons' worth, strength 1 at the voxel) a factor 302
+
+after a trim: next term in the wave number, E = u k (1 + d (ks)^2), and how much the trim leans on the mix's strength
+  D, 0.25 depths: d along the edge, the face diagonal, the body diagonal -0.0001, -0.0001, -0.0002; 1.1 PeV light asks for a spacing under 1.9e-29 m; a change of the mix's strength by 1 part in 5e+15 moves the electron's top speed by all that is allowed
+  D, 1.00 depths: d along the edge, the face diagonal, the body diagonal -0.0010, -0.0020, -0.0023; 1.1 PeV light asks for a spacing under 4.9e-30 m; a change of the mix's strength by 1 part in 8e+16 moves the electron's top speed by all that is allowed
+  D, 3.00 depths: d along the edge, the face diagonal, the body diagonal -0.0038, -0.0111, -0.0136; 1.1 PeV light asks for a spacing under 2.0e-30 m; a change of the mix's strength by 1 part in 6e+17 moves the electron's top speed by all that is allowed
+  D, 6.00 depths: d along the edge, the face diagonal, the body diagonal -0.0014, -0.0189, -0.0249; 1.1 PeV light asks for a spacing under 1.5e-30 m; a change of the mix's strength by 1 part in 2e+18 moves the electron's top speed by all that is allowed
+  K1, 0.25 depths: d along the edge, the face diagonal, the body diagonal -0.0001, -0.0001, -0.0000; 1.1 PeV light asks for a spacing under 2.2e-29 m; a change of the mix's strength by 1 part in 4e+15 moves the electron's top speed by all that is allowed
+  K1, 1.00 depths: d along the edge, the face diagonal, the body diagonal -0.0019, -0.0009, -0.0006; 1.1 PeV light asks for a spacing under 5.4e-30 m; a change of the mix's strength by 1 part in 7e+16 moves the electron's top speed by all that is allowed
+  K1, 3.00 depths: d along the edge, the face diagonal, the body diagonal -0.0112, -0.0048, -0.0026; 1.1 PeV light asks for a spacing under 2.2e-30 m; a change of the mix's strength by 1 part in 5e+17 moves the electron's top speed by all that is allowed
+  K1, 6.00 depths: d along the edge, the face diagonal, the body diagonal -0.0195, -0.0063, -0.0019; 1.1 PeV light asks for a spacing under 1.7e-30 m; a change of the mix's strength by 1 part in 1e+18 moves the electron's top speed by all that is allowed
+  K2, 0.25 depths: d along the edge, the face diagonal, the body diagonal -0.0001, -0.0002, -0.0002; 1.1 PeV light asks for a spacing under 1.7e-29 m; a change of the mix's strength by 1 part in 6e+15 moves the electron's top speed by all that is allowed
+  K2, 1.00 depths: d along the edge, the face diagonal, the body diagonal -0.0011, -0.0024, -0.0029; 1.1 PeV light asks for a spacing under 4.4e-30 m; a change of the mix's strength by 1 part in 1e+17 moves the electron's top speed by all that is allowed
+  K2, 3.00 depths: d along the edge, the face diagonal, the body diagonal -0.0033, -0.0126, -0.0157; 1.1 PeV light asks for a spacing under 1.9e-30 m; a change of the mix's strength by 1 part in 7e+17 moves the electron's top speed by all that is allowed
+  K2, 6.00 depths: d along the edge, the face diagonal, the body diagonal +0.0013, -0.0192, -0.0262; 1.1 PeV light asks for a spacing under 1.5e-30 m; a change of the mix's strength by 1 part in 2e+18 moves the electron's top speed by all that is allowed
+  G, 0.25 depths: d along the edge, the face diagonal, the body diagonal -0.0003, -0.0004, -0.0004; 1.1 PeV light asks for a spacing under 1.2e-29 m; a change of the mix's strength by 1 part in 1e+16 moves the electron's top speed by all that is allowed
+  G, 1.00 depths: d along the edge, the face diagonal, the body diagonal -0.0039, -0.0051, -0.0054; 1.1 PeV light asks for a spacing under 3.2e-30 m; a change of the mix's strength by 1 part in 2e+17 moves the electron's top speed by all that is allowed
+  G, 3.00 depths: d along the edge, the face diagonal, the body diagonal -0.0150, -0.0214, -0.0232; 1.1 PeV light asks for a spacing under 1.5e-30 m; a change of the mix's strength by 1 part in 1e+18 moves the electron's top speed by all that is allowed
+  G, 6.00 depths: d along the edge, the face diagonal, the body diagonal -0.0172, -0.0272, -0.0301; 1.1 PeV light asks for a spacing under 1.4e-30 m; a change of the mix's strength by 1 part in 2e+18 moves the electron's top speed by all that is allowed

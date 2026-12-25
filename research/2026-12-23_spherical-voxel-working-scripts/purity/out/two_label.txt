@@ -1,0 +1,10 @@
+shift by one voxel turns the pattern's sign to 2.220446049250313e-15
+   k = 0.05 of a repeat: lowest forward level 0.2541, 2 waves, 'one voxel over with sign' [ 1. -1.] (rest from being exact 7e-16); with the phase of the run [ 0.988+0.156j -0.988-0.156j]
+   k = 0.15 of a repeat: lowest forward level 0.7586, 2 waves, 'one voxel over with sign' [ 1. -1.] (rest from being exact 1e-15); with the phase of the run [ 0.891+0.454j -0.891-0.454j]
+   k = 0.25 of a repeat: lowest forward level 1.2482, 2 waves, 'one voxel over with sign' [-1.  1.] (rest from being exact 9e-16); with the phase of the run [-0.707-0.707j  0.707+0.707j]
+   k = 0.35 of a repeat: lowest forward level 1.6969, 2 waves, 'one voxel over with sign' [-1.  1.] (rest from being exact 4e-16); with the phase of the run [-0.454-0.891j  0.454+0.891j]
+   k = 0.50 of a repeat: lowest forward level 2.0707, 2 waves, 'one voxel over with sign' [ 1. -1.] (rest from being exact 1e-15); with the phase of the run [-0.+1.j  0.-1.j]
+   k = 0.65 of a repeat: lowest forward level 1.6969, 2 waves, 'one voxel over with sign' [ 1. -1.] (rest from being exact 1e-15); with the phase of the run [-0.454+0.891j  0.454-0.891j]
+   k = 0.75 of a repeat: lowest forward level 1.2482, 2 waves, 'one voxel over with sign' [-1.  1.] (rest from being exact 1e-15); with the phase of the run [ 0.707-0.707j -0.707+0.707j]
+   k = 0.85 of a repeat: lowest forward level 0.7586, 2 waves, 'one voxel over with sign' [ 1. -1.] (rest from being exact 7e-16); with the phase of the run [-0.891+0.454j  0.891-0.454j]
+   k = 0.95 of a repeat: lowest forward level 0.2541, 2 waves, 'one voxel over with sign' [-1.  1.] (rest from being exact 1e-15); with the phase of the run [ 0.988-0.156j -0.988+0.156j]

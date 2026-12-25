@@ -1,0 +1,2 @@
+mix K1, 7^3 plane waves (cut at 19.0 beats), mesh 4^3, field varies over 1.360/s, 12 points
+   3.0 depths: Ce = +0.118, Cm = -0.365 (free sum round the origin 0.890 = ln(1/q) + 1.197); electron slower by 0.1016, light by 0.00649: 6.39 per cent of it (the long waves alone 6.02)   [99 s]

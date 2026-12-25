@@ -1,0 +1,5 @@
+four waves at rest, distance from nought: over 1e-6 beat in 0 patterns, over 1e-3 in 0
+100 patterns, strength 0.37 to 9.6 depths, four waves at rest at most 3.8e-16 beat from nought [79 s]
+(2 + g)/3 - mean speed: from 1.53e-08 to 0.045; purity 0.178 to 0.9992; mean speed 0.681 to 0.9997; slowest direction 0.229
+share of an in-phase offset minus purity: at most 3.0e-12; share of a quarter-turn offset 1.0000000000 to 1.0000000000
+   purity, mean speed, (2+g)/3: 0.178 0.6808 0.7260; 0.655 0.8800 0.8851; 0.756 0.9165 0.9187; 0.830 0.9423 0.9433; 0.907 0.9686 0.9690; 0.959 0.9863 0.9863; 0.975 0.9916 0.9916; 0.984 0.9945 0.9945; 0.991 0.9969 0.9969; 0.992 0.9972 0.9972; 0.994 0.9981 0.9981; 0.997 0.9989 0.9989; 0.998 0.9994 0.9994

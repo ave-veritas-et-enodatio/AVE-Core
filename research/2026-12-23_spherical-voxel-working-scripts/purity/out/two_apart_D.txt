@@ -1,0 +1,4 @@
+mix D, grid 21^3,  3.0 depths: moved by (1, 7, 3) eighths of the repeat the strongest tie (over all phases) is least: 0.8110; next 0.8110 at (1, 7, 5), 0.8110 at (3, 1, 7), 0.8110 at (3, 7, 1); median 0.8493   [7 s]
+mix D, grid 21^3,  6.0 depths: moved by (3, 7, 1) eighths of the repeat the strongest tie (over all phases) is least: 0.5611; next 0.5611 at (3, 1, 7), 0.5611 at (1, 3, 7), 0.5611 at (1, 7, 3); median 0.6342   [6 s]
+mix D, grid 21^3, 12.0 depths: moved by (1, 7, 5) eighths of the repeat the strongest tie (over all phases) is least: 0.3231; next 0.3231 at (1, 7, 3), 0.3231 at (1, 3, 7), 0.3231 at (1, 5, 7); median 0.3985   [10 s]
+   falls between 3.0 and 6.0 depths by a factor 1.45, power 0.53; 6.0 and 12.0 depths by a factor 1.74, power 0.80
