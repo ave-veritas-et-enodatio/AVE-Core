@@ -1,0 +1,46 @@
+{
+ "whole_voxels_beats_each": {
+  "1 ways": 2.9233328172905653,
+  "2 ways": 2.320250794710102,
+  "4 ways": 1.8415842761764332
+ },
+ "pressure_of_charges_inside": {
+  "1000": {
+   "beats_over_room": 7734.169315700335,
+   "over_light_at_a_tenth": 18.807244549368182,
+   "energy_beats": 23202.507947101007
+  },
+  "10000": {
+   "beats_over_room": 166627.62672324953,
+   "over_light_at_a_tenth": 405.1898008107187,
+   "energy_beats": 499882.8801697487
+  },
+  "100000": {
+   "beats_over_room": 3589883.3933025245,
+   "over_light_at_a_tenth": 8729.549629137211,
+   "energy_beats": 10769650.179907575
+  },
+  "200000": {
+   "beats_over_room": 9045939.307779774,
+   "over_light_at_a_tenth": 21997.086667703916,
+   "energy_beats": 27137817.923339326
+  }
+ },
+ "least_strength": {
+  "light": {
+   "searched": 0.00877054267427225,
+   "by_formula": 0.008770542673477499,
+   "rests_at_reaches": 3.9999730755628704
+  },
+  "light, W, Z, gluons": {
+   "searched": 0.10524651209126701,
+   "by_formula": 0.10524651208172998,
+   "rests_at_reaches": 3.9999730755628704
+  }
+ },
+ "same_share_at_any_size": [
+  0.682226781993956,
+  0.682226781993956,
+  0.6822267819939559
+ ]
+}

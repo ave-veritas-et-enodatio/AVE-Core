@@ -1,0 +1,145 @@
+{
+ "slope_of_the_sea_over_k_times_sea": [
+  1.0000000000058964,
+  1.0000000004176695,
+  1.0000000066660015
+ ],
+ "fade_that_holds_rigid_voxels": [
+  1.2762537088728731,
+  1.9224983745116666
+ ],
+ "walls_along_a_direction": [
+  [
+   4.666666666666666,
+   -4.0242680203171865e-17,
+   -7.077962225934379e-17
+  ],
+  [
+   -4.0242680203171865e-17,
+   4.666666666666666,
+   4.0242680203171865e-17
+  ],
+  [
+   -7.077962225934379e-17,
+   4.0242680203171865e-17,
+   4.666666666666666
+  ]
+ ],
+ "by_area": [
+  [
+   4.666666666666665,
+   -2.948501744364922e-17,
+   -8.153728501886643e-17
+  ],
+  [
+   -2.948501744364922e-17,
+   4.666666666666667,
+   2.948501744364922e-17
+  ],
+  [
+   -8.153728501886643e-17,
+   2.948501744364922e-17,
+   4.666666666666666
+  ]
+ ],
+ "against_light": [
+  {
+   "gap": 0.1,
+   "fade": 1.4,
+   "fade_from": "least that holds rigid voxels in place",
+   "pull_of_the_row_over_light": [
+    2.9719364279668845,
+    3.368194618362469
+   ],
+   "full_shells_store_at_rest_beats": [
+    1500.0,
+    1700.0
+   ]
+  },
+  {
+   "gap": 0.1,
+   "fade": 40.0,
+   "fade_from": "hop fades as the tail does, gap of eight reaches",
+   "pull_of_the_row_over_light": [
+    84.91246937048241,
+    96.2341319532134
+   ],
+   "full_shells_store_at_rest_beats": [
+    1500.0,
+    1700.0
+   ]
+  },
+  {
+   "gap": 0.2,
+   "fade": 1.4,
+   "fade_from": "least that holds rigid voxels in place",
+   "pull_of_the_row_over_light": [
+    60.181712666329396,
+    68.20594102183999
+   ],
+   "full_shells_store_at_rest_beats": [
+    1500.0,
+    1700.0
+   ]
+  },
+  {
+   "gap": 0.2,
+   "fade": 20.0,
+   "fade_from": "hop fades as the tail does, gap of eight reaches",
+   "pull_of_the_row_over_light": [
+    859.7387523761342,
+    974.3705860262855
+   ],
+   "full_shells_store_at_rest_beats": [
+    1500.0,
+    1700.0
+   ]
+  },
+  {
+   "gap": 0.3333333333333333,
+   "fade": 1.4,
+   "fade_from": "least that holds rigid voxels in place",
+   "pull_of_the_row_over_light": [
+    668.6856962925488,
+    757.8437891315552
+   ],
+   "full_shells_store_at_rest_beats": [
+    1500.0,
+    1700.0
+   ]
+  },
+  {
+   "gap": 0.3333333333333333,
+   "fade": 12.0,
+   "fade_from": "hop fades as the tail does, gap of eight reaches",
+   "pull_of_the_row_over_light": [
+    5731.59168250756,
+    6495.803906841902
+   ],
+   "full_shells_store_at_rest_beats": [
+    1500.0,
+    1700.0
+   ]
+  }
+ ],
+ "balance": [
+  {
+   "P_over_S": 1.0,
+   "found": 0.69315,
+   "rule": 0.6931471805599453,
+   "bend_over_k2_sea_there": 0.9999943611278399
+  },
+  {
+   "P_over_S": 10.0,
+   "found": 2.9957300000000004,
+   "rule": 2.995732273553991,
+   "bend_over_k2_sea_there": 1.0000045471131502
+  },
+  {
+   "P_over_S": 1000.0,
+   "found": 7.6009,
+   "rule": 7.600902459542082,
+   "bend_over_k2_sea_there": 1.0000049190902138
+  }
+ ]
+}

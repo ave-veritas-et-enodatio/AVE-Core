@@ -1,0 +1,189 @@
+{
+ "one_thickness_kelvin": {
+  "slower_walls": 0.0014993741991086162,
+  "slower_lumps": 0.0019374121493778151
+ },
+ "one_thickness_fog_stored": {},
+ "two_kinds_of_wall": [
+  {
+   "depths_across": 0.5,
+   "gap": 0.1,
+   "reaches": 5.0,
+   "rests": true,
+   "alike": 0.09666127240184144,
+   "opposite": 0.10096383804343204,
+   "alike_thinner_by": 0.042614917627633586,
+   "light_slower": 0.002575972860783704
+  },
+  {
+   "depths_across": 0.5,
+   "gap": 0.1,
+   "reaches": 8.0,
+   "rests": true,
+   "alike": 0.09919062029450433,
+   "opposite": 0.10023365516617515,
+   "alike_thinner_by": 0.010406034479552684,
+   "light_slower": 0.0017406503681532959
+  },
+  {
+   "depths_across": 0.5,
+   "gap": 0.1,
+   "reaches": 12.0,
+   "rests": true,
+   "alike": 0.09959515245790736,
+   "opposite": 0.10011687310546358,
+   "alike_thinner_by": 0.005211116082367462,
+   "light_slower": 0.001623633459605256
+  },
+  {
+   "depths_across": 0.5,
+   "gap": 0.25,
+   "reaches": 5.0,
+   "rests": false,
+   "at_the_end": {
+    "true": "shut",
+    "false": "open"
+   }
+  },
+  {
+   "depths_across": 0.5,
+   "gap": 0.25,
+   "reaches": 8.0,
+   "rests": false,
+   "at_the_end": {
+    "true": "shut",
+    "false": "open"
+   }
+  },
+  {
+   "depths_across": 0.5,
+   "gap": 0.25,
+   "reaches": 12.0,
+   "rests": true,
+   "alike": 0.24172892717513686,
+   "opposite": 0.25238772838193607,
+   "alike_thinner_by": 0.04223185206005475,
+   "light_slower": 0.0025648831015455675
+  },
+  {
+   "depths_across": 1.0,
+   "gap": 0.1,
+   "reaches": 5.0,
+   "rests": true,
+   "alike": 0.08422729751986831,
+   "opposite": 0.10455333064677909,
+   "alike_thinner_by": 0.19440827949881245,
+   "light_slower": 0.009656448280259466
+  },
+  {
+   "depths_across": 1.0,
+   "gap": 0.1,
+   "reaches": 8.0,
+   "rests": true,
+   "alike": 0.09682005215374732,
+   "opposite": 0.1009180008308608,
+   "alike_thinner_by": 0.04060671677376637,
+   "light_slower": 0.002518154517840543
+  },
+  {
+   "depths_across": 1.0,
+   "gap": 0.1,
+   "reaches": 12.0,
+   "rests": true,
+   "alike": 0.09840952437712268,
+   "opposite": 0.1004591452482292,
+   "alike_thinner_by": 0.020402531457360262,
+   "light_slower": 0.0019793442011986073
+  },
+  {
+   "depths_across": 1.0,
+   "gap": 0.25,
+   "reaches": 5.0,
+   "rests": false,
+   "at_the_end": {
+    "true": "shut",
+    "false": "open"
+   }
+  },
+  {
+   "depths_across": 1.0,
+   "gap": 0.25,
+   "reaches": 8.0,
+   "rests": false,
+   "at_the_end": {
+    "true": 0.12977509175778548,
+    "false": "open"
+   }
+  },
+  {
+   "depths_across": 1.0,
+   "gap": 0.25,
+   "reaches": 12.0,
+   "rests": true,
+   "alike": 0.2093895978990158,
+   "opposite": 0.2617235831132463,
+   "alike_thinner_by": 0.19995899716681576,
+   "light_slower": 0.010036308824693863
+  },
+  {
+   "depths_across": 2.0,
+   "gap": 0.1,
+   "reaches": 5.0,
+   "rests": false,
+   "at_the_end": {
+    "true": "shut",
+    "false": "open"
+   }
+  },
+  {
+   "depths_across": 2.0,
+   "gap": 0.1,
+   "reaches": 8.0,
+   "rests": false,
+   "at_the_end": {
+    "true": "shut",
+    "false": "open"
+   }
+  },
+  {
+   "depths_across": 2.0,
+   "gap": 0.1,
+   "reaches": 12.0,
+   "rests": true,
+   "alike": 0.09373846351305196,
+   "opposite": 0.10180760690922822,
+   "alike_thinner_by": 0.07925874736816785,
+   "light_slower": 0.0037751049845118345
+  },
+  {
+   "depths_across": 2.0,
+   "gap": 0.25,
+   "reaches": 5.0,
+   "rests": false,
+   "at_the_end": {
+    "true": "shut",
+    "false": "open"
+   }
+  },
+  {
+   "depths_across": 2.0,
+   "gap": 0.25,
+   "reaches": 8.0,
+   "rests": false,
+   "at_the_end": {
+    "true": "shut",
+    "false": "open"
+   }
+  },
+  {
+   "depths_across": 2.0,
+   "gap": 0.25,
+   "reaches": 12.0,
+   "rests": false,
+   "at_the_end": {
+    "true": 0.1435521210763293,
+    "false": "open"
+   }
+  }
+ ]
+}

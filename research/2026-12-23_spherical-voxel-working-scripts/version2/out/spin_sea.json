@@ -1,0 +1,75 @@
+{
+ "level_where_push_begins": [
+  {
+   "gap_times_height": 1.0,
+   "level_over_height": null,
+   "gap_in_reaches_of_the_top_level": null
+  },
+  {
+   "gap_times_height": 1.5,
+   "level_over_height": 0.8621797705403104,
+   "gap_in_reaches_of_the_top_level": 1.5198073527389975
+  },
+  {
+   "gap_times_height": 2.0,
+   "level_over_height": 0.7567567852119816,
+   "gap_in_reaches_of_the_top_level": 2.614786164979849
+  },
+  {
+   "gap_times_height": 3.0,
+   "level_over_height": 0.6388324814420909,
+   "gap_in_reaches_of_the_top_level": 4.616075192581189
+  },
+  {
+   "gap_times_height": 4.0,
+   "level_over_height": 0.5701855808399099,
+   "gap_in_reaches_of_the_top_level": 6.572127343390745
+  },
+  {
+   "gap_times_height": 6.0,
+   "level_over_height": 0.48738005856413424,
+   "gap_in_reaches_of_the_top_level": 10.478279329451903
+  },
+  {
+   "gap_times_height": 8.0,
+   "level_over_height": 0.4353531392953997,
+   "gap_in_reaches_of_the_top_level": 14.404156236692378
+  },
+  {
+   "gap_times_height": 12.0,
+   "level_over_height": 0.3624842929217536,
+   "gap_in_reaches_of_the_top_level": 22.36775713239415
+  },
+  {
+   "gap_times_height": 20.0,
+   "level_over_height": 0.26097138211896653,
+   "gap_in_reaches_of_the_top_level": 38.613861505214246
+  }
+ ],
+ "ring": [
+  {
+   "gap": 1.0,
+   "cut": 3.0,
+   "ring": -0.0018719706774064093,
+   "formula": -0.001532961812988937
+  },
+  {
+   "gap": 2.0,
+   "cut": 3.0,
+   "ring": -9.824571071703758e-05,
+   "formula": -9.729898530456795e-05
+  },
+  {
+   "gap": 1.0,
+   "cut": 5.0,
+   "ring": -0.0015910276752606478,
+   "formula": -0.001532961812988937
+  },
+  {
+   "gap": 2.0,
+   "cut": 5.0,
+   "ring": -9.27921900029105e-05,
+   "formula": -9.729898530456795e-05
+  }
+ ]
+}
