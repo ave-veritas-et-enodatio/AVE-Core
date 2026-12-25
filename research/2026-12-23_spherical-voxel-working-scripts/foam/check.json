@@ -1,0 +1,462 @@
+{
+ "boxes counted out in full": {
+  "seams ((2, 2), (-2, 4)), 4 layers": [
+   4716,
+   4716.0
+  ],
+  "seams ((2, 2), (-2, 4)), 6 layers": [
+   197856,
+   197856.0
+  ],
+  "seams ((4, 0), (0, 6)), 4 layers": [
+   4275648,
+   4275648.0
+  ],
+  "corners ((4, 0), (0, 4)), 4 layers": [
+   576,
+   576.0
+  ],
+  "corners ((4, 0), (0, 4)), 6 layers": [
+   2176,
+   2176.0
+  ]
+ },
+ "roots": {
+  "seams 3": {
+   "largest": [
+    1.8481424083100104,
+    1.8481424121249883
+   ],
+   "worst miss of any part": 3.814977889149418e-09
+  },
+  "corners 4": {
+   "largest": [
+    1.1743590056195492,
+    1.1743590057235522
+   ],
+   "worst miss of any part": 1.0400302841162556e-10
+  }
+ },
+ "ranks": {
+  "Kelvin, windows": {
+   "2": 15,
+   "3": 16,
+   "5": 16,
+   "7": 16,
+   "1000003": 16
+  },
+  "Kelvin, seams": {
+   "2": 16,
+   "3": 15,
+   "5": 16,
+   "7": 16,
+   "1000003": 16
+  },
+  "Kelvin, corners": {
+   "2": 13,
+   "3": 13,
+   "5": 13,
+   "7": 13,
+   "1000003": 13
+  },
+  "Kelvin, seams, corners keep count too": {
+   "2": 110,
+   "3": 109,
+   "5": 110,
+   "7": 110,
+   "1000003": 110
+  },
+  "Weaire-Phelan, windows": {
+   "2": 63,
+   "3": 64,
+   "5": 64,
+   "7": 64,
+   "1000003": 64
+  },
+  "Weaire-Phelan, seams": {
+   "2": 64,
+   "3": 63,
+   "5": 64,
+   "7": 64,
+   "1000003": 64
+  },
+  "Weaire-Phelan, corners": {
+   "2": 63,
+   "3": 64,
+   "5": 64,
+   "7": 64,
+   "1000003": 64
+  },
+  "Weaire-Phelan, seams, corners keep count too": {
+   "2": 431,
+   "3": 431,
+   "5": 431,
+   "7": 431,
+   "1000003": 431
+  },
+  "squashed balls, fcc, windows": {
+   "2": 31,
+   "3": 32,
+   "5": 32,
+   "7": 32,
+   "1000003": 32
+  },
+  "squashed balls, fcc, seams": {
+   "2": 32,
+   "3": 31,
+   "5": 32,
+   "7": 32,
+   "1000003": 32
+  },
+  "squashed balls, fcc, corners": {
+   "2": 26,
+   "3": 26,
+   "5": 26,
+   "7": 26,
+   "1000003": 26
+  },
+  "squashed balls, fcc, seams, corners keep count too": {
+   "2": 117,
+   "3": 117,
+   "5": 117,
+   "7": 117,
+   "1000003": 117
+  },
+  "squashed balls, hcp, windows": {
+   "2": 35,
+   "3": 36,
+   "5": 36,
+   "7": 36,
+   "1000003": 36
+  },
+  "squashed balls, hcp, seams": {
+   "2": 36,
+   "3": 35,
+   "5": 36,
+   "7": 36,
+   "1000003": 36
+  },
+  "squashed balls, hcp, corners": {
+   "2": 35,
+   "3": 36,
+   "5": 36,
+   "7": 36,
+   "1000003": 36
+  },
+  "squashed balls, hcp, seams, corners keep count too": {
+   "2": 141,
+   "3": 142,
+   "5": 142,
+   "7": 142,
+   "1000003": 142
+  },
+  "cubes, windows": {
+   "2": 63,
+   "3": 63,
+   "5": 63,
+   "7": 63,
+   "1000003": 63
+  },
+  "cubes, seams": {
+   "2": 54,
+   "3": 54,
+   "5": 54,
+   "7": 54,
+   "1000003": 54
+  },
+  "cubes, corners": {
+   "2": 27,
+   "3": 27,
+   "5": 27,
+   "7": 27,
+   "1000003": 27
+  },
+  "cubes, seams, corners keep count too": {
+   "2": 106,
+   "3": 108,
+   "5": 108,
+   "7": 108,
+   "1000003": 108
+  },
+  "cubes, shaken, windows": {
+   "2": 63,
+   "3": 64,
+   "5": 64,
+   "7": 64,
+   "1000003": 64
+  },
+  "cubes, shaken, seams": {
+   "2": 64,
+   "3": 63,
+   "5": 64,
+   "7": 64,
+   "1000003": 64
+  },
+  "cubes, shaken, corners": {
+   "2": 63,
+   "3": 64,
+   "5": 64,
+   "7": 64,
+   "1000003": 64
+  },
+  "cubes, shaken, seams, corners keep count too": {
+   "2": 513,
+   "3": 513,
+   "5": 513,
+   "7": 513,
+   "1000003": 513
+  },
+  "random 1, windows": {
+   "2": 59,
+   "3": 60,
+   "5": 60,
+   "7": 60,
+   "1000003": 60
+  },
+  "random 1, seams": {
+   "2": 60,
+   "3": 59,
+   "5": 60,
+   "7": 60,
+   "1000003": 60
+  },
+  "random 1, corners": {
+   "2": 59,
+   "3": 60,
+   "5": 60,
+   "7": 60,
+   "1000003": 60
+  },
+  "random 1, seams, corners keep count too": {
+   "2": 449,
+   "3": 449,
+   "5": 449,
+   "7": 449,
+   "1000003": 449
+  },
+  "random 2, windows": {
+   "2": 59,
+   "3": 60,
+   "5": 60,
+   "7": 60,
+   "1000003": 60
+  },
+  "random 2, seams": {
+   "2": 60,
+   "3": 59,
+   "5": 60,
+   "7": 60,
+   "1000003": 60
+  },
+  "random 2, corners": {
+   "2": 59,
+   "3": 60,
+   "5": 60,
+   "7": 60,
+   "1000003": 60
+  },
+  "random 2, seams, corners keep count too": {
+   "2": 471,
+   "3": 471,
+   "5": 471,
+   "7": 471,
+   "1000003": 471
+  },
+  "random 3, windows": {
+   "2": 59,
+   "3": 60,
+   "5": 60,
+   "7": 60,
+   "1000003": 60
+  },
+  "random 3, seams": {
+   "2": 60,
+   "3": 59,
+   "5": 60,
+   "7": 60,
+   "1000003": 60
+  },
+  "random 3, corners": {
+   "2": 59,
+   "3": 60,
+   "5": 60,
+   "7": 60,
+   "1000003": 60
+  },
+  "random 3, seams, corners keep count too": {
+   "2": 468,
+   "3": 468,
+   "5": 468,
+   "7": 468,
+   "1000003": 468
+  },
+  "four-port net, swollen, windows": {
+   "2": 63,
+   "3": 64,
+   "5": 64,
+   "7": 64,
+   "1000003": 64
+  },
+  "four-port net, swollen, seams": {
+   "2": 64,
+   "3": 63,
+   "5": 64,
+   "7": 64,
+   "1000003": 64
+  },
+  "four-port net, swollen, corners": {
+   "2": 63,
+   "3": 64,
+   "5": 64,
+   "7": 64,
+   "1000003": 64
+  },
+  "four-port net, swollen, seams, corners keep count too": {
+   "2": 255,
+   "3": 255,
+   "5": 255,
+   "7": 255,
+   "1000003": 255
+  },
+  "three-port net, swollen, windows": {
+   "2": 63,
+   "3": 64,
+   "5": 64,
+   "7": 64,
+   "1000003": 64
+  },
+  "three-port net, swollen, seams": {
+   "2": 64,
+   "3": 63,
+   "5": 64,
+   "7": 64,
+   "1000003": 64
+  },
+  "three-port net, swollen, corners": {
+   "2": 62,
+   "3": 63,
+   "5": 63,
+   "7": 63,
+   "1000003": 63
+  },
+  "three-port net, swollen, seams, corners keep count too": {
+   "2": 543,
+   "3": 543,
+   "5": 543,
+   "7": 543,
+   "1000003": 543
+  }
+ },
+ "shortest closed ways of seams": {
+  "Kelvin": {
+   "4": 192,
+   "6": 384
+  },
+  "Weaire-Phelan": {
+   "5": 1920,
+   "6": 288
+  }
+ },
+ "shortest closed ways of the four-port net itself": {
+  "6": 1296
+ },
+ "averages": {
+  "costs of one more of one kind and one less of another, least one as 1": [
+   1.0,
+   1.5000000000000009,
+   1.5000000000000009
+  ],
+  "how the other three kinds answer the push of one": [
+   -1.4802973661668738e-16,
+   0.5000000000000007,
+   0.5000000000000007
+  ]
+ },
+ "partners from the tubes": {
+  "8": {
+   "fit": {
+    "A": 0.08224931030653204,
+    "B": 0.08177776423220483,
+    "ratio": 1.4942668689552554,
+    "worst miss": 5.551115123125783e-17
+   },
+   "direct": {
+    "kinds that share a square window": 0.19755949251736382,
+    "the other two": [
+     0.4125327779538219,
+     0.4125327779538219
+    ],
+    "ratio": 2.0881445517864132
+   }
+  },
+  "10": {
+   "fit": {
+    "A": 0.10195136330355979,
+    "B": 0.08242122389687888,
+    "ratio": 1.3084367018366394,
+    "worst miss": 9.71445146547012e-17
+   },
+   "direct": null
+  },
+  "12": {
+   "fit": {
+    "A": 0.06886354314361907,
+    "B": 0.06283982540489919,
+    "ratio": 1.4125267527092373,
+    "worst miss": 8.326672684688674e-17
+   },
+   "direct": {
+    "kinds that share a square window": 0.2491267358561049,
+    "the other two": [
+     0.40175011002260064,
+     0.43148734007713285
+    ],
+    "ratio": 1.672316395982906
+   }
+  }
+ },
+ "phases thrown at random": {
+  "Kelvin": {
+   "seams with all three phases at a corner": {
+    "0": 15726,
+    "2": 13074
+   },
+   "most in one throw": 0.375
+  },
+  "Weaire-Phelan": {
+   "seams with all three phases at a corner": {
+    "0": 61494,
+    "2": 48906
+   },
+   "most in one throw": 0.2907608695652174
+  },
+  "random 1": {
+   "seams with all three phases at a corner": {
+    "0": 64905,
+    "2": 52095
+   },
+   "most in one throw": 0.28717948717948716
+  },
+  "random 2": {
+   "seams with all three phases at a corner": {
+    "0": 68858,
+    "2": 54742
+   },
+   "most in one throw": 0.28398058252427183
+  },
+  "random 3": {
+   "seams with all three phases at a corner": {
+    "0": 68695,
+    "2": 54005
+   },
+   "most in one throw": 0.28361858190709044
+  },
+  "cubes, shaken": {
+   "seams with all three phases at a corner": {
+    "0": 75420,
+    "2": 59580
+   },
+   "most in one throw": 0.28444444444444444
+  }
+ }
+}

@@ -1,0 +1,646 @@
+{
+ "Kelvin": {
+  "voxels": 16,
+  "windows": 112,
+  "seams": 192,
+  "corners": 96,
+  "windows of a voxel": 14.0,
+  "voxels at a seam": {
+   "3": 192
+  },
+  "voxels at a corner": {
+   "4": 96
+  },
+  "seams at a corner": {
+   "4": 96
+  },
+  "sides of a window": {
+   "4": 48,
+   "6": 64
+  },
+  "Euler": 0,
+  "marks": {
+   "windows": {
+    "free numbers": 0,
+    "counts in": [
+     2
+    ]
+   },
+   "seams": {
+    "free numbers": 0,
+    "counts in": [
+     3
+    ]
+   },
+   "corners": {
+    "free numbers": 3,
+    "counts in": []
+   },
+   "seams, corners keep count too": {
+    "free numbers": 2,
+    "counts in": [
+     3
+    ],
+    "3 and -2 add to nought on every seam": true
+   }
+  },
+  "kinds of voxel by far ends": 4,
+  "every corner has one of each kind": true,
+  "share of seams with all three phases": 0.5,
+  "voxels a third can reach": 16,
+  "lights with ends and sides": {
+   "rules that stop being independent": 2,
+   "how fast they part, least over directions": 0.09284758079031755
+  },
+  "lights with sides only": 0,
+  "lights with units on corners": {
+   "rules that stop being independent": 3,
+   "how fast they part, least over directions": 1.4142133070289498
+  }
+ },
+ "Weaire-Phelan": {
+  "voxels": 64,
+  "windows": 432,
+  "seams": 736,
+  "corners": 368,
+  "windows of a voxel": 13.5,
+  "voxels at a seam": {
+   "3": 736
+  },
+  "voxels at a corner": {
+   "4": 368
+  },
+  "seams at a corner": {
+   "4": 368
+  },
+  "sides of a window": {
+   "5": 384,
+   "6": 48
+  },
+  "Euler": 0,
+  "marks": {
+   "windows": {
+    "free numbers": 0,
+    "counts in": [
+     2
+    ]
+   },
+   "seams": {
+    "free numbers": 0,
+    "counts in": [
+     3
+    ]
+   },
+   "corners": {
+    "free numbers": 0,
+    "counts in": [
+     4
+    ]
+   },
+   "seams, corners keep count too": {
+    "free numbers": 1,
+    "counts in": [],
+    "3 and -2 add to nought on every seam": true
+   }
+  },
+  "kinds of voxel by far ends": 1,
+  "every corner has one of each kind": false,
+  "voxels a third can reach": 64,
+  "lights with ends and sides": {
+   "rules that stop being independent": 1,
+   "how fast they part, least over directions": 0.02487017200118106
+  },
+  "lights with sides only": 0,
+  "lights with units on corners": {
+   "rules that stop being independent": 0,
+   "how fast they part, least over directions": null
+  }
+ },
+ "squashed balls, fcc": {
+  "voxels": 32,
+  "windows": 192,
+  "seams": 256,
+  "corners": 96,
+  "windows of a voxel": 12.0,
+  "voxels at a seam": {
+   "3": 256
+  },
+  "voxels at a corner": {
+   "4": 64,
+   "6": 32
+  },
+  "seams at a corner": {
+   "4": 64,
+   "8": 32
+  },
+  "sides of a window": {
+   "4": 192
+  },
+  "Euler": 0,
+  "marks": {
+   "windows": {
+    "free numbers": 0,
+    "counts in": [
+     2
+    ]
+   },
+   "seams": {
+    "free numbers": 0,
+    "counts in": [
+     3
+    ]
+   },
+   "corners": {
+    "free numbers": 6,
+    "counts in": []
+   },
+   "seams, corners keep count too": {
+    "free numbers": 11,
+    "counts in": []
+   }
+  }
+ },
+ "squashed balls, hcp": {
+  "voxels": 36,
+  "windows": 216,
+  "seams": 288,
+  "corners": 108,
+  "windows of a voxel": 12.0,
+  "voxels at a seam": {
+   "3": 288
+  },
+  "voxels at a corner": {
+   "4": 72,
+   "6": 36
+  },
+  "seams at a corner": {
+   "4": 72,
+   "8": 36
+  },
+  "sides of a window": {
+   "4": 216
+  },
+  "Euler": 0,
+  "marks": {
+   "windows": {
+    "free numbers": 0,
+    "counts in": [
+     2
+    ]
+   },
+   "seams": {
+    "free numbers": 0,
+    "counts in": [
+     3
+    ]
+   },
+   "corners": {
+    "free numbers": 0,
+    "counts in": [
+     2
+    ]
+   },
+   "seams, corners keep count too": {
+    "free numbers": 2,
+    "counts in": [
+     2
+    ]
+   }
+  }
+ },
+ "cubes": {
+  "voxels": 64,
+  "windows": 192,
+  "seams": 192,
+  "corners": 64,
+  "windows of a voxel": 6.0,
+  "voxels at a seam": {
+   "4": 192
+  },
+  "voxels at a corner": {
+   "8": 64
+  },
+  "seams at a corner": {
+   "6": 64
+  },
+  "sides of a window": {
+   "4": 192
+  },
+  "Euler": 0,
+  "marks": {
+   "windows": {
+    "free numbers": 1,
+    "counts in": []
+   },
+   "seams": {
+    "free numbers": 10,
+    "counts in": []
+   },
+   "corners": {
+    "free numbers": 37,
+    "counts in": []
+   },
+   "seams, corners keep count too": {
+    "free numbers": 20,
+    "counts in": [
+     2,
+     2
+    ]
+   }
+  }
+ },
+ "cubes, shaken": {
+  "voxels": 64,
+  "windows": 514,
+  "seams": 900,
+  "corners": 450,
+  "windows of a voxel": 16.0625,
+  "voxels at a seam": {
+   "3": 900
+  },
+  "voxels at a corner": {
+   "4": 450
+  },
+  "seams at a corner": {
+   "4": 450
+  },
+  "sides of a window": {
+   "3": 90,
+   "4": 115,
+   "5": 92,
+   "6": 96,
+   "7": 62,
+   "8": 37,
+   "9": 16,
+   "10": 6
+  },
+  "Euler": 0,
+  "marks": {
+   "windows": {
+    "free numbers": 0,
+    "counts in": [
+     2
+    ]
+   },
+   "seams": {
+    "free numbers": 0,
+    "counts in": [
+     3
+    ]
+   },
+   "corners": {
+    "free numbers": 0,
+    "counts in": [
+     4
+    ]
+   },
+   "seams, corners keep count too": {
+    "free numbers": 1,
+    "counts in": [],
+    "3 and -2 add to nought on every seam": true
+   }
+  },
+  "kinds of voxel by far ends": 1,
+  "every corner has one of each kind": false,
+  "voxels a third can reach": 64,
+  "lights with ends and sides": {
+   "rules that stop being independent": 1,
+   "how fast they part, least over directions": 0.15228578459527992
+  },
+  "lights with sides only": 0,
+  "lights with units on corners": {
+   "rules that stop being independent": 0,
+   "how fast they part, least over directions": null
+  }
+ },
+ "random 1": {
+  "voxels": 60,
+  "windows": 450,
+  "seams": 780,
+  "corners": 390,
+  "windows of a voxel": 15.0,
+  "voxels at a seam": {
+   "3": 780
+  },
+  "voxels at a corner": {
+   "4": 390
+  },
+  "seams at a corner": {
+   "4": 390
+  },
+  "sides of a window": {
+   "3": 55,
+   "4": 111,
+   "5": 101,
+   "6": 95,
+   "7": 58,
+   "8": 23,
+   "9": 5,
+   "10": 1,
+   "11": 1
+  },
+  "Euler": 0,
+  "marks": {
+   "windows": {
+    "free numbers": 0,
+    "counts in": [
+     2
+    ]
+   },
+   "seams": {
+    "free numbers": 0,
+    "counts in": [
+     3
+    ]
+   },
+   "corners": {
+    "free numbers": 0,
+    "counts in": [
+     4
+    ]
+   },
+   "seams, corners keep count too": {
+    "free numbers": 1,
+    "counts in": [],
+    "3 and -2 add to nought on every seam": true
+   }
+  },
+  "kinds of voxel by far ends": 1,
+  "every corner has one of each kind": false,
+  "voxels a third can reach": 60,
+  "lights with ends and sides": {
+   "rules that stop being independent": 1,
+   "how fast they part, least over directions": 0.14501941409933905
+  },
+  "lights with sides only": 0,
+  "lights with units on corners": {
+   "rules that stop being independent": 0,
+   "how fast they part, least over directions": null
+  }
+ },
+ "random 2": {
+  "voxels": 60,
+  "windows": 472,
+  "seams": 824,
+  "corners": 412,
+  "windows of a voxel": 15.733333333333333,
+  "voxels at a seam": {
+   "3": 824
+  },
+  "voxels at a corner": {
+   "4": 412
+  },
+  "seams at a corner": {
+   "4": 412
+  },
+  "sides of a window": {
+   "3": 78,
+   "4": 98,
+   "5": 98,
+   "6": 97,
+   "7": 53,
+   "8": 35,
+   "9": 10,
+   "10": 1,
+   "11": 1,
+   "12": 1
+  },
+  "Euler": 0,
+  "marks": {
+   "windows": {
+    "free numbers": 0,
+    "counts in": [
+     2
+    ]
+   },
+   "seams": {
+    "free numbers": 0,
+    "counts in": [
+     3
+    ]
+   },
+   "corners": {
+    "free numbers": 0,
+    "counts in": [
+     4
+    ]
+   },
+   "seams, corners keep count too": {
+    "free numbers": 1,
+    "counts in": [],
+    "3 and -2 add to nought on every seam": true
+   }
+  },
+  "kinds of voxel by far ends": 1,
+  "every corner has one of each kind": false,
+  "voxels a third can reach": 60,
+  "lights with ends and sides": {
+   "rules that stop being independent": 1,
+   "how fast they part, least over directions": 0.15381678383466546
+  },
+  "lights with sides only": 0,
+  "lights with units on corners": {
+   "rules that stop being independent": 0,
+   "how fast they part, least over directions": null
+  }
+ },
+ "random 3": {
+  "voxels": 60,
+  "windows": 469,
+  "seams": 818,
+  "corners": 409,
+  "windows of a voxel": 15.633333333333333,
+  "voxels at a seam": {
+   "3": 818
+  },
+  "voxels at a corner": {
+   "4": 409
+  },
+  "seams at a corner": {
+   "4": 409
+  },
+  "sides of a window": {
+   "3": 65,
+   "4": 111,
+   "5": 112,
+   "6": 76,
+   "7": 60,
+   "8": 31,
+   "9": 9,
+   "10": 5
+  },
+  "Euler": 0,
+  "marks": {
+   "windows": {
+    "free numbers": 0,
+    "counts in": [
+     2
+    ]
+   },
+   "seams": {
+    "free numbers": 0,
+    "counts in": [
+     3
+    ]
+   },
+   "corners": {
+    "free numbers": 0,
+    "counts in": [
+     4
+    ]
+   },
+   "seams, corners keep count too": {
+    "free numbers": 1,
+    "counts in": [],
+    "3 and -2 add to nought on every seam": true
+   }
+  },
+  "kinds of voxel by far ends": 1,
+  "every corner has one of each kind": false,
+  "voxels a third can reach": 60,
+  "lights with ends and sides": {
+   "rules that stop being independent": 1,
+   "how fast they part, least over directions": 0.16041323431485305
+  },
+  "lights with sides only": 0,
+  "lights with units on corners": {
+   "rules that stop being independent": 0,
+   "how fast they part, least over directions": null
+  }
+ },
+ "four-port net, swollen": {
+  "voxels": 64,
+  "windows": 512,
+  "seams": 640,
+  "corners": 192,
+  "windows of a voxel": 16.0,
+  "voxels at a seam": {
+   "3": 640
+  },
+  "voxels at a corner": {
+   "4": 64,
+   "6": 128
+  },
+  "seams at a corner": {
+   "4": 64,
+   "8": 128
+  },
+  "sides of a window": {
+   "3": 384,
+   "6": 128
+  },
+  "Euler": 0,
+  "marks": {
+   "windows": {
+    "free numbers": 0,
+    "counts in": [
+     2
+    ]
+   },
+   "seams": {
+    "free numbers": 0,
+    "counts in": [
+     3
+    ]
+   },
+   "corners": {
+    "free numbers": 0,
+    "counts in": [
+     4
+    ]
+   },
+   "seams, corners keep count too": {
+    "free numbers": 1,
+    "counts in": []
+   }
+  },
+  "windows by size, as many and their share of all wall": {
+   "3.3219 with 6 sides": [
+    4.0,
+    0.8305
+   ],
+   "0.2260 with 3 sides": [
+    12.0,
+    0.1695
+   ]
+  }
+ },
+ "three-port net, swollen": {
+  "voxels": 64,
+  "windows": 544,
+  "seams": 960,
+  "corners": 480,
+  "windows of a voxel": 17.0,
+  "voxels at a seam": {
+   "3": 960
+  },
+  "voxels at a corner": {
+   "4": 480
+  },
+  "seams at a corner": {
+   "4": 480
+  },
+  "sides of a window": {
+   "4": 192,
+   "5": 192,
+   "6": 64,
+   "8": 96
+  },
+  "Euler": 0,
+  "marks": {
+   "windows": {
+    "free numbers": 0,
+    "counts in": [
+     2
+    ]
+   },
+   "seams": {
+    "free numbers": 0,
+    "counts in": [
+     3
+    ]
+   },
+   "corners": {
+    "free numbers": 1,
+    "counts in": [
+     2
+    ]
+   },
+   "seams, corners keep count too": {
+    "free numbers": 1,
+    "counts in": [],
+    "3 and -2 add to nought on every seam": true
+   }
+  },
+  "kinds of voxel by far ends": 2,
+  "every corner has one of each kind": false,
+  "voxels a third can reach": 64,
+  "lights with ends and sides": {
+   "rules that stop being independent": 1,
+   "how fast they part, least over directions": 0.06843111072990044
+  },
+  "lights with sides only": 0,
+  "lights with units on corners": {
+   "rules that stop being independent": 1,
+   "how fast they part, least over directions": 1.620184688921543
+  },
+  "windows by size, as many and their share of all wall": {
+   "3.8692 with 8 sides": [
+    3.0,
+    0.6828
+   ],
+   "0.5687 with 6 sides": [
+    2.0,
+    0.0669
+   ],
+   "0.5361 with 5 sides": [
+    6.0,
+    0.1892
+   ],
+   "0.1730 with 4 sides": [
+    6.0,
+    0.0611
+   ]
+  }
+ }
+}

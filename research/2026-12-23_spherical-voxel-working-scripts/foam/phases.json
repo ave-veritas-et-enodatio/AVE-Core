@@ -1,0 +1,1334 @@
+{
+ "Kelvin": {
+  "phases on seams": {
+   "units": 1152,
+   "marks": 48,
+   "free numbers": 2,
+   "counts in": [],
+   "second way, free numbers": 2,
+   "second way, worst kept and least dropped": [
+    1.747558685194773e-17,
+    0.11111111111111098
+   ],
+   "differences between kinds the same at every place, worst": 6.106226635438361e-16,
+   "the same at every place, worst": 5.828670879282072e-16,
+   "kinds": [
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.666667,
+     -0.333333,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     0.666667,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     -0.333333,
+     0.666667
+    ]
+   ]
+  },
+  "phases on corners": {
+   "units": 2304,
+   "marks": 64,
+   "free numbers": 6,
+   "counts in": [],
+   "second way, free numbers": 6,
+   "second way, worst kept and least dropped": [
+    2.385203424808102e-16,
+    0.16666666666666652
+   ],
+   "differences between kinds the same at every place, worst": 2.914335439641036e-15,
+   "the same at every place, worst": 0.17820256342270555
+  },
+  "phases on sides, ends without": {
+   "units": 1152,
+   "marks": 144,
+   "free numbers": 4,
+   "counts in": [
+    3
+   ],
+   "second way, free numbers": 4,
+   "second way, worst kept and least dropped": [
+    1.5795380873318234e-16,
+    0.001762844126317401
+   ],
+   "differences between kinds the same at every place, worst": 7.771561172376096e-16,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 1,
+   "the same at every place, worst": 0.09118672342239975
+  },
+  "phases on sides, labels on ends": {
+   "units": 2304,
+   "marks": 240,
+   "free numbers": 5,
+   "counts in": [
+    3
+   ],
+   "second way, free numbers": 5,
+   "second way, worst kept and least dropped": [
+    6.750762347085905e-17,
+    0.0011320606697186365
+   ],
+   "differences between kinds the same at every place, worst": 7.93809462606987e-15,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 2,
+   "the same at every place, worst": 0.0494907173227348
+  }
+ },
+ "Weaire-Phelan": {
+  "phases on seams": {
+   "units": 4416,
+   "marks": 192,
+   "free numbers": 2,
+   "counts in": [],
+   "second way, free numbers": 2,
+   "second way, worst kept and least dropped": [
+    2.115366804526274e-16,
+    0.13268298396380823
+   ],
+   "differences between kinds the same at every place, worst": 7.771561172376096e-16,
+   "the same at every place, worst": 7.355227538141662e-16,
+   "kinds": [
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.666667,
+     -0.333333,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     0.666667,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     -0.333333,
+     0.666667
+    ]
+   ]
+  },
+  "phases on corners": {
+   "units": 8832,
+   "marks": 256,
+   "free numbers": 3,
+   "counts in": [],
+   "second way, free numbers": 3,
+   "second way, worst kept and least dropped": [
+    2.5093558784303764e-16,
+    0.037365529207947314
+   ],
+   "differences between kinds the same at every place, worst": 5.551115123125783e-16,
+   "the same at every place, worst": 4.579669976578771e-16,
+   "kinds": [
+    "voxel 0",
+    "voxel 1",
+    "voxel 2",
+    "voxel 3"
+   ],
+   "pushes": [
+    [
+     0.75,
+     -0.25,
+     -0.25,
+     -0.25
+    ],
+    [
+     -0.25,
+     0.75,
+     -0.25,
+     -0.25
+    ],
+    [
+     -0.25,
+     -0.25,
+     0.75,
+     -0.25
+    ],
+    [
+     -0.25,
+     -0.25,
+     -0.25,
+     0.75
+    ]
+   ]
+  },
+  "phases on sides, ends without": {
+   "units": 4416,
+   "marks": 560,
+   "free numbers": 3,
+   "counts in": [],
+   "second way, free numbers": 3,
+   "second way, worst kept and least dropped": [
+    -1.4971281722490205e-17,
+    0.0013523500669866562
+   ],
+   "differences between kinds the same at every place, worst": 7.216449660063518e-16,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 0,
+   "the same at every place, worst": 1.7041923427996153e-14,
+   "kinds": [
+    "end 0",
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.428571,
+     -0.285714,
+     -0.285714,
+     -0.285714
+    ],
+    [
+     -0.285714,
+     0.857143,
+     -0.142857,
+     -0.142857
+    ],
+    [
+     -0.285714,
+     -0.142857,
+     0.857143,
+     -0.142857
+    ],
+    [
+     -0.285714,
+     -0.142857,
+     -0.142857,
+     0.857143
+    ]
+   ]
+  },
+  "phases on sides, labels on ends": {
+   "units": 8832,
+   "marks": 928,
+   "free numbers": 4,
+   "counts in": [],
+   "second way, free numbers": 4,
+   "second way, worst kept and least dropped": [
+    1.5758673524598262e-16,
+    0.0008484766647000188
+   ],
+   "differences between kinds the same at every place, worst": 5.206945985491984e-14,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 1,
+   "the same at every place, worst": 2.5475455078805e-13,
+   "kinds": [
+    "end 0",
+    "end 1",
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.8,
+     -0.2,
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     0.8,
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     0.8,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     -0.2,
+     0.8,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     -0.2,
+     -0.2,
+     0.8
+    ]
+   ]
+  }
+ },
+ "cubes, shaken": {
+  "phases on seams": {
+   "units": 5400,
+   "marks": 192,
+   "free numbers": 2,
+   "counts in": [],
+   "second way, free numbers": 2,
+   "second way, worst kept and least dropped": [
+    1.4939828062110972e-16,
+    0.12856148553363075
+   ],
+   "differences between kinds the same at every place, worst": 6.245004513516506e-16,
+   "the same at every place, worst": 4.005520700116375e-16,
+   "kinds": [
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.666667,
+     -0.333333,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     0.666667,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     -0.333333,
+     0.666667
+    ]
+   ]
+  },
+  "phases on corners": {
+   "units": 10800,
+   "marks": 256,
+   "free numbers": 3,
+   "counts in": [],
+   "second way, free numbers": 3,
+   "second way, worst kept and least dropped": [
+    8.223891717121457e-17,
+    0.0482741743279655
+   ],
+   "differences between kinds the same at every place, worst": 7.577272143066693e-15,
+   "the same at every place, worst": 5.601622003704662e-15,
+   "kinds": [
+    "voxel 0",
+    "voxel 1",
+    "voxel 2",
+    "voxel 3"
+   ],
+   "pushes": [
+    [
+     0.75,
+     -0.25,
+     -0.25,
+     -0.25
+    ],
+    [
+     -0.25,
+     0.75,
+     -0.25,
+     -0.25
+    ],
+    [
+     -0.25,
+     -0.25,
+     0.75,
+     -0.25
+    ],
+    [
+     -0.25,
+     -0.25,
+     -0.25,
+     0.75
+    ]
+   ]
+  },
+  "phases on sides, ends without": {
+   "units": 5400,
+   "marks": 642,
+   "free numbers": 3,
+   "counts in": [],
+   "second way, free numbers": 3,
+   "second way, worst kept and least dropped": [
+    1.9415554943207406e-17,
+    0.0010367284557738215
+   ],
+   "differences between kinds the same at every place, worst": 4.440892098500626e-16,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 0,
+   "the same at every place, worst": 7.965850201685498e-15,
+   "kinds": [
+    "end 0",
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.428571,
+     -0.285714,
+     -0.285714,
+     -0.285714
+    ],
+    [
+     -0.285714,
+     0.857143,
+     -0.142857,
+     -0.142857
+    ],
+    [
+     -0.285714,
+     -0.142857,
+     0.857143,
+     -0.142857
+    ],
+    [
+     -0.285714,
+     -0.142857,
+     -0.142857,
+     0.857143
+    ]
+   ]
+  },
+  "phases on sides, labels on ends": {
+   "units": 10800,
+   "marks": 1092,
+   "free numbers": 4,
+   "counts in": [],
+   "second way, free numbers": 4,
+   "second way, worst kept and least dropped": [
+    4.700338457118587e-18,
+    0.0006274796081691899
+   ],
+   "differences between kinds the same at every place, worst": 8.836247705756861e-16,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 1,
+   "the same at every place, worst": 4.007211229506424e-15,
+   "kinds": [
+    "end 0",
+    "end 1",
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.8,
+     -0.2,
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     0.8,
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     0.8,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     -0.2,
+     0.8,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     -0.2,
+     -0.2,
+     0.8
+    ]
+   ]
+  }
+ },
+ "random 1": {
+  "phases on seams": {
+   "units": 4680,
+   "marks": 180,
+   "free numbers": 2,
+   "counts in": [],
+   "second way, free numbers": 2,
+   "second way, worst kept and least dropped": [
+    9.736558017689501e-17,
+    0.06758712226189091
+   ],
+   "differences between kinds the same at every place, worst": 5.828670879282072e-16,
+   "the same at every place, worst": 7.840950111415168e-16,
+   "kinds": [
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.666667,
+     -0.333333,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     0.666667,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     -0.333333,
+     0.666667
+    ]
+   ]
+  },
+  "phases on corners": {
+   "units": 9360,
+   "marks": 240,
+   "free numbers": 3,
+   "counts in": [],
+   "second way, free numbers": 3,
+   "second way, worst kept and least dropped": [
+    1.5420945567997675e-16,
+    0.031020673893219518
+   ],
+   "differences between kinds the same at every place, worst": 9.159339953157541e-16,
+   "the same at every place, worst": 6.38378239159465e-16,
+   "kinds": [
+    "voxel 0",
+    "voxel 1",
+    "voxel 2",
+    "voxel 3"
+   ],
+   "pushes": [
+    [
+     0.75,
+     -0.25,
+     -0.25,
+     -0.25
+    ],
+    [
+     -0.25,
+     0.75,
+     -0.25,
+     -0.25
+    ],
+    [
+     -0.25,
+     -0.25,
+     0.75,
+     -0.25
+    ],
+    [
+     -0.25,
+     -0.25,
+     -0.25,
+     0.75
+    ]
+   ]
+  },
+  "phases on sides, ends without": {
+   "units": 4680,
+   "marks": 570,
+   "free numbers": 3,
+   "counts in": [],
+   "second way, free numbers": 3,
+   "second way, worst kept and least dropped": [
+    1.1567489366434336e-17,
+    0.0008890600683652622
+   ],
+   "differences between kinds the same at every place, worst": 1.2004286453759505e-15,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 0,
+   "the same at every place, worst": 7.258083023486961e-15,
+   "kinds": [
+    "end 0",
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.428571,
+     -0.285714,
+     -0.285714,
+     -0.285714
+    ],
+    [
+     -0.285714,
+     0.857143,
+     -0.142857,
+     -0.142857
+    ],
+    [
+     -0.285714,
+     -0.142857,
+     0.857143,
+     -0.142857
+    ],
+    [
+     -0.285714,
+     -0.142857,
+     -0.142857,
+     0.857143
+    ]
+   ]
+  },
+  "phases on sides, labels on ends": {
+   "units": 9360,
+   "marks": 960,
+   "free numbers": 4,
+   "counts in": [],
+   "second way, free numbers": 4,
+   "second way, worst kept and least dropped": [
+    2.4412343319480466e-17,
+    0.0005530370421952712
+   ],
+   "differences between kinds the same at every place, worst": 8.187894806610529e-16,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 1,
+   "the same at every place, worst": 4.045375145977914e-15,
+   "kinds": [
+    "end 0",
+    "end 1",
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.8,
+     -0.2,
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     0.8,
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     0.8,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     -0.2,
+     0.8,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     -0.2,
+     -0.2,
+     0.8
+    ]
+   ]
+  }
+ },
+ "random 2": {
+  "phases on seams": {
+   "units": 4944,
+   "marks": 180,
+   "free numbers": 2,
+   "counts in": [],
+   "second way, free numbers": 2,
+   "second way, worst kept and least dropped": [
+    -7.387997518757857e-17,
+    0.10117822905317887
+   ],
+   "differences between kinds the same at every place, worst": 9.270362255620057e-15,
+   "the same at every place, worst": 8.93729534823251e-15,
+   "kinds": [
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.666667,
+     -0.333333,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     0.666667,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     -0.333333,
+     0.666667
+    ]
+   ]
+  },
+  "phases on corners": {
+   "units": 9888,
+   "marks": 240,
+   "free numbers": 3,
+   "counts in": [],
+   "second way, free numbers": 3,
+   "second way, worst kept and least dropped": [
+    4.399513328305793e-18,
+    0.04480253826789142
+   ],
+   "differences between kinds the same at every place, worst": 6.175615574477433e-16,
+   "the same at every place, worst": 4.163336342344337e-16,
+   "kinds": [
+    "voxel 0",
+    "voxel 1",
+    "voxel 2",
+    "voxel 3"
+   ],
+   "pushes": [
+    [
+     0.75,
+     -0.25,
+     -0.25,
+     -0.25
+    ],
+    [
+     -0.25,
+     0.75,
+     -0.25,
+     -0.25
+    ],
+    [
+     -0.25,
+     -0.25,
+     0.75,
+     -0.25
+    ],
+    [
+     -0.25,
+     -0.25,
+     -0.25,
+     0.75
+    ]
+   ]
+  },
+  "phases on sides, ends without": {
+   "units": 4944,
+   "marks": 592,
+   "free numbers": 3,
+   "counts in": [],
+   "second way, free numbers": 3,
+   "second way, worst kept and least dropped": [
+    6.97615254167241e-17,
+    0.001105620525153592
+   ],
+   "differences between kinds the same at every place, worst": 4.718447854656915e-16,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 0,
+   "the same at every place, worst": 3.1676050671336498e-15,
+   "kinds": [
+    "end 0",
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.428571,
+     -0.285714,
+     -0.285714,
+     -0.285714
+    ],
+    [
+     -0.285714,
+     0.857143,
+     -0.142857,
+     -0.142857
+    ],
+    [
+     -0.285714,
+     -0.142857,
+     0.857143,
+     -0.142857
+    ],
+    [
+     -0.285714,
+     -0.142857,
+     -0.142857,
+     0.857143
+    ]
+   ]
+  },
+  "phases on sides, labels on ends": {
+   "units": 9888,
+   "marks": 1004,
+   "free numbers": 4,
+   "counts in": [],
+   "second way, free numbers": 4,
+   "second way, worst kept and least dropped": [
+    9.219749543901239e-18,
+    0.000672052751693108
+   ],
+   "differences between kinds the same at every place, worst": 7.337880303381894e-16,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 1,
+   "the same at every place, worst": 2.2898349882893854e-14,
+   "kinds": [
+    "end 0",
+    "end 1",
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.8,
+     -0.2,
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     0.8,
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     0.8,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     -0.2,
+     0.8,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     -0.2,
+     -0.2,
+     0.8
+    ]
+   ]
+  }
+ },
+ "random 3": {
+  "phases on seams": {
+   "units": 4908,
+   "marks": 180,
+   "free numbers": 2,
+   "counts in": [],
+   "second way, free numbers": 2,
+   "second way, worst kept and least dropped": [
+    5.652265151705488e-17,
+    0.10687692565548519
+   ],
+   "differences between kinds the same at every place, worst": 1.1102230246251565e-15,
+   "the same at every place, worst": 5.967448757360216e-16,
+   "kinds": [
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.666667,
+     -0.333333,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     0.666667,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     -0.333333,
+     0.666667
+    ]
+   ]
+  },
+  "phases on corners": {
+   "units": 9816,
+   "marks": 240,
+   "free numbers": 3,
+   "counts in": [],
+   "second way, free numbers": 3,
+   "second way, worst kept and least dropped": [
+    5.145482555457715e-17,
+    0.04254238891890616
+   ],
+   "differences between kinds the same at every place, worst": 1.0560996521746802e-14,
+   "the same at every place, worst": 9.776901510605285e-15,
+   "kinds": [
+    "voxel 0",
+    "voxel 1",
+    "voxel 2",
+    "voxel 3"
+   ],
+   "pushes": [
+    [
+     0.75,
+     -0.25,
+     -0.25,
+     -0.25
+    ],
+    [
+     -0.25,
+     0.75,
+     -0.25,
+     -0.25
+    ],
+    [
+     -0.25,
+     -0.25,
+     0.75,
+     -0.25
+    ],
+    [
+     -0.25,
+     -0.25,
+     -0.25,
+     0.75
+    ]
+   ]
+  },
+  "phases on sides, ends without": {
+   "units": 4908,
+   "marks": 589,
+   "free numbers": 3,
+   "counts in": [],
+   "second way, free numbers": 3,
+   "second way, worst kept and least dropped": [
+    1.522669220710632e-17,
+    0.0010918858119538203
+   ],
+   "differences between kinds the same at every place, worst": 4.996003610813204e-16,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 0,
+   "the same at every place, worst": 5.467848396278896e-15,
+   "kinds": [
+    "end 0",
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.428571,
+     -0.285714,
+     -0.285714,
+     -0.285714
+    ],
+    [
+     -0.285714,
+     0.857143,
+     -0.142857,
+     -0.142857
+    ],
+    [
+     -0.285714,
+     -0.142857,
+     0.857143,
+     -0.142857
+    ],
+    [
+     -0.285714,
+     -0.142857,
+     -0.142857,
+     0.857143
+    ]
+   ]
+  },
+  "phases on sides, labels on ends": {
+   "units": 9816,
+   "marks": 998,
+   "free numbers": 4,
+   "counts in": [],
+   "second way, free numbers": 4,
+   "second way, worst kept and least dropped": [
+    1.8089729508940087e-17,
+    0.0006654502237098644
+   ],
+   "differences between kinds the same at every place, worst": 1.9567680809018384e-15,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 1,
+   "the same at every place, worst": 8.718720190259432e-15,
+   "kinds": [
+    "end 0",
+    "end 1",
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.8,
+     -0.2,
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     0.8,
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     0.8,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     -0.2,
+     0.8,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     -0.2,
+     -0.2,
+     0.8
+    ]
+   ]
+  }
+ },
+ "squashed balls, fcc": {
+  "phases on seams": {
+   "units": 1536,
+   "marks": 96,
+   "free numbers": 2,
+   "counts in": [],
+   "second way, free numbers": 2,
+   "second way, worst kept and least dropped": [
+    -2.876503087327386e-17,
+    0.1111111111111108
+   ],
+   "differences between kinds the same at every place, worst": 8.049116928532385e-16,
+   "the same at every place, worst": 6.38378239159465e-16,
+   "kinds": [
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.666667,
+     -0.333333,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     0.666667,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     -0.333333,
+     0.666667
+    ]
+   ]
+  },
+  "phases on sides, ends without": {
+   "units": 1536,
+   "marks": 192,
+   "free numbers": 13,
+   "counts in": [],
+   "second way, free numbers": 13,
+   "second way, worst kept and least dropped": [
+    3.444162062562242e-16,
+    0.019362015738827225
+   ],
+   "differences between kinds the same at every place, worst": 1.0200174038743626e-14,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 1,
+   "the same at every place, worst": 0.18793109687731285
+  },
+  "phases on sides, labels on ends": {
+   "units": 3072,
+   "marks": 288,
+   "free numbers": 14,
+   "counts in": [],
+   "second way, free numbers": 14,
+   "second way, worst kept and least dropped": [
+    2.003210037908947e-16,
+    0.013838293358884396
+   ],
+   "differences between kinds the same at every place, worst": 2.0136670109138777e-14,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 2,
+   "the same at every place, worst": 0.17631688217897604
+  }
+ },
+ "squashed balls, hcp": {
+  "phases on seams": {
+   "units": 1728,
+   "marks": 108,
+   "free numbers": 2,
+   "counts in": [],
+   "second way, free numbers": 2,
+   "second way, worst kept and least dropped": [
+    -3.5354051078612235e-17,
+    0.1408832436034579
+   ],
+   "differences between kinds the same at every place, worst": 1.6375789613221059e-15,
+   "the same at every place, worst": 1.27675647831893e-15,
+   "kinds": [
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.666667,
+     -0.333333,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     0.666667,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     -0.333333,
+     0.666667
+    ]
+   ]
+  },
+  "phases on sides, ends without": {
+   "units": 1728,
+   "marks": 216,
+   "free numbers": 4,
+   "counts in": [
+    2
+   ],
+   "second way, free numbers": 4,
+   "second way, worst kept and least dropped": [
+    2.2451087303335035e-16,
+    0.005044253463820452
+   ],
+   "differences between kinds the same at every place, worst": 6.938893903907228e-16,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 1,
+   "the same at every place, worst": 0.08181520771481701
+  },
+  "phases on sides, labels on ends": {
+   "units": 3456,
+   "marks": 324,
+   "free numbers": 5,
+   "counts in": [
+    2
+   ],
+   "second way, free numbers": 5,
+   "second way, worst kept and least dropped": [
+    1.1638592714496802e-16,
+    0.0036912345082920637
+   ],
+   "differences between kinds the same at every place, worst": 7.0637939941775585e-15,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 2,
+   "the same at every place, worst": 0.05325712530849454
+  }
+ },
+ "three-port net, swollen": {
+  "phases on seams": {
+   "units": 5760,
+   "marks": 192,
+   "free numbers": 2,
+   "counts in": [],
+   "second way, free numbers": 2,
+   "second way, worst kept and least dropped": [
+    5.086143411407277e-17,
+    0.11111111111111106
+   ],
+   "differences between kinds the same at every place, worst": 1.304512053934559e-15,
+   "the same at every place, worst": 7.216449660063518e-16,
+   "kinds": [
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.666667,
+     -0.333333,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     0.666667,
+     -0.333333
+    ],
+    [
+     -0.333333,
+     -0.333333,
+     0.666667
+    ]
+   ]
+  },
+  "phases on corners": {
+   "units": 11520,
+   "marks": 256,
+   "free numbers": 4,
+   "counts in": [],
+   "second way, free numbers": 4,
+   "second way, worst kept and least dropped": [
+    1.0185426792922119e-16,
+    0.06666666666666661
+   ],
+   "differences between kinds the same at every place, worst": 9.992007221626409e-16,
+   "the same at every place, worst": 0.05374747323542156
+  },
+  "phases on sides, ends without": {
+   "units": 5760,
+   "marks": 672,
+   "free numbers": 3,
+   "counts in": [],
+   "second way, free numbers": 3,
+   "second way, worst kept and least dropped": [
+    3.5118912128769764e-17,
+    0.0010665342262800434
+   ],
+   "differences between kinds the same at every place, worst": 8.465450562766819e-16,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 0,
+   "the same at every place, worst": 7.339615026857871e-15,
+   "kinds": [
+    "end 0",
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.428571,
+     -0.285714,
+     -0.285714,
+     -0.285714
+    ],
+    [
+     -0.285714,
+     0.857143,
+     -0.142857,
+     -0.142857
+    ],
+    [
+     -0.285714,
+     -0.142857,
+     0.857143,
+     -0.142857
+    ],
+    [
+     -0.285714,
+     -0.142857,
+     -0.142857,
+     0.857143
+    ]
+   ]
+  },
+  "phases on sides, labels on ends": {
+   "units": 11520,
+   "marks": 1152,
+   "free numbers": 4,
+   "counts in": [],
+   "second way, free numbers": 4,
+   "second way, worst kept and least dropped": [
+    6.941824993217268e-17,
+    0.000639351093029821
+   ],
+   "differences between kinds the same at every place, worst": 1.0279770741236652e-14,
+   "free numbers that no end carries": 2,
+   "free numbers that no side carries": 1,
+   "the same at every place, worst": 5.92303983637521e-14,
+   "kinds": [
+    "end 0",
+    "end 1",
+    "side 0",
+    "side 1",
+    "side 2"
+   ],
+   "pushes": [
+    [
+     0.8,
+     -0.2,
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     0.8,
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     0.8,
+     -0.2,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     -0.2,
+     0.8,
+     -0.2
+    ],
+    [
+     -0.2,
+     -0.2,
+     -0.2,
+     -0.2,
+     0.8
+    ]
+   ]
+  }
+ },
+ "one family": {
+  "members with opposites": 32,
+  "patterns on five places": 32,
+  "lists agree": true,
+  "charges in thirds": {
+   "-3": 2,
+   "-2": 6,
+   "-1": 6,
+   "0": 4,
+   "1": 6,
+   "2": 6,
+   "3": 2
+  }
+ }
+}
