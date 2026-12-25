@@ -1711,3 +1711,7 @@ Six lines fixed, none worked by script; what is expected by head is said. Not ch
 **2026-12-25, 01:09Z, data sheet of the working medium.**
 `research/2026-12-25_data-sheet-of-the-working-medium-its-parts-what-each-one-carries-the-limits-it-works-within-what-would-break-it-and-the-open-risks_note.md`.
 Parts, what each carries, limits, what would break it, open risks. Nothing new worked. The worst risk: contacts that hold several strips, and the count of one electron.
+
+**2026-12-25, 01:15Z, one light electron among several lines: test note.**
+`research/2026-12-25_is-there-still-exactly-one-light-electron-when-every-contact-holds-several-lines-definitions-and-tests_prereg.md`.
+1/137 asks for crowded contacts; the count of one electron was made with empty ones. Six lines fixed, none worked by script.
