@@ -1,0 +1,5 @@
+LAST|The hand is in the stuff, at every place of the boundary.
+LAST|One light half on each side, of opposite hand,
+LAYER|Here the boundary is a layer in which the medium is neither voxel nor gap.
+HAND|So a hand is nothing that sits in a voxel. It is the way a half runs.
+LABEL|On any net with fixed answers a labelled wave comes in both hands, as many right-handed as left-handed

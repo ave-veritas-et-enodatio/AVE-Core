@@ -1851,3 +1851,7 @@ Five of eight lines hold, three fail. On the voxel of the last step a vacuum who
 **2026-12-25, 08:41Z, a side test, whether a boundary with three ports gives the electron its left and its right half: result.**
 `research/2026-12-25_a-boundary-with-three-ports-does-not-give-the-electron-its-two-halves-the-wave-hardly-notices-how-the-net-is-wound-a-side-test_result.md`.
 Nine lines: seven hold, one fails, one fails in its second half. It does not. The wave on one side of such a boundary leans to one hand by 1 part in 500 at the most, where the W asks for 0.998, because the electron's wave at rest has the same spin all over the net and only sees averages. So the hand has to be in the stuff itself, which can sit on four ports. Four open ports stay the working assumption. Looked ahead, a first run: voxel and gap as the left-wound and the right-wound form of one stuff hold one half each as exact mirror images. That the stuff is wound is put in. Not chosen by Grant.
+
+**2026-12-25, 09:35Z, voxel and gap as the left-wound and the right-wound form of one stuff: test note.**
+`research/2026-12-25_voxel-and-gap-as-the-left-wound-and-the-right-wound-form-of-one-stuff-what-has-to-be-wound-how-the-two-forms-meet-and-what-kind-of-stuff-it-takes-definitions-and-tests_prereg.md`.
+Eight lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant.
