@@ -1,0 +1,87 @@
+{
+ "light's stiffness, and what is left of it": [
+  7.993349160434766,
+  7.409978308276637
+ ],
+ "limits": {
+  "row of 40": {
+   "alone": 0.18597412109375,
+   "strength just before": 0.9144385603958305,
+   "pull just before": 1.132982788170469,
+   "still there as a state up to": 0.22597412109375004,
+   "with the sea": {
+    "voxels": 0.22796630859375,
+    "gaps": 0.2249755859375
+   }
+  },
+  "bundle of 37": {
+   "alone": 0.15557861328125,
+   "strength just before": 0.8749163258111821,
+   "pull just before": 1.0735307138886672,
+   "still there as a state up to": 0.18057861328125002,
+   "with the sea": {
+    "voxels": 0.1944580078125,
+    "gaps": 0.19171142578125
+   }
+  }
+ },
+ "energy of the filled sea for each contact, voxels": {
+  "0.0": 0.0,
+  "0.2": -0.052883453067238406,
+  "0.4": -0.2122147353541095,
+  "0.6": -0.4802963289518516,
+  "0.8": -0.8623352504499167,
+  "1.0": -1.3699885877201723
+ },
+ "energy of the filled sea for each contact, gaps": {
+  "0.0": 0.0,
+  "0.2": -0.04979853321412975,
+  "0.4": -0.1996050988841489,
+  "0.6": -0.45072474669865414,
+  "0.8": -0.805619250360337,
+  "1.0": -1.2685617815755563
+ },
+ "other nets, row, by the same sum": {
+  "four-port": {
+   "J, v/d": 3.4612217171277604,
+   "lanes": 50,
+   "limit, v/d": 0.05810546875
+  },
+  "three-port": {
+   "J, v/d": 1.4130378489338047,
+   "lanes": 64,
+   "limit, v/d": 0.01739501953125
+  }
+ },
+ "part way": {
+  "0.25": {
+   "g": 0.0464935302734375,
+   "strength": 0.9960845898044068,
+   "lanes over those without swaps": 1.0093750742699796,
+   "stiffness over that without swaps": 1.0154339014283178,
+   "room before a second wave": 3.6226885991259294
+  },
+  "0.5": {
+   "g": 0.092987060546875,
+   "strength": 0.9836951415305688,
+   "lanes over those without swaps": 1.0321260573839384,
+   "stiffness over that without swaps": 1.0634068893971984,
+   "room before a second wave": 3.582676718827366
+  },
+  "0.75": {
+   "g": 0.1394805908203125,
+   "strength": 0.9596685248026006,
+   "lanes over those without swaps": 1.0718930782195375,
+   "stiffness over that without swaps": 1.148822460797853,
+   "room before a second wave": 3.505082455446893
+  },
+  "0.95": {
+   "g": 0.1766754150390625,
+   "strength": 0.926618977229905,
+   "lanes over those without swaps": 1.1153671085816323,
+   "stiffness over that without swaps": 1.2504311212689603,
+   "room before a second wave": 3.3983485224926104
+  }
+ },
+ "seconds": 32.7
+}

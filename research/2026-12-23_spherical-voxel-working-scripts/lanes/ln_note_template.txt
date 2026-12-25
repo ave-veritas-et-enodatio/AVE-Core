@@ -1,0 +1,114 @@
+# Lines on a contact may change lanes, but at least five times less readily than a line's end slides one grain. Up to there the electron and 1/137 hardly notice; past it the contact gives way all at once
+
+**Date:** 2026-12-25, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of fixed media and least values of fixed functions. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* several lines side by side on one contact. *Where:* a contact in the bulk of the grain. *How fast:* at rest, and slow against the grain. *How strong:* small signal. *Depends on our net:* worked for the cubic grain of section 9CD; the four-port and three-port nets by the same sum.
+**Inputs, named as Grant's ruling asks.** Planck's constant, light's speed, the unit of charge, the electron's weight, and the electron's top speed set equal to light's.
+**Labels.** *Grant*: Grant's own words. *Mine*: un-audited. *By head*: worked without a script. *Standard*: textbook or published. *Bookkeeping*: could not have failed. *Added after*: not among the fixed lines.
+
+---
+
+## 1. The answer first
+
+*Grant has not chosen this step.* It was offered on a card and worked while Grant was away. Whether lines change lanes at all is not known.
+
+- **The medium bears some of it.** With 1/137 and 40 lanes in a row on a contact, lines may swap lanes at a rate of up to <<ROW>> $v\hbar/a$. For lanes packed as a bundle it is <<BUN>>. The end of a line slides one grain at 1, makes its first strip at 3 and turns at 6. So swapping has to be some five to seven times less ready than sliding. That is a demand, and not a fine trim.
+- **Up to that limit little happens.** At half of it a contact keeps <<HS>> of its strength, 1/137 asks for <<HL>> per cent more lanes, and the electron's room before a second wave is <<HR>> where 3.6 is all there is.
+- **At the limit the contact gives way all at once.** Its strength is still <<JB>> just before. Past it the lines spread over the lanes, each end on its own, and a further line no longer fits in. Light at 1/137 and the electron go together. *In circuit words:* a cable whose strands are swapped at will at each plug, each plug its own way, stops being a connection.
+- **The more lanes, the slower they have to be.** The limit goes as light's stiffness over the number of lanes. That gives <<FP>> $v\hbar/d$ for the four-port net with 50 lanes and <<TP>> for the three-port net with 64.
+- **Two of my five lines fail in part.** One corrects what I had said about the minus: it is not the only reason that swapping does harm.
+
+## 2. The fixed lines and what became of them
+
+<<FROZEN>>
+
+Three hold and two fail in one half each. *Could not have failed:* the first half of Q273. *Could have gone otherwise:* all the others.
+
+**On the rules I had fixed.** Q273 failing in its second half means that the minus is not what makes swapping harmful. I accept that (section 4). Q276 failing was to mean that the formula is wrong and the hazard of section 9FD is open again. By the letter it stands so. I judge otherwise, and section 5 says why; whoever checks this should look there first.
+
+## 3. The ring, exactly, and the endless medium
+
+One ring of four contacts with four lanes each has 1.8 million states. *J* is light's ring move.
+
+| Swap rate over $J$ | strength of the ring move, exact | by the simple sum |
+|---|---|---|
+<<RING>>
+
+- **The simple sum finds the place** where the ring gives way: <<SUM>> against <<HALF>> exactly. It makes a jump of what is a steep fall on so small a ring.
+- **In the endless medium the sum is all there is.** Light's stiffness of 7.99 is taken as <<JJ>>, less by light's own jitter.
+
+| 40 lanes in a row unless said | limit, $v\hbar/a$ |
+|---|---|
+| light's pull alone | <<ROW>> |
+| with what the filled sea gains by its moves, voxels and gaps | <<SV>> and <<SG>> |
+| a bundle of 37 | <<BUN>> |
+| the same with the sea | <<BV>> and <<BG>> |
+| 20 lanes and 80 lanes (*added after*) | <<L20>> and <<L80>> |
+
+- **The sea helps.** It gains from strong moves, so it too holds the lanes in step.
+- **A contact in step can outlive its limit.** For a row it stays a state of its own, though no longer the lowest, up to <<META>>. *By head:* a whole region has to go over at once.
+
+| Swap rate, share of the limit | strength | lanes for 1/137 | light's stiffness | room before a second electron wave |
+|---|---|---|---|---|
+<<PART>>
+
+The third and fourth columns are against no swaps, with light's store and stiffness as long waves see them kept at 1/137.
+
+## 4. What the minus has to do with it
+
+One contact, lanes in a row, swaps and nothing else. How strongly does a further line go on?
+
+| Lanes | crossings count minus | crossings count plus | all lanes in step |
+|---|---|---|---|
+<<ONE>>
+
+- **With the minus it is one, whatever the number of lanes.** A contact with free swaps is back to one line. That is exclusion, on a contact.
+- **With the plus it grows, but slowly.** *Added after:* 4 and 12 lanes. I had said that without the minus swapping would do no harm. That is wrong, as long as a lane holds one line. The lines cannot pass each other in a row, and the two ends of each still wander apart.
+- **So two things together make swapping harmful:** one line to a lane, and ends that swap each on their own. The minus makes it worse.
+
+## 5. Lines that cross over as they go on
+
+- **It is the same as sorted lanes of unequal strength.** On three lanes the two ways of working it give <<EQ>>, alike to 14 places.
+- **Why the line fails.** The formula is for many lanes. Six are not many. For six *equal* lanes the exact store is already only <<EX6>> of the formula. *Added after:*
+
+| Equal lanes | exact store over the formula |
+|---|---|
+<<STORE>>
+
+- **Set against equal lanes the formula is right for small ease.** *Added after:* the store with crossing over, as a share of that with equal lanes:
+
+| | exact | formula |
+|---|---|---|
+<<EASE>>
+
+ At an ease of 0.7 on few lanes the store is lower still than the formula says.
+- **What stands:** crossing over lowers light's store. So 1/137 then asks for fewer lanes and not for more. With an ease of one half, 40 lanes count as 51. As room for a further line they count as 24, and four are enough for the electron (section 9FD).
+
+## 6. What it changes
+
+- **The hazard of section 9FD is now a limit with a number.** The demand on a contact reads: some 40 to 60 lanes, one line to a lane, and ends that change lanes five to seven times less readily than they slide on the cubic grain. On the other nets the gap has to be wider.
+- **No new trim.** The rate has only to stay under the limit. It need not sit at a value.
+- **It moves 1/137 a little.** Light's stiffness and store both feel the swaps. That is one more part that has to keep in step with the others (section 9FA).
+
+## 7. Not shown
+
+- What a lane is, and what would make lines swap. No cause is offered.
+- Whether strips side by side disturb each other's twist.
+- The endless medium beyond the simple sum. The exact ring speaks for the sum, but it is one small ring.
+- A line that moves both its ends together was left out. *By head* that helps.
+
+## 8. For Grant to say
+
+- Nothing new. Question 102 stands: may a contact hold some 40 to 60 strips side by side?
+
+## 9. Sources
+
+From the branch:
+
+<<SOURCES>>
+
+Picture and scripts with their saved outputs: `research/2026-12-23_spherical-voxel-working-scripts/lanes/`, swapping_lanes.png. They use the folders `single/` and `crowd/` beside it.

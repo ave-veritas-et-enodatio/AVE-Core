@@ -1,0 +1,141 @@
+{
+ "moves weaker by f": [
+  {
+   "f": 1.0,
+   "first": "at rest",
+   "levels at once": 4,
+   "balance": 34.166715171,
+   "margin": 3.6353334659999987,
+   "next": "three with one half wave"
+  },
+  {
+   "f": 0.9,
+   "first": "at rest",
+   "levels at once": 4,
+   "balance": 33.728734078,
+   "margin": 3.3123821980000017,
+   "next": "three with one half wave"
+  },
+  {
+   "f": 0.8,
+   "first": "at rest",
+   "levels at once": 4,
+   "balance": 33.269653582,
+   "margin": 2.9779003379999978,
+   "next": "three with one half wave"
+  },
+  {
+   "f": 0.7,
+   "first": "at rest",
+   "levels at once": 4,
+   "balance": 32.791060947,
+   "margin": 2.633255491,
+   "next": "three with one half wave"
+  },
+  {
+   "f": 0.6,
+   "first": "at rest",
+   "levels at once": 4,
+   "balance": 32.294197957,
+   "margin": 2.2795026510000014,
+   "next": "three with one half wave"
+  },
+  {
+   "f": 0.5,
+   "first": "at rest",
+   "levels at once": 4,
+   "balance": 31.780037768,
+   "margin": 1.917458160999999,
+   "next": "three with one half wave"
+  },
+  {
+   "f": 0.4,
+   "first": "at rest",
+   "levels at once": 4,
+   "balance": 31.249338131,
+   "margin": 1.5477506139999981,
+   "next": "three with one half wave"
+  },
+  {
+   "f": 0.3,
+   "first": "at rest",
+   "levels at once": 4,
+   "balance": 30.702678728,
+   "margin": 1.1708563419999969,
+   "next": "three with one half wave"
+  },
+  {
+   "f": 0.25,
+   "first": "at rest",
+   "levels at once": 4,
+   "balance": 30.423503198,
+   "margin": 0.9798276669999986,
+   "next": "three with one half wave"
+  },
+  {
+   "f": 0.2,
+   "first": "at rest",
+   "levels at once": 4,
+   "balance": 30.140487371,
+   "margin": 0.7871241799999993,
+   "next": "three with one half wave"
+  },
+  {
+   "f": 0.18,
+   "first": "at rest",
+   "levels at once": 4,
+   "balance": 30.026213341,
+   "margin": 0.7095799769999971,
+   "next": "three with one half wave"
+  },
+  {
+   "f": 0.16,
+   "first": "at rest",
+   "levels at once": 4,
+   "balance": 29.91133193,
+   "margin": 0.6317735199999994,
+   "next": "three with one half wave"
+  },
+  {
+   "f": 0.14,
+   "first": "at rest",
+   "levels at once": 4,
+   "balance": 29.795844697,
+   "margin": 0.5537060680000003,
+   "next": "three with one half wave"
+  },
+  {
+   "f": 0.12,
+   "first": "at rest",
+   "levels at once": 4,
+   "balance": 29.679753011,
+   "margin": 0.47537872599999886,
+   "next": "three with one half wave"
+  },
+  {
+   "f": 0.1,
+   "first": "at rest",
+   "levels at once": 4,
+   "balance": 29.563058055,
+   "margin": 0.39679244799999935,
+   "next": "three with one half wave"
+  },
+  {
+   "f": 0.08,
+   "first": "at rest",
+   "levels at once": 4,
+   "balance": 29.445760827,
+   "margin": 0.3179480390000009,
+   "next": "three with one half wave"
+  },
+  {
+   "f": 0.05,
+   "first": "at rest",
+   "levels at once": 4,
+   "balance": 29.268687455,
+   "margin": 0.19919882099999953,
+   "next": "three with one half wave"
+  }
+ ],
+ "seconds": 1.2
+}

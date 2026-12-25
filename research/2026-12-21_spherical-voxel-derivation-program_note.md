@@ -1736,3 +1736,7 @@ Eight lines fixed, none worked by script; what is expected by head is said.
 **2026-12-25, 01:47Z, lines that change lanes: test note.**
 `research/2026-12-25_how-easily-may-lines-on-a-contact-change-lanes-before-the-electron-or-one-over-137-is-lost-definitions-and-tests_prereg.md`.
 How fast may lines on a contact swap lanes before the electron or 1/137 is lost? Five lines fixed, none worked by script.
+
+**2026-12-25, 01:56Z, lines that change lanes: result.**
+`research/2026-12-25_lines-on-a-contact-may-change-lanes-but-five-times-less-readily-than-a-lines-end-slides-up-to-there-the-electron-and-one-over-137-hardly-notice-past-it-the-contact-gives-way-at-once_result.md`.
+Lines may swap lanes five to seven times less readily than an end slides one grain. Past that the contact gives way at once. Three of five lines hold, two fail in one half each.

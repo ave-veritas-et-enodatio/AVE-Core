@@ -1,0 +1,47 @@
+{
+ "three lanes: crossing lines, and sorted lanes of unequal strength": [
+  -0.8187027630732496,
+  -0.8187027630732502
+ ],
+ "ease one half": {
+  "strengths": [
+   0.3521615862880627,
+   0.41658147932868855,
+   0.5565140713915594,
+   0.8462394466036868,
+   1.4350743423203784,
+   2.3934290740676247
+  ],
+  "store": 0.036327570647148914,
+  "formula": 0.07142857142857145,
+  "ratio": 0.5085859890600847,
+  "jitter": 0.8943692266558225
+ },
+ "equal lanes": {
+  "strengths": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "store": 0.05720136649713051,
+  "formula": 0.1111111111111111,
+  "ratio": 0.5148122984741746,
+  "jitter": 0.9617550482152514
+ },
+ "40 lanes, by the formula": {
+  "count as, for 1/137": 51.38093031466052,
+  "count as, for a further line": 24.324324324324316
+ },
+ "50 lanes, by the formula": {
+  "count as, for 1/137": 64.29100507328636,
+  "count as, for a further line": 30.32345013477088
+ },
+ "64 lanes, by the formula": {
+  "count as, for 1/137": 82.36504112789599,
+  "count as, for a further line": 38.722689075630264
+ },
+ "seconds": 17.0
+}
