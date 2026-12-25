@@ -1,0 +1,63 @@
+Q1408 one voxel
+level's worth of one voxel's room, d=3.5e-29 m                2.16435e-76 eV
+one voxel's own beat, d=3.5e-29 m                             5.63791e+21 eV         powers of ten between them 97.4
+hardness that the spacing suggests, d=3.5e-29 m               2.10681e+88 Pa
+patch in which one voxel is the whole level, d=3.5e-29 m          13833.7 m          1.198e+04 if the room is d^3
+level's worth of one voxel's room, d=the Planck length        2.13134e-95 eV
+one voxel's own beat, d=the Planck length                     1.22089e+28 eV         powers of ten between them 122.8
+hardness that the spacing suggests, d=the Planck length      4.63295e+113 Pa
+patch in which one voxel is the whole level, d=the Planck length    1.78974e+06 m          1.55e+06 if the room is d^3
+patch whose own quantum equals the level's work on it          8.8078e-05 m
+patch in which one voxel is the whole level, 1.4e+45 Pa       5.60322e-11 m
+patch in which one voxel is the whole level, 5.0e+45 Pa       8.56483e-11 m
+light's own noise on one voxel, one plain wave                    1.17796 hbar c/d   trim 1 part in 3.1e+97
+
+Q1409 voxels that pop by chance
+one voxel at a time: pace needed over pace allowed            1.25213e+44
+least room of one event                                       8.26533e-42 m3         a ball 2.51e-14 m across, 1.25e+44 voxels at 3.5e-29 m, 1.27e+63 at the Planck length
+
+Q1410 a bubble as in a liquid
+critical bubble, a whole bubble tries                         0.000445838 m across   skin 3.9e-14 J/m2
+critical bubble, one voxel tries                              0.000519693 m across   skin 4.55e-14 J/m2
+
+Q1411 light against sudden pops
+wavelength of light of 7 TeV                                   1.7712e-19 m
+growth on its way, e-folds                                       0.140631
+closed form cut off at a reach of 8, over the whole              0.905411            way of light, pops nearer than 1 left out
+random draws over the same, way of light                          1.00373
+random draws over closed form, turn of the ray, b0=1              0.99496
+largest turn on the way over 0.02: share of rays                  0.99875            closed form 0.999
+largest turn on the way over 0.05: share of rays                  0.93175            closed form 0.940
+largest turn on the way over 0.1: share of rays                   0.75075            closed form 0.755
+turn that half of all rays from redshift 0.151 exceed             11.6246 degrees    for pops of any size above the wavelength
+largest compact pop that 7 TeV light allows, cut at 1/k        1.8653e-19 m across   Q1409's is 1.3e+05 times that, Q1410's 2.8e+15
+largest compact pop that 7 TeV light allows, cut at the wavelength    3.44198e-19 m across   Q1409's is 7.3e+04 times that, Q1410's 1.5e+15
+way of the light of 31 GeV                                    9.72889e+25 m          turn allowed by a lateness of 0.86 s: 5.64e-09 rad
+thin pops of Q1409: least half-width of the patch             1.94422e-09 m          share of new room in it 2.7e-16
+wavelength of light of 31 GeV                                 3.99949e-17 m
+
+Q1412 new voxels that heal, and flaws
+healed voxels: scatter of light's way, 7 TeV, d=3.5e-29 m     1.24243e-34 m
+healed voxels: scatter of light's way, 7 TeV, d=the Planck length    3.89885e-44 m
+way of the light of 7 TeV                                     1.99678e+25 m
+each row by itself: ways of two rays differ by, d=3.5e-29 m     0.00991379 m
+each row by itself: ways of two rays differ by, d=the Planck length    6.73691e-06 m
+a new voxel must be in the pattern within, d=8.6e-28 m        5.08684e-12 s          1.61e-19 years; light goes 0.00152 m
+a new voxel must be in the pattern within, d=3.5e-29 m        7.63026e-08 s          2.42e-15 years; light goes 22.9 m
+a new voxel must be in the pattern within, d=1.62e-35 m       7.63026e+11 s          2.42e+04 years; light goes 2.29e+20 m
+
+Q1413 growth by sheets in a pattern that is kept
+edges at light's speed, d=1e-28 m                                  218.58 m in 1 m3  may weigh 2.4e-12 J/m; hbar c/d^2 is 3.16e+30
+   hardest pattern that may grow                              1.83839e+43 Pa         3.67e+43 without the edges' own speed; the spacing suggests 3.16e+86, 43.2 powers of ten more
+edges at light's speed, d=3.5e-29 m                               624.514 m in 1 m3  may weigh 8.41e-13 J/m; hbar c/d^2 is 2.58e+31
+   hardest pattern that may grow                              5.20817e+43 Pa         1.04e+44 without the edges' own speed; the spacing suggests 2.11e+88, 44.6 powers of ten more
+edges at light's speed, d=5.5e-31 m                               39741.8 m in 1 m3  may weigh 1.32e-14 J/m; hbar c/d^2 is 1.05e+35
+   hardest pattern that may grow                               3.2071e+45 Pa         6.4e+45 without the edges' own speed; the spacing suggests 3.45e+95, 50.0 powers of ten more
+edges at light's speed, d=1.62e-35 m                          1.35238e+09 m in 1 m3  may weigh 3.88e-19 J/m; hbar c/d^2 is 1.21e+44
+   hardest pattern that may grow                              1.00933e+50 Pa         2.01e+50 without the edges' own speed; the spacing suggests 4.63e+113, 63.7 powers of ten more
+largest spacing at which 1.4e+45 Pa may grow                  1.26818e-30 m
+largest spacing at which 5.0e+45 Pa may grow                  3.51556e-31 m
+9EF's least hardness over the ceiling at 3.5e-29 m                26.8808            13.5 without the edges' own speed
+the same if only the edge's near field is that hard               12.1875            6.09 without the edges' own speed; near is 6e-17 m
+walls between patches of 5,000 km over the level              2.79828e+18
+hydrogen's least hardness 0.7e31 Pa over that ceiling         1.34404e-13

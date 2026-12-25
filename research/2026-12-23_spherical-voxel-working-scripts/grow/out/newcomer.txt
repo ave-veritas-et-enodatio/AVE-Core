@@ -1,0 +1,37 @@
+Q1414 put in at once, with a state of its own
+row of 64                                                         0.65717 hbar c/d
+row of 128                                                       0.766268 hbar c/d
+row of 256                                                        0.87597 hbar c/d
+row of 512                                                       0.985978 hbar c/d
+row of 1024                                                       1.09614 hbar c/d
+row of 2048                                                       1.20638 hbar c/d
+row: growth for each factor of e in length                       0.158898 hbar c/d   1/2 pi = 0.1592
+four-port net of 54                                              0.128244 hbar c/d
+four-port net of 128                                              0.15205 hbar c/d
+four-port net of 432                                             0.169299 hbar c/d
+four-port net of 1024                                            0.175373 hbar c/d
+four-port net of 2000                                            0.178189 hbar c/d
+four-port net, endless (straight line in 1/L)                    0.191862 hbar c/d   1.08e+21 eV at 3.5e-29 m
+
+Q1414 swelling up over a time T (width of the bell curve), in d/c
+T = 0.5: row                                                    0.0146083 hbar c/d   times T^3 0.001826;  net 0.001694, times T^7 1.323e-05
+T = 1: row                                                     0.00190697 hbar c/d   times T^3 0.001907;  net 2.528e-05, times T^7 2.528e-05
+T = 2: row                                                    0.000234005 hbar c/d   times T^3 0.001872;  net 2.069e-07, times T^7 2.648e-05
+T = 3: row                                                    6.92922e-05 hbar c/d   times T^3 0.001871;  net 1.23e-08, times T^7 2.689e-05
+T = 5: row                                                    1.49654e-05 hbar c/d   times T^3 0.001871;  net 3.471e-10, times T^7 2.712e-05
+T = 7: row                                                     5.4538e-06 hbar c/d   times T^3 0.001871;  net 3.302e-11, times T^7 2.719e-05
+T = 10: row                                                   1.87065e-06 hbar c/d   times T^3 0.001871;  net 2.723e-12, times T^7 2.723e-05
+T = 15: row                                                   5.54267e-07 hbar c/d   times T^3 0.001871;  net 1.595e-13, times T^7 2.726e-05
+T = 20: row                                                   2.33831e-07 hbar c/d   times T^3 0.001871;  net 2.13e-14, times T^7 2.726e-05
+T = 30: row                                                   6.92833e-08 hbar c/d   times T^3 0.001871;  net 1.246e-15, times T^7 2.726e-05
+T = 50: row                                                   1.49652e-08 hbar c/d   times T^3 0.001871;  net 3.49e-17, times T^7 2.726e-05
+T = 100: row                                                  1.87063e-09 hbar c/d   times T^3 0.001871;  net 2.726e-19, times T^7 2.726e-05
+row: closed form for long T, times T^3                          0.0018707
+row: power of T from 5 on                                        -3.00001
+net: power of T from 5 on                                        -6.99858
+what light may take from one new voxel, d=3.5e-29 m          2.61047e-106 hbar c/d   at once is 7.3e+104 times that
+least time to come in, net, d=3.5e-29 m                       3.15143e-23 s          2.7e+14 d/c; each wave then has 2.1e+07 eV
+least time to come in, row's law, d=3.5e-29 m                   0.0022508 s
+what light may take from one new voxel, d=the Planck length    1.1871e-131 hbar c/d   at once is 1.6e+130 times that
+least time to come in, net, d=the Planck length               6.07111e-26 s          1.13e+18 d/c; each wave then has 1.1e+10 eV
+least time to come in, row's law, d=the Planck length            0.291199 s

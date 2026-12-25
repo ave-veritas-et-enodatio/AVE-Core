@@ -1,0 +1,36 @@
+Q1405 a void led by gravity
+age of the universe times H0                                     0.950985
+growth in a wholly empty void over the mean, today                1.26021
+growth where matter is 0.90 of the mean                           1.01791            clamp's tension higher by 0.013 (n=135) and 0.005 per cent (n=374)
+growth where matter is 0.70 of the mean                            1.0561            clamp's tension higher by 0.040 (n=135) and 0.015 per cent (n=374)
+growth where matter is 0.50 of the mean                           1.09848            clamp's tension higher by 0.070 (n=135) and 0.025 per cent (n=374)
+growth where matter is 0.20 of the mean                           1.17598            clamp's tension higher by 0.120 (n=135) and 0.043 per cent (n=374)
+growth where matter is 0.10 of the mean                           1.20971            clamp's tension higher by 0.141 (n=135) and 0.051 per cent (n=374)
+growth where matter is 0.01 of the mean                            1.2519            clamp's tension higher by 0.166 (n=135) and 0.060 per cent (n=374)
+tension in an empty void above the mean, n=135                   0.171319 per cent
+tension in an empty void above the mean, n=374                  0.0618728 per cent
+check: growth since the early sky, sum over closed form                 1            1 if the linear system is right
+pace f of gathering at z=0.52, plain                               0.7675
+f sigma8 at z=0.52, plain (Planck's 0.811)                        0.47379            measured 0.464 +- 0.017
+clamp n=135: change of the pace today                            0.235183 per cent   of the pull 0.849; of the surplus today 0.074 per cent
+clamp n=374: change of the pace today                           0.0849514 per cent   of the pull 0.307; of the surplus today 0.027 per cent
+
+Q1406 emptiness leads: rate of new voxels as 1 - a delta
+redshift at which growth began to speed up                       0.632313
+a at two sigma, since the growth began to speed up              0.0168335            pace alone (amplitude as measured) 0.0174
+a=1, since the growth began to speed up: pace over plain at z=0.0        6.08124
+a=1, since the growth began to speed up: pace over plain at z=0.52        3.79741
+a at two sigma, in step with the level's share of the whole      0.0310379            pace alone (amplitude as measured) 0.0393
+a=1, in step with the level's share of the whole: pace over plain at z=0.0        4.44036
+a=1, in step with the level's share of the whole: pace over plain at z=0.52        2.26567
+a at two sigma, since the early sky                            0.00333064            pace alone (amplitude as measured) 0.0187
+a=1, since the early sky: pace over plain at z=0.0                5.98945
+a=1, since the early sky: pace over plain at z=0.52               4.25807
+a=1 in the days of matter: power of the scale                       3.386            plain gravity has 1
+power for small a, less 1, over a                                     1.8
+
+Q1407 directions
+four ports pulled alike: largest departure from evenness                0
+largest pattern of the early sky as uneven growth             3.46118e-05            difference of the summed growth between two directions
+the same as a share of the growth since then                  4.94831e-06
+today's shear over the growth rate, published                     4.7e-11

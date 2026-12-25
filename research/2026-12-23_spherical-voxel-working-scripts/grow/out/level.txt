@@ -1,0 +1,56 @@
+Q1400 leads
+level                                                         5.25323e-10 J/m3
+level read as an electric field                                   10.8932 V/m
+field at which the vacuum sheds electrons                     1.32329e+18 V/m
+margin                                                             341.69 dB
+margin in energy, 10 log                                           341.69 dB
+new voxels for each voxel, H0=67.4                            6.55286e-18 1/s
+mean wait for a new neighbor, H0=67.4                             4.83577 Gyr
+time in which the number doubles, H0=67.4                          3.3519 Gyr
+new voxels for each voxel, H0=73.04                            7.1012e-18 1/s
+mean wait for a new neighbor, H0=73.04                            4.46236 Gyr
+time in which the number doubles, H0=73.04                        3.09307 Gyr
+the same once only the level is left                              4.05018 Gyr        doubling
+change of the level since z=1 at w=-1.033                        -6.63201 per cent
+change of the level since z=1 at w=-0.957                         9.35355 per cent
+level at z=0.45 over today, Pantheon+                             6.89887 per cent   top at z=0.35: 7.2; z=1: -2.2; z=2: -23.6
+level at z=0.45 over today, Union3                                18.6499 per cent   top at z=0.44: 18.7; z=1: +6.3; z=2: -27.0
+level at z=0.45 over today, DESY5                                 12.5806 per cent   top at z=0.41: 12.7; z=1: +1.8; z=2: -25.7
+level at z=0.45 over today, DES-Dovekie                           9.12912 per cent   top at z=0.38: 9.4; z=1: -0.8; z=2: -24.7
+
+Q1401 steady: d u/d ln V = tau - u; a clamp's heat r: d r/d N = 3 (tau - u0) - 3 (1 + wh) r, N = ln a
+heat's pressure 0.00 of its energy, u0=0.0, r0=0.0                   0.01            of the first miss +1.000 is left after 1.54 e-folds; sum ends at 1.000
+heat's pressure 0.00 of its energy, u0=0.5, r0=0.0                   0.01            of the first miss +0.500 is left after 1.54 e-folds; sum ends at 1.000
+heat's pressure 0.00 of its energy, u0=0.9, r0=5.0                   0.01            of the first miss -4.900 is left after 1.54 e-folds; sum ends at 1.000
+heat's pressure 0.00 of its energy, u0=0.2, r0=0.01                  0.01            of the first miss +0.790 is left after 1.54 e-folds; sum ends at 1.000
+heat's pressure 0.33 of its energy, u0=0.0, r0=0.0                   0.01            of the first miss +1.000 is left after 1.15 e-folds; sum ends at 0.750
+heat's pressure 0.33 of its energy, u0=0.5, r0=0.0                   0.01            of the first miss +0.500 is left after 1.15 e-folds; sum ends at 0.875
+heat's pressure 0.33 of its energy, u0=0.9, r0=5.0                   0.01            of the first miss -6.567 is left after 1.15 e-folds; sum ends at 0.975
+heat's pressure 0.33 of its energy, u0=0.2, r0=0.01                  0.01            of the first miss +0.787 is left after 1.15 e-folds; sum ends at 0.800
+
+Q1402 how sharp: B = ln(tries/rate), n = k B
+B, one voxel tries, d=3.5e-29                                     124.607
+B, one voxel tries, d=Planck                                      139.196
+B, a whole bubble tries                                           67.4939
+steepness n, least (k=2, whole bubble)                            134.988
+steepness n, most (k=3, one voxel)                                373.822
+steepness n at the Planck length (k=3)                            417.587
+n=135: level at z=0.5 over today                                  0.20718 per cent
+n=135: level at z=1 over today                                   0.432506 per cent
+n=135: level at z=2 over today                                   0.825282 per cent
+n=135: level at z=1089.8 over today                               7.73141 per cent
+n=135: 1+w today                                               0.00116723
+n=374: level at z=0.5 over today                                0.0747637 per cent
+n=374: level at z=1 over today                                   0.155963 per cent
+n=374: level at z=2 over today                                   0.297228 per cent
+n=374: level at z=1089.8 over today                               2.72565 per cent
+n=374: 1+w today                                              0.000421487
+H at last scattering over today                                   23218.1
+by the barrier law itself, k=2, a whole bubble tries: fall since z=2         0.8253 per cent
+by the barrier law itself, k=2, a whole bubble tries: fall since z=1089.8         7.7472 per cent
+by the barrier law itself, k=3, one voxel tries: fall since z=2       0.297673 per cent
+by the barrier law itself, k=3, one voxel tries: fall since z=1089.8         2.7649 per cent
+fall of the level per e-fold today, Pantheon+                       0.486            steepness that would give it: 0.97
+fall of the level per e-fold today, Union3                          0.999            steepness that would give it: 0.47
+fall of the level per e-fold today, DESY5                           0.744            steepness that would give it: 0.64
+fall of the level per e-fold today, DES-Dovekie                     0.591            steepness that would give it: 0.80

@@ -1,0 +1,17 @@
+way of sound to z=1060 for Planck's numbers                       146.934 Mpc        set to Planck's 147.09 by the factor 1.0011 in all fits
+steady: chi2                                                      14.7331            for 16 numbers and 3 dials; matter 0.3026 +- 0.0036, h 0.6855 +- 0.0028
+one constant w: chi2 less steady's                              -0.698569            w = -1.031 +- 0.040
+two numbers w0, wa: chi2 less steady's                            -7.8714            w0 = -0.48 +- 0.23, wa = -1.56 +- 0.67, matter 0.350, h 0.642
+   that level at z = 0.5, 1, 2 over today                         1.34944            1.203 0.742
+clamp with a free steepness: 1/n                                -0.142602            +- 0.132; chi2 less steady's -1.38
+clamp n=374: chi2 less steady's                                 0.0550783            matter 0.303, h 0.685
+clamp n=135: chi2 less steady's                                  0.155432            matter 0.303, h 0.685
+clamp n=20: chi2 less steady's                                     1.2332            matter 0.305, h 0.683
+clamp n=10: chi2 less steady's                                    2.92888            matter 0.307, h 0.680
+clamp n=6: chi2 less steady's                                     6.00292            matter 0.310, h 0.676
+clamp n=3: chi2 less steady's                                      18.738            matter 0.318, h 0.664
+resistor n=1: chi2 less steady's                                  237.149            matter 0.366, h 0.603
+least steepness, two sigma from the best fit                      10.8787            1/n = 0.0919
+least steepness, chi2 four above a steady level                   7.95207            1/n = 0.1258
+stretch left over, thinned as matter: chi2 less steady's          6781.26            its share today 0.2, h 0.477
+stretch left over, its stored part alone: chi2 less steady's        8111.36            its share today 1e-12, h 0.700

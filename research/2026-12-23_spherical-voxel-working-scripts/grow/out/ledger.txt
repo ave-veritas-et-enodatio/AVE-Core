@@ -1,0 +1,17 @@
+work of the pull for one new voxel's room                     2.16435e-76 eV         in
+the level's share that the new voxel keeps                    2.16435e-76 eV         stored
+most that may go into light                                   1.47176e-84 eV         out
+for one cubic meter: in, and stored                           3.44237e-27 W          out into light at most 2.34e-35 W
+the new voxel's own share of light's noise                    6.64124e+21 eV         3.1e+97 times the work of the pull
+shaken loose if it comes in at once                            1.0817e+21 eV         5e+96 times the work of the pull
+kept pattern: edge in one cubic meter                             624.514 m          at most 8.41e-13 J on each meter if all of the level were in edges
+what the edges take at 1.4e45 Pa, over the pull's work            26.8808            half of it without the edges' own speed; 12.2 if only their near field is that hard
+the pull that an outer edge would have to hold                5.25323e-10 N/m2       525 N on a square of a thousand kilometers
+the sky's glow where such waves would be, over the level       2.4899e-10            near 13.6 MeV; the bound above is 6.8e-09
+least time to come in by that glow                            4.85117e-23 s
+clamp at 1, voxel's own cost 0.0, heat's pressure 0.00                  1            heat at rest in the sum; energy 1.000, pull 1.000
+clamp at 1, voxel's own cost 0.0, heat's pressure 0.33               0.75            heat at rest in the sum; energy 0.750, pull 0.750
+clamp at 1, voxel's own cost 0.5, heat's pressure 0.00                0.5            heat at rest in the sum; energy 1.000, pull 1.000
+clamp at 1, voxel's own cost 0.5, heat's pressure 0.33              0.375            heat at rest in the sum; energy 0.875, pull 0.875
+clamp at 1, voxel's own cost 0.9, heat's pressure 0.00                0.1            heat at rest in the sum; energy 1.000, pull 1.000
+clamp at 1, voxel's own cost 0.9, heat's pressure 0.33              0.075            heat at rest in the sum; energy 0.975, pull 0.975
