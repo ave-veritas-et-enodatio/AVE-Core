@@ -1,0 +1,25 @@
+{
+ "block of 16 voxels": {
+  "rings": 32,
+  "rings through each voxel": 12.0,
+  "all sit alike": 0.03703703703703707,
+  "best found": 0.125,
+  "starts": 400,
+  "starts that reach it": 364,
+  "rings that agree fully there": 4,
+  "rings that agree by less than a hundredth there": 28,
+  "voxels that sit along one axis there": 16
+ },
+ "block of 128 voxels": {
+  "rings": 256,
+  "rings through each voxel": 12.0,
+  "all sit alike": 0.03703703703703708,
+  "best found": 0.12109375,
+  "starts": 12,
+  "starts that reach it": 1,
+  "rings that agree fully there": 29,
+  "rings that agree by less than a hundredth there": 223,
+  "voxels that sit along one axis there": 124
+ },
+ "ceiling, by head": 0.3333333333333333
+}

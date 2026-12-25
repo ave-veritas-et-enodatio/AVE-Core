@@ -359,6 +359,13 @@ the other spreads as $1/r$, §1.6).
   - `manuscript/frontmatter/00_foreword.tex`:113: "nonlocal deterministic hidden-variable theory"
 - No electrical or mechanical hardware is known that does it. Listed as open, and no mechanism
   is offered.
+- *Corrected 2026-12-25 (section 9HH of the living document).* Two sentences above say too much. That
+  no medium can do it whose influences travel from cell to cell holds only if each cell has a state of
+  its own. Cells that have none, with Planck's constant on each and rules between neighbors only, do it.
+  And hardware that does it is known: superconducting circuits (coils, junctions and capacitors, at
+  about 0.015 K) 30 m apart, read before light could cross, with $S=2.0747\pm0.0033$ where 2 is the
+  most for cells with a state of their own (Storz and others, 2023), and vibrating silicon beams
+  (Marinković and others, 2018). Which of the two kinds a voxel's parts may be is question 137.
 
 **D3. The existing theory must run unmodified.** *Measured.* The electron's magnetic moment
 agrees with the quantum-electrodynamics calculation to 13 digits (retrieved today). Whatever

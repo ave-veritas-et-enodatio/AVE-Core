@@ -1,0 +1,16 @@
+{
+ "electron spins in diamond": {
+  "light needs, from the distance, in s": 4.269620418536346e-06,
+  "light needs, as published": 4.27e-06,
+  "readings over after": 4.18e-06,
+  "too late by": 0.021077283372365363
+ },
+ "superconducting circuits": {
+  "light needs, from the distance, in s": 1.0948907860784142e-07,
+  "light needs, as published": 1.09489e-07,
+  "readings over after": 1.074e-07,
+  "too late by": 0.019079542237119718
+ },
+ "hidden signal, at least, over light's speed": 10000.0,
+ "voxels it crosses while light crosses one": 10000.0
+}

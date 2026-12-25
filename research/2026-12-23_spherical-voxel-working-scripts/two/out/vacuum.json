@@ -1,0 +1,208 @@
+{
+ "voxels around one, as far as three cells": {
+  "asked": 685,
+  "linked with it: kind, cell, least level when flipped": [
+   [
+    1,
+    0,
+    0,
+    0,
+    -0.008455639044123265
+   ],
+   [
+    1,
+    0,
+    0,
+    1,
+    -0.008454932253729657
+   ],
+   [
+    1,
+    0,
+    1,
+    0,
+    -0.008454932253729563
+   ],
+   [
+    1,
+    1,
+    0,
+    0,
+    -0.008454932253729591
+   ]
+  ],
+  "the lowest of the others": 3.782706143636109e-08
+ },
+ "12 points a side": {
+  "one voxel, share of the most random": 0.5238548288290463,
+  "how full its four places are": [
+   0.11809318356545873,
+   0.11809318356545889,
+   0.8819068164345409,
+   0.8819068164345416
+  ],
+  "touching": {
+   "strength of the tie": 0.08627966504390458,
+   "least level when flipped": -0.00845682821619889,
+   "sum of those below nought": -0.07638666504744748,
+   "both are misfits, chance": 0.12726629871948827,
+   "misfits: least level when flipped": -0.06644986379967568,
+   "together, share of the most random": 0.4334946034516848
+  },
+  "one voxel between": {
+   "strength of the tie": 0.004031969385102409,
+   "least level when flipped": 4.0924871996068883e-08,
+   "sum of those below nought": 0.0,
+   "both are misfits, chance": 0.10901297055015449,
+   "misfits: least level when flipped": -4.21689704185336e-17,
+   "together, share of the most random": 0.5188832264832545
+  },
+  "two voxels between, round the ring of six": {
+   "strength of the tie": 0.0013969199342644479,
+   "least level when flipped": 4.018966860665482e-08,
+   "sum of those below nought": 0.0,
+   "both are misfits, chance": 0.10894826244058131,
+   "misfits: least level when flipped": -3.246191102104947e-17,
+   "together, share of the most random": 0.5223141061115512
+  },
+  "two voxels between, straight on": {
+   "strength of the tie": 0.0013993852407927416,
+   "least level when flipped": 4.0196754892982394e-08,
+   "sum of those below nought": 0.0,
+   "both are misfits, chance": 0.1089487602948517,
+   "misfits: least level when flipped": -3.5657249522452104e-17,
+   "together, share of the most random": 0.5223117729881969
+  }
+ },
+ "24 points a side": {
+  "one voxel, share of the most random": 0.5238553047684849,
+  "how full its four places are": [
+   0.11809334764293467,
+   0.11809334764293514,
+   0.8819066523570617,
+   0.8819066523570649
+  ],
+  "touching": {
+   "strength of the tie": 0.08627118300361455,
+   "least level when flipped": -0.008455198965180698,
+   "sum of those below nought": -0.0763730958973242,
+   "both are misfits, chance": 0.12726399552805198,
+   "misfits: least level when flipped": -0.06643826425610631,
+   "together, share of the most random": 0.4335039603843875
+  },
+  "one voxel between": {
+   "strength of the tie": 0.004030672375220178,
+   "least level when flipped": 4.092158843286281e-08,
+   "sum of those below nought": 0.0,
+   "both are misfits, chance": 0.10901290346548173,
+   "misfits: least level when flipped": -3.0005448394402864e-17,
+   "together, share of the most random": 0.5188849473525764
+  },
+  "two voxels between, round the ring of six": {
+   "strength of the tie": 0.0013978351543034377,
+   "least level when flipped": 4.019264552338715e-08,
+   "sum of those below nought": 0.0,
+   "both are misfits, chance": 0.10894863321158027,
+   "misfits: least level when flipped": -3.5768473495507793e-17,
+   "together, share of the most random": 0.5223137039591299
+  },
+  "two voxels between, straight on": {
+   "strength of the tie": 0.0013979868942746259,
+   "least level when flipped": 4.019307760414882e-08,
+   "sum of those below nought": 0.0,
+   "both are misfits, chance": 0.10894866357091255,
+   "misfits: least level when flipped": -2.6385696315077528e-17,
+   "together, share of the most random": 0.5223135597953699
+  }
+ },
+ "36 points a side": {
+  "one voxel, share of the most random": 0.5238553297354508,
+  "how full its four places are": [
+   0.11809335625016112,
+   0.11809335625016262,
+   0.8819066437498364,
+   0.8819066437498387
+  ],
+  "touching": {
+   "strength of the tie": 0.08627073230688993,
+   "least level when flipped": -0.008455112230311559,
+   "sum of those below nought": -0.07637237361041577,
+   "both are misfits, chance": 0.12726387253427943,
+   "misfits: least level when flipped": -0.06643764692948503,
+   "together, share of the most random": 0.4335044561288756
+  },
+  "one voxel between": {
+   "strength of the tie": 0.004030604800409576,
+   "least level when flipped": 4.09214155966798e-08,
+   "sum of those below nought": 0.0,
+   "both are misfits, chance": 0.1090128999116729,
+   "misfits: least level when flipped": -4.626452800109604e-17,
+   "together, share of the most random": 0.5188850369272932
+  },
+  "two voxels between, round the ring of six": {
+   "strength of the tie": 0.0013978827378519903,
+   "least level when flipped": 4.019280041448218e-08,
+   "sum of those below nought": 0.0,
+   "both are misfits, chance": 0.10894865257250913,
+   "misfits: least level when flipped": -3.591955947957761e-17,
+   "together, share of the most random": 0.522313683261818
+  },
+  "two voxels between, straight on": {
+   "strength of the tie": 0.001397912626886934,
+   "least level when flipped": 4.019288537866988e-08,
+   "sum of those below nought": 0.0,
+   "both are misfits, chance": 0.10894865854214825,
+   "misfits: least level when flipped": -3.0378529657974113e-17,
+   "together, share of the most random": 0.5223136548445793
+  }
+ },
+ "two that touch (added after)": {
+  "S from the half units of two misfits": 1.1798117704238185,
+  "how the half units of two misfits agree, along the contact and across it": [
+   -0.44104660165331333,
+   0.391748450638557
+  ],
+  "chance for 0 to 4 charges on the one and on the other": [
+   [
+    3.621626063092946e-05,
+    0.0008490625432807442,
+    0.005308426483095323,
+    0.0038919884101282216,
+    0.000760969620334189
+   ],
+   [
+    0.000849062543280744,
+    0.017783643509948693,
+    0.09653499042904247,
+    0.045848292757190934,
+    0.003891988410128242
+   ],
+   [
+    0.0053084264830953265,
+    0.09653499042904257,
+    0.4448038842416047,
+    0.09653499042904282,
+    0.005308426483095358
+   ],
+   [
+    0.0038919884101282247,
+    0.045848292757190955,
+    0.09653499042904298,
+    0.017783643509948842,
+    0.0008490625432807561
+   ],
+   [
+    0.0007609696203341884,
+    0.0038919884101282403,
+    0.00530842648309538,
+    0.0008490625432807574,
+    3.621626063093022e-05
+   ]
+  ]
+ },
+ "best readings on two that touch": {
+  "S": 2.000000000000009,
+  "starts": 200,
+  "S, misfits only": 2.0000000000000018
+ }
+}

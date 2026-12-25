@@ -1,0 +1,53 @@
+{
+ "arrow": {
+  "dials drawn": 999503,
+  "largest miss": 0.0005985474780967337,
+  "two arrows set together": 2.0
+ },
+ "helium": {
+  "level in units of 27.2 eV": -2.9036323792126746,
+  "published": -2.903724377,
+  "mean of 1 over the distance": 0.9460376077792675,
+  "used in tw_two.py": 0.945818
+ },
+ "light": {
+  "mirror and time run backwards leave the net as it is, farthest": 1.4236467510312873e-14,
+  "farthest from a real quaternion": 1.0532581560700687e-15,
+  "least bound over all lines": 2.828427124746189,
+  "with unlike voxels, least and middle": [
+   0.8582465117462604,
+   0.9975654098892177
+  ]
+ },
+ "mirror": {
+  "levels": 4.4273358501970234e-16,
+  "swinging: farthest from a mirror": 2.1649348980190553e-15,
+  "turning: farthest from x/(2-x)": 6.661338147750939e-16
+ },
+ "strangers": {
+  "farthest from tw_two.py": 2.275957200481571e-15
+ },
+ "block": {
+  "level, voxels and seats": -42.33202097703346,
+  "level, from filled places": -42.33202097703345,
+  "largest difference of any entry, all six pairs of voxels": 2.5850134478052197e-13,
+  "least level when flipped, by pair": [
+   4.919152056318367e-08,
+   -0.0344579715507726,
+   -0.034457971550773486,
+   -0.03445797155075755,
+   -0.03445797155076134,
+   4.919152056079959e-08
+  ],
+  "every ring keeps its sign for good, farthest": 5.859865696413313e-16
+ },
+ "rings": {
+  "product of the six against the full states, farthest": 3.3306690738754696e-16,
+  "rings through one contact": [
+   6
+  ],
+  "largest sum over the rings through one contact, drawn at random": 0.9999039068149962,
+  "the same, pushed up as far as it goes": 1.0000000000000004,
+  "largest average met at random": 0.019481791792791706
+ }
+}
