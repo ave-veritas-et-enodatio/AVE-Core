@@ -1,11 +1,11 @@
 # What an independent check corrects in the four steps on what an electron is
 
-**Date:** 2026-12-25, 09:13Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, 09:14Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** correction note, hypothesis level. *Mine*, on faults found by another session of this project. Paper only: levels of fixed networks, counts, arithmetic, published pages. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
 **What it covers.** Sections 9HA to 9HD of the living document, and the one-page answer to *Grant's* question. The check came in two halves. The first, at 07:55Z, covered what grips the left half (9HB), what hides its twins (9HC) and the sources of all four steps. The second, at 08:55Z, covered the two halves (9HA), the linked lines (9HD) and the page. Both are in this note now, and the check has ended.
 **Whose choice.** The project's coordinator picked the check at 06:40Z, on my recommendation. *Grant* has not chosen it and can redirect it.
-**What kind of check.** Another Claude session wrote its own code from the test notes before it opened mine, reran my saved scripts, read the sources, and gave its faults to a second checker who was told to refute them. No person has checked these steps. I tested each fault again before I changed anything.
+**What kind of check.** Another Claude session wrote its own code from the test notes before it opened mine, reran my saved scripts, read the sources, and gave the 25 faults of some weight to a second checker who was told to refute them. None fell, and 17 were narrowed. By its count about 20 of the 43 lines that I had fixed beforehand in the four steps could not have failed, or hardly. There a pass says that the sums are right, and not that the vacuum is built this way. No person has checked these steps. I tested each fault again before I changed anything.
 **Tags.** *Kind, where, how fast, how strong:* as in the notes that are corrected. *Depends on our net:* no. The nets are cubic ones on which a line can be worked, and not proposed as the vacuum.
 **Inputs, named as Grant's ruling asks.** Planck's constant, light's speed, the unit of charge, the measured figures of the W and the Z. Nothing new is put in.
 
@@ -79,6 +79,7 @@ The net is the cubic one of section 9HD. Two closed tubes on squares at right an
 | Q815: the pion's decay by the turning, "to one per cent" | The turning alone is 4.1 per cent off. With light's part counted it is 0.2 |
 | "Quaternions are needed" | If all voxels and contacts are alike. A plain number at each voxel with half a turn through every ring does it too (section 9H). The note says so in section 3.5, but not in its summary |
 | "The vacuum keeps turning each into the other" | That is a picture of the link. In an electron at rest nothing changes with time: both halves are there, equal and in step. A wave that is begun in one hand swings over to the other and back, at twice the rest rate, $1.55\times10^{21}$ radians a second |
+| Figures for voxels $5\times10^{-28}$ m apart | An example. By the project's own estimate from air showers a net with four ports has to be finer, $3.5\times10^{-29}$ m at the most (section 9Z). There the miss is $3\times10^{-17}$ of a radian a voxel in place of $4\times10^{-16}$, and the weak force reaches $7\times10^{10}$ contacts in place of $5\times10^{9}$. No conclusion hangs on it |
 | The link of the electron to the Higgs field, "some 245 times the expected one" | 240 is the published figure. My 245 was the root of the two rates |
 
 **What stands:** an electron is two weightless halves joined by the vacuum; a small miss that turns the hand gives a rest rate at first order; a single port keeps no hand; and a plain miss has no place for the label that the W grips.

@@ -4998,7 +4998,8 @@ across the voxel?" 01:55Z: "The size of the mismatch seems inherent to the voxel
 Can you do circuit analysis on this? Anything quarternions tell us?" None is a ruling. Paper only.
 
 - **Checked independently on 2026-12-25.** Every saved number comes back. One verdict and some wording are corrected below. What was changed, and how it was
-  tested again: `research/2026-12-25_what-an-independent-check-corrects-in-the-four-steps-on-what-an-electron-is_note.md`.
+  tested again: `research/2026-12-25_what-an-independent-check-corrects-in-the-four-steps-on-what-an-electron-is_note.md`. The counts of voxels and contacts here
+  are for voxels $5\times10^{-28}$ m apart, an example. On four ports they have to be finer (section 9Z), and then these counts only grow.
 - **What an electron is** (*standard*, and measured). One unit of charge that runs as two weightless waves of opposite hand. The vacuum keeps
   turning each into the other, at $7.8\times10^{20}$ radians a second, and that rate is its weight. "Keeps turning" is a picture of the link: at rest both
   halves are there, equal and in step, and nothing changes. An electron thrown out by the weak force comes out left-handed by just the share this gives.
@@ -5180,7 +5181,9 @@ Picture, in `research/2026-12-23_spherical-voxel-working-scripts/links/`: one_li
   written from the test notes alone, gives every saved number. It found two conclusions that
   do not stand as worded (on a spread label in 9HC and on linked lines in 9HD), one line
   counted as held that fails in a clause (Q807), and a list of sentences without their
-  conditions. **Those are corrected here,** after I had tested each one again: `research/2026-12-25_what-an-independent-check-corrects-in-the-four-steps-on-what-an-electron-is_note.md`.
+  conditions. By its count about 20 of the 43 lines fixed beforehand could not have failed,
+  or hardly: there a pass says that the sums are right, and not that the vacuum is built
+  this way. **Those are corrected here,** after I had tested each one again: `research/2026-12-25_what-an-independent-check-corrects-in-the-four-steps-on-what-an-electron-is_note.md`.
 - **An outside report** read the branch on 2026-12-23 and cites it line by line
   (section 9B). The citations opened are accurate. It re-derived nothing on the
   branch, so it is not a second check of any result.

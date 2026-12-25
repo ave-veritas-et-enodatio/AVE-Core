@@ -70,11 +70,13 @@ sh, one, x = q['shares'], {r['free_angle_over_pi']: 100 * r['off_at_most'] for r
 assert sh['rule_off_at_most'] < 1e-4 and max(one[.25], one[.5], one[.75]) < 1 and x['every_level_has_one_half_a_turn_higher_off_at_most'] < 1e-14
 assert all(abs(r['rest_rate_over_miss'] - 1) < 1e-9 for r in q['coil']['rows']) and all(sorted(round(v / r['miss']) for v in r['levels_at_rest']) == [-1, 1, 1, 1] for r in q['coil']['plain_wave_with_a_fixed_miss'])
 assert {(r['places'], r['waves_at_each']) for r in x['at_the_zone_faces']} == {(4, 4.)} and q['push']['cost_with_one_turn_of_levels_only'] == 0
+FINE, MISS = 3.5e-29, 9.1093837e-31 * 299792458 / 1.054571817e-34 / 3                # section 9Z's estimate for four ports, m; the electron's turns per meter over three, since a contact runs three times as fast as a half
 V.update(LINKS='\n'.join(rows3), lo1=switch('first')[0], hi1=switch('first')[1], lo2=switch('second')[0], hi2=switch('second')[1],
          m3=min(const(3, 1)), m3no=max(const(3, 0)), m4=min(const(4, 1)), m4no=max(const(4, 0)), m5=min(const(5, 1)), slips=f"{sl[0]['slips']} slips on {sl[0]['voxels']} voxels a side, in {'three' if len(sl) == 3 else len(sl)} orders drawn by chance",
          p0=f"{100 * sh['best_pair']['least']:.0f}", p1=f"{100 * sh['best_pair']['mean']:.0f}", p2=f"{100 * sh['best_pair']['most']:.0f}", two=f"{100 * sh['directions_with_two_ports_behind']:.0f}",
          double=sci(x['half_a_turn_a_hop_in_electron_rest_rates']), places='four', a1=f"{one[.1]:.1f}", a05=f"{one[.05]:.1f}", tank=f"{100 * max(1 - r['rest_rate_over_formula'] for r in q['tanks']):.1f}",
          pion=f"{100 * q['pion']['off']:.1f}", pionl=f"{100 * q['pion']['off_with_lights_part']:.1f}", nx1=f"{at(.1):.2f}", nx2=f"{at(-.1):.2f}",
+         mu=sci(MISS * FINE, 0), mu0=sci(MISS * 5e-28, 0), reach=sci(2.5e-18 / FINE, 0), reach0=sci(2.5e-18 / 5e-28, 0),
          tried=coat['tried'], steep=coat['too_steep'], drawn=coats['coats'], gentle=coats['gentle']['drawn'], hard=coats['steep']['drawn'], fail=coats['steep']['fail'])
 text = open(os.path.join(H, 'ck_note_template.txt')).read()
 for k, v in V.items():
