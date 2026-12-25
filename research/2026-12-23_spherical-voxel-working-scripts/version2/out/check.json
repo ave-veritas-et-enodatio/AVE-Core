@@ -1,0 +1,282 @@
+{
+ "foams": [
+  {
+   "foam": "Kelvin",
+   "generating_points": {
+    "index2": [
+     1.9999999999999991,
+     2.0000000000000018
+    ],
+    "speed_spread": 6.2803698347351e-16
+   },
+   "centers_of_mass": {
+    "index2": [
+     1.9999999999999991,
+     2.0000000000000018
+    ],
+    "speed_spread": 6.2803698347351e-16
+   },
+   "coils_by_area": 4.13420125298583e-09,
+   "coils_alike": 4.13420125298583e-09,
+   "light_as_difference_of_potentials": 3.46909002137264e-21,
+   "beats_of_light_over_k": [
+    0.9999986669640338,
+    0.9999988356193595
+   ]
+  },
+  {
+   "foam": "Weaire and Phelan",
+   "generating_points": {
+    "index2": [
+     1.9999999999999984,
+     1.9999999999999998
+    ],
+    "speed_spread": 3.1401849173675493e-16
+   },
+   "centers_of_mass": {
+    "index2": [
+     1.9999999999999984,
+     1.9999999999999991
+    ],
+    "speed_spread": 1.5700924586837747e-16
+   },
+   "coils_by_area": 3.1386813510045014e-09,
+   "coils_alike": 2.9517247261580467e-09,
+   "light_as_difference_of_potentials": 3.149439655242598e-21,
+   "beats_of_light_over_k": [
+    0.9999988777075235,
+    0.9999989265007877
+   ]
+  },
+  {
+   "foam": "without order 1",
+   "generating_points": {
+    "index2": [
+     1.9999999999999971,
+     1.9999999999999998
+    ],
+    "speed_spread": 6.280369834735099e-16
+   },
+   "centers_of_mass": {
+    "index2": [
+     1.9953742673453843,
+     2.0441741625416094
+    ],
+    "speed_spread": 0.012094186908342422
+   },
+   "coils_by_area": 1.0715994687178267e-08,
+   "coils_alike": 0.14228985693570978,
+   "light_as_difference_of_potentials": 1.2028658354000118e-19,
+   "beats_of_light_over_k": [
+    0.9999974708669449,
+    0.9999975281678862
+   ]
+  },
+  {
+   "foam": "without order 2",
+   "generating_points": {
+    "index2": [
+     1.9999999999999978,
+     2.000000000000001
+    ],
+    "speed_spread": 7.850462293418874e-16
+   },
+   "centers_of_mass": {
+    "index2": [
+     1.9949656477521251,
+     2.0372753495178095
+    ],
+    "speed_spread": 0.010495740778536515
+   },
+   "coils_by_area": 1.2333911515690726e-08,
+   "coils_alike": 0.17434707894323268,
+   "light_as_difference_of_potentials": 1.4091490197352847e-17,
+   "beats_of_light_over_k": [
+    0.9999978338811354,
+    0.9999978939242316
+   ]
+  },
+  {
+   "foam": "without order 3",
+   "generating_points": {
+    "index2": [
+     1.9999999999999971,
+     2.0000000000000004
+    ],
+    "speed_spread": 7.850462293418874e-16
+   },
+   "centers_of_mass": {
+    "index2": [
+     1.9902123124413271,
+     2.048713077894727
+    ],
+    "speed_spread": 0.014508215207571699
+   },
+   "coils_by_area": 1.106472409644478e-08,
+   "coils_alike": 0.0830931165521289,
+   "light_as_difference_of_potentials": 2.5387536971114873e-19,
+   "beats_of_light_over_k": [
+    0.9999970505777201,
+    0.9999973055368148
+   ]
+  },
+  {
+   "foam": "without order 1 evened",
+   "generating_points": {
+    "index2": [
+     1.9999999999999971,
+     2.0000000000000004
+    ],
+    "speed_spread": 7.850462293418874e-16
+   },
+   "centers_of_mass": {
+    "index2": [
+     1.9968995077611935,
+     2.003845488976093
+    ],
+    "speed_spread": 0.0017362222895463287
+   },
+   "coils_by_area": 5.2234042402717725e-09,
+   "coils_alike": 0.08991794153969516,
+   "light_as_difference_of_potentials": 2.768249412050571e-19,
+   "beats_of_light_over_k": [
+    0.9999981582020078,
+    0.9999982707584596
+   ]
+  },
+  {
+   "foam": "without order 2 evened",
+   "generating_points": {
+    "index2": [
+     1.9999999999999978,
+     2.000000000000001
+    ],
+    "speed_spread": 7.850462293418874e-16
+   },
+   "centers_of_mass": {
+    "index2": [
+     1.9966770837609593,
+     2.0055035730698183
+    ],
+    "speed_spread": 0.002205265193130173
+   },
+   "coils_by_area": 8.950417995433402e-09,
+   "coils_alike": 0.1624159979073436,
+   "light_as_difference_of_potentials": 3.502424932991588e-20,
+   "beats_of_light_over_k": [
+    0.9999984155895907,
+    0.9999985563875702
+   ]
+  },
+  {
+   "foam": "without order 3 evened",
+   "generating_points": {
+    "index2": [
+     1.9999999999999971,
+     1.9999999999999998
+    ],
+    "speed_spread": 6.280369834735097e-16
+   },
+   "centers_of_mass": {
+    "index2": [
+     1.996853863521014,
+     2.0050464942233357
+    ],
+    "speed_spread": 0.00204725519562468
+   },
+   "coils_by_area": 1.0163552172570132e-08,
+   "coils_alike": 0.194660355460579,
+   "light_as_difference_of_potentials": 1.1863147521227705e-18,
+   "beats_of_light_over_k": [
+    0.9999982305865528,
+    0.9999982324144948
+   ]
+  }
+ ],
+ "parting_on_kelvins": [
+  {
+   "direction": [
+    1,
+    0,
+    0
+   ],
+   "0.1": {
+    "lumps_parting": 1.8873791418627659e-13,
+    "lumps_slowing": 0.010334022237779015,
+    "walls_parting": 1.4261258840519983e-08,
+    "walls_slowing": 0.002046799292210188
+   },
+   "0.2": {
+    "lumps_parting": 1.9428902930940236e-14,
+    "lumps_slowing": 0.010332133932572372,
+    "walls_parting": 0.0,
+    "walls_slowing": 0.0020477895611076265
+   }
+  },
+  {
+   "direction": [
+    1,
+    1,
+    0
+   ],
+   "0.1": {
+    "lumps_parting": 0.004135908340918703,
+    "lumps_slowing": 0.012403617665623921,
+    "walls_parting": 0.003088824726760197,
+    "walls_slowing": 0.0046390769736559525
+   },
+   "0.2": {
+    "lumps_parting": 0.004142072034460375,
+    "lumps_slowing": 0.012409743828956097,
+    "walls_parting": 0.0030915103748252455,
+    "walls_slowing": 0.00464718753852844
+   }
+  },
+  {
+   "direction": [
+    1,
+    1,
+    1
+   ],
+   "0.1": {
+    "lumps_parting": 1.3322676295501876e-13,
+    "lumps_slowing": 0.013090864952913782,
+    "walls_parting": 8.73070504781026e-09,
+    "walls_slowing": 0.005500850984485605
+   },
+   "0.2": {
+    "lumps_parting": 1.6653345369377345e-14,
+    "lumps_slowing": 0.013091792514763332,
+    "walls_parting": 5.545813808183197e-10,
+    "walls_slowing": 0.005504394437544357
+   }
+  },
+  {
+   "direction": [
+    0.36,
+    0.48,
+    0.8
+   ],
+   "0.1": {
+    "lumps_parting": 0.001688318397408128,
+    "lumps_slowing": 0.012487193717980459,
+    "walls_parting": 0.0012613411623840773,
+    "walls_slowing": 0.004744259629496649
+   },
+   "0.2": {
+    "lumps_parting": 0.0016933715192124494,
+    "lumps_slowing": 0.012489562702289179,
+    "walls_parting": 0.0012657196871546093,
+    "walls_slowing": 0.004749052389238505
+   }
+  },
+  {
+   "photon_eV": 250000.0,
+   "spacing_under_m": 1.6247221642754798e-30
+  },
+  {
+   "photon_eV": 1000000.0,
+   "spacing_under_m": 2.0309027053443497e-31
+  }
+ ]
+}
