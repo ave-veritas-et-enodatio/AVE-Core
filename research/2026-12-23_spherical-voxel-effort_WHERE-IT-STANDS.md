@@ -3398,9 +3398,9 @@ it. Paper only.
   surface itself, where the light electron's wave sits.
 - **The coat of section 9X, by head:** these ends would make one by themselves without the minus, but in step across the ports, and that
   stops light.
-- **A lead, by head:** if new voxels start to form wherever their pressure passes a threshold (*Grant*, 2026-12-24, 19:13Z and 19:14Z), it
-  would stay close to that threshold by itself. That could make lines break on one side, and just barely, as the electron's small
-  weight asks. Section 9DA found the push of the expansion itself far too weak.
+- **A lead, by head:** the steady pressure of a new voxel starting to form (*Grant*, 2026-12-24, 19:13Z) may be why lines break on one
+  side. The push of the expansion itself is far too weak for it (section 9DA). *Corrected at 01:26Z:* it cannot also be why the electron
+  is light, as I first wrote here. A medium that steers itself to its own threshold was ruled out in section 9DC.
 
 Picture, in `research/2026-12-23_spherical-voxel-working-scripts/minus/`: light_needs_the_minus.png.
 
@@ -4295,3 +4295,5 @@ document doesn't have to be one page."
 - **2026-12-25, 01:23Z by the clock as read now.** Section 9CE filled from the result; row 74, two rows in section 6, one row in section 4A
   and question 120 added; pointers added to section 1, to the row on exclusion in section 2.2, to sections 9CA, 9CD and the data sheet's
   section, and to questions 70 and 79.
+- **2026-12-25, 01:26Z by the clock as read now.** The lead at the end of section 9CE corrected: its second half had already been ruled out in
+  section 9DC. The same in its result note.
