@@ -1715,3 +1715,7 @@ Parts, what each carries, limits, what would break it, open risks. Nothing new w
 **2026-12-25, 01:15Z, one light electron among several lines: test note.**
 `research/2026-12-25_is-there-still-exactly-one-light-electron-when-every-contact-holds-several-lines-definitions-and-tests_prereg.md`.
 1/137 asks for crowded contacts; the count of one electron was made with empty ones. Six lines fixed, none worked by script.
+
+**2026-12-25, 01:23Z, light and the rule that a full twist counts minus: result.**
+`research/2026-12-25_where-lines-break-by-themselves-free-light-needs-the-rule-that-a-full-twist-counts-minus-without-it-their-ends-run-in-step-as-in-a-superconductor-and-light-stops_result.md`.
+Seven of eight lines hold; one fails in its last words, by one medium of 222. Where lines break by themselves, light is free only with the minus. Without it their ends run in step, as in a superconductor. Not supplied: what makes a medium count minus, and what makes an end cost less than nothing on one side.

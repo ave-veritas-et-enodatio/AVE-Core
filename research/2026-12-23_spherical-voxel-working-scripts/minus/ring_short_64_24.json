@@ -1,0 +1,50 @@
+{
+ "ways to stand": "short",
+ "points across": 64,
+ "cheap side": {
+  "6": {
+   "half a turn costs, with the minus": -0.003556492860468552,
+   "with the plain rule, mean field with the ends as at rest": 0.593960426418205,
+   "ratio": 0.005987760635696696
+  },
+  "12": {
+   "half a turn costs, with the minus": -8.434602477791486e-06,
+   "with the plain rule, mean field with the ends as at rest": 0.30212758715285803,
+   "ratio": 2.7917352921248117e-05
+  },
+  "18": {
+   "half a turn costs, with the minus": -4.358696514827898e-08,
+   "with the plain rule, mean field with the ends as at rest": 0.20205905643337585,
+   "ratio": 2.1571398935365582e-07
+  },
+  "24": {
+   "half a turn costs, with the minus": -3.108198143308982e-10,
+   "with the plain rule, mean field with the ends as at rest": 0.15171275540334805,
+   "ratio": 2.048738838765029e-09
+  },
+  "falls from 12 to 24 by": 27136.63057790783
+ },
+ "dear side": {
+  "6": {
+   "half a turn costs, with the minus": -0.0036826716992663933,
+   "with the plain rule, mean field with the ends as at rest": 0.565152970035657,
+   "ratio": 0.006516238778739929
+  },
+  "12": {
+   "half a turn costs, with the minus": -6.234556246909051e-05,
+   "with the plain rule, mean field with the ends as at rest": 0.28747420806941326,
+   "ratio": 0.00021687358628721436
+  },
+  "18": {
+   "half a turn costs, with the minus": -2.7353489713277668e-06,
+   "with the plain rule, mean field with the ends as at rest": 0.1922590643867595,
+   "ratio": 1.422741226819444e-05
+  },
+  "24": {
+   "half a turn costs, with the minus": -1.5728892321931198e-07,
+   "with the plain rule, mean field with the ends as at rest": 0.14435459080252847,
+   "ratio": 1.089601115869444e-06
+  },
+  "falls from 12 to 24 by": 396.3760523820262
+ }
+}

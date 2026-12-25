@@ -1,0 +1,40 @@
+{
+ "plain end at rest, levels for a cost of nought": [
+  -38.485281374,
+  -26.485281374,
+  -14.485281374,
+  -9.514718626,
+  -2.485281374,
+  2.485281374,
+  14.485281374,
+  26.485281374
+ ],
+ "states at the lowest": 1,
+ "change of the lightest state under a quarter turn of space": 3.9070830112907463e-16,
+ "with the minus, lowest": -34.97056274847715,
+ "the same by the formula": -34.970562748477136,
+ "plain end lower by": 3.514718625761404,
+ "by hand": 3.514718625761429,
+ "cost of a plain end": {
+  "cheap side": -4.904946397115026,
+  "dear side": -3.7484373284260712
+ },
+ "least of the quadratic forms, cheap side": {
+  "value": -7.904946397114987,
+  "at the wave": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "by hand, K - D": -7.904946397115026
+ },
+ "least of the quadratic forms, dear side": {
+  "value": -6.748437328426027,
+  "at the wave": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "by hand, K - D": -6.748437328426071
+ }
+}

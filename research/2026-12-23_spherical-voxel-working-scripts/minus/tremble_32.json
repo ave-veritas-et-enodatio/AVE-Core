@@ -1,0 +1,35 @@
+{
+ "points a side": 32,
+ "cheap side": {
+  "cost": -4.904946397115026,
+  "change of the energy a grain": -0.040931855263698504,
+  "share of grains out of their mean-field state": 0.014661986228108196,
+  "softest rate met": 0.2863292128547238,
+  "mean-field shares: none, plus, minus": [
+   0.5608363112713874,
+   0.21958184436430625,
+   0.21958184436430636
+  ],
+  "energy a grain of the block of 2 x 2 x 3, as a check": {
+   "mean field": -1.7357827094794953,
+   "exact": -1.8503599848272054,
+   "mean field with trembling": -1.8472445217482911
+  }
+ },
+ "dear side": {
+  "cost": -3.7484373284260712,
+  "change of the energy a grain": -0.04185397993403181,
+  "share of grains out of their mean-field state": 0.014361738993617826,
+  "softest rate met": 0.31913164702926666,
+  "mean-field shares: none, plus, minus": [
+   0.6250868150874406,
+   0.18745659245627982,
+   0.18745659245627974
+  ],
+  "energy a grain of the block of 2 x 2 x 3, as a check": {
+   "mean field": -1.2650390659915114,
+   "exact": -1.3817819763007861,
+   "mean field with trembling": -1.3829272162056683
+  }
+ }
+}

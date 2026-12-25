@@ -1,0 +1,2926 @@
+{
+ "media": 73,
+ "sweeps": 1550,
+ "kinds": {
+  "in step": 60,
+  "full": 3,
+  "empty": 10
+ },
+ "rows": [
+  {
+   "energy a grain": -2.0549447858599525,
+   "ends to a grain": [
+    0.4378126123145091,
+    0.4378126123145092
+   ],
+   "amplitude between no end and one end": [
+    0.4961176562196254,
+    0.49611765621962545
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -2.054944785859939,
+   "light's rest rate along the three axes, c/a": [
+    0.2898415635118342,
+    0.28984156351187895,
+    0.289841563511864
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.8635245849821009,
+    0.8635245849823676,
+    0.8635245849822787
+   ],
+   "cost_with_the_minus": -0.23405176025060825,
+   "cost_of_a_plain_end": -6.559518278119768,
+   "turn": [
+    16.52351726232731,
+    16.628643931334594,
+    12.346173152067683
+   ],
+   "shared": 0.5266190843863173,
+   "pair": 2.8278073861475077,
+   "slide": 2.950741372025551,
+   "step": [
+    0.5864887083996867,
+    0.40922211862625335
+   ]
+  },
+  {
+   "energy a grain": -4.407922524811482,
+   "ends to a grain": [
+    0.7566945383268677,
+    0.7566945383268677
+   ],
+   "amplitude between no end and one end": [
+    0.4290779812495124,
+    0.4290779812495124
+   ],
+   "neighbors alike in phase, least": 0.9999999999999999,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -4.407922524811475,
+   "light's rest rate along the three axes, c/a": [
+    0.2533164464489119,
+    0.2533164464489119,
+    0.25331644644896006
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.46752389988889037,
+    0.46752389988889037,
+    0.4675238998890682
+   ],
+   "cost_with_the_minus": -0.7872568554325525,
+   "cost_of_a_plain_end": -9.646117731871591,
+   "turn": [
+    3.4237877223249242,
+    10.14428861674654,
+    7.288832000750453
+   ],
+   "shared": 0.4162615282686054,
+   "pair": 2.0043496669228276,
+   "slide": 0.9542456427297233,
+   "step": [
+    1.3868886409354877,
+    0.5058224705530108
+   ]
+  },
+  {
+   "energy a grain": -2.3616886967901887,
+   "ends to a grain": [
+    0.5455002559354886,
+    0.5455002559354886
+   ],
+   "amplitude between no end and one end": [
+    0.49792542283941005,
+    0.49792542283941005
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -2.3616886967901847,
+   "light's rest rate along the three axes, c/a": [
+    0.26960420726104956,
+    0.26960420726104956,
+    0.26960420726108697
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.6407907493056009,
+    0.6407907493056009,
+    0.6407907493057787
+   ],
+   "cost_with_the_minus": -0.5180581861746845,
+   "cost_of_a_plain_end": -6.233533759413071,
+   "turn": [
+    4.994296772889561,
+    13.660867551499472,
+    3.522741997205872
+   ],
+   "shared": 0.6353877253886839,
+   "pair": 2.4252658326790693,
+   "slide": 1.2605815803182934,
+   "step": [
+    0.9864596061515543,
+    0.5086098245936511
+   ]
+  },
+  {
+   "energy a grain": -4.23098486789748,
+   "ends to a grain": [
+    0.6504995848708437,
+    0.6504995848708437
+   ],
+   "amplitude between no end and one end": [
+    0.47681220092789545,
+    0.47681220092789545
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -4.23098486789746,
+   "light's rest rate along the three axes, c/a": [
+    0.2720236781724031,
+    0.27202367817246775,
+    0.27202367817243545
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.7476898246771203,
+    0.7476898246774759,
+    0.747689824677298
+   ],
+   "cost_with_the_minus": -0.34494570895350307,
+   "cost_of_a_plain_end": -10.228674751017877,
+   "turn": [
+    11.638008549649056,
+    14.089423944818526,
+    13.784923915085153
+   ],
+   "shared": 0.4856496757088027,
+   "pair": 2.7797420606163312,
+   "slide": 0.7707044271162635,
+   "step": [
+    1.7197406739569492,
+    1.1190786085157378
+   ]
+  },
+  {
+   "energy a grain": -3.973368201924096,
+   "ends to a grain": [
+    0.6919795051208035,
+    0.6919795051208035
+   ],
+   "amplitude between no end and one end": [
+    0.46167506930044633,
+    0.46167506930044633
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -3.973368201924057,
+   "light's rest rate along the three axes, c/a": [
+    0.257741676831983,
+    0.2577416768320028,
+    0.257741676831983
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.5792054260611638,
+    0.5792054260612526,
+    0.5792054260611638
+   ],
+   "cost_with_the_minus": -1.0877236212413308,
+   "cost_of_a_plain_end": -9.085452542840635,
+   "turn": [
+    8.857327471571026,
+    3.3475881507058247,
+    7.182983785001003
+   ],
+   "shared": 0.16385451007943674,
+   "pair": 2.39861070620146,
+   "slide": 0.5948509993604943,
+   "step": [
+    1.6151044191948878,
+    0.7397288891855398
+   ]
+  },
+  {
+   "energy a grain": -10.41269175160171,
+   "ends to a grain": [
+    1.0000000000000024,
+    1.0000000000000024
+   ],
+   "amplitude between no end and one end": [
+    2.4015259965953537e-53,
+    4.300670416254548e-53
+   ],
+   "neighbors alike in phase, least": 0.9999999999999997,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -10.412691751601571,
+   "kind": "full",
+   "stiffness": [
+    -7.111351508835729e-13,
+    -3.5556757544178647e-13,
+    7.111351508835729e-13
+   ],
+   "cost_with_the_minus": -0.19401906208499042,
+   "cost_of_a_plain_end": -14.293295923349845,
+   "turn": [
+    16.492892670602245,
+    10.981079683093366,
+    14.719617942931851
+   ],
+   "shared": 0.2741087184150529,
+   "pair": 1.933919499141046,
+   "slide": 0.45996591107895857,
+   "step": [
+    0.5769529283524991,
+    0.903383246442662
+   ]
+  },
+  {
+   "energy a grain": 2.2499035772082786e-36,
+   "ends to a grain": [
+    1.4607467389414695e-36,
+    2.0852727720144224e-36
+   ],
+   "amplitude between no end and one end": [
+    1.2086135606311347e-18,
+    1.4440473579541712e-18
+   ],
+   "neighbors alike in phase, least": -0.07138787034228024,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": 0.0,
+   "least of the quadratic forms": 1.1740891615240512,
+   "at the wave": [
+    3.141592653589793,
+    0.0,
+    0.0
+   ],
+   "kind": "empty",
+   "stiffness": [
+    -4.503558869375876e-34,
+    -4.503558869375876e-34,
+    -4.503558869375876e-34
+   ],
+   "cost_with_the_minus": -0.4112227396389727,
+   "cost_of_a_plain_end": 2.540498299975212,
+   "turn": [
+    15.526061462370002,
+    2.8442254400515186,
+    2.512029297909833
+   ],
+   "shared": 0.7303076503263483,
+   "pair": 4.0364746150937325,
+   "slide": 0.9155448943017962,
+   "step": [
+    0.9717336833658963,
+    0.4333526151846805
+   ]
+  },
+  {
+   "energy a grain": -2.44144654026889,
+   "ends to a grain": [
+    0.4285123301266526,
+    0.42851233012665263
+   ],
+   "amplitude between no end and one end": [
+    0.4948631255772442,
+    0.4948631255772442
+   ],
+   "neighbors alike in phase, least": 0.9999999999999998,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -2.4414465402688865,
+   "light's rest rate along the three axes, c/a": [
+    0.2492170876377125,
+    0.24921708763768,
+    0.24921708763770167
+   ],
+   "kind": "in step",
+   "stiffness": [
+    1.0227643097968044,
+    1.0227643097965378,
+    1.0227643097967156
+   ],
+   "cost_with_the_minus": -2.2367334769850444,
+   "cost_of_a_plain_end": -6.864798934552027,
+   "turn": [
+    7.916007232091912,
+    7.485326235054647,
+    3.3454465926972703
+   ],
+   "shared": 0.3404835762100429,
+   "pair": 4.530189580934964,
+   "slide": 0.3907256222420648,
+   "step": [
+    2.0937493511942464,
+    1.8984236042911573
+   ]
+  },
+  {
+   "energy a grain": -1.5078736058057043,
+   "ends to a grain": [
+    0.44111792188116766,
+    0.44111792188116766
+   ],
+   "amplitude between no end and one end": [
+    0.4965207960160458,
+    0.4965207960160458
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -1.5078736058057047,
+   "light's rest rate along the three axes, c/a": [
+    0.40056259532963756,
+    0.4005625953296234,
+    0.4005625953296517
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.6282374576626035,
+    0.6282374576625591,
+    0.6282374576626479
+   ],
+   "cost_with_the_minus": -0.3620380651911752,
+   "cost_of_a_plain_end": -5.75944277797219,
+   "turn": [
+    3.8953990020529763,
+    2.1488397813873426,
+    6.4239941565326735
+   ],
+   "shared": 0.20987736416192418,
+   "pair": 1.0771581897477667,
+   "slide": 1.8575779720032783,
+   "step": [
+    0.948931438071771,
+    0.5294995749033654
+   ]
+  },
+  {
+   "energy a grain": -0.9364788259287313,
+   "ends to a grain": [
+    0.24500503946478386,
+    0.24500503946478394
+   ],
+   "amplitude between no end and one end": [
+    0.4300901883345441,
+    0.4300901883345441
+   ],
+   "neighbors alike in phase, least": 0.9999999999999999,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.9364788259287313,
+   "light's rest rate along the three axes, c/a": [
+    0.41580438546712806,
+    0.4158043854672058,
+    0.4158043854671475
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.9518607510487321,
+    0.9518607510490877,
+    0.9518607510488211
+   ],
+   "cost_with_the_minus": -0.5288989979273495,
+   "cost_of_a_plain_end": -6.129989553706828,
+   "turn": [
+    3.1089124367197134,
+    8.063287551272587,
+    3.062368733233368
+   ],
+   "shared": 0.37332950551248956,
+   "pair": 1.5145783129336337,
+   "slide": 2.666670301563498,
+   "step": [
+    2.634563379815951,
+    1.7418961691873325
+   ]
+  },
+  {
+   "energy a grain": 4.4454585188802916e-51,
+   "ends to a grain": [
+    9.586268690838401e-52,
+    1.6296485344402462e-51
+   ],
+   "amplitude between no end and one end": [
+    3.096170003542829e-26,
+    4.036890553929158e-26
+   ],
+   "neighbors alike in phase, least": -0.13548982386184302,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": 0.0,
+   "least of the quadratic forms": 3.0527952862849936,
+   "at the wave": [
+    2.1410269152084025,
+    -5.126529981115573e-06,
+    1.7299186695146564e-06
+   ],
+   "kind": "empty",
+   "stiffness": [
+    -8.898329841311486e-49,
+    -8.898329841311486e-49,
+    -8.898329841311486e-49
+   ],
+   "cost_with_the_minus": -0.7421031360874224,
+   "cost_of_a_plain_end": 5.046218244995998,
+   "turn": [
+    15.473437943719196,
+    2.7906462448826055,
+    2.865224461157781
+   ],
+   "shared": 0.6570576968429332,
+   "pair": 5.227637212075254,
+   "slide": 0.6256160186205957,
+   "step": [
+    2.4513047082853405,
+    1.0151815207935022
+   ]
+  },
+  {
+   "energy a grain": -0.009564327611914392,
+   "ends to a grain": [
+    0.029051328686986278,
+    0.02905132868698629
+   ],
+   "amplitude between no end and one end": [
+    0.16795043610692698,
+    0.16795043610692706
+   ],
+   "neighbors alike in phase, least": 0.9999999999999999,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.009564327611914392,
+   "light's rest rate along the three axes, c/a": [
+    0.15385862243085913,
+    0.15385862243085913,
+    0.15385862243085913
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.10071694816161339,
+    0.10071694816161339,
+    0.10071694816161339
+   ],
+   "cost_with_the_minus": -0.11154728332865105,
+   "cost_of_a_plain_end": 0.5120132379882527,
+   "turn": [
+    4.555338843356627,
+    6.221992293256322,
+    2.0456073767952585
+   ],
+   "shared": 0.8236134600122041,
+   "pair": 1.1704566238288932,
+   "slide": 1.5907745997116527,
+   "step": [
+    2.728565133723598,
+    0.7616391093649244
+   ]
+  },
+  {
+   "energy a grain": -0.7834496138600548,
+   "ends to a grain": [
+    0.27910984630603347,
+    0.27910984630603347
+   ],
+   "amplitude between no end and one end": [
+    0.4485616345621368,
+    0.4485616345621368
+   ],
+   "neighbors alike in phase, least": 0.9999999999999999,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.7834496138600535,
+   "light's rest rate along the three axes, c/a": [
+    0.3886245052644201,
+    0.38862450526445885,
+    0.38862450526445885
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.6690813018765109,
+    0.6690813018766443,
+    0.6690813018766443
+   ],
+   "cost_with_the_minus": -0.06752120785098015,
+   "cost_of_a_plain_end": -4.39516501502122,
+   "turn": [
+    8.26582087990225,
+    17.59764682140764,
+    5.892992402991752
+   ],
+   "shared": 0.7855945901023184,
+   "pair": 1.2187509698776349,
+   "slide": 1.0673765577661036,
+   "step": [
+    0.4604942081846983,
+    2.891164659006638
+   ]
+  },
+  {
+   "energy a grain": -0.9006685933178907,
+   "ends to a grain": [
+    0.4006843150179654,
+    0.4006843150179654
+   ],
+   "amplitude between no end and one end": [
+    0.4900371360586352,
+    0.4900371360586352
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.9006685933178851,
+   "light's rest rate along the three axes, c/a": [
+    0.32760001788863463,
+    0.32760001788865933,
+    0.32760001788864285
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.4416277380906954,
+    0.44162773809076206,
+    0.4416277380907176
+   ],
+   "cost_with_the_minus": -0.08027111240789964,
+   "cost_of_a_plain_end": -3.3636035665861,
+   "turn": [
+    5.878017849756538,
+    9.309157290416259,
+    8.452072280594138
+   ],
+   "shared": 0.8313169430297424,
+   "pair": 1.1320482947926513,
+   "slide": 0.779411928255196,
+   "step": [
+    0.405246858281098,
+    1.0543007482818758
+   ]
+  },
+  {
+   "energy a grain": -10.649004755700474,
+   "ends to a grain": [
+    0.9999999999999993,
+    0.9999999999999993
+   ],
+   "amplitude between no end and one end": [
+    3.6833841240910154e-39,
+    5.607457850572977e-39
+   ],
+   "neighbors alike in phase, least": 0.9999999999999996,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -10.649004755700439,
+   "kind": "full",
+   "stiffness": [
+    0.0,
+    1.4222703017671459e-12,
+    7.111351508835729e-13
+   ],
+   "cost_with_the_minus": -1.2428133909906975,
+   "cost_of_a_plain_end": -15.210898496615727,
+   "turn": [
+    3.7289590120603338,
+    12.1476444086498,
+    13.758882723533723
+   ],
+   "shared": 0.3857102935137844,
+   "pair": 2.4331432437156226,
+   "slide": 0.7068244979356921,
+   "step": [
+    1.1029086058937017,
+    0.4712137666282528
+   ]
+  },
+  {
+   "energy a grain": -1.960558235841498,
+   "ends to a grain": [
+    0.6213228940239066,
+    0.6213228940239066
+   ],
+   "amplitude between no end and one end": [
+    0.4850574763733303,
+    0.4850574763733303
+   ],
+   "neighbors alike in phase, least": 1.0000000000000002,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -1.9605582358415088,
+   "light's rest rate along the three axes, c/a": [
+    0.29616300831772785,
+    0.2961630083177781,
+    0.2961630083177613
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.3930818253889349,
+    0.3930818253890682,
+    0.39308182538902375
+   ],
+   "cost_with_the_minus": -0.24203963764056624,
+   "cost_of_a_plain_end": -5.078044387925932,
+   "turn": [
+    6.799127787088992,
+    2.3066094656943403,
+    5.119554354733481
+   ],
+   "shared": 0.2202699855692587,
+   "pair": 1.2328714167186796,
+   "slide": 0.35635817574055056,
+   "step": [
+    1.2250086581625397,
+    0.3415034552089017
+   ]
+  },
+  {
+   "energy a grain": 3.733704878817517e-52,
+   "ends to a grain": [
+    1.4143451362973593e-52,
+    2.960852442907495e-52
+   ],
+   "amplitude between no end and one end": [
+    1.1892624337367087e-26,
+    1.7207127717627642e-26
+   ],
+   "neighbors alike in phase, least": 0.07943226013183909,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": 0.0,
+   "least of the quadratic forms": 1.2271416671367406,
+   "at the wave": [
+    1.4175563075008062,
+    -3.532584864711975e-05,
+    8.955956268591793e-06
+   ],
+   "kind": "empty",
+   "stiffness": [
+    -7.473635711755667e-50,
+    -7.473635711755667e-50,
+    -7.473635711755667e-50
+   ],
+   "cost_with_the_minus": -0.5089459163172343,
+   "cost_of_a_plain_end": 2.067423463033222,
+   "turn": [
+    10.96391656956305,
+    2.5342914713832956,
+    2.5941801157268487
+   ],
+   "shared": 0.7328456114311208,
+   "pair": 3.7622201589074855,
+   "slide": 1.2865588296301464,
+   "step": [
+    0.5256614486208231,
+    0.3798172752560101
+   ]
+  },
+  {
+   "energy a grain": -4.369716798218679,
+   "ends to a grain": [
+    0.5539335228095765,
+    0.5539335228095765
+   ],
+   "amplitude between no end and one end": [
+    0.4970826642695852,
+    0.4970826642695852
+   ],
+   "neighbors alike in phase, least": 0.9999999999999999,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -4.369716798218669,
+   "light's rest rate along the three axes, c/a": [
+    0.5204499231494594,
+    0.5204499231493802,
+    0.5204499231494197
+   ],
+   "kind": "in step",
+   "stiffness": [
+    1.170355498618783,
+    1.1703554986184275,
+    1.170355498618605
+   ],
+   "cost_with_the_minus": -0.19144307728286947,
+   "cost_of_a_plain_end": -14.58838762096326,
+   "turn": [
+    5.826790379236816,
+    15.169969388148237,
+    10.694591986474375
+   ],
+   "shared": 0.3038934703486529,
+   "pair": 1.1886564404080606,
+   "slide": 2.293973771726734,
+   "step": [
+    2.8158193323139056,
+    1.416337815576608
+   ]
+  },
+  {
+   "energy a grain": -4.91370938389916,
+   "ends to a grain": [
+    0.6694932756628784,
+    0.6694932756628784
+   ],
+   "amplitude between no end and one end": [
+    0.47039560957248316,
+    0.47039560957248316
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -4.913709383899132,
+   "light's rest rate along the three axes, c/a": [
+    0.27780922467004154,
+    0.2778092246702308,
+    0.27780922467004154
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.7829653337709994,
+    0.7829653337720661,
+    0.7829653337709994
+   ],
+   "cost_with_the_minus": -1.4359568535195635,
+   "cost_of_a_plain_end": -11.88798206373491,
+   "turn": [
+    2.5105427658132506,
+    6.21605359195903,
+    16.8344105583986
+   ],
+   "shared": 0.8338204068988885,
+   "pair": 2.7909088602522893,
+   "slide": 1.1834236984688418,
+   "step": [
+    2.3124037936631088,
+    0.5900617512289154
+   ]
+  },
+  {
+   "energy a grain": -0.10844254123510999,
+   "ends to a grain": [
+    0.13317578246162592,
+    0.13317578246162592
+   ],
+   "amplitude between no end and one end": [
+    0.339764614736967,
+    0.339764614736967
+   ],
+   "neighbors alike in phase, least": 0.9999999999999999,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.10844254123510622,
+   "light's rest rate along the three axes, c/a": [
+    0.19552874376083906,
+    0.19552874376081938,
+    0.19552874376083906
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.22075267507205398,
+    0.22075267507200955,
+    0.22075267507205398
+   ],
+   "cost_with_the_minus": -0.1179842759387455,
+   "cost_of_a_plain_end": -0.04008449367043454,
+   "turn": [
+    8.981697972603898,
+    3.806720905412191,
+    9.633627583160614
+   ],
+   "shared": 0.6425824104065316,
+   "pair": 1.5884779856430056,
+   "slide": 0.4021554625184222,
+   "step": [
+    1.2917843585964337,
+    0.5689882798307251
+   ]
+  },
+  {
+   "energy a grain": -0.7886666514154235,
+   "ends to a grain": [
+    0.2374061834613579,
+    0.2374061834613579
+   ],
+   "amplitude between no end and one end": [
+    0.42549322851917387,
+    0.42549322851917387
+   ],
+   "neighbors alike in phase, least": 0.9999999999999999,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.7886666514154301,
+   "light's rest rate along the three axes, c/a": [
+    0.2059315761048706,
+    0.2059315761048466,
+    0.2059315761048466
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.7631098941310649,
+    0.7631098941308871,
+    0.7631098941308871
+   ],
+   "cost_with_the_minus": -0.6576141475051998,
+   "cost_of_a_plain_end": -1.693658078993522,
+   "turn": [
+    14.117678958120267,
+    15.247511135233697,
+    14.469822456801731
+   ],
+   "shared": 0.797252872231854,
+   "pair": 4.95036980534165,
+   "slide": 0.5021627023501712,
+   "step": [
+    1.8166212515405478,
+    2.202508433399769
+   ]
+  },
+  {
+   "energy a grain": -1.5800957994174607,
+   "ends to a grain": [
+    0.32708407768042,
+    0.32708407768042
+   ],
+   "amplitude between no end and one end": [
+    0.4691482535493113,
+    0.4691482535493113
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -1.5800957994174643,
+   "light's rest rate along the three axes, c/a": [
+    0.24352547302578556,
+    0.24352547302578023,
+    0.2435254730257696
+   ],
+   "kind": "in step",
+   "stiffness": [
+    1.016283128622965,
+    1.0162831286229206,
+    1.0162831286228318
+   ],
+   "cost_with_the_minus": -1.2752259861658573,
+   "cost_of_a_plain_end": -4.947354339948163,
+   "turn": [
+    7.882911189330085,
+    14.740004813472243,
+    3.202326918942784
+   ],
+   "shared": 0.633565566695376,
+   "pair": 4.714355949485767,
+   "slide": 2.71273446061681,
+   "step": [
+    1.0304164732148375,
+    1.284401003954215
+   ]
+  },
+  {
+   "energy a grain": -4.443486853935497,
+   "ends to a grain": [
+    0.7528407803913538,
+    0.7528407803913538
+   ],
+   "amplitude between no end and one end": [
+    0.4313601045195191,
+    0.4313601045195191
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -4.4434868539355215,
+   "light's rest rate along the three axes, c/a": [
+    0.33809779659432926,
+    0.33809779659432926,
+    0.3380977965944534
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.48416364208143464,
+    0.48416364208143464,
+    0.4841636420817902
+   ],
+   "cost_with_the_minus": -0.4390752596341656,
+   "cost_of_a_plain_end": -10.639376673984714,
+   "turn": [
+    2.0727416930934037,
+    9.576157112321242,
+    9.196443949469502
+   ],
+   "shared": 0.4115306404513296,
+   "pair": 1.1652092880712446,
+   "slide": 1.2423371985397746,
+   "step": [
+    0.4370684960277512,
+    1.6580037830812115
+   ]
+  },
+  {
+   "energy a grain": -2.3600687026925615,
+   "ends to a grain": [
+    0.5337370817045066,
+    0.5337370817045066
+   ],
+   "amplitude between no end and one end": [
+    0.49886051088261485,
+    0.49886051088261485
+   ],
+   "neighbors alike in phase, least": 1.0000000000000002,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -2.360068702692567,
+   "light's rest rate along the three axes, c/a": [
+    0.25412348692117137,
+    0.25412348692117137,
+    0.25412348692120623
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.6481085648322199,
+    0.6481085648322199,
+    0.6481085648323978
+   ],
+   "cost_with_the_minus": -2.0312864333646843,
+   "cost_of_a_plain_end": -6.082637902556087,
+   "turn": [
+    2.3638189813062214,
+    5.7382033537220885,
+    4.929077684269621
+   ],
+   "shared": 0.6654851415026487,
+   "pair": 2.760924906142204,
+   "slide": 0.8384427481763284,
+   "step": [
+    0.3671254315791747,
+    1.5562536077849258
+   ]
+  },
+  {
+   "energy a grain": -1.157014307172337,
+   "ends to a grain": [
+    0.30253054570790716,
+    0.30253054570790716
+   ],
+   "amplitude between no end and one end": [
+    0.45935369229122675,
+    0.45935369229122675
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -1.1570143071723313,
+   "light's rest rate along the three axes, c/a": [
+    0.2503033279688299,
+    0.25030332796884325,
+    0.25030332796884325
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.8349597471699255,
+    0.8349597471700144,
+    0.8349597471700144
+   ],
+   "cost_with_the_minus": -0.5297476933493854,
+   "cost_of_a_plain_end": -3.982602773991985,
+   "turn": [
+    9.859816597334554,
+    10.914701086038711,
+    13.437408164911606
+   ],
+   "shared": 0.7584126074232368,
+   "pair": 3.666306227675789,
+   "slide": 1.1707285928566307,
+   "step": [
+    2.3935222787391623,
+    0.923370156372119
+   ]
+  },
+  {
+   "energy a grain": -0.16396476181010922,
+   "ends to a grain": [
+    0.09746666453991613,
+    0.09746666453991615
+   ],
+   "amplitude between no end and one end": [
+    0.2965921675354553,
+    0.2965921675354553
+   ],
+   "neighbors alike in phase, least": 0.9999999999999997,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.16396476181010833,
+   "light's rest rate along the three axes, c/a": [
+    0.18420043844634337,
+    0.18420043844636183,
+    0.1842004384463526
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.4435647741239641,
+    0.443564774124053,
+    0.4435647741240085
+   ],
+   "cost_with_the_minus": -0.7572044758352803,
+   "cost_of_a_plain_end": 0.2319045981489083,
+   "turn": [
+    6.632596846020779,
+    8.93700047774109,
+    2.5483829282392594
+   ],
+   "shared": 0.7996995289604579,
+   "pair": 3.5964346676673458,
+   "slide": 2.728831119400861,
+   "step": [
+    2.5640811195256186,
+    1.5388212042579548
+   ]
+  },
+  {
+   "energy a grain": -0.04538871921098098,
+   "ends to a grain": [
+    0.07352146655065138,
+    0.07352146655065138
+   ],
+   "amplitude between no end and one end": [
+    0.2609905371979851,
+    0.2609905371979851
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.045388719210980644,
+   "light's rest rate along the three axes, c/a": [
+    0.17545006460057147,
+    0.17545006460053972,
+    0.1754500646005503
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.18413363176073103,
+    0.18413363176066436,
+    0.18413363176068656
+   ],
+   "cost_with_the_minus": -0.10536121637289142,
+   "cost_of_a_plain_end": 0.41088667992399763,
+   "turn": [
+    11.642582039810932,
+    7.151208831883015,
+    6.763571821354731
+   ],
+   "shared": 0.5733340621692705,
+   "pair": 1.6455932585723207,
+   "slide": 1.5099318378756457,
+   "step": [
+    1.0175728414114389,
+    0.8481547226244684
+   ]
+  },
+  {
+   "energy a grain": -3.688544982570371,
+   "ends to a grain": [
+    0.6350781695500022,
+    0.6350781695500025
+   ],
+   "amplitude between no end and one end": [
+    0.48140823436146213,
+    0.4814082343614622
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -3.688544982570368,
+   "light's rest rate along the three axes, c/a": [
+    0.20350579299294905,
+    0.20350579299294905,
+    0.20350579299293475
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.6323331571942326,
+    0.6323331571942326,
+    0.6323331571941436
+   ],
+   "cost_with_the_minus": -3.850095123014796,
+   "cost_of_a_plain_end": -7.415651986796906,
+   "turn": [
+    3.1713931552606884,
+    5.195265693699611,
+    7.007990040424691
+   ],
+   "shared": 0.7785137037454944,
+   "pair": 4.20038257217387,
+   "slide": 1.426351790524284,
+   "step": [
+    0.432167382492617,
+    0.613968588894923
+   ]
+  },
+  {
+   "energy a grain": -1.324350826280087,
+   "ends to a grain": [
+    0.4369383513187629,
+    0.4369383513187629
+   ],
+   "amplitude between no end and one end": [
+    0.49600728670615757,
+    0.49600728670615757
+   ],
+   "neighbors alike in phase, least": 0.9999999999999999,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -1.3243508262800867,
+   "light's rest rate along the three axes, c/a": [
+    0.24388554276332985,
+    0.24388554276331914,
+    0.24388554276332985
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.5057725924476261,
+    0.5057725924475817,
+    0.5057725924476261
+   ],
+   "cost_with_the_minus": -1.283560205959155,
+   "cost_of_a_plain_end": -3.7226912746191907,
+   "turn": [
+    2.0895660304085184,
+    2.573390503528088,
+    5.603618224548551
+   ],
+   "shared": 0.775606787524719,
+   "pair": 2.3392660806138497,
+   "slide": 0.9833513704235558,
+   "step": [
+    0.3338750138194193,
+    0.9815688656979722
+   ]
+  },
+  {
+   "energy a grain": -0.5339819949820463,
+   "ends to a grain": [
+    0.19593171805386633,
+    0.19593171805386647
+   ],
+   "amplitude between no end and one end": [
+    0.3969162127128678,
+    0.39691621271286803
+   ],
+   "neighbors alike in phase, least": 0.9999999999999999,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.5339819949820475,
+   "light's rest rate along the three axes, c/a": [
+    0.23839800578409379,
+    0.23839800578409379,
+    0.23839800578410172
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.6682460289757994,
+    0.6682460289757994,
+    0.6682460289758438
+   ],
+   "cost_with_the_minus": -0.5800217464447996,
+   "cost_of_a_plain_end": -2.216042528899237,
+   "turn": [
+    7.172413082870033,
+    4.8509104158361005,
+    10.986365289151605
+   ],
+   "shared": 0.7400626548390666,
+   "pair": 3.2346522364602253,
+   "slide": 1.3311447234801714,
+   "step": [
+    2.496025343354637,
+    1.5103435155966651
+   ]
+  },
+  {
+   "energy a grain": -1.5103601589260625,
+   "ends to a grain": [
+    0.39508727661572846,
+    0.39508727661572846
+   ],
+   "amplitude between no end and one end": [
+    0.4888694309036877,
+    0.4888694309036877
+   ],
+   "neighbors alike in phase, least": 0.9999999999999999,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -1.510360158926063,
+   "light's rest rate along the three axes, c/a": [
+    0.4043772274352268,
+    0.404377227435215,
+    0.40437722743525045
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.7593029378472289,
+    0.7593029378471845,
+    0.7593029378473178
+   ],
+   "cost_with_the_minus": -0.7722289077374072,
+   "cost_of_a_plain_end": -6.368270823845577,
+   "turn": [
+    2.2098052249758955,
+    4.370808474989397,
+    5.68481154673703
+   ],
+   "shared": 0.3054778826791561,
+   "pair": 1.2774330412023442,
+   "slide": 2.624247009846505,
+   "step": [
+    0.9613238411923423,
+    0.6136967381876365
+   ]
+  },
+  {
+   "energy a grain": -1.0296719166113157,
+   "ends to a grain": [
+    0.27747130518178553,
+    0.27747130518178553
+   ],
+   "amplitude between no end and one end": [
+    0.4477510245465687,
+    0.4477510245465687
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -1.029671916611313,
+   "light's rest rate along the three axes, c/a": [
+    0.355786447066674,
+    0.355786447066674,
+    0.355786447066674
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.8791513407122756,
+    0.8791513407122756,
+    0.8791513407122756
+   ],
+   "cost_with_the_minus": -0.3873585937402666,
+   "cost_of_a_plain_end": -5.511175657596226,
+   "turn": [
+    4.617155291150848,
+    9.542637246048203,
+    4.531992885578802
+   ],
+   "shared": 0.54116211146917,
+   "pair": 1.9106506529602592,
+   "slide": 1.054450484487204,
+   "step": [
+    2.956409551605389,
+    1.7208361167240698
+   ]
+  },
+  {
+   "energy a grain": 2.1088542520003552e-22,
+   "ends to a grain": [
+    5.143306881389232e-22,
+    5.811016697644672e-22
+   ],
+   "amplitude between no end and one end": [
+    2.267885993913546e-11,
+    2.410605048041813e-11
+   ],
+   "neighbors alike in phase, least": 0.9999999987893731,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": 0.0,
+   "least of the quadratic forms": 0.3739106440819402,
+   "at the wave": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "kind": "empty",
+   "stiffness": [
+    -4.2212094339110065e-20,
+    -4.221209506615805e-20,
+    -4.2212092438530035e-20
+   ],
+   "cost_with_the_minus": -0.023754235086919095,
+   "cost_of_a_plain_end": 0.45782239772698574,
+   "turn": [
+    17.213556806062112,
+    5.611240224314591,
+    3.492513582849985
+   ],
+   "shared": 0.8280348621351827,
+   "pair": 1.0554749467252798,
+   "slide": 1.5280936291271554,
+   "step": [
+    0.48394791265492226,
+    0.9080088997226238
+   ]
+  },
+  {
+   "energy a grain": -0.13325922447223348,
+   "ends to a grain": [
+    0.12988741809831,
+    0.12988741809831
+   ],
+   "amplitude between no end and one end": [
+    0.3361795304864127,
+    0.3361795304864127
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.1332592244722327,
+   "light's rest rate along the three axes, c/a": [
+    0.10693240568562241,
+    0.10693240568562241,
+    0.10693240568561074
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.20336370525896277,
+    0.20336370525896277,
+    0.20336370525891834
+   ],
+   "cost_with_the_minus": -0.6195566991203165,
+   "cost_of_a_plain_end": 2.8408107145111856,
+   "turn": [
+    16.223033756795054,
+    3.7828269810301203,
+    15.420289299004313
+   ],
+   "shared": 0.6535796792861157,
+   "pair": 4.892729621258153,
+   "slide": 0.4475599331972601,
+   "step": [
+    0.59303469036431,
+    0.4624587172924523
+   ]
+  },
+  {
+   "energy a grain": 1.0653374271660177e-17,
+   "ends to a grain": [
+    2.510737476983802e-16,
+    2.526782420377079e-16
+   ],
+   "amplitude between no end and one end": [
+    1.5845306803542182e-08,
+    1.589585612786263e-08
+   ],
+   "neighbors alike in phase, least": 0.9999999999999998,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": 0.0,
+   "least of the quadratic forms": 0.04222896358265847,
+   "at the wave": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "kind": "empty",
+   "stiffness": [
+    -9.209271997481483e-16,
+    -9.209271997482272e-16,
+    -9.209271997481483e-16
+   ],
+   "cost_with_the_minus": -0.790748250105203,
+   "cost_of_a_plain_end": 3.216845532621136,
+   "turn": [
+    8.722954911938544,
+    3.0029495093593686,
+    2.6566781356743796
+   ],
+   "shared": 0.6703008669214563,
+   "pair": 4.040529449487093,
+   "slide": 2.2837515539255557,
+   "step": [
+    0.7924928258920994,
+    1.5220846447927743
+   ]
+  },
+  {
+   "energy a grain": -0.44571905396007594,
+   "ends to a grain": [
+    0.19372448495962896,
+    0.19372448495962896
+   ],
+   "amplitude between no end and one end": [
+    0.39521552207214167,
+    0.39521552207214167
+   ],
+   "neighbors alike in phase, least": 0.9999999999999998,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.44571905396007594,
+   "light's rest rate along the three axes, c/a": [
+    0.2364878969206208,
+    0.23648789692063915,
+    0.2364878969206575
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.5731710529154413,
+    0.5731710529155302,
+    0.5731710529156191
+   ],
+   "cost_with_the_minus": -0.42586471166961104,
+   "cost_of_a_plain_end": -1.782136868963093,
+   "turn": [
+    8.217973034699366,
+    3.5381242352886124,
+    10.38576546084062
+   ],
+   "shared": 0.6135850511942782,
+   "pair": 2.8194399947251845,
+   "slide": 2.0769610660150177,
+   "step": [
+    0.9977078736121231,
+    1.4539116147541606
+   ]
+  },
+  {
+   "energy a grain": -1.6039172032697877,
+   "ends to a grain": [
+    0.3751777753764258,
+    0.3751777753764258
+   ],
+   "amplitude between no end and one end": [
+    0.484168784867449,
+    0.484168784867449
+   ],
+   "neighbors alike in phase, least": 0.9999999999999998,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -1.6039172032697906,
+   "light's rest rate along the three axes, c/a": [
+    0.23115141120023108,
+    0.23115141120024935,
+    0.23115141120024935
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.8426921252618106,
+    0.8426921252619439,
+    0.8426921252619439
+   ],
+   "cost_with_the_minus": -0.5037074781827187,
+   "cost_of_a_plain_end": -4.211345238261515,
+   "turn": [
+    16.046932359950045,
+    15.48336529930716,
+    14.335168019840705
+   ],
+   "shared": 0.6285244392920857,
+   "pair": 4.338826485852669,
+   "slide": 1.7566994694152183,
+   "step": [
+    0.7158346500903026,
+    1.0554661607542974
+   ]
+  },
+  {
+   "energy a grain": -0.39231187187094396,
+   "ends to a grain": [
+    0.17821025484430825,
+    0.17821025484430827
+   ],
+   "amplitude between no end and one end": [
+    0.3826896391498403,
+    0.3826896391498403
+   ],
+   "neighbors alike in phase, least": 0.9999999999999996,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.3923118718709422,
+   "light's rest rate along the three axes, c/a": [
+    0.3472053513649312,
+    0.3472053513649312,
+    0.3472053513648919
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.5893727798347946,
+    0.5893727798347946,
+    0.5893727798346613
+   ],
+   "cost_with_the_minus": -0.14572013440567133,
+   "cost_of_a_plain_end": -3.0578245326542657,
+   "turn": [
+    5.202637774674614,
+    3.417985697766568,
+    9.56259343731875
+   ],
+   "shared": 0.6510586335407252,
+   "pair": 1.3449734119834493,
+   "slide": 2.6413846366308187,
+   "step": [
+    0.6916450606612827,
+    2.1708929572270947
+   ]
+  },
+  {
+   "energy a grain": -1.6185056958765778,
+   "ends to a grain": [
+    0.4234926471940803,
+    0.4234926471940803
+   ],
+   "amplitude between no end and one end": [
+    0.49411195590334633,
+    0.49411195590334633
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -1.618505695876571,
+   "light's rest rate along the three axes, c/a": [
+    0.268603958289231,
+    0.2686039582892399,
+    0.268603958289231
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.6758135371890932,
+    0.6758135371891377,
+    0.6758135371890932
+   ],
+   "cost_with_the_minus": -0.9001797213618588,
+   "cost_of_a_plain_end": -5.066701432085306,
+   "turn": [
+    3.2098814689376596,
+    3.3033309093675465,
+    9.55519406034672
+   ],
+   "shared": 0.7304131081701878,
+   "pair": 2.576905636893331,
+   "slide": 1.5371492248813685,
+   "step": [
+    1.2224617260025303,
+    0.46417931187911726
+   ]
+  },
+  {
+   "energy a grain": -0.7786570213679654,
+   "ends to a grain": [
+    0.3749889653427906,
+    0.3749889653427906
+   ],
+   "amplitude between no end and one end": [
+    0.48412006900554544,
+    0.48412006900554544
+   ],
+   "neighbors alike in phase, least": 1.0000000000000002,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.778657021367962,
+   "light's rest rate along the three axes, c/a": [
+    0.24228051203014894,
+    0.2422805120301686,
+    0.2422805120301686
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.4109829607346507,
+    0.41098296073471735,
+    0.41098296073471735
+   ],
+   "cost_with_the_minus": -0.19742603639941336,
+   "cost_of_a_plain_end": -2.2268398487972263,
+   "turn": [
+    8.652646192398445,
+    4.738151688591978,
+    9.4758170727849
+   ],
+   "shared": 0.5654103534137442,
+   "pair": 1.9261198024616988,
+   "slide": 0.40088201582507565,
+   "step": [
+    0.8449402485384298,
+    0.5598390736176648
+   ]
+  },
+  {
+   "energy a grain": -2.028421535062102,
+   "ends to a grain": [
+    0.5934900787844556,
+    0.5934900787844556
+   ],
+   "amplitude between no end and one end": [
+    0.4911818453168614,
+    0.4911818453168614
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -2.0284215350620878,
+   "light's rest rate along the three axes, c/a": [
+    0.3004708383775489,
+    0.3004708383775489,
+    0.30047083837757826
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.4545823457549399,
+    0.4545823457549399,
+    0.45458234575502876
+   ],
+   "cost_with_the_minus": -0.2597589507497773,
+   "cost_of_a_plain_end": -5.450396085048531,
+   "turn": [
+    3.8969765212178764,
+    4.686370646280732,
+    7.8942559685387375
+   ],
+   "shared": 0.4880469531548449,
+   "pair": 1.3851740704511943,
+   "slide": 1.0909223284910323,
+   "step": [
+    0.5736488444928071,
+    0.5222370840841859
+   ]
+  },
+  {
+   "energy a grain": -6.343277520796915,
+   "ends to a grain": [
+    0.8304776177817798,
+    0.8304776177817798
+   ],
+   "amplitude between no end and one end": [
+    0.37521266522504204,
+    0.37521266522504204
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -6.343277520796896,
+   "light's rest rate along the three axes, c/a": [
+    0.21474558361164428,
+    0.21474558361146467,
+    0.2147455836115545
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.4251585875895447,
+    0.42515858758883357,
+    0.4251585875891892
+   ],
+   "cost_with_the_minus": -1.9162736054119094,
+   "cost_of_a_plain_end": -12.739925425373272,
+   "turn": [
+    2.5188037648394315,
+    6.716692787742549,
+    14.567702725431122
+   ],
+   "shared": 0.5305139959069378,
+   "pair": 2.5362900558817607,
+   "slide": 0.6895044134786243,
+   "step": [
+    2.306635707587903,
+    0.33433832806415903
+   ]
+  },
+  {
+   "energy a grain": -1.5365815687590287,
+   "ends to a grain": [
+    0.36312240804027957,
+    0.36312240804027973
+   ],
+   "amplitude between no end and one end": [
+    0.4808997034926391,
+    0.4808997034926393
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -1.536581568759036,
+   "light's rest rate along the three axes, c/a": [
+    0.2422597514018535,
+    0.24225975140187847,
+    0.24225975140192846
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.8618201179214435,
+    0.8618201179216213,
+    0.8618201179219769
+   ],
+   "cost_with_the_minus": -0.6274660113201449,
+   "cost_of_a_plain_end": -4.4234470218287285,
+   "turn": [
+    17.71008815902179,
+    8.806499270981602,
+    5.409816315689929
+   ],
+   "shared": 0.35692242811834674,
+   "pair": 4.039713249947071,
+   "slide": 2.353382920468002,
+   "step": [
+    1.0082446076777971,
+    0.44517380325018296
+   ]
+  },
+  {
+   "energy a grain": 5.214204064642163e-64,
+   "ends to a grain": [
+    1.1768240057263832e-64,
+    2.3260018913544228e-64
+   ],
+   "amplitude between no end and one end": [
+    1.0848151942733763e-32,
+    1.525123565929798e-32
+   ],
+   "neighbors alike in phase, least": 0.9999999999999998,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": 0.0,
+   "least of the quadratic forms": 2.6135495362198955,
+   "at the wave": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "kind": "empty",
+   "stiffness": [
+    -1.0437102816287108e-61,
+    -1.0437102816287108e-61,
+    -1.0437102816287108e-61
+   ],
+   "cost_with_the_minus": -0.05923343003119186,
+   "cost_of_a_plain_end": 2.904374455013496,
+   "turn": [
+    14.59341168285155,
+    7.047236262910625,
+    2.4506428902425386
+   ],
+   "shared": 0.7666895693798668,
+   "pair": 1.5096601263770708,
+   "slide": 0.43348524275161426,
+   "step": [
+    1.7087392323122874,
+    0.9044517595470749
+   ]
+  },
+  {
+   "energy a grain": -0.8236137408120383,
+   "ends to a grain": [
+    0.23829478430297163,
+    0.23829478430297166
+   ],
+   "amplitude between no end and one end": [
+    0.4260403502920492,
+    0.4260403502920492
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.8236137408120416,
+   "light's rest rate along the three axes, c/a": [
+    0.13333131689968244,
+    0.13333131689970415,
+    0.13333131689971497
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.5463486899570353,
+    0.5463486899572132,
+    0.546348689957302
+   ],
+   "cost_with_the_minus": -3.217867064657561,
+   "cost_of_a_plain_end": 1.5422121691955724,
+   "turn": [
+    12.068766743471853,
+    3.41457520694715,
+    2.1171829608396964
+   ],
+   "shared": 0.5351372620553104,
+   "pair": 8.454774214740686,
+   "slide": 0.6721341588197308,
+   "step": [
+    1.798138767883562,
+    0.5544521615046536
+   ]
+  },
+  {
+   "energy a grain": 2.3960382931421988e-26,
+   "ends to a grain": [
+    4.270232643438328e-26,
+    4.7879913136765054e-26
+   ],
+   "amplitude between no end and one end": [
+    2.0664541232358216e-13,
+    2.188147918600684e-13
+   ],
+   "neighbors alike in phase, least": 0.9999999999999998,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": 0.0,
+   "least of the quadratic forms": 0.5147402500324718,
+   "at the wave": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "kind": "empty",
+   "stiffness": [
+    -4.79603243172157e-24,
+    -4.79603243172157e-24,
+    -4.79603243172157e-24
+   ],
+   "cost_with_the_minus": -0.3213323466378384,
+   "cost_of_a_plain_end": 3.506782357288813,
+   "turn": [
+    12.275273426183178,
+    6.801376928117431,
+    3.5478807851522065
+   ],
+   "shared": 0.6028940362830367,
+   "pair": 2.9920421072563554,
+   "slide": 1.7779259317682072,
+   "step": [
+    0.6684293462376458,
+    0.4279660875740107
+   ]
+  },
+  {
+   "energy a grain": -4.463255188963375,
+   "ends to a grain": [
+    0.8973848786020474,
+    0.8973848786020474
+   ],
+   "amplitude between no end and one end": [
+    0.30345552929290515,
+    0.30345552929290515
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -4.463255188963318,
+   "light's rest rate along the three axes, c/a": [
+    0.16058378619744998,
+    0.16058378619770447,
+    0.1605837861972803
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.16825464238216264,
+    0.168254642382696,
+    0.1682546423818071
+   ],
+   "cost_with_the_minus": -0.4572152789507129,
+   "cost_of_a_plain_end": -8.152266420329667,
+   "turn": [
+    4.5663806156710915,
+    3.801956118559744,
+    12.022939656654543
+   ],
+   "shared": 0.39468467205245994,
+   "pair": 1.7949820688943543,
+   "slide": 0.8917179731748872,
+   "step": [
+    0.4579158269637375,
+    0.5240519275856196
+   ]
+  },
+  {
+   "energy a grain": 2.9636987785888736e-53,
+   "ends to a grain": [
+    6.195647552366262e-54,
+    1.0674942024726991e-53
+   ],
+   "amplitude between no end and one end": [
+    2.489105773639654e-27,
+    3.2672529783790835e-27
+   ],
+   "neighbors alike in phase, least": 0.9999992239753994,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": 0.0,
+   "least of the quadratic forms": 3.0912415963223165,
+   "at the wave": [
+    -4.288271734953877e-06,
+    0.21657989560699004,
+    -1.2527398525515194e-05
+   ],
+   "kind": "empty",
+   "stiffness": [
+    -5.932339525871512e-51,
+    -5.932339525871512e-51,
+    -5.932339525871512e-51
+   ],
+   "cost_with_the_minus": -0.07586883097001618,
+   "cost_of_a_plain_end": 3.1736665784831786,
+   "turn": [
+    7.485639979049243,
+    2.218653799690974,
+    2.350955764287204
+   ],
+   "shared": 0.6744065609588471,
+   "pair": 1.1811165913310844,
+   "slide": 1.381442013797129,
+   "step": [
+    2.50070995552723,
+    0.5694404562125411
+   ]
+  },
+  {
+   "energy a grain": -6.780269861674304,
+   "ends to a grain": [
+    0.6993756673851392,
+    0.6993756673851397
+   ],
+   "amplitude between no end and one end": [
+    0.4585295445821675,
+    0.45852954458216755
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -6.780269861674389,
+   "light's rest rate along the three axes, c/a": [
+    0.18909057844437716,
+    0.18909057844439542,
+    0.18909057844437716
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.9201154700113281,
+    0.9201154700115058,
+    0.9201154700113281
+   ],
+   "cost_with_the_minus": -3.536976258286508,
+   "cost_of_a_plain_end": -12.310051668606846,
+   "turn": [
+    12.045123274436268,
+    10.170374701556778,
+    9.629485893044441
+   ],
+   "shared": 0.34794131151745056,
+   "pair": 7.079441497561655,
+   "slide": 1.0709500900797537,
+   "step": [
+    0.34138875929138335,
+    1.9789411752459676
+   ]
+  },
+  {
+   "energy a grain": -0.881773362423863,
+   "ends to a grain": [
+    0.37887863971194724,
+    0.37887863971194724
+   ],
+   "amplitude between no end and one end": [
+    0.4851078396418386,
+    0.4851078396418386
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.8817733624238654,
+   "light's rest rate along the three axes, c/a": [
+    0.2423694760720217,
+    0.24236947607202752,
+    0.2423694760720625
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.4616634427281164,
+    0.4616634427281386,
+    0.4616634427282719
+   ],
+   "cost_with_the_minus": -0.3847010937433062,
+   "cost_of_a_plain_end": -2.4925963169638585,
+   "turn": [
+    8.710871544709194,
+    4.459436853886778,
+    2.339671041663644
+   ],
+   "shared": 0.3398143099894054,
+   "pair": 2.1620517418143255,
+   "slide": 0.9132017528513232,
+   "step": [
+    0.5867942806357221,
+    0.4903098961508093
+   ]
+  },
+  {
+   "energy a grain": -3.2417852917240673,
+   "ends to a grain": [
+    0.528868016561729,
+    0.528868016561729
+   ],
+   "amplitude between no end and one end": [
+    0.4991659419669895,
+    0.4991659419669895
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -3.2417852917240646,
+   "light's rest rate along the three axes, c/a": [
+    0.4199478618406733,
+    0.4199478618406929,
+    0.4199478618406733
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.9520916774155933,
+    0.9520916774156822,
+    0.9520916774155933
+   ],
+   "cost_with_the_minus": -0.3292294892970844,
+   "cost_of_a_plain_end": -10.77413737661282,
+   "turn": [
+    2.8489644586679477,
+    6.442360346470816,
+    15.994969156867942
+   ],
+   "shared": 0.6747589427710671,
+   "pair": 1.4851983752427043,
+   "slide": 1.0787256234863802,
+   "step": [
+    2.055155194796537,
+    1.9186027784337816
+   ]
+  },
+  {
+   "energy a grain": -0.12752527896160126,
+   "ends to a grain": [
+    0.13949454203348144,
+    0.13949454203348144
+   ],
+   "amplitude between no end and one end": [
+    0.34646185183415323,
+    0.34646185183415323
+   ],
+   "neighbors alike in phase, least": 1.0000000000000002,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.12752527896160037,
+   "light's rest rate along the three axes, c/a": [
+    0.1908573849187862,
+    0.19085738491877746,
+    0.19085738491879495
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.2426103365562052,
+    0.24261033655618297,
+    0.2426103365562274
+   ],
+   "cost_with_the_minus": -0.27165764435465434,
+   "cost_of_a_plain_end": 0.0038720357684454143,
+   "turn": [
+    6.3596153351103215,
+    2.463454466599007,
+    3.3180874987373334
+   ],
+   "shared": 0.49554012388036517,
+   "pair": 1.8322629835804576,
+   "slide": 1.380991821585162,
+   "step": [
+    0.4010359999768772,
+    0.5786551790978858
+   ]
+  },
+  {
+   "energy a grain": -0.7159446260672271,
+   "ends to a grain": [
+    0.26116144460612833,
+    0.26116144460612845
+   ],
+   "amplitude between no end and one end": [
+    0.4392677366451679,
+    0.43926773664516794
+   ],
+   "neighbors alike in phase, least": 0.9999999999999999,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.71594462606722,
+   "light's rest rate along the three axes, c/a": [
+    0.20453766871128734,
+    0.204537668711309,
+    0.2045376687113306
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.6302277576908503,
+    0.6302277576909836,
+    0.6302277576911169
+   ],
+   "cost_with_the_minus": -0.7220299281573048,
+   "cost_of_a_plain_end": -1.3385107009219084,
+   "turn": [
+    17.206471249854335,
+    4.712743343160662,
+    2.3941486765791677
+   ],
+   "shared": 0.33598586361723237,
+   "pair": 4.144263581836267,
+   "slide": 0.682289866532254,
+   "step": [
+    0.6122171186960205,
+    1.8818142363446404
+   ]
+  },
+  {
+   "energy a grain": -1.0670440763649038,
+   "ends to a grain": [
+    0.36089814042699786,
+    0.3608981404269979
+   ],
+   "amplitude between no end and one end": [
+    0.48026104637304584,
+    0.48026104637304584
+   ],
+   "neighbors alike in phase, least": 1.0000000000000002,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -1.067044076364911,
+   "light's rest rate along the three axes, c/a": [
+    0.213328519505335,
+    0.21332851950534357,
+    0.21332851950532647
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.555112170540943,
+    0.5551121705409874,
+    0.5551121705408985
+   ],
+   "cost_with_the_minus": -0.6728008309626574,
+   "cost_of_a_plain_end": -2.557599162804671,
+   "turn": [
+    8.201747118716076,
+    2.227966425211335,
+    10.429092509852689
+   ],
+   "shared": 0.5403521007295023,
+   "pair": 3.3556708535075614,
+   "slide": 0.5144524668690462,
+   "step": [
+    0.4046799496902568,
+    1.4992502816375786
+   ]
+  },
+  {
+   "energy a grain": -1.2238363416019518,
+   "ends to a grain": [
+    0.46719534418043424,
+    0.46719534418043424
+   ],
+   "amplitude between no end and one end": [
+    0.4989226939682739,
+    0.4989226939682739
+   ],
+   "neighbors alike in phase, least": 0.9999999999999998,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -1.2238363416019564,
+   "light's rest rate along the three axes, c/a": [
+    0.29062948175401637,
+    0.29062948175398784,
+    0.2906294817540021
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.45282726947682644,
+    0.4528272694767375,
+    0.452827269476782
+   ],
+   "cost_with_the_minus": -0.11600011177661429,
+   "cost_of_a_plain_end": -3.764221428586559,
+   "turn": [
+    8.07519632837489,
+    4.966697448667425,
+    12.81498611282855
+   ],
+   "shared": 0.6188662525302021,
+   "pair": 1.4748562156859264,
+   "slide": 0.5685629992576755,
+   "step": [
+    0.9316766320490868,
+    0.5658049995732016
+   ]
+  },
+  {
+   "energy a grain": -4.580221224023369,
+   "ends to a grain": [
+    0.7036361381612372,
+    0.7036361381612376
+   ],
+   "amplitude between no end and one end": [
+    0.45665339507637304,
+    0.45665339507637315
+   ],
+   "neighbors alike in phase, least": 1.0000000000000002,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -4.580221224023384,
+   "light's rest rate along the three axes, c/a": [
+    0.25855038321638074,
+    0.2585503832164537,
+    0.25855038321638074
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.630256275188256,
+    0.6302562751886116,
+    0.630256275188256
+   ],
+   "cost_with_the_minus": -0.8239758716998224,
+   "cost_of_a_plain_end": -10.42499986542559,
+   "turn": [
+    3.4322985225286855,
+    9.669415961094652,
+    13.096019656764401
+   ],
+   "shared": 0.7533617783660616,
+   "pair": 2.5937209637590524,
+   "slide": 2.1069309046671574,
+   "step": [
+    0.5793691997609497,
+    0.6423554023983804
+   ]
+  },
+  {
+   "energy a grain": -0.015314825290941858,
+   "ends to a grain": [
+    0.039307071983227575,
+    0.039307071983227575
+   ],
+   "amplitude between no end and one end": [
+    0.19432453801651742,
+    0.19432453801651745
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.015314825290941358,
+   "light's rest rate along the three axes, c/a": [
+    0.07669007381374122,
+    0.07669007381376394,
+    0.07669007381375939
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.0938076741490422,
+    0.09380767414909776,
+    0.09380767414908664
+   ],
+   "cost_with_the_minus": -0.7353146934890589,
+   "cost_of_a_plain_end": 3.608657585158994,
+   "turn": [
+    11.783548981490654,
+    6.213763609122429,
+    2.4002662536978363
+   ],
+   "shared": 0.5985687024565567,
+   "pair": 4.387897783842655,
+   "slide": 1.6827841428259431,
+   "step": [
+    0.6375491606209748,
+    0.44182467909022954
+   ]
+  },
+  {
+   "energy a grain": -2.790107064933836,
+   "ends to a grain": [
+    0.6002802181045941,
+    0.6002802181045941
+   ],
+   "amplitude between no end and one end": [
+    0.489840665785208,
+    0.489840665785208
+   ],
+   "neighbors alike in phase, least": 0.9999999999999997,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -2.790107064933828,
+   "light's rest rate along the three axes, c/a": [
+    0.2659245907919536,
+    0.2659245907919536,
+    0.2659245907919338
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.5984220040462047,
+    0.5984220040462047,
+    0.5984220040461159
+   ],
+   "cost_with_the_minus": -0.6362771443804434,
+   "cost_of_a_plain_end": -6.967993790884975,
+   "turn": [
+    6.324479243642767,
+    2.5863539013671435,
+    10.60242541796289
+   ],
+   "shared": 0.3419939879793761,
+   "pair": 2.3280215725521156,
+   "slide": 0.3431640288650122,
+   "step": [
+    1.5797659544869662,
+    0.7845908430534498
+   ]
+  },
+  {
+   "energy a grain": 8.578210958403252e-50,
+   "ends to a grain": [
+    2.1135567307145517e-50,
+    3.523682260728995e-50
+   ],
+   "amplitude between no end and one end": [
+    1.4538076663419242e-25,
+    1.8771473732046175e-25
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": 0.0,
+   "least of the quadratic forms": 2.743845018033898,
+   "at the wave": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "kind": "empty",
+   "stiffness": [
+    -1.7170726086417533e-47,
+    -1.7170726086417533e-47,
+    -1.7170726086417533e-47
+   ],
+   "cost_with_the_minus": -0.3133327879901273,
+   "cost_of_a_plain_end": 6.329268486831445,
+   "turn": [
+    16.70379666672285,
+    9.177240556437923,
+    6.683717212080172
+   ],
+   "shared": 0.6783066419669143,
+   "pair": 3.5854234687974946,
+   "slide": 0.4517217111123634,
+   "step": [
+    0.7993604917241579,
+    1.6675795269193026
+   ]
+  },
+  {
+   "energy a grain": -0.9828139181427824,
+   "ends to a grain": [
+    0.29473418736760637,
+    0.2947341873676064
+   ],
+   "amplitude between no end and one end": [
+    0.4559231801130132,
+    0.4559231801130132
+   ],
+   "neighbors alike in phase, least": 0.9999999999999998,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.9828139181427824,
+   "light's rest rate along the three axes, c/a": [
+    0.2762192843516034,
+    0.27621928435161175,
+    0.2762192843516034
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.7381505391767593,
+    0.7381505391768037,
+    0.7381505391767593
+   ],
+   "cost_with_the_minus": -0.6318185311493281,
+   "cost_of_a_plain_end": -4.007612077122779,
+   "turn": [
+    4.662974445484737,
+    5.33982910448373,
+    8.480447985386371
+   ],
+   "shared": 0.7099576537705073,
+   "pair": 2.661542437463422,
+   "slide": 1.7987734877419732,
+   "step": [
+    1.4634741958060173,
+    1.0639041833582379
+   ]
+  },
+  {
+   "energy a grain": -4.00333841606366,
+   "ends to a grain": [
+    0.5613927298730367,
+    0.5613927298730367
+   ],
+   "amplitude between no end and one end": [
+    0.49621661874501594,
+    0.49621661874501594
+   ],
+   "neighbors alike in phase, least": 1.0000000000000002,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -4.003338416063624,
+   "light's rest rate along the three axes, c/a": [
+    0.314978595366458,
+    0.3149785953666215,
+    0.3149785953664989
+   ],
+   "kind": "in step",
+   "stiffness": [
+    1.0275761385557407,
+    1.0275761385568074,
+    1.0275761385560074
+   ],
+   "cost_with_the_minus": -0.46150476363428083,
+   "cost_of_a_plain_end": -11.412800056281824,
+   "turn": [
+    7.889104995592422,
+    15.810456699499007,
+    13.65802451071199
+   ],
+   "shared": 0.6000733577515268,
+   "pair": 2.8493668833187495,
+   "slide": 0.397068202588042,
+   "step": [
+    2.5605269035149636,
+    1.9689646108487258
+   ]
+  },
+  {
+   "energy a grain": -0.023055580978611934,
+   "ends to a grain": [
+    0.041110012889934586,
+    0.041110012889934586
+   ],
+   "amplitude between no end and one end": [
+    0.1985446542471592,
+    0.1985446542471592
+   ],
+   "neighbors alike in phase, least": 1.0000000000000002,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.02305558097861171,
+   "light's rest rate along the three axes, c/a": [
+    0.0981963232966302,
+    0.09819632329663723,
+    0.09819632329664425
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.15518564995641004,
+    0.15518564995643228,
+    0.1551856499564545
+   ],
+   "cost_with_the_minus": -0.5750069089414964,
+   "cost_of_a_plain_end": 3.3058367887160003,
+   "turn": [
+    16.066658422663902,
+    4.165035747579209,
+    8.410962924592246
+   ],
+   "shared": 0.5523947949684213,
+   "pair": 4.42748961039416,
+   "slide": 1.5747024423316591,
+   "step": [
+    0.36944556412949003,
+    2.6631511556667347
+   ]
+  },
+  {
+   "energy a grain": -2.4899556542709895,
+   "ends to a grain": [
+    0.4385378334491089,
+    0.4385378334491089
+   ],
+   "amplitude between no end and one end": [
+    0.4962080229932505,
+    0.4962080229932505
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -2.489955654270995,
+   "light's rest rate along the three axes, c/a": [
+    0.21256288667356635,
+    0.21256288667355563,
+    0.21256288667353423
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.8831333872422001,
+    0.8831333872421112,
+    0.8831333872419335
+   ],
+   "cost_with_the_minus": -2.2457198726646297,
+   "cost_of_a_plain_end": -5.978619499344326,
+   "turn": [
+    5.4981347801002345,
+    5.137989262518419,
+    12.855813264178607
+   ],
+   "shared": 0.8498446861503315,
+   "pair": 5.37709699465773,
+   "slide": 1.788937426892598,
+   "step": [
+    0.46883775679621403,
+    1.5273005013528067
+   ]
+  },
+  {
+   "energy a grain": -1.2236037168729577,
+   "ends to a grain": [
+    0.44683062447433564,
+    0.44683062447433564
+   ],
+   "amplitude between no end and one end": [
+    0.49716498016876737,
+    0.49716498016876737
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -1.223603716872964,
+   "light's rest rate along the three axes, c/a": [
+    0.3478044222383209,
+    0.3478044222383209,
+    0.3478044222383209
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.4989649985804528,
+    0.4989649985804528,
+    0.4989649985804528
+   ],
+   "cost_with_the_minus": -0.057408826990410944,
+   "cost_of_a_plain_end": -4.342072335691299,
+   "turn": [
+    11.957377889623482,
+    2.970940352082076,
+    14.605401206053276
+   ],
+   "shared": 0.4630345964045396,
+   "pair": 1.1347399052442972,
+   "slide": 1.0182953120757372,
+   "step": [
+    1.0055425301406526,
+    0.47304739546909885
+   ]
+  },
+  {
+   "energy a grain": -2.1277424308995236,
+   "ends to a grain": [
+    0.4181614746162542,
+    0.4181614746162544
+   ],
+   "amplitude between no end and one end": [
+    0.49325698754606023,
+    0.4932569875460604
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -2.1277424308995143,
+   "light's rest rate along the three axes, c/a": [
+    0.18797693289417616,
+    0.18797693289416573,
+    0.1879769328941553
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.800765707244126,
+    0.8007657072440372,
+    0.8007657072439482
+   ],
+   "cost_with_the_minus": -2.2841714569133273,
+   "cost_of_a_plain_end": -3.9422813669098673,
+   "turn": [
+    9.604310131946267,
+    2.187798834772412,
+    10.357721029722104
+   ],
+   "shared": 0.5030407325388193,
+   "pair": 6.2343731556146675,
+   "slide": 1.4096926058605281,
+   "step": [
+    0.37551999826881305,
+    1.1817663499692
+   ]
+  },
+  {
+   "energy a grain": -10.086710112021553,
+   "ends to a grain": [
+    0.9999999999999993,
+    0.9999999999999993
+   ],
+   "amplitude between no end and one end": [
+    1.713884843452917e-17,
+    2.0286075756122232e-17
+   ],
+   "neighbors alike in phase, least": 1.0000000000000004,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -10.086710112021521,
+   "kind": "full",
+   "stiffness": [
+    1.4222703017671459e-12,
+    7.111351508835729e-13,
+    1.4222703017671459e-12
+   ],
+   "cost_with_the_minus": -0.4101875257546226,
+   "cost_of_a_plain_end": -16.65316584607082,
+   "turn": [
+    15.267380569372571,
+    12.601650299415622,
+    8.558607621087633
+   ],
+   "shared": 0.14471026920664443,
+   "pair": 1.9553795332175856,
+   "slide": 0.6351369662814996,
+   "step": [
+    2.0807096440258,
+    0.5673812567173547
+   ]
+  },
+  {
+   "energy a grain": -1.7595333884575841,
+   "ends to a grain": [
+    0.37533154729396034,
+    0.37533154729396034
+   ],
+   "amplitude between no end and one end": [
+    0.48420840234333196,
+    0.484208402343332
+   ],
+   "neighbors alike in phase, least": 1.0000000000000004,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -1.7595333884575812,
+   "light's rest rate along the three axes, c/a": [
+    0.23042500117887885,
+    0.23042500117889006,
+    0.23042500117887885
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.9142423372908817,
+    0.9142423372909706,
+    0.9142423372908817
+   ],
+   "cost_with_the_minus": -1.3103694844850367,
+   "cost_of_a_plain_end": -4.638941036244461,
+   "turn": [
+    11.512268718244618,
+    8.585852668117015,
+    3.3413306461109684
+   ],
+   "shared": 0.3831245036575369,
+   "pair": 4.736947567542504,
+   "slide": 1.602798902659821,
+   "step": [
+    0.47528192268474156,
+    1.7985163630583942
+   ]
+  },
+  {
+   "energy a grain": -0.7011623816697279,
+   "ends to a grain": [
+    0.2848986727061124,
+    0.2848986727061124
+   ],
+   "amplitude between no end and one end": [
+    0.4513661695302472,
+    0.4513661695302472
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.701162381669729,
+   "light's rest rate along the three axes, c/a": [
+    0.3735613122465715,
+    0.3735613122465428,
+    0.37356131224658584
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.5790096887725286,
+    0.5790096887724396,
+    0.579009688772573
+   ],
+   "cost_with_the_minus": -0.056602504892147465,
+   "cost_of_a_plain_end": -3.780733569561008,
+   "turn": [
+    10.639392295224889,
+    3.8932663361050333,
+    15.33106242859953
+   ],
+   "shared": 0.5563114295265121,
+   "pair": 1.1414542034442616,
+   "slide": 1.2466867065996419,
+   "step": [
+    0.6328258879364252,
+    1.8690045162997508
+   ]
+  },
+  {
+   "energy a grain": -0.2714795069253335,
+   "ends to a grain": [
+    0.13708034703229308,
+    0.1370803470322931
+   ],
+   "amplitude between no end and one end": [
+    0.3439321524513217,
+    0.3439321524513217
+   ],
+   "neighbors alike in phase, least": 0.9999999999999999,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.27147950692533085,
+   "light's rest rate along the three axes, c/a": [
+    0.14294578171671057,
+    0.14294578171671057,
+    0.14294578171673095
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.4679304632070324,
+    0.4679304632070324,
+    0.46793046320716575
+   ],
+   "cost_with_the_minus": -1.221717392482283,
+   "cost_of_a_plain_end": 2.3390390910273453,
+   "turn": [
+    15.065246559955913,
+    9.374672126491708,
+    4.102343232349721
+   ],
+   "shared": 0.5809441668745209,
+   "pair": 6.299920614932088,
+   "slide": 1.446319941965478,
+   "step": [
+    0.7509897448367588,
+    1.8763795106670411
+   ]
+  },
+  {
+   "energy a grain": 4.735995404741892e-106,
+   "ends to a grain": [
+    2.650580841842985e-107,
+    8.587058075748642e-107
+   ],
+   "amplitude between no end and one end": [
+    5.1483792030531175e-54,
+    9.266638050419711e-54
+   ],
+   "neighbors alike in phase, least": 0.9999989369202189,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": 0.0,
+   "least of the quadratic forms": 7.072032500683177,
+   "at the wave": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "kind": "empty",
+   "stiffness": [
+    -9.479888083387976e-104,
+    -9.479888083387976e-104,
+    -9.479888083387976e-104
+   ],
+   "cost_with_the_minus": -0.03599531287910196,
+   "cost_of_a_plain_end": 7.128389282838491,
+   "turn": [
+    16.676933177333034,
+    4.075981070333148,
+    3.34384717043512
+   ],
+   "shared": 0.6472977424980693,
+   "pair": 1.2010856852835152,
+   "slide": 1.872593974419007,
+   "step": [
+    0.46657629079603496,
+    2.033594132720514
+   ]
+  },
+  {
+   "energy a grain": -0.231183013727152,
+   "ends to a grain": [
+    0.1812456433245727,
+    0.1812456433245727
+   ],
+   "amplitude between no end and one end": [
+    0.38522157273500984,
+    0.38522157273500984
+   ],
+   "neighbors alike in phase, least": 1.0000000000000002,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.23118301372715166,
+   "light's rest rate along the three axes, c/a": [
+    0.2696202407721483,
+    0.2696202407721395,
+    0.26962024077218355
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.33962371411841363,
+    0.3396237141183914,
+    0.3396237141185025
+   ],
+   "cost_with_the_minus": -0.09172502954699979,
+   "cost_of_a_plain_end": -1.2657908066802221,
+   "turn": [
+    9.89647495350101,
+    2.395322051662548,
+    7.510053108660748
+   ],
+   "shared": 0.4476643849950588,
+   "pair": 1.2852554914440653,
+   "slide": 1.58308311951719,
+   "step": [
+    0.7248189232226324,
+    0.5682393407302279
+   ]
+  },
+  {
+   "energy a grain": -0.4977357365766626,
+   "ends to a grain": [
+    0.23042847079080947,
+    0.23042847079080947
+   ],
+   "amplitude between no end and one end": [
+    0.42110710115102384,
+    0.42110710115102384
+   ],
+   "neighbors alike in phase, least": 1.0000000000000002,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -0.49773573657666126,
+   "light's rest rate along the three axes, c/a": [
+    0.2437115594623667,
+    0.24371155946233475,
+    0.2437115594623667
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.5089881684027315,
+    0.5089881684025982,
+    0.5089881684027315
+   ],
+   "cost_with_the_minus": -0.7992530023306692,
+   "cost_of_a_plain_end": -1.9625879315306172,
+   "turn": [
+    3.663696660390708,
+    2.665780539603972,
+    3.506914485015545
+   ],
+   "shared": 0.538143627744461,
+   "pair": 2.3575009434984247,
+   "slide": 0.5321063623188687,
+   "step": [
+    0.7841197008798404,
+    2.192040720561888
+   ]
+  },
+  {
+   "energy a grain": -4.419575283177962,
+   "ends to a grain": [
+    0.6035545660236539,
+    0.603554566023654
+   ],
+   "amplitude between no end and one end": [
+    0.4891589229030306,
+    0.4891589229030307
+   ],
+   "neighbors alike in phase, least": 1.0,
+   "starts that reach it": 12,
+   "of": 12,
+   "by hand, for ends that stand every way alike": -4.419575283177943,
+   "light's rest rate along the three axes, c/a": [
+    0.24499567608671002,
+    0.24499567608671002,
+    0.24499567608671002
+   ],
+   "kind": "in step",
+   "stiffness": [
+    0.9396416566541794,
+    0.9396416566541794,
+    0.9396416566541794
+   ],
+   "cost_with_the_minus": -2.2322610058207673,
+   "cost_of_a_plain_end": -10.33848294874307,
+   "turn": [
+    15.094168457386594,
+    5.457814341326037,
+    2.750890974400855
+   ],
+   "shared": 0.15882735601963827,
+   "pair": 4.306672707339684,
+   "slide": 2.3436669311011693,
+   "step": [
+    0.8904439588732724,
+    0.6787630381237026
+   ]
+  }
+ ]
+}

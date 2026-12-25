@@ -1,0 +1,100 @@
+{
+ "grains": [
+  2,
+  2,
+  3
+ ],
+ "links": 36,
+ "strengths of a link from the 24 ways, and the two lowest levels on the spot": [
+  [
+   1.0000000000000018,
+   1.0000000000000018,
+   1.0000000000000018,
+   1.0000000000000018,
+   1.0000000000000018,
+   1.0000000000000018
+  ],
+  [
+   0.500000000000001,
+   0.500000000000001,
+   0.5000000000000009,
+   0.500000000000001,
+   0.5000000000000008,
+   0.5000000000000008
+  ],
+  [
+   -32.485281374238575,
+   -20.48528137423858
+  ]
+ ],
+ "cheap side": {
+  "cost": -4.904946397115026,
+  "no turn": {
+   "exact": -22.204319817926464,
+   "states": 73789,
+   "mean field": -20.82939251375395,
+   "starts that reach it, of 12": 12
+  },
+  "half a turn": {
+   "exact": -17.90203139718424,
+   "states": 73789,
+   "mean field": -16.409335339966702,
+   "starts that reach it, of 12": 12
+  },
+  "half a turn costs, exact": 4.302288420742226,
+  "half a turn costs, mean field": 4.420057173787249,
+  "exact over mean field": 0.973355830385308,
+  "lowest with charge one and two, above neutral": [
+   0.13781348416092243,
+   0.556620122363725
+  ],
+  "exact with the turn at the seam only": -17.90203139718426
+ },
+ "dear side": {
+  "cost": -3.7484373284260712,
+  "no turn": {
+   "exact": -16.581383715609434,
+   "states": 73789,
+   "mean field": -15.180468791898148,
+   "starts that reach it, of 12": 12
+  },
+  "half a turn": {
+   "exact": -12.402035003433603,
+   "states": 73789,
+   "mean field": -11.018437756166477,
+   "starts that reach it, of 12": 12
+  },
+  "half a turn costs, exact": 4.17934871217583,
+  "half a turn costs, mean field": 4.162031035731671,
+  "exact over mean field": 1.004160871530146,
+  "lowest with charge one and two, above neutral": [
+   0.17127010189092218,
+   0.6942345756012447
+  ],
+  "exact with the turn at the seam only": -12.402035003433632
+ },
+ "cost of plus ten": {
+  "cost": 10.0,
+  "no turn": {
+   "exact": -0.9982598667582818,
+   "states": 73789,
+   "mean field": -1.8072298935118708e-49,
+   "starts that reach it, of 12": 12
+  },
+  "half a turn": {
+   "exact": -0.9671603234442425,
+   "states": 73789,
+   "mean field": -2.1184191819602045e-63,
+   "starts that reach it, of 12": 12
+  },
+  "half a turn costs, exact": 0.031099543314039302,
+  "half a turn costs, mean field": 1.8072298935118495e-49,
+  "lowest with charge one and two, above neutral": [
+   9.934711402352413,
+   20.850328308498767
+  ],
+  "half a turn costs, harmonic": 0.03715601687468961,
+  "exact with the turn at the seam only": -0.9671603234442188
+ },
+ "cost of half a turn at plus ten over that on the cheap side": 0.007228604935945704
+}

@@ -1,0 +1,38 @@
+{
+ "radius in grains": 7.0,
+ "share of grains in the voxels": 0.4857871720116618,
+ "sweeps": 9,
+ "amplitude over that of a solid block, least and most": [
+  0.9781555557800193,
+  1.0
+ ],
+ "separate parts of the voxels' side in one repeat": 1,
+ "stiffness, axis by axis, over that of a solid block": [
+  [
+   0.2853275346752935,
+   6.023307077680855e-18,
+   6.5298124455767455e-18
+  ],
+  [
+   2.2149342844744598e-17,
+   0.2853275346752936,
+   1.6974774491646046e-18
+  ],
+  [
+   3.8330135948878165e-18,
+   -1.574957907470869e-17,
+   0.2853275346752936
+  ]
+ ],
+ "stiffness over that of a solid block": 0.28532753467529354,
+ "stiffness of a solid block": 0.7388968296926726,
+ "light's rest rate, solid block, c/a": 0.26030319391712703,
+ "light's rest rate, c/a": 0.13904370734102056,
+ "coupling of two voxels through a neck": 5.903173102276814,
+ "a voxel's charging energy, at most": 0.0010424789315007944,
+ "neck over an eighth of it": 45301.04483764191,
+ "ends to a grain, least and most": [
+  0.38023333119643477,
+  0.43916368872861256
+ ]
+}

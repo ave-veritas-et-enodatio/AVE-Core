@@ -1,0 +1,17 @@
+{
+ "points a side": 12,
+ "cheap side": {
+  "ends to a grain with the minus, both kinds": 0.33230914541161855,
+  "energy a grain with the minus": -4.1098952142698195,
+  "gap": 1.0000000000000044,
+  "ends to a grain with the plain rule": 0.43916368872861256,
+  "energy a grain with the plain rule": -1.7357827094794953
+ },
+ "dear side": {
+  "ends to a grain with the minus, both kinds": 0.21321178988478268,
+  "energy a grain with the minus": -3.8055504517631977,
+  "gap": 0.9999999999999638,
+  "ends to a grain with the plain rule": 0.37491318491255954,
+  "energy a grain with the plain rule": -1.2650390659915114
+ }
+}

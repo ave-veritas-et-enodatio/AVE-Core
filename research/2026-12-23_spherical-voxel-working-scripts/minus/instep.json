@@ -1,0 +1,578 @@
+{
+ "sweeps": 550,
+ "cheap side": {
+  "energy a grain": -1.7357827094794807,
+  "ends to a grain": [
+   0.43916368872861045,
+   0.43916368872861056
+  ],
+  "amplitude between no end and one end": [
+   0.4962851430688717,
+   0.49628514306887184
+  ],
+  "neighbors alike in phase, least": 1.0,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.6981657373869538,
+   0.6981657373870871,
+   0.6981657373871315
+  ],
+  "cost": -4.904946397115026,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.43916368872861256,
+   "energy a grain": -1.7357827094794953
+  }
+ },
+ "dear side": {
+  "energy a grain": -1.2650390659915025,
+  "ends to a grain": [
+   0.3749131849125583,
+   0.37491318491255843
+  ],
+  "amplitude between no end and one end": [
+   0.4841004944133812,
+   0.4841004944133814
+  ],
+  "neighbors alike in phase, least": 1.0000000000000002,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.6606098465437882,
+   0.6606098465438771,
+   0.6606098465439215
+  ],
+  "cost": -3.7484373284260712,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.37491318491255954,
+   "energy a grain": -1.2650390659915114
+  }
+ },
+ "2.9": {
+  "energy a grain": -0.0002777777777775159,
+  "ends to a grain": [
+   0.005555555530345546,
+   0.0055555555309026
+  ],
+  "amplitude between no end and one end": [
+   0.07432826738929675,
+   0.07432826739300236
+  ],
+  "neighbors alike in phase, least": 1.0,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.014117165260984495,
+   0.014117165260987273,
+   0.014117165260987273
+  ],
+  "cost": 2.9,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.00555555555555556,
+   "energy a grain": -0.00027777777777777827
+  }
+ },
+ "2": {
+  "energy a grain": -0.027777777777777013,
+  "ends to a grain": [
+   0.05555555555555526,
+   0.05555555555555526
+  ],
+  "amplitude between no end and one end": [
+   0.229061423645425,
+   0.229061423645425
+  ],
+  "neighbors alike in phase, least": 0.9999999999999998,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.14344868223200238,
+   0.14344868223195795,
+   0.14344868223194682
+  ],
+  "cost": 2.0,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.05555555555555555,
+   "energy a grain": -0.027777777777777776
+  }
+ },
+ "1": {
+  "energy a grain": -0.11111111111111238,
+  "ends to a grain": [
+   0.11111111111111158,
+   0.11111111111111158
+  ],
+  "amplitude between no end and one end": [
+   0.31426968052735504,
+   0.31426968052735504
+  ],
+  "neighbors alike in phase, least": 1.0000000000000002,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.2720503748616359,
+   0.27205037486154704,
+   0.2720503748616804
+  ],
+  "cost": 1.0,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.1111111111111111,
+   "energy a grain": -0.1111111111111111
+  }
+ },
+ "0": {
+  "energy a grain": -0.24999999999999334,
+  "ends to a grain": [
+   0.16666666666666446,
+   0.16666666666666452
+  ],
+  "amplitude between no end and one end": [
+   0.37267799624996295,
+   0.3726779962499631
+  ],
+  "neighbors alike in phase, least": 0.9999999999999999,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.3846016417979996,
+   0.38460164179808853,
+   0.38460164179822187
+  ],
+  "cost": 0.0,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.16666666666666666,
+   "energy a grain": -0.25
+  }
+ },
+ "-1": {
+  "energy a grain": -0.4444444444444384,
+  "ends to a grain": [
+   0.2222222222222195,
+   0.22222222222221955
+  ],
+  "amplitude between no end and one end": [
+   0.41573970964154705,
+   0.4157397096415472
+  ],
+  "neighbors alike in phase, least": 1.0,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.48093173301592523,
+   0.4809317330157919,
+   0.48093173301588077
+  ],
+  "cost": -1.0,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.2222222222222222,
+   "energy a grain": -0.4444444444444444
+  }
+ },
+ "-2": {
+  "energy a grain": -0.6944444444444362,
+  "ends to a grain": [
+   0.2777777777777755,
+   0.27777777777777557
+  ],
+  "amplitude between no end and one end": [
+   0.44790320823880714,
+   0.4479032082388072
+  ],
+  "neighbors alike in phase, least": 0.9999999999999999,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.5608592031745139,
+   0.5608592031745139,
+   0.5608592031744694
+  ],
+  "cost": -2.0,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.2777777777777778,
+   "energy a grain": -0.6944444444444444
+  }
+ },
+ "-3": {
+  "energy a grain": -0.999999999999988,
+  "ends to a grain": [
+   0.333333333333331,
+   0.333333333333331
+  ],
+  "amplitude between no end and one end": [
+   0.47140452079103073,
+   0.47140452079103073
+  ],
+  "neighbors alike in phase, least": 1.0,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.624191060943779,
+   0.624191060943779,
+   0.624191060943779
+  ],
+  "cost": -3.0,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.3333333333333333,
+   "energy a grain": -1.0
+  }
+ },
+ "-4": {
+  "energy a grain": -1.3611111111110978,
+  "ends to a grain": [
+   0.38888888888888695,
+   0.38888888888888695
+  ],
+  "amplitude between no end and one end": [
+   0.4874980215217841,
+   0.4874980215217841
+  ],
+  "neighbors alike in phase, least": 1.0,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.6707218358225453,
+   0.6707218358226341,
+   0.6707218358225897
+  ],
+  "cost": -4.0,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.3888888888888889,
+   "energy a grain": -1.3611111111111112
+  }
+ },
+ "-5": {
+  "energy a grain": -1.777777777777758,
+  "ends to a grain": [
+   0.44444444444444187,
+   0.44444444444444187
+  ],
+  "amplitude between no end and one end": [
+   0.49690399499995314,
+   0.49690399499995314
+  ],
+  "neighbors alike in phase, least": 1.0,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.7002325529578366,
+   0.7002325529579699,
+   0.7002325529580589
+  ],
+  "cost": -5.0,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.4444444444444444,
+   "energy a grain": -1.7777777777777777
+  }
+ },
+ "-6": {
+  "energy a grain": -2.249999999999972,
+  "ends to a grain": [
+   0.49999999999999684,
+   0.49999999999999684
+  ],
+  "amplitude between no end and one end": [
+   0.49999999999999983,
+   0.49999999999999983
+  ],
+  "neighbors alike in phase, least": 1.0,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.7124896052030575,
+   0.7124896052032352,
+   0.7124896052032352
+  ],
+  "cost": -6.0,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.5,
+   "energy a grain": -2.25
+  }
+ },
+ "-7": {
+  "energy a grain": -2.777777777777757,
+  "ends to a grain": [
+   0.5555555555555536,
+   0.5555555555555536
+  ],
+  "amplitude between no end and one end": [
+   0.49690399499995375,
+   0.49690399499995375
+  ],
+  "neighbors alike in phase, least": 0.9999999999999998,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.7072435102020656,
+   0.7072435102019766,
+   0.7072435102020656
+  ],
+  "cost": -7.0,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.5555555555555556,
+   "energy a grain": -2.7777777777777777
+  }
+ },
+ "-8": {
+  "energy a grain": -3.361111111111081,
+  "ends to a grain": [
+   0.6111111111111083,
+   0.6111111111111083
+  ],
+  "amplitude between no end and one end": [
+   0.48749802152178495,
+   0.48749802152178495
+  ],
+  "neighbors alike in phase, least": 1.0000000000000002,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.6842275385629749,
+   0.6842275385625305,
+   0.6842275385627082
+  ],
+  "cost": -8.0,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.6111111111111112,
+   "energy a grain": -3.361111111111111
+  }
+ },
+ "-9": {
+  "energy a grain": -3.999999999999981,
+  "ends to a grain": [
+   0.6666666666666652,
+   0.6666666666666652
+  ],
+  "amplitude between no end and one end": [
+   0.4714045207910322,
+   0.4714045207910322
+  ],
+  "neighbors alike in phase, least": 1.0,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.6431561972759107,
+   0.6431561972761773,
+   0.6431561972754662
+  ],
+  "cost": -9.0,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.6666666666666666,
+   "energy a grain": -4.0
+  }
+ },
+ "-10": {
+  "energy a grain": -4.694444444444425,
+  "ends to a grain": [
+   0.7222222222222207,
+   0.722222222222221
+  ],
+  "amplitude between no end and one end": [
+   0.4479032082388094,
+   0.44790320823880964
+  ],
+  "neighbors alike in phase, least": 0.9999999999999998,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.5837235502109448,
+   0.5837235502113004,
+   0.5837235502113004
+  ],
+  "cost": -10.0,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.7222222222222222,
+   "energy a grain": -4.694444444444445
+  }
+ },
+ "-11": {
+  "energy a grain": -5.444444444444416,
+  "ends to a grain": [
+   0.7777777777777757,
+   0.7777777777777757
+  ],
+  "amplitude between no end and one end": [
+   0.41573970964155016,
+   0.41573970964155016
+  ],
+  "neighbors alike in phase, least": 1.0,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.5056013548989328,
+   0.5056013548991105,
+   0.5056013548989328
+  ],
+  "cost": -11.0,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.7777777777777778,
+   "energy a grain": -5.444444444444445
+  }
+ },
+ "-12": {
+  "energy a grain": -6.249999999999995,
+  "ends to a grain": [
+   0.8333333333333328,
+   0.8333333333333328
+  ],
+  "amplitude between no end and one end": [
+   0.37267799624996656,
+   0.37267799624996656
+  ],
+  "neighbors alike in phase, least": 1.0,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.4084369917119096,
+   0.4084369917127985,
+   0.40843699171119846
+  ],
+  "cost": -12.0,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.8333333333333334,
+   "energy a grain": -6.25
+  }
+ },
+ "-13": {
+  "energy a grain": -7.111111111111088,
+  "ends to a grain": [
+   0.8888888888888871,
+   0.8888888888888871
+  ],
+  "amplitude between no end and one end": [
+   0.3142696805273578,
+   0.3142696805273578
+  ],
+  "neighbors alike in phase, least": 1.0,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.2918511579467394,
+   0.2918511579458505,
+   0.29185115794620603
+  ],
+  "cost": -13.0,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.8888888888888888,
+   "energy a grain": -7.111111111111111
+  }
+ },
+ "-14": {
+  "energy a grain": -8.027777777777757,
+  "ends to a grain": [
+   0.9444444444444435,
+   0.9444444444444435
+  ],
+  "amplitude between no end and one end": [
+   0.22906142364542814,
+   0.22906142364542814
+  ],
+  "neighbors alike in phase, least": 0.9999999999999999,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.15543529502631964,
+   0.15543529502703077,
+   0.1554352950266752
+  ],
+  "cost": -14.0,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.9444444444444444,
+   "energy a grain": -8.027777777777779
+  }
+ },
+ "-14.9": {
+  "energy a grain": -8.900277777777756,
+  "ends to a grain": [
+   0.9944444449242734,
+   0.9944444449351166
+  ],
+  "amplitude between no end and one end": [
+   0.07432826429295988,
+   0.07432826436509123
+  ],
+  "neighbors alike in phase, least": 0.9999999999999998,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   0.015342827244477053,
+   0.015342827245543757,
+   0.015342827244477053
+  ],
+  "cost": -14.9,
+  "kind": "in step",
+  "by hand": {
+   "ends to a grain": 0.9944444444444444,
+   "energy a grain": -8.900277777777777
+  }
+ },
+ "3.1": {
+  "energy a grain": 1.9527885003652357e-17,
+  "ends to a grain": [
+   1.9206589585280048e-16,
+   1.9635773871074526e-16
+  ],
+  "amplitude between no end and one end": [
+   1.3858784068337325e-08,
+   1.40127705579855e-08
+  ],
+  "neighbors alike in phase, least": 0.9999999999999997,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   -3.5484262446998493e-15,
+   -3.548426244699844e-15,
+   -3.5484262446998493e-15
+  ],
+  "cost": 3.1,
+  "kind": "empty",
+  "by hand": {
+   "ends to a grain": 0,
+   "energy a grain": 0
+  }
+ },
+ "-15.1": {
+  "energy a grain": -9.099999999999973,
+  "ends to a grain": [
+   0.9999999999999974,
+   0.9999999999999978
+  ],
+  "amplitude between no end and one end": [
+   4.766457218485544e-08,
+   4.8194178542465024e-08
+  ],
+  "neighbors alike in phase, least": 1.0,
+  "starts that reach it": 6,
+  "of": 6,
+  "stiffness along the three axes": [
+   3.5556757544178647e-13,
+   3.5556757544178647e-13,
+   3.5556757544178647e-13
+  ],
+  "cost": -15.1,
+  "kind": "full",
+  "by hand": {
+   "ends to a grain": 1,
+   "energy a grain": -9.1
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "points a side": 16,
+ "light's own push between ends one grain apart": 0.0072973525205055605,
+ "cheap side": {
+  "cost without pair-making": -1.3902277713535582,
+  "gap between filled and empty": 1.0000000000000235,
+  "pairs at rest": {
+   "least pull between like ends of opposite spin": 7.280507581513415,
+   "least pull if any two like ends on a grain pull": 7.28050758151342
+  },
+  "pairs with one half wave": {
+   "least pull between like ends of opposite spin": 9.632654717855209,
+   "least pull if any two like ends on a grain pull": 9.632654717855207
+  },
+  "with two": {
+   "least pull between like ends of opposite spin": 10.086684958266634,
+   "least pull if any two like ends on a grain pull": 10.086684958266636
+  },
+  "with three": {
+   "least pull between like ends of opposite spin": 10.439843323315483,
+   "least pull if any two like ends on a grain pull": 10.439843323315483
+  }
+ },
+ "dear side": {
+  "cost without pair-making": -0.23371870266460348,
+  "gap between filled and empty": 0.999999999999959,
+  "pairs at rest": {
+   "least pull between like ends of opposite spin": 9.722190791148956,
+   "least pull if any two like ends on a grain pull": 9.722190791148947
+  },
+  "pairs with one half wave": {
+   "least pull between like ends of opposite spin": 11.1529198830351,
+   "least pull if any two like ends on a grain pull": 11.152919883035105
+  },
+  "with two": {
+   "least pull between like ends of opposite spin": 11.801872221533166,
+   "least pull if any two like ends on a grain pull": 11.801872221533166
+  },
+  "with three": {
+   "least pull between like ends of opposite spin": 12.222749812818291,
+   "least pull if any two like ends on a grain pull": 12.222749812818293
+  }
+ }
+}

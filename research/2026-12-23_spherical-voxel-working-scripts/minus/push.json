@@ -1,0 +1,466 @@
+{
+ "cheap side": {
+  "cost": -4.904946397115026,
+  "gives way at": {
+   "in step -> taking turns, whole charges": 0.94361572265625
+  },
+  "by hand": 0.9436121041214897,
+  "by hand, if the push falls as one over distance": 3.239749379696285,
+  "light's own push at one step": 0.0072973525205055605,
+  "rows": [
+   {
+    "push": 0.0,
+    "energy a grain": -1.7357827094794964,
+    "ends to a grain": 0.43916368872861256,
+    "amplitude, least": 0.4962851430688721,
+    "charge that takes turns": 0.0,
+    "charge of every grain, size": [
+     1.6653345369377348e-16,
+     1.6653345369377348e-16
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 0.1,
+    "energy a grain": -1.7357827094794964,
+    "ends to a grain": 0.43916368872861256,
+    "amplitude, least": 0.4962851430688721,
+    "charge that takes turns": 0.0,
+    "charge of every grain, size": [
+     1.6653345369377348e-16,
+     1.6653345369377348e-16
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 0.2,
+    "energy a grain": -1.7357827094794964,
+    "ends to a grain": 0.43916368872861256,
+    "amplitude, least": 0.4962851430688721,
+    "charge that takes turns": 0.0,
+    "charge of every grain, size": [
+     5.551115123125783e-17,
+     5.551115123125783e-17
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 0.3,
+    "energy a grain": -1.7357827094794962,
+    "ends to a grain": 0.43916368872861256,
+    "amplitude, least": 0.4962851430688721,
+    "charge that takes turns": 0.0,
+    "charge of every grain, size": [
+     5.551115123125783e-17,
+     5.551115123125783e-17
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 0.4,
+    "energy a grain": -1.735782709479496,
+    "ends to a grain": 0.43916368872861256,
+    "amplitude, least": 0.4962851430688721,
+    "charge that takes turns": 1.3877787807814457e-17,
+    "charge of every grain, size": [
+     0.0,
+     5.551115123125783e-17
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 0.5,
+    "energy a grain": -1.7357827094794966,
+    "ends to a grain": 0.43916368872861256,
+    "amplitude, least": 0.4962851430688721,
+    "charge that takes turns": 0.0,
+    "charge of every grain, size": [
+     0.0,
+     0.0
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 0.6,
+    "energy a grain": -1.7357827094794964,
+    "ends to a grain": 0.43916368872861256,
+    "amplitude, least": 0.4962851430688721,
+    "charge that takes turns": 0.0,
+    "charge of every grain, size": [
+     5.551115123125783e-17,
+     5.551115123125783e-17
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 0.7,
+    "energy a grain": -1.7357827094794962,
+    "ends to a grain": 0.43916368872861256,
+    "amplitude, least": 0.4962851430688721,
+    "charge that takes turns": 0.0,
+    "charge of every grain, size": [
+     0.0,
+     0.0
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 0.8,
+    "energy a grain": -1.7357827094794964,
+    "ends to a grain": 0.43916368872861256,
+    "amplitude, least": 0.4962851430688721,
+    "charge that takes turns": 2.0816681711721685e-17,
+    "charge of every grain, size": [
+     5.551115123125783e-17,
+     1.1102230246251565e-16
+    ],
+    "starts that reach it, of 16": 13,
+    "kind": "in step"
+   },
+   {
+    "push": 0.9,
+    "energy a grain": -1.7357827094794964,
+    "ends to a grain": 0.4391636887286126,
+    "amplitude, least": 0.4962851430688721,
+    "charge that takes turns": 4.0592529337857286e-16,
+    "charge of every grain, size": [
+     2.7755575615628914e-16,
+     4.718447854656915e-16
+    ],
+    "starts that reach it, of 16": 13,
+    "kind": "in step"
+   },
+   {
+    "push": 1.0,
+    "energy a grain": -1.9049463971150289,
+    "ends to a grain": 1.0,
+    "amplitude, least": 1.4265432914249567e-20,
+    "charge that takes turns": 1.0000000000000004,
+    "charge of every grain, size": [
+     0.9999999999999998,
+     1.0000000000000013
+    ],
+    "starts that reach it, of 16": 6,
+    "kind": "taking turns, whole charges"
+   },
+   {
+    "push": 1.1,
+    "energy a grain": -2.2049463971150276,
+    "ends to a grain": 1.0,
+    "amplitude, least": 1.0195455492528764e-41,
+    "charge that takes turns": 1.0000000000000002,
+    "charge of every grain, size": [
+     1.0,
+     1.0000000000000009
+    ],
+    "starts that reach it, of 16": 6,
+    "kind": "taking turns, whole charges"
+   },
+   {
+    "push": 1.2,
+    "energy a grain": -2.5049463971150274,
+    "ends to a grain": 1.0,
+    "amplitude, least": 1.4604480533836808e-77,
+    "charge that takes turns": 1.0,
+    "charge of every grain, size": [
+     0.9999999999999996,
+     1.0000000000000009
+    ],
+    "starts that reach it, of 16": 10,
+    "kind": "taking turns, whole charges"
+   },
+   {
+    "push": 1.3,
+    "energy a grain": -2.8049463971150295,
+    "ends to a grain": 1.0,
+    "amplitude, least": 5.884617193887457e-70,
+    "charge that takes turns": 1.0000000000000004,
+    "charge of every grain, size": [
+     1.0000000000000004,
+     1.0000000000000009
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "taking turns, whole charges"
+   },
+   {
+    "push": 1.4,
+    "energy a grain": -3.104946397115029,
+    "ends to a grain": 1.0,
+    "amplitude, least": 2.712077573386759e-38,
+    "charge that takes turns": 1.0000000000000004,
+    "charge of every grain, size": [
+     0.9999999999999993,
+     1.0000000000000013
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "taking turns, whole charges"
+   },
+   {
+    "push": 1.5,
+    "energy a grain": -3.4049463971150287,
+    "ends to a grain": 1.0,
+    "amplitude, least": 1.571227288083967e-35,
+    "charge that takes turns": 1.0000000000000004,
+    "charge of every grain, size": [
+     0.9999999999999998,
+     1.0000000000000004
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "taking turns, whole charges"
+   },
+   {
+    "push": 1.6,
+    "energy a grain": -3.704946397115031,
+    "ends to a grain": 1.0,
+    "amplitude, least": 2.096861664133695e-44,
+    "charge that takes turns": 1.0000000000000004,
+    "charge of every grain, size": [
+     0.9999999999999998,
+     1.0000000000000009
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "taking turns, whole charges"
+   }
+  ]
+ },
+ "dear side": {
+  "cost": -3.7484373284260712,
+  "gives way at": {
+   "in step -> taking turns, whole charges": 1.1722045898437496
+  },
+  "by hand": 1.1722005791884802,
+  "by hand, if the push falls as one over distance": 4.024573320666688,
+  "light's own push at one step": 0.0072973525205055605,
+  "rows": [
+   {
+    "push": 0.0,
+    "energy a grain": -1.2650390659915123,
+    "ends to a grain": 0.3749131849125594,
+    "amplitude, least": 0.48410049441338154,
+    "charge that takes turns": 0.0,
+    "charge of every grain, size": [
+     5.551115123125783e-17,
+     5.551115123125783e-17
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 0.1,
+    "energy a grain": -1.2650390659915127,
+    "ends to a grain": 0.3749131849125594,
+    "amplitude, least": 0.48410049441338154,
+    "charge that takes turns": 2.0816681711721685e-17,
+    "charge of every grain, size": [
+     8.326672684688674e-17,
+     1.3877787807814457e-16
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 0.2,
+    "energy a grain": -1.2650390659915123,
+    "ends to a grain": 0.3749131849125594,
+    "amplitude, least": 0.48410049441338154,
+    "charge that takes turns": 0.0,
+    "charge of every grain, size": [
+     5.551115123125783e-17,
+     5.551115123125783e-17
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 0.3,
+    "energy a grain": -1.2650390659915125,
+    "ends to a grain": 0.3749131849125594,
+    "amplitude, least": 0.48410049441338154,
+    "charge that takes turns": 0.0,
+    "charge of every grain, size": [
+     0.0,
+     0.0
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 0.4,
+    "energy a grain": -1.2650390659915123,
+    "ends to a grain": 0.3749131849125594,
+    "amplitude, least": 0.48410049441338154,
+    "charge that takes turns": 0.0,
+    "charge of every grain, size": [
+     2.7755575615628914e-17,
+     2.7755575615628914e-17
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 0.5,
+    "energy a grain": -1.2650390659915125,
+    "ends to a grain": 0.3749131849125594,
+    "amplitude, least": 0.48410049441338154,
+    "charge that takes turns": 0.0,
+    "charge of every grain, size": [
+     5.551115123125783e-17,
+     5.551115123125783e-17
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 0.6,
+    "energy a grain": -1.2650390659915123,
+    "ends to a grain": 0.3749131849125594,
+    "amplitude, least": 0.48410049441338154,
+    "charge that takes turns": 0.0,
+    "charge of every grain, size": [
+     0.0,
+     0.0
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 0.7,
+    "energy a grain": -1.2650390659915123,
+    "ends to a grain": 0.3749131849125594,
+    "amplitude, least": 0.48410049441338154,
+    "charge that takes turns": 0.0,
+    "charge of every grain, size": [
+     0.0,
+     0.0
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 0.8,
+    "energy a grain": -1.2650390659915123,
+    "ends to a grain": 0.3749131849125594,
+    "amplitude, least": 0.48410049441338154,
+    "charge that takes turns": 0.0,
+    "charge of every grain, size": [
+     5.551115123125783e-17,
+     5.551115123125783e-17
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 0.9,
+    "energy a grain": -1.2650390659915127,
+    "ends to a grain": 0.37491318491255954,
+    "amplitude, least": 0.48410049441338154,
+    "charge that takes turns": 5.551115123125783e-17,
+    "charge of every grain, size": [
+     0.0,
+     1.1102230246251565e-16
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 1.0,
+    "energy a grain": -1.2650390659915123,
+    "ends to a grain": 0.3749131849125594,
+    "amplitude, least": 0.48410049441338154,
+    "charge that takes turns": 0.0,
+    "charge of every grain, size": [
+     0.0,
+     0.0
+    ],
+    "starts that reach it, of 16": 16,
+    "kind": "in step"
+   },
+   {
+    "push": 1.1,
+    "energy a grain": -1.2650390659915123,
+    "ends to a grain": 0.3749131849125594,
+    "amplitude, least": 0.48410049441338154,
+    "charge that takes turns": 0.0,
+    "charge of every grain, size": [
+     5.551115123125783e-17,
+     5.551115123125783e-17
+    ],
+    "starts that reach it, of 16": 14,
+    "kind": "in step"
+   },
+   {
+    "push": 1.2,
+    "energy a grain": -1.3484373284260736,
+    "ends to a grain": 1.0,
+    "amplitude, least": 1.7765534384072976e-23,
+    "charge that takes turns": 1.0000000000000004,
+    "charge of every grain, size": [
+     0.9999999999999996,
+     1.0000000000000009
+    ],
+    "starts that reach it, of 16": 4,
+    "kind": "taking turns, whole charges"
+   },
+   {
+    "push": 1.3,
+    "energy a grain": -1.6484373284260725,
+    "ends to a grain": 1.0,
+    "amplitude, least": 6.979884187139082e-28,
+    "charge that takes turns": 1.0000000000000002,
+    "charge of every grain, size": [
+     0.9999999999999998,
+     1.0000000000000013
+    ],
+    "starts that reach it, of 16": 5,
+    "kind": "taking turns, whole charges"
+   },
+   {
+    "push": 1.4,
+    "energy a grain": -1.9484373284260759,
+    "ends to a grain": 1.0,
+    "amplitude, least": 2.758173767050666e-47,
+    "charge that takes turns": 1.0000000000000007,
+    "charge of every grain, size": [
+     1.0,
+     1.0000000000000009
+    ],
+    "starts that reach it, of 16": 7,
+    "kind": "taking turns, whole charges"
+   },
+   {
+    "push": 1.5,
+    "energy a grain": -2.248437328426073,
+    "ends to a grain": 1.0,
+    "amplitude, least": 2.8641226968403373e-72,
+    "charge that takes turns": 1.0000000000000002,
+    "charge of every grain, size": [
+     0.9999999999999993,
+     1.0000000000000009
+    ],
+    "starts that reach it, of 16": 9,
+    "kind": "taking turns, whole charges"
+   },
+   {
+    "push": 1.6,
+    "energy a grain": -2.5484373284260746,
+    "ends to a grain": 1.0,
+    "amplitude, least": 1.0056218776784104e-118,
+    "charge that takes turns": 1.0000000000000004,
+    "charge of every grain, size": [
+     1.0,
+     1.0000000000000004
+    ],
+    "starts that reach it, of 16": 10,
+    "kind": "taking turns, whole charges"
+   }
+  ]
+ }
+}
