@@ -1744,3 +1744,7 @@ Lines may swap lanes five to seven times less readily than an end slides one gra
 **2026-12-25, 02:01Z, the electron's latch: test note.**
 `research/2026-12-25_does-the-electrons-latch-stay-closed-with-nothing-moving-what-would-open-it-and-what-would-that-cost-definitions-and-tests_prereg.md`.
 Grant's question: does the latch stay closed with nothing moving? Four lines fixed, none worked by script.
+
+**2026-12-25, 02:05Z, the electron's latch: result.**
+`research/2026-12-25_the-latch-stays-closed-with-nothing-moving-and-needs-no-supply-only-a-positron-opens-it-while-the-electrons-low-weight-its-spread-field-and-its-spin-do-need-moves_result.md`.
+The latch, a count of lines, stays closed with nothing moving and needs no supply. Only a positron opens it. The low weight, the spin and the spread of the field do need moves. Three of four lines hold.

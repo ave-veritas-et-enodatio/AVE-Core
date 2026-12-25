@@ -1,0 +1,29 @@
+{
+ "net flow through the contacts, largest": 1.5072627783768653e-14,
+ "the same operator, largest it could be": 3.0,
+ "circulation about one axis, the two spins": [
+  -4.792550070041687,
+  4.792550070041689
+ ],
+ "largest it could be": 12.000000000000002,
+ "the same about the other axes, for the first spin": [
+  3.9968028886505635e-15,
+  -2.6645352591003757e-15
+ ],
+ "how the level comes about": {
+  "cost": 30.815756023050024,
+  "turning": -26.377650210125054,
+  "sliding": -1.7742403991801214,
+  "stepping": -3.548480798360243,
+  "strips made and taken back": 1.3846153846153877
+ },
+ "turning stopped: lowest level, states in it": [
+  28.893013095095345,
+  24
+ ],
+ "no moves at all: lowest level, states in it": [
+  34.73684404581253,
+  24
+ ],
+ "seconds": 0.5
+}
