@@ -1,0 +1,438 @@
+{
+ "one_wall": [
+  {
+   "charges": 1,
+   "fluxes": 1,
+   "wall_ohms": 376.7303134115803,
+   "length": 1,
+   "width": 1,
+   "lowest_points": 1,
+   "gap_over_d": 68.51799899893608,
+   "formula": 68.51799958848507,
+   "stores_equal_to": 1.720858733289532e-08,
+   "root_L_over_C": 25812.80723720354,
+   "flux_over_charge_times_shape": 25812.80745930451,
+   "store_hbar_c_over_d": 8.88576588176121,
+   "quanta_round_the_wall": 8.885765881761213
+  },
+  {
+   "charges": 97,
+   "fluxes": 1,
+   "wall_ohms": 376.7303134115803,
+   "length": 1,
+   "width": 1,
+   "lowest_points": 1,
+   "gap_over_d": 0.7063711340574649,
+   "formula": 0.7063711297781965,
+   "stores_equal_to": 1.2116203818024474e-08,
+   "root_L_over_C": 266.11141871836213,
+   "flux_over_charge_times_shape": 266.11141710623207,
+   "store_hbar_c_over_d": 861.9192905308375,
+   "quanta_round_the_wall": 861.9192905308378
+  },
+  {
+   "charges": 97,
+   "fluxes": 1,
+   "wall_ohms": 1883.6515670579015,
+   "length": 1,
+   "width": 1,
+   "lowest_points": 1,
+   "gap_over_d": 0.14127422722581287,
+   "formula": 0.1412742259556393,
+   "stores_equal_to": 1.7981674371725376e-08,
+   "root_L_over_C": 266.11141949879647,
+   "flux_over_charge_times_shape": 266.11141710623207,
+   "store_hbar_c_over_d": 861.9192905308378,
+   "quanta_round_the_wall": 861.9192905308378
+  },
+  {
+   "charges": 3,
+   "fluxes": 2,
+   "wall_ohms": 113.0190940234741,
+   "length": 2,
+   "width": 0.5,
+   "lowest_points": 1,
+   "gap_over_d": 304.5244397351752,
+   "formula": 304.5244426154892,
+   "stores_equal_to": 1.8916800237356313e-08,
+   "root_L_over_C": 68834.15257375107,
+   "flux_over_charge_times_shape": 68834.15322481203,
+   "store_hbar_c_over_d": 106.62919058113454,
+   "quanta_round_the_wall": 106.62919058113455
+  },
+  {
+   "charges": 50,
+   "fluxes": 1,
+   "wall_ohms": 753.4606268231606,
+   "length": 0.7,
+   "width": 0.8,
+   "lowest_points": 1,
+   "gap_over_d": 0.47962599712826026,
+   "formula": 0.47962599711939535,
+   "stores_equal_to": 3.696576378331429e-11,
+   "root_L_over_C": 451.724130546178,
+   "flux_over_charge_times_shape": 451.72413053782884,
+   "store_hbar_c_over_d": 555.3603676100759,
+   "quanta_round_the_wall": 555.3603676100757
+  }
+ ],
+ "shape": {
+  "cubes": {
+   "shape": [
+    1.4142135623730951,
+    1.4142135623730951
+   ],
+   "ohms_one_and_one": [
+    36504.82239187384,
+    36504.82239187384
+   ],
+   "charges_per_flux_for_377": [
+    96.89908428470974,
+    96.89908428470974
+   ]
+  },
+  "Kelvin, large walls": {
+   "shape": [
+    0.75,
+    0.8660254037844387
+   ],
+   "ohms_one_and_one": [
+    19359.605594478384,
+    22354.547002754163
+   ],
+   "charges_per_flux_for_377": [
+    51.388499691363805,
+    59.338328260119795
+   ]
+  },
+  "Kelvin, small walls": {
+   "shape": [
+    0.3535533905932737,
+    0.4999999999999999
+   ],
+   "ohms_one_and_one": [
+    9126.205597968457,
+    12906.403729652253
+   ],
+   "charges_per_flux_for_377": [
+    24.22477107117743,
+    34.25899979424253
+   ]
+  }
+ },
+ "store": {
+  "per_wall": {
+   "cubes": {
+    "store_per_wall_hbar_c_over_d": [
+     861.0225765834128,
+     861.0225765834128
+    ],
+    "walls_owned": 3
+   },
+   "Kelvin, large walls": {
+    "store_per_wall_hbar_c_over_d": [
+     512.5455539388297,
+     683.3940719184397
+    ],
+    "walls_owned": 4
+   },
+   "Kelvin, small walls": {
+    "store_per_wall_hbar_c_over_d": [
+     341.6970359592197,
+     683.3940719184395
+    ],
+    "walls_owned": 3
+   }
+  },
+  "per_voxel_hbar_c_over_d": {
+   "cubes": [
+    2583.0677297502384,
+    2583.0677297502384
+   ],
+   "Kelvin": [
+    3075.2733236329777,
+    4783.758503429078
+   ]
+  },
+  "over_lights_noise": {
+   "cubes": [
+    1018.3682332061802,
+    1018.3682332061802
+   ],
+   "Kelvin": [
+    1212.4191035118654,
+    1885.9852721295688
+   ]
+  },
+  "J_per_m3": {
+   "cubes": [
+    3.401265214642632e+102,
+    3.401265214642632e+102
+   ],
+   "Kelvin": [
+    4.049378984809918e+102,
+    6.299033976370985e+102
+   ]
+  },
+  "volts_times_e_on_cubes_hbar_c_over_d": 8.885765881761213,
+  "charges_on_a_cube_with_all_neighbours_opposite": 581.3945057082585,
+  "pairs_from_charges_on_one_voxel": [
+   59,
+   86
+  ]
+ },
+ "foam": [
+  {
+   "foam": "Kelvin, 16 voxels",
+   "voxels": 16,
+   "walls": 112,
+   "held": 15,
+   "slack": 97,
+   "run_away": 0,
+   "at_most_held": 15,
+   "slack_share": 0.8660714285714286,
+   "finite_steps_off_by": 8.534773738547959e-09,
+   "closed_form_off_by": 3.6381844548676386e-16,
+   "blunt_triangles": 0.0,
+   "seam_flux": {
+    "share_of_the_push": 0.305106204134304,
+    "held": 15,
+    "slack": 3,
+    "run_away": 94,
+    "most_negative_over_most_positive": -0.43371779405450284,
+    "finite_steps_off_by": 1.35567371737349e-08,
+    "walls_no_flux_seam_touches": 10
+   }
+  },
+  {
+   "foam": "Kelvin, 54 voxels",
+   "voxels": 54,
+   "walls": 378,
+   "held": 53,
+   "slack": 325,
+   "run_away": 0,
+   "at_most_held": 53,
+   "slack_share": 0.8597883597883598,
+   "finite_steps_off_by": 4.2430750149502464e-08,
+   "closed_form_off_by": 9.214257110484445e-16,
+   "blunt_triangles": 0.0,
+   "seam_flux": {
+    "share_of_the_push": 0.41567853907174585,
+    "held": 53,
+    "slack": 4,
+    "run_away": 321,
+    "most_negative_over_most_positive": -0.5984543974458497,
+    "finite_steps_off_by": 4.248702228672051e-08,
+    "walls_no_flux_seam_touches": 28
+   }
+  },
+  {
+   "foam": "without order 1",
+   "voxels": 40,
+   "walls": 307,
+   "held": 39,
+   "slack": 268,
+   "run_away": 0,
+   "at_most_held": 39,
+   "slack_share": 0.8729641693811075,
+   "finite_steps_off_by": 6.539918187511122e-09,
+   "closed_form_off_by": 5.017947972022737e-16,
+   "blunt_triangles": 0.33146067415730335,
+   "seam_flux": {
+    "share_of_the_push": 0.6810159237113511,
+    "held": 79,
+    "slack": 8,
+    "run_away": 220,
+    "most_negative_over_most_positive": -0.3082170483528302,
+    "finite_steps_off_by": 5.194031597383637e-09,
+    "walls_no_flux_seam_touches": 29
+   }
+  },
+  {
+   "foam": "without order 2",
+   "voxels": 40,
+   "walls": 310,
+   "held": 39,
+   "slack": 271,
+   "run_away": 0,
+   "at_most_held": 39,
+   "slack_share": 0.8741935483870967,
+   "finite_steps_off_by": 6.0908138051714504e-09,
+   "closed_form_off_by": 3.657781463194159e-16,
+   "blunt_triangles": 0.37407407407407406,
+   "seam_flux": {
+    "share_of_the_push": 0.6943033414259269,
+    "held": 100,
+    "slack": 2,
+    "run_away": 208,
+    "most_negative_over_most_positive": -0.28613409390110656,
+    "finite_steps_off_by": 9.391117841041622e-09,
+    "walls_no_flux_seam_touches": 28
+   }
+  },
+  {
+   "foam": "without order 3",
+   "voxels": 40,
+   "walls": 319,
+   "held": 39,
+   "slack": 280,
+   "run_away": 0,
+   "at_most_held": 39,
+   "slack_share": 0.877742946708464,
+   "finite_steps_off_by": 1.3802456807527964e-08,
+   "closed_form_off_by": 2.57559245906357e-16,
+   "blunt_triangles": 0.34767025089605735,
+   "seam_flux": {
+    "share_of_the_push": 0.5821286403571265,
+    "held": 86,
+    "slack": 5,
+    "run_away": 228,
+    "most_negative_over_most_positive": -0.9734057202914436,
+    "finite_steps_off_by": 2.152409868232382e-08,
+    "walls_no_flux_seam_touches": 30
+   }
+  }
+ ],
+ "slow_light": [
+  {
+   "holder": 0,
+   "slow_speeds": [
+    0.9999999999999986,
+    1.0000020000099938
+   ],
+   "said": [
+    1.0,
+    1.0
+   ],
+   "gap_beat": [
+    1.0009995009978796,
+    0.9989994989978697
+   ],
+   "growing": 2.7755575615628914e-16
+  },
+  {
+   "holder": 0.5,
+   "slow_speeds": [
+    0.33333343209884053,
+    1.0000000000000142
+   ],
+   "said": [
+    0.3333333333333333,
+    1.0
+   ],
+   "gap_beat": [
+    1.2254115381075978,
+    1.2240782046754992
+   ],
+   "growing": 3.3306690738754696e-16
+  },
+  {
+   "holder": 1,
+   "slow_speeds": [
+    1.154106496461525e-14,
+    1.0000000000000173
+   ],
+   "said": [
+    0.0,
+    1.0
+   ],
+   "gap_beat": [
+    1.4147136507614395,
+    1.4137136507614392
+   ],
+   "growing": 2.7755575615628914e-16
+  },
+  {
+   "holder": 3,
+   "slow_speeds": [
+    -0.499999968750004,
+    1.0000000000000016
+   ],
+   "said": [
+    -0.5,
+    1.0
+   ],
+   "gap_beat": [
+    2.000250078140627,
+    1.999750078109377
+   ],
+   "growing": 2.220446049250313e-16
+  },
+  {
+   "holder": 10,
+   "slow_speeds": [
+    -0.8181818071170001,
+    0.9999999999999987
+   ],
+   "said": [
+    -0.8181818181818182,
+    1.0
+   ],
+   "gap_beat": [
+    3.3167157231242235,
+    3.3165339049313403
+   ],
+   "growing": 4.440892098500626e-16
+  },
+  {
+   "holder": 1000.0,
+   "slow_speeds": [
+    -0.9980019979984334,
+    1.0000000000017355
+   ],
+   "said": [
+    -0.998001998001998,
+    1.0
+   ],
+   "gap_beat": [
+    31.63858503814531,
+    31.638583040143295
+   ],
+   "growing": 7.105427357601002e-15
+  },
+  {
+   "holder": 1000000.0,
+   "slow_speeds": [
+    -0.9999979999858494,
+    1.0000000000159797
+   ],
+   "said": [
+    -0.999998000002,
+    1.0
+   ],
+   "gap_beat": [
+    1000.0005000008754,
+    1000.0004999988748
+   ],
+   "growing": 4.547473508864641e-13
+  }
+ ],
+ "fast_light_speeds": [
+  -1.0000019999940009,
+  9.99997000013155e-07,
+  9.999970000133684e-07,
+  1.0000000000000009
+ ],
+ "slow_meter": {
+  "0": 0.0,
+  "1": 0.5,
+  "10": 0.9090909090909091,
+  "1000.0": 0.999000999000999
+ },
+ "rings": [
+  {
+   "foam": "Kelvin, 54 voxels",
+   "islands": 0,
+   "all_walls_carry": 325,
+   "per_voxel": 6.0,
+   "of_them_the_box_itself": 3
+  },
+  {
+   "foam": "without order 1",
+   "islands": 0,
+   "all_walls_carry": 268,
+   "per_voxel": 6.675,
+   "of_them_the_box_itself": 3
+  }
+ ]
+}

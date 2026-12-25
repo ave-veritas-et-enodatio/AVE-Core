@@ -6,6 +6,8 @@ import sys
 from pathlib import Path
 import ci_draw
 import ci_foam
+sys.path.insert(0, str(Path(__file__).parent.parent / 'version2'))
+import v2_draw
 
 HERE = Path(__file__).parent
 J = {n: json.loads((HERE / 'out' / f'{n}.json').read_text()) for n in ('light', 'tank', 'electron', 'box', 'rest', 'check', 'pace')}
@@ -67,12 +69,36 @@ typed = [
     ('1.7 times the pairs', 1.7, 10 ** rest['Q1910']['powers_of_ten_in_the_rate_for_one_per_cent_in_field'], .02), ('8.9 to 10 dB', 8.9, J['electron']['Q1906']['tunnel']['4.0'][1], 1e-3),
     ('400 to 850 times', 400, foam['Q1926']['over'][0], .01), ('400 to 850 times', 850, foam['Q1926']['over'][1], .01), ('52 to 59 dB', 52, foam['Q1926']['hold_back_db'][0], .01),
     ('52 to 59 dB', 59, foam['Q1926']['hold_back_db'][1], .01), ('150,000 to 320,000 Ω', 1.5e5, foam['Q1926']['ohms'][0], .02), ('150,000 to 320,000 Ω', 3.2e5, foam['Q1926']['ohms'][1], .01),
-    ('about 10³⁴ Hz as soon as they lock', 1.2e34, foam['Q1927']['floor_Hz']['Kelvin'], .15), ('1.8 times 1/137 of ħc', 1.8, foam['Q1923']['named']['Kelvin share'], .01),
+    ('about 7 × 10³⁶ Hz as soon as they lock', 6.6e36, foam['Q1927']['floor_Hz']['Kelvin'] * D / 7.0e-32, .02), ('1.8 times 1/137 of ħc', 1.8, foam['Q1923']['named']['Kelvin share'], .01),
     ('up to 1.41 times', 1.41, foam['Q1921']['own_speed'][1], .005), ('Closer than a quarter of the spacing', .25, more['pull_equals_noise_at']['Kelvin'], .05),
     ('under 7 × 10⁻³² m', 7e-32, TRIM, .02), ('500 times higher', 500, D / TRIM, .02), ('9 parts in 10¹⁵', 9e-15, pace['an_electron_leads_along_an_axis_by'], .03),
     ('370,000 times', 3.7e5, pace['over_what_is_allowed'], .02), ('3.7 PeV and not 2.5', 3.7e15, J['pace']['energies_eV']['cygnus_x3_light'], .01),
     ('8 held in full, and four failed', 8, sum(F['holds'].values()), 1e-9),
     ('About what one section holds in band', 1, max(r[3] for r in light1), .08), ('174 GeV', 174, parts['bias']['level_GeV'], 1e-3),
+]
+# version 2, a foam of voxels: numbers of version2/out/*.json
+V = {n: json.loads((HERE.parent / 'version2' / 'out' / f'{n}.json').read_text()) for n in ('parts', 'bearing', 'marks')}
+vp, vb, vm = V['parts']['parts'], V['bearing'], V['marks']
+cd, unit = vp['c_over_d_Hz'], vp['hbar_c_over_d_J']
+span = [r[k] for r in V['parts']['range'].values() for k in ('lumps_1_per_cent_c_over_d',)]
+ends = [e for n, r in V['parts']['range'].items() if n != 'oblique' for e in r['end_c_over_d']]
+miss = [abs(e) for n, r in V['parts']['range'].items() if n != 'oblique' for e in r['off_at_the_end']]
+trade = [r['share_negative_of_ways_to_trade'] for r in vm['noise']]
+runs = [r['seam_flux']['run_away'] / r['slack'] for r in vb['foam'] if 'without' in r['foam']]
+typed += [
+    ('2.9 × 10⁻⁴² F to its 14', 2.93e-42, vp['C_voxel_to_all_neighbours_F'], 2e-3), ('2.9 × 10⁻⁴³ F, its area', 2.93e-43, vp['C_large_F'], 2e-3), ('9.8 × 10⁻⁴⁴ F', 9.76e-44, vp['C_small_F'], 2e-3),
+    ('1.1 × 10⁻³⁷ H, for the ring', 1.108e-37, vp['L_seam_H'], 1e-3), ('5.9 kJ, against 8.2 × 10⁻¹⁴ J', 5.887e3, vp['one_charge']['J'], 1e-3), ('2.2 × 10³⁹ Hz</td><td>Up to 7.4', 2.16e39, vp['corner_Hz']['large_wall'], 3e-3),
+    ('3.1 × 10³⁹ Hz', 3.06e39, vp['corner_Hz']['small_wall'], 2e-3), ('2.0 × 10³⁹ Hz', 1.98e39, vp['corner_Hz']['seam'], 5e-3), ('Up to 7.4 × 10³⁸ Hz', 7.4e38, min(span) * cd, 5e-3),
+    ('1.9 to 3.0 × 10³⁹ Hz', 1.93e39, min(ends) * cd, 5e-3), ('1.9 to 3.0 × 10³⁹ Hz', 3.01e39, max(ends) * cd, 5e-3), ('5 to 17% off', .052, min(miss), .01), ('5 to 17% off', .17, max(miss), .01),
+    ('800 million times lower', 8.18e8, min(span) * cd / V['parts']['highest_light_Hz'], .01), ('none under 2.2 × 10³⁹ Hz', 2.22e39, V['parts']['all_waves_c_over_d']['others'][0] * cd, 5e-3),
+    ('three quarters of it', .75, min(min(v) for v in V['parts']['electric_share_of_large_walls'].values()), 1e-5), ('all six foams', 6, len(V['parts']['long_waves']), 1e-9),
+    ('−375 dB a voxel', -375, vm['tie']['dB'], 1e-3), ('by 133 dB. Without', -133, vm['tie']['amplitude_beside_amplitude_a_full_swing_dB'], 2e-3), ('2.4 × 10⁻⁴ Hz</td></tr>', 2.4e-4, vm['tie']['lights_floor_measured_Hz'], 1e-9),
+    ('9,100 to 36,500 Ω', 9126, vb['shape']['Kelvin, small walls']['ohms_one_and_one'][0], 1e-3), ('9,100 to 36,500 Ω', 36505, vb['shape']['cubes']['ohms_one_and_one'][0], 1e-3),
+    ('97 charges for each flux', 96.9, vb['shape']['cubes']['charges_per_flux_for_377'][0], 1e-3), ('24 to 59 on Kelvin', 24.2, vb['shape']['Kelvin, small walls']['charges_per_flux_for_377'][0], 2e-3),
+    ('24 to 59 on Kelvin', 59.3, vb['shape']['Kelvin, large walls']['charges_per_flux_for_377'][1], 2e-3), ('6 of every 7 ways', 6 / 7, vb['foam'][1]['slack_share'], .004),
+    ('1,200 to 1,900 times', 1212, vb['store']['over_lights_noise']['Kelvin'][0], 1e-3), ('1,200 to 1,900 times', 1886, vb['store']['over_lights_noise']['Kelvin'][1], 1e-3),
+    ('1.1 MJ a voxel', 1.146e6, V['parts']['all_waves_c_over_d']['noise_light_hbar_c_over_d'] * unit, 2e-3), ('1.4 to 2.2 GJ a voxel', 1.389e9, vb['store']['per_voxel_hbar_c_over_d']['Kelvin'][0] * unit, 2e-3),
+    ('1.4 to 2.2 GJ a voxel', 2.161e9, vb['store']['per_voxel_hbar_c_over_d']['Kelvin'][1] * unit, 2e-3), ('at least a third of the ways', .37, min(trade), .01), ('only three in four do', .77, min(runs), .05),
 ]
 src = (HERE / 'ci_page.src.html').read_text()
 for words, said, found, tol in typed:
@@ -89,6 +115,10 @@ for n in range(3):
     fill[f'T{n+1}'] = pan[n].svg('', f'role="img" aria-label="{alts[n]}"')
 
 fill['SLICE'], fill['SEAM'] = ci_foam.slice_svg(), ci_foam.seam_svg()
+v2alt = ('A patch of foam as a circuit. Every voxel is a node joined to its walls, every wall a pair of plates, every seam a ring with a coil. Five red numbers mark what is missing: '
+         '1 arrows that push a wall open and pull it shut, 2 two halves running both ways along one wall, 3 three strokes across a wire for three phases, 4 a rotor that turns by half a turn, 5 arrows up for gravity')
+for key, narrow in (('FOAM', False), ('FOAM1', True)):
+    fill[key] = v2_draw.foam_circuit(narrow)[0].svg('', f'class="{"small" if narrow else "big"}" role="img" aria-label="{v2alt}"')
 
 cv = J['check']['curves']
 rows = [  # name, from, to, what the dot says, met by a measurement, color

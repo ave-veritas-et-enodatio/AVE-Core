@@ -1,0 +1,194 @@
+{
+ "noise": [
+  {
+   "foam": "Kelvin",
+   "voxels": 1,
+   "walls": 7,
+   "waves": 500,
+   "noise_a_voxel": 11.819221153174064,
+   "first_derivative_of_the_even_way": 4.107825191113079e-15,
+   "second_of_the_even_way": 4.848602354753467e-07,
+   "first_derivatives": [
+    -0.4285049608428844,
+    0.5713399477905141
+   ],
+   "negative": 3,
+   "flat": 0,
+   "positive": 4,
+   "share_negative_of_ways_to_trade": 0.5,
+   "most_negative": -0.34070827691539685,
+   "least_negative": 0.03156661639210898,
+   "mean": -0.15902007900389298,
+   "flat_is_even": 0.9999999999997504,
+   "finite_steps_off_by": [
+    9.80159440555628e-08,
+    2.7490747264713455e-07
+   ],
+   "ways": [
+    -0.34070827691539685,
+    -0.3407082769153967,
+    -0.3407082769153963,
+    4.848602330000985e-07,
+    0.004870639078380983,
+    0.03156661639210893,
+    0.03156661639210898
+   ]
+  },
+  {
+   "foam": "Weaire and Phelan",
+   "voxels": 8,
+   "walls": 54,
+   "waves": 32,
+   "noise_a_voxel": 10.830411742162738,
+   "first_derivative_of_the_even_way": 3.0531133177191805e-16,
+   "second_of_the_even_way": 4.3510502037588153e-07,
+   "first_derivatives": [
+    -0.5182001576205596,
+    0.23323142136676872
+   ],
+   "negative": 52,
+   "flat": 0,
+   "positive": 2,
+   "share_negative_of_ways_to_trade": 0.9811320754716981,
+   "most_negative": -0.35401248592747026,
+   "least_negative": 0.04265938751507947,
+   "mean": -0.1329699049236808,
+   "flat_is_even": 0.99999999999998,
+   "finite_steps_off_by": [
+    1.2307381780374271e-08,
+    1.8171461158011937e-07
+   ],
+   "ways": null
+  },
+  {
+   "foam": "without order 1",
+   "voxels": 40,
+   "walls": 307,
+   "waves": 4,
+   "noise_a_voxel": 27.941534557632327,
+   "first_derivative_of_the_even_way": -1.0658141036401503e-14,
+   "second_of_the_even_way": 1.2550305464121796e-05,
+   "first_derivatives": [
+    -22.494599437159486,
+    74.9173324862066
+   ],
+   "negative": 114,
+   "flat": 0,
+   "positive": 193,
+   "share_negative_of_ways_to_trade": 0.37254901960784315,
+   "most_negative": -17.338687926577087,
+   "least_negative": 316.56980452817567,
+   "mean": 3.8983456206674165,
+   "flat_is_even": 0.9999973249378039,
+   "finite_steps_off_by": [
+    3.1136956137878258e-06,
+    3.268257324773316e-06
+   ],
+   "ways": null
+  },
+  {
+   "foam": "without order 2",
+   "voxels": 40,
+   "walls": 310,
+   "waves": 4,
+   "noise_a_voxel": 27.549405967764663,
+   "first_derivative_of_the_even_way": 2.842170943040401e-14,
+   "second_of_the_even_way": 4.821021044530233e-06,
+   "first_derivatives": [
+    -119.70911568253442,
+    176.3154802874795
+   ],
+   "negative": 117,
+   "flat": 0,
+   "positive": 193,
+   "share_negative_of_ways_to_trade": 0.3786407766990291,
+   "most_negative": -76.36533220849596,
+   "least_negative": 2729.912506087842,
+   "mean": 11.875559976960592,
+   "flat_is_even": 0.9999999879793569,
+   "finite_steps_off_by": [
+    8.234277638408116e-06,
+    3.3655435762725006e-06
+   ],
+   "ways": null
+  },
+  {
+   "foam": "without order 3",
+   "voxels": 40,
+   "walls": 319,
+   "waves": 4,
+   "noise_a_voxel": 30.206184951656176,
+   "first_derivative_of_the_even_way": -7.105427357601002e-14,
+   "second_of_the_even_way": 6.246726605123214e-06,
+   "first_derivatives": [
+    -62.44725520260417,
+    84.02114144580476
+   ],
+   "negative": 120,
+   "flat": 0,
+   "positive": 199,
+   "share_negative_of_ways_to_trade": 0.37735849056603776,
+   "most_negative": -29.45439953704958,
+   "least_negative": 520.0830024688804,
+   "mean": 5.2830835570002295,
+   "flat_is_even": 0.9999933199345794,
+   "finite_steps_off_by": [
+    1.823454048199835e-05,
+    6.9329613037183435e-06
+   ],
+   "ways": null
+  },
+  {
+   "foam": "without order 1 evened",
+   "voxels": 40,
+   "walls": 293,
+   "waves": 4,
+   "noise_a_voxel": 17.631202492166093,
+   "first_derivative_of_the_even_way": -2.4868995751603507e-14,
+   "second_of_the_even_way": 1.5128009595479282e-06,
+   "first_derivatives": [
+    -6.470608698324975,
+    10.027303251895773
+   ],
+   "negative": 152,
+   "flat": 0,
+   "positive": 141,
+   "share_negative_of_ways_to_trade": 0.5205479452054794,
+   "most_negative": -3.9942644057399,
+   "least_negative": 10.21392979462803,
+   "mean": 0.2373653209787205,
+   "flat_is_even": 0.9999999783653537,
+   "finite_steps_off_by": [
+    7.576449134738539e-08,
+    4.817558468539485e-07
+   ],
+   "ways": null
+  }
+ ],
+ "noise_light_alone_large_against_small": {
+  "second": -0.3137225806892907,
+  "first": 0.08520506093270264,
+  "all_waves": 0.004870639078378558
+ },
+ "tie": {
+  "per_voxel": 1.81272355595169e-19,
+  "dB": -374.8333684330245,
+  "loss_of_energy_in_a_swing": 1e-11,
+  "amplitude_beside_amplitude_a_full_swing_dB": -132.84917115258256,
+  "if_a_swing_is_the_time_across_a_voxel_dB": -148.81276851974485,
+  "as_frozen_energy_beside_amplitude_dB": -154.83336843302448,
+  "loss_that_leaves_it_bare": 2.2779356025467982e-18,
+  "lights_floor_measured_Hz": 0.00024,
+  "electron_Hz": 1.2355899654893406e+20,
+  "ratio": 5.1482915228722523e+23
+ },
+ "clocks": {
+  "best": 1.4e-08,
+  "sigma": 1.1e-08,
+  "two_sigma": 3.6000000000000005e-08,
+  "one_and_two": [
+   2.5e-08,
+   3.6e-08
+  ]
+ }
+}
