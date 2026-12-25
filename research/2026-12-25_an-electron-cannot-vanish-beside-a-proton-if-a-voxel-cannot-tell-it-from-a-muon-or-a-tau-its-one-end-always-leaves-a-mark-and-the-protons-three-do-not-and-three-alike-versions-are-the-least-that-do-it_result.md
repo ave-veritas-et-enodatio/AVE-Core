@@ -172,7 +172,7 @@ Suppose a voxel had a favorite among the families and let go of single sets with
 
 ## 13. For Grant to say, and what is next
 
-- Question 141: **may I take it as a working rule that a voxel cannot tell the electron from the muon and the tau, except by their weights?** I would. It puts a likeness in the place of a rule without a reason.
+- Question 142 (numbered 141 at first, which another step had taken by then): **may I take it as a working rule that a voxel cannot tell the electron from the muon and the tau, except by their weights?** I would. It puts a likeness in the place of a rule without a reason.
 - *Next, on paper:* why would there be three alike versions of an electron at all? The lead in section 4 says a net itself might make them, with a third of a turn through its rings.
 
 Picture, in `research/2026-12-23_spherical-voxel-working-scripts/blind/`: `electron_leaves_a_mark.png`.
@@ -190,5 +190,9 @@ Picture, in `research/2026-12-23_spherical-voxel-working-scripts/blind/`: `elect
 - `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:1680: "electron is a line's end *and nothing besides*. If it has places of its own on a voxel"
 - `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:5872: "It is not enough by itself"
 - *Published:* "the simplest flavor-blind BLV processes involve at least twelve fermions", <https://arxiv.org/abs/1210.6598>. "With four generations, but only three colors, this minimality requirement is shown to lead to baryon number conservation, up to negligible dimension-18 operators.", <https://arxiv.org/abs/1105.1723>. All twelve kinds as one, "Protons are therefore exactly stable in a model with this Z_9 symmetry", <https://arxiv.org/abs/2206.04482>. Three alike electrons on the four-port net: "The conduction and valence bands meet at 3D Dirac points at the three inequivalent X points.", <https://arxiv.org/abs/cond-mat/0607699>. The weak push, 1.0009 ± 0.0006 for muon to electron and 1.0022 ± 0.0013 for tau to electron: <https://arxiv.org/abs/2111.05338>. The charge of a muon against an electron's, $-1-1.1(2.1)\times10^{-9}$: <https://arxiv.org/abs/hep-ex/9907013>. Double beta decay without neutrinos, over $3.8\times10^{26}$ years: <https://arxiv.org/abs/2406.11438>. A proton's life, over $2.4\times10^{34}$ years: <https://arxiv.org/abs/2010.16098>.
+
+**Added 2026-12-25, 19:19Z: an energy ledger, after *Grant's* standing rule of 17:23Z.** *In:* nothing. A rule on which lines may end asks for no power. *Stored:* the atom's own rest energy, 938.8 MeV. *Out:* nothing, since the atom cannot go. If it could, all of it would leave as light. The levels of section 6 are
+in units of the node's own strength, and how large that is in electronvolts is not given here. **No gap in the counting.** What the node costs the vacuum itself is not worked. *Ratios and their measured inputs:* the counts have none but the number of families, three; the lifetimes have a proton's published strength and the
+spacing. *One voxel or the bulk:* sections 5 and 6 are for one voxel. That one quiet state there hides the electron's unseen twins in the bulk is not shown.
 
 **Nothing here is a ruling** but *Grant's* choice that is named above.

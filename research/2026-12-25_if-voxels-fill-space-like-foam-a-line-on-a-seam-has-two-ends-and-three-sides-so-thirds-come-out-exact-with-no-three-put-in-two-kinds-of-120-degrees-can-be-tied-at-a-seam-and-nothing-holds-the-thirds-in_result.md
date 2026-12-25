@@ -1,13 +1,13 @@
 # If voxels fill space like foam, a line on a seam has two ends and three sides. Thirds then come out exact with no three put in, the foam's 120 degrees and the three-phase 120 degrees can be tied at a seam, and an electron is an end with its three sides alike. Nothing here holds the thirds in
 
-**Date:** 2026-12-25, 19:18Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, 19:20Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: counting on lists of voxels, and tubes worked exactly. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-25_if-voxels-fill-space-like-foam-what-does-a-whole-unit-on-a-seam-come-apart-into-two-ends-and-three-sides-four-ports-at-a-corner-and-can-the-foams-120-degrees-and-the-three-phase-120-degrees-be-locked-definitions-and-tests_prereg.md`
 Prereg-commit: `09450bf` for Q1500 to Q1508, `d944196` for Q1509 to Q1511, `445604d` for Q1512
 
 **Tags.** *Kind:* counts of whole units, and the marks that they leave on voxels and corners. *Where:* rules at one voxel and one corner, and what they make in the bulk (section 10 sorts them). *How fast:* at rest. *How strong:* whole units, large signal. *Depends on our net:* no, on purpose.
-**Inputs, named as Grant's ruling asks.** Planck's constant, which makes units whole. Measured charges, the number of ways a quark comes in, and searches for loose thirds are used for comparison only.
+**Inputs, named as Grant's ruling asks.** Planck's constant, which makes units whole. Measured charges, the number of ways a quark comes in, and searches for loose thirds are used for comparison only. *Ratios it gives, and their measured inputs:* a half and a third, and so the charges 0, $-1$, $+2/3$ and $-1/3$. None of them has a measured input.
 **Put in by hand:** that voxels fill space like foam (*Grant's* lean, not a ruling); that whole units sit on seams; that every voxel keeps its count; from section 6 on, that a unit hands out phases; from section 7 on, that every corner keeps its count as well; for the tubes, that all allowed patterns weigh the same.
 **The working assumption of section 4B** (*Grant*, 2026-12-25: no voxel has a state of its own, only the whole vacuum has one): every voxel has a sharp count here, and what the vacuum shares is on which seams the units sit. The counting holds with that assumption or without it.
 **Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *Mine*: un-audited. *By head*: worked without a script. *Counting*: could hardly have failed. *Added after*: not among the fixed lines.
@@ -195,28 +195,37 @@ Mark each of a seam's five places or leave it. That makes 32 patterns, and they 
 - **The half unit of spin, the hand, the weight and the three families** do not come up.
 - **It is no support for voxels.** The pattern is known without them.
 
-## 13. What it changes in earlier sections
+## 13. Energy ledger
+
+*Grant's* standing rule of 17:23Z asks what goes in, what is stored, what comes out, and what pays for a gap.
+
+- **In:** nothing at rest. A unit that shifts costs nothing here, since all allowed patterns weigh the same.
+- **Stored:** no energy between loose thirds. The price in section 4 is one of disorder, not of energy, and it goes to nought in the bulk.
+- **Out:** one unit that comes apart into three thirds gives back just what it took when they meet again.
+- **Not paid here:** what a mark costs on its voxel. The rules say that a voxel is dear to charge and do not say how dear. For an electron all of it has to fit into 0.511 MeV. An end's own field up close is reckoned in section 9XA and is not counted a second time here.
+
+## 14. What it changes in earlier sections
 
 - **Section 9GC:** the three strands that were put in there have a place where they could come from, the three sides of a seam.
 - **Section 9GI:** a corner has four seams in every foam without a special pattern, so four ports need no special net.
 - **Section 9GJ:** the 120 degrees among the strands point in no direction in space. At one seam they can.
 - **Question 119 and the lanes:** untouched.
 
-## 14. For Grant to say, and what is next
+## 15. For Grant to say, and what is next
 
-- Question 142: **do field lines run along the seams or through the walls?** Along the seams an electron sits at a corner and thirds come by themselves. Through the walls it sits in a voxel, at one potential, and thirds have to be put in again. I would keep both open until it is worked whether they can be two partner counts of one field.
+- Question 143: **do field lines run along the seams or through the walls?** Along the seams an electron sits at a corner and thirds come by themselves. Through the walls it sits in a voxel, at one potential, and thirds have to be put in again. I would keep both open until it is worked whether they can be two partner counts of one field.
 - *Next, on paper:* what could hold the thirds in. A count of each phase by itself has two lights of its own, and nature's strong push has eight that hold. That takes a voxel that is balanced in every mixture of the three phases (*by head*).
 
 Picture, in `research/2026-12-23_spherical-voxel-working-scripts/foam/`: `seam_two_ends_three_sides.png`.
 
-## 15. Sources
+## 16. Sources
 
-- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:5435: "What is put in. The three itself: the count works for any number of strands."
-- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:5696: "They are the same four ports as in section 9HA,"
-- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:5734: "120 degrees apart, and screening each other: yes, but in no direction in space."
-- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:5802: "families, no more than ports times lanes. With three or four lanes that leaves exactly four strands, the electron and three partners, and so thirds."
-- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:5492: "The voxel's four ports are not the four strands,"
-- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:3333: "$3.5\times10^{-29}$ m on the four-port net."
+- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:5451: "What is put in. The three itself: the count works for any number of strands."
+- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:5713: "They are the same four ports as in section 9HA,"
+- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:5754: "120 degrees apart, and screening each other: yes, but in no direction in space."
+- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:5823: "families, no more than ports times lanes. With three or four lanes that leaves exactly four strands, the electron and three partners, and so thirds."
+- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:5509: "The voxel's four ports are not the four strands,"
+- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:3349: "$3.5\times10^{-29}$ m on the four-port net."
 - *From other threads of this project, un-audited, not in this repository:* the turning field at a seam, and light with walls and seams in either role (a note on Volume 9 read as foam, 2026-12-25, 19:10Z).
 - *Published:* three colors on the cells of Kelvin's foam, whose three-colored edges "form disjoint loops and/or infinite paths.", <https://arxiv.org/abs/1309.7490>. Whirls from three phases on a net, where "no string can be terminated except by building a closed loop.", <https://arxiv.org/abs/hep-th/9410094>. Three-way balanced units on a flat net, "can display either Z_3 topological order or form a symmetry-broken trimer crystal", <https://arxiv.org/abs/2006.08646>. The pattern of two and three: "the subgroup S(U(2) × U(3)) is isomorphic to the Standard Model gauge group (at least modulo a finite subgroup).", <https://arxiv.org/abs/0904.1556>. A count in threes on a cubic net: "For N ≤ 4 the models exhibit a single first-order phase transition.", <https://www.osti.gov/biblio/5866743>. Loose thirds: <https://arxiv.org/abs/hep-ex/0209060>. The ways a quark comes in: <https://arxiv.org/abs/0903.0900>. Whole charges that come apart into equal shares: <https://arxiv.org/abs/cond-mat/0210684>, <https://arxiv.org/abs/0901.1057>, <https://arxiv.org/abs/2410.00092>. Plateau's laws: <https://en.wikipedia.org/wiki/Plateau%27s_laws>.
 
