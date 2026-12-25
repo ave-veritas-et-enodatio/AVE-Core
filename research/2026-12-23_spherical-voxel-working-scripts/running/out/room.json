@@ -1,0 +1,639 @@
+{
+ "load of all heavy waves by spread, for a charge of one": {
+  "load": {
+   "0": {
+    "electric": 3.927194253526592,
+    "magnetic": 5.129081704361626
+   },
+   "1": {
+    "electric": 6.69064619935718,
+    "magnetic": 7.449337762707819
+   },
+   "2": {
+    "electric": 9.86272439623201,
+    "magnetic": 10.258050396891804
+   },
+   "3": {
+    "electric": 13.043744888653391,
+    "magnetic": 13.074146775752869
+   }
+  },
+  "plain": {
+   "0": {
+    "electric": 3.9937709816941567,
+    "magnetic": 5.132020351058108
+   },
+   "1": {
+    "electric": 6.390461731138136,
+    "magnetic": 7.895273861016712
+   },
+   "2": {
+    "electric": 9.30515937944559,
+    "magnetic": 10.950597625216524
+   },
+   "3": {
+    "electric": 12.267733482028703,
+    "magnetic": 13.974309362168304
+   }
+  }
+ },
+ "per neper, one to three decades, over 2/3pi": {
+  "load": {
+   "electric": 1.0835022031624182,
+   "magnetic": 0.9592945515343912
+  },
+  "plain": {
+   "electric": 1.0023513252522156,
+   "magnetic": 1.0367615364920397
+  }
+ },
+ "rows only as long as each weight asks": {
+  "nepers by kind": {
+   "e": 12.77889996367441,
+   "mu": 7.426847795930898,
+   "tau": 4.593350594823185,
+   "u": 12.612112301197952,
+   "c": 6.4290304564225345,
+   "t": 0.6971759629876472,
+   "d": 11.77471551179346,
+   "s": 8.809288587734798,
+   "b": 4.9690094871654935
+  },
+  "light's line, against six for every kind": 0.585167508439016,
+  "strong force's line": 0.5925653484821523
+ },
+ "5e-28 m": {
+  "level, GeV": 394653960800.0,
+  "one over the strengths": {
+   "light": 114.9549312480703,
+   "strong force": 33.19967670822945,
+   "weak force": 40.75271089181808,
+   "rest of the charge": 44.52133221375133
+  },
+  "first step's level, GeV": 266391423540.0,
+  "decades from there to 174 GeV": 9.184721467514528,
+  "six a side for every kind: decades of spread at most": {
+   "light": {
+    "load": 3.441791759138236,
+    "plain": 3.134751622258653
+   },
+   "strong force": {
+    "load": 2.287102569329795,
+    "plain": 2.0383506390868873
+   },
+   "weak force": {
+    "load": 3.173988747772096,
+    "plain": 2.8709955074546296
+   },
+   "rest of the charge": {
+    "load": 3.6024735659579212,
+    "plain": 3.295433429078338
+   }
+  },
+  "the same all the way to 174 GeV, over light's line": {
+   "load": {
+    "electric": 2.169598445648765,
+    "magnetic": 2.1717141886982825
+   },
+   "plain": {
+    "electric": 2.115593878940787,
+    "magnetic": 2.234358745248738
+   }
+  },
+  "rows as long as each weight asks: decades at most": {
+   "light": {
+    "load": 6.916388219154032,
+    "plain": 6.609348082274449
+   },
+   "strong force": {
+    "load": 4.91064876126318,
+    "plain": 4.603608624383596
+   }
+  },
+  "gain if the stretch ends at the coat": {
+   "tau": {
+    "gain": 1.2133551996033634,
+    "misses by, in errors": 2.194626663361362
+   },
+   "bottom": {
+    "gain": 1.1927277078522724,
+    "misses by, in errors": 1.8560642321022707
+   },
+   "muon": {
+    "gain": 1.3448566742447894,
+    "misses by, in errors": 0.8194266969791579
+   }
+  },
+  "by lower end": {
+   "174.1 GeV": {
+    "nepers": 21.541645322510956,
+    "decades": 9.355417694683503,
+    "exponent": 0.5913556127497542,
+    "dB a decade": 11.827112254995084,
+    "n g^2 on each half": 93.3831353312619,
+    "g for one partner": 9.663494985317781,
+    "over the top quark's grip": 10.314329154998166,
+    "resistor, ohms": 15264.548300276147,
+    "partners for both halves of all 24 kinds at every level, at most": {
+     "light": 1.5717008355908817,
+     "strong force": 1.2104444540633201,
+     "weak force": 1.485824495237315,
+     "rest of the charge": 1.623226639803022
+    }
+   },
+   "26000 GeV": {
+    "nepers": 16.53542335228148,
+    "decades": 7.181243117830016,
+    "exponent": 0.7703929072716308,
+    "dB a decade": 15.407858145432616,
+    "n g^2 on each half": 121.6555716508178,
+    "g for one partner": 11.029758458407773,
+    "over the top quark's grip": 11.772610159470354,
+    "resistor, ohms": 19886.0034295715,
+    "partners for both halves of all 24 kinds at every level, at most": {
+     "light": 2.047544912040093,
+     "strong force": 1.5769154835962969,
+     "weak force": 1.9356688731821867,
+     "rest of the charge": 2.1146705353548367
+    }
+   },
+   "175000 GeV": {
+    "nepers": 14.628733916379447,
+    "decades": 6.353178417114539,
+    "exponent": 0.8708048790926494,
+    "dB a decade": 17.416097581852988,
+    "n g^2 on each half": 137.51199467492637,
+    "g for one partner": 11.726550843062352,
+    "over the top quark's grip": 12.516331351331361,
+    "resistor, ohms": 22477.918278676894,
+    "partners for both halves of all 24 kinds at every level, at most": {
+     "light": 2.314419152534039,
+     "strong force": 1.782448519542551,
+     "weak force": 2.187961341757916,
+     "rest of the charge": 2.3902938389997135
+    }
+   },
+   "2.2e+06 GeV": {
+    "nepers": 12.097307250956554,
+    "decades": 5.253793784978628,
+    "exponent": 1.0530254878269765,
+    "dB a decade": 21.06050975653953,
+    "n g^2 on each half": 166.28711982586233,
+    "g for one partner": 12.895236322993942,
+    "over the top quark's grip": 13.763727530146165,
+    "resistor, ohms": 27181.543683358595,
+    "partners for both halves of all 24 kinds at every level, at most": {
+     "light": 2.798723819362011,
+     "strong force": 2.1554354676715892,
+     "weak force": 2.6458040309235145,
+     "rest of the charge": 2.8904756924251096
+    }
+   }
+  },
+  "four-wave contacts": {
+   "one half": {
+    "decades": 2.766189381684728,
+    "binds at, GeV": 676125139.5951897,
+    "voxel's level over it": 583.6995811696746
+   },
+   "both halves": {
+    "decades": 1.383094690842364,
+    "binds at, GeV": 16335099152.980202,
+    "voxel's level over it": 24.159875437793023
+   }
+  }
+ },
+ "3.5e-29 m": {
+  "level, GeV": 5637913725714.286,
+  "one over the strengths": {
+   "light": 113.4030718553068,
+   "strong force": 36.162317367141554,
+   "weak force": 42.09295309465928,
+   "rest of the charge": 42.78607125638852
+  },
+  "first step's level, GeV": 3805591764857.143,
+  "decades from there to 174 GeV": 10.339623427500271,
+  "six a side for every kind: decades of spread at most": {
+   "light": {
+    "load": 3.3756255010140532,
+    "plain": 3.06858536413447
+   },
+   "strong force": {
+    "load": 2.6377819330465426,
+    "plain": 2.364951509876107
+   },
+   "weak force": {
+    "load": 3.326371645270215,
+    "plain": 3.0193315083906316
+   },
+   "rest of the charge": {
+    "load": 3.405177814460356,
+    "plain": 3.098137677580773
+   }
+  },
+  "the same all the way to 174 GeV, over light's line": {
+   "load": {
+    "electric": 2.438144187296006,
+    "magnetic": 2.4402888831390444
+   },
+   "plain": {
+    "electric": 2.383400597449352,
+    "magnetic": 2.503790696392496
+   }
+  },
+  "rows as long as each weight asks: decades at most": {
+   "light": {
+    "load": 6.803315881455914,
+    "plain": 6.496275744576331
+   },
+   "strong force": {
+    "load": 5.47910320406627,
+    "plain": 5.172063067186687
+   }
+  },
+  "gain if the stretch ends at the coat": {
+   "tau": {
+    "gain": 1.1899111611448747,
+    "misses by, in errors": 1.9992596762072898
+   },
+   "bottom": {
+    "gain": 1.171550273211332,
+    "misses by, in errors": 1.6795856100944344
+   },
+   "muon": {
+    "gain": 1.3069629029718541,
+    "misses by, in errors": 0.6678516118874169
+   }
+  },
+  "by lower end": {
+   "174.1 GeV": {
+    "nepers": 24.200905359443734,
+    "decades": 10.510319654669246,
+    "exponent": 0.5263758805767318,
+    "dB a decade": 10.527517611534636,
+    "n g^2 on each half": 83.12194732107838,
+    "g for one partner": 9.117123851362246,
+    "over the top quark's grip": 9.731160050552083,
+    "resistor, ohms": 13587.239014782226,
+    "partners for both halves of all 24 kinds at every level, at most": {
+     "light": 1.3801120717788207,
+     "strong force": 1.1735849226510693,
+     "weak force": 1.366053358810384,
+     "rest of the charge": 1.3885472995598829
+    }
+   },
+   "26000 GeV": {
+    "nepers": 19.19468338921426,
+    "decades": 8.33614507781576,
+    "exponent": 0.6636615260082604,
+    "dB a decade": 13.273230520165209,
+    "n g^2 on each half": 104.8012274867969,
+    "g for one partner": 10.237247065827654,
+    "over the top quark's grip": 10.926723306465636,
+    "resistor, ohms": 17130.96688417671,
+    "partners for both halves of all 24 kinds at every level, at most": {
+     "light": 1.7400631704773484,
+     "strong force": 1.4796710666406705,
+     "weak force": 1.7223377631275243,
+     "rest of the charge": 1.7506984148872429
+    }
+   },
+   "175000 GeV": {
+    "nepers": 17.287993953312224,
+    "decades": 7.508080377100282,
+    "exponent": 0.7368566245299218,
+    "dB a decade": 14.737132490598437,
+    "n g^2 on each half": 116.35973415091784,
+    "g for one partner": 10.787016925495104,
+    "over the top quark's grip": 11.513520040020392,
+    "resistor, ohms": 19020.33783566234,
+    "partners for both halves of all 24 kinds at every level, at most": {
+     "light": 1.9319743936019786,
+     "strong force": 1.642863696103219,
+     "weak force": 1.912294054579212,
+     "rest of the charge": 1.9437825970156386
+    }
+   },
+   "2.2e+06 GeV": {
+    "nepers": 14.756567287889332,
+    "decades": 6.408695744964371,
+    "exponent": 0.8632612599399058,
+    "dB a decade": 17.265225198798117,
+    "n g^2 on each half": 136.3207540862854,
+    "g for one partner": 11.675647908629543,
+    "over the top quark's grip": 12.462000115945719,
+    "resistor, ohms": 22283.19629340562,
+    "partners for both halves of all 24 kinds at every level, at most": {
+     "light": 2.2633964243131466,
+     "strong force": 1.9246900102341489,
+     "weak force": 2.240340006422249,
+     "rest of the charge": 2.277230275047685
+    }
+   }
+  },
+  "four-wave contacts": {
+   "one half": {
+    "decades": 2.766189381684728,
+    "binds at, GeV": 9658930565.645569,
+    "voxel's level over it": 583.6995811696746
+   },
+   "both halves": {
+    "decades": 1.383094690842364,
+    "binds at, GeV": 233358559328.28864,
+    "voxel's level over it": 24.159875437793023
+   }
+  }
+ },
+ "5.5e-31 m": {
+  "level, GeV": 358776328000000.06,
+  "one over the strengths": {
+   "light": 110.97940543712386,
+   "strong force": 40.78931689276358,
+   "weak force": 44.18611954672638,
+   "rest of the charge": 40.07597153423848
+  },
+  "first step's level, GeV": 242174021400000.06,
+  "decades from there to 174 GeV": 12.143328782356303,
+  "six a side for every kind: decades of spread at most": {
+   "light": {
+    "load": 3.27228821505876,
+    "plain": 2.966305094072713
+   },
+   "strong force": {
+    "load": 3.1781507779469913,
+    "plain": 2.875030945147333
+   },
+   "weak force": {
+    "load": 3.5643605462581625,
+    "plain": 3.2573204093785795
+   },
+   "rest of the charge": {
+    "load": 3.0970448163391175,
+    "plain": 2.7963919058271554
+   }
+  },
+  "the same all the way to 174 GeV, over light's line": {
+   "load": {
+    "electric": 2.8725783389511332,
+    "magnetic": 2.8747698725589936
+   },
+   "plain": {
+    "electric": 2.816639210168228,
+    "magnetic": 2.939658494578179
+   }
+  },
+  "rows as long as each weight asks: decades at most": {
+   "light": {
+    "load": 6.626721514090997,
+    "plain": 6.319681377211413
+   },
+   "strong force": {
+    "load": 6.366905249608122,
+    "plain": 6.05986511272854
+   }
+  },
+  "gain if the stretch ends at the coat": {
+   "tau": {
+    "gain": 1.1620937920848826,
+    "misses by, in errors": 1.7674482673740222
+   },
+   "bottom": {
+    "gain": 1.1464223279473795,
+    "misses by, in errors": 1.470186066228163
+   },
+   "muon": {
+    "gain": 1.2620002988351722,
+    "misses by, in errors": 0.4880011953406891
+   }
+  },
+  "by lower end": {
+   "174.1 GeV": {
+    "nepers": 28.354090421688767,
+    "decades": 12.314025009525277,
+    "exponent": 0.4492746083502341,
+    "dB a decade": 8.985492167004681,
+    "n g^2 on each half": 70.9466024299387,
+    "g for one partner": 8.422980614363224,
+    "over the top quark's grip": 8.990266425833306,
+    "resistor, ohms": 11597.038755345182,
+    "partners for both halves of all 24 kinds at every level, at most": {
+     "light": 1.1527836889089287,
+     "strong force": 1.1298494889932347,
+     "weak force": 1.223939707588477,
+     "rest of the charge": 1.1100900777011993
+    }
+   },
+   "26000 GeV": {
+    "nepers": 23.34786845145929,
+    "decades": 10.13985043267179,
+    "exponent": 0.5456075314033707,
+    "dB a decade": 10.912150628067414,
+    "n g^2 on each half": 86.15888789129932,
+    "g for one partner": 9.282181203321734,
+    "over the top quark's grip": 9.907333977288648,
+    "resistor, ohms": 14083.661905861647,
+    "partners for both halves of all 24 kinds at every level, at most": {
+     "light": 1.3999621858383713,
+     "strong force": 1.3721104622640923,
+     "weak force": 1.4863753927605299,
+     "rest of the charge": 1.3481142616850759
+    }
+   },
+   "175000 GeV": {
+    "nepers": 21.44117901555726,
+    "decades": 9.311785731956315,
+    "exponent": 0.5941265104912544,
+    "dB a decade": 11.882530209825088,
+    "n g^2 on each half": 93.82069796397356,
+    "g for one partner": 9.68610850465622,
+    "over the top quark's grip": 10.338465689674694,
+    "resistor, ohms": 15336.072948894225,
+    "partners for both halves of all 24 kinds at every level, at most": {
+     "light": 1.5244559512448144,
+     "strong force": 1.4941274708153174,
+     "weak force": 1.6185535839460474,
+     "rest of the charge": 1.4679973716240744
+    }
+   },
+   "2.2e+06 GeV": {
+    "nepers": 18.909752350134365,
+    "decades": 8.212401099820402,
+    "exponent": 0.6736615389487545,
+    "dB a decade": 13.47323077897509,
+    "n g^2 on each half": 106.38036623445211,
+    "g for one partner": 10.314085816709696,
+    "over the top quark's grip": 11.008737129586612,
+    "resistor, ohms": 17389.095288207183,
+    "partners for both halves of all 24 kinds at every level, at most": {
+     "light": 1.7285331053920145,
+     "strong force": 1.6941445863824542,
+     "weak force": 1.8352274792965437,
+     "rest of the charge": 1.6645164810492963
+    }
+   }
+  },
+  "four-wave contacts": {
+   "one half": {
+    "decades": 2.766189381684728,
+    "binds at, GeV": 614659217813.809,
+    "voxel's level over it": 583.6995811696746
+   },
+   "both halves": {
+    "decades": 1.383094690842364,
+    "binds at, GeV": 14850090139072.914,
+    "voxel's level over it": 24.159875437793023
+   }
+  }
+ },
+ "1.6e-35 m": {
+  "level, GeV": 1.220890146666213e+19,
+  "one over the strengths": {
+   "light": 104.88988564192695,
+   "strong force": 52.4147637745031,
+   "weak force": 49.445250278941884,
+   "rest of the charge": 33.26678121779104
+  },
+  "first step's level, GeV": 8.241008489996937e+18,
+  "decades from there to 174 GeV": 16.675181590439095,
+  "six a side for every kind: decades of spread at most": {
+   "light": {
+    "load": 3.012650814595683,
+    "plain": 2.714564835536371
+   },
+   "strong force": {
+    "load": 4.4999411803044715,
+    "plain": 4.192901043424889
+   },
+   "weak force": {
+    "load": 4.162313347324643,
+    "plain": 3.8552732104450596
+   },
+   "rest of the charge": {
+    "load": 2.2950455396136857,
+    "plain": 2.0457482258278827
+   }
+  },
+  "the same all the way to 174 GeV, over light's line": {
+   "load": {
+    "electric": 4.052696154528544,
+    "magnetic": 4.055014920492558
+   },
+   "plain": {
+    "electric": 3.9935094063020213,
+    "magnetic": 4.123670736515728
+   }
+  },
+  "rows as long as each weight asks: decades at most": {
+   "light": {
+    "load": 6.183023945926828,
+    "plain": 5.875983809047245
+   },
+   "strong force": {
+    "load": 8.597529105260884,
+    "plain": 8.2904889683813
+   }
+  },
+  "gain if the stretch ends at the coat": {
+   "tau": {
+    "gain": 1.118487563024807,
+    "misses by, in errors": 1.4040630252067254
+   },
+   "bottom": {
+    "gain": 1.1070320126869444,
+    "misses by, in errors": 1.1419334390578704
+   },
+   "muon": {
+    "gain": 1.1915173710322864,
+    "misses by, in errors": 0.20606948412914594
+   }
+  },
+  "by lower end": {
+   "174.1 GeV": {
+    "nepers": 38.78906714122341,
+    "decades": 16.84587781760807,
+    "exponent": 0.3284114264195105,
+    "dB a decade": 6.568228528390209,
+    "n g^2 on each half": 51.860653752928556,
+    "g for one partner": 7.201434145566322,
+    "over the top quark's grip": 7.686449082683662,
+    "resistor, ohms": 8477.220766761526,
+    "partners for both halves of all 24 kinds at every level, at most": {
+     "light": 0.7964259933302258,
+     "strong force": 1.0612902613390212,
+     "weak force": 1.0011637716478294,
+     "rest of the charge": 0.6735833263396636
+    }
+   },
+   "26000 GeV": {
+    "nepers": 33.78284517099394,
+    "decades": 14.671703240754583,
+    "exponent": 0.3770781532713798,
+    "dB a decade": 7.541563065427596,
+    "n g^2 on each half": 59.54579521730972,
+    "g for one partner": 7.71659220234617,
+    "over the top quark's grip": 8.236302916369059,
+    "resistor, ohms": 9733.445594310546,
+    "partners for both halves of all 24 kinds at every level, at most": {
+     "light": 0.914446997342491,
+     "strong force": 1.2185610476275544,
+     "weak force": 1.149524516400155,
+     "rest of the charge": 0.7734004859078925
+    }
+   },
+   "175000 GeV": {
+    "nepers": 31.876155735091903,
+    "decades": 13.843638540039105,
+    "exponent": 0.399633286246856,
+    "dB a decade": 7.992665724937121,
+    "n g^2 on each half": 63.107559052220374,
+    "g for one partner": 7.944026627109225,
+    "over the top quark's grip": 8.479054997448207,
+    "resistor, ohms": 10315.65688866585,
+    "partners for both halves of all 24 kinds at every level, at most": {
+     "light": 0.9691451373570913,
+     "strong force": 1.291449933471319,
+     "weak force": 1.2182839449192495,
+     "rest of the charge": 0.8196618528197965
+    }
+   },
+   "2.2e+06 GeV": {
+    "nepers": 29.344729069669008,
+    "decades": 12.744253907903193,
+    "exponent": 0.4341077008783244,
+    "dB a decade": 8.682154017566488,
+    "n g^2 on each half": 68.55154040216789,
+    "g for one partner": 8.279585762715902,
+    "over the top quark's grip": 8.837213963833817,
+    "resistor, ohms": 11205.53829998592,
+    "partners for both halves of all 24 kinds at every level, at most": {
+     "light": 1.0527485619293921,
+     "strong force": 1.4028570209549451,
+     "weak force": 1.323379359393968,
+     "rest of the charge": 0.8903700834506467
+    }
+   }
+  },
+  "four-wave contacts": {
+   "one half": {
+    "decades": 2.766189381684728,
+    "binds at, GeV": 2.0916412929741588e+16,
+    "voxel's level over it": 583.6995811696746
+   },
+   "both halves": {
+    "decades": 1.383094690842364,
+    "binds at, GeV": 5.053379309880001e+17,
+    "voxel's level over it": 24.159875437793023
+   }
+  }
+ },
+ "limits carried to today, TeV": {
+  "electric moment, strength 1": 175.04563864819968,
+  "electric moment, strength 4 pi": 2211.102803977259,
+  "muon to electron and light, strength 4 pi": 323.39218190420036,
+  "muon to electron and light, strength 1": 25.87137455233603
+ },
+ "light's 377 ohms on such a junction": {
+  "exponent": 0.01459469324665078,
+  "dB a decade": 0.2918938649330156
+ }
+}

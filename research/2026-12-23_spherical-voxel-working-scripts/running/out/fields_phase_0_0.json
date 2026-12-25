@@ -1,0 +1,39 @@
+{
+ "kind": "phase",
+ "width": 0.0,
+ "fields": 1,
+ "voxels": 128,
+ "farthest place, port lengths": 4.618802153517007,
+ "places so far": 1,
+ "hand matrix off by": 1.0863596756659839e-16,
+ "smallest P over |J| of all": 0.9999999999999996,
+ "smallest (P - |J|) / P of all": -3.9661808000817755e-16,
+ "P over |J| at the farthest place, mean over the fields, for the four beats and the four times": [
+  1.0,
+  1.0000000000000002,
+  0.9999999999999996,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0000000000000002
+ ],
+ "rows": [
+  {
+   "smallest P over |J|": 0.9999999999999996,
+   "smallest P less |J|, over P": -3.9661808000817755e-16,
+   "at the farthest place": [
+    1.0,
+    1.0000000000000002,
+    0.9999999999999996,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0000000000000002
+   ],
+   "level nearest nought": 1.0327074623256034
+  }
+ ],
+ "seconds": 0.3
+}

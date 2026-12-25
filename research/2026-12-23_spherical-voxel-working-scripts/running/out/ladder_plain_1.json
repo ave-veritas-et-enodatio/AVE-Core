@@ -1,0 +1,25 @@
+{
+ "spread, decades": 1.0,
+ "level at rest": 2.641579850241446e-08,
+ "electron's speed for waves so long": 1.333331702877813,
+ "q": 0.0036000000000000003,
+ "wave numbers": 4784,
+ "magnetic sum at q = 0": 0.0003992993461642416,
+ "q = 0.0072": {
+  "electric": 7.613895621067814,
+  "magnetic": 9.118095916991678
+ },
+ "q = 0.0036": {
+  "electric": 7.761349150182657,
+  "magnetic": 9.266161280061231
+ },
+ "without the electron's own part": {
+  "electric": 6.567300556795797,
+  "magnetic": 8.072112686674373
+ },
+ "at 2 q": {
+  "electric": 6.566937427782723,
+  "magnetic": 8.071137723706586
+ },
+ "seconds": 29.2
+}

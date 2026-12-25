@@ -1,0 +1,38 @@
+{
+ "4 a side": {
+  "lines on a contact, squared, all sixteen": 0.054482084425430614,
+  "from voxel to voxel": 0.059406531559952,
+  "charge on a voxel, squared": [
+   1.7116672098144026,
+   1.7116672098144043
+  ],
+  "all charge at q = 0": 3.4465486020707203e-14
+ },
+ "6 a side": {
+  "lines on a contact, squared, all sixteen": 0.05507281168338668,
+  "from voxel to voxel": 0.060235854026939595,
+  "charge on a voxel, squared": [
+   1.7116736446761607,
+   1.7116736446761625
+  ],
+  "all charge at q = 0": 2.5732888042639956e-14
+ },
+ "8 a side": {
+  "lines on a contact, squared, all sixteen": 0.055216751157100674,
+  "from voxel to voxel": 0.06043819985659452,
+  "charge on a voxel, squared": [
+   1.7116754602842885,
+   1.7116754602842885
+  ],
+  "all charge at q = 0": 6.772533922561053e-14
+ },
+ "the electron's half on the voxel's side, by place": [
+  0.9876546741220497,
+  2.238078393973073e-10,
+  0.012193267576227289,
+  1.857881372986417e-08,
+  0.0001505341620133945,
+  1.5053370880367306e-06
+ ],
+ "seconds": 2.0
+}

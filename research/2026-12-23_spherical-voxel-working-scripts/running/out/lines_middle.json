@@ -1,0 +1,28 @@
+{
+ "8 a side": {
+  "lines on a contact, squared": 0.03726593823772829,
+  "charge on a voxel, squared": [
+   0.27934050032836744,
+   0.27934050032836744
+  ],
+  "all charge at q = 0": 1.3877787807814457e-16
+ },
+ "12 a side": {
+  "lines on a contact, squared": 0.037320519277785576,
+  "charge on a voxel, squared": [
+   0.2793404853729216,
+   0.2793404853729216
+  ],
+  "all charge at q = 0": 4.996003610813204e-16
+ },
+ "16 a side": {
+  "lines on a contact, squared": 0.03733381002581185,
+  "charge on a voxel, squared": [
+   0.27934048533668593,
+   0.27934048533668593
+  ],
+  "all charge at q = 0": 0.0
+ },
+ "second way, largest difference": 3.2368285245694683e-16,
+ "seconds": 1.1
+}

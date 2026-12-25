@@ -77,7 +77,7 @@ Weak steps leave the heavy waves of the row lighter, and a lighter wave takes up
 
 ## 5. What the ceiling asks of each step
 
-With fewer places each step has to do more. The first figure is for voxels $5.5\times10^{-31}$ m apart, the second for $5\times10^{-28}$ m, with the lowest line of each.
+With fewer places each step has to do more. The first figure is for voxels $5.5\times10^{-31}$ m apart, the second for $5\times10^{-28}$ m, with the lowest line of each. *Remark* (*added 2026-12-25, 16:18Z, section 9DN of the living document*): $5\times10^{-28}$ m is too wide for a net with four ports. There voxels are $3.5\times10^{-29}$ m apart at the most (section 9Z), and the four lines are full at 16 (light), 13 (strong), 16 (weak) and 16 waves a side (rest of the charge). The 12 stays as the least, for voxels of Planck's size.
 
 | what the row has to do | nepers | waves a side at nine to one | how far each step has to favor the right hand, at the least |
 |---|---|---|---|

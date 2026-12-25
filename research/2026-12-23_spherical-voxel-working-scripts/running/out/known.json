@@ -1,0 +1,222 @@
+{
+ "asked for, nepers": 12.738772869331344,
+ "asked for, dB": 110.64757526738914,
+ "5e-28 m": {
+  "level, GeV": 394653960800.0,
+  "nepers from 174 GeV": 21.541645322510956,
+  "decades": 9.355417694683503,
+  "exponent asked for down to 174 GeV": 0.5913556127497542,
+  "grip at the voxel over grip at 173 GeV, nepers": 0.006113856993763643,
+  "largest on the way, nepers": 0.02801671594247839,
+  "made by": {
+   "rest of the charge": -0.07508215955471712,
+   "weak force": -0.10992094878542194,
+   "top quark on the coat": 0.19105705278116902,
+   "bottom quark and tau on the coat": 5.9916065780575614e-05
+  },
+  "strengths at the voxel": {
+   "g'": 0.4108330813226888,
+   "g2": 0.5549416717974339,
+   "g3": 0.6148798109392032,
+   "top": 0.5226976270471851,
+   "bottom": 0.007400297900942979,
+   "tau": 0.010154010967034045
+  },
+  "electron against top, nepers gained by the top on the way out": 0.5896872640411007,
+  "light alone down to 174 GeV, nepers": 0.09505079565463605,
+  "light alone down to the electron's own level, nepers": 0.14042501593497134,
+  "full grip at the voxel": {
+   "1.0": {
+    "grip at 173 GeV": 0.7515692165205677,
+    "GeV": 130.84820059623084
+   },
+   "3.0": {
+    "grip at 173 GeV": 1.0767594916168248,
+    "GeV": 187.4638274904892
+   }
+  },
+  "three over one": 1.432681738352382,
+  "full grip, another method": {
+   "1.0": 0.7515692165193146,
+   "3.0": 1.0767594916237981
+  }
+ },
+ "3.5e-29 m": {
+  "level, GeV": 5637913725714.286,
+  "nepers from 174 GeV": 24.200905359443734,
+  "decades": 10.510319654669246,
+  "exponent asked for down to 174 GeV": 0.5263758805767318,
+  "grip at the voxel over grip at 173 GeV, nepers": -0.0030345252261010855,
+  "largest on the way, nepers": 0.028016715077842258,
+  "made by": {
+   "rest of the charge": -0.08595337317366271,
+   "weak force": -0.12140200435741194,
+   "top quark on the coat": 0.2042566013116076,
+   "bottom quark and tau on the coat": 6.425547716076026e-05
+  },
+  "strengths at the voxel": {
+   "g'": 0.41905273484400507,
+   "g2": 0.5460466926497984,
+   "g3": 0.5891817995586845,
+   "top": 0.4999092853916006,
+   "bottom": 0.007005151622803276,
+   "tau": 0.010061567781608579
+  },
+  "electron against top, nepers gained by the top on the way out": 0.6251153749859197,
+  "light alone down to 174 GeV, nepers": 0.10936929075920465,
+  "light alone down to the electron's own level, nepers": 0.15474351104099557,
+  "full grip at the voxel": {
+   "1.0": {
+    "grip at 173 GeV": 0.7361480992537582,
+    "GeV": 128.1633840800793
+   },
+   "3.0": {
+    "grip at 173 GeV": 1.0247202145757723,
+    "GeV": 178.40378935764195
+   }
+  },
+  "three over one": 1.392002798913076,
+  "full grip, another method": {
+   "1.0": 0.7361480992528991,
+   "3.0": 1.0247202145835617
+  }
+ },
+ "5.5e-31 m": {
+  "level, GeV": 358776328000000.06,
+  "nepers from 174 GeV": 28.354090421688767,
+  "decades": 12.314025009525277,
+  "exponent asked for down to 174 GeV": 0.4492746083502341,
+  "grip at the voxel over grip at 173 GeV, nepers": -0.019663755304223565,
+  "largest on the way, nepers": 0.02801671600174266,
+  "made by": {
+   "rest of the charge": -0.10384340422557532,
+   "weak force": -0.13862210531086644,
+   "top quark on the coat": 0.2227313071542357,
+   "bottom quark and tau on the coat": 7.045329739353582e-05
+  },
+  "strengths at the voxel": {
+   "g'": 0.43293880186514416,
+   "g2": 0.5329719479171151,
+   "g3": 0.5547917905406551,
+   "top": 0.46845074244385065,
+   "bottom": 0.006475006930251121,
+   "tau": 0.009895674034739956
+  },
+  "electron against top, nepers gained by the top on the way out": 0.6734818403624303,
+  "light alone down to 174 GeV, nepers": 0.1333005516607835,
+  "light alone down to the electron's own level, nepers": 0.1786747719474711,
+  "full grip at the voxel": {
+   "1.0": {
+    "grip at 173 GeV": 0.715104668380335,
+    "GeV": 124.49972276501633
+   },
+   "3.0": {
+    "grip at 173 GeV": 0.9581540286622416,
+    "GeV": 166.81461639009626
+   }
+  },
+  "three over one": 1.3398794204943416,
+  "full grip, another method": {
+   "1.0": 0.7151046683800288,
+   "3.0": 0.9581540286705257
+  }
+ },
+ "1.6e-35 m": {
+  "level, GeV": 1.220890146666213e+19,
+  "nepers from 174 GeV": 38.78906714122341,
+  "decades": 16.84587781760807,
+  "exponent asked for down to 174 GeV": 0.3284114264195105,
+  "grip at the voxel over grip at 173 GeV, nepers": -0.07284040610594963,
+  "largest on the way, nepers": 0.07284040610594963,
+  "made by": {
+   "rest of the charge": -0.15473014878869046,
+   "weak force": -0.17852851972002087,
+   "top quark on the coat": 0.2603346589637351,
+   "bottom quark and tau on the coat": 8.361509619299148e-05
+  },
+  "strengths at the voxel": {
+   "g'": 0.4750040540639673,
+   "g2": 0.5038629010654269,
+   "g3": 0.4894644381476223,
+   "top": 0.4048582316355429,
+   "bottom": 0.005463169635360508,
+   "tau": 0.00938328839894028
+  },
+  "electron against top, nepers gained by the top on the way out": 0.7661991863691647,
+  "light alone down to 174 GeV, nepers": 0.20431734569528173,
+  "light alone down to the electron's own level, nepers": 0.24969156601596348,
+  "full grip at the voxel": {
+   "1.0": {
+    "grip at 173 GeV": 0.6747695569868395,
+    "GeV": 117.47737987140876
+   },
+   "3.0": {
+    "grip at 173 GeV": 0.8417287977863567,
+    "GeV": 146.5449836946047
+   }
+  },
+  "three over one": 1.247431495791049,
+  "full grip, another method": {
+   "1.0": 0.6747695569875252,
+   "3.0": 0.8417287977939564
+  }
+ },
+ "against the table, from 1,000 GeV": {
+  "1e+09": {
+   "here": 1.010533497942398,
+   "published": 1.0103095472764967
+  },
+  "1e+12": {
+   "here": 0.9919054047984218,
+   "published": 0.9898255742876699
+  },
+  "2e+16": {
+   "here": 0.9517482413313681,
+   "published": 0.9470670089649498
+  }
+ },
+ "against the table, from 91 GeV": {
+  "1000": {
+   "here": 1.0165911437522797,
+   "published": 1.019177994764048
+  },
+  "1e+09": {
+   "here": 1.027299404473915,
+   "published": 1.029685258484233
+  },
+  "1e+12": {
+   "here": 1.0083622499587594,
+   "published": 1.0088084439686797
+  },
+  "2e+16": {
+   "here": 0.9675388332200751,
+   "published": 0.9652298551040823
+  }
+ },
+ "strength asked for": {
+  "5e-28 m": {
+   "n g^2 on each half": 93.3831353312619,
+   "g for n = 1, over the top's grip": 10.314329154998166,
+   "against what the top quark does at 173 GeV": 35.46179530588172,
+   "against light, 3 alpha / 2 pi": 169.72351214163447
+  },
+  "3.5e-29 m": {
+   "n g^2 on each half": 83.12194732107838,
+   "g for n = 1, over the top's grip": 9.731160050552084,
+   "against what the top quark does at 173 GeV": 31.565158643153612,
+   "against light, 3 alpha / 2 pi": 151.07383988918704
+  },
+  "5.5e-31 m": {
+   "n g^2 on each half": 70.9466024299387,
+   "g for n = 1, over the top's grip": 8.990266425833308,
+   "against what the top quark does at 173 GeV": 26.94163013582186,
+   "against light, 3 alpha / 2 pi": 128.94519439951102
+  },
+  "1.6e-35 m": {
+   "n g^2 on each half": 51.860653752928556,
+   "g for n = 1, over the top's grip": 7.686449082683663,
+   "against what the top quark does at 173 GeV": 19.69383316689617,
+   "against light, 3 alpha / 2 pi": 94.25655141781935
+  }
+ }
+}
