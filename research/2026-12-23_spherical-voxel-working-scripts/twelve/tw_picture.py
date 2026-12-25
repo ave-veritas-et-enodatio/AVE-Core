@@ -65,7 +65,7 @@ voxel(1.45, 1.22, [[Q], [Q], [Q], [E]], [Q, Q, Q, E], R=.46, reach=1.02)
 one = counts["one at a time"]
 life, far = one["life at 5e-28 m, years"], one["spacing for the known life, m"]
 sup = lambda v: "%.0f × 10$^{%d}$" % (v / 10 ** math.floor(math.log10(v)), math.floor(math.log10(v)))
-a.text(2.72, 2.20, "A hydrogen atom fills the voxel, and it could\nvanish there by itself. With voxels 5 × 10$^{-28}$ m\napart it would last some %s years. It is\nknown to last more than 2.4 × 10$^{34}$. So voxels\nwould have to be closer than %s m." % (sup(life), sup(far)), fontsize=10.5, va="top", linespacing=1.5)
+a.text(2.72, 2.20, "A hydrogen atom fills the voxel, and it could\nvanish there by itself. With voxels 5 × 10$^{-28}$ m\napart it would last some %s years. Its\nproton is known to last more than 2.4 × 10$^{34}$.\nSo voxels would have to be closer than %s m." % (sup(life), sup(far)), fontsize=10.5, va="top", linespacing=1.5)
 
 # ---- lanes against what they allow ----
 x0 = 6.98
