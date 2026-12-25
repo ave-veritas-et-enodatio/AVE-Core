@@ -1,0 +1,8 @@
+321 waves for the three-phase patterns, 179 for plus and minus
+plus and minus, swing 0.5: ties between halves 1-2 (one step) 5e-17, 1-4 (three steps) 4e-19
+smooth: one step 3e-17, two steps 2e-17; three steps / x^3 = 0.00975, 0.00974, 0.00972, 0.00963, 0.00930, 0.00814 at x = .05 to 1.6; power between .05 and .1: 2.9992; slower by 0.0111 x^2; one phase's mean over the swing 0.000   [4 s]
+inside voxels: one step 3e-16, two steps 3e-17; three steps / x^3 = 0.00701, 0.00701, 0.00700, 0.00695, 0.00678, 0.00616 at x = .05 to 1.6; power between .05 and .1: 2.9994; slower by 0.0079 x^2; one phase's mean over the swing 0.555   [7 s]
+windows .2 .2: one step 2e-16, two steps 2e-17; three steps / x^3 = 0.01049, 0.01048, 0.01046, 0.01035, 0.00995, 0.00861 at x = .05 to 1.6; power between .05 and .1: 2.9991; slower by 0.0110 x^2; one phase's mean over the swing 0.458   [10 s]
+windows .2 .1: one step 2e-16, two steps 2e-17; three steps / x^3 = 0.00813, 0.00812, 0.00810, 0.00801, 0.00765, 0.00648 at x = .05 to 1.6; power between .05 and .1: 2.9989; slower by 0.0091 x^2; one phase's mean over the swing 0.307   [14 s]
+windows .15 .05: one step 8e-17, two steps 1e-17; three steps / x^3 = 0.00647, 0.00647, 0.00645, 0.00638, 0.00610, 0.00520 at x = .05 to 1.6; power between .05 and .1: 2.9990; slower by 0.0059 x^2; one phase's mean over the swing 0.149   [17 s]
+windows .1 .1: one step 7e-17, two steps 1e-17; three steps / x^3 = 0.01007, 0.01006, 0.01002, 0.00986, 0.00924, 0.00736 at x = .05 to 1.6; power between .05 and .1: 2.9985; slower by 0.0071 x^2; one phase's mean over the swing 0.139   [20 s]

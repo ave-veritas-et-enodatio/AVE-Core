@@ -1,0 +1,36 @@
+1. third harmonic by a sum over the pattern: average of w A.A, A = sum of w_q q/q^2 exp(iq.r)
+   smooth: 0.00975, 0.00975, 0.00975 on 32, 48, 64 points a side
+   inside voxels: 0.00701, 0.00701, 0.00701 on 32, 48, 64 points a side
+   windows .2 .2: 0.01049, 0.01049, 0.01049 on 32, 48, 64 points a side
+   windows .2 .1: 0.00814, 0.00814, 0.00814 on 32, 48, 64 points a side
+   windows .15 .05: 0.00706, 0.00706, 0.00706 on 32, 48, 64 points a side
+   windows .1 .1: 0.01014, 0.01014, 0.01014 on 32, 48, 64 points a side
+
+2. swing in beats that the weights over 174 GeV ask for: tie x^3 (field times swing in the middle), and tie x^2 (field at full strength in the middle)
+   smooth: electron 0.067 or 0.017; muon 0.396 or 0.249; tau 1.015 or 1.023
+   inside voxels: electron 0.075 or 0.020; muon 0.442 or 0.294; tau 1.133 or 1.206
+   windows .2 .2: electron 0.065 or 0.017; muon 0.387 or 0.241; tau 0.991 or 0.986
+   windows .2 .1: electron 0.071 or 0.019; muon 0.421 or 0.273; tau 1.079 or 1.120
+   windows .15 .05: electron 0.075 or 0.020; muon 0.441 or 0.293; tau 1.131 or 1.203
+   windows .1 .1: electron 0.066 or 0.017; muon 0.391 or 0.245; tau 1.002 or 1.003
+   in dB under one beat, smooth: electron -23, muon -8, tau 0; the electron's share itself -111 dB
+
+3. phases off by an angle: tie between halves one step apart, over swing times angle
+   windows .2 .1: 0.307, 0.307, 0.307; to stay under the electron's weight (9.1e-17 of a beat) at a swing of 0.071: misfit under 4e-15
+   windows .15 .05: 0.149, 0.149, 0.149; to stay under the electron's weight (9.1e-17 of a beat) at a swing of 0.075: misfit under 8e-15
+   inside voxels: 0.554, 0.555, 0.555; to stay under the electron's weight (9.1e-17 of a beat) at a swing of 0.075: misfit under 2e-15
+
+4. longer rows: weights that are left at rest, over x^3
+   2 windings, x = 0.2: 0, 0.00972
+   2 windings, x = 0.4: 0, 0.00963
+   3 windings, x = 0.2: 0.00970, 0.00971, 0.00971
+   3 windings, x = 0.4: 0.00956, 0.00959, 0.00959
+   4 windings, x = 0.2: 0, 0.00970, 0.01373, 0.01373; halves six steps apart directly 7.6e-21 x^6
+   4 windings, x = 0.4: 0, 0.00956, 0.01354, 0.01354; halves six steps apart directly 4.2e-21 x^6
+   5 windings, x = 0.2: 0, 0.00600, 0.01372, 0.01372, 0.01570; halves six steps apart directly 3.4e-21 x^6
+   5 windings, x = 0.4: 0, 0.00594, 0.01351, 0.01351, 0.01550; halves six steps apart directly 7.0e-21 x^6
+
+5. speed in three directions, x = 0.4
+   smooth: halves 1 to 4 run at 0.998218, 0.996451, 0.996451, 0.998218; largest difference between directions 2e-15
+   windows .2 .1: halves 1 to 4 run at 0.998539, 0.997094, 0.997094, 0.998539; largest difference between directions 5e-15
+   slower than light by (smooth): electron 5.0e-05 (allowed 1e-19, trim to 1 part in 5e+14); muon 1.7e-03 (allowed 1e-11, trim to 1 part in 2e+08); tau 1.1e-02 (allowed 1e-08, trim to 1 part in 1e+06)

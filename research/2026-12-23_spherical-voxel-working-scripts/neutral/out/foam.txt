@@ -1,0 +1,17 @@
+1. four voxels at a corner, three phases: at most 2 of its 4 seams have all three
+   Kelvin's foam, 54 voxels: 6 corners and 12 seams a voxel
+   voxels with 0, 120, 240 degrees in all regular orders of three: balanced seams 0.000 (13 orders), 0.333 (6 orders), 0.500 (8 orders)
+2. walls of Kelvin's foam, squares 0, six-sided windows 120 and 240 in turn: balanced seams 384 of 384
+   sum over the walls of a voxel: by seams +0; by area -0.366 of 2.232 s^2 (16 per cent left over)
+   preference square-to-six against six-to-six 1.0, 1.1, 1.5: sum at a seam +0.0, -0.1, -0.5
+   round a window with n sides the walls that touch it take the other two phases in turn, so n has to be even
+3. squares: 48 on 16 voxels, 6 corners a voxel; energies in the preference J at a corner, K for a push between the three axes inside a voxel
+   K = 0: plus and minus voxels -6.000, 0/120/240 on x, y, z -3.000, lowest of 60 searches -6.000
+   K = 0.5: plus and minus voxels -4.500, 0/120/240 on x, y, z -3.750, lowest of 60 searches -4.500
+   K = 0.8: plus and minus voxels -3.600, 0/120/240 on x, y, z -4.200, lowest of 60 searches -4.200
+   K = 1.2: plus and minus voxels -2.400, 0/120/240 on x, y, z -4.800, lowest of 60 searches -4.800
+   K = 2: plus and minus voxels +0.000, 0/120/240 on x, y, z -6.000, lowest of 60 searches -6.000
+4. stiffness against slowly turning phases, from the filled waves (two windings), and the grip on the electron
+   smooth, swing 0.067: cut 15: f = 0.198 of the swing = 7.5e+10 GeV, grip 2e-14; cut 25: f = 0.254 of the swing = 9.6e+10 GeV, grip 2e-14; cut 60: f = 0.321 of the swing = 1.2e+11 GeV, grip 1e-14
+   windows .2 .1, swing 0.071: cut 15: f = 0.182 of the swing = 7.3e+10 GeV, grip 2e-14; cut 25: f = 0.240 of the swing = 9.6e+10 GeV, grip 2e-14; cut 60: f = 0.309 of the swing = 1.2e+11 GeV, grip 1e-14
+   voxels' own stiffness as large as the swing: grip 4e-15; red giants allow 1.3e-13 to 1.6e-13
