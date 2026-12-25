@@ -1,0 +1,2 @@
+along the cube: halves 0.0208 (first way 0.0202), with the spin left as it is 0.0273; plain 0.0016 (first way 0.0018)
+slant: halves 0.0222 (first way 0.0221), with the spin left as it is 0.0294; plain 0.0026 (first way 0.0025)

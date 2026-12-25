@@ -1,0 +1,43 @@
+{
+ "sliding round the Earth, J": {
+  "gravitys_own_law": 3.276154110305266e+19,
+  "of_the_earths_turning": 1.5333598477464326e-10,
+  "from_lights_noise_at_our_spacing": [
+   155735894.0569768,
+   41708216.16869668
+  ]
+ },
+ "a bubble's own unrest": {
+  "light_alone_beats": 10.170738880269962,
+  "in_eV": 5.7341748315828435e+22,
+  "in_J": 9187.160930432916,
+  "all known kinds, beats": {
+   "tie 0.1, 22.5 seas": 3.427231386783122,
+   "tie 0.1, 24 seas": 3.3064192662788585,
+   "tie 0.3, 22.5 seas": 5.272982037365714,
+   "tie 0.3, 24 seas": 5.093250592673057,
+   "tie 1.0, 22.5 seas": 5.215292633705888,
+   "tie 1.0, 24 seas": 4.759347896466523,
+   "tie 1.2, 22.5 seas": 4.02838487261499,
+   "tie 1.2, 24 seas": 3.2858734984808007,
+   "tie 1.4, 22.5 seas": 2.006290139476943
+  }
+ },
+ "noise a voxel holds": {
+  "light_beats": 11.818128940914088,
+  "light_J": 10675.23743898364,
+  "all_known_kinds_beats": {
+   "22.5": 32.80988357668217,
+   "24": 25.257348140161042
+  },
+  "price_of_a_voxel_tick": "the same number, given once"
+ },
+ "work of the measured pull on one new voxel": {
+  "eV": 1.4183049183077774e-76,
+  "share_of_its_noise": 2.128641178229705e-99
+ },
+ "store in a sag that changes": {
+  "of what the double pulsar allows, two stars 8.8e8 m apart": 5.884896490382114e-89,
+  "of what the double pulsar allows, round one star of 1.2e4 m": 3.164766557049937e-79
+ }
+}

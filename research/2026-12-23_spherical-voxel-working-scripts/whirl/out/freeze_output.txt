@@ -1,0 +1,62 @@
+54 bubbles, 8 s
+   light             level   11.811, spring   41.825, drag 0.9060 handed on, 0.9060 not
+   plain             level    1.067, spring    1.535, drag 0.0072 handed on, 0.0123 not
+   halves, tie 0.1   level   -1.502, spring   -4.267, drag 3.2844 handed on, 3.5277 not
+   halves, tie 0.3   level   -2.096, spring   -6.670, drag 0.7548 handed on, 0.9204 not
+   halves, tie 1.0   level   -5.021, spring  -15.971, drag 0.0602 handed on, 0.0849 not
+   halves, tie 1.2   level   -5.923, spring  -18.800, drag 0.0376 handed on, 0.0539 not
+   halves, tie 1.4   level   -6.836, spring  -21.665, drag 0.0250 handed on, 0.0362 not
+   halves, tie 3.0   level  -14.282, spring  -45.114, drag 0.0029 handed on, 0.0044 not
+128 bubbles, 30 s
+   light             level   11.817, spring   41.826, drag 0.9089 handed on, 0.9089 not
+   plain             level    1.069, spring    1.535, drag 0.0074 handed on, 0.0130 not
+   halves, tie 0.1   level   -1.510, spring   -4.717, drag 4.3361 handed on, 4.6317 not
+   halves, tie 0.3   level   -2.105, spring   -6.782, drag 0.8124 handed on, 0.9782 not
+   halves, tie 1.0   level   -5.032, spring  -15.970, drag 0.0602 handed on, 0.0858 not
+   halves, tie 1.2   level   -5.934, spring  -18.799, drag 0.0376 handed on, 0.0549 not
+   halves, tie 1.4   level   -6.846, spring  -21.664, drag 0.0250 handed on, 0.0371 not
+   halves, tie 3.0   level  -14.288, spring  -45.114, drag 0.0030 handed on, 0.0046 not
+250 bubbles, 97 s
+   light             level   11.818, spring   41.826, drag 0.9097 handed on, 0.9097 not
+   plain             level    1.070, spring    1.535, drag 0.0075 handed on, 0.0133 not
+   halves, tie 0.1   level   -1.520, spring   -4.337, drag 3.0081 handed on, 3.3143 not
+   halves, tie 0.3   level   -2.109, spring   -6.751, drag 0.7944 handed on, 0.9613 not
+   halves, tie 1.0   level   -5.035, spring  -15.971, drag 0.0602 handed on, 0.0860 not
+   halves, tie 1.2   level   -5.937, spring  -18.799, drag 0.0377 handed on, 0.0552 not
+   halves, tie 1.4   level   -6.849, spring  -21.665, drag 0.0251 handed on, 0.0374 not
+   halves, tie 3.0   level  -14.290, spring  -45.114, drag 0.0030 handed on, 0.0047 not
+{'tie': 0.1, 'seas': 22.5, 'how': 'drag_handed_on', 'spring': 410.4728165658382, 'drag': 78.62851373942435, 'strays': 0.08374435634491717, 'sways_at': 2.2848209245220814}
+{'tie': 0.1, 'seas': 22.5, 'how': 'drag_not_handed_on', 'spring': 410.4728165658382, 'drag': 85.54205868290282, 'strays': 0.08199844962907574, 'sways_at': 2.1905458700336284}
+{'tie': 0.1, 'seas': 24, 'how': 'drag_handed_on', 'spring': 403.9676898870918, 'drag': 83.14062848256731, 'strays': 0.08291472839738148, 'sways_at': 2.2042795108525723}
+{'tie': 0.1, 'seas': 24, 'how': 'drag_not_handed_on', 'spring': 403.9676898870918, 'drag': 90.5135225487365, 'strays': 0.0811720737982723, 'sways_at': 2.1125966266561442}
+{'tie': 0.3, 'seas': 22.5, 'how': 'drag_handed_on', 'spring': 356.14631506045197, 'drag': 28.82029285295136, 'strays': 0.11151671167240389, 'sways_at': 3.5153213582438094}
+{'tie': 0.3, 'seas': 22.5, 'how': 'drag_not_handed_on', 'spring': 356.14631506045197, 'drag': 32.59926076251124, 'strays': 0.1081340861092276, 'sways_at': 3.305295951295537}
+{'tie': 0.3, 'seas': 24, 'how': 'drag_handed_on', 'spring': 346.01942161467986, 'drag': 30.011859536996127, 'strays': 0.11119194335910981, 'sways_at': 3.3955003951153713}
+{'tie': 0.3, 'seas': 24, 'how': 'drag_not_handed_on', 'spring': 346.01942161467986, 'drag': 34.04120476698548, 'strays': 0.10774455120104581, 'sways_at': 3.188216293526462}
+{'tie': 1.0, 'seas': 22.5, 'how': 'drag_handed_on', 'spring': 148.71065158539903, 'drag': 12.301759452205292, 'strays': 0.171630449207324, 'sways_at': 3.476861755803925}
+{'tie': 1.0, 'seas': 22.5, 'how': 'drag_not_handed_on', 'spring': 148.71065158539903, 'drag': 12.906223093574061, 'strays': 0.16958457792151743, 'sways_at': 3.3944659318766273}
+{'tie': 1.0, 'seas': 24, 'how': 'drag_handed_on', 'spring': 124.75471390795673, 'drag': 12.39209057620032, 'strays': 0.17900752173122791, 'sways_at': 3.1728985976443487}
+{'tie': 1.0, 'seas': 24, 'how': 'drag_not_handed_on', 'spring': 124.75471390795673, 'drag': 13.035297920119156, 'strays': 0.1767572289540464, 'sways_at': 3.09362737169124}
+{'tie': 1.2, 'seas': 22.5, 'how': 'drag_handed_on', 'spring': 85.06988729815629, 'drag': 11.794959735829506, 'strays': 0.19943601413556084, 'sways_at': 2.68558991507666}
+{'tie': 1.2, 'seas': 22.5, 'how': 'drag_not_handed_on', 'spring': 85.06988729815629, 'drag': 12.211521642448965, 'strays': 0.19771301355742626, 'sways_at': 2.639386779243751}
+{'tie': 1.2, 'seas': 24, 'how': 'drag_handed_on', 'spring': 56.871232001564465, 'drag': 11.85150421206615, 'strays': 0.22029525254549906, 'sways_at': 2.190582332320534}
+{'tie': 1.2, 'seas': 24, 'how': 'drag_not_handed_on', 'spring': 56.871232001564465, 'drag': 12.294283038919051, 'strays': 0.21828440284644657, 'sways_at': 2.150773687169659}
+{'tie': 1.4, 'seas': 22.5, 'how': 'drag_handed_on', 'spring': 20.592993270535487, 'drag': 11.5110388139896, 'strays': 0.2860639736101279, 'sways_at': 1.3375267596512952}
+{'tie': 1.4, 'seas': 22.5, 'how': 'drag_not_handed_on', 'spring': 20.592993270535487, 'drag': 11.811563935131327, 'strays': 0.28422674747104565, 'sways_at': 1.3204015827328195}
+{'tie': 1.4, 'seas': 24, 'how': 'drag_handed_on', 'spring': -11.904121627897723, 'drag': 11.548655228770249, 'strays': None, 'sways_at': None}
+{'tie': 1.4, 'seas': 24, 'how': 'drag_not_handed_on', 'spring': -11.904121627897723, 'drag': 11.867661484446904, 'strays': None, 'sways_at': None}
+{'tie': 3.0, 'seas': 22.5, 'how': 'drag_handed_on', 'spring': -507.0202782618101, 'drag': 11.01379030565819, 'strays': None, 'sways_at': None}
+{'tie': 3.0, 'seas': 22.5, 'how': 'drag_not_handed_on', 'spring': -507.0202782618101, 'drag': 11.07665370439628, 'strays': None, 'sways_at': None}
+{'tie': 3.0, 'seas': 24, 'how': 'drag_handed_on', 'spring': -574.6916112623996, 'drag': 11.018256819883412, 'strays': None, 'sways_at': None}
+{'tie': 3.0, 'seas': 24, 'how': 'drag_not_handed_on', 'spring': -574.6916112623996, 'drag': 11.083757238329522, 'strays': None, 'sways_at': None}
+light alone strays by 0.45194005974555274 ; helium-like melting: {"0.26": {"springs_must_cancel_to": 0.05517501745413164, "most_kinds_like_light": 3.021447005958783}, "0.29": {"springs_must_cancel_to": 0.035648714974839256, "most_kinds_like_light": 2.428654192661282}, "0.3": {"springs_must_cancel_to": 0.031127973797678114, "most_kinds_like_light": 2.2694424178090418}}
+springs cancel at a tie of 1.3653825942007276
+sliding along, slant, and swelling, 54 bubbles: {'light': [0.44174, 0.11563, 0.0], 'plain': [0.00186, 0.00218, 0.23093], 'halves, tie 0.1': [3.02445, 3.12027, 0.0], 'halves, tie 0.3': [0.30578, 0.30907, 0.0], 'halves, tie 1.0': [0.01753, 0.02056, 0.0], 'halves, tie 1.2': [0.01133, 0.01306, 0.0], 'halves, tie 1.4': [0.00781, 0.00881, 0.0], 'halves, tie 3.0': [0.00109, 0.0011, 0.0]} 98 s
+sliding along, slant, and swelling, 128 bubbles: {'light': [0.44275, 0.1175, 0.0], 'plain': [0.00179, 0.00239, 0.23799], 'halves, tie 0.1': [1.1516, 2.88098, 0.0], 'halves, tie 0.3': [0.25003, 0.31493, 0.0], 'halves, tie 1.0': [0.01948, 0.02176, 0.0], 'halves, tie 1.2': [0.01266, 0.01415, 0.0], 'halves, tie 1.4': [0.00876, 0.00976, 0.0], 'halves, tie 3.0': [0.00131, 0.00135, 0.0]} 101 s
+sliding along, slant, and swelling, 250 bubbles: {'light': [0.44322, 0.11833, 0.0], 'plain': [0.00176, 0.0025, 0.24123], 'halves, tie 0.1': [1.52704, 2.63148, 0.0], 'halves, tie 0.3': [0.26519, 0.31494, 0.0], 'halves, tie 1.0': [0.0202, 0.02209, 0.0], 'halves, tie 1.2': [0.01322, 0.01451, 0.0], 'halves, tie 1.4': [0.0092, 0.01013, 0.0], 'halves, tie 3.0': [0.00144, 0.00153, 0.0]} 110 s
+all known kinds: [5.810523569245048, 1.9601823030410466] as large as gravity's own at [17.090019617847414, 9.926203159662187] Planck lengths
+110 s
+
+real	1m50.850s
+user	6m16.774s
+sys	0m1.521s

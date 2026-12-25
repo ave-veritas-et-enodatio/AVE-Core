@@ -1,0 +1,15 @@
+Q1732 HOLDS {'one step is the whole whirl at 43 eV': True, "spin held over 1e39 of the Earth's": True, '3e-16 to 5e-16 m': True}
+Q1733 HOLDS {'30 to 300 kg/m3': True, '1e-71 to 1e-70 of the noise': True}
+Q1734 HOLDS {'nought to 1e-12': True, 'nought by letters': True, 'shells to 1e-10': True}
+Q1735 FAILS IN A PART {'drift, turning, swelling under 1e-8': True, 'slant 0.04 to 0.16': True, 'along the cube 0.04 to 0.16': False}
+Q1736 FAILS IN A PART {'slant 1.4 to 2.9 Planck lengths': True, 'along the cube 1.4 to 2.9': False, "1e-13 to 1e-11 of gravity's": True, 'swelling nought': True}
+Q1737 HOLDS {'under 1e-47 eV': True, 'a direction is needed': True}
+Q1738 HOLDS {'1e-33 to 1e-31 s': True}
+Q1739 HOLDS {'5e-6 to 2e-5': True, '3e-10 to 2e-9': True, '1e-9 to 3e-9': True, '1e-5 or better': True}
+Q1740 HOLDS {'even pace nought to 1e-10': True, 'over (ks)^2 no more than 0.001 anywhere': True, 'under 1e-60 of what is allowed': True}
+Q1741 HOLDS {'1e98 to 1e99 times': True}
+Q1742 HOLDS {'load on the net': True, 'star at rest': True, "light's bending": True, 'growth': True}
+Q1743 HOLDS {'53 to 56 digits': True}
+Q1744 HOLDS {'3 to 8 Planck lengths': True, '1e11 to 1e12 too small': True}
+Q1745 FAILS IN A PART {'halves 0.05 to 0.5': True, 'plain 0.02 to 0.4': False, 'none under nought': True}
+Q1746 HOLDS {'strays 0.12 to 0.22': True, 'under 0.26': True, 'springs to 3 in 100': True, 'light alone over 0.30': True}

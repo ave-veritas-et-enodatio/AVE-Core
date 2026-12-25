@@ -1,0 +1,79 @@
+{
+ "steps and spin": {
+  "drift_at_equator": 2.1394851738161794e-07,
+  "whirl_round_equator": 8.573940665630424,
+  "least_weight_eV": 43.351743414405085,
+  "held_per_kg_m3": 7.592535404012131e-13,
+  "density_that_holds_the_earths_spin": 1317083091205.0396,
+  "farthest_apart_needed": 3.8858627793235075e-16,
+  "held against the Earth's spin at 3.5e-29 m": 1.3685423712851565e+39,
+  "steps too coarse at a share of dark energy, 3.5e-29 m": 3.0565883862356886e+77,
+  "held against the Earth's spin at 1.9e-32 m": 8.554636852143324e+48,
+  "steps too coarse at a share of dark energy, 1.9e-32 m": 1.9106462612604617e+87,
+  "held against the Earth's spin at the Planck length": 1.3897373734353855e+58,
+  "steps too coarse at a share of dark energy, the Planck length": 3.103926633686364e+96
+ },
+ "reach": {
+  "gravitys_own": 2.6789575184926592e+25,
+  "apart": 1733831958.9267304,
+  "alpha1": 3.5e-05,
+  "least_reach": 586142182828.4819,
+  "most_density": 77.97580593478044,
+  "share of light's noise at 3.5e-29 m": 2.814226933744495e-71,
+  "most weight of a voxel in eV at 3.5e-29 m": 1.875404774675808e-48,
+  "one whole step against the whirl then, 3.5e-29 m": 2.3115939555981505e+49,
+  "share of light's noise at 1.9e-32 m": 2.4440007878884896e-84,
+  "most weight of a voxel in eV at 1.9e-32 m": 3.0002102272889493e-58,
+  "one whole step against the whirl then, 1.9e-32 m": 1.4449568573592459e+59,
+  "share of light's noise at the Planck length": 1.2797539049847549e-96,
+  "most weight of a voxel in eV at the Planck length": 1.8468028179380792e-67,
+  "one whole step against the whirl then, the Planck length": 2.3473942639315714e+68
+ },
+ "own momentum": {
+  "by_letters": {
+   "beside a body that moves": {
+    "own_momentum": [
+     "0",
+     "0",
+     "0"
+    ],
+    "swelling": "0"
+   },
+   "round a body that turns": {
+    "own_momentum": [
+     "0",
+     "0",
+     "0"
+    ],
+    "swelling": "0"
+   },
+   "inside a ball that turns": {
+    "own_momentum": [
+     "0",
+     "0",
+     "0"
+    ],
+    "swelling": "0"
+   }
+  },
+  "in_numbers": {
+   "beside a body that moves": {
+    "own_momentum_over_its_parts": 1.475834624237517e-15,
+    "shells_miss_the_bodys_own": [
+     8.881784197001252e-16,
+     7.771561172376096e-16,
+     7.771561172376096e-16
+    ]
+   },
+   "round a body that turns": {
+    "own_momentum_over_its_parts": 1.2216389691818738e-15,
+    "shells_miss_the_bodys_own": [
+     2.220446049250313e-15,
+     2.4424906541753444e-15,
+     2.220446049250313e-15
+    ]
+   }
+  }
+ },
+ "shear rate at the equator": 1.0063272011176586e-13
+}

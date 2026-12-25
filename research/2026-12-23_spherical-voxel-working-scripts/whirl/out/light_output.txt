@@ -1,0 +1,19 @@
+sliding: rate of shear 1 (each of two axes by a half); cost of light's noise in hbar/(c s^2) for each cubic meter
+  16: along the cube 0.439, slant 0.11, swelling 1.02e-22, turning 1.03e-22, drift 1.19e-22, pace 1.44e-31; one bubble drags 0.8909 beat/c^2; 0 s
+  54: along the cube 0.442, slant 0.116, swelling 1.4e-22, turning 1.98e-22, drift 1.5e-22, pace 3.46e-31; one bubble drags 0.9060 beat/c^2; 0 s
+ 128: along the cube 0.443, slant 0.117, swelling 1.74e-22, turning 2.58e-22, drift 1.15e-22, pace 3.57e-31; one bubble drags 0.9089 beat/c^2; 1 s
+ 250: along the cube 0.443, slant 0.118, swelling 3.16e-22, turning 3.98e-22, drift 1.22e-22, pace 4.2e-31; one bubble drags 0.9097 beat/c^2; 4 s
+ 432: along the cube 0.443, slant 0.119, swelling 4.13e-22, turning 5.46e-22, drift 1.15e-22, pace 5.63e-31; one bubble drags 0.9101 beat/c^2; 18 s
+{'along the cube': 4.7213952825554015, 'slant': 2.4433563409616603} {'along the cube': 4.753619299138086e-12, 'slant': 1.2730846829671996e-12} {'cost': 0.24865221380474273, 'planck_lengths': 3.535339232804271}
+second way: {'slant': 0.1194, 'slant, second': 0.119, 'along the cube': 0.4432, 'lengthwise': 0.4439} 37 s
+uneven pace: {'power': {'(1, 0, 0)': 2.265214370298661, '(1, 1, 0)': 1.8720513685006777, '(1, 1, 1)': 1.6237776487395974, '(2, 0, 0)': 1.4981062275714494, '(2, 1, 0)': 1.1121487159000358, '(2, 2, 0)': -0.3222445632579209}, 'over_ks_squared': {'(1, 0, 0)': [0.00038677774504533265, 0.00035507061869139746, 0.0003349937394279639, 0.00032218202839123306], '(1, 1, 0)': [0.0005887175710865289, 0.0006386838780338366, 0.0006460691388323872, 0.0006433136228535247], '(1, 1, 1)': [0.0005733132425507504, 0.0006877301546274381, 0.0007292656050037141, 0.0007432113447923773], '(2, 0, 0)': [0.0005611282948992411, 0.0006904922000510561, 0.0007572807679068172, 0.0007930842693166305], '(2, 1, 0)': [0.00042607971757891165, 0.0006333581101377078, 0.0007355713035653423, 0.0007866113288494201], '(2, 2, 0)': [0.0001471793927716322, 0.0004536060908541542, 0.0006358238255018039, 0.0007378802229642101]}, 'most, over (ks)^2': 0.0007930842693166305, 'of what the double pulsar allows, two stars 8.8e8 m apart': 5.884896490382114e-89, 'of what the double pulsar allows, round one star of 1.2e4 m': 3.164766557049937e-79} 61 s
+as they fell, 20 foams of 125: cost along the cube, slant, and what of each sits on the small walls
+  walls under 0.1 one by one: [2.15 1.95 0.87 0.68] from [1.39 1.39] to [5.95 4.43] as large as gravity's at [10.4  9.9] Planck lengths
+  walls under 0.15 one by one: [3.21 2.96 2.33 2.05] from [2.04 1.95] to [7.37 5.63] as large as gravity's at [12.7 12.2] Planck lengths
+  walls under 0.2 one by one: [3.57 3.23 2.97 2.54] from [2.19 2.24] to [7.96 5.86] as large as gravity's at [13.4 12.7] Planck lengths
+  walls under 0.25 one by one: [3.65 3.3  3.17 2.82] from [2.28 2.28] to [8.01 5.91] as large as gravity's at [13.6 12.9] Planck lengths
+108 s
+
+real	1m48.655s
+user	6m50.153s
+sys	0m6.311s

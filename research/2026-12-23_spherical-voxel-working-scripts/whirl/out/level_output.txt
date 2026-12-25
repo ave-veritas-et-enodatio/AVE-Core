@@ -1,0 +1,93 @@
+{
+ "3.5e-29 m": {
+  "noise_J_m3": 2.4899672586906263e+89,
+  "rate_of_growth_per_s": 3.9358476530600027e+31,
+  "doubling_s": 1.761112831745518e-32,
+  "over_the_measured": 4.698051431491747e+98
+ },
+ "1.9e-32 m": {
+  "noise_J_m3": 2.867156573056238e+102,
+  "rate_of_growth_per_s": 1.3355715720217458e+38,
+  "doubling_s": 5.1898916919194464e-39,
+  "over_the_measured": 5.409729383124977e+111
+ },
+ "the Planck length": {
+  "noise_J_m3": 5.475531581700922e+114,
+  "rate_of_growth_per_s": 1.8456723474038322e+44,
+  "doubling_s": 3.755526713801304e-45,
+  "over_the_measured": 1.0331191663586646e+124
+ },
+ "drop: energy left at rest over the noise, if the other part goes with the room to the power -q": {
+  "0.6": 0.4444444444444444,
+  "1.0": 0.6666666666666667,
+  "1.5": 0.7777777777777778,
+  "2.0": 0.8333333333333334,
+  "3.0": 0.8888888888888888
+ },
+ "step when the bias came on, J/m3": 2.4769446871895692e+45,
+ "digits it asks for": 54.669640438835444,
+ "step when quarks locked, J/m3": [
+  2.188976021009912e+34,
+  1.689024707569377e+35
+ ],
+ "digits that asks for": [
+  43.61596513454361,
+  44.50336013300903
+ ],
+ "digits against all of the noise": {
+  "3.5e-29 m": 98.67191776686704,
+  "1.9e-32 m": 111.73317554045683,
+  "the Planck length": 124.01415041862234
+ }
+}
+{
+ "nuclei": {
+  "Pt": {
+   "charge_energy_MeV": 745.5897259335967,
+   "seas_share": 0.004615961233354372,
+   "sea_MeV": 3.4416132708967933,
+   "over_the_whole": 1.8939144346463377e-05
+  },
+  "Rh": {
+   "charge_energy_MeV": 304.20995986018227,
+   "seas_share": 0.00493583363933457,
+   "sea_MeV": 1.501529753298507,
+   "over_the_whole": 1.5664379028940586e-05
+  },
+  "Ti": {
+   "charge_energy_MeV": 91.61186195879179,
+   "seas_share": 0.0053211298328767484,
+   "sea_MeV": 0.4874786117143135,
+   "over_the_whole": 1.0932998645309055e-05
+  },
+  "Al": {
+   "charge_energy_MeV": 37.447401750407174,
+   "seas_share": 0.005611161937077208,
+   "sea_MeV": 0.21012343534432315,
+   "over_the_whole": 8.3602697937915e-06
+  },
+  "V": {
+   "charge_energy_MeV": 98.27589115304032,
+   "seas_share": 0.005289698806571955,
+   "sea_MeV": 0.5198498641470327,
+   "over_the_whole": 1.0955239627615095e-05
+  }
+ },
+ "difference_platinum_titanium": 8.006145701154322e-06,
+ "difference_of_the_alloys": 7.832143261200854e-06,
+ "microscope_95": 6.881975845356424e-15,
+ "sea_weighs_alike_to": 8.595866353474162e-10,
+ "sea_weighs_alike_to_alloys": 8.786836011349022e-10,
+ "size_of_gold_eV": 49.2478698078519,
+ "noise_on_golds_innermost_eV": 155.9521301921481,
+ "noise_on_platinums_eV": 148.2044885190779,
+ "two_of_them_over_the_whole": 1.6311339943928073e-09,
+ "lights_noise_weighs_alike_to": 4.219135809206314e-06
+}
+{
+ "V4_m4": 4.3642892740546785e+103,
+ "spacing_that_gives_the_measured_level_in_planck_lengths": 5.879254137290225,
+ "measured level over the leftover at 3.5e-29 m": 135666261961.15671,
+ "measured level over the leftover at 1.9e-32 m": 39980.01679018578,
+ "measured level over the leftover at the Planck length": 0.02893047292442376
+}
