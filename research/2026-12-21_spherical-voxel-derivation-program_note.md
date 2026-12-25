@@ -1839,3 +1839,7 @@ Nine lines fixed; eight hold, one fails. A load that turns every voxel it crosse
 **2026-12-25, 07:33Z, what sets how light the electron is, a layer between voxel and gap: result.**
 `research/2026-12-25_a-layer-between-voxel-and-gap-in-which-the-medium-is-neither-can-set-how-light-the-electron-is-and-the-medium-gives-it-its-thickness-but-a-medium-that-ripples-by-itself-holds-a-net-with-three-ports-not-four_result.md`.
 Nine lines: seven hold, two fail in part, each in a size. The boundary is a layer in which the medium is neither voxel nor gap, with a half of the electron on each face, and the weight is how much leaks through. The medium gives the layer its thickness, so one per cent on a dial changes the weight by 8 to 22 per cent and not 3.7-fold, and nothing very small is put in beside the level of 174 GeV. The necks put a floor under the weight. A published medium that ripples by itself does this too and sets the voxel's size, but it holds a net with three ports and not one with four (added after). That something hides the twins is taken as given. Not chosen by Grant.
+
+**2026-12-25, 07:58Z, a side test, whether a boundary with three ports gives the electron its left and its right half: test note.**
+`research/2026-12-25_a-side-test-does-a-boundary-with-three-ports-give-the-electron-its-left-and-its-right-half-definitions-and-tests_prereg.md`.
+Nine lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant.
