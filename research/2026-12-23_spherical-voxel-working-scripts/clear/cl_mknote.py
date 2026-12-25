@@ -17,7 +17,7 @@ OUT = ("2026-12-25_an-electron-runs-clear-through-voxels-that-have-no-pattern-fr
 D = {q[:-5]: json.load(open(os.path.join(HERE, "out", q))) for q in os.listdir(os.path.join(HERE, "out")) if q.endswith(".json") and q != "path.json"}
 
 lim, even, slow, lost, shell, long, order = (D[q] for q in ("limits", "even", "slow", "lost", "shell", "long", "order"))
-four, new, sea, count, bal, rods, birth, dip = (D[q] for q in ("four", "new", "sea", "count", "balance", "twoboxes", "birth", "dipole"))
+four, new, sea, count, bal, rods, birth, dip, whole, spread = (D[q] for q in ("four", "new", "sea", "count", "balance", "twoboxes", "birth", "dipole", "whole", "spread"))
 P, F, O4, O6 = (lim["nets"][q] for q in ("ports", "foam", "four", "six"))
 L0, CEIL, ONE = lim["planck"], lim["ceiling"], lim["one"]
 MS = CEIL / (1.973269804e-7 / 510998.95)                                # the electron's weight in beats at the ceiling
@@ -32,6 +32,8 @@ way = lambda q, j: [r["light_foam"] + r["foam"][j] for r in q["rows"]]
 rest = lambda q: shell["ports"][[z["n"] for z in shell["ports"]].index(q)]
 flat = lambda n: [z["flight"]["C"] for z in (lost[n],)][0] + lost[n]["rest"]["C"]
 last = lambda q, j: q["changes"][j]
+lines = lambda width: [float(np.interp(width, *np.array(q["rows"]).T[1:3])) for q in whole[1:]]
+after = lambda q: min(w for w, r in zip(way(q, 0), q["rows"]) if r["width"] > 0.06)
 
 # words that stand in the note, the figure in them, the saved figure it has to fit
 CHECK = [
@@ -47,8 +49,10 @@ CHECK = [
     ("a cube of $4.0\\times10^{-29}$ m", 4.04e-29, CEIL), ("$4.9\\times10^{21}$ eV there", 4.88e21, EV), ("$+21.7$ beats", 21.7, np.median(sea["foam"]["noise"])), ("$-5.9$ with the tie", -5.85, np.median(S["foam"][:, 3])),
     ("$-1.6$ on the plain hop", -1.64, np.median(S["foam"][:, 0])), ("I have $-5.85$ and $-1.64$", -5.85, np.median(S["foam"][:, 3])), ("and $-1.64$", -1.64, np.median(S["foam"][:, 0])),
     ("16 or 20 beats", 15.9, np.median(sea["foam"]["noise"]) + np.median(S["foam"][:, 3])), ("or 20 beats are left", 20.1, np.median(sea["foam"]["noise"]) + np.median(S["foam"][:, 0])),
-    ("5.0 to 5.7 beats over the root", 4.97, min(q["rows"][0]["light_foam"] * q["rows"][0]["width"] ** 0.5 for q in birth)), ("5.7 beats over the root", 5.74, max(q["rows"][0]["light_foam"] * q["rows"][0]["width"] ** 0.5 for q in birth)),
-    ("still 3 to 15 beats at its lowest", 2.56, min(min(way(q, 0)) for q in birth)), ("to 15 beats at its lowest", 14.5, max(min(way(q, 0)) for q in birth)),
+    ("5.0 to 5.7 beats in front", 4.97, min(q["rows"][0]["light_foam"] * q["rows"][0]["width"] ** 0.5 for q in birth)), ("5.7 beats in front", 5.74, max(q["rows"][0]["light_foam"] * q["rows"][0]["width"] ** 0.5 for q in birth)),
+    ("still 3 to 15 beats at the lowest", 2.56, min(after(q) for q in birth)), ("to 15 beats at the lowest", 14.5, max(after(q) for q in birth)),
+    ("from nought to 12 to 23 beats", 12.3, min(q["top"][2] for q in whole[1:])), ("to 23 beats at a width", 22.8, max(q["top"][2] for q in whole[1:])), ("width of 0.03 to 0.06", 0.031, min(q["top"][1] for q in whole[1:])), ("0.03 to 0.06", 0.059, max(q["top"][1] for q in whole[1:])),
+    ("24.4 beats at a side of 0.09", 24.41, whole[0]["top"][2]), ("a side of 0.09 for a regular corner", 0.09, whole[0]["top"][0]),
     ("$-8.2$ to $-11.0$ beats over", -8.25, max(q["rows"][0]["foam"][1] * q["rows"][0]["width"] for q in birth)), ("$-11.0$ beats over", -11.0, min(q["rows"][0]["foam"][1] * q["rows"][0]["width"] for q in birth)),
     ("ends 11 to 103 beats up", 10.7, min(way(q, 1)[-1] for q in birth)), ("to 103 beats up", 103.3, max(way(q, 1)[-1] for q in birth)),
     ("to $1.6\\times10^{-14}$ beats", 1.58e-14, max(max(x[q]["miss_plus"], x[q]["miss_minus"]) for k in even for x in even[k] for q in ("rule1", "rule2"))),
@@ -76,14 +80,18 @@ CHECK = [
     ("1.5 or $1.6\\times10^{-32}$", 1.45e-32, min(O6["at_1"])), ("$3.2\\times10^{-32}$ m | 0.62", 3.25e-32, O6["best"]), ("| 0.62 |", 0.62, O6["best_r"]), ("| $1.5\\times10^{-31}$ m, for 1 per cent each", 1.55e-31, P["two_dials"]),
     ("under $4.1\\times10^{-32}$ m | $1.6\\times10^{-31}$ m", 1.64e-31, dip["most_rs"]), ("would be 250 times", 246, CEIL / 4 / dip["limit"]), ("about 0.26, with nothing", 0.2566, long["foam343"]["b"][i1] + 0.25), ("about $2\\times10^{-32}$ m |", 2.17e-32, ONE / np.sqrt(3 * 0.2566)),
     ("limit in print for a term like $b$, of either sign, is 0.9 of mine", 0.897, 1.973269804e-7 / 2e25 / (ONE / 3 ** 0.5)), ("70 to 180 PeV", 71.6, 2.3 * (min(P["at_1"]) / L0) ** 0.5), ("180 PeV", 176, 2.3 * (F["best"] / L0) ** 0.5),
-    ("| 0.001 | 152 to 197 |", 152.3, min(row(1e-3, "light_foam"))), ("to 197 |", 196.9, max(row(1e-3, "light_foam"))), ("$-7{,}700$", -7735, max(row(1e-3, "foam", 1))), ("$-12{,}900$", -12917, min(row(1e-3, "foam", 1))),
-    ("| 0.01 | 48 to 62 |", 48.2, min(row(1e-2, "light_foam"))), ("48 to 62", 62.3, max(row(1e-2, "light_foam"))), ("$-770$ to $-1{,}290$", -773, max(row(1e-2, "foam", 1))), ("$-1{,}290$", -1292, min(row(1e-2, "foam", 1))),
-    ("| 0.03 | 28 to 36 |", 27.9, min(row(3e-2, "light_foam"))), ("28 to 36", 36.0, max(row(3e-2, "light_foam"))), ("$-260$ to $-430$", -258, max(row(3e-2, "foam", 1))), ("to $-430$", -430.6, min(row(3e-2, "foam", 1))),
+    ("| 0.001 | 0.4 to 0.7 |", 0.39, min(lines(1e-3))), ("| 0.4 to 0.7 |", 0.66, max(lines(1e-3))), ("$-7{,}700$", -7735, max(row(1e-3, "foam", 1))), ("$-12{,}900$", -12917, min(row(1e-3, "foam", 1))),
+    ("| 0.01 | 3.7 to 6.6 |", 3.7, min(lines(1e-2))), ("| 3.7 to 6.6 |", 6.58, max(lines(1e-2))), ("$-770$ to $-1{,}290$", -773, max(row(1e-2, "foam", 1))), ("$-1{,}290$", -1292, min(row(1e-2, "foam", 1))),
+    ("| 0.03 | 11 to 19 |", 10.87, min(lines(3e-2))), ("| 11 to 19 |", 18.7, max(lines(3e-2))), ("$-260$ to $-430$", -258, max(row(3e-2, "foam", 1))), ("to $-430$", -430.6, min(row(3e-2, "foam", 1))),
     ("| 0.1 | 16 to 34 |", 15.6, min(row(0.1, "light_foam"))), ("16 to 34", 33.5, max(row(0.1, "light_foam"))), ("$-75$ to $-129$", -74.7, max(row(0.1, "foam", 1))), ("to $-129$", -129.2, min(row(0.1, "foam", 1))),
     ("| 20 to 113 |", 20.3, min(row(1.0, "light_foam"))), ("20 to 113", 113.2, max(row(1.0, "light_foam"))), ("$-10$ to $-15$", -9.6, max(row(1.0, "foam", 1))), ("to $-15$", -14.9, min(row(1.0, "foam", 1))), ("$-2.0$ to $-3.4$", -2.03, max(row(1.0, "foam", 0))), ("to $-3.4$", -3.44, min(row(1.0, "foam", 0))),
     ("by 0.00057 and 0.00239 beats", 0.000572, max(rods[4]["levels"])), ("and 0.00239 beats", 0.00239, max([q for q in rods if q["seed"] == 2 and q["m"] == 18 and q["tilt"] == 0][0]["levels"])), ("sum says 0.00056", 0.000565, max(rods[4]["rule"])),
     ("up to 6,372 voxels", 6372, max(q["voxels"] for q in rods)), ("waves 400 voxels long", 403, 2 * np.pi / rods[4]["ks"]), ("0.21 to 0.28 on four", 0.212, min(q["over4"] for q in bal["balance_ports"])), ("0.28 on four ports", 0.283, max(q["over4"] for q in bal["balance_ports"])),
     ("1.3 to $1.7\\times10^{-3}$", 1.35e-3, min(q["over4"] for q in bal["balance_foam"])), ("$1.7\\times10^{-3}$", 1.65e-3, max(q["over4"] for q in bal["balance_foam"])), ("$0.0150\\pm0.0015$", 0.0150, bal["shell_b_ports"]["fit"][0]), ("$0.0065\\pm0.0002$", 0.00652, bal["shell_b_foam"]["fit"][0]),
+    ("ends at $2.4\\times10^{-31}$ m, on bubbles", 2.37e-31, spread["foam216"]["side"]["set_1pc"][0]), ("$2.4\\times10^{-31}$ m on bubbles, $9.0", 2.36e-31, spread["foam125"]["side"]["set_1pc"][0]), ("$9.0\\times10^{-32}$ on four ports", 8.97e-32, spread["ports125"]["side"]["set_1pc"][0]),
+    ("$4.6\\times10^{-32}$ in good order", 4.63e-32, spread["order"]["best"][4]), ("| 2.0 to $2.5\\times10^{-32}$ m, with nothing", 1.96e-32, spread["ports125"]["side"]["plain"]), ("to $2.5\\times10^{-32}$ m, with nothing", 2.5e-32, spread["order"]["plain"][4]),
+    ("$b$, 0.26 on bubbles", 0.261, spread["foam216"]["b_q"][2]), ("0.36 on four ports as they fell", 0.356, spread["ports125"]["b_q"][2]), ("all but a hundredth on bubbles", 0.0101, spread["foam216"]["pull_q"][2] / long["foam216"]["pull"][i1]), ("all but a tenth on four ports", 0.105, spread["ports125"]["pull_q"][2] / long["ports125"]["pull"][i1]),
+    ("on 28 nets", 28, spread["ports64"]["nets"] + spread["foam125"]["nets"]), ("at a strength of 0.58", 0.577, 2 * (1 / 3) * (3 ** 0.5 / 2)), ("within 6 per cent there", 1.057, 1 + max(1 - w / p for w, p in zip(lines(0.1)[:2] + lines(0.1)[3:], [float(np.interp(0.1, *np.array(q["rows"]).T[[1, 3]])) for q in (whole[1], whole[2], whole[4])]))),
     ("$0.013\\pm0.015$", 0.0134, bal["shell_w_ports"]["fit"][0]), ("up to 4,777 voxels", 4777, max(q["N"] for q in shell["nets"] if q["kind"] == "ports")), ("up to 1,728 bubbles", 1728, max(q["N"] for q in shell["nets"] if q["kind"] == "foam")),
 ]
 

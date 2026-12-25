@@ -1,7 +1,9 @@
 # An electron runs clear through voxels that have no pattern, frozen as they fell, if its two halves are also tied at each contact. Voxels then have to be finer than about $10^{-31}$ m, and a net in good order asks for no less
 
-**Date:** 2026-12-25, 19:47Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, 19:57Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of nets that stand still by linear algebra, second-order sums for long waves, closed formulas. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+*Second version.* The first one, of 19:47Z (commit `7fb1b31a3`), had light's noise on a newborn bubble without a top. That is corrected in sections 2 and 6, after a remark from the thread of section 9PA. One more way round the size is added in section 5, a lead from section 9YA. No fixed line and no verdict changes.
 
 Prereg-file: `research/2026-12-25_does-an-electron-run-clear-through-a-vacuum-with-no-fixed-pattern-voxels-frozen-as-they-fell-and-three-rules-for-its-hop-definitions-and-tests_prereg.md`
 Prereg-commit: `9edfa2f2f` (thirteen lines, Q1415 to Q1427) and `8f2bb60d3` (two more for bubbles, Q1428 and Q1429, before any script).
@@ -30,7 +32,7 @@ Prereg-commit: `9edfa2f2f` (thirteen lines, Q1415 to Q1427) and `8f2bb60d3` (two
 - **An electron at rest feels nothing of the disorder** (*identity*). A voxel's surface is closed, so its areas, each with its direction, add up to nothing.
 - **A new voxel may swell in beside it.** With the tie its levels pass the birth and all 60 changes of neighbors without a jump. On the plain hop four-port voxels jolt it every time. Bubbles do not.
 - **What the tie costs.** Light's noise pushes the electron's weight by $3\times10^{14}$ times itself or more, and nothing holds against that. And the filled sea's energy falls without end as a gap closes or a bubble gets small. So something else would have to hold the size of a voxel. Nothing found here does.
-- **No way round the size was found.** The best one needs two settings to 1 per cent each and ends at $1.5\times10^{-31}$ m. Set more finely it ends at $1.6\times10^{-31}$ m all the same, because it gives the electron an electric dipole that would have been seen (section 5).
+- **No way round the size was found.** The best one spreads hop and tie over the neighbors' neighbors, has one strength set to 1 per cent and ends at $2.4\times10^{-31}$ m, on bubbles (*added after*). Another lets the weight stand a quarter turn from the tie. It ends at $1.6\times10^{-31}$ m however finely it is set, because it gives the electron an electric dipole that would have been seen (section 5).
 - **Of the fifteen fixed lines nine hold, five hold in part and one fails.**
 - **No support for voxels.** In a smooth vacuum an electron passes every test here by itself.
 
@@ -51,7 +53,7 @@ In standard words: the finite-volume hop of Christ, Friedberg and Lee on a Delau
 | 2.3 PeV over voxels that are too coarse | its own motion | | light, until it is no faster than light | its own motion. This is not seen, and that is the limit used here |
 | **The electron's weight on rule 2** | | 0.511 MeV | | **nothing found.** Light's noise adds $1.5\times10^{20}$ eV at $3.5\times10^{-29}$ m, and $2.9\times10^{23}$ eV for a cube of $2\times10^{-32}$ m. The weight put in has to be set against it by hand, to a part in $3\times10^{14}$ or in $6\times10^{17}$ |
 | **A foam that grows by one bubble** [A/g] | $2\times10^{-76}$ eV, the pull's work (section 9UA) | light's noise, $+21.7$ beats, and the electron's filled sea, $-5.9$ with the tie or $-1.6$ on the plain hop | | **nothing found.** 16 or 20 beats are left, some $10^{23}$ eV at $3.5\times10^{-29}$ m |
-| **A bubble on its way in, plain hop** (*added after*) [A/g for light's noise] | | light's noise, 5.0 to 5.7 beats over the root of its width in $s$ | | **nothing found.** A hump with no top at birth, and still 3 to 15 beats at its lowest |
+| **A bubble on its way in, plain hop** (*added after*) [A/g for light's noise] | | light's noise. It climbs from nought to 12 to 23 beats at a width of 0.03 to 0.06 of $s$ (*corrected*) | | **nothing found.** A hump right after birth, and still 3 to 15 beats at the lowest point behind it |
 | **The same with the tie** (*added after*) [A/g] | | the electron's sea, $-8.2$ to $-11.0$ beats over its width | without end at birth | **nothing pays for growing up.** The sum passes nought at a fifth to two thirds of $s$ and ends 11 to 103 beats up. A voxel would sooner stay tiny |
 | **A gap that closes between four-port voxels, with the tie** [A/g] | | the sea falls as one over the gap | without end | **nothing holds gaps open** |
 
@@ -132,8 +134,11 @@ In standard words: the finite-volume hop of Christ, Friedberg and Lee on a Delau
 | let the weight stand a quarter turn from the tie, as in [twisted-mass nets](https://ar5iv.labs.arxiv.org/html/hep-lat/0409006) | the pull | the quarter turn and the strength, both to be set | $1.5\times10^{-31}$ m, for 1 per cent each |
 | the same, however well it is set | | **an electric dipole of $rs/4$ times the electron's charge.** [Measured](https://arxiv.org/html/2212.11841v3): under $4.1\times10^{-32}$ m | $1.6\times10^{-31}$ m |
 | set the hop's strength anew for each weight, as [is done for heavy quarks](https://ar5iv.labs.arxiv.org/html/hep-lat/9604004) | the pull | a setting to 2.5 parts in $10^{20}$, another one for the muon | barred by the rule of 1 per cent |
+| let the tie reach the neighbors' neighbors by putting it on twice, the way out that section 9YA names | the pull: all of it in good order, all but a hundredth on bubbles, all but a tenth on four ports as they fell, where the plain hop's own leftovers bring some back | $b$, 0.26 on bubbles and 0.36 on four ports as they fell | 2.0 to $2.5\times10^{-32}$ m, with nothing to set |
+| the same, with the hop spread alike and set to 1 per cent | $b$, but for 1 per cent. In good order it differs by direction, and no setting takes it away | what is left of the pull | $2.4\times10^{-31}$ m on bubbles, $9.0\times10^{-32}$ on four ports as they fell, $4.6\times10^{-32}$ in good order |
 | put the tie inside a wall and one half on each face, as in the chain of stages of section 9DP (*by head*) | the pull, and light's push on the weight. Turning the weight's sign changes nothing there, so no such term can stand | the hop's own $b$, about 0.26, with nothing to set | about $2\times10^{-32}$ m |
 
+- **Spread hops and ties** leave no slow state either: on 28 nets no level lies within 0.1 beats of nought but the even wave's. But then the filled sea falls faster still for a bubble that gets small, as one over the square of its width (*by head*). And light's own noise shifts such settings by about a per cent (*by head*, from section 9HG), so 1 per cent is about as far as setting helps.
 - **The dipole** is worked by head and holds to nine digits in a check on a line, six levels of an electron in a lopsided potential. At $3.5\times10^{-29}$ m it would be 250 times what is measured. So no setting at all lets rule 2 reach the four-port ceiling.
 - **What the limit rests on.** That the nebula's light of 1.1 PeV comes from electrons, as the two papers cited take it to. An electron faster than light sheds its energy at once (*standard*). For a slower one I take the same size. The limit in print for a term like $b$, of either sign, is 0.9 of mine, and light of 3.3 PeV that does not part into a pair gives 2 to 3 times mine (*by head*).
 - **What would end rule 2 altogether:** electrons of some 70 to 180 PeV seen going round in a magnetic field. No size above the Planck length would be left.
@@ -146,18 +151,20 @@ In standard words: the finite-volume hop of Christ, Friedberg and Lee on a Delau
 
 | width of the new bubble, in $s$ | light's noise | the electron's sea, plain hop | the electron's sea, with the tie |
 |---|---|---|---|
-| 0.001 | 152 to 197 | $-0.02$ to $-0.05$ | $-7{,}700$ to $-12{,}900$ |
-| 0.01 | 48 to 62 | $-0.2$ to $-0.3$ | $-770$ to $-1{,}290$ |
-| 0.03 | 28 to 36 | $-0.4$ to $-0.6$ | $-260$ to $-430$ |
+| 0.001 | 0.4 to 0.7 | $-0.02$ to $-0.05$ | $-7{,}700$ to $-12{,}900$ |
+| 0.01 | 3.7 to 6.6 | $-0.2$ to $-0.3$ | $-770$ to $-1{,}290$ |
+| 0.03 | 11 to 19 | $-0.4$ to $-0.6$ | $-260$ to $-430$ |
 | 0.1 | 16 to 34 | $-1.0$ to $-1.3$ | $-75$ to $-129$ |
 | 0.8 to 0.95, grown | 20 to 113 | $-2.0$ to $-3.4$ | $-10$ to $-15$ |
 
-- **So the way in has a hump, or a hole.** Section 9UA had by head that a small voxel beats faster, as one over the root of its size. It does, with 5.0 to 5.7 beats in front. The tie's sea outdoes it, as one over the size. Neither is the skin that section 9UA asks for. Voxels do not climb a hump one by one (Q1409), and a hole would fill space with tiny ones (*by head*).
+- **So the way in has a hump, or a hole.** On the plain hop it is a hump of 12 to 23 beats, highest at a width of 0.03 to 0.06. With the tie it is a hole from birth on, since the tie's sea goes as one over the width. Neither is the skin that section 9UA asks for. Voxels do not climb a hump one by one (Q1409), and a hole would fill space with tiny ones (*by head*).
+- **Corrected: the hump has a top.** Section 9UA had by head that a small voxel beats faster, as one over the root of its size. For plain springs it does, with 5.0 to 5.7 beats in front, and the first version of this note had it so. But lines come whole, and a wall with next to no area holds none (section 9PA). So light's noise starts at nought. The first three rows count whole lines on the four new walls with all else at rest. From 0.1 on the whole box is taken as plain springs, which is within 6 per cent there.
 
 ## 7. What it says for other sections
 
 - **Question 210.** A yes loosens what the electron asks of a vacuum without a pattern from five Planck lengths (section 9EF, by head) to a thousand and more. One and the same contact then serves light and the electron, by area for the hop and by area over gap for the tie.
 - **Section 9WB** has the net in motion. The two halves fit. Both have a filled sea of $-5.8$ to $-5.9$ beats a bubble with the tie and $-1.6$ on the plain hop, worked apart. Its nets are at $3.5\times10^{-29}$ m, where this electron would outrun light. Its figures in beats carry over to finer voxels.
+- **Section 9YA** met the same pull, on the same day and worked apart, in one lossless box with four ports in good order: $3.0\times10^{-17}$ at $3.5\times10^{-29}$ m, which is rule 2 at a strength of 0.58. The way out it wants to try first (question 240), a tie spread over a voxel and its neighbors, is worked in section 5. It takes the pull away, and voxels still have to be under some $2\times10^{-31}$ m.
 - **Section 9AG's ceilings are too high.** They leave out the weight's pull, though its own table of rest and inertia has it. With it the spacing is at most $1.9\times10^{-32}$ m times the swap: 2.9 instead of $15\times10^{-32}$ m at a swap of 1.5, and 5.7 instead of $76\times10^{-32}$ m at 3 (*by head*).
 - **Section 9TA** asks what counts at a port make 1/137. Its three to ten heavy pairs of families want 0.4 to $1.7\times10^{-32}$ m, which fits here. Its 15 or 16 waves a port want 7 to $90\times10^{-32}$ m, and only the lowest end of that fits. That is room left and no match.
 
@@ -176,7 +183,8 @@ In standard words: the finite-volume hop of Christ, Friedberg and Lee on a Delau
 - **The fog.** By counting I had the leftovers fall with the first power of the wave number. They balance, so it is the second. My remark to the thread of section 9WB, that the cloudiness goes as $(ks)^2$ with some 0.3 in front, falls with it. It is 0.054 for four ports and 0.00013 for bubbles.
 - **The weight's pull on the pace** was not in the test note. It is what sets the size.
 - **The filled sea on four ports** is larger than I had said, by 1.5 to 6.6 times my outer figure.
-- **A bubble's first levels** on the plain hop go as its width and not as the root of it. Light's noise is what goes with the root.
+- **A bubble's first levels** on the plain hop go as its width and not as the root of it. What goes with the root is light's noise, as long as its lines are taken for plain springs.
+- **Light's noise on a newborn bubble** had no top in the first version, because I took whole lines for plain springs. The thread of section 9PA saw it. My own check has its figure, 24.4 beats at a side of 0.09 for a regular corner.
 - **With all hops alike** I looked at the lowest level. The even wave itself is the one that misses.
 
 ## 10. How it was worked, and second ways
@@ -201,7 +209,7 @@ In standard words: the finite-volume hop of Christ, Friedberg and Lee on a Delau
 
 ## 13. Scripts and sources
 
-In `research/2026-12-23_spherical-voxel-working-scripts/clear/`: `cl_net.py` (nets and the three parts of the rules), `cl_even.py` (Q1415), `cl_slow.py` (Q1416, Q1428), `cl_lost.py` (Q1417), `cl_shell.py` and `cl_count.py` (Q1418, Q1419, Q1428), `cl_long.py` (the longest waves, pace and pull), `cl_order.py` (nets in good order), `cl_limits.py` (all sizes), `cl_four.py` (rule 3), `cl_new.py` (one new voxel), `cl_sea.py` (Q1426, Q1427), `cl_birth.py` (what one new voxel takes), `cl_dipole.py` (the quarter turn), `cl_balance.py` and `cl_twoboxes.py` (second ways), `cl_pictures.py`, `cl_mknote.py` with `cl_note_template.txt` (fills in the fixed lines word for word, holds the figures of this note against the saved ones and stops if one does not fit), and `out/`.
+In `research/2026-12-23_spherical-voxel-working-scripts/clear/`: `cl_net.py` (nets and the three parts of the rules), `cl_even.py` (Q1415), `cl_slow.py` (Q1416, Q1428), `cl_lost.py` (Q1417), `cl_shell.py` and `cl_count.py` (Q1418, Q1419, Q1428), `cl_long.py` (the longest waves, pace and pull), `cl_order.py` (nets in good order), `cl_limits.py` (all sizes), `cl_four.py` (rule 3), `cl_new.py` (one new voxel), `cl_sea.py` (Q1426, Q1427), `cl_birth.py` (what one new voxel takes), `cl_dipole.py` (the quarter turn), `cl_spread.py` (hop and tie over the neighbors' neighbors), `cl_whole.py` (whole lines on a newborn bubble's walls), `cl_balance.py` and `cl_twoboxes.py` (second ways), `cl_pictures.py`, `cl_mknote.py` with `cl_note_template.txt` (fills in the fixed lines word for word, holds the figures of this note against the saved ones and stops if one does not fit), and `out/`.
 
 - Hops by area on nets with no order, a large run: https://arxiv.org/pdf/hep-lat/0602021 · that the copies come back once light is coupled in: https://ar5iv.labs.arxiv.org/html/hep-lat/9211022 · Kähler's form on such nets: https://ar5iv.labs.arxiv.org/html/1810.10626
 - Light's push on the weight for an ordered net: https://arxiv.org/pdf/hep-lat/0006001
@@ -209,5 +217,5 @@ In `research/2026-12-23_spherical-voxel-working-scripts/clear/`: `cl_net.py` (ne
 - The quarter turn ("automatically O(a) improved at $\omega=\pm\pi/2$"): https://ar5iv.labs.arxiv.org/html/hep-lat/0409006
 - The Crab nebula's light and electrons, LHAASO: https://ar5iv.labs.arxiv.org/html/2111.06545 · its electrons' pace: https://ar5iv.labs.arxiv.org/html/2204.02956
 - The electron's electric dipole, under $4.1\times10^{-30}$ e cm: https://arxiv.org/html/2212.11841v3
-- Branch notes: sections 9EE, 9EF, 9UA, 9WB, 9AG, 9DP, 9HG and 9TA of the living document.
+- Branch notes: sections 9EE, 9EF, 9UA, 9WB, 9AG, 9DP, 9HG, 9PA, 9TA and 9YA of the living document.
 - *From memory, not looked up:* that a wall with one half on each face forbids the pull.
