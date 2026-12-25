@@ -1,0 +1,90 @@
+{
+ "waves in the row": 8,
+ "cells a side": 6,
+ "uneven": 2.371684230647351e-16,
+ "pulls between groups at the start": [
+  [
+   0.1831975197543523
+  ]
+ ],
+ "A": 0.1831975197543523,
+ "mean square of the direct steps": 6.11156583384915,
+ "one family": {
+  "short": {
+   "start": 1.0917178369454892,
+   "end": 1.0136529834416868,
+   "nominal stretch": 0.9284935622905827
+  },
+  "full": {
+   "start": 1.0917178369454892,
+   "end": 1.4726981816833706,
+   "nominal stretch": 1.3489732711556899
+  }
+ },
+ "three families": {
+  "short": {
+   "start": 0.419891475748265,
+   "end": 0.8429957258542858,
+   "nominal stretch": 2.007651439820326
+  },
+  "full": {
+   "start": 0.419891475748265,
+   "end": 1.6352516720358559,
+   "nominal stretch": 3.8944626563846425
+  }
+ },
+ "k = 1, six numbers": {
+  "short": {
+   "start": 5.458589184727445,
+   "end": 2.4994756265934432,
+   "nominal stretch": 0.4578977354783745
+  },
+  "full": {
+   "start": 5.458589184727445,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.28901560850796204
+  }
+ },
+ "k = 1, four numbers": {
+  "short": {
+   "start": 7.278118912969926,
+   "end": 3.6852757574642454,
+   "nominal stretch": 0.5063500337837189
+  },
+  "full": {
+   "start": 7.278118912969926,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.35341582562114926
+  }
+ },
+ "k = 2, six numbers": {
+  "short": {
+   "start": 3.639059456484963,
+   "end": 2.1459918269332032,
+   "nominal stretch": 0.5897105701609112
+  },
+  "full": {
+   "start": 3.639059456484963,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.47936037438795887
+  }
+ },
+ "k = 4, six numbers": {
+  "short": {
+   "start": 2.1834356738909784,
+   "end": 1.8222561390735859,
+   "nominal stretch": 0.8345820125885575
+  },
+  "full": {
+   "start": 2.1834356738909784,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.9601129929374553
+  }
+ },
+ "turns of the slowest sum": 10,
+ "seconds": 2.4
+}

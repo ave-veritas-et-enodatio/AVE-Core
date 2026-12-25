@@ -1,0 +1,90 @@
+{
+ "waves in the row": 8,
+ "cells a side": 10,
+ "uneven": 1.4081875119109908e-16,
+ "pulls between groups at the start": [
+  [
+   0.18337840427805524
+  ]
+ ],
+ "A": 0.18337840427805524,
+ "mean square of the direct steps": 6.111565833849149,
+ "one family": {
+  "short": {
+   "start": 1.0906409660798528,
+   "end": 1.0136529834416868,
+   "nominal stretch": 0.9294103329761324
+  },
+  "full": {
+   "start": 1.0906409660798528,
+   "end": 1.4726927073618639,
+   "nominal stretch": 1.350300193339738
+  }
+ },
+ "three families": {
+  "short": {
+   "start": 0.4194772946460973,
+   "end": 0.8429957258542858,
+   "nominal stretch": 2.009633743264938
+  },
+  "full": {
+   "start": 0.4194772946460973,
+   "end": 1.6369756160654485,
+   "nominal stretch": 3.9024176921101885
+  }
+ },
+ "k = 1, six numbers": {
+  "short": {
+   "start": 5.453204830399264,
+   "end": 2.4994756265934432,
+   "nominal stretch": 0.4583498519365979
+  },
+  "full": {
+   "start": 5.453204830399264,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.28903038466990116
+  }
+ },
+ "k = 1, four numbers": {
+  "short": {
+   "start": 7.2709397738656865,
+   "end": 3.6852757574642454,
+   "nominal stretch": 0.506849990796296
+  },
+  "full": {
+   "start": 7.2709397738656865,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.35343389429743355
+  }
+ },
+ "k = 2, six numbers": {
+  "short": {
+   "start": 3.6354698869328432,
+   "end": 2.1459918269332032,
+   "nominal stretch": 0.5902928352251389
+  },
+  "full": {
+   "start": 3.6354698869328432,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.4793848820834281
+  }
+ },
+ "k = 4, six numbers": {
+  "short": {
+   "start": 2.1812819321597057,
+   "end": 1.8222561390735859,
+   "nominal stretch": 0.8354060574230102
+  },
+  "full": {
+   "start": 2.1812819321597057,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.9601620795080278
+  }
+ },
+ "turns of the slowest sum": 10,
+ "seconds": 12.6
+}

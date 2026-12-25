@@ -1,0 +1,92 @@
+{
+ "uneven": 1.424945262442819e-16,
+ "pulls between the hands at the start": [
+  [
+   0.17935872541324066,
+   0.0802344398400261
+  ],
+  [
+   0.0802344398400261,
+   0.17935872541324066
+  ]
+ ],
+ "mean of one over the level": 0.25959316525326676,
+ "mean square": 27.171565833849098,
+ "net's number c": 1.8310540923623682,
+ "one family": {
+  "short": {
+   "start": 0.7704363086943143,
+   "end": 2.1373241307311677,
+   "nominal stretch": 2.774173681343454
+  },
+  "full": {
+   "start": 0.7704363086943143,
+   "end": 1.925737129114006,
+   "nominal stretch": 2.4995409839622185
+  }
+ },
+ "three families": {
+  "short": {
+   "start": 0.29632165719012094,
+   "end": 1.7774871049597734,
+   "nominal stretch": 5.998505549053851
+  },
+  "full": {
+   "start": 0.29632165719012094,
+   "end": 1.7415720371620227,
+   "nominal stretch": 5.877302569365102
+  }
+ },
+ "k = 1, six numbers": {
+  "short": {
+   "start": 3.852181543471572,
+   "end": 5.270235137822091,
+   "nominal stretch": 1.3681170210562232
+  },
+  "full": {
+   "start": 3.852181543471572,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.6135189699385506
+  }
+ },
+ "k = 1, four numbers": {
+  "short": {
+   "start": 5.136242057962097,
+   "end": 7.77053778116763,
+   "nominal stretch": 1.512883873750051
+  },
+  "full": {
+   "start": 5.136242057962097,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.7518317905989462
+  }
+ },
+ "k = 2, six numbers": {
+  "short": {
+   "start": 2.5681210289810483,
+   "end": 4.524901707962131,
+   "nominal stretch": 1.7619503352447037
+  },
+  "full": {
+   "start": 2.5681210289810483,
+   "end": 2.8527376445669317,
+   "nominal stretch": 1.1108267921854176
+  }
+ },
+ "k = 4, six numbers": {
+  "short": {
+   "start": 1.5408726173886287,
+   "end": 3.842293252263724,
+   "nominal stretch": 2.493582667966022
+  },
+  "full": {
+   "start": 1.5408726173886287,
+   "end": 3.3615840292690784,
+   "nominal stretch": 2.181610596056976
+  }
+ },
+ "turns of the slowest sum": 10,
+ "seconds": 69.1
+}

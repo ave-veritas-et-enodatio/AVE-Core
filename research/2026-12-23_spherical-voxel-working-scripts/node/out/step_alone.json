@@ -1,0 +1,210 @@
+{
+ "cubic": {
+  "mean of one over the level": 0.9104908577381308,
+  "mean square of the levels": 1.5,
+  "net's number c": 1.2434904030370757,
+  "one family": {
+   "short": {
+    "start": 0.2196617333389224,
+    "end": 0.5021791593106757,
+    "nominal stretch": 2.286147667494953
+   },
+   "full": {
+    "start": 0.2196617333389224,
+    "end": 0.4612882247851421,
+    "nominal stretch": 2.0999935572456185
+   }
+  },
+  "three families": {
+   "short": {
+    "start": 0.08448528205343168,
+    "end": 0.4176329491722466,
+    "nominal stretch": 4.943262767450071
+   },
+   "full": {
+    "start": 0.08448528205343168,
+    "end": 0.410707709086181,
+    "nominal stretch": 4.861292986232015
+   }
+  },
+  "k = 1, six numbers": {
+   "short": {
+    "start": 1.098308666694612,
+    "end": 1.2382783747337807,
+    "nominal stretch": 1.1274411395299384
+   },
+   "full": {
+    "start": 1.098308666694612,
+    "end": 0.0,
+    "nominal stretch": 0.0,
+    "pull over turning, at most": 0.597402379538308
+   }
+  },
+  "k = 1, four numbers": {
+   "short": {
+    "start": 1.4644115555928159,
+    "end": 1.8257418583505538,
+    "nominal stretch": 1.2467409529635034
+   },
+   "full": {
+    "start": 1.4644115555928159,
+    "end": 0.0,
+    "nominal stretch": 0.0,
+    "pull over turning, at most": 0.730822506425614
+   }
+  },
+  "k = 2, six numbers": {
+   "short": {
+    "start": 0.7322057777964079,
+    "end": 1.0631571051839095,
+    "nominal stretch": 1.4519922369139289
+   },
+   "full": {
+    "start": 0.7322057777964079,
+    "end": 0.0,
+    "nominal stretch": 0.0,
+    "pull over turning, at most": 0.9915839616290594
+   }
+  },
+  "k = 4, six numbers": {
+   "short": {
+    "start": 0.4393234666778448,
+    "end": 0.9027735042633894,
+    "nominal stretch": 2.054917555600079
+   },
+   "full": {
+    "start": 0.4393234666778448,
+    "end": 0.8094374283146578,
+    "nominal stretch": 1.8424634459788989
+   }
+  },
+  "k = 4, nine numbers": {
+   "short": {
+    "start": 0.38202040580682156,
+    "end": 0.6396630159404146,
+    "nominal stretch": 1.6744210681349747
+   },
+   "full": {
+    "start": 0.38202040580682156,
+    "end": 0.5295435211889812,
+    "nominal stretch": 1.3861655375989483
+   }
+  },
+  "one family, eleven numbers": {
+   "short": {
+    "start": 0.21430413008675356,
+    "end": 0.4637149589266264,
+    "nominal stretch": 2.163817182332919
+   },
+   "full": {
+    "start": 0.21430413008675356,
+    "end": 0.4210611369505162,
+    "nominal stretch": 1.9647831181791238
+   }
+  }
+ },
+ "four-port": {
+  "mean of one over the level": 0.9535455770134759,
+  "mean square of the levels": 4.000000000000001,
+  "net's number c": 3.6369966697678513,
+  "one family": {
+   "short": {
+    "start": 0.20974351391404286,
+    "end": 0.8200551331806532,
+    "nominal stretch": 3.9097997257580435
+   },
+   "full": {
+    "start": 0.20974351391404286,
+    "end": 0.7288409461387495,
+    "nominal stretch": 3.474915302684608
+   }
+  },
+  "three families": {
+   "short": {
+    "start": 0.08067058227463186,
+    "end": 0.6819917501638043,
+    "nominal stretch": 8.454032820068877
+   },
+   "full": {
+    "start": 0.08067058227463186,
+    "end": 0.6664600351502525,
+    "nominal stretch": 8.261500244058997
+   }
+  },
+  "k = 1, six numbers": {
+   "short": {
+    "start": 1.0487175695702142,
+    "end": 2.022100118413747,
+    "nominal stretch": 1.9281646241918542
+   },
+   "full": {
+    "start": 1.0487175695702142,
+    "end": 0.0,
+    "nominal stretch": 0.0,
+    "pull over turning, at most": 0.6271540381562546
+   }
+  },
+  "k = 1, four numbers": {
+   "short": {
+    "start": 1.3982900927602857,
+    "end": 2.98142396999972,
+    "nominal stretch": 2.1321927298463934
+   },
+   "full": {
+    "start": 1.3982900927602857,
+    "end": 0.0,
+    "nominal stretch": 0.0,
+    "pull over turning, at most": 0.768529938354298
+   }
+  },
+  "k = 2, six numbers": {
+   "short": {
+    "start": 0.6991450463801429,
+    "end": 1.736128282743362,
+    "nominal stretch": 2.483216167706901
+   },
+   "full": {
+    "start": 0.6991450463801429,
+    "end": 1.0435542213811781,
+    "nominal stretch": 1.492614768257646
+   }
+  },
+  "k = 4, six numbers": {
+   "short": {
+    "start": 0.4194870278280857,
+    "end": 1.474222959166399,
+    "nominal stretch": 3.514346955612094
+   },
+   "full": {
+    "start": 0.4194870278280857,
+    "end": 1.2671127155643012,
+    "nominal stretch": 3.0206243137596847
+   }
+  },
+  "k = 4, nine numbers": {
+   "short": {
+    "start": 0.36477132854616146,
+    "end": 1.0445653309225322,
+    "nominal stretch": 2.8636168722080457
+   },
+   "full": {
+    "start": 0.36477132854616146,
+    "end": 0.803763164658792,
+    "nominal stretch": 2.203471330551893
+   }
+  },
+  "one family, eleven numbers": {
+   "short": {
+    "start": 0.20462781845272474,
+    "end": 0.7572433569772627,
+    "nominal stretch": 3.7005885255635906
+   },
+   "full": {
+    "start": 0.20462781845272474,
+    "end": 0.662338569511963,
+    "nominal stretch": 3.2367963188982705
+   }
+  }
+ },
+ "seconds": 2.6
+}

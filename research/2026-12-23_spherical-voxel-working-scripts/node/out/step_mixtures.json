@@ -1,0 +1,111 @@
+{
+ "k = 8": {
+  "plain node": 2.050137832951633,
+  "charging energy alone": 1.714456678405045,
+  "lowest of all mixtures": 1.714456678405045,
+  "there V, W, W6, W4": [
+   0,
+   1,
+   0.0,
+   0.0
+  ],
+  "mixtures tried": 14112
+ },
+ "k = 24": {
+  "plain node": 4.432946376064727,
+  "charging energy alone": 2.354488696357788,
+  "lowest of all mixtures": 2.354488696357788,
+  "there V, W, W6, W4": [
+   0,
+   1,
+   0.0,
+   0.0
+  ],
+  "mixtures tried": 14112
+ },
+ "cubic, charging energy alone": {
+  "short": {
+   "start": 0.32542479013173686,
+   "end": 0.6221546738072999,
+   "nominal stretch": 1.9118232312770098
+  },
+  "full": {
+   "start": 0.32542479013173686,
+   "end": 0.5460033563830387,
+   "nominal stretch": 1.6778173419486826
+  }
+ },
+ "cubic": {
+  "what one charge stores, hbar c / d": 0.25273746423428356,
+  "W, hops": 0.03969990804626691,
+  "short": {
+   "without": {
+    "start": 0.2196617333389224,
+    "end": 0.5021731953593581,
+    "nominal stretch": 2.2861205168791994
+   },
+   "with the known forces": {
+    "start": 0.1928642954076922,
+    "end": 0.4695076799767781,
+    "nominal stretch": 2.4343939814484306
+   },
+   "change": 0.0648581137671782
+  },
+  "full": {
+   "without": {
+    "start": 0.2196617333389224,
+    "end": 0.46128415551415775,
+    "nominal stretch": 2.099975032075474
+   },
+   "with the known forces": {
+    "start": 0.1928642954076922,
+    "end": 0.4274472520907846,
+    "nominal stretch": 2.2163109620016077
+   },
+   "change": 0.05539872053200323
+  }
+ },
+ "four-port, charging energy alone": {
+  "short": {
+   "start": 0.31073113172450795,
+   "end": 1.0159743279437303,
+   "nominal stretch": 3.2696251653486916
+  },
+  "full": {
+   "start": 0.31073113172450795,
+   "end": 0.8476985339299417,
+   "nominal stretch": 2.72807725838525
+  }
+ },
+ "four-port": {
+  "what one charge stores, hbar c / d": 0.19408477571028818,
+  "W, hops": 0.040649020369670934,
+  "short": {
+   "without": {
+    "start": 0.20974351391404286,
+    "end": 0.8200520011959928,
+    "nominal stretch": 3.9097847933074426
+   },
+   "with the known forces": {
+    "start": 0.18230542516451498,
+    "end": 0.7865853823643324,
+    "nominal stretch": 4.314657019419508
+   },
+   "change": 0.10355358351311406
+  },
+  "full": {
+   "without": {
+    "start": 0.20974351391404286,
+    "end": 0.7288362197102525,
+    "nominal stretch": 3.4748927683596658
+   },
+   "with the known forces": {
+    "start": 0.18230542516451498,
+    "end": 0.6937307715667561,
+    "nominal stretch": 3.805321596659692
+   },
+   "change": 0.09509036690533801
+  }
+ },
+ "seconds": 2.9
+}

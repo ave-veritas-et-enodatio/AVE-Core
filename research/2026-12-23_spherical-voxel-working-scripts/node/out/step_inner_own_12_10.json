@@ -1,0 +1,90 @@
+{
+ "waves in the row": 12,
+ "cells a side": 10,
+ "uneven": 2.223453966175173e-16,
+ "pulls between groups at the start": [
+  [
+   0.18338452006623795
+  ]
+ ],
+ "A": 0.18338452006623795,
+ "mean square of the direct steps": 6.111565833849149,
+ "one family": {
+  "short": {
+   "start": 1.0906045937124933,
+   "end": 1.0136529834416868,
+   "nominal stretch": 0.9294413294108198
+  },
+  "full": {
+   "start": 1.0906045937124933,
+   "end": 1.4726928586833756,
+   "nominal stretch": 1.350345365473134
+  }
+ },
+ "three families": {
+  "short": {
+   "start": 0.41946330527403586,
+   "end": 0.8429957258542858,
+   "nominal stretch": 2.0097007658478154
+  },
+  "full": {
+   "start": 0.41946330527403586,
+   "end": 1.636975586937353,
+   "nominal stretch": 3.9025477708185106
+  }
+ },
+ "k = 1, six numbers": {
+  "short": {
+   "start": 5.453022968562466,
+   "end": 2.4994756265934432,
+   "nominal stretch": 0.458365138200098
+  },
+  "full": {
+   "start": 5.453022968562466,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.2890311035556694
+  }
+ },
+ "k = 1, four numbers": {
+  "short": {
+   "start": 7.270697291416622,
+   "end": 3.6852757574642454,
+   "nominal stretch": 0.5068668945707416
+  },
+  "full": {
+   "start": 7.270697291416622,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.3534347733697044
+  }
+ },
+ "k = 2, six numbers": {
+  "short": {
+   "start": 3.635348645708311,
+   "end": 2.1459918269332032,
+   "nominal stretch": 0.590312521872322
+  },
+  "full": {
+   "start": 3.635348645708311,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.47938607442508996
+  }
+ },
+ "k = 4, six numbers": {
+  "short": {
+   "start": 2.1812091874249866,
+   "end": 1.8222561390735859,
+   "nominal stretch": 0.8354339187544132
+  },
+  "full": {
+   "start": 2.1812091874249866,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.9601644676543637
+  }
+ },
+ "turns of the slowest sum": 10,
+ "seconds": 15.2
+}

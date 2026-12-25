@@ -1,0 +1,100 @@
+{
+ "channels": [
+  {
+   "wave": "anti-up 2",
+   "way": 1,
+   "has the weak label": false
+  },
+  {
+   "wave": "up quark 1, left",
+   "way": -1,
+   "has the weak label": true
+  },
+  {
+   "wave": "anti-up 1",
+   "way": 1,
+   "has the weak label": false
+  },
+  {
+   "wave": "up quark 2, left",
+   "way": -1,
+   "has the weak label": true
+  },
+  {
+   "wave": "down quark 3, left",
+   "way": 1,
+   "has the weak label": true
+  },
+  {
+   "wave": "anti-electron",
+   "way": -1,
+   "has the weak label": false
+  },
+  {
+   "wave": "anti-down 3",
+   "way": -1,
+   "has the weak label": false
+  },
+  {
+   "wave": "electron, left",
+   "way": 1,
+   "has the weak label": true
+  }
+ ],
+ "channels each way": [
+  4,
+  4
+ ],
+ "largest clash of three labels": 0,
+ "smaller fluxoids with fewer than eight channels": [],
+ "joints of up to six waves": 20,
+ "sizes": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 12,
+  "5": 0,
+  "6": 8
+ },
+ "independent joints": 4,
+ "independent joints of four waves": 4,
+ "a set of four-wave joints that stops all": [
+  {
+   "joint": "down quark 3, left + anti-down 3 <-> anti-electron + electron, left",
+   "quarks it ends, in thirds": 0,
+   "leptons": 0
+  },
+  {
+   "joint": "anti-up 1 + anti-electron <-> up quark 2, left + down quark 3, left",
+   "quarks it ends, in thirds": -3,
+   "leptons": -1
+  },
+  {
+   "joint": "up quark 1, left + up quark 2, left + down quark 3, left + electron, left",
+   "quarks it ends, in thirds": 3,
+   "leptons": 1
+  },
+  {
+   "joint": "anti-up 2 + up quark 2, left <-> up quark 1, left + anti-up 1",
+   "quarks it ends, in thirds": 0,
+   "leptons": 0
+  }
+ ],
+ "common factor of that set": 1,
+ "quark count can be kept by all": false,
+ "independent joints that keep the quark count": 3,
+ "labelled waves alone": {
+  "channels": 4,
+  "independent joints": 1,
+  "joints": [
+   "up quark 1, left + up quark 2, left + down quark 3, left + electron, left"
+  ]
+ },
+ "waves without the label alone": {
+  "channels": 4,
+  "independent joints": 1,
+  "joints": [
+   "anti-up 2 + anti-up 1 + anti-electron + anti-down 3"
+  ]
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "draws": "20000",
+ "voxel's level at 3.5e-29 m, GeV": 5637913725714.286,
+ "limits in years": {
+  "positron and pion": 2.4e+34,
+  "antimuon and pion": 1.6e+34,
+  "neutrino and charged kaon": 5.9e+33,
+  "neutrino and charged pion": 3.9e+32,
+  "antimuon and kaon": 3.6e+33,
+  "positron and kaon": 1.3e+33
+ },
+ "all five sorts": {
+  "positron and pion": {
+   "one in a hundred below": 9.290844166302628,
+   "one in twenty below": 177.42349904815933,
+   "middle": 211722.00846049126
+  },
+  "antimuon and pion": {
+   "one in a hundred below": 0.3064416760718693,
+   "one in twenty below": 5.386519169254626,
+   "middle": 5738.9973065532195
+  },
+  "positron and kaon": {
+   "one in a hundred below": 61.92171882789455,
+   "one in twenty below": 914.2861009600457,
+   "middle": 561606.9472256768
+  },
+  "antimuon and kaon": {
+   "one in a hundred below": 0.4958182338259393,
+   "one in twenty below": 7.187433384280823,
+   "middle": 3783.444508649149
+  },
+  "neutrino and charged pion": {
+   "one in a hundred below": 0.4260060764856721,
+   "one in twenty below": 11.952514449348122,
+   "middle": 24092.96221258217
+  },
+  "neutrino and charged kaon": {
+   "one in a hundred below": 0.010899861877249542,
+   "one in twenty below": 0.15849654937938862,
+   "middle": 76.54463459248953
+  },
+  "the shortest of all six": {
+   "one in a hundred below": 0.01057685182397632,
+   "one in twenty below": 0.14761246583874787,
+   "middle": 64.53601733367037
+  },
+  "share of draws a thousand times over every limit": 0.219,
+  "share of draws over every limit": 0.87615,
+  "weights of the draws, middle, over the coat": {
+   "up": 9.060900240703609e-06,
+   "down": 9.308557331067974e-06,
+   "electron": 9.164333155400496e-06
+  },
+  "draws whose three lightest weights are within three times nature's": {
+   "share": 0.10155,
+   "one in twenty below": 1.3221709066415461,
+   "middle": 238.1190931633402
+  },
+  "largest spacing with 95 in 100 draws a thousand times over, m": 3.8578807853609175e-30,
+  "the shortest of all six at 1e-31 m, one in twenty below": 2215109565.4927087,
+  "if the node ties twenty times as strongly, one in twenty below": 0.0003690311645968697
+ },
+ "Q, U and E": {
+  "positron and pion": {
+   "one in a hundred below": 6788.114246326832,
+   "one in twenty below": 198422.1952624119,
+   "middle": 544546209.3853772
+  },
+  "antimuon and pion": {
+   "one in a hundred below": 749.5743439661819,
+   "one in twenty below": 26891.17888184522,
+   "middle": 136358590.86864585
+  },
+  "positron and kaon": {
+   "one in a hundred below": 57970.30027157549,
+   "one in twenty below": 2333829.9387755967,
+   "middle": 12268873185.550827
+  },
+  "antimuon and kaon": {
+   "one in a hundred below": 6528.058173504112,
+   "one in twenty below": 176233.15309196923,
+   "middle": 784106576.8027959
+  },
+  "neutrino and charged pion": {
+   "one in a hundred below": 185012.242237711,
+   "one in twenty below": 4880671.845574053,
+   "middle": 8553726453.729538
+  },
+  "neutrino and charged kaon": {
+   "one in a hundred below": 249.8638336500331,
+   "one in twenty below": 3135.4551404851018,
+   "middle": 1364195.2590605514
+  },
+  "the shortest of all six": {
+   "one in a hundred below": 163.46914334551883,
+   "one in twenty below": 2312.4469138177346,
+   "middle": 1212708.7065869626
+  },
+  "share of draws a thousand times over every limit": 0.968,
+  "share of draws over every limit": 0.99965,
+  "weights of the draws, middle, over the coat": {
+   "up": 9.245714052721967e-08,
+   "down": 2.838525091594083e-06,
+   "electron": 2.8566195341253336e-06
+  },
+  "draws whose three lightest weights are within three times nature's": {
+   "share": 0.03755,
+   "one in twenty below": 278.6219298370179,
+   "middle": 20845.06918260452
+  },
+  "largest spacing with 95 in 100 draws a thousand times over, m": 4.3160452301387387e-29,
+  "the shortest of all six at 1e-31 m, one in twenty below": 34701156500477.36,
+  "if the node ties twenty times as strongly, one in twenty below": 5.781117284544337
+ },
+ "no barrier at all": {
+  "one in a hundred below": 2.7579900412527146e-14,
+  "one in twenty below": 4.972388905165846e-14,
+  "middle": 2.9096533691555914e-13,
+  "spacing at which the middle draw meets the limits, m": 2.570563625734967e-32
+ },
+ "seconds": 6.1
+}

@@ -1,0 +1,47 @@
+{
+ "nothing": {
+  "places of 1728 with a level under 0.02 hop away from rest": 0,
+  "lowest level farther than a quarter of an edge from rest": 1.6789847897328125
+ },
+ "own part": {
+  "places of 1728 with a level under 0.02 hop away from rest": 6,
+  "lowest level farther than a quarter of an edge from rest": 3.7884431779306185e-16,
+  "rings through a corner of the zone": [
+   {
+    "closes after steps": 150,
+    "largest level on it, hops": 1.3295812007086843e-12,
+    "middle": [
+     7.7981096150683e-05,
+     -0.002717541178698212,
+     2.7206990463514105
+    ],
+    "distance from the middle, least and most": [
+     1.3576489361992785,
+     1.500743619973346
+    ]
+   },
+   {
+    "closes after steps": 150,
+    "largest level on it, hops": 2.6943119438305323e-12,
+    "middle": [
+     4.8570304870183153e-14,
+     2.7234165875300445,
+     2.720777027447474
+    ],
+    "distance from the middle, least and most": [
+     1.357648936199196,
+     1.5007436199730697
+    ]
+   }
+  ]
+ },
+ "whole last depth": {
+  "places of 1728 with a level under 0.02 hop away from rest": 0,
+  "lowest level farther than a quarter of an edge from rest": 1.6838789520863238
+ },
+ "last two depths": {
+  "places of 1728 with a level under 0.02 hop away from rest": 0,
+  "lowest level farther than a quarter of an edge from rest": 1.6882817405984187
+ },
+ "seconds": 22.6
+}

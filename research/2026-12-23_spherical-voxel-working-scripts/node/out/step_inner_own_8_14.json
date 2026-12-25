@@ -1,0 +1,90 @@
+{
+ "waves in the row": 8,
+ "cells a side": 14,
+ "uneven": 1.9269934373518813e-16,
+ "pulls between groups at the start": [
+  [
+   0.18342346607738438
+  ]
+ ],
+ "A": 0.18342346607738438,
+ "mean square of the direct steps": 6.111565833849162,
+ "one family": {
+  "short": {
+   "start": 1.090373027383651,
+   "end": 1.0136529834416879,
+   "nominal stretch": 0.9296387181127795
+  },
+  "full": {
+   "start": 1.090373027383651,
+   "end": 1.4726924148645235,
+   "nominal stretch": 1.3506317360016211
+  }
+ },
+ "three families": {
+  "short": {
+   "start": 0.4193742413014042,
+   "end": 0.8429957258542866,
+   "nominal stretch": 2.010127573019979
+  },
+  "full": {
+   "start": 0.4193742413014042,
+   "end": 1.6372229170780244,
+   "nominal stretch": 3.9039663284931048
+  }
+ },
+ "k = 1, six numbers": {
+  "short": {
+   "start": 5.451865136918254,
+   "end": 2.499475626593446,
+   "nominal stretch": 0.458462482805712
+  },
+  "full": {
+   "start": 5.451865136918254,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.2890338900438203
+  }
+ },
+ "k = 1, four numbers": {
+  "short": {
+   "start": 7.269153515891006,
+   "end": 3.6852757574642485,
+   "nominal stretch": 0.506974539663788
+  },
+  "full": {
+   "start": 7.269153515891006,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.35343818076010625
+  }
+ },
+ "k = 2, six numbers": {
+  "short": {
+   "start": 3.634576757945503,
+   "end": 2.1459918269332054,
+   "nominal stretch": 0.5904378886047404
+  },
+  "full": {
+   "start": 3.634576757945503,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.479390696085526
+  }
+ },
+ "k = 4, six numbers": {
+  "short": {
+   "start": 2.180746054767302,
+   "end": 1.8222561390735876,
+   "nominal stretch": 0.835611342774174
+  },
+  "full": {
+   "start": 2.180746054767302,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.9601737243982886
+  }
+ },
+ "turns of the slowest sum": 10,
+ "seconds": 52.3
+}

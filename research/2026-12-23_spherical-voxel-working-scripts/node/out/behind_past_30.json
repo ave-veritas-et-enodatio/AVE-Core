@@ -1,0 +1,523 @@
+{
+ "nothing": [
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": -1,
+   "speed over the electron's": 1.0,
+   "at the outer end": true,
+   "share on the node's idle waves": 0.0,
+   "shares of the last five depths": [
+    4.986384089967219e-29,
+    1.30516659282211e-07,
+    3.8676794934570625e-28,
+    2.3522271203924152e-08,
+    2.1019152077669403e-28
+   ],
+   "level, hops": 9.22269904595092e-05
+  },
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": 1,
+   "speed over the electron's": 1.0000000000000004,
+   "at the outer end": false,
+   "share on the node's idle waves": 0.0,
+   "shares of the last five depths": [
+    0.06585867855086967,
+    4.8098832997835233e-29,
+    0.2133821800692792,
+    6.603577617759437e-28,
+    0.6913583104689545
+   ],
+   "level, hops": 9.22269904595092e-05
+  }
+ ],
+ "own part, one wave costs 3 hops": [
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": -1,
+   "speed over the electron's": 0.999999998632996,
+   "at the outer end": true,
+   "share on the node's idle waves": 1.3670058510104184e-09,
+   "shares of the last five depths": [
+    1.4835788329599072e-28,
+    1.594475624572786e-07,
+    8.571229817758289e-29,
+    4.921221063639505e-08,
+    1.154370116103252e-29
+   ],
+   "level, hops": 1.3242505658569787e-15
+  },
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": 1,
+   "speed over the electron's": 0.12625059872337208,
+   "at the outer end": false,
+   "share on the node's idle waves": 0.8737494012766294,
+   "shares of the last five depths": [
+    3.3848008926101425e-09,
+    2.6366675715553253e-07,
+    2.053892120529811e-05,
+    0.001599925939956821,
+    0.12462986676663472
+   ],
+   "level, hops": 1.3242505658569787e-15
+  }
+ ],
+ "own part, one wave costs 10 hops": [
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": -1,
+   "speed over the electron's": 0.9999999998769693,
+   "at the outer end": true,
+   "share on the node's idle waves": 1.2303052671693434e-10,
+   "shares of the last five depths": [
+    8.199882888043901e-29,
+    1.5944756265439448e-07,
+    3.1808023024251022e-28,
+    4.921221068732781e-08,
+    1.3719203211553522e-28
+   ],
+   "level, hops": 1.160295258211413e-15
+  },
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": 1,
+   "speed over the electron's": 0.6161930962005607,
+   "at the outer end": false,
+   "share on the node's idle waves": 0.38380690379943944,
+   "shares of the last five depths": [
+    1.652024594836943e-08,
+    1.2868820987757646e-06,
+    0.00010024460539662474,
+    0.007808781333336189,
+    0.6082827666446478
+   ],
+   "level, hops": 1.160295258211413e-15
+  }
+ ],
+ "own part, one wave costs 40 hops": [
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": -1,
+   "speed over the electron's": 0.999999999992312,
+   "at the outer end": true,
+   "share on the node's idle waves": 7.689407922351337e-12,
+   "shares of the last five depths": [
+    3.0896050335239317e-27,
+    1.5944756268087352e-07,
+    2.8265073413019205e-28,
+    4.921221070288881e-08,
+    4.906224818866258e-28
+   ],
+   "level, hops": 1.6819365030778415e-15
+  },
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": 1,
+   "speed over the electron's": 0.9625294558101858,
+   "at the outer end": false,
+   "share on the node's idle waves": 0.03747054418981442,
+   "shares of the last five depths": [
+    2.5805585035898225e-08,
+    2.0101846870147742e-06,
+    0.0001565879041411961,
+    0.012197770623626768,
+    0.9501730609565604
+   ],
+   "level, hops": 1.6819365030778415e-15
+  }
+ ],
+ "whole last depth, one wave costs 3 hops": [
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": -1,
+   "speed over the electron's": 0.9999999986329955,
+   "at the outer end": true,
+   "share on the node's idle waves": 1.3670058509844332e-09,
+   "shares of the last five depths": [
+    1.2163245188289819e-31,
+    1.594475624587635e-07,
+    2.548758268420231e-31,
+    4.921221063539675e-08,
+    1.3959021569285793e-32
+   ],
+   "level, hops": 8.00825865085737e-16
+  },
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": 1,
+   "speed over the electron's": 0.941422592930716,
+   "at the outer end": false,
+   "share on the node's idle waves": 0.058577407069285804,
+   "shares of the last five depths": [
+    1.5501093835060554e-30,
+    0.20088274029247535,
+    6.0223248538113294e-30,
+    0.6508600785476205,
+    4.966050866732293e-32
+   ],
+   "level, hops": 8.00825865085737e-16
+  }
+ ],
+ "whole last depth, one wave costs 10 hops": [
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": -1,
+   "speed over the electron's": 0.9999999998769686,
+   "at the outer end": true,
+   "share on the node's idle waves": 1.230305267419106e-10,
+   "shares of the last five depths": [
+    2.6253937516423283e-30,
+    1.5944756265679608e-07,
+    6.218634469733283e-31,
+    4.921221069655118e-08,
+    9.094051733764048e-33
+   ],
+   "level, hops": 2.7948040877357992e-15
+  },
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": 1,
+   "speed over the electron's": 0.9944311852403102,
+   "at the outer end": false,
+   "share on the node's idle waves": 0.0055688147596911295,
+   "shares of the last five depths": [
+    2.916808113775818e-31,
+    0.21219382562456662,
+    1.8074062404449383e-31,
+    0.687507995023596,
+    9.645545887737475e-34
+   ],
+   "level, hops": 2.7948040877357992e-15
+  }
+ ],
+ "whole last depth, one wave costs 40 hops": [
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": -1,
+   "speed over the electron's": 0.9999999999923102,
+   "at the outer end": true,
+   "share on the node's idle waves": 7.689407922292326e-12,
+   "shares of the last five depths": [
+    9.140587876433116e-30,
+    1.5944756267638425e-07,
+    1.3354245396172223e-30,
+    4.921221070235388e-08,
+    2.9286114761217075e-33
+   ],
+   "level, hops": 1.2236955792220123e-15
+  },
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": 1,
+   "speed over the electron's": 0.9996501224494558,
+   "at the outer end": false,
+   "share on the node's idle waves": 0.000349877550544027,
+   "shares of the last five depths": [
+    1.7071137292731027e-31,
+    0.2133074534638178,
+    5.5476539279333435e-31,
+    0.6911161492227694,
+    6.962049504013618e-35
+   ],
+   "level, hops": 1.2236955792220123e-15
+  }
+ ],
+ "last two depths, one wave costs 3 hops": [
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": -1,
+   "speed over the electron's": 0.9999999999953093,
+   "at the outer end": true,
+   "share on the node's idle waves": 4.6906355953168045e-12,
+   "shares of the last five depths": [
+    1.3293729130189115e-31,
+    8.025039487082929e-08,
+    5.446824204236034e-31,
+    1.6886288045488128e-10,
+    8.603718260938008e-32
+   ],
+   "level, hops": 0.00016107310422139976
+  },
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": 1,
+   "speed over the electron's": 0.9414225252452985,
+   "at the outer end": false,
+   "share on the node's idle waves": 0.05857747475470185,
+   "shares of the last five depths": [
+    0.2008829257724165,
+    1.3302953754800513e-30,
+    0.6508608267510528,
+    3.8370501920005134e-31,
+    1.3521834169766023e-20
+   ],
+   "level, hops": 0.00016107310422139976
+  }
+ ],
+ "last two depths, one wave costs 10 hops": [
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": -1,
+   "speed over the electron's": 0.9999999999999961,
+   "at the outer end": true,
+   "share on the node's idle waves": 3.815395048125793e-15,
+   "shares of the last five depths": [
+    3.412054617527524e-31,
+    7.659169913800493e-08,
+    7.944100405579189e-31,
+    1.5261580174303786e-12,
+    2.5753120002692536e-31
+   ],
+   "level, hops": 0.00016554577524424279
+  },
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": 1,
+   "speed over the electron's": 0.9944311784859695,
+   "at the outer end": false,
+   "share on the node's idle waves": 0.005568821514030636,
+   "shares of the last five depths": [
+    0.21219403597602643,
+    2.0705246387964964e-30,
+    0.6875088285148994,
+    3.2871121822701987e-31,
+    1.0457527934629311e-24
+   ],
+   "level, hops": 0.00016554577524424279
+  }
+ ],
+ "last two depths, one wave costs 40 hops": [
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": -1,
+   "speed over the electron's": 1.0000000000000004,
+   "at the outer end": true,
+   "share on the node's idle waves": 9.412958533040252e-19,
+   "shares of the last five depths": [
+    1.3312196719715867e-31,
+    7.623609955509581e-08,
+    1.7993239170200317e-31,
+    6.024293453174784e-15,
+    2.1483689168226696e-33
+   ],
+   "level, hops": 0.00016597961293143834
+  },
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": 1,
+   "speed over the electron's": 0.9996501220231266,
+   "at the outer end": false,
+   "share on the node's idle waves": 0.00034987797687252223,
+   "shares of the last five depths": [
+    0.2133076663377422,
+    5.7388073302984134e-30,
+    0.6911169913293259,
+    1.254531041233924e-32,
+    1.6333717781366374e-29
+   ],
+   "level, hops": 0.00016597961293143834
+  }
+ ],
+ "last three depths, one wave costs 3 hops": [
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": -1,
+   "speed over the electron's": 0.9999999955709014,
+   "at the outer end": true,
+   "share on the node's idle waves": 4.4290991615753675e-09,
+   "shares of the last five depths": [
+    7.238536132098991e-31,
+    1.5944756981697298e-07,
+    6.035338610703151e-32,
+    2.8354509349533644e-32,
+    2.2156133636681094e-32
+   ],
+   "level, hops": 1.5137431594210321e-15
+  },
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": 1,
+   "speed over the electron's": 0.941422590216855,
+   "at the outer end": false,
+   "share on the node's idle waves": 0.05857740978314724,
+   "shares of the last five depths": [
+    2.0005180983143443e-31,
+    0.6508601087016357,
+    2.1410077388764118e-30,
+    2.9658972781157144e-31,
+    1.6795643608133373e-30
+   ],
+   "level, hops": 1.5137431594210321e-15
+  }
+ ],
+ "last three depths, one wave costs 10 hops": [
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": -1,
+   "speed over the electron's": 0.9999999996013793,
+   "at the outer end": true,
+   "share on the node's idle waves": 3.986189261480841e-10,
+   "shares of the last five depths": [
+    2.380996048237351e-31,
+    1.5944757046001003e-07,
+    1.49743397504371e-32,
+    8.575455896764142e-33,
+    1.825679451490742e-32
+   ],
+   "level, hops": 3.1128676738558125e-15
+  },
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": 1,
+   "speed over the electron's": 0.9944311849677822,
+   "at the outer end": false,
+   "share on the node's idle waves": 0.00556881503221868,
+   "shares of the last five depths": [
+    1.1399659769880031e-29,
+    0.6875080286689725,
+    4.805967393638789e-33,
+    5.647059780247856e-33,
+    5.4794049406382956e-33
+   ],
+   "level, hops": 3.1128676738558125e-15
+  }
+ ],
+ "last three depths, one wave costs 40 hops": [
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": -1,
+   "speed over the electron's": 0.9999999999750874,
+   "at the outer end": true,
+   "share on the node's idle waves": 2.4913682893585057e-11,
+   "shares of the last five depths": [
+    4.113881362803559e-31,
+    1.5944757051959705e-07,
+    1.3060058477575656e-32,
+    5.19180570090563e-33,
+    7.103509789606942e-33
+   ],
+   "level, hops": 5.600556196305152e-15
+  },
+  {
+   "wave number, in halves": [
+    0,
+    0,
+    0
+   ],
+   "hand": 1,
+   "speed over the electron's": 0.9996501224322442,
+   "at the outer end": false,
+   "share on the node's idle waves": 0.00034987756775625185,
+   "shares of the last five depths": [
+    8.471142235122928e-31,
+    0.6911161832222257,
+    2.1238052935703967e-34,
+    1.9554760165564378e-34,
+    2.137200081742507e-34
+   ],
+   "level, hops": 5.600556196305152e-15
+  }
+ ],
+ "seconds": 5.5
+}

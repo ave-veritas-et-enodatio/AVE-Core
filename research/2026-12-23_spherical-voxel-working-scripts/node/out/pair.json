@@ -1,0 +1,71 @@
+{
+ "pair's answer over one pointer's, ten numbers": {
+  "0.0": 0.9999999999999999,
+  "0.1": 1.1021786464795875,
+  "0.5": 1.5131311957965223,
+  "1.0": 1.9208835161637279,
+  "2.0": 2.3945605937000938,
+  "5.0": 2.9291872444276716,
+  "20.0": 3.446968971388163
+ },
+ "middle": {
+  "on-voxel share of the pull": 0.5888508633561287,
+  "upper end times": 0.855327084091638,
+  "the same for six numbers": 0.8587686282571176,
+  "one family": {
+   "start": 0.7701864481476921,
+   "end": 1.6471360054325892,
+   "nominal stretch": 2.1386198230233364
+  },
+  "three families": {
+   "start": 0.29622555697988157,
+   "end": 1.489615068294543,
+   "nominal stretch": 5.028651421847817
+  },
+  "k = 4, six numbers": {
+   "start": 1.5403728962953842,
+   "end": 2.8868244333674324,
+   "nominal stretch": 1.874107523126563
+  }
+ },
+ "whole": {
+  "on-voxel share of the pull": 0.6127552863665782,
+  "upper end times": 0.8409729283064113,
+  "the same for six numbers": 0.8447202387174695,
+  "one family": {
+   "start": 0.7945142642098196,
+   "end": 1.5816045038345319,
+   "nominal stretch": 1.990655895155651
+  },
+  "three families": {
+   "start": 0.30558240931146907,
+   "end": 1.4323989013885636,
+   "nominal stretch": 4.687438994332201
+  },
+  "k = 4, six numbers": {
+   "start": 1.5890285284196393,
+   "end": 2.771824962781537,
+   "nominal stretch": 1.744351918928883
+  }
+ },
+ "two": {
+  "on-voxel share of the pull": 0.6005653008454693,
+  "upper end times": 0.8484245584169804,
+  "the same for six numbers": 0.8520155151451506,
+  "one family": {
+   "start": 0.7823429402813795,
+   "end": 1.6148398856827788,
+   "nominal stretch": 2.064107442577524
+  },
+  "three families": {
+   "start": 0.3009011308774537,
+   "end": 1.4614666630128557,
+   "nominal stretch": 4.85696633559034
+  },
+  "k = 4, six numbers": {
+   "start": 1.564685880562759,
+   "end": 2.8301288025137,
+   "nominal stretch": 1.808752055393897
+  }
+ }
+}

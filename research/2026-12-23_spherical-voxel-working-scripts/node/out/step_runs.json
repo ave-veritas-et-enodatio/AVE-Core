@@ -1,0 +1,77 @@
+{
+ "three directions in all, lattice in time too, four strands on a site": {
+  "published start and end": [
+   0.943,
+   0.943
+  ],
+  "short": {
+   "start": 0.9891885668361603,
+   "end": 1.5,
+   "nominal stretch": 1.5163943966696145
+  }
+ },
+ "four directions in all, the same": {
+  "published start and end": [
+   1.6,
+   1.81
+  ],
+  "short": {
+   "start": 1.6135892254318223,
+   "end": 2.0,
+   "nominal stretch": 1.2394728277048133
+  }
+ },
+ "honeycomb, four kinds, a four-wave joint of both signs": {
+  "published start and end": [
+   2.0,
+   2.0
+  ],
+  "short": {
+   "start": 2.2319728671772814,
+   "end": 3.872983346207417,
+   "nominal stretch": 1.7352286863170874
+  },
+  "full": {
+   "start": 2.2319728671772814,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.7542573879009437
+  }
+ },
+ "honeycomb, two layers, spins tied across": {
+  "published start and end": [
+   2.597,
+   2.597
+  ],
+  "short": {
+   "start": 2.9759638229030414,
+   "end": 5.163977794943222,
+   "nominal stretch": 1.7352286863170876
+  },
+  "full": {
+   "start": 2.9759638229030414,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.7542573879009437
+  }
+ },
+ "honeycomb, two layers, spins and charges tied across": {
+  "published start and end": [
+   2.45,
+   3.49
+  ],
+  "short": {
+   "start": 2.2319728671772814,
+   "end": 5.291502622129181,
+   "nominal stretch": 2.370773722182926
+  },
+  "full": {
+   "start": 2.2319728671772814,
+   "end": 4.193688170190345,
+   "nominal stretch": 1.878915389994859
+  }
+ },
+ "mean of one over the level, honeycomb": 0.8960682405289938,
+ "mean square": 3.0,
+ "seconds": 1.8
+}

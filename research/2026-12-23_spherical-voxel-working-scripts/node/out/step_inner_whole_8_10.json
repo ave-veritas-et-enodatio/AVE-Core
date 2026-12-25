@@ -1,0 +1,94 @@
+{
+ "waves in the row": 8,
+ "cells a side": 10,
+ "uneven": 1.7787631729401993e-16,
+ "pulls between groups at the start": [
+  [
+   0.18337840427805524,
+   0.07502335923297565
+  ],
+  [
+   0.07502335923297565,
+   0.17002713484109563
+  ]
+ ],
+ "A": 0.2517261287925511,
+ "mean square of the direct steps": 26.11156583384915,
+ "one family": {
+  "short": {
+   "start": 0.7945142642098196,
+   "end": 2.095219434360021,
+   "nominal stretch": 2.637107385911833
+  },
+  "full": {
+   "start": 0.7945142642098196,
+   "end": 1.880684205875256,
+   "nominal stretch": 2.3670867731313567
+  }
+ },
+ "three families": {
+  "short": {
+   "start": 0.30558240931146907,
+   "end": 1.742471098832356,
+   "nominal stretch": 5.702131555145631
+  },
+  "full": {
+   "start": 0.30558240931146907,
+   "end": 1.7032639852904565,
+   "nominal stretch": 5.573828641276211
+  }
+ },
+ "k = 1, six numbers": {
+  "short": {
+   "start": 3.972571321049098,
+   "end": 5.166412957979563,
+   "nominal stretch": 1.3005211336558682
+  },
+  "full": {
+   "start": 3.972571321049098,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.6003943418586181
+  }
+ },
+ "k = 1, four numbers": {
+  "short": {
+   "start": 5.296761761398797,
+   "end": 7.61746032828515,
+   "nominal stretch": 1.438135349752542
+  },
+  "full": {
+   "start": 5.296761761398797,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.7339608445441854
+  }
+ },
+ "k = 2, six numbers": {
+  "short": {
+   "start": 2.6483808806993987,
+   "end": 4.4357623912886925,
+   "nominal stretch": 1.6748959425040375
+  },
+  "full": {
+   "start": 2.6483808806993987,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.995967060675576
+  }
+ },
+ "k = 4, six numbers": {
+  "short": {
+   "start": 1.5890285284196393,
+   "end": 3.766601134054154,
+   "nominal stretch": 2.3703798054527123
+  },
+  "full": {
+   "start": 1.5890285284196393,
+   "end": 3.2813526132509523,
+   "nominal stretch": 2.065005476342458
+  }
+ },
+ "turns of the slowest sum": 10,
+ "seconds": 84.5
+}

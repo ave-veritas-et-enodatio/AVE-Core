@@ -1,0 +1,94 @@
+{
+ "waves in the row": 8,
+ "cells a side": 6,
+ "uneven": 2.519914495062811e-16,
+ "pulls between groups at the start": [
+  [
+   0.1831975197543523,
+   0.0750232755283591
+  ],
+  [
+   0.0750232755283591,
+   0.17003726304795452
+  ]
+ ],
+ "A": 0.25164066692951254,
+ "mean square of the direct steps": 26.111565833849145,
+ "one family": {
+  "short": {
+   "start": 0.7947840960699023,
+   "end": 2.0952194343600206,
+   "nominal stretch": 2.6362120791301584
+  },
+  "full": {
+   "start": 0.7947840960699023,
+   "end": 1.8806839513369742,
+   "nominal stretch": 2.3662828189903355
+  }
+ },
+ "three families": {
+  "short": {
+   "start": 0.3056861907961163,
+   "end": 1.7424710988323557,
+   "nominal stretch": 5.700195662402469
+  },
+  "full": {
+   "start": 0.3056861907961163,
+   "end": 1.703264143651196,
+   "nominal stretch": 5.5719368258516555
+  }
+ },
+ "k = 1, six numbers": {
+  "short": {
+   "start": 3.973920480349512,
+   "end": 5.166412957979562,
+   "nominal stretch": 1.3000796023792525
+  },
+  "full": {
+   "start": 3.973920480349512,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.6003997473151291
+  }
+ },
+ "k = 1, four numbers": {
+  "short": {
+   "start": 5.298560640466016,
+   "end": 7.61746032828515,
+   "nominal stretch": 1.4376470979890839
+  },
+  "full": {
+   "start": 5.298560640466016,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.7339681398307188
+  }
+ },
+ "k = 2, six numbers": {
+  "short": {
+   "start": 2.649280320233008,
+   "end": 4.4357623912886925,
+   "nominal stretch": 1.6743273097271039
+  },
+  "full": {
+   "start": 2.649280320233008,
+   "end": 0.0,
+   "nominal stretch": 0.0,
+   "pull over turning, at most": 0.9959767071800454
+  }
+ },
+ "k = 4, six numbers": {
+  "short": {
+   "start": 1.5895681921398046,
+   "end": 3.7666011340541536,
+   "nominal stretch": 2.369575053577114
+  },
+  "full": {
+   "start": 1.5895681921398046,
+   "end": 3.2813520164067467,
+   "nominal stretch": 2.0643040245977367
+  }
+ },
+ "turns of the slowest sum": 10,
+ "seconds": 12.1
+}

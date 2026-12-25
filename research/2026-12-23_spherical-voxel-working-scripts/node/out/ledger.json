@@ -1,0 +1,93 @@
+{
+ "joint passed on by a frozen node, times (step / V)^2": 0.2540890474303078,
+ "the same on small nodes, by formula and by writing out all states": [
+  [
+   4,
+   1,
+   2.2222222222222223,
+   2.2222221214812654
+  ],
+  [
+   5,
+   1,
+   1.3511111111111112,
+   1.3511110761726952
+  ],
+  [
+   6,
+   1,
+   0.908641975308642,
+   0.9086419601345153
+  ],
+  [
+   7,
+   1,
+   0.6530612244897959,
+   0.6530612168667571
+  ]
+ ],
+ "steps of the row at rest, hops": [
+  0.9000000000000002,
+  0.5
+ ],
+ "one hop, GeV": {
+  "3.5e-29": 3420845323838.309,
+  "1e-31": 1197295863343407.8
+ },
+ "whole last depth": {
+  "V at the end": 1.880684205875256,
+  "nodes a voxel": 2,
+  "level of one tied node, hops": -127.8865259995174,
+  "untied, on the average": -18.806842058752558,
+  "given off when one node ties its waves": 109.07968394076485,
+  "one wave added or taken away costs, hops": 13.634960492595606,
+  "first turn, hops": 8.463078926438651,
+  "most that falling in step gives off, per node": 17.898216143425408,
+  "in GeV at 3.5e-29 m, per voxel": {
+   "tied node": -874960048894750.9,
+   "falling in step, at most": 122454057998568.28
+  },
+  "weight of color's waves or of the W in step, hops": 1.4164707956583302,
+  "strength above the end, in per cent, at which neighbors still agree over so many port lengths": {
+   "1": 8.012344973464348,
+   "2": 2.06207261596576,
+   "4": 0.5194840151234947
+  },
+  "twin's weight at the end of the stretch, hops": 0.10671498920457213,
+  "in GeV at 3.5e-29 m": 365055471803.9162,
+  "twin's own length there, port lengths": 15.443991834596039,
+  "strip in which neighbors agree over more than that, per cent": 0.03493202642141924
+ },
+ "own part": {
+  "V at the end": 1.4726927073618639,
+  "nodes a voxel": 1,
+  "level of one tied node, hops": -100.14310410060675,
+  "untied, on the average": -14.726927073618638,
+  "given off when one node ties its waves": 85.41617702698811,
+  "one wave added or taken away costs, hops": 10.677022128373514,
+  "first turn, hops": 6.627117183128387,
+  "most that falling in step gives off, per node": 14.015416467509445,
+  "in GeV at 3.5e-29 m, per voxel": {
+   "tied node": -342574069377213.56,
+   "falling in step, at most": 47944571884526.12
+  },
+  "weight of color's waves or of the W in step, hops": 0.8863204225747267,
+  "strength above the end, in per cent, at which neighbors still agree over so many port lengths": {
+   "1": 8.012344973464348,
+   "2": 2.06207261596576,
+   "4": 0.5194840151234947
+  },
+  "twin's weight at the end of the stretch, hops": 0.576094354305392,
+  "in GeV at 3.5e-29 m": 1970729678015.2502,
+  "twin's own length there, port lengths": 2.8608255046893643,
+  "strip in which neighbors agree over more than that, per cent": 1.0130752465969062
+ },
+ "share of the coat's joint that frozen last places pass on at the end of the stretch, by the strong and by the weak step": [
+  0.05818877430892617,
+  0.017959498243495724
+ ],
+ "pair of twins of half a hop each, GeV": {
+  "3.5e-29": 3420845323838.309,
+  "1e-31": 1197295863343407.8
+ }
+}
