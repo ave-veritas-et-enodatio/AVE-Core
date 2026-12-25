@@ -1,0 +1,795 @@
+{
+ "who fits, with the known forces worked another way": {
+  "5e-28 m": {
+   "electron": {
+    "known forces, dB, table and own": [
+     -0.06488871374871508,
+     -0.0440397723600311
+    ],
+    "without the top quark's sea": -1.470355780647995,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     -75.28484919169699,
+     -75.2640002503083,
+     -76.69031625859625
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     -42.019493581536835,
+     -41.99864464014816,
+     -43.42496064843611
+    ]
+   },
+   "muon": {
+    "known forces, dB, table and own": [
+     -0.06488422190513177,
+     -0.0440397723600311
+    ],
+    "without the top quark's sea": -1.470355780647995,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     -28.79481554040479,
+     -28.773971090859696,
+     -30.20028709914765
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     4.470540069755359,
+     4.491384519300453,
+     3.065068511012498
+    ]
+   },
+   "tau": {
+    "known forces, dB, table and own": [
+     -0.06470458059011008,
+     -0.0440397723600311
+    ],
+    "without the top quark's sea": -1.470355780647995,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     -4.185451027044763,
+     -4.164786218814683,
+     -5.591102227102645
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     29.079904583115386,
+     29.100569391345466,
+     27.674253383057504
+    ]
+   },
+   "up": {
+    "known forces, dB, table and own": [
+     -5.390655498572443,
+     -5.072642891888595
+    ],
+    "without the top quark's sea": -6.498958899489018,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     -73.69067946991896,
+     -73.37266686323511,
+     -74.79898287083554
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     -40.42532385975882,
+     -40.10731125307497,
+     -41.5336272606754
+    ]
+   },
+   "charm": {
+    "known forces, dB, table and own": [
+     -5.3668683383684765,
+     -5.072642891888595
+    ],
+    "without the top quark's sea": -6.498958899489018,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     -19.976513366978544,
+     -19.68228792049866,
+     -21.108603928099086
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     13.288842243181605,
+     13.58306768966149,
+     12.156751682061063
+    ]
+   },
+   "down": {
+    "known forces, dB, table and own": [
+     -5.238986151698299,
+     -4.911231895222381
+    ],
+    "without the top quark's sea": -6.337547902822704,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     -66.40806365276856,
+     -66.08030939629265,
+     -67.50662540389297
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     -33.14270804260842,
+     -32.814953786132506,
+     -34.241269793732826
+    ]
+   },
+   "strange": {
+    "known forces, dB, table and own": [
+     -4.975194856430463,
+     -4.911231895222381
+    ],
+    "without the top quark's sea": -6.337547902822704,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     -40.66111537222715,
+     -40.597152411019074,
+     -42.023468418619395
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     -7.3957597620670015,
+     -7.331796800858925,
+     -8.758112808459245
+    ]
+   },
+   "bottom": {
+    "known forces, dB, table and own": [
+     -5.869323688930798,
+     -4.911231895222381
+    ],
+    "without the top quark's sea": -6.337547902822704,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     -7.285075891475586,
+     -6.326984097767166,
+     -7.753300105367494
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     25.980279718684564,
+     26.938371512392983,
+     25.512055504792656
+    ]
+   },
+   "top": {
+    "known forces, dB, table and own": [
+     -4.645606602065182,
+     -4.359873249926031
+    ],
+    "without the top quark's sea": -6.498958899489018,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     29.788780769716425,
+     30.07451412185557,
+     27.935428472292585
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     63.054136379876574,
+     63.33986973201572,
+     61.200784082452735
+    ]
+   }
+  },
+  "3.5e-29 m": {
+   "electron": {
+    "known forces, dB, table and own": [
+     -0.1558185837369308,
+     -0.12350161068700242
+    ],
+    "without the top quark's sea": -1.6645051233916932,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     -63.522892012394784,
+     -63.490575039344854,
+     -65.03157855204955
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     -30.252134765209263,
+     -30.219817792159333,
+     -31.760821304864024
+    ]
+   },
+   "muon": {
+    "known forces, dB, table and own": [
+     -0.15581493703803062,
+     -0.12350161068700242
+    ],
+    "without the top quark's sea": -1.6645051233916932,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     -17.032859206247274,
+     -17.000545879896244,
+     -18.541549392600935
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     16.237898040938248,
+     16.270211367289278,
+     14.729207854584587
+    ]
+   },
+   "tau": {
+    "known forces, dB, table and own": [
+     -0.15561395558079738,
+     -0.12350161068700242
+    ],
+    "without the top quark's sea": -1.6645051233916932,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     7.5765266472549655,
+     7.608638992148762,
+     6.067635479444071
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     40.84728389444049,
+     40.879396239334284,
+     39.33839272662959
+    ]
+   },
+   "up": {
+    "known forces, dB, table and own": [
+     -5.846350592682512,
+     -5.517142926062617
+    ],
+    "without the top quark's sea": -7.058146437932438,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     -62.29348751473862,
+     -61.96427984811873,
+     -63.505283359988546
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     -29.0227302675531,
+     -28.693522600933207,
+     -30.234526112803024
+    ]
+   },
+   "charm": {
+    "known forces, dB, table and own": [
+     -5.815276995907823,
+     -5.517142926062617
+    ],
+    "without the top quark's sea": -7.058146437932438,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     -8.572034975227474,
+     -8.27390090538227,
+     -9.814904417252087
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     24.698722271958047,
+     24.99685634180325,
+     23.455852829933434
+    ]
+   },
+   "down": {
+    "known forces, dB, table and own": [
+     -5.661894189731697,
+     -5.33055161967317
+    ],
+    "without the top quark's sea": -6.871555131542752,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     -54.97808464151155,
+     -54.646742071453026,
+     -56.1877455833226
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     -21.70732739432603,
+     -21.375984824267505,
+     -22.91698833613708
+    ]
+   },
+   "strange": {
+    "known forces, dB, table and own": [
+     -5.395890631070685,
+     -5.33055161967317
+    ],
+    "without the top quark's sea": -6.871555131542752,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     -29.228924097576957,
+     -29.163585086179445,
+     -30.70458859804902
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     4.041833149608564,
+     4.107172161006076,
+     2.5661686491365003
+    ]
+   },
+   "bottom": {
+    "known forces, dB, table and own": [
+     -6.345565628397509,
+     -5.33055161967317
+    ],
+    "without the top quark's sea": -6.871555131542752,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     4.09156921834812,
+     5.106583227072456,
+     3.5655797152028796
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     37.36232646553364,
+     38.37734047425798,
+     36.8363369623884
+    ]
+   },
+   "top": {
+    "known forces, dB, table and own": [
+     -5.042139346727508,
+     -4.747059750033251
+    ],
+    "without the top quark's sea": -7.058146437932438,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     41.24513507434451,
+     41.54021467103877,
+     39.229127983139584
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     74.51589232153003,
+     74.8109719182243,
+     72.4998852303251
+    ]
+   }
+  },
+  "Planck length": {
+   "electron": {
+    "known forces, dB, table and own": [
+     -0.720812911181639,
+     -0.7298277882361468
+    ],
+    "without the top quark's sea": -2.7580872068540008,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     0.9924051744103721,
+     0.9833902973558608,
+     -1.0448691212619892
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     34.27147506253229,
+     34.26246018547778,
+     32.23420076685993
+    ]
+   },
+   "muon": {
+    "known forces, dB, table and own": [
+     -0.7208089335410222,
+     -0.7298277882361468
+    ],
+    "without the top quark's sea": -2.7580872068540008,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     47.4824383114996,
+     47.47341945680447,
+     45.44516003818662
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     80.76150819962152,
+     80.75248934492639,
+     78.72422992630854
+    ]
+   },
+   "tau": {
+    "known forces, dB, table and own": [
+     -0.7205275969254217,
+     -0.7298277882361468
+    ],
+    "without the top quark's sea": -2.7580872068540008,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     72.0919045201602,
+     72.08260432884947,
+     70.05434491023163
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     105.37097440828212,
+     105.3616742169714,
+     103.33341479835354
+    ]
+   },
+   "up": {
+    "known forces, dB, table and own": [
+     -8.267626308374645,
+     -7.592405425143991
+    ],
+    "without the top quark's sea": -9.620664843113376,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     0.36552828381910984,
+     1.0407491670497606,
+     -0.9875102509196196
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     33.64459817194103,
+     34.31981905517168,
+     32.2915596372023
+    ]
+   },
+   "charm": {
+    "known forces, dB, table and own": [
+     -8.102556854512827,
+     -7.592405425143991
+    ],
+    "without the top quark's sea": -9.620664843113376,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     54.22097668041739,
+     54.73112810978622,
+     52.70286869181684
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     87.5000465685393,
+     88.01019799790814,
+     85.98193857993876
+    ]
+   },
+   "down": {
+    "known forces, dB, table and own": [
+     -7.7300306495174596,
+     -7.246510791116795
+    ],
+    "without the top quark's sea": -9.274770209086077,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     8.034070412952552,
+     8.517590271353221,
+     6.48933085338394
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     41.31314030107447,
+     41.79666015947514,
+     39.76840074150586
+    ]
+   },
+   "strange": {
+    "known forces, dB, table and own": [
+     -7.53328084663967,
+     -7.246510791116795
+    ],
+    "without the top quark's sea": -9.274770209086077,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     33.71397720110392,
+     34.0007472566268,
+     31.97248783865752
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     66.99304708922584,
+     67.27981714474872,
+     65.25155772677944
+    ]
+   },
+   "bottom": {
+    "known forces, dB, table and own": [
+     -8.784476908760844,
+     -7.246510791116795
+    ],
+    "without the top quark's sea": -9.274770209086077,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     66.73294945223466,
+     68.2709155698787,
+     66.24265615190942
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     100.01201934035657,
+     101.5499854580006,
+     99.52172604003133
+    ]
+   },
+   "top": {
+    "known forces, dB, table and own": [
+     -7.068660589408104,
+     -6.5788243425657695
+    ],
+    "without the top quark's sea": -9.620664843113376,
+    "short by, dB, most generous case: table, own, without the top quark's sea": [
+     104.2989053459138,
+     104.78874159275611,
+     101.7469010922085
+    ],
+    "start needed, dB, plain case: table, own, without the top quark's sea": [
+     137.5779752340357,
+     138.06781148087802,
+     135.0259709803304
+    ]
+   }
+  }
+ },
+ "trim at a tipping point, 1 in: in steps, 2 pi^2/L^3": {
+  "5e-28 m": {
+   "near": [
+    418.0212106917347,
+    389.0125504195198
+   ],
+   "far": [
+    279.5552754223883,
+    257.67790065115327
+   ]
+  },
+  "3.5e-29 m": {
+   "near": [
+    606.0276221395434,
+    568.4758492437355
+   ],
+   "far": [
+    426.04360767596484,
+    396.6476758871766
+   ]
+  },
+  "Planck length": {
+   "near": [
+    2664.6911397912254,
+    2561.1395371546314
+   ],
+   "far": [
+    2160.1667464420343,
+    2070.386090088871
+   ]
+  }
+ },
+ "the loads' store": {
+  "5e-28 m": {
+   "by the published string pull": {
+    "strength": 0.036379589318274154,
+    "store moves by, hops": 0.10550708140468605,
+    "that is, GeV": 31229090676.60553,
+    "to be set again to 1 part in, for loads no heavier than 1,067 and 13,408 GeV": [
+     29268126.219873972,
+     2329083.481465226
+    ]
+   },
+   "usual counting": {
+    "strength": 0.052535804976007336,
+    "store moves by, hops": 0.152362892383725,
+    "that is, GeV": 45097964218.63592,
+    "to be set again to 1 part in, for loads no heavier than 1,067 and 13,408 GeV": [
+     42266133.288318574,
+     3363432.019108403
+    ]
+   }
+  },
+  "3.5e-29 m": {
+   "by the published string pull": {
+    "strength": 0.03263159517737048,
+    "store moves by, hops": 0.09463725218619146,
+    "that is, GeV": 400167497298.3099,
+    "to be set again to 1 part in, for loads no heavier than 1,067 and 13,408 GeV": [
+     375039828.77067465,
+     29844721.302595448
+    ]
+   },
+   "usual counting": {
+    "strength": 0.04624687262700228,
+    "store moves by, hops": 0.13412390426623852,
+    "that is, GeV": 567134250606.7612,
+    "to be set again to 1 part in, for loads no heavier than 1,067 and 13,408 GeV": [
+     531522259.2378268,
+     42297197.46053599
+    ]
+   }
+  },
+  "Planck length": {
+   "by the published string pull": {
+    "strength": 0.020880686689251745,
+    "store moves by, hops": 0.06055759153944021,
+    "that is, GeV": 5.545062511225482e+17,
+    "to be set again to 1 part in, for loads no heavier than 1,067 and 13,408 GeV": [
+     519687208174834.3,
+     41355394021325.86
+    ]
+   },
+   "usual counting": {
+    "strength": 0.027974292648015316,
+    "store moves by, hops": 0.08113027186291176,
+    "that is, GeV": 7.428836213533504e+17,
+    "to be set again to 1 part in, for loads no heavier than 1,067 and 13,408 GeV": [
+     696235821324602.0,
+     55404686260728.02
+    ]
+   }
+  }
+ },
+ "a state of three loads would need the dimension (both halves alike; from strength one, near end, to strength 4 pi on each half, far end)": {
+  "5e-28 m": {
+   "electron": [
+    2.823798648569326,
+    3.018625704351063
+   ],
+   "up": [
+    2.819147154527421,
+    3.0132896372510496
+   ],
+   "down": [
+    2.797897821021591,
+    2.988912981407537
+   ],
+   "strange": [
+    2.7227729614234564,
+    2.902731791432166
+   ],
+   "muon": [
+    2.6881492810128056,
+    2.863012449591414
+   ],
+   "charm": [
+    2.662419097169105,
+    2.83349548445102
+   ],
+   "tau": [
+    2.616343681618227,
+    2.780639024392052
+   ],
+   "bottom": [
+    2.625387816876899,
+    2.7910142096910326
+   ],
+   "top": [
+    2.517213121915541,
+    2.6669191499882654
+   ]
+  },
+  "3.5e-29 m": {
+   "electron": [
+    2.785571331348599,
+    2.949434343167843
+   ],
+   "up": [
+    2.782410243430123,
+    2.9458703329265714
+   ],
+   "down": [
+    2.763600623255945,
+    2.9246631787239363
+   ],
+   "strange": [
+    2.697393479503424,
+    2.8500170617968528
+   ],
+   "muon": [
+    2.6660345301467028,
+    2.8146610009895445
+   ],
+   "charm": [
+    2.6442797624457457,
+    2.7901333013866547
+   ],
+   "tau": [
+    2.6027580150120033,
+    2.7433190599274324
+   ],
+   "bottom": [
+    2.6117186596541218,
+    2.753421856843092
+   ],
+   "top": [
+    2.5161881093921195,
+    2.64571467872314
+   ]
+  },
+  "Planck length": {
+   "electron": [
+    2.6737845791068464,
+    2.7600342959225816
+   ],
+   "up": [
+    2.674760505276068,
+    2.7610819331682874
+   ],
+   "down": [
+    2.6628220671936886,
+    2.7482662583917516
+   ],
+   "strange": [
+    2.6228434151906037,
+    2.7053499741558724
+   ],
+   "muon": [
+    2.6014085821169695,
+    2.6823401090742354
+   ],
+   "charm": [
+    2.590917980157904,
+    2.6710786574513548
+   ],
+   "tau": [
+    2.563096399224169,
+    2.641212746135697
+   ],
+   "bottom": [
+    2.571439256600101,
+    2.6501686368560056
+   ],
+   "top": [
+    2.5129563232224155,
+    2.5873883762411394
+   ]
+  }
+ },
+ "fastest fade that still lets a grip start at the voxel, dB a decade: strength one and near end, strength 4 pi and far end": {
+  "5e-28 m": {
+   "electron": [
+    12.951945942773039,
+    17.801573654092774
+   ],
+   "up": [
+    12.765886181096844,
+    17.588130970092248
+   ],
+   "down": [
+    11.915912840863646,
+    16.613064736351742
+   ],
+   "strange": [
+    8.910918456938257,
+    13.165817137336916
+   ],
+   "muon": [
+    7.525971240512219,
+    11.577043463706826
+   ],
+   "charm": [
+    6.496763886764208,
+    10.39636485809106
+   ],
+   "tau": [
+    4.653747264729075,
+    8.282106455732338
+   ],
+   "bottom": [
+    5.015512675075961,
+    8.697113867691574
+   ],
+   "top": [
+    0.6885248766216508,
+    3.733311479580879
+   ]
+  },
+  "3.5e-29 m": {
+   "electron": [
+    11.422853253943952,
+    15.428110098574972
+   ],
+   "up": [
+    11.296409737204932,
+    15.285549688924117
+   ],
+   "down": [
+    10.544024930237798,
+    14.437263520818709
+   ],
+   "strange": [
+    7.895739180136964,
+    11.451418843735366
+   ],
+   "muon": [
+    6.641381205868103,
+    10.037176411443035
+   ],
+   "charm": [
+    5.7711904978298305,
+    9.056068427327448
+   ],
+   "tau": [
+    4.110320600480136,
+    7.1834987689585486
+   ],
+   "bottom": [
+    4.468746386164867,
+    7.5876106455849355
+   ],
+   "top": [
+    0.6475243756847842,
+    3.27932352078685
+   ]
+  },
+  "Planck length": {
+   "electron": [
+    6.9513831642738655,
+    8.931771394863654
+   ],
+   "up": [
+    6.990420211042723,
+    8.973676884691882
+   ],
+   "down": [
+    6.512882687747545,
+    8.46104989363045
+   ],
+   "strange": [
+    4.913736607624154,
+    6.744398524195296
+   ],
+   "muon": [
+    4.056343284678778,
+    5.824003920929804
+   ],
+   "charm": [
+    3.63671920631616,
+    5.373545856014578
+   ],
+   "tau": [
+    2.5238559689667697,
+    4.178909403388273
+   ],
+   "bottom": [
+    2.857570264004032,
+    4.53714503220062
+   ],
+   "top": [
+    0.5182529288966118,
+    2.0259346076059606
+   ]
+  }
+ }
+}

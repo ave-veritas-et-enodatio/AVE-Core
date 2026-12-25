@@ -1,0 +1,34 @@
+{
+ "cubic net, per g^2 C_F": {
+  "trembling turns": 0.22767257324661733,
+  "a wave handed on and taken back": 0.05651222767254947,
+  "the steady part": 0.09016696371458235,
+  "all": 0.3743517646337492,
+  "lifts all four waves alike": 2.6651660676370945e-17,
+  "neither, from a grid that is not as even as the net": 4.504276488713255e-17,
+  "mean square turn of a contact": 0.15178171549774488,
+  "no-divergence check": 3.2221700055598294e-15
+ },
+ "grids ": {
+  "12": 0.3734143853687324,
+  "18": 0.37394471580743444,
+  "26": 0.3741566702258705
+ },
+ "the same from section 9HG, another way (light, weight nought)": 0.37435199924296597,
+ "four ports, hbar c/a per g^2 C_F": {
+  "trembling turns": 0.11619999971893888,
+  "a wave handed on and taken back": 0.051896490905646166,
+  "the steady part": 0.06269189719704234,
+  "all": 0.2307883878216274,
+  "lifts all four waves alike": 4.081702296416017e-17,
+  "neither, from a grid that is not as even as the net": 1.0544400365648549e-17,
+  "mean square turn of a contact": 0.07746666647929258,
+  "no-divergence check": 2.5708239328490586e-15
+ },
+ "grids": {
+  "10": 0.23055213557654058,
+  "14": 0.23066734540088152,
+  "20": 0.23072907703546192
+ },
+ "four ports, hops per g^2 C_F": 0.30771785042883654
+}

@@ -2,6 +2,7 @@
 
 **Date:** 2026-12-25, 16:42Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: sums over the waves of fixed nets, exact levels of a closed block of eight voxels, the published growth of measured strengths, closed formulas, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+**Corrected on 2026-12-25 after an independent check:** `research/2026-12-25_what-an-independent-check-corrects-in-the-step-on-what-sets-the-vacuums-bias_note.md`. The answer and the verdicts stand. What changes: *of the ways looked at* only the push that feeds itself stands with what is measured; on four ports the side that noise takes hangs on the ratio of the hops; the speed of the W and the Z in section 4 has another ground; and 1 in 27 has a second trim beside it, 1 in 19.
 
 Prereg-file: `research/2026-12-25_can-the-vacuums-own-noise-reshaped-at-a-voxels-edges-switch-on-its-bias-the-way-a-superconductor-does-is-the-vacuum-linked-or-locked-and-does-the-electron-get-a-small-mismatch-definitions-and-tests_prereg.md`
 Prereg-commit: `cfa7fe1` (fourteen lines, Q1100 to Q1113)

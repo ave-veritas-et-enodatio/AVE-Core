@@ -1,0 +1,987 @@
+{
+ "near and far end, GeV": [
+  1067.0,
+  13408.317445521237
+ ],
+ "strongest start, dB": 21.984197280441926,
+ "grips at 1,000 GeV, dB": {
+  "electron": -110.90805822578386,
+  "up": -103.98812171918212,
+  "down": -96.85717524890586,
+  "strange": -71.37401826363228,
+  "muon": -64.41802906633525,
+  "charm": -50.29774277644566,
+  "tau": -39.808844194290245,
+  "bottom": -37.10384995038038,
+  "top": -1.253710376053988
+ },
+ "what a small bias costs": {
+  "5e-28 m": {
+   "voxel's level, GeV": 394653960800.0,
+   "near": {
+    "decades": 8.568052046376364,
+    "least fade, dB a decade": 8.047739787850357,
+    "in all, dB": 68.95345335799574,
+    "with my own curve": 7.9230420916628095,
+    "nothing set at all": 10.27787778661121,
+    "in all, nothing set": 88.06139180198035,
+    "1 in 1,000 with the 1 in 19 multiplied in": 8.992485562085635,
+    "in all, that": 77.04808432223773,
+    "by the letter of a factor of 2.7": 8.39015793593872,
+    "d and D": [
+     1.4023869893925178,
+     3.649862070892908
+    ],
+    "a tipping point: trim 1 in": 389.0125504195198
+   },
+   "far": {
+    "decades": 7.468842182354268,
+    "least fade, dB a decade": 7.721718255679962,
+    "in all, dB": 57.67229502827752,
+    "with my own curve": 7.612615306801064,
+    "nothing set at all": 10.27787778661121,
+    "in all, nothing set": 76.76384715772373,
+    "1 in 1,000 with the 1 in 19 multiplied in": 8.803782909189936,
+    "in all, that": 65.75406515644737,
+    "by the letter of a factor of 2.7": 8.039968475692753,
+    "d and D": [
+     1.3860859127839982,
+     3.5983313173911027
+    ],
+    "a tipping point: trim 1 in": 257.67790065115327
+   }
+  },
+  "3.5e-29 m": {
+   "voxel's level, GeV": 5637913725714.286,
+   "near": {
+    "decades": 9.722954006362109,
+    "least fade, dB a decade": 8.311439300384764,
+    "in all, dB": 80.81174204431153,
+    "with my own curve": 8.191022840578459,
+    "nothing set at all": 10.27787778661121,
+    "in all, nothing set": 99.93133300223158,
+    "1 in 1,000 with the 1 in 19 multiplied in": 9.144893180002109,
+    "in all, that": 88.91537578225503,
+    "by the letter of a factor of 2.7": 8.664871874212931,
+    "d and D": [
+     1.4155719650192382,
+     3.691451795613043
+    ],
+    "a tipping point: trim 1 in": 568.4758492437355
+   },
+   "far": {
+    "decades": 8.623744142340012,
+    "least fade, dB a decade": 8.062064566157526,
+    "in all, dB": 69.52518207756793,
+    "with my own curve": 7.936663736500322,
+    "nothing set at all": 10.27787778661121,
+    "in all, nothing set": 88.63378835797495,
+    "1 in 1,000 with the 1 in 19 multiplied in": 9.000769407455781,
+    "in all, that": 77.62033245409998,
+    "by the letter of a factor of 2.7": 8.405283030306215,
+    "d and D": [
+     1.4031032283078764,
+     3.6521232598644833
+    ],
+    "a tipping point: trim 1 in": 396.6476758871766
+   }
+  },
+  "Planck length": {
+   "voxel's level, GeV": 1.220890146666213e+19,
+   "near": {
+    "decades": 16.058512169300933,
+    "least fade, dB a decade": 9.085545700704177,
+    "in all, dB": 145.9003461994978,
+    "with my own curve": 8.998022349440255,
+    "nothing set at all": 10.27787778661121,
+    "in all, nothing set": 165.04742551088384,
+    "1 in 1,000 with the 1 in 19 multiplied in": 9.591461852818439,
+    "in all, that": 154.02460688487056,
+    "by the letter of a factor of 2.7": 9.419848255518529,
+    "d and D": [
+     1.4542772850352088,
+     3.813183191047107
+    ],
+    "a tipping point: trim 1 in": 2561.1395371546314
+   },
+   "far": {
+    "decades": 14.959302305278836,
+    "least fade, dB a decade": 8.99811173307984,
+    "in all, dB": 134.6054735918178,
+    "with my own curve": 8.90701930998081,
+    "nothing set at all": 10.27787778661121,
+    "in all, nothing set": 153.74988086662722,
+    "1 in 1,000 with the 1 in 19 multiplied in": 9.541071611193235,
+    "in all, that": 142.72777454815343,
+    "by the letter of a factor of 2.7": 9.33898602037802,
+    "d and D": [
+     1.449905586653992,
+     3.799455887796227
+    ],
+    "a tipping point: trim 1 in": 2070.386090088871
+   }
+  }
+ },
+ "who fits a start at the voxel": {
+  "5e-28 m": {
+   "electron": {
+    "start needed, dB: plain case": -42.019493581536835,
+    "fits, plain": true,
+    "start needed, dB: most generous": -53.30065191125506,
+    "fits, most generous": true,
+    "short by, dB": -75.28484919169699,
+    "fade if it started at the voxel with strength one, dB a decade": 12.951945942773039,
+    "digits the bias then has to be set to": 0.0
+   },
+   "up": {
+    "start needed, dB: plain case": -40.42532385975882,
+    "fits, plain": true,
+    "start needed, dB: most generous": -51.70648218947704,
+    "fits, most generous": true,
+    "short by, dB": -73.69067946991896,
+    "fade if it started at the voxel with strength one, dB a decade": 12.765886181096844,
+    "digits the bias then has to be set to": 0.0
+   },
+   "down": {
+    "start needed, dB: plain case": -33.14270804260842,
+    "fits, plain": true,
+    "start needed, dB: most generous": -44.42386637232664,
+    "fits, most generous": true,
+    "short by, dB": -66.40806365276856,
+    "fade if it started at the voxel with strength one, dB a decade": 11.915912840863646,
+    "digits the bias then has to be set to": 0.0
+   },
+   "strange": {
+    "start needed, dB: plain case": -7.3957597620670015,
+    "fits, plain": true,
+    "start needed, dB: most generous": -18.676918091785225,
+    "fits, most generous": true,
+    "short by, dB": -40.66111537222715,
+    "fade if it started at the voxel with strength one, dB a decade": 8.910918456938257,
+    "digits the bias then has to be set to": 1.835607129394972
+   },
+   "muon": {
+    "start needed, dB: plain case": 4.470540069755359,
+    "fits, plain": false,
+    "start needed, dB: most generous": -6.810618259962865,
+    "fits, most generous": true,
+    "short by, dB": -28.79481554040479,
+    "fade if it started at the voxel with strength one, dB a decade": 7.525971240512219,
+    "digits the bias then has to be set to": 3.7072059306795295
+   },
+   "charm": {
+    "start needed, dB: plain case": 13.288842243181605,
+    "fits, plain": false,
+    "start needed, dB: most generous": 2.0076839134633815,
+    "fits, most generous": true,
+    "short by, dB": -19.976513366978544,
+    "fade if it started at the voxel with strength one, dB a decade": 6.496763886764209,
+    "digits the bias then has to be set to": 5.114284064754481
+   },
+   "tau": {
+    "start needed, dB: plain case": 29.079904583115386,
+    "fits, plain": false,
+    "start needed, dB: most generous": 17.798746253397162,
+    "fits, most generous": true,
+    "short by, dB": -4.185451027044763,
+    "fade if it started at the voxel with strength one, dB a decade": 4.653747264729075,
+    "digits the bias then has to be set to": 7.716720596344785
+   },
+   "bottom": {
+    "start needed, dB: plain case": 25.980279718684564,
+    "fits, plain": false,
+    "start needed, dB: most generous": 14.69912138896634,
+    "fits, most generous": true,
+    "short by, dB": -7.285075891475586,
+    "fade if it started at the voxel with strength one, dB a decade": 5.015512675075961,
+    "digits the bias then has to be set to": 7.19255817367368
+   },
+   "top": {
+    "start needed, dB: plain case": 63.054136379876574,
+    "fits, plain": false,
+    "start needed, dB: most generous": 51.77297805015835,
+    "fits, most generous": false,
+    "short by, dB": 29.788780769716425,
+    "fade if it started at the voxel with strength one, dB a decade": 0.6885248766216508,
+    "digits the bias then has to be set to": 15.062086036980636
+   }
+  },
+  "3.5e-29 m": {
+   "electron": {
+    "start needed, dB: plain case": -30.252134765209263,
+    "fits, plain": true,
+    "start needed, dB: most generous": -41.53869473195286,
+    "fits, most generous": true,
+    "short by, dB": -63.522892012394784,
+    "fade if it started at the voxel with strength one, dB a decade": 11.42285325394395,
+    "digits the bias then has to be set to": 0.0
+   },
+   "up": {
+    "start needed, dB: plain case": -29.0227302675531,
+    "fits, plain": true,
+    "start needed, dB: most generous": -40.3092902342967,
+    "fits, most generous": true,
+    "short by, dB": -62.29348751473862,
+    "fade if it started at the voxel with strength one, dB a decade": 11.296409737204932,
+    "digits the bias then has to be set to": 0.0
+   },
+   "down": {
+    "start needed, dB: plain case": -21.70732739432603,
+    "fits, plain": true,
+    "start needed, dB: most generous": -32.993887361069625,
+    "fits, most generous": true,
+    "short by, dB": -54.97808464151155,
+    "fade if it started at the voxel with strength one, dB a decade": 10.544024930237798,
+    "digits the bias then has to be set to": 0.0
+   },
+   "strange": {
+    "start needed, dB: plain case": 4.041833149608564,
+    "fits, plain": false,
+    "start needed, dB: most generous": -7.244726817135032,
+    "fits, most generous": true,
+    "short by, dB": -29.228924097576957,
+    "fade if it started at the voxel with strength one, dB a decade": 7.895739180136964,
+    "digits the bias then has to be set to": 3.6378078387013635
+   },
+   "muon": {
+    "start needed, dB: plain case": 16.237898040938248,
+    "fits, plain": false,
+    "start needed, dB: most generous": 4.951338074194652,
+    "fits, most generous": true,
+    "short by, dB": -17.032859206247274,
+    "fade if it started at the voxel with strength one, dB a decade": 6.641381205868101,
+    "digits the bias then has to be set to": 5.577841515339367
+   },
+   "charm": {
+    "start needed, dB: plain case": 24.698722271958047,
+    "fits, plain": false,
+    "start needed, dB: most generous": 13.412162305214451,
+    "fits, most generous": true,
+    "short by, dB": -8.572034975227474,
+    "fade if it started at the voxel with strength one, dB a decade": 5.771190497829831,
+    "digits the bias then has to be set to": 6.946642078040636
+   },
+   "tau": {
+    "start needed, dB: plain case": 40.84728389444049,
+    "fits, plain": false,
+    "start needed, dB: most generous": 29.56072392769689,
+    "fits, most generous": false,
+    "short by, dB": 7.5765266472549655,
+    "fade if it started at the voxel with strength one, dB a decade": 4.110320600480136,
+    "digits the bias then has to be set to": 9.672284814220673
+   },
+   "bottom": {
+    "start needed, dB: plain case": 37.36232646553364,
+    "fits, plain": false,
+    "start needed, dB: most generous": 26.075766498790045,
+    "fits, most generous": false,
+    "short by, dB": 4.09156921834812,
+    "fade if it started at the voxel with strength one, dB a decade": 4.468746386164867,
+    "digits the bias then has to be set to": 9.065226373810297
+   },
+   "top": {
+    "start needed, dB: plain case": 74.51589232153003,
+    "fits, plain": false,
+    "start needed, dB: most generous": 63.229332354786436,
+    "fits, most generous": false,
+    "short by, dB": 41.24513507434451,
+    "fade if it started at the voxel with strength one, dB a decade": 0.6475243756847842,
+    "digits the bias then has to be set to": 17.218260327866133
+   }
+  },
+  "Planck length": {
+   "electron": {
+    "start needed, dB: plain case": 34.27147506253229,
+    "fits, plain": false,
+    "start needed, dB: most generous": 22.976602454852298,
+    "fits, most generous": false,
+    "short by, dB": 0.9924051744103721,
+    "fade if it started at the voxel with strength one, dB a decade": 6.951383164273865,
+    "digits the bias then has to be set to": 8.415891957041827
+   },
+   "up": {
+    "start needed, dB: plain case": 33.64459817194103,
+    "fits, plain": false,
+    "start needed, dB: most generous": 22.349725564261036,
+    "fits, most generous": false,
+    "short by, dB": 0.36552828381910984,
+    "fade if it started at the voxel with strength one, dB a decade": 6.990420211042723,
+    "digits the bias then has to be set to": 8.315846106605166
+   },
+   "down": {
+    "start needed, dB: plain case": 41.31314030107447,
+    "fits, plain": false,
+    "start needed, dB: most generous": 30.018267693394478,
+    "fits, most generous": false,
+    "short by, dB": 8.034070412952552,
+    "fade if it started at the voxel with strength one, dB a decade": 6.512882687747545,
+    "digits the bias then has to be set to": 9.543737478218297
+   },
+   "strange": {
+    "start needed, dB: plain case": 66.99304708922584,
+    "fits, plain": false,
+    "start needed, dB: most generous": 55.69817448154585,
+    "fits, most generous": false,
+    "short by, dB": 33.71397720110392,
+    "fade if it started at the voxel with strength one, dB a decade": 4.913736607624154,
+    "digits the bias then has to be set to": 13.755249937292916
+   },
+   "muon": {
+    "start needed, dB: plain case": 80.76150819962152,
+    "fits, plain": false,
+    "start needed, dB: most generous": 69.46663559194153,
+    "fits, most generous": false,
+    "short by, dB": 47.4824383114996,
+    "fade if it started at the voxel with strength one, dB a decade": 4.056343284678778,
+    "digits the bias then has to be set to": 16.127866016282088
+   },
+   "charm": {
+    "start needed, dB: plain case": 87.5000465685393,
+    "fits, plain": false,
+    "start needed, dB: most generous": 76.20517396085931,
+    "fits, most generous": false,
+    "short by, dB": 54.22097668041739,
+    "fade if it started at the voxel with strength one, dB a decade": 3.6367192063161595,
+    "digits the bias then has to be set to": 17.339224480955185
+   },
+   "tau": {
+    "start needed, dB: plain case": 105.37097440828212,
+    "fits, plain": false,
+    "start needed, dB: most generous": 94.07610180060213,
+    "fits, most generous": false,
+    "short by, dB": 72.0919045201602,
+    "fade if it started at the voxel with strength one, dB a decade": 2.5238559689667692,
+    "digits the bias then has to be set to": 20.811002995376533
+   },
+   "bottom": {
+    "start needed, dB: plain case": 100.01201934035657,
+    "fits, plain": false,
+    "start needed, dB: most generous": 88.71714673267658,
+    "fits, most generous": false,
+    "short by, dB": 66.73294945223466,
+    "fade if it started at the voxel with strength one, dB a decade": 2.857570264004032,
+    "digits the bias then has to be set to": 19.720178591929002
+   },
+   "top": {
+    "start needed, dB: plain case": 137.5779752340357,
+    "fits, plain": false,
+    "start needed, dB: most generous": 126.28310262635571,
+    "fits, most generous": false,
+    "short by, dB": 104.2989053459138,
+    "fade if it started at the voxel with strength one, dB a decade": 0.5182529288966118,
+    "digits the bias then has to be set to": 29.11107395580319
+   }
+  }
+ },
+ "highest start of the top quark's grip": {
+  "5e-28 m": {
+   "plain, GeV": 1581.0635836171684,
+   "most generous, GeV": 30874816.72934146,
+   "times below the voxel's level": [
+    249612959.83878642,
+    12782.390394724061
+   ]
+  },
+  "3.5e-29 m": {
+   "plain, GeV": 1559.926157337048,
+   "most generous, GeV": 21682658.560301624,
+   "times below the voxel's level": [
+    3614218339.2441964,
+    260019.485619565
+   ]
+  },
+  "Planck length": {
+   "plain, GeV": 1506.7635839304944,
+   "most generous, GeV": 9509971.928637408,
+   "times below the voxel's level": [
+    8102731972599435.0,
+    1283799947915.4536
+   ]
+  }
+ },
+ "a steady push of a known kind, 20 dB a decade: highest starts": {
+  "5e-28 m": {
+   "electron": {
+    "plain, GeV": 371050442.0098263,
+    "most generous, GeV": 59263845230.42026,
+    "times below the voxel's level": [
+     1063.612695520111,
+     6.659270239141069
+    ]
+   },
+   "up": {
+    "plain, GeV": 264333092.30143204,
+    "most generous, GeV": 47458427407.03987,
+    "times below the voxel's level": [
+     1493.017606550589,
+     8.31578251456048
+    ]
+   },
+   "down": {
+    "plain, GeV": 110452757.15223695,
+    "most generous, GeV": 20087755357.848248,
+    "times below the voxel's level": [
+     3573.056671243152,
+     19.646493785370073
+    ]
+   },
+   "strange": {
+    "plain, GeV": 5220057.445553656,
+    "most generous, GeV": 977090018.7444404,
+    "times below the voxel's level": [
+     75603.375042579,
+     403.9074734456196
+    ]
+   },
+   "muon": {
+    "plain, GeV": 1764637.4661474342,
+    "most generous, GeV": 277615868.84502524,
+    "times below the voxel's level": [
+     223645.91502276703,
+     1421.5828599492252
+    ]
+   },
+   "charm": {
+    "plain, GeV": 432421.71753051144,
+    "most generous, GeV": 82148458.73843937,
+    "times below the voxel's level": [
+     912659.8984292537,
+     4804.15538965348
+    ]
+   },
+   "tau": {
+    "plain, GeV": 104017.72442581125,
+    "most generous, GeV": 16364179.82881373,
+    "times below the voxel's level": [
+     3794103.0048343325,
+     24116.941082809477
+    ]
+   },
+   "bottom": {
+    "plain, GeV": 91108.07605833722,
+    "most generous, GeV": 17657283.624361757,
+    "times below the voxel's level": [
+     4331712.158506123,
+     22350.77428645343
+    ]
+   },
+   "top": {
+    "plain, GeV": 1240.7736569979581,
+    "most generous, GeV": 229561.57166636758,
+    "times below the voxel's level": [
+     318070873.42171824,
+     1719163.8737060435
+    ]
+   }
+  },
+  "3.5e-29 m": {
+   "electron": {
+    "plain, GeV": 371050442.0098263,
+    "most generous, GeV": 59263845230.42026,
+    "times below the voxel's level": [
+     15194.46707885873,
+     95.13243198772956
+    ]
+   },
+   "up": {
+    "plain, GeV": 264333092.30143204,
+    "most generous, GeV": 47458427407.03987,
+    "times below the voxel's level": [
+     21328.8229507227,
+     118.79689306514972
+    ]
+   },
+   "down": {
+    "plain, GeV": 110452757.15223695,
+    "most generous, GeV": 20087755357.848248,
+    "times below the voxel's level": [
+     51043.66673204503,
+     280.6641969338582
+    ]
+   },
+   "strange": {
+    "plain, GeV": 5220057.445553656,
+    "most generous, GeV": 977090018.7444404,
+    "times below the voxel's level": [
+     1080048.214893986,
+     5770.106763508851
+    ]
+   },
+   "muon": {
+    "plain, GeV": 1764637.4661474342,
+    "most generous, GeV": 277615868.84502524,
+    "times below the voxel's level": [
+     3194941.643182386,
+     20308.32657070322
+    ]
+   },
+   "charm": {
+    "plain, GeV": 432421.71753051144,
+    "most generous, GeV": 82148458.73843937,
+    "times below the voxel's level": [
+     13037998.548989339,
+     68630.79128076401
+    ]
+   },
+   "tau": {
+    "plain, GeV": 104017.72442581125,
+    "most generous, GeV": 16364179.82881373,
+    "times below the voxel's level": [
+     54201471.49763332,
+     344527.7297544211
+    ]
+   },
+   "bottom": {
+    "plain, GeV": 91108.07605833722,
+    "most generous, GeV": 17657283.624361757,
+    "times below the voxel's level": [
+     61881602.2643732,
+     319296.7755207633
+    ]
+   },
+   "top": {
+    "plain, GeV": 1240.7736569979581,
+    "most generous, GeV": 229561.57166636758,
+    "times below the voxel's level": [
+     4543869620.310261,
+     24559483.910086337
+    ]
+   }
+  },
+  "Planck length": {
+   "electron": {
+    "plain, GeV": 371050442.0098263,
+    "most generous, GeV": 59263845230.42026,
+    "times below the voxel's level": [
+     32903616555.559334,
+     206009269.55032063
+    ]
+   },
+   "up": {
+    "plain, GeV": 264333092.30143204,
+    "most generous, GeV": 47458427407.03987,
+    "times below the voxel's level": [
+     46187563427.50955,
+     257254657.04856226
+    ]
+   },
+   "down": {
+    "plain, GeV": 110452757.15223695,
+    "most generous, GeV": 20087755357.848248,
+    "times below the voxel's level": [
+     110535053913.0011,
+     607778283.295955
+    ]
+   },
+   "strange": {
+    "plain, GeV": 5220057.445553656,
+    "most generous, GeV": 977090018.7444404,
+    "times below the voxel's level": [
+     2338844274034.079,
+     12495165473.443844
+    ]
+   },
+   "muon": {
+    "plain, GeV": 1764637.4661474342,
+    "most generous, GeV": 277615868.84502524,
+    "times below the voxel's level": [
+     6918645728018.383,
+     43977678644.43498
+    ]
+   },
+   "charm": {
+    "plain, GeV": 432421.71753051144,
+    "most generous, GeV": 82148458.73843937,
+    "times below the voxel's level": [
+     28233784224310.324,
+     148619969919.7676
+    ]
+   },
+   "tau": {
+    "plain, GeV": 104017.72442581125,
+    "most generous, GeV": 16364179.82881373,
+    "times below the voxel's level": [
+     117373279737242.34,
+     746074755617.4452
+    ]
+   },
+   "bottom": {
+    "plain, GeV": 91108.07605833722,
+    "most generous, GeV": 17657283.624361757,
+    "times below the voxel's level": [
+     134004601950376.77,
+     691437127385.6362
+    ]
+   },
+   "top": {
+    "plain, GeV": 1240.7736569979581,
+    "most generous, GeV": 229561.57166636758,
+    "times below the voxel's level": [
+     9839749093482100.0,
+     53183559330243.17
+    ]
+   }
+  }
+ },
+ "the slack push of section 9KA": {
+  "5e-28 m": {
+   "strength at the voxel": 0.052535804976007336,
+   "its own pull gives back, dB": [
+    9.596584566826644,
+    13.325208612032647
+   ],
+   "a grip that starts at the voxel loses, dB": [
+    285.42847868213806,
+    333.1254972882279
+   ],
+   "electron: highest start, GeV": [
+    630705.5785339621,
+    60399914.57001734
+   ],
+   "up: highest start, GeV": [
+    474112.2960930283,
+    49435432.72489472
+   ],
+   "down: highest start, GeV": [
+    310548.43272368563,
+    32247012.728659686
+   ],
+   "strange: highest start, GeV": [
+    69574.6634687336,
+    7196655.9604120515
+   ],
+   "muon: highest start, GeV": [
+    43451.733048678914,
+    4161181.6128232097
+   ],
+   "charm: highest start, GeV": [
+    20354.39723063604,
+    2119036.61481044
+   ],
+   "tau: highest start, GeV": [
+    10543.99844757775,
+    1009750.4276437514
+   ],
+   "bottom: highest start, GeV": [
+    9434.353680184282,
+    990732.8066782247
+   ],
+   "top: highest start, GeV": [
+    1149.2745931878846,
+    118276.3688810453
+   ]
+  },
+  "3.5e-29 m": {
+   "strength at the voxel": 0.04624687262700228,
+   "its own pull gives back, dB": [
+    10.011882228168115,
+    13.74050627337412
+   ],
+   "a grip that starts at the voxel loses, dB": [
+    331.2092594202264,
+    378.9062780263162
+   ],
+   "electron: highest start, GeV": [
+    630705.5785339621,
+    61860711.91325548
+   ],
+   "up: highest start, GeV": [
+    474112.2960930283,
+    50653618.96452822
+   ],
+   "down: highest start, GeV": [
+    310548.43272368563,
+    33040926.33145065
+   ],
+   "strange: highest start, GeV": [
+    69574.6634687336,
+    7373686.407323927
+   ],
+   "muon: highest start, GeV": [
+    43451.733048678914,
+    4261821.536360065
+   ],
+   "charm: highest start, GeV": [
+    20354.39723063604,
+    2171236.1144350427
+   ],
+   "tau: highest start, GeV": [
+    10543.99844757775,
+    1034171.6548029435
+   ],
+   "bottom: highest start, GeV": [
+    9434.353680184282,
+    1015184.2143146195
+   ],
+   "top: highest start, GeV": [
+    1149.2745931878846,
+    121182.62395833473
+   ]
+  },
+  "Planck length": {
+   "strength at the voxel": 0.027974292648015316,
+   "its own pull gives back, dB": [
+    11.649306646036655,
+    15.377930691242659
+   ],
+   "a grip that starts at the voxel loses, dB": [
+    582.9941615199108,
+    630.6911801260007
+   ],
+   "electron: highest start, GeV": [
+    630705.5785339621,
+    67972827.49648806
+   ],
+   "up: highest start, GeV": [
+    474112.2960930283,
+    55756309.98523753
+   ],
+   "down: highest start, GeV": [
+    310548.43272368563,
+    36366260.41218929
+   ],
+   "strange: highest start, GeV": [
+    69574.6634687336,
+    8115146.856453128
+   ],
+   "muon: highest start, GeV": [
+    43451.733048678914,
+    4682908.586000502
+   ],
+   "charm: highest start, GeV": [
+    20354.39723063604,
+    2389882.8783777603
+   ],
+   "tau: highest start, GeV": [
+    10543.99844757775,
+    1136352.3984512626
+   ],
+   "bottom: highest start, GeV": [
+    9434.353680184282,
+    1117614.856277473
+   ],
+   "top: highest start, GeV": [
+    1149.2745931878846,
+    133354.1451748744
+   ]
+  }
+ },
+ "loads on the known lines": {
+  "5e-28 m": {
+   "light's line, 1/strength at the voxel": 114.84048266002031,
+   "weak push's line": 40.601311384891574,
+   "loads take of light's line": [
+    3.6494535452398384,
+    4.186553571893978
+   ],
+   "loads take of the weak push's line": [
+    1.8247267726199192,
+    2.093276785946989
+   ]
+  },
+  "3.5e-29 m": {
+   "light's line, 1/strength at the voxel": 113.25152605170771,
+   "weak push's line": 41.925529604304,
+   "loads take of light's line": [
+    4.213766051699289,
+    4.750866078353429
+   ],
+   "loads take of the weak push's line": [
+    2.1068830258496445,
+    2.3754330391767144
+   ]
+  },
+  "Planck length": {
+   "light's line, 1/strength at the voxel": 104.55975650921094,
+   "weak push's line": 49.20363064647701,
+   "loads take of light's line": [
+    7.309470129291965,
+    7.846570155946106
+   ],
+   "loads take of the weak push's line": [
+    3.6547350646459824,
+    3.923285077973053
+   ]
+  }
+ },
+ "lanes that hold whole lines, mixed any way": {
+  "5e-28 m": {
+   "2": {
+    "own strength": 0.03483092292325004,
+    "latches, GeV: first order, second order": [
+     8.186621570796193,
+     42.29002165445492
+    ],
+    "below the voxel's level by": 9332082258.662697
+   },
+   "3": {
+    "own strength": 0.052246384384875055,
+    "latches, GeV: first order, second order": [
+     7049637.715996468,
+     25873752.86084194
+    ],
+    "below the voxel's level by": 15253.062163907436
+   },
+   "4": {
+    "own strength": 0.06966184584650008,
+    "latches, GeV: first order, second order": [
+     842245168.2349033,
+     2425553719.3407884
+    ],
+    "below the voxel's level by": 162.7067492478617
+   },
+   "5": {
+    "own strength": 0.08707730730812509,
+    "latches, GeV: first order, second order": [
+     7707589665.396711,
+     18390698171.033978
+    ],
+    "below the voxel's level by": 21.459433303168144
+   },
+   "6": {
+    "own strength": 0.10449276876975011,
+    "latches, GeV: first order, second order": [
+     25656892178.361805,
+     52497165244.47674
+    ],
+    "below the voxel's level by": 7.517624217652815
+   },
+   "7": {
+    "own strength": 0.12190823023137513,
+    "latches, GeV: first order, second order": [
+     52981678220.705666,
+     95196949195.97672
+    ],
+    "below the voxel's level by": 4.145657651145392
+   },
+   "11": {
+    "own strength": 0.1915700760778752,
+    "latches, GeV: first order, second order": [
+     175007131634.9095,
+     214823381129.26877
+    ],
+    "below the voxel's level by": 1.83710897168367
+   }
+  },
+  "3.5e-29 m": {
+   "2": {
+    "own strength": 0.03531961236596232,
+    "latches, GeV: first order, second order": [
+     164.36918940514715,
+     844.1180881421083
+    ],
+    "below the voxel's level by": 6679058066.535753
+   },
+   "3": {
+    "own strength": 0.05297941854894349,
+    "latches, GeV: first order, second order": [
+     117155789.11743782,
+     427470334.8143728
+    ],
+    "below the voxel's level by": 13189.017497933577
+   },
+   "4": {
+    "own strength": 0.07063922473192465,
+    "latches, GeV: first order, second order": [
+     13100682536.689127,
+     37507307855.26219
+    ],
+    "below the voxel's level by": 150.31507319775014
+   },
+   "5": {
+    "own strength": 0.0882990309149058,
+    "latches, GeV: first order, second order": [
+     116270822267.25502,
+     275803628811.84814
+    ],
+    "below the voxel's level by": 20.441767753391098
+   },
+   "6": {
+    "own strength": 0.10595883709788698,
+    "latches, GeV: first order, second order": [
+     380653438982.5667,
+     774303393595.1245
+    ],
+    "below the voxel's level by": 7.281272137446287
+   },
+   "7": {
+    "own strength": 0.12361864328086813,
+    "latches, GeV: first order, second order": [
+     778205145875.3295,
+     1390083919231.2832
+    ],
+    "below the voxel's level by": 4.055808176553869
+   },
+   "11": {
+    "own strength": 0.19425786801279277,
+    "latches, GeV: first order, second order": [
+     2528390275610.9946,
+     3085457107152.9834
+    ],
+    "below the voxel's level by": 1.827253962676703
+   }
+  },
+  "Planck length": {
+   "2": {
+    "own strength": 0.03825563614092416,
+    "latches, GeV: first order, second order": [
+     2290531026.2643623,
+     11373705868.421486
+    ],
+    "below the voxel's level by": 1073432143.217236
+   },
+   "3": {
+    "own strength": 0.057383454211386235,
+    "latches, GeV: first order, second order": [
+     580337789281665.9,
+     2047416031683116.5
+    ],
+    "below the voxel's level by": 5963.07798597512
+   },
+   "4": {
+    "own strength": 0.07651127228184831,
+    "latches, GeV: first order, second order": [
+     4.518470864538291e+16,
+     1.2508247831383285e+17
+    ],
+    "below the voxel's level by": 97.60680817364289
+   },
+   "5": {
+    "own strength": 0.0956390903523104,
+    "latches, GeV: first order, second order": [
+     3.391549212065887e+17,
+     7.778760069332584e+17
+    ],
+    "below the voxel's level by": 15.69517681204127
+   },
+   "6": {
+    "own strength": 0.11476690842277247,
+    "latches, GeV: first order, second order": [
+     1.0137425002766858e+18,
+     1.9938481517687145e+18
+    ],
+    "below the voxel's level by": 6.123285494851645
+   },
+   "7": {
+    "own strength": 0.13389472649323456,
+    "latches, GeV: first order, second order": [
+     1.9618100880099553e+18,
+     3.388339396471821e+18
+    ],
+    "below the voxel's level by": 3.6032109060193034
+   },
+   "11": {
+    "own strength": 0.21040599877508287,
+    "latches, GeV: first order, second order": [
+     5.822794340399231e+18,
+     6.870524207175399e+18
+    ],
+    "below the voxel's level by": 1.7769970818109433
+   }
+  }
+ },
+ "contacts that join strange and down by no rule are excluded up to, GeV": {
+  "plain": 10000000.0,
+  "with a phase": 320000000.0
+ }
+}

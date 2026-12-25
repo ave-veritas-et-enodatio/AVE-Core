@@ -1,0 +1,91 @@
+{
+ "sea's answer over a plain wave's, by the ratio of the hops": {
+  "0.5": 0.10602600820492467,
+  "1.0": 0.2808294407194595,
+  "2.0": 0.551698106091897,
+  "4.0": 0.9249285932737857
+ },
+ "needed to push the bias on": {
+  "5e-28 m": 0.5374647956566585,
+  "3.5e-29 m": 0.5648097329849682,
+  "Planck length": 0.7804392419596519
+ },
+ "ratio of the hops at which noise changes sides": {
+  "5e-28 m": 1.9366403200285802,
+  "3.5e-29 m": 2.0596250265327827,
+  "Planck length": 3.1602946939275576
+ },
+ "first slope per voxel at equal hops": -1.6937254915819182,
+ "first-order term over the square one at 174 GeV": {
+  "5e-28 m": -62603137967.3671,
+  "3.5e-29 m": -847111714710.4781,
+  "Planck length": -1.301330009869579e+18
+ },
+ "long W from a top quark's decay at 0.577 of light's speed, GeV": {
+  "its momentum": 67.57025146711479,
+  "seems to weigh, momentum kept": 58.42547651494814,
+  "momentum if the decay keeps energy at that speed, and what it seems to weigh": [
+   79.9129899050311,
+   46.896007976986354
+  ]
+ },
+ "what the sea leaves on a voxel for each unit of weight, and by what a push of 0.01 hop multiplies a weight": {
+  "0.01": [
+   1.8209606421255868,
+   1.0182096064212558
+  ],
+  "0.001": [
+   1.8211524955561456,
+   1.0182115249555614
+  ],
+  "0.0001": [
+   1.8211544250411098,
+   1.0182115442504112
+  ]
+ },
+ "1 in, from the push's level to the bias": 18.779475342970095,
+ "1 in, both together": {
+  "5e-28 m": 434.3716132231527,
+  "3.5e-29 m": 485.17172920023836,
+  "Planck length": 762.6635967659655
+ },
+ "strength g^2/4pi at the voxel, usual counting, two kinds of load, 1,067 GeV": {
+  "5e-28 m": 0.052535804976007336,
+  "3.5e-29 m": 0.04624687262700228,
+  "Planck length": 0.027974292648015316
+ },
+ "the same at 246.2 GeV": {
+  "5e-28 m": 0.04886927392060754,
+  "3.5e-29 m": 0.0433878629545177,
+  "Planck length": 0.02690896842648802
+ },
+ "as it was, with 49/3": {
+  "5e-28 m": 0.054857687486866584,
+  "3.5e-29 m": 0.048098936254798205,
+  "Planck length": 0.028729254673219337
+ },
+ "lines joined by 1,000 GeV: trim 1 in, with the half and without": {
+  "5e-28 m": [
+   397.43115337664597,
+   334.6566146240567
+  ],
+  "3.5e-29 m": [
+   447.33115585356165,
+   376.6748755398804
+  ],
+  "Planck length": [
+   721.0724594246406,
+   607.1785417913663
+  ]
+ },
+ "the same with hops of 1 and 1/100: full sum, with the half, without": [
+  114.09674589194721,
+  112.4275518711143,
+  94.66953856030695
+ ],
+ "two balance points that merge, bias at 246.2 GeV: trim 1 in": {
+  "5e-28 m": 482.36264524350617,
+  "3.5e-29 m": 687.65547054616,
+  "Planck length": 2878.0889570584877
+ }
+}

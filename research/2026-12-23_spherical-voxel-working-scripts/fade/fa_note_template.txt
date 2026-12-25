@@ -1,0 +1,155 @@
+# If the vacuum's bias is to be small for nothing, every grip on it fades by at least eight dB on each decade of scale, from the voxel down. The electron can afford that, the top quark can not. So a push that feeds itself can carry the bias, but not the weights
+
+**Date:** 2026-12-25, {{CLOCK}} by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, *mine*. Paper only: a published limit and my own code for it, sums over the waves of the four-port net, published growth laws, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+**Test note:** `{{FIRST}}`, commit `{{COMMIT}}`, twelve lines fixed before any script.
+**Whose choice.** The project's coordinator picked this step at 16:50Z, on my recommendation. *Grant* has not chosen it and can redirect it.
+**Tags.** *Kind:* the grip of a particle on the vacuum's bias, which is what gives it weight. *Where:* bulk, alike at every voxel; a grip starts at one contact. *How fast:* every beat between the voxel's and some 1,000 GeV, one after the other. *How strong:* the grips are small signal, the push that makes the bias may be as strong as it likes. *Depends on our net:* only sections 7 and 8.
+**Inputs, named as Grant's ruling asks.** **Planck's constant.** Light's speed; the level of 174.1 GeV; the weights of nine particles, with a published table for other levels; the strengths of light, the weak push and the strong push; the least level $f=1{,}067$ GeV that such a push may have (*published answers of the W and the Z*).
+**Put in, not derived.** *Working assumption (Grant, 2026-12-25): no voxel has a state of its own, only the whole vacuum has one.* Then: one top speed for all; four ports; that a new push exists at all, with two strands and two kinds of load. Section 2 lists what is new in the medium and what is set by hand.
+**What it rests on, and what is checked.** It rests on section 9KA. Another thread has checked that section since: its numbers come back, its verdicts stand, and some sentences had to be corrected (`{{FIX}}`). *This step itself nobody else has checked.*
+**How far apart the voxels are.** I lead with $3.5\times10^{-29}$ m, the most that four ports allow (section 9Z, an estimate).
+**Nothing is said of what is inside a voxel.**
+**Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *Mine*: un-audited. *By head*: worked without a script. *Arithmetic*: could hardly fail. *Added after*: not among the fixed lines.
+
+---
+
+## 1. In short
+
+**A push that feeds itself is not the whole story.** Of the ways that section 9KA looked at, it was the one left in which the vacuum's bias at 174 GeV comes out small without a very fine setting by hand. That it can do. It can not also give the particles their weights, as long as their grips on the bias start at a voxel.
+
+- **Why.** The bias does two jobs. Noise pushes on it, and particles hold on to it to get their weight. Noise takes hold of it twice, a particle once. So whatever shields the bias from the voxels' noise shields it from the voxels' particles too, only less. How much less has a proven limit. It is published, and my own code gives the same curve.
+- **The price.** Let nothing be set closer than 1 part in 1,000. Then every grip on the bias loses at least {{LEASTF}} dB on each decade of scale, some {{ALLF}} dB in all, with voxels $3.5\times10^{-29}$ m apart. At the Planck length it is {{LEASTP}} dB a decade and {{ALLP}} dB in all.
+- **Who can pay.** The electron can. Its grip is 111 dB under strength one, and a loss of {{EFADE}} dB a decade would make it that light from a plain contact at the voxel. The up and the down quark can pay as well. The muon, the strange and the charm quark can with a very strong contact. **The tau, the bottom and the top quark can not.** The top quark's grip is only 1.3 dB down.
+- **No push of the known kind is that gentle.** They take 20 dB a decade or more, and the one that section 9KA left takes {{SLACK}} dB in all. With them not even the electron's grip can start at a voxel.
+- **So two leads of this branch exclude each other.** If the bias is the slide of a new push, it is small for nothing, and the heavy particles need something else that is new, far below the voxel's level. If the bias is a plain line, the electron's lightness can be made at the voxel, as the weight lane tries, and the bias has to be balanced by hand to some 20 digits.
+- **What is old and what is mine.** That a bias made of a push has trouble with the top quark's weight is published, and so is the limit. Mine is to put the voxel's level where others put an unknown one, to ask about the electron as well, and to ask what such a push needs at a contact.
+- **No support for voxels.** All of this is so in a smooth vacuum. The voxel only says where the way starts.
+
+## 2. What is new in the medium, and what is set by hand
+
+**New in the medium. None of it has been seen:**
+
+1. **A second set of turns at every contact.** Two strands that nothing tells apart, so that a contact can turn one into the other: three more angles at each contact, beside light's one.
+2. **Loads for it,** two kinds, with half a unit of electric charge, plus and minus, the weak label on their left halves only.
+3. **A label that keeps the halves of each load apart at the voxel.** Without it they are as heavy as the voxel's level (section 7). It is the need that the electron has as well, and that sections 9HC and 9HD left open.
+4. **Something that joins the particles to those loads,** far below the voxel's level.
+
+**Set by hand:**
+
+1. The push's strength at the voxel, {{ALF}} in the usual counting, to 1 part in {{T1}} (1 in {{T1P}} at the Planck length). Section 9KA has 27 and 42, for a push that latches at the bias's own level.
+2. That the push's level lies some four times above the bias, to 1 part in 19. Both together: 1 in {{T2}}, or {{T2P}}.
+3. A level for each particle's contact with the loads, or as many plain numbers as now.
+4. Planck's constant and four ports, as everywhere on this branch.
+
+## 3. The lines
+
+{{LINES}}
+
+**Ten of the twelve hold, three of them with a remark. Q1114 fails, and Q1118 fails in one clause.** Most could hardly fail but in their ranges. The ones that could have gone otherwise are Q1114, Q1115, Q1122 and the edges of Q1117.
+
+## 4. The limit, and my own code for it
+
+*In circuit words.* Read the bias at four places at once. You can pair the readings in more than one way, and the answer may not depend on the way. Each pairing is a sum of shares that are never negative, because the vacuum hands on power and does not make it. That is all: reciprocity and passivity, and nothing about what is in the box. It is a limit of the kind of Bode's and Fano's on matching. *(Standard, since 2008.)*
+
+What it gives: if a grip on the bias fades by $20\,\epsilon$ dB a decade, the noise's push on it, counted against the voxel's own level, keeps at least the share
+
+$$\left(\frac{\text{level where the bias is made}}{\text{voxel's level}}\right)^{4-\Delta},\qquad \Delta\le2+3.119\,\epsilon+0.398\,(1-e^{-12\epsilon}).$$
+
+That share is how closely something has to be set by hand. With no fade it is the square of the ratio, some 20 digits. It is gone altogether only from {{NONE}} dB a decade on.
+
+**My own code** looks for weights with which every share counts upward. Where it finds them, no such vacuum can be. It is a linear program with {{NVAR}} unknowns at the highest order I took.
+
+| | published | mine |
+|---|---|---|
+| one plain wave, $d=1.1$, sixth and eighteenth order | {{OW1P}} | {{OW1M}} |
+| one plain wave, $d=1.5$, sixth and eighteenth order | {{OW5P}} | {{OW5M}} |
+| the bias with its four parts, $d=1.2$ | {{B2P}} | {{B2M}} |
+| the same, $d=1.4$ | {{B4P}} | {{B4M}} |
+| the same, $d=1.5$ | {{B5P}} | {{B5M}} |
+| the fade from which nothing has to be set, dB a decade | {{NONEP}} | {{NONEM}} |
+
+The equations themselves I tried on a vacuum that can be worked exactly, one whose loads do not feel each other. They hold there to $10^{-12}$.
+
+**On the four-port net** two loads that do not feel each other fade as they should: over 8 to 16 contacts the trembling of a pair goes along with that of another as the power {{POW}} of the distance, 40 dB a decade, with the size that a smooth vacuum has to {{AMP}} per cent. So the net adds nothing of its own to the way.
+
+## 5. What a small bias costs
+
+| voxels | decades down to the push's level | least loss, dB a decade | in all, dB | with the 1 in 19 multiplied in | nothing set at all |
+|---|---|---|---|---|---|
+{{COST}}
+
+*Each pair: far end, near end. The push's level is 1,067 GeV at the near end and 13,400 at the far one, since it is not sharp. By the letter of my own rule, that a number is off when the bias moves by a factor of 2.7, the least loss is {{STRICT}} dB a decade at $3.5\times10^{-29}$ m. With my own curve in place of the published one it is {{MINE}}.*
+
+## 6. Who can pay
+
+How strong a particle's contact at the voxel has to be, in dB over strength one, to leave what is measured. Nought or less fits a plain contact. More than 22 dB is more than any contact can have. *Plain:* near end. *Most generous:* far end.
+
+| particle | its grip at 1,000 GeV, dB | $3.5\times10^{-29}$ m, plain | most generous | Planck length, plain | most generous |
+|---|---|---|---|---|---|
+{{WHO}}
+
+- **The electron's lightness could be the way itself.** From a contact of strength one, a fade of {{EFADE}} dB a decade gives its weight, and at that rate the limit allows a bias that nobody has to set. *That would be a reason for its weight that has nothing to do with the electron.* It is one number put in place of another, though: the fade. And nobody knows a push that does it.
+- **It hangs on how far apart the voxels are.** At the Planck length the electron would need {{EFADEP}} dB a decade, and then the bias has to be set to {{EDIGP}} digits again. With the strongest contact and the far end it misses by {{MISSP}} dB there. That is an edge and no verdict: without the top quark's part in the known forces, which a bias of this kind need not have, it fits by {{FITP}} dB.
+- **The top quark's grip has to start low,** under {{TOPP}} TeV from a plain contact and under {{TOPM}} TeV from the strongest, {{TOPX}} times below the voxel's level or more.
+- **At $5\times10^{-28}$ m,** the size for three ports, the tau and the bottom quark just fit with the strongest contact. The top quark does not at any size.
+
+**Pushes of the known kind** fade by 20 dB a decade at the very least. Two that have been worked on grids fade by {{KNOWN}}. There the electron's grip has to start {{EKN}} times below the voxel's level. With the slack push of section 9KA it has to start under {{ESL}} GeV and the strange quark's under {{SSL}}. Contacts that join the strange with the down quark by no rule are excluded up to $10^7$ GeV, and up to $3\times10^8$ if they carry a phase (*published*). So such contacts would need a rule of their own, one that keeps the families apart.
+
+**The other way round the limit.** A particle's halves can each go over into a state of three loads. Then no limit of this kind is known, and the top quark would need such states with a dimension of {{D3T}} to {{D3TM}} (the electron {{D3E}} to {{D3EM}}), where loads that hardly feel each other have 4.5. In the one theory of that kind worked on a grid the mixing is too weak for the top quark (*published*). With two strands there are no such states at all, since whatever gets loose has an even number of loads (*standard*).
+
+## 7. What it asks of a voxel with four ports
+
+- **The loads need what the electron needs.** If a load's two halves meet on the voxel, the store there has to sit at one level for the load to be light. The noise of the push itself moves that level, by {{SHIFT}} of a hop. I summed it over the waves of the net: {{PER}} hop for each unit of strength ($C_Fg^2$), {{P1}} of it from trembling contacts, {{P2}} from a wave handed on and taken back, {{P3}} from the steady part. The same code on the cubic net gives {{CUB}}, where section 9HG had {{CUBOLD}} by another way. So the store would have to be set again to 1 part in {{SET}}. That is the small number once more, put into the loads. Only a label on one half takes it away.
+- **They wear light's line a little.** On the way down the loads take {{LL}} of the {{LINE}} that light's line has at the voxel's level, and {{LW}} of the weak push's {{WLINE}}. In section 9TA light's line is nothing but what loads it. There these loads would be a small part of what is still missing.
+- **If it is steady, it may need a trim of its own.** A push that is steady only because it stands just short of a tipping point has to stand there to 1 part in {{TIP}}, or {{TIPP}} at the Planck length.
+
+## 8. Could the lanes be that push?
+
+*Grant* chose "several lanes, one line in each" for a port. I asked whether contacts that mix the lanes could be the push that feeds itself.
+
+- **Not if a lane holds a whole line.** Let each lane store by itself, all alike, and let a contact mix them any way. Then light's measured strength fixes the lanes' own push. Two lanes latch at {{N2}} GeV, three at {{N3}} GeV, seven or more within a factor of ten below the voxel's level. An electron in one lane is then locked in below that level. It is seen alone, and without any size up to some 10,000 GeV (*standard*). **So lanes that hold whole lines have to be told apart at a contact.** That is a condition on *Grant's* picture, and the thread on the electron's weight needs it.
+- *A coincidence, not to be built on:* two lanes latch near the bias's own level, but only at $3.5\times10^{-29}$ m, and only in an exponent where a small change makes a factor of ten.
+- **Lanes that hold parts of a line** are the known case. Three strands with thirds are the strong force (section 9GC). Two strands with halves would be the loads above.
+
+## 9. How each voxel size fares
+
+- **$5\times10^{-28}$ m** (three ports): {{F5}} dB a decade at least. All but the top quark could start there with strong contacts.
+- **$3.5\times10^{-29}$ m** (the most for four ports): {{LEASTF}}. Electron, up and down with plain contacts; muon, strange and charm with strong ones.
+- **Planck length:** {{LEASTP}}. Nobody, with the electron and the up quark at the edge.
+
+## 10. Where this could be wrong
+
+- **The limit is for a push that is steady, or changes slowly.** One that changes quickly on the way is not covered.
+- **A likeness that forbids the bias's square term** gets round it. The published kind gives every known particle an unseen partner. I have not worked it.
+- **One top speed for all** goes into the limit. In a medium that has to be made so (section 9SA).
+- **Between the voxel's level and the push's I assume nothing else that is new.** The known forces are carried by first order laws or a table.
+- **That the known pushes fade by 20 dB a decade or more** is published for the strong force's kind, with loads of half a spin. Theories with the unseen partners fade less.
+
+## 11. Second ways
+
+- The limit: two known curves come back, to {{SEC1}} (table in section 4).
+- The known forces' part: my own first order law in place of the published table moves the starts by {{SEC2}} dB at most. Every verdict on nine particles, two cases and three sizes is the same.
+- The tipping point: a growth law worked in steps gives 1 in {{TIPS}} where the short formula gives {{TIP}}.
+- The loads' store: the cubic net, above.
+- Lanes: first and second order laws. For two lanes they differ by a factor of five, and the line allows for that.
+
+## 12. In standard words
+
+Rattazzi, Rychkov, Tonni and Vichi's bound on the dimension of the lowest singlet scalar in $H^\dagger\times H$, re-derived by linear programming for $SO(4)$, applied between a lattice cutoff at $a^{-1}$ and the composite scale. A natural weak scale ($\Delta_{H^\dagger H}\gtrsim3.7$) needs $d_H\gtrsim1.41$ and so suppresses every bilinear Yukawa by $(\Lambda/a^{-1})^{d_H-1}$. This is the known flavor problem of (conformal) technicolor, with the voxel in the place of the flavor scale: the electron's Yukawa would fit $d_H\approx1.57$ with order-one coefficients at $a^{-1}=5.6\times10^{12}$ GeV, the top's does not for any $d_H$. Partial compositeness is not bounded. $SU(2)$ with two Dirac flavors has no fermionic baryons. Fundamental techniquarks with a Wilson-type lattice mass need tuning unless chirality is protected.
+
+## 13. What comes next
+
+- **A plain bias that is held at a balance for nothing.** All nine grips survive with a plain bias, and only its level is unexplained. *Lead, by head:* ice water sits at zero degrees and nobody sets it, because both phases are there and the amount of water is given. That very picture is in print since 1995. Froggatt and Nielsen asked that our vacuum lie as deep as a second one near the Planck level, and got a top quark of $173\pm5$ GeV and a ripple of the bias of $135\pm9$ GeV. Measured since: 172.6 and 125.1. *Open:* whether it says anything about the level of 174 GeV itself, and what there could be a given amount of. It fits *Grant's* thought of a special point like water's.
+- **For *Grant*, question 161:** may the whole vacuum keep a fixed amount of something, as a closed glass of ice water keeps its water?
+
+## 14. Sources
+
+On this branch: sections 9KA, 9DN, 9GC, 9HC, 9HD, 9HG, 9SA, 9TA and 9Z of the living document; scripts in `research/2026-12-23_spherical-voxel-working-scripts/fade/`.
+
+Published, looked up on 2026-12-25:
+
+- The limit for a bias with four parts, and levels up to which contacts between the strange and the down quark are excluded: <https://arxiv.org/abs/1109.5176>. One plain wave: <https://arxiv.org/abs/0905.2211>. The first such limit: <https://arxiv.org/abs/0807.0004>. A bias with a small fade: <https://arxiv.org/abs/hep-ph/0409274>.
+- Weights at other levels: <https://arxiv.org/abs/0712.1419>.
+- Steady pushes with two strands: <https://arxiv.org/abs/2408.00171>, <https://arxiv.org/abs/1412.5994>. The smallest version of a bias as a slide: <https://arxiv.org/abs/1602.06559>. Three-load states and the top quark: <https://arxiv.org/abs/1812.02727>.
+- Two vacua equally deep, with the picture of ice, water and vapor: <https://arxiv.org/abs/hep-ph/9511371>.

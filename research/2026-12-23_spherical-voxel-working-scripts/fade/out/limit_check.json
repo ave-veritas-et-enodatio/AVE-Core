@@ -1,0 +1,60 @@
+{
+ "Taylor terms against another library, largest relative error": 2.5868196473766147e-14,
+ "loads that do not feel each other: what is left over in the three equations": {
+  "1.2": 8.825166891789826e-14,
+  "1.4999999": 7.967395891296023e-14,
+  "1.8": 3.643616613782106e-13
+ },
+ "one plain wave, here and published": {
+  "1.05": {
+   "sixth order": [
+    2.5347705078125005,
+    2.5358
+   ],
+   "eighteenth order": [
+    2.2671435546875007,
+    2.2596
+   ]
+  },
+  "1.1": {
+   "sixth order": [
+    2.8463232421875,
+    2.848
+   ],
+   "eighteenth order": [
+    2.4461572265625002,
+    2.4448
+   ]
+  },
+  "1.2": {
+   "sixth order": [
+    3.3521826171875,
+    3.354
+   ],
+   "eighteenth order": [
+    2.773598632812501,
+    2.7757
+   ]
+  },
+  "1.3": {
+   "sixth order": [
+    3.8402001953125002,
+    3.841
+   ],
+   "eighteenth order": [
+    3.0831982421875006,
+    3.085
+   ]
+  },
+  "1.5": {
+   "sixth order": [
+    4.778002929687499,
+    4.785
+   ],
+   "eighteenth order": [
+    3.6871044921875002,
+    3.693
+   ]
+  }
+ }
+}
