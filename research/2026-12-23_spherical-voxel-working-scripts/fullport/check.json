@@ -1,0 +1,45 @@
+{
+ "four voxels": {
+  "0.6": [
+   272.3818931199998,
+   272.3818931199999
+  ],
+  "1.0": [
+   8425.0,
+   8425.0
+  ]
+ },
+ "eight voxels": {
+  "0.6": [
+   953.530620704357,
+   953.5306207043581
+  ],
+  "1.0": [
+   911785.0,
+   911785.0
+  ]
+ },
+ "pictures of eight voxels by taken contacts": {
+  "0": 1,
+  "4": 288,
+  "6": 768,
+  "8": 13536,
+  "10": 20736,
+  "12": 147456,
+  "16": 729000
+ },
+ "one end and the opposite one, by taken contacts": {
+  "1": 1,
+  "3": 9,
+  "5": 252,
+  "7": 1668,
+  "9": 11268,
+  "11": 32256,
+  "13": 72000,
+  "15": 91125
+ },
+ "the same with every contact taken": {},
+ "two ends and the two opposite ones, every contact taken": {
+  "16": 413100
+ }
+}

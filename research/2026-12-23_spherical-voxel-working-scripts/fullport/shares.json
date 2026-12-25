@@ -1,0 +1,22 @@
+{
+ "0.4": {
+  "contacts taken": 0.29335603340680394,
+  "voxels that are nodes": 0.0032172142969257547
+ },
+ "0.5": {
+  "contacts taken": 0.4418240730275407,
+  "voxels that are nodes": 0.015899225259818146
+ },
+ "0.6": {
+  "contacts taken": 0.5841135160144872,
+  "voxels that are nodes": 0.04622283632194488
+ },
+ "0.7": {
+  "contacts taken": 0.738899995482756,
+  "voxels that are nodes": 0.09827451148958033
+ },
+ "0.8": {
+  "contacts taken": 0.8676196338912113,
+  "voxels that are nodes": 0.15084421387922722
+ }
+}
