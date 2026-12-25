@@ -1,0 +1,36 @@
+{
+ "self-push goes through nought at, GeV": 25371246689.368458,
+ "5e-28 m": {
+  "self-push at the voxel's level": -0.004289348236291214,
+  "store's setting on the off side, GeV: wall, sixth power": [
+   18210152916.23062,
+   0.0
+  ],
+  "over the bias's own 88.5 GeV": [
+   205810319.08432284,
+   0.0
+  ]
+ },
+ "3.5e-29 m": {
+  "self-push at the voxel's level": -0.0072698965536706715,
+  "store's setting on the off side, GeV: wall, sixth power": [
+   339895588971.5893,
+   11969264404.597918
+  ],
+  "over the bias's own 88.5 GeV": [
+   3841484469.8666396,
+   135276081.29634705
+  ]
+ },
+ "Planck length": {
+  "self-push at the voxel's level": -0.011369077503386565,
+  "store's setting on the off side, GeV: wall, sixth power": [
+   9.150778208384627e+17,
+   7.103985099530342e+16
+  ],
+  "over the bias's own 88.5 GeV": [
+   1.0342167864273726e+16,
+   802889161244481.1
+  ]
+ }
+}

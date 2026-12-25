@@ -1,0 +1,38 @@
+{
+ "bowl, J/m^3 and GeV for each voxel": [
+  2.4741684776928897e+45,
+  {
+   "3.5e-29 m": 1.01936827596886e-30,
+   "Planck length": 1.0038218042296508e-49
+  }
+ ],
+ "3.5e-29 m": {
+  "to turn a cubic meter of our vacuum into the second one, out of the store's setting, J": 2.5944824224103135e+66,
+  "one square meter of wall, J": 3.241592390555384e+56,
+  "drop: stored in the spacing when the bias comes on, J/m^3": [
+   279.59021925734237,
+   854.4643190994876,
+   3417.8572763979505
+  ],
+  "drop stretched by one hundredth: pull over the measured level, digits": 94.69040234075112,
+  "steam: nepers for the bias squared, for the vacuum's level": [
+   48.40176962677302,
+   224.739669514677
+  ]
+ },
+ "Planck length": {
+  "to turn a cubic meter of our vacuum into the second one, out of the store's setting, J": 1.2166539167604875e+79,
+  "one square meter of wall, J": 2.782736426840076e+75,
+  "drop: stored in the spacing when the bias comes on, J/m^3": [
+   1.2714208317736651e-23,
+   3.885628539496412e-23,
+   1.554251415798565e-22
+  ],
+  "drop stretched by one hundredth: pull over the measured level, digits": 120.03263499250642,
+  "steam: nepers for the bias squared, for the vacuum's level": [
+   77.57809319033237,
+   283.0923166417957
+  ]
+ },
+ "one square meter of wall at 3.5e-29 m, in suns": 1813835740.571611
+}

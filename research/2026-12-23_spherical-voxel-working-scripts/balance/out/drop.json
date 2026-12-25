@@ -1,0 +1,83 @@
+{
+ "measured level, J/m^3": 5.253229220958008e-10,
+ "bowl, J/m^3": 2.4741684776928897e+45,
+ "bowl over measured, digits": 54.6730029180902,
+ "3.5e-29 m": {
+  "laws": {
+   "half a quantum against a pull that reaches further": {
+    "spacing answers by": 9.209443650027236e-43,
+    "the same to first order, 3 room w/e''": 9.209443650027236e-43,
+    "pull left over, share of the bowl": 3.5798462873043174e-127,
+    "pull if the spacing could not answer, share of the bowl": 1.0,
+    "heat given off for each voxel, over room times bowl": 1.0,
+    "stored in the spring, J/m^3": 3417.8572763979505,
+    "free number: height, own units hbar c over the spacing to the fourth": -0.109301066211634,
+    "digits over the measured level": 96.64182273355277
+   },
+   "half a quantum of a heavier kind against a plain pull": {
+    "spacing answers by": 2.302360912506809e-43,
+    "the same to first order, 3 room w/e''": 2.302360912506809e-43,
+    "pull left over, share of the bowl": 3.080388860310595e-125,
+    "pull if the spacing could not answer, share of the bowl": 1.0,
+    "heat given off for each voxel, over room times bowl": 1.0,
+    "stored in the spring, J/m^3": 854.4643190994876,
+    "free number: height, own units hbar c over the spacing to the fourth": -0.3060429853925752,
+    "digits over the measured level": 97.088980764895
+   },
+   "stiff, as between atoms": {
+    "spacing answers by": 7.533580723601446e-44,
+    "the same to first order, 3 room w/e''": 7.533580723601446e-44,
+    "pull left over, share of the bowl": 6.481761972816344e-125,
+    "pull if the spacing could not answer, share of the bowl": 1.0,
+    "heat given off for each voxel, over room times bowl": 1.0,
+    "stored in the spring, J/m^3": 279.59021925734237,
+    "free number: height, own units hbar c over the spacing to the fourth": -0.06048758616682797,
+    "digits over the measured level": 96.38486458890611
+   }
+  },
+  "a whole quantum's worth, 1/room in own units, digits over the measured level": 97.41579023020782,
+  "stretched by the growth of space, hbar H0^2/(c d^2) over the measured level: plain, over the room": [
+   2.6080248217468925e-12,
+   1.6939618119998934e-12
+  ]
+ },
+ "Planck length": {
+  "laws": {
+   "half a quantum against a pull that reaches further": {
+    "spacing answers by": 4.187942817453488e-68,
+    "the same to first order, 3 room w/e''": 4.187942817453488e-68,
+    "pull left over, share of the bowl": 2.238858026235903e-101,
+    "pull if the spacing could not answer, share of the bowl": 1.0,
+    "heat given off for each voxel, over room times bowl": 1.0,
+    "stored in the spring, J/m^3": 1.554251415798565e-22,
+    "free number: height, own units hbar c over the spacing to the fourth": -0.109301066211634,
+    "digits over the measured level": 121.98405538530807
+   },
+   "half a quantum of a heavier kind against a plain pull": {
+    "spacing answers by": 1.046985704363372e-68,
+    "the same to first order, 3 room w/e''": 1.046985704363372e-68,
+    "pull left over, share of the bowl": 1.9911863827475313e-101,
+    "pull if the spacing could not answer, share of the bowl": 1.0,
+    "heat given off for each voxel, over room times bowl": 1.0,
+    "stored in the spring, J/m^3": 3.885628539496412e-23,
+    "free number: height, own units hbar c over the spacing to the fourth": -0.3060429853925752,
+    "digits over the measured level": 122.43121341665028
+   },
+   "stiff, as between atoms": {
+    "spacing answers by": 3.425853556421882e-69,
+    "the same to first order, 3 room w/e''": 3.425853556421882e-69,
+    "pull left over, share of the bowl": 2.2973507558758243e-99,
+    "pull if the spacing could not answer, share of the bowl": 1.0,
+    "heat given off for each voxel, over room times bowl": 1.0,
+    "stored in the spring, J/m^3": 1.2714208317736651e-23,
+    "free number: height, own units hbar c over the spacing to the fourth": -0.06048758616682797,
+    "digits over the measured level": 121.72709724066141
+   }
+  },
+  "a whole quantum's worth, 1/room in own units, digits over the measured level": 122.75802288196311,
+  "stretched by the growth of space, hbar H0^2/(c d^2) over the measured level: plain, over the room": [
+   12.23004475566693,
+   7.943647085871156
+  ]
+ }
+}

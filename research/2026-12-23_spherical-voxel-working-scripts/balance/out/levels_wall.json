@@ -1,0 +1,30 @@
+{
+ "second vacuum at the level of voxels 5e-28 m": {
+  "second vacuum, GeV": 394653960799.99994,
+  "cube root of the tension, GeV": 30582465955.262684,
+  "powers of ten over 1 MeV": 13.485472500945008,
+  "thickness, 10 to 90 of 100, in voxels": 1826.7067076632716,
+  "highest point of the hill, share of h2^4": 2.945207071982576e-07
+ },
+ "second vacuum at the level of voxels 3.5e-29 m": {
+  "second vacuum, GeV": 5637913725714.284,
+  "cube root of the tension, GeV": 428687003208.7139,
+  "powers of ten over 1 MeV": 14.632140316913246,
+  "thickness, 10 to 90 of 100, in voxels": 1935.663970532529,
+  "highest point of the hill, share of h2^4": 2.6304288466715236e-07
+ },
+ "second vacuum at the level of voxels Planck length": {
+  "second vacuum, GeV": 1.2208901466662177e+19,
+  "cube root of the tension, GeV": 8.7776489237386e+17,
+  "powers of ten over 1 MeV": 20.943378206546303,
+  "thickness, 10 to 90 of 100, in voxels": 2299.9702055264843,
+  "highest point of the hill, share of h2^4": 1.8854246636473804e-07
+ },
+ "second vacuum where the measured top quark puts it, voxels a Planck length": {
+  "second vacuum, GeV": 2.788187017935439e+18,
+  "cube root of the tension, GeV": 2.0086508829436336e+17,
+  "powers of ten over 1 MeV": 20.30290446000031,
+  "thickness, 10 to 90 of 100, in voxels": 10006.006884643008,
+  "highest point of the hill, share of h2^4": 1.9080046323109203e-07
+ }
+}

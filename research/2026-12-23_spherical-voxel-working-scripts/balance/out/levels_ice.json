@@ -1,0 +1,69 @@
+{
+ "ripple for two vacua equally deep, GeV": {
+  "own": 128.87353218486683,
+  "published formula": 128.34571428571428,
+  "over the measured one": [
+   3.7435321848668366,
+   3.2157142857142844
+  ],
+  "moves with": {
+   "top quark, 0.29 GeV": 0.5820797790099732,
+   "strong push, 0.0009": -0.7370063504691018,
+   "own straight-line start against the scaled one": -0.08651701717636229
+  },
+  "published formula's own rest": 0.3
+ },
+ "uncertainty, GeV": 0.9920157406836263,
+ "uncertainty with another 0.5 GeV on what the top quark's weight means": 1.4114211642060897,
+ "miss in uncertainties, own and published": [
+  3.773662081497882,
+  3.241596029008818
+ ],
+ "second vacuum, power of ten in GeV, and in Planck lengths": [
+  18.44532190075071,
+  4.378795750832532
+ ],
+ "the other way round: top quark for the measured ripple, where the second vacuum lies then, in Planck lengths": [
+  170.69654579471435,
+  17.669632549679438,
+  26.124262505273688
+ ],
+ "second vacuum at the voxel's own level: top quark, ripple": {
+  "5e-28 m": [
+   152.26515683057286,
+   90.33993857532629
+  ],
+  "3.5e-29 m": [
+   156.46213663311718,
+   97.89083101908474
+  ],
+  "Planck length": [
+   174.0663715495725,
+   131.88395424215977
+  ]
+ },
+ "the same with the published straight-line start": {
+  "5e-28 m": [
+   152.8239681622135,
+   95.43367114364564
+  ],
+  "3.5e-29 m": [
+   156.9098184333187,
+   101.06794947773696
+  ],
+  "Planck length": [
+   174.04703899800782,
+   131.92561291248802
+  ]
+ },
+ "lowest level of the second vacuum that leaves the top quark within three uncertainties, power of ten in GeV, and as a length in m": [
+  18.08127743963382,
+  1.6364737015482955e-34
+ ],
+ "what the self-push at the second vacuum may be at most": {
+  "at 5.6e12 GeV": 4.925905064524817e-22,
+  "at 1e18 GeV": 1.5657516899999998e-32,
+  "where it lies for two vacua equally deep": 2.0140909945165483e-33,
+  "at Planck's level": 1.0504365291470902e-34
+ }
+}

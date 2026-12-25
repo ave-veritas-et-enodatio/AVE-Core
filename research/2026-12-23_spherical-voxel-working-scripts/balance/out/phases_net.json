@@ -1,0 +1,18 @@
+{
+ "amount that trembles at the switch-on point, one wave": 0.24009366477017874,
+ "its cost": 1.1779577626801352,
+ "curvature of the least energy in the store's setting, one wave and voxel, by the wave's own weight": {
+  "0.4": -0.02098069739024966,
+  "0.2": -0.0280502677678988,
+  "0.1": -0.03492599403033207,
+  "0.05": -0.04172307031378429
+ },
+ "its growth for each neper": {
+  "0.4 to 0.2": -0.010199234125049934,
+  "0.2 to 0.1": -0.00991957618132249,
+  "0.1 to 0.05": -0.009806108246680503
+ },
+ "the same by the long waves alone, room/(16 pi^2)": -0.009749635441752537,
+ "ice: k times 273.15 K over the heat that melts one molecule": 0.3778861005169218,
+ "steam over ice at 0 degrees, density over density": 5.288985823336969e-06
+}

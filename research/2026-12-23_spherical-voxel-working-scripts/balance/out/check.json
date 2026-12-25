@@ -1,0 +1,98 @@
+{
+ "trembles, cost: scattered points over the grid's": [
+  0.999993453185749,
+  1.0000000002839209
+ ],
+ "self-push at the second vacuum doubled, quartered: our bias moves by a factor of": [
+  1.435906399604937,
+  0.4853496011640654
+ ],
+ "second vacuum at the voxel's level, top quark and ripple": {
+  "5e-28 m": {
+   "two steps deep, coming down": [
+    152.26515682656205,
+    90.33993856810237
+   ],
+   "over the way up": [
+    0.999999999973659,
+    0.9999999999200363
+   ],
+   "one step deep": [
+    147.75288021996735,
+    86.45108729222035
+   ]
+  },
+  "3.5e-29 m": {
+   "two steps deep, coming down": [
+    156.46213662827054,
+    97.89083100973708
+   ],
+   "over the way up": [
+    0.9999999999690236,
+    0.9999999999045094
+   ],
+   "one step deep": [
+    151.90462318409632,
+    94.00345237602107
+   ]
+  },
+  "Planck length": {
+   "two steps deep, coming down": [
+    174.0663715440431,
+    131.88395422244452
+   ],
+   "over the way up": [
+    0.9999999999682341,
+    0.9999999998505106
+   ],
+   "one step deep": [
+    169.60099324359578,
+    128.61325986893087
+   ]
+  }
+ },
+ "lowest level of the second vacuum within three uncertainties of the top quark, the strong push's share counted in": {
+  "uncertainty, GeV": 0.6241761583147148,
+  "power of ten in GeV": 17.669997438099415,
+  "as a length, m": 4.21880091991982e-34,
+  "in Planck lengths": 26.10232246718383
+ },
+ "tension": {
+  "second vacuum at the level of voxels 5e-28 m": {
+   "b": 6.821194360864488e-05,
+   "closed form over the sum, cube roots": 0.9953210763688213
+  },
+  "second vacuum at the level of voxels 3.5e-29 m": {
+   "b": 6.104930780943706e-05,
+   "closed form over the sum, cube roots": 0.9957891681710263
+  },
+  "second vacuum at the level of voxels Planck length": {
+   "b": 4.415713052196365e-05,
+   "closed form over the sum, cube roots": 0.997794305606381
+  },
+  "second vacuum where the measured top quark puts it, voxels a Planck length": {
+   "b": 4.4648918992684235e-05,
+   "closed form over the sum, cube roots": 0.9976122280854793
+  }
+ },
+ "one square meter of that wall, J, kg": [
+  3.241592390555384e+56,
+  3.6067579550544314e+39
+ ],
+ "off side": {
+  "5e-28 m": {
+   "wall, level times root of half the self-push, over the sum": 1.0036528645562757
+  },
+  "3.5e-29 m": {
+   "wall, level times root of half the self-push, over the sum": 1.0000506927162358
+  },
+  "Planck length": {
+   "wall, level times root of half the self-push, over the sum": 1.0059263282722928
+  }
+ },
+ "surveys: worse than a steady level by, chi squared": {
+  "growth rate to the first power, as in section 9UA": 237.14926882882293,
+  "growth rate squared": 6645.565100541822,
+  "steady itself, 16 numbers and 3 dials": 14.733085943118827
+ }
+}

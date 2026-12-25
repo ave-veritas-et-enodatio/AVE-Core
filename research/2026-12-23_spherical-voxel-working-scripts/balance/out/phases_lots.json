@@ -1,0 +1,116 @@
+{
+ "whole search, strengths up to 3": {
+  "makes": 60000,
+  "with two phases": 24114,
+  "lower phase has its bias off, share": 0.9893422907854359,
+  "window over what trembles: 10, 50 and 90 of 100": [
+   0.3948304223273386,
+   2.368982533964031,
+   9.73984310235915
+  ],
+  "windows between 0.3 and 10 times what trembles, share": 0.8303889856514888,
+  "lower phase with a bias on but under x, share of all makes": {
+   "0.6": 0.0037333333333333333,
+   "0.4": 0.0027333333333333333,
+   "0.3": 0.002033333333333333,
+   "0.2": 0.00105
+  },
+  "given amount by lot too: in balance, and a phase with a bias on but under x": {
+   "0.6": 0.014316666666666667,
+   "0.4": 0.003683333333333333,
+   "0.3": 0.0013666666666666666,
+   "0.2": 0.0006
+  }
+ },
+ "whole search, strengths up to 1": {
+  "makes": 20000,
+  "with two phases": 7970,
+  "lower phase has its bias off, share": 0.9910915934755332,
+  "window over what trembles: 10, 50 and 90 of 100": [
+   0.3948304223273386,
+   2.2235186941592224,
+   9.45514958731258
+  ],
+  "windows between 0.3 and 10 times what trembles, share": 0.8386449184441657,
+  "lower phase with a bias on but under x, share of all makes": {
+   "0.6": 0.0029,
+   "0.4": 0.00235,
+   "0.3": 0.0017,
+   "0.2": 0.0009
+  },
+  "given amount by lot too: in balance, and a phase with a bias on but under x": {
+   "0.6": 0.01285,
+   "0.4": 0.003,
+   "0.3": 0.0014,
+   "0.2": 0.0003
+  }
+ },
+ "whole search, strengths up to 10": {
+  "makes": 20000,
+  "with two phases": 8081,
+  "lower phase has its bias off, share": 0.9892340056923649,
+  "window over what trembles: 10, 50 and 90 of 100": [
+   0.4363915194144269,
+   2.5560074708559286,
+   9.70451616983511
+  ],
+  "windows between 0.3 and 10 times what trembles, share": 0.837643855958421,
+  "lower phase with a bias on but under x, share of all makes": {
+   "0.6": 0.00405,
+   "0.4": 0.00285,
+   "0.3": 0.002,
+   "0.2": 0.00105
+  },
+  "given amount by lot too: in balance, and a phase with a bias on but under x": {
+   "0.6": 0.015,
+   "0.4": 0.0042,
+   "0.3": 0.00175,
+   "0.2": 0.00065
+  }
+ },
+ "closed form by lot": {
+  "makes": 24000000,
+  "share by x": {
+   "0.6": 0.003776375,
+   "0.4": 0.0026744166666666665,
+   "0.3": 0.0018232916666666666,
+   "0.2": 0.0009448333333333333
+  }
+ },
+ "integral": {
+  "share by x": {
+   "0.6": 0.0037777188782729698,
+   "0.4": 0.0026684645969055083,
+   "0.3": 0.001818069691657212,
+   "0.2": 0.0009387075454135922,
+   "0.1": 0.00025849856058666234,
+   "0.03": 2.398482102906626e-05,
+   "0.01": 2.672193096505288e-06,
+   "0.003": 2.4057138752008447e-07,
+   "0.001": 2.6730877274191348e-08
+  },
+  "power of x between neighbors": {
+   "0.6 to 0.4": 0.8573292732152136,
+   "0.4 to 0.3": 1.333861081883673,
+   "0.3 to 0.2": 1.6302922682271026,
+   "0.2 to 0.1": 1.860519508740304,
+   "0.1 to 0.03": 1.9746865908599875,
+   "0.03 to 0.01": 1.9975396926256626,
+   "0.01 to 0.003": 1.9997444418552197,
+   "0.003 to 0.001": 1.999975376501911
+  },
+  "power of x from 0.1 to 0.001": 1.9927224585661347
+ },
+ "whole search over integral": {
+  "0.6": 0.9882507019791986,
+  "0.4": 1.024309386192738,
+  "0.3": 1.1184023047432816,
+  "0.2": 1.1185592415126189
+ },
+ "lot over integral": {
+  "0.6": 0.9996442619696507,
+  "0.4": 1.0022305222891323,
+  "0.3": 1.0028722633865013,
+  "0.2": 1.0065257682754027
+ }
+}

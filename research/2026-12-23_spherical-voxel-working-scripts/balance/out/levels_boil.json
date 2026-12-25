@@ -1,0 +1,69 @@
+{
+ "known waves alone: top quark under, ripple under, GeV": [
+  78.58936508284908,
+  6.914895595899574
+ ],
+ "unknown plain waves, fourth root of the sum of g m^4, GeV": 632.5345808116067,
+ "kinds of unknown plain wave": {
+  "1": {
+   "weight of each, GeV": 632.5345808116067,
+   "push on the bias": 13.199368651167127,
+   "past 4 pi at, GeV": 632.5345808116068,
+   "powers of ten under the level at 3.5e-29 m": 9.950034152310062
+  },
+  "2": {
+   "weight of each, GeV": 531.8960615284911,
+   "push on the bias": 9.33336308062141,
+   "past 4 pi at, GeV": 1286.6952032140514,
+   "powers of ten under the level at 3.5e-29 m": 9.641642743870005
+  },
+  "4": {
+   "weight of each, GeV": 447.2694914268773,
+   "push on the bias": 6.5996843255835635,
+   "past 4 pi at, GeV": 2827.59470417544,
+   "powers of ten under the level at 3.5e-29 m": 9.299701266190135
+  },
+  "12": {
+   "weight of each, GeV": 339.85132068938043,
+   "push on the bias": 3.810329521942224,
+   "past 4 pi at, GeV": 7115.734724040512,
+   "powers of ten under the level at 3.5e-29 m": 8.898898676654742
+  },
+  "30": {
+   "weight of each, GeV": 270.2738074770882,
+   "push on the bias": 2.409863985023591,
+   "past 4 pi at, GeV": 9100.509906833182,
+   "powers of ten under the level at 3.5e-29 m": 8.792052699012753
+  },
+  "100": {
+   "weight of each, GeV": 200.02499741845142,
+   "push on the bias": 1.3199368651167127,
+   "past 4 pi at, GeV": 8240.502536895809,
+   "powers of ten under the level at 3.5e-29 m": 8.835164728367879
+  },
+  "300": {
+   "weight of each, GeV": 151.98613106090707,
+   "push on the bias": 0.7620659043884448,
+   "past 4 pi at, GeV": 6929.87015878149,
+   "powers of ten under the level at 3.5e-29 m": 8.910393328238694
+  },
+  "1000": {
+   "weight of each, GeV": 112.48232211948813,
+   "push on the bias": 0.4174006861391264,
+   "past 4 pi at, GeV": 5446.660665653302,
+   "powers of ten under the level at 3.5e-29 m": 9.014988106805882
+  }
+ },
+ "twelve top quarks": {
+  "ripple's pull, m alpha over the ripple's weight": 0.05391122556225651,
+  "needed: own estimate with one bell curve for all twelve": 0.4517254263253686,
+  "needed: published": [
+   0.28,
+   0.43
+  ],
+  "short by a factor of": [
+   5.193723516388195,
+   8.379060605916248
+  ]
+ }
+}

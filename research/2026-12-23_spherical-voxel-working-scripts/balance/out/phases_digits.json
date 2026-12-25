@@ -1,0 +1,149 @@
+{
+ "3.5e-29 m": {
+  "the bias over the voxel's level, squared": 9.536269956280333e-22,
+  "what trembles, over the voxel's level squared": 0.31189081946801955,
+  "balances": {
+   "on and off": {
+    "window": 3.057566738433017e-21,
+    "trim": 0.04132080325620403,
+    "digits, window": 20.514624054711344,
+    "digits, trim": 1.3838312445980556,
+    "digits in all": 21.8984552993094,
+    "window times trim over the bias squared": 0.13248483339998074,
+    "the same if the bias may move by a factor of 2.7": 0.13248483339998074
+   },
+   "second vacuum at 1.0e+4 GeV": {
+    "window": 1.008390843361613e-17,
+    "trim": 0.0005313798313962252,
+    "digits, window": 16.996371106565185,
+    "digits, trim": 3.274594933327231,
+    "digits in all": 20.270966039892418,
+    "window times trim over the bias squared": 5.618953309664878,
+    "the same if the bias may move by a factor of 2.7": 35.89980791272095
+   },
+   "second vacuum at 1.0e+7 GeV": {
+    "window": 1.0086965997296997e-11,
+    "trim": 5.7858020228284e-10,
+    "digits, window": 10.996239443156206,
+    "digits, trim": 9.237636431017137,
+    "digits in all": 20.233875874173343,
+    "window times trim over the bias squared": 6.119917802130499,
+    "the same if the bias may move by a factor of 2.7": 39.10049815865612
+   },
+   "second vacuum at 1.0e+10 GeV": {
+    "window": 1.008696600035456e-05,
+    "trim": 5.892749658424553e-16,
+    "digits, window": 4.996239443024563,
+    "digits, trim": 15.229682008637447,
+    "digits in all": 20.22592145166201,
+    "window times trim over the bias squared": 6.233041401474151,
+    "the same if the bias may move by a factor of 2.7": 39.823251180975674
+   },
+   "second vacuum at 5.64e+12 GeV": {
+    "window": 3.2062501926336355,
+    "trim": 1.8678493577899158e-21,
+    "digits, window": -0.5059974085485924,
+    "digits, trim": 20.728658152580604,
+    "digits in all": 20.222660744032012,
+    "window times trim over the bias squared": 6.28001555186729,
+    "the same if the bias may move by a factor of 2.7": 40.12337166303704
+   },
+   "three vacua, the third at the voxel's level": {
+    "window": 1.0477303094730627e-20,
+    "trim": 0.04132080325620403,
+    "digits, window": 19.97975049233382,
+    "digits, trim": 1.3838312445980556,
+    "digits in all": 21.363581736931877,
+    "window times trim over the bias squared": 0.4539831420647497,
+    "the same if the bias may move by a factor of 2.7": 0.4539831420647497
+   }
+  }
+ },
+ "Planck length": {
+  "the bias over the voxel's level, squared": 2.0335844430441752e-34,
+  "what trembles, over the voxel's level squared": 0.31189081946801955,
+  "balances": {
+   "on and off": {
+    "window": 6.52018051224715e-34,
+    "trim": 0.02578047381356927,
+    "digits, window": 33.185740380588996,
+    "digits, trim": 1.5887091051079987,
+    "digits in all": 34.77444948569699,
+    "window times trim over the bias squared": 0.08265864913094285,
+    "the same if the bias may move by a factor of 2.7": 0.08265864913094285
+   },
+   "second vacuum at 1.0e+4 GeV": {
+    "window": 2.150366905477408e-30,
+    "trim": 0.0005313798313962252,
+    "digits, window": 29.667487432442833,
+    "digits, trim": 3.274594933327231,
+    "digits in all": 32.94208236577006,
+    "window times trim over the bias squared": 5.618953309664878,
+    "the same if the bias may move by a factor of 2.7": 35.89980791272095
+   },
+   "second vacuum at 1.0e+7 GeV": {
+    "window": 2.1510189228766146e-24,
+    "trim": 5.7858020228284e-10,
+    "digits, window": 23.667355769033854,
+    "digits, trim": 9.237636431017137,
+    "digits in all": 32.90499220005099,
+    "window times trim over the bias squared": 6.119917802130499,
+    "the same if the bias may move by a factor of 2.7": 39.10049815865612
+   },
+   "second vacuum at 1.0e+10 GeV": {
+    "window": 2.151018923528632e-18,
+    "trim": 5.892749658424553e-16,
+    "digits, window": 17.667355768902212,
+    "digits, trim": 15.229682008637447,
+    "digits in all": 32.89703777753966,
+    "window times trim over the bias squared": 6.233041401474151,
+    "the same if the bias may move by a factor of 2.7": 39.823251180975674
+   },
+   "second vacuum at 1.0e+13 GeV": {
+    "window": 2.1510189235286327e-12,
+    "trim": 5.940056588794112e-22,
+    "digits, window": 11.66735576890221,
+    "digits, trim": 21.226209417630937,
+    "digits in all": 32.893565186533145,
+    "window times trim over the bias squared": 6.283080190267524,
+    "the same if the bias may move by a factor of 2.7": 40.14295180969908
+   },
+   "second vacuum at 1.0e+16 GeV": {
+    "window": 2.151018923528633e-06,
+    "trim": 5.966734286290981e-28,
+    "digits, window": 5.667355768902211,
+    "digits, trim": 27.22426330195262,
+    "digits in all": 32.89161907085484,
+    "window times trim over the bias squared": 6.311298458925223,
+    "the same if the bias may move by a factor of 2.7": 40.32323991116781
+   },
+   "second vacuum at 1.0e+19 GeV": {
+    "window": 2.1510189235286328,
+    "trim": 5.9838610351466445e-34,
+    "digits, window": -0.33264423109778923,
+    "digits, trim": 33.223018500766884,
+    "digits in all": 32.890374269669095,
+    "window times trim over the bias squared": 6.32941423523983,
+    "the same if the bias may move by a factor of 2.7": 40.43898262231752
+   },
+   "second vacuum at 1.22e+19 GeV": {
+    "window": 3.2062501926336355,
+    "trim": 4.014742115606768e-34,
+    "digits, window": -0.5059974085485924,
+    "digits, trim": 33.396342346117784,
+    "digits in all": 32.89034493756919,
+    "window times trim over the bias squared": 6.329841736136328,
+    "the same if the bias may move by a factor of 2.7": 40.44171394952758
+   },
+   "three vacua, the third at the voxel's level": {
+    "window": 2.2342572804863723e-33,
+    "trim": 0.02578047381356927,
+    "digits, window": 32.65086681821147,
+    "digits, trim": 1.5887091051079987,
+    "digits in all": 34.23957592331947,
+    "window times trim over the bias squared": 0.28324474800825455,
+    "the same if the bias may move by a factor of 2.7": 0.28324474800825455
+   }
+  }
+ }
+}
