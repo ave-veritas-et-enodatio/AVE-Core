@@ -85,7 +85,7 @@ One beat is $\hbar c/d=4.52\times10^5$ J here.
 
 ## 5. What an independent check adds (*audit thread, 21:41Z; two readers with foams of their own*)
 
-The check took up section 9YB and the Volume 9 net on which version 2 stands. The proof of two waves stands. It asks for these statements, and I agree with all six.
+The check took up section 9YB and the Volume 9 net on which version 2 stands. The proof of two waves stands. It asks for these statements, and I agree with all six. Points 1, 2, 3 and 5 I tested again with my own code (`v2_check.py`, `out/check.json`): 1.0 to 1.5 per cent and 0.17 to 0.22 for point 1, 8 to 20 per cent on boxes of 20 voxels for point 2, less than 2e-17 of the store for point 3, and 2e-31 to 1.6e-30 m for point 5.
 
 1. **Which middles.** The walls have to be flat and to stand square on the line between the *generating* points of the voxels, halfway. "Middle" means that point everywhere above. With centers of mass in its place light's speed differs by direction by up to 1.4 per cent on thrown foams, and the fog is back. Settled soap foam has no such points.
 2. **How big the coil is.** $L=\mu_0T/s$: the area $T$ of the triangle of the three middles over the seam's length $s$. With all coils alike the speed differs by direction by 3 to 8 per cent. The test note says it, the drawing did not.

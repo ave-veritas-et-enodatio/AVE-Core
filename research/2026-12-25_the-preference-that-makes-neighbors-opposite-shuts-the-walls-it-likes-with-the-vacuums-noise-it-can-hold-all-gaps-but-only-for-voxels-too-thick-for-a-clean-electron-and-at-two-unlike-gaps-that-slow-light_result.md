@@ -1,6 +1,6 @@
 # The preference that makes neighbors opposite shuts the walls it likes. With the vacuum's own noise one coupling can hold both kinds of wall without a supply, but only between voxels many depths thick for the electron's wave, where no clean electron lives, and at two unlike gaps, which slows light
 
-**Date:** 2026-12-25, 22:00Z by the clock (worked 21:27Z to 22:02Z) · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, 22:00Z by the clock (worked 21:27Z to 21:59Z) · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: energies of fixed walls, waves of fixed foams, small matrices. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-25_can-the-preference-that-makes-neighbors-opposite-also-hold-a-walls-gap-open-one-coupling-for-the-pattern-and-the-gap-and-would-gaps-held-so-slow-light-definitions-and-tests_prereg.md`

@@ -6,6 +6,17 @@
 Prereg-file: `research/2026-12-25_if-each-voxel-is-one-material-at-one-potential-as-a-cell-of-foam-does-light-still-run-free-at-377-ohms-or-do-the-cells-lock-in-step-and-mirror-it-and-what-decides-definitions-and-tests_prereg.md`
 Prereg-commit: `e7134d0` (twelve lines, Q1917 to Q1928, before any script).
 
+**Corrected, 2026-12-25, 22:04Z, after an independent check** (the audit thread, 21:41Z: two readers with foams and code of their own, another Claude session and not a person). The proof of two waves stands and is stronger than it had to be. What was worded too wide, and I agree on all of it. Points 1, 2, 3 and 5 I have tested again with my own code (`version2/v2_check.py`):
+
+1. *Not "any foam".* One speed asks for flat walls that stand square, halfway between the two points that generate them. "Middle" means that point everywhere below. With centers of mass instead, light's speed differs by direction by 1.4 per cent on thrown foams and 0.2 on evened ones, and the fog is back. *Mine:* 1.0 to 1.5 and 0.17 to 0.22, and nought to $10^{-15}$ with the generating points.
+2. *The coil's size was not said:* $\mu_0$ times the area of the triangle of the three middles, over the seam's length. With all coils alike the speed differs by direction by 3 to 8 per cent. *Mine:* 8 to 20 on boxes of 20 voxels.
+3. *"At one potential" can only mean no field inside a voxel.* If each wall's voltage were the difference of two voxels' potentials there would be no light at all. Light is the part of the wall voltages that goes round the seams. *Mine:* less than $2\times10^{-17}$ of light's store is such a difference.
+4. *The share has to be exact from wall to wall:* to 5 parts in $10^{12}$ at $3.5\times10^{-29}$ m, 3 in $10^8$ at $10^{-31}$ m.
+5. *Good order has a price.* Its two waves part a little, and for one crystal through all of space gamma-ray bursts allow a spacing of 2 to $10\times10^{-31}$ m at most. *Mine:* on Kelvin's foam they part by up to 0.0031 of the square of wave number times spacing, along a face diagonal, which gives 2 to $16\times10^{-31}$ m.
+6. *That electrons share no place does not keep light free by itself.* Their waves also have to be full with a gap, or empty. Half full they are a metal, and a metal mirrors light.
+
+Also: 0.61 is where a locked state can first stand, and not an edge.
+
 **Tags.** *Kind:* light on voxels that have nothing inside, and the state in which their phases go together. *Where:* rules at one voxel, one wall, one seam; the waves, the speed and the lock are bulk. *How fast:* from rest to light's end at the voxel's own beat. *How strong:* light is small signal, whole charges on a voxel are large signal. *Depends on our net:* no, on purpose. Every number names its foam.
 **Inputs, named as Grant's ruling asks.** Light's speed and 377 ohms. **Planck's constant and the electron's charge,** which make charges whole and tie a voltage to the pace of a phase: so 1/137 is put in. The spacing $3.5\times10^{-29}$ m only where a number needs a scale. It was the most that four ports allow, and no limit for foam is worked here.
 **Put in by hand:** voxels that fill space as foam (*Grant's* lean, not a ruling), each at one potential throughout at every beat that light uses (*Grant's* picture, 18:56Z); what a wall is made of, that is its own speed, its own ohms and its thickness; no losses.
