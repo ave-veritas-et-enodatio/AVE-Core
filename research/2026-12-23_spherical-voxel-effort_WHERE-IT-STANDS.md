@@ -1665,6 +1665,8 @@ was kept for the parallel step and is unused.
     Planck's length. The strong force makes its own small level in that way. The bias would be a slide of the new push, and noise would make the bowl it rests in. What is put in: the push, with a strength of some 0.03 to 0.05 at the voxel, its loads,
     a level some four times above the bias or more, and what ties the top quark to it. It can be tested: the W and the Z would answer the bias up to 2.7 per cent too weakly, and partners of the top quark would weigh some 1,670 GeV or more, if
     they are alike. If *Grant* allows it, I would ask next, on paper, what such turns want from a voxel with four ports. The other lead is whether something can hold the vacuum at a balance for nothing, as ice water holds itself at 0 degrees. Not worked.
+    *A lead, by head, not worked:* this branch has one such push already, the three strands on every contact that nothing tells apart (section 9GC). The several lanes that *Grant* chose for a port on 2026-12-25, 16:28Z (question 49), would bring another one
+    by themselves, if a load keeps its lane on the voxel and a contact can mix the lanes any way. But then an electron in one lane alone is locked in, as a quark is. So it would have to load all lanes alike, or something has to tell the lanes apart. I would check that first.
 
 122. **May a voxel have half a unit of turning, and may a crossing turn it by a notch?** (section 9CG) Then charges exclude each other, and the
     rule for that is no longer put in by hand. These two are put in instead. Nothing says yet why a crossing should turn a voxel. For the
@@ -5925,6 +5927,7 @@ its own, only the whole vacuum has one. One figure goes against it, the trim of 
 - **Water, as *Grant* had it.** The critical point is literally right: the hot vacuum's bias came on past the end of a boiling line of water's own class, at 159.5 GeV, and smoothly (*published*). The 4 degrees have a kin, too: the bias's push on itself has a lowest point, at $10^{17.5}$ GeV. It sets no level.
   Two phases equally deep, like ice in water, would ring at 128.8 GeV, and 125.1 is measured.
 - **What failed.** I had carried strengths in my head, so 0.47 should have been 0.54. A power of the length is −4.13 between 8 and 16 contacts, where I had allowed −4.0 ± 0.1. And 0.577 for the crowd's slides is for a thin crowd, a thick one gives 0.33.
+- **A lead, by head, not worked:** the several lanes that *Grant* chose for a port could bring such a push with them, and could also lock the electron in (question 160).
 - **What it does not show.** That there is such a push, or that there are voxels. The one way that stands does so in a smooth vacuum as well. Nobody has checked this step.
 
 Picture, in `research/2026-12-23_spherical-voxel-working-scripts/bias/`: can_noise_switch_on_the_bias.png.
@@ -6547,3 +6550,4 @@ document doesn't have to be one page."
   note extended, its figures from `noise/nz_audit.py`. The working assumption of section 4B is stated in section 9HG.
 - **2026-12-25, 16:46Z by the clock as read now.** Section 9KA added: whether the vacuum's own noise, shaped by voxel edges, can set its bias, and whether the vacuum is linked or locked, *Grant's* two questions, with the tests and their result. Row 160, question 160, seven rows
   in section 6, a row in section 4A, a few lines in section 1, remarks in questions 131 and 136 and in section 4B, and a pointer in section 9HF.
+- **2026-12-25, 16:49Z by the clock as read now.** A lead added in section 9KA and in question 160, by head: what the lanes of a port have to do with a push that feeds itself.
