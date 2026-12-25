@@ -68,6 +68,7 @@ The line's own noise:
 - **From section 9TA.** One whole turn through a block of three cells, 40 degrees a ring, costs 5 per cent less than the small-signal rule, where a cosine has 4. The jitter of a ring with 240 waves is 0.29 to 0.45 square radians with stores of 10 and 3 per cent and the tied part 1.39.
 - **By head.** For Q1311 the muon's part is the fourth power of the ratio of weights, $5\times10^{-10}$. For Q1312 the known limit for strong magnets gives 0.04 of a channel. These two are *standard* and could hardly fail.
 - **Measured, and known to me before this note.** The books' electric law gives way at $1.13\times10^{17}$ V/m. An x-ray laser experiment of this autumn (BIREF@HIBEF, arXiv 2610.39867 and 2611.04531) allows at most $7\times10^4$ times the count of flipped photons that the electron's load gives, and that law asks for $4.9\times10^{10}$ times. So at the electron's level the kernel is out for a laser's field, and what is asked here is whether it has a place at the voxel's.
+  *Corrected at 17:58Z, after another thread of the project had checked the comparison:* that goes too far. The experiment ran at $2.4\times10^{14}$ V/m. What is out is the first bend of that one curve with that one scale. A curve that stays flat for longer is not touched. No line below or above rests on this.
 - **Not asked here:** the electric side on the net, which needs beats and not only steady angles; a drive by strong light; what the ceiling means for a black hole.
 
 ---

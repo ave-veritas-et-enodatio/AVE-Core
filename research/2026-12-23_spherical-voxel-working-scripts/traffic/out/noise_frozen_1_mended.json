@@ -1,0 +1,50 @@
+{
+ "square radians through a ring": 1.0,
+ "steps mended": true,
+ "tied part 1": {
+  "jitter drawn, mean of 16": 1.0408111321451967,
+  "over the quiet line": {
+   "stiffness": 0.8910489634406518,
+   "store": 1.4015389763691122,
+   "root of the two": 1.114291795432226
+  },
+  "uncertainty": {
+   "stiffness": 0.024879821353955618,
+   "store": 0.015323963699324301,
+   "root of the two": 0.010080509853807887
+  },
+  "a single ring's rule for the stiffness": 0.6065306597126334,
+  "all steps weaker by the average, no noise": {
+   "stiffness": 1.0,
+   "store": 1.0000000000000002,
+   "root of the two": 1.0
+  },
+  "quiet stiffness and store of the probes": [
+   4.148513459953101,
+   0.688591275840573
+  ]
+ },
+ "tied part 1.39": {
+  "jitter drawn, mean of 16": 1.0448869818478412,
+  "over the quiet line": {
+   "stiffness": 0.8372386063479657,
+   "store": 1.343479433386934,
+   "root of the two": 1.0568390972184072
+  },
+  "uncertainty": {
+   "stiffness": 0.0254847942101467,
+   "store": 0.01674207681267612,
+   "root of the two": 0.010211455172054545
+  },
+  "a single ring's rule for the stiffness": 0.6065306597126334,
+  "all steps weaker by the average, no noise": {
+   "stiffness": 1.0000000000000004,
+   "store": 1.0000000000000004,
+   "root of the two": 1.0000000000000004
+  },
+  "quiet stiffness and store of the probes": [
+   5.789384367732269,
+   0.8060326285940138
+  ]
+ }
+}

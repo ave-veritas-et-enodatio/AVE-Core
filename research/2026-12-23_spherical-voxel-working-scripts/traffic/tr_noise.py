@@ -3,8 +3,8 @@
 shape        how light's own noise on a line of loads only is spread over patterns, for each wave number of a block of 3 by 3 by 3 cells: all beats, with a
              store of the line's own of 3 per cent of what the waves bring (the rule of `fast` in tr_net.py).
 frozen X     Q1317: the angles of the block's 108 contacts are drawn at random with that shape, with X square radians through a ring on average, and held.
-             The stiffness that the block then has against light of the longest wave it holds, over the stiffness without noise. Exact to second order in
-             the light, by the levels of the block.
+             The stiffness and the store that the block then has for light of the longest wave it holds, over those without noise. Exact to second order in
+             the light, by the levels of the block. With `mend` (Q1323) every step through a port is made stronger so that its average is as before.
 steps        the load of a wave of the row whose steps through a port are weakened by a factor u, its store set to 4 u so that the light wave stays.
 count        Q1318: with u for each half of each known kind from its own share of the noise of the three forces.
 Writes out/noise_<task>.json."""
@@ -95,9 +95,9 @@ def probes():
     return np.array(out)
 
 
-def stiffness(theta, waves, look, scale=1.):
-    """What each pattern of `look` costs to second order on top of the frozen angles, for the whole block. `scale` strengthens every step through a port."""
-    out = np.zeros(len(look))
+def answers(theta, waves, look, scale=1.):
+    """Stiffness and store of the whole block against each pattern of `look`, on top of the frozen angles. `scale` strengthens every step through a port."""
+    out = np.zeros((2, len(look)))
     for wave, share in waves:
         for spot in ts.SPOTS:
             turn = np.exp(1j * (theta + ts.OVER @ spot)) * scale
@@ -118,14 +118,15 @@ def stiffness(theta, waves, look, scale=1.):
                 y = np.zeros((N, 4, 4 * N), complex)
                 np.add.at(y, ts.B, np.einsum("cab,cav->cbv", M.conj(), FA[ts.A]))
                 m = DA.reshape(4 * N, -1).conj().T @ x.reshape(4 * N, -1) + DB.reshape(4 * N, -1).conj().T @ y.reshape(4 * N, -1)
-                out[i] += share / len(ts.SPOTS) * (-(p * p * still).sum() - 2 * (abs(m) ** 2 / gap).sum())
+                m2 = abs(m) ** 2
+                out[:, i] += share / len(ts.SPOTS) * np.array([-(p * p * still).sum() - 2 * (m2 / gap).sum(), 2 * (m2 / gap ** 3).sum()])
     return out
 
 
 def _held(job):
     seed, how, X, S, have, scale = job
     theta = draw(np.random.default_rng(1317 + seed), S, X, have)
-    return stiffness(theta, net.row(4, **how), probes(), scale).mean(), float(np.mean(ts.fluxes(theta) ** 2))
+    return answers(theta, net.row(4, **how), probes(), scale).mean(1), float(np.mean(ts.fluxes(theta) ** 2))
 
 
 def frozen(*args):
@@ -140,13 +141,14 @@ def frozen(*args):
         scale = math.exp(X / 12) if mend else 1.
         with Pool(4) as pool:
             r = pool.map(_held, [(s, how, X, S, have, scale) for s in range(16)], chunksize=1)
-        quiet = stiffness(np.zeros(4 * N), net.row(4, **how), probes()).mean()
+        quiet = answers(np.zeros(4 * N), net.row(4, **how), probes()).mean(1)
         k = np.array([x[0] for x in r]) / quiet
-        # the same waves, no noise, every step weaker by the average of a sixth root
-        u = math.exp(-X / 12) * scale
-        weak = stiffness(np.zeros(4 * N), net.row(4, **how), probes(), u).mean() / quiet
-        out[name] = {"jitter drawn, mean of 16": float(np.mean([x[1] for x in r])), "stiffness over the quiet one": float(k.mean()), "uncertainty": float(k.std(ddof=1) / 4),
-                     "a single ring's rule": math.exp(-X / 2), "all steps weaker by the average, no noise": float(weak), "quiet stiffness of the probes": float(quiet)}
+        k = np.column_stack([k, np.sqrt(k[:, 0] * k[:, 1])])
+        # the same waves, no noise, every step weaker by the average, the sixth root of a ring's mean cosine
+        weak = answers(np.zeros(4 * N), net.row(4, **how), probes(), math.exp(-X / 12) * scale).mean(1) / quiet
+        names = ("stiffness", "store", "root of the two")
+        out[name] = {"jitter drawn, mean of 16": float(np.mean([x[1] for x in r])), "over the quiet line": dict(zip(names, k.mean(0).tolist())), "uncertainty": dict(zip(names, (k.std(0, ddof=1) / 4).tolist())),
+                     "a single ring's rule for the stiffness": math.exp(-X / 2), "all steps weaker by the average, no noise": dict(zip(names, [*weak.tolist(), float(np.sqrt(weak.prod()))])), "quiet stiffness and store of the probes": quiet.tolist()}
     save("frozen_%g%s" % (X, "_mended" if mend else ""), {"square radians through a ring": X, "steps mended": mend, **out})
     print(json.dumps(out, indent=1))
 

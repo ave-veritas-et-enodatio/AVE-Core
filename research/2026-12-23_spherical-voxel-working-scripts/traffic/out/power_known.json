@@ -1,0 +1,160 @@
+{
+ "share of the bend": {
+  "electron": [
+   0.9999999993737776,
+   0.9999999994464328
+  ],
+  "muon": [
+   5.470969759725193e-10,
+   5.470969760122689e-10
+  ],
+  "charged pion": [
+   7.861128943140239e-11,
+   6.417248117315423e-12
+  ],
+  "charged kaon": [
+   5.022113354560921e-13,
+   4.099684371368004e-14
+  ],
+  "tau": [
+   6.839096822389145e-15,
+   6.839096822886042e-15
+  ],
+  "charm": [
+   5.194818334157691e-15,
+   5.194818334535123e-15
+  ],
+  "bottom": [
+   4.837318464918902e-18,
+   4.8373184652703585e-18
+  ],
+  "W": [
+   2.6658884555702123e-20,
+   1.4183051882881854e-20
+  ],
+  "top": [
+   4.555909125201721e-23,
+   4.555909125532732e-23
+  ]
+ },
+ "all but the electron": [
+  6.262225155185572e-10,
+  5.535672597400025e-10
+ ],
+ "the electron's channels": {
+  "3.5e-29 m": 3.919421590889082,
+  "Planck's length": 5.46727362968542
+ },
+ "index less one in 1.13e17 V/m, by the loads": {
+  "light's field along": 7.528053876413584e-07,
+  "light's field across": 1.3174094283723773e-06,
+  "the same by the measured-style constant 1.32e-24 per T^2": [
+   7.50152228271529e-07,
+   1.3127663994751757e-06
+  ]
+ },
+ "steady magnet": {
+  "1e+08 T": {
+   "channels gone, H over B": 3.6304009550642527e-06,
+   "channels gone, slope": 1.08843898103987e-05
+  },
+  "1e+09 T": {
+   "channels gone, H over B": 0.00034897053466237106,
+   "channels gone, slope": 0.0010210414492875582
+  },
+  "4.41e+09 T": {
+   "channels gone, H over B": 0.004727982938851621,
+   "channels gone, slope": 0.011845199079220272
+  },
+  "1e+10 T": {
+   "channels gone, H over B": 0.01403431006986196,
+   "channels gone, slope": 0.030256639517710408
+  },
+  "3e+10 T": {
+   "channels gone, H over B": 0.03988891557415899,
+   "channels gone, slope": 0.07056733978358083
+  },
+  "1e+11 T": {
+   "channels gone, H over B": 0.08452273756263624,
+   "channels gone, slope": 0.12696507633155804
+  },
+  "1e+12 T": {
+   "channels gone, H over B": 0.19484360186132374,
+   "channels gone, slope": 0.24603443187973997
+  },
+  "1e+13 T": {
+   "channels gone, H over B": 0.31509492908888875,
+   "channels gone, slope": 0.36787497986261214
+  },
+  "1e+15 T": {
+   "channels gone, H over B": 0.559110015407609,
+   "channels gone, slope": 0.612152077293029
+  }
+ },
+ "each factor ten more takes, channels": 0.1221559331465713,
+ "field at which all the electron's octaves are gone, T": {
+  "3.5e-29 m": 5.3731588318367354e+41,
+  "Planck's length": 2.519683572208264e+54
+ },
+ "third order from the two-photon spectrum, over alpha^2 / m^4": {
+  "along": 0.011111111111111105,
+  "across": 0.019444444444444445,
+  "known": [
+   0.011111111111111112,
+   0.019444444444444445
+  ],
+  "off": [
+   -5.551115123125783e-16,
+   0.0
+  ]
+ },
+ "share of the third-order load": {
+  "pairs up to 1.53 MeV": [
+   0.4852407816704934,
+   0.6499879262059446
+  ],
+  "pairs up to 2.04 MeV": [
+   0.782251908674905,
+   0.865744213584432
+  ],
+  "pairs up to 3.07 MeV": [
+   0.943643351893433,
+   0.966976703750368
+  ],
+  "pairs up to 4.09 MeV": [
+   0.9792495742265717,
+   0.9880014922226767
+  ],
+  "pairs up to 8.18 MeV": [
+   0.9982523911325032,
+   0.9989992654683189
+  ]
+ },
+ "first-order load of the electron, channels": {
+  "pairs up to 2.04 MeV": 0.05933144217731632,
+  "pairs up to 4.09 MeV": 0.13225559790303848,
+  "pairs up to 8.18 MeV": 0.2057638243747938,
+  "pairs up to 16.4 MeV": 0.27930673933954286,
+  "pairs up to 1.02e+03 MeV": 0.718061386101491,
+  "pairs up to 1.02e+06 MeV": 1.450996984980908
+ },
+ "first-order load by each octave above the threshold, channels": [
+  0.05933144217731632,
+  0.07292415572572217,
+  0.07350822647175531,
+  0.07354291496474907,
+  0.07354505762536301,
+  0.07354519115538066
+ ],
+ "area under the spectrum for 68.5 channels, nepers": 645.7669316036074,
+ "mean height it needs, in charge squared": {
+  "3.5e-29 m": 17.815965084896217,
+  "Planck's length": 12.703272030446405
+ },
+ "sum of fourth powers of the charges, e mu tau u d s c b": 4.296296296296296,
+ "measured over expected, light bending light in lead on lead": {
+  "rate": 1.464968152866242,
+  "uncertainty": 0.28292015687277466,
+  "as a sum of fourth powers": 1.2103586876898278
+ }
+}
