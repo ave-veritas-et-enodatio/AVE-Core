@@ -1,0 +1,666 @@
+{
+ "edges": {
+  "1 lane, a voxel never lets go": [
+   0.33333333333333326,
+   1.1428571428571896
+  ],
+  "1 lane, lets go of 4 lines at a time": [
+   0.33333333333333326,
+   0.8888888888889274
+  ],
+  "2 lanes, a voxel never lets go": [
+   0.25,
+   0.500000000000003
+  ],
+  "2 lanes, lets go of 4 lines at a time": [
+   0.25,
+   1.057759341960694
+  ],
+  "2 lanes, lets go of 8 lines at a time": [
+   0.25,
+   0.500000000000003
+  ],
+  "3 lanes, a voxel never lets go": [
+   0.14625232881601688,
+   1.5486816887777628
+  ],
+  "3 lanes, lets go of 4 lines at a time": [
+   0.14625232881601688,
+   1.4069726051596632
+  ],
+  "3 lanes, lets go of 8 lines at a time": [
+   0.14625232881601688,
+   1.4816739018293812
+  ],
+  "3 lanes, lets go of 12 lines at a time": [
+   0.14625232881601688,
+   1.5482322185281303
+  ],
+  "4 lanes, a voxel never lets go": [
+   0.10477820034082125,
+   1.8733448685708227
+  ],
+  "4 lanes, lets go of 4 lines at a time": [
+   0.10477820034082125,
+   1.7525282726653721
+  ],
+  "4 lanes, lets go of 8 lines at a time": [
+   0.10477820034082125,
+   1.773210797351281
+  ],
+  "4 lanes, lets go of 12 lines at a time": [
+   0.10477820034082125,
+   1.868809648278229
+  ]
+ },
+ "looks": {
+  "1 lane, lets go of 4 lines at a time": [
+   {
+    "x": 0.4,
+    "contacts one line off a full one, up to pairs": 0.7674418604642985,
+    "contacts with no flow": 0.7674418604642985,
+    "lanes taken": 0.2325581395357013,
+    "voxels that let go, share": 0.006201550387640475,
+    "a lone end, weight against none": 0.3904576597582792,
+    "a whole set on one voxel, weight against none": null,
+    "a flow apart from the others, kept from contact to contact": 0.3333333333332205,
+    "all four alike, kept": 0.2977777777775337,
+    "reach of the second light, contacts": 1.6279792552962458,
+    "flow driven by a push: apart, all alike": [
+     0.11627906976782124,
+     0.10744774801327273
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.020134228187993024
+   },
+   {
+    "x": 0.5,
+    "contacts one line off a full one, up to pairs": 0.5675675675679032,
+    "contacts with no flow": 0.5675675675679032,
+    "lanes taken": 0.4324324324320967,
+    "voxels that let go, share": 0.028828828828784125,
+    "a lone end, weight against none": 0.5284411612199901,
+    "a whole set on one voxel, weight against none": null,
+    "a flow apart from the others, kept from contact to contact": 0.333333333333372,
+    "all four alike, kept": 0.2444444444445579,
+    "reach of the second light, contacts": 0.8993461677314769,
+    "flow driven by a push: apart, all alike": [
+     0.2162162162160673,
+     0.1780604133544358
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.0508474576270765
+   },
+   {
+    "x": 0.6,
+    "contacts one line off a full one, up to pairs": 0.4223826714806884,
+    "contacts with no flow": 0.4223826714806884,
+    "lanes taken": 0.5776173285193116,
+    "voxels that let go, share": 0.061612515042001825,
+    "a lone end, weight against none": 0.5891791132061946,
+    "a whole set on one voxel, weight against none": null,
+    "a flow apart from the others, kept from contact to contact": 0.33333333333338183,
+    "all four alike, kept": 0.19111111111130372,
+    "reach of the second light, contacts": 0.6075871031490446,
+    "flow driven by a push: apart, all alike": [
+     0.28880866425968726,
+     0.21263934621323807
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.08219178082183479
+   },
+   {
+    "x": 0.7,
+    "contacts one line off a full one, up to pairs": 0.28860145513444674,
+    "contacts with no flow": 0.28860145513444674,
+    "lanes taken": 0.7113985448655533,
+    "voxels that let go, share": 0.10433845324679236,
+    "a lone end, weight against none": 0.5922955264890002,
+    "a whole set on one voxel, weight against none": null,
+    "a flow apart from the others, kept from contact to contact": 0.33333333333339826,
+    "all four alike, kept": 0.13777777777814781,
+    "reach of the second light, contacts": 0.4261266009514045,
+    "flow driven by a push: apart, all alike": [
+     0.35569927243282884,
+     0.2346881797496378
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.11418685121089218
+   },
+   {
+    "x": 0.8,
+    "contacts one line off a full one, up to pairs": 0.1463414634162227,
+    "contacts with no flow": 0.1463414634162227,
+    "lanes taken": 0.8536585365837774,
+    "voxels that let go, share": 0.15934959349534195,
+    "a lone end, weight against none": 0.49923995376111174,
+    "a whole set on one voxel, weight against none": null,
+    "a flow apart from the others, kept from contact to contact": 0.3333333333333892,
+    "all four alike, kept": 0.0844444444449649,
+    "reach of the second light, contacts": 0.2869684678259711,
+    "flow driven by a push: apart, all alike": [
+     0.42682926829194207,
+     0.25278238219254867
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.14685314685286308
+   }
+  ],
+  "3 lanes, lets go of 12 lines at a time": [
+   {
+    "x": 0.16,
+    "contacts one line off a full one, up to pairs": 0.871304563481486,
+    "contacts with no flow": 0.8665459685140985,
+    "lanes taken": 0.2789887780955736,
+    "voxels that let go, share": 4.1744385725905886e-14,
+    "a lone end, weight against none": 0.29730645220679947,
+    "a whole set on one voxel, weight against none": 0.005181276723907275,
+    "a flow apart from the others, kept from contact to contact": 0.3333333333332309,
+    "all four alike, kept": 0.3333333333296233,
+    "reach of the second light, contacts": 173056.42786874686,
+    "flow driven by a push: apart, all alike": [
+     0.06929420591472066,
+     0.06929420591456831
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 5.496639170701468e-13
+   },
+   {
+    "x": 0.2,
+    "contacts one line off a full one, up to pairs": 0.6730903849062153,
+    "contacts with no flow": 0.6267352001939691,
+    "lanes taken": 0.39310729393688737,
+    "voxels that let go, share": 1.988295084132119e-10,
+    "a lone end, weight against none": 0.4980215018472416,
+    "a whole set on one voxel, weight against none": 0.04897366677141332,
+    "a flow apart from the others, kept from contact to contact": 0.333333333333361,
+    "all four alike, kept": 0.3333333277397962,
+    "reach of the second light, contacts": 4456.926543166091,
+    "flow driven by a push: apart, all alike": [
+     0.21327457477447592,
+     0.21327457406717715
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 8.290941327174945e-10
+   },
+   {
+    "x": 0.25,
+    "contacts one line off a full one, up to pairs": 0.5775323030931533,
+    "contacts with no flow": 0.4726176963869546,
+    "lanes taken": 0.4893827908359962,
+    "voxels that let go, share": 9.638725262384185e-09,
+    "a lone end, weight against none": 0.5956249937540362,
+    "a whole set on one voxel, weight against none": 0.1099456825948874,
+    "a flow apart from the others, kept from contact to contact": 0.3333333333333435,
+    "all four alike, kept": 0.33333315767349975,
+    "reach of the second light, contacts": 795.3207990346538,
+    "flow driven by a push: apart, all alike": [
+     0.3292233211673775,
+     0.3292232873415869
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 2.5686054911819956e-08
+   },
+   {
+    "x": 0.3,
+    "contacts one line off a full one, up to pairs": 0.5355370850296559,
+    "contacts with no flow": 0.3858237065800497,
+    "lanes taken": 0.5576123430530585,
+    "voxels that let go, share": 8.012892038777863e-08,
+    "a lone end, weight against none": 0.6459945323607001,
+    "a whole set on one voxel, weight against none": 0.15899980489361454,
+    "a flow apart from the others, kept from contact to contact": 0.3333333333333265,
+    "all four alike, kept": 0.3333321561704598,
+    "reach of the second light, contacts": 307.2269552014326,
+    "flow driven by a push: apart, all alike": [
+     0.40839069132974115,
+     0.4083904115007527
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 1.7129989625664833e-07
+   },
+   {
+    "x": 0.4,
+    "contacts one line off a full one, up to pairs": 0.4916541759915188,
+    "contacts with no flow": 0.2914426564749263,
+    "lanes taken": 0.6493224282117557,
+    "voxels that let go, share": 8.558410081738188e-07,
+    "a lone end, weight against none": 0.6977396015752046,
+    "a whole set on one voxel, weight against none": 0.2257218452362663,
+    "a flow apart from the others, kept from contact to contact": 0.33333333333331866,
+    "all four alike, kept": 0.33332328593209903,
+    "reach of the second light, contacts": 105.15793624702931,
+    "flow driven by a push: apart, all alike": [
+     0.5109329787350887,
+     0.5109299920732839
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 1.4613829127453127e-06
+   },
+   {
+    "x": 0.5,
+    "contacts one line off a full one, up to pairs": 0.45861371935725215,
+    "contacts with no flow": 0.23947873025833036,
+    "lanes taken": 0.7089526527091682,
+    "voxels that let go, share": 3.2514178200937494e-06,
+    "a lone end, weight against none": 0.7240396296713516,
+    "a whole set on one voxel, weight against none": 0.26746968649816094,
+    "a flow apart from the others, kept from contact to contact": 0.3333333333333151,
+    "all four alike, kept": 0.33329944804297273,
+    "reach of the second light, contacts": 57.25850799715103,
+    "flow driven by a push: apart, all alike": [
+     0.5753241957323671,
+     0.5753128146995903
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 4.945560137246048e-06
+   },
+   {
+    "x": 0.6,
+    "contacts one line off a full one, up to pairs": 0.4266326139029467,
+    "contacts with no flow": 0.2047063568169118,
+    "lanes taken": 0.7515289524703314,
+    "voxels that let go, share": 7.8176611237879e-06,
+    "a lone end, weight against none": 0.7394239405267079,
+    "a whole set on one voxel, weight against none": 0.29602057178125235,
+    "a flow apart from the others, kept from contact to contact": 0.33333333333330367,
+    "all four alike, kept": 0.3332578010562039,
+    "reach of the second light, contacts": 38.347640281071925,
+    "flow driven by a push: apart, all alike": [
+     0.6202468716053882,
+     0.6202194026733145
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 1.107214149352435e-05
+   },
+   {
+    "x": 0.7,
+    "contacts one line off a full one, up to pairs": 0.3939951556383342,
+    "contacts with no flow": 0.1781783827291841,
+    "lanes taken": 0.7842431330723215,
+    "voxels that let go, share": 1.4749661030544203e-05,
+    "a lone end, weight against none": 0.7481623105588141,
+    "a whole set on one voxel, weight against none": 0.31715213525390906,
+    "a flow apart from the others, kept from contact to contact": 0.3333333333333028,
+    "all four alike, kept": 0.33319829821094715,
+    "reach of the second light, contacts": 28.67631943241778,
+    "flow driven by a push: apart, all alike": [
+     0.6541618982958518,
+     0.6541098756549599
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 1.9882594837243058e-05
+   },
+   {
+    "x": 0.8,
+    "contacts one line off a full one, up to pairs": 0.36003345393912345,
+    "contacts with no flow": 0.15590549701947978,
+    "lanes taken": 0.811046596593935,
+    "voxels that let go, share": 2.4130577923830998e-05,
+    "a lone end, weight against none": 0.7512238955017913,
+    "a whole set on one voxel, weight against none": 0.3339143595113069,
+    "a flow apart from the others, kept from contact to contact": 0.33333333333337317,
+    "all four alike, kept": 0.33312143436817143,
+    "reach of the second light, contacts": 22.887967848155288,
+    "flow driven by a push: apart, all alike": [
+     0.681539864470609,
+     0.6814544528803469
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 3.1333317169107506e-05
+   },
+   {
+    "x": 0.9,
+    "contacts one line off a full one, up to pairs": 0.324198651915962,
+    "contacts with no flow": 0.13581172707343944,
+    "lanes taken": 0.8343070137894534,
+    "voxels that let go, share": 3.608312005065617e-05,
+    "a lone end, weight against none": 0.7480501343099527,
+    "a whole set on one voxel, weight against none": 0.34805221387071117,
+    "a flow apart from the others, kept from contact to contact": 0.3333333333332894,
+    "all four alike, kept": 0.33302723713594157,
+    "reach of the second light, contacts": 19.039283627698325,
+    "flow driven by a push: apart, all alike": [
+     0.7049883399658579,
+     0.7048602044782031
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 4.54450626221543e-05
+   },
+   {
+    "x": 1.0,
+    "contacts one line off a full one, up to pairs": 0.285923996931204,
+    "contacts with no flow": 0.11667568167223301,
+    "lanes taken": 0.8555463362455068,
+    "voxels that let go, share": 5.0832267209144355e-05,
+    "a lone end, weight against none": 0.7370078044286221,
+    "a whole set on one voxel, weight against none": 0.3606389733640405,
+    "a flow apart from the others, kept from contact to contact": 0.33333333333333337,
+    "all four alike, kept": 0.3329150033499621,
+    "reach of the second light, contacts": 16.28209722861448,
+    "flow driven by a push: apart, all alike": [
+     0.72615006399376,
+     0.7259690098804902
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 6.234523200894389e-05
+   },
+   {
+    "x": 1.1,
+    "contacts one line off a full one, up to pairs": 0.24459093574745636,
+    "contacts with no flow": 0.09769110412075833,
+    "lanes taken": 0.8758145002072638,
+    "voxels that let go, share": 6.873067249280052e-05,
+    "a lone end, weight against none": 0.7152731082134902,
+    "a whole set on one voxel, weight against none": 0.372383378319411,
+    "a flow apart from the others, kept from contact to contact": 0.3333333333333762,
+    "all four alike, kept": 0.33278328809157165,
+    "reach of the second light, contacts": 14.1952103842774,
+    "flow driven by a push: apart, all alike": [
+     0.7461386709533069,
+     0.7458931846829889
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 8.22725286215622e-05
+   },
+   {
+    "x": 1.2,
+    "contacts one line off a full one, up to pairs": 0.19950153329174272,
+    "contacts with no flow": 0.07825843207922047,
+    "lanes taken": 0.8958956760535907,
+    "voxels that let go, share": 9.027696643548744e-05,
+    "a lone end, weight against none": 0.6781835416741109,
+    "a whole set on one voxel, weight against none": 0.38379084494856897,
+    "a flow apart from the others, kept from contact to contact": 0.333333333333383,
+    "all four alike, kept": 0.33262993300991983,
+    "reach of the second light, contacts": 12.548440726790016,
+    "flow driven by a push: apart, all alike": [
+     0.7657715832457834,
+     0.7654483001363843
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.00010557505278611221
+   },
+   {
+    "x": 1.3,
+    "contacts one line off a full one, up to pairs": 0.14984353330594385,
+    "contacts with no flow": 0.05787321416349475,
+    "lanes taken": 0.9164312317074721,
+    "voxels that let go, share": 0.00011614055730069239,
+    "a lone end, weight against none": 0.6175124562307552,
+    "a whole set on one voxel, weight against none": 0.39525469096345384,
+    "a flow apart from the others, kept from contact to contact": 0.33333333333341675,
+    "all four alike, kept": 0.332452065383291,
+    "reach of the second light, contacts": 11.206320640335294,
+    "flow driven by a push: apart, all alike": [
+     0.7857053160764329,
+     0.7852883912830773
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.00013271221979347365
+   },
+   {
+    "x": 1.4,
+    "contacts one line off a full one, up to pairs": 0.09464439323011993,
+    "contacts with no flow": 0.03605754736339727,
+    "lanes taken": 0.9380001659182898,
+    "voxels that let go, share": 0.00014719993535328157,
+    "a lone end, weight against none": 0.5161371415349862,
+    "a whole set on one voxel, weight against none": 0.4071123951726111,
+    "a flow apart from the others, kept from contact to contact": 0.33333333333349036,
+    "all four alike, kept": 0.3322460505027331,
+    "reach of the second light, contacts": 10.084262889807682,
+    "flow driven by a push: apart, all alike": [
+     0.8065218127642514,
+     0.8059921460023598
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.00016426331190126092
+   },
+   {
+    "x": 1.5,
+    "contacts one line off a full one, up to pairs": 0.032709694287808955,
+    "contacts with no flow": 0.012309759985081293,
+    "lanes taken": 0.9611788995145801,
+    "voxels that let go, share": 0.00018460059879388258,
+    "a lone end, weight against none": 0.31952072272937043,
+    "a whole set on one voxel, weight against none": 0.41968452904691217,
+    "a flow apart from the others, kept from contact to contact": 0.33333333333355075,
+    "all four alike, kept": 0.332007392739504,
+    "reach of the second light, contacts": 9.126825743805247,
+    "flow driven by a push: apart, all alike": [
+     0.8287908812853042,
+     0.8281251222947315
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.00020094343015251542
+   },
+   {
+    "x": 1.54,
+    "contacts one line off a full one, up to pairs": 0.005726371017384526,
+    "contacts with no flow": 0.0021451553821687634,
+    "lanes taken": 0.9710385598512286,
+    "voxels that let go, share": 0.00020165762969004408,
+    "a lone end, weight against none": 0.13654010792845037,
+    "a whole set on one voxel, weight against none": 0.42498733037375735,
+    "a flow apart from the others, kept from contact to contact": 0.33333333333360105,
+    "all four alike, kept": 0.33190159369564204,
+    "reach of the second light, contacts": 8.781044333765948,
+    "flow driven by a push: apart, all alike": [
+     0.8382394962480997,
+     0.8375115689556263
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.00021724152340576707
+   }
+  ],
+  "3 lanes, lets go of 4 lines at a time": [
+   {
+    "x": 0.3,
+    "contacts one line off a full one, up to pairs": 0.4957828964442755,
+    "contacts with no flow": 0.2284745312482096,
+    "lanes taken": 0.6136587107989057,
+    "voxels that let go, share": 0.39327710451299003,
+    "a lone end, weight against none": 0.771848175149425,
+    "a whole set on one voxel, weight against none": null,
+    "a flow apart from the others, kept from contact to contact": 0.33333333333334575,
+    "all four alike, kept": 0.04942743673956691,
+    "reach of the second light, contacts": 0.20174275337389144,
+    "flow driven by a push: apart, all alike": [
+     0.5424124818950747,
+     0.439352456650124
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.05539462256952073
+   },
+   {
+    "x": 0.6,
+    "contacts one line off a full one, up to pairs": 0.4015118679246912,
+    "contacts with no flow": 0.13184568448437514,
+    "lanes taken": 0.778287243591696,
+    "voxels that let go, share": 0.4743082561089156,
+    "a lone end, weight against none": 0.8138067334329191,
+    "a whole set on one voxel, weight against none": null,
+    "a flow apart from the others, kept from contact to contact": 0.3333333333333017,
+    "all four alike, kept": 0.041274666812796124,
+    "reach of the second light, contacts": 0.18098950012854456,
+    "flow driven by a push: apart, all alike": [
+     0.6935661021279409,
+     0.5682570589766207
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.052248298955077904
+   },
+   {
+    "x": 1.0,
+    "contacts one line off a full one, up to pairs": 0.2414774059245921,
+    "contacts with no flow": 0.07067196699324217,
+    "lanes taken": 0.8779932475145792,
+    "voxels that let go, share": 0.5087777838606924,
+    "a lone end, weight against none": 0.7672809679095294,
+    "a whole set on one voxel, weight against none": null,
+    "a flow apart from the others, kept from contact to contact": 0.33333333333340476,
+    "all four alike, kept": 0.03921933234339973,
+    "reach of the second light, contacts": 0.17561995586993423,
+    "flow driven by a push: apart, all alike": [
+     0.781517690208029,
+     0.645329539936464
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.05011511832356771
+   },
+   {
+    "x": 1.3,
+    "contacts one line off a full one, up to pairs": 0.07545884673636692,
+    "contacts with no flow": 0.02127814894772894,
+    "lanes taken": 0.9456204613976187,
+    "voxels that let go, share": 0.5286568192061774,
+    "a lone end, weight against none": 0.5016763821251172,
+    "a whole set on one voxel, weight against none": null,
+    "a flow apart from the others, kept from contact to contact": 0.3333333333335551,
+    "all four alike, kept": 0.03829973091392573,
+    "reach of the second light, contacts": 0.1731952570218249,
+    "flow driven by a push: apart, all alike": [
+     0.839963243630421,
+     0.6973609627531681
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.048635756213472346
+   }
+  ],
+  "4 lanes, lets go of 12 lines at a time": [
+   {
+    "x": 0.3,
+    "contacts one line off a full one, up to pairs": 0.4909661017118728,
+    "contacts with no flow": 0.22025005112014553,
+    "lanes taken": 0.6096353956483015,
+    "voxels that let go, share": 3.9183389203722996e-05,
+    "a lone end, weight against none": 0.7490334242117361,
+    "a whole set on one voxel, weight against none": 0.31592394106455873,
+    "a flow apart from the others, kept from contact to contact": 0.3333333333332869,
+    "all four alike, kept": 0.3329732692742047,
+    "reach of the second light, contacts": 17.55241677388115,
+    "flow driven by a push: apart, all alike": [
+     0.6447186744675846,
+     0.6446292468727925
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 3.4680591139802e-05
+   },
+   {
+    "x": 0.6,
+    "contacts one line off a full one, up to pairs": 0.4461332561203948,
+    "contacts with no flow": 0.14266696974177928,
+    "lanes taken": 0.7756607213486415,
+    "voxels that let go, share": 0.00045152058141895157,
+    "a lone end, weight against none": 0.8035950182256542,
+    "a whole set on one voxel, weight against none": 0.44031179958500577,
+    "a flow apart from the others, kept from contact to contact": 0.33333333333338244,
+    "all four alike, kept": 0.33029640797979387,
+    "reach of the second light, contacts": 6.007410311657865,
+    "flow driven by a push: apart, all alike": [
+     0.8549427958630801,
+     0.8539758902961474
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.00028297987188606924
+   },
+   {
+    "x": 1.0,
+    "contacts one line off a full one, up to pairs": 0.34375831572589577,
+    "contacts with no flow": 0.13275168647443272,
+    "lanes taken": 0.8607081734784572,
+    "voxels that let go, share": 0.0011501341372532892,
+    "a lone end, weight against none": 0.8109265197548673,
+    "a whole set on one voxel, weight against none": 0.49662960834189934,
+    "a flow apart from the others, kept from contact to contact": 0.3333333333333613,
+    "all four alike, kept": 0.32661043587594646,
+    "reach of the second light, contacts": 4.004030134673709,
+    "flow driven by a push: apart, all alike": [
+     0.9569290351288491,
+     0.9546042973948439
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.0006084519128042701
+   },
+   {
+    "x": 1.3,
+    "contacts one line off a full one, up to pairs": 0.2500372914367286,
+    "contacts with no flow": 0.13836196670084913,
+    "lanes taken": 0.9013834684958162,
+    "voxels that let go, share": 0.0017083474085195505,
+    "a lone end, weight against none": 0.7713964869093884,
+    "a whole set on one voxel, weight against none": 0.5222426861261651,
+    "a flow apart from the others, kept from contact to contact": 0.3333333333334152,
+    "all four alike, kept": 0.3239800952411821,
+    "reach of the second light, contacts": 3.374365878753765,
+    "flow driven by a push: apart, all alike": [
+     1.0041940188476675,
+     1.0008669557695224
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.0008303552272266875
+   }
+  ],
+  "2 lanes, lets go of 4 lines at a time": [
+   {
+    "x": 0.3,
+    "contacts one line off a full one, up to pairs": 0.3725869081604417,
+    "contacts with no flow": 0.4989476845886234,
+    "lanes taken": 0.5236206827868585,
+    "voxels that let go, share": 0.16307483362054898,
+    "a lone end, weight against none": 0.625668003586382,
+    "a whole set on one voxel, weight against none": null,
+    "a flow apart from the others, kept from contact to contact": 0.333333333333301,
+    "all four alike, kept": 0.1156691258395616,
+    "reach of the second light, contacts": 0.36542778550443655,
+    "flow driven by a push: apart, all alike": [
+     0.2918551101729578,
+     0.22116628773878425
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.07399228391063341
+   },
+   {
+    "x": 0.6,
+    "contacts one line off a full one, up to pairs": 0.31862330093854696,
+    "contacts with no flow": 0.33620114073446977,
+    "lanes taken": 0.7540385709909149,
+    "voxels that let go, share": 0.3200636286498627,
+    "a lone end, weight against none": 0.7217339387046435,
+    "a whole set on one voxel, weight against none": null,
+    "a flow apart from the others, kept from contact to contact": 0.33333333333336707,
+    "all four alike, kept": 0.04874698865957382,
+    "reach of the second light, contacts": 0.2000380389118359,
+    "flow driven by a push: apart, all alike": [
+     0.46085417115428934,
+     0.3458674946582115
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.07673673849857517
+   },
+   {
+    "x": 1.0,
+    "contacts one line off a full one, up to pairs": 0.054649447366648424,
+    "contacts with no flow": 0.37073000809028467,
+    "lanes taken": 0.9314830531955332,
+    "voxels that let go, share": 0.39819190330339427,
+    "a lone end, weight against none": 0.3974890632462647,
+    "a whole set on one voxel, weight against none": null,
+    "a flow apart from the others, kept from contact to contact": 0.3333333333334913,
+    "all four alike, kept": 0.041371623504410274,
+    "reach of the second light, contacts": 0.18124120276171687,
+    "flow driven by a push: apart, all alike": [
+     0.5454916582686861,
+     0.4316734304619235
+    ],
+    "push on another strand's end over the push on the same strand's, beyond the reach": -0.3333333333333333,
+    "the same within the reach": 0.06184052639708811
+   }
+  ]
+ },
+ "lanes taken at the two edges, 3 lanes and 12 lines": [
+  0.22614400412921098,
+  0.9731159410290701
+ ]
+}

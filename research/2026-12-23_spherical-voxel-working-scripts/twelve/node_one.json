@@ -1,0 +1,3239 @@
+{
+ "terms": 36,
+ "ladders of one family, up to turns": 160,
+ "fillings they stand for": 65536,
+ "one family, lowest levels and how many states each": [
+  [
+   -17.663521733,
+   1
+  ],
+  [
+   -14.848857802,
+   6
+  ],
+  [
+   -13.249263446,
+   32
+  ],
+  [
+   -10.95445115,
+   20
+  ],
+  [
+   -10.789257644,
+   54
+  ],
+  [
+   -9.899494937,
+   160
+  ]
+ ],
+ "steps of the ladder with nothing turned, squared": [
+  72.0,
+  120.0,
+  120.0,
+  72.0
+ ],
+ "ladders": [
+  {
+   "strands": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "label": 0,
+   "spin": 0,
+   "many": 1,
+   "dims": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "strongest_step": 10.954451150103331,
+   "lowest": -17.663521732655703
+  },
+  {
+   "strands": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "label": 0,
+   "spin": 4,
+   "many": 5,
+   "dims": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "label": 0,
+   "spin": 8,
+   "many": 9,
+   "dims": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "label": 2,
+   "spin": 2,
+   "many": 9,
+   "dims": [
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "strongest_step": 6.324555320336758,
+   "lowest": -8.944271909999157
+  },
+  {
+   "strands": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "label": 2,
+   "spin": 6,
+   "many": 21,
+   "dims": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "label": 4,
+   "spin": 0,
+   "many": 5,
+   "dims": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "label": 4,
+   "spin": 4,
+   "many": 25,
+   "dims": [
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "strongest_step": 4.898979485566356,
+   "lowest": -6.92820323027551
+  },
+  {
+   "strands": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "label": 6,
+   "spin": 2,
+   "many": 21,
+   "dims": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "label": 8,
+   "spin": 0,
+   "many": 9,
+   "dims": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "label": 1,
+   "spin": 1,
+   "many": 16,
+   "dims": [
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "strongest_step": 8.94427190999916,
+   "lowest": -13.24926344607261
+  },
+  {
+   "strands": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "label": 1,
+   "spin": 3,
+   "many": 32,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 4.472135954999581,
+   "lowest": -4.472135954999581
+  },
+  {
+   "strands": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "label": 1,
+   "spin": 5,
+   "many": 48,
+   "dims": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "label": 1,
+   "spin": 7,
+   "many": 64,
+   "dims": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "label": 3,
+   "spin": 1,
+   "many": 32,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 4.47213595499958,
+   "lowest": -4.47213595499958
+  },
+  {
+   "strands": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "label": 3,
+   "spin": 3,
+   "many": 64,
+   "dims": [
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "strongest_step": 5.6568542494923815,
+   "lowest": -7.874007874011812
+  },
+  {
+   "strands": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "label": 3,
+   "spin": 5,
+   "many": 96,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 3.4641016151377544,
+   "lowest": -3.4641016151377544
+  },
+  {
+   "strands": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "label": 5,
+   "spin": 1,
+   "many": 48,
+   "dims": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "label": 5,
+   "spin": 3,
+   "many": 96,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 3.4641016151377544,
+   "lowest": -3.4641016151377544
+  },
+  {
+   "strands": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "label": 7,
+   "spin": 1,
+   "many": 64,
+   "dims": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "label": 0,
+   "spin": 0,
+   "many": 6,
+   "dims": [
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "strongest_step": 10.0,
+   "lowest": -14.848857801796106
+  },
+  {
+   "strands": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "label": 0,
+   "spin": 4,
+   "many": 30,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 2.0000000000000004,
+   "lowest": -2.0000000000000004
+  },
+  {
+   "strands": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "label": 2,
+   "spin": 2,
+   "many": 54,
+   "dims": [
+    1,
+    2,
+    2,
+    1,
+    0
+   ],
+   "strongest_step": 7.403124237432851,
+   "lowest": -10.78925764438179
+  },
+  {
+   "strands": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "label": 2,
+   "spin": 4,
+   "many": 90,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 4.000000000000002,
+   "lowest": -4.000000000000002
+  },
+  {
+   "strands": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "label": 2,
+   "spin": 6,
+   "many": 126,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 2.0,
+   "lowest": -2.0
+  },
+  {
+   "strands": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "label": 4,
+   "spin": 0,
+   "many": 30,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 2.0,
+   "lowest": -2.0
+  },
+  {
+   "strands": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "label": 4,
+   "spin": 2,
+   "many": 90,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 4.0,
+   "lowest": -4.0
+  },
+  {
+   "strands": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "label": 4,
+   "spin": 4,
+   "many": 150,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 3.9999999999999996,
+   "lowest": -3.9999999999999996
+  },
+  {
+   "strands": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "label": 6,
+   "spin": 2,
+   "many": 126,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 2.0,
+   "lowest": -2.0
+  },
+  {
+   "strands": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "label": 1,
+   "spin": 1,
+   "many": 16,
+   "dims": [
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "strongest_step": 8.944271909999157,
+   "lowest": -13.249263446072606
+  },
+  {
+   "strands": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "label": 1,
+   "spin": 3,
+   "many": 32,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 4.472135954999578,
+   "lowest": -4.472135954999578
+  },
+  {
+   "strands": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "label": 1,
+   "spin": 5,
+   "many": 48,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "label": 1,
+   "spin": 7,
+   "many": 64,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "label": 3,
+   "spin": 1,
+   "many": 32,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 4.472135954999578,
+   "lowest": -4.472135954999578
+  },
+  {
+   "strands": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "label": 3,
+   "spin": 3,
+   "many": 64,
+   "dims": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 5.656854249492381,
+   "lowest": -7.87400787401181
+  },
+  {
+   "strands": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "label": 3,
+   "spin": 5,
+   "many": 96,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 3.4641016151377544,
+   "lowest": -3.4641016151377544
+  },
+  {
+   "strands": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "label": 5,
+   "spin": 1,
+   "many": 48,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "label": 5,
+   "spin": 3,
+   "many": 96,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 3.4641016151377544,
+   "lowest": -3.4641016151377544
+  },
+  {
+   "strands": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "label": 7,
+   "spin": 1,
+   "many": 64,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    0,
+    0,
+    0
+   ],
+   "label": 0,
+   "spin": 2,
+   "many": 30,
+   "dims": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 6.324555320336757,
+   "lowest": -8.717797887081346
+  },
+  {
+   "strands": [
+    2,
+    0,
+    0,
+    0
+   ],
+   "label": 0,
+   "spin": 6,
+   "many": 70,
+   "dims": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    0,
+    0,
+    0
+   ],
+   "label": 2,
+   "spin": 0,
+   "many": 30,
+   "dims": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 6.324555320336759,
+   "lowest": -8.71779788708135
+  },
+  {
+   "strands": [
+    2,
+    0,
+    0,
+    0
+   ],
+   "label": 2,
+   "spin": 2,
+   "many": 90,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    0,
+    0,
+    0
+   ],
+   "label": 2,
+   "spin": 4,
+   "many": 150,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 4.0,
+   "lowest": -4.0
+  },
+  {
+   "strands": [
+    2,
+    0,
+    0,
+    0
+   ],
+   "label": 4,
+   "spin": 2,
+   "many": 150,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 4.0,
+   "lowest": -4.0
+  },
+  {
+   "strands": [
+    2,
+    0,
+    0,
+    0
+   ],
+   "label": 4,
+   "spin": 4,
+   "many": 250,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    0,
+    0,
+    0
+   ],
+   "label": 6,
+   "spin": 0,
+   "many": 70,
+   "dims": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "label": 1,
+   "spin": 1,
+   "many": 80,
+   "dims": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 7.071067811865475,
+   "lowest": -9.899494936611664
+  },
+  {
+   "strands": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "label": 1,
+   "spin": 3,
+   "many": 160,
+   "dims": [
+    1,
+    2,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 5.099019513592785,
+   "lowest": -6.850672390317706
+  },
+  {
+   "strands": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "label": 1,
+   "spin": 5,
+   "many": 240,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 2.4494897427831783,
+   "lowest": -2.4494897427831783
+  },
+  {
+   "strands": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "label": 3,
+   "spin": 1,
+   "many": 160,
+   "dims": [
+    1,
+    2,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 5.0990195135927845,
+   "lowest": -6.850672390317705
+  },
+  {
+   "strands": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "label": 3,
+   "spin": 3,
+   "many": 320,
+   "dims": [
+    0,
+    2,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 4.472135954999579,
+   "lowest": -4.472135954999579
+  },
+  {
+   "strands": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "label": 3,
+   "spin": 5,
+   "many": 480,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "label": 5,
+   "spin": 1,
+   "many": 240,
+   "dims": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 2.449489742783178,
+   "lowest": -2.449489742783178
+  },
+  {
+   "strands": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "label": 5,
+   "spin": 3,
+   "many": 480,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    1,
+    1,
+    0
+   ],
+   "label": 0,
+   "spin": 2,
+   "many": 45,
+   "dims": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 6.324555320336757,
+   "lowest": -8.944271909999157
+  },
+  {
+   "strands": [
+    2,
+    1,
+    1,
+    0
+   ],
+   "label": 0,
+   "spin": 4,
+   "many": 75,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    1,
+    1,
+    0
+   ],
+   "label": 0,
+   "spin": 6,
+   "many": 105,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    1,
+    1,
+    0
+   ],
+   "label": 2,
+   "spin": 0,
+   "many": 45,
+   "dims": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 6.324555320336761,
+   "lowest": -8.94427190999916
+  },
+  {
+   "strands": [
+    2,
+    1,
+    1,
+    0
+   ],
+   "label": 2,
+   "spin": 2,
+   "many": 135,
+   "dims": [
+    1,
+    2,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 6.324555320336763,
+   "lowest": -8.944271909999161
+  },
+  {
+   "strands": [
+    2,
+    1,
+    1,
+    0
+   ],
+   "label": 2,
+   "spin": 4,
+   "many": 225,
+   "dims": [
+    1,
+    2,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 4.000000000000001,
+   "lowest": -4.898979485566356
+  },
+  {
+   "strands": [
+    2,
+    1,
+    1,
+    0
+   ],
+   "label": 2,
+   "spin": 6,
+   "many": 315,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    1,
+    1,
+    0
+   ],
+   "label": 4,
+   "spin": 0,
+   "many": 75,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    1,
+    1,
+    0
+   ],
+   "label": 4,
+   "spin": 2,
+   "many": 225,
+   "dims": [
+    1,
+    2,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 4.000000000000002,
+   "lowest": -4.898979485566358
+  },
+  {
+   "strands": [
+    2,
+    1,
+    1,
+    0
+   ],
+   "label": 4,
+   "spin": 4,
+   "many": 375,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    1,
+    1,
+    0
+   ],
+   "label": 6,
+   "spin": 0,
+   "many": 105,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    1,
+    1,
+    0
+   ],
+   "label": 6,
+   "spin": 2,
+   "many": 315,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    2,
+    0,
+    0
+   ],
+   "label": 0,
+   "spin": 0,
+   "many": 20,
+   "dims": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 7.745966692414837,
+   "lowest": -10.954451150103326
+  },
+  {
+   "strands": [
+    2,
+    2,
+    0,
+    0
+   ],
+   "label": 0,
+   "spin": 4,
+   "many": 100,
+   "dims": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 3.4641016151377553,
+   "lowest": -4.8989794855663575
+  },
+  {
+   "strands": [
+    2,
+    2,
+    0,
+    0
+   ],
+   "label": 2,
+   "spin": 2,
+   "many": 180,
+   "dims": [
+    1,
+    2,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 5.2915026221291805,
+   "lowest": -6.928203230275508
+  },
+  {
+   "strands": [
+    2,
+    2,
+    0,
+    0
+   ],
+   "label": 2,
+   "spin": 4,
+   "many": 300,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    2,
+    0,
+    0
+   ],
+   "label": 4,
+   "spin": 0,
+   "many": 100,
+   "dims": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 3.4641016151377553,
+   "lowest": -4.8989794855663575
+  },
+  {
+   "strands": [
+    2,
+    2,
+    0,
+    0
+   ],
+   "label": 4,
+   "spin": 2,
+   "many": 300,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    2,
+    0,
+    0
+   ],
+   "label": 4,
+   "spin": 4,
+   "many": 500,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    2,
+    1,
+    0
+   ],
+   "label": 1,
+   "spin": 1,
+   "many": 80,
+   "dims": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 7.0710678118654755,
+   "lowest": -9.899494936611667
+  },
+  {
+   "strands": [
+    2,
+    2,
+    1,
+    0
+   ],
+   "label": 1,
+   "spin": 3,
+   "many": 160,
+   "dims": [
+    1,
+    2,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 5.099019513592784,
+   "lowest": -6.8506723903177065
+  },
+  {
+   "strands": [
+    2,
+    2,
+    1,
+    0
+   ],
+   "label": 1,
+   "spin": 5,
+   "many": 240,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 2.449489742783178,
+   "lowest": -2.449489742783178
+  },
+  {
+   "strands": [
+    2,
+    2,
+    1,
+    0
+   ],
+   "label": 3,
+   "spin": 1,
+   "many": 160,
+   "dims": [
+    1,
+    2,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 5.0990195135927845,
+   "lowest": -6.850672390317704
+  },
+  {
+   "strands": [
+    2,
+    2,
+    1,
+    0
+   ],
+   "label": 3,
+   "spin": 3,
+   "many": 320,
+   "dims": [
+    1,
+    2,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 4.472135954999579,
+   "lowest": -4.472135954999579
+  },
+  {
+   "strands": [
+    2,
+    2,
+    1,
+    0
+   ],
+   "label": 3,
+   "spin": 5,
+   "many": 480,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    2,
+    1,
+    0
+   ],
+   "label": 5,
+   "spin": 1,
+   "many": 240,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 2.449489742783178,
+   "lowest": -2.449489742783178
+  },
+  {
+   "strands": [
+    2,
+    2,
+    1,
+    0
+   ],
+   "label": 5,
+   "spin": 3,
+   "many": 480,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    2,
+    2,
+    0
+   ],
+   "label": 0,
+   "spin": 2,
+   "many": 30,
+   "dims": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 6.324555320336756,
+   "lowest": -8.717797887081344
+  },
+  {
+   "strands": [
+    2,
+    2,
+    2,
+    0
+   ],
+   "label": 0,
+   "spin": 6,
+   "many": 70,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    2,
+    2,
+    0
+   ],
+   "label": 2,
+   "spin": 0,
+   "many": 30,
+   "dims": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "strongest_step": 6.32455532033676,
+   "lowest": -8.717797887081346
+  },
+  {
+   "strands": [
+    2,
+    2,
+    2,
+    0
+   ],
+   "label": 2,
+   "spin": 2,
+   "many": 90,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    2,
+    2,
+    0
+   ],
+   "label": 2,
+   "spin": 4,
+   "many": 150,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 3.9999999999999996,
+   "lowest": -3.9999999999999996
+  },
+  {
+   "strands": [
+    2,
+    2,
+    2,
+    0
+   ],
+   "label": 4,
+   "spin": 2,
+   "many": 150,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 3.9999999999999996,
+   "lowest": -3.9999999999999996
+  },
+  {
+   "strands": [
+    2,
+    2,
+    2,
+    0
+   ],
+   "label": 4,
+   "spin": 4,
+   "many": 250,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    2,
+    2,
+    2,
+    0
+   ],
+   "label": 6,
+   "spin": 0,
+   "many": 70,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    3,
+    0,
+    0,
+    0
+   ],
+   "label": 1,
+   "spin": 1,
+   "many": 80,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 4.242640687119285,
+   "lowest": -4.242640687119285
+  },
+  {
+   "strands": [
+    3,
+    0,
+    0,
+    0
+   ],
+   "label": 3,
+   "spin": 3,
+   "many": 320,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "label": 0,
+   "spin": 2,
+   "many": 135,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 4.898979485566356,
+   "lowest": -4.898979485566356
+  },
+  {
+   "strands": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "label": 2,
+   "spin": 0,
+   "many": 135,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 4.898979485566356,
+   "lowest": -4.898979485566356
+  },
+  {
+   "strands": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "label": 2,
+   "spin": 2,
+   "many": 405,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 2.82842712474619,
+   "lowest": -2.82842712474619
+  },
+  {
+   "strands": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "label": 2,
+   "spin": 4,
+   "many": 675,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "label": 4,
+   "spin": 2,
+   "many": 675,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    3,
+    1,
+    1,
+    0
+   ],
+   "label": 1,
+   "spin": 1,
+   "many": 144,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 4.47213595499958,
+   "lowest": -4.47213595499958
+  },
+  {
+   "strands": [
+    3,
+    1,
+    1,
+    0
+   ],
+   "label": 1,
+   "spin": 3,
+   "many": 288,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 4.472135954999579,
+   "lowest": -4.472135954999579
+  },
+  {
+   "strands": [
+    3,
+    1,
+    1,
+    0
+   ],
+   "label": 1,
+   "spin": 5,
+   "many": 432,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    3,
+    1,
+    1,
+    0
+   ],
+   "label": 3,
+   "spin": 1,
+   "many": 288,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 4.472135954999578,
+   "lowest": -4.472135954999578
+  },
+  {
+   "strands": [
+    3,
+    1,
+    1,
+    0
+   ],
+   "label": 3,
+   "spin": 3,
+   "many": 576,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 1.414213562373095,
+   "lowest": -1.414213562373095
+  },
+  {
+   "strands": [
+    3,
+    1,
+    1,
+    0
+   ],
+   "label": 5,
+   "spin": 1,
+   "many": 432,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    3,
+    2,
+    0,
+    0
+   ],
+   "label": 1,
+   "spin": 1,
+   "many": 240,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 5.477225575051661,
+   "lowest": -5.477225575051661
+  },
+  {
+   "strands": [
+    3,
+    2,
+    0,
+    0
+   ],
+   "label": 1,
+   "spin": 3,
+   "many": 480,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 2.4494897427831783,
+   "lowest": -2.4494897427831783
+  },
+  {
+   "strands": [
+    3,
+    2,
+    0,
+    0
+   ],
+   "label": 3,
+   "spin": 1,
+   "many": 480,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 2.449489742783178,
+   "lowest": -2.449489742783178
+  },
+  {
+   "strands": [
+    3,
+    2,
+    0,
+    0
+   ],
+   "label": 3,
+   "spin": 3,
+   "many": 960,
+   "dims": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "label": 0,
+   "spin": 2,
+   "many": 192,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 5.000000000000001,
+   "lowest": -5.000000000000001
+  },
+  {
+   "strands": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "label": 0,
+   "spin": 4,
+   "many": 320,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 3.0,
+   "lowest": -3.0
+  },
+  {
+   "strands": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "label": 2,
+   "spin": 0,
+   "many": 192,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 4.999999999999998,
+   "lowest": -4.999999999999998
+  },
+  {
+   "strands": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "label": 2,
+   "spin": 2,
+   "many": 576,
+   "dims": [
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 5.000000000000001,
+   "lowest": -4.999999999999998
+  },
+  {
+   "strands": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "label": 2,
+   "spin": 4,
+   "many": 960,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 1.0,
+   "lowest": -1.0
+  },
+  {
+   "strands": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "label": 4,
+   "spin": 0,
+   "many": 320,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 3.0,
+   "lowest": -3.0
+  },
+  {
+   "strands": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "label": 4,
+   "spin": 2,
+   "many": 960,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 1.0,
+   "lowest": -1.0
+  },
+  {
+   "strands": [
+    3,
+    2,
+    2,
+    0
+   ],
+   "label": 1,
+   "spin": 1,
+   "many": 144,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 4.47213595499958,
+   "lowest": -4.47213595499958
+  },
+  {
+   "strands": [
+    3,
+    2,
+    2,
+    0
+   ],
+   "label": 1,
+   "spin": 3,
+   "many": 288,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 4.47213595499958,
+   "lowest": -4.47213595499958
+  },
+  {
+   "strands": [
+    3,
+    2,
+    2,
+    0
+   ],
+   "label": 1,
+   "spin": 5,
+   "many": 432,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    3,
+    2,
+    2,
+    0
+   ],
+   "label": 3,
+   "spin": 1,
+   "many": 288,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 4.472135954999579,
+   "lowest": -4.472135954999579
+  },
+  {
+   "strands": [
+    3,
+    2,
+    2,
+    0
+   ],
+   "label": 3,
+   "spin": 3,
+   "many": 576,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 1.414213562373095,
+   "lowest": -1.414213562373095
+  },
+  {
+   "strands": [
+    3,
+    2,
+    2,
+    0
+   ],
+   "label": 5,
+   "spin": 1,
+   "many": 432,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    3,
+    3,
+    0,
+    0
+   ],
+   "label": 0,
+   "spin": 0,
+   "many": 50,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 6.000000000000002,
+   "lowest": -6.000000000000002
+  },
+  {
+   "strands": [
+    3,
+    3,
+    0,
+    0
+   ],
+   "label": 2,
+   "spin": 2,
+   "many": 450,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 2.0,
+   "lowest": -2.0
+  },
+  {
+   "strands": [
+    3,
+    3,
+    1,
+    0
+   ],
+   "label": 1,
+   "spin": 1,
+   "many": 240,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 5.477225575051662,
+   "lowest": -5.477225575051662
+  },
+  {
+   "strands": [
+    3,
+    3,
+    1,
+    0
+   ],
+   "label": 1,
+   "spin": 3,
+   "many": 480,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 2.449489742783178,
+   "lowest": -2.449489742783178
+  },
+  {
+   "strands": [
+    3,
+    3,
+    1,
+    0
+   ],
+   "label": 3,
+   "spin": 1,
+   "many": 480,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 2.449489742783178,
+   "lowest": -2.449489742783178
+  },
+  {
+   "strands": [
+    3,
+    3,
+    1,
+    0
+   ],
+   "label": 3,
+   "spin": 3,
+   "many": 960,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    3,
+    3,
+    2,
+    0
+   ],
+   "label": 0,
+   "spin": 2,
+   "many": 135,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 4.898979485566357,
+   "lowest": -4.898979485566357
+  },
+  {
+   "strands": [
+    3,
+    3,
+    2,
+    0
+   ],
+   "label": 2,
+   "spin": 0,
+   "many": 135,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 4.898979485566355,
+   "lowest": -4.898979485566355
+  },
+  {
+   "strands": [
+    3,
+    3,
+    2,
+    0
+   ],
+   "label": 2,
+   "spin": 2,
+   "many": 405,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 2.82842712474619,
+   "lowest": -2.82842712474619
+  },
+  {
+   "strands": [
+    3,
+    3,
+    2,
+    0
+   ],
+   "label": 2,
+   "spin": 4,
+   "many": 675,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    3,
+    3,
+    2,
+    0
+   ],
+   "label": 4,
+   "spin": 2,
+   "many": 675,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    3,
+    3,
+    3,
+    0
+   ],
+   "label": 1,
+   "spin": 1,
+   "many": 80,
+   "dims": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 4.242640687119285,
+   "lowest": -4.242640687119285
+  },
+  {
+   "strands": [
+    3,
+    3,
+    3,
+    0
+   ],
+   "label": 3,
+   "spin": 3,
+   "many": 320,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "label": 0,
+   "spin": 0,
+   "many": 35,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "label": 1,
+   "spin": 1,
+   "many": 336,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    1,
+    1,
+    0
+   ],
+   "label": 0,
+   "spin": 0,
+   "many": 70,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    1,
+    1,
+    0
+   ],
+   "label": 2,
+   "spin": 2,
+   "many": 630,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    2,
+    0,
+    0
+   ],
+   "label": 0,
+   "spin": 2,
+   "many": 378,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    2,
+    0,
+    0
+   ],
+   "label": 2,
+   "spin": 0,
+   "many": 378,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    2,
+    1,
+    0
+   ],
+   "label": 1,
+   "spin": 1,
+   "many": 560,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    2,
+    1,
+    0
+   ],
+   "label": 1,
+   "spin": 3,
+   "many": 1120,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    2,
+    1,
+    0
+   ],
+   "label": 3,
+   "spin": 1,
+   "many": 1120,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    2,
+    2,
+    0
+   ],
+   "label": 0,
+   "spin": 0,
+   "many": 84,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    2,
+    2,
+    0
+   ],
+   "label": 0,
+   "spin": 4,
+   "many": 420,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    2,
+    2,
+    0
+   ],
+   "label": 2,
+   "spin": 2,
+   "many": 756,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    2,
+    2,
+    0
+   ],
+   "label": 4,
+   "spin": 0,
+   "many": 420,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    3,
+    0,
+    0
+   ],
+   "label": 1,
+   "spin": 1,
+   "many": 560,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    3,
+    1,
+    0
+   ],
+   "label": 0,
+   "spin": 2,
+   "many": 525,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    3,
+    1,
+    0
+   ],
+   "label": 2,
+   "spin": 0,
+   "many": 525,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    3,
+    1,
+    0
+   ],
+   "label": 2,
+   "spin": 2,
+   "many": 1575,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    3,
+    2,
+    0
+   ],
+   "label": 1,
+   "spin": 1,
+   "many": 560,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    3,
+    2,
+    0
+   ],
+   "label": 1,
+   "spin": 3,
+   "many": 1120,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    3,
+    2,
+    0
+   ],
+   "label": 3,
+   "spin": 1,
+   "many": 1120,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    3,
+    3,
+    0
+   ],
+   "label": 0,
+   "spin": 0,
+   "many": 70,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    3,
+    3,
+    0
+   ],
+   "label": 2,
+   "spin": 2,
+   "many": 630,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    4,
+    0,
+    0
+   ],
+   "label": 0,
+   "spin": 0,
+   "many": 105,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    4,
+    1,
+    0
+   ],
+   "label": 1,
+   "spin": 1,
+   "many": 560,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    4,
+    2,
+    0
+   ],
+   "label": 0,
+   "spin": 2,
+   "many": 378,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    4,
+    2,
+    0
+   ],
+   "label": 2,
+   "spin": 0,
+   "many": 378,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    4,
+    3,
+    0
+   ],
+   "label": 1,
+   "spin": 1,
+   "many": 336,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  },
+  {
+   "strands": [
+    4,
+    4,
+    4,
+    0
+   ],
+   "label": 0,
+   "spin": 0,
+   "many": 35,
+   "dims": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongest_step": 0.0,
+   "lowest": -0.0
+  }
+ ]
+}

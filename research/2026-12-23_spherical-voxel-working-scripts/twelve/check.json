@@ -1,0 +1,150 @@
+{
+ "terms of the node, by weight": {
+  "3": 4,
+  "1": 36
+ },
+ "states of one family's tables": {
+  "nothing turned": 250,
+  "a pair of strands": 152,
+  "one wave more": 167
+ },
+ "one family, lowest": {
+  "nothing turned": -17.66352173265569,
+  "a pair of strands": -14.84885780179612,
+  "one wave more": -13.249263446072609
+ },
+ "three families side by side": {
+  "nothing turned + nothing turned + nothing turned": {
+   "states": 15625000,
+   "levels": [
+    -1956.846442621394,
+    -1784.4703770731821,
+    -1440.0000000000002
+   ]
+  },
+  "nothing turned + nothing turned + a pair of strands": {
+   "states": 9500000,
+   "levels": [
+    -1645.3256491585034,
+    -1590.9994954590052,
+    -1378.6950351691294
+   ]
+  },
+  "nothing turned + nothing turned + one wave more": {
+   "states": 10437500,
+   "levels": [
+    -1478.261047746164,
+    -1458.397850681031,
+    -1420.228810538796
+   ]
+  }
+ },
+ "net in angles": {
+  "3 lanes, lets go of 12 lines at a time, x 0.30": {
+   "let go": 8.01289189875007e-08,
+   "lone end": 0.645994532361064,
+   "no flow": 0.38582370657923126,
+   "largest difference from tree.json": 1.7475312530379483e-08
+  },
+  "3 lanes, lets go of 12 lines at a time, x 0.60": {
+   "let go": 7.817661122189039e-06,
+   "lone end": 0.7394239405268334,
+   "no flow": 0.20470635681661925,
+   "largest difference from tree.json": 2.0451906834750844e-10
+  },
+  "3 lanes, lets go of 12 lines at a time, x 1.00": {
+   "let go": 5.083226720764908e-05,
+   "lone end": 0.7370078044285462,
+   "no flow": 0.11667568167195569,
+   "largest difference from tree.json": 2.9415914148955835e-11
+  },
+  "3 lanes, lets go of 12 lines at a time, x 1.30": {
+   "let go": 0.00011614055729990155,
+   "lone end": 0.6175124562276109,
+   "no flow": 0.057873214162497216,
+   "largest difference from tree.json": 1.7236545524212943e-11
+  },
+  "1 lane, lets go of 4 lines at a time, x 0.60": {
+   "let go": 0.061612515042119426,
+   "lone end": 0.5891791132063002,
+   "no flow": 0.42238267148013686,
+   "largest difference from tree.json": 1.908695423935569e-12
+  },
+  "1 lane, lets go of 4 lines at a time, x 0.80": {
+   "let go": 0.15934959349594227,
+   "lone end": 0.49923995375939556,
+   "no flow": 0.14634146341461443,
+   "largest difference from tree.json": 1.09898756761595e-11
+  },
+  "3 lanes, lets go of 4 lines at a time, x 0.60": {
+   "let go": 0.47430825610896044,
+   "lone end": 0.8138067334330219,
+   "no flow": 0.13184568448415823,
+   "largest difference from tree.json": 1.645128477889557e-12
+  }
+ },
+ "upper edge, from where a lone end's weight runs out": 1.5489361946180937,
+ "one lane and four lines, saved figures of section 9GI": "the same to 1e-9",
+ "reach, from charges and from flows": {
+  "0.30": [
+   307.2177066307077,
+   307.2269552014326
+  ],
+  "0.40": [
+   105.144672464774,
+   105.15793624702931
+  ],
+  "0.50": [
+   57.242521131995204,
+   57.25850799715103
+  ],
+  "0.60": [
+   38.32987242955939,
+   38.347640281071925
+  ],
+  "0.70": [
+   28.65744405769961,
+   28.67631943241778
+  ],
+  "0.80": [
+   22.868499798271397,
+   22.887967848155288
+  ],
+  "0.90": [
+   19.019652340898762,
+   19.039283627698325
+  ],
+  "1.00": [
+   16.262691397048098,
+   16.28209722861448
+  ],
+  "1.10": [
+   14.176406013030208,
+   14.1952103842774
+  ],
+  "1.20": [
+   12.530620378092962,
+   12.548440726790016
+  ],
+  "1.30": [
+   11.189888419803253,
+   11.206320640335294
+  ],
+  "1.40": [
+   10.069657876975397,
+   10.084262889807682
+  ],
+  "1.50": [
+   9.114535635425659,
+   9.126825743805247
+  ],
+  "1.54": [
+   8.769830477659072,
+   8.781044333765948
+  ]
+ },
+ "beyond the reach, push between ends of two strands over that between two of one": -0.3333333333333333,
+ "three at once, largest spacing from a nucleus, m": 8.808957993254591e-18,
+ "one at a time, life at 5e-28 m from the strength per proton, years": 1.714899679059783e+18,
+ "spacing for the known life from that, m": 4.5970250856883044e-32
+}

@@ -1,0 +1,161 @@
+{
+ "tables worked": 3338,
+ "lowest": -1956.846443,
+ "states there": 1,
+ "next": -1784.470377,
+ "states there too": 6,
+ "least change costs": 172.3760659999998,
+ "of the lowest, per cent": 8.80887034425316,
+ "by head": {
+  "in step": -1956.8464426213927,
+  "one family a set ahead": -1784.4703770731817
+ },
+ "levels": [
+  {
+   "level": -1956.846443,
+   "states": 1,
+   "who": {
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 | waves of the three families against the least: [0, 0, 0]": 1
+   }
+  },
+  {
+   "level": -1784.470377,
+   "states": 6,
+   "who": {
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 | waves of the three families against the least: [0, 0, 4]": 3,
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 | waves of the three families against the least: [0, 4, 4]": 3
+   }
+  },
+  {
+   "level": -1645.325649,
+   "states": 36,
+   "who": {
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 1100, label 0, spin 0 | waves of the three families against the least: [0, 2, 2]": 18,
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 1100, label 0, spin 0 | waves of the three families against the least: [0, 0, 2]": 18
+   }
+  },
+  {
+   "level": -1590.999495,
+   "states": 36,
+   "who": {
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 1100, label 0, spin 0 | waves of the three families against the least: [0, 2, 4]": 36
+   }
+  },
+  {
+   "level": -1478.261048,
+   "states": 96,
+   "who": {
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 1000, label 0.5, spin 0.5 | waves of the three families against the least: [0, 0, 1]": 48,
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 1110, label 0.5, spin 0.5 | waves of the three families against the least: [0, 1, 1]": 48
+   }
+  },
+  {
+   "level": -1458.397851,
+   "states": 96,
+   "who": {
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 1000, label 0.5, spin 0.5 | waves of the three families against the least: [0, 3, 3]": 48,
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 1110, label 0.5, spin 0.5 | waves of the three families against the least: [0, 0, 3]": 48
+   }
+  },
+  {
+   "level": -1443.574539,
+   "states": 216,
+   "who": {
+    "strands 0000, label 0, spin 0 + strands 1100, label 0, spin 0 + strands 1100, label 0, spin 0 | waves of the three families against the least: [0, 0, 2]": 108,
+    "strands 0000, label 0, spin 0 + strands 1100, label 0, spin 0 + strands 1100, label 0, spin 0 | waves of the three families against the least: [0, 2, 2]": 108
+   }
+  },
+  {
+   "level": -1440.0,
+   "states": 6,
+   "who": {
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 | waves of the three families against the least: [0, 4, 8]": 6
+   }
+  },
+  {
+   "level": -1420.228811,
+   "states": 192,
+   "who": {
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 1000, label 0.5, spin 0.5 | waves of the three families against the least: [0, 1, 4]": 96,
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 1110, label 0.5, spin 0.5 | waves of the three families against the least: [0, 3, 4]": 96
+   }
+  },
+  {
+   "level": -1378.695035,
+   "states": 72,
+   "who": {
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 1100, label 0, spin 0 | waves of the three families against the least: [0, 2, 6]": 36,
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 1100, label 0, spin 0 | waves of the three families against the least: [0, 4, 6]": 36
+   }
+  },
+  {
+   "level": -1314.534138,
+   "states": 276,
+   "who": {
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 2200, label 0, spin 0 | waves of the three families against the least: [0, 0, 0]": 60,
+    "strands 0000, label 0, spin 0 + strands 1100, label 0, spin 0 + strands 1100, label 0, spin 0 | waves of the three families against the least: [0, 2, 4]": 216
+   }
+  },
+  {
+   "level": -1292.871759,
+   "states": 1152,
+   "who": {
+    "strands 0000, label 0, spin 0 + strands 1000, label 0.5, spin 0.5 + strands 1100, label 0, spin 0 | waves of the three families against the least: [0, 1, 2]": 576,
+    "strands 0000, label 0, spin 0 + strands 1100, label 0, spin 0 + strands 1110, label 0.5, spin 0.5 | waves of the three families against the least: [0, 1, 2]": 576
+   }
+  },
+  {
+   "level": -1289.460575,
+   "states": 216,
+   "who": {
+    "strands 1100, label 0, spin 0 + strands 1100, label 0, spin 0 + strands 1100, label 0, spin 0 | waves of the three families against the least: [0, 0, 0]": 216
+   }
+  },
+  {
+   "level": -1287.975155,
+   "states": 6,
+   "who": {
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 | waves of the three families against the least: [0, 0, 8]": 3,
+    "strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 + strands 0000, label 0, spin 0 | waves of the three families against the least: [0, 8, 8]": 3
+   }
+  }
+ ],
+ "one family": {
+  "terms": 36,
+  "ladders of one family, up to turns": 160,
+  "fillings they stand for": 65536,
+  "one family, lowest levels and how many states each": [
+   [
+    -17.663521733,
+    1
+   ],
+   [
+    -14.848857802,
+    6
+   ],
+   [
+    -13.249263446,
+    32
+   ],
+   [
+    -10.95445115,
+    20
+   ],
+   [
+    -10.789257644,
+    54
+   ],
+   [
+    -9.899494937,
+    160
+   ]
+  ],
+  "steps of the ladder with nothing turned, squared": [
+   72.0,
+   120.0,
+   120.0,
+   72.0
+  ]
+ },
+ "one wave more or less costs": 478.58539525383344
+}

@@ -25,6 +25,9 @@ Prereg-commit: `67cbe34ad66080333286d86a413502ebdff8942c`
 - **It still runs free.** I had feared that one line to a port ties an electron to its own line. On layers of up to six voxels, worked exactly, it does not, as long as the net is neither nearly bare nor nearly full.
 - **Two of my seven lines fail in part,** both on layers of four voxels (section 2).
 - **What it rests on.** That a port takes one line only is put in, and the branch has a result that points the other way: light at 1/137 asks for some 50 lines to a contact (section 9FD). *Not proven, and not new in its parts.*
+- **Put right on 2026-12-25, 17:40Z (section 9GL).** One round of the weak push ends one line of every strand *for one family*. Nature has three, and then it is three lines of every strand, twelve in all. I had left that out. So the count
+  of ports in this note stands for voxels that let go of one set of four lines at a time. Such voxels would let a hydrogen atom vanish, and they would have to be closer than $5.9\times10^{-32}$ m. For coarser voxels a port needs
+  three or four lanes with one line in each, and then it is again exactly four strands. See `research/2026-12-25_a-hydrogen-atom-lasts-because-lines-end-only-twelve-at-a-time-four-for-each-of-three-families-so-a-port-needs-at-least-three-lanes-and-with-three-or-four-the-electron-keeps-exactly-three-partners_result.md`.
 
 ![One voxel with four ports, a node and a lone electron, how many partners each number of ports leaves, and where a lone end runs free](2026-12-23_spherical-voxel-working-scripts/fullport/four_ports.png)
 
