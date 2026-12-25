@@ -1,0 +1,32 @@
+{
+ "0.0024": {
+  "steps": 34,
+  "largest difference from the closed form": 1.3523293596051644e-11,
+  "face to face, in edges, here and from the closed form": [
+   6.691498655954938,
+   6.691498716247228
+  ],
+  "energy for each area, over u/b": 1.0178146894780031,
+  "by head": 1.0178045941665954
+ },
+ "0.009": {
+  "steps": 23,
+  "largest difference from the closed form": 6.054934331700679e-12,
+  "face to face, in edges, here and from the closed form": [
+   5.366904629753134,
+   5.366904636668937
+  ],
+  "energy for each area, over u/b": 1.0550037861388029,
+  "by head": 1.0548714255648923
+ },
+ "0.03": {
+  "steps": 11,
+  "largest difference from the closed form": 3.896105660317062e-12,
+  "face to face, in edges, here and from the closed form": [
+   4.165847875848218,
+   4.165847759187655
+  ],
+  "energy for each area, over u/b": 1.14799942015694,
+  "by head": 1.1467855677531962
+ }
+}

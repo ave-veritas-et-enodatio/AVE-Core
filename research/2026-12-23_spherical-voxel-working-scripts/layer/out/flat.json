@@ -1,0 +1,14 @@
+{
+ "3, 0": {
+  "repeat of least energy": 6.847401781987702,
+  "energy per volume": -0.20807483669407356
+ },
+ "3.03, 0": {
+  "repeat of least energy": 6.807459415883888,
+  "energy per volume": -0.2162359516040141
+ },
+ "3, 0.01": {
+  "repeat of least energy": 6.877494276612895,
+  "energy per volume": -0.2025564306771176
+ }
+}

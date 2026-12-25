@@ -1,0 +1,25 @@
+{
+ "side": 6.2790225597831855,
+ "left": 8.867056374501832e-11,
+ "flat point: bend times R^2, thickness over the mean, leak over the mean": [
+  -7.270963479380805e-21,
+  0.9183601405670402,
+  2.3513196142924673
+ ],
+ "most bent point: the same": [
+  2.0844852007691346,
+  1.0438138728736155,
+  0.5247872516958328
+ ],
+ "bend times R^2, mean, least and most": [
+  1.225714028533897,
+  0.013462165456938256,
+  2.0800337538236717
+ ],
+ "rank of thickness with bend": 0.9998624276881682,
+ "thickest over thinnest": 1.1366062471190377,
+ "share of the leak through the flattest tenth": 0.20374431272555169,
+ "through the most bent tenth": 0.0557315359492013,
+ "leak over that of an even layer": 1.0921050261771612,
+ "nepers, mean": 12.312811740151417
+}

@@ -1,0 +1,12 @@
+FIRST|That is *Grant's* medium held just short of cavitating
+FIRST|The net holds against small changes, but it is not the lowest state (*published*).
+LAST|One per cent more store on both sides changes the weight 3.7-fold. So whatever sets the depth has to do it by a rule.
+LAST|stores as far below 4 on the gap's side as above it on the voxel's
+PATTERN|A pull or a push along the surface can hold only the net with three ports.
+LINK|of a filled sea: the overlap is 0.7321 hops and grows when the nets are joined
+EDGE|What sets the edge is a level:
+COAT|would evenly coat every single voxel and port out there, right? So it would be continuous.
+LIGHT|And if the thickness changes relatively... maybe that's where excess strain goes for "gravity"
+PUSH|The push only has to be there, as Grant said.
+HAND|Is the chirality just the direction the first voxel chose as energy started moving through it to the surface?
+HIDE|Three ways are left

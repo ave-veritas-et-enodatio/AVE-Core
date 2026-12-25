@@ -1,0 +1,20 @@
+{
+ "3": {
+  "electron's cost": 0.014220793264845478,
+  "1 per cent more cost changes the weight by": 0.02919669698770977,
+  "face to face, in edges": 5.904549062877865,
+  "slope from 1e-4 to 1e-2": 2.977459142666729
+ },
+ "4": {
+  "electron's cost": 0.04659937367623004,
+  "1 per cent more cost changes the weight by": 0.03664403702838204,
+  "face to face, in edges": 4.694057473512236,
+  "slope from 1e-4 to 1e-2": 3.969869229046089
+ },
+ "5": {
+  "electron's cost": 0.0996259018946109,
+  "1 per cent more cost changes the weight by": 0.04252501612781345,
+  "face to face, in edges": 3.917891096216081,
+  "slope from 1e-4 to 1e-2": 4.9621314719481004
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "four ports, mirrored strand against the strand with its through step turned round": 1.5710734600032811e-15,
+ "against the strand itself": 0.9999999999999999,
+ "mirrors that keep a three-port voxel's ports": 16,
+ "of these, keep its neighbors' ports too": 0
+}

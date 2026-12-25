@@ -1,0 +1,311 @@
+{
+ "8": {
+  "amounts worked": 6,
+  "smallest cost": 0.07049253565629954,
+  "at an amount of": 4.569895369445487,
+  "p = 2": {
+   "lightest, over the electron's weight": 1627.0462677854423
+  },
+  "p = 3": {
+   "lightest, over the electron's weight": 87.36644494697934
+  },
+  "p = 4": {
+   "lightest, over the electron's weight": 5.1770444746062605
+  },
+  "p = 5": {
+   "lightest, over the electron's weight": 0.3311955631962585,
+   "electron at a cost of": 0.07143735277069452,
+   "1 per cent more cost changes the weight by": 0.48421315648899865,
+   "thickest over thinnest": 1.2270354703329573,
+   "leak over that of an even layer": 1.634863026915157,
+   "amount": 4.286999667155049
+  },
+  "p = 6": {
+   "lightest, over the electron's weight": 0.02251212134400311,
+   "electron at a cost of": 0.08073755091430292,
+   "1 per cent more cost changes the weight by": 0.13390927177030032,
+   "thickest over thinnest": 1.192537754531991,
+   "leak over that of an even layer": 1.3732439637754266,
+   "amount": 3.7256205092733787
+  }
+ },
+ "9": {
+  "amounts worked": 6,
+  "smallest cost": 0.05644100902386503,
+  "at an amount of": 4.854628659130044,
+  "p = 2": {
+   "lightest, over the electron's weight": 1050.227088093164
+  },
+  "p = 3": {
+   "lightest, over the electron's weight": 45.918303957929005
+  },
+  "p = 4": {
+   "lightest, over the electron's weight": 2.2318438086811514
+  },
+  "p = 5": {
+   "lightest, over the electron's weight": 0.1177190591531978,
+   "electron at a cost of": 0.05922237864030818,
+   "1 per cent more cost changes the weight by": 0.22783312355234853,
+   "thickest over thinnest": 1.2137146697065133,
+   "leak over that of an even layer": 1.520403060809669,
+   "amount": 4.303506344926928
+  },
+  "p = 6": {
+   "lightest, over the electron's weight": 0.006617614407159744,
+   "electron at a cost of": 0.07056834392401513,
+   "1 per cent more cost changes the weight by": 0.1036869438453536,
+   "thickest over thinnest": 1.1751544202546387,
+   "leak over that of an even layer": 1.2973721077029723,
+   "amount": 3.7361342141985503
+  }
+ },
+ "10": {
+  "amounts worked": 9,
+  "smallest cost": 0.04636089559036612,
+  "at an amount of": 5.108284089491986,
+  "p = 2": {
+   "lightest, over the electron's weight": 707.4261297373354
+  },
+  "p = 3": {
+   "lightest, over the electron's weight": 25.800321146357653
+  },
+  "p = 4": {
+   "lightest, over the electron's weight": 1.0549444256661407
+  },
+  "p = 5": {
+   "lightest, over the electron's weight": 0.04705680127212713,
+   "electron at a cost of": 0.05097416894676256,
+   "1 per cent more cost changes the weight by": 0.15616202209953767,
+   "thickest over thinnest": 1.1998119525920585,
+   "leak over that of an even layer": 1.461026310336561,
+   "amount": 4.315988860004054
+  },
+  "p = 6": {
+   "lightest, over the electron's weight": 0.0022422960668740002,
+   "electron at a cost of": 0.06356923518759164,
+   "1 per cent more cost changes the weight by": 0.08710946119642227,
+   "thickest over thinnest": 1.1585503096379248,
+   "leak over that of an even layer": 1.2509089571745267,
+   "amount": 3.7457232938003036
+  }
+ },
+ "11": {
+  "amounts worked": 6,
+  "smallest cost": 0.038856276570495535,
+  "at an amount of": 5.333202262995998,
+  "p = 2": {
+   "lightest, over the electron's weight": 489.4669306989878
+  },
+  "p = 3": {
+   "lightest, over the electron's weight": 15.040897538978006
+  },
+  "p = 4": {
+   "lightest, over the electron's weight": 0.5224308920430876,
+   "electron at a cost of": 0.03904347756924636,
+   "1 per cent more cost changes the weight by": 0.9151445663141824,
+   "thickest over thinnest": 1.2348270557531782,
+   "leak over that of an even layer": 1.7187595697310458,
+   "amount": 5.1319443007459835
+  },
+  "p = 5": {
+   "lightest, over the electron's weight": 0.01992211425228075,
+   "electron at a cost of": 0.045237810142591484,
+   "1 per cent more cost changes the weight by": 0.12005285888800388,
+   "thickest over thinnest": 1.1860248166827816,
+   "leak over that of an even layer": 1.374948021234341,
+   "amount": 4.3155425647599595
+  },
+  "p = 6": {
+   "lightest, over the electron's weight": 0.0008151084814714395
+  }
+ },
+ "12": {
+  "amounts worked": 6,
+  "smallest cost": 0.03310344265688445,
+  "at an amount of": 5.539013730388375,
+  "p = 2": {
+   "lightest, over the electron's weight": 357.21096233417893
+  },
+  "p = 3": {
+   "lightest, over the electron's weight": 9.494109789393846
+  },
+  "p = 4": {
+   "lightest, over the electron's weight": 0.2868610323033597,
+   "electron at a cost of": 0.03368915950959108,
+   "1 per cent more cost changes the weight by": 0.3930946617554909,
+   "thickest over thinnest": 1.2258923196962417,
+   "leak over that of an even layer": 1.6474461059720575,
+   "amount": 5.14840897709623
+  },
+  "p = 5": {
+   "lightest, over the electron's weight": 0.009543813835846076,
+   "electron at a cost of": 0.04093542389586155,
+   "1 per cent more cost changes the weight by": 0.09996364489621268,
+   "thickest over thinnest": 1.1727489718225772,
+   "leak over that of an even layer": 1.3123665721317328,
+   "amount": 4.320976628435486
+  },
+  "p = 6": {
+   "lightest, over the electron's weight": 0.0003409743183753405
+  }
+ },
+ "13": {
+  "amounts worked": 7,
+  "smallest cost": 0.028586110295802842,
+  "at an amount of": 5.723456966714704,
+  "p = 2": {
+   "lightest, over the electron's weight": 270.11509179519686
+  },
+  "p = 3": {
+   "lightest, over the electron's weight": 6.330283005211464
+  },
+  "p = 4": {
+   "lightest, over the electron's weight": 0.16924808940963745,
+   "electron at a cost of": 0.029634885756389374,
+   "1 per cent more cost changes the weight by": 0.2526868594857361,
+   "thickest over thinnest": 1.2172074654390086,
+   "leak over that of an even layer": 1.6025283545036564,
+   "amount": 5.161888986292075
+  },
+  "p = 5": {
+   "lightest, over the electron's weight": 0.004982284219543216,
+   "electron at a cost of": 0.03764385246850267,
+   "1 per cent more cost changes the weight by": 0.08692947245826543,
+   "thickest over thinnest": 1.1602312636975034,
+   "leak over that of an even layer": 1.2756539918926704,
+   "amount": 4.326119179209857
+  },
+  "p = 6": {
+   "lightest, over the electron's weight": 0.00015720280921405913
+  }
+ },
+ "15": {
+  "amounts worked": 11,
+  "smallest cost": 0.022019216355514206,
+  "at an amount of": 6.051591946236209,
+  "p = 2": {
+   "lightest, over the electron's weight": 156.12813424785787
+  },
+  "p = 3": {
+   "lightest, over the electron's weight": 2.8530985161366273
+  },
+  "p = 4": {
+   "lightest, over the electron's weight": 0.060091877431313695,
+   "electron at a cost of": 0.02412489779780227,
+   "1 per cent more cost changes the weight by": 0.1465594144840261,
+   "thickest over thinnest": 1.1976516460581184,
+   "leak over that of an even layer": 1.4650772693436276,
+   "amount": 5.155356620247375
+  },
+  "p = 5": {
+   "lightest, over the electron's weight": 0.0014015933392529068,
+   "electron at a cost of": 0.03322159656466521,
+   "1 per cent more cost changes the weight by": 0.07152946675151184,
+   "thickest over thinnest": 1.1374024078999687,
+   "leak over that of an even layer": 1.1959397579387163,
+   "amount": 4.323491651434017
+  },
+  "p = 6": {
+   "lightest, over the electron's weight": 3.513504731648182e-05
+  }
+ },
+ "17": {
+  "amounts worked": 7,
+  "smallest cost": 0.01754400083517634,
+  "at an amount of": 6.3335016487674105,
+  "p = 2": {
+   "lightest, over the electron's weight": 101.03237697916741
+  },
+  "p = 3": {
+   "lightest, over the electron's weight": 1.5123571865999077
+  },
+  "p = 4": {
+   "lightest, over the electron's weight": 0.026203811298733407,
+   "electron at a cost of": 0.020486992761094884,
+   "1 per cent more cost changes the weight by": 0.10737407802627041,
+   "thickest over thinnest": 1.1796980240554493,
+   "leak over that of an even layer": 1.3756862232163798,
+   "amount": 5.1651250032488125
+  },
+  "p = 5": {
+   "lightest, over the electron's weight": 0.0005030292311122592
+  },
+  "p = 6": {
+   "lightest, over the electron's weight": 1.0364633118025843e-05
+  }
+ },
+ "20": {
+  "amounts worked": 11,
+  "smallest cost": 0.013075259392176774,
+  "at an amount of": 6.695488652819991,
+  "p = 2": {
+   "lightest, over the electron's weight": 54.793686266370095
+  },
+  "p = 3": {
+   "lightest, over the electron's weight": 0.6221292460424248,
+   "electron at a cost of": 0.013114245304856725,
+   "1 per cent more cost changes the weight by": 1.1558243226124119,
+   "thickest over thinnest": 1.2398340205820004,
+   "leak over that of an even layer": 1.76865759124105,
+   "amount": 6.500022230264056
+  },
+  "p = 4": {
+   "lightest, over the electron's weight": 0.008254922986009553,
+   "electron at a cost of": 0.01715373501476622,
+   "1 per cent more cost changes the weight by": 0.07892717540994587,
+   "thickest over thinnest": 1.1540292337494586,
+   "leak over that of an even layer": 1.2679511330662803,
+   "amount": 5.153498998893046
+  },
+  "p = 5": {
+   "lightest, over the electron's weight": 0.00012190671526848029
+  },
+  "p = 6": {
+   "lightest, over the electron's weight": 1.935889995363123e-06
+  }
+ },
+ "22": {
+  "amounts worked": 6,
+  "smallest cost": 0.011008543608537128,
+  "at an amount of": 6.903095970336362,
+  "p = 2": {
+   "lightest, over the electron's weight": 38.70620238484291
+  },
+  "p = 3": {
+   "lightest, over the electron's weight": 0.3763007329136892,
+   "electron at a cost of": 0.01115433142570075,
+   "1 per cent more cost changes the weight by": 0.41801635008424176,
+   "thickest over thinnest": 1.229846724329312,
+   "leak over that of an even layer": 1.6958675556125162,
+   "amount": 6.4978177497497684
+  },
+  "p = 4": {
+   "lightest, over the electron's weight": 0.004291226104420777,
+   "electron at a cost of": 0.015673413389885173,
+   "1 per cent more cost changes the weight by": 0.06860401331592914,
+   "thickest over thinnest": 1.1387441758800514,
+   "leak over that of an even layer": 1.2178843911137296,
+   "amount": 5.148651693825286
+  },
+  "p = 5": {
+   "lightest, over the electron's weight": 5.445736732641392e-05
+  },
+  "p = 6": {
+   "lightest, over the electron's weight": 7.421611273032826e-07
+  }
+ },
+ "edges in a radius at least, p = 2": [
+  null,
+  22.0
+ ],
+ "edges in a radius at least, p = 3": 18.36115655496025,
+ "edges in a radius at least, p = 4": 10.073193456732712,
+ "edges in a radius at least, p = 5": [
+  8.0,
+  null
+ ],
+ "edges in a radius at least, p = 6": [
+  8.0,
+  null
+ ]
+}

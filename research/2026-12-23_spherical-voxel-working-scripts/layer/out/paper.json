@@ -1,0 +1,59 @@
+{
+ "clocks": {
+  "largest pull allowed, two spreads": 9.7e-07,
+  "powers of the cost in the weight, plain medium, p = 4, edge R/20": 7.634639737118834,
+  "so the cost follows by less than": 1.2705249145993878e-07,
+  "if the weight went only as the first power": 9.7e-07,
+  "a cost that falls to nought in step with the well, at the edge of a hole": 2.0,
+  "times too much, first power": 2061855.6701030927,
+  "times too much, as found": 15741525.231172854
+ },
+ "nepers a kind has to lose, over the electron's": {
+  "electron": 1.0,
+  "muon": 0.5824357379315654,
+  "tau": 0.3613864059567266,
+  "up": 0.8871038125928032,
+  "down": 0.8262145510183373,
+  "strange": 0.5920101925713852,
+  "charm": 0.3875065636379192,
+  "bottom": 0.2943344559980929,
+  "top": 0.0030063205392495663,
+  "neutrino at 0.05 eV": 2.264053558686652,
+  "neutrino at 0.45 eV": 2.091969637791327,
+  "electron's own": 12.76833167157289
+ },
+ "pulls over the cost's own, at u/b = 1 ħc b^3": {
+  "light between two perfect mirrors": 0.0028193874837743045,
+  "one strand's sea, sides mirror images": 0.0019969701021828935,
+  "24 strands, three families": 0.047927282452389454,
+  "one strand's sea if it runs through with one kind of port, one-sided": 0.0036845970047012793,
+  "hop, in ħc b": 0.015690376569037656,
+  "between state, hops a voxel and sheet, mirror images": 2.4546570976485693,
+  "the same, average of 5.4 and 2.6": 0.19012089360671247,
+  "voxel less gap, one kind of port": -4.529072408083712
+ },
+ "trembling of one face, squared, in edges": {
+  "u/b = 1 ħc b^3": 0.15915494309189535,
+  "u/b = 10 ħc b^3": 0.015915494309189534
+ },
+ "weight times this from trembling, p = 4": {
+  "u/b = 1 ħc b^3": 12.762090406636684,
+  "u/b = 10 ħc b^3": 1.2900073408606396
+ },
+ "energy per volume over u, edge R/20": {
+  "net with its layer": 0.044477833928201566,
+  "between everywhere": 0.01715373501476622,
+  "all voxel or all gap": 0.0
+ },
+ "bismuth selenide": {
+  "nepers a layer": 0.6126329505529197,
+  "layers for the electron's share of 150 meV": 22.508886227629123
+ },
+ "level of the voxel's own over the joint's, at 5e-28 m": 2266823439.4026423,
+ "at 5e-28 m from voxel to voxel, in m": {
+  "plain medium, edge": 1.2500000000000001e-29,
+  "plain medium, sheet": 3.433163402087843e-30,
+  "medium with a ripple, sheet": 5.6581278060668805e-30,
+  "medium with a ripple, face to face": 1.5048106245742592e-28
+ }
+}

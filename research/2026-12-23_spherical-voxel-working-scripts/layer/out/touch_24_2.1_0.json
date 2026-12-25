@@ -1,0 +1,58 @@
+{
+ "net": "D",
+ "g0": 2.1,
+ "f0": 0.0,
+ "repeat": 15.563545309987136,
+ "energy per volume": -0.013797652109224465,
+ "radius": 3.3696064028497537,
+ "faces off the middle, in radii": 0.3248765247953952,
+ "thickest over thinnest": 1.147660486263935,
+ "sheet": 0.08149381157011698,
+ "sheet in radii": 0.024184964600374628,
+ "sheets from face to face": 26.86599134326315,
+ "weight over the joint's level": 2.935413320758527e-06,
+ "electron's": 2.9350887421022404e-06,
+ "least and most over the surface, over the mean": [
+  0.5030697728019431,
+  2.7026357740451843
+ ],
+ "the same by the loss alone, with a factor of 1": 5.011594829190347e-06,
+ "g0 up 1 per cent": {
+  "repeat": 15.478689849256469,
+  "energy per volume": -0.01687709296576318,
+  "weight changes by": 0.11587008859025949,
+  "thickness changes by": -0.009079462174450326
+ },
+ "g0 up 1 per cent, g2 kept": {
+  "repeat": 15.599548871412406,
+  "energy per volume": -0.01742451147126727,
+  "weight changes by": 0.22250824196423968,
+  "thickness changes by": -0.017417602545422795
+ },
+ "f0 up by 0.01": {
+  "repeat": 17.34914397101392,
+  "energy per volume": -0.00853933198581018,
+  "weight changes by": 1.0226013742066487,
+  "thickness changes by": -0.06325617674978712
+ },
+ "f0 up by 0.01, g2 kept": {
+  "repeat": 17.438075362919257,
+  "energy per volume": -0.009101070775575834,
+  "weight changes by": 1.1251212360027862,
+  "thickness changes by": -0.06761117493871938
+ },
+ "g2 up 1 per cent": {
+  "repeat": 15.067832359378302,
+  "energy per volume": -0.012302614266031249,
+  "weight changes by": -0.3208645851356148,
+  "thickness changes by": 0.035854424140434604
+ },
+ "g0 up 1 per cent, repeat kept": {
+  "weight changes by": 0.1571825363558801
+ },
+ "f0 up by 0.01, repeat kept": {
+  "weight changes by": 0.13340069051020675
+ },
+ "sheet up 1 per cent": 0.13252856045925165,
+ "seconds": 26.8
+}

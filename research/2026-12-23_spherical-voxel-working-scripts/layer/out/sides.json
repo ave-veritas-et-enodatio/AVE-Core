@@ -1,0 +1,14 @@
+{
+ "four ports": {
+  "turns": 1.0000000000000002,
+  "turns with a mirror": 1.0000000000000002
+ },
+ "three ports": {
+  "turns": 0.3329498538948462,
+  "turns with a mirror": 1.0000000000000002
+ },
+ "six ports": {
+  "turns": 1.0000000000000002,
+  "turns with a mirror": 1.0000000000000002
+ }
+}

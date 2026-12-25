@@ -1,0 +1,36 @@
+{
+ "net": "D",
+ "g0": 3.0,
+ "f0": 0.0,
+ "g2": 7.01,
+ "points a side": 32,
+ "repeat of least energy": 12.558045119549911,
+ "energy per volume": -0.18869896133663028,
+ "left": 8.867065107980495e-11,
+ "largest and least of the medium's number": [
+  0.9604671426659552,
+  -0.9604671426659552
+ ],
+ "surface over side squared": 1.9209091051293046,
+ "thickness, mean": 1.6372397185124832,
+ "thinnest": 1.502828026600668,
+ "thickest": 1.7080595649530348,
+ "thickest over thinnest": 1.1365635553234867,
+ "one side, mean": 0.8186198592562415,
+ "one side, least and most": [
+  0.7514139929552481,
+  0.8540360487653257
+ ],
+ "loss length, mean": 0.689974989571415,
+ "loss length, least and most": [
+  0.6368207777537351,
+  0.7207927581364305
+ ],
+ "radius": 2.7188965238503524,
+ "faces off the middle, in radii": 0.3010853307859458,
+ "the same, least and most": [
+  0.27636726383802823,
+  0.31411127318515475
+ ],
+ "seconds": 4.0
+}
