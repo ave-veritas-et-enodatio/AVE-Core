@@ -1,5 +1,7 @@
 # An electron's own field lines can do the whole job of a voxel's pointer, and a voxel among its neighbors then settles on the minus by itself. But neutrons and neutrinos exclude each other without a line of light, so in nature it takes a line that every piece of matter ends
 
+> **Corrected on 2026-12-25, 20:15Z.** "A voxel settles on the minus by itself", in the title and in the text, says too much. It holds only among rules that read nothing but the lines. If a crossing may also know how a charge lies on the voxel, the same small piece finds something 0.11 hop lower. That was found after an independent check of the step before had shown the same there. All eight fixed lines keep their verdicts. The line that the last words of the title ask for is worked in section 9CM of the living document.
+
 **Date:** 2026-12-25, 18:52Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: signs in whole numbers, and lowest levels of small fixed pieces. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 

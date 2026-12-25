@@ -1,0 +1,42 @@
+{
+ "P": 0.5,
+ "states": 524288,
+ "ends that exclude, by waves, phases of the contacts nought: the level, and the least that one more wave costs": [
+  -44.27292355770498,
+  2.367635365642737
+ ],
+ "ends that exclude, by waves, phases of the contacts at their best": -44.272923557705006,
+ "those phases, in degrees": [
+  -8.262695673044185e-06,
+  1.3964196526308314e-05,
+  -180.00001246894743,
+  -3.965969371796756e-05
+ ],
+ "found from each start": [
+  -44.272923557704985,
+  -44.272923557705,
+  -44.27292355770498,
+  -44.272923557704985,
+  -44.272923557705006,
+  -44.27292355770499,
+  -44.27292355770498,
+  -44.27292355770499,
+  -44.272923557704985,
+  -44.27292355770499,
+  -44.27292355770498,
+  -44.27292355770498,
+  -44.27292355770499
+ ],
+ "the rule, worked exactly, contacts at nought": -44.27292355770537,
+ "the rule, worked exactly, contacts at their best": -44.27292355770544,
+ "charges on the five voxels, mean and spread": [
+  10.000000000000991,
+  0.21754789676176775
+ ],
+ "crossings that read nothing, contacts at their best, three starts": [
+  -43.514383632265265,
+  -43.515732247299844,
+  -43.515547050263436
+ ],
+ "they lie higher by": 0.7571913104051617
+}

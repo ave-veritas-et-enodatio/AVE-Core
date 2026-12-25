@@ -1,0 +1,62 @@
+{
+ "1": {
+  "possible": false,
+  "nearest, in degrees, if all ways are alike": 0.0,
+  "ways that can be right at once": 0
+ },
+ "2": {
+  "possible": true,
+  "nearest, in degrees, if all ways are alike": 180.0,
+  "ways that can be right at once": 4
+ },
+ "3": {
+  "possible": false,
+  "nearest, in degrees, if all ways are alike": 160.0,
+  "ways that can be right at once": 8
+ },
+ "4": {
+  "possible": true,
+  "nearest, in degrees, if all ways are alike": 180.0,
+  "ways that can be right at once": 16
+ },
+ "5": {
+  "possible": false,
+  "nearest, in degrees, if all ways are alike": 172.8,
+  "ways that can be right at once": 24
+ },
+ "6": {
+  "possible": true,
+  "nearest, in degrees, if all ways are alike": 180.0,
+  "ways that can be right at once": 36
+ },
+ "7": {
+  "possible": false,
+  "nearest, in degrees, if all ways are alike": 176.3265306122449,
+  "ways that can be right at once": 48
+ },
+ "8": {
+  "possible": true,
+  "nearest, in degrees, if all ways are alike": 180.0,
+  "ways that can be right at once": 64
+ },
+ "9": {
+  "possible": false,
+  "nearest, in degrees, if all ways are alike": 177.77777777777777,
+  "ways that can be right at once": 80
+ },
+ "10": {
+  "possible": true,
+  "nearest, in degrees, if all ways are alike": 180.0,
+  "ways that can be right at once": 100
+ },
+ "11": {
+  "possible": false,
+  "nearest, in degrees, if all ways are alike": 178.51239669421489,
+  "ways that can be right at once": 120
+ },
+ "12": {
+  "possible": true,
+  "nearest, in degrees, if all ways are alike": 180.0,
+  "ways that can be right at once": 144
+ }
+}

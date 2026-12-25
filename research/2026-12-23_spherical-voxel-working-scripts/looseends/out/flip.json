@@ -1,0 +1,18 @@
+{
+ "five voxels, each touching all others": {
+  "levels": 640,
+  "largest change of any level with the second line": 1.7319479184152442e-14,
+  "without it: lowest level of two ends that exclude, no flip and flip": [
+   -3.000000000000001,
+   -2.0
+  ]
+ },
+ "ten voxels, no ring shorter than five": {
+  "levels": 2880,
+  "largest change of any level with the second line": 2.6645352591003757e-14,
+  "without it: lowest level of two ends that exclude, no flip and flip": [
+   -3.999999999999999,
+   -4.000000000000002
+  ]
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "K2": 8.5,
+ "a single end costs": 0.0,
+ "scan": [
+  {
+   "S over K2": 0,
+   "no end": -34.00000000000005,
+   "an end that reads the lines gains": 2.449489742783129,
+   "an end that reads nothing gains": 1.4427324855281114
+  },
+  {
+   "S over K2": 0.05,
+   "no end": -36.594125794597154,
+   "an end that reads the lines gains": 1.9563723894199114,
+   "an end that reads nothing gains": 1.4715622055804758
+  },
+  {
+   "S over K2": 0.1,
+   "no end": -39.28323839849384,
+   "an end that reads the lines gains": 1.5398280527254045,
+   "an end that reads nothing gains": 1.5047184409653411
+  },
+  {
+   "S over K2": 0.15,
+   "no end": -42.07784701038765,
+   "an end that reads the lines gains": 1.4055188457556298,
+   "an end that reads nothing gains": 1.5424244268235796
+  },
+  {
+   "S over K2": 0.2,
+   "no end": -44.98870436764184,
+   "an end that reads the lines gains": 1.3253747035653092,
+   "an end that reads nothing gains": 1.5848888172070374
+  },
+  {
+   "S over K2": 0.25,
+   "no end": -48.026271945506025,
+   "an end that reads the lines gains": 1.2691427675637925,
+   "an end that reads nothing gains": 1.6320716891975167
+  },
+  {
+   "S over K2": 0.3,
+   "no end": -51.19999107423277,
+   "an end that reads the lines gains": 1.2272644823433367,
+   "an end that reads nothing gains": 1.6835855261060857
+  },
+  {
+   "S over K2": 0.35,
+   "no end": -54.51741407082138,
+   "an end that reads the lines gains": 1.1948287688411767,
+   "an end that reads nothing gains": 1.7386291644301934
+  },
+  {
+   "S over K2": 0.4,
+   "no end": -57.98332586974307,
+   "an end that reads the lines gains": 1.169031174752007,
+   "an end that reads nothing gains": 1.7959947435611099
+  },
+  {
+   "S over K2": 0.5,
+   "no end": -65.36212318227282,
+   "an end that reads the lines gains": 1.1310197279058514,
+   "an end that reads nothing gains": 1.9115455211165653
+  },
+  {
+   "S over K2": 0.6,
+   "no end": -73.30306725989121,
+   "an end that reads the lines gains": 1.1050839989307235,
+   "an end that reads nothing gains": 2.018163023444572
+  },
+  {
+   "S over K2": 0.8,
+   "no end": -90.53861253023003,
+   "an end that reads the lines gains": 1.0738301526568108,
+   "an end that reads nothing gains": 2.179084651586777
+  },
+  {
+   "S over K2": 1,
+   "no end": -108.9760381656259,
+   "an end that reads the lines gains": 1.0567442247616725,
+   "an end that reads nothing gains": 2.274877839924571
+  },
+  {
+   "S over K2": 2,
+   "no end": -207.28124529022114,
+   "an end that reads the lines gains": 1.0269851353361616,
+   "an end that reads nothing gains": 2.4092552113170598
+  },
+  {
+   "S over K2": 5,
+   "no end": -511.2813168126461,
+   "an end that reads the lines gains": 1.0107345285309748,
+   "an end that reads nothing gains": 2.443344874391414
+  },
+  {
+   "S over K2": 20,
+   "no end": -2040.3188495529294,
+   "an end that reads the lines gains": 1.0026919066172013,
+   "an end that reads nothing gains": 2.4491076659437567
+  }
+ ],
+ "they are level at S over K2": 0.10699988057726925,
+ "they are level at S, in hops": 0.9094989849067886
+}

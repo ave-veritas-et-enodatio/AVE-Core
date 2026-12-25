@@ -1,0 +1,201 @@
+{
+ "fourteen": {
+  "photon": {
+   "line ends": 0,
+   "charge": "0",
+   "half spin": false,
+   "odd or even fits": true,
+   "charge odd or even fits": true
+  },
+  "electron": {
+   "line ends": 1,
+   "charge": "-1",
+   "half spin": true,
+   "odd or even fits": true,
+   "charge odd or even fits": true
+  },
+  "muon": {
+   "line ends": 1,
+   "charge": "-1",
+   "half spin": true,
+   "odd or even fits": true,
+   "charge odd or even fits": true
+  },
+  "neutrinos": {
+   "line ends": 1,
+   "charge": "0",
+   "half spin": true,
+   "odd or even fits": true,
+   "charge odd or even fits": false
+  },
+  "W": {
+   "line ends": 0,
+   "charge": "1",
+   "half spin": false,
+   "odd or even fits": true,
+   "charge odd or even fits": false
+  },
+  "Z": {
+   "line ends": 0,
+   "charge": "0",
+   "half spin": false,
+   "odd or even fits": true,
+   "charge odd or even fits": true
+  },
+  "Higgs": {
+   "line ends": 0,
+   "charge": "0",
+   "half spin": false,
+   "odd or even fits": true,
+   "charge odd or even fits": true
+  },
+  "pions": {
+   "line ends": 0,
+   "charge": "1",
+   "half spin": false,
+   "odd or even fits": true,
+   "charge odd or even fits": false
+  },
+  "proton": {
+   "line ends": 3,
+   "charge": "1",
+   "half spin": true,
+   "odd or even fits": true,
+   "charge odd or even fits": true
+  },
+  "neutron": {
+   "line ends": 3,
+   "charge": "0",
+   "half spin": true,
+   "odd or even fits": true,
+   "charge odd or even fits": false
+  },
+  "deuterium nucleus": {
+   "line ends": 6,
+   "charge": "1",
+   "half spin": false,
+   "odd or even fits": true,
+   "charge odd or even fits": false
+  },
+  "helium-3 nucleus": {
+   "line ends": 9,
+   "charge": "2",
+   "half spin": true,
+   "odd or even fits": true,
+   "charge odd or even fits": false
+  },
+  "helium-4 nucleus": {
+   "line ends": 12,
+   "charge": "2",
+   "half spin": false,
+   "odd or even fits": true,
+   "charge odd or even fits": true
+  },
+  "neutral pion": {
+   "line ends": 0,
+   "charge": "0",
+   "half spin": false,
+   "odd or even fits": true,
+   "charge odd or even fits": true
+  }
+ },
+ "more": {
+  "up quark": {
+   "line ends": 1,
+   "charge": "2/3",
+   "half spin": true,
+   "odd or even fits": true,
+   "charge odd or even fits": false
+  },
+  "down quark": {
+   "line ends": 1,
+   "charge": "-1/3",
+   "half spin": true,
+   "odd or even fits": true,
+   "charge odd or even fits": false
+  },
+  "gluon": {
+   "line ends": 0,
+   "charge": "0",
+   "half spin": false,
+   "odd or even fits": true,
+   "charge odd or even fits": true
+  }
+ },
+ "atoms": {
+  "cesium-133": {
+   "line ends": 454,
+   "odd": false,
+   "neutrons": 78
+  },
+  "rubidium-85": {
+   "line ends": 292,
+   "odd": false,
+   "neutrons": 48
+  },
+  "rubidium-87": {
+   "line ends": 298,
+   "odd": false,
+   "neutrons": 50
+  },
+  "strontium-88": {
+   "line ends": 302,
+   "odd": false,
+   "neutrons": 50
+  },
+  "strontium-87": {
+   "line ends": 299,
+   "odd": true,
+   "neutrons": 49
+  },
+  "ytterbium-171": {
+   "line ends": 583,
+   "odd": true,
+   "neutrons": 101
+  },
+  "potassium-39": {
+   "line ends": 136,
+   "odd": false,
+   "neutrons": 20
+  },
+  "potassium-40": {
+   "line ends": 139,
+   "odd": true,
+   "neutrons": 21
+  },
+  "lithium-6": {
+   "line ends": 21,
+   "odd": true,
+   "neutrons": 3
+  },
+  "lithium-7": {
+   "line ends": 24,
+   "odd": false,
+   "neutrons": 4
+  },
+  "helium-3": {
+   "line ends": 11,
+   "odd": true,
+   "neutrons": 1
+  },
+  "helium-4": {
+   "line ends": 14,
+   "odd": false,
+   "neutrons": 2
+  },
+  "hydrogen": {
+   "line ends": 4,
+   "odd": false,
+   "neutrons": 0
+  }
+ },
+ "all fit by line ends": true,
+ "do not fit by charge, of the fourteen": [
+  "neutrinos",
+  "W",
+  "pions",
+  "neutron",
+  "deuterium nucleus",
+  "helium-3 nucleus"
+ ]
+}

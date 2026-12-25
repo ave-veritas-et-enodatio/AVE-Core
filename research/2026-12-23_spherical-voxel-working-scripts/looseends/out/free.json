@@ -1,0 +1,24 @@
+{
+ "ten charges, no pairs": {
+  "charges that exclude": -44.18416859016502,
+  "all signs plain": -45.47669559035632,
+  "above charges that exclude": -1.2925270001912992
+ },
+ "pairs of 1.5 hops": {
+  "charges that exclude": -44.972719780578664,
+  "all signs plain": -47.6327301390417,
+  "above charges that exclude": -2.6600103584630332
+ },
+ "nine charges, the three lowest levels": {
+  "charges that exclude": [
+   -41.61332826848801,
+   -41.613328268487955,
+   -40.18416859016482
+  ],
+  "all signs plain": [
+   -44.178787985953086,
+   -41.5262974444065,
+   -40.65183801973327
+  ]
+ }
+}

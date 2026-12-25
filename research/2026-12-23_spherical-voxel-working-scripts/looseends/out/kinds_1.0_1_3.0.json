@@ -1,0 +1,40 @@
+{
+ "an electron turns into a neutrino and a W with": 1.0,
+ "a W costs": 3.0,
+ "most lines of light on a contact": 1,
+ "hold of the second line's rings": 3.0,
+ "ways to place the particles": 3070,
+ "of these without any way for light's lines": 0,
+ "states": 209824,
+ "signs read from the second line": {
+  "six lowest levels": [
+   14.99579886498355,
+   16.01219195979007,
+   16.14446254692368,
+   16.646809354944075,
+   16.817921036384643,
+   16.9300149722178
+  ],
+  "in the lowest: share with two electrons, one, none": [
+   0.6840137470257732,
+   0.28912482322015765,
+   0.026861429754068314
+  ]
+ },
+ "signs by order, put in by hand": {
+  "six lowest levels": [
+   14.995798864983538,
+   16.012191959790123,
+   16.144462546923734,
+   16.6468093549441,
+   16.81792103638459,
+   16.930014972217702
+  ],
+  "in the lowest: share with two electrons, one, none": [
+   0.6840137470257863,
+   0.2891248232201481,
+   0.026861429754066003
+  ]
+ },
+ "largest difference": 9.947598300641403e-14
+}

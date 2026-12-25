@@ -1,0 +1,10 @@
+{
+ "bubbles": 300,
+ "walls to a bubble": 15.34,
+ "share of walls with an odd number of corners": 0.5145588874402434,
+ "odd walls on a bubble, fewest and most": [
+  2,
+  16
+ ],
+ "bubbles with an odd number of odd walls, where such a line would end": 0
+}

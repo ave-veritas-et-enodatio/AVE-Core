@@ -1,5 +1,7 @@
 # Half a unit can come from whole ones: a pointer that stands at one of a voxel's four ports makes charges exclude each other, and a voxel among its neighbors settles on that by itself. The electron's own half unit can come from the same pointer, at a price
 
+> **Corrected on 2026-12-25, 20:15Z, after an independent check.** "Settles on that by itself", in the title, in "In short" and in sections 6 and 10, says too much. It holds only among moves that know the port and the number of charges on the voxel, and with the voxel's own rule for two charges put in. Let a move know as well how the charge lies on the voxel, and the same small piece finds something 0.015 to 0.06 hop lower (the check's numbers). The exact part stands: the click, the six crossings, the levels, the count of whole states. If all 64 states are whole, the pointer alone is a half at odd counts, so that count shows what is possible and is no source of the half. See section 9CJ of the living document.
+
 **Date:** 2026-12-25, 15:35Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: exact levels of small groups of voxels, and tables of positions and signs. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 

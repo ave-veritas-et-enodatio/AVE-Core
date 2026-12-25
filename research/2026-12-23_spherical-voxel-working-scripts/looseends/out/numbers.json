@@ -1,0 +1,121 @@
+{
+ "held": [
+  {
+   "voxels apart, m": 3.5e-29,
+   "one hop, GeV": 2818956861977.0923,
+   "1/strength of the strong push": 35.4524862380249,
+   "the same with the next term": 35.882305565452754,
+   "1/strength of the weak push": 41.758550181808396,
+   "a strand's hold on a ring, hops": 4.886495019391639,
+   "a wrong ring costs, strands alone, hops": 17.102732567870735,
+   "a wrong ring costs, if the right-hand label may take a share, hops": 15.883290539589572,
+   "one line on a contact costs, hops": 0.2877829598555645,
+   "and with its label's half unit": 0.38551261166959827,
+   "wrong ring over line: how far on the loose side of the tipping point": 59.42927467440891,
+   "the same at the worst of these choices": 41.20044340651109,
+   "the smallest closed loop, six wrong rings round one contact, hops": 95.29974323753743,
+   "in GeV": 268645865144111.12,
+   "the top quark's tie there, GeV": 86.94509076159729
+  },
+  {
+   "voxels apart, m": 1.5e-31,
+   "one hop, GeV": 657756601127988.2,
+   "1/strength of the strong push": 41.52706315219363,
+   "the same with the next term": 42.00380258178689,
+   "1/strength of the weak push": 44.50654311361034,
+   "a strand's hold on a ring, hops": 5.72376746445248,
+   "a wrong ring costs, strands alone, hops": 20.033186125583676,
+   "a wrong ring costs, if the right-hand label may take a share, hops": 18.366286678547006,
+   "one line on a contact costs, hops": 0.24568608154218902,
+   "and with its label's half unit": 0.33738155560112537,
+   "wrong ring over line: how far on the loose side of the tipping point": 81.53976814573272,
+   "the same at the worst of these choices": 54.43773191994181,
+   "the smallest closed loop, six wrong rings round one contact, hops": 110.19772007128203,
+   "in GeV": 7.248327780613997e+16,
+   "the top quark's tie there, GeV": 79.7566748617358
+  },
+  {
+   "voxels apart, m": 1.616255e-35,
+   "one hop, GeV": 6.104450731425315e+18,
+   "1/strength of the strong push": 51.70497165974769,
+   "the same with the next term": 52.24710319438206,
+   "1/strength of the weak push": 49.110847366097246,
+   "a strand's hold on a ring, hops": 7.126611228245941,
+   "a wrong ring costs, strands alone, hops": 24.94313929886079,
+   "a wrong ring costs, if the right-hand label may take a share, hops": 22.37215973325542,
+   "one line on a contact costs, hops": 0.19732379878200793,
+   "and with its label's half unit": 0.28042251909332283,
+   "wrong ring over line: how far on the loose side of the tipping point": 126.40715135641872,
+   "the same at the worst of these choices": 79.78018243895066,
+   "the smallest closed loop, six wrong rings round one contact, hops": 134.23295839953252,
+   "in GeV": 8.194184810834102e+20,
+   "the top quark's tie there, GeV": 70.0979711289077
+  }
+ ],
+ "sky": [
+  {
+   "voxels apart, m": 3.5e-29,
+   "G mu / c^4 for one hop on a contact's length": 1.0662368265408167e-13,
+   "for all in one row of rings": 2.2333912626581995e-12,
+   "as a wide string with pairs at one hop": 3.349682583954466e-13,
+   "pulsars now, G mu / c^4 = 1e-10: pairs at, GeV": 48706464071930.516,
+   "LISA's reach, G mu / c^4 = 1e-17: pairs at, GeV": 15402336324.045967,
+   "voxels apart at which a row of rings meets the limit of the pulsars, m": 5.2305872488242596e-30
+  },
+  {
+   "voxels apart, m": 5e-31,
+   "G mu / c^4 for one hop on a contact's length": 5.22456045005e-10,
+   "for all in one row of rings": 1.2404681272990813e-08,
+   "as a wide string with pairs at one hop": 1.641344466137688e-09,
+   "pulsars now, G mu / c^4 = 1e-10: pairs at, GeV": 48706464071930.516,
+   "LISA's reach, G mu / c^4 = 1e-17: pairs at, GeV": 15402336324.045967,
+   "voxels apart at which a row of rings meets the limit of the pulsars, m": 5.56881524046875e-30
+  }
+ ],
+ "neutrino": {
+  "the tie, GeV": 86.94509076159729,
+  "weight with pairs at 1 hop, eV": 2.6816475659867054,
+  "weight with pairs at 4 hop, eV": 0.6704118914966763,
+  "for 0.45 eV: pairs at, GeV": 16798775127871.975,
+  "for 0.45 eV: voxels apart, with pairs at 4 hops, m": 2.349302003703806e-29,
+  "for 0.45 eV with pairs at 4 hops at the ceiling: a tie of, GeV": 71.23287409306721,
+  "for 0.05 eV: pairs at, GeV": 151188976150847.78,
+  "for 0.05 eV: voxels apart, with pairs at 4 hops, m": 2.6103355596708955e-30,
+  "for 0.05 eV with pairs at 4 hops at the ceiling: a tie of, GeV": 23.74429136435574
+ },
+ "odd rings": {
+  "neutrons, a crystal with blades 1 cm apart and 92 per cent contrast": {
+   "mean distance of the paths, m": 0.009960115142411642,
+   "time under way, s": 1.9336959248262815e-05,
+   "contrast that may be missing": 0.08,
+   "lines for a square meter at most": 0.5613138086334437,
+   "lines apart at least, m": 1.3347414171687257
+  },
+  "neutrons, ten times as large (guessed)": {
+   "mean distance of the paths, m": 0.09960115142411641,
+   "time under way, s": 0.00019336959248262816,
+   "contrast that may be missing": 0.2,
+   "lines for a square meter at most": 0.014032845215836092,
+   "lines apart at least, m": 8.44164593122829
+  },
+  "strontium-87 held in light for 8 s, one site of 0.27 micrometer": {
+   "mean distance of the paths, m": 2.66e-07,
+   "time under way, s": 8.0,
+   "contrast that may be missing": 0.5,
+   "lines for a square meter at most": 0.31751676488518593,
+   "lines apart at least, m": 1.774666165790062
+  },
+  "the Earth's core as a brake": {
+   "free electrons in a cubic meter": 1.1862030825853037e+29,
+   "force on a meter of line, N": 9.256928916984087,
+   "heat for each meter of line, W": 3425063.699284112,
+   "volume, m^3": 1.7653317863823698e+20,
+   "the Earth's whole heat, W": 47000000000000.0,
+   "lines for a square meter at most": 7.773254087334471e-14,
+   "lines apart at least, m": 3586729.0316157676
+  },
+  "a neutron interferometer if a line stayed in it for good (my mistake in the test note)": {
+   "lines for a square meter at most": 1.0427093760427094e-09
+  }
+ }
+}

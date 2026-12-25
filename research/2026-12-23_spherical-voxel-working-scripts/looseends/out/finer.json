@@ -1,0 +1,41 @@
+{
+ "held": {
+  "voxels apart, m": 1e-31,
+  "one hop, GeV": 986634901691982.1,
+  "1/strength of the strong push": 41.97875951880303,
+  "the same with the next term": 42.458712190314664,
+  "1/strength of the weak push": 44.710893738281065,
+  "a strand's hold on a ring, hops": 5.786025779169679,
+  "a wrong ring costs, strands alone, hops": 20.251090227093876,
+  "a wrong ring costs, if the right-hand label may take a share, hops": 18.548168297537835,
+  "one line on a contact costs, hops": 0.24304247054388395,
+  "and with its label's half unit": 0.3343188514951516,
+  "wrong ring over line: how far on the loose side of the tipping point": 83.32325696729339,
+  "the same at the worst of these choices": 55.48047384880067,
+  "the smallest closed loop, six wrong rings round one contact, hops": 111.28900978522701,
+  "in GeV": 1.0980162122884549e+17,
+  "the top quark's tie there, GeV": 79.2701748600083
+ },
+ "sky": {
+  "voxels apart, m": 1e-31,
+  "G mu / c^4 for one hop on a contact's length": 1.3061401125124998e-08,
+  "for all in one row of rings": 3.2395434207039904e-07,
+  "as a wide string with pairs at one hop": 4.1033611653442204e-08,
+  "pulsars now, G mu / c^4 = 1e-10: pairs at, GeV": 48706464071930.516,
+  "LISA's reach, G mu / c^4 = 1e-17: pairs at, GeV": 15402336324.045967,
+  "voxels apart at which a row of rings meets the limit of the pulsars, m": 5.6916987101426856e-30
+ },
+ "neutrino": {
+  "the tie, GeV": 79.2701748600083,
+  "weight with pairs at 1 hop, eV": 0.006368881347659867,
+  "weight with pairs at 4 hop, eV": 0.0015922203369149667,
+  "for 0.45 eV: pairs at, GeV": 13963912494080.645,
+  "for 0.45 eV: voxels apart, with pairs at 4 hops, m": 2.826242006630221e-29,
+  "for 0.45 eV with pairs at 4 hops at the ceiling: a tie of, GeV": 1332.6450476573152,
+  "for 0.05 eV: pairs at, GeV": 125675212446725.8,
+  "for 0.05 eV: voxels apart, with pairs at 4 hops, m": 3.1402688962558008e-30,
+  "for 0.05 eV with pairs at 4 hops at the ceiling: a tie of, GeV": 444.2150158857717
+ },
+ "neutrino, for 0.05 eV: pairs at, hops": 0.1273776269531973,
+ "the pulsars' limit on pairs, hops": 0.04936624884078569
+}
