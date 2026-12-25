@@ -127,8 +127,15 @@ def grid_levels(shape, box, n, count=4, near=0.0):
     rows += [A + np.arange(n), B + j]; cols += [A + np.arange(n), B + j]; vals += [-2 * g2h / rh, 2 * g2i / ri]
     size = 4 * n - 2
     H = coo_matrix((np.concatenate(vals), (np.concatenate(rows), np.concatenate(cols))), shape=(size, size)).tocsc()
-    level, vec = eigsh(H, k=count, sigma=near + 1e-7, which="LM")
+    level, vec = eigsh(H, k=count, sigma=near + 1e-7, which="LM", v0=np.ones(size))
     where = np.concatenate((rh, rh, ri, ri))
+    # Corrected 2026-12-25 after an independent check: levels that coincide are told apart by where they sit. Before, a wave at the box's edge
+    # with the same level mixed in, and the share of the left half changed from run to run.
+    order = np.argsort(level)
+    level, vec = level[order], vec[:, order]
+    for group in np.split(np.arange(count), np.flatnonzero(np.diff(level) > 1e-8) + 1):
+        part = np.linalg.qr(vec[:, group])[0]
+        vec[:, group] = part @ np.linalg.eigh(part.T @ (part * (where < box / 2)[:, None]))[1]
     middle = (vec ** 2 * (where < box / 2)[:, None]).sum(axis=0)
     left = (vec[:n] ** 2).sum(axis=0) + (vec[2 * n:3 * n - 1] ** 2).sum(axis=0)
     return level, middle, left

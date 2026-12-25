@@ -1,0 +1,41 @@
+{
+ "the measured bias joins the halves: depths by (1+x)e^-x, dB of e^-x; the overlap integral over (1+x)e^-x at 3 and 12 depths": [
+  15.544847599437148,
+  135.02083068925126,
+  1.0000000008333334,
+  1.0000000002564104
+ ],
+ "waves held on a face, 200 faces and ways drawn at random, both hands, largest value": {
+  "true left minus right": 6.38378239159465e-16,
+  "net spin across the way, in the face": 8.326672684688674e-16,
+  "magnet across the way less 1": 1.7763568394002505e-15
+ },
+ "flat wall without an end: waves held at nought for 0 to 5 lines": [
+  0,
+  0,
+  0,
+  1,
+  1,
+  2
+ ],
+ "the line's own field: rounds; electron weights for a voxel 3.5e-29 m across; the two seas, the same way": [
+  17.129499875,
+  3.7798372172734854e+17,
+  1.1699522503416942e+16
+ ],
+ "the line's own field spread over the electron's own length, in electron weights": 17.129499875,
+ "pair on a flat wall twice as strong as outside: depths, rate over the bias outside": [
+  [
+   2.0,
+   0.1815614274291384
+  ],
+  [
+   4.0,
+   0.02442722773611368
+  ],
+  [
+   8.0,
+   0.00044728358787058596
+  ]
+ ]
+}
