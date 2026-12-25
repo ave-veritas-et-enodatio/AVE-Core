@@ -1,6 +1,7 @@
 """The picture two_halves_at_a_voxel.png: the electron's two weightless halves at one voxel with four ports.
 The shares are read from out/ports.json (lines Q805); nothing is calculated here. A drawing, not to scale: the upper and the lower pair of
-ports lie in two planes at right angles, and are laid flat."""
+ports lie in two planes at right angles, and are laid flat. Its words were corrected on 2026-12-25 after an independent check: the shares are those along
+an axis that parts the ports two and two."""
 import json
 import numpy as np
 import matplotlib
@@ -47,8 +48,9 @@ def voxel(cx, cy, d, col, up):
     ax.text(cx, cy - 0.40, 'spin', ha='center', va='center', fontsize=11, color=INK, zorder=7)
 
 
-ax.text(0.45, 6.88, 'An electron at one voxel: two weightless waves with the same spin, running opposite ways', fontsize=17.5, fontweight='bold', color=INK, va='center')
-ax.text(0.45, 6.47, 'Each wave comes in mostly by two ports and leaves mostly by the other two. Numbers: per cent of that wave\'s power at each port.', fontsize=12.5, color=SOFT, va='center')
+ax.text(0.45, 6.94, 'An electron at one voxel: two weightless waves with the same spin, running opposite ways', fontsize=17.5, fontweight='bold', color=INK, va='center')
+ax.text(0.45, 6.43, 'Drawn along an axis that parts the ports two and two. Each wave then comes in mostly by two ports and leaves mostly by the other two.\n'
+        'Numbers: per cent of that wave\'s power at each port.', fontsize=12.5, color=SOFT, va='center', linespacing=1.35)
 yc = 3.55
 voxel(2.95, yc, P['right_running_up'], BLUE, True)
 voxel(9.65, yc, P['left_running_down'], ORANGE, False)
@@ -62,8 +64,9 @@ for y, a, b in ((3.86, 5.35, 7.25), (3.24, 7.25, 5.35)):
 ax.text(6.3, 4.66, 'A small miss at the\nports turns each\ninto the other', ha='center', va='center', fontsize=12.5, color=INK, linespacing=1.35)
 ax.text(6.3, 2.46, 'How often it does,\nabout $\\mathregular{10^{20}}$ times\na second, is the\nelectron\'s weight', ha='center', va='center', fontsize=12.5, color=INK, linespacing=1.35)
 ax.plot([0.45, 12.15], [1.52, 1.52], color=LINE, lw=1)
-ax.text(0.45, 1.14, 'Worked on paper for a voxel with four alike ports and a two-part wave at each. What comes in is 100 per cent, and so is what goes out.\n'
-        'A drawing, not to scale: the upper and the lower pair of ports lie in planes at right angles. What does the turning is not shown, because it is not known here.',
+ax.text(0.45, 1.06, 'What comes in is 100 per cent, and so is what goes out. In other directions the shares differ: along a port itself, three ports bring in a third each.\n'
+        'Worked on paper for a voxel with four alike ports and a two-part wave at each. A drawing, not to scale: the two pairs of ports lie in planes at right angles.\n'
+        'What does the turning is not shown, because it is not known here.',
         fontsize=10.5, color=SOFT, va='center', linespacing=1.5)
 fig.savefig('two_halves_at_a_voxel.png')
 print({k: (round(100 * P[k]['in_by_pair_it_comes_from'], 1), round(100 * P[k]['in_by_other_pair'], 1)) for k in ('right_running_up', 'left_running_down')})

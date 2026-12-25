@@ -3,6 +3,8 @@
 **Date:** 2026-12-25, 06:39Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: counts on closed lines, levels of fixed nets, arithmetic on published figures. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
+**Corrected on 2026-12-25 after an independent check:** `research/2026-12-25_what-an-independent-check-corrects-in-the-four-steps-on-what-an-electron-is_note.md`. Every number below comes back. One conclusion does not stand as worded: it is not the link that decides. A link changes an electron's hand only if its flux goes through while the tubes are still wider than a voxel. The text below is left as it was. The picture is corrected in its words.
+
 Prereg-file: `research/2026-12-25_do-the-mediums-own-linked-lines-keep-count-of-a-left-or-a-right-hand-what-a-closed-line-on-the-four-port-net-can-hold-how-the-electrons-two-halves-read-it-and-what-one-link-does-to-an-electron-definitions-and-tests_prereg.md`
 Prereg-commit: `a0c707218`
 

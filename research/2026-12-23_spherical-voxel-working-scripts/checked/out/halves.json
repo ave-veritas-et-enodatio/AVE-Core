@@ -1,0 +1,281 @@
+{
+ "shares": {
+  "rule": "share by port j = (1 - n_j.k)/4",
+  "rule_off_at_most": 3.3334465054601914e-05,
+  "best_pair": {
+   "least": 0.6668806369401021,
+   "mean": 0.7400187613364664,
+   "most": 0.7886749056354674
+  },
+  "directions_with_two_ports_behind": 0.6504275,
+  "with_one": 0.17512,
+  "with_three": 0.1744525,
+  "along_a_cube_axis": [
+   0.10566243270259354,
+   0.10566243270259354,
+   0.39433756729740643,
+   0.39433756729740643
+  ],
+  "along_a_contact": [
+   -5.551115123125783e-17,
+   0.33333333333333337,
+   0.33333333333333337,
+   0.33333333333333337
+  ],
+  "against_a_contact": [
+   0.16666666666666663,
+   0.16666666666666663,
+   0.16666666666666663,
+   0.5
+  ],
+  "pair_along_a_cube_axis": 0.7886751345948129
+ },
+ "coil": {
+  "rows": [
+   {
+    "coil": 0.1,
+    "rest_rate": 0.22314201634586361,
+    "over_root_of_half_the_coil": 0.9979214343714405,
+    "miss_at_its_own_rate": 0.223142016346589,
+    "rest_rate_over_miss": 0.9999999999967492
+   },
+   {
+    "coil": 0.01,
+    "rest_rate": 0.0706959501028578,
+    "over_root_of_half_the_coil": 0.9997917144031311,
+    "miss_at_its_own_rate": 0.07069595010285809,
+    "rest_rate_over_miss": 0.9999999999999959
+   },
+   {
+    "coil": 0.001,
+    "rest_rate": 0.022360213938616504,
+    "over_root_of_half_the_coil": 0.9999791671636963,
+    "miss_at_its_own_rate": 0.02236021393773975,
+    "rest_rate_over_miss": 1.0000000000392104
+   },
+   {
+    "coil": 0.0001,
+    "rest_rate": 0.007071053080514413,
+    "over_root_of_half_the_coil": 0.9999979166723535,
+    "miss_at_its_own_rate": 0.007071053080501508,
+    "rest_rate_over_miss": 1.000000000001825
+   }
+  ],
+  "plain_wave_with_a_fixed_miss": [
+   {
+    "miss": 0.01,
+    "levels_at_rest": [
+     -0.010000000000000007,
+     0.009999999999999454,
+     0.009999999999999704,
+     0.009999999999999804
+    ]
+   },
+   {
+    "miss": 0.02,
+    "levels_at_rest": [
+     -0.02000000000000003,
+     0.019999999999999823,
+     0.01999999999999989,
+     0.02000000000000041
+    ]
+   }
+  ],
+  "half_distance_off_at_most": 1.8444728795197207e-05
+ },
+ "doubles": {
+  "levels_at_rest_miss_0p01": [
+   -3.1315926535897938,
+   -3.1315926535897938,
+   -1.5707963267948968,
+   -1.5707963267948966,
+   -1.5707963267948966,
+   -1.5707963267948963,
+   -0.010000000000000217,
+   -0.010000000000000188,
+   0.009999999999999655,
+   0.009999999999999742,
+   1.5707963267948966,
+   1.5707963267948966,
+   1.5707963267948966,
+   1.570796326794897,
+   3.131592653589793,
+   3.1315926535897933
+  ],
+  "waves_near_nought": 4,
+  "waves_near_half_a_turn": 4,
+  "every_level_has_one_half_a_turn_higher_off_at_most": 2.220446049250313e-15,
+  "at_the_zone_faces": [
+   {
+    "miss": 0.0,
+    "free_angle_over_pi": 0.25,
+    "places": 4,
+    "waves_at_each": 4.0,
+    "levels": [
+     -1.8445248,
+     -0.5116696,
+     1.2970678,
+     2.629923
+    ],
+    "speed": [
+     0.13966800878950636,
+     0.4587971954350678
+    ]
+   },
+   {
+    "miss": 0.0,
+    "free_angle_over_pi": 0.5,
+    "places": 4,
+    "waves_at_each": 4.0,
+    "levels": [
+     -2.186276,
+     -0.9553166,
+     0.9553166,
+     2.186276
+    ],
+    "speed": [
+     0.204288898850713,
+     0.32955482477170506
+    ]
+   },
+   {
+    "miss": 0.05,
+    "free_angle_over_pi": 0.25,
+    "places": 4,
+    "waves_at_each": 4.0,
+    "levels": [
+     -1.8273068,
+     -0.5288877,
+     1.3142858,
+     2.612705
+    ],
+    "speed": [
+     0.13086634942371944,
+     0.5150110105756056
+    ]
+   },
+   {
+    "miss": 0.05,
+    "free_angle_over_pi": 0.5,
+    "places": 4,
+    "waves_at_each": 4.0,
+    "levels": [
+     -2.1684901,
+     -0.9731025,
+     0.9731025,
+     2.1684901
+    ],
+    "speed": [
+     0.19602360432191546,
+     0.34475122129062896
+    ]
+   }
+  ],
+  "half_a_turn_a_hop_in_electron_rest_rates": 7278930711589336.0
+ },
+ "one_per_cent": [
+  {
+   "free_angle_over_pi": 0.05,
+   "off_at_most": 0.035479944543298725
+  },
+  {
+   "free_angle_over_pi": 0.1,
+   "off_at_most": 0.01710124819918557
+  },
+  {
+   "free_angle_over_pi": 0.25,
+   "off_at_most": 0.00725461680609818
+  },
+  {
+   "free_angle_over_pi": 0.5,
+   "off_at_most": 0.005095325423744801
+  },
+  {
+   "free_angle_over_pi": 0.75,
+   "off_at_most": 0.007254502605580693
+  },
+  {
+   "free_angle_over_pi": 0.9,
+   "off_at_most": 0.01710052731811451
+  },
+  {
+   "free_angle_over_pi": 0.95,
+   "off_at_most": 0.035480105929966754
+  }
+ ],
+ "push": {
+  "radian_a_contact": 0.2,
+  "cost_with_all_levels_of_a_delay_line": 0.12348978329493332,
+  "cost_with_one_turn_of_levels_only": 0.0
+ },
+ "tanks": [
+  {
+   "contact_off_by": 0.0,
+   "store_over_hop": 0.2,
+   "rest_rate_over_formula": 0.9999999517746946
+  },
+  {
+   "contact_off_by": 0.0,
+   "store_over_hop": 1.0,
+   "rest_rate_over_formula": 0.9999997395833741
+  },
+  {
+   "contact_off_by": 0.0,
+   "store_over_hop": 5.0,
+   "rest_rate_over_formula": 0.9999997588692344
+  },
+  {
+   "contact_off_by": 0.1,
+   "store_over_hop": 0.2,
+   "rest_rate_over_formula": 0.9979174877684517
+  },
+  {
+   "contact_off_by": 0.1,
+   "store_over_hop": 1.0,
+   "rest_rate_over_formula": 0.9987492196909621
+  },
+  {
+   "contact_off_by": 0.1,
+   "store_over_hop": 5.0,
+   "rest_rate_over_formula": 0.9995825695204739
+  },
+  {
+   "contact_off_by": 0.2,
+   "store_over_hop": 0.2,
+   "rest_rate_over_formula": 0.9916805417469174
+  },
+  {
+   "contact_off_by": 0.2,
+   "store_over_hop": 1.0,
+   "rest_rate_over_formula": 0.9949914284830569
+  },
+  {
+   "contact_off_by": 0.2,
+   "store_over_hop": 5.0,
+   "rest_rate_over_formula": 0.9983247225877254
+  },
+  {
+   "contact_off_by": 0.3,
+   "store_over_hop": 0.2,
+   "rest_rate_over_formula": 0.9813206365011133
+  },
+  {
+   "contact_off_by": 0.3,
+   "store_over_hop": 1.0,
+   "rest_rate_over_formula": 0.9887077832709791
+  },
+  {
+   "contact_off_by": 0.3,
+   "store_over_hop": 5.0,
+   "rest_rate_over_formula": 0.9962072085010507
+  }
+ ],
+ "pion": {
+  "turning_alone": 0.00012833457598345667,
+  "measured": 0.00012327,
+  "off": 0.04108522741507792,
+  "with_lights_part": 0.00012352,
+  "off_with_lights_part": 0.002028068467591515
+ },
+ "higgs_link": 244.9489742783178
+}

@@ -1,0 +1,16 @@
+[
+ {
+  "voxels": 12,
+  "side": 6,
+  "start_width": 3.0,
+  "order": "first",
+  "constant": 1.0,
+  "electrons_changed": -1.4070144806540603e-16,
+  "largest_step": 0.18311384688196303,
+  "nets": 45,
+  "link_in_the_flux_at_half_a_fluxoid": -0.280246784301311,
+  "width_then": 0.19117619605140135,
+  "link_at_the_end": -1.0,
+  "ends_empty": 2.4492935982947064e-16
+ }
+]

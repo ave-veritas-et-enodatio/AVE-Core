@@ -1,0 +1,12 @@
+{
+ "coats": 300,
+ "cut_at_degrees": 75,
+ "gentle": {
+  "drawn": 190,
+  "fail": 0
+ },
+ "steep": {
+  "drawn": 110,
+  "fail": 15
+ }
+}

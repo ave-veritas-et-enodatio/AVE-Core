@@ -38,6 +38,44 @@ V = dict(CLOCK=sys.argv[1], ROUGH='\n'.join(rows), Z=f"{100 * z['ratio']:.0f}", 
          pull8=f"{h8['pull_on_right_over_left_by_squares']:.2f}", pullall=f"{h['pull_on_right_over_left_by_squares']:.2f}", sharp=sharp['end']['within_a_quarter'],
          **{f't{n}': f"{t[f'one family, cut at {n} times their weight']:.0f}" for n in (2, 3, 5)}, sets=p['sets of three in twelfths'], r4=f"{r['as described, 4 voxels, node 2']['least_cost']:.2f}", r6=f"{r['as described, 6 voxels, node 2']['least_cost']:.2f}",
          s3=sci(w['0.13 GeV^2 with the growth on the way out']), nu=f"{c['sheets of the coat']['more for the neutrino']:.0f}", rough6=span([x['within_a_quarter'] for x in s6['rough']['any']]))
+
+# the second half: linked flux tubes (section 3) and the two halves (section 4)
+q = J('halves')
+links = [r for n in ('links_order', 'links_table', 'links_large_10_5_3_first', 'links_large_12_6_3_first', 'links_large_12_6_3_together', 'links_large_12_6_0.8_first') for r in J(n)]
+other = J('links_constant') + J('links_large_10_5_3_together_m0.4')
+for r in links + other:                                                         # whole numbers, one link at the end, and a net that no wave can tell from the empty one
+    assert abs(abs(r['electrons_changed']) - round(abs(r['electrons_changed']))) < 1e-6 and r['largest_step'] < .2 + 1e-9 and r['ends_empty'] < 1e-12 and abs(abs(r['link_at_the_end']) - 1) < 1e-9
+assert all(r['constant'] == 1 for r in links)
+stay = lambda r: round(abs(r['electrons_changed']))
+wide = lambda r: f"{(2 * r['start_width'])**.5:.1f}"                              # the slips are spread as heat spreads: root of twice the width, in voxels
+part = lambda r: f"{abs(r['link_in_the_flux_at_half_a_fluxoid']):.2f}"
+way = {'together': 'both together', 'first': 'the one first', 'second': 'the other first'}
+rows3 = []
+for size in sorted({(r['voxels'], r['side']) for r in links}):
+    for order in way:
+        for n in (0, 1):
+            g = [r for r in links if (r['voxels'], r['side'], r['order'], stay(r)) == (*size, order, n)]
+            if g:
+                rows3.append(f"| {size[0]}, {size[1]} | {way[order]} | {span([wide(r) for r in g])} | {span([part(r) for r in g])} | {n} |")
+switch = lambda order: (max(part(r) for r in links if r['side'] == 4 and r['order'] == order and not stay(r)), min(part(r) for r in links if r['side'] == 4 and r['order'] == order and stay(r)))
+const = lambda side, n: sorted(r['constant'] for r in other + links if r['side'] == side and r['order'] == 'together' and stay(r) == n)
+assert max(const(3, 0)) < min(const(3, 1)) and max(const(4, 0)) < min(const(4, 1)) and not const(5, 0)
+sl = J('links_slips')
+assert all(abs(r['electrons_changed']) < 1e-9 and r['end_differs_from_the_two_squares_by'] == 0 for r in sl)
+lane = json.load(open(os.path.join(H, '..', 'links', 'out', 'lane.json')))['tube']
+at = lambda k: max(sorted(lane['right'][min(range(len(lane['k'])), key=lambda i: abs(lane['k'][i] - k))], key=abs)[:3])      # the next wave above the middle, beside the lane itself
+coat, coats = json.load(open(os.path.join(H, '..', 'links', 'out', 'coat.json')))['coats'], J('links_coats')
+assert coats['coats'] == coats['gentle']['drawn'] + coats['steep']['drawn'] == 300 and coats['gentle']['fail'] == 0 and coat['tried'] - coat['too_steep'] == 100
+sh, one, x = q['shares'], {r['free_angle_over_pi']: 100 * r['off_at_most'] for r in q['one_per_cent']}, q['doubles']
+assert sh['rule_off_at_most'] < 1e-4 and max(one[.25], one[.5], one[.75]) < 1 and x['every_level_has_one_half_a_turn_higher_off_at_most'] < 1e-14
+assert all(abs(r['rest_rate_over_miss'] - 1) < 1e-9 for r in q['coil']['rows']) and all(sorted(round(v / r['miss']) for v in r['levels_at_rest']) == [-1, 1, 1, 1] for r in q['coil']['plain_wave_with_a_fixed_miss'])
+assert {(r['places'], r['waves_at_each']) for r in x['at_the_zone_faces']} == {(4, 4.)} and q['push']['cost_with_one_turn_of_levels_only'] == 0
+V.update(LINKS='\n'.join(rows3), lo1=switch('first')[0], hi1=switch('first')[1], lo2=switch('second')[0], hi2=switch('second')[1],
+         m3=min(const(3, 1)), m3no=max(const(3, 0)), m4=min(const(4, 1)), m4no=max(const(4, 0)), m5=min(const(5, 1)), slips=f"{sl[0]['slips']} slips on {sl[0]['voxels']} voxels a side, in {'three' if len(sl) == 3 else len(sl)} orders drawn by chance",
+         p0=f"{100 * sh['best_pair']['least']:.0f}", p1=f"{100 * sh['best_pair']['mean']:.0f}", p2=f"{100 * sh['best_pair']['most']:.0f}", two=f"{100 * sh['directions_with_two_ports_behind']:.0f}",
+         double=sci(x['half_a_turn_a_hop_in_electron_rest_rates']), places='four', a1=f"{one[.1]:.1f}", a05=f"{one[.05]:.1f}", tank=f"{100 * max(1 - r['rest_rate_over_formula'] for r in q['tanks']):.1f}",
+         pion=f"{100 * q['pion']['off']:.1f}", pionl=f"{100 * q['pion']['off_with_lights_part']:.1f}", nx1=f"{at(.1):.2f}", nx2=f"{at(-.1):.2f}",
+         tried=coat['tried'], steep=coat['too_steep'], drawn=coats['coats'], gentle=coats['gentle']['drawn'], hard=coats['steep']['drawn'], fail=coats['steep']['fail'])
 text = open(os.path.join(H, 'ck_note_template.txt')).read()
 for k, v in V.items():
     assert '{' + k + '}' in text, k

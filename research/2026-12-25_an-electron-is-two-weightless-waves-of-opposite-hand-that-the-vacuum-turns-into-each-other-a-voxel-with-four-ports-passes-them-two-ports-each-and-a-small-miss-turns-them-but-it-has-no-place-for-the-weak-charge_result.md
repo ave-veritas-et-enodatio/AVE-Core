@@ -3,6 +3,8 @@
 **Date:** 2026-12-25, 02:46Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of fixed networks, static sums, arithmetic, comparison with published measurements. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
+**Corrected on 2026-12-25 after an independent check:** `research/2026-12-25_what-an-independent-check-corrects-in-the-four-steps-on-what-an-electron-is_note.md`. Every number below comes back. One verdict does not: the last clause of Q807 fails, so fourteen of the sixteen lines hold and not fifteen. "Two ports each" is so along the three cube axes and not in every direction, and the Z, which grips both halves, is left out. The text below is left as it was. The picture is corrected in its words.
+
 Prereg-file: `research/2026-12-25_what-is-an-electron-two-weightless-waves-of-opposite-hand-that-the-vacuum-keeps-turning-into-each-other-what-must-a-voxels-ports-do-for-that-and-what-could-do-the-turning-definitions-and-tests_prereg.md`
 Prereg-commit: `62c659dce`
 

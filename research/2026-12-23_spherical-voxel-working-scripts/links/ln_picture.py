@@ -1,5 +1,6 @@
 """The picture one_link_one_electron.png (section 9HD): a flux tube as a one-way lane for each half, two tubes linked once and drawn together, the smallest lines with a hand on the
-four-port net, and what lines can take from an electron. Read from out/lane.json, out/trade_12_6_linked.json, out/trade_12_6_beside.json and out/count.json; only the views are chosen here."""
+four-port net, and what lines can take from an electron. Read from out/lane.json, out/trade_12_6_linked.json, out/trade_12_6_beside.json and out/count.json; only the views are chosen here.
+Its words were corrected on 2026-12-25 after an independent check: a link counts only if its flux went through while the tubes were wide."""
 import json, os
 import numpy as np
 import matplotlib
@@ -68,7 +69,7 @@ def view(curves, seed):
     return [P @ best[1] for P in curves]
 
 
-bg.text(.45, 8.27, 'One link of two flux lines changes the hand of one electron, and the change stays when the lines are gone', fontsize=15.2, fontweight='bold', color=INK, va='center')
+bg.text(.45, 8.27, 'Link two flux tubes while they are still wide, and one electron keeps a changed hand when they are gone', fontsize=15.2, fontweight='bold', color=INK, va='center')
 XL = (.45, 5.15, 9.95)
 
 
@@ -79,8 +80,8 @@ def bare(ax):
 
 
 # 1. the lane
-head(XL[0], 7.72, '1.  In a flux tube each half runs one way')
-soft(XL[0], 7.47, 'One whole fluxoid makes one lane for each hand:\nleft along the flux, right against it.')
+head(XL[0], 7.72, '1.  A flux tube gives each half a one-way lane')
+soft(XL[0], 7.47, 'One whole fluxoid, lowest wave of each hand: left along\nthe flux, right against it. All other waves run both ways.')
 bg.add_patch(matplotlib.patches.FancyBboxPatch((.95, 5.98), 3.1, .62, boxstyle='round,pad=0,rounding_size=.31', fc='#e4defa', ec='none'))
 for x0, x1, y, col, t in ((1.35, 2.05, 6.42, LEFT, 'left half'), (2.05, 1.35, 6.16, RIGHT, 'right half')):
     bg.annotate('', (x1, y), (x0, y), arrowprops=dict(arrowstyle='-|>', color=col, lw=2.4, mutation_scale=15, shrinkA=0, shrinkB=0))
@@ -103,7 +104,7 @@ bg.text(1.02 + 1.6, 2.72, 'wave number along the tube, per voxel', color=SOFT, h
 
 # 2. the trade
 head(XL[1], 7.72, '2.  Link two tubes, then draw them thin')
-soft(XL[1], 7.47, 'Each holds one whole fluxoid. Once they pass single\nrings of the net, no electron can see them.')
+soft(XL[1], 7.47, 'Each holds one whole fluxoid. Through single rings of the\nnet no electron sees them. Draw one thin first, while the\nother is still wide, and nothing stays.')
 a = np.linspace(0, 2 * np.pi, 96, endpoint=False)
 R1 = np.stack([np.cos(a), .4 * np.sin(a), np.sin(a)], 1)
 R2 = np.stack([1.0 + .72 * np.cos(a) + .2 * np.sin(a), .9 * np.sin(a), -np.cos(a)], 1)
@@ -157,7 +158,7 @@ for y, cur, seed, h, t in ((5.62, [T10], 1, '10 contacts: a hand of \u2153', 'Th
 y0 = 2.14
 head(.45, y0, '4.  What lines can take from an electron')
 X = [.45, 2.6, 8.75]
-R = [('its hand', 'Light\u2019s flux lines: one link, one electron. Drawn thin, they leave no trace', 'Measured: it sets how fast a neutral pion turns into light'),
+R = [('its hand', 'Light\u2019s flux: one link, one electron, if linked while wide. Thin lines leave no trace', 'Measured: it sets how fast a neutral pion turns into light'),
      ('its tag', 'The same link: \u00bd on the electron\u2019s strand, \u2159 the other way on each quark strand', 'Nothing left over, but only for the whole family'),
      ('the electron itself', 'The coat\u2019s own lines: one link takes one wave from each of the four strands', 'Never seen. Held back by a factor of about 10\u00b9\u2076\u2070')]
 bg.plot([.45, 13.95], [y0 - .25] * 2, color=LINE, lw=1)

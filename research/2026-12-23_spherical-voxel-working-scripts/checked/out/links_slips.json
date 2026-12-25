@@ -1,0 +1,29 @@
+[
+ {
+  "voxels": 6,
+  "side": 3,
+  "slips": 18,
+  "electrons_changed": 1.1061456939818512e-17,
+  "largest_step": 2.9224312277404675e-16,
+  "nets": 145,
+  "end_differs_from_the_two_squares_by": 0.0
+ },
+ {
+  "voxels": 6,
+  "side": 3,
+  "slips": 18,
+  "electrons_changed": 1.106145693981851e-17,
+  "largest_step": 2.936377756577103e-16,
+  "nets": 145,
+  "end_differs_from_the_two_squares_by": 0.0
+ },
+ {
+  "voxels": 6,
+  "side": 3,
+  "slips": 18,
+  "electrons_changed": 1.1061456939818489e-17,
+  "largest_step": 3.141976638524577e-16,
+  "nets": 145,
+  "end_differs_from_the_two_squares_by": 0.0
+ }
+]
