@@ -105,6 +105,9 @@ What is given holds its own partner and no other (*standard*). The two authors o
 - **It hangs on one more thing.** The pull is what is nought, and not the energy per voxel. The books close only if a level that is alike everywhere does not weigh. That is an open question of its own in the document on the key framings ("only differences from a large level").
 - *A lead, by head, for the lane on voxels that form under tension:* new voxels could come out of a supply of the same stuff, as steam comes out of water that boils under a rising piston. Then the pull stays the same while the room grows, which is section 9UA's steadiness once more. And the pressure of steam is the kind of number that is small for nothing. It would take an exponent of 225 nepers at
   $3.5\times10^{-29}$ m and 283 at the Planck length.
+- *Added after, 18:37Z, from the thread on voxels that form under tension, by head:* four marks stand against this lead, and I agree with all four. Steam pushes, and the vacuum's level is a pull, so a balance with steam would brake the growth of space. Steam's push is small only because steam is thin, one loose voxel in a cube 12 km wide, so the new room would hold no net. Boiling takes heat, 225 times what
+  the loose voxel has, and a cold vacuum gives none. And the supply runs out: with a fixed total the voxels would have been $3\times10^{-32}$ m apart at most when the early sky's light set out, and $8\times10^{-38}$ m, under the Planck length, when the light elements were made. A steady pull of the right sign is that of a plastic thread that is drawn out, thick turning into thin. But that pull is of a
+  voxel's own size again, with the same 96 digits by hand. **So this way between pays neither half as it stands.**
 
 ## 8. Energy ledger
 
