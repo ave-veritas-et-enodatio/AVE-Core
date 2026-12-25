@@ -1748,3 +1748,7 @@ Grant's question: does the latch stay closed with nothing moving? Four lines fix
 **2026-12-25, 02:05Z, the electron's latch: result.**
 `research/2026-12-25_the-latch-stays-closed-with-nothing-moving-and-needs-no-supply-only-a-positron-opens-it-while-the-electrons-low-weight-its-spread-field-and-its-spin-do-need-moves_result.md`.
 The latch, a count of lines, stays closed with nothing moving and needs no supply. Only a positron opens it. The low weight, the spin and the spread of the field do need moves. Three of four lines hold.
+
+**2026-12-25, 02:06Z, the hard-to-shake boundary put to the test: result.**
+`research/2026-12-25_the-hard-to-shake-boundary-stands-on-paper-if-voxels-and-gaps-are-tied-alike-and-voxels-are-heavier-alike-at-rest-by-their-make-but-why-a-voxel-is-heavier-is-not-known-and-the-two-top-speeds-are-still-set-equal-by-hand_result.md`.
+All six lines hold, the first after an error of the coverings is taken out. By the rule fixed beforehand the idea stands on paper: voxels tied to voxels and gaps to gaps with the same springs, voxels heavier. The two sides are then exactly alike at rest, and the boundary's own shaking alone gives the electron its weight. Links and heavier voxels are put in; the two top speeds are still set equal by hand, now with the shaking included; the partner is open. Not chosen by Grant.

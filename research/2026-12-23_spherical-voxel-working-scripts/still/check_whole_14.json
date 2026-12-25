@@ -1,0 +1,13 @@
+{
+ "grid": 14,
+ "largest difference of the first 160 rates": {
+  "links 11.9 on both, lumps 45, phase 0": 1.7097601706872467e-05,
+  "lumps 12, phase 0": 1.2911619129307716e-05,
+  "links 1.28 on the voxels, phase 0": 2.6983572687377944e-07,
+  "links 1e7 on the voxels against held fast, phase 0": 2.096159005482434e-05,
+  "links 11.9 on both, lumps 45, phase 9": 1.2191419842877416e-05,
+  "lumps 12, phase 9": 8.474647934297863e-06,
+  "links 1.28 on the voxels, phase 9": 6.016635722971841e-08,
+  "links 1e7 on the voxels against held fast, phase 9": 1.6768197634964288e-05
+ }
+}
