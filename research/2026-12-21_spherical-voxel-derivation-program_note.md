@@ -1801,3 +1801,7 @@ Nine lines: seven hold, two fail in part. A bend by itself is out as the electro
 `research/2026-12-25_can-something-on-each-voxel-hold-the-ground-that-an-electrons-charge-is-measured-from-a-voxels-own-half-unit-of-spin-and-line-ends-without-a-twist-what-spreads-and-what-gathers-definitions-and-tests_prereg.md`,
 `research/2026-12-25_line-ends-without-a-twist-can-hold-the-ground-that-an-electrons-charge-is-measured-from-and-an-electron-is-then-a-twist-on-the-grounded-wire-but-which-wire-they-gather-on-hangs-on-very-little_result.md`.
 Nine lines fixed; all hold, and I had all of them by head. A voxel's own half unit of spin cannot hold the ground. Ends of lines without a twist can: they gather by themselves, and with a label on the lines one light stays free. An electron is then a twist on the grounded wire. Added after: if the same stuff also turns the hands, the top quark's trembling favors two strands and no light, unless like ends are preferred by 4 parts in 10,000 of their push. I picked this step; Grant can redirect it.
+
+**2026-12-25, 04:51Z, can one kind of voxel do it all: test note (Grant's choice of 04:32Z).**
+`research/2026-12-25_can-one-kind-of-voxel-with-four-fixed-ports-that-turns-when-a-charge-crosses-exclude-hold-one-light-electron-let-light-run-and-gain-by-turning-definitions-and-tests_prereg.md`.
+Nine lines fixed, none worked by script; what is known or expected by head is said.
