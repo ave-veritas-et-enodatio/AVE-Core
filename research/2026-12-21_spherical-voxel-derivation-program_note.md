@@ -1662,3 +1662,7 @@ Every behavior has a form on paper, stability in part. Two half-electrons carry 
 **2026-12-24, 23:49Z, the boundary has to tremble: test note.**
 `research/2026-12-24_the-boundary-has-to-tremble-does-its-own-shaking-hold-voxel-and-gap-level-does-it-leave-a-small-offset-and-which-pushes-fade-or-grow-on-the-way-out-definitions-and-tests_prereg.md`.
 Seven lines fixed, none worked by script; what is expected by head is said. Grant's choice of 23:29Z.
+
+**2026-12-25, 00:05Z, the whole list on one medium: test note.**
+`research/2026-12-25_the-whole-list-on-one-medium-can-voxel-and-gap-be-unlike-for-the-electron-and-alike-for-the-medium-and-which-of-two-spec-sheets-carries-the-list-definitions-and-tests_prereg.md`.
+Two spec sheets, sides unlike and sides alike. Eight lines fixed, none worked; what is known or expected is said.
