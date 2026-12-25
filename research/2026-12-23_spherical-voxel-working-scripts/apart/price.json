@@ -1,0 +1,45 @@
+{
+ "Q760": {
+  "a pion over an electron": 273.1324399003168,
+  "a W over an electron": 157265.48948877485,
+  "left over for the twist when a pion takes the charge, MeV": 139.05939105,
+  "electrons per fm^3 and per m^3 where their last level reaches a pion's weight": [
+   0.011950628148263477,
+   1.1950628148263476e+43
+  ],
+  "over the density of nucleons in a nucleus, 0.16 per fm^3": 0.07469142592664674,
+  "what a free proton asks for to take the charge, MeV": 0.7823310499999814,
+  "energy of an antineutrino that lifts the twist off an electron at rest and leaves a W, PeV": 6.319123949520835
+ },
+ "Q760 holds": true,
+ "Q761": {
+  "coat's share of the W's, by the count": 0.6973655015313784,
+  "for the top's weight one error up and down": [
+   0.6981715113637634,
+   0.6965567280644878
+  ],
+  "with the strong push's corrections, published": 0.687,
+  "measured": [
+   0.693,
+   0.014
+  ],
+  "measured less count, errors": -0.31182153795560646,
+  "a W that comes from light matter, muon's weight for the top's": 8.643125340274453e-07
+ },
+ "Q761 holds": true,
+ "Q762": {
+  "scale, GeV": 50775880435084.91,
+  "each hand's label": 43.21552134354099,
+  "the strands, two thirds of their own": 25.737051801447862,
+  "sum": 112.16809448852985,
+  "light there": 112.16809448853147,
+  "reach of the right half's cloud, m": 3.886234541068673e-30,
+  "left half's over right half's": 631835500825.446,
+  "at the Z: light, its share line and its label": [
+   127.951,
+   98.36616977999999,
+   29.58483022
+  ]
+ },
+ "Q762 holds": true
+}

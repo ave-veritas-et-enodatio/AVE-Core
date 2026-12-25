@@ -1809,3 +1809,8 @@ Nine lines fixed, none worked by script; what is known or expected by head is sa
 **2026-12-25, 05:10Z, do the electron's two halves sit on the two sides of the boundary: test note.**
 `research/2026-12-25_do-the-electrons-two-halves-sit-on-the-two-sides-of-the-boundary-what-sets-the-two-depths-what-keeps-both-equally-fast-and-what-the-weak-force-does-to-that-definitions-and-tests_prereg.md`.
 Nine lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant.
+
+**2026-12-25, 05:52Z, what ties an electron's twist to its charge: test note and result.**
+`research/2026-12-25_what-ties-an-electrons-twist-to-its-charge-half-of-it-on-the-twisted-end-itself-and-half-in-the-vacuums-coat-around-it-as-two-nets-with-a-tie-definitions-and-tests_prereg.md`,
+`research/2026-12-25_half-of-an-electrons-charge-sits-on-the-twisted-end-itself-and-half-lies-in-the-vacuums-coat-around-it-and-it-stays-with-the-twist-because-nothing-light-can-carry-it-without-one_result.md`.
+Nine lines fixed; all hold, and I had all of them by head. Three met measured numbers. Read as a circuit, the standard theory puts half of an electron's charge on the twisted end itself and half in the vacuum's coat around it, over some $10^{-17}$ m. LEP2 found $0.40\pm0.01$ of a unit on a left half where the count is 0.40 and a whole point would give 1. The charge stays with the twist because the lightest thing that has one without a spin of a half weighs 273 electrons. By the count of ends an electron without its twist is a W. I picked this step; Grant can redirect it.

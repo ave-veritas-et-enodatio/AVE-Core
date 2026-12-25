@@ -1,0 +1,190 @@
+{
+ "pairs with a twisted end": [
+  {
+   "coat's": "end",
+   "second": "twisted end on phase 1",
+   "motion": "at rest",
+   "charge": "-1/3",
+   "spin": "1/2",
+   "states": 2
+  },
+  {
+   "coat's": "end",
+   "second": "twisted end on phase 2",
+   "motion": "at rest",
+   "charge": "-1/3",
+   "spin": "1/2",
+   "states": 2
+  },
+  {
+   "coat's": "end",
+   "second": "twisted end on phase 3",
+   "motion": "at rest",
+   "charge": "-1/3",
+   "spin": "1/2",
+   "states": 2
+  },
+  {
+   "coat's": "end",
+   "second": "twisted end on neutral",
+   "motion": "at rest",
+   "charge": "-1",
+   "spin": "1/2",
+   "states": 2
+  },
+  {
+   "coat's": "hole",
+   "second": "twisted end on phase 1",
+   "motion": "at rest",
+   "charge": "2/3",
+   "spin": "1/2",
+   "states": 2
+  },
+  {
+   "coat's": "hole",
+   "second": "twisted end on phase 2",
+   "motion": "at rest",
+   "charge": "2/3",
+   "spin": "1/2",
+   "states": 2
+  },
+  {
+   "coat's": "hole",
+   "second": "twisted end on phase 3",
+   "motion": "at rest",
+   "charge": "2/3",
+   "spin": "1/2",
+   "states": 2
+  },
+  {
+   "coat's": "hole",
+   "second": "twisted end on neutral",
+   "motion": "at rest",
+   "charge": "0",
+   "spin": "1/2",
+   "states": 2
+  }
+ ],
+ "their opposites, with a twisted hole": [
+  [
+   "twisted hole on phase 1",
+   "-2/3"
+  ],
+  [
+   "twisted hole on phase 2",
+   "-2/3"
+  ],
+  [
+   "twisted hole on phase 3",
+   "-2/3"
+  ],
+  [
+   "twisted hole on neutral",
+   "0"
+  ],
+  [
+   "twisted hole on phase 1",
+   "1/3"
+  ],
+  [
+   "twisted hole on phase 2",
+   "1/3"
+  ],
+  [
+   "twisted hole on phase 3",
+   "1/3"
+  ],
+  [
+   "twisted hole on neutral",
+   "1"
+  ]
+ ],
+ "pairs without a twist": [
+  {
+   "coat's": "end",
+   "second": "plain end on neutral",
+   "motion": "once round",
+   "charge": "-1",
+   "spin": "1",
+   "states": 3
+  },
+  {
+   "coat's": "end",
+   "second": "plain hole on neutral",
+   "motion": "at rest",
+   "charge": "0",
+   "spin": "0",
+   "states": 1
+  },
+  {
+   "coat's": "end",
+   "second": "plain hole on neutral",
+   "motion": "once round",
+   "charge": "0",
+   "spin": "1",
+   "states": 3
+  },
+  {
+   "coat's": "hole",
+   "second": "plain hole on neutral",
+   "motion": "once round",
+   "charge": "1",
+   "spin": "1",
+   "states": 3
+  }
+ ],
+ "known things": {
+  "electron": {
+   "charge": "-1",
+   "spin": "1/2",
+   "known": 1,
+   "in the list": 1
+  },
+  "neutrino": {
+   "charge": "0",
+   "spin": "1/2",
+   "known": 1,
+   "in the list": 1
+  },
+  "up quark": {
+   "charge": "2/3",
+   "spin": "1/2",
+   "known": 3,
+   "in the list": 3
+  },
+  "down quark": {
+   "charge": "-1/3",
+   "spin": "1/2",
+   "known": 3,
+   "in the list": 3
+  },
+  "W-": {
+   "charge": "-1",
+   "spin": "1",
+   "known": 1,
+   "in the list": 1
+  },
+  "W+": {
+   "charge": "1",
+   "spin": "1",
+   "known": 1,
+   "in the list": 1
+  },
+  "Z": {
+   "charge": "0",
+   "spin": "1",
+   "known": 1,
+   "in the list": 1
+  },
+  "Higgs particle": {
+   "charge": "0",
+   "spin": "0",
+   "known": 1,
+   "in the list": 1
+  }
+ },
+ "in the list and not known": [],
+ "states without a twist": 10,
+ "opposites are opposite": true,
+ "Q759 holds": true
+}

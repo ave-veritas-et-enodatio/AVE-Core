@@ -1,0 +1,73 @@
+{
+ "5 contacts": {
+  "voxels a side": 256,
+  "all of the cloud": 1.0,
+  "largest miss from the law, units of what was fed in": 0.009049798564642532,
+  "where, contacts": 1,
+  "within one reach: net and law": [
+   0.2631977682796017,
+   0.26424111765711533
+  ]
+ },
+ "10 contacts": {
+  "voxels a side": 256,
+  "all of the cloud": 1.0,
+  "largest miss from the law, units of what was fed in": 0.002471940688250622,
+  "where, contacts": 1,
+  "within one reach: net and law": [
+   0.2639154104392197,
+   0.26424111765711533
+  ]
+ },
+ "20 contacts": {
+  "voxels a side": 256,
+  "all of the cloud": 1.0,
+  "largest miss from the law, units of what was fed in": 0.001988184461026221,
+  "where, contacts": 127,
+  "within one reach: net and law": [
+   0.2639103346866562,
+   0.26424111765711533
+  ]
+ },
+ "30 contacts": {
+  "voxels a side": 320,
+  "all of the cloud": 1.0000000000000002,
+  "largest miss from the law, units of what was fed in": 0.005743082345180284,
+  "where, contacts": 159,
+  "within one reach: net and law": [
+   0.2642585019533637,
+   0.26424111765711533
+  ]
+ },
+ "uneven nets, 15 voxels a side": {
+  "1": {
+   "all of the cloud less one": -8.881784197001252e-16,
+   "half a unit into each net: volts over those of one unit into the first alone, far out, least and most": [
+    0.9756399960915347,
+    1.0276350966576202
+   ],
+   "at the node itself": 0.689051453916468,
+   "sources in place of the second net's feed, largest difference in volts": 2.2583556716334547e-15
+  },
+  "2": {
+   "all of the cloud less one": -1.1102230246251565e-15,
+   "half a unit into each net: volts over those of one unit into the first alone, far out, least and most": [
+    0.9465763611676161,
+    1.0575647245100666
+   ],
+   "at the node itself": 0.7213114542759145,
+   "sources in place of the second net's feed, largest difference in volts": 1.0130794183219118e-15
+  },
+  "3": {
+   "all of the cloud less one": -6.661338147750939e-16,
+   "half a unit into each net: volts over those of one unit into the first alone, far out, least and most": [
+    0.960475511989244,
+    1.0306661740012641
+   ],
+   "at the node itself": 0.612575687349154,
+   "sources in place of the second net's feed, largest difference in volts": 2.3881229895757385e-15
+  }
+ },
+ "Q755 holds": true,
+ "seconds": 2.3
+}

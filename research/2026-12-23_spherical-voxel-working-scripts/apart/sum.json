@@ -1,0 +1,96 @@
+{
+ "momenta tried": 302,
+ "from and to, GeV/c": [
+  1e-06,
+  10000.0
+ ],
+ "largest difference, whole fractions": 0.0,
+ "reach of the cloud, m": 2.4554609475812725e-18,
+ "half of the cloud within, in reaches and m": [
+  1.6783469900167682,
+  4.12111549047675e-18
+ ],
+ "nine tenths within, m": 9.551055974127923e-18,
+ "sin^2 from the weights": 0.22333729871365937,
+ "charge within a distance, units": {
+  "1e-20 m": {
+   "m": 1e-20,
+   "neutrino": -0.4999958648142689,
+   "electron": -0.5000041351857312,
+   "up quark": 0.16667080185239777,
+   "down quark": 0.16666253148093554
+  },
+  "1e-19 m": {
+   "m": 1e-19,
+   "neutrino": -0.4995964449968678,
+   "electron": -0.5004035550031323,
+   "up quark": 0.16707022166979887,
+   "down quark": 0.16626311166353444
+  },
+  "as close as LEP2 came, hbar c / 207 GeV": {
+   "m": 9.532704367149758e-19,
+   "neutrino": -0.47078859597522515,
+   "electron": -0.5292114040247748,
+   "up quark": 0.1958780706914415,
+   "down quark": 0.1374552626418918
+  },
+  "one reach of the cloud": {
+   "m": 2.4554609475812725e-18,
+   "neutrino": -0.36787944117144233,
+   "electron": -0.6321205588285577,
+   "up quark": 0.2987872254952243,
+   "down quark": 0.03454610783810899
+  },
+  "1e-17 m": {
+   "m": 1e-17,
+   "neutrino": -0.04320246937974259,
+   "electron": -0.9567975306202574,
+   "up quark": 0.623464197286924,
+   "down quark": -0.2901308639535908
+  },
+  "1e-16 m": {
+   "m": 1e-16,
+   "neutrino": -5.551115123125783e-17,
+   "electron": -1.0,
+   "up quark": 0.6666666666666666,
+   "down quark": -0.33333333333333326
+  },
+  "a proton's radius, 8.4e-16 m": {
+   "m": 8.4e-16,
+   "neutrino": 0.0,
+   "electron": -1.0,
+   "up quark": 0.6666666666666666,
+   "down quark": -0.33333333333333337
+  }
+ },
+ "on the point and in all": {
+  "neutrino": [
+   "-1/2",
+   "1/2",
+   "0"
+  ],
+  "electron": [
+   "-1/2",
+   "-1/2",
+   "-1"
+  ],
+  "up quark": [
+   "1/6",
+   "1/2",
+   "2/3"
+  ],
+  "down quark": [
+   "1/6",
+   "-1/2",
+   "-1/3"
+  ]
+ },
+ "how wide a neutrino is by its charges, root of 3 reaches, m": 4.2529831172119834e-18,
+ "voxels across one reach at 5e-28 m": 4910921895.162544,
+ "times, s": {
+  "the cloud settles, hbar/(m_W c^2)": 8.190536094571473e-27,
+  "an electron turns its hand, hbar/(m_e c^2)": 1.288088668088261e-21
+ },
+ "how much faster the cloud is": 157265.48948877488,
+ "Q754 holds": true
+}

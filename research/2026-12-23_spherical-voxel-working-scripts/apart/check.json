@@ -1,0 +1,86 @@
+{
+ "Q754": {
+  "neutrino": 7.196521156771496e-11,
+  "electron": 6.661338147750939e-16,
+  "up quark": 1.1102230246251565e-15,
+  "down quark": 1.6653345369377348e-15
+ },
+ "Q755": {
+  "within one reach, by following the current": 0.26424075002317304,
+  "on the net": 0.2639103346866562,
+  "largest difference from the law": 4.990628760248583e-07
+ },
+ "Q755, uneven nets, 41 voxels a side: volts of a half into each net over those of a whole into the first; all round, least, most": {
+  "0 to 0.5 contacts": [
+   0.6349911429537987,
+   0.6349911429537987,
+   0.6349911429537987
+  ],
+  "2 to 3 contacts": [
+   0.9595662235275532,
+   0.8452633890269969,
+   1.0866544602001251
+  ],
+  "5 to 6 contacts": [
+   0.9992076096421961,
+   0.9560396649376476,
+   1.0529645615259544
+  ],
+  "10 to 11 contacts": [
+   0.9999788503469201,
+   0.9731458868278914,
+   1.031809498824092
+  ],
+  "15 to 16 contacts": [
+   0.9999920803438741,
+   0.9770819030779129,
+   1.0264524553015097
+  ]
+ },
+ "Q756": {
+  "largest difference in the lean": 2.220446049250313e-16,
+  "in the ratio": 2.7755575615628914e-16
+ },
+ "Q757": {
+  "largest difference in hadrons over muon pairs": 2.6645352591003757e-15,
+  "largest difference from the standard theory's own rates": 0.006774360468750018,
+  "whole thirds on points, light alone": 3.7903969633257955
+ },
+ "Q758": {
+  "on the point, units": 0.5366958961034715,
+  "volts summed over space, over charge times reach squared": 0.9999999980555544,
+  "first way": 0.5366958961034716
+ },
+ "Q759": {
+  "two alike": {
+   "at rest": 0,
+   "once round": 3
+  },
+  "an end and a hole": {
+   "at rest": 1,
+   "once round": 3
+  },
+  "states without a twist": 10
+ },
+ "Q760": {
+  "density where pions come in, per fm^3": 0.011950926921985874,
+  "first way": 0.011950628148263477
+ },
+ "Q761": {
+  "along, share": 0.6973655015313786,
+  "across, the two ways": [
+   0.0,
+   0.30263449846862156
+  ],
+  "first way": 0.6973655015313784
+ },
+ "Q762": {
+  "scale, GeV": 44011372466355.805,
+  "label": 42.87737006216827,
+  "strands": 25.892485774036338,
+  "sum": 111.64722589837288,
+  "light": 111.64722589837287,
+  "first way": 50775880435084.91
+ },
+ "seconds": 1.7
+}

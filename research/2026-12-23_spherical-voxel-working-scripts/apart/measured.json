@@ -1,0 +1,171 @@
+{
+ "by the count": {
+  "189": {
+   "unlike over like": 0.37320475481703946,
+   "lean": 0.5666189563100614,
+   "hadrons over muon pairs": 6.934192275278636,
+   "with whole thirds on points": 3.7913090494089565
+  },
+  "192": {
+   "unlike over like": 0.3772009490734466,
+   "lean": 0.5631625082338849,
+   "hadrons over muon pairs": 6.887363955816753,
+   "with whole thirds on points": 3.791053790109653
+  },
+  "196": {
+   "unlike over like": 0.3821747265428272,
+   "lean": 0.5588348287224559,
+   "hadrons over muon pairs": 6.829610744919398,
+   "with whole thirds on points": 3.7907211560523857
+  },
+  "200": {
+   "unlike over like": 0.3867815718210722,
+   "lean": 0.5548016879652851,
+   "hadrons over muon pairs": 6.776642070145887,
+   "with whole thirds on points": 3.790396963325795
+  },
+  "202": {
+   "unlike over like": 0.3889590249032269,
+   "lean": 0.5528873199300391,
+   "hadrons over muon pairs": 6.75178104617287,
+   "with whole thirds on points": 3.7902379124166883
+  },
+  "205": {
+   "unlike over like": 0.39207946152283485,
+   "lean": 0.5501350446869356,
+   "hadrons over muon pairs": 6.716348820007015,
+   "with whole thirds on points": 3.790003014928663
+  },
+  "207": {
+   "unlike over like": 0.39406813835732135,
+   "lean": 0.5483756394844395,
+   "hadrons over muon pairs": 6.693887377426551,
+   "with whole thirds on points": 3.7898488057695174
+  }
+ },
+ "Q756": {
+  "asymmetries": 14,
+  "mean lean, measured": [
+   0.5611720551115144,
+   0.009213157629319646
+  ],
+  "by the count, same weights": 0.5576917998782617,
+  "measured less count, in errors": 0.3777483652485386,
+  "scatter about the count, for 13 to spare": 12.510775218574993,
+  "unlike over like, from the measured mean and one error each way": [
+   0.37949258188781654,
+   0.3688253117310319,
+   0.39001295286107507
+  ],
+  "by the count at the mean lean": 0.3834830752003129,
+  "whole charges on points: lean 0, out by errors": 60.909850638575755,
+  "if all systematic errors go one way, error of the mean": 0.010836024395964481,
+  "by the count, least and most": [
+   0.37320475481703946,
+   0.39406813835732135
+  ]
+ },
+ "Q756 holds": true,
+ "Q757": {
+  "measured at each energy": {
+   "189": [
+    7.10131049536789,
+    0.16041254810873043
+   ],
+   "192": [
+    7.600613551740706,
+    0.4235179835216603
+   ],
+   "196": [
+    6.808199609962477,
+    0.23101604921579502
+   ],
+   "200": [
+    6.325516988137399,
+    0.2095305538527637
+   ],
+   "202": [
+    6.858803748388421,
+    0.3363216478048283
+   ],
+   "205": [
+    7.086005028721151,
+    0.2570250185418368
+   ],
+   "207": [
+    6.7125047400223705,
+    0.19041299800497566
+   ]
+  },
+  "mean, measured": [
+   6.85785118126349,
+   0.0852768701125539
+  ],
+  "by the count, same weights": 6.808040144201882,
+  "measured over count": [
+   1.0074443518471718,
+   0.012524727502671083
+  ],
+  "scatter, for 6 to spare": 10.391680408764561,
+  "by the count, least and most": [
+   6.693887377426551,
+   6.934192275278636
+  ],
+  "whole thirds on points": [
+   3.7898488057695174,
+   3.7913090494089565
+  ],
+  "the standard theory's own rates, hadrons over muons": {
+   "189": 6.917368256937949,
+   "192": 6.866602067183463,
+   "196": 6.804457953394124,
+   "200": 6.743734557006706,
+   "202": 6.713304410701373,
+   "205": 6.671156004489338,
+   "207": 6.652207001522069
+  },
+  "out from whole thirds on points, errors": 35.96920335322119
+ },
+ "Q757 holds": true,
+ "Q758": {
+  "all experiments": {
+   "push on the right half, g_R": [
+    0.231,
+    0.010965856099730654
+   ],
+   "on the neutrino's point, units: from the weights": [
+    0.5171549967929114,
+    0.02454998820817201
+   ],
+   "from the muon's life, light's strength far out": [
+    0.5366958961034716,
+    0.02547761890037516
+   ],
+   "and light's strength up close": [
+    0.5011148683809374,
+    0.02378854344632392
+   ],
+   "out from an empty neutrino, errors": 21.06538676954496
+  },
+  "the largest one (CHARM II)": {
+   "push on the right half, g_R": [
+    0.23399999999999999,
+    0.012020815280171309
+   ],
+   "on the neutrino's point, units: from the weights": [
+    0.5238712954525595,
+    0.026911795184697718
+   ],
+   "from the muon's life, light's strength far out": [
+    0.5436659726762438,
+    0.027928667656648674
+   ],
+   "and light's strength up close": [
+    0.5076228536845858,
+    0.026077096393742883
+   ],
+   "out from an empty neutrino, errors": 19.466233740900247
+  }
+ },
+ "Q758 holds": true
+}
