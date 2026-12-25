@@ -55,13 +55,13 @@ if sys.argv[1] == 'sponge':
         ax = fig.add_subplot(gs[0, i]); ax.imshow(drawn(kind, lo, hi, zoom=(1., .82)[i]), interpolation='bilinear'); ax.axis('off'); ax.set_title(head + "\n", loc='left', fontsize=13.5, pad=4); ax.text(0, 1.012, sub, transform=ax.transAxes, fontsize=11, color=SOFT)
         if i == 0: ax.legend([plt.Line2D([], [], marker='s', ls='', ms=11, color=c, mec=e_) for c, e_ in ((BLUE, BLUE), ("#cfe3fa", "#9dbfe6"))], ["plus voxel, wall to a minus voxel", "window to the next plus voxel (left out)"], loc='upper left', bbox_to_anchor=(-.01, .015), frameon=False, fontsize=11, handletextpad=.3, labelspacing=.3)
         else: ax.text(.0, -.035, "The minus voxels are the gaps. They have the same shape and the same room.", transform=ax.transAxes, fontsize=11)
-    for i, (D, head) in enumerate(((DL, "The left half of the electron"), (DR, "The right half of the electron"))):
+    for i, (D, head) in enumerate(((DL, "One half of the weightless electron"), (DR, "The other half"))):
         ax = fig.add_subplot(gs[1, i]); d = look(D); d = np.clip(d/np.quantile(d, .997), 0, 1)[..., None]
         base = np.where((sg > 0)[..., None], rgb("#dbe9fb"), rgb("#fde5d8")); ink = np.where((sg > 0)[..., None], rgb("#0d3c78"), rgb("#8a3208"))
         im = base*(1 - d**1.3) + rgb("#191919")*d**1.3
         ax.imshow(im, origin='lower', extent=(0, 1, 0, 1), interpolation='bilinear'); ax.axis('off'); ax.set_title(head, loc='left', fontsize=13.5, pad=8)
         ax.text(.5, .5, "+", ha='center', va='center', fontsize=20, color="#0d3c78"); ax.text(.5 + a/np.sqrt(2)/(2.5*a), .5 + .5/2.5, "–", ha='center', va='center', fontsize=20, color="#8a3208")
-        if i == 0: ax.text(0, -.045, "A cut through the sponge on the upper left. Dark: where the wave is. Both halves sit on the same walls.", transform=ax.transAxes, fontsize=11)
+        if i == 0: ax.text(0, -.02, "A cut through the sponge on the upper left, voxels 6 depths across. Dark: where the wave is.\nBoth halves sit on the same walls. Each is about two thirds of one hand and one third of the other.", transform=ax.transAxes, fontsize=11, va='top', linespacing=1.4)
     fig.savefig(os.path.join(OUT, "sponge.png"), dpi=110, bbox_inches='tight', facecolor='white')
 
 if sys.argv[1] == 'charts':
