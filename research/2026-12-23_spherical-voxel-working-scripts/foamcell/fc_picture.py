@@ -4,9 +4,9 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt                                   # noqa: E402
 import numpy as np
-from matplotlib.patches import Arc, Circle, FancyArrowPatch, Polygon, Rectangle
-from scipy.spatial import Voronoi
+from matplotlib.patches import Circle, FancyArrowPatch, Polygon, Rectangle
 from fc_lib import HERE, load
+from fc_slice import foam
 import os
 
 V = load('verdicts')
@@ -21,62 +21,25 @@ fig.text(0.026, 0.931, 'Worked on paper. Left: a slice of foam with a light wave
 
 # ------------------------------------------------------------------------------------------------ the slice of foam
 ax = fig.add_axes([0.026, 0.155, 0.485, 0.755])
-W, Hh, share = 8.2, 8.3, 0.27
-rng = np.random.default_rng(5)
-pts = rng.uniform((-2, -2), (W + 2, Hh + 2), (int((W + 4) * (Hh + 4) / 1.55), 2))
-for _ in range(4):                                                # even the points out a little, as in the 'evened' boxes
-    vor = Voronoi(np.r_[pts, pts * [-1, 1] - [4, 0], pts * [-1, 1] + [2 * (W + 2), 0], pts * [1, -1] - [0, 4], pts * [1, -1] + [0, 2 * (Hh + 2)]])
-    new = []
-    for i in range(len(pts)):
-        p = vor.vertices[vor.regions[vor.point_region[i]]]
-        o = np.argsort(np.arctan2(*(p - p.mean(0)).T[::-1]))
-        p = p[o]
-        q = np.roll(p, -1, 0)
-        a = p[:, 0] * q[:, 1] - q[:, 0] * p[:, 1]
-        new.append(((p + q) * a[:, None]).sum(0) / (3 * a.sum()))
-    pts = np.array(new)
-vor = Voronoi(pts)
+W, Hh = 8.2, 8.3
+cells, arrows, turns = foam(W, Hh)
 ax.add_patch(Rectangle((0, 0), W, Hh, color='white', zorder=0))
 clip = Rectangle((0, 0), W, Hh, transform=ax.transData, fc='none', ec='none')
 ax.add_patch(clip)
-for i, r in enumerate(vor.point_region):
-    reg = vor.regions[r]
-    if -1 in reg or not reg:
-        continue
-    p = vor.vertices[reg]
-    p = pts[i] + (1 - share) * (p - pts[i])                       # every voxel shrunk toward its middle by one and the same share
+for p in cells:
     g = Polygon(p, closed=True, fc=CELL, ec=LINE, lw=1.0, zorder=1)
     ax.add_patch(g)
     g.set_clip_path(clip)
-wave = lambda x: np.sin(2 * np.pi * (x - 0.35) / 7.6)             # one wave across the slice, running to the right
-for (i, j), rv in zip(vor.ridge_points, vor.ridge_vertices):
-    if -1 in rv:
-        continue
-    a, b = vor.vertices[rv]
-    r = pts[j] - pts[i]
-    h, L = np.linalg.norm(r), np.linalg.norm(b - a)
-    e = r / h                                                     # across the wall
-    foot = (pts[i] + pts[j]) / 2
-    lo, hi = sorted(((a - foot) @ (b - a) / L * (1 - share), (b - foot) @ (b - a) / L * (1 - share)))
-    along = (b - a) / L                                           # the flat stretch between the two shrunk voxels
-    n = 1 if hi - lo < 0.62 else 3
-    for q, kind in [(foot + (lo + hi) / 2 * along, 'H' if n == 3 else 'E')] + ([(foot + (lo + x * (hi - lo)) * along, 'E') for x in (0.2, 0.8)] if n == 3 else []):
-        if not (0.2 < q[0] < W - 0.2 and 0.2 < q[1] < Hh - 0.2) or hi - lo < 0.2:
-            continue
-        w = wave(q[0])
-        if kind == 'E':                                           # an even field straight up falls E.r across the wall
-            f = 0.46 * share * h * abs(w * e[1]) ** 0.7 * np.sign(w * e[1]) * e
-            if np.linalg.norm(f) > 0.045:
-                ax.add_patch(FancyArrowPatch(q - f, q + f, arrowstyle='-|>', mutation_scale=9, lw=1.9, color=BLUE, shrinkA=0, shrinkB=0, zorder=4))
-        elif abs(w) > 0.1:
-            rad = 0.092 * np.sqrt(abs(w))
-            ax.add_patch(Circle(q, rad, fc='white', ec=ORANGE, lw=1.6, zorder=5))
-            if w < 0:                                             # field up and the wave to the right: out of the page
-                k = rad * 0.64
-                ax.plot([q[0] - k, q[0] + k], [q[1] - k, q[1] + k], color=ORANGE, lw=1.4, zorder=6)
-                ax.plot([q[0] - k, q[0] + k], [q[1] + k, q[1] - k], color=ORANGE, lw=1.4, zorder=6)
-            else:
-                ax.add_patch(Circle(q, rad * 0.34, fc=ORANGE, ec='none', zorder=6))
+for p, q in arrows:
+    ax.add_patch(FancyArrowPatch(p, q, arrowstyle='-|>', mutation_scale=9, lw=1.9, color=BLUE, shrinkA=0, shrinkB=0, zorder=4))
+for x, y, rad, into in turns:
+    ax.add_patch(Circle((x, y), rad, fc='white', ec=ORANGE, lw=1.6, zorder=5))
+    if into:
+        k = rad * 0.64
+        ax.plot([x - k, x + k], [y - k, y + k], color=ORANGE, lw=1.4, zorder=6)
+        ax.plot([x - k, x + k], [y + k, y - k], color=ORANGE, lw=1.4, zorder=6)
+    else:
+        ax.add_patch(Circle((x, y), rad * 0.34, fc=ORANGE, ec='none', zorder=6))
 ax.add_patch(Rectangle((0, 0), W, Hh, fc='none', ec=LINE, lw=1.2, zorder=8))
 ax.set_xlim(-0.02, W + 0.02)
 ax.set_ylim(-0.02, Hh + 0.02)

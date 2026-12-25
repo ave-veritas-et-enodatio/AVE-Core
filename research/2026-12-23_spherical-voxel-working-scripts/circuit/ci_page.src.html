@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vacuum’s ideal circuit</title>
-<meta name="claude:search" content="The vacuum drawn as one ideal circuit: light's line of coils and capacitors as a low-pass filter, the electron as two one-way lines tied by gyrators, a band-pass filter. It has two filter curves, the electron tank in three versions, a parts list with values, corners and ranges, and an energy ledger. Laid out like a blueprint with a data sheet below.">
+<meta name="claude:search" content="The vacuum drawn as one ideal circuit: light's line of coils and capacitors as a low-pass filter, the electron as two one-way lines tied by gyrators, a band-pass filter. It has two filter curves, the electron tank in three versions, the voxel as a cell of foam at one potential with what decides whether light runs free or is mirrored, a parts list with values, corners and ranges, and an energy ledger. Laid out like a blueprint with a data sheet below.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10151d,#e8edf4);--mut:light-dark(#535e6c,#a5b0be);--rule:light-dark(#d3dae3,#2b343f);--light:light-dark(#1f6fb5,#3987e5);--light2:light-dark(#8ab6db,#27568d);--el:light-dark(#c1121f,#e66767);--el2:light-dark(#e79aa0,#8d3f45);--soft:light-dark(#f1f5fa,#161c25);--blue:light-dark(#0f3a63,#0b2947);--tie:light-dark(#b35c00,#e0a04a)}
@@ -44,6 +44,12 @@ svg text{font-family:"IBM Plex Sans",Arial,sans-serif}
 .tank .shade{fill:var(--soft);stroke:var(--tie);stroke-dasharray:4 3}
 .three{display:grid;gap:26px 34px}.three svg{width:100%;height:auto;display:block;margin-bottom:10px}
 .three p{font-size:15px}
+/* the voxel as a cell of foam */
+.foam svg{width:100%;height:auto;display:block;margin-bottom:8px}.foam .cell{fill:var(--soft);stroke:var(--mut);stroke-width:1.2}.foam .frame{fill:none;stroke:var(--rule)}
+.foam .across{fill:none;stroke:var(--light);stroke-width:2.2;stroke-linecap:round}.foam .acrosshead{fill:var(--light)}
+.foam .turn{fill:var(--bg);stroke:var(--tie);stroke-width:1.8;stroke-linecap:round}.foam .turnhead{fill:var(--tie)}.foam .heavy{fill:none;stroke-width:3}
+.foam .lock{fill:none;stroke:var(--el);stroke-width:2.2;stroke-dasharray:5 4}.foam .wire{fill:none;stroke:var(--mut);stroke-width:1.7}.foam .dot{fill:var(--mut)}
+.foam .th{font-size:21px;font-weight:600;fill:var(--ink)}.foam .lock.coil{stroke-dasharray:none}.foam .key{margin:0;gap:2px 18px}.foam h3.gap{margin-top:34px}
 /* charts */
 .two{display:grid;gap:30px 40px;margin-top:22px}
 figure{margin:0}figcaption{font-size:14.5px;color:var(--mut);margin-top:8px;max-width:64ch}
@@ -141,6 +147,36 @@ td:first-child{font-weight:600}td b{font-weight:600}
 <p style="margin-top:16px">The lean is measured: electrons from tritium decay show <a href="https://arxiv.org/abs/nucl-ex/0605029">1.005 ± 0.026 times v/c</a>. Coils, capacitors and gyrators pass any amount of charge, so a whole charge takes a part that passes it only in whole units. That part is not in this circuit.</p>
 </div></section>
 
+<section class="band foam" style="padding-top:0"><div class="in">
+<h2>The voxel as a cell of foam, at one potential</h2>
+<p>If a voxel is one material at one potential, no field is inside it. Then both halves of light sit in the walls, and every part that the big drawing has inside a voxel moves out there.</p>
+<div class="two">
+<figure><h3>Light runs in the walls</h3>{{SLICE}}
+<div class="key"><span><i style="border-color:var(--light)"></i>Electric field, across a wall</span><span><i style="border-color:var(--tie)"></i>Magnetic field, along it (dot: toward you, cross: away)</span></div>
+<figcaption>A wave running to the right. There are two such waves from zero up, both at one speed, on every foam tried, with order or without. The ohms are the same everywhere too if each wall is as thick as a fixed share of the distance between its two voxels’ middles. That is what comes out when every voxel shrinks toward its middle by the same share, as drawn here with walls thick enough to see. With walls all equally thick light would fog.</figcaption></figure>
+<figure><h3>One seam as a circuit</h3>{{SEAM}}
+<div class="key"><span><i style="border-color:var(--light)"></i>Wall: a capacitor</span><span><i style="border-color:var(--tie)"></i>Seam: the coil of the ring round it</span><span><i style="border-color:var(--el);border-top-style:dashed"></i>Only when locked: a coil across each wall</span></div>
+<figcaption>The dashed coils are there only if charge can cross the walls as one shared wave. Then the voxels lock in step, and light below a floor comes back, as from a superconductor. For voxels {{D}} m apart the floor is about 10³⁴ Hz as soon as they lock.</figcaption></figure>
+</div>
+<h3 class="gap">Free or locked: what decides</h3>
+<p>Add up the most that all walls of a voxel can hold while the voxels beside them stay in step. If that passes the cost of one charge on the voxel, they lock. The cost is 1.8 times 1/137 of ħc over the spacing on Kelvin’s foam. So the 377 Ω set it, and no number of the voxel’s own does.</p>
+<div><table class="stack"><thead><tr><th>What could cross the walls</th><th>All walls of a voxel, over the cost of one charge</th><th>Light</th></tr></thead><tbody>
+<tr><td>Electrons</td><td>Nothing, because no two of them share a place</td><td>Runs free</td></tr>
+<tr><td>Charge that may share a place and crosses as freely as an electron</td><td>400 to 850 times</td><td>Is mirrored</td></tr>
+<tr><td>The same charge, with walls that hold it back by more than 52 to 59 dB</td><td>Less than 1</td><td>Runs free</td></tr>
+</tbody></table></div>
+<p style="margin-top:16px">So 377 Ω is not what keeps the vacuum free. To hold such charge apart by itself, light’s line would have to be 150,000 to 320,000 Ω.</p>
+<h3 class="gap">Three pictures of a voxel</h3>
+<div><table class="stack"><thead><tr><th>What differs</th><th>In the big drawing</th><th>One angle on each sphere, 22 December</th><th>Cell of foam at one potential</th></tr></thead><tbody>
+<tr><td>Neighbors</td><td>4 ports</td><td>3 contacts</td><td>About 14 walls</td></tr>
+<tr><td>Inside the voxel</td><td>A third of light’s store, and a gyrator</td><td>A store of its own</td><td>Nothing</td></tr>
+<tr><td>Light’s coils</td><td>In rings of 6</td><td>In rings of 10</td><td>In rings of 3, one round each seam</td></tr>
+<tr><td>What locking has to beat</td><td>Not asked</td><td>A free number</td><td>The cost of one charge, set by 377 Ω</td></tr>
+<tr><td>Order needed for one speed</td><td>Yes</td><td>Yes</td><td>No</td></tr>
+<tr><td>The electron</td><td>Two halves that run through the ports</td><td>One whole charge, far too heavy</td><td>No place for its halves inside. Still open</td></tr>
+</tbody></table></div>
+</div></section>
+
 <section class="band soft"><div class="in">
 <h2>Where things sit, from slow to fast</h2>
 <p>Full dots have been met by a measurement, open ones have not.</p>
@@ -174,6 +210,7 @@ td:first-child{font-weight:600}td b{font-weight:600}
 <tr><td>Electron below its cutoff</td><td>What is sent in</td><td>Nine tenths of it within 1.15 fade lengths</td><td>All of it comes back from a thick wall</td><td>None</td></tr>
 <tr><td>A pair at the clamp</td><td>1.022 MeV out of the field</td><td>1.022 MeV in the pair</td><td>1.022 MeV when they meet again</td><td>None. Whatever drives the field pays</td></tr>
 <tr><td>The line’s own hum</td><td>Nothing</td><td>{{NOI}} × 10²¹ eV for each voxel</td><td>Nothing</td><td><span class="pay">Not paid by anything here</span></td></tr>
+<tr><td>Thin foam walls standing open</td><td>Nothing</td><td>The hum between two walls that conduct pulls them together. Closer than a quarter of the spacing that holds more than all of light’s own hum</td><td>Nothing</td><td><span class="pay">Not paid by anything here</span></td></tr>
 </tbody></table></div>
 </div></section>
 
@@ -184,21 +221,24 @@ td:first-child{font-weight:600}td b{font-weight:600}
 <li>The electron’s weight, which is the strength of its tie, and its charge, 1/137.</li>
 <li>One top speed for light and the electron. The tie itself shifts the electron’s by 3 parts in 10¹⁷, so the two have to be trimmed finer than that.</li>
 <li>Four open ports, and voxels {{D}} m apart at most.</li>
+<li>For the cell of foam: that it is even inside, and what its walls are made of. Their own waves have to be faster than light, by up to 1.41 times.</li>
 </ul></div>
 <div><h2>What it does not show</h2><ul>
 <li>That there are voxels. The circuit is built so that long waves are the known ones.</li>
 <li>Why the electron has two halves, or why its two resonances sit where they do.</li>
 <li>Whole charge, or why two electrons shut each other out.</li>
-<li>Why 1/137, and what pays for the hum.</li>
+<li>Why 1/137, why 377 Ω, and what pays for the hum.</li>
+<li>Where the electron’s two halves sit if a voxel is even inside.</li>
 </ul></div>
 <div><h2>How it was checked</h2><ul>
 <li>17 checks were written down before the work. 14 held in full.</li>
 <li>Three failed in one clause each. The electron’s law holds to 10% up to 7 × 10³⁵ Hz for only two of the five settings tried inside the voxel. Its fade is off by 3 parts in 10¹⁷, not by the square of that. And light’s energy splits evenly between capacitors and coils only in a wave that runs, not in a short stretch that sends some back.</li>
+<li>The cell of foam had 12 checks of its own. 8 held in full, and four failed in one clause each. None of those four changes what is said here.</li>
 <li>Nobody else has checked it yet.</li>
 </ul></div>
 </div></section>
 
-<footer class="band soft"><div class="in"><p class="mut">Measured numbers: highest light, <a href="https://arxiv.org/abs/2310.10100">LHAASO</a>. Burst timing, <a href="https://arxiv.org/abs/2402.06009">GRB 221009A</a>. Lowest floor for light, <a href="https://pdg.lbl.gov">Particle Data Group</a>. Loads from quarks, <a href="https://arxiv.org/abs/2209.03234">a fit to data</a> and <a href="https://arxiv.org/abs/2511.01623">a lattice calculation</a>, which agree here. Written 2026-12-25. Sections are those of the working notes on the AVE-Core branch analysis/voxel-pitch-kill-tests. This page is section 9YA.</p></div></footer>
+<footer class="band soft"><div class="in"><p class="mut">Measured numbers: highest light, <a href="https://arxiv.org/abs/2310.10100">LHAASO</a>. Burst timing, <a href="https://arxiv.org/abs/2402.06009">GRB 221009A</a>. Lowest floor for light, <a href="https://pdg.lbl.gov">Particle Data Group</a>. Loads from quarks, <a href="https://arxiv.org/abs/2209.03234">a fit to data</a> and <a href="https://arxiv.org/abs/2511.01623">a lattice calculation</a>, which agree here. Written 2026-12-25. Sections are those of the working notes on the AVE-Core branch analysis/voxel-pitch-kill-tests. This page is sections 9YA and 9YB.</p></div></footer>
 
 <script>
 {

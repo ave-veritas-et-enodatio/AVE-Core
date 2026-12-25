@@ -7068,7 +7068,7 @@ Result: `research/2026-12-25_light-runs-free-through-voxels-at-one-potential-eac
 - **What failed.** With walls all equally thick the index strays a little further on thrown boxes than I had said, and the ohms spread 2.84 times as wide as the speed and not three. On Kelvin's foam light ends higher along an axis than I had said, at 0.70 $c/d$. And the wave that comes back is turned over only far under the floor.
 - **What it does not show.** That there are voxels, why 377, why 1/137, what a wall is made of, what sets the coupling. Where an electron's two halves sit when a voxel has no inside for them (question 241). Nobody has checked this step.
 
-Picture, in `research/2026-12-23_spherical-voxel-working-scripts/foamcell/`: voxel_at_one_potential.png.
+Picture, in `research/2026-12-23_spherical-voxel-working-scripts/foamcell/`: voxel_at_one_potential.png. The page built by `circuit/ci_page.py` now shows this voxel beside the one of section 9YA.
 
 ## 10. How far to trust it
 

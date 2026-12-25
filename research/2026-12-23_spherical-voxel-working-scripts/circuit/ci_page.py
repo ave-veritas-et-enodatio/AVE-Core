@@ -5,10 +5,14 @@ import re
 import sys
 from pathlib import Path
 import ci_draw
+import ci_foam
 
 HERE = Path(__file__).parent
 J = {n: json.loads((HERE / 'out' / f'{n}.json').read_text()) for n in ('light', 'tank', 'electron', 'box', 'rest', 'check')}
 rest, parts = J['rest'], J['rest']['parts']
+foamcell = HERE.parent / 'foamcell' / 'out'
+F = json.loads((foamcell / 'verdicts.json').read_text())
+foam, more = F['lines'], F['extra']
 D, C, HOP = 3.5e-29, 299792458.0, 299792458.0 / 3.5e-29 / 6.283185307179586   # spacing, light's speed, c/d as a frequency
 UP = str.maketrans('0123456789-', '⁰¹²³⁴⁵⁶⁷⁸⁹⁻')
 DOWN = str.maketrans('⁰¹²³⁴⁵⁶⁷⁸⁹⁻', '0123456789−')
@@ -59,6 +63,11 @@ typed = [
     ('34 times as much', 34.26, J['tank']['Q1916']['h/2e^2']['ohm'] / 376.7303, 1e-3), ('3.03 × 10²⁵ Hz', 3.03e25, parts['bias']['ripple_Hz'], 2e-3), ('W 0.46, Z 0.52, top quark 0.99', .4616, parts['bias']['ties']['W'], 1e-3),
     ('−194 dBm/Hz', -194, parts['hum']['dBm_per_Hz'], 1e-3), ('1.15 fade lengths', 1.15, J['box']['Q1908']['under_the_edge']['depth_with_nine_tenths'], 1e-3), ('3 parts in 10¹⁷', 3e-17, parts['electron']['mismatch_at_a_voxel'], .01),
     ('1.7 times the pairs', 1.7, 10 ** rest['Q1910']['powers_of_ten_in_the_rate_for_one_per_cent_in_field'], .02), ('8.9 to 10 dB', 8.9, J['electron']['Q1906']['tunnel']['4.0'][1], 1e-3),
+    ('400 to 850 times', 400, foam['Q1926']['over'][0], .01), ('400 to 850 times', 850, foam['Q1926']['over'][1], .01), ('52 to 59 dB', 52, foam['Q1926']['hold_back_db'][0], .01),
+    ('52 to 59 dB', 59, foam['Q1926']['hold_back_db'][1], .01), ('150,000 to 320,000 Ω', 1.5e5, foam['Q1926']['ohms'][0], .02), ('150,000 to 320,000 Ω', 3.2e5, foam['Q1926']['ohms'][1], .01),
+    ('about 10³⁴ Hz as soon as they lock', 1.2e34, foam['Q1927']['floor_Hz']['Kelvin'], .15), ('1.8 times 1/137 of ħc', 1.8, foam['Q1923']['named']['Kelvin share'], .01),
+    ('up to 1.41 times', 1.41, foam['Q1921']['own_speed'][1], .005), ('Closer than a quarter of the spacing', .25, more['pull_equals_noise_at']['Kelvin'], .05),
+    ('8 held in full, and four failed', 8, sum(F['holds'].values()), 1e-9),
     ('About what one section holds in band', 1, max(r[3] for r in light1), .08), ('174 GeV', 174, parts['bias']['level_GeV'], 1e-3),
 ]
 src = (HERE / 'ci_page.src.html').read_text()
@@ -74,6 +83,8 @@ fill['WHOLE'] = ci_draw.whole().svg('', 'class="big" role="img" aria-label="Circ
 fill['WHOLE1'] = ci_draw.whole(True).svg('', 'class="small" role="img" aria-label="The same circuit, one voxel wide: light’s ring coil and contact capacitor above, the electron’s two one-way lines and gyrator below"')
 for n in range(3):
     fill[f'T{n+1}'] = pan[n].svg('', f'role="img" aria-label="{alts[n]}"')
+
+fill['SLICE'], fill['SEAM'] = ci_foam.slice_svg(), ci_foam.seam_svg()
 
 cv = J['check']['curves']
 rows = [  # name, from, to, what the dot says, met by a measurement, color
