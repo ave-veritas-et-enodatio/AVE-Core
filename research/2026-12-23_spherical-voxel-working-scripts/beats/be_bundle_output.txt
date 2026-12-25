@@ -1,0 +1,12 @@
+rate of a sum of two waves over the sum of their rates: at most 0.994028 in a million draws; so nothing single sheds or splits
+a cosmic ray of 3.2e+20 eV (rough):
+   a proton: tied voxels at most 1.2e-38 m along an edge, 1.5e-38 m along the body's diagonal (0.00093 Planck lengths)
+   helium  : tied voxels at most 4.6e-38 m along an edge, 5.7e-38 m along the body's diagonal (0.0035 Planck lengths)
+   iron    : tied voxels at most 6.4e-37 m along an edge, 7.9e-37 m along the body's diagonal (0.049 Planck lengths)
+a cosmic ray of 1.0e+20 eV (rough):
+   a proton: tied voxels at most 1.3e-37 m along an edge, 1.5e-37 m along the body's diagonal (0.0095 Planck lengths)
+   helium  : tied voxels at most 4.7e-37 m along an edge, 5.8e-37 m along the body's diagonal (0.036 Planck lengths)
+   iron    : tied voxels at most 6.6e-36 m along an edge, 8.1e-36 m along the body's diagonal (0.5 Planck lengths)
+ADDED AFTER, found once the line was fixed: the slow light that these electrons give off in a magnetic field
+   an electron of 2.3 PeV, by the mark of section 9PC: its top speed falls short of slow light's by as much as its own weight makes it at 2.7e-32 m (edge)
+   an electron of 2.3 PeV, by the mark of section 9PC: its top speed falls short of slow light's by as much as its own weight makes it at 3.3e-32 m (body)

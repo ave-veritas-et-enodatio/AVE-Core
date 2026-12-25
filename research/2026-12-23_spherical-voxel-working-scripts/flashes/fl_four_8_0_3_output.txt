@@ -1,0 +1,18 @@
+4096 points; ties even to 2.1e-15; least tie 1.1e-15; 11 s
+   wave number   0.67 per spacing: R = 0.9784 +- 0.0001 (4 waves)
+   wave number   1.01 per spacing: R = 0.9507 +- 0.0022 (19 waves)
+   wave number   1.46 per spacing: R = 0.8964 +- 0.0030 (11 waves)
+   wave number   1.71 per spacing: R = 0.8581 +- 0.0033 (11 waves)
+   wave number   2.10 per spacing: R = 0.7860 +- 0.0064 (12 waves)
+   wave number   2.50 per spacing: R = 0.6990 +- 0.0047 (17 waves)
+   wave number   2.98 per spacing: R = 0.5815 +- 0.0121 (9 waves)
+   wave number   3.45 per spacing: R = 0.4602 +- 0.0113 (8 waves)
+   wave number   4.15 per spacing: R = 0.2907 +- 0.0100 (15 waves)
+   wave number   4.82 per spacing: R = 0.1636 +- 0.0039 (9 waves)
+   wave number   5.42 per spacing: R = 0.0967 +- 0.0033 (12 waves)
+   wave number   6.74 per spacing: R = 0.0454 +- 0.0012 (12 waves)
+   wave number   8.03 per spacing: R = 0.0309 +- 0.0018 (12 waves)
+   wave number  10.14 per spacing: R = 0.0163 +- 0.0020 (12 waves)
+   wave number  13.49 per spacing: R = 0.0140 +- 0.0028 (12 waves)
+waves of [2.02 2.02 2.02 2.02 2.02 2.02] per spacing: least chance over greatest [-0.098  -0.0964 -0.0966 -0.0981 -0.0975 -0.0969]
+   noise times 2k at 0, 0.5, 1, 1.5, 2 beat times, mean of the first five: [0.4797 0.3385 0.1425 0.0482 0.0177] | smooth vacuum: [1.     0.365  0.1332 0.0486 0.0177] ; 27 s

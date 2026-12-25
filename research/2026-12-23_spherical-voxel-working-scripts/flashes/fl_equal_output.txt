@@ -1,0 +1,24 @@
+8 ties, a phase, 13823 waves: least chance over greatest -7.0e-16
+8 ties, the electron, 13824 waves: least chance over greatest -2.5e-14; 0 waves with a chance under nought
+24 ties, a phase, 4094 waves: least chance over greatest -7.2e-16
+24 ties, the electron, 4096 waves: least chance over greatest -1.0e+00; 4088 waves with a chance under nought
+24 ties, light, 4094 waves: least chance over greatest -1.2e-15 (a tie's phase that is only a choice: 2e-14, the next level 0.102)
+
+Pace on 24 ties: (E/k - 1) / k^4 as k goes to nought
+   edge: phase -0.000000 (by head +0.000000); electron -0.000000 (by head +0.000000); light's two waves -0.000000 -0.000000
+   face: phase +0.004167 (by head +0.004167); electron +0.025000 (by head +0.025000); light's two waves +0.001562 +0.001562
+   body: phase +0.004938 (by head +0.004938); electron +0.029630 (by head +0.029630); light's two waves +0.001852 +0.001852
+   all of light's levels at one wave (1.0, 0.7, 0.4): exp(-E) = [ 0.5403 +0.84147j -0.00844-0.j      -0.00381-0.j       0.27533+0.j
+  0.27536-0.j     ]
+   ADDED AFTER. Light's level against twice that of an electron with half the wave number, hop without the doubling term (r = 0):
+      wave [0.5 0.  0. ]: light [0.49999871 0.49999871], pair 0.49999984; on eight ties both 0.48989433
+      wave [0.5 0.5 0. ]: light [0.70737531 0.70737471], pair 0.70738223; on eight ties both 0.68622042
+      wave [0.5 0.5 0.5]: light [0.86692959 0.86692959], pair 0.86692983; on eight ties both 0.83276007
+      wave [1.  0.7 0.4]: light [1.28976791 1.28966683], pair 1.29000935; on eight ties both 1.17521405
+
+The simplest electron's second level on 24 ties
+   16^3 waves: the longest with a merged pair has a wave number of 1.619 for each layer
+   16^3 waves: 980 with two levels, the second no lower than 2.613 beats of a layer; 3108 waves where the two have merged into a pair that swings, from 1.956 beats on; 8 with one level
+   48^3 waves: the longest with a merged pair has a wave number of 1.515 for each layer
+   48^3 waves: 26652 with two levels, the second no lower than 2.278 beats of a layer; 83932 waves where the two have merged into a pair that swings, from 1.956 beats on; 8 with one level
+   along an edge at a quarter wave for each layer: [3.299 1.537]

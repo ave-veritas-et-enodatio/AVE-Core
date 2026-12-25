@@ -1,0 +1,4 @@
+4096 points, sum of the cells' means 3e-13, 18 s
+   a wave of 0.31 per spacing: noise over the smooth vacuum's at 0, 0.5, 1, 1.5, 2, 3, 4 beat times [[0.9161, 0.99, 1.0049, 1.0026, 1.0002, 1.0, 1.0], [0.9158, 0.9901, 1.0049, 1.0026, 1.0003, 1.0, 1.0]]
+   a wave of 0.62 per spacing: noise over the smooth vacuum's at 0, 0.5, 1, 1.5, 2, 3, 4 beat times [[0.8324, 0.9759, 1.0121, 1.0077, 1.0009, 1.0001, 0.9995], [0.832, 0.9761, 1.012, 1.0078, 1.0011, 0.9998, 0.9999]]
+   a wave of 2.00 per spacing: noise over the smooth vacuum's at 0, 0.5, 1, 1.5, 2, 3, 4 beat times [[0.4795, 0.8138, 1.032, 1.0912, 1.0391, 0.8714, 1.2746], [0.4808, 0.8124, 1.0242, 1.1006, 1.0652, 0.8232, 0.7927]]

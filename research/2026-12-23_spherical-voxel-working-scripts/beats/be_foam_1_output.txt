@@ -1,0 +1,14 @@
+foam 1: 100 voxels, sizes add up to 1.000000000000 of the box; walls' areas times facings for each voxel 1e-15; walls times steps over the box's size: one in every direction to 3e-15
+   beats 0.3 spacings long: plain wave 0.999995, light 0.999997 0.999997, electron 0.999992
+   beats 1.0 spacings long: plain wave 0.999992, light 0.999993 0.999993, electron 0.999968
+   beats 3.0 spacings long: plain wave 0.999958, light 0.999960 0.999960, electron 0.999876
+   beats 0.3 spacings long: plain wave 0.999996, light 0.999997 0.999997, electron 0.999992
+   beats 1.0 spacings long: plain wave 0.999992, light 0.999993 0.999993, electron 0.999968
+   beats 3.0 spacings long: plain wave 0.999958, light 0.999960 0.999960, electron 0.999878
+   ADDED AFTER. Mean square slip by noise, for light's strength one (a net with six neighbors and equal grips has 0.25 for both):
+      beats 0.5 spacings long: on the own last beat 0.2355, on a wall 0.3321; slow waves change their pace by -0.0242
+      beats 0.8 spacings long: on the own last beat 0.2455, on a wall 0.2796; slow waves change their pace by -0.0085
+      beats 1.0 spacings long: on the own last beat 0.2370, on a wall 0.2494; slow waves change their pace by -0.0031
+      beats 1.25 spacings long: on the own last beat 0.2217, on a wall 0.2176; slow waves change their pace by +0.0010
+      beats 2.0 spacings long: on the own last beat 0.1751, on a wall 0.1536; slow waves change their pace by +0.0054
+   (758 contacts, 100 of light's levels at nought, as many as voxels; electron's table even to 2e-16)

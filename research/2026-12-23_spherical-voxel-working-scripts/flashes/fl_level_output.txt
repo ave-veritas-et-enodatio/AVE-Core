@@ -1,0 +1,37 @@
+Pace: E/k - 1 = c k^n, k counted for one layer
+    8 ties, n = 2, phase   : edge -0.083333  face -0.062500  body -0.055556
+    8 ties, n = 2, light   : edge -0.083333  face -0.062500  body -0.055556
+    8 ties, n = 2, electron: edge -0.333333  face -0.250000  body -0.222222
+      electron over light: [4.000001 4.       3.999996]; 2^n = 4
+   24 ties, n = 4, phase   : edge -0.000000  face +0.004167  body +0.004938
+   24 ties, n = 4, light   : edge +0.000000  face +0.001563  body +0.001852
+   24 ties, n = 4, electron: edge +0.000000  face +0.025000  body +0.029630
+      electron over light: [16.       15.999984]; 2^n = 16
+
+Seen so far: electrons of 2.3 PeV 199.1 dB, light of 3.7 PeV 203.2 dB on an electron's scale
+The state of rest shows for an electron at
+   3.5e-29 m        eight ties 164.9 dB (4.51e+13 eV)   24 ties 223.7 dB (3.91e+16 eV)
+   1e-31 m          eight ties 190.4 dB (8.44e+14 eV)   24 ties 257.6 dB (1.94e+18 eV)
+   a Planck length  eight ties 228.3 dB (6.64e+16 eV)   24 ties 308.2 dB (6.54e+20 eV)
+   8 ties: 10.00 dB for each factor of ten; hidden from the Crab's electrons below 1.35e-32 m
+   24 ties: 13.33 dB for each factor of ten; hidden from the Crab's electrons below 2.45e-27 m
+   ratio 1.82e+05
+
+Flashes: levels between two things that meet, 40 log10 of their shared energy over an electron's weight
+   3.5e-29 m        three beats 661 dB, 3.5 beats 663 dB
+   1e-31 m          three beats 763 dB, 3.5 beats 765 dB
+   a Planck length  three beats 914 dB, 3.5 beats 917 dB
+   the hardest cosmic ray on air 367 dB, the largest collider (13.6 TeV) 297 dB
+
+ADDED AFTER. Light of 3.7 PeV must not fall into a pair
+   8 ties: tied voxels at most {'edge': '4.2e-32 m', 'face': '4.8e-32 m', 'body': '5.1e-32 m'}
+   24 ties: no pair lies lower than light (best 1.9e-09), so no bound at this order
+
+ADDED AFTER, ROUGH. A cosmic ray of 3.2e20 eV must not shake off light on its way
+   quarks' shares of a proton's push: added up 0.39, to the third power 0.0394, to the fifth 0.0090 (simple form for three quarks)
+    8 ties, a proton: tied voxels at most {'edge': '1.5e-38 m', 'face': '1.7e-38 m', 'body': '1.8e-38 m'} = 0.00091 Planck lengths along the worst way
+    8 ties, helium  : tied voxels at most {'edge': '4.7e-38 m', 'face': '5.4e-38 m', 'body': '5.7e-38 m'} = 0.0029 Planck lengths along the worst way
+    8 ties, iron    : tied voxels at most {'edge': '6.4e-37 m', 'face': '7.4e-37 m', 'body': '7.9e-37 m'} = 0.04 Planck lengths along the worst way
+   24 ties, a proton: tied voxels at most {'edge': 'no bound', 'face': '6.9e-33 m', 'body': '6.6e-33 m'} = 4.1e+02 Planck lengths along the worst way
+   24 ties, helium  : tied voxels at most {'edge': 'no bound', 'face': '5.5e-32 m', 'body': '5.3e-32 m'} = 3.3e+03 Planck lengths along the worst way
+   24 ties, iron    : tied voxels at most {'edge': 'no bound', 'face': '2.9e-30 m', 'body': '2.8e-30 m'} = 1.7e+05 Planck lengths along the worst way

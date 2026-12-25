@@ -1,0 +1,1 @@
+788 rounds, 0.85 taken; level at the start -45.6, later -45.4 +- 1.4; 80 s

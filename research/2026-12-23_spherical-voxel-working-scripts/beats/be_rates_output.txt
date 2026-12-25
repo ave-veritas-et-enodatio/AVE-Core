@@ -1,0 +1,22 @@
+Q2039. Pulses on a net with six neighbors, one wall a beat, nothing lost
+   plain wave, 6 pulses: energy kept to 2e-16
+   light, 12 pulses: energy kept to 0e+00
+   plain wave: pace 0.577349 to 0.577350 walls a beat in 100 directions (1 wave each)
+   light: pace 0.499999 to 0.500000 walls a beat in 100 directions (2 waves each)
+
+Q2040. A row of 4,000 voxels: first N then M beats against first M then N, small numbers of beats
+   waves 200 voxels long: shift over (area between the two orders), light 1.00000, electron half 0.99951; with a top speed 1 in 100 lower 0.97961, smaller by 1.990 in 100
+   waves 20 voxels long: shift over (area between the two orders), light 1.00000, electron half 0.95106; with a top speed 1 in 100 lower 0.93213, smaller by 1.990 in 100
+
+Q2042. A film in which the own last beat pushes as hard as g neighbors pull
+   six neighbors: g = 1: 78.7 in 100 of all waves grow, g = 1.5: 50.0 in 100 of all waves grow, g = 2: 21.3 in 100 of all waves grow, g = 2.5: 5.7 in 100 of all waves grow, g = 2.9: 0.4 in 100 of all waves grow, g = 3: 0.0 in 100 of all waves grow
+   four neighbors: g = 1: 50.0 in 100, g = 1.5: 19.2 in 100, g = 1.9: 1.3 in 100, g = 2: 0.0 in 100
+   the same sign as a neighbor's: every wave grows; a wave w long by exp(2 pi) = 535 times while light crosses w
+   in the sum with equal grips cosh E = 1 + sum of (1 - cos k), never under one: one real level for every wave (identity)
+
+Q2043. How the vacuum's weight changes when a beat is made longer and the spacings shorter, as many beats for each stretch of room and time
+   16^4 waves: light +0.15494, one electron -0.18990; the electron pushes 1.2256 times as strongly as light pulls
+   24^4 waves: light +0.15493, one electron -0.18988; the electron pushes 1.2256 times as strongly as light pulls
+   32^4 waves: light +0.15493, one electron -0.18988; the electron pushes 1.2256 times as strongly as light pulls
+   48^4 waves: light +0.15493, one electron -0.18988; the electron pushes 1.2256 times as strongly as light pulls
+   all known kinds, 12 like light and 22.5 electrons' worth: 2.30 times
