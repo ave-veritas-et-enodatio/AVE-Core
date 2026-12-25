@@ -1,0 +1,25 @@
+cubic, a film: 8 numbers at nought for the wave without end, the next at nan; pace of all 8 at 0.05: one within 7.9e-05; lowest level at any of 13823 other waves 0.26, at least 0.64 of the wave number
+   labels kept by every hop: 1 in a film, 2 in the sum; slopes square to one within 7e-11; 4 right and 4 left
+24 grips, the room of one beat, a film: 8 numbers at nought for the wave without end, the next at 3.46; pace of all 8 at 0.05: one within 6.8e-05; lowest level at any of 13823 other waves 0.23, at least 0.57 of the wave number
+   labels kept by every hop: 1 in a film, 2 in the sum; slopes square to one within 7e-11; 4 right and 4 left
+cubic, the sum: 16 numbers at nought for the wave without end, the next at nan; pace of all 16 at 0.05: one within 8.3e-05; lowest level at any of 4095 other waves 0.77, at least 0.64 of the wave number
+   labels kept by every hop: 1 in a film, 2 in the sum; slopes square to one within 7e-11; 8 right and 8 left; on even parts 4 right and 4 left; on odd parts 4 right and 4 left
+24 grips, the sum: 16 numbers at nought for the wave without end, the next at 3.46; pace of all 16 at 0.05: one within 5.2e-05; lowest level at any of 4095 other waves 0.77, at least 0.52 of the wave number
+   labels kept by every hop: 1 in a film, 2 in the sum; slopes square to one within 7e-11; 8 right and 8 left; on even parts 4 right and 4 left; on odd parts 4 right and 4 left
+half steps on the cubic net: they leave the hop alone within 2e-16, any two in turned order differ by a minus within 0e+00
+   three half steps against the hand: 5e-11 or, turned round, 2e+00
+   left halves: half steps along x, y and z one after the other give 0+1j
+   right halves: half steps along x, y and z one after the other give 0-1j
+   a tie of two half steps at strength 0.3: levels at rest [-0.3 -0.3  0.   0.   0.   0.   0.3  0.3]
+   at a wave number of 0.05: [-6.08224 -6.08224 -0.99996 -0.99996  0.99996  0.99996  6.08224  6.08224] times that; light's own rate 0.99996
+   at a wave number of 0.4: [-1.24534 -1.24534 -0.9973  -0.9973   0.9973   0.9973   1.24534  1.24534] times that; light's own rate 0.99729
+foam 1: 100 voxels, [100, 758, 1316, 658] parts, stores all above nought: True, sizes add up to 1.000000000 of the box; 8 numbers at nought for the wave without end, the next at 1.21; pace of all 8 at 0.05: one within 9.5e-05; at 13 other waves the lowest level is at least 0.97 of the wave number
+   even waves complete to 4e-16; labels kept by every hop: 1 in a film, 2 in the sum; slopes square to one within 5e-15; 4 right and 4 left
+foam 2: 100 voxels, [100, 797, 1394, 697] parts, stores all above nought: True, sizes add up to 1.000000000 of the box; 8 numbers at nought for the wave without end, the next at 1.11; pace of all 8 at 0.05: one within 1.0e-04; at 13 other waves the lowest level is at least 0.97 of the wave number
+   even waves complete to 4e-16; labels kept by every hop: 1 in a film, 2 in the sum; slopes square to one within 3e-15; 4 right and 4 left
+foam 3: 100 voxels, [100, 772, 1344, 672] parts, stores all above nought: True, sizes add up to 1.000000000 of the box; 8 numbers at nought for the wave without end, the next at 1.20; pace of all 8 at 0.05: one within 1.1e-04; at 13 other waves the lowest level is at least 0.97 of the wave number
+   even waves complete to 4e-16; labels kept by every hop: 1 in a film, 2 in the sum; slopes square to one within 6e-15; 4 right and 4 left
+
+real	0m29.638s
+user	1m53.290s
+sys	0m0.509s

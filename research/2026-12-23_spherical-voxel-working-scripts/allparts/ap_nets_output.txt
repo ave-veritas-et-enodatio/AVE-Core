@@ -1,0 +1,4 @@
+cubic, a film: parts for each voxel [1, 3, 3, 1]; rim of a rim 2e-16; pull on even waves 0e+00; even waves complete to 0e+00; light's phases make up for any turn within 2e-16
+cubic, the sum: parts for each voxel [1, 4, 6, 4, 1]; rim of a rim 2e-16; pull on even waves 0e+00; even waves complete to 0e+00; light's phases make up for any turn within 1e-16
+24 grips, the room of one beat: parts for each voxel [1, 6, 8, 3]; rim of a rim 4e-16; pull on even waves 6e-17; even waves complete to 2e-16; light's phases make up for any turn within 3e-16
+24 grips, the sum: parts for each voxel [1, 12, 32, 24, 3]; rim of a rim 6e-16; pull on even waves 1e-16; even waves complete to 4e-16; light's phases make up for any turn within 2e-16

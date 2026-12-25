@@ -1,0 +1,8 @@
+cubic, a film: filled levels under nought -9.55 a voxel, light's rest noise +2.39, in units of hbar c over the length in which the net is given (spacing 1.000)
+24 grips, the room of one beat, a film: filled levels under nought -25.75 a voxel, light's rest noise +7.44, in units of hbar c over the length in which the net is given (spacing 1.414)
+cubic: an electron in the upper kind sheds 2205 eV after some 2.2 picoseconds, by the 21 cm line's own rate times the cube of the energies (three ways down)
+24 grips, the room of one beat: an electron in the upper kind sheds 2259 eV after some 2.0 picoseconds, by the 21 cm line's own rate times the cube of the energies (three ways down)
+second electron at 100 GeV, one mean phase: the first gets 78 to 121 MeV, 152 to 237 times its weight
+second electron at 100 GeV, mean of ties: the first gets 100 to 161 MeV, 195 to 314 times its weight
+24 grips at a spacing of 2.8e-30 m: a wave as short as the electron's own length joins levels of unlike sign by 9e-37 of a charge's plain push, a chance of 8e-73
+24 grips at a spacing of 1.6e-35 m: a wave as short as the electron's own length joins levels of unlike sign by 3e-47 of a charge's plain push, a chance of 9e-94

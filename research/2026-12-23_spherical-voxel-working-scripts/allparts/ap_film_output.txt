@@ -1,0 +1,20 @@
+cubic, box of 8, light all waves alike: weight given to a weightless one 8e-19; voxels +0.010462; contacts +0.007864, +0.007864, +0.007864; seams +0.006166, +0.006166, +0.006166; corners +0.005019  (joined across by 2e-15)
+   top speeds against light's, less one: -0.001714, -0.001007, -0.001007, -0.000647
+cubic, box of 8, light sideways: weight given to a weightless one 2e-14; voxels +0.010462; contacts +0.007864, +0.007864, +0.007864; seams +0.006166, +0.006166, +0.006166; corners +0.005019  (joined across by 1e-14)
+   top speeds against light's, less one: -0.001714, -0.001007, -0.001007, -0.000647
+   the electron's two kinds at rest (voxels, seams) are apart by 2195 eV, its opposite's (contacts, corners) by 1454 eV; once the second electron is lifted, the first one's two levels, spin along the tie's axis and against it, are apart by 1098 eV
+cubic, box of 16, light all waves alike: weight given to a weightless one 6e-19; voxels +0.012917; contacts +0.010310, +0.010310, +0.010310; seams +0.008603, +0.008603, +0.008603; corners +0.007444  (joined across by 1e-15)
+   top speeds against light's, less one: -0.001697, -0.001003, -0.001003, -0.000655
+cubic, box of 16, light sideways: weight given to a weightless one 7e-14; voxels +0.012917; contacts +0.010310, +0.010310, +0.010310; seams +0.008603, +0.008603, +0.008603; corners +0.007444  (joined across by 2e-14)
+   top speeds against light's, less one: -0.001697, -0.001003, -0.001003, -0.000655
+   the electron's two kinds at rest (voxels, seams) are apart by 2205 eV, its opposite's (contacts, corners) by 1465 eV; once the second electron is lifted, the first one's two levels, spin along the tie's axis and against it, are apart by 1102 eV
+layer, box of 8, light all waves alike: weight given to a weightless one 8e-18; voxels +0.012967; contacts +0.009766, +0.009766, +0.009766; seams +0.008552, +0.008552, +0.008552; corners +0.007396  (joined across by 2e-05)
+   top speeds against light's, less one: -0.003275, -0.001051, -0.001051, -0.000789
+layer, box of 8, light sideways: weight given to a weightless one 2e-14; voxels +0.012967; contacts +0.009766, +0.009766, +0.009766; seams +0.008552, +0.008552, +0.008552; corners +0.007396  (joined across by 2e-05)
+   top speeds against light's, less one: -0.003275, -0.001051, -0.001051, -0.000789
+   the electron's two kinds at rest (voxels, seams) are apart by 2256 eV, its opposite's (contacts, corners) by 1211 eV
+layer, box of 16, light all waves alike: weight given to a weightless one 2e-17; voxels +0.015381; contacts +0.012176, +0.012176, +0.012176; seams +0.010960, +0.010960, +0.010960; corners +0.009802  (joined across by 5e-06)
+   top speeds against light's, less one: -0.003280, -0.001054, -0.001054, -0.000790
+layer, box of 16, light sideways: weight given to a weightless one 8e-14; voxels +0.015381; contacts +0.012176, +0.012176, +0.012176; seams +0.010960, +0.010960, +0.010960; corners +0.009802  (joined across by 5e-06)
+   top speeds against light's, less one: -0.003280, -0.001054, -0.001054, -0.000790
+   the electron's two kinds at rest (voxels, seams) are apart by 2259 eV, its opposite's (contacts, corners) by 1213 eV

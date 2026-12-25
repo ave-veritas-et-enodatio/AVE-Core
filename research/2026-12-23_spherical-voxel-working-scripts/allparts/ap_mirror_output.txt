@@ -1,0 +1,31 @@
+cubic, weight 0.01, simple mirror: 4096 waves, tables of 32 parts, alike when turned round to 4e-16; least chance over greatest -1.0e+00 at worst, -1.0e+00 at best; 4096 waves with a chance under nought
+cubic, weight 0.1, simple mirror: 4096 waves, tables of 32 parts, alike when turned round to 2e-16; least chance over greatest -1.0e+00 at worst, -1.0e+00 at best; 4096 waves with a chance under nought
+cubic, weight 0.5, simple mirror: 4096 waves, tables of 32 parts, alike when turned round to 1e-16; least chance over greatest -1.0e+00 at worst, -1.0e+00 at best; 4096 waves with a chance under nought
+cubic, weight 0.01, mirror with a half step: 4096 waves, tables of 32 parts, alike when turned round to 4e-16; least chance over greatest -1.6e-15 at worst, -1.8e-16 at best; 0 waves with a chance under nought
+cubic, weight 0.1, mirror with a half step: 4096 waves, tables of 32 parts, alike when turned round to 2e-16; least chance over greatest -1.5e-15 at worst, -1.3e-16 at best; 0 waves with a chance under nought
+cubic, weight 0.5, mirror with a half step: 4096 waves, tables of 32 parts, alike when turned round to 1e-16; least chance over greatest -1.2e-15 at worst, -1.9e-16 at best; 0 waves with a chance under nought
+24 grips, weight 0.1, share 0 of 4, simple mirror: 1024 waves, tables of 127 parts, alike when turned round to 6e-16; least chance over greatest -1.0e+00 at worst, -9.8e-01 at best; 1024 waves with a chance under nought
+24 grips, weight 0.1, share 1 of 4, simple mirror: 1024 waves, tables of 127 parts, alike when turned round to 1e-16; least chance over greatest -1.0e+00 at worst, -9.8e-01 at best; 1024 waves with a chance under nought
+24 grips, weight 0.1, share 2 of 4, simple mirror: 1024 waves, tables of 127 parts, alike when turned round to 2e-16; least chance over greatest -1.0e+00 at worst, -9.8e-01 at best; 1024 waves with a chance under nought
+24 grips, weight 0.1, share 3 of 4, simple mirror: 1024 waves, tables of 127 parts, alike when turned round to 2e-16; least chance over greatest -1.0e+00 at worst, -9.8e-01 at best; 1024 waves with a chance under nought
+24 grips, weight 0.0, share 0 of 4: 2 to 14 levels die going up; each dies by a real factor a beat, to 6e-12; for short waves up to 8 of those factors are negative
+24 grips, weight 0.1, share 0 of 4: 10 to 14 levels die going up; each dies by a real factor a beat, to 2e-09; for short waves up to 8 of those factors are negative
+24 grips, weight 0.0, share 1 of 4: 12 to 14 levels die going up; each dies by a real factor a beat, to 5e-12; for short waves up to 8 of those factors are negative
+24 grips, weight 0.1, share 1 of 4: 12 to 14 levels die going up; each dies by a real factor a beat, to 2e-09; for short waves up to 8 of those factors are negative
+24 grips, weight 0.0, share 2 of 4: 12 to 14 levels die going up; each dies by a real factor a beat, to 8e-12; for short waves up to 8 of those factors are negative
+24 grips, weight 0.1, share 2 of 4: 12 to 14 levels die going up; each dies by a real factor a beat, to 2e-10; for short waves up to 8 of those factors are negative
+24 grips, weight 0.0, share 3 of 4: 12 to 14 levels die going up; each dies by a real factor a beat, to 1e-11; for short waves up to 8 of those factors are negative
+24 grips, weight 0.1, share 3 of 4: 12 to 14 levels die going up; each dies by a real factor a beat, to 3e-10; for short waves up to 8 of those factors are negative
+cubic, at rest with weight 0.1: 4 levels count plus and 4 minus; the table's largest numbers [-1. -1. -1. -1.  1.  1.  1.  1.]
+   and on the move: 4 plus and 4 minus above a thousandth of the largest
+24 grips, at rest with weight 0.1: 4 levels count plus and 4 minus; the table's largest numbers [-1.    -0.925 -0.925 -0.925  0.831  0.972  0.972  0.972]
+   and on the move: 8 plus and 8 minus above a thousandth of the largest
+cubic, at one wave taken by chance: 16 levels of the hop, 2 of them different; nearest two apart by 0.0e+00 of a hop
+24 grips, at one wave taken by chance: 72 levels of the hop, 72 of them different; nearest two apart by 8.2e-04 of a hop
+24 grips: (E/k - 1)/k^4 as k goes to nought, for one layer's spacing; two levels of the squared hop are one of the electron's
+   edge: by head for voxels +0.000000; order 0: -0.000000; order 1: -0.000000 -0.000000 -0.000000 +0.000000; order 2: -0.000000 -0.000000 -0.000000 -0.000000 +0.000000 +0.000000; order 3: -0.000000 -0.000000 -0.000000 +0.000000; order 4: -0.000000;
+      so of the electron's 8 levels: 8 at 0
+   face: by head for voxels +0.004167; order 0: +0.004167; order 1: +0.001562 +0.001562 +0.004167 +0.004167; order 2: -0.001042 +0.001562 +0.001562 +0.001562 +0.001562 +0.004167; order 3: -0.001042 -0.001042 +0.001562 +0.001562; order 4: -0.001042;
+      so of the electron's 8 levels: 2 at -0.001042 (one in -959.7), 4 at +0.001562 (one in 640.2), 2 at +0.004167 (one in 240.0)
+   body: by head for voxels +0.004938; order 0: +0.004938; order 1: +0.001852 +0.001852 +0.004938 +0.004938; order 2: -0.001235 +0.001852 +0.001852 +0.001852 +0.001852 +0.004938; order 3: -0.001235 -0.001235 +0.001852 +0.001852; order 4: -0.001235;
+      so of the electron's 8 levels: 2 at -0.001235 (one in -809.7), 4 at +0.001852 (one in 540.0), 2 at +0.004938 (one in 202.5)
