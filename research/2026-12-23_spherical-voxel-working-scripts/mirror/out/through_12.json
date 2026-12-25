@@ -1,0 +1,45 @@
+{
+ "sheets on each side": 19,
+ "stores": [
+  5.383177570093458,
+  4.0279720279720275,
+  3.9720279720279725,
+  2.6168224299065423
+ ],
+ "levels under 1e-9 of a hop, left-handed and right-handed": [
+  1,
+  1
+ ],
+ "lightest levels": [
+  1.6391852651251511e-10,
+  0.3950972926575404,
+  0.3950973018611658
+ ],
+ "left half": {
+  "middle and spread, sheets from the boundary": [
+   -11.680242576513395,
+   2.4613794217395033
+  ],
+  "store passes 4.8 at": -11.995833333333332,
+  "on the voxel's side": 0.9999997347061829
+ },
+ "right half": {
+  "middle and spread, sheets from the boundary": [
+   11.680242576513399,
+   2.46137942173948
+  ],
+  "store passes 3.2 at": 11.995833333333332,
+  "on the gap's side": 0.9999997347061824,
+  "beats from sheet to sheet": true
+ },
+ "mirror images to": 4.440892098500626e-16,
+ "cut": {
+  "lightest levels on one side": [
+   0.0004390057064480559,
+   0.395109719345453,
+   0.5523854661635529
+  ],
+  "of the twin on the sheet next to the boundary": 0.9853698817537472,
+  "of the light half there": 2.110208780434083e-06
+ }
+}

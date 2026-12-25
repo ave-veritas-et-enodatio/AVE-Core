@@ -1,0 +1,47 @@
+{
+ "5.4": {
+  "sheets on each side": 18,
+  "sheets between half and boundary": 11.731500837478036,
+  "height on the innermost sheet over the largest": 0.23757724246557566,
+  "one sheet less, times": 3.0350592139960964,
+  "1 per cent more store on the gap's side parts them by": 0.0002811234224657788,
+  "the same for the port step": 0.001570494619650864,
+  "for the hops": 0.00954937606020878
+ },
+ "6": {
+  "sheets on each side": 23,
+  "sheets between half and boundary": 11.728079698273149,
+  "height on the innermost sheet over the largest": 0.009901133543068532,
+  "one sheet less, times": 3.0384932549606725,
+  "1 per cent more store on the gap's side parts them by": 3.435728159284501e-05,
+  "the same for the port step": 0.0016264664585543542,
+  "for the hops": 0.009929040721532445
+ },
+ "7": {
+  "sheets on each side": 30,
+  "sheets between half and boundary": 11.728077084010641,
+  "height on the innermost sheet over the largest": 8.887205918881479e-06,
+  "one sheet less, times": 3.0384804375666974,
+  "1 per cent more store on the gap's side parts them by": 3.3901996981500204e-05,
+  "the same for the port step": 0.0016265926695329114,
+  "for the hops": 0.00992998445731752
+ },
+ "8": {
+  "sheets on each side": 35,
+  "sheets between half and boundary": 11.728077084009806,
+  "height on the innermost sheet over the largest": 1.0583422083223255e-08,
+  "one sheet less, times": 3.0384804375644294,
+  "1 per cent more store on the gap's side parts them by": 3.390199666020166e-05,
+  "the same for the port step": 0.001626592669645488,
+  "for the hops": 0.009929984458214136
+ },
+ "10": {
+  "sheets on each side": 42,
+  "sheets between half and boundary": 11.728077084009806,
+  "height on the innermost sheet over the largest": 7.95570429041465e-14,
+  "one sheet less, times": 3.038480437564429,
+  "1 per cent more store on the gap's side parts them by": 3.390199666020166e-05,
+  "the same for the port step": 0.001626592669645488,
+  "for the hops": 0.009929984458214136
+ }
+}

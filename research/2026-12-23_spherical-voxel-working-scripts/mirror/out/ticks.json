@@ -1,0 +1,84 @@
+{
+ "tables a push can set, the same without mirror images, number of moves": {
+  "net with four ports that stands still, and a clock": [
+   2,
+   2,
+   48
+  ],
+  "plain cubes that stand still, and a clock": [
+   2,
+   2,
+   96
+  ],
+  "plain net in four directions": [
+   1,
+   1,
+   384
+  ],
+  "five links to a place": [
+   1,
+   1,
+   240
+  ]
+ },
+ "plain net in four directions, its long diagonal as time": {
+  "a tick, in the time light takes from voxel to voxel": 0.5773502691896258,
+  "hops": 4,
+  "sets of places before they repeat": 4
+ },
+ "voxels and gaps": {
+  "from a voxel to the next, in hops": 1.0,
+  "from the middle of sets 2 and 3 to the nearest voxel": [
+   1.0,
+   1.0
+  ],
+  "farthest of 4,000 random places": 0.9755635585443689,
+  "neighbors one hop away in the next set, for sets 0 and 2": [
+   4,
+   4
+  ]
+ },
+ "five links to a place, one of them as time": {
+  "a voxel lasts, in the time light takes from voxel to voxel": 1.0327955589886444,
+  "from the end of one voxel to the start of the next four, in the same time": 0.2581988897471611,
+  "links from a voxel's start back to the ends of old ones": 4,
+  "sets of places before they repeat": 4
+ },
+ "a pulse only handed on gets, away from a port, at the most, in hops a tick": [
+  0.3335772455834813,
+  0.3333333333333333
+ ],
+ "light in the plain net along its diagonal, in hops a tick": 0.5773502691896258,
+ "published wave in ticks of real time": {
+  "top speed, in hops a tick, slowest and fastest of 200 directions": [
+   0.5773439253853557,
+   0.5773566717175611
+  ],
+  "hops through the four ports, and straight back from them": [
+   4,
+   4
+  ],
+  "light waves: the tick on them (1 or half a turn, -1), their hand, is it the wave itself": [
+   [
+    -1,
+    -1,
+    false
+   ],
+   [
+    -1,
+    1,
+    false
+   ],
+   [
+    1,
+    -1,
+    false
+   ],
+   [
+    1,
+    1,
+    true
+   ]
+  ]
+ }
+}

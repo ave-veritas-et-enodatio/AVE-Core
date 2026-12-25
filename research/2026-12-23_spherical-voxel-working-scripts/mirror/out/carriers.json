@@ -1,0 +1,21 @@
+{
+ "rows": [
+  {
+   "length of q": 0.3,
+   "change of K over s, for each factor e": 0.03467006160475744
+  },
+  {
+   "length of q": 0.1,
+   "change of K over s, for each factor e": 0.03387303474863946
+  },
+  {
+   "length of q": 0.03,
+   "change of K over s, for each factor e": 0.033782712039785834
+  },
+  {
+   "length of q": 0.01,
+   "change of K over s, for each factor e": 0.03377477487179033
+  }
+ ],
+ "by head": 0.03377372788077926
+}

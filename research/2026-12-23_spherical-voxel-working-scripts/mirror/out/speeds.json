@@ -1,0 +1,40 @@
+{
+ "sheets between half and boundary": 11.731500837478036,
+ "mirror images": {
+  "port by port, top speed": 1.195209287036319,
+  "parting": 0.0,
+  "inside the voxel only": 0.0
+ },
+ "one per cent unlike": {
+  "0.01": {
+   "stores": 0.0002811234224657788,
+   "port step": 0.001570494619650864,
+   "hops": 0.00954937606020878
+  },
+  "0.001": {
+   "stores": 3.416757651009128e-05,
+   "port step": 0.00015726787575953693,
+   "hops": 0.0009623866248509305
+  }
+ },
+ "how alike for 4.7e-25": {
+  "stores": 1.3755731251854723e-23,
+  "port step": 2.988531495895776e-24,
+  "hops": 4.883692144753164e-25
+ },
+ "one strand with one and the same step, port by port": {
+  "left half": 1.1952094341616808,
+  "right half": 0.8047905658383192,
+  "parting": 0.3904188683233616
+ },
+ "one strand whose port step goes through the gaps' ports on the gaps' side": {
+  "left half": 1.1952094341616808,
+  "right half": 0.8047908042023986
+ },
+ "section 9DH, both halves on one side": {
+  "B smaller": {
+   "parting": -0.0003625493491753451,
+   "over 4.7e-25": 7.71381593990096e+20
+  }
+ }
+}

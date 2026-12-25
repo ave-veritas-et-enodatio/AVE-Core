@@ -1,0 +1,207 @@
+{
+ "rows": [
+  {
+   "sheets between half and boundary": 6,
+   "sheets on each side": 9,
+   "weight over level": 0.0018942581637289419,
+   "product of the two amounts": 0.001894258168467933,
+   "product over weight, less one": 2.5017661275938963e-09,
+   "middle and spread, sheets from the boundary": [
+    5.580686087725372,
+    1.6125197318404219
+   ],
+   "taken up by the twin's partner": 0.0001698334210317569
+  },
+  {
+   "sheets between half and boundary": 8,
+   "sheets on each side": 12,
+   "weight over level": 0.00019246697688137356,
+   "product of the two amounts": 0.0001924669769293089,
+   "product over weight, less one": 2.49057441337186e-10,
+   "middle and spread, sheets from the boundary": [
+    7.610774504298337,
+    1.9197633347184964
+   ],
+   "taken up by the twin's partner": 1.728939493196961e-05
+  },
+  {
+   "sheets between half and boundary": 9,
+   "sheets on each side": 14,
+   "weight over level": 6.191611607255415e-05,
+   "product of the two amounts": 6.191611607747834e-05,
+   "product over weight, less one": 7.952993819060339e-11,
+   "middle and spread, sheets from the boundary": [
+    8.652549124138046,
+    2.0895798195228537
+   ],
+   "taken up by the twin's partner": 5.564467241814808e-06
+  },
+  {
+   "sheets between half and boundary": 10,
+   "sheets on each side": 16,
+   "weight over level": 2.0139875025810725e-05,
+   "product of the two amounts": 2.013987502632884e-05,
+   "product over weight, less one": 2.5725643837404277e-11,
+   "middle and spread, sheets from the boundary": [
+    9.674236411890163,
+    2.2341785066332034
+   ],
+   "taken up by the twin's partner": 1.8105436877617942e-06
+  },
+  {
+   "sheets between half and boundary": 11,
+   "sheets on each side": 17,
+   "weight over level": 6.616506533140393e-06,
+   "product of the two amounts": 6.61650653319609e-06,
+   "product over weight, less one": 8.417933017312862e-12,
+   "middle and spread, sheets from the boundary": [
+    10.664867173535075,
+    2.334309400207881
+   ],
+   "taken up by the twin's partner": 5.949421924112056e-07
+  },
+  {
+   "sheets between half and boundary": 12,
+   "sheets on each side": 19,
+   "weight over level": 2.174832953618962e-06,
+   "product of the two amounts": 2.1748329536249616e-06,
+   "product over weight, less one": 2.758682171588589e-12,
+   "middle and spread, sheets from the boundary": [
+    11.680245833546174,
+    2.461371619852461
+   ],
+   "taken up by the twin's partner": 1.9558743914210174e-07
+  },
+  {
+   "sheets between half and boundary": 13,
+   "sheets on each side": 20,
+   "weight over level": 7.194651631103387e-07,
+   "product of the two amounts": 7.194651631109918e-07,
+   "product over weight, less one": 9.07718344933528e-13,
+   "middle and spread, sheets from the boundary": [
+    12.674119623732636,
+    2.555682518090232
+   ],
+   "taken up by the twin's partner": 6.471086070199453e-08
+  },
+  {
+   "sheets between half and boundary": 14,
+   "sheets on each side": 22,
+   "weight over level": 2.3820017419119098e-07,
+   "product of the two amounts": 2.382001741912623e-07,
+   "product over weight, less one": 2.993161274389422e-13,
+   "middle and spread, sheets from the boundary": [
+    13.684805008823687,
+    2.6691129768482384
+   ],
+   "taken up by the twin's partner": 2.142644669428149e-08
+  },
+  {
+   "sheets between half and boundary": 16,
+   "sheets on each side": 25,
+   "weight over level": 2.6360570725917783e-08,
+   "product of the two amounts": 2.6360570725918656e-08,
+   "product over weight, less one": 3.3084646133829665e-14,
+   "middle and spread, sheets from the boundary": [
+    15.688121435039479,
+    2.861284591588333
+   ],
+   "taken up by the twin's partner": 2.3714891056219568e-09
+  },
+  {
+   "sheets between half and boundary": 20,
+   "sheets on each side": 31,
+   "weight over level": 3.3001423000881093e-10,
+   "product of the two amounts": 3.300142300088107e-10,
+   "product over weight, less one": -6.661338147750939e-16,
+   "middle and spread, sheets from the boundary": [
+    19.69211571587221,
+    3.2095935551320323
+   ],
+   "taken up by the twin's partner": 2.969375994836988e-11
+  },
+  {
+   "sheets between half and boundary": 30.2,
+   "sheets on each side": 47,
+   "weight over level": 5.027062822407316e-15,
+   "product of the two amounts": 5.027062822407324e-15,
+   "product over weight, less one": 1.5543122344752192e-15,
+   "middle and spread, sheets from the boundary": [
+    29.89538217651751,
+    3.9559509918838116
+   ],
+   "taken up by the twin's partner": 4.523869856945439e-16
+  }
+ ],
+ "electron": {
+  "share wanted": 2.9350887421022404e-06,
+  "sheets between half and boundary": 11.731500837478036,
+  "sheets on each side": 18,
+  "weight over level, whole matrix": 2.935088742078676e-06,
+  "one sheet less, times": 3.0350592139960964,
+  "one sheet more, over": 3.034053421801373,
+  "for a coat as strong as": {
+   "1e-06": 2.9350887420896124e-06,
+   "0.001": 2.935088742078676e-06,
+   "0.01": 2.935088740996145e-06,
+   "0.1": 2.935088632743008e-06
+  },
+  "one sheet, as a step of one over the store": 0.0035516910618593875,
+  "sheets of 9AM in it": 2.575483404285465,
+  "1 per cent more store on both sides changes the weight by": 3.652997601006785
+ },
+ "sheets of 9AM": {
+  "port step wanted": 0.062042113659853654,
+  "the half sits where the store is": 4.4963369092788295,
+  "sheets between half and boundary": 20.01157674356928,
+  "weight over level, whole matrix": 2.9350887420846996e-06,
+  "with the port step of 9AM instead": 4.949828410186071e-15
+ },
+ "nine, at the voxel's scale: weight over level, sheets between, or port step with the electron's sheets": {
+  "top": [
+   0.5227090943455491,
+   1.2242538052837098,
+   null
+  ],
+  "tau": [
+   0.01003723298148445,
+   4.56774537093205,
+   0.05434166327251531
+  ],
+  "bottom": [
+   0.00734680466308962,
+   4.821428571429074,
+   0.05715306013509479
+  ],
+  "charm": [
+   0.0017440768562961442,
+   6.074759935361213,
+   0.06833608957057168
+  ],
+  "muon": [
+   0.0005908812352404853,
+   7.005905985234306,
+   0.07535949370607997
+  ],
+  "strange": [
+   0.00015278867980232088,
+   8.196478746161535,
+   0.08295364787616687
+  ],
+  "down": [
+   7.651330380093199e-06,
+   10.868721586353612,
+   0.09643472815895775
+  ],
+  "up": [
+   3.4369076609813913e-06,
+   11.588620524016216,
+   0.09943413888712722
+  ],
+  "electron": [
+   2.804875716089846e-06,
+   11.772614525686464,
+   0.100161174911857
+  ]
+ }
+}

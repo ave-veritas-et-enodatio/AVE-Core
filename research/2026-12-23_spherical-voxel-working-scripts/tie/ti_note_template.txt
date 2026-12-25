@@ -6,6 +6,8 @@
 Prereg-file: `<<FIRST>>`
 Prereg-commit: `<<COMMIT>>` (nine lines, Q560 to Q568)
 
+**Since then** (*added 2026-12-25, section 9DI of the living document*): the two halves can sit on the two sides of the boundary, as mirror images of each other, on one kind of strand and with one store. They then run equally fast without a setting. *Correction to sections 1 and 6:* a magnet hung on a thread tells a difference between the two halves' top speeds far more sharply than light does. The 0.7 to 4.4 parts in 10,000 found here are $10^{20}$ to $10^{21}$ times too much, and not $10^{15}$ to $10^{16}$. *And to section 8:* for halves on the two sides voxel and gap do have to match, as mirror images.
+
 **Tags.** *Kind:* what turns one half of the electron's wave into the other. *Where:* bulk, alike at every voxel. *How fast:* at rest, slow against the hop from voxel to voxel. *How strong:* small signal; a coat as strong as a hop was tried too. *Depends on our net:* the noughts do not, and a second net was asked. The sizes do.
 **Inputs, named as Grant's ruling asks.** **Planck's constant, which causes the trembling that leaves a bend.** Also light's speed, the electron's weight, the coat's level of 174 GeV (*standard*, from the measured strength of the weak force), and the electron's top speed set equal to light's.
 **Put in by hand:** the two-part wave with spin tied to motion, exclusion's sign, a half-full sea, two kinds of strand, a label with two values, **and that something hides the twins.** Nobody has shown that in three dimensions (section 9HB). Here the twins are taken out by hand, and no medium is claimed to do it that way. All that follows rests on it.

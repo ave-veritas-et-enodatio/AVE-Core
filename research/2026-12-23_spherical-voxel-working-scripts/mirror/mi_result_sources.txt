@@ -1,0 +1,12 @@
+FIRST|Two sides of one boundary stand as the two depths, on paper,
+FIRST|a vacuum that treats time as it treats space would have no parting (*standard*), and would need no mirror
+LAST|What depth asks. Two kinds of strand that step opposite ways. A store for each kind of particle.
+LAST|here they differ by 0.7 to 4.4 parts in 10,000, some $10^{15}$ to $10^{16}$ times what light of 3.7 PeV allows.
+LAST|With the label and with the twins hidden a mismatch weighs nothing
+COAT|With a leak of a tenth that is a window from 3.2 to 4.8 hops.
+COAT|would evenly coat every single voxel and port out there, right? So it would be continuous.
+HIDE|Read that way no twin is missing: the electron's right half is the partner that its left half has to have.
+SEA|Where the strengths of the strands and of both hands' labels meet is known from section 9GC, $5\times10^{13}$ GeV.
+HALF|The left one pushes on itself 1.6 times as strongly as the right one, at the largest spacing allowed.
+FACES|Then the bend has to be $2.9\times10^{-6}$, and not $5\times10^{-16}$.
+NET|self.dt = dx / (self.c * np.sqrt(2.0))

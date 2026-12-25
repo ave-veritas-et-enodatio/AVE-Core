@@ -1,0 +1,156 @@
+{
+ "96": {
+  "K": -0.10167480936155462,
+  "from the slope alone": -0.10589652534665203,
+  "of it the carrier's trembling": -0.11383601291110804,
+  "with a weight": {
+   "A": -0.010826586865721025,
+   "B": -0.003166517503403977,
+   "rows": [
+    {
+     "M": 0.3,
+     "parting over g^2 C": -0.0013074247222309135,
+     "over M^2": -0.014526941358121262,
+     "the formula over that, less one": 0.007713011525139146
+    },
+    {
+     "M": 0.2,
+     "parting over g^2 C": -0.0006347740419665391,
+     "over M^2": -0.015869351049163476,
+     "the formula over that, less one": 0.003374374714894657
+    },
+    {
+     "M": 0.1,
+     "parting over g^2 C": -0.00018103260498034194,
+     "over M^2": -0.01810326049803419,
+     "the formula over that, less one": 0.0008010914791360957
+    },
+    {
+     "M": 0.05,
+     "parting over g^2 C": -5.07727270955932e-05,
+     "over M^2": -0.020309090838237277,
+     "the formula over that, less one": 0.00017404556574218688
+    },
+    {
+     "M": 0.03,
+     "parting over g^2 C": -1.9736224540112437e-05,
+     "over M^2": -0.02192913837790271,
+     "the formula over that, less one": 4.676181817142577e-05
+    },
+    {
+     "M": 0.02,
+     "parting over g^2 C": -9.285534657478138e-06,
+     "over M^2": -0.023213836643695345,
+     "the formula over that, less one": 1.0318950572907326e-05
+    },
+    {
+     "M": 0.01,
+     "parting over g^2 C": -2.5409103989928458e-06,
+     "over M^2": -0.025409103989928458,
+     "the formula over that, less one": -6.4986204179051654e-06
+    },
+    {
+     "M": 0.005,
+     "parting over g^2 C": -6.900990199798056e-07,
+     "over M^2": -0.027603960799192223,
+     "the formula over that, less one": -5.769233941910201e-06
+    },
+    {
+     "M": 0.003,
+     "parting over g^2 C": -2.6299275034319856e-07,
+     "over M^2": -0.02922141670479984,
+     "the formula over that, less one": -2.6309632316090514e-06
+    },
+    {
+     "M": 0.002,
+     "parting over g^2 C": -1.2202098925022954e-07,
+     "over M^2": -0.030505247312557385,
+     "the formula over that, less one": 1.5976312428556128e-07
+    },
+    {
+     "M": 0.001,
+     "parting over g^2 C": -3.269995802359325e-08,
+     "over M^2": -0.032699958023593254,
+     "the formula over that, less one": 4.796405421059191e-06
+    }
+   ]
+  }
+ },
+ "72": {
+  "K": -0.10167480936158374,
+  "from the slope alone": -0.10589652534668115,
+  "of it the carrier's trembling": -0.11383601291110784,
+  "with a weight": {
+   "A": -0.010826554988892548,
+   "B": -0.0031665244345517136,
+   "rows": [
+    {
+     "M": 0.3,
+     "parting over g^2 C": -0.0013074247222598907,
+     "over M^2": -0.014526941358443232,
+     "the formula over that, less one": 0.007711391621886943
+    },
+    {
+     "M": 0.2,
+     "parting over g^2 C": -0.0006347740419955112,
+     "over M^2": -0.015869351049887778,
+     "the formula over that, less one": 0.003373068908298471
+    },
+    {
+     "M": 0.1,
+     "parting over g^2 C": -0.00018103260500930285,
+     "over M^2": -0.018103260500930283,
+     "the formula over that, less one": 0.0008002120701791071
+    },
+    {
+     "M": 0.05,
+     "parting over g^2 C": -5.077272712452053e-05,
+     "over M^2": -0.02030909084980821,
+     "the formula over that, less one": 0.00017349780422315497
+    },
+    {
+     "M": 0.03,
+     "parting over g^2 C": -1.9736224568986286e-05,
+     "over M^2": -0.021929138409984762,
+     "the formula over that, less one": 4.641504480273895e-05
+    },
+    {
+     "M": 0.02,
+     "parting over g^2 C": -9.285534686274279e-06,
+     "over M^2": -0.023213836715685696,
+     "the formula over that, less one": 1.0110712260980037e-05
+    },
+    {
+     "M": 0.01,
+     "parting over g^2 C": -2.540910427535006e-06,
+     "over M^2": -0.025409104275350057,
+     "the formula over that, less one": -6.5081891658103075e-06
+    },
+    {
+     "M": 0.005,
+     "parting over g^2 C": -6.900990479823789e-07,
+     "over M^2": -0.027603961919295154,
+     "the formula over that, less one": -5.63423536859009e-06
+    },
+    {
+     "M": 0.003,
+     "parting over g^2 C": -2.62992777673758e-07,
+     "over M^2": -0.029221419741528663,
+     "the formula over that, less one": -2.447861964571807e-06
+    },
+    {
+     "M": 0.002,
+     "parting over g^2 C": -1.2202101577244964e-07,
+     "over M^2": -0.03050525394311241,
+     "the formula over that, less one": 3.0947445917028915e-07
+    },
+    {
+     "M": 0.001,
+     "parting over g^2 C": -3.2699982592235864e-08,
+     "over M^2": -0.03269998259223587,
+     "the formula over that, less one": 4.534420065427369e-06
+    }
+   ]
+  }
+ }
+}

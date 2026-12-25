@@ -1,0 +1,230 @@
+{
+ "8": {
+  "K": -0.13129858581748444,
+  "with a weight": {
+   "A": -0.023498747345038387,
+   "B": -0.005735147166455549,
+   "rows": [
+    {
+     "M": 0.3,
+     "parting over g^2 C": -0.002791370965351147,
+     "over M^2": -0.03101523294834608,
+     "the formula over that, less one": -0.019716904500014953
+    },
+    {
+     "M": 0.2,
+     "parting over g^2 C": -0.0013613555017059674,
+     "over M^2": -0.03403388754264918,
+     "the formula over that, less one": -0.03833758082714367
+    },
+    {
+     "M": 0.1,
+     "parting over g^2 C": -0.00038138107948363053,
+     "over M^2": -0.038138107948363045,
+     "the formula over that, less one": -0.03759222229005732
+    },
+    {
+     "M": 0.05,
+     "parting over g^2 C": -0.00010358166575009536,
+     "over M^2": -0.04143266630003813,
+     "the formula over that, less one": -0.018172943286211884
+    },
+    {
+     "M": 0.03,
+     "parting over g^2 C": -3.9131283961445356e-05,
+     "over M^2": -0.04347920440160595,
+     "the formula over that, less one": 0.002993811272559821
+    },
+    {
+     "M": 0.02,
+     "parting over g^2 C": -1.8070063331832462e-05,
+     "over M^2": -0.045175158329581154,
+     "the formula over that, less one": 0.01681491993023032
+    },
+    {
+     "M": 0.01,
+     "parting over g^2 C": -4.926453283447037e-06,
+     "over M^2": -0.04926453283447037,
+     "the formula over that, less one": 0.013103610582327896
+    },
+    {
+     "M": 0.005,
+     "parting over g^2 C": -1.3666938034525397e-06,
+     "over M^2": -0.054667752138101586,
+     "the formula over that, less one": -0.014311452926518031
+    }
+   ]
+  }
+ },
+ "12": {
+  "K": -0.1312872393885151,
+  "with a weight": {
+   "A": -0.029531922931924883,
+   "B": -0.0037559994163647355,
+   "rows": [
+    {
+     "M": 0.3,
+     "parting over g^2 C": -0.0027833247789335915,
+     "over M^2": -0.030925830877039907,
+     "the formula over that, less one": 0.10115211512634481
+    },
+    {
+     "M": 0.2,
+     "parting over g^2 C": -0.0013548292223360915,
+     "over M^2": -0.03387073055840228,
+     "the formula over that, less one": 0.050375064404304615
+    },
+    {
+     "M": 0.1,
+     "parting over g^2 C": -0.00037788947784698216,
+     "over M^2": -0.037788947784698206,
+     "the formula over that, less one": 0.010359733085793188
+    },
+    {
+     "M": 0.05,
+     "parting over g^2 C": -0.0001019917298985107,
+     "over M^2": -0.040796691959404274,
+     "the formula over that, less one": -0.0003137596655713448
+    },
+    {
+     "M": 0.03,
+     "parting over g^2 C": -3.844971240216351e-05,
+     "over M^2": -0.04272190266907057,
+     "the formula over that, less one": -0.0004529367877776913
+    },
+    {
+     "M": 0.02,
+     "parting over g^2 C": -1.7674962113626636e-05,
+     "over M^2": -0.04418740528406659,
+     "the formula over that, less one": 0.0008616431041168493
+    },
+    {
+     "M": 0.01,
+     "parting over g^2 C": -4.681254529012603e-06,
+     "over M^2": -0.04681254529012603,
+     "the formula over that, less one": 0.0003502089563556243
+    },
+    {
+     "M": 0.005,
+     "parting over g^2 C": -1.236367928407212e-06,
+     "over M^2": -0.049454717136288476,
+     "the formula over that, less one": -0.0004512667180468499
+    }
+   ]
+  }
+ },
+ "16": {
+  "K": -0.13128654419448998,
+  "with a weight": {
+   "A": -0.030485777670298676,
+   "B": -0.0034357343925768198,
+   "rows": [
+    {
+     "M": 0.3,
+     "parting over g^2 C": -0.0027826620134302166,
+     "over M^2": -0.030918466815891298,
+     "the formula over that, less one": 0.11979383221077056
+    },
+    {
+     "M": 0.2,
+     "parting over g^2 C": -0.0013543279053283427,
+     "over M^2": -0.03385819763320856,
+     "the formula over that, less one": 0.06371222853992675
+    },
+    {
+     "M": 0.1,
+     "parting over g^2 C": -0.0003775329809324518,
+     "over M^2": -0.03775329809324517,
+     "the formula over that, less one": 0.01704620272640467
+    },
+    {
+     "M": 0.05,
+     "parting over g^2 C": -0.00010176936079624624,
+     "over M^2": -0.04070774431849849,
+     "the formula over that, less one": 0.0017336690151585898
+    },
+    {
+     "M": 0.03,
+     "parting over g^2 C": -3.832017786950445e-05,
+     "over M^2": -0.0425779754105605,
+     "the formula over that, less one": -0.001047400033648449
+    },
+    {
+     "M": 0.02,
+     "parting over g^2 C": -1.759157299007152e-05,
+     "over M^2": -0.0439789324751788,
+     "the formula over that, less one": -0.0011933627676962155
+    },
+    {
+     "M": 0.01,
+     "parting over g^2 C": -4.63221151257479e-06,
+     "over M^2": -0.0463221151257479,
+     "the formula over that, less one": -0.0003064597491286847
+    },
+    {
+     "M": 0.005,
+     "parting over g^2 C": -1.2162171941774924e-06,
+     "over M^2": -0.04864868776709969,
+     "the formula over that, less one": 0.000836633095428363
+    }
+   ]
+  }
+ },
+ "20": {
+  "K": -0.13128647682876268,
+  "with a weight": {
+   "A": -0.030597334267577277,
+   "B": -0.0033951171259165064,
+   "rows": [
+    {
+     "M": 0.3,
+     "parting over g^2 C": -0.0027826000341496216,
+     "over M^2": -0.03091777815721802,
+     "the formula over that, less one": 0.12184526256407224
+    },
+    {
+     "M": 0.2,
+     "parting over g^2 C": -0.0013542699215305252,
+     "over M^2": -0.03385674803826313,
+     "the formula over that, less one": 0.06512192034588526
+    },
+    {
+     "M": 0.1,
+     "parting over g^2 C": -0.0003774862379029165,
+     "over M^2": -0.03774862379029165,
+     "the formula over that, less one": 0.017649823847647683
+    },
+    {
+     "M": 0.05,
+     "parting over g^2 C": -0.00010173482641421539,
+     "over M^2": -0.04069393056568615,
+     "the formula over that, less one": 0.0018249809606176726
+    },
+    {
+     "M": 0.03,
+     "parting over g^2 C": -3.829682243336764e-05,
+     "over M^2": -0.04255202492596404,
+     "the formula over that, less one": -0.0011636552729058502
+    },
+    {
+     "M": 0.02,
+     "parting over g^2 C": -1.7574926576403184e-05,
+     "over M^2": -0.043937316441007956,
+     "the formula over that, less one": -0.0013247479690838837
+    },
+    {
+     "M": 0.01,
+     "parting over g^2 C": -4.623472312243223e-06,
+     "over M^2": -0.04623472312243223,
+     "the formula over that, less one": -4.9674540941846423e-05
+    },
+    {
+     "M": 0.005,
+     "parting over g^2 C": -1.2137497374558418e-06,
+     "over M^2": -0.04854998949823367,
+     "the formula over that, less one": 0.0007364120862063395
+    }
+   ]
+  }
+ }
+}

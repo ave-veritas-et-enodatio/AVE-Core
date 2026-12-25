@@ -1,0 +1,133 @@
+{
+ "halves may part by": 4.696682840542041e-25,
+ "the magnet's rule, exact levels over it, less one": 2.5080026944124256e-10,
+ "what is left of a parting on the way down from the voxel to the electron": 0.8938024718931574,
+ "at the voxel's scale, 5e-28 m": {
+  "energy": 394653960800.0,
+  "weak strength": 0.024530997445656184,
+  "strength of the other part": 0.013470399674857868,
+  "g^2 C": 0.23119920408151035,
+  "weak force and the other part, left less right": 0.1042436781031549
+ },
+ "weak force on the left half only": {
+  "cubic net": {
+   "K": -0.10167480936155462,
+   "halves part by, weak force alone": 0.023507134999530725,
+   "with the other part": 0.01059895609828554,
+   "over what the magnet allows": 2.2566897655500033e+22,
+   "weak force alone, over it": 5.005050542611854e+22
+  },
+  "half in its coat": {
+   "K": -0.13128647682876268,
+   "halves part by, weak force alone": 0.030353328949475584,
+   "with the other part": 0.013685785229834841,
+   "over what the magnet allows": 2.9139257843212966e+22,
+   "weak force alone, over it": 6.46271634257776e+22
+  }
+ },
+ "a second weak force, hidden at a level": {
+  "cubic net": {
+   "M d over hbar c at the most, 5e-28 m": 4.66254354928427e-12,
+   "carriers may weigh at the most, GeV": {
+    "voxels of 5e-28 m": 1.8400912791275275,
+    "voxels as small as the Planck length": 62805385.62204256,
+    "sheets as thin as the Planck length": 411552.3942314797
+   },
+   "largest voxel for 6.4 TeV, m": 1.5091263780581633e-31,
+   "the same with twice what the magnet allows": 2.142806233273631e-31,
+   "with a magnet ten times sharper": 4.7112124021414403e-32,
+   "energy of the voxel wanted if the ground of section 9GF tells left from right, over the Planck energy": 796110.070892578
+  },
+  "half in its coat": {
+   "M d over hbar c at the most, 5e-28 m": 4.121328315848469e-12,
+   "carriers may weigh at the most, GeV": {
+    "voxels of 5e-28 m": 1.6264985436067918,
+    "voxels as small as the Planck length": 55499841.58846677,
+    "sheets as thin as the Planck length": 363707.61239260825
+   },
+   "largest voxel for 6.4 TeV, m": 1.334703525807204e-31,
+   "the same with twice what the magnet allows": 1.8932809237809578e-31,
+   "with a magnet ten times sharper": 4.179694074103383e-32,
+   "energy of the voxel wanted if the ground of section 9GF tells left from right, over the Planck energy": 900903.4723153213
+  }
+ },
+ "added after: quarks, from the neutron": {
+  "parting allowed at 2 GeV": 1.0039876165808677e-29,
+  "left on the way down, Planck length": 0.2605674616618239,
+  "strong force's strength there and at 91 GeV": [
+   0.01920692341803876,
+   0.12300432622188764
+  ],
+  "parting allowed at the voxel, Planck length": 3.853081310220874e-29,
+  "sharper than the electron's by": 12189.420524512128,
+  "cubic net": {
+   "carriers may weigh at the most, GeV": {
+    "voxels as small as the Planck length": 527605.2719589975,
+    "sheets as thin as the Planck length": 3358.1171058096506
+   },
+   "largest voxel for 6.4 TeV, m": 1.2695295056853496e-33,
+   "the same in Planck lengths": 78.54759958579244
+  },
+  "half in its coat": {
+   "carriers may weigh at the most, GeV": {
+    "voxels as small as the Planck length": 471698.03690800746,
+    "sheets as thin as the Planck length": 3002.630839814203
+   },
+   "largest voxel for 6.4 TeV, m": 1.1365609969367331e-33,
+   "the same in Planck lengths": 70.32064847049092
+  },
+  "the third neutrino held like the tau, second force at that most, eV": 5984.550179296505,
+  "so the joint has to hold it more weakly by": 115.32129204286899
+ },
+ "one sheet": {
+  "over R": 0.01165585342008026,
+  "so many in R": 85.7938036761202,
+  "voxel's spacing, m, for a sheet as thin as the Planck length": 2.401742435405437e-33
+ },
+ "partners at the voxel's scale": {
+  "up over down": 0.44919085835364586,
+  "charm over strange": 11.414961229802127,
+  "top over bottom": 71.14781436501804,
+  "neutrino held like its partner, eV": {
+   "electron": 4.15760407033403e-06,
+   "muon": 0.1777505575792679,
+   "tau": 50.27403611374104
+  },
+  "the third one over 0.45 eV": 111.72008025275787,
+  "so the joint has to hold it more weakly by": 10.569772005713173
+ },
+ "a strand that is not cut": {
+  "the two halves meet on it by, hops": 2.3245113824844083e-10,
+  "a voxel's own level at 5e-28 m, GeV": 1025341067270.844,
+  "so by about, GeV": 238.34169817997883,
+  "over the electron's weight": 466423.0683448152
+ },
+ "a grain in time": {
+  "K for a tick of one": -3.388558844977241e-09,
+  "a tick may be off by": 2.8177726735811416e-23
+ },
+ "the weak force's carriers against the electron and light": {
+  "g^2 C on the way": 0.3079822312986857,
+  "steps of e from 80 GeV to 6.4 TeV": 4.377039093162843,
+  "may be faster or slower by": 1.0315876816122585e-23,
+  "with the second force at the most": 3.3277718449643646e-24
+ },
+ "the two sides have to be alike to": {
+  "stores": 1.3853705690601951e-22,
+  "port step": 2.8874363743233095e-24,
+  "hops": 4.729798782974851e-25
+ },
+ "a steady push from one side": {
+  "parting over the average bend": 0.00775946789359134,
+  "average bend times the radius allowed": 6.052841386741352e-23,
+  "bend section 9DG asked for": 4.983697293230023e-16,
+  "too much by": 8233649.248015533
+ },
+ "section 9DH": {
+  "7 to 44 in 100,000, over what the magnet allows": [
+   1.4904136041666665e+20,
+   9.368314083333333e+20
+  ],
+  "the one worked there, over it": 7.71381593990096e+20
+ }
+}
