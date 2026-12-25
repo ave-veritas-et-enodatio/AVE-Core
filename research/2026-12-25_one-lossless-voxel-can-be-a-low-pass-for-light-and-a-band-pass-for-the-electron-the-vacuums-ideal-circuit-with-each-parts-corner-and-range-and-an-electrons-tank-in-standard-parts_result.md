@@ -7,7 +7,7 @@ Prereg-file: `research/2026-12-25_one-voxel-two-filters-low-pass-for-light-and-b
 Prereg-commits: `e6f386f` (thirteen lines, Q1900 to Q1912) and `29d39e8` (four lines on the electron's tank, Q1913 to Q1916, with light's filter already worked by then).
 
 **Tags.** *Kind:* what one voxel does to light's wave and to an electron's, and the parts a circuit of the vacuum needs. *Where:* one voxel, and stretches of the net. *How fast:* from rest to the voxel's own beat. *How strong:* small signal; the pair clamp and the bend (Q1910) are large signal. *Depends on our net:* Q1900 to Q1902, Q1905 to Q1908 and Q1912 have numbers for four ports. The rest holds on any net.
-**Inputs, named as Grant's ruling asks.** **Planck's constant, which ties a weight to a beat, an own length, and a flux to a turn.** Light's speed and 377 ohms. The electron's weight and charge. The spacing, $3.5\times10^{-29}$ m, the most that four ports allow, so every frequency of a voxel below is a lower limit. Measured limits as in section 9 of the test note.
+**Inputs, named as Grant's ruling asks.** **Planck's constant, which ties a weight to a beat, an own length, and a flux to a turn.** Light's speed and 377 ohms. The electron's weight and charge. The spacing, $3.5\times10^{-29}$ m, the most that light allows on four ports, so every frequency of a voxel below is a lower limit. *Corrected 20:12Z:* the electron of this box asks for less than $7\times10^{-32}$ m (section 12). Measured limits as in section 9 of the test note.
 **Put in by hand:** four open ports; one top speed for light and the electron (allowed by *Grant*); how far apart the electron's two resonances sit, which is its weight.
 **Working assumption** (*Grant*, 2026-12-25): no voxel has a state of its own, only the whole vacuum has one. Q1904 and Q1909 need it.
 **Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *Mine*: un-audited. *By head*: worked without a script. *Identity*, *arithmetic*: could hardly have failed. *Added after*: not among the fixed lines.
@@ -21,7 +21,7 @@ Prereg-commits: `e6f386f` (thirteen lines, Q1900 to Q1912) and `29d39e8` (four l
 - **The two filters are one kind of ladder.** A ladder has two resonances, one in the line and one to ground. Light's two sit together at nought: a contact passes no steady current, and a ring holds no steady voltage. The electron's two sit $2.47\times10^{20}$ Hz apart, and between them nothing runs. That gap is its weight.
 - **Light's filter** is the textbook ladder of coils and capacitors. One section is a three-pole Butterworth, −3.01 dB at its hard edge, which lies at 2.04 to $2.36\times10^{36}$ Hz. The voxel shows first as a delay and never as a loss.
 - **The electron's filter** takes $1.1\times10^{16}$ voxels in a row to be a filter at all, because each voxel ties its two halves by only −321 dB. One electron length, $3.86\times10^{-13}$ m, is −3.01 dB at the edge.
-- **A price that I had not foreseen.** The tie shifts the electron's own top speed in the *first* power of the spacing over its length, 3.0 parts in $10^{17}$, and the shift can not be nought in this box. Measured is a match to 2.5 parts in $10^{20}$ (electron faster) or 4 in $10^{19}$ (light faster). So either somebody trims the two to that, or voxels are closer than $2.9\times10^{-32}$ or $4.6\times10^{-31}$ m, by the sign of the shift.
+- **A price that I had not foreseen.** The tie shifts the electron's own top speed in the *first* power of the spacing over its length, 3.0 parts in $10^{17}$, and the shift can not be nought in this box. Measured is a match to 2.5 parts in $10^{20}$ (electron faster) or 4 in $10^{19}$ (light faster). So either somebody trims the two to that, or voxels are closer than $2.9\times10^{-32}$ or $4.6\times10^{-31}$ m, by the sign of the shift. ***Corrected 20:12Z, section 12:* a trim does not do it.** Short waves of the two drift apart as well. Voxels have to be under $7\times10^{-32}$ m with the best trim, and under 2.4 or $3.8\times10^{-32}$ m with none.
 - **An electron's tank in standard parts:** three circuits, and what each has and lacks, in section 5. The best is two one-way lines with a gyrator between them. None gives a whole charge.
 - **Small signal around a stiff bias holds,** as *Grant* has it. In a steady field as strong as the strongest laser light so far the line's capacitance is up by 1.3 parts in $10^{10}$. At the pair clamp itself it is up by 1.7 parts in 10,000.
 - **By the rule fixed beforehand** lane C stands if Q1903, Q1905 and Q1907 hold. Q1903 and Q1907 do. Q1905 holds for what matters, one electron and no more, and fails in its 10 per cent for three of the five values tried of one constant of the voxel. So the lane stands for two of them, $b=\pm1$, and more loosely for the others.
@@ -87,7 +87,7 @@ Prereg-commits: `e6f386f` (thirteen lines, Q1900 to Q1912) and `29d39e8` (four l
 
 | Part | Value | Corner | Good to 1% | Met by a measurement? | |
 |---|---|---|---|---|---|
-| Contact capacitor and ring coil | $7.16\times10^{-40}$ F and $1.02\times10^{-34}$ H, 377 ohms | 2.04 to $2.36\times10^{36}$ Hz | a pulse up to $2.9\times10^{35}$ Hz, the impedance as well | corner no. Light is seen to $6.0\times10^{29}$ Hz, and the timing of a burst allows voxels up to $7.0\times10^{-28}$ m apart | P |
+| Contact capacitor and ring coil | $7.16\times10^{-40}$ F and $1.02\times10^{-34}$ H, 377 ohms | 2.04 to $2.36\times10^{36}$ Hz | a pulse up to $2.9\times10^{35}$ Hz, the impedance as well | corner no. Light is seen to $9.0\times10^{29}$ Hz (*corrected,* it said $6.0\times10^{29}$), and the timing of a burst allows voxels up to $7.0\times10^{-28}$ m apart | P |
 | Coil from light's line to ground | none. If there is one, over $6\times10^{44}$ H on a contact. A capacitor in each ring: over $4\times10^{39}$ F | under $2.4\times10^{-4}$ Hz | | no floor seen down to there | charge is kept, flux lines do not end |
 | Electron's tie | −321 dB a voxel. As a coil to ground on a line of 12,906 ohms 0.18 H a voxel | $1.236\times10^{20}$ Hz | 3.7 to $5.8\times10^{35}$ Hz, by the box | yes: rest energy, tunneling | P, it is the weight |
 | Loads on light's line | 1/137 for each charge squared | no beat, a length: 0.44 of the electron's | outside $6.6\times10^{-16}$ m, 0.30 GeV | yes, the coupling grows at short range | 1/137 P, the rest F |
@@ -136,8 +136,8 @@ Each for one electron length of line, with no resistance anywhere.
 
 **The shift.** In this box the wave under its edge fades as if the electron's top speed were off by $\left[(b+1/b)\,\omega_0+(b-1/b)\,E\right]d/6c$, with $E$ the beat counted from the middle (*mine,* met by the numbers to the second power). No real $b$ makes $b+1/b$ nought, and its least size is 2. So the least shift is $\omega_0d/3c=3.0\times10^{-17}$ at $3.5\times10^{-29}$ m.
 
-- **Measured** is that the two top speeds agree to $2.5\times10^{-20}$ if the electron is the faster ($b=-1$) and to $4\times10^{-19}$ if light is ($b=+1$).
-- **So with a tie of this kind** somebody has to trim the electron's store against light's to that, 75 to 1,200 times finer than the tie itself disturbs it. Or voxels are closer than $2.9\times10^{-32}$ m, or $4.6\times10^{-31}$ m (*by head*). At Planck's length the shift is $1.4\times10^{-23}$ and nobody would see it.
+- **Measured** is that the two top speeds agree to $2.5\times10^{-20}$ if the electron is the faster ($b=-1$) and to $4\times10^{-19}$ if light is ($b=+1$). *Corrected:* the second is $3.7\times10^{-20}$ since light of 3.7 PeV has been seen (section 12).
+- **So with a tie of this kind** somebody has to trim the electron's store against light's to that, 75 to 1,200 times finer than the tie itself disturbs it. Or voxels are closer than $2.9\times10^{-32}$ m, or $4.6\times10^{-31}$ m (*by head*). ***Corrected:* this is wrong as an either and or.** The trim is not enough, and the second figure is ten times too large (section 12). At Planck's length the shift is $1.4\times10^{-23}$ and nobody would see it.
 - It adds to section 9SA, where equal top speeds are a number set by hand. There the two sides had no reason to be equal. Here even a match made without the electron's weight is spoiled by the weight.
 - **It picks the constant $b$** (*added after, by head*). For $b$ other than $\pm1$ the second term grows with the beat, and the limits above come from light and electrons of about a PeV, where $Ed/c$ is $2\times10^{-7}$. So $b$ is $\pm1$ to about a part in $10^{12}$. The boxes in which Q1905 fails are ruled out by that.
 - **A lead, not followed up:** whether a box with more patterns, or a tie spread over a voxel and its neighbors, has no first power at all.
@@ -169,7 +169,7 @@ Each for one electron length of line, with no resistance anywhere.
 
 ## 10. Sources
 
-- Floor of light: Particle Data Group 2026, $10^{-18}$ eV; fast radio bursts, arXiv:2511.14163. Timing of GRB 221009A: LHAASO, arXiv:2402.06009. Highest light: LHAASO, arXiv:2310.10100. Electron's lifetime: Borexino, arXiv:1509.01223.
+- Floor of light: Particle Data Group 2026, $10^{-18}$ eV; fast radio bursts, arXiv:2511.14163. Timing of GRB 221009A: LHAASO, arXiv:2402.06009. Highest light: LHAASO, arXiv:2310.10100, 2.48 PeV; *since corrected* to $3.735\pm0.411$ PeV from Cygnus X-3, LHAASO, arXiv:2512.16638, and arXiv:2611.14028. The Crab nebula's electrons of 2.3 PeV: C. Li, B.-Q. Ma, arXiv:2204.02956. Electron's lifetime: Borexino, arXiv:1509.01223.
 - Beta decay's lean: N. Severijns, M. Beck, O. Naviliat-Cuncic, arXiv:nucl-ex/0605029, page 32 of the preprint.
 - Tunneling over copper: Phys. Rev. B 92, 235443. Strongest light: about $10^{23}$ W/cm² (2021; Nature 652, 1153, 2026).
 - Loads from quarks: the fit of Burkhardt and Pietrzyk as printed in arXiv:2209.03234, table I; lattice, arXiv:2511.01623.
@@ -177,4 +177,24 @@ Each for one electron length of line, with no resistance anywhere.
 
 ## 11. Scripts
 
-In `research/2026-12-23_spherical-voxel-working-scripts/circuit/`: `ci_lib.py` and `ci_tables.py` (shared parts and the box's tables), `ci_light.py` (Q1900 to Q1903, Q1912), `ci_tank.py` (Q1913 to Q1916), `ci_electron.py` (Q1904 to Q1906), `ci_box.py` (Q1907, Q1908), `ci_rest.py` (Q1909 to Q1911 and the parts), `ci_check.py` (second ways, and the curves of the page), `ci_draw.py` (drawings), `ci_page.py` with `ci_page.src.html` (the page *The vacuum's ideal circuit*, which checks its typed numbers against the stored ones). Stored numbers in `out/`.
+In `research/2026-12-23_spherical-voxel-working-scripts/circuit/`: `ci_lib.py` and `ci_tables.py` (shared parts and the box's tables), `ci_light.py` (Q1900 to Q1903, Q1912), `ci_tank.py` (Q1913 to Q1916), `ci_electron.py` (Q1904 to Q1906), `ci_box.py` (Q1907, Q1908), `ci_pace.py` (*added after,* section 12), `ci_rest.py` (Q1909 to Q1911 and the parts), `ci_check.py` (second ways, and the curves of the page), `ci_draw.py` (drawings), `ci_page.py` with `ci_page.src.html` (the page *The vacuum's ideal circuit*, which checks its typed numbers against the stored ones). Stored numbers in `out/`.
+
+## 12. Corrected since (20:12Z)
+
+A remark from the lane of section 9UB made me look again. It said that my $4\times10^{-19}$ was out of date. That is right, and there is a larger fault beside it. Script: `circuit/ci_pace.py`, numbers in out/pace.json. *Mine,* un-audited.
+
+- **The highest light seen** is $3.735\pm0.411$ PeV, that is $9.0\times10^{29}$ Hz, and not 2.48 PeV. In Q1911 that puts it at 3.8 to 4.4 ten-millionths of the hard edge in place of 2.5 to 2.9. Light may then outrun electrons by $3.7\times10^{-20}$ at most, or $4.7\times10^{-20}$ with the lower end of the error, or it would fall apart into pairs on its way. By the shift of long waves alone that means voxels under 4.3 to $5.5\times10^{-32}$ m, and not $4.6\times10^{-31}$.
+- **I had looked at long waves only.** The square of $kd$ matters more. In this box a short electron wave runs at $1+a(kd)^2$ of its top speed with $a=-5/54+S/9$, and light with $a=1/1296-S/72$, where $S=n_x^4+n_y^4+n_z^4$ goes by direction, from 1/3 along a contact to 1 along a cube axis (*fits,* to 7e-9). So an electron gains along an axis, where light loses, and it loses more than light along a contact.
+- **At $3.5\times10^{-29}$ m the box fails.** An electron of 2.3 PeV would outrun light along an axis by $9.2\times10^{-15}$, 370,000 times what is allowed. Electrons above 60 to 145 TeV would shed light, and light above 120 to 225 TeV would fall apart into pairs. Both are seen at far higher energies, up to 2.3 and 3.7 PeV.
+- **A trim does not mend it,** since it moves all waves alike, and the drift has one sign along an axis and the other along a contact.
+
+| Largest spacing the box allows, if the particles meet every direction of the net | |
+|---|---|
+| nothing set, $b=+1$ | $3.8\times10^{-32}$ m |
+| nothing set, $b=-1$ | $2.4\times10^{-32}$ m |
+| the best trim | $7.1\times10^{-32}$ m ($8.1\times10^{-32}$ with light of 3.3 PeV) |
+
+- **The kindest reading** takes one line of sight alone, to the Crab nebula, and a trim made for it. Half of all directions then still ask for less than $2.4\times10^{-30}$ m. Nine in ten ask for less than $6\times10^{-30}$.
+- **What it changes above.** Every figure for one voxel is quoted at $3.5\times10^{-29}$ m. At $7\times10^{-32}$ m a voxel's own frequencies are 500 times higher, its coil, its capacitor and its delay 500 times smaller, its noise 500 times larger, and the tie is −375 dB a voxel in place of −321. The verdicts on the fixed lines stand as they are. So do both filters, the tank, the clamp and all that is far slower than a voxel.
+- **Energy.** An electron that outruns light would pay for the light it sheds out of its own motion, until it is down to some 60 to 145 TeV. *In* nothing, *stored* its motion, *out* that light: no gap, and it is not what is seen.
+- **It is nothing new for this branch.** Section 9AG had met the same drift on four ports, and section 9UB has it for voxels in good order and without order. I should have carried it over. Question 211 asks which spacing to quote from now on.

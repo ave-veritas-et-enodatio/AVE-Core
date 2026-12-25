@@ -96,7 +96,7 @@ td:first-child{font-weight:600}td b{font-weight:600}
 <p class="lead">The same voxels are a low-pass filter for light and a band-pass filter for the electron. One lossless box does both.</p>
 <ul class="keys">
 <li><b>Light runs from zero up to at least 2 × 10³⁶ Hz.</b> One section of voxels is a textbook three-pole Butterworth filter, with −3 dB right at its cutoff.</li>
-<li><b>An electron does not run below 1.236 × 10²⁰ Hz,</b> which is its rest energy, 511 keV. Each voxel ties its two halves by only −321 dB, so it takes some 10¹⁶ voxels in a row to turn half of it back.</li>
+<li><b>An electron does not run below 1.236 × 10²⁰ Hz,</b> which is its rest energy, 511 keV. Each voxel ties its two halves by −321 dB at most, so it takes at least 10¹⁶ voxels in a row to turn half of it back.</li>
 <li><b>Both are one kind of ladder, with two resonances.</b> Light’s two sit together at zero, so nothing holds it back. The electron’s two sit 2.47 × 10²⁰ Hz apart, and that gap is what gives it weight.</li>
 </ul>
 </div>
@@ -108,7 +108,7 @@ td:first-child{font-weight:600}td b{font-weight:600}
 <p>In both, what does not pass comes back, and nothing is lost at any frequency. The curves are closed formulas, checked against waves sent through the voxels themselves and against a network analyzer.</p>
 <div class="two">
 <figure><h3>Light through voxels</h3><div class="key" id="k1"></div><div class="plot" id="p1"></div>
-<figcaption>Between lines of 377 Ω. The cutoff is 2.04 × 10³⁶ Hz along a contact and 2.36 × 10³⁶ Hz along a cube axis, for voxels {{D}} m apart, the most that four ports allow. Smaller voxels push it up. However long the stretch, half the power is through up to 0.91 of the cutoff.</figcaption></figure>
+<figcaption>Between lines of 377 Ω. The cutoff is 2.04 × 10³⁶ Hz along a contact and 2.36 × 10³⁶ Hz along a cube axis, for voxels {{D}} m apart, the most that light allows on four ports. Smaller voxels push it up. However long the stretch, half the power is through up to 0.91 of the cutoff.</figcaption></figure>
 <figure><h3>An electron through voxels</h3><div class="key" id="k2"></div><div class="plot" id="p2"></div>
 <figcaption>Between stretches where its two halves run free. One electron length is 3.86 × 10⁻¹³ m, and a stretch that long is −3 dB right at the cutoff. Well below it the wave fades by 8.69 dB a length, alike in every direction. The band goes on up to the voxels’ own frequency, over 10³⁶ Hz.</figcaption></figure>
 </div>
@@ -185,7 +185,7 @@ td:first-child{font-weight:600}td b{font-weight:600}
 
 <section class="band"><div class="in">
 <h2>Parts list, with corners and ranges</h2>
-<p>“Good to 1%” says how far the part’s simple law can be trusted. Values for a voxel are for a spacing of {{D}} m.</p>
+<p>“Good to 1%” says how far the part’s simple law can be trusted. Values for a voxel are for a spacing of {{D}} m, the most that light allows on four ports. <b>The fastest electrons seen ask this circuit for less, under 7 × 10⁻³² m.</b> There a voxel’s own corners sit 500 times higher, and its capacitor and coil are 500 times smaller. What is far slower than a voxel stays as it is.</p>
 <div><table class="stack" id="parts"><thead><tr><th>Part</th><th>Value</th><th>Corner</th><th>Good to 1%</th><th>Measured?</th><th>Source</th></tr></thead><tbody>
 <tr><td>Contact capacitor and ring coil</td><td>{{CC}} × 10⁻⁴⁰ F and {{LR}} × 10⁻³⁴ H, which make 377 Ω</td><td>2.04 to 2.36 × 10³⁶ Hz</td><td>Up to {{PLS}} × 10³⁵ Hz, where a pulse runs 1% late</td><td>Corner not seen. Light is seen up to {{FHI}} × 10²⁹ Hz. Burst timing allows voxels up to {{TIM}} m apart.</td><td>Put in</td></tr>
 <tr><td>Coil from light’s line to ground</td><td>None. If there is one, over {{LG}} × 10⁴⁴ H on a contact</td><td>Under {{FLO}} × 10⁻⁴ Hz</td><td></td><td>Light has no lowest frequency down to there</td><td>Charge is kept and flux lines do not end</td></tr>
@@ -219,8 +219,8 @@ td:first-child{font-weight:600}td b{font-weight:600}
 <li>Planck’s constant. It ties a weight to a frequency and gives the line its hum.</li>
 <li>Light’s speed and 377 Ω.</li>
 <li>The electron’s weight, which is the strength of its tie, and its charge, 1/137.</li>
-<li>One top speed for light and the electron. The tie itself shifts the electron’s by 3 parts in 10¹⁷, so the two have to be trimmed finer than that.</li>
-<li>Four open ports, and voxels {{D}} m apart at most.</li>
+<li>One top speed for light and the electron. In this circuit it holds for the fastest particles seen only if voxels are under 7 × 10⁻³² m apart. At {{D}} m an electron of 2.3 PeV would outrun light by 9 parts in 10¹⁵, 370,000 times what is allowed, and no trim mends that in every direction.</li>
+<li>Four open ports. The values are quoted for voxels {{D}} m apart.</li>
 <li>For the cell of foam: that it is even inside, and what its walls are made of. Their own waves have to be faster than light, by up to 1.41 times.</li>
 </ul></div>
 <div><h2>What it does not show</h2><ul>
@@ -234,11 +234,12 @@ td:first-child{font-weight:600}td b{font-weight:600}
 <li>17 checks were written down before the work. 14 held in full.</li>
 <li>Three failed in one clause each. The electron’s law holds to 10% up to 7 × 10³⁵ Hz for only two of the five settings tried inside the voxel. Its fade is off by 3 parts in 10¹⁷, not by the square of that. And light’s energy splits evenly between capacitors and coils only in a wave that runs, not in a short stretch that sends some back.</li>
 <li>The cell of foam had 12 checks of its own. 8 held in full, and four failed in one clause each. None of those four changes what is said here.</li>
+<li>Corrected on 25 December, after a remark from another thread of this project. The highest light seen is 3.7 PeV and not 2.5. And I had said that a trim could keep voxels {{D}} m apart in line with measurement. It can not.</li>
 <li>Nobody else has checked it yet.</li>
 </ul></div>
 </div></section>
 
-<footer class="band soft"><div class="in"><p class="mut">Measured numbers: highest light, <a href="https://arxiv.org/abs/2310.10100">LHAASO</a>. Burst timing, <a href="https://arxiv.org/abs/2402.06009">GRB 221009A</a>. Lowest floor for light, <a href="https://pdg.lbl.gov">Particle Data Group</a>. Loads from quarks, <a href="https://arxiv.org/abs/2209.03234">a fit to data</a> and <a href="https://arxiv.org/abs/2511.01623">a lattice calculation</a>, which agree here. Written 2026-12-25. Sections are those of the working notes on the AVE-Core branch analysis/voxel-pitch-kill-tests. This page is sections 9YA and 9YB.</p></div></footer>
+<footer class="band soft"><div class="in"><p class="mut">Measured numbers: highest light, <a href="https://arxiv.org/abs/2512.16638">LHAASO on Cygnus X-3</a>. Fastest electrons, <a href="https://arxiv.org/abs/2204.02956">read from the Crab nebula’s light</a>. Burst timing, <a href="https://arxiv.org/abs/2402.06009">GRB 221009A</a>. Lowest floor for light, <a href="https://pdg.lbl.gov">Particle Data Group</a>. Loads from quarks, <a href="https://arxiv.org/abs/2209.03234">a fit to data</a> and <a href="https://arxiv.org/abs/2511.01623">a lattice calculation</a>, which agree here. Written 2026-12-25. Sections are those of the working notes on the AVE-Core branch analysis/voxel-pitch-kill-tests. This page is sections 9YA and 9YB.</p></div></footer>
 
 <script>
 {

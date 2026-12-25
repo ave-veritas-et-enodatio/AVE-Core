@@ -1,0 +1,149 @@
+{
+ "energies_eV": {
+  "crab_electrons": 2300000000000000.0,
+  "crab_light": 1120000000000000.0,
+  "cygnus_x3_light": 3735000000000000.0,
+  "less_one_sigma": 3324000000000000.0
+ },
+ "lead_of_short_waves": {
+  "columns": "a = at_S_0 + times_S * S in E = k [1 + a (kd)^2]",
+  "fits": {
+   "light": {
+    "at_S_0": 0.0007716105855945169,
+    "times_S": -0.013888893025321928,
+    "worst": 1.9012922920086384e-09,
+    "two_waves_apart": 2.171966339420406e-11,
+    "along_an_axis": -0.013117282439727412,
+    "along_a_face_diagonal": -0.006172835927066447,
+    "along_a_contact": -0.0038580204228461255
+   },
+   "electron, b = 1": {
+    "at_S_0": -0.09259275723539513,
+    "times_S": 0.11111110703574409,
+    "worst": 6.517220409174573e-09,
+    "two_waves_apart": 5.90268806055505e-12,
+    "along_an_axis": 0.018518349800348957,
+    "along_a_face_diagonal": -0.03703720371752309,
+    "along_a_contact": -0.05555572155681377
+   },
+   "electron, b = -1": {
+    "at_S_0": -0.09259242385500492,
+    "times_S": 0.11111110688737598,
+    "worst": 6.517367083513914e-09,
+    "two_waves_apart": 7.072120666862247e-12,
+    "along_an_axis": 0.01851868303237106,
+    "along_a_face_diagonal": -0.03703687041131693,
+    "along_a_contact": -0.0555553882258796
+   }
+  }
+ },
+ "shift_of_fast_waves_by_the_weight": {
+  "columns": "b, w0, k, least and most of (v/c - 1)/w0, without the plain part w0^2/2k^2",
+  "rows": [
+   [
+    1.0,
+    0.001,
+    0.03,
+    -0.33345429336032933,
+    -0.3334472296160639
+   ],
+   [
+    1.0,
+    0.001,
+    0.1,
+    -0.3334129287167253,
+    -0.33297854493999907
+   ],
+   [
+    1.0,
+    0.0005,
+    0.05,
+    -0.3333823300912363,
+    -0.33328241641640266
+   ],
+   [
+    -1.0,
+    0.001,
+    0.03,
+    0.3327537704863547,
+    0.332831249293868
+   ],
+   [
+    -1.0,
+    0.001,
+    0.1,
+    0.3325916781828587,
+    0.33309582577916724
+   ],
+   [
+    -1.0,
+    0.0005,
+    0.05,
+    0.33308484928727966,
+    0.33321993506012515
+   ]
+  ]
+ },
+ "long_waves_alone": {
+  "3.735 PeV": {
+   "light_may_lead_by": 3.7435944854094106e-20,
+   "spacing_for_that": 4.3368711095235947e-32
+  },
+  "3.324 PeV": {
+   "light_may_lead_by": 4.726590534744623e-20,
+   "spacing_for_that": 5.475650211734897e-32
+  },
+  "electron_may_lead_by": 2.4680522391408555e-20,
+  "spacing_for_that": 2.859183732223714e-32
+ },
+ "largest_spacing_m": {
+  "b = 1, nothing set, every direction": 3.7510736409214384e-32,
+  "b = -1, nothing set, every direction": 2.3686287634915468e-32,
+  "best trim, every direction": 7.073572265957353e-32,
+  "best trim, every direction, no weight pull and 3.324 PeV": 8.1011181234411e-32,
+  "one line of sight, a trim made for it": {
+   "half_of_all_directions": 2.368908013998194e-30,
+   "nine_in_ten": 5.98837812132687e-30,
+   "ninety_nine": 4.2110449753728667e-29,
+   "kindest_S": 0.7444444444444445
+  },
+  "S where both short waves keep step": 0.7469149422030283,
+  "near it": {
+   "0.01": [
+    7.391672897387455e-30,
+    3.267418959078484e-29
+   ],
+   "0.001": [
+    7.33843405503017e-29,
+    3.1115585635979587e-28
+   ],
+   "0.0001": [
+    7.326400530530142e-28,
+    Infinity
+   ]
+  }
+ },
+ "at_35e_30_m": {
+  "kd_of_the_crabs_electrons": 4.079523227731913e-07,
+  "an_electron_leads_along_an_axis_by": 9.245754521855466e-15,
+  "over_what_is_allowed": 374617.4564390084,
+  "light_of_3p7_PeV_leads_along_a_contact_by": 4.4023512751600504e-15,
+  "highest_light_Hz": 9.03118981918717e+29,
+  "its_error_Hz": 9.937935784969013e+28,
+  "over_the_hard_edge": [
+   3.824824856024292e-07,
+   4.4165273204575926e-07
+  ],
+  "shift_of_long_waves": 3.02120592658615e-17,
+  "least_energy_eV_at_which": {
+   "b = 1": {
+    "an_electron_sheds_light": 144655676210498.78,
+    "light_falls_apart": 122290794060634.08
+   },
+   "b = -1": {
+    "an_electron_sheds_light": 59926181557062.43,
+    "light_falls_apart": 225447637866662.72
+   }
+  }
+ }
+}

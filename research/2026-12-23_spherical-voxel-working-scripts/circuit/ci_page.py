@@ -8,8 +8,10 @@ import ci_draw
 import ci_foam
 
 HERE = Path(__file__).parent
-J = {n: json.loads((HERE / 'out' / f'{n}.json').read_text()) for n in ('light', 'tank', 'electron', 'box', 'rest', 'check')}
-rest, parts = J['rest'], J['rest']['parts']
+J = {n: json.loads((HERE / 'out' / f'{n}.json').read_text()) for n in ('light', 'tank', 'electron', 'box', 'rest', 'check', 'pace')}
+rest, parts, pace = J['rest'], J['rest']['parts'], J['pace']['at_35e_30_m']
+parts['highest_light_Hz'] = pace['highest_light_Hz']                         # 3.735 PeV; out/rest.json still has the 2.48 PeV of the fixed line Q1911
+TRIM = J['pace']['largest_spacing_m']['best trim, every direction']
 foamcell = HERE.parent / 'foamcell' / 'out'
 F = json.loads((foamcell / 'verdicts.json').read_text())
 foam, more = F['lines'], F['extra']
@@ -56,7 +58,7 @@ fill = {
 edge, hard = parts['electron']['edge_Hz'], rest['Q1911']['hard_edge_Hz']
 typed = [
     ('1.236 × 10²⁰ Hz', 1.236e20, edge, 5e-4), ('2.47 × 10²⁰ Hz', 2.47e20, parts['pair_threshold_Hz'], 2e-3), ('−321 dB', -321, J['tank']['Q1916']['two one-way lines']['dB'], 1e-3),
-    ('some 10¹⁶ voxels', 1e16, parts['electron']['length_m'] / D, .15), ('2.04 × 10³⁶ Hz along a contact', 2.04e36, hard[0], 3e-3), ('2.36 × 10³⁶ Hz along a cube axis', 2.36e36, hard[1], 2e-3),
+    ('at least 10¹⁶ voxels', 1e16, parts['electron']['length_m'] / D, .15), ('2.04 × 10³⁶ Hz along a contact', 2.04e36, hard[0], 3e-3), ('2.36 × 10³⁶ Hz along a cube axis', 2.36e36, hard[1], 2e-3),
     ('up to 0.91 of the cutoff', .91, J['light']['Q1902']['least'], 1e-3), ('3.86 × 10⁻¹³ m', 3.86e-13, parts['electron']['length_m'], 1e-3), ('8.69 dB', 8.69, J['electron']['Q1906']['dB_for_a_fade_length'], 1e-3),
     ('1.32 × 10¹⁸ V/m', 1.32e18, rest['Q1910']['E_S'], 3e-3), ('4.85 × 10⁻¹⁹ H', 4.85e-19, J['tank']['Q1916']['377 ohms']['for_one_electron_length']['L'], 1e-3),
     ('3.42 × 10⁻²⁴ F', 3.42e-24, J['tank']['Q1916']['377 ohms']['for_one_electron_length']['C'], 1e-3), ('12,906 Ω', 12906, J['tank']['Q1916']['h/2e^2']['ohm'], 1e-4),
@@ -67,6 +69,8 @@ typed = [
     ('52 to 59 dB', 59, foam['Q1926']['hold_back_db'][1], .01), ('150,000 to 320,000 Ω', 1.5e5, foam['Q1926']['ohms'][0], .02), ('150,000 to 320,000 Ω', 3.2e5, foam['Q1926']['ohms'][1], .01),
     ('about 10³⁴ Hz as soon as they lock', 1.2e34, foam['Q1927']['floor_Hz']['Kelvin'], .15), ('1.8 times 1/137 of ħc', 1.8, foam['Q1923']['named']['Kelvin share'], .01),
     ('up to 1.41 times', 1.41, foam['Q1921']['own_speed'][1], .005), ('Closer than a quarter of the spacing', .25, more['pull_equals_noise_at']['Kelvin'], .05),
+    ('under 7 × 10⁻³² m', 7e-32, TRIM, .02), ('500 times higher', 500, D / TRIM, .02), ('9 parts in 10¹⁵', 9e-15, pace['an_electron_leads_along_an_axis_by'], .03),
+    ('370,000 times', 3.7e5, pace['over_what_is_allowed'], .02), ('3.7 PeV and not 2.5', 3.7e15, J['pace']['energies_eV']['cygnus_x3_light'], .01),
     ('8 held in full, and four failed', 8, sum(F['holds'].values()), 1e-9),
     ('About what one section holds in band', 1, max(r[3] for r in light1), .08), ('174 GeV', 174, parts['bias']['level_GeV'], 1e-3),
 ]
