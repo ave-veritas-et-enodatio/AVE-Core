@@ -1876,3 +1876,7 @@ On the trial of question 49, which Grant has not ruled on. Seven lines: five hol
 **2026-12-25, 15:35Z, where does half a unit come from: result (the coordinator's pick at 08:38Z).**
 `research/2026-12-25_half-a-unit-can-come-from-whole-ones-a-pointer-that-stands-at-one-of-a-voxels-four-ports-makes-charges-exclude-each-other-and-a-voxel-among-its-neighbors-settles-on-that-by-itself_result.md`.
 Seven of nine lines hold, two fail in part. A pointer that stands at one of a voxel's four ports has whole units only, and does what the half unit put in before did: charges exclude each other. A voxel among its neighbors settles on it by itself. The electron's own half unit can come from the same pointer, at the price that a film of the vacuum run backwards is alike only with charges exchanged. Not supplied: why a voxel has a pointer, what holds the half that is left over, the endless vacuum, where charge comes from, and why no two charges share a place.
+
+**2026-12-25, 15:53Z, what do the halves do that are left over on every voxel: test note (the coordinator's pick at 15:36Z).**
+`research/2026-12-25_what-do-the-halves-do-that-are-left-over-on-every-voxel-held-round-closed-rings-or-lined-up-definitions-and-tests_prereg.md`.
+Eight lines fixed, none worked for the endless vacuum; what is known by hand, by a small script or by head is said.
