@@ -3,7 +3,7 @@
 **Date:** 2026-12-25, 16:40Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** test note, hypothesis level, *mine*. Eleven lines, Q1300 to Q1310. **None is worked by a script at this commit;** section 7 says what is known by head or from print. Paper only: levels of fixed nets, sums over them, and the textbook rule for how strengths change with scale. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
-**Tags.** *Kind:* light, and every wave that carries a charge. *Where:* bulk, alike at every port. *How fast:* light far slower than a hop, but for the ring's jitter, which takes in all beats. *How strong:* small signal, first order in one over the number of waves; the least energy of a block with any flux in it is large signal. *Depends on our net:* lines Q1300 to Q1304 are worked on four ports. The others hold on any net.
+**Tags.** *Kind:* light, and every wave that carries a charge. *Where:* bulk, alike at every port. *How fast:* light far slower than a hop, but for the ring's jitter, which takes in all of light's waves. *How strong:* small signal, first order in one over the number of waves; the least energy of a block with any flux in it is large signal. *Depends on our net:* lines Q1300 to Q1304 are worked on four ports. The others hold on any net.
 **Inputs, named as Grant's ruling asks.** **Planck's constant, which ties a wave's level to its beat.** Also: the measured strengths of light, the weak force and the strong force at 91 GeV; the weights and charges of the known particles; and that the electron's and light's top speeds are equal, an input that *Grant* has allowed by name.
 **Working assumption** (*Grant*, 2026-12-25): no voxel has a state of its own, only the whole vacuum has one. It is needed here. On a line with nothing of its own every voxel is exactly neutral at every moment while charges run freely through it. A voxel with a state of its own cannot do both.
 **Put in by hand:** the hop and the row's numbers of section 9DL, taken over as they are; one common weight for all unseen particles.
@@ -43,6 +43,8 @@ $$68.5\ \text{channels}\;=\;0.0736\ \sum_{\text{kinds}} Q^2\times(\text{octaves 
 - **The mark at which a line freezes:** the plain line of the usual cubic net, in space and time, freezes at a stiffness of 1.011 (*published*, as quoted by Bennett, Laperashvili, Nielsen and
   others). To first order the flux through one of its squares then jitters by $1/(2\times1.011)=0.495$ square radians. I take the same jitter through a six-voxel ring as the mark on our net. That is a
   rule of thumb, like the one for crystals that melt, and good to a factor of two at best.
+  *Added at 16:41Z, before any script was written:* the jitter meant in Q1304 is that of light's own waves, each with the capacitance and the stiffness that it has when it is slow. A line with
+  no store of its own sets no bound to what jitters faster than the traffic can answer, so that part is left out.
 
 ## 4. Which counts are allowed, and why. Fixed now
 
