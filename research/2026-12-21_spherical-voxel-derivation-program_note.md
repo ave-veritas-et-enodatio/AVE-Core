@@ -1690,3 +1690,7 @@ All six lines hold. With one supply the electron's weight keeps still, and three
 **2026-12-25, 00:55Z, do equal top speeds fix 1/137: test note.**
 `research/2026-12-25_do-equal-top-speeds-fix-one-over-137-what-light-and-the-electrons-end-could-share-and-what-that-would-give-definitions-and-tests_prereg.md`.
 With equal speeds 137 is light's stiffness in the electron's own moves. Two ways for the two to have one source. Six lines fixed, none worked by script.
+
+**2026-12-25, 00:56Z, does free light need the rule that a full twist counts minus: test note.**
+`research/2026-12-25_if-lines-break-by-themselves-on-one-side-does-free-light-need-the-rule-that-a-full-twist-counts-minus-definitions-and-tests_prereg.md`.
+Eight lines fixed, none worked by script; what is expected by head is said.
