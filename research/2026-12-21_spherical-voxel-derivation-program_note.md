@@ -1784,3 +1784,7 @@ Nine lines fixed, none worked by script; what is known or expected by head is sa
 `research/2026-12-25_what-is-the-vacuum-filled-with-the-filling-as-the-ground-of-a-three-phase-line-what-an-electrons-charge-is-measured-from-and-whether-the-mediums-own-ends-could-make-such-a-ground-definitions-and-tests_prereg.md`,
 `research/2026-12-25_an-electrons-charge-is-a-voltage-above-the-vacuums-own-ground-and-that-ground-sets-an-electron-free-the-mediums-own-ends-hold-all-four-strands-equally-and-cannot-make-the-ground-by-themselves_result.md`.
 Eight lines fixed; six hold, two fail. In the picture of four strands an electron's charge is its voltage above a ground that the vacuum's filling holds, and the same ground sets it free where quarks stay locked up. The medium's own ends do not make that ground: like pairs never come first, and whatever a sea of ends gathers into takes hold of all four strands equally strongly. Added after: one neutral partner on every voxel could make it and would leave just the fifteen kinds that are seen; it is put in. I picked this step; Grant can redirect it.
+
+**2026-12-25, 04:05Z, can a bend still turn the electron's halves into each other: test note.**
+`research/2026-12-25_can-a-bend-of-the-boundary-still-turn-the-electrons-left-half-into-its-right-half-if-the-weak-force-grips-only-the-left-one-the-bend-alone-a-coat-alone-both-together-and-two-depths-of-a-coat-definitions-and-tests_prereg.md`.
+Nine lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant.
