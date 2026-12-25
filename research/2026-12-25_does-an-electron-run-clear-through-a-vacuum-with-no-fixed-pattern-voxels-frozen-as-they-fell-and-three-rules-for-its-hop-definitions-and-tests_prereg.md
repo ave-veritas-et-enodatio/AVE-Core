@@ -116,3 +116,14 @@ What moves the voxels and what an electron feels when they swap or stream by (se
 - Crab: LHAASO, [arXiv:2111.06545](https://ar5iv.labs.arxiv.org/html/2111.06545). The electron's pace there: [arXiv:2204.02956](https://ar5iv.labs.arxiv.org/html/2204.02956), a second-order scale over $2\times10^{16}$ GeV if the electron is ahead; for either sign Liberati and others (2012), as cited in section 9Z's result.
 - Nets with no order: `flowing_net/fn_common.py` of section 9EE, with the figures for light saved there.
 - *From memory, not looked up:* that the bare hop's authors are Christ, Friedberg and Lee, 1982, and Kähler's paper of 1962.
+
+## 11. Addendum, 18:43Z, before any script: bubbles as well
+
+*Grant,* typed in the project chat at 18:34Z, on what a voxel is like: "I'd say foam". That reached me through the thread on gravity as a common mode, which reads it as a lean and not a ruling. In a foam the voxel is the **bubble.** It touches some 14 others, and four bubbles meet at each corner. On the nets of section 2 that turns the names round. Their corners are the middles of the bubbles, and their voxels with four faces are the places where four bubbles meet. So the same nets hold a foam: contacts cut midway between two middles, with the way between the middles as the gap, and the room of a bubble all that lies nearer to its middle than to any other. A contact of a foam closes by its *area* going to nought, where that of a four-port voxel closes by its *gap.*
+
+The rules carry over word for word, and so does section 3. In a foam the middle between two bubbles at least lies in the plane of their contact, so by head less is left over on a slope. Two lines more, fixed now:
+
+- Q1428: "on a foam rule 1 leaves slow states as well, 0.01 to 0.1 levels a bubble for each half within a tenth of a beat of nought, and the second tie at strength 1 clears them; the twelve spread with the power -2.5, give or take 0.4, and the cloudiness over (ks)^2 is between 0.01 and 0.3, less than on four-port voxels, so electrons of 2.3 PeV ask for a cube under 8e-30 to 1.7e-29 m; b changes sign at one strength here too"
+- Q1429: "a bubble that swells in from nothing where four others meet brings levels of its own: on rule 1 they start at nought and move out as the root of its width, on rule 2 they come in from far above and far below as one over its width, both powers to 0.2; so on a foam it is the second tie that lets a new voxel in without a slow state"
+
+*What I know beforehand:* the powers in Q1429 by counting; the rest could go otherwise.
