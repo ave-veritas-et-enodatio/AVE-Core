@@ -1,0 +1,783 @@
+{
+ "cases": 48,
+ "agree": 48,
+ "minus": 24,
+ "all_right_handed": {
+  "xyz": 1.0,
+  "xzy": -1.0,
+  "yxz": -1.0,
+  "yzx": 1.0,
+  "zxy": 1.0,
+  "zyx": -1.0
+ },
+ "table": [
+  {
+   "order": "xyz",
+   "sense": [
+    1,
+    1,
+    1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    0.0,
+    2.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "xyz",
+   "sense": [
+    1,
+    1,
+    -1
+   ],
+   "spin": -1.0,
+   "twists": [
+    1.0,
+    -1.0,
+    1.0,
+    1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "xyz",
+   "sense": [
+    1,
+    -1,
+    1
+   ],
+   "spin": -1.0,
+   "twists": [
+    -1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "xyz",
+   "sense": [
+    1,
+    -1,
+    -1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    0.0,
+    0.0,
+    2.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "xyz",
+   "sense": [
+    -1,
+    1,
+    1
+   ],
+   "spin": -1.0,
+   "twists": [
+    1.0,
+    1.0,
+    1.0,
+    -1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "xyz",
+   "sense": [
+    -1,
+    1,
+    -1
+   ],
+   "spin": 1.0,
+   "twists": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "xyz",
+   "sense": [
+    -1,
+    -1,
+    1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    2.0,
+    0.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "xyz",
+   "sense": [
+    -1,
+    -1,
+    -1
+   ],
+   "spin": -1.0,
+   "twists": [
+    1.0,
+    1.0,
+    -1.0,
+    1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "xzy",
+   "sense": [
+    1,
+    1,
+    1
+   ],
+   "spin": -1.0,
+   "twists": [
+    -1.0,
+    -1.0,
+    -1.0,
+    1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "xzy",
+   "sense": [
+    1,
+    1,
+    -1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    -2.0,
+    0.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "xzy",
+   "sense": [
+    1,
+    -1,
+    1
+   ],
+   "spin": 1.0,
+   "twists": [
+    -2.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "xzy",
+   "sense": [
+    1,
+    -1,
+    -1
+   ],
+   "spin": -1.0,
+   "twists": [
+    -1.0,
+    -1.0,
+    1.0,
+    -1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "xzy",
+   "sense": [
+    -1,
+    1,
+    1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    0.0,
+    -2.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "xzy",
+   "sense": [
+    -1,
+    1,
+    -1
+   ],
+   "spin": -1.0,
+   "twists": [
+    1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "xzy",
+   "sense": [
+    -1,
+    -1,
+    1
+   ],
+   "spin": -1.0,
+   "twists": [
+    -1.0,
+    1.0,
+    -1.0,
+    -1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "xzy",
+   "sense": [
+    -1,
+    -1,
+    -1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    0.0,
+    0.0,
+    -2.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "yxz",
+   "sense": [
+    1,
+    1,
+    1
+   ],
+   "spin": -1.0,
+   "twists": [
+    -1.0,
+    1.0,
+    -1.0,
+    -1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "yxz",
+   "sense": [
+    1,
+    1,
+    -1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    0.0,
+    -2.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "yxz",
+   "sense": [
+    1,
+    -1,
+    1
+   ],
+   "spin": 1.0,
+   "twists": [
+    -2.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "yxz",
+   "sense": [
+    1,
+    -1,
+    -1
+   ],
+   "spin": -1.0,
+   "twists": [
+    -1.0,
+    -1.0,
+    -1.0,
+    1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "yxz",
+   "sense": [
+    -1,
+    1,
+    1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    0.0,
+    0.0,
+    -2.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "yxz",
+   "sense": [
+    -1,
+    1,
+    -1
+   ],
+   "spin": -1.0,
+   "twists": [
+    1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "yxz",
+   "sense": [
+    -1,
+    -1,
+    1
+   ],
+   "spin": -1.0,
+   "twists": [
+    -1.0,
+    -1.0,
+    1.0,
+    -1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "yxz",
+   "sense": [
+    -1,
+    -1,
+    -1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    -2.0,
+    0.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "yzx",
+   "sense": [
+    1,
+    1,
+    1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    0.0,
+    0.0,
+    2.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "yzx",
+   "sense": [
+    1,
+    1,
+    -1
+   ],
+   "spin": -1.0,
+   "twists": [
+    1.0,
+    1.0,
+    -1.0,
+    1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "yzx",
+   "sense": [
+    1,
+    -1,
+    1
+   ],
+   "spin": -1.0,
+   "twists": [
+    -1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "yzx",
+   "sense": [
+    1,
+    -1,
+    -1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    2.0,
+    0.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "yzx",
+   "sense": [
+    -1,
+    1,
+    1
+   ],
+   "spin": -1.0,
+   "twists": [
+    1.0,
+    -1.0,
+    1.0,
+    1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "yzx",
+   "sense": [
+    -1,
+    1,
+    -1
+   ],
+   "spin": 1.0,
+   "twists": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "yzx",
+   "sense": [
+    -1,
+    -1,
+    1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    0.0,
+    2.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "yzx",
+   "sense": [
+    -1,
+    -1,
+    -1
+   ],
+   "spin": -1.0,
+   "twists": [
+    1.0,
+    1.0,
+    1.0,
+    -1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "zxy",
+   "sense": [
+    1,
+    1,
+    1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    2.0,
+    0.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "zxy",
+   "sense": [
+    1,
+    1,
+    -1
+   ],
+   "spin": -1.0,
+   "twists": [
+    1.0,
+    1.0,
+    1.0,
+    -1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "zxy",
+   "sense": [
+    1,
+    -1,
+    1
+   ],
+   "spin": -1.0,
+   "twists": [
+    -1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "zxy",
+   "sense": [
+    1,
+    -1,
+    -1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    0.0,
+    2.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "zxy",
+   "sense": [
+    -1,
+    1,
+    1
+   ],
+   "spin": -1.0,
+   "twists": [
+    1.0,
+    1.0,
+    -1.0,
+    1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "zxy",
+   "sense": [
+    -1,
+    1,
+    -1
+   ],
+   "spin": 1.0,
+   "twists": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "zxy",
+   "sense": [
+    -1,
+    -1,
+    1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    0.0,
+    0.0,
+    2.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "zxy",
+   "sense": [
+    -1,
+    -1,
+    -1
+   ],
+   "spin": -1.0,
+   "twists": [
+    1.0,
+    -1.0,
+    1.0,
+    1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "zyx",
+   "sense": [
+    1,
+    1,
+    1
+   ],
+   "spin": -1.0,
+   "twists": [
+    -1.0,
+    -1.0,
+    1.0,
+    -1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "zyx",
+   "sense": [
+    1,
+    1,
+    -1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    0.0,
+    0.0,
+    -2.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "zyx",
+   "sense": [
+    1,
+    -1,
+    1
+   ],
+   "spin": 1.0,
+   "twists": [
+    -2.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "zyx",
+   "sense": [
+    1,
+    -1,
+    -1
+   ],
+   "spin": -1.0,
+   "twists": [
+    -1.0,
+    1.0,
+    -1.0,
+    -1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "zyx",
+   "sense": [
+    -1,
+    1,
+    1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    -2.0,
+    0.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "zyx",
+   "sense": [
+    -1,
+    1,
+    -1
+   ],
+   "spin": -1.0,
+   "twists": [
+    1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "zyx",
+   "sense": [
+    -1,
+    -1,
+    1
+   ],
+   "spin": -1.0,
+   "twists": [
+    -1.0,
+    -1.0,
+    -1.0,
+    1.0
+   ],
+   "agree": true
+  },
+  {
+   "order": "zyx",
+   "sense": [
+    -1,
+    -1,
+    -1
+   ],
+   "spin": 1.0,
+   "twists": [
+    0.0,
+    0.0,
+    -2.0,
+    0.0
+   ],
+   "agree": true
+  }
+ ]
+}

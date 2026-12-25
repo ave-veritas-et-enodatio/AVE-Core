@@ -1,0 +1,826 @@
+{
+ "Q809": [
+  {
+   "ports": 3,
+   "group": 12,
+   "all_turns_respected": true,
+   "kept_at_most": 0.6666666666666666,
+   "turned_at_least": 0.33333333333333337,
+   "straight_opposites": false
+  },
+  {
+   "ports": 4,
+   "group": 24,
+   "all_turns_respected": true,
+   "kept_at_most": 0.5,
+   "turned_at_least": 0.5,
+   "straight_opposites": false
+  },
+  {
+   "ports": 6,
+   "group": 48,
+   "all_turns_respected": true,
+   "kept_at_most": 1.0,
+   "turned_at_least": 0.0,
+   "straight_opposites": true
+  },
+  {
+   "ports": 8,
+   "group": 48,
+   "all_turns_respected": true,
+   "kept_at_most": 1.0,
+   "turned_at_least": 0.0,
+   "straight_opposites": true
+  },
+  {
+   "ports": 12,
+   "group": 48,
+   "all_turns_respected": true,
+   "kept_at_most": 1.0,
+   "turned_at_least": 0.0,
+   "straight_opposites": true
+  }
+ ],
+ "Q809_matched_four": {
+  "0.25": [
+   0.49999999999999956,
+   0.4999999999999998
+  ],
+  "0.5": [
+   0.49999999999999956,
+   0.49999999999999967
+  ],
+  "0.75": [
+   0.4999999999999998,
+   0.5
+  ]
+ },
+ "Q809_six_kept": 3.3306690738754696e-16,
+ "Q809_bounce": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "Q810_unitary": 1.0336776626861592e-15,
+ "Q810_at_rest": {
+  "0.200": [
+   2,
+   2
+  ],
+  "0.700": [
+   2,
+   2
+  ],
+  "1.500": [
+   2,
+   2
+  ],
+  "2.300": [
+   2,
+   2
+  ],
+  "3.142": [
+   2,
+   2
+  ]
+ },
+ "Q810_like_plus_and_minus": {
+  "1": {
+   "points": [
+    {
+     "k_over_pi": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": -0.9999999994811868
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      -0.9739
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      0.9457
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": -3.5339496460705744e-16
+    },
+    {
+     "k_over_pi": [
+      0.9457,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": -1.3429504753956486e-16
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      0.9457,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": -2.0285807085477808e-16
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      -0.9278
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      -0.9278,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      -0.9278,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": -7.758932689272411e-17
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      0.8737
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      0.8737,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      0.8737,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      -0.842,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      -0.842
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": -1.0000000000000018
+    },
+    {
+     "k_over_pi": [
+      -0.842,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": 0.9999999999999991
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      0.7879
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      0.7879,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      0.7879,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      -0.7562,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": -1.0000000000000007
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      -0.7562
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      -0.7562,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": 1.7438042750595396e-16
+    },
+    {
+     "k_over_pi": [
+      0.7022,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      0.7022
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      0.7022,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      -0.6704,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      -0.6704,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      -0.6704
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      0.6164
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      0.6164,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      0.6164,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      -0.5846,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      -0.5846
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      -0.5846,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      0.5306
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": -1.0000000000000009
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      0.5306,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      0.5306,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      -0.4988,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      -0.4988
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      -0.4988,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      0.4448,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      0.4448
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    }
+   ],
+   "number": 254,
+   "sum": null
+  },
+  "-1": {
+   "points": [
+    {
+     "k_over_pi": [
+      1.0,
+      -0.9739,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      0.0,
+      -0.0,
+      0.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": 1.0000000009709922
+    },
+    {
+     "k_over_pi": [
+      0.9457,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": 3.9924798283434e-16
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      0.9457,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": 1.0906626211765051e-16
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      0.9457
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": -1.4643113621364694e-16
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      -0.9278
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      -0.9278,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      -0.9278,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      0.8737,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      0.8737,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      0.8737
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      -0.842,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      -0.842,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      -0.842
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      0.7879,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      0.7879,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      0.7879
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      -0.7562,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      -0.7562
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      -0.7562,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      0.7022
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      0.7022,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      0.7022,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": -1.449335145242017e-17
+    },
+    {
+     "k_over_pi": [
+      -0.6704,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      -0.6704
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": -5.941452842456153e-16
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      -0.6704,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": -1.8824601228236903e-16
+    },
+    {
+     "k_over_pi": [
+      0.6164,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": -1.0000000000000007
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      0.6164
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      0.6164,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      -0.5846,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      -0.5846
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      -0.5846,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      0.5306,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      0.5306
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": 0.9999999999999996
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      0.5306,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      -0.4988,
+      1.0,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      -0.4988
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      -0.4988,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      1.0,
+      0.4448
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    },
+    {
+     "k_over_pi": [
+      1.0,
+      0.4448,
+      1.0
+     ],
+     "levels_at_zero": 2,
+     "count_with_hand": null
+    }
+   ],
+   "number": 253,
+   "sum": null
+  }
+ }
+}

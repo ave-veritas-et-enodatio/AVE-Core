@@ -1,0 +1,49 @@
+{
+ "edge_two_levels_at_zero_everywhere": 7.771561172376097e-16,
+ "levels_at_corner": [
+  -3.141592653589793,
+  -3.141592653589793,
+  -1.9154698136638063e-32,
+  7.578663064173624e-17,
+  1.3877787807814464e-16,
+  1.434402754837193e-16
+ ],
+ "nearest_elsewhere": 0.1488704541286827,
+ "handed_count_inside_cube": {
+  "1:0.1": null,
+  "1:1.0": null,
+  "1:2.0": null,
+  "1:2.6": null,
+  "-1:0.1": null,
+  "-1:1.0": null,
+  "-1:2.0": null,
+  "-1:2.6": null
+ },
+ "other_choices": {
+  "0.300": {
+   "nearest_far_from_nought": 4.813776298255774e-14,
+   "places_found_at_level": 300,
+   "share_of_zone_within_0p05": 0.078984375
+  },
+  "0.800": {
+   "nearest_far_from_nought": 2.254828810645258e-14,
+   "places_found_at_level": 300,
+   "share_of_zone_within_0p05": 0.10915625
+  },
+  "1.571": {
+   "nearest_far_from_nought": 1.4830979224197046e-13,
+   "places_found_at_level": 300,
+   "share_of_zone_within_0p05": 0.10225
+  },
+  "2.200": {
+   "nearest_far_from_nought": 6.593336987492651e-14,
+   "places_found_at_level": 300,
+   "share_of_zone_within_0p05": 0.0981875
+  },
+  "2.800": {
+   "nearest_far_from_nought": 1.2228386790312093e-13,
+   "places_found_at_level": 300,
+   "share_of_zone_within_0p05": 0.060328125
+  }
+ }
+}
