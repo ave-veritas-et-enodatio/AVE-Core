@@ -37,7 +37,7 @@ left.text(0, -1.3, "line's end", ha="center", va="top", fontsize=10)
 left.set_xlim(-14, 14); left.set_ylim(-14, 14); left.axis("off")
 left.set_title("One line ends inside a lumpy shield", loc="left", fontsize=13, pad=12)
 handles = [plt.Line2D([], [], marker="s", ls="", ms=10, color=c) for c in (BLUE, ORANGE, WALL)]
-left.legend(handles, ["wave on the inner face, one hand", "wave on the outer face, the other hand", "wall"], loc="upper left", bbox_to_anchor=(0.02, 0.02), ncol=1, frameon=False, fontsize=10.5, handletextpad=0.3, labelspacing=0.35)
+left.legend(handles, ["wave on the inner face", "wave on the outer face", "wall"], loc="upper left", bbox_to_anchor=(0.02, 0.02), ncol=1, frameon=False, fontsize=10.5, handletextpad=0.3, labelspacing=0.35)
 
 groups = {k: v for f in ("0_2", "2_4", "4_6", "6_8") for k, v in load("net_shells_" + f).items()}
 rng = np.random.default_rng(1)
@@ -64,21 +64,24 @@ fig.savefig(os.path.join(HERE, "out", "shield.png"), dpi=125, bbox_inches="tight
 
 # ---- wall and holes
 leak = load("leak")
-goal, own = leak["electron over the bias's level; thickness for it in own lengths; dB; change of the rate for one per cent of thickness"][:2]
+goal = leak["electron over the bias's level; thickness for it in own lengths; dB; change of the rate for one per cent of thickness"][0]
+own = load("audit")["the measured bias joins the halves: depths by (1+x)e^-x, dB of e^-x; the overlap integral over (1+x)e^-x at 3 and 12 depths"][0]
 fig, ax = plt.subplots(figsize=(9.2, 5.6))
 w, radius = np.linspace(0, 20, 400), 40.0
 ax.axhline(goal, color="#8a8a8a", lw=1.2, ls=(0, (5, 4)))
 ax.plot(w, np.exp(-w), color=BLUE, lw=2.4)
+ax.plot(w, (1 + w) * np.exp(-w), color=INK, lw=2.0)
 for d, shade in ((2.0, "#f9b48d"), (3.0, "#f47230"), (4.0, "#b34a12")):
     ax.plot(w, np.exp(-w) + d / (2 * radius ** 2) * np.exp(-w / (2 * d)), color=shade, lw=2.2)
     ax.text(20.2, d / (2 * radius ** 2) * np.exp(-20 / (2 * d)), "hole %g depths in radius" % d, va="center", fontsize=10.5)
-ax.text(20.2, np.exp(-20) * 1.0, "closed wall", va="center", fontsize=10.5)
-ax.plot([own], [goal], "o", ms=9, color=BLUE, mec="white", mew=2, zorder=5)
-ax.annotate("electron: 3 parts in a million,\n111 dB, at 12.7 depths", xy=(own, goal), xytext=(3.2, 2e-8), fontsize=10.5, arrowprops=dict(arrowstyle="-", color="#8a8a8a", lw=1))
+ax.text(20.2, np.exp(-20) * 1.0, "closed wall, by itself", va="center", fontsize=10.5)
+ax.text(20.2, 21 * np.exp(-20) * 1.25, "closed wall, if only the\n174 GeV joins the waves", va="center", fontsize=10.5)
+ax.plot([own], [goal], "o", ms=9, color=INK, mec="white", mew=2, zorder=5)
+ax.annotate("an electron's weight, 3 parts in a\nmillion of the 174 GeV: %.1f depths" % own, xy=(own, goal), xytext=(3.2, 2e-8), fontsize=10.5, arrowprops=dict(arrowstyle="-", color="#8a8a8a", lw=1))
 ax.set_yscale("log"); ax.set_ylim(1e-9, 1.5); ax.set_xlim(0, 20)
 ax.set_xticks([0, 5, 10, 15, 20]); ax.set_yticks([1, 1e-2, 1e-4, 1e-6, 1e-8]); ax.minorticks_off(); ax.grid(axis="y", color=GRID, lw=1); ax.set_axisbelow(True)
 ax.set_xlabel("thickness of the wall, in depths")
-ax.set_ylabel("rate of the pair over the wall's own strength")
+ax.set_ylabel("share of what joins the two waves that gets through")
 ax.set_title("A hole wider than a depth or two leaks more than the whole wall", loc="left", fontsize=13, pad=12)
 for side in ("top", "right", "left"):
     ax.spines[side].set_visible(False)
