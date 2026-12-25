@@ -1,0 +1,8 @@
+share, sponge K2, grid 21, step 0.069 s, room of a voxel 0.7698 s^3
+  M0 s =  2.0: imbalance 0.0168 gives weight 0.02759 (four alike to 2e-13), mu = 1.647; imbalance 0.0530 gives weight 0.08718 (four alike to 3e-14), mu = 1.645; not straight by 0.1 per cent
+  M0 s =  6.0: imbalance 0.0168 gives weight 0.03440 (four alike to 1e-13), mu = 2.053; imbalance 0.0530 gives weight 0.10771 (four alike to 3e-14), mu = 2.032; not straight by 1.0 per cent
+  M0 s = 12.0: imbalance 0.0168 gives weight 0.02962 (four alike to 2e-13), mu = 1.768; imbalance 0.0530 gives weight 0.09128 (four alike to 2e-14), mu = 1.722; not straight by 2.6 per cent
+level, sponge K2, grid 21, step 0.069 s, room of a voxel 0.7698 s^3
+  M0 s =  2.0: imbalance 0.0200 gives weight 0.03122 (four alike to 7e-14), mu = 1.561; imbalance 0.0600 gives weight 0.09365 (four alike to 4e-14), mu = 1.561; not straight by 0.0 per cent
+  M0 s =  6.0: imbalance 0.0200 gives weight 0.02670 (four alike to 2e-13), mu = 1.335; imbalance 0.0600 gives weight 0.08034 (four alike to 2e-14), mu = 1.339; not straight by 0.3 per cent
+  M0 s = 12.0: imbalance 0.0200 gives weight 0.01240 (four alike to 3e-13), mu = 0.620; imbalance 0.0600 gives weight 0.03735 (four alike to 6e-14), mu = 0.622; not straight by 0.4 per cent

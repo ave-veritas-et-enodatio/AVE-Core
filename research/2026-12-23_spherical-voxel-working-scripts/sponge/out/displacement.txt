@@ -1,0 +1,35 @@
+weights of the three waves at rest (half the gap at X_x, X_y, X_z), in units of t; slide in parts of the contact length
+  u = (0, 0, 0)            weights [0. 0. 0.] signs [0.0, 0.0, 0.0]  in step with u: [0. 0. 0.]  strong index: a wave without weight in the body
+  u = (0, 0, 0.05)         weights [0.     0.     0.3461] signs [0.0, 0.0, -1.0]  in step with u: [0.     0.     0.3464]  strong index: a wave without weight in the body
+  u = (0, 0, -0.05)        weights [0.     0.     0.3461] signs [0.0, 0.0, 1.0]  in step with u: [0.     0.     0.3464]  strong index: a wave without weight in the body
+  u = (0.02, 0.03, 0.05)   weights [0.1326 0.2038 0.3437] signs [-1.0, -1.0, -1.0]  in step with u: [0.1386 0.2078 0.3464]  strong index: one
+  u = (0.02, 0.03, -0.05)  weights [0.1445 0.2118 0.3485] signs [-1.0, -1.0, 1.0]  in step with u: [0.1386 0.2078 0.3464]  strong index: other
+  u = (-0.02, -0.03, 0.05) weights [0.1326 0.2038 0.3437] signs [1.0, 1.0, -1.0]  in step with u: [0.1386 0.2078 0.3464]  strong index: one
+  u = (0.1, 0.1, 0.1)      weights [0.6507 0.6507 0.6507] signs [-1.0, -1.0, -1.0]  in step with u: [0.6928 0.6928 0.6928]  strong index: one
+  u = (-0.1, -0.1, -0.1)   weights [0.7304 0.7304 0.7304] signs [1.0, 1.0, 1.0]  in step with u: [0.6928 0.6928 0.6928]  strong index: other
+  speeds at X_z along x, y, z (cube sides x t): [0.6 0.6 1. ]
+cost of the filled levels for a slide and its opposite, in units of t a pair of voxels
+  along a cube edge (0,0,1): slide 0.05: -4.026849 and -4.026849, apart by +0.00e+00; slide 0.1: -4.043087 and -4.043087, apart by -1.78e-15; slide 0.2: -4.096098 and -4.096098, apart by +0.00e+00
+  along a port (1,1,1): slide 0.05: -4.026202 and -4.027853, apart by +1.65e-03; slide 0.1: -4.038558 and -4.051602, apart by +1.30e-02; slide 0.2: -4.066725 and -4.168039, apart by +1.01e-01; doubling the slide multiplies the difference by 7.90 and 7.77
+  along (1,1,0): slide 0.05: -4.026978 and -4.026978, apart by +0.00e+00; slide 0.1: -4.044525 and -4.044525, apart by +8.88e-16; slide 0.2: -4.111414 and -4.111414, apart by +1.78e-15
+  (.4,.6,1): slide 0.05: -4.026434 and -4.027533, apart by +1.10e-03; slide 0.1: -4.040229 and -4.048923, apart by +8.69e-03; slide 0.2: -4.078132 and -4.145924, apart by +6.78e-02; doubling the slide multiplies the difference by 7.91 and 7.80
+  a slide with three unlike parts, every choice of signs: (1, 1, 1): -4.0402292 index one; (1, 1, -1): -4.0489226 index other; (1, -1, 1): -4.0489226 index other; (1, -1, -1): -4.0402292 index one; (-1, 1, 1): -4.0489226 index other; (-1, 1, -1): -4.0402292 index one; (-1, -1, 1): -4.0402292 index one; (-1, -1, -1): -4.0489226 index other
+a slab with two flips of the slide: levels next to zero, in t; a two-part wave shows as 2 levels at zero a wall, so 4 in all
+  one sign flips, u along the cube edge z: (0,0,+) to (0,0,-)
+      middle of the zone (X_z lies here): [0.     0.     0.     0.     1.7067 1.7067 1.7067 1.7067 1.7067 1.7067]
+      corner (X_x and X_y lie here): [0.     0.     0.     0.     0.     0.     0.     0.     0.1344 0.1344]
+  one sign flips: (+,+,+) to (+,+,-)
+      middle of the zone (X_z lies here): [0.     0.     0.     0.     1.4636 1.4636 1.4636 1.4636 1.4892 1.4892]
+      corner (X_x and X_y lie here): [1.4598 1.4598 1.4598 1.4598 1.4598 1.4598 1.4598 1.4598 1.4746 1.4746]
+  two signs flip: (+,+,+) to (-,-,+)
+      middle of the zone (X_z lies here): [1.4548 1.4548 1.4548 1.4548 1.4634 1.4634 1.4634 1.4634 1.4634 1.4634]
+      corner (X_x and X_y lie here): [0.9737 0.9737 0.9737 0.9737 0.9737 0.9737 0.9737 0.9737 1.461  1.461 ]
+  two signs flip: (+,+,+) to (+,-,-)
+      middle of the zone (X_z lies here): [0.     0.     0.     0.     1.4634 1.4634 1.4634 1.4634 1.4634 1.4634]
+      corner (X_x and X_y lie here): [0.    0.    0.    0.    1.366 1.366 1.366 1.366 1.461 1.461]
+  three signs flip: (+,+,+) to (-,-,-)
+      middle of the zone (X_z lies here): [0.     0.     0.     0.     1.4636 1.4636 1.4636 1.4636 1.4892 1.4892]
+      corner (X_x and X_y lie here): [1.1543 1.1543 1.1543 1.1543 1.1543 1.1543 1.1543 1.1543 1.4612 1.4612]
+  none
+      middle of the zone (X_z lies here): [1.4548 1.4548 1.4548 1.4548 1.4634 1.4634 1.4634 1.4634 1.4634 1.4634]
+      corner (X_x and X_y lie here): [1.4548 1.4548 1.4548 1.4548 1.4548 1.4548 1.4548 1.4548 1.461  1.461 ]

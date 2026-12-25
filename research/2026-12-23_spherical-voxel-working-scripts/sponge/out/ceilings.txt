@@ -1,0 +1,26 @@
+electron's own length 3.8616e-13 m; 2.3 PeV: 1.166e+22 radian a meter
+
+spacing s = 3.5e-29 m: one beat hbar c/s = 5.64e+21 eV; k s at 2.3 PeV = 4.08e-07
+  imbalance an electron's weight asks for, m = mu (hbar v/s)(p+ - p-), mu 1.0 to 2.98: 3.0e-17 to 9.1e-17
+  D (four-port net): lone misfits at most one voxel in 1.1e+31; swapped neighbors at most one pair in 1.7e+18 voxels
+      weight from place to place, over the electron's own length: 1.2e-23 of itself at that ceiling, 4.0e-08 if every voxel's sign were thrown at random; one part in 1e18 at one misfit in 1.6e+21
+      weight from place to place, over an atom: 3.6e-27 of itself at that ceiling, 1.2e-11 if every voxel's sign were thrown at random; one part in 1e18 at one misfit in 1.5e+14
+  K1 (Kelvin's foam): lone misfits at most one voxel in 8.0e+30; swapped neighbors at most one pair in 1.2e+18 voxels
+      weight from place to place, over the electron's own length: 1.2e-23 of itself at that ceiling, 3.3e-08 if every voxel's sign were thrown at random; one part in 1e18 at one misfit in 1.1e+21
+      weight from place to place, over an atom: 3.6e-27 of itself at that ceiling, 1.0e-11 if every voxel's sign were thrown at random; one part in 1e18 at one misfit in 1.0e+14
+  signs all at random: 11 voxels at half a radian a voxel, so 5.8e-16 m at 2.3 PeV, 3.1e-07 m at 100 GeV, 1.2e+04 m at a momentum of one electron weight
+
+spacing s = 1e-31 m: one beat hbar c/s = 1.97e+24 eV; k s at 2.3 PeV = 1.17e-09
+  imbalance an electron's weight asks for, m = mu (hbar v/s)(p+ - p-), mu 1.0 to 2.98: 8.7e-20 to 2.6e-19
+  D (four-port net): lone misfits at most one voxel in 3.3e+28; swapped neighbors at most one pair in 4.0e+10 voxels
+      weight from place to place, over the electron's own length: 1.2e-23 of itself at that ceiling, 2.1e-09 if every voxel's sign were thrown at random; one part in 1e18 at one misfit in 4.5e+18
+      weight from place to place, over an atom: 3.6e-27 of itself at that ceiling, 6.4e-13 if every voxel's sign were thrown at random; one part in 1e18 at one misfit in 4.2e+11
+  K1 (Kelvin's foam): lone misfits at most one voxel in 2.3e+28; swapped neighbors at most one pair in 2.8e+10 voxels
+      weight from place to place, over the electron's own length: 1.2e-23 of itself at that ceiling, 1.8e-09 if every voxel's sign were thrown at random; one part in 1e18 at one misfit in 3.2e+18
+      weight from place to place, over an atom: 3.6e-27 of itself at that ceiling, 5.5e-13 if every voxel's sign were thrown at random; one part in 1e18 at one misfit in 3.0e+11
+  signs all at random: 11 voxels at half a radian a voxel, so 2.0e-13 m at 2.3 PeV, 1.1e-04 m at 100 GeV, 4.1e+06 m at a momentum of one electron weight
+
+spacing at which short waves lag by the 2.5 parts in 1e20 that 2.3 PeV electrons allow (energy squared: twice that), if light does not lag with them:
+  b = 0.005: 2.7e-31 m
+  b = 0.05: 8.6e-32 m
+  b = 0.25: 3.8e-32 m

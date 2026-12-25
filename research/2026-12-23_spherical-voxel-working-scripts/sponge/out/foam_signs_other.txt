@@ -1,0 +1,8 @@
+  check, Kelvin's foam of 128 voxels by the same cooling: best share 1.0000 (tries [1. 1. 1. 1.])
+  Weaire-Phelan,    8 voxels, 5.75 corners a voxel: best share of corners in order 0.6087 (tries [0.6087 0.6087 0.6087 0.6087]); three to one 0.348, all alike 0.043; windows between unlike voxels 0.593
+  Weaire-Phelan,   64 voxels, 5.75 corners a voxel: best share of corners in order 0.7391 (tries [0.7391 0.7391 0.7391 0.7391]); three to one 0.261, all alike 0.000; windows between unlike voxels 0.630
+  Weaire-Phelan,  216 voxels, 5.75 corners a voxel: best share of corners in order 0.6989 (tries [0.6973 0.6973 0.6981 0.6989]); three to one 0.290, all alike 0.011; windows between unlike voxels 0.616
+  without order, as thrown, 300 voxels, 6.83 corners a voxel: best share of corners in order 0.6895 (tries [0.6831 0.6846 0.6865 0.6895]); three to one 0.303, all alike 0.008; windows between unlike voxels 0.572
+  without order, as thrown, 300 voxels, 6.71 corners a voxel: best share of corners in order 0.6827 (tries [0.6807 0.6812 0.6817 0.6827]); three to one 0.304, all alike 0.013; windows between unlike voxels 0.586
+  without order, evened out, 300 voxels, 6.22 corners a voxel: best share of corners in order 0.7010 (tries [0.6951 0.6956 0.6977 0.701 ]); three to one 0.289, all alike 0.010; windows between unlike voxels 0.596
+  without order, evened out, 300 voxels, 6.21 corners a voxel: best share of corners in order 0.6951 (tries [0.6914 0.6919 0.6946 0.6951]); three to one 0.290, all alike 0.015; windows between unlike voxels 0.596

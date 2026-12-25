@@ -1,0 +1,10 @@
+KELVIN'S FOAM: 14 neighbors, 24 corners a voxel. Every way of having all corners in order.
+  periodic piece of   16 voxels,    96 corners: 6 ways   4 with unlike neighbors 4 of 8 through six-sided and 6 of 6 through square windows, share of voxels whose like neighbors form a tetrahedron 1; 2 with unlike neighbors 8 of 8 through six-sided and 0 of 6 through square windows, share of voxels whose like neighbors form a tetrahedron 0   (11 trials)
+  periodic piece of   54 voxels,   324 corners: 2 ways   2 with unlike neighbors 8 of 8 through six-sided and 0 of 6 through square windows, share of voxels whose like neighbors form a tetrahedron 0   (7 trials)
+  periodic piece of  128 voxels,   768 corners: 6 ways   4 with unlike neighbors 4 of 8 through six-sided and 6 of 6 through square windows, share of voxels whose like neighbors form a tetrahedron 1; 2 with unlike neighbors 8 of 8 through six-sided and 0 of 6 through square windows, share of voxels whose like neighbors form a tetrahedron 0   (11 trials)
+  periodic piece of  250 voxels,  1500 corners: 2 ways   2 with unlike neighbors 8 of 8 through six-sided and 0 of 6 through square windows, share of voxels whose like neighbors form a tetrahedron 0   (7 trials)
+  periodic piece of  432 voxels,  2592 corners: 6 ways   4 with unlike neighbors 4 of 8 through six-sided and 6 of 6 through square windows, share of voxels whose like neighbors form a tetrahedron 1; 2 with unlike neighbors 8 of 8 through six-sided and 0 of 6 through square windows, share of voxels whose like neighbors form a tetrahedron 0   (11 trials)
+  open piece of   27 voxels,    48 corners: 6 ways to sign the middle voxel with its 14 neighbors   (11 trials)
+  open piece of   65 voxels,   192 corners: 6 ways to sign the middle voxel with its 14 neighbors   (11 trials)
+  open piece of  137 voxels,   456 corners: 6 ways to sign the middle voxel with its 14 neighbors   (11 trials)
+  open piece of  259 voxels,   984 corners: 6 ways to sign the middle voxel with its 14 neighbors   (11 trials)

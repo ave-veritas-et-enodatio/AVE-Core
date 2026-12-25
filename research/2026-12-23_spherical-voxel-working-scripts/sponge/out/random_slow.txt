@@ -1,0 +1,9 @@
+K1, M0 s = 3, 5488 voxels, grid 70^3, sharpness 0.048 beats
+  slow waves, states a voxel and beat at 0, 0.25, 0.5, 1 beats: 0.0006, 0.0039, 0.0312, 0.1155; within 0.25 beats 0.0008 a voxel   [73 s]
+random, M0 s = 3, 5488 voxels, grid 70^3, sharpness 0.048 beats
+  slow waves, states a voxel and beat at 0, 0.25, 0.5, 1 beats: 0.0018, 0.0262, 0.0457, 0.1413; within 0.25 beats 0.0024 a voxel   [55 s]
+K1, M0 s = 6, 2000 voxels, grid 80^3, sharpness 0.071 beats
+  slow waves, states a voxel and beat at 0, 0.25, 0.5, 1 beats: 0.0036, 0.0171, 0.0778, 0.1673; within 0.25 beats 0.0044 a voxel   [86 s]
+random, M0 s = 6, 2000 voxels, grid 80^3, sharpness 0.071 beats
+  slow waves, states a voxel and beat at 0, 0.25, 0.5, 1 beats: 0.0003, 0.0467, 0.0701, 0.1788; within 0.25 beats 0.0071 a voxel   [88 s]
+

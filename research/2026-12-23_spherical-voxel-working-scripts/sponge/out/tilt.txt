@@ -1,0 +1,6 @@
+sponge D, 1 depths: imbalance -0.282: -0.2254, -0.145: -0.0575, +0.000: +0.0000, +0.145: -0.0575, +0.282: -0.2254 beats a voxel; 3.92 times for 1.94 times the imbalance; per imbalance squared -2.7
+sponge D, 3 depths: imbalance -0.282: -1.9981, -0.145: -0.5100, +0.000: +0.0000, +0.145: -0.5100, +0.282: -1.9981 beats a voxel; 3.92 times for 1.94 times the imbalance; per imbalance squared -24.2
+sponge D, 6 depths: imbalance -0.282: -8.0034, -0.145: -2.0461, +0.000: +0.0000, +0.145: -2.0461, +0.282: -8.0034 beats a voxel; 3.91 times for 1.94 times the imbalance; per imbalance squared -97.0
+sponge K1, 1 depths: imbalance -0.240: -0.0896, -0.122: -0.0204, -0.000: +0.0000, +0.122: -0.0204, +0.240: -0.0896 beats a voxel; 4.39 times for 1.97 times the imbalance; per imbalance squared -1.4
+sponge K1, 3 depths: imbalance -0.240: -0.7814, -0.122: -0.1781, -0.000: +0.0000, +0.122: -0.1781, +0.240: -0.7814 beats a voxel; 4.39 times for 1.97 times the imbalance; per imbalance squared -12.0
+sponge K1, 6 depths: imbalance -0.240: -2.9988, -0.122: -0.6853, -0.000: +0.0000, +0.122: -0.6853, +0.240: -2.9988 beats a voxel; 4.38 times for 1.97 times the imbalance; per imbalance squared -46.0

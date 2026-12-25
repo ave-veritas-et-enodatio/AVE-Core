@@ -1,0 +1,23 @@
+share, sponge K1, grid 17, step 0.068 s, room of a voxel 0.7698 s^3
+  M0 s =  2.0: imbalance 0.0226 gives weight 0.04020 (four alike to 2e-13), mu = 1.780; imbalance 0.0694 gives weight 0.12333 (four alike to 7e-14), mu = 1.778; not straight by 0.1 per cent
+  M0 s =  6.0: imbalance 0.0226 gives weight 0.06736 (four alike to 7e-14), mu = 2.984; imbalance 0.0694 gives weight 0.20491 (four alike to 4e-14), mu = 2.954; not straight by 1.0 per cent
+  M0 s = 12.0: imbalance 0.0226 gives weight 0.06425 (four alike to 9e-14), mu = 2.845; imbalance 0.0694 gives weight 0.19366 (four alike to 3e-14), mu = 2.792; not straight by 1.9 per cent
+level, sponge K1, grid 17, step 0.068 s, room of a voxel 0.7698 s^3
+  M0 s =  2.0: imbalance 0.0200 gives weight 0.03370 (four alike to 2e-13), mu = 1.685; imbalance 0.0600 gives weight 0.10111 (four alike to 9e-14), mu = 1.685; not straight by 0.0 per cent
+  M0 s =  6.0: imbalance 0.0200 gives weight 0.04112 (four alike to 6e-14), mu = 2.056; imbalance 0.0600 gives weight 0.12353 (four alike to 9e-14), mu = 2.059; not straight by 0.1 per cent
+  M0 s = 12.0: imbalance 0.0200 gives weight 0.02481 (four alike to 2e-13), mu = 1.241; imbalance 0.0600 gives weight 0.07468 (four alike to 1e-13), mu = 1.245; not straight by 0.3 per cent
+thick, sponge K1, grid 17, step 0.068 s, room of a voxel 0.7698 s^3
+  M0 s =  3.0, wall 0.00 s thick: four at rest at most 2e-17 M0, next level 5.295, speed 0.8950 v   [7 s]
+  M0 s =  3.0, wall 0.10 s thick: four at rest at most 2e-17 M0, next level 5.305, speed 0.8991 v   [6 s]
+  M0 s =  3.0, wall 0.25 s thick: four at rest at most 3e-17 M0, next level 5.338, speed 0.9163 v   [6 s]
+  M0 s =  3.0, wall 0.50 s thick: four at rest at most 2e-17 M0, next level 5.385, speed 0.9479 v   [5 s]
+  M0 s =  3.0, wall 1.00 s thick: four at rest at most 8e-18 M0, next level 5.424, speed 0.9819 v   [5 s]
+  M0 s = 12.0, wall 0.00 s thick: four at rest at most 1e-17 M0, next level 4.775, speed 0.6873 v   [6 s]
+  M0 s = 12.0, wall 0.10 s thick: four at rest at most 1e-17 M0, next level 4.875, speed 0.6957 v   [6 s]
+  M0 s = 12.0, wall 0.25 s thick: four at rest at most 1e-17 M0, next level 4.982, speed 0.7231 v   [5 s]
+  M0 s = 12.0, wall 0.50 s thick: four at rest at most 9e-18 M0, next level 5.127, speed 0.7767 v   [5 s]
+  M0 s = 12.0, wall 1.00 s thick: four at rest at most 1e-17 M0, next level 5.279, speed 0.8590 v   [5 s]
+K1, grid 23:
+  M0 s =  2.0: imbalance 0.0228 gives weight 0.04049 (four alike to 2e-13), mu = 1.776; imbalance 0.0694 gives weight 0.12330 (four alike to 5e-14), mu = 1.776; not straight by 0.0 per cent
+  M0 s =  6.0: imbalance 0.0228 gives weight 0.06709 (four alike to 6e-14), mu = 2.943; imbalance 0.0694 gives weight 0.20381 (four alike to 3e-14), mu = 2.935; not straight by 0.3 per cent
+  M0 s = 12.0: imbalance 0.0228 gives weight 0.06358 (four alike to 1e-13), mu = 2.789; imbalance 0.0694 gives weight 0.19246 (four alike to 2e-14), mu = 2.772; not straight by 0.6 per cent

@@ -1,0 +1,3 @@
+D, 2916 by 2916: levels at rest [0.       0.       0.       0.       4.092096 4.092096] against [0.       0.       0.       0.       4.092096 4.092096]; speed 0.91330 against 0.91330; weight at imbalance 0.1582: 0.383695 against 0.383695
+K1, 2916 by 2916: levels at rest [0.       0.       0.       0.       5.317947 5.317947] against [0.       0.       0.       0.       5.317947 5.317947]; speed 0.90872 against 0.90872; weight at imbalance 0.1457: 0.350727 against 0.350727
+K2, 2916 by 2916: levels at rest [0.       0.       0.       0.       4.309386 4.309386] against [0.       0.       0.       0.       4.309386 4.309386]; speed 0.87873 against 0.87873; weight at imbalance 0.1129: 0.236374 against 0.236374

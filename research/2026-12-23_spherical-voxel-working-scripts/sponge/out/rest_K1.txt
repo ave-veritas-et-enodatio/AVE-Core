@@ -1,0 +1,9 @@
+sponge K1, grid 21^3 for one repeat of 2 voxels, step 0.055 s
+  M0 s =  1.0: levels [0.     0.     0.     0.     5.4208 5.4208 5.4208 5.4209]  four at rest at most 1.5e-17 M0; speed 0.9847 v (even in all directions to 3.2e-06); true left/right matrix [-0.954 -0.954  0.954  0.954]; density of the two halves equal to 3.6e-13; load per area by kind of window (distance of its two voxels: load over mean) 1.000: 1.00 of area share 1.00; share of the wave within a depth of a wall 1.00 on 1.00 of space   [149 rounds, 33 s]
+  M0 s =  3.0: levels [0.     0.     0.     0.     5.2953 5.2953 5.2953 5.2953]  four at rest at most 1.9e-17 M0; speed 0.8949 v (even in all directions to 3.1e-05); true left/right matrix [-0.685 -0.685  0.685  0.685]; density of the two halves equal to 1.6e-12; load per area by kind of window (distance of its two voxels: load over mean) 1.000: 1.00 of area share 1.00; share of the wave within a depth of a wall 0.97 on 0.95 of space   [42 rounds, 12 s]
+  M0 s =  6.0: levels [0.     0.     0.     0.     5.0772 5.0772 5.0772 5.0772]  four at rest at most 2.1e-17 M0; speed 0.7719 v (even in all directions to 1.1e-04); true left/right matrix [-0.32 -0.32  0.32  0.32]; density of the two halves equal to 4.1e-12; load per area by kind of window (distance of its two voxels: load over mean) 1.000: 1.00 of area share 1.00; share of the wave within a depth of a wall 0.90 on 0.67 of space   [149 rounds, 32 s]
+  M0 s = 12.0: levels [0.    0.    0.    0.    4.805 4.805 4.805 4.805]  four at rest at most 1.5e-17 M0; speed 0.6874 v (even in all directions to 2.2e-04); true left/right matrix [-0.084 -0.084  0.084  0.084]; density of the two halves equal to 1.1e-11; load per area by kind of window (distance of its two voxels: load over mean) 1.000: 1.00 of area share 1.00; share of the wave within a depth of a wall 0.89 on 0.38 of space   [149 rounds, 29 s]
+
+real	1m46.889s
+user	3m58.113s
+sys	0m0.993s

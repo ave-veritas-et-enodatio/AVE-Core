@@ -1,0 +1,2 @@
+four-port net, 216 voxels: turned over against as it is, levels apart by at most 1.1e-14; naming one half of the voxels the other way gives the same table: True
+Kelvin's foam, 128 voxels, 14 ports each: levels from -6.00 to 14.00 as it is, from -14.00 to 6.00 turned over: not the same list

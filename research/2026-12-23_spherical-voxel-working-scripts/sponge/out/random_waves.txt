@@ -1,0 +1,11 @@
+signs at random, half and half, M0 s = 3, 8192 voxels, three samples:
+  a wave of 0.496 radian a voxel: most of it at +0.350 beats (free: 0.496), width at half height 0.150 beats, of which its own 0.063, so it runs 11 voxels; share within 0.15 beats of its top 0.49   [40 s]
+  a wave of 0.699 radian a voxel: most of it at +0.500 beats (free: 0.699), width at half height 0.190 beats, of which its own 0.120, so it runs 6 voxels; share within 0.15 beats of its top 0.43   [77 s]
+  a wave of 0.497 radian a voxel: most of it at +0.355 beats (free: 0.497), width at half height 0.150 beats, of which its own 0.063, so it runs 11 voxels; share within 0.15 beats of its top 0.49   [38 s]
+  a wave of 0.702 radian a voxel: most of it at +0.500 beats (free: 0.702), width at half height 0.165 beats, of which its own 0.085, so it runs 8 voxels; share within 0.15 beats of its top 0.45   [77 s]
+  a wave of 0.506 radian a voxel: most of it at +0.355 beats (free: 0.506), width at half height 0.155 beats, of which its own 0.071, so it runs 10 voxels; share within 0.15 beats of its top 0.48   [37 s]
+  a wave of 0.698 radian a voxel: most of it at +0.500 beats (free: 0.698), width at half height 0.195 beats, of which its own 0.127, so it runs 6 voxels; share within 0.15 beats of its top 0.44   [72 s]
+sponge K1 with 5 per cent of the voxels of the wrong sign, three samples:
+  a wave of 0.700 radian a voxel: most of it at +0.595 beats (free: 0.700), width at half height 0.095 beats, of which its own 0.045, so it runs 19 voxels; share within 0.15 beats of its top 0.69   [71 s]
+  a wave of 0.702 radian a voxel: most of it at +0.590 beats (free: 0.702), width at half height 0.095 beats, of which its own 0.045, so it runs 19 voxels; share within 0.15 beats of its top 0.69   [60 s]
+  a wave of 0.700 radian a voxel: most of it at +0.600 beats (free: 0.700), width at half height 0.090 beats, of which its own 0.038, so it runs 23 voxels; share within 0.15 beats of its top 0.70   [48 s]

@@ -1,0 +1,4 @@
+sponge K1, M0 s = 3, box of 54 voxels, grid [33, 33, 33], step 0.105 s: no misfit: 7.7e-15, imbalance 6.3e-17   [7 s]
+  one plus voxel made minus: weight -0.07426 (four alike to 2e-14), imbalance -0.03583; weight x room = -4.010 beats x voxels; per imbalance 2.07   [27 rounds, 11 s]
+  one minus voxel made plus: weight +0.07426 (four alike to 1e-14), imbalance +0.03583; weight x room = +4.010 beats x voxels; per imbalance 2.07   [27 rounds, 11 s]
+  these two, neighbors, swapped: weight -0.00000 (four alike to 7e-15), imbalance +0.00000; weight x room = -0.000 beats x voxels; per imbalance nan   [28 rounds, 11 s]
