@@ -1,0 +1,23 @@
+{
+ "start": 39,
+ "flux through a ring, mean for each kind of ring": [
+  0.6981317007977316,
+  0.6981317007977318,
+  -9.868649107779169e-17,
+  4.9343245538895844e-17
+ ],
+ "spread": [
+  0.0366248873495591,
+  0.037610774155414466,
+  0.030608938142563234,
+  0.04348700341445372
+ ],
+ "whole turns through a layer of the block": [
+  0.9999999999999996,
+  1.0,
+  -1.4135798584282297e-16,
+  7.067899292141149e-17
+ ],
+ "ring stiffness for long light, these waves": 0.020120513945597187,
+ "cost of that flux by the small-signal rule, for one cell": 0.00980649446862448
+}

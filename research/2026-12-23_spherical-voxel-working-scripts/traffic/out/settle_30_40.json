@@ -1,0 +1,117 @@
+{
+ "quiet line": -18.42965913117493,
+ "quiet line, 64 wave numbers": -18.433630203208683,
+ "slope there": 3.62347714397707e-06,
+ "starts": [
+  {
+   "start": 30,
+   "random": -18.363610665368792,
+   "energy": -18.43497155285274,
+   "push left": 3.693203435482588e-09,
+   "steps": 60,
+   "largest flux": 1.539817810147781e-06,
+   "rings with flux": 0,
+   "against the quiet line, 64 wave numbers": -1.0043201825737924e-09,
+   "seconds": 13
+  },
+  {
+   "start": 31,
+   "random": -18.367214413676123,
+   "energy": -18.43497155285274,
+   "push left": 3.906970947977841e-09,
+   "steps": 57,
+   "largest flux": 1.8866502564662824e-06,
+   "rings with flux": 0,
+   "against the quiet line, 64 wave numbers": -1.004291760864362e-09,
+   "seconds": 13
+  },
+  {
+   "start": 32,
+   "random": -18.366049071608288,
+   "energy": -18.43497155285274,
+   "push left": 3.0729606209553845e-09,
+   "steps": 51,
+   "largest flux": 1.658056980602396e-06,
+   "rings with flux": 0,
+   "against the quiet line, 64 wave numbers": -1.0042988662917196e-09,
+   "seconds": 12
+  },
+  {
+   "start": 33,
+   "random": -18.368781939617165,
+   "energy": -18.43497155285274,
+   "push left": 3.2704438426724955e-09,
+   "steps": 57,
+   "largest flux": 1.8624173006021039e-06,
+   "rings with flux": 0,
+   "against the quiet line, 64 wave numbers": -1.0042882081506832e-09,
+   "seconds": 15
+  },
+  {
+   "start": 34,
+   "random": -18.362118342337677,
+   "energy": -18.434971552852677,
+   "push left": 6.716021558555405e-09,
+   "steps": 53,
+   "largest flux": 3.3511950352504982e-06,
+   "rings with flux": 0,
+   "against the quiet line, 64 wave numbers": -1.0042811027233256e-09,
+   "seconds": 12
+  },
+  {
+   "start": 35,
+   "random": -18.36449690242573,
+   "energy": -18.43497155285273,
+   "push left": 4.779271174065929e-09,
+   "steps": 71,
+   "largest flux": 2.059602730586363e-06,
+   "rings with flux": 0,
+   "against the quiet line, 64 wave numbers": -1.0043024190053984e-09,
+   "seconds": 15
+  },
+  {
+   "start": 36,
+   "random": -18.36473251523559,
+   "energy": -18.43497155285205,
+   "push left": 8.134410006169858e-09,
+   "steps": 54,
+   "largest flux": 3.195313812875966e-06,
+   "rings with flux": 0,
+   "against the quiet line, 64 wave numbers": -1.0045688725313084e-09,
+   "seconds": 12
+  },
+  {
+   "start": 37,
+   "random": -18.366220493898744,
+   "energy": -18.434971552852726,
+   "push left": 3.4521260027166767e-09,
+   "steps": 49,
+   "largest flux": 1.3846301927245008e-06,
+   "rings with flux": 0,
+   "against the quiet line, 64 wave numbers": -1.0043414988558652e-09,
+   "seconds": 12
+  },
+  {
+   "start": 38,
+   "random": -18.377315304134306,
+   "energy": -18.43497155285241,
+   "push left": 9.371824769569809e-09,
+   "steps": 45,
+   "largest flux": 3.9668573812434715e-06,
+   "rings with flux": 0,
+   "against the quiet line, 64 wave numbers": -1.0040146491974156e-09,
+   "seconds": 11
+  },
+  {
+   "start": 39,
+   "random": -18.36786504414781,
+   "energy": -18.425235645442246,
+   "push left": 3.1881406308455687e-09,
+   "steps": 53,
+   "largest flux": 0.7463490507041317,
+   "rings with flux": 108,
+   "against the quiet line, 64 wave numbers": 0.009290851806724731,
+   "seconds": 12
+  }
+ ]
+}

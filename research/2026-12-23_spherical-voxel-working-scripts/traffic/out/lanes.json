@@ -1,0 +1,325 @@
+{
+ "load of one wave": {
+  "tied part 1": {
+   "electric": 0.31228975541101195,
+   "magnetic": 0.4497063377270147
+  },
+  "tied part 1.39": {
+   "electric": 0.4641459462856689,
+   "magnetic": 0.46394955595064474
+  }
+ },
+ "3.5e-29 m": {
+  "lanes a side that fill": {
+   "tied part 1": {
+    "electric": {
+     "rest of the charge": 22.944853329148124,
+     "weak force": 22.490957663719964,
+     "strong force": 19.638656176539953,
+     "light": 22.774642454612565
+    },
+    "magnetic": {
+     "rest of the charge": 15.826326265044637,
+     "weak force": 15.51112731309052,
+     "strong force": 13.530402428731385,
+     "light": 15.708126658061841
+    }
+   },
+   "tied part 1.39": {
+    "electric": {
+     "rest of the charge": 15.482019980599476,
+     "weak force": 15.176626887170546,
+     "strong force": 13.257522474176959,
+     "light": 15.367497570563627
+    },
+    "magnetic": {
+     "rest of the charge": 15.469775975800381,
+     "weak force": 15.164253609153784,
+     "strong force": 13.24433683724363,
+     "light": 15.355205088307907
+    }
+   }
+  },
+  "least miss with any common value": {
+   "miss": 0.15289113093459794,
+   "one over the strength at the voxel": 38.0
+  },
+  "best whole number, tied part 1": {
+   "lanes a side": 14,
+   "miss": 0.15984866151246946,
+   "errors": {
+    "rest of the charge": 0.09096026904273091,
+    "weak force": 0.15984866151246946,
+    "strong force": -0.13308002441030597
+   }
+  },
+  "best whole number, tied part 1.39": {
+   "lanes a side": 14,
+   "miss": 0.20248646402252435,
+   "errors": {
+    "rest of the charge": 0.07452745603375521,
+    "weak force": 0.1234978014364565,
+    "strong force": -0.20248646402252435
+   }
+  }
+ },
+ "Planck's length": {
+  "lanes a side that fill": {
+   "tied part 1": {
+    "electric": {
+     "rest of the charge": 17.83138052163842,
+     "weak force": 26.375510864047225,
+     "strong force": 28.361009498033972,
+     "light": 21.03542940004172
+    },
+    "magnetic": {
+     "rest of the charge": 12.275375259040748,
+     "weak force": 18.20867917536304,
+     "strong force": 19.58746980106467,
+     "light": 14.500364227661608
+    }
+   },
+   "tied part 1.39": {
+    "electric": {
+     "rest of the charge": 12.041539275904862,
+     "weak force": 17.79025774728934,
+     "strong force": 19.126154112944537,
+     "light": 14.197308702674041
+    },
+    "magnetic": {
+     "rest of the charge": 12.027838912004713,
+     "weak force": 17.77899082196473,
+     "strong force": 19.11545267395663,
+     "light": 14.184520878239718
+    }
+   }
+  },
+  "least miss with any common value": {
+   "miss": 0.23538211060829517,
+   "one over the strength at the voxel": 51.400000000000006
+  },
+  "best whole number, tied part 1": {
+   "lanes a side": 19,
+   "miss": 0.2400005247936714,
+   "errors": {
+    "rest of the charge": -0.2347490914709086,
+    "weak force": -0.0677110955968574,
+    "strong force": 0.2400005247936714
+   }
+  },
+  "best whole number, tied part 1.39": {
+   "lanes a side": 19,
+   "miss": 0.2469043498251693,
+   "errors": {
+    "rest of the charge": -0.2469043498251693,
+    "weak force": -0.10276412570593585,
+    "strong force": 0.04165692734522497
+   }
+  }
+ },
+ "size left free": {
+  "tied part 1": {
+   "lanes a side": 16,
+   "miss": 0.06387751120403207,
+   "spacing, m": 1.5174321043942384e-31,
+   "errors": {
+    "rest of the charge": -0.06387751120403207,
+    "weak force": 0.04952206463409725,
+    "strong force": -0.06384507729046107
+   },
+   "whole numbers within 10 per cent": [
+    16
+   ],
+   "each": {
+    "12": {
+     "miss": 1.404302666945414,
+     "spacing, m": 1.972481916100796e-29,
+     "errors": {
+      "rest of the charge": 0.2000551822918868,
+      "weak force": 0.4823414604264451,
+      "strong force": 1.404302666945414
+     }
+    },
+    "13": {
+     "miss": 0.334356632995811,
+     "spacing, m": 1.972481916100796e-29,
+     "errors": {
+      "rest of the charge": 0.13893675513413695,
+      "weak force": 0.31024249939770376,
+      "strong force": 0.334356632995811
+     }
+    },
+    "14": {
+     "miss": 0.17261896347150985,
+     "spacing, m": 1.972481916100796e-29,
+     "errors": {
+      "rest of the charge": 0.08332839786183754,
+      "weak force": 0.17261896347150985,
+      "strong force": -0.07070150891493543
+     }
+    },
+    "15": {
+     "miss": 0.10158803297891161,
+     "spacing, m": 2.3435606531390602e-30,
+     "errors": {
+      "rest of the charge": 0.007815692812153996,
+      "weak force": 0.10158386431588085,
+      "strong force": -0.10158803297891161
+     }
+    },
+    "16": {
+     "miss": 0.06387751120403207,
+     "spacing, m": 1.5174321043942384e-31,
+     "errors": {
+      "rest of the charge": -0.06387751120403207,
+      "weak force": 0.04952206463409725,
+      "strong force": -0.06384507729046107
+     }
+    },
+    "17": {
+     "miss": 0.11889145153314373,
+     "spacing, m": 2.241313301465662e-32,
+     "errors": {
+      "rest of the charge": -0.11889145153314373,
+      "weak force": -0.011200434323040964,
+      "strong force": -0.11884635078578887
+     }
+    },
+    "18": {
+     "miss": 0.16779697723046527,
+     "spacing, m": 3.3111112925894086e-33,
+     "errors": {
+      "rest of the charge": -0.16779697723046527,
+      "weak force": -0.06528342614491656,
+      "strong force": -0.1677666488195415
+     }
+    },
+    "19": {
+     "miss": 0.21155900876302225,
+     "spacing, m": 4.891667699706165e-34,
+     "errors": {
+      "rest of the charge": -0.21155900876302225,
+      "weak force": -0.11375752871561295,
+      "strong force": -0.2115481665733181
+     }
+    }
+   }
+  },
+  "tied part 1.39": {
+   "lanes a side": 15,
+   "miss": 0.08407202542853454,
+   "spacing, m": 8.800475603968596e-31,
+   "errors": {
+    "rest of the charge": -0.018364130330659645,
+    "weak force": 0.08407202542853454,
+    "strong force": -0.08404788986888845
+   },
+   "whole numbers within 10 per cent": [
+    15,
+    16
+   ],
+   "each": {
+    "12": {
+     "miss": 1.002792722950669,
+     "spacing, m": 1.972481916100796e-29,
+     "errors": {
+      "rest of the charge": 0.18445799710955413,
+      "weak force": 0.43614321625679064,
+      "strong force": 1.002792722950669
+     }
+    },
+    "13": {
+     "miss": 0.26889717638323507,
+     "spacing, m": 1.972481916100796e-29,
+     "errors": {
+      "rest of the charge": 0.1229229267481593,
+      "weak force": 0.26889717638323507,
+      "strong force": 0.18937897199360076
+     }
+    },
+    "14": {
+     "miss": 0.13810167106023563,
+     "spacing, m": 1.7462186014548573e-29,
+     "errors": {
+      "rest of the charge": 0.06557566933576142,
+      "weak force": 0.1380939149240692,
+      "strong force": -0.13810167106023563
+     }
+    },
+    "15": {
+     "miss": 0.08407202542853454,
+     "spacing, m": 8.800475603968596e-31,
+     "errors": {
+      "rest of the charge": -0.018364130330659645,
+      "weak force": 0.08407202542853454,
+      "strong force": -0.08404788986888845
+     }
+    },
+    "16": {
+     "miss": 0.08520076889189909,
+     "spacing, m": 7.431222725112227e-32,
+     "errors": {
+      "rest of the charge": -0.08520076889189909,
+      "weak force": 0.025996743104780062,
+      "strong force": -0.08517713039535657
+     }
+    },
+    "17": {
+     "miss": 0.13937252430340152,
+     "spacing, m": 1.0334176447651792e-32,
+     "errors": {
+      "rest of the charge": -0.13937252430340152,
+      "weak force": -0.03384702238867998,
+      "strong force": -0.13937058651613188
+     }
+    },
+    "18": {
+     "miss": 0.1874899829646698,
+     "spacing, m": 1.4366079080864052e-33,
+     "errors": {
+      "rest of the charge": -0.1874899829646698,
+      "weak force": -0.08708977444935917,
+      "strong force": -0.1874772333518333
+     }
+    },
+    "19": {
+     "miss": 0.2305121882994744,
+     "spacing, m": 1.9970575564074725e-34,
+     "errors": {
+      "rest of the charge": -0.2305121882994744,
+      "weak force": -0.1347706921487598,
+      "strong force": -0.230493730832098
+     }
+    }
+   }
+  }
+ },
+ "waves of unit charge at the mark": {
+  "tied part 1": {
+   "as fixed": 92.16174039783382,
+   "worked alike": 57.90590982190048
+  },
+  "tied part 1.39": {
+   "as fixed": 71.04988197335524,
+   "worked alike": 44.64117149530828
+  }
+ },
+ "known kinds, one light wave each": 8.0,
+ "pairs needed for the mark": {
+  "as fixed": 15.780326324593842,
+  "worked alike": 9.35735809160634
+ },
+ "pairs needed for 52 kinds of quark": 11.5,
+ "lanes a side needed for the mark": {
+  "tied part 1": {
+   "as fixed": 5.760108774864614,
+   "worked alike": 3.61911936386878
+  },
+  "tied part 1.39": {
+   "as fixed": 4.440617623334703,
+   "worked alike": 2.7900732184567674
+  }
+ },
+ "lanes a side needed for 52 kinds of quark": 4.333333333333333,
+ "waves of unit charge with 15 lanes a side": 240
+}

@@ -1,0 +1,39 @@
+{
+ "mark": 0.4945598417408507,
+ "a wave of the endless row": {
+  "4 a side": {
+   "jitter of one wave": 45.58183786747787,
+   "least ring stiffness": 0.016650236255687376,
+   "largest nought": 2.5207726977917037e-07,
+   "mean beat": 3.157505777161977
+  },
+  "6 a side": {
+   "jitter of one wave": 45.57949574571406,
+   "least ring stiffness": 0.016580089003723902,
+   "largest nought": 2.6159747947559103e-07,
+   "mean beat": 3.157305814828397
+  },
+  "8 a side": {
+   "jitter of one wave": 45.57906526692502,
+   "least ring stiffness": 0.016555385926269355,
+   "largest nought": 2.6584767715601225e-07,
+   "mean beat": 3.1572725312986334
+  },
+  "waves of unit charge at the mark": 92.16086996972238
+ },
+ "a single light wave": {
+  "4 a side": {
+   "jitter of one wave": 43.70281754635997,
+   "least ring stiffness": 0.016995125054511315,
+   "largest nought": 6.989866164235438e-05,
+   "mean beat": 3.174861105041101
+  },
+  "6 a side": {
+   "jitter of one wave": 43.70181669889117,
+   "least ring stiffness": 0.016879158699816526,
+   "largest nought": 4.615082734459376e-05,
+   "mean beat": 3.1750087288284727
+  },
+  "waves of unit charge at the mark": 88.36507336515794
+ }
+}

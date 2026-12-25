@@ -1,0 +1,23 @@
+{
+ "quiet line": -18.42965913117493,
+ "starts": 40,
+ "different starts": 40,
+ "end with no flux through any ring": 39,
+ "largest flux left in these": 4.5924822136278465e-06,
+ "against the quiet line, 64 wave numbers, least": -1.0045688725313084e-09,
+ "most, of those without flux": -9.954916890819732e-10,
+ "held up with flux": [
+  {
+   "start": 39,
+   "against the quiet line, 64 wave numbers": 0.009290851806724731,
+   "largest flux": 0.7463490507041317,
+   "rings with flux": 108,
+   "push left": 3.1881406308455687e-09
+  }
+ ],
+ "random angles, over the quiet line, least and most": [
+  0.052343827040623125,
+  0.06985062521598451
+ ],
+ "rings in the block": 108
+}

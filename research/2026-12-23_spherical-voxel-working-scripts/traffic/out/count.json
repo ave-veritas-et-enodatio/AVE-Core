@@ -1,0 +1,3507 @@
+{
+ "measured, one over the three strengths at 91 GeV": {
+  "1": [
+   59.150157935745526,
+   29.6224476928462,
+   8.517878951937634
+  ],
+  "2": [
+   59.158526402808725,
+   29.63430291438022,
+   8.494207845850852
+  ]
+ },
+ "fill": {
+  "seen directly up to 91 GeV": {
+   "of 137.0": 8.0988275409,
+   "share": 0.0591,
+   "channels": 4.04941377045
+  },
+  "3.5e-29 m": {
+   "level, GeV": 5637913725714.286,
+   "octaves from the electron's length": 53.29269059268781,
+   "one over the three strengths at the voxel": [
+    42.77177457120103,
+    41.92129277316896,
+    36.576825570429484
+   ],
+   "the same, first order": [
+    42.93621488042391,
+    42.145411841265314,
+    36.200220753706205
+   ],
+   "one over light's strength at the voxel": 113.20758372517068,
+   "known particles, with the W": 23.828415274829325,
+   "share": 0.17388434753432436,
+   "quarks and leptons alone": 50.28144361978545,
+   "share of quarks and leptons": 0.36692142201105454,
+   "ohms of a line of known loads": [
+    2166.5567852542586,
+    1026.7329471666824
+   ],
+   "twins at 1.5 TeV would add": 37.42868411058507,
+   "the coincidence, W left out": 87.71012773037052,
+   "with the W": 61.25709938541439,
+   "strong force: one over its strength there, over that at 91 GeV": [
+    36.576825570429484,
+    8.494207845850852
+   ]
+  },
+  "Planck's length": {
+   "level, GeV": 1.220890146666213e+19,
+   "octaves from the electron's length": 74.33895925094725,
+   "one over the three strengths at the voxel": [
+    33.19046353705263,
+    49.19992978603654,
+    52.92023508269625
+   ],
+   "the same, first order": [
+    33.41692484182643,
+    49.49770902554791,
+    52.45266716106776
+   ],
+   "one over light's strength at the voxel": 104.51736901445759,
+   "known particles, with the W": 32.51862998554242,
+   "share": 0.23729990822004676,
+   "quarks and leptons alone": 75.04707624052686,
+   "share of quarks and leptons": 0.5476449749567401,
+   "ohms of a line of known loads": [
+    1587.5704117452096,
+    687.90974121466
+   ],
+   "twins at 1.5 TeV would add": 62.19431673132648,
+   "the coincidence, W left out": 137.24139297185334,
+   "with the W": 94.7129467168689,
+   "strong force: one over its strength there, over that at 91 GeV": [
+    52.92023508269625,
+    8.494207845850852
+   ]
+  },
+  "kinds of quark the strong force's line needs, more than": 16.5,
+  "one light wave of charge one, octaves": {
+   "3.5e-29 m": 7.838843181778163,
+   "Planck's length": 10.93454725937084
+  }
+ },
+ "limits": {
+  "clocks near a mass, change of 1/137 for the depth, at most": 3.6e-08,
+  "if the traffic grew by the depth": 1.0,
+  "times too much": 27777777.77777778,
+  "clocks in time, per year, at most": 3.2e-18,
+  "expansion per year": 6.893079951061641e-11,
+  "if voxels stretched, known particles, with the W": {
+   "load for each factor e": 0.5835681246702829,
+   "per year": 2.93541972153125e-13,
+   "times too much": 91731.86629785156
+  },
+  "if voxels stretched, known quarks and leptons": {
+   "load for each factor e": 1.6976527263135504,
+   "per year": 8.539402826272728e-13,
+   "times too much": 266856.33832102275
+  }
+ },
+ "published case": {
+  "errors": [
+   -0.05417220372466269,
+   0.08344565525268766,
+   0.0034427269953414275
+  ],
+  "worst": 0.08344565525268766
+ },
+ "order 1": {
+  "twins": {
+   "free": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "1 pairs": {
+   "free": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "2 pairs": {
+   "free": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "3 pairs": {
+   "free": {
+    "miss": 0.32144809417681786,
+    "errors": {
+     "rest of the charge": -0.24325442281366083,
+     "weak force": -0.05096844867729844,
+     "strong force": 0.32144809417681786
+    },
+    "weight, GeV": 93.01176228152576,
+    "level, GeV": 3.896092418662521e+19,
+    "spacing, m": 5.0647407503680275e-36,
+    "level over weight": 4.188816901318272e+17,
+    "one over light's strength at 91 GeV": 161.48644907620744,
+    "weak share": 0.19328769417912864
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.6951269227138728,
+    "errors": {
+     "rest of the charge": -0.4100736989056205,
+     "weak force": -0.21874190023326867,
+     "strong force": 0.6951269227138728
+    },
+    "weight, GeV": 1500.0001445423263,
+    "level, GeV": 2.363991769746348e+25,
+    "spacing, m": 8.347194052252256e-42,
+    "level over weight": 1.5759943612989669e+22,
+    "one over light's strength at 91 GeV": 205.0280560604844,
+    "weak share": 0.1849324461739339
+   },
+   "3.5e-29 m": {
+    "miss": 20.338907265488437,
+    "errors": {
+     "rest of the charge": 0.3353549797775839,
+     "weak force": 0.9039338319734316,
+     "strong force": 20.338907265488437
+    },
+    "weight, GeV": 1500.0,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 3758609150.47619,
+    "one over light's strength at 91 GeV": 89.38430916495363,
+    "weak share": 0.17406353620530046
+   },
+   "Planck's length": {
+    "miss": 2.130480570999353,
+    "errors": {
+     "rest of the charge": -0.1828843892348393,
+     "weak force": 0.10612102211395058,
+     "strong force": 2.130480570999353
+    },
+    "weight, GeV": 1500.0000337257386,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 8139267461439509.0,
+    "one over light's strength at 91 GeV": 147.4287605434769,
+    "weak share": 0.1816502837603946
+   }
+  },
+  "4 pairs": {
+   "free": {
+    "miss": 0.06731978092391633,
+    "errors": {
+     "rest of the charge": -0.06307370755073238,
+     "weak force": 0.06731978092391633,
+     "strong force": -0.06307359550262948
+    },
+    "weight, GeV": 15976.845165723156,
+    "level, GeV": 1757881896862605.5,
+    "spacing, m": 1.1225269499172897e-31,
+    "level over weight": 110026846891.77426,
+    "one over light's strength at 91 GeV": 132.9742774004522,
+    "weak share": 0.20871744218938984
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.0673198044906742,
+    "errors": {
+     "rest of the charge": -0.06307369086916736,
+     "weak force": 0.0673198044906742,
+     "strong force": -0.0630735601398088
+    },
+    "weight, GeV": 15976.845967371744,
+    "level, GeV": 1757881119821945.5,
+    "spacing, m": 1.1225274461107309e-31,
+    "level over weight": 110026792735.68292,
+    "one over light's strength at 91 GeV": 132.97427491423366,
+    "weak share": 0.20871744148323051
+   },
+   "3.5e-29 m": {
+    "miss": 0.1889059530019097,
+    "errors": {
+     "rest of the charge": 0.10246526865390004,
+     "weak force": 0.1889059530019097,
+     "strong force": -0.12693930255992603
+    },
+    "weight, GeV": 1500.0000694885273,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 3758608976.356052,
+    "one over light's strength at 91 GeV": 114.33676502895727,
+    "weak share": 0.21791520756434554
+   },
+   "Planck's length": {
+    "miss": 0.28949148687910475,
+    "errors": {
+     "rest of the charge": -0.2245005741967705,
+     "weak force": -0.03400245709992389,
+     "strong force": 0.28949148687910475
+    },
+    "weight, GeV": 1445310.9223981667,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 8447249154115.697,
+    "one over light's strength at 91 GeV": 157.78785797163852,
+    "weak share": 0.1943440903306917
+   }
+  },
+  "5 pairs": {
+   "free": {
+    "miss": 0.06731979061145932,
+    "errors": {
+     "rest of the charge": -0.06307368806626956,
+     "weak force": 0.06731979061145932,
+     "strong force": -0.06307362722263044
+    },
+    "weight, GeV": 2581014.875694249,
+    "level, GeV": 1757880284184614.2,
+    "spacing, m": 1.1225279797226314e-31,
+    "level over weight": 681081035.5022749,
+    "one over light's strength at 91 GeV": 132.97427496036624,
+    "weak share": 0.20871744412494067
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.0673198286055019,
+    "errors": {
+     "rest of the charge": -0.06307371338078793,
+     "weak force": 0.0673198286055019,
+     "strong force": -0.06307337895918286
+    },
+    "weight, GeV": 2581020.6611814313,
+    "level, GeV": 1757884378560980.2,
+    "spacing, m": 1.1225253651866093e-31,
+    "level over weight": 681081095.165015,
+    "one over light's strength at 91 GeV": 132.97427681530053,
+    "weak share": 0.20871743378357804
+   },
+   "3.5e-29 m": {
+    "miss": 0.17642609997500824,
+    "errors": {
+     "rest of the charge": 0.09706073855049846,
+     "weak force": 0.17642609997500824,
+     "strong force": -0.14996785207657315
+    },
+    "weight, GeV": 108893.85692047124,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 51774396.510097295,
+    "one over light's strength at 91 GeV": 115.04159926594537,
+    "weak share": 0.2188776310748434
+   },
+   "Planck's length": {
+    "miss": 0.2894915347530287,
+    "errors": {
+     "rest of the charge": -0.22450057170332105,
+     "weak force": -0.03400244937445884,
+     "strong force": 0.2894915347530287
+    },
+    "weight, GeV": 556294025.47865,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 21946849880.613464,
+    "one over light's strength at 91 GeV": 157.78785731766186,
+    "weak share": 0.19434408958193475
+   }
+  },
+  "6 pairs": {
+   "free": {
+    "miss": 0.06731979249754994,
+    "errors": {
+     "rest of the charge": -0.06307369639983074,
+     "weak force": 0.06731979249754994,
+     "strong force": -0.06307358897397264
+    },
+    "weight, GeV": 76557985.6163159,
+    "level, GeV": 1757881212243429.0,
+    "spacing, m": 1.1225273870932892e-31,
+    "level over weight": 22961435.0232955,
+    "one over light's strength at 91 GeV": 132.97427584721046,
+    "weak share": 0.20871744236411274
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06731982883483623,
+    "errors": {
+     "rest of the charge": -0.06307372504052156,
+     "weak force": 0.06731982883483623,
+     "strong force": -0.06307333530791837
+    },
+    "weight, GeV": 76558166.66033623,
+    "level, GeV": 1757885581802487.8,
+    "spacing, m": 1.1225245968379029e-31,
+    "level over weight": 22961437.79933572,
+    "one over light's strength at 91 GeV": 132.9742781187675,
+    "weak share": 0.20871743169279944
+   },
+   "3.5e-29 m": {
+    "miss": 0.17642610645170742,
+    "errors": {
+     "rest of the charge": 0.09706074137115883,
+     "weak force": 0.17642610645170742,
+     "strong force": -0.14996784031718835
+    },
+    "weight, GeV": 2102273.6406087535,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 2681817.2557601565,
+    "one over light's strength at 91 GeV": 115.04159889627546,
+    "weak share": 0.21887763057316628
+   },
+   "Planck's length": {
+    "miss": 0.2894915288604112,
+    "errors": {
+     "rest of the charge": -0.22450057201023044,
+     "weak force": -0.03400245032535698,
+     "strong force": 0.2894915288604112
+    },
+    "weight, GeV": 29435161483.39173,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 414772702.14912015,
+    "one over light's strength at 91 GeV": 157.7878573981574,
+    "weak share": 0.19434408967409633
+   }
+  },
+  "7 pairs": {
+   "free": {
+    "miss": 0.06731977698299896,
+    "errors": {
+     "rest of the charge": -0.06307369295136778,
+     "weak force": 0.06731977698299896,
+     "strong force": -0.06307366511596846
+    },
+    "weight, GeV": 862107712.0540291,
+    "level, GeV": 1757880245852373.0,
+    "spacing, m": 1.1225280042004155e-31,
+    "level over weight": 2039049.4381080368,
+    "one over light's strength at 91 GeV": 132.97427586336818,
+    "weak share": 0.20871744537266643
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.0673198073132597,
+    "errors": {
+     "rest of the charge": -0.06307367169976807,
+     "weak force": 0.0673198073132597,
+     "strong force": -0.06307361880763429
+    },
+    "weight, GeV": 862107542.7445855,
+    "level, GeV": 1757879268079570.5,
+    "spacing, m": 1.12252862857626e-31,
+    "level over weight": 2039048.704391597,
+    "one over light's strength at 91 GeV": 132.97427268804353,
+    "weak share": 0.208717444425511
+   },
+   "3.5e-29 m": {
+    "miss": 0.17642609364909467,
+    "errors": {
+     "rest of the charge": 0.09706073579550645,
+     "weak force": 0.17642609364909467,
+     "strong force": -0.1499678635621866
+    },
+    "weight, GeV": 17419521.88464242,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 323654.90643487964,
+    "one over light's strength at 91 GeV": 115.04159962700889,
+    "weak share": 0.21887763156484089
+   },
+   "Planck's length": {
+    "miss": 0.2894915451294282,
+    "errors": {
+     "rest of the charge": -0.22450057116288014,
+     "weak force": -0.03400244770000849,
+     "strong force": 0.2894915451294282
+    },
+    "weight, GeV": 501166661117.52795,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 24360960.961445514,
+    "one over light's strength at 91 GeV": 157.78785717591614,
+    "weak share": 0.19434408941964595
+   }
+  },
+  "8 pairs": {
+   "free": {
+    "miss": 0.06731976481560098,
+    "errors": {
+     "rest of the charge": -0.06307370598033113,
+     "weak force": 0.06731976481560098,
+     "strong force": -0.06307366719542673
+    },
+    "weight, GeV": 5299563968.42171,
+    "level, GeV": 1757881099351508.0,
+    "spacing, m": 1.1225274591825067e-31,
+    "level over weight": 331702.96836232574,
+    "one over light's strength at 91 GeV": 132.97427764296305,
+    "weak share": 0.20871744495877026
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06731980994479914,
+    "errors": {
+     "rest of the charge": -0.06307369973996879,
+     "weak force": 0.06731980994479914,
+     "strong force": -0.06307350531721079
+    },
+    "weight, GeV": 5299568738.518485,
+    "level, GeV": 1757882243929377.5,
+    "spacing, m": 1.1225267282916339e-31,
+    "level over weight": 331702.885774966,
+    "one over light's strength at 91 GeV": 132.97427576863052,
+    "weak share": 0.20871743907559293
+   },
+   "3.5e-29 m": {
+    "miss": 0.17642609823476718,
+    "errors": {
+     "rest of the charge": 0.09706073779260826,
+     "weak force": 0.17642609823476718,
+     "strong force": -0.14996785523623357
+    },
+    "weight, GeV": 85073934.32881467,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 66270.75343575253,
+    "one over light's strength at 91 GeV": 115.04159936527289,
+    "weak share": 0.21887763120964043
+   },
+   "Planck's length": {
+    "miss": 0.28949146330864406,
+    "errors": {
+     "rest of the charge": -0.22450057542440693,
+     "weak force": -0.03400246090351433,
+     "strong force": 0.28949146330864406
+    },
+    "weight, GeV": 4200673444249.986,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 2906415.275715855,
+    "one over light's strength at 91 GeV": 157.78785829362042,
+    "weak share": 0.19434409069933797
+   }
+  },
+  "9 pairs": {
+   "free": {
+    "miss": 0.06731981642054108,
+    "errors": {
+     "rest of the charge": -0.06307371906875991,
+     "weak force": 0.06731981642054108,
+     "strong force": -0.06307340800238737
+    },
+    "weight, GeV": 21759935889.467606,
+    "level, GeV": 1757884479511749.5,
+    "spacing, m": 1.1225253007228744e-31,
+    "level over weight": 80785.3703448921,
+    "one over light's strength at 91 GeV": 132.97427777093205,
+    "weak share": 0.2087174346664154
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06731982283531446,
+    "errors": {
+     "rest of the charge": -0.06307367111512285,
+     "weak force": 0.06731982283531446,
+     "strong force": -0.0630735574091803
+    },
+    "weight, GeV": 21759886790.570213,
+    "level, GeV": 1757879821701250.8,
+    "spacing, m": 1.1225282750502808e-31,
+    "level over weight": 80785.3385736841,
+    "one over light's strength at 91 GeV": 132.974272218758,
+    "weak share": 0.20871744212672297
+   },
+   "3.5e-29 m": {
+    "miss": 0.17642609979937274,
+    "errors": {
+     "rest of the charge": 0.09706073847400742,
+     "weak force": 0.17642609979937274,
+     "strong force": -0.14996785239546617
+    },
+    "weight, GeV": 292078073.6886749,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 19302.762629569086,
+    "one over light's strength at 91 GeV": 115.04159927597009,
+    "weak share": 0.21887763108844796
+   },
+   "Planck's length": {
+    "miss": 0.28949148285272397,
+    "errors": {
+     "rest of the charge": -0.22450057440647997,
+     "weak force": -0.03400245774966537,
+     "strong force": 0.28949148285272397
+    },
+    "weight, GeV": 21951782175070.918,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 556169.0330786388,
+    "one over light's strength at 91 GeV": 157.7878580266406,
+    "weak share": 0.1943440903936649
+   }
+  },
+  "10 pairs": {
+   "free": {
+    "miss": 0.06731979384946274,
+    "errors": {
+     "rest of the charge": -0.06307367943474373,
+     "weak force": 0.06731979384946274,
+     "strong force": -0.06307364558711992
+    },
+    "weight, GeV": 67358087145.49296,
+    "level, GeV": 1757879528135964.0,
+    "spacing, m": 1.122528462512123e-31,
+    "level over weight": 26097.527448173485,
+    "one over light's strength at 91 GeV": 132.97427390681517,
+    "weak share": 0.2087174451454017
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06731978594254673,
+    "errors": {
+     "rest of the charge": -0.0630736856284908,
+     "weak force": 0.06731978594254673,
+     "strong force": -0.06307365526518882
+    },
+    "weight, GeV": 67358094750.02547,
+    "level, GeV": 1757879849974493.5,
+    "spacing, m": 1.122528256995853e-31,
+    "level over weight": 26097.529279861777,
+    "one over light's strength at 91 GeV": 132.97427480800292,
+    "weak share": 0.20871744527711056
+   },
+   "3.5e-29 m": {
+    "miss": 0.17642605671750267,
+    "errors": {
+     "rest of the charge": 0.09706071971146746,
+     "weak force": 0.17642605671750267,
+     "strong force": -0.14996793061683267
+    },
+    "weight, GeV": 783539343.4364876,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 7195.444329556222,
+    "one over light's strength at 91 GeV": 115.04160173494975,
+    "weak share": 0.21887763442551658
+   },
+   "Planck's length": {
+    "miss": 0.28949150528997003,
+    "errors": {
+     "rest of the charge": -0.2245005732378651,
+     "weak force": -0.034002454128943205,
+     "strong force": 0.28949150528997003
+    },
+    "weight, GeV": 82412004347115.3,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 148144.6976491289,
+    "one over light's strength at 91 GeV": 157.78785772013885,
+    "weak share": 0.19434409004274233
+   }
+  }
+ },
+ "order 1, from a strength of 1.0": {
+  "twins": {
+   "free": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "1 pairs": {
+   "free": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "2 pairs": {
+   "free": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "3 pairs": {
+   "free": {
+    "miss": 0.23172154873637352,
+    "errors": {
+     "rest of the charge": -0.18812819681963222,
+     "weak force": -0.0022039165491929413,
+     "strong force": 0.23172154873637352
+    },
+    "weight, GeV": 93.01177884486721,
+    "level, GeV": 1.4807232066173056e+18,
+    "spacing, m": 1.3326392098006699e-34,
+    "level over weight": 1.5919738607375572e+16,
+    "one over light's strength at 91 GeV": 151.1154181640875,
+    "weak share": 0.19645829431312542
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.5825016644910557,
+    "errors": {
+     "rest of the charge": -0.36808912489492884,
+     "weak force": -0.17370750927002676,
+     "strong force": 0.5825016644910557
+    },
+    "weight, GeV": 1500.0001353252385,
+    "level, GeV": 4.4466731386351885e+23,
+    "spacing, m": 4.437631781061499e-40,
+    "level over weight": 2.9644484916469826e+20,
+    "one over light's strength at 91 GeV": 191.858536695506,
+    "weak share": 0.18685555245847213
+   },
+   "3.5e-29 m": {
+    "miss": 5.131626148189763,
+    "errors": {
+     "rest of the charge": 0.3061623527685138,
+     "weak force": 0.7900329394473262,
+     "strong force": 5.131626148189763
+    },
+    "weight, GeV": 1500.0,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 3758609150.47619,
+    "one over light's strength at 91 GeV": 92.02430916495368,
+    "weak share": 0.1798280159306211
+   },
+   "Planck's length": {
+    "miss": 1.2953369362846763,
+    "errors": {
+     "rest of the charge": -0.19390858899426555,
+     "weak force": 0.06668850492801703,
+     "strong force": 1.2953369362846763
+    },
+    "weight, GeV": 1500.0000694885273,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 8139267267384265.0,
+    "one over light's strength at 91 GeV": 150.06876046252643,
+    "weak share": 0.18505167945159368
+   }
+  },
+  "4 pairs": {
+   "free": {
+    "miss": 0.06731982033799011,
+    "errors": {
+     "rest of the charge": -0.06307365689081978,
+     "weak force": 0.06731982033799011,
+     "strong force": -0.0630736197391717
+    },
+    "weight, GeV": 28625.495871386953,
+    "level, GeV": 1757878266163483.2,
+    "spacing, m": 1.1225292683699892e-31,
+    "level over weight": 61409530652.72826,
+    "one over light's strength at 91 GeV": 132.9742706862564,
+    "weak share": 0.20871744502050824
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06731982782831114,
+    "errors": {
+     "rest of the charge": -0.06307367116171292,
+     "weak force": 0.06731982782831114,
+     "strong force": -0.06307353679947747
+    },
+    "weight, GeV": 28625.51928038126,
+    "level, GeV": 1757880023818344.8,
+    "spacing, m": 1.1225281459845027e-31,
+    "level over weight": 61409541835.73964,
+    "one over light's strength at 91 GeV": 132.97427209415486,
+    "weak share": 0.20871744134590625
+   },
+   "3.5e-29 m": {
+    "miss": 0.17642609591828062,
+    "errors": {
+     "rest of the charge": 0.09706073678375748,
+     "weak force": 0.17642609591828062,
+     "strong force": -0.1499678594421503
+    },
+    "weight, GeV": 2300.0483074442272,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 2451215353.8109984,
+    "one over light's strength at 91 GeV": 115.04159949749076,
+    "weak share": 0.21887763138907262
+   },
+   "Planck's length": {
+    "miss": 0.2894915033495937,
+    "errors": {
+     "rest of the charge": -0.2245005733389267,
+     "weak force": -0.0340024544420634,
+     "strong force": 0.2894915033495937
+    },
+    "weight, GeV": 2589546.2197984853,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 4714687605619.247,
+    "one over light's strength at 91 GeV": 157.7878577466451,
+    "weak share": 0.19434409007309017
+   }
+  },
+  "5 pairs": {
+   "free": {
+    "miss": 0.0673197625765165,
+    "errors": {
+     "rest of the charge": -0.06307372948173362,
+     "weak force": 0.0673197625765165,
+     "strong force": -0.06307359026983106
+    },
+    "weight, GeV": 4115293.718223697,
+    "level, GeV": 1757883417837152.8,
+    "spacing, m": 1.1225259786726085e-31,
+    "level over weight": 427158676.43972594,
+    "one over light's strength at 91 GeV": 132.97428034048,
+    "weak share": 0.20871744116258648
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06731981492571903,
+    "errors": {
+     "rest of the charge": -0.06307368617663456,
+     "weak force": 0.06731981492571903,
+     "strong force": -0.06307353461342469
+    },
+    "weight, GeV": 4115292.1343496987,
+    "level, GeV": 1757881051658484.0,
+    "spacing, m": 1.1225274896377694e-31,
+    "level over weight": 427158265.8702954,
+    "one over light's strength at 91 GeV": 132.97427411589754,
+    "weak share": 0.20871744069570217
+   },
+   "3.5e-29 m": {
+    "miss": 0.17642610163399852,
+    "errors": {
+     "rest of the charge": 0.09706073927300363,
+     "weak force": 0.17642610163399852,
+     "strong force": -0.14996784906443628
+    },
+    "weight, GeV": 173625.40676637308,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 32471709.24299429,
+    "one over light's strength at 91 GeV": 115.04159917125533,
+    "weak share": 0.21887763094634008
+   },
+   "Planck's length": {
+    "miss": 0.2894915021786175,
+    "errors": {
+     "rest of the charge": -0.2245005733999158,
+     "weak force": -0.0340024546310258,
+     "strong force": 0.2894915021786175
+    },
+    "weight, GeV": 886980863.5278819,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 13764560171.120659,
+    "one over light's strength at 91 GeV": 157.78785776264118,
+    "weak share": 0.1943440900914045
+   }
+  },
+  "6 pairs": {
+   "free": {
+    "miss": 0.06731977928433319,
+    "errors": {
+     "rest of the charge": -0.06307369404951024,
+     "weak force": 0.06731977928433319,
+     "strong force": -0.06307365167260237
+    },
+    "weight, GeV": 112935859.60608868,
+    "level, GeV": 1757880449281554.5,
+    "spacing, m": 1.1225278742968415e-31,
+    "level over weight": 15565299.23633558,
+    "one over light's strength at 91 GeV": 132.97427592685082,
+    "weak share": 0.20871744482299104
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06731980441883811,
+    "errors": {
+     "rest of the charge": -0.06307366853318042,
+     "weak force": 0.06731980441883811,
+     "strong force": -0.06307364225604639
+    },
+    "weight, GeV": 112935805.11761747,
+    "level, GeV": 1757878829361911.2,
+    "spacing, m": 1.1225289087281818e-31,
+    "level over weight": 15565292.402450765,
+    "one over light's strength at 91 GeV": 132.97427240768934,
+    "weak share": 0.2087174454315695
+   },
+   "3.5e-29 m": {
+    "miss": 0.1764261308258559,
+    "errors": {
+     "rest of the charge": 0.09706075198631847,
+     "weak force": 0.1764261308258559,
+     "strong force": -0.14996779606239208
+    },
+    "weight, GeV": 3101208.0862098094,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 1817973.3732749114,
+    "one over light's strength at 91 GeV": 115.04159750507466,
+    "weak share": 0.2188776286851748
+   },
+   "Planck's length": {
+    "miss": 0.2894915358876229,
+    "errors": {
+     "rest of the charge": -0.224500571644227,
+     "weak force": -0.03400244919136841,
+     "strong force": 0.2894915358876229
+    },
+    "weight, GeV": 43421817995.87523,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 281169744.38568765,
+    "one over light's strength at 91 GeV": 157.78785730216282,
+    "weak share": 0.19434408956418955
+   }
+  },
+  "7 pairs": {
+   "free": {
+    "miss": 0.06731979501859331,
+    "errors": {
+     "rest of the charge": -0.06307367638678818,
+     "weak force": 0.06731979501859331,
+     "strong force": -0.06307365196664028
+    },
+    "weight, GeV": 1203047419.3780315,
+    "level, GeV": 1757879262177917.0,
+    "spacing, m": 1.1225286323448777e-31,
+    "level over weight": 1461188.67291759,
+    "one over light's strength at 91 GeV": 132.97427353411723,
+    "weak share": 0.20871744550176444
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06731979653530518,
+    "errors": {
+     "rest of the charge": -0.06307369262553508,
+     "weak force": 0.06731979653530518,
+     "strong force": -0.06307358627142667
+    },
+    "weight, GeV": 1203048414.5421758,
+    "level, GeV": 1757880985275170.5,
+    "spacing, m": 1.1225275320280648e-31,
+    "level over weight": 1461188.8964951907,
+    "one over light's strength at 91 GeV": 132.97427531834757,
+    "weak share": 0.2087174424046254
+   },
+   "3.5e-29 m": {
+    "miss": 0.17642608585295738,
+    "errors": {
+     "rest of the charge": 0.09706073240021929,
+     "weak force": 0.17642608585295738,
+     "strong force": -0.1499678777172011
+    },
+    "weight, GeV": 24308466.110767238,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 231932.1054657995,
+    "one over light's strength at 91 GeV": 115.0416000719882,
+    "weak share": 0.2188776321687202
+   },
+   "Planck's length": {
+    "miss": 0.2894915125550148,
+    "errors": {
+     "rest of the charge": -0.22450057285947533,
+     "weak force": -0.03400245295657589,
+     "strong force": 0.2894915125550148
+    },
+    "weight, GeV": 699364361335.4624,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 17457139.856753264,
+    "one over light's strength at 91 GeV": 157.78785762089555,
+    "weak share": 0.19434408992911573
+   }
+  },
+  "8 pairs": {
+   "free": {
+    "miss": 0.06731983031882183,
+    "errors": {
+     "rest of the charge": -0.06307371586920107,
+     "weak force": 0.06731983031882183,
+     "strong force": -0.06307336282996756
+    },
+    "weight, GeV": 7093691455.577252,
+    "level, GeV": 1757884701139624.2,
+    "spacing, m": 1.1225251591988617e-31,
+    "level over weight": 247809.58012453836,
+    "one over light's strength at 91 GeV": 132.97427705020604,
+    "weak share": 0.208717433079824
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06731979523096987,
+    "errors": {
+     "rest of the charge": -0.06307369435505383,
+     "weak force": 0.06731979523096987,
+     "strong force": -0.06307358527512774
+    },
+    "weight, GeV": 7093677211.822148,
+    "level, GeV": 1757881110857029.0,
+    "spacing, m": 1.1225274518354437e-31,
+    "level over weight": 247809.57158966683,
+    "one over light's strength at 91 GeV": 132.9742755464961,
+    "weak share": 0.20871744230158826
+   },
+   "3.5e-29 m": {
+    "miss": 0.17642609461260084,
+    "errors": {
+     "rest of the charge": 0.09706073621512257,
+     "weak force": 0.17642609461260084,
+     "strong force": -0.14996786181280164
+    },
+    "weight, GeV": 113874815.9554023,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 49509.75049586294,
+    "one over light's strength at 91 GeV": 115.0415995720149,
+    "weak share": 0.218877631490209
+   },
+   "Planck's length": {
+    "miss": 0.2894916061987518,
+    "errors": {
+     "rest of the charge": -0.22450056798216622,
+     "weak force": -0.03400243784518908,
+     "strong force": 0.2894916061987518
+    },
+    "weight, GeV": 5622768397563.7,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 2171332.8032419244,
+    "one over light's strength at 91 GeV": 157.78785634168526,
+    "weak share": 0.19434408846451065
+   }
+  },
+  "9 pairs": {
+   "free": {
+    "miss": 0.06731982428428496,
+    "errors": {
+     "rest of the charge": -0.06307369617498038,
+     "weak force": 0.06731982428428496,
+     "strong force": -0.06307345967736722
+    },
+    "weight, GeV": 28197996203.518414,
+    "level, GeV": 1757882445568501.0,
+    "spacing, m": 1.1225265995314281e-31,
+    "level over weight": 62340.6866530878,
+    "one over light's strength at 91 GeV": 132.9742749953926,
+    "weak share": 0.2087174374851457
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06731980852937958,
+    "errors": {
+     "rest of the charge": -0.06307367449477774,
+     "weak force": 0.06731980852937958,
+     "strong force": -0.063073603590596
+    },
+    "weight, GeV": 28197953589.882298,
+    "level, GeV": 1757879602406901.8,
+    "spacing, m": 1.1225284150849604e-31,
+    "level over weight": 62340.680035647914,
+    "one over light's strength at 91 GeV": 132.97427297030987,
+    "weak share": 0.20871744374464785
+   },
+   "3.5e-29 m": {
+    "miss": 0.17642619335762322,
+    "errors": {
+     "rest of the charge": 0.09706077921946088,
+     "weak force": 0.17642619335762322,
+     "strong force": -0.14996768252689974
+    },
+    "weight, GeV": 378495074.79105943,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 14895.606577777999,
+    "one over light's strength at 91 GeV": 115.04159393595566,
+    "weak share": 0.21887762384154127
+   },
+   "Planck's length": {
+    "miss": 0.2894915182097775,
+    "errors": {
+     "rest of the charge": -0.22450057256495426,
+     "weak force": -0.03400245204406016,
+     "strong force": 0.2894915182097775
+    },
+    "weight, GeV": 28446631989016.18,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 429186.1852530097,
+    "one over light's strength at 91 GeV": 157.78785754364918,
+    "weak share": 0.19434408984067414
+   }
+  },
+  "10 pairs": {
+   "free": {
+    "miss": 0.06731979587995451,
+    "errors": {
+     "rest of the charge": -0.06307368569933136,
+     "weak force": 0.06731979587995451,
+     "strong force": -0.0630736143265086
+    },
+    "weight, GeV": 85054021433.90924,
+    "level, GeV": 1757880250000315.0,
+    "spacing, m": 1.122528001551668e-31,
+    "level over weight": 20667.80876864554,
+    "one over light's strength at 91 GeV": 132.97427455755118,
+    "weak share": 0.20871744372693293
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06731980108146063,
+    "errors": {
+     "rest of the charge": -0.06307368850023976,
+     "weak force": 0.06731980108146063,
+     "strong force": -0.06307358277352393
+    },
+    "weight, GeV": 85054045142.06326,
+    "level, GeV": 1757880742452220.5,
+    "spacing, m": 1.122527687087188e-31,
+    "level over weight": 20667.808797524962,
+    "one over light's strength at 91 GeV": 132.97427473684598,
+    "weak share": 0.20871744242834106
+   },
+   "3.5e-29 m": {
+    "miss": 0.17642610000189873,
+    "errors": {
+     "rest of the charge": 0.09706073856220909,
+     "weak force": 0.17642610000189873,
+     "strong force": -0.14996785202775087
+    },
+    "weight, GeV": 989386197.5116502,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 5698.395368657741,
+    "one over light's strength at 91 GeV": 115.04159926441056,
+    "weak share": 0.21887763107276048
+   },
+   "Planck's length": {
+    "miss": 0.28949160713187516,
+    "errors": {
+     "rest of the charge": -0.22450056793356565,
+     "weak force": -0.0340024376946102,
+     "strong force": 0.28949160713187516
+    },
+    "weight, GeV": 104062792146072.92,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 117322.44748463466,
+    "one over light's strength at 91 GeV": 157.7878563289384,
+    "weak share": 0.1943440884499165
+   }
+  }
+ },
+ "order 1, from a strength of 0.3": {
+  "twins": {
+   "free": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "1 pairs": {
+   "free": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "2 pairs": {
+   "free": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "3 pairs": {
+   "free": {
+    "miss": 0.07844741836733027,
+    "errors": {
+     "rest of the charge": -0.07274098391573391,
+     "weak force": 0.07844741836733027,
+     "strong force": 0.025429123530924302
+    },
+    "weight, GeV": 93.01186977457131,
+    "level, GeV": 3978226358234227.0,
+    "spacing, m": 4.96017477717345e-32,
+    "level over weight": 42771168538768.96,
+    "one over light's strength at 91 GeV": 133.7848945892949,
+    "weak share": 0.2053122608310288
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.34197872970808496,
+    "errors": {
+     "rest of the charge": -0.25483168430195546,
+     "weak force": -0.06163553307228198,
+     "strong force": 0.34197872970808496
+    },
+    "weight, GeV": 1500.00027611597,
+    "level, GeV": 8.192363452703952e+19,
+    "spacing, m": 2.4086697512775845e-36,
+    "level over weight": 5.461574629783982e+16,
+    "one over light's strength at 91 GeV": 163.86525434145204,
+    "weak share": 0.19264711557679315
+   },
+   "3.5e-29 m": {
+    "miss": 1.2882118275199992,
+    "errors": {
+     "rest of the charge": 0.24216005205881763,
+     "weak force": 0.5688291752467225,
+     "strong force": 1.2882118275199992
+    },
+    "weight, GeV": 1500.0000694885273,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 3758608976.356052,
+    "one over light's strength at 91 GeV": 98.246531229886,
+    "weak share": 0.19218879254564009
+   },
+   "Planck's length": {
+    "miss": 0.40924564523351603,
+    "errors": {
+     "rest of the charge": -0.21875105001726114,
+     "weak force": -0.015990062568466135,
+     "strong force": 0.40924564523351603
+    },
+    "weight, GeV": 1500.0000694885273,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 8139267267384265.0,
+    "one over light's strength at 91 GeV": 156.29098268474868,
+    "weak share": 0.19261386020500326
+   }
+  },
+  "4 pairs": {
+   "free": {
+    "miss": 0.06731977664438826,
+    "errors": {
+     "rest of the charge": -0.06307370794126088,
+     "weak force": 0.06731977664438826,
+     "strong force": -0.06307361159044778
+    },
+    "weight, GeV": 113153.49977292927,
+    "level, GeV": 1757881767713941.0,
+    "spacing, m": 1.122527032387487e-31,
+    "level over weight": 15535372491.717617,
+    "one over light's strength at 91 GeV": 132.97427755559266,
+    "weak share": 0.20871744278275417
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.0673197828961769,
+    "errors": {
+     "rest of the charge": -0.06307371247312676,
+     "weak force": 0.0673197828961769,
+     "strong force": -0.06307356939716713
+    },
+    "weight, GeV": 113153.54279934212,
+    "level, GeV": 1757882478960670.0,
+    "spacing, m": 1.1225265782082745e-31,
+    "level over weight": 15535372870.100601,
+    "one over light's strength at 91 GeV": 132.9742779019693,
+    "weak share": 0.2087174410165236
+   },
+   "3.5e-29 m": {
+    "miss": 0.1764260976117218,
+    "errors": {
+     "rest of the charge": 0.09706073752126598,
+     "weak force": 0.1764260976117218,
+     "strong force": -0.14996785636746268
+    },
+    "weight, GeV": 9091.836593290367,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 620107243.2246497,
+    "one over light's strength at 91 GeV": 115.04159940083443,
+    "weak share": 0.2188776312579007
+   },
+   "Planck's length": {
+    "miss": 0.28949113116653824,
+    "errors": {
+     "rest of the charge": -0.22450059272359035,
+     "weak force": -0.034002514501644376,
+     "strong force": 0.28949113116653824
+    },
+    "weight, GeV": 10236178.110404685,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 1192720694675.3113,
+    "one over light's strength at 91 GeV": 157.78786283081382,
+    "weak share": 0.19434409589410265
+   }
+  },
+  "5 pairs": {
+   "free": {
+    "miss": 0.06731977968089509,
+    "errors": {
+     "rest of the charge": -0.0630736922166929,
+     "weak force": 0.06731977968089509,
+     "strong force": -0.06307365676331733
+    },
+    "weight, GeV": 12357541.013632797,
+    "level, GeV": 1757880277240800.8,
+    "spacing, m": 1.1225279841567358e-31,
+    "level over weight": 142251623.95184556,
+    "one over light's strength at 91 GeV": 132.9742757107068,
+    "weak share": 0.20871744508470358
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06731980243721059,
+    "errors": {
+     "rest of the charge": -0.06307367929896668,
+     "weak force": 0.06731980243721059,
+     "strong force": -0.0630736109302168
+    },
+    "weight, GeV": 12357542.189057225,
+    "level, GeV": 1757879853655702.5,
+    "spacing, m": 1.1225282546451458e-31,
+    "level over weight": 142251576.14370352,
+    "one over light's strength at 91 GeV": 132.97427366825542,
+    "weak share": 0.2087174438404882
+   },
+   "3.5e-29 m": {
+    "miss": 0.17642607950509448,
+    "errors": {
+     "rest of the charge": 0.09706072963566803,
+     "weak force": 0.17642607950509448,
+     "strong force": -0.1499678892426639
+    },
+    "weight, GeV": 521368.6376468993,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 10813680.222807337,
+    "one over light's strength at 91 GeV": 115.04160043430457,
+    "weak share": 0.2188776326604178
+   },
+   "Planck's length": {
+    "miss": 0.2894915677424543,
+    "errors": {
+     "rest of the charge": -0.22450056998511103,
+     "weak force": -0.0340024440509219,
+     "strong force": 0.2894915677424543
+    },
+    "weight, GeV": 2663459164.516643,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 4583851567.657779,
+    "one over light's strength at 91 GeV": 157.78785686701337,
+    "weak share": 0.19434408906597422
+   }
+  },
+  "6 pairs": {
+   "free": {
+    "miss": 0.0673198487846205,
+    "errors": {
+     "rest of the charge": -0.06307368241607036,
+     "weak force": 0.0673198487846205,
+     "strong force": -0.063073409786499
+    },
+    "weight, GeV": 282342061.57843167,
+    "level, GeV": 1757882004761336.8,
+    "spacing, m": 1.1225268810166277e-31,
+    "level over weight": 6226072.002640725,
+    "one over light's strength at 91 GeV": 132.97427281312264,
+    "weak share": 0.20871743611934282
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06731982962412175,
+    "errors": {
+     "rest of the charge": -0.06307368640287403,
+     "weak force": 0.06731982962412175,
+     "strong force": -0.06307347361614812
+    },
+    "weight, GeV": 282341961.37728125,
+    "level, GeV": 1757881655776021.2,
+    "spacing, m": 1.1225271038674644e-31,
+    "level over weight": 6226072.976191593,
+    "one over light's strength at 91 GeV": 132.97427375909515,
+    "weak share": 0.20871743838142726
+   },
+   "3.5e-29 m": {
+    "miss": 0.17642611208708248,
+    "errors": {
+     "rest of the charge": 0.09706074382541519,
+     "weak force": 0.17642611208708248,
+     "strong force": -0.14996783008534964
+    },
+    "weight, GeV": 7753074.238125555,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 727184.2823315138,
+    "one over light's strength at 91 GeV": 115.04159857462571,
+    "weak share": 0.21887763013665712
+   },
+   "Planck's length": {
+    "miss": 0.2894915524065551,
+    "errors": {
+     "rest of the charge": -0.2245005707838611,
+     "weak force": -0.03400244652569162,
+     "strong force": 0.2894915524065551
+    },
+    "weight, GeV": 108555322096.82494,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 112467092.6384657,
+    "one over light's strength at 91 GeV": 157.78785707650783,
+    "weak share": 0.1943440893058304
+   }
+  },
+  "7 pairs": {
+   "free": {
+    "miss": 0.0673197934650287,
+    "errors": {
+     "rest of the charge": -0.06307365677912857,
+     "weak force": 0.0673197934650287,
+     "strong force": -0.06307373015384832
+    },
+    "weight, GeV": 2638617289.6235127,
+    "level, GeV": 1757877192587011.5,
+    "spacing, m": 1.1225299539247119e-31,
+    "level over weight": 666211.5038432996,
+    "one over light's strength at 91 GeV": 132.97427137250412,
+    "weak share": 0.20871744919845311
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06731979373770658,
+    "errors": {
+     "rest of the charge": -0.06307367858166413,
+     "weak force": 0.06731979373770658,
+     "strong force": -0.06307364916963787
+    },
+    "weight, GeV": 2638620092.5141406,
+    "level, GeV": 1757879436347649.2,
+    "spacing, m": 1.1225285211253554e-31,
+    "level over weight": 666211.6465097859,
+    "one over light's strength at 91 GeV": 132.97427381391728,
+    "weak share": 0.20871744531306918
+   },
+   "3.5e-29 m": {
+    "miss": 0.1764260981315695,
+    "errors": {
+     "rest of the charge": 0.09706073774766466,
+     "weak force": 0.1764260981315695,
+     "strong force": -0.14996785542360502
+    },
+    "weight, GeV": 53315278.5011329,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 105746.68058039836,
+    "one over light's strength at 91 GeV": 115.0415993711631,
+    "weak share": 0.21887763121763398
+   },
+   "Planck's length": {
+    "miss": 0.2894913979327114,
+    "errors": {
+     "rest of the charge": -0.22450057882942553,
+     "weak force": -0.034002471453296934,
+     "strong force": 0.2894913979327114
+    },
+    "weight, GeV": 1533901598752.5237,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 7959377.235535335,
+    "one over light's strength at 91 GeV": 157.78785918668146,
+    "weak share": 0.19434409172182956
+   }
+  },
+  "8 pairs": {
+   "free": {
+    "miss": 0.06731979636524543,
+    "errors": {
+     "rest of the charge": -0.06307366688734206,
+     "weak force": 0.06731979636524543,
+     "strong force": -0.06307368125285384
+    },
+    "weight, GeV": 14103541193.527407,
+    "level, GeV": 1757878342484104.8,
+    "spacing, m": 1.1225292196338911e-31,
+    "level over weight": 124640.91949409521,
+    "one over light's strength at 91 GeV": 132.9742724322773,
+    "weak share": 0.2087174469678792
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06731979382013598,
+    "errors": {
+     "rest of the charge": -0.06307367132315134,
+     "weak force": 0.06731979382013598,
+     "strong force": -0.06307367542190934
+    },
+    "weight, GeV": 14103543335.24549,
+    "level, GeV": 1757878696199232.0,
+    "spacing, m": 1.1225289937618974e-31,
+    "level over weight": 124640.9256464084,
+    "one over light's strength at 91 GeV": 132.97427299661652,
+    "weak share": 0.20871744657979144
+   },
+   "3.5e-29 m": {
+    "miss": 0.17642610082621668,
+    "errors": {
+     "rest of the charge": 0.09706073892120792,
+     "weak force": 0.17642610082621668,
+     "strong force": -0.14996785053108175
+    },
+    "weight, GeV": 226404488.46851295,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 24901.95209402118,
+    "one over light's strength at 91 GeV": 115.04159921736095,
+    "weak share": 0.21887763100891
+   },
+   "Planck's length": {
+    "miss": 0.28949146796825387,
+    "errors": {
+     "rest of the charge": -0.22450057518171718,
+     "weak force": -0.03400246015158781,
+     "strong force": 0.28949146796825387
+    },
+    "weight, GeV": 11179115213387.703,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 1092116.9729104459,
+    "one over light's strength at 91 GeV": 157.78785822996824,
+    "weak share": 0.19434409062646082
+   }
+  },
+  "9 pairs": {
+   "free": {
+    "miss": 0.06731979335043015,
+    "errors": {
+     "rest of the charge": -0.06307367482350978,
+     "weak force": 0.06731979335043015,
+     "strong force": -0.06307366452200214
+    },
+    "weight, GeV": 51941301454.893265,
+    "level, GeV": 1757879036136004.8,
+    "spacing, m": 1.122528776688438e-31,
+    "level over weight": 33843.56931569336,
+    "one over light's strength at 91 GeV": 132.97427340193346,
+    "weak share": 0.2087174460354552
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06731976961747455,
+    "errors": {
+     "rest of the charge": -0.06307369381364869,
+     "weak force": 0.06731976961747455,
+     "strong force": -0.06307369210828884
+    },
+    "weight, GeV": 51941318889.2295,
+    "level, GeV": 1757880043047739.8,
+    "spacing, m": 1.1225281337052023e-31,
+    "level over weight": 33843.577341511285,
+    "one over light's strength at 91 GeV": 132.97427615173487,
+    "weak share": 0.20871744636039327
+   },
+   "3.5e-29 m": {
+    "miss": 0.17642609976167134,
+    "errors": {
+     "rest of the charge": 0.09706073845758834,
+     "weak force": 0.17642609976167134,
+     "strong force": -0.14996785246391808
+    },
+    "weight, GeV": 697196835.0245384,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 8086.545208593567,
+    "one over light's strength at 91 GeV": 115.04159927812195,
+    "weak share": 0.21887763109136826
+   },
+   "Planck's length": {
+    "miss": 0.28949141158419067,
+    "errors": {
+     "rest of the charge": -0.2245005781184063,
+     "weak force": -0.03400246925034334,
+     "strong force": 0.28949141158419067
+    },
+    "weight, GeV": 52399385557266.625,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 232997.03492360876,
+    "one over light's strength at 91 GeV": 157.78785900019685,
+    "weak share": 0.19434409150831794
+   }
+  },
+  "10 pairs": {
+   "free": {
+    "miss": 0.06731979220198059,
+    "errors": {
+     "rest of the charge": -0.0630736725149883,
+     "weak force": 0.06731979220198059,
+     "strong force": -0.06307367767990302
+    },
+    "weight, GeV": 147387407149.86978,
+    "level, GeV": 1757878754308815.0,
+    "spacing, m": 1.1225289566548491e-31,
+    "level over weight": 11926.926379275597,
+    "one over light's strength at 91 GeV": 132.97427317254187,
+    "weak share": 0.2087174466200926
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06731979496163198,
+    "errors": {
+     "rest of the charge": -0.0630736803203521,
+     "weak force": 0.06731979496163198,
+     "strong force": -0.06307363779021269
+    },
+    "weight, GeV": 147387476767.7519,
+    "level, GeV": 1757879662796553.2,
+    "spacing, m": 1.1225283765219683e-31,
+    "level over weight": 11926.92690958106,
+    "one over light's strength at 91 GeV": 132.9742739773519,
+    "weak share": 0.2087174448171988
+   },
+   "3.5e-29 m": {
+    "miss": 0.17642610243346812,
+    "errors": {
+     "rest of the charge": 0.09706073962117978,
+     "weak force": 0.17642610243346812,
+     "strong force": -0.14996784761288506
+    },
+    "weight, GeV": 1714477202.5687494,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 3288.4156857070852,
+    "one over light's strength at 91 GeV": 115.04159912562409,
+    "weak share": 0.21887763088441417
+   },
+   "Planck's length": {
+    "miss": 0.2894914910629911,
+    "errors": {
+     "rest of the charge": -0.22450057397885892,
+     "weak force": -0.03400245642476607,
+     "strong force": 0.2894914910629911
+    },
+    "weight, GeV": 180327215031129.66,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 67704.1536107264,
+    "one over light's strength at 91 GeV": 157.78785791448507,
+    "weak share": 0.19434409026525487
+   }
+  }
+ },
+ "order 2": {
+  "twins": {
+   "free": {
+    "miss": 5.366713286794846,
+    "errors": {
+     "rest of the charge": 0.8387507000924659,
+     "weak force": 1.5580997115058355,
+     "strong force": 5.366713286794846
+    },
+    "weight, GeV": 93.01176000000004,
+    "level, GeV": 195729609428.83878,
+    "spacing, m": 1.0081611105025066e-27,
+    "level over weight": 2104353357.3479152,
+    "one over light's strength at 91 GeV": 65.20652809995227,
+    "weak share": 0.17765857329241472
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "1 pairs": {
+   "free": {
+    "miss": 19.141147167217962,
+    "errors": {
+     "rest of the charge": 0.8245214584545759,
+     "weak force": 1.3202861259719563,
+     "strong force": 19.141147167217962
+    },
+    "weight, GeV": 93.01176000000004,
+    "level, GeV": 195729609428.83878,
+    "spacing, m": 1.0081611105025066e-27,
+    "level over weight": 2104353357.3479152,
+    "one over light's strength at 91 GeV": 66.81205291818063,
+    "weak share": 0.19116058733075905
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "2 pairs": {
+   "free": {
+    "miss": 1.3374761379511817,
+    "errors": {
+     "rest of the charge": -0.37695811474361096,
+     "weak force": -0.09223166820337014,
+     "strong force": 1.3374761379511817
+    },
+    "weight, GeV": 93.01176000004382,
+    "level, GeV": 5.431787238463539e+27,
+    "spacing, m": 3.632818660544901e-44,
+    "level over weight": 5.839892975319428e+25,
+    "one over light's strength at 91 GeV": 190.8970975470096,
+    "weak share": 0.17100954935592916
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "3 pairs": {
+   "free": {
+    "miss": 0.06186967083331463,
+    "errors": {
+     "rest of the charge": -0.058264850241230515,
+     "weak force": 0.06186967083331463,
+     "strong force": -0.0582648601993373
+    },
+    "weight, GeV": 4761.923638085357,
+    "level, GeV": 5.187263299330333e+16,
+    "spacing, m": 3.8040671740236245e-33,
+    "level over weight": 10893209747932.842,
+    "one over light's strength at 91 GeV": 132.6054071540191,
+    "weak share": 0.21045646232534596
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.0618696853395031,
+    "errors": {
+     "rest of the charge": -0.058264853580726084,
+     "weak force": 0.0618696853395031,
+     "strong force": -0.05826478318930017
+    },
+    "weight, GeV": 4761.926578911745,
+    "level, GeV": 5.187266002743075e+16,
+    "spacing, m": 3.804065191483368e-33,
+    "level over weight": 10893208697746.309,
+    "one over light's strength at 91 GeV": 132.60540714404246,
+    "weak share": 0.21045645946613664
+   },
+   "3.5e-29 m": {
+    "miss": 0.36870192987636585,
+    "errors": {
+     "rest of the charge": 0.2737509311692181,
+     "weak force": 0.36870192987636585,
+     "strong force": 0.06581044449974827
+    },
+    "weight, GeV": 1500.0000694885273,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 3758608976.356052,
+    "one over light's strength at 91 GeV": 99.05863263789047,
+    "weak share": 0.2185714872152264
+   },
+   "Planck's length": {
+    "miss": 0.19027072504480458,
+    "errors": {
+     "rest of the charge": -0.15985506934635552,
+     "weak force": 0.009928171644749462,
+     "strong force": 0.19027072504480458
+    },
+    "weight, GeV": 51821.549753312815,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 235595066623449.06,
+    "one over light's strength at 91 GeV": 146.700760842046,
+    "weak share": 0.20001928140217867
+   }
+  },
+  "4 pairs": {
+   "free": {
+    "miss": 0.05548872569589158,
+    "errors": {
+     "rest of the charge": -0.0525716906402216,
+     "weak force": 0.05548872569589158,
+     "strong force": -0.05256991517743281
+    },
+    "weight, GeV": 2938924.067129488,
+    "level, GeV": 2.4369091290051776e+16,
+    "spacing, m": 8.097428749038133e-33,
+    "level over weight": 8291841072.931702,
+    "one over light's strength at 91 GeV": 132.14498694278933,
+    "weak share": 0.2124664809187151
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.055488605957068726,
+    "errors": {
+     "rest of the charge": -0.05257150927070264,
+     "weak force": 0.055488605957068726,
+     "strong force": -0.05257115929327483
+    },
+    "weight, GeV": 2938890.6168353395,
+    "level, GeV": 2.4368769001418864e+16,
+    "spacing, m": 8.09753584140876e-33,
+    "level over weight": 8291825786.85413,
+    "one over light's strength at 91 GeV": 132.14497020567154,
+    "weak share": 0.21246653193217924
+   },
+   "3.5e-29 m": {
+    "miss": 0.21607304899794433,
+    "errors": {
+     "rest of the charge": 0.19936807071933949,
+     "weak force": 0.21607304899794433,
+     "strong force": -0.17768086822359896
+    },
+    "weight, GeV": 56322.72785451868,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 100100153.88950944,
+    "one over light's strength at 91 GeV": 106.5767623078927,
+    "weak share": 0.22865069696620363
+   },
+   "Planck's length": {
+    "miss": 0.20666316601723334,
+    "errors": {
+     "rest of the charge": -0.17126838514633658,
+     "weak force": -0.011786158036160566,
+     "strong force": 0.20666316601723334
+    },
+    "weight, GeV": 87959531.21055946,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 138801347604.23126,
+    "one over light's strength at 91 GeV": 148.9617780180158,
+    "weak share": 0.20131166258767
+   }
+  },
+  "5 pairs": {
+   "free": {
+    "miss": 0.05338420527623988,
+    "errors": {
+     "rest of the charge": -0.050678744503219963,
+     "weak force": 0.05338420527623988,
+     "strong force": -0.050678721952151284
+    },
+    "weight, GeV": 185178459.6065139,
+    "level, GeV": 1.8004477172048376e+16,
+    "spacing, m": 1.0959883950773453e-32,
+    "level over weight": 97227707.85709164,
+    "one over light's strength at 91 GeV": 131.99356703403825,
+    "weak share": 0.21313518395474448
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.053384180382801016,
+    "errors": {
+     "rest of the charge": -0.05067876662781412,
+     "weak force": 0.053384180382801016,
+     "strong force": -0.05067874884476242
+    },
+    "weight, GeV": 185178504.56354323,
+    "level, GeV": 1.8004489867868876e+16,
+    "spacing, m": 1.0959876222439e-32,
+    "level over weight": 97227752.81237197,
+    "one over light's strength at 91 GeV": 131.99357011941652,
+    "weak share": 0.21313518400944645
+   },
+   "3.5e-29 m": {
+    "miss": 0.20849431557636078,
+    "errors": {
+     "rest of the charge": 0.19229075907906323,
+     "weak force": 0.20849431557636078,
+     "strong force": -0.17252400279106495
+    },
+    "weight, GeV": 1812068.3289308434,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 3111314.091031414,
+    "one over light's strength at 91 GeV": 107.21756218041077,
+    "weak share": 0.22870948474320918
+   },
+   "Planck's length": {
+    "miss": 0.21367220005725374,
+    "errors": {
+     "rest of the charge": -0.17605511826343812,
+     "weak force": -0.019697749621653493,
+     "strong force": 0.21367220005725374
+    },
+    "weight, GeV": 11179152766.334377,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 1092113304.2772944,
+    "one over light's strength at 91 GeV": 149.89497931680768,
+    "weak share": 0.20167294007465952
+   }
+  },
+  "6 pairs": {
+   "free": {
+    "miss": 0.05243107521514889,
+    "errors": {
+     "rest of the charge": -0.04981900054151067,
+     "weak force": 0.05243107521514889,
+     "strong force": -0.04981891469262956
+    },
+    "weight, GeV": 3184145680.968728,
+    "level, GeV": 1.5324974577074018e+16,
+    "spacing, m": 1.2876170163126982e-32,
+    "level over weight": 4812899.946340278,
+    "one over light's strength at 91 GeV": 131.9250693726769,
+    "weak share": 0.21343897250278995
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.052431073088345714,
+    "errors": {
+     "rest of the charge": -0.04981899318743921,
+     "weak force": 0.052431073088345714,
+     "strong force": -0.04981895305023676
+    },
+    "weight, GeV": 3184144389.67399,
+    "level, GeV": 1.5324967352836538e+16,
+    "spacing, m": 1.2876176232993816e-32,
+    "level over weight": 4812899.629342999,
+    "one over light's strength at 91 GeV": 131.92506862645834,
+    "weak share": 0.21343897414140994
+   },
+   "3.5e-29 m": {
+    "miss": 0.2045688284348932,
+    "errors": {
+     "rest of the charge": 0.1882641816571018,
+     "weak force": 0.2045688284348932,
+     "strong force": -0.16982743048389226
+    },
+    "weight, GeV": 19779823.428948384,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 285033.57201172074,
+    "one over light's strength at 91 GeV": 107.57769924573374,
+    "weak share": 0.22868666630728718
+   },
+   "Planck's length": {
+    "miss": 0.21755443657574136,
+    "errors": {
+     "rest of the charge": -0.17868153592756875,
+     "weak force": -0.02363960172963997,
+     "strong force": 0.21755443657574136
+    },
+    "weight, GeV": 314263108099.4199,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 38849299.04912573,
+    "one over light's strength at 91 GeV": 150.39969192529753,
+    "weak share": 0.2018076444722581
+   }
+  },
+  "7 pairs": {
+   "free": {
+    "miss": 0.05191704185482937,
+    "errors": {
+     "rest of the charge": -0.04935470746314785,
+     "weak force": 0.05191704185482937,
+     "strong force": -0.04935465263912442
+    },
+    "weight, GeV": 25099392509.597134,
+    "level, GeV": 1.3871779419152086e+16,
+    "spacing, m": 1.4225066189241757e-32,
+    "level over weight": 552673.9108864089,
+    "one over light's strength at 91 GeV": 131.88814949975716,
+    "weak share": 0.21360305017069964
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.05191705720705064,
+    "errors": {
+     "rest of the charge": -0.049354717485745825,
+     "weak force": 0.05191705720705064,
+     "strong force": -0.04935454350172863
+    },
+    "weight, GeV": 25099415478.945663,
+    "level, GeV": 1.3871792289829112e+16,
+    "spacing, m": 1.4225052990786303e-32,
+    "level over weight": 552673.9179031996,
+    "one over light's strength at 91 GeV": 131.88815018208103,
+    "weak share": 0.2136030459481901
+   },
+   "3.5e-29 m": {
+    "miss": 0.2021997828530906,
+    "errors": {
+     "rest of the charge": 0.1856634152468426,
+     "weak force": 0.2021997828530906,
+     "strong force": -0.16819149273542222
+    },
+    "weight, GeV": 112459929.24702767,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 50132.645142699046,
+    "one over light's strength at 91 GeV": 107.80818800450662,
+    "weak share": 0.22864742984242012
+   },
+   "Planck's length": {
+    "miss": 0.220019327888064,
+    "errors": {
+     "rest of the charge": -0.18034097567683538,
+     "weak force": -0.02596054056293473,
+     "strong force": 0.220019327888064
+    },
+    "weight, GeV": 3549241316031.707,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 3439862.3197344253,
+    "one over light's strength at 91 GeV": 150.7150569461695,
+    "weak share": 0.20186523089206615
+   }
+  },
+  "8 pairs": {
+   "free": {
+    "miss": 0.051607287556972636,
+    "errors": {
+     "rest of the charge": -0.04907467833881529,
+     "weak force": 0.051607287556972636,
+     "strong force": -0.049074686505796605
+    },
+    "weight, GeV": 119945605859.84036,
+    "level, GeV": 1.2965652241863876e+16,
+    "spacing, m": 1.5219209702606777e-32,
+    "level over weight": 108096.10030245365,
+    "one over light's strength at 91 GeV": 131.86590508142064,
+    "weak share": 0.2137020108792453
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.05160730808825931,
+    "errors": {
+     "rest of the charge": -0.049074689395429805,
+     "weak force": 0.05160730808825931,
+     "strong force": -0.049074549597517225
+    },
+    "weight, GeV": 119945739016.33015,
+    "level, GeV": 1.2965666582504752e+16,
+    "spacing, m": 1.5219192869440554e-32,
+    "level over weight": 108096.09986011696,
+    "one over light's strength at 91 GeV": 131.86590573682042,
+    "weak share": 0.2137020056448456
+   },
+   "3.5e-29 m": {
+    "miss": 0.20062583181796367,
+    "errors": {
+     "rest of the charge": 0.18384419143624142,
+     "weak force": 0.20062583181796367,
+     "strong force": -0.16710059287939139
+    },
+    "weight, GeV": 420230774.6011539,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 13416.232381041804,
+    "one over light's strength at 91 GeV": 107.96829263530589,
+    "weak share": 0.22860767092469297
+   },
+   "Planck's length": {
+    "miss": 0.2217238986169041,
+    "errors": {
+     "rest of the charge": -0.1814846011028508,
+     "weak force": -0.02747585988293555,
+     "strong force": 0.2217238986169041
+    },
+    "weight, GeV": 22294786040110.277,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 547612.4078830451,
+    "one over light's strength at 91 GeV": 150.93053155737775,
+    "weak share": 0.2018911231084554
+   }
+  },
+  "9 pairs": {
+   "free": {
+    "miss": 0.05140566071318675,
+    "errors": {
+     "rest of the charge": -0.04889231481236811,
+     "weak force": 0.05140566071318675,
+     "strong force": -0.04889232558458145
+    },
+    "weight, GeV": 408346616863.471,
+    "level, GeV": 1.2348566276978386e+16,
+    "spacing, m": 1.5979748253680235e-32,
+    "level over weight": 30240.403047362768,
+    "one over light's strength at 91 GeV": 131.8514285982617,
+    "weak share": 0.2137664599436283
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.051405656678384926,
+    "errors": {
+     "rest of the charge": -0.04889232468553728,
+     "weak force": 0.051405656678384926,
+     "strong force": -0.04889230547548262
+    },
+    "weight, GeV": 408346774589.52673,
+    "level, GeV": 1.2348572116976128e+16,
+    "spacing, m": 1.597974069639403e-32,
+    "level over weight": 30240.40566841505,
+    "one over light's strength at 91 GeV": 131.85142978255053,
+    "weak share": 0.21376645884391451
+   },
+   "3.5e-29 m": {
+    "miss": 0.19950837281239764,
+    "errors": {
+     "rest of the charge": 0.18249962660139163,
+     "weak force": 0.19950837281239764,
+     "strong force": -0.16632511479486622
+    },
+    "weight, GeV": 1180938778.6647139,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 4774.094836727321,
+    "one over light's strength at 91 GeV": 108.08598718185468,
+    "weak share": 0.22857147906707068
+   },
+   "Planck's length": {
+    "miss": 0.22297325174594373,
+    "errors": {
+     "rest of the charge": -0.18232065791540297,
+     "weak force": -0.028537177571836825,
+     "strong force": 0.22297325174594373
+    },
+    "weight, GeV": 94063419536663.1,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 129794.361365987,
+    "one over light's strength at 91 GeV": 151.0869878698051,
+    "weak share": 0.2019023937021908
+   }
+  },
+  "10 pairs": {
+   "free": {
+    "miss": 0.051266744857317414,
+    "errors": {
+     "rest of the charge": -0.04876662287788125,
+     "weak force": 0.051266744857317414,
+     "strong force": -0.04876664359358984
+    },
+    "weight, GeV": 1093533303238.2405,
+    "level, GeV": 1.1902016129280538e+16,
+    "spacing, m": 1.65792902863364e-32,
+    "level over weight": 10883.999686187453,
+    "one over light's strength at 91 GeV": 131.84145507154656,
+    "weak share": 0.21381088045878976
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.05126675754895205,
+    "errors": {
+     "rest of the charge": -0.04876662173016688,
+     "weak force": 0.05126675754895205,
+     "strong force": -0.04876659005706885
+    },
+    "weight, GeV": 1093533609197.6642,
+    "level, GeV": 1.1902018824249662e+16,
+    "spacing, m": 1.6579286532294665e-32,
+    "level over weight": 10883.99910541596,
+    "one over light's strength at 91 GeV": 131.84145460616526,
+    "weak share": 0.21381087863223538
+   },
+   "3.5e-29 m": {
+    "miss": 0.19867639416994165,
+    "errors": {
+     "rest of the charge": 0.18146534620224042,
+     "weak force": 0.19867639416994165,
+     "strong force": -0.1657464803619748
+    },
+    "weight, GeV": 2711838851.194418,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 2079.0002780700206,
+    "one over light's strength at 91 GeV": 108.17612791322406,
+    "weak share": 0.22853953054963105
+   },
+   "Planck's length": {
+    "miss": 0.22392805184362108,
+    "errors": {
+     "rest of the charge": -0.1829585858009114,
+     "weak force": -0.02931928518589111,
+     "strong force": 0.22392805184362108
+    },
+    "weight, GeV": 299374153787175.4,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 40781.41453500819,
+    "one over light's strength at 91 GeV": 151.20571444395318,
+    "weak share": 0.20190641144367338
+   }
+  }
+ },
+ "order 2, from a strength of 1.0": {
+  "twins": {
+   "free": {
+    "miss": 5.367065665139975,
+    "errors": {
+     "rest of the charge": 0.8091311478054992,
+     "weak force": 1.544550874092229,
+     "strong force": 5.367065665139975
+    },
+    "weight, GeV": 93.01176000000004,
+    "level, GeV": 195729609428.83878,
+    "spacing, m": 1.0081611105025066e-27,
+    "level over weight": 2104353357.3479152,
+    "one over light's strength at 91 GeV": 66.14612489047352,
+    "weak share": 0.17606748917756068
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "1 pairs": {
+   "free": {
+    "miss": 19.139848958418185,
+    "errors": {
+     "rest of the charge": 0.8062450463456818,
+     "weak force": 1.3338331412038742,
+     "strong force": 19.139848958418185
+    },
+    "weight, GeV": 93.01176000000004,
+    "level, GeV": 195729609428.83878,
+    "spacing, m": 1.0081611105025066e-27,
+    "level over weight": 2104353357.3479152,
+    "one over light's strength at 91 GeV": 67.28472092435325,
+    "weak share": 0.1887158848406669
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "2 pairs": {
+   "free": {
+    "miss": 1.3370001978391568,
+    "errors": {
+     "rest of the charge": -0.3700582310035131,
+     "weak force": -0.08125578255428068,
+     "strong force": 1.3370001978391568
+    },
+    "weight, GeV": 93.01176000002432,
+    "level, GeV": 1.9320559381224143e+27,
+    "spacing, m": 1.0213316110907418e-43,
+    "level over weight": 2.0772168359376394e+25,
+    "one over light's strength at 91 GeV": 188.77373172644513,
+    "weak share": 0.1708671344134445
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "3 pairs": {
+   "free": {
+    "miss": 0.06394739250286663,
+    "errors": {
+     "rest of the charge": -0.06010390388586917,
+     "weak force": 0.06394739250286663,
+     "strong force": -0.06010369143724881
+    },
+    "weight, GeV": 4689.967145640422,
+    "level, GeV": 3.911725492386658e+16,
+    "spacing, m": 5.0444996916080904e-33,
+    "level over weight": 8340624509540.154,
+    "one over light's strength at 91 GeV": 132.75576538041824,
+    "weak share": 0.2098075780092588
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06394738999809801,
+    "errors": {
+     "rest of the charge": -0.060103904459959945,
+     "weak force": 0.06394738999809801,
+     "strong force": -0.06010370022802203
+    },
+    "weight, GeV": 4689.966848930099,
+    "level, GeV": 3.911725406167455e+16,
+    "spacing, m": 5.044499802795021e-33,
+    "level over weight": 8340624853371.445,
+    "one over light's strength at 91 GeV": 132.75576551006554,
+    "weak share": 0.20980757829829752
+   },
+   "3.5e-29 m": {
+    "miss": 0.3581450980729064,
+    "errors": {
+     "rest of the charge": 0.25599400085826884,
+     "weak force": 0.3581450980729064,
+     "strong force": 0.05476055250292777
+    },
+    "weight, GeV": 1500.0000694885273,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 3758608976.356052,
+    "one over light's strength at 91 GeV": 100.32129271044978,
+    "weak share": 0.2174980790600009
+   },
+   "Planck's length": {
+    "miss": 0.19937975977944355,
+    "errors": {
+     "rest of the charge": -0.16623573994128316,
+     "weak force": 0.008424111375043841,
+     "strong force": 0.19937975977944355
+    },
+    "weight, GeV": 56692.79996121096,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 215351887276962.6,
+    "one over light's strength at 91 GeV": 147.6426469473667,
+    "weak share": 0.19903968333868843
+   }
+  },
+  "4 pairs": {
+   "free": {
+    "miss": 0.05768493543847275,
+    "errors": {
+     "rest of the charge": -0.05453886052125145,
+     "weak force": 0.05768493543847275,
+     "strong force": -0.0545387991514894
+    },
+    "weight, GeV": 2803147.529536771,
+    "level, GeV": 1.865985487971337e+16,
+    "spacing, m": 1.0574947215400376e-32,
+    "level over weight": 6656750914.140078,
+    "one over light's strength at 91 GeV": 132.30321820124726,
+    "weak share": 0.21177173210447556
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.05768495155940956,
+    "errors": {
+     "rest of the charge": -0.05453888827395259,
+     "weak force": 0.05768495155940956,
+     "strong force": -0.054538619327126336
+    },
+    "weight, GeV": 2803152.2240579533,
+    "level, GeV": 1.865989180470723e+16,
+    "spacing, m": 1.0574926289241471e-32,
+    "level over weight": 6656752938.552312,
+    "one over light's strength at 91 GeV": 132.30322083534924,
+    "weak share": 0.21177172466042346
+   },
+   "3.5e-29 m": {
+    "miss": 0.21311369793889612,
+    "errors": {
+     "rest of the charge": 0.1861977569578639,
+     "weak force": 0.21311369793889612,
+     "strong force": -0.17567496569887087
+    },
+    "weight, GeV": 60966.02157118117,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 92476326.65568815,
+    "one over light's strength at 91 GeV": 107.54896099209864,
+    "weak share": 0.22713653176275614
+   },
+   "Planck's length": {
+    "miss": 0.21554904744755055,
+    "errors": {
+     "rest of the charge": -0.17732658927197165,
+     "weak force": -0.01296687769194882,
+     "strong force": 0.21554904744755055
+    },
+    "weight, GeV": 96410349.21538185,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 126634760334.57013,
+    "one over light's strength at 91 GeV": 149.87378044915926,
+    "weak share": 0.20032600348101826
+   }
+  },
+  "5 pairs": {
+   "free": {
+    "miss": 0.05561369801875249,
+    "errors": {
+     "rest of the charge": -0.052683789266463,
+     "weak force": 0.05561369801875249,
+     "strong force": -0.052683818734932
+    },
+    "weight, GeV": 171620329.4095136,
+    "level, GeV": 1.3881421610898974e+16,
+    "spacing, m": 1.4215185298101535e-32,
+    "level over weight": 80884482.96690817,
+    "one over light's strength at 91 GeV": 132.15397776226214,
+    "weak share": 0.2124268743694982
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.05561377924382338,
+    "errors": {
+     "rest of the charge": -0.05268375376922729,
+     "weak force": 0.05561377924382338,
+     "strong force": -0.052683591258866236
+    },
+    "weight, GeV": 171620472.48874855,
+    "level, GeV": 1.388141878358187e+16,
+    "spacing, m": 1.4215188193398993e-32,
+    "level over weight": 80884399.05962813,
+    "one over light's strength at 91 GeV": 132.1539717021032,
+    "weak share": 0.21242686776535458
+   },
+   "3.5e-29 m": {
+    "miss": 0.20570187944862317,
+    "errors": {
+     "rest of the charge": 0.1794284912198949,
+     "weak force": 0.20570187944862317,
+     "strong force": -0.17060757556806194
+    },
+    "weight, GeV": 1949663.8865001276,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 2891736.244771394,
+    "one over light's strength at 91 GeV": 108.1761957454968,
+    "weak share": 0.22720771468950482
+   },
+   "Planck's length": {
+    "miss": 0.2224331227224141,
+    "errors": {
+     "rest of the charge": -0.1819594269348035,
+     "weak force": -0.020753894585882504,
+     "strong force": 0.2224331227224141
+    },
+    "weight, GeV": 12155885815.497972,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 1004361315.3305972,
+    "one over light's strength at 91 GeV": 150.79128144218745,
+    "weak share": 0.20069041495532555
+   }
+  },
+  "6 pairs": {
+   "free": {
+    "miss": 0.05466934141817914,
+    "errors": {
+     "rest of the charge": -0.05183555812641183,
+     "weak force": 0.05466934141817914,
+     "strong force": -0.05183550300654316
+    },
+    "weight, GeV": 2885147473.3108735,
+    "level, GeV": 1.18598789595988e+16,
+    "spacing, m": 1.6638195134385693e-32,
+    "level over weight": 4110666.4630868603,
+    "one over light's strength at 91 GeV": 132.08600338115346,
+    "weak share": 0.21272649999231621
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.05466936433648928,
+    "errors": {
+     "rest of the charge": -0.051835526330348825,
+     "weak force": 0.05466936433648928,
+     "strong force": -0.05183552347367504
+    },
+    "weight, GeV": 2885145068.984405,
+    "level, GeV": 1.185986340267716e+16,
+    "spacing, m": 1.6638216959181572e-32,
+    "level over weight": 4110664.496621631,
+    "one over light's strength at 91 GeV": 132.08599928340868,
+    "weak share": 0.2127265019691796
+   },
+   "3.5e-29 m": {
+    "miss": 0.20185889998668927,
+    "errors": {
+     "rest of the charge": 0.17558749332394963,
+     "weak force": 0.20185889998668927,
+     "strong force": -0.1679555765443822
+    },
+    "weight, GeV": 21131147.329894762,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 266805.8500419512,
+    "one over light's strength at 91 GeV": 108.52792504405258,
+    "weak share": 0.22719550367794356
+   },
+   "Planck's length": {
+    "miss": 0.2262364073892411,
+    "errors": {
+     "rest of the charge": -0.1844966430453484,
+     "weak force": -0.024639392004629723,
+     "strong force": 0.2262364073892411
+    },
+    "weight, GeV": 338770192041.13873,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 36038889.3518102,
+    "one over light's strength at 91 GeV": 151.28682900473493,
+    "weak share": 0.20082990555119662
+   }
+  },
+  "7 pairs": {
+   "free": {
+    "miss": 0.05415586257083871,
+    "errors": {
+     "rest of the charge": -0.051373699944024964,
+     "weak force": 0.05415586257083871,
+     "strong force": -0.05137353242270648
+    },
+    "weight, GeV": 22344803979.75141,
+    "level, GeV": 1.0760223573347726e+16,
+    "spacing, m": 1.8338557656809684e-32,
+    "level over weight": 481553.72421698173,
+    "one over light's strength at 91 GeV": 132.0490613989635,
+    "weak share": 0.2128896602271262
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.054155855487441285,
+    "errors": {
+     "rest of the charge": -0.05137371520612921,
+     "weak force": 0.054155855487441285,
+     "strong force": -0.05137350492083337
+    },
+    "weight, GeV": 22344816062.343636,
+    "level, GeV": 1.0760231295114418e+16,
+    "spacing, m": 1.8338544496677732e-32,
+    "level over weight": 481553.8093977861,
+    "one over light's strength at 91 GeV": 132.0490632600688,
+    "weak share": 0.21288965865716142
+   },
+   "3.5e-29 m": {
+    "miss": 0.19953585489832926,
+    "errors": {
+     "rest of the charge": 0.1731107574744355,
+     "weak force": 0.19953585489832926,
+     "strong force": -0.1663442188138814
+    },
+    "weight, GeV": 119368865.91488473,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 47231.02362163985,
+    "one over light's strength at 91 GeV": 108.75274917521595,
+    "weak share": 0.22716490506223552
+   },
+   "Planck's length": {
+    "miss": 0.2286487558258381,
+    "errors": {
+     "rest of the charge": -0.18609786312285392,
+     "weak force": -0.026931468239247858,
+     "strong force": 0.2286487558258381
+    },
+    "weight, GeV": 3796777172941.031,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 3215595.9938004273,
+    "one over light's strength at 91 GeV": 151.59625516475734,
+    "weak share": 0.20089207962071323
+   }
+  },
+  "8 pairs": {
+   "free": {
+    "miss": 0.05384364049119372,
+    "errors": {
+     "rest of the charge": -0.05109260412836536,
+     "weak force": 0.05384364049119372,
+     "strong force": -0.051092586306458965
+    },
+    "weight, GeV": 105295905184.37709,
+    "level, GeV": 1.0073087064182966e+16,
+    "spacing, m": 1.958952396049853e-32,
+    "level over weight": 95664.5659348729,
+    "one over light's strength at 91 GeV": 132.0266006825081,
+    "weak share": 0.21298896109658735
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.05393361983875433,
+    "errors": {
+     "rest of the charge": -0.05096743956391259,
+     "weak force": 0.05393361983875433,
+     "strong force": -0.05117366889916497
+    },
+    "weight, GeV": 104903538136.60294,
+    "level, GeV": 1.002137721244062e+16,
+    "spacing, m": 1.9690605015350253e-32,
+    "level over weight": 95529.44915347868,
+    "one over light's strength at 91 GeV": 132.0104960775987,
+    "weak share": 0.21299675855643574
+   },
+   "3.5e-29 m": {
+    "miss": 0.19798964278251674,
+    "errors": {
+     "rest of the charge": 0.1713802309936412,
+     "weak force": 0.19798964278251674,
+     "strong force": -0.16526823763012544
+    },
+    "weight, GeV": 443571775.9348809,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 12710.262536049995,
+    "one over light's strength at 91 GeV": 108.90880234545247,
+    "weak share": 0.22713218051810816
+   },
+   "Planck's length": {
+    "miss": 0.23031566847247587,
+    "errors": {
+     "rest of the charge": -0.1872005248645503,
+     "weak force": -0.028430902308744788,
+     "strong force": 0.23031566847247587
+    },
+    "weight, GeV": 23695036663441.895,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 515251.42754890554,
+    "one over light's strength at 91 GeV": 151.80759953596194,
+    "weak share": 0.20092200802598872
+   }
+  },
+  "9 pairs": {
+   "free": {
+    "miss": 0.05363849020287326,
+    "errors": {
+     "rest of the charge": -0.05090786553001214,
+     "weak force": 0.05363849020287326,
+     "strong force": -0.050907806281600965
+    },
+    "weight, GeV": 354430127747.5477,
+    "level, GeV": 9604424677715218.0,
+    "spacing, m": 2.0545424324879168e-32,
+    "level over weight": 27098.217464617526,
+    "one over light's strength at 91 GeV": 132.0118507306178,
+    "weak share": 0.21305423375919405
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.05363849506851359,
+    "errors": {
+     "rest of the charge": -0.0509078834033323,
+     "weak force": 0.05363849506851359,
+     "strong force": -0.05090771446613718
+    },
+    "weight, GeV": 354430493342.65674,
+    "level, GeV": 9604435627438220.0,
+    "spacing, m": 2.054540090166993e-32,
+    "level over weight": 27098.22040665342,
+    "one over light's strength at 91 GeV": 132.01185255712124,
+    "weak share": 0.2130542298275241
+   },
+   "3.5e-29 m": {
+    "miss": 0.19689041351587777,
+    "errors": {
+     "rest of the charge": 0.1701024753764433,
+     "weak force": 0.19689041351587777,
+     "strong force": -0.16450155949698908
+    },
+    "weight, GeV": 1240646064.9705088,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 4544.336926461213,
+    "one over light's strength at 91 GeV": 109.02343684038195,
+    "weak share": 0.22710173846161583
+   },
+   "Planck's length": {
+    "miss": 0.23153627714862957,
+    "errors": {
+     "rest of the charge": -0.18800622086881102,
+     "weak force": -0.029483140743679304,
+     "strong force": 0.23153627714862957
+    },
+    "weight, GeV": 99424626424591.88,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 122795.54780044232,
+    "one over light's strength at 91 GeV": 151.9610346453406,
+    "weak share": 0.20093675753202486
+   }
+  },
+  "10 pairs": {
+   "free": {
+    "miss": 0.05349581454283103,
+    "errors": {
+     "rest of the charge": -0.050779335437347584,
+     "weak force": 0.05349581454283103,
+     "strong force": -0.05077916501756563
+    },
+    "weight, GeV": 940321263885.4349,
+    "level, GeV": 9264875146708940.0,
+    "spacing, m": 2.129839606852061e-32,
+    "level over weight": 9852.882735445335,
+    "one over light's strength at 91 GeV": 132.00159300972757,
+    "weak share": 0.2130996463284226
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.053495834514660334,
+    "errors": {
+     "rest of the charge": -0.05077934261899508,
+     "weak force": 0.053495834514660334,
+     "strong force": -0.0507790464592387
+    },
+    "weight, GeV": 940322107014.9929,
+    "level, GeV": 9264883215569004.0,
+    "spacing, m": 2.1298377519579036e-32,
+    "level over weight": 9852.882481918805,
+    "one over light's strength at 91 GeV": 132.0015932623371,
+    "weak share": 0.21309964188074354
+   },
+   "3.5e-29 m": {
+    "miss": 0.196070608913961,
+    "errors": {
+     "rest of the charge": 0.16912015896433052,
+     "weak force": 0.196070608913961,
+     "strong force": -0.16392895243365047
+    },
+    "weight, GeV": 2837475768.014535,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 1986.9469157297135,
+    "one over light's strength at 91 GeV": 109.11120750438464,
+    "weak share": 0.22707458817311932
+   },
+   "Planck's length": {
+    "miss": 0.2324691763171458,
+    "errors": {
+     "rest of the charge": -0.1886207042881518,
+     "weak force": -0.03025982352867096,
+     "strong force": 0.2324691763171458
+    },
+    "weight, GeV": 314972492550450.75,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 38761.802238036806,
+    "one over light's strength at 91 GeV": 152.0774504793688,
+    "weak share": 0.20094375048109062
+   }
+  }
+ },
+ "order 2, from a strength of 0.3": {
+  "twins": {
+   "free": {
+    "miss": 5.344635140141277,
+    "errors": {
+     "rest of the charge": 0.7330018495046575,
+     "weak force": 1.4343553004941838,
+     "strong force": 5.344635140141277
+    },
+    "weight, GeV": 93.01176000000004,
+    "level, GeV": 195729609428.83878,
+    "spacing, m": 1.0081611105025066e-27,
+    "level over weight": 2104353357.3479152,
+    "one over light's strength at 91 GeV": 69.06744692550589,
+    "weak share": 0.17625333701130635
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "1 pairs": {
+   "free": {
+    "miss": 19.14107508064519,
+    "errors": {
+     "rest of the charge": 0.7575910874002625,
+     "weak force": 1.3291666317177273,
+     "strong force": 19.14107508064519
+    },
+    "weight, GeV": 93.01176000000004,
+    "level, GeV": 195729609428.83878,
+    "spacing, m": 1.0081611105025066e-27,
+    "level over weight": 2104353357.3479152,
+    "one over light's strength at 91 GeV": 68.82124893799059,
+    "weak share": 0.18487219872724542
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "2 pairs": {
+   "free": {
+    "miss": 1.3026400912360274,
+    "errors": {
+     "rest of the charge": 0.31477492520013417,
+     "weak force": 0.6837820025056027,
+     "strong force": 1.3026400912360274
+    },
+    "weight, GeV": 93.01176000000028,
+    "level, GeV": 23100093592924.664,
+    "spacing, m": 8.542258913636581e-30,
+    "level over weight": 248356698044.6842,
+    "one over light's strength at 91 GeV": 92.59180189504961,
+    "weak share": 0.19007995340494932
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "3.5e-29 m": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   },
+   "Planck's length": {
+    "miss": null,
+    "why": "the line of the strong force cannot start from nothing, or is over before 91 GeV"
+   }
+  },
+  "3 pairs": {
+   "free": {
+    "miss": 0.0641703600897312,
+    "errors": {
+     "rest of the charge": -0.06030083866922231,
+     "weak force": 0.0641703600897312,
+     "strong force": -0.06030073473871489
+    },
+    "weight, GeV": 6617.724754350563,
+    "level, GeV": 1.877453922487346e+16,
+    "spacing, m": 1.0510350109608615e-32,
+    "level over weight": 2837008174528.697,
+    "one over light's strength at 91 GeV": 132.77191418123522,
+    "weak share": 0.20973810545180638
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.06417039625385268,
+    "errors": {
+     "rest of the charge": -0.06030086397236223,
+     "weak force": 0.06417039625385268,
+     "strong force": -0.06030047894261725
+    },
+    "weight, GeV": 6617.739127333128,
+    "level, GeV": 1.877458239561489e+16,
+    "spacing, m": 1.0510325941848324e-32,
+    "level over weight": 2837008536355.0425,
+    "one over light's strength at 91 GeV": 132.77191606017726,
+    "weak share": 0.20973809535605303
+   },
+   "3.5e-29 m": {
+    "miss": 0.2928314949557149,
+    "errors": {
+     "rest of the charge": 0.20720376950813502,
+     "weak force": 0.2928314949557149,
+     "strong force": -0.03595985529600354
+    },
+    "weight, GeV": 1500.0000694885273,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 3758608976.356052,
+    "one over light's strength at 91 GeV": 104.59633253443658,
+    "weak share": 0.2191474064181412
+   },
+   "Planck's length": {
+    "miss": 0.21909097471059447,
+    "errors": {
+     "rest of the charge": -0.1797166899235777,
+     "weak force": -0.0024498001013171233,
+     "strong force": 0.21909097471059447
+    },
+    "weight, GeV": 99276.68354802317,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 122978538669216.05,
+    "one over light's strength at 91 GeV": 149.90645774664227,
+    "weak share": 0.19817077774272437
+   }
+  },
+  "4 pairs": {
+   "free": {
+    "miss": 0.05901975776609669,
+    "errors": {
+     "rest of the charge": -0.05573057036271567,
+     "weak force": 0.05901975776609669,
+     "strong force": -0.055730139600471795
+    },
+    "weight, GeV": 3709670.5454228753,
+    "level, GeV": 1.0254187285558566e+16,
+    "spacing, m": 1.924355142975636e-32,
+    "level over weight": 2764177346.7486353,
+    "one over light's strength at 91 GeV": 132.39951577723156,
+    "weak share": 0.2113509753578864
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.05901972851695092,
+    "errors": {
+     "rest of the charge": -0.055730529216181934,
+     "weak force": 0.05901972851695092,
+     "strong force": -0.05573042948749618
+    },
+    "weight, GeV": 3709660.7026229585,
+    "level, GeV": 1.0254155915172494e+16,
+    "spacing, m": 1.9243610301265893e-32,
+    "level over weight": 2764176224.505426,
+    "one over light's strength at 91 GeV": 132.3995120001308,
+    "weak share": 0.21135098722463766
+   },
+   "3.5e-29 m": {
+    "miss": 0.20228085784205274,
+    "errors": {
+     "rest of the charge": 0.16277201349309478,
+     "weak force": 0.20228085784205274,
+     "strong force": -0.16824736516965555
+    },
+    "weight, GeV": 107977.68014708719,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 52213695.6270437,
+    "one over light's strength at 91 GeV": 109.44365321056742,
+    "weak share": 0.2252154612882112
+   },
+   "Planck's length": {
+    "miss": 0.2327107668331736,
+    "errors": {
+     "rest of the charge": -0.1887798113212784,
+     "weak force": -0.02027640431778055,
+     "strong force": 0.2327107668331736
+    },
+    "weight, GeV": 169224929.56566632,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 72145998216.6784,
+    "one over light's strength at 91 GeV": 151.7898867917021,
+    "weak share": 0.1992729320863071
+   }
+  },
+  "5 pairs": {
+   "free": {
+    "miss": 0.05731786419343621,
+    "errors": {
+     "rest of the charge": -0.054210663143001714,
+     "weak force": 0.05731786419343621,
+     "strong force": -0.05421028005007589
+    },
+    "weight, GeV": 207148664.12314078,
+    "level, GeV": 8072667523585886.0,
+    "spacing, m": 2.4443838399571198e-32,
+    "level over weight": 38970405.90513796,
+    "one over light's strength at 91 GeV": 132.27675741980124,
+    "weak share": 0.21188763108469405
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.05731784311639809,
+    "errors": {
+     "rest of the charge": -0.05421062510409835,
+     "weak force": 0.05731784311639809,
+     "strong force": -0.054210522419252505
+    },
+    "weight, GeV": 207148178.41814923,
+    "level, GeV": 8072645838152674.0,
+    "spacing, m": 2.4443904062705154e-32,
+    "level over weight": 38970392.59431592,
+    "one over light's strength at 91 GeV": 132.27675378570933,
+    "weak share": 0.21188764112982847
+   },
+   "3.5e-29 m": {
+    "miss": 0.19641979691268796,
+    "errors": {
+     "rest of the charge": 0.1576037231874854,
+     "weak force": 0.19641979691268796,
+     "strong force": -0.16417296754341437
+    },
+    "weight, GeV": 3225806.298261748,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 1747753.3380576246,
+    "one over light's strength at 91 GeV": 109.94298235961904,
+    "weak share": 0.225290880086608
+   },
+   "Planck's length": {
+    "miss": 0.23841524218329635,
+    "errors": {
+     "rest of the charge": -0.1925164628006557,
+     "weak force": -0.026720129737646703,
+     "strong force": 0.23841524218329635
+    },
+    "weight, GeV": 20086389106.722504,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 607819623.6164728,
+    "one over light's strength at 91 GeV": 152.5525851309387,
+    "weak share": 0.1995893680421818
+   }
+  },
+  "6 pairs": {
+   "free": {
+    "miss": 0.056533761787355585,
+    "errors": {
+     "rest of the charge": -0.05350872122775863,
+     "weak force": 0.056533761787355585,
+     "strong force": -0.05350871651150435
+    },
+    "weight, GeV": 3221529174.852693,
+    "level, GeV": 7109947641602564.0,
+    "spacing, m": 2.775364747348871e-32,
+    "level over weight": 2207010.1668185797,
+    "one over light's strength at 91 GeV": 132.22024448679952,
+    "weak share": 0.21213551385390397
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.0565338204832071,
+    "errors": {
+     "rest of the charge": -0.05350864910038966,
+     "weak force": 0.0565338204832071,
+     "strong force": -0.053508734557351945
+    },
+    "weight, GeV": 3221523650.0248895,
+    "level, GeV": 7109927436498072.0,
+    "spacing, m": 2.7753726344244035e-32,
+    "level over weight": 2207007.6798731997,
+    "one over light's strength at 91 GeV": 132.22023499015702,
+    "weak share": 0.21213551730520308
+   },
+   "3.5e-29 m": {
+    "miss": 0.1933757446525235,
+    "errors": {
+     "rest of the charge": 0.15468311816589408,
+     "weak force": 0.1933757446525235,
+     "strong force": -0.162040963471331
+    },
+    "weight, GeV": 32874132.688307203,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 171499.99907737778,
+    "one over light's strength at 91 GeV": 110.22159825731237,
+    "weak share": 0.22529461175484905
+   },
+   "Planck's length": {
+    "miss": 0.24154821052940134,
+    "errors": {
+     "rest of the charge": -0.19455413921104336,
+     "weak force": -0.029939929412746813,
+     "strong force": 0.24154821052940134
+    },
+    "weight, GeV": 527681492266.7813,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 23136876.40287677,
+    "one over light's strength at 91 GeV": 152.96255648420197,
+    "weak share": 0.19971512375958944
+   }
+  },
+  "7 pairs": {
+   "free": {
+    "miss": 0.05610178761749718,
+    "errors": {
+     "rest of the charge": -0.053121522104169316,
+     "weak force": 0.05610178761749718,
+     "strong force": -0.053121488286426044
+    },
+    "weight, GeV": 23441436681.37224,
+    "level, GeV": 6573286270229439.0,
+    "spacing, m": 3.001953243595952e-32,
+    "level over weight": 280413.1145875077,
+    "one over light's strength at 91 GeV": 132.18911908763053,
+    "weak share": 0.21227225310981673
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.05610189012746436,
+    "errors": {
+     "rest of the charge": -0.053121645275034046,
+     "weak force": 0.05610189012746436,
+     "strong force": -0.053120547632071746
+    },
+    "weight, GeV": 23441644078.170773,
+    "level, GeV": 6573348461282014.0,
+    "spacing, m": 3.001924841841032e-32,
+    "level over weight": 280413.28668594616,
+    "one over light's strength at 91 GeV": 132.18912990920083,
+    "weak share": 0.21227221512820635
+   },
+   "3.5e-29 m": {
+    "miss": 0.19152993638872173,
+    "errors": {
+     "rest of the charge": 0.1528035026659127,
+     "weak force": 0.19152993638872173,
+     "strong force": -0.16074288075348797
+    },
+    "weight, GeV": 176532302.82565877,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 31937.00889565927,
+    "one over light's strength at 91 GeV": 110.39929114659061,
+    "weak share": 0.22528043329282366
+   },
+   "Planck's length": {
+    "miss": 0.24352967805405945,
+    "errors": {
+     "rest of the charge": -0.19583750602163574,
+     "weak force": -0.03184483328344767,
+     "strong force": 0.24352967805405945
+    },
+    "weight, GeV": 5627133922832.681,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 2169648.2852706253,
+    "one over light's strength at 91 GeV": 153.2180238527154,
+    "weak share": 0.19977442606918988
+   }
+  },
+  "8 pairs": {
+   "free": {
+    "miss": 0.05583539074337618,
+    "errors": {
+     "rest of the charge": -0.05288268743302138,
+     "weak force": 0.05583539074337618,
+     "strong force": -0.05288252814712635
+    },
+    "weight, GeV": 105070940511.86737,
+    "level, GeV": 6232542825201601.0,
+    "spacing, m": 3.1660750023585626e-32,
+    "level over weight": 59317.474411468305,
+    "one over light's strength at 91 GeV": 132.16994067155275,
+    "weak share": 0.2123566207014627
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.05583537599389743,
+    "errors": {
+     "rest of the charge": -0.05288268813864261,
+     "weak force": 0.05583537599389743,
+     "strong force": -0.0528825916580824
+    },
+    "weight, GeV": 105070901903.5384,
+    "level, GeV": 6232540982774245.0,
+    "spacing, m": 3.166075938295159e-32,
+    "level over weight": 59317.47867260246,
+    "one over light's strength at 91 GeV": 132.16994114119527,
+    "weak share": 0.2123566229134041
+   },
+   "3.5e-29 m": {
+    "miss": 0.19029752162597924,
+    "errors": {
+     "rest of the charge": 0.15149164939532644,
+     "weak force": 0.19029752162597924,
+     "strong force": -0.1598739113707004
+    },
+    "weight, GeV": 629495021.282439,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 8956.248318260625,
+    "one over light's strength at 91 GeV": 110.52248152215338,
+    "weak share": 0.22526232333213628
+   },
+   "Planck's length": {
+    "miss": 0.24489617348772263,
+    "errors": {
+     "rest of the charge": -0.1967202920749438,
+     "weak force": -0.0330948672153738,
+     "strong force": 0.24489617348772263
+    },
+    "weight, GeV": 33710735156744.207,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 362166.5742350198,
+    "one over light's strength at 91 GeV": 153.39234029394126,
+    "weak share": 0.19980537940245913
+   }
+  },
+  "9 pairs": {
+   "free": {
+    "miss": 0.05565791377285212,
+    "errors": {
+     "rest of the charge": -0.05272344226946346,
+     "weak force": 0.05565791377285212,
+     "strong force": -0.05272343986763228
+    },
+    "weight, GeV": 339560878554.00006,
+    "level, GeV": 5997446791392376.0,
+    "spacing, m": 3.290183093966029e-32,
+    "level over weight": 17662.360920174753,
+    "one over light's strength at 91 GeV": 132.15715876305325,
+    "weak share": 0.212412864100663
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.055657923750856764,
+    "errors": {
+     "rest of the charge": -0.05272344190882017,
+     "weak force": 0.055657923750856764,
+     "strong force": -0.05272339642291024
+    },
+    "weight, GeV": 339560963200.70044,
+    "level, GeV": 5997448032158590.0,
+    "spacing, m": 3.2901824132851794e-32,
+    "level over weight": 17662.360171283137,
+    "one over light's strength at 91 GeV": 132.15715845809288,
+    "weak share": 0.2124128625831066
+   },
+   "3.5e-29 m": {
+    "miss": 0.18941882377501673,
+    "errors": {
+     "rest of the charge": 0.1505236979042408,
+     "weak force": 0.18941882377501673,
+     "strong force": -0.15925328379905235
+    },
+    "weight, GeV": 1702097900.4789693,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 3312.332224913605,
+    "one over light's strength at 91 GeV": 110.61291243577858,
+    "weak share": 0.22524444076269765
+   },
+   "Planck's length": {
+    "miss": 0.2458959549565034,
+    "errors": {
+     "rest of the charge": -0.19736484545812194,
+     "weak force": -0.03397456048502978,
+     "strong force": 0.2458959549565034
+    },
+    "weight, GeV": 136756660115200.45,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 89274.6390294821,
+    "one over light's strength at 91 GeV": 153.51881881435105,
+    "weak share": 0.19982256627019332
+   }
+  },
+  "10 pairs": {
+   "free": {
+    "miss": 0.0555328287488801,
+    "errors": {
+     "rest of the charge": -0.05261113290136743,
+     "weak force": 0.0555328287488801,
+     "strong force": -0.05261101521694611
+    },
+    "weight, GeV": 871077908408.9269,
+    "level, GeV": 5825668824122022.0,
+    "spacing, m": 3.38719872957658e-32,
+    "level over weight": 6687.884938745532,
+    "one over light's strength at 91 GeV": 132.14814648131406,
+    "weak share": 0.21245252382464427
+   },
+   "with the weight above 1.5 TeV": {
+    "miss": 0.05553280178749298,
+    "errors": {
+     "rest of the charge": -0.05261116302503199,
+     "weak force": 0.05553280178749298,
+     "strong force": -0.05261101884948416
+    },
+    "weight, GeV": 871078633210.6913,
+    "level, GeV": 5825675372123776.0,
+    "spacing, m": 3.387194922398561e-32,
+    "level over weight": 6687.886891050279,
+    "one over light's strength at 91 GeV": 132.14815050759367,
+    "weak share": 0.21245252277831433
+   },
+   "3.5e-29 m": {
+    "miss": 0.18876186018609742,
+    "errors": {
+     "rest of the charge": 0.14977993901630526,
+     "weak force": 0.18876186018609742,
+     "strong force": -0.1587886256842066
+    },
+    "weight, GeV": 3784972896.6729145,
+    "level, GeV": 5637913725714.28,
+    "spacing, m": 3.5000000000000037e-29,
+    "level over weight": 1489.5519412226563,
+    "one over light's strength at 91 GeV": 110.6821170610423,
+    "weak share": 0.22522800782787447
+   },
+   "Planck's length": {
+    "miss": 0.24665897169081696,
+    "errors": {
+     "rest of the charge": -0.1978562154835607,
+     "weak force": -0.03462565727677702,
+     "strong force": 0.24665897169081696
+    },
+    "weight, GeV": 421219318172346.5,
+    "level, GeV": 1.2208901466662093e+19,
+    "spacing, m": 1.616255000000005e-35,
+    "level over weight": 28984.66651443248,
+    "one over light's strength at 91 GeV": 153.6147582262662,
+    "weak share": 0.19983245415124234
+   }
+  }
+ },
+ "the strong force's line alone, in one to four orders: nepers from the weight to the voxel": {
+  "3 pairs": {
+   "weight, GeV": 4761.923638085357,
+   "1 orders": {
+    "0.3": 60.87393640299497,
+    "1": 75.53470260044271,
+    "1000": 81.81161327997818
+   },
+   "2 orders": {
+    "0.3": 26.518292708332524,
+    "1": 29.086392279058252,
+    "1000": 29.380328459756466
+   },
+   "3 orders": {
+    "0.3": 24.63764590092478,
+    "1": 26.486710053925925,
+    "1000": 26.60114211124411
+   },
+   "4 orders": {
+    "0.3": 25.220585092524296,
+    "1": null,
+    "1000": null
+   }
+  },
+  "4 pairs": {
+   "weight, GeV": 2938924.067129488,
+   "1 orders": {
+    "0.3": 29.079481214516655,
+    "1": 33.07787212068066,
+    "1000": 34.78975842090309
+   },
+   "2 orders": {
+    "0.3": 21.101874095964703,
+    "1": 22.512594014854827,
+    "1000": 22.703501579446712
+   },
+   "3 orders": {
+    "0.3": 20.600278572868174,
+    "1": 21.733255567942358,
+    "1000": 21.822168970131518
+   },
+   "4 orders": {
+    "0.3": 20.88608000946544,
+    "1": null,
+    "1000": null
+   }
+  },
+  "5 pairs": {
+   "weight, GeV": 185178459.6065139,
+   "1 orders": {
+    "0.3": 21.47059216121771,
+    "1": 23.78545010498306,
+    "1000": 24.776542781213774
+   },
+   "2 orders": {
+    "0.3": 17.210599989844418,
+    "1": 18.184628845555224,
+    "1000": 18.32609025147289
+   },
+   "3 orders": {
+    "0.3": 16.99612214508247,
+    "1": 17.82835370873733,
+    "1000": 17.904577621008183
+   },
+   "4 orders": {
+    "0.3": 17.21053475928032,
+    "1": null,
+    "1000": null
+   }
+  },
+  "6 pairs": {
+   "weight, GeV": 3184145680.968728,
+   "1 orders": {
+    "0.3": 17.343864552615464,
+    "1": 18.972838686694324,
+    "1000": 19.670274572831953
+   },
+   "2 orders": {
+    "0.3": 14.485340130061932,
+    "1": 15.229407286554181,
+    "1000": 15.34179256546127
+   },
+   "3 orders": {
+    "0.3": 14.381220180585409,
+    "1": 15.04821052971473,
+    "1000": 15.117961555394867
+   },
+   "4 orders": {
+    "0.3": 14.567093312911883,
+    "1": null,
+    "1000": null
+   }
+  },
+  "7 pairs": {
+   "weight, GeV": 25099392509.597134,
+   "1 orders": {
+    "0.3": 14.629581134397444,
+    "1": 15.886218338165822,
+    "1000": 16.424240476912246
+   },
+   "2 orders": {
+    "0.3": 12.49225958334981,
+    "1": 13.094290076009054,
+    "1000": 13.187522832983914
+   },
+   "3 orders": {
+    "0.3": 12.44403956114604,
+    "1": 13.007185275126307,
+    "1000": 13.074494832476669
+   },
+   "4 orders": {
+    "0.3": 12.61630403045227,
+    "1": null,
+    "1000": null
+   }
+  },
+  "8 pairs": {
+   "weight, GeV": 119945605859.84036,
+   "1 orders": {
+    "0.3": 12.678121534944665,
+    "1": 13.700965779729923,
+    "1000": 14.138890881685976
+   },
+   "2 orders": {
+    "0.3": 10.976421237717885,
+    "1": 11.481979805809146,
+    "1000": 11.561641117672982
+   },
+   "3 orders": {
+    "0.3": 10.961321355629268,
+    "1": 11.453791273822098,
+    "1000": 11.522417712205968
+   },
+   "4 orders": {
+    "0.3": 11.126975468144245,
+    "1": null,
+    "1000": null
+   }
+  },
+  "9 pairs": {
+   "weight, GeV": 408346616863.471,
+   "1 orders": {
+    "0.3": 11.197844775204425,
+    "1": 12.060242870062117,
+    "1000": 12.429473908305651
+   },
+   "2 orders": {
+    "0.3": 9.78644501580274,
+    "1": 10.222192634055336,
+    "1000": 10.291733260936303
+   },
+   "3 orders": {
+    "0.3": 9.793059132943082,
+    "1": 10.234929045028919,
+    "1000": null
+   },
+   "4 orders": {
+    "0.3": 9.956061955438972,
+    "1": null,
+    "1000": null
+   }
+  },
+  "10 pairs": {
+   "weight, GeV": 1093533303238.2405,
+   "1 orders": {
+    "0.3": 10.032771570717943,
+    "1": 10.778234334967543,
+    "1000": 11.097400196496766
+   },
+   "2 orders": {
+    "0.3": 8.828133605295635,
+    "1": 9.21101736409615,
+    "1000": 9.272719938247345
+   },
+   "3 orders": {
+    "0.3": 8.850030258657673,
+    "1": 9.254500011913162,
+    "1000": null
+   },
+   "4 orders": {
+    "0.3": 9.012964649839569,
+    "1": null,
+    "1000": null
+   }
+  }
+ }
+}
