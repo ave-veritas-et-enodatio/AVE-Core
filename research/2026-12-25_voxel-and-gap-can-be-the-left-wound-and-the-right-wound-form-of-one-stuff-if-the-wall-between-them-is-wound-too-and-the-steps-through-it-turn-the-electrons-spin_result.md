@@ -1,9 +1,9 @@
 # Voxel and gap can be the left-wound and the right-wound form of one stuff, like a left and a right glove, if the wall between them is wound too. An unwound state between them leaves the electron hundreds of times too heavy. And the steps through the wall have to turn the electron's spin, which ordinary wound stuffs mostly do not do
 
-**Date:** 2026-12-25, 10:04Z by the clock, the mark below and section 15 at 10:26Z · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, 10:04Z by the clock, the mark below and section 15 at 10:26Z, the trial in them at 10:37Z · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of fixed strands on fixed nets, waves on a fixed surface, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
-> **Mark, added 10:26Z.** This note puts sheets into the voxel and into the gap. *Grant* on 2026-12-24, 15:08Z, spoken and machine-transcribed: "where did that creep in from? Because we don't know what's inside of the voxel." So nothing about a voxel's inside is to be assumed, and the sheets go against that. **They are *Grant's* to allow. Until *Grant* has said, nothing more is built on them.** Section 15 says what is left of this note without sheets.
+> **Mark, added 10:26Z.** This note puts sheets into the voxel and into the gap. *Grant* on 2026-12-24, 15:08Z, spoken and machine-transcribed: "where did that creep in from? Because we don't know what's inside of the voxel." So nothing about a voxel's inside is to be assumed, and the sheets go against that. **They are *Grant's* to allow. Until *Grant* has said, nothing more is built on them.** Section 15 says what is left of this note without sheets. *Since 10:37Z* the work goes on with that, as a trial that *Grant* has not ruled on and can reverse.
 
 Prereg-file: `research/2026-12-25_voxel-and-gap-as-the-left-wound-and-the-right-wound-form-of-one-stuff-what-has-to-be-wound-how-the-two-forms-meet-and-what-kind-of-stuff-it-takes-definitions-and-tests_prereg.md`
 Prereg-commit: `c01857e6` (eight lines, Q900 to Q907)
@@ -136,7 +136,7 @@ The coordinator asked for this before anything else. The argument is in section 
 - What the stuff is, and why it should keep the positron rule.
 - What holds a net of the two forms with four ports in shape. The medium that ripples by itself holds three (section 9DJ).
 - That there are sheets inside a voxel at all (question 46).
-- **Next I would ask what makes the two waves in the middle of the wall heavy when one of them carries the weak force's label and the other does not.** It is the question of the twins once more (section 9HC), now with a place where both of them sit together, away from the electron. *Grant* can redirect it. **On hold since 10:26Z:** it would build on the sheets (section 15).
+- **Next I would ask what makes the two waves in the middle of the wall heavy when one of them carries the weak force's label and the other does not.** It is the question of the twins once more (section 9HC), now with a place where both of them sit together, away from the electron. *Grant* can redirect it. It was on hold from 10:26Z, since it would have built on the sheets. *Since 10:37Z* it goes on as a trial, said in waves at a port and not in sheets (section 15).
 
 ## 13. Scripts
 
@@ -210,6 +210,13 @@ A port passes $N$ waves side by side on the voxel's side and as many on the gap'
 - **The sheets are one way to build such a row,** and the statement does not need them. *Known so far:* the patterns of one smooth surface are no such row, and a surface with a thickness is (section 9AM). On that thickness *Grant* has not ruled (question 50). On 2026-12-24, after the step that had given the surface one, *Grant* picked "Check light with the coat" and "Let the complicated patterns in". Those were go-aheads to test and no rulings.
 - **The same mark belongs to sections 9DH to 9DK.** They use such sheets too, or a layer with a depth.
 - **For *Grant* to say:** may a port pass several waves side by side? If not, the electron's lightness goes back to being a number set by hand, and what holds that number is open again.
+
+### The trial, and the six (added at 10:37Z)
+
+- **The work goes on with some six waves side by side at each port, on each side of the boundary, as a trial.** The project's coordinator picked that at 10:27Z, and not *Grant*. It is a working assumption. *Grant* has not ruled on it and can reverse it, and then all that rests on it goes with it. The sheets are not part of it.
+- **The six is a number put in by hand,** and nothing here predicts it. The electron's weight fixes one thing only: how much is lost over the whole row, 12.7 nepers or 111 decibels. Nine to one between the right and the wrong hand at each step makes that six waves. Twenty-four to one makes it four, and three to one twelve. So the number of waves and the steps are two dials for one measured number. *By head,* I know of no reason for either.
+- **The six hangs on the step across as well.** 12.7 nepers is the electron's weight set against the 174 GeV of the vacuum's coat, since only the coat takes up the label that the left half carries and the right half does not. Against a whole hop between voxels $5.5\times10^{-31}$ m apart it would be 41 nepers and 19 waves.
+- **And it takes for granted that something else makes the two waves in the middle heavy,** where the two rows meet. If the coat alone joined them, the electron's weight would go as one over the coat's level, and it would take 32 waves. So the next question is that one.
 
 In circuit words: one wave a port is one pair of wires, and the electron's lightness is a trim to 3 parts in a million. A row is a cable with six pairs, and the trim is spread over six sections that each need only a tenth. In standard words: a row is a domain-wall fermion with $N$ sites in its extra direction, read as $N$ flavors of one site, as Narayanan and Neuberger read it in 1993 (*standard, from memory*).
 

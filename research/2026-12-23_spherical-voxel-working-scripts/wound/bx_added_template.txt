@@ -1,4 +1,4 @@
-> **Mark, added @CLOCK@.** This note puts sheets into the voxel and into the gap. *Grant* on 2026-12-24, 15:08Z, spoken and machine-transcribed: "where did that creep in from? Because we don't know what's inside of the voxel." So nothing about a voxel's inside is to be assumed, and the sheets go against that. **They are *Grant's* to allow. Until *Grant* has said, nothing more is built on them.** Section 15 says what is left of this note without sheets.
+> **Mark, added @CLOCK@.** This note puts sheets into the voxel and into the gap. *Grant* on 2026-12-24, 15:08Z, spoken and machine-transcribed: "where did that creep in from? Because we don't know what's inside of the voxel." So nothing about a voxel's inside is to be assumed, and the sheets go against that. **They are *Grant's* to allow. Until *Grant* has said, nothing more is built on them.** Section 15 says what is left of this note without sheets. *Since @TRIAL@* the work goes on with that, as a trial that *Grant* has not ruled on and can reverse.
 =====
 ## 15. Added at @CLOCK@: the same without sheets
 
@@ -35,6 +35,13 @@ A port passes $N$ waves side by side on the voxel's side and as many on the gap'
 - **The sheets are one way to build such a row,** and the statement does not need them. *Known so far:* the patterns of one smooth surface are no such row, and a surface with a thickness is (section 9AM). On that thickness *Grant* has not ruled (question 50). On 2026-12-24, after the step that had given the surface one, *Grant* picked "Check light with the coat" and "Let the complicated patterns in". Those were go-aheads to test and no rulings.
 - **The same mark belongs to sections 9DH to 9DK.** They use such sheets too, or a layer with a depth.
 - **For *Grant* to say:** may a port pass several waves side by side? If not, the electron's lightness goes back to being a number set by hand, and what holds that number is open again.
+
+### The trial, and the six (added at @TRIAL@)
+
+- **The work goes on with some six waves side by side at each port, on each side of the boundary, as a trial.** The project's coordinator picked that at 10:27Z, and not *Grant*. It is a working assumption. *Grant* has not ruled on it and can reverse it, and then all that rests on it goes with it. The sheets are not part of it.
+- **The six is a number put in by hand,** and nothing here predicts it. The electron's weight fixes one thing only: how much is lost over the whole row, @NEPERS@ nepers or @DECIBELS@ decibels. Nine to one between the right and the wrong hand at each step makes that six waves. Twenty-four to one makes it four, and three to one twelve. So the number of waves and the steps are two dials for one measured number. *By head,* I know of no reason for either.
+- **The six hangs on the step across as well.** @NEPERS@ nepers is the electron's weight set against the 174 GeV of the vacuum's coat, since only the coat takes up the label that the left half carries and the right half does not. Against a whole hop between voxels $5.5\times10^{-31}$ m apart it would be @FULLNEPERS@ nepers and @FULLWAVES@ waves.
+- **And it takes for granted that something else makes the two waves in the middle heavy,** where the two rows meet. If the coat alone joined them, the electron's weight would go as one over the coat's level, and it would take @LONEWAVES@ waves. So the next question is that one.
 
 In circuit words: one wave a port is one pair of wires, and the electron's lightness is a trim to 3 parts in a million. A row is a cable with six pairs, and the trim is spread over six sections that each need only a tenth. In standard words: a row is a domain-wall fermion with $N$ sites in its extra direction, read as $N$ flavors of one site, as Narayanan and Neuberger read it in 1993 (*standard, from memory*).
 

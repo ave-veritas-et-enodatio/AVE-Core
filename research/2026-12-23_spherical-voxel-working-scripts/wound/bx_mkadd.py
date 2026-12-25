@@ -1,6 +1,6 @@
 """Fills the mark and section 15 of the result note on the two wound forms from the saved numbers in out/, and stops if a verdict does not follow
 from them. Used by wo_mknote.py."""
-import json, os, re
+import json, math, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SHARE = 2.9e-6
@@ -15,7 +15,7 @@ def share(x):
     return "3 in a million" if x < 1e-5 else "%s per cent" % ("%.2g" % (100 * x))
 
 
-def added(root, clock, first, commit):
+def added(root, clock, first, commit, trial):
     rest, one, short, touch, row, words = [json.load(open(os.path.join(HERE, "out", "box_%s.json" % n))) for n in ("rest", "one", "short", "touch", "row", "words")]
     V, R = {}, {}
     miss = rest["Q908: largest miss in 1,000 sets"]
@@ -56,6 +56,12 @@ def added(root, clock, first, commit):
              TABLE="\n".join("| %s | %s | %s | %s |" % (n, share(q[n]["wrong-hand share"]), "only the step across is left, no turn" if n == "1" else "%.2g°" % q[n]["missing from a quarter turn, degrees"], "%.2g" % q[n]["miss of the balance"]) for n in "123456"),
              SIX=sci(six["weight"]), SIXNEXT="%.2f" % six["the full net at rest"][4], SIXLOW="%.2f" % (int(100 * words["six waves a port, zone"]["lowest level"]) / 100),
              RANDOM="%.1f" % (100 * r["6"]["under 1e-4 hop"]), MIDDLE=sci(r["6"]["middle one"]), RANDOMONE="%.1f" % (100 * lone["under 1e-4 hop"]), BARE="%.2f" % bare, BARETIMES="{:,.0f}".format(round(bare / (.51100e-3 / 174.1), -3)))
+    ratio, across, hop = .1 / .9, .51100e-3 / 174.1, 1.97327e-16 / 5.5e-31      # wrong hand over right hand; the electron over the coat; one hop in GeV
+    loss = lambda x: -math.log(x)
+    waves = lambda x, step=ratio: loss(x) / loss(step)
+    assert [round(waves(across, 1 / x)) for x in (9, 24, 3)] == [6, 4, 12]
+    R.update(TRIAL=trial, NEPERS="%.1f" % loss(across), DECIBELS="%.0f" % (20 * math.log10(1 / across)), FULLNEPERS="%.0f" % loss(.51100e-3 / hop), FULLWAVES="%.0f" % waves(.51100e-3 / hop),
+             LONEWAVES="%.0f" % waves(.51100e-3 * 174.1 / hop ** 2))
     lines = []
     for text in open(os.path.join(root, first), encoding="utf-8").read().split("\n"):
         m = re.match(r'^- (Q\d+): "(.*)"\s*$', text)

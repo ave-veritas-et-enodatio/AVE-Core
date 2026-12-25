@@ -1,10 +1,10 @@
 """Fills the result note on voxel and gap as the two wound forms of one stuff from the saved numbers in out/, and stops if a verdict does not
 follow from them.
-Usage: wo_mknote.py <repository root> <clock> <test note> <its commit> <out> <clock of the addition> <its test note> <its commit>"""
+Usage: wo_mknote.py <repository root> <clock> <test note> <its commit> <out> <clock of the addition> <its test note> <its commit> <clock of the trial>"""
 import glob, json, math, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-root, clock, first, commit, out, later, second, committed = sys.argv[1:9]
+root, clock, first, commit, out, later, second, committed, trial = sys.argv[1:10]
 sys.path[:0] = [HERE]
 from bx_mkadd import added                                   # noqa: E402
 load = lambda name: json.load(open(os.path.join(HERE, "out", name + ".json")))
@@ -196,8 +196,8 @@ NAMES = {"LAST": one_note("2026-12-25_a-boundary-with-three-ports-does-not*_resu
 sources = [quoted(NAMES[k], e) for k, e in (x.split("|", 1) for x in open(os.path.join(HERE, "wo_result_sources.txt"), encoding="utf-8").read().strip().split("\n"))]
 text = open(os.path.join(HERE, "wo_note_template.txt"), encoding="utf-8").read()
 R.update(CLOCK=clock, FIRST=first, COMMIT=commit, FROZEN="\n".join(lines), SOURCES="\n".join(sources))
-R["MARK"], R["ADDED"] = added(root, later, second, committed)
-R["LATER"] = later
+R["MARK"], R["ADDED"] = added(root, later, second, committed, trial)
+R["LATER"], R["TRIAL"] = later, trial
 for k, x in R.items():
     assert "<<%s>>" % k in text, k
     text = text.replace("<<%s>>" % k, x)

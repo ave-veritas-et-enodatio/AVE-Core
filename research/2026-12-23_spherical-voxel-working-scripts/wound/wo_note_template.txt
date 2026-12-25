@@ -1,6 +1,6 @@
 # Voxel and gap can be the left-wound and the right-wound form of one stuff, like a left and a right glove, if the wall between them is wound too. An unwound state between them leaves the electron hundreds of times too heavy. And the steps through the wall have to turn the electron's spin, which ordinary wound stuffs mostly do not do
 
-**Date:** 2026-12-25, <<CLOCK>> by the clock, the mark below and section 15 at <<LATER>> · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, <<CLOCK>> by the clock, the mark below and section 15 at <<LATER>>, the trial in them at <<TRIAL>> · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of fixed strands on fixed nets, waves on a fixed surface, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
 <<MARK>>
@@ -123,7 +123,7 @@ The coordinator asked for this before anything else. The argument is in section 
 - What the stuff is, and why it should keep the positron rule.
 - What holds a net of the two forms with four ports in shape. The medium that ripples by itself holds three (section 9DJ).
 - That there are sheets inside a voxel at all (question 46).
-- **Next I would ask what makes the two waves in the middle of the wall heavy when one of them carries the weak force's label and the other does not.** It is the question of the twins once more (section 9HC), now with a place where both of them sit together, away from the electron. *Grant* can redirect it. **On hold since <<LATER>>:** it would build on the sheets (section 15).
+- **Next I would ask what makes the two waves in the middle of the wall heavy when one of them carries the weak force's label and the other does not.** It is the question of the twins once more (section 9HC), now with a place where both of them sit together, away from the electron. *Grant* can redirect it. It was on hold from <<LATER>>, since it would have built on the sheets. *Since <<TRIAL>>* it goes on as a trial, said in waves at a port and not in sheets (section 15).
 
 ## 13. Scripts
 
