@@ -1,0 +1,23 @@
+Q1714. swellings of the net with its pace and its flow; waves counted by omega^2
+   balance only (al = 0, si = 0), swelling at any cost lam
+      determinant: 32*k**8*(lambda - 1)
+      omega^2 = no wave at all
+   a spring of the pace's own, swelling at the standard cost (lam = 1, si = 0)
+      determinant: -32*alpha*k**6*omega**2
+      omega^2 = [0]
+   a spring of its own and another cost of swelling (al, lam)
+      determinant: -16*k**6*(alpha*k**2*lambda - alpha*k**2 + 3*alpha*lambda*omega**2 - alpha*omega**2 - 2*k**2*lambda + 2*k**2)
+      omega^2 = [-k**2*(alpha - 2)*(lambda - 1)/(alpha*(3*lambda - 1))]
+   a store of its own, no spring of its own (al = 0)
+      determinant: 16*k**4*(2*k**4*lambda - 2*k**4 - k**2*lambda*omega**2*sigma + k**2*omega**2*sigma - 3*lambda*omega**4*sigma + omega**4*sigma)
+      omega^2 = [k**2*(-sigma*(lambda - 1) + sqrt(sigma*(lambda - 1)*(lambda*sigma + 24*lambda - sigma - 8)))/(2*sigma*(3*lambda - 1)), k**2*(-lambda*sigma + sigma - sqrt(sigma*(lambda**2*sigma + 24*lambda**2 - 2*lambda*sigma - 32*lambda + sigma + 8)))/(2*sigma*(3*lambda - 1))]
+   without any flow of voxels (B left out), balance only:
+   
+      determinant: -16*k**4
+      omega^2 = no wave at all
+   sideways, lengths e^{h/2} along x and e^{-h/2} along y: Derivative(h(t, z), t)**2/2 - Derivative(h(t, z), z)**2/2  (and once more turned by 45 degrees): two waves at light's speed
+
+Q1715. at rest, with a load rho, in the units of the test note
+   energy per volume for a load rho cos(kz): F*Psi*k**2*(2*Phi - Psi)/4 - Phi*rho/2
+   slowing rho/(F*k**2)   stretch rho/(F*k**2)   (one over k^2 is one over distance)
+   with the stretch worked out: Phi*(F*Phi*k**2 - 2*rho)/4 = (F/2)(grad u)^2 - rho u, averaged

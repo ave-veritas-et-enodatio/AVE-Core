@@ -1,0 +1,10 @@
+(a) one pace for every part, on a block whose paces scatter by a tenth
+   a light wave                   sum N dE/dN over E = 1.0000000001   voxel by voxel, largest gap from the energy there: 2.6e-09 of the largest
+   the field between two charges  sum N dE/dN over E = 1.0000000000   voxel by voxel, largest gap from the energy there: 1.8e-11 of the largest
+   a kept flux                    sum N dE/dN over E = 1.0000000000   voxel by voxel, largest gap from the energy there: 2.0e-11 of the largest
+   a wave with a rest rate        sum N dE/dN over E = 1.0000000000
+(b) the load on the capacitors alone: share of its energy that each kind loads, on an even block
+   a light wave                   0.50000000
+   the field between two charges  1.00000000
+   a kept flux                    0.00000000
+   a wave with a rest rate        0.00000000

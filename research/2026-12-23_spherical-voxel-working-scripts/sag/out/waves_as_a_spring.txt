@@ -1,0 +1,29 @@
+(1) largest upward bend found, as a share of the energy (a positive number would break the rule)
+   light, mean: -1.18e-05
+   light, geometric: -5.43e-04
+   light, harmonic: -9.90e-04
+   filled hopping wave, mean: -2.64e-05
+
+(2) light on the endless net, rule 'mean'. q d, direction, energy per voxel over e^2, as a spring k in hbar c/d
+  grid 16^3
+    100 q d=0.1: -0.000139  q d=0.2: -0.000529  q d=0.4: -0.001947  q d=0.8: -0.005541
+    110 q d=0.1: -0.000138  q d=0.2: -0.000577  q d=0.4: -0.001899  q d=0.8: -0.005540
+    111 q d=0.1: -0.000127  q d=0.2: -0.000566  q d=0.4: -0.001942  q d=0.8: -0.005493
+    123 q d=0.1: -0.000127  q d=0.2: -0.000550  q d=0.4: -0.001949  q d=0.8: -0.005527
+  grid 24^3
+    100 q d=0.1: -0.000152  q d=0.2: -0.000602  q d=0.4: -0.001919  q d=0.8: -0.005537
+    110 q d=0.1: -0.000160  q d=0.2: -0.000587  q d=0.4: -0.001918  q d=0.8: -0.005541
+    111 q d=0.1: -0.000143  q d=0.2: -0.000633  q d=0.4: -0.001919  q d=0.8: -0.005496
+    123 q d=0.1: -0.000140  q d=0.2: -0.000638  q d=0.4: -0.001918  q d=0.8: -0.005523
+  grid 32^3
+    100 q d=0.1: -0.000160  q d=0.2: -0.000604  q d=0.4: -0.001923  q d=0.8: -0.005537
+    110 q d=0.1: -0.000172  q d=0.2: -0.000591  q d=0.4: -0.001916  q d=0.8: -0.005541
+    111 q d=0.1: -0.000169  q d=0.2: -0.000602  q d=0.4: -0.001911  q d=0.8: -0.005495
+    123 q d=0.1: -0.000165  q d=0.2: -0.000604  q d=0.4: -0.001916  q d=0.8: -0.005524
+
+zero-point energy per contact 0.18475 hbar c/d, the same per ring
+added after, long sags (q d = 0.02): the waves' share of the spring for the three rules
+    100   mean 0   geometric -0.2155   harmonic -0.4311 hbar c/d
+    110   mean 0   geometric -0.2155   harmonic -0.4311 hbar c/d
+    111   mean 0   geometric -0.2155   harmonic -0.4311 hbar c/d
+    123   mean 0   geometric -0.2155   harmonic -0.4311 hbar c/d

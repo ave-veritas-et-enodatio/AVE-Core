@@ -1,0 +1,11 @@
+(1) energy of the push over m V^2, for one part, averaged over the direction of its own motion: 3*s*u/2 + 5*s*w**2/12 + 1/2
+    inertia M0 + 41*W/6 + 2*W/(3*c_s**2) (the last from the store of the moving sag)
+    weight  M0 - W/2 (the whole energy at rest)
+    gap 22*W/3 + 2*W/(3*c_s**2) ; no store: 22*W/3 ; a store that runs at light's speed: 8*W
+(2) 400 parts, no store: inertia M0 +6.8332 W, weight M0 -0.5001 W, gap 7.3333 W
+(2) 400 parts, a store that runs at light's speed: inertia M0 +7.4999 W, weight M0 -0.5001 W, gap 8.0000 W
+(3) standard list, no store: alpha1 = -8, alpha2 = -1, eta = 7.3333
+(3) standard list, a store that runs at light's speed: alpha1 = -8, alpha2 = +0, eta = 8.0000
+Earth and Moon would fall unlike by 3.26e-09; allowed 6.9e-14; too much by 4.7e+04
+a neutron star, a tenth of its weight in its own sag, and a white dwarf: 0.73; allowed 2.3e-06; too much by 3.2e+05
+alpha1 = -8; allowed 3.5e-05; too much by 2.3e+05

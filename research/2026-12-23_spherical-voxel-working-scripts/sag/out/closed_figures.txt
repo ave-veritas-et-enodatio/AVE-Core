@@ -1,0 +1,39 @@
+F = 9.631e+42 N, Planck length 1.616e-35 m
+
+Q1704. waves that a mass sends out, scattered after each step l: spread D = c l/3, energy P/(4 pi D r)
+   to keep up with the Earth at 2.98e+04 m/s as far as the Moon: l over 1.1e+05 m; the laboratory test asks l under 1e-04 m: clash 1.1e+09
+   to keep up with the Earth at 3.7e+05 m/s as far as the Moon: l over 1.4e+06 m; the laboratory test asks l under 1e-04 m: clash 1.4e+10
+   what a mass would have to give off, as a share of its rest energy each second: D w0/F = 1.2e-30 per (J/m^3) of w0,
+   w0 the energy that slows a place by its whole pace. With one voxel's unit per voxel, d = 3.5e-29 m: w0 = 2.1e+88, share 2.5e+58 a second
+
+Q1706. how alike L and C must follow the load
+   clocks: 1/137 follows by at most 3.6e-08 of the sag, 148.9 dB
+   shares of a nucleus's weight that go with 1/137: Ti 1.91e-03, Pt 3.95e-03; allowed unlike fall 7.0e-15: at most 3.4e-12 of the sag, 229.3 dB
+
+Q1707. law A and law B at the Sun
+   sag at the Sun's edge 2.123e-06; at the ground 6.961e-10
+   law A: light at the Sun's edge bent by 0.8756 seconds of arc; Mercury's near point turns by 17.91 seconds a century
+   law B: light at the Sun's edge bent by 1.7512 seconds of arc; Mercury's near point turns by 42.98 seconds a century
+   law A has gamma = 0; the measured 1 is known to 2.3e-5: off by 4.3e+04 uncertainties
+
+Q1708. law C and 1/137
+   known particles only         1/alpha gains 0.5836 for each factor e; 1/137 shifts by 0.0043 of the sag; allowed 3.6e-08: too much by 1.2e+05
+   and three pairs of families  1/alpha gains 3.9789 for each factor e; 1/137 shifts by 0.0290 of the sag; allowed 3.6e-08: too much by 8.1e+05
+   for falling bodies: too much by 1.2e+09 to 8.5e+09
+   the loads above the weak scale would have to cancel to 4.9e-06 for each factor e
+
+Q1709. law B, extra voxels
+   Earth moving at 2.98e+04 m/s: 9.77e-12 a second at the ground, 1.4e+06 times the 3 H0 = 6.81e-18 by which space grows
+   Earth moving at 3.7e+05 m/s: 1.21e-10 a second at the ground, 1.8e+07 times the 3 H0 = 6.81e-18 by which space grows
+   extra voxels at the ground: 2.1e-09 of all; round the whole Earth out to the Moon's distance r: 3 u (4/3) pi r^3 with u at r: 5.2e-11 of all there
+
+Q1716. the spring that gravity asks for, k = (4/sqrt3) F d
+   d = 3.5e-29 m          k = 7.78e+14 J, 8.62e+11 of the voxel's unit; (electron over voxel's unit)^2 = 8.21e-33; product 1/(sqrt3 pi k) (d/le)^2 = 1.752e-45 = G m^2/(hbar c)
+   d = the Planck length  k = 3.59e+08 J, 0.184 of the voxel's unit; (electron over voxel's unit)^2 = 1.75e-45; product 1/(sqrt3 pi k) (d/le)^2 = 1.752e-45 = G m^2/(hbar c)
+   spacing at which k is one unit: 3.77e-35 m = 2.33 Planck lengths
+   added after: the waves' own share of the spring, -0.2155 (geometric mean) and -0.4311 (harmonic) of a unit, over the needed one: 1.17 and 2.35 at the Planck length, 2.5e-13 and 5.0e-13 at 3.5e-29 m
+
+Energy ledger
+   1 kg brought from far to the ground: comes out 6.256e+07 J; its own rest energy falls by 6.256e+07 J, the Earth's by as much, the sag gains 6.256e+07 J
+   sag of the Earth at the ground: 5.75e+10 J/m^3 = g^2/(8 pi G)
+   whole sag of the Earth, even ball: 2.24e+32 J, 4.2e-10 of its rest energy

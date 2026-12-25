@@ -1,0 +1,32 @@
+Q1702. sag at the load: 0.44822 q/k (known for this net: 1.3446610732/3 = 0.44822);  at the next voxel: 0.19822
+       far out: c d/r with c = 1/(sqrt3 pi) = 0.18378
+       steps, voxels at that step, sag times r over c: lowest, mean, highest
+        1      4   1.0786  1.0786  1.0786
+        2     12   1.0209  1.0209  1.0209
+        3     24   0.9679  1.0012  1.0344
+        4     42   0.9632  0.9999  1.0123
+        5     64   0.9859  0.9996  1.0124
+        6     92   0.9913  1.0000  1.0039
+        7    124   0.9905  1.0000  1.0080
+        8    162   0.9914  1.0001  1.0028
+       10    252   0.9958  1.0001  1.0020
+       12    362   0.9963  1.0001  1.0016
+       16    642   0.9980  1.0001  1.0009
+       20   1002   0.9988  1.0000  1.0006
+       within 1 per cent for every voxel from step 6 on
+       load that crosses from step m to m+1 (should be 1): 1.00000 0.99999 1.00002 0.99992 1.00030 0.99900 
+       a net of the same voxels with no closed rings: contacts from step m to m+1 are 4 * 3^m, so the sag's drop per contact is
+       sag at steps 0 to 5: [0.375, 0.125, 0.041667, 0.013889, 0.00463, 0.001543]  ratio 0.3333
+
+Q1703. with a level spring kappa: reach found on the net, and d sqrt(2k/(3 kappa))
+       kappa/k = 0.10: reach 2.595 d, formula 2.582 d
+       kappa/k = 0.03: reach 4.723 d, formula 4.714 d
+       kappa/k = 0.01: reach 8.174 d, formula 8.165 d
+       d = 3.5e-29 m, reach over 3.93e16 m: kappa/k under 5.3e-91;  at the Planck length 1.1e-103
+
+Q1710. two loads of 1 and 3 brought from far to m steps apart: change of the loads' own energies, of the sag's, and what comes out,
+       as shares of k u q (the product of one load and the other's sag); worked on a block with both loads in it
+        1 steps: loads -2.0000000000   sag +1.0000000000   comes out +1.0000000000
+        2 steps: loads -2.0000000000   sag +1.0000000000   comes out +1.0000000000
+        5 steps: loads -2.0000000000   sag +1.0000000000   comes out +1.0000000000
+       12 steps: loads -2.0000000000   sag +1.0000000000   comes out +1.0000000000

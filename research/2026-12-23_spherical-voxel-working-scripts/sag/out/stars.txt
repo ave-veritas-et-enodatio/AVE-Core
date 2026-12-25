@@ -1,0 +1,13 @@
+kind, pressure at the middle, extra voxels g, spring q | sag at the middle, at the edge | own sag / E | far load / E - 1 | by head (g-q-1) own sag / E | virial own sag / (3 int p) - 1
+even   0.05  g=0 q=-1  a part of the voxel          | 0.1436 0.0948 | 0.05549 | +4.441e-16 | +0.000e+00 | +1.6e-11
+even   0.05  g=0 q=+0  does not slow with the voxel | 0.1478 0.0990 | 0.05593 | -5.593e-02 | -5.593e-02 | +1.3e-11
+even   0.05  g=1 q=+0  a part of the voxel          | 0.1397 0.0909 | 0.05531 | -1.843e-14 | +0.000e+00 | +2.9e-11
+even   0.05  g=1 q=+1  does not slow with the voxel | 0.1437 0.0949 | 0.05576 | -5.576e-02 | -5.576e-02 | +2.4e-11
+soft   0.02  g=0 q=-1  a part of the voxel          | 0.5127 0.1871 | 0.16204 | +1.110e-15 | +0.000e+00 | +1.4e-13
+soft   0.02  g=0 q=+0  does not slow with the voxel | 0.5576 0.2321 | 0.16838 | -1.684e-01 | -1.684e-01 | +1.1e-13
+soft   0.02  g=1 q=+0  a part of the voxel          | 0.4807 0.1552 | 0.16453 | +3.664e-14 | +0.000e+00 | +3.0e-13
+soft   0.02  g=1 q=+1  does not slow with the voxel | 0.5210 0.1955 | 0.17165 | -1.716e-01 | -1.716e-01 | +1.3e-13
+stiff  0.10  g=0 q=-1  a part of the voxel          | 0.6567 0.2871 | 0.20705 | +0.000e+00 | +0.000e+00 | +5.6e-13
+stiff  0.10  g=0 q=+0  does not slow with the voxel | 0.7365 0.3668 | 0.21617 | -2.162e-01 | -2.162e-01 | +3.6e-13
+stiff  0.10  g=1 q=+0  a part of the voxel          | 0.6026 0.2329 | 0.21067 | +3.952e-14 | +0.000e+00 | +4.1e-12
+stiff  0.10  g=1 q=+1  does not slow with the voxel | 0.6718 0.3022 | 0.22111 | -2.211e-01 | -2.211e-01 | +2.1e-12

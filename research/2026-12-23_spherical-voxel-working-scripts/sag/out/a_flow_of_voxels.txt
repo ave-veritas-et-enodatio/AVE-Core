@@ -1,0 +1,16 @@
+(1) flow along its gradient: div(flow) = 3 times du/dt, so no voxel is made or lost
+    what is left in L: -3*F/2 (du/dt)^2, whatever lam is
+    sideways flow: -4*J/(F*k**2), so -2*J**2/(F*k**2) in L
+    round one load at speed v: V = u (7/2 v + 1/2 (v.n) n), 3.5 u v beside it and 4 u v before and behind it
+      div V + d(3u)/dt = 0, curl(V - 4 u v) = [0, 0, 0]
+    pair term from the flow:  -v1n_v2n/2 - 7*v1v2/2
+    the standard law (Einstein, Infeld, Hoffmann) has  -7/2 v1.v2 - 1/2 (v1.n)(v2.n)  and 3/2 (v1^2 + v2^2), the last already in law B
+(2) voxels stand still:  inertia M0 +6.8332 W, weight M0 -0.5001 W, gap +7.3333 W
+(2) voxels may flow:     inertia M0 -0.5001 W, weight M0 -0.5001 W, gap +0.0000 W
+(3) a spring of the pace's own, al, from light's noise (waves_as_a_spring.py): al = 2 sqrt(3) pi k_waves (Planck length/d)^2
+    geometric mean d = Planck length al = 2.3e+00, allowed 2.5e-5: 9.4e+04 of it
+    geometric mean d = 3.5e-29 m     al = 5.0e-13, allowed 2.5e-5: 2.0e-08 of it
+    harmonic mean  d = Planck length al = 4.7e+00, allowed 2.5e-5: 1.9e+05 of it
+    harmonic mean  d = 3.5e-29 m     al = 1.0e-12, allowed 2.5e-5: 4.0e-08 of it
+    at the Planck length the rule may stray from the plain mean by 1e-05 of the way to the geometric one
+(4) at the ground 3.5 u v = 7.3e-05 m/s for an Earth at 30 km/s and 4 u v = 0.001 m/s for one at 370 km/s

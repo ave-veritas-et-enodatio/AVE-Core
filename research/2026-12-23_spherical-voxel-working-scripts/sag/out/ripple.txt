@@ -1,0 +1,9 @@
+(1) sag's speed 1 c, stars' speed 0.02 c: power 1.066640; 16/15 (c/cs)^5 = 1.066667; over the standard theory's 32/5: 0.166663
+(1) sag's speed 1 c, stars' speed 0.01 c: power 1.066660; 16/15 (c/cs)^5 = 1.066667; over the standard theory's 32/5: 0.166666
+(1) sag's speed 2 c, stars' speed 0.02 c: power 0.033333; 16/15 (c/cs)^5 = 0.033333; over the standard theory's 32/5: 0.005208
+(1) sag's speed 2 c, stars' speed 0.01 c: power 0.033333; 16/15 (c/cs)^5 = 0.033333; over the standard theory's 32/5: 0.005208
+(1) sag's speed 4 c, stars' speed 0.02 c: power 0.001042; 16/15 (c/cs)^5 = 0.001042; over the standard theory's 32/5: 0.000163
+(1) sag's speed 4 c, stars' speed 0.01 c: power 0.001042; 16/15 (c/cs)^5 = 0.001042; over the standard theory's 32/5: 0.000163
+(2) at light's speed 1/6 of the standard power, 1282 times the room of 1.3e-04
+    allowed if faster than 4.18 c, so with a store under 5.7 per cent of the one that gives light's speed
+    Ibison's 2/3 in place of 1/6: faster than 5.52 c, store under 3.3 per cent
