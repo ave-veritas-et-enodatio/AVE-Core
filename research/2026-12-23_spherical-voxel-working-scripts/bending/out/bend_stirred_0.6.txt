@@ -1,0 +1,20 @@
+stirred, a = 0.6
+  bent   400  R s^2 0.807     72 foams: blocks 6.2818(0.0044), noise 22.2104(0.1095), with whole lines 17.3332(0.0546)
+  bent   250  R s^2 1.104    192 foams: blocks 6.1428(0.0035), noise 21.6783(0.0959), with whole lines 16.9659(0.0653)
+  bent   150  R s^2 1.552    288 foams: blocks 5.9128(0.0035), noise 20.4205(0.0713), with whole lines 16.0302(0.0395)
+  bent   100  R s^2 2.034    480 foams: blocks 5.6888(0.0034), noise 19.5255(0.0892), with whole lines 15.3458(0.0628)
+  flat   216  R s^2 0.000    160 foams: blocks 6.6855(0.0041), noise 24.2311(0.1341), with whole lines 18.8703(0.1150)
+  blocks a voxel                       flat 6.6861  for each R s^2 -0.5036 +- 0.0079  (second +0.006, chi^2 6.1 on 5 points)
+  noise, tick 0.0                      flat 24.2566  for each R s^2 -2.6008 +- 0.2321  (second +0.123, chi^2 4.4 on 5 points)
+  noise, tick 0.25                     flat 18.9261  for each R s^2 -1.7313 +- 0.0643  (second +0.022, chi^2 5.5 on 5 points)
+  noise, tick 0.5                      flat 15.6018  for each R s^2 -1.3729 +- 0.0436  (second +0.017, chi^2 5.8 on 5 points)
+  noise, tick 1.0                      flat 11.6914  for each R s^2 -0.9887 +- 0.0274  (second +0.012, chi^2 6.0 on 5 points)
+  noise, tick 1.5                      flat 9.4696  for each R s^2 -0.7852 +- 0.0204  (second +0.009, chi^2 6.0 on 5 points)
+  noise, tick 2.0                      flat 8.0238  for each R s^2 -0.6574 +- 0.0164  (second +0.008, chi^2 6.1 on 5 points)
+  noise, whole lines                   flat 18.8873  for each R s^2 -1.9758 +- 0.1800  (second +0.106, chi^2 6.0 on 5 points)
+  of that on small walls               flat -5.1593  for each R s^2 +0.6274 +- 0.1328  (second -0.028, chi^2 0.8 on 5 points)
+  small walls a voxel                  flat 0.8372  for each R s^2 -0.0904 +- 0.0096  (second -0.000, chi^2 2.1 on 5 points)
+  split of the noise, tick 0.0: {'from_count': -2.436, 'at_given_count': -0.154, 'at_given_count_error': 0.232, 'chi': 3.19}
+  split of the noise, whole lines: {'from_count': -1.897, 'at_given_count': -0.067, 'at_given_count_error': 0.185, 'chi': 4.01}
+  135 s
+135 s

@@ -1,0 +1,6 @@
+tick 0.25: whole lines add -1.8999 to the noise at rest, +0.2184 +- 0.0143 for each R s^2
+tick 0.5: whole lines add -1.2598 to the noise at rest, +0.1447 +- 0.0091 for each R s^2
+tick 1.0: whole lines add -0.8487 to the noise at rest, +0.0993 +- 0.0055 for each R s^2
+tick 1.5: whole lines add -0.6839 to the noise at rest, +0.0809 +- 0.0041 for each R s^2
+tick 2.0: whole lines add -0.5901 to the noise at rest, +0.0702 +- 0.0033 for each R s^2
+41 s

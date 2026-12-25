@@ -1,0 +1,3 @@
+stirred, a = 0.95
+  125 voxels, 96 foams: cut 0.15: 2.314(0.044), of it 1.629 on 0.42 small walls; cut 0.2: 2.549(0.046), of it 2.034 on 0.57 small walls; cut 0.25: 2.601(0.046), of it 2.196 on 0.72 small walls; cut 0.3: 2.622(0.046), of it 2.292 on 0.88 small walls
+84 s

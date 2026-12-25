@@ -1,0 +1,7 @@
+tick 0.0: sliding 3.3737(0.0547), of it 2.7387 on small walls
+tick 0.25: sliding 1.2967(0.0115), of it 0.8332 on small walls
+tick 0.5: sliding 0.4912(0.0030), of it 0.1883 on small walls
+tick 1.0: sliding 0.1861(0.0008), of it 0.0191 on small walls
+tick 1.5: sliding 0.1148(0.0004), of it 0.0024 on small walls
+tick 2.0: sliding 0.0843(0.0003), of it 0.0003 on small walls
+97 s

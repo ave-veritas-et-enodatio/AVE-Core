@@ -1,0 +1,21 @@
+  bent   700  R s^2 0.556     48 foams: blocks 6.2646(0.0033), noise 20.2384(0.1368), with whole lines 16.0454(0.1042)
+  bent   400  R s^2 0.807    160 foams: blocks 6.1475(0.0028), noise 19.6061(0.0666), with whole lines 15.6605(0.0440)
+  bent   250  R s^2 1.104    400 foams: blocks 6.0010(0.0021), noise 18.9860(0.0617), with whole lines 15.2118(0.0457)
+  bent   150  R s^2 1.552    800 foams: blocks 5.7947(0.0018), noise 18.0287(0.0378), with whole lines 14.4284(0.0174)
+  bent   100  R s^2 2.034   1200 foams: blocks 5.5683(0.0018), noise 17.0915(0.0471), with whole lines 13.7683(0.0351)
+  bent    70  R s^2 2.580   1600 foams: blocks 5.3193(0.0018), noise 16.0996(0.0532), with whole lines 13.0167(0.0423)
+  flat   216  R s^2 0.000    480 foams: blocks 6.5373(0.0022), noise 21.2820(0.0493), with whole lines 16.9396(0.0287)
+  flat   400  R s^2 0.000    120 foams: blocks 6.5401(0.0033), noise 21.3149(0.0641), with whole lines 16.8995(0.0315)
+  blocks a voxel                       flat 6.5378  for each R s^2 -0.4921 +- 0.0030  (second +0.008, chi^2 4.6 on 8 points)
+  noise, tick 0.0                      flat 21.3065  for each R s^2 -2.2053 +- 0.0696  (second +0.069, chi^2 2.4 on 8 points)
+  noise, tick 0.25                     flat 17.1947  for each R s^2 -1.6725 +- 0.0243  (second +0.045, chi^2 4.1 on 8 points)
+  noise, tick 0.5                      flat 14.3852  for each R s^2 -1.3336 +- 0.0166  (second +0.034, chi^2 4.2 on 8 points)
+  noise, tick 1.0                      flat 10.9341  for each R s^2 -0.9633 +- 0.0104  (second +0.022, chi^2 4.3 on 8 points)
+  noise, tick 1.5                      flat 8.9162  for each R s^2 -0.7658 +- 0.0078  (second +0.017, chi^2 4.4 on 8 points)
+  noise, tick 2.0                      flat 7.5849  for each R s^2 -0.6415 +- 0.0062  (second +0.014, chi^2 4.5 on 8 points)
+  noise, whole lines                   flat 16.9294  for each R s^2 -1.7047 +- 0.0405  (second +0.070, chi^2 8.4 on 8 points)
+  of that on small walls               flat -4.1913  for each R s^2 +0.5093 +- 0.0469  (second -0.009, chi^2 6.6 on 8 points)
+  small walls a voxel                  flat 0.7090  for each R s^2 -0.0889 +- 0.0038  (second +0.003, chi^2 4.8 on 8 points)
+  split of the noise, tick 0.0: {'from_count': -2.138, 'at_given_count': -0.068, 'at_given_count_error': 0.071, 'chi': 3.482}
+  split of the noise, whole lines: {'from_count': -1.699, 'at_given_count': -0.025, 'at_given_count_error': 0.042, 'chi': 13.296}
+555 s
