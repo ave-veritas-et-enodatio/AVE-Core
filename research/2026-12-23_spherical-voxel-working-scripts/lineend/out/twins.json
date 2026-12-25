@@ -1,0 +1,39 @@
+{
+ "one wave at nought": {
+  "charge -0.5, spin 0.0": 1,
+  "charge +0.5, spin 0.0": 1
+ },
+ "two that make up half a unit of spin": {
+  "charge -1.0, spin 0.0": 1,
+  "charge +0.0, spin 0.5": 2,
+  "charge +1.0, spin 0.0": 1
+ },
+ "three without charge, one end": {
+  "states": 2,
+  "spin squared": 0.75,
+  "largest miss of the turning rule": 0.0
+ },
+ "three without charge at each of two ends": {
+  "states": 8,
+  "spin squared at each end, least and largest": [
+   0.75,
+   0.75,
+   0.75,
+   0.75
+  ],
+  "states with an even and an odd number of waves": [
+   4,
+   4
+  ],
+  "states of two spins of one half": 4
+ },
+ "the same at 2n ends, n = 1, 2, 3: states of one evenness over those of that many spins": [
+  1.0,
+  2.0,
+  4.0
+ ],
+ "the charge's own field parts the empty and the full state from the other two by, over the free rate: closed, by the integral": [
+  0.00228042267635357,
+  0.0022804226868781644
+ ]
+}

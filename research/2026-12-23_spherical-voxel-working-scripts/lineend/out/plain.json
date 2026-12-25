@@ -1,0 +1,86 @@
+{
+ "one end, opposite charge": {
+  "first and second rate below the free one, parts in a million, closed": [
+   26.62603169685916,
+   6.656530078911137
+  ],
+  "the same, own solver": [
+   26.626031697452035,
+   6.656530078918976
+  ],
+  "depths, first over second: closed, measured": [
+   3.9999866869398417,
+   3.999981848691007
+  ],
+  "first in eV: held end, with the proton's recoil, measured": [
+   13.60587423976175,
+   13.598468282467223,
+   13.598434599702
+  ],
+  "second in eV: held end, with the proton's recoil, measured": [
+   3.4014798809670084,
+   3.399628385481109,
+   3.3996240768322696
+  ],
+  "worked over measured minus one, first and second": [
+   2.47695901878231e-06,
+   1.2673897884507568e-06
+  ]
+ },
+ "one end, like charge: trapped levels between nought and the free rate": 0,
+ "one end, reach of the first wave in own lengths": 137.035999177,
+ "92 ends": {
+  "rate: closed, own solver, own solver with the nucleus's size, measured": [
+   0.7411346274131448,
+   0.7411346274130992,
+   0.7415241180069696,
+   0.7420343035929917
+  ],
+  "depth in eV: closed, with the nucleus's size, measured, its uncertainty": [
+   132279.93358324177,
+   132080.90429876244,
+   131820.2,
+   4.2
+  ],
+  "depth worked over measured minus one: point, with size": [
+   0.0034875806837022516,
+   0.001977726469557961
+  ]
+ },
+ "ends for a rate of nought": {
+  "on one spot": 137.035999177,
+  "rate with the nearest whole number, 137, on one spot": 0.022920042813875673,
+  "spread over a nucleus's ball, radius in fm at that number": [
+   146.58738022666097,
+   8.587368704769778
+  ],
+  "the same down to minus one": 169.70629694071246,
+  "rates by number of ends, nucleus's ball": {
+   "100": 0.6846085333063319,
+   "120": 0.49179740081234824,
+   "137": 0.2275191877466774,
+   "150": -0.10187489915490305,
+   "160": -0.48431623216530756,
+   "168": -0.898122041336777
+  },
+  "slope of the rate at nought, per end": -0.028030159673741097
+ },
+ "a ball with the bias switched off": {
+  "smallest radius that traps, own lengths: closed, own solver": [
+   1.1655611852072114,
+   1.1655620517793241
+  ],
+  "the bias's bowl over that ball: GeV, electron weights": [
+   5.904717710840574e+18,
+   1.1555244312812333e+22
+  ],
+  "rate by radius": {
+   "1.2": 0.9985643997592811,
+   "1.5": 0.9285806359031846,
+   "2.0": 0.7809981980668727,
+   "3.0": 0.5736381801728073,
+   "5.0": 0.3693542497439926,
+   "10.0": 0.19430160384813464
+  }
+ }
+}

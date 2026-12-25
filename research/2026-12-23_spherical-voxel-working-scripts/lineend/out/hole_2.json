@@ -1,0 +1,100 @@
+{
+ "waves that share the hole": 2,
+ "by grip": {
+  "3": {
+   "whole weight, GeV": 1046.7569075965139,
+   "the same over the free weight": 1.002042763403129,
+   "trapped rate over the free one": 1.0012301853235506,
+   "hole's share of the whole": 0.0008109215586954374,
+   "bias at the middle": 0.9959408112388276,
+   "radius at half the bias, 1e-19 m": 0.0,
+   "stretching rule, slope + 3 bowl over motion": 0.3917260578969032,
+   "rounds": 125
+  },
+  "3.5": {
+   "whole weight, GeV": 1220.023236579481,
+   "the same over the free weight": 1.0010637453038636,
+   "trapped rate over the free one": 0.9993647488194688,
+   "hole's share of the whole": 0.0016971911053268774,
+   "bias at the middle": 0.990713360192602,
+   "radius at half the bias, 1e-19 m": 0.0,
+   "stretching rule, slope + 3 bowl over motion": 0.8112117020666088,
+   "rounds": 475
+  },
+  "4": {
+   "whole weight, GeV": 1379.384832792348,
+   "the same over the free weight": 0.9903464068042213,
+   "trapped rate over the free one": 0.939431598413054,
+   "hole's share of the whole": 0.05141111033609511,
+   "bias at the middle": 0.8052883909433857,
+   "radius at half the bias, 1e-19 m": 0.0,
+   "stretching rule, slope + 3 bowl over motion": 1.0005655933625757,
+   "rounds": 125
+  },
+  "5": {
+   "whole weight, GeV": 1634.5236637981254,
+   "the same over the free weight": 0.9388211897340063,
+   "trapped rate over the free one": 0.8041257585087718,
+   "hole's share of the whole": 0.14347293467395789,
+   "bias at the middle": 0.5014052446202624,
+   "radius at half the bias, 1e-19 m": 0.0,
+   "stretching rule, slope + 3 bowl over motion": 1.0006917122197185,
+   "rounds": 125
+  },
+  "6": {
+   "whole weight, GeV": 1812.3781706008253,
+   "the same over the free weight": 0.86747955385855,
+   "trapped rate over the free one": 0.6718738088706624,
+   "hole's share of the whole": 0.22548744130951912,
+   "bias at the middle": 0.2380792451712963,
+   "radius at half the bias, 1e-19 m": 5.40654927524001,
+   "stretching rule, slope + 3 bowl over motion": 1.0007462507557605,
+   "rounds": 125
+  },
+  "8": {
+   "whole weight, GeV": 2010.5303598085877,
+   "the same over the free weight": 0.7217425733094803,
+   "trapped rate over the free one": 0.4801918334557718,
+   "hole's share of the whole": 0.3346771394489049,
+   "bias at the middle": -0.10156946960208968,
+   "radius at half the bias, 1e-19 m": 6.65835777342108,
+   "stretching rule, slope + 3 bowl over motion": 1.0007488521940693,
+   "rounds": 125
+  },
+  "12": {
+   "whole weight, GeV": 2136.131223580915,
+   "the same over the free weight": 0.5112206135767411,
+   "trapped rate over the free one": 0.29352391554806645,
+   "hole's share of the whole": 0.4258370892080536,
+   "bias at the middle": -0.35472938866441095,
+   "radius at half the bias, 1e-19 m": 7.107202201392732,
+   "stretching rule, slope + 3 bowl over motion": 1.0006447922804613,
+   "rounds": 275
+  }
+ },
+ "least grip that gains": {
+  "grip": 3.617406476834176,
+  "free weight of one wave, GeV": 629.8043283021026,
+  "whole weight, GeV": 1259.6096872761577,
+  "the same over the free weight": 1.0000008182477529,
+  "trapped rate over the free one": 0.9818543222195232,
+  "hole's share of the whole": 0.01814648117991227,
+  "bias at the middle": 0.9224211116779765,
+  "radius at half the bias, 1e-19 m": 0.0,
+  "stretching rule, slope + 3 bowl over motion": 1.0004990270195921,
+  "rounds": 250,
+  "whole weight on a grid twice as fine, over this one": 1.0000000249888084,
+  "whole weight, best of a three-number family, over this one": 1.0000324808998984,
+  "that family's numbers": [
+   0.11187337560090285,
+   1.5719214231035443,
+   1.3875306972301804
+  ],
+  "whole over the bias's level": 7.234818873537793,
+  "whole over the electron's weight": 2464994.6683376897,
+  "least grip over the top quark's, over the electron's": [
+   3.6495586040569195,
+   1232496.325681496
+  ]
+ }
+}

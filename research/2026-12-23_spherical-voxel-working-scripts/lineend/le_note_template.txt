@@ -1,0 +1,182 @@
+# What stays trapped round a line's end is an atom and not an electron. A trap that sits at nought by itself needs a bias with three numbers, and ours has four. And every trap that stays put costs far more than an electron weighs
+
+**Date:** 2026-12-25, {{TIME}} by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, *mine*. Paper only: levels of fixed fields, resting shapes, sums and arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+**Test note:** `{{PRE}}`, commit `8cb1c75`, fifteen lines fixed before any script.
+**Whose choice.** *Grant*, 2026-12-25, 17:19Z: "yes", to the project coordinator's offer to put one line end in the bulk medium, let the vacuum's bias respond to it, and ask which modes stay trapped around it.
+
+**Tags.** *Kind:* waves that stay round one spot, and what the spot costs. *Where:* bulk, round one point. *How fast:* standing waves, from the electron's own beat up to the weak force's. *How strong:* the wave is small signal; the end's own field, a hole or a twist in the bias are large signal. *Depends on our net:* **no.**
+**Inputs, named as Grant's ruling asks.** **Planck's constant, which ties a weight to a beat and an own length.** Also measured: 1/137.036; one top speed for light and both halves of the electron, which nothing found so far ties together (section 9SA); the bias's level, 174.1 GeV, and its ripple, 125.2 GeV; W, Z and top quark, 80.37, 91.19 and 172.6 GeV; the weak mixing, 0.2312; the electron's weight, which only sets the scale.
+**Put in, not derived:** that a charge is a whole number of lines; the bowl of the bias away from its bottom, where nobody has measured it; exclusion.
+Nothing is said of what is inside a voxel. No voxel is given a state of its own.
+
+---
+
+## 1. In short
+
+- **Does a line's end bring two almost isolated halves with it? No** (section 7). Nothing near nought appears when only the end is put in. Nature has an end without halves, too: the W.
+- **Round a plain line end an opposite charge stays, and that is a hydrogen atom.** The first two trapped beats lie {{P1}} and {{P2}} parts in a million under the free one. With the proton's recoil let in, they agree with measured hydrogen to {{HMISS}} parts in a million. But the electron was put in. The end does not make it.
+- **The bias does not open at such an end.** It rises a little, by {{RISE}} per cent at $3.5\times10^{-29}$ m. And a hole would have to be {{XMIN}} own lengths in radius before it held an electron's wave at all.
+- **A wave digs its own hole only if it grips the bias {{GRE}} million times harder than an electron does.** The lightest thing made that way weighs {{HGEV}} GeV.
+- **A light mode that nobody has to tune does exist, but not in our vacuum's bias.** A trap that sits at nought with nothing set needs a bias of three numbers, so that a twist in it can not unwind. The measured bias has four. There the same twist passes nought at one size only. The one place where our bias gives nought by itself is the top of the pass between two neighboring vacua. It costs {{TOP}} TeV, and it lets an electron's wave go as soon as the height has fallen by {{LETGO}} keV.
+- **Nought is a rate and not a weight.** It says that the trap weighs the same filled and empty. So it brings twins, which nature does not have. In the one case that is solved with everything on the bill, the rate is nought and the whole still weighs 64 per cent of the free waves.
+- **Energy.** All that comes with an electron has to fit into 0.511 MeV, since a pair costs 1.022. What holds the end or makes the trap costs from {{PM}} to {{BALL}} electron weights here.
+- **So an electron is not the smallest whirlpool. It is the wave of lowest beat that carries a line's end** (*my reading*). Its weight is how fast the bias turns its left half into its right half, and that went in as a measured number.
+- **What could still make a light electron for nothing is a trap that runs through all of space.** The vacuum pays for that one, and not the electron. The layer between voxel and gap in sections 9DJ to 9DN is of this kind.
+- **No support for voxels.** All of this is so in a smooth vacuum as well.
+
+## 2. In a picture
+
+![Left: the beat of the wave trapped in a twist, against the twist's size. Right: what has to be there for each trap, in electron weights](2026-12-23_spherical-voxel-working-scripts/lineend/out/lineend.png)
+
+*Left.* The same twist, once in a bias with three numbers and once in one with four. *Right.* What has to be there for each trap. The line at 1 is all that an electron can pay.
+
+## 3. The energy ledger
+
+| end | in | stored | out | what pays for the gap |
+|---|---|---|---|---|
+| hydrogen, a plain end held by a proton | one electron from far away | pull of the field {{PULL}} eV, the wave's motion {{MOVE}} eV | light, {{LIGHT}} eV | no gap. The proton that holds the end is on its own bill |
+| an end held on one voxel, $3.5\times10^{-29}$ m | {{HELD}} electron weights, to bring the charge together | all of it, in its field | nothing | **nobody.** An electron has one |
+| an end that weighs what an electron does and is free to move | nothing beyond its weight | {{FREE}} per cent of its weight in Coulomb's field, about 13 with the magnetic part (section 9HG) | nothing | no gap. This is inside the 0.511 MeV and may not be added to it |
+| a wave in its own hole, grip 10 | the free wave, {{I10}} GeV | wave {{W10}} GeV, hole {{B10}} GeV | {{O10}} GeV | no gap |
+| the same at the least grip that gains, {{G1}} | {{HGEV}} GeV | wave {{WL}} GeV, hole {{BL}} GeV | nothing | no gap |
+| the top of the pass | {{TOP}} TeV | weak field {{TF}}, slope of the bias {{TS}}, bowl {{TB}} TeV. The trapped wave adds nothing | all of it, when it falls off either side | nothing that stands still in nature |
+| a kink that waves share, half filled, for each kind of wave | half a free wave, 0.5 | {{KS}}, all of it in bias and sea. The trapped rate is nought | {{KO}} | no gap |
+
+**Where the double count sits.** A trapped rate already holds the wave's pull towards the end. If hydrogen's shortfall is added to the field's energy, the books say {{DBL}} eV where −13.6 is right. For a hole the whole weight is the wave's rate plus the bias's own cost, and nothing more. A second formula, how the parts change when everything is stretched a little, agrees with that to 1 part in 1,000, and for the pass to 1 in $10^{9}$.
+
+**Why $4\times10^{13}$ electron weights of field are not there.** Outside one voxel the classical field of a line end holds that much, if the end is held. An electron's end is not. The filled sea spreads its charge over the electron's own length (*standard*, Weisskopf), and each shell of the field at the wave number $k$ counts only by the share $m/\sqrt{m^2+k^2}$. The same formula gives {{HELD}} electron weights for an end too heavy to be moved and {{FREEW}} of one for the electron. An end counts as held at a voxel only if it weighs {{HOLD}} GeV or more. **So the picture I was asked to test, waves round an end that stays put, is right for a nucleus and never for an electron.**
+
+## 4. The ratios that come out, and what went into each
+
+*Grant*: "the eigenmode search is only for ratios, where the calibration from measuring material properties sets the scales".
+
+| ratio | comes out as | measured inputs it used | measured | earned? |
+|---|---|---|---|---|
+| depth of the first trapped wave over the second, plain end | {{R41}} | none | {{R41M}} | yes. It is hydrogen's |
+| depth of the first over the free rate | {{P1}} in a million | 1/137 | {{P1M}} in a million, recoil taken out | yes, from 1/137 |
+| rate round a uranium nucleus | {{U}} | 1/137, 92 lines | {{UM}} | yes. The nucleus's size and light's noise make the last 0.3 per cent of its depth |
+| lowest rate that a whole number of plain ends on one spot can give | {{R137}}, with 137 ends | 1/137 | no such nucleus | not testable |
+| radius of the smallest ball without bias that traps, in own lengths | {{XMIN}} | none | nobody has seen one | not testable |
+| rates in a twist of three numbers with no size of its own | 0, 0.866, 0.943, 0.968 | none | the first, in sound waves (2024) | yes on a bench, and not in our vacuum |
+| size at which a twist of four numbers passes nought, in own lengths | {{S4L}} to {{S4H}}, by shape | none but the shape | | no. It has to be set |
+| least grip that digs a hole, one wave, six waves | {{G1}}, {{G6}} | the bias's level and ripple | top quark 0.99, and no hole seen | agrees |
+| top of the pass over the bias's level | {{TB1}} | W's weight, the bias's level and ripple | nobody has seen it | agrees with print |
+| charge of the two states of one trap at nought | plus and minus one half | none | kinks in polyacetylene fit | not seen in our vacuum |
+| whole over free weight, half-filled kink | {{TWOPI}} | none | | a warning, not a particle |
+| an electron's charge against the bias's bowl, over the bias's level | {{CB}} | 1/137, the bias's level and ripple | $2.9\times10^{-6}$ | no. {{CBX}} times too heavy |
+| **the electron's weight over the bias's level** | **nothing gives it** | | $2.9\times10^{-6}$ | **no** |
+
+## 5. Kind by kind
+
+**A plain end, bias stiff.** The opposite charge stays, the like charge never does. For nought it would take 137.036 ends on one spot. Spread over a nucleus's ball the rate goes through nought at {{N0}} ends and on down, {{DN}} for each further end, to the lower edge at {{NM}}. Nothing holds it at nought. A positron can hold an electron too (positronium, 6.8 eV). Then neither end stays put, and two electron weights went in.
+
+**The bias's answer.** The end's own W and Z fields lift the bias, as a charge draws the pairs of a superconductor. On a left half that is {{STEP}} of its level for each factor of $e$ in distance, on a right half {{STEPR}}. Light's field lifts it too, through pairs, by {{LOOP}} at the range of the W. *The one thing that could pull it down* is the electron's own grip. Taken as a point, that grip would open a hole of {{POINT}} m. But a wave that is squeezed loses its grip, and what is left sinks the bias by {{SINK}} at the most. All this moves the first trapped rate by {{SHIFT}} of the free one.
+
+**A hole of its own.**
+
+| waves that share it | least grip that gains | whole weight | what of it is the hole | over the electron's grip |
+|---|---|---|---|---|
+| 1 | {{G1}} | {{HGEV}} GeV | {{H1}} per cent | {{GRE}} million |
+| 2 | {{G2}} | {{HG2}} GeV | {{H2}} per cent | {{GR2}} million |
+| 6 | {{G6}} | {{HG6}} GeV | {{H6}} per cent | {{GR6}} million |
+
+At the least grip the hole is only a dent, {{DENT}} per cent deep for one wave. The bias reaches nought at the middle from a grip of about 10 on.
+
+**A twist.** With three numbers all 200 shapes drawn at random have a rate within $10^{-5}$ of nought. A grid gives it exactly, because the zero is a matter of counting. Each of the 200 traps more waves besides. For a twist with no size of its own their rates are $\sqrt{1-1/n^2}$. With four numbers all 200 shapes pass nought at one size and at one only. Of four decades of size {{WIN}} per cent come within a hundredth of nought.
+
+**The top of the pass.** With the weak force's own field the bias can be wound round a point and still be even far out. The wave's rate is nought there for every free weight, from the top quark's to the electron's. For a light wave the trapped part is nearly all left half ({{LEFT}} per cent at a tenth of W's weight). An electron's wave stays trapped only within {{ANGLE}} of a radian of the top.
+
+**Twins, and one way out.** One wave at nought gives two states, with half a unit of charge to either side and no spin. Two that make up half a unit of spin give four: two with spin, and one without on either side, a whole unit of charge away. The charge's own field parts them by {{PART}} per cent of the free rate only. **Three waves without charge that turn into each other give exactly an electron's two states** and no twin. *A catch that I had not seen:* one pair of ends has just the four states of two spins, as long as the number of waves in the whole vacuum stays even or stays odd. But with more than one pair about, a further two-way choice is left over for every further pair, unless a rule fixes at each end whether the number of waves there is even. *A lead, not built on:* the halves that are left over on every voxel in section 9CK carry no charge either.
+
+**The end of a guided line.** Half of all end phases trap a wave, at the cosine of the phase. A ladder of coils and capacitors gives that to {{LAD}} for a stop band 1 per cent as wide as the pass band, and misses by {{LAD5}} at 5 per cent. In the bulk a plain core of a voxel's size traps for {{CORE}} of its inner phases only.
+
+## 6. Is one of them an electron?
+
+| kind of end | E1: a wave stays | E2: two states and no more | E3: light as a whole, with nothing set |
+|---|---|---|---|
+| plain | yes, the opposite charge | no, an endless ladder of them | no. Light only because the electron was put in, and it needs something heavy to hold it |
+| hole | only from a grip of {{G6}} on | not reached | no, {{HGEV}} GeV or more |
+| twist, three numbers | yes, at nought with nothing set | no: twins, and more trapped waves | no such bias is known |
+| twist, four numbers | yes, at any rate | no: at nought the same twins | no. It has to be set, and it unwinds |
+| top of the pass | yes, at nought with nothing set | no: twins | no, {{TOP}} TeV, and a top |
+
+**None passes.** The first way to fail came for holes, the second for twists, the third for all.
+
+## 7. Does a line's end bring two halves with it?
+
+*Added after the numbers were in.* At 18:11Z *Grant* agreed to the question that now leads the project: why does a line's end have two halves that are almost isolated? The coordinator asked this step for a yes or a no: with only a line's end put in, do two waves near nought appear without being asked for? No line was fixed for that beforehand. The answer is read off the numbers in this note. *Near nought* means a rate under a hundredth of the free one, with nothing set closer than 1 part in 100.
+
+**No.**
+
+| put in | waves near nought that come by themselves |
+|---|---|
+| a plain end | none. The lowest rate is {{RP}} |
+| a plain end, and the bias free to answer | none. The answer moves that rate by {{SHIFT}} |
+| a wave that grips the bias hard enough to dig itself a hole | none. The rate begins at {{RH}} |
+| the end of a guided line | none, unless its phase is set |
+| a twist in a bias of three numbers | one for each kind of wave. It is half left and half right on the same spot, so its halves are not kept apart |
+| a twist in the bias as measured, with four numbers | none |
+| the top of the pass | one, nearly all left half, for {{TOP}} TeV |
+
+- **Nature has an end without halves** (*standard, measured*). The W carries just the electron's charge, so one line ends on it. It has a whole unit of spin, no left and right half, and weighs 80.4 GeV. And a neutrino has a left half, but no line ends on it. So an end does not need halves, and a half does not need an end.
+- **The reason runs the other way** (*standard*). A wave of two halves weighs only what joins them, so it can be light. A wave without halves takes its weight straight from the bias, as the W does. We meet light ends with two halves because only such ends can be light.
+- **What does tie charge to a pair of halves** (*standard; section 9HB has the count*). If a line ends on a left half, a right half has to carry as much charge. With one of them alone the count of line ends would not be kept where light's electric and magnetic fields lie along each other. That says why there are two. It does not say why they are almost isolated.
+- **So two things stay put in here:** that the electron's wave has two halves, and that the bias joins them at 2.9 millionths of its level.
+- **What would bring two by itself** (*by head*): a closed layer with two faces round the end, if the wave feels the line as one whole turn. Then each face has to hold one. I take that next, in a test note of its own.
+
+## 8. What balances at the electron's own length?
+
+*Grant's* picture was water, with the voxel as the molecule and the electron at a length where two pulls are equal. That length exists, and it is a wave's and not a lump's (*arithmetic*). In water, gravity pushes a ripple of a given height back equally hard at every wavelength, and the skin's push grows as the ripple gets shorter. They are equal at the capillary length. In the vacuum the bias **flips** a wave's halves at the same rate at every wavelength, and **running** counts for more as the wave gets shorter. They are equal at $3.86\times10^{-13}$ m, which is the electron's own length.
+
+The other candidate, the push of the charge's own field against the bias's bowl, comes to rest at {{RB}} m with {{EB}} GeV. A whirlpool in the bias would have a core of the bias's own length, $1.6\times10^{-18}$ m, {{WH}} times shorter than the electron's (*by head*).
+
+## 9. The lines, and how they came out
+
+{{LINES}}
+
+**Thirteen hold, three of them with a remark. Two fail in one clause each.** Most could hardly have failed. Really open were Q1603, Q1604, Q1605, Q1607, the width in Q1608 and the last clause of Q1609.
+
+## 10. Second ways
+
+- Plain end: closed formula against my own solver, to {{SW1}} of the depth. Hole: {{XMIN}} by both.
+- The bias's rise: solved shape against the closed step, {{SW2}}.
+- Holes: the stretching rule to 1 part in 1,000, a grid twice as fine to $10^{-7}$, and the best of a family of shapes with three numbers, higher by 2 to 6 parts in 100,000.
+- Twists and pass: meeting of solutions against levels on a grid, to $10^{-4}$ and better. The pass's height: {{TOP}} against 9.08 TeV in print. The weak field's cost: worked from the field itself at 12 points, to 0.05 per cent.
+- The half-filled kink: my own sum over the sea gives {{KM}} where the closed form has {{KS}}, and at a quarter and three quarters {{KQ}} against {{KQC}}.
+- The held end: the classical formula and the heavy limit of the one with the sea agree to 12 digits.
+
+Nobody else has checked any of it.
+
+## 11. Where this could be wrong
+
+- **Another bias.** One with three numbers that nobody has seen would bring the trap at nought back, with its twins. If its push were light's own, the whole would weigh at least 137 times its charged partners (*standard*, 't Hooft and Polyakov). To fit into 0.511 MeV those would have to weigh under {{KEV}} keV, and X-rays would make them in pairs (*by head*).
+- **The bowl's shape** is measured only at its bottom. Another shape moves {{HGEV}} GeV and {{TOP}} TeV by some factor, but not by a million.
+- **The sea's share** is left out for holes and for the pass. In print it makes holes shallower still.
+- **Only waves without a barrier at the middle** are followed in twists. Others could be trapped as well, which would add to what speaks against them.
+- **All ends stand still here.** That is the very thing that an electron's end does not do.
+
+## 12. In standard words
+
+Dirac–Coulomb levels against H and U$^{91+}$. The Higgs profile round a static electroweak source. Non-topological bags at large Yukawa coupling: a single fermion binds from $g=m/v\approx{{GV}}$ on in the classical bowl. Callias index one for an isovector mass hedgehog (Jackiw and Rebbi), and spectral flow for a chiral $SU(2)$ hedgehog, which has no index. Since $\pi_2(S^3)=0$, the measured Higgs vacuum allows no point defect. The electroweak sphaleron at $\theta_W=0$, with the level crossing of a light doublet at $N_{CS}=1/2$. Charge one half from a single complex zero mode, spin one half from three Majorana modes. Shei's twisted kink of the two-dimensional chiral Gross–Neveu model, $M/Nm=\sin(\pi\nu)/\pi$. The linear divergence of a static charge's self-energy against Weisskopf's logarithm. The upshot is known: a composite as light as this needs a chiral symmetry that the binding does not break, or a defect of the whole space, as for domain-wall fermions.
+
+## 13. What comes next
+
+- **Taken next, in a test note of its own:** an end inside a closed layer with two faces (section 7).
+- **After that:** the same three tests and the same bill for the trap that the electron does not have to pay for, the layer between voxel and gap that runs through all of space. In sections 9DJ to 9DN what leaks through it is the weight, and nothing has to be set closer than 1 part in 100. What is open there is the second test, the twins (section 9HC). It also needs a depth in a voxel's boundary, which is *Grant's* to allow (question 46).
+- **Lead for the step on spin:** can the end of a line hold three of the halves without charge that section 9CK leaves over on every voxel? Then its two states would be an electron's.
+- **For *Grant*, question 230:** may "electron" mean from here on the wave of lowest beat that carries a line's end with it, and not something that is trapped round the end? It fits your choice that an electron is the end of a field line.
+
+## 14. Sources
+
+On this branch: sections 9CK, 9DJ to 9DN, 9HB, 9HC, 9HE, 9HF, 9HG, 9KA and 9SA of the living document. Scripts, stored outputs and the picture: `research/2026-12-23_spherical-voxel-working-scripts/lineend/`.
+
+Published, looked up on 2026-12-25:
+
+- Measured ions, and the uranium ion's 131,820.2 ± 4.2 eV: <https://arxiv.org/abs/1909.06274>, <https://arxiv.org/abs/1506.01885>.
+- Holes dug by heavy waves: <https://arxiv.org/abs/hep-ph/9209283>, <https://arxiv.org/abs/1006.0645>, <https://arxiv.org/abs/hep-th/0112217>.
+- The top of the pass, and the wave at nought there: <https://arxiv.org/abs/2505.05607>, <https://arxiv.org/abs/hep-ph/9403216>.
+- A twist of three numbers in sound, with one wave in mid-gap whatever the size: <https://arxiv.org/abs/2210.09056>.
+- Kinks: <https://arxiv.org/abs/1710.03420>, <https://arxiv.org/abs/0806.2659>, <https://www.physics.rutgers.edu/~coleman/603/texts/SuSchriefferHeeger.pdf>.
+- No excited electron up to 103.2 GeV, and up to 5.6 TeV under an assumption: <https://arxiv.org/abs/hep-ex/0206061>, <https://arxiv.org/abs/2001.04521>.
+- The electron's own field with the filled sea: <https://arxiv.org/abs/hep-ph/9802437>. No locked points, lines or walls in the measured bias: <https://arxiv.org/abs/hep-ph/9904229>.

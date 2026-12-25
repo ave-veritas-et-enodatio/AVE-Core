@@ -1,0 +1,161 @@
+{
+ "height of the pass, TeV": 9.082355631194401,
+ "the same in units of the bias's level": 52.16631675709031,
+ "the same in electron weights": 17773726.6019713,
+ "of it: weak field, slope of the bias, bowl, TeV": [
+  5.092745274320496,
+  3.4380428978126636,
+  0.5515674590612415
+ ],
+ "stretching rule, slope + 3 bowl over field": 1.0000000001327167,
+ "the same height with a published pair of shapes (arXiv 2505.05607), TeV": 9.085259445601274,
+ "the weak field's cost: field itself over the formula at 12 points, least and largest": [
+  0.9996345104207657,
+  1.0004876373258669
+ ],
+ "height by angle, TeV": {
+  "0.20": 0.25012147830124776,
+  "0.40": 1.0096168620512047,
+  "0.80": 3.959867092067237,
+  "1.20": 7.563813614095845,
+  "1.40": 8.739795654768935,
+  "1.57": 9.082355631194401
+ },
+ "second derivative at the top: TeV per radian squared, half of it": -11.923355901888753,
+ "second way, levels on a grid: rate of the first way, of the grid, share of the left half (as heavy as W three times, then a tenth)": [
+  [
+   -0.5,
+   -0.499999809853959,
+   0.6941016802969119
+  ],
+  [
+   0.0,
+   -8.874800939746733e-17,
+   0.7095700020300181
+  ],
+  [
+   0.5,
+   0.49999980985395803,
+   0.694101680296913
+  ],
+  [
+   0.0,
+   -6.105941423563153e-16,
+   0.9455545401504585
+  ]
+ ],
+ "waves: free weight over W's": {
+  "top quark": 2.1471942267015054,
+  "as heavy as W": 1.0,
+  "a tenth of W": 0.1,
+  "a hundredth of W": 0.01,
+  "electron": 6.3580807515242e-06
+ },
+ "rate at the top within 1e-6 of nought": {
+  "top quark": true,
+  "as heavy as W": true,
+  "a tenth of W": true,
+  "a hundredth of W": true,
+  "electron": true
+ },
+ "number of crossings found for rates of -0.99, -0.5, 0.5, 0.99": {
+  "top quark": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "as heavy as W": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "a tenth of W": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "a hundredth of W": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "electron": [
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "off the top, radians, at which the rate is -0.99, -0.5, 0.5, 0.99": {
+  "top quark": [
+   -1.1950515239018862,
+   -0.44571387402169127,
+   0.44571387402169127,
+   1.1950515239018862
+  ],
+  "as heavy as W": [
+   -0.9540159106254578,
+   -0.35961300134658813,
+   0.35961300134658813,
+   0.9540159106254578
+  ],
+  "a tenth of W": [
+   -0.160009652376175,
+   -0.07472985386848449,
+   0.07472985386848449,
+   0.160009652376175
+  ],
+  "a hundredth of W": [
+   -0.016361876130104057,
+   -0.008193845152854921,
+   0.008193845152854921,
+   0.016361876130104057
+  ],
+  "electron": [
+   -1.0421093681474942e-05,
+   -5.263150119955888e-06,
+   5.263150119955888e-06,
+   1.0421093681474942e-05
+  ]
+ },
+ "the same over the wave's free weight in W's": {
+  "top quark": [
+   -0.556564240458913,
+   -0.20757967233657837,
+   0.20757967233657837,
+   0.556564240458913
+  ],
+  "as heavy as W": [
+   -0.9540159106254578,
+   -0.35961300134658813,
+   0.35961300134658813,
+   0.9540159106254578
+  ],
+  "a tenth of W": [
+   -1.60009652376175,
+   -0.7472985386848449,
+   0.7472985386848449,
+   1.60009652376175
+  ],
+  "a hundredth of W": [
+   -1.6361876130104056,
+   -0.8193845152854922,
+   0.8193845152854922,
+   1.6361876130104056
+  ],
+  "electron": [
+   -1.6390313506126404,
+   -0.8277891278266908,
+   0.8277891278266908,
+   1.6390313506126404
+  ]
+ },
+ "an electron's wave: angle off the top at which it is let go (rate 0.99), and by how much the height has fallen there, eV": [
+  1.0421093681474942e-05,
+  1294.8668349741215
+ ]
+}

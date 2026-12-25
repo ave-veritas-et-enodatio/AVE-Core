@@ -1,0 +1,114 @@
+{
+ "a kink that N waves share": {
+  "0.25": {
+   "trapped rate: closed, found": [
+    0.7071067811865476,
+    0.7071067811865475
+   ],
+   "whole weight per wave kind: closed sin(pi nu)/pi, my sum": [
+    0.22507907903927651,
+    0.22548581555980288
+   ],
+   "whole over free waves: closed, my sum": [
+    0.9003163161571061,
+    0.9019432622392115
+   ],
+   "of it at the higher edge, for the pair: sea, bias": [
+    1.009898191853381,
+    -0.9106359588865166
+   ]
+  },
+  "0.5": {
+   "trapped rate: closed, found": [
+    6.123233995736766e-17,
+    6.401838505774693e-15
+   ],
+   "whole weight per wave kind: closed sin(pi nu)/pi, my sum": [
+    0.3183098861837907,
+    0.3194527902444664
+   ],
+   "whole over free waves: closed, my sum": [
+    0.6366197723675814,
+    0.6389055804889328
+   ],
+   "of it at the higher edge, for the pair: sea, bias": [
+    1.9326815899967187,
+    -1.2878375254153185
+   ]
+  },
+  "0.75": {
+   "trapped rate: closed, found": [
+    -0.7071067811865475,
+    0.7071067811865448
+   ],
+   "whole weight per wave kind: closed sin(pi nu)/pi, my sum": [
+    0.22507907903927654,
+    0.22548581555992134
+   ],
+   "whole over free waves: closed, my sum": [
+    0.3001054387190354,
+    0.30064775407989514
+   ],
+   "of it at the higher edge, for the pair: sea, bias": [
+    1.009898191853381,
+    -0.9106359588865166
+   ]
+  }
+ },
+ "end on a voxel of 3.5e-29 m": {
+  "field outside it if the end is held, electron weights": 40256290334667.49,
+  "the same formula with the sea, for a very heavy end": 40256290334650.94,
+  "the same formula for an end that weighs what an electron does, in its weights": 0.08846320445100826,
+  "by the end's own weight, in electron weights": {
+   "5e-04 GeV": 0.08846320445100826,
+   "1e+00 GeV": 138.66608437510914,
+   "1e+03 GeV": 107265.88596781742,
+   "1e+06 GeV": 75865687.56052572,
+   "1e+09 GeV": 44465489167.723656,
+   "1e+12 GeV": 13079711633648.742,
+   "1e+15 GeV": 40255764143226.3,
+   "1e+18 GeV": 40256290334141.28
+  },
+  "weight from which on an end counts as held there, GeV": 5637913725714.286,
+  "weight that holds an end to 1e-19 m, GeV, electron weights": [
+   1973.269804,
+   3861592.6784193977
+  ],
+  "field outside the electron's own length, share of its weight": 0.0036486762821657122
+ },
+ "charge against bowl": {
+  "radius, m": 2.467325835896757e-19,
+  "field, bowl, sum, GeV": [
+   2.9180672562251133,
+   0.9726890854083711,
+   3.8907563416334843
+  ],
+  "by search: radius in m, sum in GeV": [
+   2.46732583586158e-19,
+   3.8907563416334843
+  ],
+  "sum over the bias's level": 0.022347333223244257,
+  "sum over the electron's weight": 7614.020227700045,
+  "electron's own length over the radius": 1565092.3044851471,
+  "fourth root of the bowl that would give the electron's weight, MeV": 13.711258064643335
+ },
+ "hydrogen's books, eV": {
+  "pull, stored in the field": -27.212110759608358,
+  "wave: rest and motion above its free weight": 13.606236519874074,
+  "light that went off": 13.605874239724313,
+  "if the shortfall of the rate is added to the field's energy": -40.81798499933267
+ },
+ "a proton that holds the end moves by, share of the depth": 0.0005446170216151737,
+ "added after the fixed lines": {
+  "the bias's own length, hbar c over the ripple, m; the electron's own length over it": [
+   1.5760940926517571e-18,
+   245010.28818160977
+  ],
+  "a pole made by a three-number bias whose push is light's own weighs at least its charged partners over 1/137: partners' weight for 0.511 MeV, keV": 3.7289394981531654,
+  "a uranium nucleus and a proton in electron weights": [
+   433848.0613255272,
+   1836.152673
+  ],
+  "a wave runs and flips alike at the wave number, 1/m": 2589605075616.9175
+ }
+}

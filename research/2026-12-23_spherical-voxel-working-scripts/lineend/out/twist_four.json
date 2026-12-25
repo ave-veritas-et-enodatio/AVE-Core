@@ -1,0 +1,24 @@
+{
+ "shapes": 200,
+ "shapes by number of sizes, over four decades, at which the rate is nought": {
+  "1": 200
+ },
+ "that size in own lengths: least, middle, largest": [
+  1.3066384951062462,
+  1.623078828714295,
+  3.1613284368173025
+ ],
+ "share of the four decades within a hundredth of nought: mean, largest": [
+  0.003319597327060277,
+  0.00907058649254919
+ ],
+ "shapes with that size over 2.5; of these the ones whose bias keeps its level": [
+  19,
+  0
+ ],
+ "that size for shapes that keep their level: least, middle, largest": [
+  1.3066384951062462,
+  1.5491799146864,
+  1.8326786146552307
+ ]
+}

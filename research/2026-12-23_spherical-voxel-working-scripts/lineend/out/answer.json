@@ -1,0 +1,43 @@
+{
+ "left half": {
+  "rise per factor of e in distance, closed": 0.00017821267559014483,
+  "rise at 3.5e-29 m: solved, closed step times the logs": [
+   0.004297377642384259,
+   0.00437166791373369
+  ],
+  "rise at the Planck length by the closed step": 0.006971463256806541,
+  "rise at the range of W": 1.8849054135080592e-05,
+  "of that by light's field through pairs": 3.865184764033164e-08,
+  "lowest value anywhere": 1.1997791298177908e-13,
+  "change of the first trapped rate, over the free rate": 1.4383149048147414e-26
+ },
+ "right half": {
+  "rise per factor of e in distance, closed": 2.54748407454048e-05,
+  "rise at 3.5e-29 m: solved, closed step times the logs": [
+   0.0006128434090666891,
+   0.0006249137078794885
+  ],
+  "rise at the Planck length by the closed step": 0.0009965448060385265,
+  "rise at the range of W": 2.487196405408123e-06,
+  "of that by light's field through pairs": 3.865184764033164e-08,
+  "lowest value anywhere": 1.199779129650581e-13,
+  "change of the first trapped rate, over the free rate": 1.8979156466818256e-27
+ },
+ "the pull of an electron's own wave, squeezed": {
+  "1e-18 m": {
+   "share of its grip that a wave squeezed to this size keeps": 2.922056416381582e-06,
+   "sink of the bias it makes there": -2.0506306449301354e-13
+  },
+  "1e-22 m": {
+   "share of its grip that a wave squeezed to this size keeps": 2.9220564165776966e-10,
+   "sink of the bias it makes there": -3.86732794641579e-13
+  },
+  "3.5e-29 m": {
+   "share of its grip that a wave squeezed to this size keeps": 1.0227197458021935e-16,
+   "sink of the bias it makes there": -3.8675733282937176e-13
+  }
+ },
+ "if the grip stayed on one spot (it does not): where the bias would be gone, m": 1.323579280139052e-25,
+ "pull of a spot with the electron's whole grip at the ripple's range": -3.0893942702648035e-08,
+ "strength of the Z push on the bias against the strength at which the vacuum would break down (1/2)": 0.005868095504889667
+}
