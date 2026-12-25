@@ -1,0 +1,11 @@
+  5 stages (30 voxels, 2x2 waves, 8x8 slides): left for each voxel 2.645, for the whole repeat 13.22; highest less lowest 6.106; spread 0.967; mean over good order, both planes, 15.53; contacts 219 to 223; 4 s
+  5 stages (40 voxels, 2x2 waves, 8x8 slides): left for each voxel 2.645, for the whole repeat 13.22; highest less lowest 6.106; spread 0.967; mean over good order, both planes, 15.54; contacts 289 to 293; 5 s
+ 13 stages (78 voxels, 1x1 waves, 8x8 slides): left for each voxel 2.083, for the whole repeat 27.08; highest less lowest 3.559; spread 0.932; mean over good order, both planes, 14.59; contacts 566 to 577; 5 s
+  5 stages (30 voxels, 2x2 waves, 16x16 slides): left for each voxel 4.355, for the whole repeat 21.78; highest less lowest 7.711; spread 0.999; mean over good order, both planes, 15.54; contacts 219 to 223; 11 s
+  1 stages (6 voxels, 6x6 waves, 24x24 slides): left for each voxel 12, for the whole repeat 12; highest less lowest 24.41; spread 7.11; mean over good order, both planes, 7.00; contacts 42 to 44; 13 s
+ 17 stages (102 voxels, 1x1 waves, 8x8 slides): left for each voxel 1.982, for the whole repeat 33.69; highest less lowest 2.96; spread 0.735; mean over good order, both planes, 15.95; contacts 745 to 757; 8 s
+ 13 stages (78 voxels, 2x2 waves, 8x8 slides): left for each voxel 2.083, for the whole repeat 27.08; highest less lowest 3.559; spread 0.932; mean over good order, both planes, 14.61; contacts 566 to 577; 20 s
+ 25 stages (150 voxels, 1x1 waves, 8x8 slides): left for each voxel 1.35, for the whole repeat 33.75; highest less lowest 2.681; spread 0.708; mean over good order, both planes, 14.81; contacts 1089 to 1102; 15 s
+ 29 stages (174 voxels, 1x1 waves, 8x8 slides): left for each voxel 0.843, for the whole repeat 24.45; highest less lowest 1.264; spread 0.253; mean over good order, both planes, 15.68; contacts 1272 to 1280; 21 s
+ 37 stages (222 voxels, 1x1 waves, 8x8 slides): left for each voxel 1.842, for the whole repeat 68.15; highest less lowest 2.903; spread 0.806; mean over good order, both planes, 15.90; contacts 1619 to 1644; 37 s
+ 41 stages (246 voxels, 1x1 waves, 8x8 slides): left for each voxel 0.5277, for the whole repeat 21.63; highest less lowest 1.171; spread 0.312; mean over good order, both planes, 15.03; contacts 1793 to 1802; 48 s

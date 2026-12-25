@@ -1,0 +1,13 @@
+in step: mean 6.94 beats a voxel, highest 26.9; 20 s
+along the easiest way (beats a voxel, every 1/24 of the slide): [ 0.   0.   0.1  0.2  0.4  0.7  1.1  1.6  2.4  8.6 14.6 15.2 26.3 14.7
+ 14.7  4.6  2.2  1.4  0.9  0.6  0.4  0.2  0.1  0. ]
+    1 stages: highest less lowest 26.8778 beats a voxel, 26.9 for the whole repeat; spread 7.3760
+    4 stages: highest less lowest 15.2929 beats a voxel, 61.2 for the whole repeat; spread 4.1156
+    9 stages: highest less lowest 10.7305 beats a voxel, 96.6 for the whole repeat; spread 2.6037
+   16 stages: highest less lowest 7.6188 beats a voxel, 121.9 for the whole repeat; spread 1.6296
+   36 stages: highest less lowest 2.5318 beats a voxel, 91.1 for the whole repeat; spread 0.6485
+   64 stages: highest less lowest 1.2664 beats a voxel, 81.1 for the whole repeat; spread 0.3515
+  144 stages: highest less lowest 1.7121 beats a voxel, 246.5 for the whole repeat; spread 0.4683
+  256 stages: highest less lowest 0.6428 beats a voxel, 164.6 for the whole repeat; spread 0.2041
+  576 stages: highest less lowest 0.3686 beats a voxel, 212.3 for the whole repeat; spread 0.1303
+ 1024 stages: highest less lowest 0.2363 beats a voxel, 242.0 for the whole repeat; spread 0.0791

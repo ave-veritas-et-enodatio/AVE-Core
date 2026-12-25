@@ -1,0 +1,22 @@
+1 stages, 4 voxels a sheet, 24 in all: settled at 11.715 beats a voxel (12 rounds, slope 0.0002); 0 s
+   slid 0.19:    0.278 beats a voxel of the sheet; 1 s
+   slid 0.38:    1.010 beats a voxel of the sheet; 2 s
+   slid 0.57:    2.326 beats a voxel of the sheet; 3 s
+   slid 0.76:    4.477 beats a voxel of the sheet; 5 s
+   slid 0.94:    7.965 beats a voxel of the sheet; 7 s
+   slid 1.13:   11.444 beats a voxel of the sheet; 15 s
+   slid 1.32:    6.449 beats a voxel of the sheet; 21 s
+   slid 1.51:    6.525 beats a voxel of the sheet; 27 s
+   slid 1.70:    8.902 beats a voxel of the sheet; 33 s
+   slid 1.89:   12.154 beats a voxel of the sheet; 39 s
+   slid 2.08:   19.567 beats a voxel of the sheet; 47 s
+   slid 2.27:    7.419 beats a voxel of the sheet; 53 s
+   slid 2.46:    9.892 beats a voxel of the sheet; 60 s
+   slid 2.65:    6.403 beats a voxel of the sheet; 67 s
+   slid 2.83:    7.002 beats a voxel of the sheet; 78 s
+   slid 3.02:    8.474 beats a voxel of the sheet; 89 s
+   slid 3.21:    5.981 beats a voxel of the sheet; 96 s
+   slid 3.40:    7.118 beats a voxel of the sheet; 101 s
+   slid 3.59:    8.962 beats a voxel of the sheet; 105 s
+   slid 3.78:   12.170 beats a voxel of the sheet; 112 s
+1 stages: highest 19.567 beats a voxel of the sheet over the start; largest falls in one step [11.48  5.48  2.07  1.7 ]; all falls 26.48 over a way of 3.78; 112 s

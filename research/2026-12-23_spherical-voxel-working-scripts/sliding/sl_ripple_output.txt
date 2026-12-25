@@ -1,0 +1,7 @@
+foam 0: opened 8, shut 15, not told apart 0; for each voxel and a strain of one 3.01; 3 s
+foam 1: opened 18, shut 9, not told apart 0; for each voxel and a strain of one 3.53; 7 s
+foam 2: opened 12, shut 13, not told apart 0; for each voxel and a strain of one 3.27; 10 s
+foam 3: opened 16, shut 12, not told apart 0; for each voxel and a strain of one 3.67; 14 s
+foam 4: opened 17, shut 13, not told apart 0; for each voxel and a strain of one 3.93; 17 s
+foam 5: opened 16, shut 15, not told apart 0; for each voxel and a strain of one 4.06; 21 s
+all: opened 87, shut 77, ratio 1.130 (by chance alone within 0.156); for each voxel and a strain of one 3.58 +- 0.15

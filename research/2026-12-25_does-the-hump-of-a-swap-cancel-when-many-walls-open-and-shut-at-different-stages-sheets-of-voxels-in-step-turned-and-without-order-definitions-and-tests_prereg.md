@@ -1,6 +1,6 @@
 # Does the hump of a swap cancel when many walls open and shut at different stages? Sheets of voxels that slide in step, turned against each other, and without order. Definitions and tests
 
-**Date:** 2026-12-25, 20:18Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, 20:05Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** test note, hypothesis level, *mine*. Eight lines, Q2014 to Q2021. **None is worked by a script at this commit;** section 4 says what I have by head. Paper only: levels of light's waves on foams that stand still, foams that settle to rest, sums over them. No engine, nothing stepped in time, no file on `main` edited, no claim minted. No black holes.
 
 **Tags.** *Where:* a wall is one contact between two voxels; a sheet is a layer of many; what is asked is how the many add up in bulk. *How fast:* everything far slower than light's beat over a voxel. *How strong:* voxels slide past each other by whole spacings, which is a large change, but for the ripple of Q2014, which is a small one. *Depends on our net:* no net with a pattern of ports is used. It depends on the voxels filling space as a foam, and on how a contact stores.

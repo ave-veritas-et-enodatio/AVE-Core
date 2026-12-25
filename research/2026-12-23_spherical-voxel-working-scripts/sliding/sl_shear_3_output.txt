@@ -1,0 +1,7 @@
+foam 3: as it fell 16.535 beats a voxel, settled 12.644; 20 s
+   shear 0.10: 0.0202 beats a voxel over the start; 52 s
+   shear 0.20: 0.1597 beats a voxel over the start; 93 s
+   shear 0.30: 0.3989 beats a voxel over the start; 131 s
+   shear 0.40: 0.7354 beats a voxel over the start; 168 s
+   shear 0.50: 1.2078 beats a voxel over the start; 217 s
+foam 3: steps down of over 0.3 beats in all 0, sizes [ 0.17  0.11  0.05 -0.01 -0.1  -0.13]; level at the end 1.208 a voxel over the start; 217 s

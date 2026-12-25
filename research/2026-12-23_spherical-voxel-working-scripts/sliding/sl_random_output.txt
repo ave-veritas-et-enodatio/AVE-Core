@@ -1,0 +1,4 @@
+9 voxels on the plane, 12 foams: up and down 16.87 beats in all, +- 1.00; for each voxel 1.874; 6 s
+16 voxels on the plane, 8 foams: up and down 21.14 beats in all, +- 1.41; for each voxel 1.321; 7 s
+36 voxels on the plane, 4 foams: up and down 37.39 beats in all, +- 1.54; for each voxel 1.039; 10 s
+64 voxels on the plane, 2 foams: up and down 57.31 beats in all, +- 0.18; for each voxel 0.895; 21 s

@@ -1,0 +1,4 @@
+1 stages, jiggle 0.2, 300 draws: over the first slide [0.    1.624 3.206 3.815] +- [0.    0.22  0.251 0.261]
+1 stages, jiggle 0.32, 300 draws: over the first slide [ 0.    -0.023  0.292  0.215] +- [0.    0.306 0.35  0.368]
+5 stages, jiggle 0.1, 200 draws: over the first slide [ 0.     0.    -0.093  0.163] +- [0.    0.155 0.178 0.178]
+5 stages, jiggle 0.2, 900 draws: over the first slide [0.    0.053 0.18  0.109] +- [0.    0.091 0.133 0.141]
