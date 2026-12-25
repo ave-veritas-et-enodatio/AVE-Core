@@ -1,6 +1,6 @@
 # An electron can be alone because its three phases are alike. A quark's odd side is held where walls stay shut to a weak field: saturation cannot do that, and phases that mix can. Thirds go together with one potential per voxel
 
-**Date:** 2026-12-25, 20:17Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, 20:17Z, with additions of 20:21Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: lines through the walls of a foam at rest, a published recursion, counting on lists of voxels, one wave equation. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-25_can-a-quarks-odd-side-end-by-itself-which-kind-of-wall-keeps-its-lines-bundled-can-foam-blend-one-color-into-another-and-can-thirds-on-seams-go-with-one-potential-per-voxel-definitions-and-tests_prereg.md`
@@ -36,7 +36,7 @@ Prereg-commit: `d328863`
 - **Such a wall can come from phases that mix.** Four walls in a row and four side by side leave a plain wall as it was. Turns that mix do not add up in a row like numbers, and a little stiffness is lost at every doubling. After 44 doublings from a voxel color's is used up. Light's is not touched, since mixing cannot get at the part in step. *This is the known theory of the strong push, read in walls.*
 - **Foam by itself only counts to three.** The smooth turning of one color into another comes if a voxel cannot tell its three phases apart.
 - **Thirds go together with one potential per voxel,** *Grant's* lean of 18:56Z. A seam touches five voxels, three round it and one at each end. If each keeps a book for sides and one for ends, thirds and halves come out as before, charge sits in voxels, and light's lines go through walls. **An electron is then one voxel with its three phases alike.**
-- *What is put in, and does not come out:* how strong color is at a voxel. *What failed:* three of the eleven lines have a number wrong (section 10). None of them turns an answer round.
+- *What is put in, and does not come out:* how strong color is at a voxel. *What failed:* three of the eleven lines have a number wrong (section 10), and the last words of a fourth are taken back (end of section 6). None of them turns an answer round.
 
 ![Lines through plain walls and through walls that stay shut to a weak field, what a further voxel costs, and how color's walls lose their channels with size while light's do not](2026-12-23_spherical-voxel-working-scripts/oddside/walls_shut_to_a_weak_field.png)
 
@@ -109,10 +109,18 @@ Put walls together to blocks twice as wide: four in a row have a quarter of the 
 
 - **By itself it only counts to three.** A step from voxel to voxel hands a phase on or does not.
 - **It can, if no voxel can tell its three phases apart.** Then a wall can only compare, and it passes any mixture. The odd parts have 8 directions then in place of 2.
-- **What a whole unit must be like:** it hands one phase to each of its three voxels, in all six orders, with the sign of the order. Then no mixture leaves a mark. With all orders alike it does. *If marks exclude one another, as an electron does another, the right one is just the one that stays as it is when two of its voxels change places.* So nothing extra is asked of the seam.
+- **What a whole unit must be like:** it hands one phase to each of its three voxels, in all six orders, with the sign of the order. Then no mixture leaves a mark. With all orders alike it does. *If marks exclude one another, as an electron does another, the right one is just the one that stays as it is when two of its voxels change places.* So nothing extra is asked of the seam. *Taken back at the end of this section.*
 - **Three sides take three phases, two ends two labels.** A blind whole unit exists only if the number of places is a multiple of the number of phases. This is the one thing foam would add: why three, and why two.
 - **All turns that a whole unit does not notice** have 8 + 3 + 1 directions, those of the known pushes. The one has $-1/3$ for a side and $+1/2$ for an end. In which order it is done with any of the others makes no difference, so none of them carries its charge. That is light's family. *Known* (arXiv 0904.1556). If a voxel could mix a side with an end there would be 24.
 - **Measured:** the number that tells separate phases (0) from mixing ones (3) is 2.89 ± 0.21 (*published*, events with several jets in electron-positron collisions). So the three phases do mix.
+
+*Added after, 20:21Z, when this note had been on the branch for a few minutes. What set it off is section 9CM, by which a vacuum may take in and give out line ends in even numbers only:*
+
+- **A quark's or an electron's marks cannot themselves be things that exclude one another.** A whole unit hands out five marks, an odd number. If they excluded one another, two units far apart would feel which of them came first, and nothing in nature does (*standard*). So marks are charges only, and what makes an electron keep out of another's way has to come from elsewhere.
+- **Then the orders need their sign,** in three-phase words the plus sequence less the minus sequence. For the three sides alone "plus" is a sense of turning about the seam, and it depends on the end from which one looks. For the two ends alone it is an arrow along the seam. **Together they are a screw, and a screw looks the same from both ends.** So three sides *and* two ends can be alike on every seam of an uneven foam, with no arrow on any. Neither can by itself. That is a reason why the two belong together.
+- **No hand comes of it.** A mirror turns the unit's sign, but so does counting every mark with the other sign, and nobody can notice that.
+- **It keeps the rule of even numbers.** On the four strands of section 9GD a side mark is two line ends and an end mark none, so a whole unit is six.
+- **Saving energy does not pick such units.** One seam by itself lies at −5.52 with all orders alike and at −4.82 with signed ones, in units of what a mark costs, where a unit comes and goes with that same strength. By a known theorem the like holds on any net (section 9CM). So that a voxel cannot tell its phases apart does not come by itself. It is put in.
 
 ## 7. Grant's word screening
 
@@ -176,7 +184,7 @@ Section 9GN had halves on corners, and then field lines run along seams. That is
 *Holds.* Known.
 
 - Frozen (Q1518): "the foam by itself only counts to three. A unit that hands its three voxels one phase each is blind if its six orders carry the sign of the order, and not blind if they all count alike. If the marks exclude one another, the blind one is the one that stays as it is when two of its voxels change places, so nothing extra is asked of the seam. A whole unit that is blind exists only if the number of its sides is a multiple of the number of phases: three sides take three phases, and two ends two labels"
-*Holds.* *Counting,* and known.
+*Holds in its counting,* which is known. *Its words "so nothing extra is asked of the seam" I take back:* marks that exclude one another cannot come five at a time, so the orders have to carry their sign (end of section 6).
 
 - Frozen (Q1519): "all turns among three phases and two labels that a whole unit does not notice have 8 + 3 + 1 directions. The one gives a side $-1/3$ and an end $+1/2$ and turns with all the others, so nothing carries its charge. If a voxel could mix a side with an end there would be 24"
 *Holds.* *Counting,* and known.
@@ -193,7 +201,7 @@ Section 9GN had halves on corners, and then field lines run along seams. That is
 - Frozen (Q1523): "the seam that comes or goes in a swap touches just the five voxels of the swap: the three that meet round it and the two that lose touch. When it goes, its unit can always be handed on to other seams so that no voxel is left with a mark. I would guess that some tens of units shift for it"
 *Holds,* and my guess at its end was wrong: 3 or 5 units, not some tens. *Could have failed.*
 
-**Second ways,** all of which agree. The six laws of section 2 were solved without any foam, from the stream function in a round box. One doubling of the recursion was done with whole numbers only, and the loss of two labels by adding up over the turn. The strength at a voxel comes from the closed form as well. The bottom levels were found by stepping outward. The free numbers were counted with another arithmetic, and the fewest units in a swap by looking through all pairs of units. The turns of section 6 were tried with finite turns drawn at random.
+**Second ways,** all of which agree. The six laws of section 2 were solved without any foam, from the stream function in a round box. One doubling of the recursion was done with whole numbers only, and the loss of two labels by adding up over the turn. The strength at a voxel comes from the closed form as well. The bottom levels were found by stepping outward. The free numbers were counted with another arithmetic, and the fewest units in a swap by looking through all pairs of units. The lowest levels of one seam were stepped again on all $3^{13}$ of its fillings. The turns of section 6 were tried with finite turns drawn at random.
 
 ## 11. What is put in, and what speaks against it
 
@@ -219,19 +227,19 @@ Section 9GN had halves on corners, and then field lines run along seams. That is
 
 ## 14. For Grant to say, and what is next
 
-- A question, named 144: **may I take it that a voxel cannot tell its three phases apart?** It follows from *Grant's* own assumption that no voxel has a state of its own, and it is what makes color blend and hold. I would allow it.
+- A question, number 145 (this note called it 144 at first, a number that another section had taken minutes earlier): **may I take it that a voxel cannot tell its three phases apart?** It follows from *Grant's* own assumption that no voxel has a state of its own, and it is what makes color blend and hold. I would allow it.
 - *Next, on paper:* the three-phase tools that *Grant* named at 19:49Z and 19:51Z. They have their own test note and result.
 
 Pictures, in `research/2026-12-23_spherical-voxel-working-scripts/oddside/`: `walls_shut_to_a_weak_field.png`.
 
 ## 15. Sources
 
-- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:6033: "Nothing here holds the thirds in."
-- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:6035: "It pulls against one potential to a voxel,"
-- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:6031: "Our four ports are then the four seams at a corner."
-- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:3454: "$3.5\times10^{-29}$ m on the four-port net."
-- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:6030: "if voxels flow, their walls have no pull of their own"
-- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:7120: "Light sits in the walls."
+- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:6086: "Nothing here holds the thirds in."
+- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:6088: "It pulls against one potential to a voxel,"
+- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:6084: "Our four ports are then the four seams at a corner."
+- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:3461: "$3.5\times10^{-29}$ m on the four-port net."
+- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:6083: "if voxels flow, their walls have no pull of their own"
+- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:7174: "Light sits in the walls."
 - *From other threads of this project, un-audited:* that light's lines go through walls and what a voxel at one potential is (sections 9PA and 9YB); that walls have no pull (9WB); the spacing for hopping electrons (9UB); what AVE's own books say of quarks (a note in the project's shared folder, 19:42Z, with the color number of section 6).
 - *Published:* a medium that keeps a voltage at a weak field, <https://arxiv.org/abs/hep-th/0207179>. The recursion for mixing phases ends in shut walls, <https://arxiv.org/abs/0707.2179>. Where the bundle breaks, <https://arxiv.org/abs/1902.04006>. How wide it is, <https://arxiv.org/abs/1701.03371>. Magnets against charges in the strong push, <https://arxiv.org/abs/hep-th/9809060>, section 3.4. The turns that leave a five-fold whole alone, <https://arxiv.org/abs/0904.1556>. A count in threes on a cubic net, <https://www.osti.gov/biblio/5866743>. The number that shows mixing, <https://arxiv.org/abs/hep-ex/0603011>. Levels of the bottom pair: Particle Data Group, 2025.
 

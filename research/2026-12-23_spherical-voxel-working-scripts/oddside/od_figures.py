@@ -143,6 +143,17 @@ def side(root=None):
     assert c3["random 1"] == c3["random 3"] == {"one book": 0, "two books": 1, "phases and labels": 4} and c3["Kelvin"] == {"one book": 0, "two books": 4, "phases and labels": 10}
     turns = c4["largest change of a whole unit under finite turns"]
     assert turns["three with three, two with two, no turn of all in all"] < 1e-12 and min(turns["the same with a turn of all left in"], turns["sides mixed with ends"]) > .5
+    # added after the fixed lines: a whole unit under the seam's own turns and mirrors, and what saving energy would pick
+    u, c5 = load("signs"), load("check_5")
+    turns, mirrors = [x for x in u["moves"] if x["turn or mirror"] == "turn"], [x for x in u["moves"] if x["turn or mirror"] == "mirror"]
+    assert len(turns) == len(mirrors) == 6 and u["marks of a whole unit"] == 5 and u["line ends on the four strands that one side mark changes"] == [2] and u["worst miss of blindness"] < 1e-12
+    assert [sum(x["marks that share"][k] < 0 for x in turns) for k in ("sides", "ends", "both")] == [3, 3, 0] and all(x["marks that share"]["both"] == -1 for x in mirrors)
+    assert all(v == 1 for x in u["moves"] for v in x["marks that exclude"].values())
+    for x in u["lowest level"]:
+        k = x["strength of a unit over the cost of a mark"]
+        assert abs(x["signed orders"] - c5["signed orders, strength %s" % k]) < 1e-9 and abs(x["all orders alike"] - c5["all orders alike, strength %s" % k]) < 1e-9 and x["all orders alike"] < x["signed orders"]
+        if k == 1:
+            out["LOW SIGNED"], out["LOW ALIKE"] = "−" + f(-x["signed orders"]), "−" + f(-x["all orders alike"])
     out["WALL VOLT"] = f(PULL * 1e9 * VOXEL * 1e6, 1)         # millionths of an electronvolt for a whole load through one wall
     return out
 

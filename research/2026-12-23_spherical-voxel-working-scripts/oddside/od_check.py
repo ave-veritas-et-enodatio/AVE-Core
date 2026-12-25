@@ -1,5 +1,5 @@
 """Second ways for the step on a quark's odd side and for the one on three-phase tools. Each part shares no working code with the script it checks, but for the law of a wall, the lists of seams and the measured numbers.
-Usage: od_check.py <part 1 to 4>. Writes check_<part>.json."""
+Usage: od_check.py <part 1 to 5>. Writes check_<part>.json."""
 import json
 import os
 import sys
@@ -275,6 +275,48 @@ def part_four():
     return out
 
 
+def part_five(rounds=60):
+    """One seam by itself, on all 3^13 fillings of its thirteen places (a place holds a mark, none, or the opposite of one), stepped from the empty seam: the lowest level with signed orders and with all alike.
+    The other script lists only what can be reached and uses a library's search."""
+    import itertools
+    out = {}
+    filled = sum(np.arange(-1, 2).reshape([3 if k == place else 1 for k in range(13)]) ** 2 for place in range(13)).astype(float)
+
+    def shifted(v, places, up):
+        """Puts one mark more (or less) on each of the places. What would leave the range is dropped."""
+        take, put = [slice(None)] * 13, [slice(None)] * 13
+        for place in places:
+            take[place], put[place] = (slice(0, 2), slice(1, 3)) if up else (slice(1, 3), slice(0, 2))
+        new = np.zeros_like(v)
+        new[tuple(put)] = v[tuple(take)]
+        return new
+
+    def even(order):
+        return np.linalg.det(np.eye(len(order))[list(order)]) > 0
+
+    units = [([3 * v + a[v] for v in range(3)] + [9 + 2 * v + b[v] for v in range(2)], 1 if even(a) == even(b) else -1) for a in itertools.permutations(range(3)) for b in itertools.permutations(range(2))]
+    for name in ("signed orders", "all orders alike"):
+        for strength in (0.3, 1.0, 3.0):
+            v = np.zeros((3,) * 13)
+            v[(1,) * 13] = 1
+            last, size, a, b = np.zeros_like(v), 0.0, [], []
+            for _ in range(rounds):
+                new = filled * v - size * last
+                for places, sign in units:
+                    amount = strength * (sign if name == "signed orders" else 1)
+                    new -= amount * (shifted(v, places, True) + shifted(v, places, False))
+                a.append(float((new * v).sum()))
+                new -= a[-1] * v
+                size = float(np.sqrt((new * new).sum()))
+                if size < 1e-9:
+                    break
+                b.append(size)
+                last, v = v, new / size
+            t = np.diag(a) + np.diag(b[:len(a) - 1], 1) + np.diag(b[:len(a) - 1], -1)
+            out["%s, strength %s" % (name, strength)] = float(np.linalg.eigvalsh(t)[0])
+    return out
+
+
 if __name__ == "__main__":
     part = int(sys.argv[1])
-    json.dump([part_one, part_two, part_three, part_four][part - 1](), open(os.path.join(HERE, "check_%d.json" % part), "w"), indent=1)
+    json.dump([part_one, part_two, part_three, part_four, part_five][part - 1](), open(os.path.join(HERE, "check_%d.json" % part), "w"), indent=1)

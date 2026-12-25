@@ -1,0 +1,269 @@
+{
+ "moves": [
+  {
+   "turn or mirror": "turn",
+   "order of the places": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "marks that share": {
+    "sides": 1,
+    "ends": 1,
+    "both": 1
+   },
+   "marks that exclude": {
+    "sides": 1,
+    "ends": 1,
+    "both": 1
+   }
+  },
+  {
+   "turn or mirror": "turn",
+   "order of the places": [
+    1,
+    2,
+    0,
+    3,
+    4
+   ],
+   "marks that share": {
+    "sides": 1,
+    "ends": 1,
+    "both": 1
+   },
+   "marks that exclude": {
+    "sides": 1,
+    "ends": 1,
+    "both": 1
+   }
+  },
+  {
+   "turn or mirror": "turn",
+   "order of the places": [
+    0,
+    2,
+    1,
+    4,
+    3
+   ],
+   "marks that share": {
+    "sides": -1,
+    "ends": -1,
+    "both": 1
+   },
+   "marks that exclude": {
+    "sides": 1,
+    "ends": 1,
+    "both": 1
+   }
+  },
+  {
+   "turn or mirror": "mirror",
+   "order of the places": [
+    0,
+    1,
+    2,
+    4,
+    3
+   ],
+   "marks that share": {
+    "sides": 1,
+    "ends": -1,
+    "both": -1
+   },
+   "marks that exclude": {
+    "sides": 1,
+    "ends": 1,
+    "both": 1
+   }
+  },
+  {
+   "turn or mirror": "turn",
+   "order of the places": [
+    2,
+    0,
+    1,
+    3,
+    4
+   ],
+   "marks that share": {
+    "sides": 1,
+    "ends": 1,
+    "both": 1
+   },
+   "marks that exclude": {
+    "sides": 1,
+    "ends": 1,
+    "both": 1
+   }
+  },
+  {
+   "turn or mirror": "turn",
+   "order of the places": [
+    1,
+    0,
+    2,
+    4,
+    3
+   ],
+   "marks that share": {
+    "sides": -1,
+    "ends": -1,
+    "both": 1
+   },
+   "marks that exclude": {
+    "sides": 1,
+    "ends": 1,
+    "both": 1
+   }
+  },
+  {
+   "turn or mirror": "mirror",
+   "order of the places": [
+    1,
+    2,
+    0,
+    4,
+    3
+   ],
+   "marks that share": {
+    "sides": 1,
+    "ends": -1,
+    "both": -1
+   },
+   "marks that exclude": {
+    "sides": 1,
+    "ends": 1,
+    "both": 1
+   }
+  },
+  {
+   "turn or mirror": "turn",
+   "order of the places": [
+    2,
+    1,
+    0,
+    4,
+    3
+   ],
+   "marks that share": {
+    "sides": -1,
+    "ends": -1,
+    "both": 1
+   },
+   "marks that exclude": {
+    "sides": 1,
+    "ends": 1,
+    "both": 1
+   }
+  },
+  {
+   "turn or mirror": "mirror",
+   "order of the places": [
+    0,
+    2,
+    1,
+    3,
+    4
+   ],
+   "marks that share": {
+    "sides": -1,
+    "ends": 1,
+    "both": -1
+   },
+   "marks that exclude": {
+    "sides": 1,
+    "ends": 1,
+    "both": 1
+   }
+  },
+  {
+   "turn or mirror": "mirror",
+   "order of the places": [
+    2,
+    0,
+    1,
+    4,
+    3
+   ],
+   "marks that share": {
+    "sides": 1,
+    "ends": -1,
+    "both": -1
+   },
+   "marks that exclude": {
+    "sides": 1,
+    "ends": 1,
+    "both": 1
+   }
+  },
+  {
+   "turn or mirror": "mirror",
+   "order of the places": [
+    1,
+    0,
+    2,
+    3,
+    4
+   ],
+   "marks that share": {
+    "sides": -1,
+    "ends": 1,
+    "both": -1
+   },
+   "marks that exclude": {
+    "sides": 1,
+    "ends": 1,
+    "both": 1
+   }
+  },
+  {
+   "turn or mirror": "mirror",
+   "order of the places": [
+    2,
+    1,
+    0,
+    3,
+    4
+   ],
+   "marks that share": {
+    "sides": -1,
+    "ends": 1,
+    "both": -1
+   },
+   "marks that exclude": {
+    "sides": 1,
+    "ends": 1,
+    "both": 1
+   }
+  }
+ ],
+ "worst miss of blindness": 3.510833468576701e-16,
+ "marks of a whole unit": 5,
+ "line ends on the four strands that one side mark changes": [
+  2
+ ],
+ "lowest level": [
+  {
+   "strength of a unit over the cost of a mark": 0.3,
+   "states": 189,
+   "signed orders": -0.4601206858064452,
+   "all orders alike": -0.4647558072822323
+  },
+  {
+   "strength of a unit over the cost of a mark": 1.0,
+   "states": 189,
+   "signed orders": -4.823540487654459,
+   "all orders alike": -5.5195900657417925
+  },
+  {
+   "strength of a unit over the cost of a mark": 3.0,
+   "states": 189,
+   "signed orders": -21.849364844623945,
+   "all orders alike": -25.837035564925582
+  }
+ ]
+}

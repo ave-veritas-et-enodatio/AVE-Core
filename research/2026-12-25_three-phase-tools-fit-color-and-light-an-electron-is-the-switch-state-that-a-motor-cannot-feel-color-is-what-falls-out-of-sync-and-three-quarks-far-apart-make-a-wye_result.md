@@ -1,6 +1,6 @@
 # Three-phase tools fit color and light: an electron is the switch state that a motor cannot feel, color is what falls out of sync, small swaps need one phase that is free to run ahead, and three quarks far apart make a wye
 
-**Date:** 2026-12-25, 20:17Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, 20:17Z, with additions of 20:21Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: tables, small matrices, shortest ways through a foam at rest, one least-cost sheet. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-25_which-three-phase-tools-fit-clarkes-zero-alpha-and-beta-the-inverters-eight-switch-states-fast-flicker-and-wye-against-delta-for-three-quarks-definitions-and-tests_prereg.md`
@@ -17,7 +17,7 @@ Prereg-commit: `d4dcfa2`
 | color at the Z from five alike places, 0.069; the mutual part, 6.2 per cent | the three pushes' strengths at the Z; the same spacing; Planck's constant |
 
 *On the spacing:* section 9UB asks for some $10^{-31}$ m where an electron hops from voxel to voxel. That adds 8 doublings and changes no answer here.
-**Put in by hand:** foam (*Grant's* lean), three phases and two labels, whole units on seams, and that a voxel cannot tell its phases apart (question 144).
+**Put in by hand:** foam (*Grant's* lean), three phases and two labels, whole units on seams, and that a voxel cannot tell its phases apart (question 145).
 **Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *Mine*: un-audited. *By head*: worked without a script. *Counting*: could hardly have failed. *Added after*: not among the fixed lines.
 
 ---
@@ -132,7 +132,7 @@ What is left of a phase after one trip round a ring of voxels, from the recursio
 |---|---|
 | Clarke (zero, alpha, beta) | fits as it stands: light, and two of color's eight waves |
 | Park (a frame that turns with the rotor) | every voxel may take its own angle as zero, and only differences count. That is what "a voxel cannot tell its phases apart" says, for one angle |
-| Fortescue (plus, minus and zero sequence) | plus and minus are the two senses in which a field can turn about a seam; zero is light |
+| Fortescue (plus, minus and zero sequence) | plus and minus are the two senses in which a field can turn about a seam; zero is light. *Added 20:21Z:* a whole unit on a seam is the plus sequence less the minus sequence (the other note, end of section 6) |
 | neutral wire, grounding | an electron's whole load goes by the neutral; a proton's color needs none |
 | delta winding that blocks the zero sequence | a ring of three walls round a seam cannot carry a common mode in from outside. *Lead, not worked* |
 | wye against delta | section 6 |
@@ -156,15 +156,15 @@ What is left of a phase after one trip round a ring of voxels, from the recursio
 ## 12. What is next
 
 - *On paper:* what would make a seam's three walls act as couplers that keep phase, and whether the half-turn walls that another thread is working on (*Grant's* picture of 20:01Z) are such couplers. That is a question for that thread first.
-- Question 144 of the other note stays the one for *Grant*: may a voxel be taken as unable to tell its three phases apart?
+- Question 145 of the other note (144 at first) stays the one for *Grant*: may a voxel be taken as unable to tell its three phases apart?
 
 Picture, in `research/2026-12-23_spherical-voxel-working-scripts/oddside/`: `electron_as_a_switch_state.png`.
 
 ## 13. Sources
 
-- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:6025: "An electron is then an end with its three sides alike, and a quark has one side odd,"
-- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:6028: "A field that turns about the seam reaches its three voxels a third of a cycle apart, as the magnet in a generator does."
-- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:5897: "120 degrees apart, and screening each other: yes, but in no direction in space."
+- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:6078: "An electron is then an end with its three sides alike, and a quark has one side odd,"
+- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:6081: "A field that turns about the seam reaches its three voxels a third of a cycle apart, as the magnet in a generator does."
+- `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`:5949: "120 degrees apart, and screening each other: yes, but in no direction in space."
 - *Published:* charges as three things that are there or not, <https://en.wikipedia.org/wiki/Rishon_model>. Three quarks at rest: <https://arxiv.org/abs/hep-lat/0209062> (delta close in, wye far out) and <https://arxiv.org/abs/hep-lat/0204011> (a wye throughout). Finite lists of turns for color and where they freeze: <https://arxiv.org/abs/1906.11213>, 3.935 for six over the strength's square, so 3.935/6 as a stiffness. Orders and phases without the six: <https://arxiv.org/abs/2101.02227>.
 
 **Nothing here is a ruling.** Foam is *Grant's* lean.

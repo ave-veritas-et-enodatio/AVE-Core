@@ -17,7 +17,7 @@ Prereg-commit: `d4dcfa2`
 | color at the Z from five alike places, @@FIVE COLOR@@; the mutual part, @@MUTUAL@@ per cent | the three pushes' strengths at the Z; the same spacing; Planck's constant |
 
 *On the spacing:* section 9UB asks for some $10^{-31}$ m where an electron hops from voxel to voxel. That adds 8 doublings and changes no answer here.
-**Put in by hand:** foam (*Grant's* lean), three phases and two labels, whole units on seams, and that a voxel cannot tell its phases apart (question 144).
+**Put in by hand:** foam (*Grant's* lean), three phases and two labels, whole units on seams, and that a voxel cannot tell its phases apart (question 145).
 **Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *Mine*: un-audited. *By head*: worked without a script. *Counting*: could hardly have failed. *Added after*: not among the fixed lines.
 
 ---
@@ -126,7 +126,7 @@ What is left of a phase after one trip round a ring of voxels, from the recursio
 |---|---|
 | Clarke (zero, alpha, beta) | fits as it stands: light, and two of color's eight waves |
 | Park (a frame that turns with the rotor) | every voxel may take its own angle as zero, and only differences count. That is what "a voxel cannot tell its phases apart" says, for one angle |
-| Fortescue (plus, minus and zero sequence) | plus and minus are the two senses in which a field can turn about a seam; zero is light |
+| Fortescue (plus, minus and zero sequence) | plus and minus are the two senses in which a field can turn about a seam; zero is light. *Added 20:21Z:* a whole unit on a seam is the plus sequence less the minus sequence (the other note, end of section 6) |
 | neutral wire, grounding | an electron's whole load goes by the neutral; a proton's color needs none |
 | delta winding that blocks the zero sequence | a ring of three walls round a seam cannot carry a common mode in from outside. *Lead, not worked* |
 | wye against delta | section 6 |
@@ -150,7 +150,7 @@ What is left of a phase after one trip round a ring of voxels, from the recursio
 ## 12. What is next
 
 - *On paper:* what would make a seam's three walls act as couplers that keep phase, and whether the half-turn walls that another thread is working on (*Grant's* picture of 20:01Z) are such couplers. That is a question for that thread first.
-- Question 144 of the other note stays the one for *Grant*: may a voxel be taken as unable to tell its three phases apart?
+- Question 145 of the other note (144 at first) stays the one for *Grant*: may a voxel be taken as unable to tell its three phases apart?
 
 Picture, in `research/2026-12-23_spherical-voxel-working-scripts/oddside/`: `electron_as_a_switch_state.png`.
 
