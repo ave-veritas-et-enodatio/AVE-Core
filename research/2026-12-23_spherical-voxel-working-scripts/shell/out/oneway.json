@@ -1,0 +1,13 @@
+{
+ "largest miss at 200 random places": {
+  "charge +1: parts along the line of sight times the charge; motion is -i d/dr times the charge": [
+   3.894870465223244e-16,
+   4.257497883880494e-12
+  ],
+  "charge -1: parts along the line of sight times the charge; motion is -i d/dr times the charge": [
+   6.661462492630321e-16,
+   6.368146334088247e-12
+  ]
+ },
+ "reading": "charge +1, left half: i d/dt f = + i df/dr, so f runs in only; right half: i d/dt f = - i df/dr, so f runs out only; charge -1 the other way about"
+}

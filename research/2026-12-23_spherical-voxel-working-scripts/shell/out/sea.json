@@ -1,0 +1,37 @@
+{
+ "cost to the sea of one face, in rounds, by number of lines": {
+  "1": {
+   "soft cut let go": 0.2649659500457347,
+   "zeta": 0.26509548356193313,
+   "in print": 0.265
+  },
+  "2": {
+   "soft cut let go": 0.6726340342106091,
+   "zeta": 0.6731525151283815,
+   "in print": 0.673
+  },
+  "3": {
+   "soft cut let go": 1.1852673070505262,
+   "zeta": 1.186434040531306,
+   "in print": 1.186
+  },
+  "4": {
+   "soft cut let go": 1.7848266714149053,
+   "zeta": 1.7869007675269153,
+   "in print": 1.787
+  }
+ },
+ "one round on a voxel of radius 1.75e-29 m, GeV and electron weights": [
+  11275827451428.572,
+  2.2066243876682276e+16
+ ],
+ "one line, both faces at that radius: GeV, electron weights": [
+  5978341861594.755,
+  1.1699323181769266e+16
+ ],
+ "two lines, the same": [
+  15180703218165.582,
+  2.970789513004984e+16
+ ],
+ "the two waves near nought, over the end's whole cost": 8.547503000500682e-17
+}

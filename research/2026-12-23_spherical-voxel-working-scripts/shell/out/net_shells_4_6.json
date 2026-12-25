@@ -1,0 +1,72 @@
+{
+ "4": {
+  "0 lines": {
+   "near nought": [],
+   "next": 0.0717
+  },
+  "1 lines": {
+   "near nought": [
+    0.000342
+   ],
+   "next": 0.09683,
+   "largest near over next": 0.00353,
+   "one hand: share inside the middle of the layer": [
+    0.00069
+   ],
+   "other hand: share inside the middle of the layer": [
+    0.99871
+   ]
+  },
+  "2 lines": {
+   "near nought": [
+    0.000159,
+    0.00045
+   ],
+   "next": 0.11543,
+   "largest near over next": 0.00389,
+   "one hand: share inside the middle of the layer": [
+    0.0007,
+    0.00064
+   ],
+   "other hand: share inside the middle of the layer": [
+    0.99874,
+    0.99866
+   ]
+  }
+ },
+ "5": {
+  "0 lines": {
+   "near nought": [],
+   "next": 0.0674
+  },
+  "1 lines": {
+   "near nought": [
+    0.000489
+   ],
+   "next": 0.09349,
+   "largest near over next": 0.00523,
+   "one hand: share inside the middle of the layer": [
+    0.00068
+   ],
+   "other hand: share inside the middle of the layer": [
+    0.99859
+   ]
+  },
+  "2 lines": {
+   "near nought": [
+    0.000344,
+    0.000578
+   ],
+   "next": 0.11415,
+   "largest near over next": 0.00506,
+   "one hand: share inside the middle of the layer": [
+    0.00067,
+    0.00067
+   ],
+   "other hand: share inside the middle of the layer": [
+    0.99865,
+    0.99854
+   ]
+  }
+ }
+}

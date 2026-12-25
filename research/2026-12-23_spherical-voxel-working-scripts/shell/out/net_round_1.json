@@ -1,0 +1,26 @@
+{
+ "near nought": [
+  0.000404
+ ],
+ "next": 0.12212,
+ "largest near over next": 0.00331,
+ "one hand: share inside the middle of the layer": [
+  0.00054
+ ],
+ "other hand: share inside the middle of the layer": [
+  0.99887
+ ],
+ "quarter turn: largest change of the wave's matrix": 1.5700924586837752e-16,
+ "quarter turn, one hand: size, and angle to the first in degrees": [
+  [
+   1.0,
+   0.0
+  ]
+ ],
+ "quarter turn, other hand: size, and angle to the first in degrees": [
+  [
+   1.0,
+   0.0
+  ]
+ ]
+}
