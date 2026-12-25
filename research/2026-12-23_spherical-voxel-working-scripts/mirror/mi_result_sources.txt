@@ -9,4 +9,4 @@ HIDE|Read that way no twin is missing: the electron's right half is the partner 
 SEA|Where the strengths of the strands and of both hands' labels meet is known from section 9GC, $5\times10^{13}$ GeV.
 HALF|The left one pushes on itself 1.6 times as strongly as the right one, at the largest spacing allowed.
 FACES|Then the bend has to be $2.9\times10^{-6}$, and not $5\times10^{-16}$.
-NET|self.dt = dx / (self.c * np.sqrt(2.0))
+PUSH|A consistent cavitation rate: no.

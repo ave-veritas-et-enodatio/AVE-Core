@@ -101,12 +101,15 @@ steady, carriers, tick = paper["a steady push from one side"], paper["the weak f
 K = dict(map(tuple, clocked["tick, in the time light takes for one spacing, and K"])); show = (.1, .25, .5, .75, .9, 1., 1.1, 1.5, 2.)
 assert abs(K[1.]) < 1e-8 and abs(K[.01] / a["K"] - 1) < 2e-4 and all(abs(x[1] - K[x[0]]) < 1e-5 for x in clocked["with fewer waves and beats"]) and abs(finite["for long waves"] / a["K"] - 1) < 1e-4
 ticks = load("ticks"); sorts = ticks["tables a push can set, the same without mirror images, number of moves"]; long_way = ticks["plain net in four directions, its long diagonal as time"]
-five, walk, holes = ticks["five links to a place, one of them as time"], ticks["published wave in ticks of real time"], ticks["voxels and gaps"]
+walk, holes = ticks["published wave in ticks of real time"], ticks["voxels and gaps"]
 assert [sorts[k][:2] for k in ("net with four ports that stands still, and a clock", "plain net in four directions", "five links to a place")] == [[2, 2], [1, 1], [1, 1]] and long_way["hops"] == long_way["sets of places before they repeat"] == 4
 tickd = long_way["a tick, in the time light takes from voxel to voxel"]; assert abs(ticks["a pulse only handed on gets, away from a port, at the most, in hops a tick"][1] - 1 / 3) < 1e-12
 assert all(abs(x - tickd) < 1e-4 for x in walk["top speed, in hops a tick, slowest and fastest of 200 directions"]) and [1, -1, False] in walk["light waves: the tick on them (1 or half a turn, -1), their hand, is it the wave itself"] and walk["hops through the four ports, and straight back from them"] == [4, 4]
 assert max(abs(x - 1) for x in holes["from the middle of sets 2 and 3 to the nearest voxel"]) < 1e-9 and holes["farthest of 4,000 random places"] < 1 and holes["neighbors one hop away in the next set, for sets 0 and 2"] == [4, 4]
-R.update(TICKD="%.2f" % tickd, LASTS="%.2f" % five["a voxel lasts, in the time light takes from voxel to voxel"])
+real, less, off_by = clocked["a clock that really ticks: tick and K"], clocked["with fewer waves"], clocked["its carrier's trembling over the closed form, less one"]
+assert abs(real[0][1] / a["K"] - 1) < 1e-4 and all(x[1] > y[1] for x, y in zip(real, real[1:])) and all(abs(x[1] / y[1] - 1) < 1e-5 for x, y in zip(real, less)) and max(map(abs, off_by)) < 1e-12 and abs(real[-1][0] - tickd) < 1e-3
+shown = [x for x in real if x[0] in (.1, .2, .3, .4, .5, .577)]
+R.update(TICKD="%.2f" % tickd, PARTR="%.2f" % (100 * a[part] * real[-1][1] / a["K"]), TICKSR=" | ".join("%g" % x[0] for x in shown), BARSR="---|" * len(shown), KSR=" | ".join(minus(x[1]) for x in shown), TREMBLE=sci(max(map(abs, off_by)), up=True))
 grids = load("join"); assert abs(grids["20"]["K"] / grids["16"]["K"] - 1) < 1e-5
 ground = [c["energy of the voxel wanted if the ground of section 9GF tells left from right, over the Planck energy"] for c in (ca, cb)]
 logs = [r["change of K over s, for each factor e"] for r in load("carriers")["rows"]]; assert abs(logs[-1] / load("carriers")["by head"] - 1) < 1e-3
@@ -145,7 +148,7 @@ def quoted(path, quote):
 
 NAMES = {"FIRST": first, "LAST": one_note("2026-12-25_the-bend-by-itself-is-out-as-the-electrons-weight*_result.md"), "COAT": one_note("2026-12-24_one-smooth-surface-does-not-carry*_result.md"), "HIDE": one_note("2026-12-25_the-supply-that-gives-the-electron-its-weight-does-not-hide*_result.md"),
          "SEA": one_note("2026-12-25_line-ends-without-a-twist-can-hold-the-ground*_result.md"), "HALF": one_note("2026-12-25_half-of-an-electrons-charge-sits-on-the-twisted-end*_result.md"), "FACES": one_note("2026-12-25_one-boundary-can-have-two-slightly-different-sides*_result.md"),
-         "NET": "src/ave/core/k4_tlm.py"}
+         "PUSH": one_note("2026-12-24_a-steady-one-sided-push-gives-the-electrons-weight-its-form*_result.md")}
 sources = [quoted(NAMES[k], e) for k, e in (x.split("|", 1) for x in open(os.path.join(HERE, "mi_result_sources.txt"), encoding="utf-8").read().strip().split("\n"))]
 text = open(os.path.join(HERE, "mi_note_template.txt"), encoding="utf-8").read()
 R.update(CLOCK=clock, FIRST=first, COMMIT=commit, FROZEN="\n".join(lines), SOURCES="\n".join(sources))

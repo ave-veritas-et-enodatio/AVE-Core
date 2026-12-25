@@ -1,4 +1,4 @@
-# The electron's two halves can sit on the two sides of the boundary, as mirror images: equally fast without any setting, and light because they hardly meet. But the weak force grips one side only and breaks the mirror. So the other side needs a weak force of its own, hidden at a low level, or time needs a grain as space has one
+# The electron's two halves can sit on the two sides of the boundary, as mirror images: equally fast without any setting, and light because they hardly meet. But the weak force grips one side only and breaks the mirror. So the other side needs a weak force of its own, hidden at a low level, or the two speeds have to be set equal by hand. A grain in time does not mend it
 
 **Date:** 2026-12-25, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of waves on fixed sheets and films, sums over one push, arithmetic on published measurements. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
@@ -13,16 +13,19 @@ Prereg-commit: `<<COMMIT>>` (nine lines, Q569 to Q577)
 
 **Grant has not chosen this step.** It was the option I recommended on a card. The project's coordinator picked it, on paper only and with the electron first, and *Grant* can redirect it.
 
+**Changed since it first went on the branch** (`9345e97b`, 2026-12-25, 06:11Z). There I had left open whether time with a grain is a way out, and had recommended to go on with it. I have worked it since. It fails for a clock that really ticks. Sections 1, 6, 8, 10 and 12 now say so, and the name of this file has lost its last words.
+
 ## 1. In short
 
 - **For the question what an electron is.** It is two weightless halves of opposite hand (*standard*). On paper one strand that runs through the boundary holds both: the left-handed half on the voxel's side, the right-handed half on the gap's side, as mirror images of each other. **The electron's weight is then how seldom its wave crosses the boundary.** One number sets both depths, and it is put in.
 - **Mirror images run equally fast, exactly.** That matters more than I had known. A magnet hung on a thread says that the two halves' top speeds agree to 5 parts in $10^{25}$. Section 9DH's two halves, both on one side, missed that by $10^{20}$ to $10^{21}$ times.
-- **But the weak force grips the left half only, and that breaks the mirror.** Its push alone makes the left half <<PARTA>> per cent slower at the voxel's scale. That is $<<OVERA>>$ times what the magnet allows. A trim that fine is not credible.
+- **But the weak force grips the left half only, and that breaks the mirror.** Its push alone makes the left half <<PARTA>> per cent slower at the voxel's scale. That is $<<OVERA>>$ times what the magnet allows. A setting by hand would have to be right to 5 parts in $10^{25}$, which is 40,000 times finer than the one already made for electron and light.
 - **First way out:** the mirror is exact at the voxel's scale, so the right half has a weak force of its own, hidden at a low level. Then voxels have to be smaller than $<<LARGE>>$ m, and the hidden force's carriers weigh between 6,400 and at the most <<MOSTE>> GeV. *Added after:* if quarks are built the same way, neutrons narrow that to voxels under $<<LARGEQ>>$ m, <<PLANCKS>> Planck lengths, and carriers under <<MOSTQ>> GeV. There is room left, and not much.
-- **Second way out** (*added after*): let time have a grain too. On plain cubes, if a clock ticks once in the time that light takes from voxel to voxel, the same push leaves nothing, to <<LEFT>> parts in $10^{9}$, although it still grips one half only. Then no second weak force is needed. That such a rule makes all top speeds equal is *standard*. On the net with four ports it asks that voxels come and go, each handing on to four new ones through its ports, with voxel and gap taking turns. All this is a sum with time as a fourth direction of space. Whether voxels that really tick do the same is not worked.
+- **A second way out that fails** (*added after*): let time have a grain too. In a sum that treats time as a fourth direction of space the same push then leaves nothing, to <<LEFT>> parts in $10^{9}$. But with a clock that really ticks the parting grows, to <<PARTR>> per cent at the longest tick that the net allows.
+- **No rule of the net can keep all top speeds equal, as long as a voxel has a fixed number of ports** (*by head*, for any net). Such a net always has a state of rest. So it takes a mirror with a second weak force, or a push that wears the difference down over a long stretch (section 9AU), or a setting by hand, as *Grant* has set the speeds of electron and light. What has no state of rest is a medium without fixed links, whose voxels form at random at one constant rate (*published*).
 - **Of the nine fixed lines seven hold.** Two fail in part, each in a size (Q571 and Q572). By the letter of my rule the picture is therefore not yet earned. Section 8 says why I would go on with it.
 
-In standard words: one domain-wall mode of each chirality at mirror-image depths, with parity as the exchange of the two sublattices. An SU(2) that acts on the left mode only gives $c_R-c_L$ at order $g^2$ if the cutoff is in space alone. An unbroken left-right symmetry at the cutoff brings that down to order $g^2(M_Rd)^2\ln$. A cutoff that treats all four directions alike removes it. Seen along its body diagonal the hypercubic lattice is a stack of fcc layers, in the order of the four fcc parts of the bcc lattice, and any two layers in a row form the diamond lattice.
+In standard words: one domain-wall mode of each chirality at mirror-image depths, with parity as the exchange of the two sublattices. An SU(2) that acts on the left mode only gives $c_R-c_L$ at order $g^2$ if the cutoff is in space alone. An unbroken left-right symmetry at the cutoff brings that down to order $g^2(M_Rd)^2\ln$. A Euclidean cutoff with hypercubic symmetry removes it. A lattice in real time cannot: finitely many links have a finite symmetry group, every finite subgroup of the Lorentz group leaves one time direction fixed, and so a second invariant tensor is always allowed.
 
 ![One half on each side of the boundary, and how well hidden a second weak force has to be](2026-12-23_spherical-voxel-working-scripts/mirror/one_half_on_each_side.png)
 
@@ -96,28 +99,30 @@ Two ways to the electron's weight:
 - **What tells left from right would then not be in the voxel's make.** The vacuum would choose, at a level between 6,400 and <<MOSTQ>> GeV, which of the two weak forces it hides. *Grant* asked on 2026-12-23: "Is the chirality just the direction the first voxel chose as energy started moving through it to the surface?" In this picture it is a choice that something made. But it comes late, at an energy far below the voxel's own.
 - **Where it could be caught:** by a second weak force at a stronger collider, or by a sharper magnet. One ten times sharper that still sees nothing brings the electron's limit on the voxel down to $<<SHARPM>>$ m.
 
-## 6. The other way out: time with a grain too (*added after*)
+## 6. Another way out that fails: time with a grain too (*added after*)
 
-The same push, on the same net, with time in ticks. The tick is counted in the time that light takes from voxel to voxel.
+The same push, on the same net, with time in ticks, worked in two ways. The tick is counted in the time that light takes from voxel to voxel.
+
+**As a sum in which time is a fourth direction of space.** That is how calculations on nets are commonly done (*standard*).
 
 | Tick | none | <<TICKS>> |
 |---|---|<<BARS>>
 | $K$ | <<KNONE>> | <<KS>> |
 
-- **At a tick of one the parting is gone,** to <<LEFT>> parts in $10^{9}$, with the weak force still on the left half only. Space and time then enter the sum alike, and nothing can tell a top speed other than one. *Standard:* that is why calculations on nets that treat all four directions alike need no trim for it.
-- **It has to be a rule again.** A tick that is off by a share of $<<TICKOFF>>$ is already too much.
-- **It would do more than keep the halves together.** Electron, light, quarks and the weak force's carriers would all get one top speed (*standard*). On this branch that is set by hand, and it is the largest debt.
-- **What it might mean for a voxel** (*mine*): voxels do not stand there for good, and new ones keep forming. That would fit *Grant's* thought of 2026-12-24 that the pressure of a new voxel starting to form "could always be there". It is my reading of it, not *Grant's*.
-- **Where it can fail:** what is left then hangs on direction and grows with the square of the energy. The fastest cosmic rays test that sharply (*by head*).
+- **At a tick of one the parting is gone,** to <<LEFT>> parts in $10^{9}$, with the weak force still on the left half only. Space and time then enter alike, and nothing can tell a top speed other than one. *Standard:* that is why such calculations need no trim for it. A tick that is off by a share of $<<TICKOFF>>$ is already too much, so it has to be a rule.
+- **There is a net with four ports that has this rule** (*arithmetic*). It is the plain net in four directions, with time along its long diagonal. At every tick each voxel hands on to four new ones in the directions of its four ports, and after two ticks voxels stand where gaps were. That is what had made me hope for voxels that come and go. *Grant* had said of a new voxel, on 2026-12-24, that the pressure of one starting to form "could always be there".
 
-What it asks of the net with four ports:
+**With a clock that really ticks.** The longest tick that the net allows is <<TICKD>>; beyond it a carrier's beat has no answer any more.
 
-- **What does the work is that the net's moves turn time into space.** Then a push has one number to set, and not two (*arithmetic*). On cubes a step in time can be made just like a step in space. On a net with four ports that stands still it cannot. The tick that gives nought would then be put in by hand, and no rule would hold it there. The program's own line network on `main` is of this kind. It runs in ticks, on voxels that stand still.
-- **But the plain net in four directions, the one summed above, is itself a net with four ports** (*arithmetic*). Let time run along its long diagonal. At every tick each voxel hands on to four new ones in the directions of its four ports, and each new one is made by four old ones. There is one kind of link only, from old to new, so no tick is left to set. A tick is <<TICKD>> of the time that light takes from voxel to voxel.
-- **Its places take turns.** They go round in four sets. The first two are the places of the four-port net's voxels, the last two are those of its gaps. After two ticks voxels stand where gaps were. **Voxel and gap are then alike by a rule,** which is what the mirror of section 4 asks for.
-- **A second net of this kind** is *published* (Bedaque and others, 2008). It has five links to a place. Seen along one of them each voxel lasts <<LASTS>> times as long as light needs to the next, and then hands on to four.
-- **What is not shown.** The sum treats time as a fourth direction of space, as such calculations do. If ticks are real, a pulse that is only handed on gets no further than a third of a hop a tick straight away from a port, and light would need <<TICKD>>. *Published* (Bialynicki-Birula, 1994; D'Ariano and Perinotti, 2014): there is a wave with two parts that hops in real ticks, loses nothing, and is alike at every place and in every direction. Under the conditions of the second paper one net only can carry it. Each place there hands on through four ports and straight back from them, and light runs at <<TICKD>> of a hop a tick. Its places are the voxels and the gaps of the four-port net, taken together (*arithmetic*). It brings a twin of the other hand along, so it does not help with the twins. **Whether one push leaves the two halves equally fast on it is not worked.** That is the first thing to find out.
-- **What becomes of a boundary and of a coat** that I took as standing still is open too.
+| Tick | none | <<TICKSR>> |
+|---|---|<<BARSR>>
+| $K$ | <<KNONE>> | <<KSR>> |
+
+- **The parting grows.** At the longest tick the left half is <<PARTR>> per cent slower than the right one, and not <<PARTA>>.
+- **No net with a fixed number of ports can have a rule against it** (*by head*). A net's own moves can only swap its links. There are finitely many to a place, so any move, done again and again, comes back to where it began. A turn does that. A change of speed does not: done again and again it goes on and on. So no move of such a net is a change of speed. There is always a state of rest, and a push may slow one wave and not another. In the sum above time is turned like a direction of space, and such turns do come back. That is the whole difference.
+- **This does not depend on our net.** It holds for three ports, four or a hundred. It also says why section 9AS found nothing in the surface that ties the electron's top speed to light's. It leaves open that a hard push wears a difference down on the way from the voxel to our scale (section 9AU).
+- **What has no state of rest** (*published*: Bombelli, Henson and Sorkin, 2009) is a medium of points strewn at random over space and time, with one constant rate for every volume and time. However fast one moves, one finds the same rate. *Grant* had asked on 2026-12-24: "A consistent cavitation rate?" As the cause of the electron's weight the answer was no (section 9DA). Keeping all top speeds equal is a job that such a rate could do. The price is in the same paper: "there is no way to associate a finite-valency graph to a sprinkling consistently with Lorentz invariance." **Fixed ports, and one top speed by a rule, shut each other out.**
+- **A by-product** for the two-part wave, which this branch puts in by hand. *Published* (Bialynicki-Birula, 1994; D'Ariano and Perinotti, 2014): a thing with two numbers at each place, that hops in real ticks, loses nothing and is alike at every place and in every direction, has to be that wave, and under their conditions one net only can carry it. Each place hands on through four ports and straight back from them. The places are the voxels and the gaps of the four-port net, taken together (*arithmetic*). It brings a twin of the other hand along, and it has a state of rest as well.
 
 ## 7. What else follows
 
@@ -125,13 +130,13 @@ What it asks of the net with four ports:
 - **The joint as a quaternion** (*by head*, for *Grant's* question of 2026-12-25 whether quaternions tell us anything). A turn on the voxel's side multiplies it from the left, a turn on the gap's side from the right. A joint that is one quaternion with a strength would weigh both partners alike. So it takes two of them.
 - **The neutrino has to be held far more weakly.** Held as firmly as the tau, the third neutrino would weigh <<NU>> eV if the second force is hidden as high as the electron allows, and measured it is under 0.45. The joint would have to hold it at least <<NUWEAK>> times more weakly, or <<NUWEAKQ>> times with the neutron's limit.
 - **The weak force's carriers have to run as fast as light** to $<<CARRIERS>>$, since they grip one half only below the hidden level. In the first way out that is one more rule to find.
-- **The ground of sections 9GF and 9GG** at $5\times10^{13}$ GeV cannot be what hides the second force. Voxels would have to be <<GROUND>> times smaller than the Planck length. With a grain in time there is no such clash.
+- **The ground of sections 9GF and 9GG** at $5\times10^{13}$ GeV cannot be what hides the second force. Voxels would have to be <<GROUND>> times smaller than the Planck length. If the speeds are set equal by hand there is no such clash.
 - **A steady push from one side** may bend the boundary by no more than $<<PUSH>>$ over the voxel's radius if the halves sit on the two sides. Section 9DG's trembling bend, $5\times10^{-16}$, is $<<PUSHX>>$ times that.
 
 ## 8. The verdict by the rule fixed beforehand
 
 - **Do two sides of one boundary stand as the two depths?** To the letter no, since Q571 does not hold in full. I do not think the failure says that. The clause that failed says how much one kind of unlikeness costs, and that hangs on where the coat ends. That mirror images run equally fast held exactly, everywhere it was tried. That is a judgment after the fact, and I mark it as one.
-- **Does the right half need a weak force of its own?** Yes. The rule asked for a parting of over 1,000 times what the magnet allows, and it is $<<OVERA>>$ times. *This is for a vacuum with a grain in space alone.* Section 6 has the other case.
+- **Does the right half need a weak force of its own?** Yes, if nothing is to be set by hand. The rule asked for a parting of over 1,000 times what the magnet allows, and it is $<<OVERA>>$ times. A clock that ticks makes it a little more (section 6).
 - **Are voxels of $5\times10^{-28}$ m out for this picture?** Yes.
 - **Is the picture as a whole out?** No. For voxels near the Planck length there is room.
 
@@ -140,7 +145,7 @@ What it asks of the net with four ports:
 - **Section 9DH** measured its two halves against light of 3.7 PeV and found them $10^{15}$ to $10^{16}$ times too unequal. Against the magnet it is $10^{20}$ to $10^{21}$ times.
 - **The same section** asked for two kinds of strand and a store for each. One strand and one store do it, if the coat reaches to both sides.
 - **"Voxel and gap need not match"** (section 9DH) was about weight, and holds for halves that sit on one side. If they sit on the two sides, voxel and gap have to be mirror images to 1 part in $10^{22}$ and better.
-- **Section 9DG's lopsided trembling** is out as soon as the halves sit on the two sides, if time has no grain. It would break the mirror.
+- **Section 9DG's lopsided trembling** is out as soon as the halves sit on the two sides, unless the speeds are set equal with it counted in. It breaks the mirror.
 
 ## 10. What it does not give
 
@@ -148,7 +153,7 @@ What it asks of the net with four ports:
 - What sets the depth, or why it differs from one kind to another. The number is put in.
 - What the coat is, why its level is 174 GeV, and why there are three families.
 - What hides a second weak force, and why so low. *By head:* what hides it may touch the two sides unlike on its own account, and that is not counted. *Standard, from memory:* where neighboring regions choose differently, walls are left between them that would weigh far too much. The choice then has to lean one way by a little.
-- Whether voxels that really tick do what the sum of section 6 does.
+- A rule that makes all top speeds equal. With a fixed number of ports the net has none.
 - A number that was not put in.
 
 ## 11. How it was checked
@@ -160,16 +165,16 @@ What it asks of the net with four ports:
 - **The second net:** the sum for the half in its coat changes by under 1 part in $10^{5}$ from 16 to 20 points an axis.
 - **The carriers' own speed:** the sum gives <<LOGS>> for each factor $e$ in length, and by head it is $1/3\pi^2$.
 - **The magnet's rule** against exact levels: right to 1 part in $10^{9}$.
-- **The places and hops of section 6** by script, with all moves of each net counted.
+- **The real clock of section 6:** the carrier's own trembling agrees with its closed form to $<<TREMBLE>>$, and the sum stays the same from 24 to 32 points an axis to 1 part in $10^{5}$. The places and hops of the nets are worked by script, with all moves of each net counted.
 - Nobody independent has checked any of it.
 
 ## 12. Question 89, for Grant
 
-**May time have a grain too, so that voxels come and go, each handing on to four new ones through its ports?** I would go on with that, on paper. The first thing to find out is whether one push leaves the two halves equally fast when the ticks are real. If it does not, this way out is shut. If it does, no second weak force is needed, which nobody has seen, and all top speeds are equal at once. It can also fail on the fastest cosmic rays. The other way on is to keep voxels that last, take the second weak force as real, and ask what in the medium hides it below <<MOSTQ>> GeV.
+**May the equal top speeds, which *Grant* has set by hand for electron and light, cover each half of the electron as well?** I would say yes, and go on with what sets how deep the halves sit, since that is what makes the electron light. It adds no force that nobody has seen. The other ways on: take the mirror at its word, so that the gap's side has a weak force of its own, and ask what in the medium hides it below <<MOSTQ>> GeV. Or give up fixed ports, and let voxels form at random at one constant rate.
 
 ## 13. Files
 
-In `research/2026-12-23_spherical-voxel-working-scripts/mirror/`: mi_sheets.py (Q569 to Q571), mi_films.py (Q572), mi_push.py (Q573 to Q575), mi_clock.py (time in ticks), mi_ticks.py (what that asks of four ports: geometry), mi_paper.py (Q576, Q577 and what was only to be reported), mi_picture.py, mi_mknote.py with mi_note_template.txt (this note; it checks each verdict before writing it), and the saved numbers in `out/`. All of it takes about three minutes on four cores.
+In `research/2026-12-23_spherical-voxel-working-scripts/mirror/`: mi_sheets.py (Q569 to Q571), mi_films.py (Q572), mi_push.py (Q573 to Q575), mi_clock.py (time in ticks, as a fourth direction and with a real clock), mi_ticks.py (places, hops and moves of the nets), mi_paper.py (Q576, Q577 and what was only to be reported), mi_picture.py, mi_mknote.py with mi_note_template.txt (this note; it checks each verdict before writing it), and the saved numbers in `out/`. All of it takes about three minutes on four cores.
 
 ## 14. Sources
 
@@ -188,7 +193,7 @@ Published, looked up for the test note or for this one through a page reader tha
 - *Added after,* the neutron: no steady push on its spin square to the Earth's axis above $6.7\times10^{-34}$ GeV (68 per cent confidence), from helium-3 and xenon-129: Allmendinger and others, 2014, <https://arxiv.org/pdf/1312.3225>
 - *Added after,* the share of a nucleon's motion that its up and down quarks carry along with its spin: 0.153 and −0.037 at 2 GeV, table 4 of Blümlein and Böttcher, 2010, <https://arxiv.org/pdf/1005.3113>
 - *Added after,* a wave with two parts that hops in real ticks: from each place to the "eight nearest sites": Bialynicki-Birula, 1994, <https://ar5iv.labs.arxiv.org/html/hep-th/9304070>. That losing nothing leaves the body-centered net only, with four hops that add up to nought and their opposites, and that light is slower than a hop a tick by a factor of $\sqrt3$: D'Ariano and Perinotti, 2014, <https://arxiv.org/pdf/1306.1934>
-- *Added after,* the net with five links to a place: "We construct hyperdiamond lattice actions with enough symmetries to exclude fine tuning": Bedaque, Buchoff, Tiburzi, Walker-Loud, 2008, <https://arxiv.org/pdf/0804.1145>
+- *Added after,* points strewn at random at a constant rate: "the structure will not pick out a preferred frame, locally or globally", and the line quoted in section 6: Bombelli, Henson and Sorkin, 2009, <https://arxiv.org/abs/gr-qc/0605006>
 - Weights of the quarks and leptons carried up to the voxel's scale: <https://arxiv.org/html/2510.01312v1>, as in sections 9DD and 9DH
 
 *Standard, from memory:* how the strengths of the forces run and how the strong force wears a parting down; the grips $\tfrac34$, $\tfrac14$ and 1; the Earth's 370 km/s against the cosmic background; the limit of 0.45 eV on a neutrino's weight; that a net alike in all four directions leaves one top speed for everything.
