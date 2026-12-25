@@ -1,0 +1,294 @@
+{
+ "strength": 0.5,
+ "check against the wall's sideways conduction": [
+  {
+   "dial": 0.5,
+   "strength": 0.5,
+   "step of the twist, whole turns": 0.03197417876141772,
+   "sideways conduction": -0.031742363906774596
+  },
+  {
+   "dial": -0.5,
+   "strength": 0.5,
+   "step of the twist, whole turns": -0.6588431717501576,
+   "sideways conduction": 0.6554549008425132
+  },
+  {
+   "dial": -1.0,
+   "strength": 0.5,
+   "step of the twist, whole turns": -0.5947997376815672,
+   "sideways conduction": 0.5946303821131257
+  },
+  {
+   "dial": 0.3,
+   "strength": 0.2,
+   "step of the twist, whole turns": 0.05044237482951089,
+   "sideways conduction": -0.04364847271404086
+  },
+  {
+   "dial": -1.5,
+   "strength": 0.5,
+   "step of the twist, whole turns": -0.6920086353183978,
+   "sideways conduction": 0.6834012168417968
+  }
+ ],
+ "strength one half": [
+  {
+   "dial": -1.6,
+   "step of the twist up to whole turns": 0.2544343943204075,
+   "flat walls, lightest wave over the medium's own": [
+    0.34198154571045286,
+    1.8288589603893723,
+    1.9625848799639758
+   ],
+   "net of 7 grains, the same": 0.6507939179506018
+  },
+  {
+   "dial": -1.4,
+   "step of the twist up to whole turns": 0.34677560215627756,
+   "flat walls, lightest wave over the medium's own": [
+    0.4605327501453548,
+    1.3774967344739137,
+    1.4421053148529916
+   ],
+   "net of 7 grains, the same": 0.7775441812418479
+  },
+  {
+   "dial": -1.2,
+   "step of the twist up to whole turns": 0.39151822220588006,
+   "flat walls, lightest wave over the medium's own": [
+    0.48917155210161634,
+    1.008409679837529,
+    1.038906277930879
+   ],
+   "net of 7 grains, the same": 0.8269325037018039
+  },
+  {
+   "dial": -1.0,
+   "step of the twist up to whole turns": 0.40520026231843276,
+   "flat walls, lightest wave over the medium's own": [
+    0.447213595499958,
+    0.7196793211334297,
+    0.7341574135784581
+   ],
+   "net of 7 grains, the same": 0.7148712117277516
+  },
+  {
+   "dial": -0.8,
+   "step of the twist up to whole turns": 0.39562571551924963,
+   "flat walls, lightest wave over the medium's own": [
+    0.4891715521016163,
+    0.6805725365238579,
+    0.6905283312717799
+   ],
+   "net of 7 grains, the same": 0.6838167642548951
+  },
+  {
+   "dial": -0.6,
+   "step of the twist up to whole turns": 0.36483624417571703,
+   "flat walls, lightest wave over the medium's own": [
+    0.4605327501453531,
+    0.6003674869125156,
+    0.6076846032706765
+   ],
+   "net of 7 grains, the same": 0.605039085983563
+  },
+  {
+   "dial": -0.5,
+   "step of the twist up to whole turns": 0.3411568282498424,
+   "flat walls, lightest wave over the medium's own": [
+    0.414213562373095,
+    0.5367898727187933,
+    0.5431555944975098
+   ],
+   "net of 7 grains, the same": 0.5417245786976044
+  },
+  {
+   "dial": -0.4,
+   "step of the twist up to whole turns": 0.3116715536114333,
+   "flat walls, lightest wave over the medium's own": [
+    0.3419815457104485,
+    0.4510447208742112,
+    0.45661740999202405
+   ],
+   "net of 7 grains, the same": 0.4561499658347826
+  },
+  {
+   "dial": -0.3,
+   "step of the twist up to whole turns": 0.2765012026271103,
+   "flat walls, lightest wave over the medium's own": [
+    0.23969923919162237,
+    0.33762378627726924,
+    0.34250493712772684
+   ],
+   "net of 7 grains, the same": 0.3428385119577909
+  },
+  {
+   "dial": -0.2,
+   "step of the twist up to whole turns": 0.23654689698092535,
+   "flat walls, lightest wave over the medium's own": [
+    0.10510706509734072,
+    0.19300022230217415,
+    0.19724031767848582
+   ],
+   "net of 7 grains, the same": 0.19824966090086818
+  },
+  {
+   "dial": -0.1,
+   "step of the twist up to whole turns": 0.19396263929144963,
+   "flat walls, lightest wave over the medium's own": [
+    0.005264542509378586,
+    0.01994175809668427,
+    0.023553323848778812
+   ],
+   "net of 7 grains, the same": 0.025111872812638932
+  },
+  {
+   "dial": -0.05,
+   "step of the twist up to whole turns": 0.17271834147022724,
+   "flat walls, lightest wave over the medium's own": [
+    0.06467335791002195,
+    0.0685905769595563,
+    0.0619909193384011
+   ],
+   "net of 7 grains, the same": 0.06852814507510119
+  },
+  {
+   "dial": 0.05,
+   "step of the twist up to whole turns": 0.13270430950934572,
+   "flat walls, lightest wave over the medium's own": [
+    0.2535327104932879,
+    0.25773579236435795,
+    0.2519505652661606
+   ],
+   "net of 7 grains, the same": 0.2574525265667252
+  },
+  {
+   "dial": 0.1,
+   "step of the twist up to whole turns": 0.1147560111303321,
+   "flat walls, lightest wave over the medium's own": [
+    0.343355980844517,
+    0.34757861463738565,
+    0.3422283466431114
+   ],
+   "net of 7 grains, the same": 0.34720146121894385
+  },
+  {
+   "dial": 0.2,
+   "step of the twist up to whole turns": 0.08419418067009686,
+   "flat walls, lightest wave over the medium's own": [
+    0.5029182546934561,
+    0.5069872356346726,
+    0.5025060494933256
+   ],
+   "net of 7 grains, the same": 0.5064599702976893
+  },
+  {
+   "dial": 0.3,
+   "step of the twist up to whole turns": 0.06092733109319165,
+   "flat walls, lightest wave over the medium's own": [
+    0.6294616826603759,
+    0.6332122345235643,
+    0.6295311210262946
+   ],
+   "net of 7 grains, the same": 0.632583124693799
+  },
+  {
+   "dial": 0.45,
+   "step of the twist up to whole turns": 0.03746899868055724,
+   "flat walls, lightest wave over the medium's own": [
+    0.761207685380481,
+    0.76437558569531,
+    0.7616732815358703
+   ],
+   "net of 7 grains, the same": 0.7636641406582096
+  },
+  {
+   "dial": 0.6,
+   "step of the twist up to whole turns": 0.023476628111986135,
+   "flat walls, lightest wave over the medium's own": [
+    0.8421674866675132,
+    0.8447815299140515,
+    0.8427898644021138
+   ],
+   "net of 7 grains, the same": 0.8440414394856803
+  }
+ ],
+ "at a step of a third": {
+  "dial": -0.47144396323724314,
+  "the medium's own least level": 0.6872113288303963,
+  "flat walls, lightest wave over the medium's own": [
+   0.3964148934358007,
+   0.5148120172700812,
+   0.5209377028346436
+  ],
+  "the same a little way along the wall": 0.4172298468000941,
+  "net of 7 grains, the same": 0.519802427119949
+ },
+ "the step at strength one half stays between": [
+  0.023476628111986135,
+  0.40520026231843276
+ ],
+ "weightless on a flat wall": [
+  {
+   "strength": 0.05,
+   "dial at which the flat wall's wave weighs nothing": -0.0012109551103181861,
+   "level left there": 9.832700738247975e-09,
+   "step of the twist there, up to whole turns": 0.42040954019249943
+  },
+  {
+   "strength": 0.1,
+   "dial at which the flat wall's wave weighs nothing": -0.004711764433760682,
+   "level left there": 3.2974986673479112e-09,
+   "step of the twist there, up to whole turns": 0.37279666895337926
+  },
+  {
+   "strength": 0.15,
+   "dial at which the flat wall's wave weighs nothing": -0.010333778435517492,
+   "level left there": 3.877230068329495e-08,
+   "step of the twist there, up to whole turns": 0.33634016450632886
+  },
+  {
+   "strength": 0.2,
+   "dial at which the flat wall's wave weighs nothing": -0.017949084736917257,
+   "level left there": 4.125372832998816e-09,
+   "step of the twist there, up to whole turns": 0.30659451972800034
+  },
+  {
+   "strength": 0.25,
+   "dial at which the flat wall's wave weighs nothing": -0.027459406176445163,
+   "level left there": 1.591415437293199e-09,
+   "step of the twist there, up to whole turns": 0.2814689297534828
+  },
+  {
+   "strength": 0.3,
+   "dial at which the flat wall's wave weighs nothing": -0.03879173643472773,
+   "level left there": 2.1955500144543933e-08,
+   "step of the twist there, up to whole turns": 0.259757219174943
+  },
+  {
+   "strength": 0.4,
+   "dial at which the flat wall's wave weighs nothing": -0.06673991271163893,
+   "level left there": 8.898083655962734e-08,
+   "step of the twist there, up to whole turns": 0.22371736427234257
+  },
+  {
+   "strength": 0.5,
+   "dial at which the flat wall's wave weighs nothing": -0.10163606845328917,
+   "level left there": 6.324838819589434e-08,
+   "step of the twist there, up to whole turns": 0.194663586883297
+  },
+  {
+   "strength": 0.7,
+   "dial at which the flat wall's wave weighs nothing": -0.19359043601043124,
+   "level left there": 1.0254100262802772e-07,
+   "step of the twist there, up to whole turns": 0.15006836498006781
+  },
+  {
+   "strength": 1.0,
+   "dial at which the flat wall's wave weighs nothing": -0.44269519706008026,
+   "level left there": 6.72212700315715e-08,
+   "step of the twist there, up to whole turns": 0.10663163331516079
+  }
+ ]
+}

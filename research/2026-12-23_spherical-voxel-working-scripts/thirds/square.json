@@ -1,0 +1,27 @@
+{
+ "one unit to a voxel, every voxel of the patch's edge emptied": {
+  "charge for a step along the lower edge": 0.5000001204130923,
+  "total": 81.0
+ },
+ "one unit to a voxel, two of the four edges emptied": {
+  "charge for a step along the lower edge": 0.4999998265952308,
+  "total": 0.0
+ },
+ "two units to a voxel, one of them passed at the edge": {
+  "charge for a step along the lower edge": -3.1614261635226627e-07,
+  "total": 2.0,
+  "corner charges": [
+   0.5,
+   0.5000000000000568,
+   0.5000000000001887,
+   0.5000000000000568
+  ]
+ },
+ "a piece of a line": {
+  "end charges": [
+   0.5000000000000004,
+   0.5000000000000004
+  ],
+  "total": 1.0
+ }
+}

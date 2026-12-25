@@ -1,0 +1,94 @@
+{
+ "corners": {
+  "draw 1": {
+   "places": 2500,
+   "farthest apart in how full a place is": 3.0207279733129866e-10,
+   "gap places a third of a turn apart differ by": 2.886579864025407e-15,
+   "total": 1.000000000000071
+  },
+  "draw 3": {
+   "places": 2500,
+   "farthest apart in how full a place is": 2.7372021316196538e-11,
+   "gap places a third of a turn apart differ by": 3.9968028886505635e-15,
+   "total": 1.0000000000000853
+  },
+  "charge for a step along each edge, a turn of a third only": [
+   -3.580208655087347e-05,
+   1.020956713859711e-06,
+   -3.580208655074024e-05
+  ],
+  "charge for a step along each edge, one direction stronger": [
+   0.05931749223537042,
+   -0.05129648146539363,
+   -0.008144293124458041
+  ]
+ },
+ "slips": {
+  "farthest from r/p up to whole units, either sense": 2.220446049250313e-16
+ },
+ "knots": {
+  "a plain ring": {
+   "2": 1,
+   "3": 1,
+   "4": 1,
+   "5": 1
+  },
+  "two linked rings": {
+   "2": 2,
+   "3": 1,
+   "4": 2,
+   "5": 1
+  },
+  "(2,3)": {
+   "2": 1,
+   "3": 3,
+   "4": 1,
+   "5": 1
+  },
+  "figure-eight": {
+   "2": 1,
+   "3": 1,
+   "4": 1,
+   "5": 5
+  },
+  "(2,5)": {
+   "2": 1,
+   "3": 1,
+   "4": 1,
+   "5": 5
+  },
+  "Borromean rings": {
+   "2": 4,
+   "3": 1,
+   "4": 16,
+   "5": 1
+  },
+  "the neutron's four rings": {
+   "2": 8,
+   "3": 1,
+   "4": 8,
+   "5": 5
+  },
+  "three rings with one through all three": {
+   "2": 8,
+   "3": 1,
+   "4": 8,
+   "5": 1
+  }
+ },
+ "twist": {
+  "strength": 0.15466308593750003,
+  "dial": -0.010961447135183057,
+  "step, up to whole turns": 0.3333244482699622,
+  "strength one half: conduction at 0.3 below and above that dial, and the step there": [
+   [
+    0.6867835707795773,
+    -0.6877992064327361
+   ],
+   [
+    -0.08402228081866178,
+    0.08463433163583586
+   ]
+  ]
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "shortest ring round 1, 2, 3 and 4 full lines, over the radius": {
+  "1": 12.566370614359172,
+  "2": 16.566370614359172,
+  "3": 18.566370614359172,
+  "4": 20.566370614359172
+ },
+ "weights as length": {
+  "Borromean rings over a plain ring": 9.232578248760849,
+  "(2,5) over (2,3)": 1.4416615760537568,
+  "measured, proton over electron": 1836.15
+ },
+ "full ports, three to one": {
+  "fillings": 9,
+  "with the odd port shut, how many alike ports carry a share": [
+   0,
+   2
+  ],
+  "with the odd port full": [
+   3
+  ]
+ },
+ "neutron over proton for fast electrons": {
+  "three loops of +1/3, and of 0 in the neutron": "0",
+  "least and most for up and down quarks": [
+   "1/4",
+   "4"
+  ],
+  "measured at 0.195 and 0.825 of the momentum": [
+   0.724,
+   0.455
+  ]
+ },
+ "mean square charge of up and down": {
+  "whole charges handed round three places": "1/2",
+  "thirds": "5/18"
+ },
+ "ports shut for each square of the cube's edge": {
+  "square to a port": 2.3094010767585034,
+  "square to a face's diagonal": 2.82842712474619,
+  "square to a cube's edge": 4.0
+ },
+ "solid patch, charge at edges of 10 to 50 steps": [
+  27,
+  47,
+  67,
+  87,
+  107
+ ],
+ "of it for each step of each of its six edges": [
+  0.3333333333333333,
+  0.3333333333333333,
+  0.3333333333333333,
+  0.3333333333333333
+ ],
+ "three corners": [
+  {
+   "electrons on the three corners": 0,
+   "charges of the corners": [
+    "2/3",
+    "2/3",
+    "2/3"
+   ],
+   "sum": 2,
+   "particle with this charge": "Delta++",
+   "spin if only the electrons bring half a unit each": "whole",
+   "spin if every corner holds one electron or one neutrino": "half and odd"
+  },
+  {
+   "electrons on the three corners": 1,
+   "charges of the corners": [
+    "-1/3",
+    "2/3",
+    "2/3"
+   ],
+   "sum": 1,
+   "particle with this charge": "proton, Delta+",
+   "spin if only the electrons bring half a unit each": "half and odd",
+   "spin if every corner holds one electron or one neutrino": "half and odd"
+  },
+  {
+   "electrons on the three corners": 2,
+   "charges of the corners": [
+    "-1/3",
+    "-1/3",
+    "2/3"
+   ],
+   "sum": 0,
+   "particle with this charge": "neutron, Delta0",
+   "spin if only the electrons bring half a unit each": "whole",
+   "spin if every corner holds one electron or one neutrino": "half and odd"
+  },
+  {
+   "electrons on the three corners": 3,
+   "charges of the corners": [
+    "-1/3",
+    "-1/3",
+    "-1/3"
+   ],
+   "sum": -1,
+   "particle with this charge": "Delta-",
+   "spin if only the electrons bring half a unit each": "half and odd",
+   "spin if every corner holds one electron or one neutrino": "half and odd"
+  }
+ ],
+ "sizes": {
+  "voxels across a proton of 0.84 fm at a spacing of 5e-28 m": 1680000000000.0,
+  "an edge at the grain's own strength over the strong force's steady pull": 8.652874789763384e+23
+ }
+}

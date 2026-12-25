@@ -1,0 +1,236 @@
+{
+ "shares": [
+  {
+   "voxels to a repeat": 2,
+   "units to a repeat": 1,
+   "charge": -0.4999999984427172,
+   "step from full to empty": 2.0543426225777877,
+   "off r/p, up to whole units": 1.5572827471999062e-09
+  },
+  {
+   "voxels to a repeat": 3,
+   "units to a repeat": 1,
+   "charge": -0.6666666649916068,
+   "step from full to empty": 1.5903263772911154,
+   "off r/p, up to whole units": 1.6750598685888463e-09
+  },
+  {
+   "voxels to a repeat": 3,
+   "units to a repeat": 2,
+   "charge": -0.3333333319621601,
+   "step from full to empty": 1.4977736718709906,
+   "off r/p, up to whole units": 1.3711732860244297e-09
+  },
+  {
+   "voxels to a repeat": 4,
+   "units to a repeat": 1,
+   "charge": 0.24999999838586076,
+   "step from full to empty": 0.9735397743649989,
+   "off r/p, up to whole units": 1.6141392389368292e-09
+  },
+  {
+   "voxels to a repeat": 4,
+   "units to a repeat": 2,
+   "charge": -0.4999999989617661,
+   "step from full to empty": 3.7079010626730855,
+   "off r/p, up to whole units": 1.0382339432624121e-09
+  },
+  {
+   "voxels to a repeat": 4,
+   "units to a repeat": 3,
+   "charge": -0.2499999983858612,
+   "step from full to empty": 0.9735397743649941,
+   "off r/p, up to whole units": 1.614138822603195e-09
+  },
+  {
+   "voxels to a repeat": 5,
+   "units to a repeat": 1,
+   "charge": 0.19999999938095922,
+   "step from full to empty": 2.0111814574615865,
+   "off r/p, up to whole units": 6.190407908501783e-10
+  },
+  {
+   "voxels to a repeat": 5,
+   "units to a repeat": 2,
+   "charge": -0.5999999981319304,
+   "step from full to empty": 1.8482892345396116,
+   "off r/p, up to whole units": 1.868069587906973e-09
+  },
+  {
+   "voxels to a repeat": 5,
+   "units to a repeat": 3,
+   "charge": -0.39999999859787533,
+   "step from full to empty": 2.1637588184657996,
+   "off r/p, up to whole units": 1.402124638616442e-09
+  },
+  {
+   "voxels to a repeat": 5,
+   "units to a repeat": 4,
+   "charge": 0.7999999973922844,
+   "step from full to empty": 0.8880161628435612,
+   "off r/p, up to whole units": 2.6077155990122947e-09
+  }
+ ],
+ "whole units, period three": [
+  {
+   "draw": 1,
+   "draws passed over for want of a gap": 2,
+   "the line's own gap": 0.8720269040189199,
+   "charge": 1.9462468783901962e-09,
+   "step from full to empty": 0.47535366029949433,
+   "off whole units": 1.9462468783901962e-09
+  },
+  {
+   "draw": 2,
+   "draws passed over for want of a gap": 4,
+   "the line's own gap": 0.5362015635308883,
+   "charge": 4.034025772690374e-10,
+   "step from full to empty": 0.3644161045845302,
+   "off whole units": 4.034025772690374e-10
+  },
+  {
+   "draw": 3,
+   "draws passed over for want of a gap": 0,
+   "the line's own gap": 0.5768505945354083,
+   "charge": 0.9999998435487699,
+   "step from full to empty": 0.21716329197209283,
+   "off whole units": 1.5645123008223294e-07
+  },
+  {
+   "draw": 4,
+   "draws passed over for want of a gap": 0,
+   "the line's own gap": 0.6897246377962103,
+   "charge": -3.813545057877471e-09,
+   "step from full to empty": 0.3464158487766562,
+   "off whole units": 3.813545057877471e-09
+  },
+  {
+   "draw": 5,
+   "draws passed over for want of a gap": 2,
+   "the line's own gap": 0.5438218499155363,
+   "charge": 1.1649815684312529e-07,
+   "step from full to empty": 0.2564597417167094,
+   "off whole units": 1.1649815684312529e-07
+  },
+  {
+   "draw": 6,
+   "draws passed over for want of a gap": 0,
+   "the line's own gap": 0.7569536248833295,
+   "charge": 1.6971097516944634e-09,
+   "step from full to empty": 0.4635863894488476,
+   "off whole units": 1.6971097516944634e-09
+  },
+  {
+   "draw": 7,
+   "draws passed over for want of a gap": 7,
+   "the line's own gap": 1.0666810299503853,
+   "charge": 8.176483425868153e-10,
+   "step from full to empty": 0.9587794830843498,
+   "off whole units": 8.176483425868153e-10
+  },
+  {
+   "draw": 8,
+   "draws passed over for want of a gap": 2,
+   "the line's own gap": 0.725843945142761,
+   "charge": 1.3353719376043934e-08,
+   "step from full to empty": 0.34295620824964157,
+   "off whole units": 1.3353719376043934e-08
+  },
+  {
+   "draw": 9,
+   "draws passed over for want of a gap": 0,
+   "the line's own gap": 0.8880908695264431,
+   "charge": -2.3723672668508678e-09,
+   "step from full to empty": 0.4688159707505577,
+   "off whole units": 2.3723672668508678e-09
+  },
+  {
+   "draw": 10,
+   "draws passed over for want of a gap": 3,
+   "the line's own gap": 0.5886669148466219,
+   "charge": -3.38178479084305e-10,
+   "step from full to empty": 0.471722606426378,
+   "off whole units": 3.38178479084305e-10
+  },
+  {
+   "draw": 11,
+   "draws passed over for want of a gap": 0,
+   "the line's own gap": 1.6623213453944239,
+   "charge": -1.1018502035327843e-09,
+   "step from full to empty": 1.2793991067022694,
+   "off whole units": 1.1018502035327843e-09
+  },
+  {
+   "draw": 12,
+   "draws passed over for want of a gap": 5,
+   "the line's own gap": 0.5029943652718891,
+   "charge": -2.615729749352333e-09,
+   "step from full to empty": 0.4314001438890295,
+   "off whole units": 2.615729749352333e-09
+  },
+  {
+   "draw": 13,
+   "draws passed over for want of a gap": 0,
+   "the line's own gap": 1.1303733591314438,
+   "charge": 8.729920643163867e-10,
+   "step from full to empty": 0.7726502038286533,
+   "off whole units": 8.729920643163867e-10
+  },
+  {
+   "draw": 14,
+   "draws passed over for want of a gap": 0,
+   "the line's own gap": 1.5187482946071391,
+   "charge": -2.8162823490699903e-10,
+   "step from full to empty": 1.1452830724170164,
+   "off whole units": 2.8162823490699903e-10
+  },
+  {
+   "draw": 15,
+   "draws passed over for want of a gap": 3,
+   "the line's own gap": 0.7040731693067854,
+   "charge": -1.7889762535311532e-08,
+   "step from full to empty": 0.3282162588558033,
+   "off whole units": 1.7889762535311532e-08
+  },
+  {
+   "draw": 16,
+   "draws passed over for want of a gap": 1,
+   "the line's own gap": 1.067726135802226,
+   "charge": -1.2819863689697678e-09,
+   "step from full to empty": 0.4392703870475385,
+   "off whole units": 1.2819863689697678e-09
+  },
+  {
+   "draw": 17,
+   "draws passed over for want of a gap": 1,
+   "the line's own gap": 0.9649247285680059,
+   "charge": -7.545489490100006e-09,
+   "step from full to empty": 0.41038499162435765,
+   "off whole units": 7.545489490100006e-09
+  },
+  {
+   "draw": 18,
+   "draws passed over for want of a gap": 3,
+   "the line's own gap": 0.9390869808969311,
+   "charge": -3.1318366952113455e-10,
+   "step from full to empty": 0.81013057518239,
+   "off whole units": 3.1318366952113455e-10
+  },
+  {
+   "draw": 19,
+   "draws passed over for want of a gap": 0,
+   "the line's own gap": 0.5127637800028719,
+   "charge": -6.123333559881187e-09,
+   "step from full to empty": 0.42941346183718854,
+   "off whole units": 6.123333559881187e-09
+  },
+  {
+   "draw": 20,
+   "draws passed over for want of a gap": 1,
+   "the line's own gap": 1.164640637504493,
+   "charge": -2.0258791881261513e-09,
+   "step from full to empty": 0.509447552539261,
+   "off whole units": 2.0258791881261513e-09
+  }
+ ]
+}

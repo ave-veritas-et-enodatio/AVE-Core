@@ -1,0 +1,106 @@
+{
+ "kinds found": 32,
+ "numbers of alike places about a middle": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  8,
+  12,
+  16,
+  24,
+  48
+ ],
+ "odd ones": [
+  1,
+  3
+ ],
+ "odd numbers that divide a number of turns, so the only odd sets there can be anywhere in such a medium": [
+  1,
+  3
+ ],
+ "numbers of alike half-way places in the repeating cell": [
+  1,
+  2,
+  3
+ ],
+ "odd ones among these": [
+  1,
+  3
+ ],
+ "sets of three looked at": 2556,
+ "each three lies flat and even round a turn of a third": true,
+ "kinds even enough for light": 5,
+ "all of these have a turn of a third": true,
+ "numbers of turns and mirrors": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  8,
+  12,
+  16,
+  24,
+  48
+ ],
+ "in four dimensions": {
+  "turns in the example": 5,
+  "alike places": 5
+ },
+ "N copies can be exactly alike on both sides, for every whole share": {
+  "1": true,
+  "2": false,
+  "3": true,
+  "4": false,
+  "5": true,
+  "6": false,
+  "7": true,
+  "8": false
+ },
+ "for any whole share at all": {
+  "1": true,
+  "2": false,
+  "3": true,
+  "4": false,
+  "5": true,
+  "6": false,
+  "7": true,
+  "8": false
+ },
+ "charges that balance, for N copies": {
+  "1": [
+   "1",
+   "0"
+  ],
+  "2": [
+   "3/4",
+   "-1/4"
+  ],
+  "3": [
+   "2/3",
+   "-1/3"
+  ],
+  "4": [
+   "5/8",
+   "-3/8"
+  ],
+  "5": [
+   "3/5",
+   "-2/5"
+  ],
+  "6": [
+   "7/12",
+   "-5/12"
+  ],
+  "7": [
+   "4/7",
+   "-3/7"
+  ],
+  "8": [
+   "9/16",
+   "-7/16"
+  ]
+ }
+}

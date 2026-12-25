@@ -1,0 +1,1695 @@
+{
+ "hops up to": 0.3,
+ "each": [
+  {
+   "draw": 1,
+   "kind": "a turn of a third only",
+   "shape": "bite of a third",
+   "draws passed over for want of a gap": 9,
+   "turning numbers of the two gap places": [
+    1,
+    -1
+   ],
+   "the medium's own gap": 0.5298965846596404,
+   "least gap while the hops are turned up from nought": 0.5298965846596404,
+   "least cost of any change with the patch": 0.527863180578756,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    -2,
+    2,
+    1
+   ],
+   "charges": [
+    0.3333187219335372,
+    -0.33217632569964906,
+    0.33313626222776804,
+    -0.3331129348152615,
+    0.3331362528668196,
+    -0.33446829662314315
+   ],
+   "total": -1.2518337371147936e-06,
+   "off the rule": [
+    1.4611399796082836e-05,
+    0.001157007633684315,
+    0.00019707110556521634,
+    0.0002203985180717627,
+    0.00019708046651367717,
+    0.001134963289809665
+   ]
+  },
+  {
+   "draw": 2,
+   "kind": "a turn of a third only",
+   "shape": "bite of a third",
+   "draws passed over for want of a gap": 10,
+   "turning numbers of the two gap places": [
+    1,
+    -1
+   ],
+   "the medium's own gap": 0.5962755987585323,
+   "least gap while the hops are turned up from nought": 0.5962755987585323,
+   "least cost of any change with the patch": 0.5701651305423308,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    -2,
+    2,
+    1
+   ],
+   "charges": [
+    0.33331664660754257,
+    -0.3510736024772143,
+    0.3332797473743838,
+    -0.3332949126299898,
+    0.3332797430659449,
+    -0.3155653464699242
+   ],
+   "total": 1.145765054388903e-06,
+   "off the rule": [
+    1.6686725790693302e-05,
+    0.017740269143880827,
+    5.3585958949442514e-05,
+    3.8420703343478024e-05,
+    5.359026738838146e-05,
+    0.01776798686340919
+   ]
+  },
+  {
+   "draw": 3,
+   "kind": "a turn of a third only",
+   "shape": "bite of a third",
+   "draws passed over for want of a gap": 7,
+   "turning numbers of the two gap places": [
+    1,
+    0
+   ],
+   "the medium's own gap": 0.7319944427682218,
+   "least gap while the hops are turned up from nought": 0.7319944427682218,
+   "least cost of any change with the patch": 0.7176094166520498,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    -2,
+    2,
+    1
+   ],
+   "charges": [
+    0.33331752594774855,
+    -0.35718639666066565,
+    0.33328285140215286,
+    -0.33336293060320443,
+    0.333282848519175,
+    -0.3094525477019374
+   ],
+   "total": -2.2007429834047798e-07,
+   "off the rule": [
+    1.580738558470962e-05,
+    0.02385306332733217,
+    5.0481931180401673e-05,
+    2.9597269871173282e-05,
+    5.048481415825812e-05,
+    0.02388078563139595
+   ]
+  },
+  {
+   "draw": 4,
+   "kind": "a turn of a third only",
+   "shape": "bite of a third",
+   "draws passed over for want of a gap": 25,
+   "turning numbers of the two gap places": [
+    0,
+    1
+   ],
+   "the medium's own gap": 0.6550180373045733,
+   "least gap while the hops are turned up from nought": 0.6550180373045733,
+   "least cost of any change with the patch": 0.6109581169420427,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    -2,
+    2,
+    1
+   ],
+   "charges": [
+    0.33332114612530717,
+    -0.3313798049987611,
+    0.33297198922603854,
+    -0.3331136724782837,
+    0.33297199204916716,
+    -0.3352594249995917
+   ],
+   "total": -3.631953404692467e-08,
+   "off the rule": [
+    1.2187208026093188e-05,
+    0.0019535283345722965,
+    0.00036134410729471433,
+    0.00021966085504954158,
+    0.00036134128416609457,
+    0.001926091666258234
+   ]
+  },
+  {
+   "draw": 5,
+   "kind": "a turn of a third only",
+   "shape": "bite of a third",
+   "draws passed over for want of a gap": 113,
+   "turning numbers of the two gap places": [
+    0,
+    -1
+   ],
+   "the medium's own gap": 0.5420984294114548,
+   "least gap while the hops are turned up from nought": 0.5420984294114548,
+   "least cost of any change with the patch": 0.5173796195089533,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    -2,
+    2,
+    1
+   ],
+   "charges": [
+    0.33331682161168885,
+    -0.3239393258031953,
+    0.33341277726925966,
+    -0.33339621455086643,
+    0.33341277945917014,
+    -0.34269885769637654
+   ],
+   "total": 9.339009920950048e-08,
+   "off the rule": [
+    1.651172164440773e-05,
+    0.009394007530138082,
+    7.944393592640431e-05,
+    6.288121753317277e-05,
+    7.944612583687949e-05,
+    0.009365524363043054
+   ]
+  },
+  {
+   "draw": 1,
+   "kind": "a turn of a third only",
+   "shape": "bite of a sixth",
+   "draws passed over for want of a gap": 9,
+   "turning numbers of the two gap places": [
+    1,
+    -1
+   ],
+   "the medium's own gap": 0.5298965846596404,
+   "least gap while the hops are turned up from nought": 0.5298965846596404,
+   "least cost of any change with the patch": 0.5323869052836143,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    -1,
+    2
+   ],
+   "charges": [
+    0.3333187275540155,
+    0.6678236345852042,
+    0.333321186486792,
+    0.33219324993953236,
+    0.33331872772353677
+   ],
+   "total": 1.9999986952950621,
+   "off the rule": [
+    1.4605779317777845e-05,
+    0.001156967918537588,
+    1.2146846541272183e-05,
+    0.0011400833938010058,
+    1.4605609796491947e-05
+   ]
+  },
+  {
+   "draw": 2,
+   "kind": "a turn of a third only",
+   "shape": "bite of a sixth",
+   "draws passed over for want of a gap": 10,
+   "turning numbers of the two gap places": [
+    1,
+    -1
+   ],
+   "the medium's own gap": 0.5962755987585323,
+   "least gap while the hops are turned up from nought": 0.5962755987585323,
+   "least cost of any change with the patch": 0.5709933562576124,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    -1,
+    2
+   ],
+   "charges": [
+    0.33331664689841034,
+    0.6489252770400924,
+    0.3333194054847084,
+    0.3510982816473458,
+    0.3333166710619935
+   ],
+   "total": 2.00000113369083,
+   "off the rule": [
+    1.668643492291899e-05,
+    0.017741389626574233,
+    1.3927848624861738e-05,
+    0.01776494831401232,
+    1.6662271339784596e-05
+   ]
+  },
+  {
+   "draw": 3,
+   "kind": "a turn of a third only",
+   "shape": "bite of a sixth",
+   "draws passed over for want of a gap": 7,
+   "turning numbers of the two gap places": [
+    1,
+    0
+   ],
+   "the medium's own gap": 0.7319944427682218,
+   "least gap while the hops are turned up from nought": 0.7319944427682218,
+   "least cost of any change with the patch": 0.7176092619136771,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    -1,
+    2
+   ],
+   "charges": [
+    0.3333175259150565,
+    0.6428136055155136,
+    0.3333169759717336,
+    0.3572038999892406,
+    0.33331752612629373
+   ],
+   "total": 1.9999997802299276,
+   "off the rule": [
+    1.5807418276780894e-05,
+    0.023853061151153043,
+    1.6357361599661502e-05,
+    0.023870566655907144,
+    1.580720703953098e-05
+   ]
+  },
+  {
+   "draw": 4,
+   "kind": "a turn of a third only",
+   "shape": "bite of a sixth",
+   "draws passed over for want of a gap": 25,
+   "turning numbers of the two gap places": [
+    0,
+    1
+   ],
+   "the medium's own gap": 0.6550180373045733,
+   "least gap while the hops are turned up from nought": 0.6550180373045733,
+   "least cost of any change with the patch": 0.6274962688046279,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    -1,
+    2
+   ],
+   "charges": [
+    0.3333211289930986,
+    0.6686201474640825,
+    0.3333188333429078,
+    0.3314003141241848,
+    0.3333211284963511
+   ],
+   "total": 1.9999995795089944,
+   "off the rule": [
+    1.2204340234633904e-05,
+    0.001953480797415863,
+    1.4499990425465015e-05,
+    0.0019330192091485676,
+    1.2204836982165901e-05
+   ]
+  },
+  {
+   "draw": 5,
+   "kind": "a turn of a third only",
+   "shape": "bite of a sixth",
+   "draws passed over for want of a gap": 113,
+   "turning numbers of the two gap places": [
+    0,
+    -1
+   ],
+   "the medium's own gap": 0.5420984294114548,
+   "least gap while the hops are turned up from nought": 0.5420984294114548,
+   "least cost of any change with the patch": 0.5439315542252956,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    -1,
+    2
+   ],
+   "charges": [
+    0.3333168147929939,
+    0.6760605973045415,
+    0.33331803232084667,
+    0.32396160105855465,
+    0.3333168157592894
+   ],
+   "total": 1.9999999942838258,
+   "off the rule": [
+    1.651854033934974e-05,
+    0.009393930637874859,
+    1.5301012486590437e-05,
+    0.009371732274778721,
+    1.651757404386167e-05
+   ]
+  },
+  {
+   "draw": 1,
+   "kind": "a turn of a third only",
+   "shape": "hexagon",
+   "draws passed over for want of a gap": 9,
+   "turning numbers of the two gap places": [
+    1,
+    -1
+   ],
+   "the medium's own gap": 0.5298965846596404,
+   "least gap while the hops are turned up from nought": 0.5298965846596404,
+   "least cost of any change with the patch": 0.5335096035505595,
+   "turns in sixths": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "charges": [
+    -0.33446584606421226,
+    -0.3321735484860753,
+    -0.33446584606422647,
+    -0.33217354848606107,
+    -0.3344658460642709,
+    -0.33217354848606817
+   ],
+   "total": -2.0000010407227364,
+   "off the rule": [
+    0.0011325127308787764,
+    0.001159784847258094,
+    0.0011325127308929872,
+    0.001159784847272305,
+    0.0011325127309373961,
+    0.0011597848472651995
+   ]
+  },
+  {
+   "draw": 2,
+   "kind": "a turn of a third only",
+   "shape": "hexagon",
+   "draws passed over for want of a gap": 10,
+   "turning numbers of the two gap places": [
+    1,
+    -1
+   ],
+   "the medium's own gap": 0.5962755987585323,
+   "least gap while the hops are turned up from nought": 0.5962755987585323,
+   "least cost of any change with the patch": 0.6020592917384651,
+   "turns in sixths": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "charges": [
+    -0.3155606994856015,
+    -0.35106150353785637,
+    -0.31556069948555887,
+    -0.3510615035378706,
+    -0.315560699485534,
+    -0.3510615035378635
+   ],
+   "total": -1.999999770661816,
+   "off the rule": [
+    0.017772633847731867,
+    0.017728170204522886,
+    0.0177726338477745,
+    0.017728170204537097,
+    0.01777263384779937,
+    0.01772817020452999
+   ]
+  },
+  {
+   "draw": 3,
+   "kind": "a turn of a third only",
+   "shape": "hexagon",
+   "draws passed over for want of a gap": 7,
+   "turning numbers of the two gap places": [
+    1,
+    0
+   ],
+   "the medium's own gap": 0.7319944427682218,
+   "least gap while the hops are turned up from nought": 0.7319944427682218,
+   "least cost of any change with the patch": 0.7378246967313393,
+   "turns in sixths": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "charges": [
+    -0.30944355250248634,
+    -0.35717739644986324,
+    -0.30944355250250766,
+    -0.35717739644988455,
+    -0.30944355250251565,
+    -0.35717739644990676
+   ],
+   "total": -2.000000081204462,
+   "off the rule": [
+    0.02388978083084703,
+    0.023844063116529757,
+    0.023889780830825713,
+    0.023844063116551073,
+    0.02388978083081772,
+    0.023844063116573277
+   ]
+  },
+  {
+   "draw": 4,
+   "kind": "a turn of a third only",
+   "shape": "hexagon",
+   "draws passed over for want of a gap": 25,
+   "turning numbers of the two gap places": [
+    0,
+    1
+   ],
+   "the medium's own gap": 0.6550180373045733,
+   "least gap while the hops are turned up from nought": 0.6550180373045733,
+   "least cost of any change with the patch": 0.6319880148102412,
+   "turns in sixths": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "charges": [
+    -0.33525281059708334,
+    -0.33137333117778667,
+    -0.3352528105970478,
+    -0.3313733311778151,
+    -0.3352528105970922,
+    -0.33137333117780976
+   ],
+   "total": -2.0000004047333277,
+   "off the rule": [
+    0.001919477263749858,
+    0.001960002155546703,
+    0.001919477263714331,
+    0.001960002155518281,
+    0.0019194772637587398,
+    0.0019600021555236102
+   ]
+  },
+  {
+   "draw": 5,
+   "kind": "a turn of a third only",
+   "shape": "hexagon",
+   "draws passed over for want of a gap": 113,
+   "turning numbers of the two gap places": [
+    0,
+    -1
+   ],
+   "the medium's own gap": 0.5420984294114548,
+   "least gap while the hops are turned up from nought": 0.5420984294114548,
+   "least cost of any change with the patch": 0.5458946479289823,
+   "turns in sixths": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "charges": [
+    -0.3426883735872437,
+    -0.3239307468143693,
+    -0.3426883735872224,
+    -0.3239307468143622,
+    -0.3426883735872224,
+    -0.32393074681433554
+   ],
+   "total": -2.000000019710342,
+   "off the rule": [
+    0.009355040253910207,
+    0.009402586518964084,
+    0.009355040253888891,
+    0.00940258651897119,
+    0.009355040253888891,
+    0.009402586518997835
+   ]
+  },
+  {
+   "draw": 1,
+   "kind": "a turn of a third only",
+   "shape": "trapezoid",
+   "draws passed over for want of a gap": 9,
+   "turning numbers of the two gap places": [
+    1,
+    -1
+   ],
+   "the medium's own gap": 0.5298965846596404,
+   "least gap while the hops are turned up from nought": 0.5298965846596404,
+   "least cost of any change with the patch": 0.541007795700616,
+   "turns in sixths": [
+    2,
+    2,
+    1,
+    1
+   ],
+   "charges": [
+    0.3333204460095449,
+    0.33332044245012327,
+    -0.3321724409789937,
+    -0.33446473870016113
+   ],
+   "total": -9.242172609447152e-07,
+   "off the rule": [
+    1.288732378834645e-05,
+    1.2890883209992765e-05,
+    0.0011608923543396932,
+    0.0011314053668276536
+   ]
+  },
+  {
+   "draw": 2,
+   "kind": "a turn of a third only",
+   "shape": "trapezoid",
+   "draws passed over for want of a gap": 10,
+   "turning numbers of the two gap places": [
+    1,
+    -1
+   ],
+   "the medium's own gap": 0.5962755987585323,
+   "least gap while the hops are turned up from nought": 0.5962755987585323,
+   "least cost of any change with the patch": 0.5761160346066962,
+   "turns in sixths": [
+    2,
+    2,
+    1,
+    1
+   ],
+   "charges": [
+    0.3332879358490919,
+    0.33328697532576257,
+    -0.3510515890888186,
+    -0.3155506268899185
+   ],
+   "total": 6.755014965165174e-07,
+   "off the rule": [
+    4.53974842413718e-05,
+    4.635800757069042e-05,
+    0.017718255755485135,
+    0.017782706443414842
+   ]
+  },
+  {
+   "draw": 3,
+   "kind": "a turn of a third only",
+   "shape": "trapezoid",
+   "draws passed over for want of a gap": 7,
+   "turning numbers of the two gap places": [
+    1,
+    0
+   ],
+   "the medium's own gap": 0.7319944427682218,
+   "least gap while the hops are turned up from nought": 0.7319944427682218,
+   "least cost of any change with the patch": 0.7371114220077803,
+   "turns in sixths": [
+    2,
+    2,
+    1,
+    1
+   ],
+   "charges": [
+    0.33331679035908024,
+    0.3333167901585412,
+    -0.3571756297030646,
+    -0.3094417858734093
+   ],
+   "total": -6.462028068199288e-08,
+   "off the rule": [
+    1.6542974253130893e-05,
+    1.6543174792049697e-05,
+    0.02384229636973112,
+    0.023891547459924056
+   ]
+  },
+  {
+   "draw": 4,
+   "kind": "a turn of a third only",
+   "shape": "trapezoid",
+   "draws passed over for want of a gap": 25,
+   "turning numbers of the two gap places": [
+    0,
+    1
+   ],
+   "the medium's own gap": 0.6550180373045733,
+   "least gap while the hops are turned up from nought": 0.6550180373045733,
+   "least cost of any change with the patch": 0.628724185186208,
+   "turns in sixths": [
+    2,
+    2,
+    1,
+    1
+   ],
+   "charges": [
+    0.3333220170436242,
+    0.3333220102770724,
+    -0.3313711723399848,
+    -0.33525065025444056
+   ],
+   "total": -4.0991653804667294e-07,
+   "off the rule": [
+    1.1316289709073502e-05,
+    1.132305626083685e-05,
+    0.0019621609933485606,
+    0.0019173169211073038
+   ]
+  },
+  {
+   "draw": 5,
+   "kind": "a turn of a third only",
+   "shape": "trapezoid",
+   "draws passed over for want of a gap": 113,
+   "turning numbers of the two gap places": [
+    0,
+    -1
+   ],
+   "the medium's own gap": 0.5420984294114548,
+   "least gap while the hops are turned up from nought": 0.5420984294114548,
+   "least cost of any change with the patch": 0.5520250567305875,
+   "turns in sixths": [
+    2,
+    2,
+    1,
+    1
+   ],
+   "charges": [
+    0.3332953923507376,
+    0.3332955164244993,
+    -0.3239209803112928,
+    -0.3426786131031296
+   ],
+   "total": -3.2932234717009123e-08,
+   "off the rule": [
+    3.794098259568557e-05,
+    3.781690883397637e-05,
+    0.009412353022040576,
+    0.009345279769796155
+   ]
+  },
+  {
+   "draw": 1,
+   "kind": "a turn of a third only",
+   "shape": "rhombus",
+   "draws passed over for want of a gap": 9,
+   "turning numbers of the two gap places": [
+    1,
+    -1
+   ],
+   "the medium's own gap": 0.5298965846596404,
+   "least gap while the hops are turned up from nought": 0.5298965846596404,
+   "least cost of any change with the patch": 0.5465749559502133,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    1
+   ],
+   "charges": [
+    0.33332044493534596,
+    -0.33217094006556636,
+    0.3333204898822544,
+    -0.334463255513306
+   ],
+   "total": -7.337673082474794e-07,
+   "off the rule": [
+    1.2888397987298461e-05,
+    0.0011623932677670146,
+    1.2843451078881074e-05,
+    0.0011299221799725423
+   ]
+  },
+  {
+   "draw": 2,
+   "kind": "a turn of a third only",
+   "shape": "rhombus",
+   "draws passed over for want of a gap": 10,
+   "turning numbers of the two gap places": [
+    1,
+    -1
+   ],
+   "the medium's own gap": 0.5962755987585323,
+   "least gap while the hops are turned up from nought": 0.5962755987585323,
+   "least cost of any change with the patch": 0.5790785520611275,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    1
+   ],
+   "charges": [
+    0.3332872981723085,
+    -0.35105045999825535,
+    0.33330739311480784,
+    -0.3155498187172867
+   ],
+   "total": 5.330530257197097e-07,
+   "off the rule": [
+    4.6035161024748916e-05,
+    0.017717126664921867,
+    2.5940218525422054e-05,
+    0.01778351461604666
+   ]
+  },
+  {
+   "draw": 3,
+   "kind": "a turn of a third only",
+   "shape": "rhombus",
+   "draws passed over for want of a gap": 7,
+   "turning numbers of the two gap places": [
+    1,
+    0
+   ],
+   "the medium's own gap": 0.7319944427682218,
+   "least gap while the hops are turned up from nought": 0.7319944427682218,
+   "least cost of any change with the patch": 0.7220537704948758,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    1
+   ],
+   "charges": [
+    0.3333167843380309,
+    -0.3571712262415261,
+    0.33330135248769466,
+    -0.30943743980945726
+   ],
+   "total": -1.0466794719832251e-07,
+   "off the rule": [
+    1.654899530234566e-05,
+    0.023837892908192604,
+    3.198084563860171e-05,
+    0.02389589352387611
+   ]
+  },
+  {
+   "draw": 4,
+   "kind": "a turn of a third only",
+   "shape": "rhombus",
+   "draws passed over for want of a gap": 25,
+   "turning numbers of the two gap places": [
+    0,
+    1
+   ],
+   "the medium's own gap": 0.6550180373045733,
+   "least gap while the hops are turned up from nought": 0.6550180373045733,
+   "least cost of any change with the patch": 0.6322674297173865,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    1
+   ],
+   "charges": [
+    0.3333220180190253,
+    -0.3313678046932509,
+    0.3333132805910921,
+    -0.3352472328318825
+   ],
+   "total": -3.5539153486752184e-07,
+   "off the rule": [
+    1.1315314307980273e-05,
+    0.001965528640082481,
+    2.0052742241150057e-05,
+    0.001913899498549032
+   ]
+  },
+  {
+   "draw": 5,
+   "kind": "a turn of a third only",
+   "shape": "rhombus",
+   "draws passed over for want of a gap": 113,
+   "turning numbers of the two gap places": [
+    0,
+    -1
+   ],
+   "the medium's own gap": 0.5420984294114548,
+   "least gap while the hops are turned up from nought": 0.5420984294114548,
+   "least cost of any change with the patch": 0.5581266058029917,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    1
+   ],
+   "charges": [
+    0.3332954148302747,
+    -0.32391509393869455,
+    0.3332979633247959,
+    -0.34267280265854794
+   ],
+   "total": -2.6856355361815076e-08,
+   "off the rule": [
+    3.791850305856492e-05,
+    0.009418239394638817,
+    3.5370008537372044e-05,
+    0.009339469325214456
+   ]
+  },
+  {
+   "draw": 1,
+   "kind": "a turn of a third only",
+   "shape": "triangle",
+   "draws passed over for want of a gap": 9,
+   "turning numbers of the two gap places": [
+    1,
+    -1
+   ],
+   "the medium's own gap": 0.5298965846596404,
+   "least gap while the hops are turned up from nought": 0.5298965846596404,
+   "least cost of any change with the patch": 0.5444362468566142,
+   "turns in sixths": [
+    2,
+    2,
+    2
+   ],
+   "charges": [
+    0.3333205520443343,
+    0.33332055204424194,
+    0.3333205520442988
+   ],
+   "total": 0.9999991850451124,
+   "off the rule": [
+    1.2781288998953144e-05,
+    1.27812890913237e-05,
+    1.2781289034480281e-05
+   ]
+  },
+  {
+   "draw": 2,
+   "kind": "a turn of a third only",
+   "shape": "triangle",
+   "draws passed over for want of a gap": 10,
+   "turning numbers of the two gap places": [
+    1,
+    -1
+   ],
+   "the medium's own gap": 0.5962755987585323,
+   "least gap while the hops are turned up from nought": 0.5962755987585323,
+   "least cost of any change with the patch": 0.5780958954042814,
+   "turns in sixths": [
+    2,
+    2,
+    2
+   ],
+   "charges": [
+    0.33329240438204977,
+    0.3332924043821279,
+    0.33329240438203556
+   ],
+   "total": 1.0000005504251135,
+   "off the rule": [
+    4.0928951283492054e-05,
+    4.0928951205332353e-05,
+    4.092895129770291e-05
+   ]
+  },
+  {
+   "draw": 3,
+   "kind": "a turn of a third only",
+   "shape": "triangle",
+   "draws passed over for want of a gap": 7,
+   "turning numbers of the two gap places": [
+    1,
+    0
+   ],
+   "the medium's own gap": 0.7319944427682218,
+   "least gap while the hops are turned up from nought": 0.7319944427682218,
+   "least cost of any change with the patch": 0.7393707238726306,
+   "turns in sixths": [
+    2,
+    2,
+    2
+   ],
+   "charges": [
+    0.33331710820026217,
+    0.3333171082002906,
+    0.33331710820012006
+   ],
+   "total": 0.9999999419849814,
+   "off the rule": [
+    1.6225133071090525e-05,
+    1.6225133042668816e-05,
+    1.6225133213199072e-05
+   ]
+  },
+  {
+   "draw": 4,
+   "kind": "a turn of a third only",
+   "shape": "triangle",
+   "draws passed over for want of a gap": 25,
+   "turning numbers of the two gap places": [
+    0,
+    1
+   ],
+   "the medium's own gap": 0.6550180373045733,
+   "least gap while the hops are turned up from nought": 0.6550180373045733,
+   "least cost of any change with the patch": 0.6324684813790918,
+   "turns in sixths": [
+    2,
+    2,
+    2
+   ],
+   "charges": [
+    0.33332232541876294,
+    0.33332232541876294,
+    0.33332232541879847
+   ],
+   "total": 0.9999995875365926,
+   "off the rule": [
+    1.1007914570315691e-05,
+    1.1007914570315691e-05,
+    1.1007914534788554e-05
+   ]
+  },
+  {
+   "draw": 5,
+   "kind": "a turn of a third only",
+   "shape": "triangle",
+   "draws passed over for want of a gap": 113,
+   "turning numbers of the two gap places": [
+    0,
+    -1
+   ],
+   "the medium's own gap": 0.5420984294114548,
+   "least gap while the hops are turned up from nought": 0.5420984294114548,
+   "least cost of any change with the patch": 0.5574280957706621,
+   "turns in sixths": [
+    2,
+    2,
+    2
+   ],
+   "charges": [
+    0.3332961666301415,
+    0.333296166630241,
+    0.33329616663019124
+   ],
+   "total": 0.9999999774459525,
+   "off the rule": [
+    3.7166703191759964e-05,
+    3.716670309228398e-05,
+    3.716670314202197e-05
+   ]
+  },
+  {
+   "draw": 1,
+   "kind": "the net's half turn as well",
+   "shape": "bite of a sixth",
+   "draws passed over for want of a gap": 1,
+   "turning numbers of the two gap places": [
+    1,
+    0
+   ],
+   "the medium's own gap": 0.5429888630544879,
+   "least gap while the hops are turned up from nought": 0.5429888630544879,
+   "least cost of any change with the patch": 0.5408626133321348,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    -1,
+    2
+   ],
+   "charges": [
+    0.3333187025507627,
+    0.6666709593049376,
+    0.3333187026219946,
+    0.33333748089730264,
+    0.3333187025878601
+   ],
+   "total": 1.9999992772977748,
+   "off the rule": [
+    1.463078257057937e-05,
+    4.292638270952942e-06,
+    1.463071133867011e-05,
+    4.1475639691590516e-06,
+    1.4630745473143136e-05
+   ]
+  },
+  {
+   "draw": 2,
+   "kind": "the net's half turn as well",
+   "shape": "bite of a sixth",
+   "draws passed over for want of a gap": 4,
+   "turning numbers of the two gap places": [
+    1,
+    0
+   ],
+   "the medium's own gap": 0.6299796650272211,
+   "least gap while the hops are turned up from nought": 0.6299796650272211,
+   "least cost of any change with the patch": 0.6305868791613705,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    -1,
+    2
+   ],
+   "charges": [
+    0.33331899815645727,
+    0.6666776216476364,
+    0.333318998542552,
+    0.33333719566748243,
+    0.33331899834641376
+   ],
+   "total": 2.0000000214558895,
+   "off the rule": [
+    1.4335176875990285e-05,
+    1.0954980969812844e-05,
+    1.4334790781278528e-05,
+    3.862334148951874e-06,
+    1.4334986919495307e-05
+   ]
+  },
+  {
+   "draw": 3,
+   "kind": "the net's half turn as well",
+   "shape": "bite of a sixth",
+   "draws passed over for want of a gap": 7,
+   "turning numbers of the two gap places": [
+    1,
+    0
+   ],
+   "the medium's own gap": 0.9128924267423701,
+   "least gap while the hops are turned up from nought": 0.9128924267423701,
+   "least cost of any change with the patch": 0.714828445986319,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    -1,
+    2
+   ],
+   "charges": [
+    0.33331604170643914,
+    0.6666832383855876,
+    0.333316043208697,
+    0.33333911588830745,
+    0.3333160421902761
+   ],
+   "total": 2.0000012535876976,
+   "off the rule": [
+    1.7291626894122558e-05,
+    1.6571718920999068e-05,
+    1.7290124636248905e-05,
+    5.782554973965404e-06,
+    1.729114305715207e-05
+   ]
+  },
+  {
+   "draw": 4,
+   "kind": "the net's half turn as well",
+   "shape": "bite of a sixth",
+   "draws passed over for want of a gap": 1,
+   "turning numbers of the two gap places": [
+    1,
+    -1
+   ],
+   "the medium's own gap": 0.8481786695028231,
+   "least gap while the hops are turned up from nought": 0.8481786695028231,
+   "least cost of any change with the patch": 0.8532487986254224,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    -1,
+    2
+   ],
+   "charges": [
+    0.33331640735239887,
+    0.666672968639503,
+    0.3333164076727897,
+    0.33333291940259,
+    0.33331640751273284
+   ],
+   "total": 1.9999999998474323,
+   "off the rule": [
+    1.692598093439024e-05,
+    6.3019728363533645e-06,
+    1.6925660543565257e-05,
+    4.139307433481676e-07,
+    1.6925820600421915e-05
+   ]
+  },
+  {
+   "draw": 5,
+   "kind": "the net's half turn as well",
+   "shape": "bite of a sixth",
+   "draws passed over for want of a gap": 6,
+   "turning numbers of the two gap places": [
+    -1,
+    1
+   ],
+   "the medium's own gap": 1.2861010126588435,
+   "least gap while the hops are turned up from nought": 1.2861010126588435,
+   "least cost of any change with the patch": 1.0972323917370383,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    -1,
+    2
+   ],
+   "charges": [
+    0.3333168140287057,
+    0.6666757272045203,
+    0.3333168144340135,
+    0.3333348419741107,
+    0.33331681423150883
+   ],
+   "total": 2.0000000010559233,
+   "off the rule": [
+    1.6519304627538034e-05,
+    9.060537853655681e-06,
+    1.65188993197507e-05,
+    1.5086407771924826e-06,
+    1.6519101824430393e-05
+   ]
+  },
+  {
+   "draw": 1,
+   "kind": "the net's half turn as well",
+   "shape": "hexagon",
+   "draws passed over for want of a gap": 1,
+   "turning numbers of the two gap places": [
+    1,
+    0
+   ],
+   "the medium's own gap": 0.5429888630544879,
+   "least gap while the hops are turned up from nought": 0.5429888630544879,
+   "least cost of any change with the patch": 0.5412502482792377,
+   "turns in sixths": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "charges": [
+    -0.33333266014772533,
+    -0.3333326601477111,
+    -0.33333266014771823,
+    -0.33333266014772533,
+    -0.3333326601477413,
+    -0.3333326601477209
+   ],
+   "total": -2.0000005644590146,
+   "off the rule": [
+    6.731856080355314e-07,
+    6.731856222463861e-07,
+    6.731856151409588e-07,
+    6.731856080355314e-07,
+    6.731855920483198e-07,
+    6.731856124764235e-07
+   ]
+  },
+  {
+   "draw": 2,
+   "kind": "the net's half turn as well",
+   "shape": "hexagon",
+   "draws passed over for want of a gap": 4,
+   "turning numbers of the two gap places": [
+    1,
+    0
+   ],
+   "the medium's own gap": 0.6299796650272211,
+   "least gap while the hops are turned up from nought": 0.6299796650272211,
+   "least cost of any change with the patch": 0.6314655480668343,
+   "turns in sixths": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "charges": [
+    -0.3333177346823675,
+    -0.33331773468234616,
+    -0.33331773468235326,
+    -0.33331773468233195,
+    -0.33331773468236303,
+    -0.33331773468237014
+   ],
+   "total": -1.999999961659114,
+   "off the rule": [
+    1.5598650965897853e-05,
+    1.5598650987214135e-05,
+    1.5598650980108708e-05,
+    1.559865100142499e-05,
+    1.5598650970338745e-05,
+    1.5598650963233318e-05
+   ]
+  },
+  {
+   "draw": 3,
+   "kind": "the net's half turn as well",
+   "shape": "hexagon",
+   "draws passed over for want of a gap": 7,
+   "turning numbers of the two gap places": [
+    1,
+    0
+   ],
+   "the medium's own gap": 0.9128924267423701,
+   "least gap while the hops are turned up from nought": 0.9128924267423701,
+   "least cost of any change with the patch": 0.8526300192388432,
+   "turns in sixths": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "charges": [
+    -0.33330363287138454,
+    -0.33330363287139875,
+    -0.33330363287137743,
+    -0.3333036328713632,
+    -0.33330363287140763,
+    -0.33330363287139875
+   ],
+   "total": -2.0000000512275165,
+   "off the rule": [
+    2.970046194883391e-05,
+    2.9700461934623057e-05,
+    2.970046195593934e-05,
+    2.9700461970150194e-05,
+    2.9700461925741273e-05,
+    2.9700461934623057e-05
+   ]
+  },
+  {
+   "draw": 4,
+   "kind": "the net's half turn as well",
+   "shape": "hexagon",
+   "draws passed over for want of a gap": 1,
+   "turning numbers of the two gap places": [
+    1,
+    -1
+   ],
+   "the medium's own gap": 0.8481786695028231,
+   "least gap while the hops are turned up from nought": 0.8481786695028231,
+   "least cost of any change with the patch": 0.8537150024417888,
+   "turns in sixths": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "charges": [
+    -0.33332535908159144,
+    -0.33332535908161276,
+    -0.33332535908160565,
+    -0.33332535908161987,
+    -0.3333253590816039,
+    -0.3333253590816403
+   ],
+   "total": -2.0000000005538823,
+   "off the rule": [
+    7.974251741926786e-06,
+    7.974251720610503e-06,
+    7.97425172771593e-06,
+    7.974251713505076e-06,
+    7.974251729492288e-06,
+    7.974251693076972e-06
+   ]
+  },
+  {
+   "draw": 5,
+   "kind": "the net's half turn as well",
+   "shape": "hexagon",
+   "draws passed over for want of a gap": 6,
+   "turning numbers of the two gap places": [
+    -1,
+    1
+   ],
+   "the medium's own gap": 1.2861010126588435,
+   "least gap while the hops are turned up from nought": 1.2861010126588435,
+   "least cost of any change with the patch": 1.259953299624527,
+   "turns in sixths": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "charges": [
+    -0.3333202396143875,
+    -0.3333202396143662,
+    -0.3333202396143662,
+    -0.33332023961433777,
+    -0.3333202396143893,
+    -0.33332023961439816
+   ],
+   "total": -2.0000000000229647,
+   "off the rule": [
+    1.3093718945866861e-05,
+    1.3093718967183143e-05,
+    1.3093718967183143e-05,
+    1.3093718995604853e-05,
+    1.3093718944090504e-05,
+    1.309371893520872e-05
+   ]
+  },
+  {
+   "draw": 1,
+   "kind": "the net's half turn as well",
+   "shape": "rhombus",
+   "draws passed over for want of a gap": 1,
+   "turning numbers of the two gap places": [
+    1,
+    0
+   ],
+   "the medium's own gap": 0.5429888630544879,
+   "least gap while the hops are turned up from nought": 0.5429888630544879,
+   "least cost of any change with the patch": 0.5434275222609466,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    1
+   ],
+   "charges": [
+    0.3333369492107181,
+    -0.3333300808238491,
+    0.3333369492107252,
+    -0.3333300808238775
+   ],
+   "total": -3.5712298540602205e-07,
+   "off the rule": [
+    3.615877384843813e-06,
+    3.252509484297228e-06,
+    3.6158773919492404e-06,
+    3.2525094558755185e-06
+   ]
+  },
+  {
+   "draw": 2,
+   "kind": "the net's half turn as well",
+   "shape": "rhombus",
+   "draws passed over for want of a gap": 4,
+   "turning numbers of the two gap places": [
+    1,
+    0
+   ],
+   "the medium's own gap": 0.6299796650272211,
+   "least gap while the hops are turned up from nought": 0.6299796650272211,
+   "least cost of any change with the patch": 0.6334206352128096,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    1
+   ],
+   "charges": [
+    0.33333033533979517,
+    -0.3333169982789812,
+    0.3333303353398307,
+    -0.33331699827901673
+   ],
+   "total": 7.4273145855841e-08,
+   "off the rule": [
+    2.997993538089716e-06,
+    1.6335054352167866e-05,
+    2.9979935025625792e-06,
+    1.633505431664073e-05
+   ]
+  },
+  {
+   "draw": 3,
+   "kind": "the net's half turn as well",
+   "shape": "rhombus",
+   "draws passed over for want of a gap": 7,
+   "turning numbers of the two gap places": [
+    1,
+    0
+   ],
+   "the medium's own gap": 0.9128924267423701,
+   "least gap while the hops are turned up from nought": 0.9128924267423701,
+   "least cost of any change with the patch": 0.7182313695345207,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    1
+   ],
+   "charges": [
+    0.33329699031061466,
+    -0.3332924254512619,
+    0.3332969903106928,
+    -0.33329242545128324
+   ],
+   "total": 5.942073357800837e-07,
+   "off the rule": [
+    3.6343022718599016e-05,
+    4.090788207145035e-05,
+    3.6343022640439315e-05,
+    4.090788205013407e-05
+   ]
+  },
+  {
+   "draw": 4,
+   "kind": "the net's half turn as well",
+   "shape": "rhombus",
+   "draws passed over for want of a gap": 1,
+   "turning numbers of the two gap places": [
+    1,
+    -1
+   ],
+   "the medium's own gap": 0.8481786695028231,
+   "least gap while the hops are turned up from nought": 0.8481786695028231,
+   "least cost of any change with the patch": 0.8648578241970648,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    1
+   ],
+   "charges": [
+    0.33334872131423765,
+    -0.3333274887724116,
+    0.33334872131426607,
+    -0.3333274887724329
+   ],
+   "total": -3.906848178303335e-10,
+   "off the rule": [
+    1.5387980904391085e-05,
+    5.8445609217860905e-06,
+    1.5387980932812795e-05,
+    5.8445609004698085e-06
+   ]
+  },
+  {
+   "draw": 5,
+   "kind": "the net's half turn as well",
+   "shape": "rhombus",
+   "draws passed over for want of a gap": 6,
+   "turning numbers of the two gap places": [
+    -1,
+    1
+   ],
+   "the medium's own gap": 1.2861010126588435,
+   "least gap while the hops are turned up from nought": 1.2861010126588435,
+   "least cost of any change with the patch": 1.1520470592680552,
+   "turns in sixths": [
+    2,
+    1,
+    2,
+    1
+   ],
+   "charges": [
+    0.3333291265909324,
+    -0.33331979914086673,
+    0.3333291265909679,
+    -0.3333197991408525
+   ],
+   "total": -3.944933268940076e-11,
+   "off the rule": [
+    4.206742400869601e-06,
+    1.3534192466635453e-05,
+    4.206742365342464e-06,
+    1.3534192480846308e-05
+   ]
+  },
+  {
+   "draw": 1,
+   "kind": "one direction stronger",
+   "shape": "triangle",
+   "draws passed over for want of a gap": 130,
+   "turning numbers of the two gap places": [
+    0,
+    -1
+   ],
+   "the medium's own gap": 0.5107059803491535,
+   "least gap while the hops are turned up from nought": 0.5107059803491535,
+   "least cost of any change with the patch": 0.38897000607981586,
+   "turns in sixths": [
+    2,
+    2,
+    2
+   ],
+   "charges": [
+    0.6892128439153993,
+    0.3869742350635548,
+    -0.07633187878035841
+   ],
+   "total": 0.9999899356360515,
+   "off the rule": [
+    0.355879510582066,
+    0.05364090173022151,
+    0.40966521211369167
+   ]
+  },
+  {
+   "draw": 2,
+   "kind": "one direction stronger",
+   "shape": "triangle",
+   "draws passed over for want of a gap": 46,
+   "turning numbers of the two gap places": [
+    -1,
+    0
+   ],
+   "the medium's own gap": 0.7588840691369616,
+   "least gap while the hops are turned up from nought": 0.7588840691369616,
+   "least cost of any change with the patch": 0.7634375802030273,
+   "turns in sixths": [
+    2,
+    2,
+    2
+   ],
+   "charges": [
+    0.4881894425528941,
+    0.29471228019994555,
+    0.21710899276446582
+   ],
+   "total": 1.0000000041869157,
+   "off the rule": [
+    0.15485610921956083,
+    0.038621053133387706,
+    0.11622434056886743
+   ]
+  },
+  {
+   "draw": 3,
+   "kind": "one direction stronger",
+   "shape": "triangle",
+   "draws passed over for want of a gap": 7,
+   "turning numbers of the two gap places": [
+    1,
+    0
+   ],
+   "the medium's own gap": 0.5493390224505237,
+   "least gap while the hops are turned up from nought": 0.5493390224505237,
+   "least cost of any change with the patch": 0.5546002364164915,
+   "turns in sixths": [
+    2,
+    2,
+    2
+   ],
+   "charges": [
+    0.7505457973792318,
+    0.2772755533195834,
+    -0.02793220086319792
+   ],
+   "total": 0.9999989079478837,
+   "off the rule": [
+    0.4172124640458985,
+    0.056057780013749836,
+    0.3612655341965312
+   ]
+  },
+  {
+   "draw": 4,
+   "kind": "one direction stronger",
+   "shape": "triangle",
+   "draws passed over for want of a gap": 93,
+   "turning numbers of the two gap places": [
+    1,
+    0
+   ],
+   "the medium's own gap": 0.5798298231480893,
+   "least gap while the hops are turned up from nought": 0.5798298231480893,
+   "least cost of any change with the patch": 0.6196916105161235,
+   "turns in sixths": [
+    2,
+    2,
+    2
+   ],
+   "charges": [
+    0.649520847200705,
+    0.3688128126659791,
+    -0.018368284633339726
+   ],
+   "total": 0.999999935350445,
+   "off the rule": [
+    0.31618751386737176,
+    0.035479479332645836,
+    0.351701617966673
+   ]
+  },
+  {
+   "draw": 5,
+   "kind": "one direction stronger",
+   "shape": "triangle",
+   "draws passed over for want of a gap": 158,
+   "turning numbers of the two gap places": [
+    0,
+    1
+   ],
+   "the medium's own gap": 0.5749586633736449,
+   "least gap while the hops are turned up from nought": 0.5749586633736449,
+   "least cost of any change with the patch": 0.4352896844995977,
+   "turns in sixths": [
+    2,
+    2,
+    2
+   ],
+   "charges": [
+    0.76974787820442,
+    0.396753411033437,
+    -0.1666961830956737
+   ],
+   "total": 1.0000365904534192,
+   "off the rule": [
+    0.4364145448710868,
+    0.06342007770010372,
+    0.49997048357099305
+   ]
+  }
+ ]
+}

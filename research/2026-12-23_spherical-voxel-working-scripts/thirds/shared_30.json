@@ -1,0 +1,140 @@
+{
+ "hops up to": 0.3,
+ "each": [
+  {
+   "draw": 1,
+   "the medium's own gap": 0.5298965846596404,
+   "level put on the three voxels": 0.19534912109375002,
+   "levels of the three corners": [
+    0.0598867631156973,
+    0.05991483841365714,
+    0.0599824913617957
+   ],
+   "top of the full sea": -0.3423048582499167,
+   "next empty level": 0.272801290074414,
+   "the one electron's share at each corner": [
+    0.333407419450964,
+    0.33332127055597777,
+    0.33327130999305693
+   ],
+   "squared spread from changes that cost less than half the gap, with the one electron": [
+    0.2220610371505048,
+    0.222059967363472,
+    0.22204592130028913
+   ],
+   "the same with the three levels empty": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "draw": 2,
+   "the medium's own gap": 0.5962755987585323,
+   "level put on the three voxels": 0.21436767578125,
+   "levels of the three corners": [
+    0.05954093714085192,
+    0.05988373430958896,
+    0.06045012347312067
+   ],
+   "top of the full sea": -0.38078797394739383,
+   "next empty level": 0.3017894774393197,
+   "the one electron's share at each corner": [
+    0.3336031017791435,
+    0.33333933477823957,
+    0.33305756344261706
+   ],
+   "squared spread from changes that cost less than half the gap, with the one electron": [
+    0.22181466409609873,
+    0.22170668136279076,
+    0.22164036332992165
+   ],
+   "the same with the three levels empty": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "draw": 3,
+   "the medium's own gap": 0.7319944427682218,
+   "level put on the three voxels": 0.11510009765625,
+   "levels of the three corners": [
+    0.0600281876045901,
+    0.060030644410025556,
+    0.06003476921230978
+   ],
+   "top of the full sea": -0.3796198755756347,
+   "next empty level": 0.37858586714642795,
+   "the one electron's share at each corner": [
+    0.33333389464859847,
+    0.333334581506631,
+    0.33333152384476994
+   ],
+   "squared spread from changes that cost less than half the gap, with the one electron": [
+    0.2222138296353457,
+    0.22221400512397282,
+    0.22221279575592806
+   ],
+   "the same with the three levels empty": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "draw": 4,
+   "the medium's own gap": 0.6550180373045733,
+   "level put on the three voxels": -0.08297119140625002,
+   "levels of the three corners": [
+    0.059881748895475304,
+    0.05992060549223214,
+    0.0599252463868455
+   ],
+   "top of the full sea": -0.3098973154365115,
+   "next empty level": 0.3396290998239875,
+   "the one electron's share at each corner": [
+    0.33343133228458627,
+    0.33329501733980016,
+    0.3332736503756147
+   ],
+   "squared spread from changes that cost less than half the gap, with the one electron": [
+    0.22206074768649875,
+    0.22206591644829282,
+    0.22205910451407654
+   ],
+   "the same with the three levels empty": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "draw": 5,
+   "the medium's own gap": 0.5420984294114548,
+   "level put on the three voxels": -0.034729003906250014,
+   "levels of the three corners": [
+    0.05986990922085672,
+    0.059938627558753774,
+    0.060006843034658475
+   ],
+   "top of the full sea": -0.31823329475844087,
+   "next empty level": 0.2775053122856553,
+   "the one electron's share at each corner": [
+    0.333386307826817,
+    0.33333151864934335,
+    0.333282173523839
+   ],
+   "squared spread from changes that cost less than half the gap, with the one electron": [
+    0.22207934193849924,
+    0.2220777473275469,
+    0.22205569575476494
+   ],
+   "the same with the three levels empty": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ]
+}
