@@ -1,0 +1,159 @@
+{
+ "Q1909": {
+  "half_slope_at_electron_weights": 2.2890128846591,
+  "half_slope_at_of_electron_length": 0.43686953738966344,
+  "one_per_cent_at_GeV": {
+   "fit to data": 0.29791765790759805,
+   "lattice": 0.2959233884106549
+  },
+  "one_per_cent_at_m": 6.623540938268227e-16,
+  "parts_there": {
+   "electron": 0.008571018568039993,
+   "muon": 0.0007241987712441826,
+   "tau": 4.3398182045551495e-06,
+   "hadrons": 0.0007004428425112687
+  },
+  "lone_wave_of_light": "w^2 - c^2 k^2 = 0 at every beat: the load answers with its value at rest, which is part of eps0 already",
+  "potential_up_at_one_tenth_and_one_electron_length": [
+   0.0017244630765558715,
+   5.564348579189901e-05
+  ]
+ },
+ "Q1910": {
+  "E_S": 1.323285478550767e+18,
+  "exponent_at_gamma_1": 0.9064939198463332,
+  "gamma_with_half": 5.298806428123532,
+  "first_pair_over_E_S": 0.06306114459305404,
+  "first_pair_V_per_m": 8.344789690077862e+16,
+  "powers_of_ten_in_the_rate_for_one_per_cent_in_field": 0.22504357909112366,
+  "rate_steeper": "exponent pi E_S/E there: 49.8",
+  "beat_for_gamma_1_at_the_first_pair_Hz": 7.791771751919162e+18,
+  "beat_for_half_exponent_there_Hz": 4.128709024554061e+19,
+  "gamma_of_a_laser_of_800_nm_there": 4.809439809472075e-05,
+  "capacitance_up": {
+   "0.1": 3.143115654538492e-06,
+   "0.5": 0.0001024331548398534,
+   "1.0": 0.00016761732665790372,
+   "2.0": -5.8536386864121355e-05,
+   "5.0": -0.0006559447470679248
+  },
+  "weak_field_law": 0.00030970926189137683,
+  "turned_path_checks": [
+   0.00016761732665790372,
+   0.0001676173266579037
+  ],
+  "B_S": 4414005233.416403,
+  "along_flux_1_per_cent_at_T": 69939289554.628,
+  "along_flux_at_B_S": 0.0002093346932768171
+ },
+ "Q1911": {
+  "crest_lag_over_kd2": [
+   0.0555554735492958,
+   0.07407389297053868
+  ],
+  "pulse_lag_over_kd2": [
+   0.1666664206478874,
+   0.22222167891161604
+  ],
+  "E_QG2_GeV": 732533999999.9999,
+  "spacing_allowed_m": [
+   6.998598838962176e-28,
+   8.081281932728837e-28
+  ],
+  "over_the_electrons_bound": [
+   19.995996682749077,
+   23.089376950653822
+  ],
+  "highest_light_over_hard_edge": [
+   2.539642743213265e-07,
+   2.9325268428793165e-07
+  ],
+  "its_pulse_lag_at_35e_30_m": [
+   3.224887871273008e-14,
+   4.299846329393642e-14
+  ],
+  "pulse_1_per_cent_at_kd": [
+   0.21213229367700417,
+   0.24494915506466086
+  ],
+  "pulse_1_per_cent_Hz": [
+   2.8918754072960098e+35,
+   3.339248472219854e+35
+  ],
+  "impedance_1_per_cent_at_x": 0.14106735979665894,
+  "impedance_1_per_cent_Hz": [
+   2.884633132680534e+35,
+   3.33088743133284e+35
+  ],
+  "hard_edge_Hz": [
+   2.0448622111015469e+36,
+   2.3612034960703428e+36
+  ],
+  "minus_3dB_Hz": [
+   1.8612335845446277e+36,
+   2.3612034960703428e+36
+  ]
+ },
+ "parts": {
+  "contact_capacitor_F": 7.156754808895561e-40,
+  "ring_coil_H": 1.0157276438370528e-34,
+  "ohms": 376.73031341180507,
+  "beat_of_the_pair_Hz": 5.903008740172334e+35,
+  "floor_of_light_at_most_Hz": 0.00024179892435664666,
+  "coil_to_ground_on_a_contact_at_least_H": 6.053623343414333e+44,
+  "capacitor_in_a_ring_at_least_F": 4.265345955394044e+39,
+  "electron": {
+   "edge_Hz": 1.2355899662464102e+20,
+   "length_m": 3.861592671986303e-13,
+   "mismatch_at_a_voxel": 3.02120592658615e-17,
+   "store_seconds": 1.9457905553225535e-38,
+   "voxels_in_an_electron_length_cubed": 8.723427319519008e+47,
+   "quality_at_least": 1.6169706756491052e+57
+  },
+  "hum": {
+   "corner_Hz": 62390417551.08965,
+   "dBm_per_Hz": -193.8362607838913,
+   "T": 2.7255
+  },
+  "bias": {
+   "level_GeV": 174.1035841763783,
+   "ties": {
+    "electron": 2.935028319016826e-06,
+    "muon": 0.0006068707660432836,
+    "tau": 0.010206165533041834,
+    "W": 0.4616171480914532,
+    "Z": 0.5237571669266763,
+    "top": 0.9911341045408086
+   },
+   "ripple_GeV": 125.2,
+   "ripple_Hz": 3.027322531090317e+25,
+   "ripple_Q": 30536.585365853658,
+   "W_floor_Hz": 1.943318609949712e+25,
+   "Z_floor_Hz": 2.204916030072395e+25
+  },
+  "strongest_light": {
+   "W_per_cm2": 1e+23,
+   "V_per_m": 868021098144543.9,
+   "over_E_S": 0.0006559590596393315,
+   "capacitance_up": 1.3327993868412325e-10
+  },
+  "noise_per_voxel_eV": {
+   "mean_beat": {
+    "48": 1.4779799523884523,
+    "96": 1.4779799449067363
+   },
+   "waves_for_each_voxel": 1,
+   "half_a_quantum_eV": 4.166361707559369e+21,
+   "joule": 667.5247376643962,
+   "density_J_m3": 1.0112420649654406e+88,
+   "over_the_measured_level_5p25e_10": 1.9261753618389345e+97,
+   "room_of_a_voxel_m3": 6.601038077734721e-86
+  },
+  "highest_light_Hz": 5.996613320370597e+29,
+  "pair_threshold_Hz": 2.4711799324928203e+20,
+  "electron_ampere_and_tesla": [
+   124.38403323620402,
+   4414005233.416403
+  ]
+ }
+}
