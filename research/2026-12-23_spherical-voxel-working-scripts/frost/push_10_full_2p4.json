@@ -1,0 +1,15 @@
+{
+ "radius in grains": 5.0,
+ "push": 2.4,
+ "push in v/R": 12.0,
+ "miss": 2.1579342605395027e-07,
+ "looked within, in v/R": 1.6,
+ "levels there in v/R, each up and down": [
+  -0.09380533327767644,
+  -0.0938053332776797
+ ],
+ "levels within 0.5 v/R, up and down together": 4,
+ "levels within 1 v/R, up and down together": 4,
+ "next one in v/R": 1.6,
+ "electron's weight in v/R": 0.09380533327767644
+}

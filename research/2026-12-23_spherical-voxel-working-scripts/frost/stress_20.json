@@ -1,0 +1,211 @@
+{
+ "grains to a voxel radius": 10.0,
+ "share of the voxels": 0.5,
+ "by the theorem, pull with all gaps alike": 1.1111111111111112,
+ "flat layers against the exact answer, worst miss": 2.1760371282653068e-14,
+ "one stuff": {
+  "all gaps alike": {
+   "mean pull in voxels": 1.1111111111111114,
+   "least and greatest there": [
+    1.1111111111111094,
+    1.1111111111111136
+   ],
+   "share of the voxels' grains that are pulled": 1.0,
+   "spread there over its mean": 4.6388637269619e-16,
+   "mean push in gaps": 1.1111111111111114,
+   "share of the gaps' grains that are pushed": 1.0,
+   "spread in the gaps over its mean": 5.418446563962415e-16,
+   "directed part in the voxels over the mean pull": 1.154726694977392,
+   "mean stress of the whole over the mean pull": 4.204761538950662e-17,
+   "grains counted": 28936,
+   "worst miss of the voxels' pull from its mean, over the mean": 1.9984014443252818e-15,
+   "worst miss from the theorem at any grain, over the mean pull": 2.19824158875781e-15,
+   "stored energy over the theorem's": 1.0000000000000004
+  },
+  "unequal gaps, drawing 0": {
+   "mean pull in voxels": 1.1111111111111114,
+   "least and greatest there": [
+    1.1111111111111074,
+    1.1111111111111156
+   ],
+   "share of the voxels' grains that are pulled": 1.0,
+   "spread there over its mean": 8.288910995076645e-16,
+   "mean push in gaps": 1.1111111111111114,
+   "share of the gaps' grains that are pushed": 0.6367500691180537,
+   "spread in the gaps over its mean": 1.466507097568544,
+   "directed part in the voxels over the mean pull": 1.7772970489460622,
+   "mean stress of the whole over the mean pull": 8.31335000839317e-17,
+   "grains counted": 28936,
+   "worst miss of the voxels' pull from its mean, over the mean": 3.774758283725532e-15,
+   "worst miss from the theorem at any grain, over the mean pull": 4.796163466380676e-15,
+   "stored energy over the theorem's": 1.0000000000000002
+  },
+  "unequal gaps, drawing 1": {
+   "mean pull in voxels": 1.1111111111111112,
+   "least and greatest there": [
+    1.1111111111111078,
+    1.1111111111111145
+   ],
+   "share of the voxels' grains that are pulled": 1.0,
+   "spread there over its mean": 6.497062124349677e-16,
+   "mean push in gaps": 1.1111111111111112,
+   "share of the gaps' grains that are pushed": 0.8779375172795134,
+   "spread in the gaps over its mean": 0.9157413760718375,
+   "directed part in the voxels over the mean pull": 1.429192478452308,
+   "mean stress of the whole over the mean pull": 2.957634137601417e-17,
+   "grains counted": 28936,
+   "worst miss of the voxels' pull from its mean, over the mean": 2.9976021664879227e-15,
+   "worst miss from the theorem at any grain, over the mean pull": 3.597122599785507e-15,
+   "stored energy over the theorem's": 0.9999999999999997
+  },
+  "unequal gaps, drawing 2": {
+   "mean pull in voxels": 1.1111111111111114,
+   "least and greatest there": [
+    1.111111111111108,
+    1.111111111111115
+   ],
+   "share of the voxels' grains that are pulled": 1.0,
+   "spread there over its mean": 6.283691078155438e-16,
+   "mean push in gaps": 1.1111111111111112,
+   "share of the gaps' grains that are pushed": 0.6367500691180537,
+   "spread in the gaps over its mean": 1.2096405768480971,
+   "directed part in the voxels over the mean pull": 1.5937295298487413,
+   "mean stress of the whole over the mean pull": 1.790567694115452e-16,
+   "grains counted": 28936,
+   "worst miss of the voxels' pull from its mean, over the mean": 3.1086244689504383e-15,
+   "worst miss from the theorem at any grain, over the mean pull": 3.597122599785506e-15,
+   "stored energy over the theorem's": 1.0000000000000002
+  },
+  "all gaps alike, worked as for unlike stuff": {
+   "mean pull in voxels": 1.1111111111111112,
+   "least and greatest there": [
+    1.1111111111111092,
+    1.1111111111111136
+   ],
+   "share of the voxels' grains that are pulled": 1.0,
+   "spread there over its mean": 5.609956331331231e-16,
+   "mean push in gaps": 1.1111111111111112,
+   "share of the gaps' grains that are pushed": 1.0,
+   "spread in the gaps over its mean": 6.538691924440777e-16,
+   "directed part in the voxels over the mean pull": 1.1539957321207095,
+   "mean stress of the whole over the mean pull": 6.17443596251377e-17,
+   "grains counted": 28936,
+   "worst miss of the voxels' pull from its mean, over the mean": 2.220446049250313e-15,
+   "worst miss from the theorem at any grain, over the mean pull": 2.19824158875781e-15,
+   "stored energy over the theorem's": 1.0
+  },
+  "a thousandth of the stiffness against changes of shape": {
+   "mean pull in voxels": 0.001998401279136765,
+   "least and greatest there": [
+    0.0019984012780170186,
+    0.001998401280477365
+   ],
+   "share of the voxels' grains that are pulled": 1.0,
+   "spread there over its mean": 2.0640003552376017e-10,
+   "mean push in gaps": 0.0019984012789989124,
+   "share of the gaps' grains that are pushed": 1.0,
+   "spread in the gaps over its mean": 2.0638593983040934e-10,
+   "directed part in the voxels over the mean pull": 1.1547266948849313,
+   "mean stress of the whole over the mean pull": 3.449058731009611e-11,
+   "grains counted": 28936
+  }
+ },
+ "unlike stuff": {
+  "gaps 10 times softer": {
+   "mean pull in voxels": 0.3736442193522008,
+   "least and greatest there": [
+    0.19507628801060325,
+    0.4896272792620604
+   ],
+   "share of the voxels' grains that are pulled": 1.0,
+   "spread there over its mean": 0.09155266101274431,
+   "mean push in gaps": 0.31206644444900744,
+   "share of the gaps' grains that are pushed": 1.0,
+   "spread in the gaps over its mean": 0.014870914453170164,
+   "directed part in the voxels over the mean pull": 1.9556419811157013,
+   "mean stress of the whole over the mean pull": 4.65589882433314e-11,
+   "grains counted": 28936,
+   "turns": 30
+  },
+  "gaps 10 times stiffer": {
+   "mean pull in voxels": 3.1206644443925264,
+   "least and greatest there": [
+    2.9799694336538565,
+    3.321551765165193
+   ],
+   "share of the voxels' grains that are pulled": 1.0,
+   "spread there over its mean": 0.014870914488890238,
+   "mean push in gaps": 3.736442194326187,
+   "share of the gaps' grains that are pushed": 1.0,
+   "spread in the gaps over its mean": 0.09155266056622471,
+   "directed part in the voxels over the mean pull": 0.22682078044402781,
+   "mean stress of the whole over the mean pull": 1.4204484783569104e-12,
+   "grains counted": 28936,
+   "turns": 28
+  },
+  "gaps that hardly resist a change of shape": {
+   "mean pull in voxels": 0.7328101140674506,
+   "least and greatest there": [
+    0.3403507042947969,
+    0.9905387434744289
+   ],
+   "share of the voxels' grains that are pulled": 1.0,
+   "spread there over its mean": 0.10631103697294303,
+   "mean push in gaps": 0.671296376356554,
+   "share of the gaps' grains that are pushed": 1.0,
+   "spread in the gaps over its mean": 0.02358139228984284,
+   "directed part in the voxels over the mean pull": 2.2192302956080234,
+   "mean stress of the whole over the mean pull": 7.207714438242617e-16,
+   "grains counted": 28936,
+   "turns": 155
+  },
+  "cubic crystal, 0.4 to 1": {
+   "mean pull in voxels": 0.8691042159727616,
+   "least and greatest there": [
+    0.7286034127732351,
+    1.1649705000033206
+   ],
+   "share of the voxels' grains that are pulled": 1.0,
+   "spread there over its mean": 0.09433596928604367,
+   "mean push in gaps": 0.8691042160111059,
+   "share of the gaps' grains that are pushed": 1.0,
+   "spread in the gaps over its mean": 0.09433596928188169,
+   "directed part in the voxels over the mean pull": 1.1803111237731607,
+   "mean stress of the whole over the mean pull": 2.2059802959952983e-11,
+   "grains counted": 28936,
+   "turns": 13
+  },
+  "cubic crystal, 2.5 to 1": {
+   "mean pull in voxels": 1.363004952399718,
+   "least and greatest there": [
+    1.0400649796360026,
+    1.5312276445252404
+   ],
+   "share of the voxels' grains that are pulled": 1.0,
+   "spread there over its mean": 0.07527110161447832,
+   "mean push in gaps": 1.3630049525702237,
+   "share of the gaps' grains that are pushed": 1.0,
+   "spread in the gaps over its mean": 0.07527110160506226,
+   "directed part in the voxels over the mean pull": 1.1496459674449224,
+   "mean stress of the whole over the mean pull": 6.254802524166943e-11,
+   "grains counted": 28936,
+   "turns": 12
+  },
+  "hollow voxels": {
+   "mean pull in voxels": 1.3971449097957367,
+   "least and greatest there": [
+    1.2153190175958881,
+    1.5960897623431196
+   ],
+   "share of the voxels' grains that are pulled": 1.0,
+   "spread there over its mean": 0.04881920506291251,
+   "mean push in gaps": 0.8285731717268855,
+   "share of the gaps' grains that are pushed": 1.0,
+   "spread in the gaps over its mean": 0.014555280371893698,
+   "directed part in the voxels over the mean pull": 1.1789456492495627,
+   "mean stress of the whole over the mean pull": 1.794296933040165e-11,
+   "grains counted": 13664,
+   "turns": 99
+  }
+ }
+}

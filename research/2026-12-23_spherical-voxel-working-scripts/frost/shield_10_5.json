@@ -1,0 +1,13 @@
+{
+ "radius in grains": 5.0,
+ "push in v/R": 5,
+ "push": 1.0,
+ "weight in v/R with the cost lower and higher": [
+  -0.2067085850766327,
+  -0.1846234118557406
+ ],
+ "change of the cost of an end at rest": 0.034640968038554654,
+ "weight for each unit of cost": 0.1275089841387329,
+ "estimate 1.64 over the square of the push": 0.06559999999999999,
+ "miss": 2.4715906355026972e-08
+}

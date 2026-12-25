@@ -1,0 +1,14 @@
+{
+ "area of one repeat over the square of a radius": 15.274217751754515,
+ "mean bend by Gauss times the square of a radius": 1.6454355723605816,
+ "share": {
+  "5 grains, 5 v/R": 0.09589982264124605,
+  "7 grains, 1 v/R": 2.199097883144946,
+  "7 grains, 2 v/R": 0.5534458083733318,
+  "7 grains, 3 v/R": 0.24853766601294522,
+  "7 grains, 5 v/R": 0.09219167352467961,
+  "7 grains, 7 v/R": 0.048928480939411254,
+  "7 grains, 10 v/R": 0.02574447908333664,
+  "10 grains, 5 v/R": 0.09004957008816053
+ }
+}

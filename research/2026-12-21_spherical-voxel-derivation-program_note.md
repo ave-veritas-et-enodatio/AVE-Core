@@ -1757,3 +1757,7 @@ All six lines hold, the first after an error of the coverings is taken out. By t
 `research/2026-12-25_can-one-whole-unit-come-apart-into-three-alike-parts-a-contact-as-a-cable-of-three-strands-with-light-as-its-common-mode-definitions-and-tests_prereg.md`,
 `research/2026-12-25_three-strands-on-every-contact-that-nothing-tells-apart-give-a-quark-exact-thirds-and-keep-them-in-but-the-three-is-put-in-and-the-strands-need-a-stiffness-of-their-own_result.md`.
 Nine lines fixed, all hold, seven of them known by head. Three strands that nothing tells apart, with light as what they have in common, give a quark an exact third and keep it in. The three is put in, none of the four-port net's own threes does it alone, and the strands need a stiffness of their own.
+
+**2026-12-25, 02:37Z, new voxels that keep starting in every gap: result.**
+`research/2026-12-25_new-voxels-that-keep-starting-in-the-gaps-pull-every-voxel-alike-so-lines-break-in-the-voxels-only-and-one-light-electron-is-left-if-the-stuff-resists-changes-of-shape-for-good_result.md`.
+Seven of eight lines hold; one fails in its middle part. With voxel and gap one and the same stuff, the push of new voxels in the gaps makes lines break in the voxels only and leaves one light electron at the surface. Not supplied: why an end costs just nothing where nothing pushes, what holds the new voxels back, and what makes a medium count a full twist as minus.

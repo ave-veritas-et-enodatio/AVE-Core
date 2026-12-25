@@ -1,0 +1,42 @@
+{
+ "full": {
+  "cost without pair-making at the first crossing": {
+   "at rest": -0.8038475772932685,
+   "three with one half wave": -4.439181043402957,
+   "three with two": -8.439181043402982,
+   "shortest": -12.803847577293396
+  },
+  "room for the push": 3.6353334661096888,
+  "whole number at pushes of": {
+   "-4.5": 0,
+   "-0.6": 0,
+   "-0.2": 0,
+   "0.2": -1,
+   "0.6": -1,
+   "1.2": -1,
+   "2.4": -1,
+   "3": -1,
+   "4.5": 2
+  }
+ },
+ "short": {
+  "cost without pair-making at the first crossing": {
+   "at rest": -0.8038475772933467,
+   "three with one half wave": -4.083920216900339,
+   "three with two": -8.08392021690036,
+   "shortest": -12.80384757729335
+  },
+  "room for the push": 3.280072639606992,
+  "whole number at pushes of": {
+   "-4.5": 0,
+   "-0.6": 0,
+   "-0.2": 0,
+   "0.2": -1,
+   "0.6": -1,
+   "1.2": -1,
+   "2.4": -1,
+   "3": -1,
+   "4.5": 2
+  }
+ }
+}

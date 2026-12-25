@@ -1,0 +1,137 @@
+{
+ "the net": {
+  "share of the voxels": 0.5,
+  "one stuff": {
+   "stored energy": 0.7527128039639908,
+   "over the theorem's for one stuff": 0.9999999999999998,
+   "mean pull in voxels, and its spread over the mean": [
+    1.1111111111111112,
+    4.4112339714205174e-16
+   ]
+  },
+  "gaps 10 times softer": {
+   "stored energy": 0.2385282886899739,
+   "over the theorem's for one stuff": 0.31689149890080104,
+   "mean pull in voxels, and its spread over the mean": [
+    0.4019692119115193,
+    0.06678652930297552
+   ]
+  },
+  "gaps 10 times stiffer": {
+   "stored energy": 2.3852828868997387,
+   "over the theorem's for one stuff": 3.16891498900801,
+   "mean pull in voxels, and its spread over the mean": [
+    3.0762657421901585,
+    0.01800510110041099
+   ]
+  }
+ },
+ "flat layers": {
+  "share of the voxels": 0.5,
+  "one stuff": {
+   "stored energy": 0.7738095238095235,
+   "over the theorem's for one stuff": 0.9999999999999996,
+   "mean pull in voxels, and its spread over the mean": [
+    1.1111111111111112,
+    2.8707363862309337e-16
+   ]
+  },
+  "gaps 10 times softer": {
+   "stored energy": 0.16104282622139765,
+   "over the theorem's for one stuff": 0.20811688311688312,
+   "mean pull in voxels, and its spread over the mean": [
+    0.26695526695526667,
+    4.422125137683053e-15
+   ]
+  },
+  "gaps 10 times stiffer": {
+   "stored energy": 1.6104282622139698,
+   "over the theorem's for one stuff": 2.0811688311688226,
+   "mean pull in voxels, and its spread over the mean": [
+    1.955266955266955,
+    3.0981284963474224e-16
+   ]
+  }
+ },
+ "heap 0": {
+  "share of the voxels": 0.5,
+  "one stuff": {
+   "stored energy": 0.7532295522808115,
+   "over the theorem's for one stuff": 1.0000179060639003,
+   "mean pull in voxels, and its spread over the mean": [
+    1.1110774735708073,
+    0.004503722847505319
+   ]
+  },
+  "gaps 10 times softer": {
+   "stored energy": 0.21598065437722258,
+   "over the theorem's for one stuff": 0.2867446199987914,
+   "mean pull in voxels, and its spread over the mean": [
+    0.3657292516092846,
+    0.3341799440176988
+   ]
+  },
+  "gaps 10 times stiffer": {
+   "stored energy": 2.170134989783153,
+   "over the theorem's for one stuff": 2.8811586611114395,
+   "mean pull in voxels, and its spread over the mean": [
+    2.791403468693251,
+    0.09318241062151916
+   ]
+  }
+ },
+ "heap 1": {
+  "share of the voxels": 0.5,
+  "one stuff": {
+   "stored energy": 0.7610819905697905,
+   "over the theorem's for one stuff": 1.000012856619732,
+   "mean pull in voxels, and its spread over the mean": [
+    1.1110759409167061,
+    0.0036949894290164665
+   ]
+  },
+  "gaps 10 times softer": {
+   "stored energy": 0.22233151814070234,
+   "over the theorem's for one stuff": 0.2921293360338654,
+   "mean pull in voxels, and its spread over the mean": [
+    0.36805565611945185,
+    0.3022578598733951
+   ]
+  },
+  "gaps 10 times stiffer": {
+   "stored energy": 2.298497114596903,
+   "over the theorem's for one stuff": 3.0200775921388563,
+   "mean pull in voxels, and its spread over the mean": [
+    2.971006883085959,
+    0.06281955678983826
+   ]
+  }
+ },
+ "heap 2": {
+  "share of the voxels": 0.5,
+  "one stuff": {
+   "stored energy": 0.7533218663640824,
+   "over the theorem's for one stuff": 1.000016273388459,
+   "mean pull in voxels, and its spread over the mean": [
+    1.1110711583965434,
+    0.0043318666483333264
+   ]
+  },
+  "gaps 10 times softer": {
+   "stored energy": 0.219108662263373,
+   "over the theorem's for one stuff": 0.29086136708243543,
+   "mean pull in voxels, and its spread over the mean": [
+    0.36928980002065254,
+    0.3080717944081766
+   ]
+  },
+  "gaps 10 times stiffer": {
+   "stored energy": 2.2816638990576026,
+   "over the theorem's for one stuff": 3.0288527803835357,
+   "mean pull in voxels, and its spread over the mean": [
+    2.951317367124417,
+    0.056348082555807866
+   ]
+  }
+ }
+}

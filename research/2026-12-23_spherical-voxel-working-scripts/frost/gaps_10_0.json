@@ -1,0 +1,49 @@
+{
+ "radius in grains": 5.0,
+ "pushes over their mean": [
+  0.9690549244153087,
+  0.1293923040437063,
+  2.178620513714604,
+  0.8743375778271661,
+  0.233594063419891,
+  1.360502420930021,
+  1.9908166775479343,
+  0.2636815181013689
+ ],
+ "pull in the voxels, least and greatest over the mean": [
+  1.0,
+  1.0
+ ],
+ "mean push 0.1, weight in v/R with an end that costs just nothing": 0.041224050021765685,
+ "mean push 0.6, weight in v/R with an end that costs just nothing": 0.45237365332672397,
+ "shifts of the cost tried, and the least level in v/R": [
+  [
+   0.0,
+   0.45237365332672397
+  ],
+  [
+   0.48970291425230156,
+   0.6083442289824307
+  ],
+  [
+   0.3077085371659555,
+   0.06581711352849075
+  ],
+  [
+   0.28191619843669163,
+   0.001837852130156286
+  ],
+  [
+   0.2811550497644301,
+   0.00012900400742411026
+  ]
+ ],
+ "shift at which the weight is least": 0.2811550497644301,
+ "levels there within 1 v/R, each up and down": [
+  0.0001290016207397477,
+  0.00012900594378415124
+ ],
+ "levels within 0.02 v/R, up and down together": 4,
+ "next one in v/R, or 1 if there is none nearer": 1.0,
+ "miss": 6.917296277316631e-07
+}

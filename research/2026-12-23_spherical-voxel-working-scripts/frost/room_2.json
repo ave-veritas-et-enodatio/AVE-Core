@@ -1,0 +1,862 @@
+{
+ "media": 100,
+ "one wave at rest comes first": 73,
+ "of them with room for four times v/R at 5 grains": 72,
+ "of them with one wave, by the whole number, at 2 and 4 v/R": [
+  72,
+  72
+ ],
+ "of them where the whole number and the four places do not agree, at 2 and 4 v/R": [
+  0,
+  0
+ ],
+ "of them undecided, at 2 and 4 v/R": [
+  1,
+  1
+ ],
+ "room, least, middle and greatest": [
+  0.5231270474169241,
+  4.28722792329344,
+  18.143611336004174
+ ],
+ "rows": [
+  {
+   "first": "none",
+   "speed": 2.3665049197958776
+  },
+  {
+   "first": "at rest",
+   "speed": 0.9426024620491692,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 5.238470767347609,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.6681165556409425,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 4.770644648607081,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 2.2629265438034882
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 0.43659682687057405
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 1.056058211088444
+  },
+  {
+   "first": "at rest",
+   "speed": 0.8084219442263564,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 4.193572701262188,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.9265806868721104,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 4.967446683668587,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.7995369020671533,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 3.697946980491934,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.6446398330470153,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 3.818954561250156,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 1.3454915383645776,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 2.4505457222871323,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 1.510063193644988,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 2.6812024527593477,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.35905272991592224,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 7.917472285032915,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.5048594376445446,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 7.543314924532966,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 1.742545737358418,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 2.9354620710203445,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.3901522079429644,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 15.785208700267019,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "three with two",
+   "speed": 2.9710042150305154
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 1.616753631245966
+  },
+  {
+   "first": "at rest",
+   "speed": 0.40625032329254496,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 13.273452381341027,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "three with two",
+   "speed": 2.1840623320187253
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 2.526802755192458
+  },
+  {
+   "first": "at rest",
+   "speed": 0.37734943159755047,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 7.77443618236829,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 1.2034717671772268
+  },
+  {
+   "first": "at rest",
+   "speed": 0.8110477479052075,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 2.557791707909093,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "three with two",
+   "speed": 2.7074023340245668
+  },
+  {
+   "first": "at rest",
+   "speed": 0.41095713890622654,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 5.458314807776049,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 2.0868452237593877
+  },
+  {
+   "first": "at rest",
+   "speed": 1.254073386302495,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 2.4375548754425873,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.39621881346935356,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 18.143611336004174,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.9303029534174297,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 4.28722792329344,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.5294926618810019,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 5.532007293966511,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 1.6501232684472165,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 3.549000338945136,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 2.09356571935372
+  },
+  {
+   "first": "at rest",
+   "speed": 1.5714519831619223,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 3.86781419094006,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 1.6572362592200962
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 0.8736613933734398
+  },
+  {
+   "first": "at rest",
+   "speed": 0.3884030960237482,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 6.830878173491905,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.9203083020474013,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 1.8704201839394983,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 1.0794875523024814
+  },
+  {
+   "first": "at rest",
+   "speed": 1.2221020758919297,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 4.751373549917003,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 1.1988115558891153,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 7.58578939280153,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "none",
+   "speed": 2.7999923813479413
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 1.1320404106772357
+  },
+  {
+   "first": "at rest",
+   "speed": 0.5485310861907736,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 8.12233878868227,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 1.4001275240579567,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 0.5231270474169241,
+   "whole number at pushes of 2 and 4 v/R": [
+    null,
+    null
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.7797553602046166,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 3.2375474325196176,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 1.0782174121534085,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 6.505158907112765,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "three with two",
+   "speed": 1.0902183466313746
+  },
+  {
+   "first": "at rest",
+   "speed": 0.42581101373411473,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 3.1490980895697467,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.6368835509867531,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 11.228840374129383,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.3518249822417599,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 10.79016696415216,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 1.6309098737527175,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 1.282757627940366,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 1.346843149829031,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 4.245768825096174,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.9398133315750615,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 6.25398488863949,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 2.8063308824410704
+  },
+  {
+   "first": "at rest",
+   "speed": 1.4462754952842232,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 3.1308547784528944,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.4483244706611498,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 15.214091384862634,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.8589685456311104,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 4.69250577203871,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.6420399341538996,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 3.6519913008929064,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.46172469015039813,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 5.958216698083122,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.8454300186272535,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 1.7040336558343618,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 1.3465710833156903,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 3.4670370801578096,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.5032200421256903,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 7.777130901811343,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 2.8182580715802286,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 1.1866780738052978,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.9973473690854519,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 3.7020266498482273,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.5983273562981181,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 3.7468063928518136,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.3937055304436948,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 13.286114218893557,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 2.3598138325205515,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 0.8945281049059542,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 2.6521767158826184
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 2.718780690948428
+  },
+  {
+   "first": "at rest",
+   "speed": 0.7206839139381085,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 3.4008494181952598,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "three with two",
+   "speed": 2.2488343773114776
+  },
+  {
+   "first": "at rest",
+   "speed": 0.4950661250809014,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 12.86838105221616,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.6107543278601525,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 4.792948516221819,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 1.3814211939454222,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 2.7167298524901033,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 1.118556951169187,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 2.7167813055488845,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.49161873856197547,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 5.536025175841701,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.8645736545863508,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 4.4193467902216845,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 1.4626325946142185,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 2.395550854745587,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.7760071908507052,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 3.9726831312820923,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 0.864301347088273
+  },
+  {
+   "first": "at rest",
+   "speed": 1.1951411562658316,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 3.198315591787575,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 0.8404720906268871
+  },
+  {
+   "first": "at rest",
+   "speed": 0.8871808124878072,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 6.289153863252857,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.9497889611062499,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 6.411441814240637,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 1.4758298701313866,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 3.8070244345713027,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 1.79236566488591,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 2.659636445996356,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.3782466350814324,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 8.724871604424322,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 2.078124385204889,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 1.627993775368242,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.6517931777391952,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 5.970881565674288,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "three with two",
+   "speed": 2.1742553941361744
+  },
+  {
+   "first": "at rest",
+   "speed": 1.578982522514168,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 2.690118891098752,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.38048473448142056,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 12.902123755362215,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "none",
+   "speed": 2.341848863917389
+  },
+  {
+   "first": "at rest",
+   "speed": 2.099973538310696,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 2.3808888620026294,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.4003618950945051,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 13.187748380635888,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 0.42841849714802177,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 8.68337968995924,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "three with one half wave",
+   "speed": 0.8550065481853442
+  },
+  {
+   "first": "at rest",
+   "speed": 0.7858336478328082,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 5.003220115482202,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "first": "at rest",
+   "speed": 1.435557569113228,
+   "pairs of levels that change": 1,
+   "room in units of the speed over a grain": 2.4601164208467465,
+   "whole number at pushes of 2 and 4 v/R": [
+    -1,
+    -1
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "radius in m": 2.886751345948129e-28,
+ "grain in m": 5.773502691896258e-29,
+ "pressure for a push of 1 v/R, in Pa": 8.536122283210818e+86,
+ "push of the measured expansion, in Pa": 5.253152888756676e-10,
+ "short of it by a factor": 1.6249521885191428e+96,
+ "what 1e35 Pa does to the cost of an end, in eV": 1.2011789814298047e-31,
+ "over the electron's weight": 2.3506486297801862e-37
+}

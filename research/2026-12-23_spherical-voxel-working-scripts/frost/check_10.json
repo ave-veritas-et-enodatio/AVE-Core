@@ -1,0 +1,15 @@
+{
+ "the same medium as the earlier script builds, worst miss, short": 2.7755575615628914e-16,
+ "three equal rows of cost, or strengths of one, change nothing, worst miss, short": 1.4210854715202004e-14,
+ "the same medium as the earlier script builds, worst miss, full": 0.0,
+ "three equal rows of cost, or strengths of one, change nothing, worst miss, full": 0.0,
+ "weight in v/R at a push of 0.6, on the block of eight and on the smallest repeat": [
+  0.22838547171166276,
+  0.2283854717200134
+ ],
+ "winding at a push of 0.6 on a grid of 12, by the wedge and by every wave number": [
+  -1.0026693612759212,
+  -1.00266936127592
+ ],
+ "the 300 media are those of the earlier script, worst miss": 0.0
+}

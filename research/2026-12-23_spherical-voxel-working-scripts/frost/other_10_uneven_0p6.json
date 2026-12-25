@@ -1,0 +1,23 @@
+{
+ "radius in grains": 5.0,
+ "push": 0.6,
+ "miss": 1.5640160788899483e-07,
+ "stuff": "gaps that hardly resist a change of shape",
+ "spread of the pull over its mean, here": 0.09521258338930119,
+ "spreads": {
+  "gaps 10 times softer": 0.08500256152724532,
+  "gaps 10 times stiffer": 0.031188441281227004,
+  "gaps that hardly resist a change of shape": 0.09521258338930119,
+  "cubic crystal, 0.4 to 1": 0.09388641234541022,
+  "cubic crystal, 2.5 to 1": 0.07338043814792138
+ },
+ "looked within, in v/R": 1.6,
+ "levels there in v/R, each up and down": [
+  -0.23586788897282462,
+  -0.23586788897282499
+ ],
+ "levels within 0.6 v/R, up and down together": 4,
+ "levels within 1 v/R, up and down together": 4,
+ "next one in v/R": 1.6,
+ "electron's weight in v/R": 0.23586788897282462
+}
