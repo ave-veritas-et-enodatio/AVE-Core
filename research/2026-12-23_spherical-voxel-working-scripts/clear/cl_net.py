@@ -5,8 +5,8 @@ voxels with four faces. The same corners give a foam: the bubble round a corner 
 
 make(n, seed, kind)   kind "ports": voxels with four faces; "foam": bubbles. Gives for each contact its two voxels a and b, its area, its
                       direction out of a, its gap; and each voxel's room.
-bare(net)             rule 1: half the area times the spin matrix along the contact's direction, for one half (the other has minus)
-tie(net, r)           rule 2's second tie: r s/2 times area over gap times (here less there)
+bare(net, k=...)      rule 1: half the area times the spin matrix along the contact's direction, for one half (the other has minus)
+tie(net, r, k=...)    rule 2's second tie: r s/2 times area over gap times (here less there)
 low(P, W, want)       the lowest levels of the two halves tied together: H = [[P, W], [W, -P]] has the levels +- the singular values of P + iW
 
 Lengths come out in the corners' spacing; s is the side of a cube with the mean voxel's room. Levels are in hbar c over a length."""
@@ -57,11 +57,16 @@ def make(n, seed, kind="ports", net=None):
     return out
 
 
-def bare(net, like=False):
-    """rule 1 for one half, 2N x 2N, on amplitudes times the root of the room"""
+def turn(net, k):
+    """the phase a wave of wave number k picks up from a to b (the way between two middles runs along the contact's direction)"""
+    return 1.0 if k is None else np.exp(1j * net["gap"] * (net["dir"] @ np.asarray(k)))
+
+
+def bare(net, like=False, k=None):
+    """rule 1 for one half, 2N x 2N, on amplitudes times the root of the room; with k, on a wave exp(ikx) times what repeats with the box"""
     a, b, N = net["a"], net["b"], net["N"]
     area = np.full(len(a), net["area"].mean()) if like else net["area"]
-    f = -0.5j * area / np.sqrt(net["room"][a] * net["room"][b])
+    f = -0.5j * area / np.sqrt(net["room"][a] * net["room"][b]) * turn(net, k)
     M = np.einsum("c,ci,ist->cst", f, net["dir"], SIG)   # what a gets from b
     rows, cols, vals = [], [], []
     for s in range(2):
@@ -72,17 +77,18 @@ def bare(net, like=False):
     return sp.csr_matrix((np.concatenate(vals), (np.concatenate(rows), np.concatenate(cols))), shape=(2 * N, 2 * N))
 
 
-def slope(net):
+def slope(net, k=None):
     """area over gap times (here less there), N x N, on amplitudes times the root of the room: the push-pull waves' rate squared"""
     a, b, N = net["a"], net["b"], net["N"]
     g = net["area"] / net["gap"]
     ra, rb = 1 / np.sqrt(net["room"][a]), 1 / np.sqrt(net["room"][b])
-    return sp.csr_matrix((np.concatenate([g * ra * ra, g * rb * rb, -g * ra * rb, -g * ra * rb]),
+    p = turn(net, k)
+    return sp.csr_matrix((np.concatenate([g * ra * ra, g * rb * rb, -g * ra * rb * p, -g * ra * rb * np.conj(p)]),
                           (np.concatenate([a, b, a, b]), np.concatenate([a, b, b, a]))), shape=(N, N))
 
 
-def tie(net, r):
-    return 0.5 * r * net["s"] * slope(net)
+def tie(net, r, k=None):
+    return 0.5 * r * net["s"] * slope(net, k)
 
 
 def even(net):
