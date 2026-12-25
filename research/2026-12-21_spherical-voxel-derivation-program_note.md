@@ -1830,3 +1830,8 @@ Eight lines fixed, none worked by script; what is known or expected by head is s
 **2026-12-25, 06:47Z, what sets how thick the coat is, and with it how light the electron is: test note.**
 `research/2026-12-25_what-sets-how-thick-the-coat-is-and-with-it-how-light-the-electron-is-a-layer-between-voxel-and-gap-in-which-the-medium-is-neither-definitions-and-tests_prereg.md`.
 Nine lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant.
+
+**2026-12-25, 07:19Z, whether voxels can make the vacuum's coat by themselves: test note and result.**
+`research/2026-12-25_can-voxels-make-the-vacuums-coat-by-themselves-loads-that-turn-a-voxel-as-they-cross-loads-that-do-not-and-turns-without-a-load-on-one-kind-of-voxel-definitions-and-tests_prereg.md`,
+`research/2026-12-25_voxels-can-make-the-vacuums-coat-out-of-the-loads-that-make-electrons-if-some-cross-without-turning-the-voxel-one-kind-goes-in-and-the-others-stay-out_result.md`.
+Nine lines fixed; eight hold, one fails. A load that turns every voxel it crosses is an electron or a quark. A load that crosses without turning anything can join a coat that fills the vacuum. With one kind of load the coat comes by itself once crossing without a turn is 0.17 times as easy as with one. If all kinds share the voxel's one turn, one kind goes in and the others stay out. What failed: more kinds were to make it harder; small blocks worked exactly say the opposite, so averages are no guide there, and whether one voxel can serve a whole family is open. Put in: that a load can cross without a turn. I picked this step; Grant can redirect it.

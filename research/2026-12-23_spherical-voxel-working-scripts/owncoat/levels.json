@@ -1,0 +1,62 @@
+{
+ "simple rule, 1 and 1 loads, t 1, p 0.37, s 0.21": {
+  "levels": 4096,
+  "lowest": -8.856030437031846,
+  "largest difference": 8.43769498715119e-14
+ },
+ "simple rule, 1 and 1 loads, t 1, p 0.9, s -0.4": {
+  "levels": 4096,
+  "lowest": -9.735616572318477,
+  "largest difference": 1.0436096431476471e-13
+ },
+ "simple rule, 1 and 1 loads, t 0.3, p 1, s 0.6": {
+  "levels": 4096,
+  "lowest": -10.303731281170096,
+  "largest difference": 1.2168044349891716e-13
+ },
+ "simple rule, 2 and 1 loads, t 1, p 0.37, s 0.21": {
+  "levels": 6144,
+  "lowest": -11.671174226931223,
+  "largest difference": 8.704148513061227e-14
+ },
+ "simple rule, 2 and 1 loads, t 1, p 0.9, s -0.4": {
+  "levels": 6144,
+  "lowest": -12.859051904628439,
+  "largest difference": 1.5987211554602254e-13
+ },
+ "simple rule, 2 and 1 loads, t 0.3, p 1, s 0.6": {
+  "levels": 6144,
+  "lowest": -13.221169626043526,
+  "largest difference": 1.1057821325266559e-13
+ },
+ "mixed rule, 1 and 1 loads, t 1, p 0.37, s 0.21": {
+  "levels": 4096,
+  "lowest": -9.763585310154795,
+  "largest difference": 9.769962616701378e-14
+ },
+ "mixed rule, 1 and 1 loads, t 1, p 0.9, s -0.4": {
+  "levels": 4096,
+  "lowest": -12.717650262359133,
+  "largest difference": 1.3500311979441904e-13
+ },
+ "mixed rule, 1 and 1 loads, t 0.3, p 1, s 0.6": {
+  "levels": 4096,
+  "lowest": -10.303731281170087,
+  "largest difference": 1.0658141036401503e-13
+ },
+ "mixed rule, 2 and 1 loads, t 1, p 0.37, s 0.21": {
+  "levels": 6144,
+  "lowest": -10.895107652951209,
+  "largest difference": 1.2079226507921703e-13
+ },
+ "mixed rule, 2 and 1 loads, t 1, p 0.9, s -0.4": {
+  "levels": 6144,
+  "lowest": -14.637780243904404,
+  "largest difference": 2.3359092438113294e-13
+ },
+ "mixed rule, 2 and 1 loads, t 0.3, p 1, s 0.6": {
+  "levels": 6144,
+  "lowest": -10.54891682478986,
+  "largest difference": 1.4210854715202004e-13
+ }
+}

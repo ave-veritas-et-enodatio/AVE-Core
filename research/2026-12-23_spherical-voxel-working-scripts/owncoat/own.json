@@ -1,0 +1,26 @@
+{
+ "t 1, p 0.1": {
+  "states": 147456,
+  "lowest, two kinds": -12.140096111578968,
+  "lowest, one kind, twice": -12.140096111579004,
+  "difference": 3.552713678800501e-14
+ },
+ "t 1, p 0.4": {
+  "states": 147456,
+  "lowest, two kinds": -14.862292366707862,
+  "lowest, one kind, twice": -14.862292366707852,
+  "difference": -1.0658141036401503e-14
+ },
+ "t 1, p 0.9": {
+  "states": 147456,
+  "lowest, two kinds": -19.86447589002501,
+  "lowest, one kind, twice": -19.864475890024902,
+  "difference": -1.0658141036401503e-13
+ },
+ "t 0.5, p 1": {
+  "states": 147456,
+  "lowest, two kinds": -15.827497211873997,
+  "lowest, one kind, twice": -15.827497211873963,
+  "difference": -3.375077994860476e-14
+ }
+}

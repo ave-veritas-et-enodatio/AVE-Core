@@ -1,0 +1,287 @@
+{
+ "p next to nothing: common wave": 1.0,
+ "rows": [
+  {
+   "p": "alone",
+   "level": -17.99956512451172,
+   "the other number of twists": [
+    -17.99956512451172
+   ],
+   "common wave": 4.2501287139774115,
+   "of it, between voxels that do not touch": 2.6251552994566802,
+   "its mean square over its square mean": 1.0250209049902794,
+   "crossing with a turn": null,
+   "crossing without": 0.5624850988388062
+  },
+  {
+   "p": 10,
+   "level": -188.4918212890625,
+   "the other number of twists": [
+    -186.89041137695312
+   ],
+   "common wave": 4.243549923905017,
+   "of it, between voxels that do not touch": 2.6195945987231135,
+   "its mean square over its square mean": 1.0257282179386495,
+   "crossing with a turn": 0.2705928087234497,
+   "crossing without": 0.5619762539863586
+  },
+  {
+   "p": 5,
+   "level": -98.65399932861328,
+   "the other number of twists": [],
+   "common wave": 4.225006147209481,
+   "of it, between voxels that do not touch": 2.6039670474994,
+   "its mean square over its square mean": 1.0277321169027043,
+   "crossing with a turn": 0.28034067153930664,
+   "crossing without": 0.560515284538269
+  },
+  {
+   "p": 3,
+   "level": -62.860565185546875,
+   "the other number of twists": [],
+   "common wave": 4.18398138456767,
+   "of it, between voxels that do not touch": 2.569519096989576,
+   "its mean square over its square mean": 1.0322398471876566,
+   "crossing with a turn": 0.2926998734474182,
+   "crossing without": 0.5572267174720764
+  },
+  {
+   "p": 2,
+   "level": -45.10796356201172,
+   "the other number of twists": [],
+   "common wave": 4.109558931331268,
+   "of it, between voxels that do not touch": 2.507275660209109,
+   "its mean square over its square mean": 1.0407065350273257,
+   "crossing with a turn": 0.3073422610759735,
+   "crossing without": 0.5511403679847717
+  },
+  {
+   "p": 1.5,
+   "level": -36.34590530395508,
+   "the other number of twists": [],
+   "common wave": 4.0120966564509715,
+   "of it, between voxels that do not touch": 2.42606141819164,
+   "its mean square over its square mean": 1.0524066209772591,
+   "crossing with a turn": 0.3212814927101135,
+   "crossing without": 0.5430177450180054
+  },
+  {
+   "p": 1.25,
+   "level": -32.0305290222168,
+   "the other number of twists": [
+    -30.3541259765625
+   ],
+   "common wave": 3.91890722614886,
+   "of it, between voxels that do not touch": 2.3486221272700885,
+   "its mean square over its square mean": 1.0642856143780624,
+   "crossing with a turn": 0.3320261836051941,
+   "crossing without": 0.5351456999778748
+  },
+  {
+   "p": 1.0,
+   "level": -27.7994384765625,
+   "the other number of twists": [],
+   "common wave": 3.75592684689485,
+   "of it, between voxels that do not touch": 2.2135499997508585,
+   "its mean square over its square mean": 1.086779795810564,
+   "crossing with a turn": 0.34754320979118347,
+   "crossing without": 0.5211872458457947
+  },
+  {
+   "p": 0.95,
+   "level": -26.968706130981445,
+   "the other number of twists": [],
+   "common wave": 3.708803684580219,
+   "of it, between voxels that do not touch": 2.174568708680111,
+   "its mean square over its square mean": 1.093706401241112,
+   "crossing with a turn": 0.3515108525753021,
+   "crossing without": 0.5171176791191101
+  },
+  {
+   "p": 0.9,
+   "level": -26.14499282836914,
+   "the other number of twists": [],
+   "common wave": 3.6545784135014383,
+   "of it, between voxels that do not touch": 2.1297489934331533,
+   "its mean square over its square mean": 1.1019174659911697,
+   "crossing with a turn": 0.35585659742355347,
+   "crossing without": 0.5124109387397766
+  },
+  {
+   "p": 0.85,
+   "level": -25.329383850097656,
+   "the other number of twists": [],
+   "common wave": 3.591830723636731,
+   "of it, between voxels that do not touch": 2.0779322408323884,
+   "its mean square over its square mean": 1.1117446352693705,
+   "crossing with a turn": 0.360637903213501,
+   "crossing without": 0.5069513320922852
+  },
+  {
+   "p": 0.8,
+   "level": -24.523252487182617,
+   "the other number of twists": [],
+   "common wave": 3.5188332857112874,
+   "of it, between voxels that do not touch": 2.017713435134935,
+   "its mean square over its square mean": 1.1236232358438418,
+   "crossing with a turn": 0.3659045398235321,
+   "crossing without": 0.5005624294281006
+  },
+  {
+   "p": 0.75,
+   "level": -23.72819709777832,
+   "the other number of twists": [
+    -21.95928955078125
+   ],
+   "common wave": 3.433504584509121,
+   "of it, between voxels that do not touch": 1.9474088089250403,
+   "its mean square over its square mean": 1.138129167521957,
+   "crossing with a turn": 0.37171822786331177,
+   "crossing without": 0.4930468499660492
+  },
+  {
+   "p": 0.7,
+   "level": -22.946208953857422,
+   "the other number of twists": [],
+   "common wave": 3.3334436230446824,
+   "of it, between voxels that do not touch": 1.8650834189997956,
+   "its mean square over its square mean": 1.1560081243512923,
+   "crossing with a turn": 0.37814420461654663,
+   "crossing without": 0.48417824506759644
+  },
+  {
+   "p": 0.65,
+   "level": -22.1796932220459,
+   "the other number of twists": [],
+   "common wave": 3.215997518661766,
+   "of it, between voxels that do not touch": 1.7686223854223349,
+   "its mean square over its square mean": 1.1782212819179787,
+   "crossing with a turn": 0.3852187991142273,
+   "crossing without": 0.47368884086608887
+  },
+  {
+   "p": 0.6,
+   "level": -21.431438446044922,
+   "the other number of twists": [],
+   "common wave": 3.078548965235199,
+   "of it, between voxels that do not touch": 1.6559763289859166,
+   "its mean square over its square mean": 1.2059570574522687,
+   "crossing with a turn": 0.3929598033428192,
+   "crossing without": 0.4612879455089569
+  },
+  {
+   "p": 0.55,
+   "level": -20.704721450805664,
+   "the other number of twists": [],
+   "common wave": 2.919077298413547,
+   "of it, between voxels that do not touch": 1.5256377076717462,
+   "its mean square over its square mean": 1.240585085972312,
+   "crossing with a turn": 0.40132930874824524,
+   "crossing without": 0.4467197060585022
+  },
+  {
+   "p": 0.5,
+   "level": -20.00316619873047,
+   "the other number of twists": [],
+   "common wave": 2.7370855147804076,
+   "of it, between voxels that do not touch": 1.3774156062245626,
+   "its mean square over its square mean": 1.283478974093016,
+   "crossing with a turn": 0.41018059849739075,
+   "crossing without": 0.4298335313796997
+  },
+  {
+   "p": 0.45,
+   "level": -19.33047103881836,
+   "the other number of twists": [
+    -18.280460357666016
+   ],
+   "common wave": 2.534759738833868,
+   "of it, between voxels that do not touch": 1.21339108279381,
+   "its mean square over its square mean": 1.3356354110529047,
+   "crossing with a turn": 0.41926783323287964,
+   "crossing without": 0.4106859862804413
+  },
+  {
+   "p": 0.4,
+   "level": -18.69001007080078,
+   "the other number of twists": [],
+   "common wave": 2.3178685534194305,
+   "of it, between voxels that do not touch": 1.0386378644485337,
+   "its mean square over its square mean": 1.3970844256389083,
+   "crossing with a turn": 0.4282209277153015,
+   "crossing without": 0.3896138072013855
+  },
+  {
+   "p": 0.35,
+   "level": -18.084373474121094,
+   "the other number of twists": [],
+   "common wave": 2.0955952525506856,
+   "of it, between voxels that do not touch": 0.8610253099282477,
+   "its mean square over its square mean": 1.466269332672199,
+   "crossing with a turn": 0.43658447265625,
+   "crossing without": 0.36728572845458984
+  },
+  {
+   "p": 0.3,
+   "level": -17.514930725097656,
+   "the other number of twists": [],
+   "common wave": 1.8787305529319032,
+   "of it, between voxels that do not touch": 0.6896748282258015,
+   "its mean square over its square mean": 1.5398652660686565,
+   "crossing with a turn": 0.4439777731895447,
+   "crossing without": 0.34452635049819946
+  },
+  {
+   "p": 0.25,
+   "level": -16.9816951751709,
+   "the other number of twists": [],
+   "common wave": 1.6768971192722244,
+   "of it, between voxels that do not touch": 0.5326314932499034,
+   "its mean square over its square mean": 1.6133850891181283,
+   "crossing with a turn": 0.45014068484306335,
+   "crossing without": 0.32213184237480164
+  },
+  {
+   "p": 0.2,
+   "level": -16.483604431152344,
+   "the other number of twists": [],
+   "common wave": 1.496316376971658,
+   "of it, between voxels that do not touch": 0.39503390956313295,
+   "its mean square over its square mean": 1.6824443507564908,
+   "crossing with a turn": 0.4549797773361206,
+   "crossing without": 0.30064070224761963
+  },
+  {
+   "p": 0.15,
+   "level": -16.01900291442871,
+   "the other number of twists": [
+    -15.768213272094727
+   ],
+   "common wave": 1.3392198077429704,
+   "of it, between voxels that do not touch": 0.2786737659877799,
+   "its mean square over its square mean": 1.7439700969985765,
+   "crossing with a turn": 0.4585447907447815,
+   "crossing without": 0.2802698016166687
+  },
+  {
+   "p": 0.1,
+   "level": -15.58616828918457,
+   "the other number of twists": [],
+   "common wave": 1.2047057445915397,
+   "of it, between voxels that do not touch": 0.18275882282136408,
+   "its mean square over its square mean": 1.7967088439767047,
+   "crossing with a turn": 0.46096110343933105,
+   "crossing without": 0.2609705924987793
+  },
+  {
+   "p": 0.05,
+   "level": -15.183459281921387,
+   "the other number of twists": [],
+   "common wave": 1.090120924277836,
+   "of it, between voxels that do not touch": 0.10509120184717458,
+   "its mean square over its square mean": 1.8409606245174328,
+   "crossing with a turn": 0.46234259009361267,
+   "crossing without": 0.24251066148281097
+  }
+ ]
+}

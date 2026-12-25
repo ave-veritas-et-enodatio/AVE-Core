@@ -1,0 +1,42 @@
+[
+ {
+  "kinds": 1,
+  "states": 70,
+  "level per contact": -0.5863019699779288,
+  "common wave": 2.4566948490467655,
+  "of it, between voxels that do not touch": 0.784090909090909,
+  "its mean square over its square mean": 1.0125166495086806,
+  "by averages: level": -0.5104166666661496,
+  "by averages: strength of the coat": 0.9722226135969564
+ },
+ {
+  "kinds": 2,
+  "states": 4900,
+  "level per contact": -0.8477912478906585,
+  "common wave": 3.4618868436159294,
+  "of it, between voxels that do not touch": 0.7663043478346123,
+  "its mean square over its square mean": 1.0071201010839081,
+  "by averages: level": -0.5937499999980723,
+  "by averages: strength of the coat": 0.7499977327473677
+ },
+ {
+  "kinds": 3,
+  "states": 343000,
+  "level per contact": -1.1039701082909823,
+  "common wave": 4.4675556012014255,
+  "of it, between voxels that do not touch": 0.7596153846194615,
+  "its mean square over its square mean": 1.004451606590193,
+  "by averages: level": -0.7604166666663825,
+  "by averages: strength of the coat": 0.3055570065352704
+ },
+ {
+  "kinds": 4,
+  "states": 24010000,
+  "level per contact": -1.3578476905822754,
+  "common wave": 5.472052164130366,
+  "of it, between voxels that do not touch": 0.7563561576678544,
+  "its mean square over its square mean": 1.0030232656697107,
+  "by averages: level": -1.0,
+  "by averages: strength of the coat": 0.0
+ }
+]

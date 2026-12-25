@@ -1,0 +1,480 @@
+{
+ "block of 16, best rings, p = 0.1": {
+  "even state": -0.525,
+  "strength of its coat": 0.0,
+  "best found": -0.5249999999918925,
+  "strength on the voxels, least and most": [
+   5.649417135478944e-15,
+   5.6997938810689684e-15
+  ],
+  "least agreement of direction between voxels": null,
+  "all tries": [
+   -0.5249999999918925,
+   -0.5249999999914545,
+   -0.5249999999673207,
+   -0.5249999999251178,
+   -0.5249999998738335,
+   -0.5249999998643341
+  ]
+ },
+ "block of 16, best rings, p = 0.2": {
+  "even state": -0.55,
+  "strength of its coat": 0.0,
+  "best found": -0.5499999999999949,
+  "strength on the voxels, least and most": [
+   3.2026086223301804e-14,
+   3.202628626750277e-14
+  ],
+  "least agreement of direction between voxels": null,
+  "all tries": [
+   -0.5499999999999949,
+   -0.5499999999999938,
+   -0.5499999999999934,
+   -0.5499999999999932,
+   -0.5499999999999908,
+   -0.5499999999999897
+  ]
+ },
+ "block of 16, best rings, p = 0.3": {
+  "even state": -0.575,
+  "strength of its coat": 0.0,
+  "best found": -0.5749999999999897,
+  "strength on the voxels, least and most": [
+   2.4417934389945605e-13,
+   2.441793440896257e-13
+  ],
+  "least agreement of direction between voxels": null,
+  "all tries": [
+   -0.5749999999999897,
+   -0.5749999999999891,
+   -0.5749999999999889,
+   -0.574999999999988,
+   -0.5749999999999877,
+   -0.5749999999999855
+  ]
+ },
+ "block of 16, best rings, p = 0.4": {
+  "even state": -0.6,
+  "strength of its coat": 0.0,
+  "best found": -0.5999999883200471,
+  "strength on the voxels, least and most": [
+   0.0005578378773304508,
+   0.0005578378773304611
+  ],
+  "least agreement of direction between voxels": 0.9999999999999999,
+  "all tries": [
+   -0.5999999883200471,
+   -0.599999985634144,
+   -0.5999999849692179,
+   -0.5999999847389992,
+   -0.5999999844315032,
+   -0.5999999840905483
+  ]
+ },
+ "block of 16, best rings, p = 0.5": {
+  "even state": -0.6302083333157145,
+  "strength of its coat": 0.3055393993728666,
+  "best found": -0.6302083333333174,
+  "strength on the voxels, least and most": [
+   0.30555516211153333,
+   0.30555516211153405
+  ],
+  "least agreement of direction between voxels": 1.0,
+  "all tries": [
+   -0.6302083333333174,
+   -0.630208333333317,
+   -0.6302083333333166,
+   -0.6302083333333139,
+   -0.6302083333333124,
+   -0.6302083333333023
+  ]
+ },
+ "block of 16, best rings, p = 0.7": {
+  "even state": -0.7084821181485979,
+  "strength of its coat": 0.5871290601421983,
+  "best found": -0.7084821428571138,
+  "strength on the voxels, least and most": [
+   0.5867344589857264,
+   0.5867344589864104
+  ],
+  "least agreement of direction between voxels": 0.9999999999999999,
+  "all tries": [
+   -0.7084821428571138,
+   -0.7084821428571118,
+   -0.7084821428571084,
+   -0.7084821428571071,
+   -0.7084821428571055,
+   -0.7084821428571046
+  ]
+ },
+ "block of 16, best rings, p = 1": {
+  "even state": -0.8437499340744432,
+  "strength of its coat": 0.7495805373220524,
+  "best found": -0.8437499999998108,
+  "strength on the voxels, least and most": [
+   0.7499998102440937,
+   0.7499998104821182
+  ],
+  "least agreement of direction between voxels": 0.999999999999999,
+  "all tries": [
+   -0.8437499999998108,
+   -0.8437499999998048,
+   -0.8437499999997985,
+   -0.8437499999997624,
+   -0.8437499999997615,
+   -0.8437499999997475
+  ]
+ },
+ "block of 16, rings at rest, p = 0.1": {
+  "even state": -0.48422646535000935,
+  "strength of its coat": 0.0,
+  "best found": -0.4853211371099359,
+  "strength on the voxels, least and most": [
+   7.888079991058175e-15,
+   7.89435851419606e-15
+  ],
+  "least agreement of direction between voxels": null,
+  "all tries": [
+   -0.4853211371099359,
+   -0.4853211371098497,
+   -0.4853211371090108,
+   -0.4853211371062044,
+   -0.485321137105895,
+   -0.4853211371054429
+  ]
+ },
+ "block of 16, rings at rest, p = 0.2": {
+  "even state": -0.5056455339945396,
+  "strength of its coat": 0.0,
+  "best found": -0.5079415895327107,
+  "strength on the voxels, least and most": [
+   1.2993412187009984e-13,
+   1.2993412207975806e-13
+  ],
+  "least agreement of direction between voxels": null,
+  "all tries": [
+   -0.5079415895327107,
+   -0.5079415895327106,
+   -0.5079415895327104,
+   -0.5079415895327092,
+   -0.5079415895327084,
+   -0.5079415895327071
+  ]
+ },
+ "block of 16, rings at rest, p = 0.3": {
+  "even state": -0.5272080811059715,
+  "strength of its coat": 0.059915943663053244,
+  "best found": -0.5306630860609458,
+  "strength on the voxels, least and most": [
+   4.4521782164091385e-11,
+   4.452178216784449e-11
+  ],
+  "least agreement of direction between voxels": null,
+  "all tries": [
+   -0.5306630860609458,
+   -0.5306630860609387,
+   -0.5306630860609114,
+   -0.5306630860608998,
+   -0.5306630860608693,
+   -0.530663086060869
+  ]
+ },
+ "block of 16, rings at rest, p = 0.4": {
+  "even state": -0.5566116025894777,
+  "strength of its coat": 0.3596652905298947,
+  "best found": -0.558910439200197,
+  "strength on the voxels, least and most": [
+   0.31581670810348156,
+   0.31581670810348234
+  ],
+  "least agreement of direction between voxels": 0.9999999999999999,
+  "all tries": [
+   -0.558910439200197,
+   -0.5589104392001968,
+   -0.5589104392001966,
+   -0.5589104392001945,
+   -0.5589104392001945,
+   -0.5589104392001931
+  ]
+ },
+ "block of 16, rings at rest, p = 0.5": {
+  "even state": -0.5934374156686958,
+  "strength of its coat": 0.5207570880598885,
+  "best found": -0.5951968100451159,
+  "strength on the voxels, least and most": [
+   0.4940417487883011,
+   0.4940417487885407
+  ],
+  "least agreement of direction between voxels": 0.9999999999999998,
+  "all tries": [
+   -0.5951968100451159,
+   -0.5951968100451155,
+   -0.595196810045115,
+   -0.5951968100451146,
+   -0.5951968100451129,
+   -0.5951968100451082
+  ]
+ },
+ "block of 16, rings at rest, p = 0.7": {
+  "even state": -0.6777136355121838,
+  "strength of its coat": 0.6867390698172572,
+  "best found": -0.6789970667073578,
+  "strength on the voxels, least and most": [
+   0.6735334620766986,
+   0.6735334622365152
+  ],
+  "least agreement of direction between voxels": 0.9999999999999999,
+  "all tries": [
+   -0.6789970667073578,
+   -0.6789970667073544,
+   -0.6789970667073488,
+   -0.6789970667073488,
+   -0.6789970667073484,
+   -0.6789970667073457
+  ]
+ },
+ "block of 16, rings at rest, p = 1": {
+  "even state": -0.8160559842015359,
+  "strength of its coat": 0.797691713639924,
+  "best found": -0.8171101038137605,
+  "strength on the voxels, least and most": [
+   0.7903466624925906,
+   0.7903466635898706
+  ],
+  "least agreement of direction between voxels": 0.9999999999999967,
+  "all tries": [
+   -0.8171101038137605,
+   -0.8171101038137589,
+   -0.817110103813715,
+   -0.8171101038137073,
+   -0.8171101038136971,
+   -0.8171101038136916
+  ]
+ },
+ "128 voxels, p = 0.12": {
+  "even state": -0.47657516918556686,
+  "strength of its coat": 0.0,
+  "best found": -0.4765830455360911,
+  "strength on the voxels, least and most": [
+   3.060048826754647e-14,
+   3.0639975741195904e-14
+  ],
+  "least agreement of direction between voxels": null,
+  "all tries": [
+   -0.4765830455360911,
+   -0.476583045536091
+  ]
+ },
+ "128 voxels, p = 0.2": {
+  "even state": -0.4929233184167275,
+  "strength of its coat": 0.0,
+  "best found": -0.49293738794901576,
+  "strength on the voxels, least and most": [
+   9.620281819354888e-13,
+   9.620281838149526e-13
+  ],
+  "least agreement of direction between voxels": null,
+  "all tries": [
+   -0.49293738794901576,
+   -0.4929373879490103
+  ]
+ },
+ "128 voxels, p = 0.35": {
+  "even state": -0.5317362077621091,
+  "strength of its coat": 0.32530572687391096,
+  "best found": -0.5317384138625267,
+  "strength on the voxels, least and most": [
+   0.32503677290143657,
+   0.32503677291104277
+  ],
+  "least agreement of direction between voxels": 0.9999999999999948,
+  "all tries": [
+   -0.5317384138625267,
+   -0.531738413862524
+  ]
+ },
+ "128 voxels, p = 0.5": {
+  "even state": -0.5864229995258452,
+  "strength of its coat": 0.5426550949662218,
+  "best found": -0.586424333003298,
+  "strength on the voxels, least and most": [
+   0.5429274124495487,
+   0.5429274124496236
+  ],
+  "least agreement of direction between voxels": 0.9999999999997347,
+  "all tries": [
+   -0.586424333003298,
+   -0.586424333003297
+  ]
+ },
+ "block of 16, two kinds, rings at rest, p = 0.1": {
+  "even state": -0.9684529307000187,
+  "strength of its coat": 0.0,
+  "best found": -0.9706422742165424,
+  "strength on the voxels, least and most": [
+   1.2893203535858065e-14,
+   1.2946049542327806e-14
+  ],
+  "least agreement of direction between voxels": null,
+  "all tries": [
+   -0.9706422742165424,
+   -0.9706422742162828,
+   -0.9706422742123844,
+   -0.9706422742114251,
+   -0.9706422742055406,
+   -0.9706422742047919
+  ]
+ },
+ "block of 16, two kinds, rings at rest, p = 0.3": {
+  "even state": -1.05412920527814,
+  "strength of its coat": 0.0,
+  "best found": -1.0613261721220877,
+  "strength on the voxels, least and most": [
+   2.525203640215844e-13,
+   2.5252036524825803e-13
+  ],
+  "least agreement of direction between voxels": null,
+  "all tries": [
+   -1.0613261721220877,
+   -1.0613261721220852,
+   -1.061326172122085,
+   -1.061326172122084,
+   -1.0613261721220812,
+   -1.0613261721220792
+  ]
+ },
+ "block of 16, two kinds, rings at rest, p = 0.5": {
+  "even state": -1.1430442537223864,
+  "strength of its coat": 0.21173100182401314,
+  "best found": -1.1532078961344567,
+  "strength on the voxels, least and most": [
+   0.08681757800601651,
+   0.08681757800601685
+  ],
+  "least agreement of direction between voxels": 0.9999999999999998,
+  "all tries": [
+   -1.1532078961344567,
+   -1.1532078961344459,
+   -1.1532078961344445,
+   -1.153207896134433,
+   -1.1532078961344303,
+   -1.1532078961344165
+  ]
+ },
+ "block of 16, two kinds, rings at rest, p = 1": {
+  "even state": -1.4060679316472364,
+  "strength of its coat": 0.5435467161641828,
+  "best found": -1.4168620795917128,
+  "strength on the voxels, least and most": [
+   0.4781003810355404,
+   0.47810038118643616
+  ],
+  "least agreement of direction between voxels": 0.9999999999999998,
+  "all tries": [
+   -1.4168620795917128,
+   -1.416862079591708,
+   -1.4168620795917068,
+   -1.4168620795917062,
+   -1.4168620795917017,
+   -1.4168620795916835
+  ]
+ },
+ "block of 16, three kinds, rings at rest, p = 0.1": {
+  "even state": -1.4526793960500282,
+  "strength of its coat": 0.0,
+  "best found": -1.4559634113243995,
+  "strength on the voxels, least and most": [
+   1.1999981760300598e-14,
+   1.201317362556842e-14
+  ],
+  "least agreement of direction between voxels": null,
+  "all tries": [
+   -1.4559634113243995,
+   -1.455963411318224,
+   -1.4559634113091986,
+   -1.4559634113080127,
+   -1.4559634113071351,
+   -1.4559634113041686
+  ]
+ },
+ "block of 16, three kinds, rings at rest, p = 0.4": {
+  "even state": -1.6454510138508005,
+  "strength of its coat": 0.0,
+  "best found": -1.6604401756730505,
+  "strength on the voxels, least and most": [
+   1.6841170124453388e-13,
+   1.68411701908385e-13
+  ],
+  "least agreement of direction between voxels": null,
+  "all tries": [
+   -1.6604401756730505,
+   -1.6604401756730383,
+   -1.6604401756730363,
+   -1.660440175673035,
+   -1.6604401756730347,
+   -1.660440175673026
+  ]
+ },
+ "block of 16, three kinds, rings at rest, p = 0.7": {
+  "even state": -1.8388328360470139,
+  "strength of its coat": 0.08046866599459294,
+  "best found": -1.867352795773888,
+  "strength on the voxels, least and most": [
+   2.6662063161766386e-12,
+   2.666206317699313e-12
+  ],
+  "least agreement of direction between voxels": null,
+  "all tries": [
+   -1.867352795773888,
+   -1.8673527957738836,
+   -1.8673527957738825,
+   -1.867352795773868,
+   -1.8673527957738383,
+   -1.8673527957738183
+  ]
+ },
+ "block of 16, three kinds, rings at rest, p = 1": {
+  "even state": -2.039322504024672,
+  "strength of its coat": 0.23792624633575624,
+  "best found": -2.076361335267382,
+  "strength on the voxels, least and most": [
+   0.02376995720692321,
+   0.023769957206923396
+  ],
+  "least agreement of direction between voxels": 0.9999999999999999,
+  "all tries": [
+   -2.076361335267382,
+   -2.0763613352673262,
+   -2.076361335267231,
+   -2.0763613352672237,
+   -2.076361335266955,
+   -2.0763613352669092
+  ]
+ },
+ "128 voxels, two kinds, p = 0.5": {
+  "even state": -1.1193425399035544,
+  "strength of its coat": 0.3136438945973984,
+  "best found": -1.119357324234083,
+  "strength on the voxels, least and most": [
+   0.31364299991352323,
+   0.3136429999292994
+  ],
+  "least agreement of direction between voxels": 0.999999999999991,
+  "all tries": [
+   -1.119357324234083
+  ]
+ },
+ "128 voxels, three kinds, p = 0.5": {
+  "even state": -1.6641972445795679,
+  "strength of its coat": 0.11508538226062617,
+  "best found": -1.6642681362133303,
+  "strength on the voxels, least and most": [
+   0.1134104423608513,
+   0.11341044236085153
+  ],
+  "least agreement of direction between voxels": 0.9999999999999996,
+  "all tries": [
+   -1.6642681362133303
+  ]
+ }
+}
