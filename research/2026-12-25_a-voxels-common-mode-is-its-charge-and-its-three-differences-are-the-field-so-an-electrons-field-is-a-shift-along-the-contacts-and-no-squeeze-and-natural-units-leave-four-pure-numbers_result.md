@@ -197,7 +197,7 @@ Read, and its rule written again in my own script. The engine was not run.
 | the muon, the proton | 206.768 and 1,836.153 |
 | the coat of section 9HF, 174.1 GeV | 340,705 |
 
-- **Decibels** are logarithms to base ten. The natural kind is the neper, to base $e$: 1 neper is 8.686 dB. From the voxel's energy to the electron's is 36.9 nepers, 320.9 dB. The branch's 21.7, 176 and 199 dB are 2.50, 20.3 and 22.9 nepers.
+- **Decibels** are logarithms to base ten. The natural kind is the neper, to base $e$: 1 neper is 8.686 dB. From the voxel's voltage to the electron's is 36.9 nepers, 320.9 dB. *The same ratio counted as an energy is half of that,* 18.5 nepers or 160.4 dB. The branch's 21.7, 176 and 199 dB are 2.50, 20.3 and 22.9 nepers.
 - **What is left.** The medium has six dials (section 9Z), and Planck's constant makes seven. Three units take three of them. Four pure numbers stay: **1/137.036; the electron's top speed over light's,** 1 as far as measured; **the spacing over the electron's own length,** at most $9.06\times10^{-17}$ on four ports; and **gravity,** $Gm^2/\hbar c=1.75\times10^{-45}$. Units derive none of them. *A match that needs a choice of units is no match.*
 
 **AVE-Core's natural units, read only.** *Grant*, 15:26:01Z: "Also review this concept of natural vacuum units in AVE core".
