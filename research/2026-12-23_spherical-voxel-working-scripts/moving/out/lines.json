@@ -1,0 +1,125 @@
+{
+ "Q1719": {
+  "turn": 8.073242381977679e-11,
+  "years": 2466.197821710262,
+  "neutron_limit": 2.035818381404744e-09,
+  "neutron_over": 25.21686188871782,
+  "electron_limit": 4.5578023464285314e-07,
+  "electron_over": 5645.566094489064
+ },
+ "Q1720": {
+  "sag_of_the_sun": 9.870627422389114e-09,
+  "drift_over_c": 4.870510029105458e-11,
+  "shares_agree_to": [
+   0.0002463807676873623,
+   0.012319038384368113
+  ],
+  "with_the_galaxy_by_head": [
+   1.5053114077707443e-06,
+   7.526557038853722e-05
+  ]
+ },
+ "Q1725": {
+  "earth_turn": 3.365651265638689e-14,
+  "earth_shear_rate": 1.0096953796916067e-13,
+  "earth_shear_since_it_formed": 14466.057563026754,
+  "pulsar_turn": 386.67265997277815,
+  "pulsar_shear_rate": 1160.0179799183345,
+  "neighbors_pass_at": 4.06006292971417e-26
+ },
+ "Q1726": {
+  "four_ports": {
+   "swaps_a_second": 1.1645270348540982e+95,
+   "joule_a_swap": 8.587177197868047e-84,
+   "beats_a_swap": 9.506520856602507e-87
+  },
+  "planck": {
+   "swaps_a_second": 1.1825623413563193e+114,
+   "joule_a_swap": 8.456213808170717e-103,
+   "beats_a_swap": 4.323037265987741e-112
+  },
+  "rub": {
+   "by_waves": 175685776.3421214,
+   "by_pulsar": 39765805.89525856,
+   "unit": 2.45964272186589e+51,
+   "waves_over_unit": 7.14273560059348e-44,
+   "pulsar_over_unit": 1.6167309805503842e-44,
+   "planck_unit": 2.4977357923117523e+70
+  }
+ },
+ "Q1727": {
+  "newton_a_meter": 8.6849068725916e-19,
+  "over_unit": 1.1778024007643598e-78,
+  "unit": 7.3738233738998545e+59
+ },
+ "Q1728": {
+  "weyl_square": {
+   "side": 1.0,
+   "along": 1.3333333333333333
+  },
+  "four_ports": {
+   "jiggle_under": 5.37900537729247e-08,
+   "watt_a_cubic_meter": 8.38538301592831e-36,
+   "number": 0.0013437943305710778,
+   "quanta_MeV": 2.066404123265119,
+   "electron_kicks_a_second": 8.361103614996305e-61,
+   "years_between_kicks": 3.7899408108271546e+52
+  },
+  "planck": {
+   "jiggle_under": 2.527806928281663e-11,
+   "watt_a_cubic_meter": 2.0976493945307703e-37,
+   "number": 0.001343794330571078,
+   "quanta_MeV": 2102.884101736037,
+   "electron_kicks_a_second": 5.903004245874941e-82,
+   "years_between_kicks": 5.3681289211629486e+73
+  }
+ },
+ "Q1730": {
+  "beats_four_ports": 1523760.4659335634,
+  "beats_planck": 3299703049215.849,
+  "beat_eV": [
+   5.637913723954184e+21,
+   1.2208901282098642e+28
+  ],
+  "rate_a_second": 5.621289560595189e+30
+ },
+ "ledger": {
+  "earth_turning_energy": 2.1360285992097e+29,
+  "foam_stiffness_Pa": 1.823893779845728e+89,
+  "strain_that_eats_it": 4.764942843495215e-41,
+  "earth_stops_after_s": 4.719188518967553e-28,
+  "pulsar_power_at_limit": 4.2e+25,
+  "glow_over_age_J_m3": 3.651791370275738e-18,
+  "beat_joule": 903.293363302732,
+  "beat_as_mass": 1.0050494113116464e-14,
+  "a_tenth_of_a_spacing_takes_s": 8.620556037160736e-05,
+  "beat_time_s": 1.1674743331935321e-37
+ },
+ "Q1731": {
+  "long_waves": {
+   "light": 0.4996676520019233,
+   "electron": 0.7114875489107388,
+   "electron, weak second tie": 0.7074051237130751,
+   "slow electron": 0.5176138162230062
+  },
+  "ratio_long_waves": {
+   "electron": 1.4239215727897474,
+   "electron, weak second tie": 1.4157512916412531,
+   "slow electron": 1.0359162017976977
+  },
+  "root_two": 1.4142135623730951,
+  "slow_electron_on_4096": 0.5216294636689078,
+  "smooth_if_the_weight_reads": {
+   "pace": 0.5279985898401659,
+   "pace_and_crowd": 0.9828698183523972
+  }
+ },
+ "whirl": {
+  "round_the_equator": 8.583495677202542,
+  "weight_for_one_step_kg": 7.71954736755875e-35,
+  "weight_for_one_step_eV": 43.30348493958623,
+  "dark_energy_voxel_eV": 1.404924683229402e-76,
+  "its_step": 2.6456598010104986e+78,
+  "step_over_need": 3.082263800793046e+77
+ }
+}
