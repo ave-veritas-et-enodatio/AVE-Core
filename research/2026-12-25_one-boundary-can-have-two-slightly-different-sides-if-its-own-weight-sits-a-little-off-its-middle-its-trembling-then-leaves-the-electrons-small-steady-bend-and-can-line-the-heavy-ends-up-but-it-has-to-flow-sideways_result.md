@@ -1,6 +1,6 @@
 # One boundary can have two slightly different sides if its own weight sits a little off its middle. Its trembling then leaves the small steady bend that gives the electron its weight, and can line the heavy ends up. Its thickness holds the net in place of links. But the boundary has to flow sideways, and why one end is heavier is not known
 
-**Date:** 2026-12-25, 03:35Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, 03:39Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: shapes of least energy, the rates of small ripples and of points on springs, sums of half quanta, arithmetic on published measurements. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-25_why-would-one-boundary-have-two-slightly-different-sides-its-own-weight-a-little-off-its-middle-whether-its-thickness-can-hold-the-net-and-what-could-put-the-weight-on-one-side-definitions-and-tests_prereg.md`
@@ -24,7 +24,7 @@ Its commit: `b608dae1` (two lines, Q558 and Q559, fixed after the first eight we
 - **What puts the weight on one side everywhere? The trembling can.** Let the boundary be made of pieces with a heavy and a light end, and let both kinds of end have the same springs. The trembling then costs least with all heavy ends on one side, if each face holds together more firmly than the two faces hold each other. I had expected the opposite. So I fixed two new lines and put it to the test on the four-port net itself. It holds there, for five of five uneven spreads of the pieces.
 - **What the net added.** If every piece keeps its neighbors, hardly any bend is left. If pieces can change places along the boundary, the whole push is there. **So the boundary has to flow sideways, as a soap film does, while the net stands still.** Walls of fat in water do both at once (*published*).
 - **Three of the ten fixed lines hold as worded, and seven fail.** The rule hangs on Q552, Q553 and the size of the bend, and it is met. Q550 and Q551 fail by slips in my formulas, Q554 at one corner, Q555 because the bend is larger than I said, Q557 because less is left. Q556 failing is the good news of this step. Q559 failing is the one that costs something.
-- **What it does not give.** Why one end is heavier than the other. A number: the value stays calibrated. And it still owes what section 9 lists, first of all why the electron and light share one top speed.
+- **What it does not give.** Why one end is heavier than the other. A number: the value stays calibrated. And it still owes what section 9 lists, first of all a place for the weak charge.
 
 In standard words: a fluid bilayer with equal elastic constants and unequal masses in its two leaflets has no spontaneous curvature classically, and one of order $\hbar$ from its zero-point motion. The same motion favors the aligned state when the coupling within a leaflet exceeds that between them, an order by disorder of isotopes.
 
@@ -127,7 +127,7 @@ At a spacing of $5\times10^{-28}$ m, with all of the boundary's weight on one fa
 | No setting of the two top speeds needed if neighbors are closer than, m | $4.2\times10^{-32}$ | $6.7\times10^{-32}$ | $9.4\times10^{-32}$ | $1.2\times10^{-31}$ |
 
 - **The wall of section 6** with 20 pieces a voxel, weights 2 to 1, needs a stillness of $1.7\times10^{15}$ and 16 kg a voxel.
-- **Better than the last step, not good enough.** With 20 ripples $C$ is 7 times larger than with links and lumps. So the boundary can be harder to shake, and the lag is 6 times smaller. It is still thousands of times too large, unless whatever makes the two top speeds equal acts with the shaking included. **This is where the idea could be caught.**
+- **Better than the last step, not good enough.** With 20 ripples $C$ is 7 times larger than with links and lumps. So the boundary can be harder to shake, and the lag is 6 times smaller. It is still thousands of times too large, unless whatever makes the two top speeds equal acts with the shaking included. **This is where the idea could be caught.** *Grant* chose on 2026-12-24, by a tap at 20:34Z, to set the two equal by hand (section 9AV). Here they have to be set equal with the shaking included.
 - **The mass must not count as weight,** as before.
 
 ## 8. Grant's cavitation as one candidate reason (*this section assumes something about the two sides*)
@@ -151,9 +151,9 @@ At a spacing of $5\times10^{-28}$ m, with all of the boundary's weight on one fa
 
 **What it still owes:**
 
+- **The weak charge.** *Standard:* only the electron's left half feels the weak force, so whatever turns left into right has to take up weak charge at every turn and give it back. A bend has no place for that (section 9HA). So a bend alone cannot be the whole answer. *By head, added after the first push:* it could still say how strongly something else does the turning, such as a coat that is in step for weak charge (question 131). The level of what does it is 174 GeV (*standard*). Then the bend has to be $2.9\times10^{-6}$, and not $5\times10^{-16}$. The boundary could be some $6\times10^{9}$ times easier to shake, and the electron would fall behind light by that much more. Not worked.
 - **Why one end is heavier.** Nature has pairs that pull alike and weigh differently: the two charges in a hydrogen atom, 1,836 to 1. Nothing here says why.
 - **One top speed for the electron and light,** with the shaking included (section 7).
-- **The weak charge.** *Standard:* only the electron's left half feels the weak force, so whatever turns left into right has to take up weak charge at every turn and give it back. A bend has no place for that (section 9HA).
 - **No seams.** Two regions that chose opposite sides meet in a sheet. *By head* such a sheet would carry some $4\times10^{55}$ J for each square meter, about $9\times10^{42}$ times what the sky allows (*standard:* sheets of this kind are a known trouble). So all that we can see has to have made the same choice.
 - **The partner.** Every wave on the boundary gets the same weight from the bend. Section 9DD needs weights of 1 to 1.23 to 2.73 for the electron, the up and the down quark.
 - **A boundary that flows and a net that stands still, for good.** Fat in water does it. Whether it goes with the hard pattern that light asks for (section 9EF) is not worked. *By head* the thickness holds that pattern as firmly as the links did.

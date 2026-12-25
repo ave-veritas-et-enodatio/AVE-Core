@@ -112,6 +112,8 @@ R.update(SHEET=sci(sheet), SKY=sci(sheet / allowed), HOT=sci(2 * min(turned) * u
 # section 4 and others
 thin = paper["what the faces' thickness leaves of an even bend"]["28"]; stiff = load("leans_28")["stiff in its plane"]; R.update(THIN="%.0f" % (100 * (1 - thin)), STIFF="%s, %s, %s and %s" % tuple(two(stiff[k]) for k in ("0.25", "0.5", "1.0", "2.0")))
 stuff = paper["one side full of something that flows"]; R.update(FULLC=", ".join(two(v) for v in stuff["C, for S = root(kappa rho R) R^2 / hbar"]), FULLS=sci(stuff["stillness"][1], 1)); assert stuff["squares of the lowest notes of a drop and a bubble"] == [8, 12]
+coat = 246.22 / math.sqrt(2); share = .51099895e-3 / coat                    # GeV; the electron's part of the weak force's own level, standard
+R.update(COAT="%.0f" % coat, SHARE=sci(share, 1), NOW=sci(paper["electron's weight, in hbar v over R"], 0), EASIER=sci(share / paper["electron's weight, in hbar v over R"], 0))
 R["OWN"] = "%.1f" % (wall["C"] / (c[28][2] * .155 / 3)); old_step = load(os.path.join("..", "still", "paper"))["linked"]; R.update(MORE="%.0f" % (rows[0]["C"][1] / old_step["average bend times S"][1]), LESS="%.0f" % (old_step["by the average bend"]["over what light allows"][1] / rows[0]["behind light, over what light allows"][1]))
 
 # checks
