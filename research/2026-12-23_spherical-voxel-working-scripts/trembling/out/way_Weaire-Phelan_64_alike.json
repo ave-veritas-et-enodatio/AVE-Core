@@ -1,0 +1,20 @@
+{
+ "foam": "Weaire-Phelan",
+ "voxels": 64,
+ "corners": 368,
+ "side, mean distances": 3.4711791808997097,
+ "corners whose split is over 1e-6 hop": 0.8695652173913043,
+ "split, root of the mean square, hops": 0.2529247949484007,
+ "corners with the usual hand": 1.0,
+ "hop strength": {
+  "0.2": {
+   "two levels of a pair apart by at most, hops": 3.6637359812630166e-15
+  },
+  "1.0": {
+   "two levels of a pair apart by at most, hops": 2.220446049250313e-14
+  },
+  "5.0": {
+   "two levels of a pair apart by at most, hops": 1.0480505352461478e-13
+  }
+ }
+}

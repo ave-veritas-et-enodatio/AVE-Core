@@ -1,5 +1,5 @@
-"""Draws two_ends.png: a line's end beside its partner line's end at a corner of a foam, its levels, how near a swap comes to half a turn, and how long a nuclear spin would last in an uneven foam. All numbers are from the saved
-outputs; the top left is a sketch. Usage: te_picture.py <folder of the outputs> <picture>"""
+"""Draws two_ends.png: a line's end beside its partner line's end at a corner of a foam, its levels, how near a swap comes to half a turn, and how long a nuclear spin would last in an uneven foam that stands still. All numbers are from the saved
+outputs, the last from trembling/out; the top left is a sketch. Usage: te_picture.py <folder of the outputs> <picture>"""
 import glob
 import json
 import os
@@ -106,23 +106,20 @@ ax.set_ylabel("off, in parts of 100", color=SOFT, fontsize=10)
 bare(ax)
 
 # ---------------------------------------------------------------- how long a spin lasts
-head(.54, .445, "An uneven foam must not stand still", "How long a nucleus keeps the way of its spin, by the distance of voxels.")
+# Drawn anew on 2026-12-25: the first drawing took a nucleus for a ball, and a new pattern every ten beats for harmless. See trembling/.
+head(.54, .445, "An uneven foam must not stand still", "How long helium-3 would keep its spin, by the distance of voxels.")
 ax = fig.add_axes([.635, .085, .34, .29])
-spins = load("numbers")["spins"]
+spins = json.load(open(os.path.join(folder, "..", "..", "trembling", "out", "limits.json"), encoding="utf-8"))["Q1824"]
 rows = [("the Planck length", "1.6 × 10⁻³⁵ m"), ("1e-31 m", "10⁻³¹ m"), ("3.5e-29 m", "3.5 × 10⁻²⁹ m")]
 for i, (key, words) in enumerate(rows):
-    r = spins["a nucleon, " + key]
-    for name, color, dy in (("a foam that stands still, s", ORANGE, .14), ("a new pattern after 10 beats, s", BLUE, -.14)):
-        a, b = np.log10(r[name])
-        ax.plot([a, b], [2 - i + dy] * 2, color=color, lw=9, solid_capstyle="round", zorder=3)
-seen = np.log10(spins["a nucleon, 1e-31 m"]["seen, s"])
+    a, b = np.log10(spins["size"][key]["spin of a helium-3 lasts, s"])
+    ax.plot([a, b], [2 - i] * 2, color=ORANGE, lw=9, solid_capstyle="round", zorder=3)
+seen = np.log10(spins["seen, s"])
 ax.axvline(seen, color=INK, lw=1.3, zorder=2)
-ax.text(seen - .35, 2.62, "seen: 60 hours", color=INK, fontsize=9.8, ha="right", va="center")
-ax.text(-2.2, 2.14, "still foam", color=INK, fontsize=9.8, ha="left", va="center")
-ax.text(seen + .55, 1.42, "a new pattern\nevery 10 beats", color=INK, fontsize=9.8, ha="left", va="center")
+ax.text(seen - .2, 2.62, "seen: 60 hours", color=INK, fontsize=9.8, ha="right", va="center")
 ax.set_ylim(-.55, 2.8)
-ax.set_xlim(-12.5, 19.5)
+ax.set_xlim(-6.6, 6.4)
 ax.set_yticks([2, 1, 0], [rows[0][1], rows[1][1], rows[2][1]])
-ax.set_xticks([-12, -6, 0, 6, 12, 18], ["10⁻¹²", "10⁻⁶", "1", "10⁶", "10¹²", "10¹⁸ s"])
+ax.set_xticks([-6, -3, 0, 3, 6], ["10⁻⁶", "10⁻³", "1", "10³", "10⁶ s"])
 bare(ax, left=False)
 fig.savefig(picture, dpi=200)

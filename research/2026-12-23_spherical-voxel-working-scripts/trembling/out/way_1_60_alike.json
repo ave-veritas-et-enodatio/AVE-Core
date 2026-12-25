@@ -1,0 +1,20 @@
+{
+ "foam": "1",
+ "voxels": 60,
+ "corners": 387,
+ "side, mean distances": 3.190622239658862,
+ "corners whose split is over 1e-6 hop": 1.0,
+ "split, root of the mean square, hops": 0.8042712512043904,
+ "corners with the usual hand": 1.0,
+ "hop strength": {
+  "0.2": {
+   "two levels of a pair apart by at most, hops": 0.23064310118738263
+  },
+  "1.0": {
+   "two levels of a pair apart by at most, hops": 0.029819382298264863
+  },
+  "5.0": {
+   "two levels of a pair apart by at most, hops": 0.1104776580061042
+  }
+ }
+}

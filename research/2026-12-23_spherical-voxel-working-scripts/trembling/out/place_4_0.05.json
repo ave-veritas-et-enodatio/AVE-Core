@@ -1,0 +1,62 @@
+{
+ "foam": "4",
+ "voxels": 4000,
+ "corners": 25995,
+ "stray, mean distances": 0.05,
+ "drawings": 40,
+ "waves": 16,
+ "longest and shortest wave number (1/d)": [
+  0.487514494917396,
+  0.975028989834792
+ ],
+ "split, root of the mean square, still and trembling, hops": [
+  [
+   0.8620837814702431,
+   0.8707565953329119
+  ],
+  [
+   0.8620837814702431,
+   0.8707565953329119
+  ],
+  [
+   2.305354852414585,
+   2.321161548451071
+  ],
+  [
+   2.305354852414585,
+   2.321161548451071
+  ]
+ ],
+ "crossings alike, corners alike": {
+  "power of the long waves for each corner, foam as it is": 0.2534968283137268,
+  "one drawing": 0.24594449386805856,
+  "common to two drawings": 0.19114758729636064,
+  "common over one drawing, power": 0.7771980754279675,
+  "stands still, power": 0.7540433092117313,
+  "stands still, size": 0.8683566716572928
+ },
+ "crossings alike, corners by the room they have": {
+  "power of the long waves for each corner, foam as it is": 0.10031370937716079,
+  "one drawing": 0.09546685901974353,
+  "common to two drawings": 0.07627432582756899,
+  "common over one drawing, power": 0.7989613004005367,
+  "stands still, power": 0.7603579441050454,
+  "stands still, size": 0.8719850595652688
+ },
+ "crossings by wall area, corners alike": {
+  "power of the long waves for each corner, foam as it is": 1.0388675457405303,
+  "one drawing": 1.1186641152293537,
+  "common to two drawings": 0.8995794315638432,
+  "common over one drawing, power": 0.8041550804366396,
+  "stands still, power": 0.8659231248990467,
+  "stands still, size": 0.9305499045720474
+ },
+ "crossings by wall area, corners by the room they have": {
+  "power of the long waves for each corner, foam as it is": 1.8867100491493898,
+  "one drawing": 1.9132528936398583,
+  "common to two drawings": 1.6178660982249973,
+  "common over one drawing, power": 0.845610166645088,
+  "stands still, power": 0.8575064827552072,
+  "stands still, size": 0.9260164592247846
+ }
+}

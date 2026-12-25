@@ -1,0 +1,20 @@
+{
+ "foam": "Kelvin",
+ "voxels": 54,
+ "corners": 324,
+ "side, mean distances": 3.2487113059642825,
+ "corners whose split is over 1e-6 hop": 0.0,
+ "split, root of the mean square, hops": 1.1274283754479753e-15,
+ "corners with the usual hand": 1.0,
+ "hop strength": {
+  "0.2": {
+   "two levels of a pair apart by at most, hops": 3.552713678800501e-15
+  },
+  "1.0": {
+   "two levels of a pair apart by at most, hops": 1.8207657603852567e-14
+  },
+  "5.0": {
+   "two levels of a pair apart by at most, hops": 1.2079226507921703e-13
+  }
+ }
+}
