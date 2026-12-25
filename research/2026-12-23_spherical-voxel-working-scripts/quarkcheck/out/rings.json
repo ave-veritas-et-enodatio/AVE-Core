@@ -1,0 +1,19 @@
+{
+ "the block's best pattern": {
+  "six-rings with half a turn, share": 1.0,
+  "sum of speeds on the block": 16.0,
+  "level of one turning kind on the endless net, per voxel, t": -0.8489549116343977
+ },
+ "rings at rest": {
+  "six-rings with half a turn, share": 0.0,
+  "sum of speeds on the block": 14.809836694575331,
+  "level of one turning kind on the endless net, per voxel, t": -0.8995158549691376
+ },
+ "level at p = 0.5, per voxel: best pattern, rings at rest, endless net by averages": [
+  -1.324582576751709,
+  -1.2501978874206543,
+  -1.1701898112678242
+ ],
+ "averages on the block of 16 set in at, best": 0.40200000000000025,
+ "averages on the block of 16 set in at, at rest": 0.28800000000000014
+}

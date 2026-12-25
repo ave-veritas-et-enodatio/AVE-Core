@@ -3,6 +3,8 @@
 **Date:** 2026-12-25, 07:19Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: averages on the endless net, and exact levels of small closed blocks. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
+**Corrected on 2026-12-25 after an independent check:** `research/2026-12-25_what-an-independent-check-corrects-in-four-steps-on-an-electron-and-a-quark-as-one-kind-of-thing-and-on-what-fills-the-vacuum_note.md`. Every number below comes back, and so do the verdicts. Three things are put in and not one: the crossing without a turn, a latch of its own on every voxel, and a rule for signs, without which the electron's kind would go into the coat as well. The half-way point on 16 voxels does not test the 0.17. And whether averages make too little of the coat on the endless net is open. The text below is left as it was. The picture is corrected in its words.
+
 Prereg-file: `research/2026-12-25_can-voxels-make-the-vacuums-coat-by-themselves-loads-that-turn-a-voxel-as-they-cross-loads-that-do-not-and-turns-without-a-load-on-one-kind-of-voxel-definitions-and-tests_prereg.md`
 Prereg-commit: `90c07ba`
 

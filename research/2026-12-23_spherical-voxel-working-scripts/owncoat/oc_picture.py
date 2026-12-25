@@ -39,14 +39,14 @@ def voxels(y, load, turn):
 
 rows = ((4.62, True, True, "A load, and both voxels turn", "An electron or a quark.\nLoads like this keep out of\neach other’s way."),
         (2.76, True, False, "A load, and nothing turns", "A piece of the coat.\nLoads like this run in step,\nand the vacuum is full of them."),
-        (.90, False, True, "A turn, and no load", "A bare twist, without charge.\nA voxel has one to give, so one\nkind of load goes into the coat.\nThe electron’s kind stays out."))
+        (.90, False, True, "A turn, and no load", "A bare twist, without charge.\nWith a rule for signs put in, it\nholds one kind of load in the coat,\nand the electron’s kind stays out."))
 for y, load, turn, name, say in rows:
     voxels(y, load, turn)
     a.text(2.86, y + .56, name, fontsize=12.2, weight="bold", va="top")
     a.text(2.86, y + .25, say, fontsize=10.8, va="top", linespacing=1.45)
 
 # ---- how the coat grows ----
-fig.text(.560, .835, "The coat comes by itself", fontsize=13.5, weight="bold", va="top")
+fig.text(.560, .835, "How the coat grows", fontsize=13.5, weight="bold", va="top")
 fig.text(.560, .792, "One kind of load. Strength of its coat, as part of the most there can be", fontsize=10.8, color=SOFT, va="top")
 b = fig.add_axes([.592, .130, .375, .610], facecolor=PAPER)
 p = np.unique(np.concatenate([np.linspace(0, 1, 101), np.linspace(.170, .22, 26)]))
@@ -60,6 +60,6 @@ b.set_xlim(0, 1); b.set_ylim(0, 1); b.set_xticks([0, .25, .5, .75, 1]); b.set_xt
 b.tick_params(length=0, pad=6); b.grid(axis="y", color=RULE, lw=.6, zorder=0); [b.spines[s].set_visible(False) for s in ("top", "right", "left")]
 b.set_xlabel("How easily a load crosses without a turn, against with one", fontsize=10.8, color=INK, labelpad=8)
 b.plot([.03, .085], [.940, .940], color=LOAD, lw=2.4, solid_capstyle="round"); b.text(.105, .940, "endless net, by averages", fontsize=10.2, va="center")
-b.plot([.0575], [.870], "o", ms=8, color=INK, mec=PAPER, mew=1.2); b.text(.105, .870, "closed block of 16 voxels, exactly", fontsize=10.2, va="center")
+b.plot([.0575], [.870], "o", ms=8, color=INK, mec=PAPER, mew=1.2); b.text(.105, .870, "block of 16 voxels, exactly, in its own lowest pattern", fontsize=10.2, va="center")
 b.text(.232, .034, "sets in at %.2f" % net.onset(lambda x, q: net.one(x, q)), fontsize=10.2, va="center")
 fig.savefig(os.path.join(folder, "own_coat.png"), facecolor=PAPER); print("saved")

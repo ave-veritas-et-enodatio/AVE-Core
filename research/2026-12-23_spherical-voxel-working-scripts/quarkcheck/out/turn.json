@@ -1,0 +1,11 @@
+{
+ "one end for each strand": {
+  "electron and neutrino alone": "-1/2",
+  "three quark strands alone": "1/2",
+  "all four": "0"
+ },
+ "one end of each label for each strand, as in the note": {
+  "electron and neutrino alone": "-1",
+  "all four": "0"
+ }
+}

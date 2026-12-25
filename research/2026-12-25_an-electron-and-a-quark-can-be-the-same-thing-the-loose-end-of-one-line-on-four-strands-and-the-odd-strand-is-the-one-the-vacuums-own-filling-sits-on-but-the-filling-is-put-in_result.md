@@ -3,6 +3,8 @@
 **Date:** 2026-12-25, 03:16Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: counts, linear algebra, the lowest state of a small energy function, arithmetic on measured values, the answer of one fixed medium to a steady push. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
+**Corrected on 2026-12-25 after an independent check:** `research/2026-12-25_what-an-independent-check-corrects-in-four-steps-on-an-electron-and-a-quark-as-one-kind-of-thing-and-on-what-fills-the-vacuum_note.md`. Every number below comes back, and so do the verdicts. Light is not the one wave that the vacuum's filling lets by: twelve of 21 pass, and only the tie between the two hands leaves light alone beside the strong push's eight. And "26 in 100" media is with the size of the filling held fixed. It can be anything from 3 to 30, by what one calls a medium. The text below is left as it was.
+
 Prereg-file: `research/2026-12-25_is-an-electron-the-same-thing-as-a-quark-on-another-strand-four-strands-with-one-odd-as-three-phase-wires-and-a-neutral-definitions-and-tests_prereg.md`
 Prereg-commit: `eab25c3`
 

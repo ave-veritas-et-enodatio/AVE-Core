@@ -29,7 +29,7 @@ for cx, name, c, around, total in ((1.05, "Electron", END, "−½", "−1"), (4.
 
 # ---- charge within a distance ----
 b = fig.add_axes([.085, .070, .375, .455], facecolor=PAPER); r = np.geomspace(1e-20, 1e-15, 600); apart = 6e-19
-fig.text(.035, .612, "Charge found within a distance", fontsize=13.5, weight="bold", va="top"); fig.text(.035, .574, "As another electron’s right half finds it", fontsize=10.8, color=SOFT, va="top")
+fig.text(.035, .612, "Charge found within a distance", fontsize=13.5, weight="bold", va="top"); fig.text(.035, .574, "Left halves, as another electron’s right half finds them", fontsize=10.8, color=SOFT, va="top")
 near = S["charge within a distance, units"]["as close as LEP2 came, hbar c / 207 GeV"]["m"]
 b.plot([L, L], [-1.12, .84], color=RULE, lw=1.2, zorder=1); b.plot([near, near], [-1.12, .84], color=RULE, lw=1.2, ls=(0, (4, 3)), zorder=1)
 for share, label, name in ((-.5, -.5, "electron  −1"), (-.5, .5, "neutrino  0"), (1 / 6, .5, "up quark  +⅔"), (1 / 6, -.5, "down quark  −⅓")):
@@ -45,18 +45,18 @@ b.text(L * 1.05, .88, "reach of the cloud,\n2.5 × 10⁻¹⁸ m", fontsize=9.8, 
 fig.text(.615, .922, "Measured up close", fontsize=13.5, weight="bold", va="top"); fig.text(.615, .884, "How much of a whole charge is found", fontsize=10.8, color=SOFT, va="top")
 c = fig.add_axes([.615, .565, .36, .29], facecolor=PAPER); c.set_xlim(-.10, 1.12); c.set_ylim(0, 10); c.axis("off")
 one = A["the right half of one finds on the left half of another, or the other way round"]; nu = M["Q758"]["all experiments"]["on the neutrino's point, units: from the weights"]
-for top, title, (v, e), k, other, say in ((9.6, "On a left half of an electron, muon or tau, by a right half (LEP2)", one["measured, of a unit"], one["by the count"], 1, "a whole charge\non a point"), (4.9, "On a neutrino’s point, by an electron’s right half", nu, .5, 0, "an empty\nneutrino")):
+for top, title, (v, e), k, other, say in ((9.6, "On a left half of an electron, muon or tau, by a right half (LEP2)", one["measured, of a unit"], one["by the count"], 1, "a whole charge,\nwithout the Z"), (4.9, "On a neutrino’s point, by an electron’s right half", nu, .5, 0, "an empty\nneutrino")):
     c.text(-.10, top, title, fontsize=10.2, va="center"); h = top - 2.55
     c.plot([0, 1], [h, h], color=RULE, lw=1, zorder=1); c.plot([k, k], [h - .75, h + .75], color=SOFT, lw=2.2, zorder=3, solid_capstyle="round"); c.plot([other], [h], "o", ms=8, mfc=PAPER, mec=SOFT, mew=1.4, zorder=4)
     c.errorbar([v], [h], xerr=[e], color=INK, lw=2.2, capsize=0, zorder=4); c.plot([v], [h], "o", ms=8.5, color=INK, mec=PAPER, mew=1.2, zorder=5)
     c.text(v + .055, h + .72, "%.2f ± %.2f" % (v, max(e, .01)), fontsize=10.8, weight="bold", va="center"); c.text(other + (.0 if other else .035), h + (.72 if other else .72), say.replace("\n", " " if not other else "\n"), fontsize=9.4, color=SOFT, ha="center" if other else "left", va="bottom" if other else "center", linespacing=1.25)
     [c.text(p, h - 1.12, s, fontsize=9.4, color=SOFT, ha="center", va="center") for p, s in ((0, "0"), (1, "1"))]
 c.plot([-.085], [.25], "o", ms=7, color=INK); c.text(-.055, .25, "measured", fontsize=9.6, va="center"); c.plot([.19, .19], [-.05, .55], color=SOFT, lw=2.2, solid_capstyle="round"); c.text(.215, .25, "a point and a cloud, by the count", fontsize=9.6, va="center")
-fig.text(.615, .553, "LEP2 makes its pairs in a flash. There the cloud takes a tenth off the half.", fontsize=9.4, color=SOFT, va="top")
+fig.text(.615, .556, "LEP2 makes its pairs in a flash. There the cloud takes a tenth off the half.\nA whole charge on a point and the Z’s push give the same 0.40.", fontsize=9.4, color=SOFT, va="top", linespacing=1.45)
 
 # ---- what two ends make ----
-fig.text(.615, .505, "What two ends make", fontsize=13.5, weight="bold", va="top"); fig.text(.615, .467, "One from the coat, and a second one with or without a twist", fontsize=10.8, color=SOFT, va="top")
-t = fig.add_axes([.615, .045, .36, .405], facecolor=PAPER); t.set_xlim(0, 10); t.set_ylim(0, 10); t.axis("off")
+fig.text(.615, .488, "What two ends make", fontsize=13.5, weight="bold", va="top"); fig.text(.615, .450, "One from the coat, and one with a twist (at rest) or without", fontsize=10.8, color=SOFT, va="top")
+t = fig.add_axes([.615, .045, .36, .390], facecolor=PAPER); t.set_xlim(0, 10); t.set_ylim(0, 10); t.axis("off")
 for x0, s in ((3.92, "with: matter"), (8.02, "without: force")): t.text(x0, 9.25, s, fontsize=10.8, weight="bold", ha="center", va="center")
 heavy = lambda g: "{:,.0f}".format(round(g / .51099895e-3, -3))
 cells = {(0, 0): ("electron  −1\ndown quark  −⅓", "can be light"), (1, 0): ("W  −1", heavy(80.3625) + " electrons heavy"), (0, 1): ("neutrino  0\nup quark  +⅔", "can be light"), (1, 1): ("Z  0\nHiggs particle  0", heavy(91.1879) + " and " + heavy(125.13))}

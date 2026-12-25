@@ -1,0 +1,94 @@
+{
+ "two nets with a tie against light and the Z, largest difference at LEP2": 8.881936661623154e-16,
+ "hadrons to one muon pair": {
+  "measured": [
+   6.857851181263489,
+   0.0852768701125539
+  ],
+  "count, right quarks with 2/3 and -1/3 on the point": 6.81092872971369,
+  "part made with right quarks": 0.25624816914904275,
+  "count if right quarks showed a sixth on the point too": 5.2642906267303715,
+  "out by, errors": 18.686902467572196
+ },
+ "part on the left half's point if it is left free, from the 14 leans": {
+  "units": [
+   0.4981,
+   0.00924999999999998
+  ],
+  "scatter there and at one half, 13 to spare": [
+   12.509408841641582,
+   12.550772541492295
+  ],
+  "scatter for a whole unit on the point and no Z": 3723.219811016069
+ },
+ "pairs with one twist": {
+  "at rest": 16,
+  "once round each other, left out of the list and not said so": 16,
+  "their spins": [
+   "1/2",
+   "3/2"
+  ],
+  "charges": [
+   -1.0,
+   -0.667,
+   -0.333,
+   0.0,
+   0.333,
+   0.667,
+   1.0
+  ]
+ },
+ "over the ties": {
+  "left half of an electron": {
+   "units": -0.2766627012863405,
+   "found at the longest wave": -0.2766624246258162,
+   "largest miss against one length, the Z's": 2.4405533149973735e-11
+  },
+  "right half": {
+   "units": 0.22333729871365948,
+   "found at the longest wave": 0.223337075344557,
+   "largest miss against one length, the Z's": 3.202710319172297e-11
+  },
+  "the Z's length, m": 2.163960135061779e-18,
+  "the W's, m": 2.4554609475812725e-18
+ },
+ "squeezed electrons, per cubic meter": {
+  "at the pion's weight, electrons alone": 1.1950628148263476e+43,
+  "muons come in at": 5.1846105512514464e+42,
+  "at the pion's weight, electrons and muons": 1.5284179051436982e+43
+ },
+ "left half's push on itself over the right half's, 5e-28 m": {
+  "with all three turns of the label": 1.6157005426566242,
+  "with the two nets of this step": 0.7052335142188748
+ },
+ "neutrino's part on the point, units": {
+  "mean of 2013, mixing 0.2231": [
+   0.5177050649932766,
+   0.024576100626917646
+  ],
+  "mean of 2013, mixing 0.2315": [
+   0.49892008639308855,
+   0.023684354427064045
+  ],
+  "mean of 2013, mixing 0.2386": [
+   0.48407376362112325,
+   0.022979581097507657
+  ],
+  "mean of 2024, mixing 0.2231": [
+   0.523307933662035,
+   0.02299225070448587
+  ],
+  "mean of 2024, mixing 0.2315": [
+   0.5043196544276458,
+   0.022157974653005605
+  ],
+  "mean of 2024, mixing 0.2386": [
+   0.4893126571668064,
+   0.021498621677161767
+  ]
+ },
+ "the right half's cloud in the four-strand picture, m, and 5e-28 m over it": [
+  3.9e-30,
+  128.2051282051282
+ ]
+}

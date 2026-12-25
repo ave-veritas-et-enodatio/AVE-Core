@@ -3,6 +3,8 @@
 **Date:** 2026-12-25, 05:52Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: a circuit of two nets, counts, and arithmetic on published measurements. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
+**Corrected on 2026-12-25 after an independent check:** `research/2026-12-25_what-an-independent-check-corrects-in-four-steps-on-an-electron-and-a-quark-as-one-kind-of-thing-and-on-what-fills-the-vacuum_note.md`. Every number below comes back, and so do the verdicts. The measurements do not favor a point and a cloud over the usual account, a whole charge on a point and the Z's push besides, which gives the same numbers. Where a whole charge on a point "would give 1", and whole thirds 3.79, the Z is left out. And "no thirds up close" is so for left halves only. The text below is left as it was. The picture is corrected in its words.
+
 Prereg-file: `research/2026-12-25_what-ties-an-electrons-twist-to-its-charge-half-of-it-on-the-twisted-end-itself-and-half-in-the-vacuums-coat-around-it-as-two-nets-with-a-tie-definitions-and-tests_prereg.md`
 Prereg-commit: `3fc8b42`
 

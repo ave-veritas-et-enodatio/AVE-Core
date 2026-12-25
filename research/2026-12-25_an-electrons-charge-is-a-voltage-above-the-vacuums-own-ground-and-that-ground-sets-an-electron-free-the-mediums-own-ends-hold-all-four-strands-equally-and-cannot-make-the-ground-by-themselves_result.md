@@ -3,6 +3,8 @@
 **Date:** 2026-12-25, 04:03Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: a small circuit, counts, arithmetic on measured values, the answer of two fixed media to a steady push, the lowest state of a mean field. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
+**Corrected on 2026-12-25 after an independent check:** `research/2026-12-25_what-an-independent-check-corrects-in-four-steps-on-an-electron-and-a-quark-as-one-kind-of-thing-and-on-what-fills-the-vacuum_note.md`. Every number below comes back, and so do the verdicts. What the title says of the medium's own ends is shown for two ends on one grain, by averages over the neighbors. Exact charges also need that the shares of the four strands add to nought, which is put in. Counted with all 21 carriers the 256 circuits are of two sorts. And the medium's own pushes are 35 times too weak at the best, and not 47. The text below is left as it was. The picture is corrected in its words.
+
 Prereg-file: `research/2026-12-25_what-is-the-vacuum-filled-with-the-filling-as-the-ground-of-a-three-phase-line-what-an-electrons-charge-is-measured-from-and-whether-the-mediums-own-ends-could-make-such-a-ground-definitions-and-tests_prereg.md`
 Prereg-commit: `d7832e8`
 

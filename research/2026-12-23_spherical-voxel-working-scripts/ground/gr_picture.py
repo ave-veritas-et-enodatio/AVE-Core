@@ -29,6 +29,6 @@ def grid(top, title, held, words, below):
         for k in range(4):
             full = held(r, k); b.scatter([1.55 + .85 * k], [y], s=250, color=(NEUTRAL if r == 3 else PHASE) if full else PALE, edgecolor=INK if full else RULE, linewidth=1.4 if full else .8, zorder=2); b.text(1.55 + .85 * k, y - .003, words(r, k), fontsize=9.5, ha="center", va="center", color=PAPER if full else INK, zorder=3, weight="bold" if full else "normal")
     b.text(0, y0 - .118 * 3 - .10, below, fontsize=10.5, va="top", linespacing=1.45)
-grid(1.03, "The ends among themselves", lambda r, k: True, lambda r, k: "", "They hold all kinds alike. No strand is the odd one:\n0 of 400 media.")
+grid(1.03, "The ends among themselves", lambda r, k: True, lambda r, k: "", "They hold all kinds alike. No strand is the odd one:\n0 of 400 media (two ends on one grain, by averages).")
 grid(-.10, "The ends and one neutral partner (a lead)", lambda r, k: (r, k) == (3, 2), lambda r, k: "" if (r, k) == (3, 2) else ("u", "d", "u", "d")[k] if r < 3 else ("ν", "e", "", "e")[k], "One partner can hold only one kind of the sixteen.\nThe fifteen left over are the electron, the neutrino\nand the quarks that are seen.")
 fig.savefig("ground.png", facecolor=PAPER); print("saved")

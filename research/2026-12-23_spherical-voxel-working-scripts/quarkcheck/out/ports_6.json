@@ -1,0 +1,153 @@
+{
+ "kinds": 6,
+ "rows": [
+  {
+   "p": 0.25,
+   "lowest": "ports alike, no coat",
+   "best with ports alike": {
+    "level per voxel": -6.005021347660279,
+    "coat": 0.0,
+    "strongest port less weakest": 0.0002528302336239352,
+    "rounds": 25
+   },
+   "best with one port ahead": null
+  },
+  {
+   "p": 0.5,
+   "lowest": "ports alike, no coat",
+   "best with ports alike": {
+    "level per voxel": -6.6120662072378895,
+    "coat": 3.644495211307489e-15,
+    "strongest port less weakest": 0.00033688180177360305,
+    "rounds": 158
+   },
+   "best with one port ahead": null
+  },
+  {
+   "p": 0.75,
+   "lowest": "ports alike, no coat",
+   "best with ports alike": {
+    "level per voxel": -7.219111093957933,
+    "coat": 0.0,
+    "strongest port less weakest": 0.00044032401542937194,
+    "rounds": 45
+   },
+   "best with one port ahead": null
+  },
+  {
+   "p": 1.0,
+   "lowest": "ports alike, no coat",
+   "best with ports alike": {
+    "level per voxel": -7.826156018448875,
+    "coat": 0.0,
+    "strongest port less weakest": 0.0005707845684725932,
+    "rounds": 59
+   },
+   "best with one port ahead": null
+  },
+  {
+   "p": 1.5,
+   "lowest": "ports alike, with a coat",
+   "best with ports alike": {
+    "level per voxel": -9.040423808500684,
+    "coat": 0.008450883358606501,
+    "strongest port less weakest": 0.0007824990981543101,
+    "rounds": 412
+   },
+   "best with one port ahead": null
+  },
+  {
+   "p": 2.0,
+   "lowest": "ports alike, with a coat",
+   "best with ports alike": {
+    "level per voxel": -10.255222347343288,
+    "coat": 0.017345459136216723,
+    "strongest port less weakest": 0.0011081039128414405,
+    "rounds": 356
+   },
+   "best with one port ahead": null
+  },
+  {
+   "p": 2.5,
+   "lowest": "ports alike, with a coat",
+   "best with ports alike": {
+    "level per voxel": -11.470320514247913,
+    "coat": 0.023512602565816675,
+    "strongest port less weakest": 0.0018674479822694545,
+    "rounds": 277
+   },
+   "best with one port ahead": null
+  },
+  {
+   "p": 3.0,
+   "lowest": "pairs off through one port, no coat",
+   "best with ports alike": {
+    "level per voxel": -12.685592366298604,
+    "coat": 0.027985324861882085,
+    "strongest port less weakest": 0.004892901615222045,
+    "rounds": 743
+   },
+   "best with one port ahead": {
+    "level per voxel": -12.749150703920836,
+    "coat": 0.0,
+    "strongest port less weakest": 0.7057092990596217,
+    "rounds": 86
+   }
+  },
+  {
+   "p": 3.5,
+   "lowest": "pairs off through one port, no coat",
+   "best with ports alike": null,
+   "best with one port ahead": {
+    "level per voxel": -14.157730004201625,
+    "coat": 0.0,
+    "strongest port less weakest": 0.769642793950301,
+    "rounds": 471
+   }
+  },
+  {
+   "p": 4.0,
+   "lowest": "pairs off through one port, no coat",
+   "best with ports alike": null,
+   "best with one port ahead": {
+    "level per voxel": -15.588762450206584,
+    "coat": 4.511869324252463e-16,
+    "strongest port less weakest": 0.8055459354152167,
+    "rounds": 67
+   }
+  },
+  {
+   "p": 5.0,
+   "lowest": "pairs off through one port, no coat",
+   "best with ports alike": null,
+   "best with one port ahead": {
+    "level per voxel": -18.4886147758053,
+    "coat": 0.0,
+    "strongest port less weakest": 0.8501614390728794,
+    "rounds": 157
+   }
+  },
+  {
+   "p": 6.0,
+   "lowest": "pairs off through one port, no coat",
+   "best with ports alike": null,
+   "best with one port ahead": {
+    "level per voxel": -21.418486740618427,
+    "coat": 3.699682773597375e-16,
+    "strongest port less weakest": 0.8777042995688685,
+    "rounds": 64
+   }
+  },
+  {
+   "p": 8.0,
+   "lowest": "pairs off through one port, no coat",
+   "best with ports alike": null,
+   "best with one port ahead": {
+    "level per voxel": -27.325898055336182,
+    "coat": 3.640817597383721e-16,
+    "strongest port less weakest": 0.9104257771714438,
+    "rounds": 63
+   }
+  }
+ ]
+}

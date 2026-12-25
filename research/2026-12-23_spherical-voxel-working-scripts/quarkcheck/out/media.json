@@ -1,0 +1,92 @@
+{
+ "the 400 media of the result note": {
+  "settle on one strand with one label": 104,
+  "even over the four strands": 161,
+  "least energy above nought (a floor to fourth order)": 89,
+  "of these: one strand, one label": 8,
+  "of these: even over the four strands": 53
+ },
+ "fresh media": {
+  "media": 900,
+  "one strand, one label": 210,
+  "with a floor": 214,
+  "of these: one strand, one label": 9,
+  "library of lowest states": 71,
+  "its lowest against the search, largest difference": 0.00040770083785651723
+ },
+ "drawn by the five ways in which two pairs add up (as in the note)": {
+  "one strand, one label, of 100": 24.26,
+  "even on all four strands, neither label ahead, of 100": 27.06,
+  "the same among those with a floor": 52.01,
+  "a floor in, of 100": {
+   "0": 24.19,
+   "1": 79.05,
+   "2": 97.58,
+   "5": 100.0
+  },
+  "one strand, one label among those with a floor, of 100, by a push common to all pairs": {
+   "0": 4.99,
+   "1": 14.91,
+   "2": 22.6,
+   "5": 24.26
+  }
+ },
+ "the same, each divided by the root of its number of states": {
+  "one strand, one label, of 100": 17.22,
+  "even on all four strands, neither label ahead, of 100": 23.74,
+  "the same among those with a floor": 31.01,
+  "a floor in, of 100": {
+   "0": 17.56,
+   "1": 79.81,
+   "2": 99.16,
+   "5": 100.0
+  },
+  "one strand, one label among those with a floor, of 100, by a push common to all pairs": {
+   "0": 8.15,
+   "1": 14.21,
+   "2": 17.01,
+   "5": 17.22
+  }
+ },
+ "the same, each times that root": {
+  "one strand, one label, of 100": 30.03,
+  "even on all four strands, neither label ahead, of 100": 32.21,
+  "the same among those with a floor": 68.35,
+  "a floor in, of 100": {
+   "0": 29.21,
+   "1": 73.7,
+   "2": 93.28,
+   "5": 99.99
+  },
+  "one strand, one label among those with a floor, of 100, by a push common to all pairs": {
+   "0": 2.95,
+   "1": 14.7,
+   "2": 25.36,
+   "5": 30.02
+  }
+ },
+ "drawn by the five plain averages instead": {
+  "one strand, one label, of 100": 14.75,
+  "even on all four strands, neither label ahead, of 100": 24.56,
+  "the same among those with a floor": 33.51,
+  "a floor in, of 100": {
+   "0": 28.81,
+   "1": 53.89,
+   "2": 75.22,
+   "5": 98.66
+  },
+  "one strand, one label among those with a floor, of 100, by a push common to all pairs": {
+   "0": 6.16,
+   "1": 9.98,
+   "2": 12.99,
+   "5": 14.87
+  }
+ },
+ "both hands, the 360 media of the note": {
+  "on one hand": 180,
+  "and on one strand with one label": 61,
+  "with a floor": 41,
+  "of these on one hand": 11,
+  "of these on one strand with one label too": 1
+ }
+}

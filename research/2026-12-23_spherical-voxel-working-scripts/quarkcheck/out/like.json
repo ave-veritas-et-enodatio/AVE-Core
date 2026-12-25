@@ -1,0 +1,44 @@
+{
+ "like pairs as an average of four other orders": {
+  "pairs: unlike strands, unlike labels, spin 0": 0.2,
+  "loads: strands alike, labels alike, spin 0": 0.1,
+  "loads: strands differ, labels alike, spin 0": 0.5,
+  "loads: strands alike, labels differ, spin 0": 0.2
+ },
+ "the average": [
+  1.0,
+  0.0,
+  0.0,
+  5.551115123125783e-17
+ ],
+ "like pairs": [
+  1.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "largest difference": 5.551115123125783e-17,
+ "loads answer this many times as strongly as pairs": {
+  "1": {
+   "like pairs first, of 100": 0.0,
+   "nothing gathers, of 100": 0.0
+  },
+  "0.8": {
+   "like pairs first, of 100": 0.016,
+   "nothing gathers, of 100": 0.0
+  },
+  "0.5": {
+   "like pairs first, of 100": 1.193,
+   "nothing gathers, of 100": 0.0
+  },
+  "0.3": {
+   "like pairs first, of 100": 5.962,
+   "nothing gathers, of 100": 0.0
+  },
+  "0": {
+   "like pairs first, of 100": 23.452,
+   "nothing gathers, of 100": 6.274
+  }
+ },
+ "without twins, saved: like pairs first, of 100": 6.626
+}

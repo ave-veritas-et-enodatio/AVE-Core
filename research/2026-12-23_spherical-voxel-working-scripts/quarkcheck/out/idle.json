@@ -1,0 +1,12 @@
+{
+ "4 voxels": {
+  "levels": 256,
+  "each comes at least": 2,
+  "most come": 2
+ },
+ "6 voxels": {
+  "levels": 4096,
+  "each comes at least": 4,
+  "most come": 4
+ }
+}

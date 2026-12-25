@@ -1,0 +1,29 @@
+{
+ "carriers": 21,
+ "let by by the filling alone": 12,
+ "of them, set by set": [
+  8,
+  3,
+  1
+ ],
+ "left label's three among them, how far outside": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "light, how far outside": 1.5700924586837752e-16,
+ "the last one is the share's wave, how far outside": 2.220446049250313e-16,
+ "part of light that is the left label's": 0.3749999999999999,
+ "with the tie": 9,
+ "of these, set by set": [
+  8,
+  1
+ ],
+ "light among them, how far outside": 2.8081493876700387e-16,
+ "ground on one terminal, tie between the hands on one strand, all 21 carriers kept": {
+  "tie on the ground's strand: 9 left, [8, 1]": 64,
+  "tie on another strand: 5 left, [3, 1, 1]": 192
+ },
+ "such circuits": 256,
+ "voltage settings": 16
+}

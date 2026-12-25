@@ -1,0 +1,120 @@
+{
+ "exactly, 8 voxels, common wave between voxels that do not touch": [
+  {
+   "p": 0.2,
+   "level": -16.656213885849564,
+   "plain loads": 0.05580370610272659,
+   "loads times the other kind's odd-or-even": 0.23266207530602995
+  },
+  {
+   "p": 0.3,
+   "level": -17.179098891303624,
+   "plain loads": 0.10510586441236301,
+   "loads times the other kind's odd-or-even": 0.34093825387726506
+  },
+  {
+   "p": 0.4,
+   "level": -17.82583415177242,
+   "plain loads": 0.163777060993949,
+   "loads times the other kind's odd-or-even": 0.4322987223983502
+  },
+  {
+   "p": 0.5,
+   "level": -18.58413875919802,
+   "plain loads": 0.22625125219537012,
+   "loads times the other kind's odd-or-even": 0.5035369541759276
+  },
+  {
+   "p": 0.6,
+   "level": -19.438531419741455,
+   "plain loads": 0.28762007941783085,
+   "loads times the other kind's odd-or-even": 0.5561462335305336
+  },
+  {
+   "p": 0.8,
+   "level": -21.373900542795116,
+   "plain loads": 0.39569419404299166,
+   "loads times the other kind's odd-or-even": 0.620775028881114
+  },
+  {
+   "p": 1.0,
+   "level": -23.52663378779771,
+   "plain loads": 0.47898699871987394,
+   "loads times the other kind's odd-or-even": 0.6542183045850238
+  },
+  {
+   "p": 1.5,
+   "level": -29.443627328727764,
+   "plain loads": 0.6034545092778147,
+   "loads times the other kind's odd-or-even": 0.6895364576757184
+  }
+ ],
+ "by averages, endless net": [
+  {
+   "p": 0.2,
+   "first pair": 2.523653740331492e-15,
+   "second pair": 3.594178432381275e-17,
+   "plain loads' own wave, squared": 9.070461844297783e-32
+  },
+  {
+   "p": 0.3,
+   "first pair": 0.010552126630274467,
+   "second pair": 1.620644093999751e-15,
+   "plain loads' own wave, squared": 1.710124170249181e-17
+  },
+  {
+   "p": 0.4,
+   "first pair": 0.1413353569588781,
+   "second pair": 4.150027716891262e-16,
+   "plain loads' own wave, squared": 5.865456487560645e-17
+  },
+  {
+   "p": 0.5,
+   "first pair": 0.29807693325868345,
+   "second pair": 1.5656870276156442e-15,
+   "plain loads' own wave, squared": 4.666951876345749e-16
+  },
+  {
+   "p": 0.6,
+   "first pair": 0.44918504194915576,
+   "second pair": 0.030343144934419714,
+   "plain loads' own wave, squared": 0.013629686830236633
+  },
+  {
+   "p": 0.7,
+   "first pair": 0.6068142159594069,
+   "second pair": 0.15583715734548273,
+   "plain loads' own wave, squared": 0.09456420245194183
+  },
+  {
+   "p": 0.8,
+   "first pair": 0.7054402208581306,
+   "second pair": 0.2695784743302741,
+   "plain loads' own wave, squared": 0.19017149847014647
+  },
+  {
+   "p": 0.9,
+   "first pair": 0.7664129810646954,
+   "second pair": 0.3567387337812994,
+   "plain loads' own wave, squared": 0.2734091964185704
+  },
+  {
+   "p": 1.0,
+   "first pair": 0.8069671301014745,
+   "second pair": 0.4244903328269839,
+   "plain loads' own wave, squared": 0.3425497456372109
+  },
+  {
+   "p": 1.1,
+   "first pair": 0.8355897258568948,
+   "second pair": 0.4785037384474816,
+   "plain loads' own wave, squared": 0.39983280763083046
+  },
+  {
+   "p": 1.2,
+   "first pair": 0.8567226123385299,
+   "second pair": 0.522515019652774,
+   "plain loads' own wave, squared": 0.4476504326230428
+  }
+ ]
+}

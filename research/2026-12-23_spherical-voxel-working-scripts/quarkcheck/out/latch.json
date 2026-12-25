@@ -1,0 +1,20 @@
+{
+ "p = 0": {
+  "lowest level, the count is the latch": -5.656854249492378,
+  "lowest level, a latch of its own": -5.656854249492381
+ },
+ "p = 0.1": {
+  "lowest level, the count is the latch": -5.979450374705967,
+  "lowest level, a latch of its own": -6.070048055789502
+ },
+ "p = 0.37": {
+  "lowest level, the count is the latch": -7.128589205531067,
+  "lowest level, a latch of its own": -7.288695944988887
+ },
+ "p = 1": {
+  "lowest level, the count is the latch": -10.364234394779837,
+  "lowest level, a latch of its own": -10.452503719011009
+ },
+ "the count is the latch: a ring of four and a plain crossing, order matters by": 2.0000000000000018,
+ "the same with a crossing that turns": 1.3971220075490436e-15
+}

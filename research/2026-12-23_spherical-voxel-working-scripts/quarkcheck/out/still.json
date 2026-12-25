@@ -1,0 +1,82 @@
+{
+ "1 kinds": {
+  "rings at rest, ports alike": {
+   "level per contact": -0.5083824050637225,
+   "coat": 0.977907161034887
+  },
+  "all waves equally fast": {
+   "level per contact": -0.5104166561883784,
+   "coat": 0.9722779139176907
+  },
+  "ports free to differ, p = 1000 t": {
+   "level per contact": -0.5105640179926546,
+   "coat": 0.9721695405293084,
+   "how the loads that stay out run, port by port": [
+    1.0,
+    0.007,
+    0.007,
+    0.007
+   ]
+  }
+ },
+ "2 kinds": {
+  "rings at rest, ports alike": {
+   "level per contact": -0.5724946889635019,
+   "coat": 0.8242477908440424
+  },
+  "all waves equally fast": {
+   "level per contact": -0.5937499298649764,
+   "coat": 0.7495673471025301
+  },
+  "ports free to differ, p = 1000 t": {
+   "level per contact": -0.5941888018772948,
+   "coat": 0.7498370304414028,
+   "how the loads that stay out run, port by port": [
+    1.0,
+    0.002,
+    0.002,
+    0.002
+   ]
+  }
+ },
+ "3 kinds": {
+  "rings at rest, ports alike": {
+   "level per contact": -0.6888060823964328,
+   "coat": 0.5971209898218504
+  },
+  "all waves equally fast": {
+   "level per contact": -0.760416659496459,
+   "coat": 0.3053250746170525
+  },
+  "ports free to differ, p = 1000 t": {
+   "level per contact": -0.7611468432343541,
+   "coat": 0.30528216007726827,
+   "how the loads that stay out run, port by port": [
+    1.0,
+    0.001,
+    0.001,
+    0.001
+   ]
+  }
+ },
+ "4 kinds": {
+  "rings at rest, ports alike": {
+   "level per contact": -0.8427984575244805,
+   "coat": 0.36664230921643715
+  },
+  "all waves equally fast": {
+   "level per contact": -1.0,
+   "coat": 0.0
+  },
+  "ports free to differ, p = 1000 t": {
+   "level per contact": -1.0010009986696153,
+   "coat": 6.625396912211688e-13,
+   "how the loads that stay out run, port by port": [
+    1.0,
+    0.001,
+    0.001,
+    0.001
+   ]
+  }
+ }
+}

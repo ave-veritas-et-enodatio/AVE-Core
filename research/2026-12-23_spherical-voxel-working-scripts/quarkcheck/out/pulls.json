@@ -1,0 +1,14 @@
+{
+ "in units of hbar c over a": {
+  "two like ends": 0.049222121691350214,
+  "two unlike ends, strands and labels odd": -0.10653355830547037,
+  "an end with a mirrored end of the other hand, strands even, labels free": -0.15424802538217597,
+  "an end with a mirrored end of the same hand, strands and labels even": -0.20936557522692104
+ },
+ "asked for, the cheaper": 7.280512969724976,
+ "too weak by": {
+  "two unlike ends, strands and labels odd": 68.34009006672905,
+  "an end with a mirrored end of the other hand, strands even, labels free": 47.20004001144426,
+  "an end with a mirrored end of the same hand, strands and labels even": 34.77416457712299
+ }
+}

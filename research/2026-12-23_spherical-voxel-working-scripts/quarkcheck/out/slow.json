@@ -1,0 +1,10 @@
+{
+ "slow waves": 15,
+ "taken up by carriers": 9,
+ "left over": 6,
+ "where the left ones sit": {
+  "strand 1, label down, charge -0.333": 2.0,
+  "strand 2, label down, charge -0.333": 2.0,
+  "strand 3, label down, charge -0.333": 2.0
+ }
+}

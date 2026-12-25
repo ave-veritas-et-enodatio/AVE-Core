@@ -1,0 +1,9 @@
+{
+ "voxels": 8,
+ "kinds": 1,
+ "states": 70,
+ "level per contact": -0.5863019699779288,
+ "common wave between voxels that do not touch": 0.784090909090909,
+ "by averages on the same block, its best rings": 0.9722779139176907,
+ "by averages on the endless net": 0.977907161034887
+}
