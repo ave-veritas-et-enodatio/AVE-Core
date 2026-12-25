@@ -1,0 +1,89 @@
+{
+ "bands": {
+  "0.1": {
+   "nz_core, one way of splitting light": 0.24746453886295744,
+   "the other way": 0.2474645388629571,
+   "separate working": 0.24745418094778804,
+   "both ways, inertia": [
+    0.27879466201137915,
+    0.27879466201137953
+   ],
+   "both ways, moment": [
+    -0.031330123148421735,
+    -0.03133012314842242
+   ]
+  },
+  "0.3": {
+   "nz_core, one way of splitting light": 0.546223042139519,
+   "the other way": 0.5462230421395197,
+   "separate working": 0.5462133173860096,
+   "both ways, inertia": [
+    0.7916533060732514,
+    0.7916533060732506
+   ],
+   "both ways, moment": [
+    -0.24543026393373235,
+    -0.24543026393373102
+   ]
+  },
+  "1.0": {
+   "nz_core, one way of splitting light": 0.08088022903976175,
+   "the other way": 0.08088022903976147,
+   "separate working": 0.08087507226232676,
+   "both ways, inertia": [
+    1.528595479208969,
+    1.5285954792089687
+   ],
+   "both ways, moment": [
+    -1.4477152501692072,
+    -1.4477152501692072
+   ]
+  },
+  "1.5": {
+   "nz_core, one way of splitting light": -0.14608390166960528,
+   "the other way": -0.1460839016696053,
+   "separate working": -0.1460877024554526,
+   "both ways, inertia": [
+    1.8815853163391918,
+    1.8815853163391922
+   ],
+   "both ways, moment": [
+    -2.027669218008797,
+    -2.027669218008797
+   ]
+  },
+  "3.0": {
+   "nz_core, one way of splitting light": -0.13513421904824083,
+   "the other way": -0.13513421904824074,
+   "separate working": -0.13513557192268014,
+   "both ways, inertia": [
+    2.5427867970969613,
+    2.5427867970969613
+   ],
+   "both ways, moment": [
+    -2.6779210161452016,
+    -2.6779210161452016
+   ]
+  },
+  "10.0": {
+   "nz_core, one way of splitting light": -0.01766337952099029,
+   "the other way": -0.017663379520990286,
+   "separate working": -0.017663506399179817,
+   "both ways, inertia": [
+    2.95018699960473,
+    2.950186999604727
+   ],
+   "both ways, moment": [
+    -2.9678503791257205,
+    -2.9678503791257174
+   ]
+  }
+ },
+ "balance in four directions": {
+  "16": 0.32486505259484133,
+  "24": 0.3253432848298423,
+  "32": 0.32550677644657944,
+  "40": 0.32558178679473154
+ },
+ "the same, N to infinity": 0.3257151385247796
+}

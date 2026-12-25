@@ -1,0 +1,43 @@
+{
+ "ln of the mean rate over Ry": {
+  "2S": {
+   "2S": [
+    2.811762524447325,
+    1.0000000075229538
+   ],
+   "2P": [
+    -0.030016707384781433,
+    -1.363099494389175e-09
+   ]
+  },
+  "finer": {
+   "2S": [
+    2.8117685362218037,
+    0.9999995521136639
+   ],
+   "2P": [
+    -0.030025063253341686,
+    2.0648676721315984e-05
+   ]
+  }
+ },
+ "mean rate of 2S, eV": 226.38947423549382,
+ "shake, own lengths": 0.18940169260331435,
+ "shake, m": 7.313921886759193e-14,
+ "lift of 2S by the shake, MHz": 1047.4231239242995,
+ "leading sum, MHz": {
+  "2S": 1039.3097469607035,
+  "2P": -12.882759869997239
+ },
+ "2S over 2P, MHz": 1052.1925068307007,
+ "over the measured 1057.8298": 0.9946708882947907,
+ "pairs alone, MHz": -27.12875693586712,
+ "the magnet's excess on 2S and on 2P, MHz": [
+  67.8218923396678,
+  -16.95547308491695
+ ],
+ "blur from its own turning, m": 3.34423735509829e-13,
+ "blur over shake": 4.57242695078895,
+ "a free electron watched for a second, own lengths": 0.4727160571027625,
+ "hardest hits: ball of that width, q r at 200 GeV": 74129.97322447442
+}

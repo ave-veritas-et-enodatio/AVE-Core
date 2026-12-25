@@ -1,0 +1,313 @@
+{
+ "m=0.4 way=F nx=40 ny=8": {
+  "hops to the own length": 2.5,
+  "points": 61440,
+  "excess over alpha/2pi": 0.3023841528044667,
+  "speed squared less one": -0.02368291850604989,
+  "energy at rest added, in units 1/hop": 0.035832046132586434,
+  "the same over m": 0.08958011533146608,
+  "parts of the energy at rest over m": {
+   "all": 0.08958011533146608
+  },
+  "largest number that should be nought": 2.2737367544323206e-13
+ },
+ "m=0.4 way=C nx=40 ny=8": {
+  "hops to the own length": 2.5,
+  "points": 61440,
+  "excess over alpha/2pi": 0.3023841528044831,
+  "speed squared less one": -0.023682918506049914,
+  "energy at rest added, in units 1/hop": 0.03583204613258644,
+  "the same over m": 0.08958011533146609,
+  "parts of the energy at rest over m": {
+   "steady": 0.025003585990559664,
+   "moving": 0.06457652934090642
+  },
+  "largest number that should be nought": 4.547473508864641e-13
+ },
+ "m=0.2 way=F nx=40 ny=8": {
+  "hops to the own length": 5.0,
+  "points": 61440,
+  "excess over alpha/2pi": 1.0510966547200207,
+  "speed squared less one": -0.024578856797210415,
+  "energy at rest added, in units 1/hop": 0.035554285218776314,
+  "the same over m": 0.17777142609388155,
+  "parts of the energy at rest over m": {
+   "all": 0.17777142609388155
+  },
+  "largest number that should be nought": 1.8189894035458565e-12
+ },
+ "m=0.2 way=C nx=40 ny=8": {
+  "hops to the own length": 5.0,
+  "points": 61440,
+  "excess over alpha/2pi": 1.051096654719998,
+  "speed squared less one": -0.024578856797210395,
+  "energy at rest added, in units 1/hop": 0.03555428521877632,
+  "the same over m": 0.1777714260938816,
+  "parts of the energy at rest over m": {
+   "steady": 0.047354654511436355,
+   "moving": 0.13041677158244522
+  },
+  "largest number that should be nought": 1.8189894035458565e-12
+ },
+ "m=0.1 way=F nx=40 ny=8": {
+  "hops to the own length": 10.0,
+  "points": 61440,
+  "excess over alpha/2pi": 1.3006451785809334,
+  "speed squared less one": -0.02484010723672972,
+  "energy at rest added, in units 1/hop": 0.03520060960031418,
+  "the same over m": 0.3520060960031418,
+  "parts of the energy at rest over m": {
+   "all": 0.3520060960031418
+  },
+  "largest number that should be nought": 7.275957614183426e-12
+ },
+ "m=0.1 way=C nx=40 ny=8": {
+  "hops to the own length": 10.0,
+  "points": 61440,
+  "excess over alpha/2pi": 1.300645178580946,
+  "speed squared less one": -0.024840107236729702,
+  "energy at rest added, in units 1/hop": 0.035200609600314146,
+  "the same over m": 0.3520060960031414,
+  "parts of the energy at rest over m": {
+   "steady": 0.09044902004022308,
+   "moving": 0.2615570759629184
+  },
+  "largest number that should be nought": 7.275957614183426e-12
+ },
+ "m=0.05 way=F nx=44 ny=8": {
+  "hops to the own length": 20.0,
+  "points": 67584,
+  "excess over alpha/2pi": 1.3043279349883945,
+  "speed squared less one": -0.02480327847976986,
+  "energy at rest added, in units 1/hop": 0.034895888855668925,
+  "the same over m": 0.6979177771133784,
+  "parts of the energy at rest over m": {
+   "all": 0.6979177771133784
+  },
+  "largest number that should be nought": 5.820766091346741e-11
+ },
+ "m=0.05 way=C nx=44 ny=8": {
+  "hops to the own length": 20.0,
+  "points": 67584,
+  "excess over alpha/2pi": 1.3043279349883914,
+  "speed squared less one": -0.024803278479769875,
+  "energy at rest added, in units 1/hop": 0.034895888855668925,
+  "the same over m": 0.6979177771133784,
+  "parts of the energy at rest over m": {
+   "steady": 0.1748776594751166,
+   "moving": 0.5230401176382619
+  },
+  "largest number that should be nought": 1.4551915228366852e-11
+ },
+ "m=0.05 way=F nx=60 ny=12": {
+  "hops to the own length": 20.0,
+  "points": 207360,
+  "excess over alpha/2pi": 1.3043279279777622,
+  "speed squared less one": -0.02480327847684452,
+  "energy at rest added, in units 1/hop": 0.034895888852304664,
+  "the same over m": 0.6979177770460933,
+  "parts of the energy at rest over m": {
+   "all": 0.6979177770460933
+  },
+  "largest number that should be nought": 1.1641532182693481e-10
+ },
+ "m=0.025 way=F nx=48 ny=8": {
+  "hops to the own length": 40.0,
+  "points": 73728,
+  "excess over alpha/2pi": 1.2311910015777654,
+  "speed squared less one": -0.0246833871497592,
+  "energy at rest added, in units 1/hop": 0.034676749987436646,
+  "the same over m": 1.3870699994974658,
+  "parts of the energy at rest over m": {
+   "all": 1.3870699994974658
+  },
+  "largest number that should be nought": 4.656612873077393e-10
+ },
+ "m=0.025 way=C nx=48 ny=8": {
+  "hops to the own length": 40.0,
+  "points": 73728,
+  "excess over alpha/2pi": 1.231191001577777,
+  "speed squared less one": -0.024683387149759164,
+  "energy at rest added, in units 1/hop": 0.03467674998743665,
+  "the same over m": 1.387069999497466,
+  "parts of the energy at rest over m": {
+   "steady": 0.34195516332908416,
+   "moving": 1.045114836168382
+  },
+  "largest number that should be nought": 4.656612873077393e-10
+ },
+ "m=0.02 way=F nx=48 ny=8": {
+  "hops to the own length": 50.0,
+  "points": 73728,
+  "excess over alpha/2pi": 1.2052741302218177,
+  "speed squared less one": -0.024644234979414068,
+  "energy at rest added, in units 1/hop": 0.03462346391415629,
+  "the same over m": 1.7311731957078147,
+  "parts of the energy at rest over m": {
+   "all": 1.7311731957078147
+  },
+  "largest number that should be nought": 9.313225746154785e-10
+ },
+ "m=0.02 way=C nx=48 ny=8": {
+  "hops to the own length": 50.0,
+  "points": 73728,
+  "excess over alpha/2pi": 1.2052741302218726,
+  "speed squared less one": -0.0246442349794141,
+  "energy at rest added, in units 1/hop": 0.0346234639141563,
+  "the same over m": 1.731173195707815,
+  "parts of the energy at rest over m": {
+   "steady": 0.42518159244256515,
+   "moving": 1.3059916032652499
+  },
+  "largest number that should be nought": 4.656612873077393e-10
+ },
+ "m=0.01 way=F nx=52 ny=8": {
+  "hops to the own length": 100.0,
+  "points": 79872,
+  "excess over alpha/2pi": 1.1339572167604943,
+  "speed squared less one": -0.024539814093030767,
+  "energy at rest added, in units 1/hop": 0.034500995124793314,
+  "the same over m": 3.450099512479331,
+  "parts of the energy at rest over m": {
+   "all": 3.450099512479331
+  },
+  "largest number that should be nought": 3.725290298461914e-09
+ },
+ "m=0.01 way=C nx=52 ny=8": {
+  "hops to the own length": 100.0,
+  "points": 79872,
+  "excess over alpha/2pi": 1.1339572167604883,
+  "speed squared less one": -0.02453981409303079,
+  "energy at rest added, in units 1/hop": 0.034500995124793314,
+  "the same over m": 3.450099512479331,
+  "parts of the energy at rest over m": {
+   "steady": 0.8402652214960181,
+   "moving": 2.609834290983313
+  },
+  "largest number that should be nought": 1.4901161193847656e-08
+ },
+ "m=0.01 way=F nx=72 ny=12": {
+  "hops to the own length": 100.0,
+  "points": 248832,
+  "excess over alpha/2pi": 1.1339572153378585,
+  "speed squared less one": -0.02453981409615305,
+  "energy at rest added, in units 1/hop": 0.03450099512130193,
+  "the same over m": 3.450099512130193,
+  "parts of the energy at rest over m": {
+   "all": 3.450099512130193
+  },
+  "largest number that should be nought": 1.4901161193847656e-08
+ },
+ "m=0.005 way=F nx=56 ny=8": {
+  "hops to the own length": 200.0,
+  "points": 86016,
+  "excess over alpha/2pi": 1.0824399766209687,
+  "speed squared less one": -0.024466365033691245,
+  "energy at rest added, in units 1/hop": 0.0344269628285305,
+  "the same over m": 6.8853925657061,
+  "parts of the energy at rest over m": {
+   "all": 6.8853925657061
+  },
+  "largest number that should be nought": 5.960464477539063e-08
+ },
+ "m=0.005 way=C nx=56 ny=8": {
+  "hops to the own length": 200.0,
+  "points": 86016,
+  "excess over alpha/2pi": 1.082439976620905,
+  "speed squared less one": -0.024466365033691234,
+  "energy at rest added, in units 1/hop": 0.034426962828530486,
+  "the same over m": 6.885392565706097,
+  "parts of the energy at rest over m": {
+   "steady": 1.6687419703174888,
+   "moving": 5.216650595388609
+  },
+  "largest number that should be nought": 7.450580596923828e-09
+ },
+ "m=0.002 way=F nx=60 ny=8": {
+  "hops to the own length": 500.0,
+  "points": 92160,
+  "excess over alpha/2pi": 1.041055743133539,
+  "speed squared less one": -0.02440827254766265,
+  "energy at rest added, in units 1/hop": 0.03437414132378251,
+  "the same over m": 17.187070661891255,
+  "parts of the energy at rest over m": {
+   "all": 17.187070661891255
+  },
+  "largest number that should be nought": 9.5367431640625e-07
+ },
+ "m=0.002 way=C nx=60 ny=8": {
+  "hops to the own length": 500.0,
+  "points": 92160,
+  "excess over alpha/2pi": 1.0410557431332903,
+  "speed squared less one": -0.024408272547662584,
+  "energy at rest added, in units 1/hop": 0.034374141323782484,
+  "the same over m": 17.18707066189124,
+  "parts of the energy at rest over m": {
+   "steady": 4.151389770804241,
+   "moving": 13.035680891087
+  },
+  "largest number that should be nought": 1.1920928955078125e-07
+ },
+ "m=0.001 way=F nx=64 ny=8": {
+  "hops to the own length": 1000.0,
+  "points": 98304,
+  "excess over alpha/2pi": 1.023560287274661,
+  "speed squared less one": -0.024383952718769943,
+  "energy at rest added, in units 1/hop": 0.03435356774227938,
+  "the same over m": 34.35356774227938,
+  "parts of the energy at rest over m": {
+   "all": 34.35356774227938
+  },
+  "largest number that should be nought": 7.62939453125e-06
+ },
+ "m=0.001 way=C nx=64 ny=8": {
+  "hops to the own length": 1000.0,
+  "points": 98304,
+  "excess over alpha/2pi": 1.0235602872745846,
+  "speed squared less one": -0.024383952718770113,
+  "energy at rest added, in units 1/hop": 0.03435356774227935,
+  "the same over m": 34.35356774227935,
+  "parts of the energy at rest over m": {
+   "steady": 8.287166456140529,
+   "moving": 26.066401286138824
+  },
+  "largest number that should be nought": 4.76837158203125e-07
+ },
+ "m=0.0001 way=F nx=72 ny=8": {
+  "hops to the own length": 10000.0,
+  "points": 110592,
+  "excess over alpha/2pi": 1.0033570899263258,
+  "speed squared less one": -0.024356094053391734,
+  "energy at rest added, in units 1/hop": 0.03433147475572278,
+  "the same over m": 343.31474755722775,
+  "parts of the energy at rest over m": {
+   "all": 343.31474755722775
+  },
+  "largest number that should be nought": 0.0078125
+ },
+ "m=0.0001 way=C nx=72 ny=8": {
+  "hops to the own length": 10000.0,
+  "points": 110592,
+  "excess over alpha/2pi": 1.0033570899255395,
+  "speed squared less one": -0.024356094053387973,
+  "energy at rest added, in units 1/hop": 0.034331474755722756,
+  "the same over m": 343.3147475572275,
+  "parts of the energy at rest over m": {
+   "steady": 82.70734580742966,
+   "moving": 260.6074017497979
+  },
+  "largest number that should be nought": 3.814697265625e-06
+ },
+ "m=1e-05 way=F nx=80 ny=8": {
+  "hops to the own length": 99999.99999999999,
+  "points": 122880,
+  "excess over alpha/2pi": 1.0004355342013411,
+  "speed squared less one": -0.02435210062132534,
+  "energy at rest added, in units 1/hop": 0.03432854138359231,
+  "the same over m": 3432.8541383592305,
+  "parts of the energy at rest over m": {
+   "all": 3432.8541383592305
+  },
+  "largest number that should be nought": 4.0
+ }
+}

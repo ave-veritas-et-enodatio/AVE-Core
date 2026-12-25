@@ -1,0 +1,171 @@
+{
+ "own time, s": 1.2880886656549257e-21,
+ "own length, m": 3.8615926719863036e-13,
+ "rows": [
+  {
+   "ball, own lengths": 1.0,
+   "meter, s": 1e-24,
+   "jitter of the count": 8.961330219643237,
+   "second way": null,
+   "by head": 8.964624605687257
+  },
+  {
+   "ball, own lengths": 1.0,
+   "meter, s": 1e-23,
+   "jitter of the count": 2.8018729916686165,
+   "second way": 2.8018729916685428,
+   "by head": 2.8123865485376704
+  },
+  {
+   "ball, own lengths": 1.0,
+   "meter, s": 5e-23,
+   "jitter of the count": 1.1878563029385418,
+   "second way": 1.1878563029385218,
+   "by head": 1.2121659513134517
+  },
+  {
+   "ball, own lengths": 1.0,
+   "meter, s": 1e-22,
+   "jitter of the count": 0.7802474197258945,
+   "second way": 0.7802474197258844,
+   "by head": 0.8155570764807898
+  },
+  {
+   "ball, own lengths": 1.0,
+   "meter, s": 3e-22,
+   "jitter of the count": 0.31073402486001667,
+   "second way": 0.310734024860013,
+   "by head": 0.3699656341740558
+  },
+  {
+   "ball, own lengths": 1.0,
+   "meter, s": 1e-21,
+   "jitter of the count": 0.019238123680343954,
+   "second way": 0.019238123680343836,
+   "by head": 0.04756597218600593
+  },
+  {
+   "ball, own lengths": 1.0,
+   "meter, s": 3e-21,
+   "jitter of the count": 5.4286876288995196e-08,
+   "second way": 5.42868762889952e-08,
+   "by head": 1.0955996038773693e-06
+  },
+  {
+   "ball, own lengths": 0.1,
+   "meter, s": 1e-24,
+   "jitter of the count": 2.818315903872838,
+   "second way": null,
+   "by head": 2.834863212236059
+  },
+  {
+   "ball, own lengths": 0.1,
+   "meter, s": 1e-23,
+   "jitter of the count": 0.8354959400226679,
+   "second way": 0.835495942918795,
+   "by head": 0.8893547154198729
+  },
+  {
+   "ball, own lengths": 0.1,
+   "meter, s": 5e-23,
+   "jitter of the count": 0.25939610800512175,
+   "second way": 0.259396110852619,
+   "by head": 0.38332053082552797
+  },
+  {
+   "ball, own lengths": 0.1,
+   "meter, s": 1e-22,
+   "jitter of the count": 0.10459495655321326,
+   "second way": 0.10459495616664699,
+   "by head": 0.2579017923547436
+  },
+  {
+   "ball, own lengths": 0.1,
+   "meter, s": 3e-22,
+   "jitter of the count": 0.0079907965925866,
+   "second way": 0.007990796592802336,
+   "by head": 0.11699340599786438
+  },
+  {
+   "ball, own lengths": 0.1,
+   "meter, s": 1e-21,
+   "jitter of the count": 5.990212422895784e-05,
+   "second way": 5.9902124228378896e-05,
+   "by head": 0.015041681122799706
+  },
+  {
+   "ball, own lengths": 0.1,
+   "meter, s": 3e-21,
+   "jitter of the count": 6.66770865888384e-11,
+   "second way": 6.667708658883536e-11,
+   "by head": 3.4645901518307306e-07
+  },
+  {
+   "ball, own lengths": 10.0,
+   "meter, s": 1e-24,
+   "jitter of the count": 28.34413265109471,
+   "second way": null,
+   "by head": 28.34863212236058
+  },
+  {
+   "ball, own lengths": 10.0,
+   "meter, s": 1e-23,
+   "jitter of the count": 8.87920292673768,
+   "second way": 8.879202926734257,
+   "by head": 8.893547154198727
+  },
+  {
+   "ball, own lengths": 10.0,
+   "meter, s": 5e-23,
+   "jitter of the count": 3.800258021666366,
+   "second way": 3.8002580216655355,
+   "by head": 3.83320530825528
+  },
+  {
+   "ball, own lengths": 10.0,
+   "meter, s": 1e-22,
+   "jitter of the count": 2.5316967967861426,
+   "second way": 2.5316967967861004,
+   "by head": 2.579017923547436
+  },
+  {
+   "ball, own lengths": 10.0,
+   "meter, s": 3e-22,
+   "jitter of the count": 1.0944701256846738,
+   "second way": 1.0944701256846687,
+   "by head": 1.1699340599786439
+  },
+  {
+   "ball, own lengths": 10.0,
+   "meter, s": 1e-21,
+   "jitter of the count": 0.11526257570222528,
+   "second way": 0.1152625757022237,
+   "by head": 0.15041681122799705
+  },
+  {
+   "ball, own lengths": 10.0,
+   "meter, s": 3e-21,
+   "jitter of the count": 1.676847001464965e-06,
+   "second way": 1.676847001464944e-06,
+   "by head": 3.4645901518307307e-06
+  }
+ ],
+ "quickness at which the count jitters by": {
+  "1.0": {
+   "1.0": 6.718150533959265e-23,
+   "0.1": 6.027055670478647e-22,
+   "0.01": 1.1417948125802646e-21,
+   "0.001": 1.5885090456253914e-21
+  },
+  "10.0": {
+   "1.0": 3.276097154686835e-22,
+   "0.1": 1.039348001693522e-21,
+   "0.01": 1.5948039313305906e-21,
+   "0.001": 2.0423619038071322e-21
+  }
+ },
+ "a ball of one voxel, 5e-28 m, after 5.33 hop times": [
+  0.000929064266432188,
+  0.0009642195834303643
+ ]
+}
