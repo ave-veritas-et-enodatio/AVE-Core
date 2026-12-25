@@ -1,0 +1,756 @@
+{
+ "coarse rest": {
+  "seconds": 4.528898239135742,
+  "voxels": 360448,
+  "start_keV": 530.3424872915365,
+  "end_keV": 530.4000073198589,
+  "way": 0.0,
+  "way_xyz": [
+   2.3915016976943663e-15,
+   1.2124414809032524e-15,
+   2.2267786725522965e-15
+  ],
+  "speed_along": 0.0,
+  "momentum_end": 0.0,
+  "power_factor_end": 0.0,
+  "reactive_start_keV": 530.3424872915365,
+  "reactive_least": -9.389832580364299e-06,
+  "reactive_most": 0.00010845826932737168,
+  "reactive_end": 0.00010845826932737168,
+  "handed_over_keV": 0.0,
+  "electron_gains_keV": 0.057520028322418,
+  "own_field_gains_keV": -0.06250652485286749,
+  "own_field_start_keV": 0.13823643651238784,
+  "lent_by_pulse_end_keV": 0.0,
+  "lent_by_pulse_least_keV": 0.0,
+  "lent_by_pulse_most_keV": 0.0,
+  "worst_gap_keV": 0.004986496530449488,
+  "end_gap_keV": 0.004986496530449488,
+  "unused_start": 0.0006049311503925712,
+  "unused_end": 0.0006068977617670092,
+  "unused_most": 0.0006069134081934605,
+  "in_step_start": 0.9844104682314411,
+  "in_step_end": 0.9843648096569142,
+  "in_step_swing_in_the_last_unit_of_time": [
+   0.9843647706665688,
+   0.9843724681556434
+  ],
+  "charge_off": 3.1086244689504383e-15,
+  "field_on_charge_off": 1.1300526754988986e-17,
+  "widths_start": [
+   3.0498672472577093,
+   3.101711752597839,
+   3.101711752597839
+  ],
+  "widths_end": [
+   3.85508420080318,
+   3.9646160062932183,
+   3.9646721324230296
+  ],
+  "middle_seems_to_move": [
+   0.0009738852231812725,
+   -0.059003735483832045,
+   -0.059007095771939515
+  ],
+  "energy_most_off_start": 0.00010845826932737168,
+  "in_step_most_off_start": 4.642125043063938e-05,
+  "largest_field_over_pair_level": 0.0001564647508114254,
+  "tie_end": 0.9693365170755954
+ },
+ "coarse axis": {
+  "seconds": 5.82198691368103,
+  "voxels": 360448,
+  "start_keV": 530.3424872915365,
+  "end_keV": 1028.3206903722871,
+  "way": 31.949793068210948,
+  "way_xyz": [
+   31.949793068210948,
+   -1.2301483760781875,
+   4.8590101255560255e-15
+  ],
+  "speed_along": 0.859572611366233,
+  "momentum_end": 1.7320508075688783,
+  "power_factor_end": 0.8607005113297108,
+  "reactive_start_keV": 530.3424872915365,
+  "reactive_least": -0.012845447685820521,
+  "reactive_most": 0.0,
+  "reactive_end": -0.012845447685820521,
+  "handed_over_keV": 498.42800761789726,
+  "electron_gains_keV": 497.9782030807507,
+  "own_field_gains_keV": 0.2748072067749634,
+  "own_field_start_keV": 0.13823643651238784,
+  "lent_by_pulse_end_keV": -0.12141296258137663,
+  "lent_by_pulse_least_keV": -0.18467702296592473,
+  "lent_by_pulse_most_keV": 0.0,
+  "worst_gap_keV": 0.05366209724403136,
+  "end_gap_keV": 0.05358436779024367,
+  "unused_start": 0.0006049311503925712,
+  "unused_end": 0.02330771235747056,
+  "unused_most": 0.02331681050314427,
+  "in_step_start": 0.9844104682314411,
+  "in_step_end": 0.7808100257902121,
+  "in_step_swing_in_the_last_unit_of_time": [
+   0.7808100257902121,
+   0.790422751204604
+  ],
+  "charge_off": 2.4424906541753444e-15,
+  "field_on_charge_off": 1.1628328646140922e-17,
+  "widths_start": [
+   3.0498672472577093,
+   3.101711752597839,
+   3.101711752597839
+  ],
+  "widths_end": [
+   3.22002420875935,
+   3.5411121314347573,
+   3.554402069384398
+  ],
+  "middle_seems_to_move": [
+   31.99057300749898,
+   -1.2306164188789817,
+   0.045108922552463605
+  ],
+  "energy_most_off_start": 0.9391612366638844,
+  "in_step_most_off_start": 0.20682474334817946,
+  "largest_field_over_pair_level": 0.00021336657617748654,
+  "tie_end": 0.5849277639378947,
+  "paper": {
+   "way": 32.202765799154285,
+   "way_einstein": 32.146829840714524,
+   "speed": 0.8607846146024278,
+   "speed_einstein": 0.8583289063479806,
+   "unused": 0.023329461808927143,
+   "energy": 1029.788389447103
+  },
+  "way_against_einstein": -0.006129275374271104,
+  "speed_against_einstein": 0.0014489841936513592,
+  "way_in_lengths": 8.83263116537498,
+  "light": {
+   "speed_over_long_light": 0.9816544490000665,
+   "lead_at_the_end": 21.31348022399368,
+   "least_lead_after_the_start": 1.7772082925225305,
+   "first_look_after_ticks": 5,
+   "lead_in_lengths": 5.892185569626017,
+   "energy_kept_to": 7.245315458703772e-13,
+   "energy_keV": 1826.7421795137811,
+   "added_after_its_own_mix_of_waves": 0.9817541125642856
+  }
+ },
+ "coarse contact": {
+  "seconds": 4.550708532333374,
+  "voxels": 360448,
+  "start_keV": 530.3424872915365,
+  "end_keV": 1018.6526240037851,
+  "way": 31.001099319556292,
+  "way_xyz": [
+   18.57369311096434,
+   17.218508661847725,
+   17.903277339148378
+  ],
+  "speed_along": 0.8221296183645553,
+  "momentum_end": 1.7320508075688783,
+  "power_factor_end": 0.8688694488760872,
+  "reactive_start_keV": 530.3424872915365,
+  "reactive_least": -0.049151966521086554,
+  "reactive_most": 0.0,
+  "reactive_end": -0.049151966521086554,
+  "handed_over_keV": 488.65030577108405,
+  "electron_gains_keV": 488.31013671224866,
+  "own_field_gains_keV": 0.2917498238320166,
+  "own_field_start_keV": 0.13823643651238784,
+  "lent_by_pulse_end_keV": 0.0,
+  "lent_by_pulse_least_keV": 0.0,
+  "lent_by_pulse_most_keV": 0.0,
+  "worst_gap_keV": 0.04991465406241183,
+  "end_gap_keV": 0.04841923500336857,
+  "unused_start": 0.0006049311503924602,
+  "unused_end": 0.023620353217180284,
+  "unused_most": 0.023629300310610696,
+  "in_step_start": 0.9844104682314412,
+  "in_step_end": 0.7888516051891864,
+  "in_step_swing_in_the_last_unit_of_time": [
+   0.7888272935174488,
+   0.791453806715254
+  ],
+  "charge_off": 2.6645352591003757e-15,
+  "field_on_charge_off": 1.1307898266244687e-17,
+  "widths_start": [
+   3.0498672472577093,
+   3.101711752597839,
+   3.101711752597839
+  ],
+  "widths_end": [
+   3.3925592471187214,
+   3.481887854857477,
+   3.4781028756820116
+  ],
+  "middle_seems_to_move": [
+   18.57848154393867,
+   17.149042110397907,
+   17.880779821861772
+  ],
+  "energy_most_off_start": 0.9209618077694666,
+  "in_step_most_off_start": 0.20152947317526104,
+  "largest_field_over_pair_level": 0.0002530132252257702,
+  "tie_end": 0.6013235635955531,
+  "paper": {
+   "way": 31.24713346015222,
+   "way_einstein": 32.15094566042794,
+   "speed": 0.8240504427196802,
+   "speed_einstein": 0.8582781294653037,
+   "unused": 0.023640994239784385,
+   "energy": 1020.0776496238633
+  },
+  "way_against_einstein": -0.03576399752020065,
+  "speed_against_einstein": -0.04211747900796259,
+  "way_in_lengths": 8.570361486417315
+ },
+ "fine axis": {
+  "seconds": 43.189393281936646,
+  "voxels": 2583168,
+  "start_keV": 530.3837035213725,
+  "end_keV": 1028.299570133934,
+  "way": 61.55483817184804,
+  "way_xyz": [
+   61.55483817184804,
+   -2.6387900150022743,
+   -1.86224803744878e-14
+  ],
+  "speed_along": 0.8585811211386062,
+  "momentum_end": 1.73205080756888,
+  "power_factor_end": 0.8607181892520586,
+  "reactive_start_keV": 530.3837035213725,
+  "reactive_least": -0.01300037797838205,
+  "reactive_most": 0.0,
+  "reactive_end": -0.01300037797838205,
+  "handed_over_keV": 498.3010582105002,
+  "electron_gains_keV": 497.91586661256133,
+  "own_field_gains_keV": 0.27385857833251337,
+  "own_field_start_keV": 0.13770038652614172,
+  "lent_by_pulse_end_keV": -0.10556113221122887,
+  "lent_by_pulse_least_keV": -0.20354493362979723,
+  "lent_by_pulse_most_keV": 0.0,
+  "worst_gap_keV": 0.009457351029050627,
+  "end_gap_keV": 0.005771887395102394,
+  "unused_start": 0.00017081633067401666,
+  "unused_end": 0.0066517061383305764,
+  "unused_most": 0.006655087937994769,
+  "in_step_start": 0.9836490299834557,
+  "in_step_end": 0.7701296936237304,
+  "in_step_swing_in_the_last_unit_of_time": [
+   0.7701296936237304,
+   0.7812242014493318
+  ],
+  "charge_off": 1.6209256159527285e-14,
+  "field_on_charge_off": 9.548928895494202e-18,
+  "widths_start": [
+   3.0523191092953263,
+   3.101932640652041,
+   3.1019326406520387
+  ],
+  "widths_end": [
+   3.2195544743809106,
+   3.5565822938863674,
+   3.5730889395534704
+  ],
+  "middle_seems_to_move": [
+   61.639060209361965,
+   -2.5958530301661367,
+   -0.024440037632377336
+  ],
+  "energy_most_off_start": 0.9389567474319325,
+  "in_step_most_off_start": 0.2170686188378761,
+  "largest_field_over_pair_level": 0.00021426062359416502,
+  "tie_end": 0.5469110933857914,
+  "paper": {
+   "way": 61.90423494731587,
+   "way_einstein": 61.825768704197664,
+   "speed": 0.8599644416069486,
+   "speed_einstein": 0.858314006730563,
+   "unused": 0.006658347728881436,
+   "energy": 1029.766951641491
+  },
+  "way_against_einstein": -0.0043821619694836,
+  "speed_against_einstein": 0.0003112082593883514,
+  "way_in_lengths": 8.82648398581583,
+  "light": {
+   "speed_over_long_light": 0.9950111675308034,
+   "lead_at_the_end": 42.53148571708452,
+   "least_lead_after_the_start": 3.4733656025129918,
+   "first_look_after_ticks": 10,
+   "lead_in_lengths": 6.098683527146224,
+   "energy_kept_to": 4.0805137047073e-12,
+   "energy_keV": 1868.6821062882711,
+   "added_after_its_own_mix_of_waves": 0.9950390749612557
+  }
+ },
+ "fine contact": {
+  "seconds": 35.87436127662659,
+  "voxels": 2583168,
+  "start_keV": 530.3837035213725,
+  "end_keV": 1025.4556755097208,
+  "way": 61.006751491481616,
+  "way_xyz": [
+   36.679440245013,
+   33.75572906094364,
+   35.23162388201789
+  ],
+  "speed_along": 0.8466608524713484,
+  "momentum_end": 1.73205080756888,
+  "power_factor_end": 0.8631052176627791,
+  "reactive_start_keV": 530.3837035213725,
+  "reactive_least": -0.023575067495785973,
+  "reactive_most": 0.0,
+  "reactive_end": -0.023575067495785973,
+  "handed_over_keV": 495.38231634034486,
+  "electron_gains_keV": 495.0719719883482,
+  "own_field_gains_keV": 0.3053952061149896,
+  "own_field_start_keV": 0.13770038652614172,
+  "lent_by_pulse_end_keV": 0.0,
+  "lent_by_pulse_least_keV": 0.0,
+  "lent_by_pulse_most_keV": 0.0,
+  "worst_gap_keV": 0.010201671865085632,
+  "end_gap_keV": 0.004949145881626656,
+  "unused_start": 0.00017081633067401666,
+  "unused_end": 0.006679622437578053,
+  "unused_most": 0.0066818128657950004,
+  "in_step_start": 0.9836490299834557,
+  "in_step_end": 0.7761337437940855,
+  "in_step_swing_in_the_last_unit_of_time": [
+   0.7761337437940855,
+   0.7791719125968686
+  ],
+  "charge_off": 1.4988010832439613e-14,
+  "field_on_charge_off": 9.705453043409531e-18,
+  "widths_start": [
+   3.0523191092953263,
+   3.101932640652041,
+   3.1019326406520387
+  ],
+  "widths_end": [
+   3.3972955368723077,
+   3.48523544397683,
+   3.481810666549733
+  ],
+  "middle_seems_to_move": [
+   36.69225369057167,
+   33.65637077051535,
+   35.15669323131565
+  ],
+  "energy_most_off_start": 0.9336571516415941,
+  "in_step_most_off_start": 0.21379022011830595,
+  "largest_field_over_pair_level": 0.000253659338837343,
+  "tie_end": 0.558947110025749,
+  "paper": {
+   "way": 61.35615737951953,
+   "way_einstein": 61.83334237529446,
+   "speed": 0.8488701232045361,
+   "speed_einstein": 0.8582653357384186,
+   "unused": 0.0066854551217883085,
+   "energy": 1026.9259825481724
+  },
+  "way_against_einstein": -0.01336804468365771,
+  "speed_against_einstein": -0.013520857459641156,
+  "way_in_lengths": 8.747892628080676
+ },
+ "added_after_the_runs": {
+  "coarse": {
+   "axis": {
+    "electron_alone_way": 31.954504936104808,
+    "electron_alone_xyz": [
+     31.954504936104808,
+     -1.2009068042834026,
+     -9.537564606890974e-16
+    ],
+    "share_shaken_off_its_level": 0.0005089078907338784,
+    "dirac_share_left_on_the_lower_level": 0.0005960868805109202,
+    "dirac_way_in_lengths": 8.814499626996644,
+    "dirac_xyz_in_lengths": [
+     8.814499626996644,
+     -0.4177071330493784,
+     2.560651071209476e-19
+    ],
+    "dirac_way_in_contacts": 31.884206847259357,
+    "run_way_in_contacts": 31.949793068210948,
+    "run_against_electron_alone": -0.00014745551224415454,
+    "run_against_dirac": 0.0020570127795802584,
+    "slide_to_the_side_in_lengths": {
+     "electron_alone_on_the_net": [
+      0.0,
+      -0.33199485341200086,
+      -2.6366928326813036e-16
+     ],
+     "size": 0.33199485341200086,
+     "dirac": [
+      0.0,
+      -0.4177071330493784,
+      2.560651071209476e-19
+     ],
+     "dirac_size": 0.4177071330493784,
+     "run": [
+      0.0,
+      -0.34007878740831043,
+      1.3432902108702754e-15
+     ],
+     "run_size": 0.34007878740831043
+    }
+   },
+   "contact": {
+    "electron_alone_way": 31.003335931018512,
+    "electron_alone_xyz": [
+     18.574837154623253,
+     17.21973243351495,
+     17.904783448511598
+    ],
+    "share_shaken_off_its_level": 0.0005118271575953459,
+    "dirac_share_left_on_the_lower_level": 0.0005986574285603498,
+    "dirac_way_in_lengths": 8.814554927043352,
+    "dirac_xyz_in_lengths": [
+     5.32520104868041,
+     4.851466108287309,
+     5.090589822777941
+    ],
+    "dirac_way_in_contacts": 31.88440688109026,
+    "run_way_in_contacts": 31.001099319556292,
+    "run_against_electron_alone": -7.21409937045614e-05,
+    "run_against_dirac": -0.02770343399606512,
+    "slide_to_the_side_in_lengths": {
+     "electron_alone_on_the_net": [
+      0.18662069162593128,
+      -0.188002710987493,
+      0.0013820193615597396
+     ],
+     "size": 0.26490415598684647,
+     "dirac": [
+      0.2361153887651879,
+      -0.2376195516279127,
+      0.0015041628627194825
+     ],
+     "dirac_size": 0.3349862543948687,
+     "run": [
+      0.18666140342758356,
+      -0.18798404027040866,
+      0.0013226368428221665
+     ],
+     "run_size": 0.26491928637635975
+    }
+   },
+   "free_cloud_on_the_closed_block": {
+    "widths_start": [
+     3.0498672472577226,
+     3.1017117525978244,
+     3.1017117525978244
+    ],
+    "widths_end": [
+     3.849176411809102,
+     3.9598649799136565,
+     3.9598649799136107
+    ]
+   }
+  },
+  "fine": {
+   "axis": {
+    "electron_alone_way": 61.56428325885121,
+    "electron_alone_xyz": [
+     61.56428325885121,
+     -2.5825834876435922,
+     -1.0483702547219298e-15
+    ],
+    "share_shaken_off_its_level": 0.0005454255586857526,
+    "dirac_share_left_on_the_lower_level": 0.0005956847645356962,
+    "dirac_way_in_lengths": 8.814251271874816,
+    "dirac_xyz_in_lengths": [
+     8.814251271874816,
+     -0.4177875316264041,
+     6.780495495430073e-19
+    ],
+    "dirac_way_in_contacts": 61.46952869547538,
+    "run_way_in_contacts": 61.55483817184804,
+    "run_against_electron_alone": -0.00015341828903392418,
+    "run_against_dirac": 0.001387833584918008,
+    "slide_to_the_side_in_lengths": {
+     "electron_alone_on_the_net": [
+      0.0,
+      -0.3703223413906051,
+      -1.5032812268428327e-16
+     ],
+     "size": 0.3703223413906051,
+     "dirac": [
+      0.0,
+      -0.4177875316264041,
+      6.780495495430073e-19
+     ],
+     "dirac_size": 0.4177875316264041,
+     "run": [
+      0.0,
+      -0.3783819192948586,
+      -2.6703185270781987e-15
+     ],
+     "run_size": 0.3783819192948586
+    }
+   },
+   "contact": {
+    "electron_alone_way": 61.01182536146332,
+    "electron_alone_xyz": [
+     36.682164600967994,
+     33.75847210041207,
+     35.23494468719378
+    ],
+    "share_shaken_off_its_level": 0.0005479299490107614,
+    "dirac_share_left_on_the_lower_level": 0.00059812466692219,
+    "dirac_way_in_lengths": 8.814215238770705,
+    "dirac_xyz_in_lengths": [
+     5.325083341959116,
+     4.851262683351785,
+     5.0903225970878
+    ],
+    "dirac_way_in_contacts": 61.46927740493931,
+    "run_way_in_contacts": 61.006751491481616,
+    "run_against_electron_alone": -8.316207475600468e-05,
+    "run_against_dirac": -0.007524505460032138,
+    "slide_to_the_side_in_lengths": {
+     "electron_alone_on_the_net": [
+      0.2089182566000835,
+      -0.21031645836354013,
+      0.0013982017634525308
+     ],
+     "size": 0.2964486558707466,
+     "dirac": [
+      0.2361938011595477,
+      -0.23762685744778356,
+      0.0014330562882314268
+     ],
+     "dirac_size": 0.33504639788696494,
+     "run": [
+      0.20894765834650478,
+      -0.21028973568731157,
+      0.0013420773408037356
+     ],
+     "run_size": 0.2964501611325515
+    }
+   }
+  }
+ },
+ "side_slide_at_rest_against_standard": {
+  "0.1": 0.8365741383524211,
+  "0.05": 0.9102430464929568,
+  "0.025": 0.9527233415865165,
+  "0.0125": 0.9757007169317476
+ },
+ "lines": {
+  "Q2226": {
+   "holds": false,
+   "clauses": {
+    "middle moves less than 0.05 of a contact (what crossed the contacts)": {
+     "holds": true,
+     "read": [
+      [
+       2.3915016976943663e-15,
+       1.2124414809032524e-15,
+       2.2267786725522965e-15
+      ]
+     ]
+    },
+    "widens from 3.00 to 3.80 and 3.74, to 1 per cent": {
+     "holds": false,
+     "read": [
+      [
+       3.0498672472577093,
+       3.101711752597839,
+       3.101711752597839
+      ],
+      [
+       3.85508420080318,
+       3.9646160062932183,
+       3.9646721324230296
+      ]
+     ]
+    },
+    "energy stays at 530.3 keV to 0.1 per cent": {
+     "holds": true,
+     "read": [
+      530.3424872915365,
+      530.4000073198589
+     ]
+    },
+    "the share in step keeps its value to 1 part in 1,000": {
+     "holds": true,
+     "read": [
+      4.642125043063938e-05
+     ]
+    }
+   }
+  },
+  "Q2227": {
+   "holds": true,
+   "clauses": {
+    "way within 1 per cent of 32.15 contacts": {
+     "holds": true,
+     "read": [
+      31.949793068210948,
+      -0.006227276260934667
+     ]
+    },
+    "speed at the end within 1 per cent of 0.858": {
+     "holds": true,
+     "read": [
+      0.859572611366233
+     ]
+    }
+   }
+  },
+  "Q2228": {
+   "holds": true,
+   "clauses": {
+    "reactive part within 1.5 per cent of its start": {
+     "holds": true,
+     "read": [
+      -0.012845447685820521,
+      0.0
+     ]
+    },
+    "power factor is the measured speed, to 1 per cent": {
+     "holds": true,
+     "read": [
+      0.8607005113297108,
+      0.859572611366233
+     ]
+    }
+   }
+  },
+  "Q2229": {
+   "holds": false,
+   "clauses": {
+    "gap under 0.1 per cent of what is handed over, at every tick": {
+     "holds": true,
+     "read": [
+      0.05366209724403136,
+      498.42800761789726
+     ]
+    },
+    "the light field takes between 0.3 and 3 keV": {
+     "holds": false,
+     "read": [
+      0.2748072067749634
+     ]
+    }
+   }
+  },
+  "Q2230": {
+   "holds": true,
+   "clauses": {
+    "0.06 per cent at rest, to a tenth": {
+     "holds": true,
+     "read": [
+      0.0006049311503925712,
+      0.0006069134081934605
+     ]
+    },
+    "2.3 per cent at the end, to a tenth": {
+     "holds": true,
+     "read": [
+      0.02330771235747056,
+      0.023329461808927143
+     ]
+    }
+   }
+  },
+  "Q2231": {
+   "holds": false,
+   "clauses": {
+    "its middle is ahead of the electron at every look": {
+     "holds": true,
+     "read": [
+      1.7772082925225305,
+      21.31348022399368
+     ]
+    },
+    "runs at 0.9885 of long light, to 0.2 per cent": {
+     "holds": false,
+     "read": [
+      0.9816544490000665,
+      0.9817541125642856
+     ]
+    },
+    "lends less than 0.3 keV on the way": {
+     "holds": true,
+     "read": [
+      -0.18467702296592473,
+      0.0
+     ]
+    }
+   }
+  },
+  "Q2232": {
+   "holds": true,
+   "clauses": {
+    "charge stays 1 to 1e-12": {
+     "holds": true,
+     "read": [
+      1.6209256159527285e-14
+     ]
+    },
+    "fields of the four contacts add up to the charge": {
+     "holds": true,
+     "read": [
+      1.1628328646140922e-17
+     ]
+    }
+   }
+  },
+  "Q2233": {
+   "holds": false,
+   "clauses": {
+    "as far along a contact as along a cube axis, to 1 per cent": {
+     "holds": false,
+     "read": [
+      -0.029693267390785594
+     ]
+    },
+    "as fast, to 1 per cent": {
+     "holds": false,
+     "read": [
+      -0.04356001169251367
+     ]
+    }
+   }
+  },
+  "Q2234": {
+   "holds": true,
+   "clauses": {
+    "the direction's miss in speed, to a third or less": {
+     "holds": true,
+     "read": [
+      -0.04356001169251367,
+      -0.013883683642437639,
+      0.31872543424554967
+     ]
+    },
+    "the pulse's lag, to a third or less": {
+     "holds": true,
+     "read": [
+      0.018345550999933513,
+      0.004988832469196569,
+      0.2719369109826491
+     ]
+    },
+    "the unused share, to a third or less": {
+     "holds": true,
+     "read": [
+      0.02330771235747056,
+      0.0066517061383305764,
+      0.28538648651198834
+     ]
+    },
+    "set by hand, to about half": {
+     "holds": true,
+     "read": [
+      0.08517357297080852,
+      0.04608196656958885,
+      0.5410359688137363
+     ]
+    }
+   }
+  }
+ }
+}
