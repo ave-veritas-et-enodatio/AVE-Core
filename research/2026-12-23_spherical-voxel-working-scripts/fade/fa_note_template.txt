@@ -24,6 +24,7 @@
 - **No push of the known kind is that gentle.** They take 20 dB a decade or more, and the one that section 9KA left takes {{SLACK}} dB in all. With them not even the electron's grip can start at a voxel.
 - **So two leads of this branch exclude each other.** If the bias is the slide of a new push, it is small for nothing, and the heavy particles need something else that is new, far below the voxel's level. If the bias is a plain line, the electron's lightness can be made at the voxel, as the weight lane tries, and the bias has to be balanced by hand to some 20 digits.
 - **What is old and what is mine.** That a bias made of a push has trouble with the top quark's weight is published, and so is the limit. Mine is to put the voxel's level where others put an unknown one, to ask about the electron as well, and to ask what such a push needs at a contact.
+- **Energy.** At rest nothing goes in and nothing comes out. A fade costs a particle grip and no energy. One gap stays that neither way to the bias pays for, and that is what the whole vacuum weighs (section 10).
 - **No support for voxels.** All of this is so in a smooth vacuum. The voxel only says where the way starts.
 
 ## 2. What is new in the medium, and what is set by hand
@@ -118,7 +119,19 @@ How strong a particle's contact at the voxel has to be, in dB over strength one,
 - **$3.5\times10^{-29}$ m** (the most for four ports): {{LEASTF}}. Electron, up and down with plain contacts; muon, strange and charm with strong ones.
 - **Planck length:** {{LEASTP}}. Nobody, with the electron and the up quark at the edge.
 
-## 10. Where this could be wrong
+## 10. Energy ledger
+
+*Added after. Arithmetic on numbers of this step and of section 9KA, at rest, for voxels $3.5\times10^{-29}$ m apart. Counted from the vacuum with the bias off.*
+
+- **In:** nothing. The bias is the vacuum's lowest state. It draws no power, as a magnetized core needs no current to stay magnetized.
+- **Stored:** in the bias's bowl {{EBOWL}} GeV a voxel, which is {{EBOWLJ}} J in a cubic metre, if the bowl has the textbook's shape. With a push that feeds itself its pairs store another {{EPAIR}} GeV a voxel, by likeness with the strong force (*by head*: two strands instead of three can change that by a factor of a few). In an electron 0.511 MeV, in a top quark 172.6 GeV.
+- **Out:** nothing at rest. Where the stored energy has a minus sign, that much went off as heat when the bias came on, and it has to be put back to switch the bias off. For an electron and its opposite, light puts in 1.022 MeV and gets 1.022 MeV back when they meet.
+- **What pays for the gaps.** There are three places to look:
+  1. *Noise against the bias.* At 174 GeV noise's share is {{ENOISE}} GeV a voxel, {{ERATIO}} times the bowl's. With a plain bias the voxel's own make has to pay that back, and it has to be right to 20 digits. With a push that feeds itself that gap does not open, because above the push's level there are no pairs for noise to push on. What is left is some 19 times the bowl's, and that is the 1 in 19 of section 2. **So the price is paid in grip, and not in energy.**
+  2. *The dB that a grip loses.* No energy is missing there. A fade is a step-down ratio, like a chain of transformers, and no resistor. Nothing warms up. An electron stores 0.511 MeV where a contact of strength one would store 174 GeV, and the difference was never put in.
+  3. *The vacuum as a whole.* **Here the books do not close, and nobody knows what pays.** Measured is {{EREST}} J in a cubic metre. The bowl alone is {{EDB}} digits larger, the push's pairs {{EDP}}, and the half quanta of a single kind of wave {{EDN}}. That is so with either way to the bias, and in a smooth vacuum as well (*standard*).
+
+## 11. Where this could be wrong
 
 - **The limit is for a push that is steady, or changes slowly.** One that changes quickly on the way is not covered.
 - **A likeness that forbids the bias's square term** gets round it. The published kind gives every known particle an unseen partner. I have not worked it.
@@ -126,7 +139,7 @@ How strong a particle's contact at the voxel has to be, in dB over strength one,
 - **Between the voxel's level and the push's I assume nothing else that is new.** The known forces are carried by first order laws or a table.
 - **That the known pushes fade by 20 dB a decade or more** is published for the strong force's kind, with loads of half a spin. Theories with the unseen partners fade less.
 
-## 11. Second ways
+## 12. Second ways
 
 - The limit: two known curves come back, to {{SEC1}} (table in section 4).
 - The known forces' part: my own first order law in place of the published table moves the starts by {{SEC2}} dB at most. Every verdict on nine particles, two cases and three sizes is the same.
@@ -134,16 +147,16 @@ How strong a particle's contact at the voxel has to be, in dB over strength one,
 - The loads' store: the cubic net, above.
 - Lanes: first and second order laws. For two lanes they differ by a factor of five, and the line allows for that.
 
-## 12. In standard words
+## 13. In standard words
 
 Rattazzi, Rychkov, Tonni and Vichi's bound on the dimension of the lowest singlet scalar in $H^\dagger\times H$, re-derived by linear programming for $SO(4)$, applied between a lattice cutoff at $a^{-1}$ and the composite scale. A natural weak scale ($\Delta_{H^\dagger H}\gtrsim3.7$) needs $d_H\gtrsim1.41$ and so suppresses every bilinear Yukawa by $(\Lambda/a^{-1})^{d_H-1}$. This is the known flavor problem of (conformal) technicolor, with the voxel in the place of the flavor scale: the electron's Yukawa would fit $d_H\approx1.57$ with order-one coefficients at $a^{-1}=5.6\times10^{12}$ GeV, the top's does not for any $d_H$. Partial compositeness is not bounded. $SU(2)$ with two Dirac flavors has no fermionic baryons. Fundamental techniquarks with a Wilson-type lattice mass need tuning unless chirality is protected.
 
-## 13. What comes next
+## 14. What comes next
 
 - **A plain bias that is held at a balance for nothing.** All nine grips survive with a plain bias, and only its level is unexplained. *Lead, by head:* ice water sits at zero degrees and nobody sets it, because both phases are there and the amount of water is given. That very picture is in print since 1995. Froggatt and Nielsen asked that our vacuum lie as deep as a second one near the Planck level, and got a top quark of $173\pm5$ GeV and a ripple of the bias of $135\pm9$ GeV. Measured since: 172.6 and 125.1. *Open:* whether it says anything about the level of 174 GeV itself, and what there could be a given amount of. It fits *Grant's* thought of a special point like water's.
 - **For *Grant*, question 161:** may the whole vacuum keep a fixed amount of something, as a closed glass of ice water keeps its water?
 
-## 14. Sources
+## 15. Sources
 
 On this branch: sections 9KA, 9DN, 9GC, 9HC, 9HD, 9HG, 9SA, 9TA and 9Z of the living document; scripts in `research/2026-12-23_spherical-voxel-working-scripts/fade/`.
 
@@ -152,4 +165,5 @@ Published, looked up on 2026-12-25:
 - The limit for a bias with four parts, and levels up to which contacts between the strange and the down quark are excluded: <https://arxiv.org/abs/1109.5176>. One plain wave: <https://arxiv.org/abs/0905.2211>. The first such limit: <https://arxiv.org/abs/0807.0004>. A bias with a small fade: <https://arxiv.org/abs/hep-ph/0409274>.
 - Weights at other levels: <https://arxiv.org/abs/0712.1419>.
 - Steady pushes with two strands: <https://arxiv.org/abs/2408.00171>, <https://arxiv.org/abs/1412.5994>. The smallest version of a bias as a slide: <https://arxiv.org/abs/1602.06559>. Three-load states and the top quark: <https://arxiv.org/abs/1812.02727>.
+- For the energy ledger: what the strong force's pairs store, −500 MeV/fm³, <https://arxiv.org/abs/hep-ph/9610451>; the vacuum's books that do not close, <https://arxiv.org/abs/astro-ph/0004075>.
 - Two vacua equally deep, with the picture of ice, water and vapor: <https://arxiv.org/abs/hep-ph/9511371>.

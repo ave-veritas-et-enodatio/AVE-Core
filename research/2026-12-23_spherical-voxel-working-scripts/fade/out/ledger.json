@@ -1,0 +1,56 @@
+{
+ "the bowl": {
+  "GeV^4": 118652880.55449489,
+  "J/m^3": 2.4741684776928897e+45,
+  "deeper as a slide at 1,067 GeV, by a factor of": 1.0562446293104704
+ },
+ "pairs of a push that feeds itself, by likeness with the strong force": {
+  "GeV^4": 68608873453553.39,
+  "J/m^3": 1.4306429915187737e+51,
+  "times f^4": 52.9325249193161
+ },
+ "measured of the vacuum as a whole": {
+  "J/m^3": 5.253229220958008e-10,
+  "digits the bowl is larger": 54.6730029180902,
+  "digits the pairs are larger": 60.435104920314764
+ },
+ "half a quantum of one plain wave per voxel, hbar c/a: net, smooth vacuum with the same room": [
+  1.1779577626801352,
+  1.265840241745181
+ ],
+ "an electron, GeV: stored, in for a pair, what a contact of strength one would store": [
+  0.00051099895,
+  0.0010219979,
+  174.10357710531048
+ ],
+ "a top quark, GeV": 172.57,
+ "per voxel, GeV": {
+  "5e-28 m": {
+   "the bowl": -2.9719191719208754e-27,
+   "pairs of a push that feeds itself": -1.718458291342209e-21,
+   "half a quantum of one plain wave": 464885696696.8218,
+   "noise's share that hangs on the bias, at 174 GeV": 7.0324041176930015e-09,
+   "that share over the bowl": 2.36628377519018e+18,
+   "the same share, GeV^4": 2.8076638613567962e+26,
+   "half quanta of one plain wave, digits over what is measured of the whole": 92.86731210876023
+  },
+  "3.5e-29 m": {
+   "the bowl": -1.0193682759688598e-30,
+   "pairs of a push that feeds itself": -5.894311939303775e-25,
+   "half a quantum of one plain wave": 6641224238526.025,
+   "noise's share that hangs on the bias, at 174 GeV": 4.958438692005275e-10,
+   "that share over the bowl": 4.864227001073309e+20,
+   "the same share, GeV^4": 5.771545453483002e+28,
+   "half quanta of one plain wave, digits over what is measured of the whole": 97.4869199487032
+  },
+  "Planck length": {
+   "the bowl": -1.0038218042296508e-49,
+   "pairs of a push that feeds itself": -5.804417289698977e-44,
+   "half a quantum of one plain wave": 1.4381570256451543e+19,
+   "noise's share that hangs on the bias, at 174 GeV": 2.586229533637214e-16,
+   "that share over the bowl": 2.5763831018015478e+33,
+   "the same share, GeV^4": 3.056952764406781e+41,
+   "half quanta of one plain wave, digits over what is measured of the whole": 122.8291526004585
+  }
+ }
+}

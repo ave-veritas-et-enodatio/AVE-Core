@@ -11,6 +11,8 @@ D.update(dict(zip(("L5", "LF", "LP"), (p10(a["first-order term over the square o
 D.update(three("two balance points that merge, bias at 246.2 GeV: trim 1 in", "%.0f", ("M5", "MF", "MP"))); D["MP"] = "{:,}".format(int(D["MP"])); s = list(a["what the sea leaves on a voxel for each unit of weight, and by what a push of 0.01 hop multiplies a weight"].values()); D.update(SEA="%.2f" % s[1][0], FAC="%.3f" % s[1][1]); assert max(x[1] for x in s) - min(x[1] for x in s) < 1e-3
 D.update(A0="%.3f" % a["the same at 246.2 GeV"][S[1]], A1="%.3f" % a["strength g^2/4pi at the voxel, usual counting, two kinds of load, 1,067 GeV"][S[1]]); l = a["lines joined by 1,000 GeV: trim 1 in, with the half and without"]; D.update(dict(zip(("LN5", "LNF", "LNP"), ("%.0f" % l[w][0] for w in S))))
 assert ["%.0f" % l[w][1] for w in S] == ["335", "377", "607"]; D.update(dict(zip(("LX", "LY", "LZ"), ("%.0f" % x for x in a["the same with hops of 1 and 1/100: full sum, with the half, without"]))))
+e = json.load(open(os.path.join(HERE, "..", "fade", "out", "ledger.json"))); v = e["per voxel, GeV"][S[1]]; assert v["the bowl"] < 0 < v["noise's share that hangs on the bias, at 174 GeV"]
+D.update(HALF=p10(v["half a quantum of one plain wave"]), EBOWL="$-" + p10(v["the bowl"])[1:], ENOISE=p10(v["noise's share that hangs on the bias, at 174 GeV"]), ERATIO=p10(v["that share over the bowl"]), HUND=p10(.0075 * 1.973269804e-16 / 3.5e-29), EDN="%.0f" % v["half quanta of one plain wave, digits over what is measured of the whole"])
 t = open(os.path.join(HERE, "bi_fix_template.txt")).read()
 for k, v in D.items(): assert "{{%s}}" % k in t, k; t = t.replace("{{%s}}" % k, v)
 assert not re.findall(r"{{\w+}}", t); open(out, "w").write(t); print("written", len(t.split()), "words")

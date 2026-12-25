@@ -1,6 +1,6 @@
 # What an independent check corrects in the step on what sets the vacuum's bias
 
-**Date:** 2026-12-25, 17:27Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, 17:32Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** correction note, hypothesis level. *Mine*, on faults found by another session of this project. Paper only. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 **What it covers.** Section 9KA of the living document, lines Q1100 to Q1113: `research/2026-12-25_noise-at-a-voxels-edges-can-hold-the-vacuums-bias-on-or-off-but-not-make-it-small-only-a-push-that-feeds-itself-can-for-electric-charge-the-vacuum-is-locked-for-the-weak-label-linked-and-the-electron-gets-no-small-mismatch_result.md`.
 **Whose choice.** The project's coordinator asked for the check at 16:50Z. *Grant* has not chosen it.
@@ -58,6 +58,15 @@ I wrote that the W and the Z keep to light's speed "within 4 parts in $10^{13}$"
 
 The scripts and their stored outputs stay as they were, so that the note can be filled again from them. The right figures are in `bias/out/audit.json`.
 
-## 6. What changed elsewhere
+## 6. Energy ledger of the corrected step
+
+*Added after. At rest, voxels $3.5\times10^{-29}$ m apart, counted from the vacuum with the bias off (`fade/fa_ledger.py`).*
+
+- **In:** nothing. The noise is the vacuum's own, and no power can be drawn from it.
+- **Stored:** half a quantum in every wave, $6.6\times10^{12}$ GeV a voxel for each kind of plain wave. In the bias's bowl $-1.0\times10^{-30}$ GeV a voxel, if it has the textbook's shape.
+- **Out:** nothing at rest. The bowl's share went off as heat when the bias came on.
+- **What pays for the gap:** of the noise, $5.0\times10^{-10}$ GeV a voxel hangs on the bias at 174 GeV, $4.9\times10^{20}$ times the bowl's share. *That gap is the balance to 20 digits.* With a plain bias the voxel's own make has to pay it, set by hand. The pairs of a push that feeds itself keep it from opening. The push of a hundredth of a hop in Q1112 is $4.2\times10^{10}$ GeV put in by hand, and I did not work where it would come from. The noise of one kind of wave is 97 digits over what is measured of the vacuum as a whole, and nobody knows what pays for that (*standard*).
+
+## 7. What changed elsewhere
 
 The living document in sections 1, 6 and 9KA, in rows and questions that quote them. The step that rests on this one (section 9KB) was worked with the corrected figures.

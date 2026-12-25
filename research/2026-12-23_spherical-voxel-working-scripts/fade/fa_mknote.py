@@ -81,6 +81,11 @@ Q[1125] = "**Holds,** for grips that go through the bias's pairs, at $3.5\\times
 st3 = c["a state of three loads would need the dimension (both halves alike; from strength one, near end, to strength 4 pi on each half, far end)"][F]; D.update(D3T="%.2f" % st3["top"][0], D3TM="%.2f" % st3["top"][1], D3E="%.2f" % st3["electron"][0], D3EM="%.2f" % st3["electron"][1])
 bi = lambda w: pull["a push that feeds itself, " + w]["for a coat of its own at 1,067 GeV"]["trim, 1 in"]; D.update(ALF="%.3f" % audit["strength g^2/4pi at the voxel, usual counting, two kinds of load, 1,067 GeV"][F], T1="%.0f" % bi(F), T1P="%.0f" % bi(P), T2="%.0f" % audit["1 in, both together"][F], T2P="%.0f" % audit["1 in, both together"][P])
 
+# ---- the energy ledger
+e = load("ledger"); v = e["per voxel, GeV"][F]; m = e["measured of the vacuum as a whole"]; assert v["the bowl"] < 0 < v["noise's share that hangs on the bias, at 174 GeV"] and 19.5 < math.log10(v["that share over the bowl"]) < 21
+D.update(EBOWL=p10(v["the bowl"]), EBOWLJ=p10(-e["the bowl"]["J/m^3"]), EPAIR=p10(v["pairs of a push that feeds itself"]), ENOISE=p10(v["noise's share that hangs on the bias, at 174 GeV"]), ERATIO=p10(v["that share over the bowl"]), EREST=p10(m["J/m^3"]),
+         EDB="%.0f" % m["digits the bowl is larger"], EDP="%.0f" % m["digits the pairs are larger"], EDN="%.0f" % v["half quanta of one plain wave, digits over what is measured of the whole"])
+
 # ---- fill
 text = open(os.path.join(root, first)).read(); quoted = dict(re.findall(r'^- \(Q(\d+)\): "(.*)"$', text, re.M)); assert len(quoted) == 12 == len(Q)
 D["LINES"] = "\n".join('- Frozen (Q%d): "%s" %s' % (n, quoted[str(n)], Q[n]) for n in sorted(Q)); t = open(os.path.join(HERE, "fa_note_template.txt")).read()

@@ -55,6 +55,15 @@ I wrote that the W and the Z keep to light's speed "within 4 parts in $10^{13}$"
 
 The scripts and their stored outputs stay as they were, so that the note can be filled again from them. The right figures are in `bias/out/audit.json`.
 
-## 6. What changed elsewhere
+## 6. Energy ledger of the corrected step
+
+*Added after. At rest, voxels $3.5\times10^{-29}$ m apart, counted from the vacuum with the bias off (`fade/fa_ledger.py`).*
+
+- **In:** nothing. The noise is the vacuum's own, and no power can be drawn from it.
+- **Stored:** half a quantum in every wave, {{HALF}} GeV a voxel for each kind of plain wave. In the bias's bowl {{EBOWL}} GeV a voxel, if it has the textbook's shape.
+- **Out:** nothing at rest. The bowl's share went off as heat when the bias came on.
+- **What pays for the gap:** of the noise, {{ENOISE}} GeV a voxel hangs on the bias at 174 GeV, {{ERATIO}} times the bowl's share. *That gap is the balance to 20 digits.* With a plain bias the voxel's own make has to pay it, set by hand. The pairs of a push that feeds itself keep it from opening. The push of a hundredth of a hop in Q1112 is {{HUND}} GeV put in by hand, and I did not work where it would come from. The noise of one kind of wave is {{EDN}} digits over what is measured of the vacuum as a whole, and nobody knows what pays for that (*standard*).
+
+## 7. What changed elsewhere
 
 The living document in sections 1, 6 and 9KA, in rows and questions that quote them. The step that rests on this one (section 9KB) was worked with the corrected figures.
