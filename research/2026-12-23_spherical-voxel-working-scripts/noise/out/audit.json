@@ -1,0 +1,202 @@
+{
+ "ends": {
+  "four-momentum form against heavy light, largest difference": 8.326672684688674e-17,
+  "sharp, wave number": {
+   "ends at the own wave number": 1.2189514164974597,
+   "half at": 0.2039190033396961,
+   "nine tenths at": 0.4325277706723172,
+   "most": 1.2232980072965756,
+   "right by chance if it ends at": 0.5178079240321855,
+   "the muon's excess if light ends at the electron's own wave number": 0.012881064890636538
+  },
+  "sharp, four-momentum": {
+   "ends at the own wave number": 0.8541019662496846,
+   "half at": 0.34831069974900636,
+   "nine tenths at": 1.2159380848485728,
+   "most": 1.0,
+   "right by chance if it ends at": null,
+   "the muon's excess if light ends at the electron's own wave number": 0.009626024319303261
+  },
+  "a heavy partner of light taken off": {
+   "ends at the own wave number": 0.7908004238438547,
+   "half at": 0.32738497272851785,
+   "nine tenths at": 1.8563729414161243,
+   "most": 1.0,
+   "right by chance if it ends at": null,
+   "the muon's excess if light ends at the electron's own wave number": 0.01471768813005736
+  },
+  "bell curve in four-momentum": {
+   "ends at the own wave number": 0.7500901242787328,
+   "half at": 0.43638974096717853,
+   "nine tenths at": 2.050396923413911,
+   "most": 1.0,
+   "right by chance if it ends at": null,
+   "the muon's excess if light ends at the electron's own wave number": 0.008525581962034661
+  },
+  "soft, wave number, exp(-k)": {
+   "ends at the own wave number": 0.9018378515045266,
+   "half at": 0.2515931305600476,
+   "nine tenths at": 0.9906912331538779,
+   "most": 1.0276874532930549,
+   "right by chance if it ends at": 2.1201499585491863,
+   "the muon's excess if light ends at the electron's own wave number": 0.012864341066389633
+  },
+  "soft, wave number, exp(-k^2)": {
+   "ends at the own wave number": 1.0689154279608972,
+   "half at": 0.24129914063254856,
+   "nine tenths at": 0.5907083478226547,
+   "most": 1.1264666705916662,
+   "right by chance if it ends at": 0.7738418062181193,
+   "the muon's excess if light ends at the electron's own wave number": 0.011413672153327893
+  },
+  "soft, wave number, 1/(1+k^2)": {
+   "ends at the own wave number": 1.0575295740428925,
+   "half at": 0.172630848919723,
+   "nine tenths at": 0.5177811796125368,
+   "most": 1.0983575891584219,
+   "right by chance if it ends at": 0.7397005798435816,
+   "the muon's excess if light ends at the electron's own wave number": 0.019943250831990375
+  },
+  "soft, wave number, 1/(1+k^2)^2": {
+   "ends at the own wave number": 0.9841269840899518,
+   "half at": 0.2892868710296926,
+   "nine tenths at": 0.7748531611554729,
+   "most": 1.1113985657072245,
+   "right by chance if it ends at": 1.0577037973155887,
+   "the muon's excess if light ends at the electron's own wave number": 0.010113071092837064
+  },
+  "1 part in 1e9, GeV": {
+   "sharp, wave number": 15.471261519109465,
+   "a heavy partner of light taken off": 13.19393615519651,
+   "sharp, four-momentum": 0.0908698911336509,
+   "tails times K^2, K^2, K^4": [
+    0.9166649581615616,
+    0.6664594470138381,
+    0.99960013599798
+   ]
+  }
+ },
+ "coarse": {
+  "1 hops": 1.4901347111558843,
+  "2 hops": 1.256836326630313,
+  "2.5 hops": 1.1970124216619522,
+  "5 hops": 1.0764893957025985
+ },
+ "deep": {
+  "5e-28 m": {
+   "net": {
+    "rest": 0.13468226002334466,
+    "inertia": 0.15332967157945251,
+    "moment": -0.15216826184450116
+   },
+   "net: moment and inertia together": 0.001161409734951352,
+   "smooth sum: rest": 0.12127521285595297,
+   "smooth sum: inertia, moment": [
+    0.12050093957202096,
+    -0.11933952996662327
+   ]
+  },
+  "3.5e-29 m": {
+   "net": {
+    "rest": 0.14394773149652856,
+    "inertia": 0.16259514305263645,
+    "moment": -0.1614337333176851
+   },
+   "net: moment and inertia together": 0.001161409734951352,
+   "smooth sum: rest": 0.1305406843291369,
+   "smooth sum: inertia, moment": [
+    0.1297664110452049,
+    -0.1286050014398072
+   ]
+  },
+  "smooth sum: electron over light, less one": 0.00034544351809251417,
+  "the same, first order": 0.0003871365778659259
+ },
+ "speeds": {
+  "excess with light faster by nothing": 0.9999996999108931,
+  "slope of the excess in light's speed over the electron's": -2.3333326255928433,
+  "-7/3": -2.3333333333333335,
+  "slope band by band, nz_core and the separate working": {
+   "0.1": [
+    -0.4443307619278615,
+    -0.4443015418323065
+   ],
+   "0.3": [
+    -0.874958907454379,
+    -0.8749353679838728
+   ],
+   "1.0": [
+    -0.44836596386079797,
+    -0.4483557296776738
+   ],
+   "3.0": [
+    -0.009048466126190119,
+    -0.009046913247086341
+   ]
+  },
+  "1 part in 1e9 asks for speeds equal to": 4.2857155856461925e-10,
+  "the same if light's strength is taken from atoms kicked by light": 7.50000398104237e-10,
+  "excess changed by the net's own pull left untuned, 0.94 per cent, relative": -0.0218359091353707
+ },
+ "line": {
+  "halves kept apart": {
+   "light's speed shifted by one electron's sea, per cent, at 10, 100 and 1,000 hops": [
+    -0.305641588729503,
+    -0.3118066574381167,
+    -0.31190404624696433
+   ],
+   "magnetic side at 2 hops: small field, whole levels": [
+    0.12088900251962499,
+    0.12087832859319071
+   ]
+  },
+  "links turn the halves": {
+   "light's speed shifted by one electron's sea, per cent, at 10, 100 and 1,000 hops": [
+    0.04266402528019975,
+    0.052360223711857695,
+    0.054078027145947234
+   ],
+   "magnetic side at 2 hops: small field, whole levels": [
+    0.021300966187916572,
+    0.02129566956857878
+   ]
+  },
+  "rings, cubic": {
+   "mean rate": 2.387602243456978,
+   "mean square twist": 0.07298202635293373,
+   "half a turn is so many times the root of that": 11.628987775426232,
+   "light slowed if the ring bends like a cosine, per cent": 1.8245506588233433
+  },
+  "rings, four-port": {
+   "mean rate": 3.4132484774318965,
+   "mean square twist": 0.07824977684569288,
+   "half a turn is so many times the root of that": 11.230738596548415,
+   "light slowed if the ring bends like a cosine, per cent": 1.956244421142322
+  }
+ },
+ "shares": {
+  "rest": {
+   "steady": 0.6666666672222222,
+   "moving": 0.3333333327777777
+  },
+  "inertia": {
+   "steady": -0.22222222932098742,
+   "moving": 1.2222222293209875
+  },
+  "excess": {
+   "steady": -0.6666666666615576,
+   "moving": 1.6666663665724508
+  },
+  "weight added per factor e over 3 alpha/2 pi, between hops": {
+   "5 and 10": 1.1219748413063766,
+   "10 and 20": 1.039910657954147,
+   "20 and 40": 1.0123100808561047,
+   "50 and 100": 1.0024612499239232
+  },
+  "moment in magnetons of the electron with its field: smallest band, largest band": [
+   1.499997834050409e-06,
+   0.6170791091191459
+  ],
+  "the same, all waves": 1.6666649921872057
+ }
+}

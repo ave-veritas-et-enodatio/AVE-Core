@@ -55,8 +55,10 @@ def steady(e, w, E):
     return j0s, j1s, np.zeros_like(e), -1j * c / (2 * e)
 
 
-def densities(k, m, r=0., smooth=False, gauge="F"):
-    """Per e^2 and per wave vector of light, without the measure d^3k/(2 pi)^3. gauge: "F", or "C" (steady and moving part apart)."""
+def densities(k, m, r=0., smooth=False, gauge="F", light=1.):
+    """Per e^2 and per wave vector of light, without the measure d^3k/(2 pi)^3. gauge: "F", or "C" (steady and moving part apart).
+    light: light's speed when the electron's own top speed is 1, in the way "C" only (added for the check of 2026-12-25)."""
+    assert light == 1. or gauge == "C"
     k = np.asarray(k, float); n = len(k); E = m; z = np.zeros(n)
     if smooth:
         sn = lambda x: x; cs = lambda x: np.ones_like(x); w2 = (k ** 2).sum(1); kh = k; r = 0.; M = m + z; dsn2 = lambda x: 0 * x; hs, hc = (lambda x: 0 * x), (lambda x: np.ones_like(x))
@@ -78,9 +80,9 @@ def densities(k, m, r=0., smooth=False, gauge="F"):
         tr = [(a, b, (a == b) - kh[:, a] * kh[:, b] / w2) for a in range(3) for b in range(3)]
         parts = {"steady": ([(3, 3, np.ones(n))], steady), "moving": (tr, moving)}
     for name, (pairs, J) in parts.items():
-        j0, j1, j0E, j1E = J(e, w, E); X, Z = 0, 2; ux = u_along(X); Ax = A_along(X)
+        wl = w * light if J is moving else w; j0, j1, j0E, j1E = J(e, wl, E); X, Z = 0, 2; ux = u_along(X); Ax = A_along(X)
         J0, J1 = through(None, *ux, *j0), through(None, *ux, *j1); Num = Ax.times(J0) + Jet(mat(np.ones(n), B)).times(J1)
-        if J is moving: I0, I1, I2 = -j0[1], -j1[1], 1 / (4 * e ** 3) - w2 * -j0[1]
+        if J is moving: I0, I1, I2 = -j0[1], -j1[1], 1 / (4 * e ** 3) - wl ** 2 * -j0[1]
         else: I0, I1, I2 = 1 / (4 * e ** 3 * w2), -1j * E / (4 * e ** 3 * w2), (1 / (4 * e) - E ** 2 / (4 * e ** 3)) / w2
         Sg = np.zeros((3, n, 4, 4), complex); SE = np.zeros((n, 4, 4), complex); F = np.zeros((n, 4, 4), complex)
         A, Az = A0, A_along(Z).f[1]; Kx = 1j * mat(cs(k[:, X]), G[X]) + mat(rs(k[:, X]), ONE); one = lambda x, g: np.asarray(x)[:, None, None] * g
@@ -104,7 +106,7 @@ def densities(k, m, r=0., smooth=False, gauge="F"):
         if not smooth and name != "steady":
             # two lines of light on one link: half the jitter of that link times the second and third power
             for j in range(3):
-                g = (1 if gauge == "F" else 1 - kh[:, j] ** 2 / w2) / (2 * w)
+                g = (1 if gauge == "F" else 1 - kh[:, j] ** 2 / w2) / (2 * w * light)
                 Sg[0] += one(.5 * g * r, ONE)
                 if j == X: Sg[1] += one(-.5 * g, 1j * G[X]); Sg[2] += one(-.5 * g * r, ONE)
         up = lambda y: .5 * (y[:, 0, 0] + y[:, 1, 1]); dn = lambda y: .5 * (y[:, 2, 2] + y[:, 3, 3])
@@ -155,7 +157,7 @@ def total(k, w, m, r=0., smooth=False, gauge="F", chunk=20000):
     return out
 
 
-def shell(k, m, gauge="F", na=6):
+def shell(k, m, gauge="F", na=6, light=1.):
     """Smooth vacuum: what light's waves of one wave number give, summed over directions, per e^2 and per unit of ln k."""
     g, wg = np.polynomial.legendre.leggauss(na); f = (np.arange(2 * na) + .5) * np.pi / na; C, Fi = np.meshgrid(g, f, indexing="ij"); W = (wg[:, None] * np.ones(2 * na) * np.pi / na).ravel(); st = np.sqrt(1 - C ** 2)
-    d = np.stack([st * np.cos(Fi), st * np.sin(Fi), C], -1).reshape(-1, 3); return {name: {q: (float(W @ x) * k ** 3 / (2 * np.pi) ** 3 if q != "left over" else x) for q, x in v.items()} for name, v in densities(k * d, m, 0., True, gauge).items()}
+    d = np.stack([st * np.cos(Fi), st * np.sin(Fi), C], -1).reshape(-1, 3); return {name: {q: (float(W @ x) * k ** 3 / (2 * np.pi) ** 3 if q != "left over" else x) for q, x in v.items()} for name, v in densities(k * d, m, 0., True, gauge, light).items()}

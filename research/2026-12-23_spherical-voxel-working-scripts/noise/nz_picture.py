@@ -1,4 +1,4 @@
-"""The picture an_electron_in_the_noise.png (section 9HG). Left: what one port of the electron's voxel shows, against how long one looks. Right: which of light's waves make its magnet too strong.
+"""The picture an_electron_in_the_noise.png (section 9HG). Left: what one port of the electron's voxel shows, against how long one looks. Right: which of light's waves make its magnet too strong, sorted in two ways (the second since the check of 2026-12-25).
 Read from out/ports.json and out/magnet.json; only the view is chosen here."""
 import json, math, os
 import numpy as np
@@ -19,6 +19,7 @@ t = dict(color=INK, fontsize=12.5, linespacing=1.28)
 
 
 from nz_closed import share                                                                        # the running sum in closed form
+from nz_audit import four                                                                          # the same, wave number and rate taken together
 
 
 def plain(ax):
@@ -44,18 +45,19 @@ ax.text(.115, .0042, "All four ports together do not jitter at all.\nThey carry 
 
 # right: which waves make the magnet's excess
 bx = fig.add_axes([.555, .175, .425, .58]); plain(bx)
-fig.text(.525, .842, "Long waves make its magnet a little too strong", fontsize=14.5, fontweight='bold', color=INK, va='center')
+fig.text(.525, .842, "Waves of about its own length mark its magnet", fontsize=14.5, fontweight='bold', color=INK, va='center')
 fig.text(.525, .803, "Share of the excess from all of light's waves up to a given wave number", fontsize=12.5, color=INK, va='center')
 C, B = M['curve'], M['bands']; k, s = np.array(C['k']), np.array(C['running sum']); on = (k > 3e-3) & (k < 1e3)
 bx.set_xscale('log'); bx.set_xlim(4e-3, 6e2); bx.set_ylim(0, 1.42); bx.minorticks_off(); bx.set_xticks([.01, .1, 1, 10, 100]); bx.set_xticklabels(['0.01', '0.1', "1", '10', '100']); bx.set_yticks([0, .5, 1]); bx.set_yticklabels(['0', '0.5', '1']); bx.grid(axis='y', color=LINE, lw=.8)
-bx.plot([4e-3, 6e2], [1, 1], color=SOFT, lw=1.2, zorder=1); bx.plot(k[on], s[on], color=BLUE, lw=2.4, zorder=3)
+bx.plot([4e-3, 6e2], [1, 1], color=SOFT, lw=1.2, zorder=1); bx.plot(k[on], s[on], color=BLUE, lw=2.4, zorder=3); bx.plot(k[on], [four(x) for x in k[on]], color=BLUE, lw=1.8, ls=(0, (4, 2.4)), zorder=2)
 half, (top, where) = B['half reached at'], B['largest running sum, and where']; assert np.abs(share(k) - s)[on].max() < 2e-3; dot(bx, half, .5, BLUE); dot(bx, where, top, BLUE)
 bx.text(half * .82, .53, "half of it from waves up to\na fifth of the electron's own", va='bottom', ha='right', **t)
+bx.text(1.05, .735, "dashed: sorted in a way that every\nobserver agrees on. There all waves\nadd, and the whole is the same", va='top', ha='left', **t)
 bx.text(where, top + .035, "%d per cent too much at the electron's own wave number" % round(100 * (top - 1)), va='bottom', ha='center', **t)
 bx.text(5.5e2, .955, "the whole of it: 0.116 per cent\nof the magnet, as measured", va='top', ha='right', **t)
 fig.text(.555, .115, "long waves", fontsize=11.5, color=SOFT, ha='left', va='center'); fig.text(.98, .115, "short waves", fontsize=11.5, color=SOFT, ha='right', va='center')
 bx.text(6.5, 1.075, "shorter waves take\nsome of it back", va='bottom', ha='left', **t)
 fig.text(.555 + .425 / 2, .115, "wave number, in units of the electron's own", fontsize=11.5, color=SOFT, ha='center', va='center')
 i, m = [x * 100 for x in B['inertia and moment in all down to 5e-28 m, by the smooth sum']]
-fig.text(.025, .046, "Left: a four-port net, light's noise alone, and a charge that is held still. Right: the electron's own field makes its orbit harder to turn, by %.2f per cent down to a voxel\nof 5 × 10$^{-28}$ m, and its spin's moment weaker, by %.2f. The excess is what is left. Worked to first order in light's strength, with Planck's constant, 1/137, the electron's\nweight and its half spin put in. A smooth vacuum without voxels gives the same." % (i, -m), fontsize=11, color=SOFT, va='center', linespacing=1.35)
+fig.text(.025, .046, "Left: a four-port net, light's noise alone, and a charge that is held still. Right: solid, waves sorted by their length around an electron at rest. In a smooth vacuum whose waves\nend at a voxel of 5 × 10$^{-28}$ m its own field makes the orbit harder to turn by %.2f per cent and the spin's moment weaker by %.2f. The excess is what is left. First order in light's\nstrength, with Planck's constant, 1/137, the electron's weight and its half spin put in. A smooth vacuum gives the same mark as a net." % (i, -m), fontsize=11, color=SOFT, va='center', linespacing=1.35)
 fig.savefig(os.path.join(HERE, 'an_electron_in_the_noise.png'), dpi=150); print(half, top, where, i, m, t20, rms)

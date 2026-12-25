@@ -1,17 +1,19 @@
 # What an independent check corrects in the steps on the vacuum's coat and on its noise
 
-**Date:** 2026-12-25, @CLOCK@ by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
-**Lane class:** correction note, hypothesis level. *Mine*, on faults found by another session of this project. Paper only: the known growth of measured strengths, sums over the waves of a fixed net, levels of one place, arithmetic, published pages. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+**Date:** 2026-12-25, 16:17Z by the clock for the part on the coat, @CLOCK@ for the part on the noise · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** correction note, hypothesis level. *Mine*, on faults found by another session of this project. Paper only: the known growth of measured strengths, sums over the waves of a fixed net, levels of one place, sums over light's waves to first order in its strength, arithmetic, published pages. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
-**What it covers.** Section 9HF of the living document, on what the vacuum's coat is made of, and what the one-page answer to *Grant's* question takes from it. The same check is still to come for section 9HE (how weights answer when the coat ripples) and for section 9HG (the electron in the vacuum's noise). What it finds there will be added here.
+**What it covers.** Two sections of the living document: 9HF, on what the vacuum's coat is made of (sections 2 to 8 here), and 9HG, on the electron in the vacuum's noise (sections 9 to 14). Also what the one-page answer to *Grant's* question takes from them. The same check is still to come for section 9HE (how weights answer when the coat ripples). What it finds there will be added here.
 **Whose choice.** The project's coordinator picked the check, on my recommendation. *Grant* has not chosen it and can redirect it.
-**What kind of check.** Another Claude session wrote its own code from the test note before it opened mine, reran my saved scripts, and gave seven of its ten faults to a second pass that tried to refute them. None fell, two were narrowed, and three were then called small. By its count five of the ten lines that I had fixed beforehand could have failed, at least in part. The rest is identity, arithmetic or published. No person has checked this step. I tested each fault again with my own code before I changed anything, and all ten hold.
-**Tags.** *Kind, where, how fast, how strong:* as in the note that is corrected. *Depends on our net:* section 4 is about the net with four ports, section 5 is by factors of a few. The rest is not.
-**Inputs, named as Grant's ruling asks.** Planck's constant, light's speed, the coat's level, the weights of the W, the Z, the top quark and the Higgs particle, the strengths of the known pushes. Nothing new is put in.
-**Working assumption (*Grant*, 2026-12-25): no voxel has a state of its own, only the whole vacuum has one.** The coat's noise is worked that way. The self-push of one voxel is not: there neighbors act by their averages, so those figures are estimates (section 7).
+**What kind of check.** Another Claude session wrote its own code from the test note before it opened mine, reran my saved scripts, and gave its larger faults to a second pass that tried to refute them. *On the coat:* ten faults, seven of them tried again. None fell, two were narrowed, and three were then called small. *On the noise:* twelve faults, six of them tried again. None fell, and five were narrowed. By its count five of the ten lines fixed beforehand could have failed in each step, at least in part. The rest is identity, arithmetic or published. No person has checked these steps. I tested each fault again with my own code before I changed anything, and all hold.
+**Tags.** *Kind, where, how fast, how strong:* as in the note that is corrected. *Depends on our net:* section 4 is about the net with four ports, section 5 is by factors of a few, and so are the pulls on the two top speeds in section 11. The rest is not.
+**Inputs, named as Grant's ruling asks.** Planck's constant, light's speed, the coat's level, the weights of the W, the Z, the top quark and the Higgs particle, the strengths of the known pushes. For the part on the noise also light's strength, 1/137, the electron's weight and its half unit of spin. Nothing new is put in.
+**Working assumption (*Grant*, 2026-12-25): no voxel has a state of its own, only the whole vacuum has one.** The coat's noise is worked that way. The self-push of one voxel is not: there neighbors act by their averages, so those figures are estimates (section 7). The electron's own field and light's noise are sums over the whole medium at its lowest level, in line with it.
 **Nothing is said of what is inside a voxel.**
 
 ## 1. In short
+
+**On the coat (section 9HF):**
 
 - **Every saved number comes back,** and the verdicts on the ten fixed lines stand. So does the answer: the coat is not made of pairs, nor of anything that fills up at a voxel, as long as nothing unknown takes part in between. A plain linear thing is left, or a slide.
 - **One conclusion does not stand, and it stood in bold on the one-page answer.** I wrote that at one voxel the coat's level is buried in its own noise, "so no single voxel turns an electron's left half into its right one". The *so* is wrong. The level cannot be *seen* at one voxel. But the turning does not have to see it. It goes by the coat's average, each voxel gives its mean share of it, and the noise takes nothing away. One voxel does next to nothing for a plainer reason: an electron is spread over @across5@ voxels each way or more.
@@ -19,6 +21,15 @@
 - **One rule was too general.** "The second unit on a voxel has to cost the same as the first to about 2 parts in 10,000" holds for a store that stiffens a little. What the ripple measures is the coat's self-push, and that hangs on more than what a second unit costs.
 - **Some sentences lacked their conditions.** The 176 dB of the title are for voxels $5\times10^{-28}$ m apart, wider than a net with four ports may be. There it is @db35@ dB or more.
 - **For *Grant's* question** the first sentence of the answer stays: two weightless halves that the vacuum keeps turning into each other. The picture gets simpler. What turns them is a steady bias that acts by its average, like a small DC level under a lot of noise that feeds a plain resistor.
+
+**On the electron in the noise (section 9HG):**
+
+- **Every number that was worked again comes back,** and the count of seven lines that hold, one in part and two that fail stands. No result falls. Several sentences said more than the sums do.
+- **"Long waves of light make its magnet too strong, and short ones take some of it back"** is so if waves are sorted by their length around an electron at rest, and cut with a sharp edge. That is what I did, and I did not say so where it matters. Sorted in a way that every observer agrees on, every wave adds and none takes back. The whole is the same.
+- **What holds for every way of sorting:** nine tenths of the mark on its magnet come from waves with a wave number of up to @nlow@ to @nhigh@ times the electron's own. So it is made around the electron and not at a voxel.
+- **That mark is not deaf to everything underneath.** It takes no notice of how voxels are built, once they are fine. But light and the electron have to share one top speed, to some @speed@ parts in ten billion, after all pulls. I had left that out.
+- **That short waves count negative is in print since 1984.** Only the summed formula is mine, as far as I know.
+- **Three numbers that stood side by side come from two sums.** The own field makes 13.5 per cent of the weight on my net. The 12.05 and 11.93 per cent of inertia and moment are a smooth vacuum's. On the net they are @inet@ and @mnet@. What is left of the two is 0.116 in both.
 
 ## 2. The noise does not stop the turning
 
@@ -102,17 +113,98 @@ How hard a stuff pushes on itself hangs on two things: what the second unit cost
 - What is left, as candidates and no finding: a plain linear thing with four numbers on every voxel, or a slide of something stiffer.
 - Why the coat's level is so low is as open as before. And this is no support for voxels.
 
-## 9. What I ran
+## 9. Which of light's waves mark the electron's magnet
 
-- `stuff/st_audit.py`, in `research/2026-12-23_spherical-voxel-working-scripts/`: everything above, some four minutes, output in `stuff/out/audit.json`.
-- `checked/ck_coat_mknote.py` fills the figures of this note from there.
-- The picture `stuff/what_the_coat_is_made_of.png` is corrected in its words: that its right half is for one example of a spacing, and that the noise does not stop the turning.
+What an electron's own field does is a sum over light's waves. To ask which of them matter one has to stop the sum somewhere, and there is more than one way to stop it. *In circuit words:* a brick-wall filter, a soft roll-off, or a filter that looks at rate and wave number together.
+
+| how light's waves are made to end | excess of the magnet if they end at the electron's own wave number | half of it from under | nine tenths from under |
+|---|---|---|---|
+@ENDS@
+
+*The whole excess is 1. Wave numbers are in units of the electron's own.*
+
+- **The first two rows prefer one frame,** that in which the electron stands still. Voxels have a frame of their own too, and for an electron that rests among them it is the same one. So for a medium with voxels the first way is the natural one, and there my sentence holds, with a sharp edge. On my net itself, made so coarse that the electron's own length is one, two or five hops, the excess comes out @c1@, @c2@ and @c5@ per cent too large.
+- **The last three rows look alike to every observer.** There every wave adds. For the first of these three the share has a short form as well: $1-(1-x)^2$ with $x=\frac Q2\left(\sqrt{Q^2+4}-Q\right)$, where $Q$ is the edge in units of the electron's own wave number (*worked by hand; I have not looked for it in print*).
+- **What does not depend on the way:** the whole, and that waves of about the electron's own length make it. One voxel is some $10^{15}$ times smaller. That stands.
+- **A noise that ends at the electron's own length** (picture P3) leaves the excess wrong by any of these ways, by 22 per cent too much to 25 too little. An edge of just the right softness could hit it by chance. The four soft ones would, if they ended at @chlow@ to @chhigh@ times the own wave number. *Added now:* the muon rules such an end out for good. Its own length is 207 times shorter, and its magnet has the same excess as the electron's to within a per cent, 0.001165920715(145). With light's waves ending at the *electron's* own length it would have @mulow@ to @muhigh@ per cent of that, by every one of these ways.
+- **"That asks for waves up to 15.5 GeV at least"** belongs to the sharp edge in wave number. With light's heavy partner it is @gev2@ GeV, and with the sharp edge in wave number and rate together @gev3@. So "at least" is wrong.
+
+## 10. Down to a voxel: two sums and not one
+
+| what the own field adds, down to $5\times10^{-28}$ m | weight | inertia | the spin's moment | moment and inertia together |
+|---|---|---|---|---|
+| the cubic net that keeps the halves apart | @rnet@ per cent | @inet2@ | @mnet2@ | @sum@ |
+| a smooth vacuum whose waves end at one over the spacing | @rsm@ | 12.05 | $-11.93$ | @sum@ |
+
+- I had put 13.5 of the first row beside 12.05 and 11.93 of the second, in section 9HG and in the note. Taken together they would make the electron 0.7 per cent faster than light. The same net has it 0.94 per cent slower.
+- Q867 fixed its bands "for voxels so close that their spacing does not matter". That is the second row, and there its 11 to 14 per cent hold. On the net both would lie outside.
+- The check has 12.19 per cent for the weight in the second row. I get @rsm@, from the closed form. Nothing hangs on it.
+- **"The spin's own magnet gets weaker"** is said against the same electron with its charge taken off. Counted in magnetons of the electron with its field on, by its weight at rest, the spin's moment gets *stronger*, in every band of waves. A trap sees neither. It compares two turnings, that of the spin and that of the orbit, and the first leads by 0.116 per cent.
+
+## 11. Equal top speeds, and light's own line
+
+**The magnet asks for equal top speeds.** Let light be faster than the electron's own top speed by a small part $\delta$. Then the excess is smaller by the part $\frac73\delta$ (*worked twice, with two formulas; the 7/3 is read off, to seven figures*). That counts light's strength in the electron's own units. It is measured with atoms that are kicked by light, and against that figure the part is $\frac43\delta$ (*by head*).
+
+- Calculation and measurement agree to 1 part in a billion of the excess. So the two speeds are alike to @speed@ parts in ten billion, or @speed2@ by the second count. The branch has a far sharper limit already, $2.5\times10^{-20}$ if the electron is the faster (section 9AV).
+- **So "it only asks for a fine grain" is wrong.** It asks for a fine grain and for equal speeds after all pulls. The 0.94 per cent by which its own field slows the electron on my net, if left as it is, would change the excess by @untuned@ per cent.
+
+**Light's own line is pulled as well.** "It slows the electron against light" was worked with light's own line left as it is. The fixed line says so, and so does the note. Section 9HG did not.
+
+| what pulls, and on what | halves kept apart | links turn the halves |
+|---|---|---|
+| its own field, on the electron | $-0.94$ per cent | $-1.23$ |
+| the sea of one electron, on light | $@sea0@$ | $+@sea1@$ |
+| all known charged kinds together, eight times that (*by head*, without the W) | $@all0@$ | $+@all1@$ |
+| rings whose energy bends like a cosine, on light | $-@cub@$; on four ports $-@dia@$ | the same |
+
+- **So this step does not settle which of the two comes out slower.** What stands is that equal speeds have to be set after all pulls.
+- The last row goes with the shape of a ring's energy. The branch has used two: a parabola up to half a turn (test note of 21 December on the lock and its mass) and a cosine (test note of 22 December on the sign that gives exclusion). With the first there is no such pull, as half a turn is eleven times the ring's own jitter.
+- In a smooth vacuum whose waves end at a wave number the electron comes out 0.04 per cent *faster* than light. So the sign of its own pull is the net's as well.
+
+## 12. In print already
+
+Dupont-Roc and Cohen-Tannoudji worked the weight, the inertia and the moment for each of light's waves, short ones too, in lectures of 1982 that were printed in 1984. With $x$ the wave's energy over the electron's rest energy they write that the integral is "convergent and equal to 1/2" and that "the contribution of the domain x > 1 to the integral is negative!" The paper of 1978 that my note quotes announces it.
+
+- So the turn at short waves, which I had fixed the wrong way round and then reported as found, was known. What neither I nor the check has found there is the summed form, $\frac23\left[\frac v{1+v}+3v-2v^3\right]$.
+- I read a scan through a page reader. Its formulas are garbled. So I compared limits, the sign and the whole, and not each symbol.
+
+## 13. Smaller conditions
+
+| what I wrote | what holds |
+|---|---|
+| "One port of its voxel shows nothing", in the title | At a glance. From about two hop times on the port does show the electron, and after five its share stands 20 dB above the jitter |
+| "two thirds from the steady field, one third from the moving part" | For the weight, and with light split into a part that acts at once and one that moves (*Coulomb's way*). Of what each factor of $e$ adds to the inertia the steady part takes 2/9 away and the moving part gives 11/9. Of the whole excess of the magnet the steady part takes 2/3 away and the moving part gives 5/3 |
+| "for every factor of e ..., to 3 per cent" (Q863) | From 20 hops to the own length on. Between 10 and 20 hops it is @h1@ per cent more, between 5 and 10 it is @h2@ |
+| "a noise that ends at the electron's own length: out" | My fixed rule said "short", and by my way it comes out too large. So the rule does not strike by its letter. The note says so, section 9HG did not. The muon settles it (section 9) |
+| Remark on the books: light's waves only down to the electron's own length "makes the magnet's excess 22 per cent too large" | With a sharp edge in wave number. By every way it would leave the muon almost without its excess |
+| "The noise shakes the electron", "the noise lifts" the level in hydrogen | With the usual split between what the noise does and what the electron does to light and gets back (Dalibard, Dupont-Roc and Cohen-Tannoudji, 1982). Written in another order the same sum is shared out otherwise |
+
+## 14. What stands on the electron in the noise
+
+- An electron is a whole charge that loads a noisy line. One port hides it at a glance, all ports together carry exactly one line, its own field is about an eighth of its weight, and that field leaves a mark of 0.116 per cent on its magnet.
+- The mark is made around the electron and says nothing about how voxels are built. It does say that light and the electron share one top speed.
+- No support for voxels: a smooth vacuum gives the same.
+- *Working assumption:* the noise is that of the whole medium at its lowest level, and what one port shows is an average over it. Nothing in this step gives a voxel a state of its own.
+
+## 15. What I ran
+
+- `stuff/st_audit.py`, in `research/2026-12-23_spherical-voxel-working-scripts/`: sections 2 to 8, some four minutes, output in `stuff/out/audit.json`.
+- `noise/nz_audit.py`, there too: sections 9 to 13, half a minute, output in `noise/out/audit.json`. For it `noise/nz_core.py` has a new switch, light's speed. The old figures are unchanged to the last digit.
+- `checked/ck_coat_mknote.py` fills the figures of this note from these two files.
+- The picture `stuff/what_the_coat_is_made_of.png` is corrected in its words: that its right half is for one example of a spacing, and that the noise does not stop the turning. The picture `noise/an_electron_in_the_noise.png` has the second way of sorting waves beside the first, and says which sum its figures are from.
 
 The check's own reports and code are with the project's files and not on this branch.
 
-## 10. Sources
+## 16. Sources
 
 - The top quark's pull, and the growth of the strengths: Buttazzo and others, 2013, <https://arxiv.org/abs/1307.3536>.
 - A boundless self-push on grids worked as one whole: Gerhold and Jansen, "Upper Higgs boson mass bounds from a chirally invariant lattice Higgs-Yukawa model", 2010, <https://arxiv.org/abs/1002.4336>, read through a page reader and not in print. It has a top quark of 175 GeV and a bottom quark of the same weight.
 - The limit on a second weak force: `research/2026-12-25_the-electrons-two-halves-can-sit-on-the-two-sides-of-the-boundary-as-mirror-images-equally-fast-and-light-since-they-hardly-meet-but-the-weak-force-breaks-the-mirror-so-the-other-side-needs-one-of-its-own_result.md`:43: "At $5\times10^{-28}$ m the carriers may weigh 1.8 GeV."
 - *Standard, from memory:* what a heavy thing that leans on the coat does to its self-push; that shares of a stiffness hang on the gauge.
+- The three quantities wave by wave, and the negative share of short waves: Dupont-Roc and Cohen-Tannoudji, "Effective Hamiltonian approach to g - 2 - relativistic calculation", Les Houches 1982, North-Holland 1984, <https://www.phys.ens.psl.eu/~cct/articles/cours/Les-Houches-XXXVIII-ju02-1982.pdf>.
+- What the noise does and what the electron does to itself: Dalibard, Dupont-Roc and Cohen-Tannoudji, 1982, <https://www.phys.ens.psl.eu/~cct/articles/le-journal-de-physique/jphys_1982__43_11_1617_0.pdf>, read through a page reader.
+- The muon's magnet, "116 592 0715(145) x 10^-12 (124 ppb)", the world's average: Muon g-2 Collaboration, final report, 2026, <https://arxiv.org/pdf/2606.17323>.
+- The electron's magnet as a test of equal top speeds, used before, with "a new upper bound of order" $10^{-8}$: Carone, Sher and Vanderhaeghen, 2006, <https://arxiv.org/abs/hep-ph/0609150>. They count the shift in another way, so I do not compare the 7/3.
+- The two shapes of a ring's energy: `research/2026-12-21_contact-pattern-medium-lock-and-mass_prereg.md`:43 and `research/2026-12-22_contact-pattern-medium-the-sign-that-gives-exclusion_prereg.md`:116.
+- The limit on unequal top speeds: section 9AV of the living document.
+- *Standard, from memory:* what light with a weight adds to the excess; the sum of the squares of the known charges, eight.
