@@ -1719,3 +1719,7 @@ Parts, what each carries, limits, what would break it, open risks. Nothing new w
 **2026-12-25, 01:23Z, light and the rule that a full twist counts minus: result.**
 `research/2026-12-25_where-lines-break-by-themselves-free-light-needs-the-rule-that-a-full-twist-counts-minus-without-it-their-ends-run-in-step-as-in-a-superconductor-and-light-stops_result.md`.
 Seven of eight lines hold; one fails in its last words, by one medium of 222. Where lines break by themselves, light is free only with the minus. Without it their ends run in step, as in a superconductor. Not supplied: what makes a medium count minus, and what makes an end cost less than nothing on one side.
+
+**2026-12-25, 01:40Z, one light electron among several lines: result.**
+`research/2026-12-25_several-lines-on-every-contact-leave-one-light-electron-one-over-137-asks-for-some-forty-to-sixty-lanes-and-with-only-two-a-second-electron-wave-comes-close_result.md`.
+The count of one electron stands on crowded contacts. 1/137 asks for some 40 to 60 lanes on a contact. Five of six lines hold; the one on two lanes was set wrongly.

@@ -1,0 +1,22 @@
+{
+ "one ring, 40 lanes: jitter, and by the formula": [
+  2.2713535696473666,
+  2.23606797749979
+ ],
+ "cubic": {
+  "rings at a contact": 4,
+  "lanes": 40.7869555760462,
+  "without the sea": 43.619913563081944
+ },
+ "four-port": {
+  "rings at a contact": 6,
+  "lanes": 49.953614661439154,
+  "without the sea": 53.42326542692902
+ },
+ "three-port": {
+  "rings at a contact": 10,
+  "lanes": 64.4898392222055,
+  "without the sea": 68.96913909950486
+ },
+ "seconds": 0.0
+}
