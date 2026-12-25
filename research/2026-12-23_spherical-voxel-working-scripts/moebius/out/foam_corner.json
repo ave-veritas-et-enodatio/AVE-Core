@@ -1,0 +1,240 @@
+{
+ "a sign": {
+  "level": -2.0,
+  "of_wish": 0.3333333333333333,
+  "rest_states_seen": 200,
+  "smallest_angle": [
+   0.0,
+   0.0
+  ]
+ },
+ "a circle": {
+  "level": -2.000000000000001,
+  "of_wish": 0.3333333333333335,
+  "rest_states_seen": 200,
+  "smallest_angle": [
+   1.79492738082781,
+   89.62611631610577
+  ]
+ },
+ "a ball": {
+  "level": -2.000000000000001,
+  "of_wish": 0.3333333333333335,
+  "rest_states_seen": 200,
+  "smallest_angle": [
+   13.840103193972764,
+   105.69799395809721
+  ]
+ },
+ "circle_best_seam_off": 59.99999999999997,
+ "chance": {
+  "hand": 0.250048,
+  "three_phase": 0.01034375
+ },
+ "corner_rule": [
+  {
+   "foam": "Kelvin box 4",
+   "seams": 1536,
+   "hand": 0.27734375,
+   "plus": 0.5328638497652582,
+   "undecided": 0.0,
+   "three_phase": 0.009765625,
+   "size2": 0.23780359649159832,
+   "corners": [
+    342,
+    0,
+    426,
+    0,
+    0
+   ],
+   "broken": 0
+  },
+  {
+   "foam": "Kelvin box 4",
+   "seams": 1536,
+   "hand": 0.21354166666666666,
+   "plus": 0.5030487804878049,
+   "undecided": 0.0,
+   "three_phase": 0.008463541666666666,
+   "size2": 0.20352011233658637,
+   "corners": [
+    440,
+    0,
+    328,
+    0,
+    0
+   ],
+   "broken": 0
+  },
+  {
+   "foam": "Kelvin box 4",
+   "seams": 1536,
+   "hand": 0.20442708333333334,
+   "plus": 0.46496815286624205,
+   "undecided": 0.0,
+   "three_phase": 0.006510416666666667,
+   "size2": 0.18900431042590868,
+   "corners": [
+    454,
+    0,
+    314,
+    0,
+    0
+   ],
+   "broken": 0
+  },
+  {
+   "foam": "Weaire and Phelan box 2",
+   "seams": 736,
+   "hand": 0.27717391304347827,
+   "plus": 0.47549019607843135,
+   "undecided": 0.0,
+   "three_phase": 0.017663043478260868,
+   "size2": 0.2396556921374226,
+   "corners": [
+    164,
+    0,
+    204,
+    0,
+    0
+   ],
+   "broken": 0
+  },
+  {
+   "foam": "Weaire and Phelan box 2",
+   "seams": 736,
+   "hand": 0.27309782608695654,
+   "plus": 0.48756218905472637,
+   "undecided": 0.0,
+   "three_phase": 0.016304347826086956,
+   "size2": 0.2574638174125057,
+   "corners": [
+    167,
+    0,
+    201,
+    0,
+    0
+   ],
+   "broken": 0
+  },
+  {
+   "foam": "Weaire and Phelan box 2",
+   "seams": 736,
+   "hand": 0.2717391304347826,
+   "plus": 0.51,
+   "undecided": 0.0,
+   "three_phase": 0.005434782608695652,
+   "size2": 0.22962701433365063,
+   "corners": [
+    168,
+    0,
+    200,
+    0,
+    0
+   ],
+   "broken": 0
+  },
+  {
+   "foam": "without order 1, as thrown",
+   "seams": 2728,
+   "hand": 0.25843108504398826,
+   "plus": 0.5163120567375886,
+   "undecided": 0.0,
+   "three_phase": 0.015029325513196481,
+   "size2": 0.23935416657366926,
+   "corners": [
+    659,
+    0,
+    705,
+    0,
+    0
+   ],
+   "broken": 0
+  },
+  {
+   "foam": "without order 1, as thrown",
+   "seams": 2728,
+   "hand": 0.25183284457478006,
+   "plus": 0.4745269286754003,
+   "undecided": 0.0,
+   "three_phase": 0.011363636363636364,
+   "size2": 0.22269927818381338,
+   "corners": [
+    677,
+    0,
+    687,
+    0,
+    0
+   ],
+   "broken": 0
+  },
+  {
+   "foam": "without order 1, as thrown",
+   "seams": 2728,
+   "hand": 0.2401026392961877,
+   "plus": 0.49312977099236643,
+   "undecided": 0.0,
+   "three_phase": 0.008064516129032258,
+   "size2": 0.21574533094655515,
+   "corners": [
+    709,
+    0,
+    655,
+    0,
+    0
+   ],
+   "broken": 0
+  },
+  {
+   "foam": "without order 11, evened",
+   "seams": 2560,
+   "hand": 0.253125,
+   "plus": 0.5231481481481481,
+   "undecided": 0.0,
+   "three_phase": 0.0125,
+   "size2": 0.22833741716287176,
+   "corners": [
+    632,
+    0,
+    648,
+    0,
+    0
+   ],
+   "broken": 0
+  },
+  {
+   "foam": "without order 11, evened",
+   "seams": 2560,
+   "hand": 0.265625,
+   "plus": 0.4426470588235294,
+   "undecided": 0.0,
+   "three_phase": 0.01015625,
+   "size2": 0.22974625839648058,
+   "corners": [
+    600,
+    0,
+    680,
+    0,
+    0
+   ],
+   "broken": 0
+  },
+  {
+   "foam": "without order 11, evened",
+   "seams": 2560,
+   "hand": 0.258203125,
+   "plus": 0.44478063540090773,
+   "undecided": 0.0,
+   "three_phase": 0.01015625,
+   "size2": 0.2294653041116364,
+   "corners": [
+    619,
+    0,
+    661,
+    0,
+    0
+   ],
+   "broken": 0
+  }
+ ]
+}

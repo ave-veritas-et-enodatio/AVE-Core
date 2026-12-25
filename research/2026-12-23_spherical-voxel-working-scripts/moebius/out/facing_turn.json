@@ -1,0 +1,90 @@
+{
+ "seam": {
+  "ways": 3,
+  "smoke_ring_slip": 1.1102230246251565e-16,
+  "flat_gears_slip": 2.0
+ },
+ "uneven_seams": [
+  3
+ ],
+ "corners": {
+  "ways": [
+   0
+  ],
+  "least": 0.00047957440754314824
+ },
+ "foams": [
+  {
+   "foam": "Kelvin box 3",
+   "voxels": 54,
+   "ways": 0,
+   "softest": 0.4999999999999998
+  },
+  {
+   "foam": "Weaire and Phelan box 2",
+   "voxels": 64,
+   "ways": 0,
+   "softest": 0.515077112251651
+  },
+  {
+   "foam": "without order 1, as thrown",
+   "voxels": 200,
+   "ways": 0,
+   "softest": 0.3981795073576426
+  },
+  {
+   "foam": "without order 2, as thrown",
+   "voxels": 200,
+   "ways": 0,
+   "softest": 0.37933034112627334
+  },
+  {
+   "foam": "without order 3, as thrown",
+   "voxels": 200,
+   "ways": 0,
+   "softest": 0.3661028089422998
+  },
+  {
+   "foam": "without order 4, as thrown",
+   "voxels": 200,
+   "ways": 0,
+   "softest": 0.38298646765472716
+  },
+  {
+   "foam": "without order 5, as thrown",
+   "voxels": 200,
+   "ways": 0,
+   "softest": 0.3730339518452638
+  },
+  {
+   "foam": "without order 11, evened",
+   "voxels": 200,
+   "ways": 0,
+   "softest": 0.48022062206830307
+  },
+  {
+   "foam": "without order 12, evened",
+   "voxels": 200,
+   "ways": 0,
+   "softest": 0.4712106204662986
+  },
+  {
+   "foam": "without order 13, evened",
+   "voxels": 200,
+   "ways": 0,
+   "softest": 0.48012083441058423
+  },
+  {
+   "foam": "without order 14, evened",
+   "voxels": 200,
+   "ways": 0,
+   "softest": 0.4832660385726228
+  },
+  {
+   "foam": "without order 15, evened",
+   "voxels": 200,
+   "ways": 0,
+   "softest": 0.4547095789513721
+  }
+ ]
+}
