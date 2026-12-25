@@ -3,6 +3,8 @@
 **Date:** 2026-12-25, 10:32Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: sums over the waves of fixed nets, levels of one voxel, the known growth of measured strengths, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
+**Corrected on 2026-12-25 after an independent check:** `research/2026-12-25_what-an-independent-check-corrects-in-the-steps-on-the-vacuums-coat-and-on-its-noise_note.md`. Every saved number comes back, and what is out stays out. One conclusion does not stand: that no single voxel turns an electron's left half into its right one, because the coat's level lies under its own noise there. The turning goes by the coat's average, and the noise does not touch it. Two sets of figures are wrong, 156 GeV for pairs of something unknown (147 or more) and 1.5 to 237 per cent on the net with four ports (no sharp ripple at all). "The second unit costs the same" is too general. And the 176 dB of the title are for voxels $5\times10^{-28}$ m apart; with four ports it is 199 or more. The text below is left as it was. The picture is corrected in its words.
+
 Prereg-file: `research/2026-12-25_what-is-the-vacuums-coat-made-of-pairs-turning-voxels-a-plain-wave-with-four-numbers-or-a-slide-of-something-stiffer-and-how-far-does-its-level-lie-under-the-noise-of-one-voxel-definitions-and-tests_prereg.md`
 Prereg-commit: `a74646f3b` (ten lines, Q850 to Q859)
 

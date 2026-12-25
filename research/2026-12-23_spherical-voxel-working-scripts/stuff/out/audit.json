@@ -1,0 +1,742 @@
+{
+ "pairs of unknown parts, with the top quark in the same coat": {
+  "the top quark's pull: from its weight at the lowest order, and as published": [
+   0.9911915818686317,
+   0.9328587999999999
+  ],
+  "5e-28 m": {
+   "strands, GeV of the parts and of the ripple": {
+    "1": [
+     195.39047047149424,
+     231.79650015251482
+    ],
+    "2": [
+     162.00705818429998,
+     219.50099203570414
+    ],
+    "3": [
+     141.04548170998387,
+     208.52355135348049
+    ],
+    "4": [
+     126.38527197858367,
+     199.81919414950173
+    ],
+    "5": [
+     115.41424365570273,
+     192.91952839440685
+    ],
+    "6": [
+     106.82845121071249,
+     187.31907702801288
+    ],
+    "8": [
+     94.09560735537572,
+     178.83896416094268
+    ],
+    "10": [
+     84.98431536711159,
+     172.70530458362225
+    ],
+    "18": [
+     64.28918878478439,
+     159.1595897869882
+    ],
+    "27": [
+     52.701571986293395,
+     152.1364791392426
+    ],
+    "50": [
+     null,
+     144.69242091130823
+    ],
+    "80": [
+     null,
+     141.050201226042
+    ],
+    "90": [
+     null,
+     140.34943645110178
+    ],
+    "100": [
+     null,
+     139.78201486681263
+    ],
+    "120": [
+     null,
+     138.9157923936703
+    ],
+    "200": [
+     null,
+     137.1465539062281
+    ]
+   },
+   "as in the note, 80 strands": [
+    null,
+    155.66978600331805
+   ],
+   "most strands before the weak push is boundless": 35,
+   "least ripple with parts over 100.8 GeV": [
+    187.31907702801288,
+    6
+   ],
+   "with their share in the weak push": {
+    "1": [
+     195.5348860489397,
+     231.96261276926933
+    ],
+    "6": [
+     107.36178264258295,
+     187.9465527192382
+    ],
+    "12": [
+     78.91470431000477,
+     168.92870755522063
+    ],
+    "18": [
+     65.49818371124859,
+     160.05184540769565
+    ],
+    "21": [
+     61.04421557050509,
+     157.13991555777156
+    ],
+    "24": [
+     57.485209685825865,
+     154.82818138762008
+    ],
+    "27": [
+     54.59988222087238,
+     152.91538474624238
+    ],
+    "30": [
+     52.25907906025722,
+     151.3081824812109
+    ],
+    "35": [
+     49.554222137926494,
+     149.13995168410983
+    ]
+   },
+   "least of these": [
+    149.13995168410983,
+    35
+   ]
+  },
+  "3.5e-29 m": {
+   "strands, GeV of the parts and of the ripple": {
+    "1": [
+     183.1882378913238,
+     220.85363386346677
+    ],
+    "2": [
+     151.82208259553616,
+     209.66067514213788
+    ],
+    "3": [
+     132.14185051269953,
+     199.78123024937472
+    ],
+    "4": [
+     118.39395241345942,
+     191.9936863076508
+    ],
+    "5": [
+     108.110788068305,
+     185.85710054219257
+    ],
+    "6": [
+     100.05980698726758,
+     180.9158662421498
+    ],
+    "8": [
+     88.13137681008267,
+     173.46694258459726
+    ],
+    "10": [
+     79.5913755006616,
+     168.1428558389722
+    ],
+    "18": [
+     60.21984111620084,
+     156.45893510231605
+    ],
+    "27": [
+     49.37510521824184,
+     150.4794107034127
+    ],
+    "50": [
+     null,
+     144.20800733346704
+    ],
+    "80": [
+     null,
+     141.16895259342763
+    ],
+    "90": [
+     null,
+     140.58832269510646
+    ],
+    "100": [
+     null,
+     140.11593281235955
+    ],
+    "120": [
+     null,
+     139.39863715987735
+    ],
+    "200": [
+     null,
+     137.93394158302988
+    ]
+   },
+   "as in the note, 80 strands": [
+    null,
+    156.1428277566232
+   ],
+   "most strands before the weak push is boundless": 32,
+   "least ripple with parts over 100.8 GeV": [
+    185.85710054219257,
+    5
+   ],
+   "with their share in the weak push": {
+    "1": [
+     183.35451377249308,
+     221.03205041440052
+    ],
+    "6": [
+     100.67628280249447,
+     181.5917085648164
+    ],
+    "12": [
+     74.12360983654584,
+     164.98245100479886
+    ],
+    "18": [
+     61.675823600104025,
+     157.30547448398104
+    ],
+    "21": [
+     57.57664251847465,
+     154.8094309190733
+    ],
+    "24": [
+     54.3423665120593,
+     152.79460494200993
+    ],
+    "27": [
+     51.774332449568675,
+     151.13952009305325
+    ],
+    "30": [
+     49.80719461865021,
+     149.72958992011115
+    ],
+    "32": [
+     48.89761059214749,
+     148.9294586208135
+    ]
+   },
+   "least of these": [
+    148.9294586208135,
+    32
+   ]
+  },
+  "Planck length": {
+   "strands, GeV of the parts and of the ripple": {
+    "1": [
+     141.783795627319,
+     187.62582757096533
+    ],
+    "2": [
+     117.24795643872552,
+     180.28590704737388
+    ],
+    "3": [
+     101.91662713119824,
+     174.0809737334587
+    ],
+    "4": [
+     91.23896885061868,
+     169.34116017940576
+    ],
+    "5": [
+     83.27293156551451,
+     165.68954932310808
+    ],
+    "6": [
+     77.05101111101949,
+     162.80309609405762
+    ],
+    "8": [
+     67.83613295063368,
+     158.5760006131131
+    ],
+    "10": [
+     61.25320301500371,
+     155.62428581487632
+    ],
+    "18": [
+     46.346202283208314,
+     149.39467524769177
+    ],
+    "27": [
+     null,
+     146.33911030935352
+    ],
+    "50": [
+     null,
+     143.23906365063817
+    ],
+    "80": [
+     null,
+     141.77258194208278
+    ],
+    "90": [
+     null,
+     141.4933010876012
+    ],
+    "100": [
+     null,
+     141.26781786514758
+    ],
+    "120": [
+     null,
+     140.92837614806575
+    ],
+    "200": [
+     null,
+     140.23744974313706
+    ]
+   },
+   "as in the note, 80 strands": [
+    null,
+    157.861843609566
+   ],
+   "most strands before the weak push is boundless": 24,
+   "least ripple with parts over 100.8 GeV": [
+    174.0809737334587,
+    3
+   ],
+   "with their share in the weak push": {
+    "1": [
+     142.06914966730608,
+     187.85319046920654
+    ],
+    "6": [
+     78.15275194948684,
+     163.5502213981886
+    ],
+    "12": [
+     58.21207948585843,
+     154.18215472947617
+    ],
+    "18": [
+     49.42694934808319,
+     149.84197282538778
+    ],
+    "21": [
+     46.953779344577995,
+     148.34784834223214
+    ],
+    "24": [
+     45.878612639323684,
+     147.2565391196958
+    ]
+   },
+   "least of these": [
+    147.2565391196958,
+    24
+   ]
+  }
+ },
+ "pairs of the two hands on four ports": {
+  "even net, 24 points each way (as in the note)": {
+   "weights add up to": 1.0,
+   "-1.0": {
+    "lowest loose pair over twice the gap": 1.0148792382795429,
+    "sharp ripple over twice the gap": 1.0148446458021019,
+    "1 - pull x answer just under twice the gap": 0.27117222718590084,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     1.4984656437625083,
+     1.5083388925950634
+    ]
+   },
+   "-0.3": {
+    "lowest loose pair over twice the gap": 1.110492231701356,
+    "sharp ripple over twice the gap": 1.108390887054617,
+    "1 - pull x answer just under twice the gap": 0.10862426788188884,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     1.715677118078719,
+     1.7206137424949968
+    ]
+   },
+   "-0.1": {
+    "lowest loose pair over twice the gap": 1.6857619848488752,
+    "sharp ripple over twice the gap": 1.617407866753941,
+    "1 - pull x answer just under twice the gap": 0.04026929045687477,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     2.4166777851901267,
+     2.411741160773849
+    ]
+   },
+   "-0.03": {
+    "lowest loose pair over twice the gap": 4.5238396846364735,
+    "sharp ripple over twice the gap": 3.3697552023841824,
+    "1 - pull x answer just under twice the gap": 0.012581051897655904,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     3.3694462975316877,
+     3.3645096731154105
+    ]
+   }
+  },
+  "even, 48": {
+   "weights add up to": 1.0,
+   "-1.0": {
+    "lowest loose pair over twice the gap": 1.0037410403195333,
+    "sharp ripple over twice the gap": 1.0037399485641367,
+    "1 - pull x answer just under twice the gap": 0.27117252785369816,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     1.533022014676451,
+     1.5428952635090059
+    ]
+   },
+   "-0.3": {
+    "lowest loose pair over twice the gap": 1.0287389511738594,
+    "sharp ripple over twice the gap": 1.0286661863305495,
+    "1 - pull x answer just under twice the gap": 0.10862521729015895,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     1.839092728485657,
+     1.839092728485657
+    ]
+   },
+   "-0.1": {
+    "lowest loose pair over twice the gap": 1.2085048875767417,
+    "sharp ripple over twice the gap": 1.2048152944985742,
+    "1 - pull x answer just under twice the gap": 0.040271378672827485,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     2.199466310873916,
+     2.4216144096064043
+    ]
+   },
+   "-0.03": {
+    "lowest loose pair over twice the gap": 2.422111796711518,
+    "sharp ripple over twice the gap": 2.2979621773188783,
+    "1 - pull x answer just under twice the gap": 0.012582316892723822,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     3.6804536357571713,
+     3.6804536357571713
+    ]
+   }
+  },
+  "even, 72": {
+   "weights add up to": 1.0,
+   "-1.0": {
+    "lowest loose pair over twice the gap": 1.0016644549532585,
+    "sharp ripple over twice the gap": 1.0016643109589072,
+    "1 - pull x answer just under twice the gap": 0.2711725480894738,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     1.5379586390927285,
+     1.5478318879252835
+    ]
+   },
+   "-0.3": {
+    "lowest loose pair over twice the gap": 1.0128737679930875,
+    "sharp ripple over twice the gap": 1.0128640028814537,
+    "1 - pull x answer just under twice the gap": 0.10862527119205234,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     1.858839226150767,
+     1.8637758505670448
+    ]
+   },
+   "-0.1": {
+    "lowest loose pair over twice the gap": 1.0975711823662642,
+    "sharp ripple over twice the gap": 1.0970045422679193,
+    "1 - pull x answer just under twice the gap": 0.04027153280684348,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     2.426551034022682,
+     2.4413609072715143
+    ]
+   },
+   "-0.03": {
+    "lowest loose pair over twice the gap": 1.7784748498402745,
+    "sharp ripple over twice the gap": 1.751232810451419,
+    "1 - pull x answer just under twice the gap": 0.012582516245145836,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     3.601467645096731,
+     3.6064042695130087
+    ]
+   }
+  },
+  "crowded, 32": {
+   "weights add up to": 0.9941520616412163,
+   "-1.0": {
+    "lowest loose pair over twice the gap": 1.0000000515321175,
+    "sharp ripple over twice the gap": null,
+    "1 - pull x answer just under twice the gap": 0.27137941307881863,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     1.582388258839226,
+     1.582388258839226
+    ]
+   },
+   "-0.3": {
+    "lowest loose pair over twice the gap": 1.0000003942891258,
+    "sharp ripple over twice the gap": null,
+    "1 - pull x answer just under twice the gap": 0.10871978335543764,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     1.9476984656437624,
+     1.942761841227485
+    ]
+   },
+   "-0.1": {
+    "lowest loose pair over twice the gap": 1.0000031140752024,
+    "sharp ripple over twice the gap": null,
+    "1 - pull x answer just under twice the gap": 0.04030824680917933,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     2.248832555036691,
+     2.2587058038692462
+    ]
+   },
+   "-0.03": {
+    "lowest loose pair over twice the gap": 1.0000329105373842,
+    "sharp ripple over twice the gap": null,
+    "1 - pull x answer just under twice the gap": 0.012594283684461471,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     4.075383589059372,
+     4.050700466977985
+    ]
+   }
+  },
+  "crowded, 48": {
+   "weights add up to": 0.9973980932405783,
+   "-1.0": {
+    "lowest loose pair over twice the gap": 1.0000001017067528,
+    "sharp ripple over twice the gap": null,
+    "1 - pull x answer just under twice the gap": 0.2712609351322568,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     1.552768512341561,
+     1.5478318879252835
+    ]
+   },
+   "-0.3": {
+    "lowest loose pair over twice the gap": 1.0000000156387987,
+    "sharp ripple over twice the gap": null,
+    "1 - pull x answer just under twice the gap": 0.10866574471171764,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     1.8933955970647096,
+     1.8884589726484324
+    ]
+   },
+   "-0.1": {
+    "lowest loose pair over twice the gap": 1.0000001235145894,
+    "sharp ripple over twice the gap": null,
+    "1 - pull x answer just under twice the gap": 0.0402872862950725,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     2.722748498999333,
+     2.7030020013342226
+    ]
+   },
+   "-0.03": {
+    "lowest loose pair over twice the gap": 1.0000013053603154,
+    "sharp ripple over twice the gap": null,
+    "1 - pull x answer just under twice the gap": 0.012587610895549495,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     4.223482321547698,
+     4.19879919946631
+    ]
+   }
+  },
+  "crowded, 64": {
+   "weights add up to": 0.998535871389322,
+   "-1.0": {
+    "lowest loose pair over twice the gap": 1.0000000119847225,
+    "sharp ripple over twice the gap": null,
+    "1 - pull x answer just under twice the gap": 0.2712215704676213,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     1.5231487658438958,
+     1.533022014676451
+    ]
+   },
+   "-0.3": {
+    "lowest loose pair over twice the gap": 1.00000007919457,
+    "sharp ripple over twice the gap": null,
+    "1 - pull x answer just under twice the gap": 0.10864774177527892,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     1.8687124749833226,
+     1.8637758505670448
+    ]
+   },
+   "-0.1": {
+    "lowest loose pair over twice the gap": 1.0000006254753397,
+    "sharp ripple over twice the gap": null,
+    "1 - pull x answer just under twice the gap": 0.040280296532006266,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     2.515410273515677,
+     2.5104736490993997
+    ]
+   },
+   "-0.03": {
+    "lowest loose pair over twice the gap": 1.0000004791727477,
+    "sharp ripple over twice the gap": null,
+    "1 - pull x answer just under twice the gap": 0.012585385056843146,
+    "the loose pairs answer most at, over twice the gap (blurred by 5 and by 10 per cent)": [
+     3.7100733822548366,
+     3.705136757838559
+    ]
+   }
+  }
+ },
+ "a thing of fixed length: cost of the second unit over the first, and its self-push by formula, by a real push and as 22.6 r/(1+r)": {
+  "0.0": [
+   0.0,
+   1.2514862296283553e-08,
+   0.0
+  ],
+  "0.01": [
+   0.22403383166306115,
+   0.22403384058820364,
+   0.2240338316630646
+  ],
+  "0.5": [
+   7.542472332656507,
+   7.542472334400863,
+   7.542472332656508
+  ],
+  "1.0": [
+   11.31370849898476,
+   11.31370849659708,
+   11.313708498984761
+  ],
+  "1.6666666666666667": [
+   14.14213562373095,
+   14.142135613809826,
+   14.14213562373095
+  ],
+  "10.0": [
+   20.570379089063202,
+   20.570379064085657,
+   20.570379089063202
+  ]
+ },
+ "the coat's self-push and the cost of a second unit, for a store that stiffens a little: the first over the second": 45.576815055249796,
+ "a thing of fixed length with equal costs would ring at, GeV": 201.39662372438158,
+ "fixed length: the second unit may cost at the most, over the first, for a ripple 15 GeV too high": 0.0023921943232988294,
+ "turning over 2 x pull x level, for a noise of 0.1, 1, 10 and 30 times the level": [
+  1.0,
+  1.0,
+  0.9999999999999936,
+  0.999999999999801
+ ],
+ "noise over level at one voxel, dB": {
+  "5e-28 m": 176.02760143054928,
+  "3.5e-29 m": 199.12564063026417,
+  "Planck length": 325.83680284559983
+ },
+ "the electron's own length in voxels": {
+  "5e-28 m": 772318535683879.6,
+  "3.5e-29 m": 1.1033121938341138e+16,
+  "Planck length": 2.3892221304955715e+22
+ },
+ "width at which level and noise are equal, in millions of voxels of 5e-28 m": {
+  "bell curve in space and time": 127.55101232402721,
+  "bell curve in space at one moment": 180.38437152305707,
+  "plain box in space at one moment, side": 604.5713889097601,
+  "plain box in space and time, side": 424.6459632748755,
+  "error of the two draws, parts": [
+   0.0024230954797061417,
+   0.0004632977128223727
+  ]
+ },
+ "what one unknown thing would have to take off the self-push near 174 GeV": {
+  "203.3 GeV to 125": 0.2117422641335673,
+  "195.5 GeV to 125": 0.18608712509363956,
+  "172.6 GeV to 125": 0.11656453874945309
+ },
+ "top quark that leaves the coat without a push on itself there, GeV": {
+  "5e-28 m": [
+   171.89752807607738,
+   171.56871045983885,
+   172.2264187624769
+  ],
+  "3.5e-29 m": [
+   171.44053544917864,
+   171.10623490567545,
+   171.77489081181977
+  ],
+  "Planck length": [
+   170.82704153597442,
+   170.47144709581315,
+   171.18263969830153
+  ],
+  "10^14.5 GeV": [
+   171.02569313896333,
+   170.68438255155442,
+   171.36703723641406
+  ],
+  "how well the strong push has to be known for 0.1 GeV": 0.0002736775547427744
+ },
+ "share of the coat's stiffness at the top quark's weight that comes from trembling in between: top quark alone; with the W and the Z in Landau's gauge; in Feynman's": {
+  "5e-28 m": [
+   0.302612575658336,
+   0.10395435362435523,
+   0.1757768787371129
+  ],
+  "3.5e-29 m": [
+   0.31906357411171027,
+   0.10074997661442509,
+   0.18036122768504237
+  ],
+  "Planck length": [
+   0.38393304397606953,
+   0.06177855449471048,
+   0.18452082384461865
+  ]
+ },
+ "energy that goes with the four-port net's spacing, in hbar c over the spacing": 3.617883642351568,
+ "with it in place of 1: ripple of a linear coat, of a boundless self-push, and top quark asked for, GeV": {
+  "5e-28 m": [
+   [
+    126.36274876940531,
+    203.25712123319968,
+    171.89752807607738
+   ],
+   [
+    126.8301018932988,
+    199.2743857040117,
+    171.65404764755704
+   ]
+  ],
+  "3.5e-29 m": [
+   [
+    127.25267764068867,
+    195.5025073203472,
+    171.44053544917864
+   ],
+   [
+    127.5861444669928,
+    192.35365985081737,
+    171.27741684146935
+   ]
+  ],
+  "Planck length": [
+   [
+    128.77226900405557,
+    172.6069538055997,
+    170.82704153597442
+   ],
+   [
+    128.73684591217207,
+    171.44323264152962,
+    170.85855890881382
+   ]
+  ]
+ },
+ "boundless self-push on a grid in four dimensions, 1500 GeV fine, worked as one whole (published: about 630 GeV), by my growth, GeV": {
+  "energy that goes with the spacing": 6.6582192724168365,
+  "ripple": 508.6994592762142
+ },
+ "if the difference is carried over to 5e-28 m: ripple with hbar c over the spacing, and with the four-port net's own energy, GeV": [
+  209.1503090301427,
+  204.81844866704216
+ ]
+}
