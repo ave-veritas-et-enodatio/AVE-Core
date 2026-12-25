@@ -123,6 +123,12 @@
    "energy": 1029.788389447103
   },
   "way_against_einstein": -0.006129275374271104,
+  "put_right": {
+   "way_einstein": 31.997575793800507,
+   "way_net": 32.04708234652322,
+   "half_a_tick": 0.15523930768096078,
+   "way_against_einstein": -0.0014933233035365756
+  },
   "speed_against_einstein": 0.0014489841936513592,
   "way_in_lengths": 8.83263116537498,
   "light": {
@@ -202,6 +208,12 @@
    "energy": 1020.0776496238633
   },
   "way_against_einstein": -0.03576399752020065,
+  "put_right": {
+   "way_einstein": 32.00171327871519,
+   "way_net": 31.098093832946503,
+   "half_a_tick": 0.1552301240590943,
+   "way_against_einstein": -0.03126751216236967
+  },
   "speed_against_einstein": -0.04211747900796259,
   "way_in_lengths": 8.570361486417315
  },
@@ -271,6 +283,12 @@
    "energy": 1029.766951641491
   },
   "way_against_einstein": -0.0043821619694836,
+  "put_right": {
+   "way_einstein": 61.6886888929846,
+   "way_net": 61.754302731606515,
+   "half_a_tick": 0.14964446734915512,
+   "way_against_einstein": -0.002169777369863679
+  },
   "speed_against_einstein": 0.0003112082593883514,
   "way_in_lengths": 8.82648398581583,
   "light": {
@@ -350,6 +368,12 @@
    "energy": 1026.9259825481724
   },
   "way_against_einstein": -0.01336804468365771,
+  "put_right": {
+   "way_einstein": 61.696295772239075,
+   "way_net": 61.20815942487887,
+   "half_a_tick": 0.1496359817079589,
+   "way_against_einstein": -0.011176429186332548
+  },
   "speed_against_einstein": -0.013520857459641156,
   "way_in_lengths": 8.747892628080676
  },
@@ -437,14 +461,14 @@
    },
    "free_cloud_on_the_closed_block": {
     "widths_start": [
-     3.0498672472577226,
-     3.1017117525978244,
-     3.1017117525978244
+     3.0498672472577195,
+     3.1017117525978235,
+     3.1017117525978235
     ],
     "widths_end": [
-     3.849176411809102,
-     3.9598649799136565,
-     3.9598649799136107
+     3.849176411809096,
+     3.959864979913661,
+     3.9598649799136174
     ]
    }
   },
@@ -529,6 +553,80 @@
      "run_size": 0.2964501611325515
     }
    }
+  }
+ },
+ "field_of_a_smooth_cloud_without_voxels": {
+  "coarse rest": {
+   "start": 0.13585205314086682,
+   "end": 0.07467847151552816,
+   "takes": -0.06117358162533866,
+   "standing_on_the_charge": -0.06117358162533866,
+   "carried_along_or_given_off": 4.626264462266305e-33,
+   "even_over_the_closed_room": 1.8552029455832412e-33,
+   "run_start": 0.13823643651238784,
+   "run_takes": -0.06250652485286749
+  },
+  "coarse axis": {
+   "start": 0.13585205314086682,
+   "end": 0.409516700255035,
+   "takes": 0.2736646471141682,
+   "standing_on_the_charge": -0.029155442359452968,
+   "carried_along_or_given_off": 0.14669529657409144,
+   "even_over_the_closed_room": 0.15612479289952977,
+   "run_start": 0.13823643651238784,
+   "run_takes": 0.2748072067749634
+  },
+  "coarse contact": {
+   "start": 0.13585205314086682,
+   "end": 0.427244812411838,
+   "takes": 0.2913927592709712,
+   "standing_on_the_charge": -0.0312531381730198,
+   "carried_along_or_given_off": 0.17573250341942553,
+   "even_over_the_closed_room": 0.14691339402456552,
+   "run_start": 0.13823643651238784,
+   "run_takes": 0.2917498238320166
+  },
+  "fine axis": {
+   "start": 0.13494456975603034,
+   "end": 0.4087446633139087,
+   "takes": 0.2738000935578783,
+   "standing_on_the_charge": -0.029859355879716658,
+   "carried_along_or_given_off": 0.1477039540497992,
+   "even_over_the_closed_room": 0.1559554953877958,
+   "run_start": 0.13770038652614172,
+   "run_takes": 0.27385857833251337
+  },
+  "fine contact": {
+   "start": 0.13494456975603034,
+   "end": 0.4408919942999268,
+   "takes": 0.30594742454389645,
+   "standing_on_the_charge": -0.03145545032758944,
+   "carried_along_or_given_off": 0.18431768879928426,
+   "even_over_the_closed_room": 0.15308518607220165,
+   "run_start": 0.13770038652614172,
+   "run_takes": 0.3053952061149896
+  }
+ },
+ "direction_miss_of_one_wave": {
+  "0.1": {
+   "axis": 0.0035901542991232382,
+   "contact": -0.03935712920959511,
+   "contact_against_axis": -0.042793647710415494
+  },
+  "0.05": {
+   "axis": 0.0021190727857995917,
+   "contact": -0.010814254574809667,
+   "contact_against_axis": -0.012905978652472783
+  },
+  "0.025": {
+   "axis": 0.0007442387182032828,
+   "contact": -0.002860485057571416,
+   "contact_against_axis": -0.003602042995912491
+  },
+  "0.0125": {
+   "axis": 0.0002179587118806836,
+   "contact": -0.0007374332638929726,
+   "contact_against_axis": -0.0009551837851463629
   }
  },
  "side_slide_at_rest_against_standard": {

@@ -44,6 +44,13 @@ for (q, s), r in J.items():
         pap = P[q][s]
         e['paper'] = dict(way=pap['way_in_contacts'], way_einstein=pap['way_einstein'], speed=pap['end']['speed'], speed_einstein=pap['end']['speed_einstein'], unused=pap['end']['unused'], energy=pap['end']['energy'] * MEC2)
         e['way_against_einstein'] = e['way'] / pap['way_einstein'] - 1
+        # vb_paper.py adds up 151 whole ticks where the electron makes 150: half a tick at the end speed too much. Put right here, tick by tick
+        M, k, w, psi, _ = cloud_waves(mu, c, BLOCKS[q]['cells'])
+        wt, F_, a_, x_ = (abs(psi) ** 2).sum(1), push(mu, c), 0., 0.
+        for t in range(n):
+            a_ += F_[t]; K_ = (k + a_ * u) * lam
+            x_ += c * float(wt @ (K_ @ u / np.sqrt(1 + (K_ ** 2).sum(1))))
+        e['put_right'] = dict(way_einstein=x_, way_net=pap['way_in_contacts'] - .5 * c * pap['end']['speed'], half_a_tick=.5 * c * pap['end']['speed_einstein'], way_against_einstein=e['way'] / x_ - 1)
         e['speed_against_einstein'] = e['speed_along'] / pap['end']['speed_einstein'] - 1
         e['way_in_lengths'] = e['way'] / lam
     if s == 'axis':
@@ -131,6 +138,36 @@ out['added_after_the_runs'] = extra
 
 
 # ------------------------------------------------------------------ how strongly the electron's level turns the push to the side, spin up, at rest
+def smooth_cloud(r):
+    """what Maxwell's equations without any voxels give for a smooth charge cloud as wide as the run's, on the same way in the same closed room: field energy in keV"""
+    lam, mu = r['lam'], r['mu']
+    L = np.array(r['sides']) / lam
+    at = np.array(r['at']); tk = np.arange(r['ticks'] + 1)
+    wd = np.stack([np.interp(tk, at, np.array(r['width'])[:, i]) for i in range(3)], 1) / lam
+    x = np.array(r['walk']) / lam
+    m = [np.arange(-int(4.5 / 3 * q / 2 / np.pi) - 1, int(4.5 / 3 * q / 2 / np.pi) + 2) for q in L]
+    k = 2 * np.pi * np.stack(np.meshgrid(*m, indexing='ij'), -1).reshape(-1, 3) / L
+    k = k[(k ** 2).sum(1) > 1e-12]; k2 = (k ** 2).sum(1); kk = np.sqrt(k2)
+    e2V = 4 * np.pi * ALPHA / np.prod(L)
+    rho = lambda t: np.exp(-(k ** 2 @ wd[t] ** 2) / 2)
+    along = lambda t: e2V / 2 * (rho(t) ** 2 / k2).sum()                      # the part that stands on the charge
+    A, dA = np.zeros((len(k), 3), complex), np.zeros((len(k), 3), complex)
+    C, S = np.cos(kk * mu)[:, None], np.sin(kk * mu)[:, None]
+    c_, s_ = np.cos(kk * mu / 2)[:, None], np.sin(kk * mu / 2)[:, None]
+    for t in range(r['ticks']):
+        d = x[t + 1] - x[t]; mid = (x[t + 1] + x[t]) / 2
+        J = (rho(t) * np.exp(-1j * k @ mid))[:, None] * (d - k * (k @ d / k2)[:, None])   # what flowed in this tick, across the wave
+        A, dA = A * C + dA * S / kk[:, None], -A * S * kk[:, None] + dA * C
+        A += J * s_ / kk[:, None]; dA += J * c_
+    across = e2V / 2 * ((abs(dA) ** 2).sum() + (k2[:, None] * abs(A) ** 2).sum())
+    even = e2V / 2 * ((x[-1] - x[0]) ** 2).sum()                              # a closed room: the way of the charge leaves an even field over all of it
+    end = along(r['ticks']) + across + even
+    return dict(start=along(0) * MEC2, end=end * MEC2, takes=(end - along(0)) * MEC2, standing_on_the_charge=(along(r['ticks']) - along(0)) * MEC2, carried_along_or_given_off=across * MEC2, even_over_the_closed_room=even * MEC2)
+
+
+out['field_of_a_smooth_cloud_without_voxels'] = {f'{q} {s}': dict(smooth_cloud(r), run_start=out[f'{q} {s}']['own_field_start_keV'], run_takes=out[f'{q} {s}']['own_field_gains_keV']) for (q, s), r in J.items()}
+
+
 def side_slide(mu, c, h=2e-3):
     """Slide per unit of momentum handed over, from the electron's own waves at the corners of a small square: standard is 1/2 in units of (hbar/mc)^2."""
     S8 = voxel(mu); lam = c / mu
@@ -145,6 +182,19 @@ def side_slide(mu, c, h=2e-3):
     return float(max(abs(ang)) / h ** 2)
 
 
+def direction_miss(mu):
+    """one wave with momentum sqrt3 mc: speed along an axis and along a contact against Einstein's, from the level's slope"""
+    c = light_speed(mu); lam = c / mu; S8 = voxel(mu); P1 = np.sqrt(3) / lam; h = 1e-3 / lam; v = []
+    law = lambda q: np.sqrt(mu ** 2 + (q * c) ** 2)
+    for u in (WAY['axis'], WAY['contact']):
+        g = np.array([mu])
+        for q in np.linspace(0, P1, 41):
+            w_ = electron_level((q * u)[None], S8, g)[0]; g = w_ + law(q + P1 / 40) - law(q)
+        v.append(float((electron_level(((P1 + h) * u)[None], S8, w_)[0] - electron_level(((P1 - h) * u)[None], S8, w_)[0])[0] / (2 * h) / c))
+    return dict(axis=v[0] / (np.sqrt(3) / 2) - 1, contact=v[1] / (np.sqrt(3) / 2) - 1, contact_against_axis=v[1] / v[0] - 1)
+
+
+out['direction_miss_of_one_wave'] = {str(mu): direction_miss(mu) for mu in (0.1, 0.05, 0.025, 0.0125)}
 out['side_slide_at_rest_against_standard'] = {str(mu): side_slide(mu, light_speed(mu)) / 0.5 for mu in (0.1, 0.05, 0.025, 0.0125)}
 
 
@@ -183,6 +233,8 @@ for q, v in out['lines'].items():
     print(q, 'HOLDS' if v['holds'] else 'FAILS')
     for t, w in v['clauses'].items():
         print('    ', 'yes' if w['holds'] else 'NO ', t, '|', *[np.round(x, 6).tolist() for x in w['read']])
+print('direction miss of one wave, by voxel size:', {q: round(100 * v['contact_against_axis'], 3) for q, v in out['direction_miss_of_one_wave'].items()}, 'per cent')
 print('slide to the side at rest against the standard one:', {q: round(v, 4) for q, v in out['side_slide_at_rest_against_standard'].items()})
+print('field of a smooth cloud without voxels, keV, against the run:', {q: {a: round(float(b), 4) for a, b in v.items()} for q, v in out['field_of_a_smooth_cloud_without_voxels'].items()})
 print('left on another level after the push, net and Dirac:', [(q, s, round(extra[q][s]['share_shaken_off_its_level'], 6), round(extra[q][s]['dirac_share_left_on_the_lower_level'], 6)) for q in extra for s in ('axis', 'contact')])
 save('read.json', out)
