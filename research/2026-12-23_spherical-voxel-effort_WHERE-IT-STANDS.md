@@ -4345,7 +4345,8 @@ against them. Paper only.
 - **Looked ahead, on four ports** (*added after, a first run, nothing fixed beforehand*). Let voxel and gap be the left-wound and the right-wound form of one stuff, like two coils of equally many turns, one wound left and
   one wound right. A strand then holds one light half on each side, of opposite hand and equally fast. Nothing is left over in the middle, if the step across the boundary is like any other. Voxel and gap would then be
   exactly equal, as mirror images, and the electron's weight a leak and not a difference between them. That the stuff is wound, and how strongly, is put in. If everything that has a direction fades at the boundary,
-  waves that hardly move stay in its middle, near a tenth of a hop.
+  waves that hardly move stay in its middle, near a tenth of a hop. It is the layer's thickness that makes the electron light there and not the likeness, so sections 9DB
+  and 9DC stand. And all of it says something about the inside of a voxel, so it is an assumption to be tried (question 46).
 - **What it does not give:** what hides the twins, what gives a stuff two forms, and what makes voxel take the one and gap the other.
 
 Picture, in `research/2026-12-23_spherical-voxel-working-scripts/three/`: three_ports_do_not_do_it.png.
@@ -5687,3 +5688,5 @@ document doesn't have to be one page."
   section 6 added; notes in question 123, in section 1, in section 9CH and in the data sheet's section.
 - **2026-12-25, 08:41Z by the clock as read now.** Section 9DK filled from the result of the side test on three ports, with a new heading. A row in section 6, a clause in section 1 and a note in question 42 added; in section 9DJ
   a debt named, a pointer, and a card that is no longer open; in section 9DI a word on which part of the weak force is meant. Dated answers in the result note of section 9DJ.
+- **2026-12-25, 08:43Z by the clock as read now.** Section 9DK and its result note amended: what the look ahead takes for granted about the inside of a voxel, and that it is the thickness and not the likeness that makes
+  the electron light there.

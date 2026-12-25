@@ -1,6 +1,6 @@
 # A boundary with three ports does not give the electron its left and its right half. The wave hardly notices how the net is wound, and what makes the electron light is what makes it blind to that. A side test
 
-**Date:** 2026-12-25, <<CLOCK>> by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, <<CLOCK>> by the clock, amended 08:43Z (what sections 5 and 8 take for granted about the inside of a voxel, and what makes the electron light in section 8) · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: waves at rest and in slow motion on fixed surfaces and nets, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 
 Prereg-file: `<<FIRST>>`
@@ -8,7 +8,7 @@ Prereg-commit: `<<COMMIT>>` (nine lines, Q587 to Q595)
 
 **Tags.** *Kind:* the electron's wave on the boundary between voxels and gaps, and on sheets just off it. *Where:* on one sheet, alike at every voxel. *How fast:* at rest, and slowly moving. *How strong:* small signal. *Depends on our net:* that was the question. The answer is: hardly.
 **Inputs, named as Grant's ruling asks.** **Planck's constant, which ties a wave's level to its beat.** Also a wave of spin one half whose spin is tied to the surface it runs on, with one speed $v$ along it; that nothing in the medium has a direction of time; and the electron's weight and the level of 174 GeV, for the last line only.
-**Put in by hand:** in section 8, that the stuff of voxel and gap is wound, and how strongly. **Taken as given:** that something hides the electron's unseen twins, or keeps them from arising (section 9HC, corrected today: a label that is only spread over several voxels does not do it by itself).
+**Put in by hand:** in sections 5 and 8 the strand of sections 9DI and 9DJ, a stack of sheets below the boundary. In section 8 also that the stuff of voxel and gap is wound, and how strongly. Both say something about the inside of a voxel, which *Grant* wants left open ("we don't know what's inside of the voxel", spoken, 2026-12-24, question 46). So they are assumptions to be tried and no findings about voxels. **Taken as given:** that something hides the electron's unseen twins, or keeps them from arising (section 9HC, corrected today: a label that is only spread over several voxels does not do it by itself).
 **Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *Mine*: un-audited. *By head*: worked without a script. *Arithmetic*: could hardly have failed. *Added after*: not among the fixed lines.
 
 **Grant has not chosen this step.** It was a lead of mine, picked by the project's coordinator as a side test on 2026-12-25, 07:37Z. *Grant* can redirect it. **Four open ports stay the working assumption** (question 42), and nothing here speaks against them.
@@ -78,12 +78,13 @@ In standard words: the surface wave is $H=v\,[-i\,\boldsymbol\sigma\cdot(\mathbf
 
 *All added after, a first run, not among the fixed lines.*
 
-**What is put in.** One stuff that comes in two forms, like a left and a right glove. Voxels are the one, gaps the other. Both have the same store, 5.4 in the middle and 4 at the boundary. The sheets are counted from each middle outward, and the hand is 0.5 hop, left in the voxel and right in the gap. The step across the boundary is like any other step from sheet to sheet. In circuit words: two coils with equally many turns, one wound left and one wound right. Their inductances are equal without any trimming. Only the sign with which they couple differs.
+**What is put in.** One stuff that comes in two forms, like a left and a right glove. Voxels are the one, gaps the other. (These are not the two inside states that section 9AG calls a voxel's left form and right form.) Both have the same store, 5.4 in the middle and 4 at the boundary. The sheets are counted from each middle outward, and the hand is 0.5 hop, left in the voxel and right in the gap. The step across the boundary is like any other step from sheet to sheet. In circuit words: two coils with equally many turns, one wound left and one wound right. Their inductances are equal without any trimming. Only the sign with which they couple differs.
 
 **What came out.**
 
 - **One light half on each side, of opposite hand,** <<WHERE>> sheets off the boundary, with 16 sheets on each side. Both run equally fast to the last digit, and in all four directions tried alike to <<EVENLY>> parts in a million. There is no other light wave at rest; the next level is at <<NEXTLEVEL>> hop. In motion I found none either, on a net of <<WAVES>> wave numbers with ten sheets on each side.
 - **The two sides are exact mirror images,** to the last digit. **So the question this thread began with changes.** What keeps voxel and gap almost, but not exactly, equal? In this picture nothing has to. They are equal exactly, as a left glove is to a right one, and the electron's weight is not a difference between them but a leak.
+- **It is the thickness that makes the electron light there, and not the likeness.** Sections 9DB and 9DC found that a lone electron between two sides exactly alike weighs nothing only at one setting of a dial that the likeness leaves free. That stands. Here it always has its leak. What the likeness does is to keep the two halves equally fast.
 - **The leak falls evenly,** tenfold for every four sheets, from <<LEAK16>> hop with 16 sheets on each side to <<LEAK40>> with 40.
 - **It takes both at once,** the other hand in the gap and sheets that point outward from each middle. If only one of them changes over, both sides hold the same half, and two twins sit at the boundary.
 
