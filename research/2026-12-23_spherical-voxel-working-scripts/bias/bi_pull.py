@@ -80,7 +80,7 @@ if __name__ == "__main__":
         out["lines at " + w + ": trim 1 in, if they are joined by"] = {"%g GeV" % j: (lambda t, g: (math.log(4 / t)) / (g / t) ** 2 / max(math.log(K * t / g), 1) / (2 * C * p0 * math.pi / 2))(j * d / HOP, 174.1 * d / HOP) for j in (1e3, 1e4)}
     # picture: gap against pull
     pulls = {"empty": [], "crowd": [], "lines": []}
-    for g in np.logspace(-10, 0, 61):
+    for g in np.logspace(-12, 0, 73):
         pulls["empty"].append([1 / (p0 * (1 - C * g * g * math.log(K / g))) if g < .1 else 1 / P_empty(g, 1., 1500), g]); pulls["crowd"].append([1 / cr.P(g, 1.), g]); pulls["lines"].append([1 / P_empty(g, 0., 2), g])
     out["for the picture: pull in hops, gap in hops"] = pulls
 
