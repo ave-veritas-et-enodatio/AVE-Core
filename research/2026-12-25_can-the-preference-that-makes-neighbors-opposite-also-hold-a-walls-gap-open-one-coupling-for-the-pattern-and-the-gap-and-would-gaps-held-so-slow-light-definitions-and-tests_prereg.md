@@ -1,6 +1,6 @@
 # Can the preference that makes neighbors opposite also hold a wall's gap open? One coupling for the pattern and the gap, and whether gaps held so would slow light. Definitions and tests
 
-**Date:** 2026-12-25, committed 21:27Z *(corrected 21:52Z: this line first said 21:33Z, a time read ahead of the clock; the commit's own time is right)* · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-25, committed 21:27Z *(corrected 21:48Z: this line first said 21:33Z, a time read ahead of the clock; the commit's own time is right)* · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** test note, hypothesis level, *mine*. Twelve lines, Q1948 to Q1959. **None is worked by a script at this commit;** section 6 says what I have by hand. Paper only: energies of fixed walls, waves of fixed foams, small matrices. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 **Comes after:** version 2 of the circuit (Q1929 to Q1939) and its control view (Q1940 to Q1947). Both end with the same open point: nothing known holds a wall's gap.
 

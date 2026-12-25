@@ -108,8 +108,15 @@ def pull_left(x):
     return float((f[1:] + f[:-1]).sum() / 2 * np.log(kap[1] / kap[0]) / (4 * np.pi ** 2) / (-np.pi ** 2 / 720))
 
 
-def rest():
-    t0 = time.time()
+KINDS = {'one electron and light': dict(kinds=1., light=1.), 'all known matter and light': dict(kinds=22.5, light=1.),
+         'all known matter, light, W, Z and gluons': dict(kinds=22.5, light=12.),
+         'light only': dict(kinds=0., light=1.), 'no pull of light, no matter': dict(kinds=0., light=0.),
+         'no pull of light, one electron': dict(kinds=1., light=0.), 'no pull of light, all known matter': dict(kinds=22.5, light=0.)}
+SHARE = {'any': 1., 'thin': .3}
+
+
+def stage(t0):
+    """Kelvin's checkerboard with every pair of gaps: gives back state(gap opposite, gap alike, depths, waves), the two spacings and what there is to store"""
     foam = fc.kelvin()
     n = Lumps(foam)
     f = pieces(n)
@@ -168,13 +175,18 @@ def rest():
                 least = np.minimum(least, np.where(cl > np.interp(u, ub, low), cs - need(pts), -1e9))
             gain = R2 * (4 * Al * Jl - 3 * As * Js)
             en = R2 * (4 * Al * (-Jl + w(tl, 1, 0)) + 3 * As * (Js + w(ts, -1, 0))) + q(u, 0) - q(0, 0)
-        return dict(held=ok & (least > 0), least_bend=least, l=l, J0=J0, u=u, gain=gain, energy=en, opposite_wall=R2 * (-Jl + w(tl, 1, 0)), alike_wall=R2 * (Js + w(ts, -1, 0)))
+            # the same gaps with other signs: what one wall wins or loses if its two voxels change from opposite to alike, or back
+            to_alike, to_opposite = R2 * Al * (2 * Jl - w(tl, 1, 0) + w(tl, -1, 0)), R2 * As * (-2 * Js + w(ts, 1, 0) - w(ts, -1, 0))
+            signs = dict(one_voxel_turned=8 * to_alike + 6 * to_opposite, all_alike=4 * to_alike, small_walls_opposite=2 * to_alike + 3 * to_opposite)
+        return dict(held=ok & (least > 0), least_bend=least, l=l, J0=J0, u=u, gain=gain, energy=en, opposite_wall=R2 * (-Jl + w(tl, 1, 0)), alike_wall=R2 * (Js + w(ts, -1, 0)), **signs)
+    return state, hl, hs, res
+
+
+def rest():
+    t0 = time.time()
+    state, hl, hs, res = stage(t0)
     tls, tss = np.meshgrid(np.geomspace(.008, .95, 260), np.geomspace(.012, 1.2, 270), indexing='ij')
-    kinds = {'one electron and light': dict(kinds=1., light=1.), 'all known matter and light': dict(kinds=22.5, light=1.),
-             'all known matter, light, W, Z and gluons': dict(kinds=22.5, light=12.),
-             'light only': dict(kinds=0., light=1.), 'no pull of light, no matter': dict(kinds=0., light=0.),
-             'no pull of light, one electron': dict(kinds=1., light=0.), 'no pull of light, all known matter': dict(kinds=22.5, light=0.)}
-    share = {'any': 1., 'thin': .3}
+    kinds, share = KINDS, SHARE
 
     def look(M, most, kw, step=1):
         st = state(tls[::step, ::step], tss[::step, ::step], M, **kw)
@@ -386,5 +398,107 @@ def shut():
     save('gap_shut', res)
 
 
+def sill():
+    """added after: how high the sill is that one wall has to cross from its rest to shut, all other walls held, light's long waves counted in"""
+    t0 = time.time()
+    r = load('gap_rest')
+    box = kelvin_box(1)
+    n = Lumps(box)
+    f = pieces(n)
+    A = np.array([w.area for w in box.walls])
+    big = A > A.mean()
+    ks = even_grid(box, 4)
+    ks = ks[:len(ks) // 2]
+    kinds = {'one electron and light': dict(kinds=1., light=1.), 'all known matter, light, W, Z and gluons': dict(kinds=22.5, light=12.)}
+    res = []
+    for name, kw in kinds.items():
+        st = next(q for q in r[name]['rows'] if q['depths_across'] == 100.)['thin']
+        for times in (1.1, 1.5, 2., 3.):
+            l, J0 = st['reach'], st['strength'] * times
+            # the rest of the whole foam at this strength, always downhill
+            x = np.log(np.where(big, st['opposite'], st['alike']) / n.h)
+            sg = np.where(big, 1., -1.)
+
+            def push(x):
+                t = np.exp(x) * n.h
+                J = J0 * np.exp(-t / l)
+                d1 = sg * J / l + np.where(big, walls(t, 100., 1, 1, **kw), walls(t, 100., -1, 1, **kw))
+                d2 = -sg * J / l ** 2 + np.where(big, walls(t, 100., 1, 2, **kw), walls(t, 100., -1, 2, **kw))
+                g, H = slopes(n, f, ks, x)
+                return R2 * A * t * d1 + g, np.diag(R2 * A * (t ** 2 * d2 + t * d1)) + H
+            for _ in range(200):
+                g, H = push(x)
+                w, v = np.linalg.eigh(H)
+                step = v @ ((v.T @ g) / np.maximum(abs(w), .3))
+                x = x - step * min(1, .05 / abs(step).max())
+                if abs(step).max() < 1e-10:
+                    break
+            t = np.exp(x) * n.h
+            row = dict(waves=name, times_least=times, opposite=float(t[big].mean()), alike=float(t[~big].mean()), least_bend=float(w[0]))
+            for which, i in (('opposite', int(np.nonzero(big)[0][0])), ('alike', int(np.nonzero(~big)[0][0]))):
+                sign = 1 if which == 'opposite' else -1
+                go = np.linspace(0, -3.5, 141)
+                en = []
+                for y in go:
+                    z = x.copy()
+                    z[i] += y
+                    tt = np.exp(z[i]) * n.h[i]
+                    en.append(R2 * A[i] * (-sign * J0 * np.exp(-tt / l) + float(walls(tt, 100., sign, 0, **kw))) + noise(n, f, ks, z))
+                en = np.array(en) - en[0]
+                k = int(en.argmax())
+                row[which + '_sill'] = float(en[k])
+                row[which + '_sill_at_gap'] = float(np.exp(x[i] + go[k]) * n.h[i])
+            res.append(row)
+            print({k: (round(v, 4) if isinstance(v, float) else v) for k, v in row.items()}, round(time.time() - t0, 1), 's', flush=True)
+    save('gap_sill', res)
+
+
+def signs():
+    """added after: does the coupling that lets both gaps rest also keep the signs? At the same gaps: one voxel turned, all voxels alike, and the
+    other checkerboard, in which the small walls are the opposite ones. With couplings between neighbors over large and small walls only, no fourth
+    pattern on Kelvin's foam can lie lower than all of these. A pattern stays if each of the three costs energy."""
+    t0 = time.time()
+    state, hl, hs, _ = stage(t0)
+    tls, tss = np.meshgrid(np.geomspace(.008, .95, 260), np.geomspace(.012, 1.2, 270), indexing='ij')
+    ways = ('one_voxel_turned', 'all_alike', 'small_walls_opposite')
+
+    def look(M, most, kw, step=1):
+        st = state(tls[::step, ::step], tss[::step, ::step], M, **kw)
+        h = st['held'] & (tls[::step, ::step] / hl < most) & (tss[::step, ::step] / hs < most)
+        with np.errstate(invalid='ignore'):
+            return st, h, h & (np.minimum.reduce([st[k] for k in ways]) > 0)
+
+    def faintest(kw, most, which, rounds=14):
+        if not look(np.inf, most, kw)[which].any():
+            return None
+        lo, hi = .02, 2000.
+        for _ in range(rounds):
+            mid = np.sqrt(lo * hi)
+            lo, hi = (lo, mid) if look(mid, most, kw)[which].any() else (mid, hi)
+        return float(hi)
+    res = {}
+    for name in ('one electron and light', 'all known matter and light', 'all known matter, light, W, Z and gluons'):
+        kw = KINDS[name]
+        res[name] = dict(faintest_voxel_in_depths={k: dict(gaps_rest=faintest(kw, v, 1), signs_stay_too=faintest(kw, v, 2)) for k, v in SHARE.items()}, rows=[])
+        for M in (3., 6., 12., 25., 40., 60., 100., 200., 1000., np.inf):
+            row = dict(depths_across=M)
+            for key, most in SHARE.items():
+                st, h, both = look(M, most, kw)
+                if not h.any():
+                    continue
+                i = np.unravel_index(np.where(h, st['gain'], np.inf).argmin(), h.shape)
+                row[key] = dict(gaps_rest=dict(least_gain=float(st['gain'][i]), **{k: float(st[k][i]) for k in ways}))
+                if both.any():
+                    j = np.unravel_index(np.where(both, st['gain'], np.inf).argmin(), h.shape)
+                    row[key]['signs_stay_too'] = dict(least_gain=float(st['gain'][j]), opposite=float(tls[j]), alike=float(tss[j]), share_ratio=float(np.exp(st['u'][j])),
+                                                      share_ratio_from_to=[float(np.exp(st['u'][both].min())), float(np.exp(st['u'][both].max()))], energy=float(st['energy'][j]))
+            res[name]['rows'].append(row)
+        print(name, res[name]['faintest_voxel_in_depths'])
+        for r in res[name]['rows']:
+            print('  ', r['depths_across'], *[(k, {a: ({x: (round(y, 2) if isinstance(y, float) else np.round(y, 2).tolist()) for x, y in b.items()}) for a, b in v.items()}) for k, v in r.items() if isinstance(v, dict)])
+        print(round(time.time() - t0, 1), 's', flush=True)
+    save('gap_signs', res)
+
+
 if __name__ == '__main__':
-    {'rest': rest, 'pattern': pattern, 'shut': shut}[sys.argv[1]]()
+    {'rest': rest, 'pattern': pattern, 'shut': shut, 'sill': sill, 'signs': signs}[sys.argv[1]]()

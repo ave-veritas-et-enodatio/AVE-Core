@@ -1,0 +1,90 @@
+[
+ {
+  "waves": "one electron and light",
+  "times_least": 1.1,
+  "opposite": 0.13520673980442585,
+  "alike": 0.4701553833324091,
+  "least_bend": 0.6726537657468499,
+  "opposite_sill": 5.800080148938051,
+  "opposite_sill_at_gap": 0.053613720403152314,
+  "alike_sill": 0.04094214589431644,
+  "alike_sill_at_gap": 0.29238260711100816
+ },
+ {
+  "waves": "one electron and light",
+  "times_least": 1.5,
+  "opposite": 0.11584349900901814,
+  "alike": 0.6113234013658656,
+  "least_bend": 0.8844367060929851,
+  "opposite_sill": 4.01542900225083,
+  "opposite_sill_at_gap": 0.05472059428434705,
+  "alike_sill": 0.40648692498882966,
+  "alike_sill_at_gap": 0.2305865125494251
+ },
+ {
+  "waves": "one electron and light",
+  "times_least": 2.0,
+  "opposite": 0.10000589864811546,
+  "alike": 0.7264693023084395,
+  "least_bend": 0.7919559824065022,
+  "opposite_sill": 2.288836909737938,
+  "opposite_sill_at_gap": 0.05627380607870951,
+  "alike_sill": 1.0791380944636408,
+  "alike_sill_at_gap": 0.1979859815422871
+ },
+ {
+  "waves": "one electron and light",
+  "times_least": 3.0,
+  "opposite": 0.07734336836854509,
+  "alike": 0.924681466038332,
+  "least_bend": 0.4238255100301539,
+  "opposite_sill": 0.19568296579609878,
+  "opposite_sill_at_gap": 0.06175993405576423,
+  "alike_sill": 2.8284590219188708,
+  "alike_sill_at_gap": 0.16475331872188725
+ },
+ {
+  "waves": "all known matter, light, W, Z and gluons",
+  "times_least": 1.1,
+  "opposite": 0.1941122550832219,
+  "alike": 0.45891889211341524,
+  "least_bend": 5.950691218202623,
+  "opposite_sill": 3070.323435831697,
+  "opposite_sill_at_gap": 0.023770293437623078,
+  "alike_sill": 0.3443489898600802,
+  "alike_sill_at_gap": 0.292619604922589
+ },
+ {
+  "waves": "all known matter, light, W, Z and gluons",
+  "times_least": 1.5,
+  "opposite": 0.164196688515759,
+  "alike": 0.5663919351288191,
+  "least_bend": 7.427858484297985,
+  "opposite_sill": 2986.0956829653546,
+  "opposite_sill_at_gap": 0.023360931416159567,
+  "alike_sill": 4.036301159205696,
+  "alike_sill_at_gap": 0.2302777763451435
+ },
+ {
+  "waves": "all known matter, light, W, Z and gluons",
+  "times_least": 2.0,
+  "opposite": 0.14282281376730654,
+  "alike": 0.6392238705875491,
+  "least_bend": 7.22979421869362,
+  "opposite_sill": 2889.4894370255874,
+  "opposite_sill_at_gap": 0.023608452328414478,
+  "alike_sill": 11.80747599991789,
+  "alike_sill_at_gap": 0.1925305299370843
+ },
+ {
+  "waves": "all known matter, light, W, Z and gluons",
+  "times_least": 3.0,
+  "opposite": 0.11906317666885284,
+  "alike": 0.7282304001387595,
+  "least_bend": 6.5245364256331575,
+  "opposite_sill": 2712.443955200954,
+  "opposite_sill_at_gap": 0.023444929572996726,
+  "alike_sill": 34.283689132935955,
+  "alike_sill_at_gap": 0.15847826931958825
+ }
+]

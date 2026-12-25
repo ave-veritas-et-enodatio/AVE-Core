@@ -1,0 +1,918 @@
+{
+ "one electron and light": {
+  "faintest_voxel_in_depths": {
+   "any": {
+    "gaps_rest": 36.53833435881848,
+    "signs_stay_too": 36.53833435881848
+   },
+   "thin": {
+    "gaps_rest": 70.48360377540743,
+    "signs_stay_too": 111.44554451947515
+   }
+  },
+  "rows": [
+   {
+    "depths_across": 3.0
+   },
+   {
+    "depths_across": 6.0
+   },
+   {
+    "depths_across": 12.0
+   },
+   {
+    "depths_across": 25.0
+   },
+   {
+    "depths_across": 40.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 8.616976799127327,
+      "one_voxel_turned": 19.61541437845045,
+      "all_alike": 10.798192497388625,
+      "small_walls_opposite": 4.408610940530912
+     },
+     "signs_stay_too": {
+      "least_gain": 8.616976799127327,
+      "opposite": 0.24716177834387,
+      "alike": 1.2,
+      "share_ratio": 4.204656931604818,
+      "share_ratio_from_to": [
+       3.779533494765708,
+       5.860215648556286
+      ],
+      "energy": -5.201582897825082
+     }
+    }
+   },
+   {
+    "depths_across": 60.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 8.523868534100107,
+      "one_voxel_turned": 23.374931118329904,
+      "all_alike": 12.896719335037966,
+      "small_walls_opposite": 5.239105891645968
+     },
+     "signs_stay_too": {
+      "least_gain": 8.523868534100107,
+      "opposite": 0.28645912341100555,
+      "alike": 1.2,
+      "share_ratio": 3.6278491401031774,
+      "share_ratio_from_to": [
+       2.6037249083677727,
+       8.319683357501786
+      ],
+      "energy": -5.41956756662067
+     }
+    }
+   },
+   {
+    "depths_across": 100.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 8.539289189894516,
+      "one_voxel_turned": 24.413110989492267,
+      "all_alike": 13.57292125288211,
+      "small_walls_opposite": 5.420094868305078
+     },
+     "signs_stay_too": {
+      "least_gain": 8.539289189894516,
+      "opposite": 0.302756282418842,
+      "alike": 1.1399253541941765,
+      "share_ratio": 3.260722807345095,
+      "share_ratio_from_to": [
+       2.205700552981616,
+       13.94413289219439
+      ],
+      "energy": -5.561051180600983
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 21.011385688500198,
+      "one_voxel_turned": 0.34827117591360324,
+      "all_alike": 1.6792440760276033,
+      "small_walls_opposite": -0.665486450057
+     }
+    }
+   },
+   {
+    "depths_across": 200.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 8.44381342356257,
+      "one_voxel_turned": 25.09189858339535,
+      "all_alike": 13.955410291062199,
+      "small_walls_opposite": 5.568244146166574
+     },
+     "signs_stay_too": {
+      "least_gain": 8.44381342356257,
+      "opposite": 0.31998061521875065,
+      "alike": 1.1796313389267514,
+      "share_ratio": 3.1926643615970947,
+      "share_ratio_from_to": [
+       2.000957126518113,
+       16.443480386107474
+      ],
+      "energy": -5.55360358143753
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 18.547396156874875,
+      "one_voxel_turned": 11.062398190131375,
+      "all_alike": 7.135483507945995,
+      "small_walls_opposite": 1.9634573410926897
+     },
+     "signs_stay_too": {
+      "least_gain": 18.547396156874875,
+      "opposite": 0.1617139323632492,
+      "alike": 0.37463214409761386,
+      "share_ratio": 2.006264699160194,
+      "share_ratio_from_to": [
+       2.006264699160194,
+       2.848271809324711
+      ],
+      "energy": -10.17944188351227
+     }
+    }
+   },
+   {
+    "depths_across": 1000.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 8.463533250979102,
+      "one_voxel_turned": 25.332960802747337,
+      "all_alike": 14.148821934388979,
+      "small_walls_opposite": 5.59206943417918
+     },
+     "signs_stay_too": {
+      "least_gain": 8.463533250979102,
+      "opposite": 0.32593713028818794,
+      "alike": 1.1399253541941765,
+      "share_ratio": 3.028818208828378,
+      "share_ratio_from_to": [
+       1.8709976005918463,
+       16.443480386107474
+      ],
+      "energy": -5.616657383869517
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 17.901157592670522,
+      "one_voxel_turned": 14.228666442821602,
+      "all_alike": 8.691241853169206,
+      "small_walls_opposite": 2.768712294826198
+     },
+     "signs_stay_too": {
+      "least_gain": 17.901157592670522,
+      "opposite": 0.17091411994367775,
+      "alike": 0.37463214409761386,
+      "share_ratio": 1.8982688731023565,
+      "share_ratio_from_to": [
+       1.8709976005918463,
+       16.431467058089375
+      ],
+      "energy": -9.705673063890824
+     }
+    }
+   },
+   {
+    "depths_across": Infinity,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 8.410691027796528,
+      "one_voxel_turned": 25.502921980057312,
+      "all_alike": 14.219281386270023,
+      "small_walls_opposite": 5.641820296893645
+     },
+     "signs_stay_too": {
+      "least_gain": 8.410691027796528,
+      "opposite": 0.3320045272988583,
+      "alike": 1.1796313389267514,
+      "share_ratio": 3.0770384817410017,
+      "share_ratio_from_to": [
+       1.839239503929082,
+       16.443480386107474
+      ],
+      "energy": -5.583230561442455
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 17.503913984305992,
+      "one_voxel_turned": 14.843484584874933,
+      "all_alike": 9.02020302345132,
+      "small_walls_opposite": 2.9116407807118065
+     },
+     "signs_stay_too": {
+      "least_gain": 17.503913984305992,
+      "opposite": 0.1740957268367332,
+      "alike": 0.37463214409761386,
+      "share_ratio": 1.863577927831776,
+      "share_ratio_from_to": [
+       1.839239503929082,
+       16.431467058089375
+      ],
+      "energy": -9.493452622285108
+     }
+    }
+   }
+  ]
+ },
+ "all known matter and light": {
+  "faintest_voxel_in_depths": {
+   "any": {
+    "gaps_rest": 2.1341662019435708,
+    "signs_stay_too": 2.1341662019435708
+   },
+   "thin": {
+    "gaps_rest": 4.532905606219653,
+    "signs_stay_too": 4.609999667878709
+   }
+  },
+  "rows": [
+   {
+    "depths_across": 3.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 9.006466253830686,
+      "one_voxel_turned": 23.819095719878092,
+      "all_alike": 13.77929143849106,
+      "small_walls_opposite": 5.019902140693516
+     },
+     "signs_stay_too": {
+      "least_gain": 9.006466253830686,
+      "opposite": 0.5074320325170093,
+      "alike": 1.2,
+      "share_ratio": 2.048019080282424,
+      "share_ratio_from_to": [
+       1.877703531395854,
+       4.963889236012546
+      ],
+      "energy": -4.878057617115229
+     }
+    }
+   },
+   {
+    "depths_across": 6.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 8.030504159017505,
+      "one_voxel_turned": 20.627857523717967,
+      "all_alike": 12.331174524368965,
+      "small_walls_opposite": 4.148341499674501
+     },
+     "signs_stay_too": {
+      "least_gain": 8.030504159017505,
+      "opposite": 0.6569317272049832,
+      "alike": 1.1796313389267514,
+      "share_ratio": 1.5550941814872186,
+      "share_ratio_from_to": [
+       1.2749684161333918,
+       10.191043376920344
+      ],
+      "energy": -4.3428612219289615
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 28.624043874620497,
+      "one_voxel_turned": 7.509756972617699,
+      "all_alike": 3.825023884989017,
+      "small_walls_opposite": 1.8423665438143408
+     },
+     "signs_stay_too": {
+      "least_gain": 28.624043874620497,
+      "opposite": 0.2338572326209932,
+      "alike": 0.37463214409761386,
+      "share_ratio": 1.3873462463680983,
+      "share_ratio_from_to": [
+       1.3873462463680983,
+       2.159876430699863
+      ],
+      "energy": -2.6385106389627335
+     }
+    }
+   },
+   {
+    "depths_across": 12.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 7.481886347180162,
+      "one_voxel_turned": 18.50011321833934,
+      "all_alike": 11.217250979346105,
+      "small_walls_opposite": 3.6414311194966174
+     },
+     "signs_stay_too": {
+      "least_gain": 7.481886347180162,
+      "opposite": 0.7338059815472125,
+      "alike": 1.1796313389267514,
+      "share_ratio": 1.3921809474172153,
+      "share_ratio_from_to": [
+       1.0437127582509202,
+       16.441853514245455
+      ],
+      "energy": -3.9480639076810364
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 22.93447226187971,
+      "one_voxel_turned": -2.304077804274827,
+      "all_alike": -2.318555796286211,
+      "small_walls_opposite": 0.007238996005692
+     },
+     "signs_stay_too": {
+      "least_gain": 64.24749115732055,
+      "opposite": 0.21325536413952906,
+      "alike": 0.37463214409761386,
+      "share_ratio": 1.5213730035437252,
+      "share_ratio_from_to": [
+       1.5213730035437252,
+       6.067340053016698
+      ],
+      "energy": -0.6734115858697773
+     }
+    }
+   },
+   {
+    "depths_across": 25.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 7.172952344985333,
+      "one_voxel_turned": 17.32581044283718,
+      "all_alike": 10.597555975126618,
+      "small_walls_opposite": 3.3641272338552826
+     },
+     "signs_stay_too": {
+      "least_gain": 7.172952344985333,
+      "opposite": 0.7755534833191076,
+      "alike": 1.1796313389267514,
+      "share_ratio": 1.3172408203735402,
+      "share_ratio_from_to": [
+       0.975828436069482,
+       16.443480386107474
+      ],
+      "energy": -3.729159487969591
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 21.665325179170654,
+      "one_voxel_turned": -18.471690941834183,
+      "all_alike": -13.219950241134653,
+      "small_walls_opposite": -2.625870350349766
+     },
+     "signs_stay_too": {
+      "least_gain": 95.99595526345574,
+      "opposite": 0.21722516333898068,
+      "alike": 0.37463214409761386,
+      "share_ratio": 1.4935698464936809,
+      "share_ratio_from_to": [
+       1.4935698464936809,
+       13.410209972760056
+      ],
+      "energy": 0.7388728381530001
+     }
+    }
+   },
+   {
+    "depths_across": 40.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 7.112596137991794,
+      "one_voxel_turned": 17.04717808823945,
+      "all_alike": 10.391891282007911,
+      "small_walls_opposite": 3.327643403115769
+     },
+     "signs_stay_too": {
+      "least_gain": 7.112596137991794,
+      "opposite": 0.7899905954153718,
+      "alike": 1.2,
+      "share_ratio": 1.3154972863884613,
+      "share_ratio_from_to": [
+       0.9706721579167731,
+       16.443480386107474
+      ],
+      "energy": -3.6565944306590996
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 26.119751455122948,
+      "one_voxel_turned": -19.701639793108374,
+      "all_alike": -14.31042229852122,
+      "small_walls_opposite": -2.6956087472935772
+     },
+     "signs_stay_too": {
+      "least_gain": 108.74863728148966,
+      "opposite": 0.22126886129238654,
+      "alike": 0.37463214409761386,
+      "share_ratio": 1.4662747933341018,
+      "share_ratio_from_to": [
+       1.4662747933341018,
+       16.42821585233588
+      ],
+      "energy": 1.5937144886431458
+     }
+    }
+   },
+   {
+    "depths_across": 60.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 7.066207357560986,
+      "one_voxel_turned": 16.550087863688937,
+      "all_alike": 10.106962323164296,
+      "small_walls_opposite": 3.2215627702623197
+     },
+     "signs_stay_too": {
+      "least_gain": 7.066207357560986,
+      "opposite": 0.7899905954153718,
+      "alike": 1.1796313389267514,
+      "share_ratio": 1.2931681877474408,
+      "share_ratio_from_to": [
+       0.9529330824975282,
+       16.443480386107474
+      ],
+      "energy": -3.5538541899016547
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 28.609883370045683,
+      "one_voxel_turned": -20.847142716366967,
+      "all_alike": -15.217825638257356,
+      "small_walls_opposite": -2.814658539054806
+     },
+     "signs_stay_too": {
+      "least_gain": 121.25247970676175,
+      "opposite": 0.22126886129238654,
+      "alike": 0.37463214409761386,
+      "share_ratio": 1.4662747933341018,
+      "share_ratio_from_to": [
+       1.4662747933341018,
+       16.42984137479235
+      ],
+      "energy": 1.5521581430918623
+     }
+    }
+   },
+   {
+    "depths_across": 100.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 7.002370217846719,
+      "one_voxel_turned": 16.63346569776444,
+      "all_alike": 10.172724789551165,
+      "small_walls_opposite": 3.2303704541066374
+     },
+     "signs_stay_too": {
+      "least_gain": 7.002370217846719,
+      "opposite": 0.804696457778592,
+      "alike": 1.2,
+      "share_ratio": 1.2914565169209,
+      "share_ratio_from_to": [
+       0.9516717556473858,
+       16.443480386107474
+      ],
+      "energy": -3.5791407029861713
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 30.123648957388575,
+      "one_voxel_turned": -23.227976459475883,
+      "all_alike": -16.907157944187677,
+      "small_walls_opposite": -3.160409257644104
+     },
+     "signs_stay_too": {
+      "least_gain": 124.40630652823391,
+      "opposite": 0.22538783364258436,
+      "alike": 0.37463214409761386,
+      "share_ratio": 1.4394785584445444,
+      "share_ratio_from_to": [
+       1.4394785584445444,
+       16.431467058089375
+      ],
+      "energy": 2.468285560059325
+     }
+    }
+   },
+   {
+    "depths_across": 200.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 6.95428142650779,
+      "one_voxel_turned": 16.280762445605813,
+      "all_alike": 9.995808168139689,
+      "small_walls_opposite": 3.1424771387330614
+     },
+     "signs_stay_too": {
+      "least_gain": 6.95428142650779,
+      "opposite": 0.804696457778592,
+      "alike": 1.1796313389267514,
+      "share_ratio": 1.269535483517567,
+      "share_ratio_from_to": [
+       0.950412098322053,
+       16.443480386107474
+      ],
+      "energy": -3.515222081964229
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 31.362802362494204,
+      "one_voxel_turned": -25.08012025589167,
+      "all_alike": -18.222107481150996,
+      "small_walls_opposite": -3.429006387370338
+     },
+     "signs_stay_too": {
+      "least_gain": 133.31423710328903,
+      "opposite": 0.22538783364258436,
+      "alike": 0.37463214409761386,
+      "share_ratio": 1.4394785584445444,
+      "share_ratio_from_to": [
+       1.4394785584445444,
+       16.431467058089375
+      ],
+      "energy": 2.396293126148917
+     }
+    }
+   },
+   {
+    "depths_across": 1000.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 6.955256930812461,
+      "one_voxel_turned": 16.1064084171296,
+      "all_alike": 9.866186054251633,
+      "small_walls_opposite": 3.1201111814389826
+     },
+     "signs_stay_too": {
+      "least_gain": 6.955256930812461,
+      "opposite": 0.804696457778592,
+      "alike": 1.1796313389267514,
+      "share_ratio": 1.269535483517567,
+      "share_ratio_from_to": [
+       0.9491541083117031,
+       16.443480386107474
+      ],
+      "energy": -3.4682643437054157
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 35.29594886522756,
+      "one_voxel_turned": -26.059786370897406,
+      "all_alike": -19.049611314034248,
+      "small_walls_opposite": -3.505087528431579
+     },
+     "signs_stay_too": {
+      "least_gain": 141.0865093571112,
+      "opposite": 0.22538783364258436,
+      "alike": 0.37463214409761386,
+      "share_ratio": 1.4394785584445444,
+      "share_ratio_from_to": [
+       1.4394785584445444,
+       16.431467058089375
+      ],
+      "energy": 2.2884695703451783
+     }
+    }
+   },
+   {
+    "depths_across": Infinity,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 6.955905265161445,
+      "one_voxel_turned": 16.063868984125932,
+      "all_alike": 9.834496851673231,
+      "small_walls_opposite": 3.1146860662263496
+     },
+     "signs_stay_too": {
+      "least_gain": 6.955905265161445,
+      "opposite": 0.804696457778592,
+      "alike": 1.1796313389267514,
+      "share_ratio": 1.269535483517567,
+      "share_ratio_from_to": [
+       0.9491541083117031,
+       16.443480386107474
+      ],
+      "energy": -3.4567768743906253
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 35.6083077506309,
+      "one_voxel_turned": -26.433789454972107,
+      "all_alike": -19.31670123740455,
+      "small_walls_opposite": -3.558544108783778
+     },
+     "signs_stay_too": {
+      "least_gain": 143.12510036837477,
+      "opposite": 0.22538783364258436,
+      "alike": 0.37463214409761386,
+      "share_ratio": 1.4394785584445444,
+      "share_ratio_from_to": [
+       1.4394785584445444,
+       16.431467058089375
+      ],
+      "energy": 2.253826723606192
+     }
+    }
+   }
+  ]
+ },
+ "all known matter, light, W, Z and gluons": {
+  "faintest_voxel_in_depths": {
+   "any": {
+    "gaps_rest": 9.056800886215857,
+    "signs_stay_too": 9.056800886215857
+   },
+   "thin": {
+    "gaps_rest": 29.36561344832524,
+    "signs_stay_too": 63.43248624242498
+   }
+  },
+  "rows": [
+   {
+    "depths_across": 3.0
+   },
+   {
+    "depths_across": 6.0
+   },
+   {
+    "depths_across": 12.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 12.152319305411858,
+      "one_voxel_turned": 18.14047128785068,
+      "all_alike": 10.71484937052547,
+      "small_walls_opposite": 3.7128109586626046
+     },
+     "signs_stay_too": {
+      "least_gain": 12.152319305411858,
+      "opposite": 0.5168780001933212,
+      "alike": 1.2,
+      "share_ratio": 2.0105914435372303,
+      "share_ratio_from_to": [
+       2.0105914435372303,
+       3.1884384685551383
+      ],
+      "energy": -6.3962188021354125
+     }
+    }
+   },
+   {
+    "depths_across": 25.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 10.731917080736434,
+      "one_voxel_turned": 19.395326338016815,
+      "all_alike": 11.420589751978707,
+      "small_walls_opposite": 3.987368293019054
+     },
+     "signs_stay_too": {
+      "least_gain": 10.731917080736434,
+      "opposite": 0.6102103413493097,
+      "alike": 1.2,
+      "share_ratio": 1.7030692764782691,
+      "share_ratio_from_to": [
+       1.6566796847719094,
+       7.178363563403401
+      ],
+      "energy": -5.719421536017798
+     }
+    }
+   },
+   {
+    "depths_across": 40.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 10.410923065126463,
+      "one_voxel_turned": 19.091010208850292,
+      "all_alike": 11.308562191972024,
+      "small_walls_opposite": 3.891224008439135
+     },
+     "signs_stay_too": {
+      "least_gain": 10.410923065126463,
+      "opposite": 0.6331402163035804,
+      "alike": 1.1796313389267514,
+      "share_ratio": 1.6135299579848232,
+      "share_ratio_from_to": [
+       1.5593733751530308,
+       12.95241764036622
+      ],
+      "energy": -5.52698817277489
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 206.84019892299054,
+      "one_voxel_turned": -88.29429469808834,
+      "all_alike": -43.58666584882462,
+      "small_walls_opposite": -22.353814424631857
+     }
+    }
+   },
+   {
+    "depths_across": 60.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 10.021846174706747,
+      "one_voxel_turned": 19.096346490870285,
+      "all_alike": 11.34051340685812,
+      "small_walls_opposite": 3.8779165420060826
+     },
+     "signs_stay_too": {
+      "least_gain": 10.021846174706747,
+      "opposite": 0.6569317272049832,
+      "alike": 1.2,
+      "share_ratio": 1.5819459488779632,
+      "share_ratio_from_to": [
+       1.512884936852433,
+       16.376651307355313
+      ],
+      "energy": -5.38564906783346
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 174.402856817558,
+      "one_voxel_turned": -24.990971880580833,
+      "all_alike": -12.141991205951717,
+      "small_walls_opposite": -6.424490337314559
+     }
+    }
+   },
+   {
+    "depths_across": 100.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 10.098202250076218,
+      "one_voxel_turned": 18.809285178082202,
+      "all_alike": 11.165008729447763,
+      "small_walls_opposite": 3.82213822431722
+     },
+     "signs_stay_too": {
+      "least_gain": 10.098202250076218,
+      "opposite": 0.6569317272049832,
+      "alike": 1.1796313389267514,
+      "share_ratio": 1.5550941814872186,
+      "share_ratio_from_to": [
+       1.4813077058269066,
+       16.443480386107474
+      ],
+      "energy": -5.3338248677655535
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 158.52955241122274,
+      "one_voxel_turned": -5.572688716573041,
+      "all_alike": -2.678276078662034,
+      "small_walls_opposite": -1.4472063189555036
+     },
+     "signs_stay_too": {
+      "least_gain": 293.5924307573007,
+      "opposite": 0.1677906570533836,
+      "alike": 0.37463214409761386,
+      "share_ratio": 1.9336055985497647,
+      "share_ratio_from_to": [
+       1.9336055985497647,
+       9.445879002346052
+      ],
+      "energy": -84.43789320955722
+     }
+    }
+   },
+   {
+    "depths_across": 200.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 9.937575376567212,
+      "one_voxel_turned": 18.84694708217589,
+      "all_alike": 11.16341889256168,
+      "small_walls_opposite": 3.841764094807106
+     },
+     "signs_stay_too": {
+      "least_gain": 9.937575376567212,
+      "opposite": 0.669160667167527,
+      "alike": 1.2,
+      "share_ratio": 1.5530358186476478,
+      "share_ratio_from_to": [
+       1.4505330726352177,
+       16.443480386107474
+      ],
+      "energy": -5.262901227037326
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 153.80186709594645,
+      "one_voxel_turned": 1.9374128394563996,
+      "all_alike": 0.7002770661353642,
+      "small_walls_opposite": 0.6185678866605177
+     },
+     "signs_stay_too": {
+      "least_gain": 153.80186709594645,
+      "opposite": 0.21325536413952906,
+      "alike": 0.37463214409761386,
+      "share_ratio": 1.5213730035437252,
+      "share_ratio_from_to": [
+       1.4975315657885269,
+       16.42659049070405
+      ],
+      "energy": -40.46215312401485
+     }
+    }
+   },
+   {
+    "depths_across": 1000.0,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 9.712686324484071,
+      "one_voxel_turned": 18.76672018745989,
+      "all_alike": 11.179259665036325,
+      "small_walls_opposite": 3.793730261211783
+     },
+     "signs_stay_too": {
+      "least_gain": 9.712686324484071,
+      "opposite": 0.681617251748856,
+      "alike": 1.2,
+      "share_ratio": 1.5246540222902607,
+      "share_ratio_from_to": [
+       1.4278017675032515,
+       16.443480386107474
+      ],
+      "energy": -5.200238317222767
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 145.79350583873355,
+      "one_voxel_turned": 5.589552748960392,
+      "all_alike": 2.405109485071614,
+      "small_walls_opposite": 1.5922216319443891
+     },
+     "signs_stay_too": {
+      "least_gain": 145.79350583873355,
+      "opposite": 0.22126886129238654,
+      "alike": 0.37463214409761386,
+      "share_ratio": 1.4662747933341018,
+      "share_ratio_from_to": [
+       1.449043159836907,
+       16.431467058089375
+      ],
+      "energy": -36.81079340897369
+     }
+    }
+   },
+   {
+    "depths_across": Infinity,
+    "any": {
+     "gaps_rest": {
+      "least_gain": 9.728402588758934,
+      "one_voxel_turned": 18.738917682163056,
+      "all_alike": 11.151704133640727,
+      "small_walls_opposite": 3.793606774261164
+     },
+     "signs_stay_too": {
+      "least_gain": 9.728402588758934,
+      "opposite": 0.681617251748856,
+      "alike": 1.2,
+      "share_ratio": 1.5246540222902607,
+      "share_ratio_from_to": [
+       1.4221396427213842,
+       16.443480386107474
+      ],
+      "energy": -5.191682807561865
+     }
+    },
+    "thin": {
+     "gaps_rest": {
+      "least_gain": 139.56245791442,
+      "one_voxel_turned": 6.1127789435833275,
+      "all_alike": 2.823633757146732,
+      "small_walls_opposite": 1.6445725932182977
+     },
+     "signs_stay_too": {
+      "least_gain": 139.56245791442,
+      "opposite": 0.22538783364258436,
+      "alike": 0.37463214409761386,
+      "share_ratio": 1.4394785584445444,
+      "share_ratio_from_to": [
+       1.4394785584445444,
+       16.431467058089375
+      ],
+      "energy": -35.00313692890257
+     }
+    }
+   }
+  ]
+ }
+}
