@@ -1,0 +1,137 @@
+{
+ "wound": {
+  "miss for strength one, 5 and 7 waves": [
+   4.375064205759727,
+   4.382062507085549
+  ],
+  "miss": {
+   "left quark": 0.40972284441249884,
+   "right up": 0.35713809432747223,
+   "right down": 0.33172213178637605,
+   "left electron": 0.15468680650011987,
+   "right electron": 0.07668609387399712
+  },
+  "most for the full loss": 0.0,
+  "most for a light half": 0.4609756097560975
+ },
+ "plain": {
+  "miss for strength one, 5 and 7 waves": [
+   4.281460534046038,
+   4.273507745757733
+  ],
+  "miss": {
+   "left quark": 0.3995729742283481,
+   "right up": 0.3482908812792553,
+   "right down": 0.32350453635386045,
+   "left electron": 0.15085482342524797,
+   "right electron": 0.07478638555076034
+  },
+  "most for the full loss": 1.1506825323047212,
+  "most for a light half": 1.2677973028197793
+ },
+ "ports": {
+  "miss for strength one, 5 and 7 waves": [
+   4.708856459187797,
+   4.700314467136962
+  ],
+  "miss": {
+   "left quark": 0.4394794026773059,
+   "right up": 0.38307562907166237,
+   "right down": 0.355813805162268,
+   "left electron": 0.16592110068993474,
+   "right electron": 0.08225550317489684
+  },
+  "most for the full loss": 1.1258799375612023,
+  "most for a light half": 1.252112676056338
+ },
+ "ports, steps of 0.75": {
+  "miss for strength one, 5 and 7 waves": [
+   4.6392329084397765,
+   4.6339389684578105
+  ],
+  "miss": {
+   "left quark": 0.4332732935508053,
+   "right up": 0.3776660259293116,
+   "right down": 0.3507891799122563,
+   "left electron": 0.1635780455865607,
+   "right electron": 0.08109393194801169
+  },
+  "most for the full loss": 0.822956575454387,
+  "most for a light half": 0.9258361204013379
+ },
+ "trial, steps of 0.25": {
+  "miss for strength one, 5 and 7 waves": [
+   4.509112448741683,
+   4.510035471795512
+  ],
+  "miss": {
+   "left quark": 0.42168831661288037,
+   "right up": 0.36756789095133424,
+   "right down": 0.34140968521492027,
+   "left electron": 0.15920425215438158,
+   "right electron": 0.07892562075642147
+  },
+  "most for the full loss": 0.0,
+  "most for a light half": 0.16206293706293706
+ },
+ "trial, steps of 0.5": {
+  "miss for strength one, 5 and 7 waves": [
+   4.512225193094443,
+   4.514860793463648
+  ],
+  "miss": {
+   "left quark": 0.4221394841888511,
+   "right up": 0.36796115466728735,
+   "right down": 0.3417749620651982,
+   "left electron": 0.15937458600926677,
+   "right electron": 0.07901006388561385
+  },
+  "most for the full loss": 0.0,
+  "most for a light half": 0.28801295896328294
+ },
+ "trial, steps of 0.75": {
+  "miss for strength one, 5 and 7 waves": [
+   4.5028607813662,
+   4.507589107222855
+  ],
+  "miss": {
+   "left quark": 0.4214595815253369,
+   "right up": 0.3673685122386627,
+   "right down": 0.34122449541677013,
+   "left electron": 0.15911789548496677,
+   "right electron": 0.07888280937639996
+  },
+  "most for the full loss": 0.0,
+  "most for a light half": 0.3905499367888749
+ },
+ "trial, steps of 1": {
+  "miss for strength one, 5 and 7 waves": [
+   4.475269166443396,
+   4.482217849906812
+  ],
+  "miss": {
+   "left quark": 0.4190873689662869,
+   "right up": 0.3653007547674052,
+   "right down": 0.3393038912379457,
+   "left electron": 0.15822229010171046,
+   "right electron": 0.07843881237336922
+  },
+  "most for the full loss": 0.0,
+  "most for a light half": 0.4712243925678895
+ },
+ "trial, steps of 2": {
+  "miss for strength one, 5 and 7 waves": [
+   4.223878293049785,
+   4.236429481340022
+  ],
+  "miss": {
+   "left quark": 0.3961061565052921,
+   "right up": 0.34526900272921185,
+   "right down": 0.3206977117374397,
+   "left electron": 0.14954596069130277,
+   "right electron": 0.0741375159234504
+  },
+  "most for the full loss": 0.0,
+  "most for a light half": 0.5854251012145748
+ }
+}

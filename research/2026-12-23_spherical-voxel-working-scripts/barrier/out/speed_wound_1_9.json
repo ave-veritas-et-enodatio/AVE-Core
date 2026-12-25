@@ -1,0 +1,35 @@
+{
+ "row": {
+  "ports": 0.0,
+  "wound": 0.6695121951219513,
+  "plain": 0.2304878048780488,
+  "tied": 1.232,
+  "j": 1.0
+ },
+ "top speed": [
+  1.642666575407428,
+  1.6426665754074254,
+  1.6426665754073428
+ ],
+ "at rest, has to be nought": 2.154696645299811e-06,
+ "change of the top speed over itself, for strength one": {
+  "waves of light": -1.1909995856880087,
+  "still push": 0.36540499880465155,
+  "blur": -0.4861101445816917,
+  "together": -1.3117047314650485,
+  "along three ways": [
+   -1.3117047314658214,
+   -1.3117047314654031,
+   -1.3117047314639214
+  ]
+ },
+ "for each half": {
+  "left quark": -0.12264439239198204,
+  "right up": -0.10690393561440145,
+  "right down": -0.09929604817190418,
+  "left electron": -0.04630317702071621,
+  "right electron": -0.022954832800638352
+ },
+ "seconds": 3.8,
+ "left quark against left electron": -0.07634121537126583
+}

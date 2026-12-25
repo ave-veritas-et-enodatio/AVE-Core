@@ -1,0 +1,45 @@
+{
+ "isolations in nepers": {
+  "u": 12.633732017599993,
+  "c": 6.404894449997317,
+  "t": 0.6951391924662491,
+  "d": 11.83225457936897,
+  "s": 8.835955925480155,
+  "b": 4.970896179632528,
+  "e": 12.79268092818541,
+  "mu": 7.442421487744077,
+  "tau": 4.6099646218734
+ },
+ "all nine, one offset for all": {
+  "best mean cosine": 0.7324654928279598,
+  "at a stage of": 0.48209366391184544,
+  "share of chance sets that do as well: nature's, moved by up to one": 0.55155,
+  "share of chance sets that do as well: even from 0 to 13": 0.50945
+ },
+ "all nine, no offset": {
+  "best mean cosine": 0.5892813266786768,
+  "at a stage of": 0.35482562854825606,
+  "share of chance sets that do as well: nature's, moved by up to one": 0.79685,
+  "share of chance sets that do as well: even from 0 to 13": 0.74
+ },
+ "without the up quark, one offset for all": {
+  "best mean cosine": 0.8136386546507289,
+  "at a stage of": 0.4839601769911501,
+  "share of chance sets that do as well: nature's, moved by up to one": 0.33645,
+  "share of chance sets that do as well: even from 0 to 13": 0.30275
+ },
+ "without the up quark, no offset": {
+  "best mean cosine": 0.7800584442729582,
+  "at a stage of": 0.3553299492385784,
+  "share of chance sets that do as well: nature's, moved by up to one": 0.13965,
+  "share of chance sets that do as well: even from 0 to 13": 0.12825
+ },
+ "sets with a common stage that the test would find, by stage": {
+  "0.25": 0.999,
+  "0.35": 1.0,
+  "0.5": 1.0,
+  "0.72": 1.0,
+  "1.0": 1.0,
+  "1.3": 1.0
+ }
+}

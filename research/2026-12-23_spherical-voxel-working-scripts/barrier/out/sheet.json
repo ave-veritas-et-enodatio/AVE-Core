@@ -1,0 +1,120 @@
+{
+ "data sheet": {
+  "isolation at the voxel's level, dB": {
+   "u": 109.73520202176226,
+   "c": 55.63220633613196,
+   "t": 6.03790230885549,
+   "d": 102.7736574458885,
+   "s": 76.74813801552743,
+   "b": 43.17665561856725,
+   "e": 111.11581471719786,
+   "mu": 64.64405168250885,
+   "tau": 40.04164394097657
+  },
+  "their mean": 67.76725245415736,
+  "isolation at rest, dB": {
+   "electron": 110.64777482603036,
+   "muon": 64.3380963986996,
+   "tau": 39.82276858821916
+  },
+  "voxel's level, GeV": 5637913725714.286,
+  "one hop, GeV": 3432171505102.041,
+  "electron's weight under one hop, dB": 316.5429794720399,
+  "of it the coat's own smallness": 205.89520464600957,
+  "of it the barrier": 110.64777482603036,
+  "a stray capacitance's leak would grow from the muon at rest to 125.2 GeV by": 1184.9510217010672,
+  "swings between the halves a second": 2.471179927824501e+20,
+  "loss tangent, at most, from a life of 6.6e28 years": 6.1844040646418814e-58,
+  "share of each half at its inner end, if both have the same": 2.934422169136129e-06
+ },
+ "filled levels under nought, for a voxel and its gap": {
+  "trial": {
+   "24 kinds, both sides, hops": 8164.723430360801,
+   "GeV": 2.6700699706898024e+16
+  },
+  "wound": {
+   "24 kinds, both sides, hops": 8345.052322644882,
+   "GeV": 2.864165079036737e+16
+  },
+  "plain": {
+   "24 kinds, both sides, hops": 6611.598399427306,
+   "GeV": 2.2618702284612748e+16
+  },
+  "ports": {
+   "24 kinds, both sides, hops": 6671.520737626325,
+   "GeV": 1.8559272206275144e+16
+  }
+ },
+ "wound, balanced": {
+  "weight in hops": 2.4450174956833548e-06,
+  "loss from the coat, nepers": 6.01370300038219,
+  "held by each kind of part, in weights": {
+   "strong steps": -7.383122576907635,
+   "weak steps": 7.383122584667454,
+   "miss of the balance": 0.0,
+   "the coat's joint": 0.9999999922401827
+  },
+  "the same from the change of the weight": {
+   "strong steps": -7.383122577110023,
+   "weak steps": 7.383122584731533,
+   "the coat's joint": 0.9999999922360241,
+   "miss of the balance": 0.0
+  },
+  "share of the left half at its inner end": 0.0024450174861969046,
+  "next level, hops": 0.5723009329160572
+ },
+ "plain, balanced": {
+  "weight in hops": 6.420694275231748e-07,
+  "loss from the coat, nepers": 7.350814117561836,
+  "held by each kind of part, in weights": {
+   "strong steps": -7.601483387529162,
+   "weak steps": 7.60148338942093,
+   "miss of the balance": 0.0,
+   "the coat's joint": 0.9999999981082304
+  },
+  "the same from the change of the weight": {
+   "strong steps": -7.601483388021005,
+   "weak steps": 7.601483390164742,
+   "the coat's joint": 0.9999999981990156,
+   "miss of the balance": 0.0
+  },
+  "share of the left half at its inner end": 0.0006420694269158496,
+  "next level, hops": 0.6213946227893923
+ },
+ "plain, off by 0.22": {
+  "weight in hops": 1.674770864012651e-08,
+  "loss from the coat, nepers": 10.997249106655232,
+  "held by each kind of part, in weights": {
+   "strong steps": -18.35330881017296,
+   "weak steps": -3.1735750204328466,
+   "miss of the balance": 21.526883830656917,
+   "the coat's joint": 0.9999999999488905
+  },
+  "the same from the change of the weight": {
+   "strong steps": -18.35330881479167,
+   "weak steps": -3.173575018445719,
+   "the coat's joint": 0.9999999999786658,
+   "miss of the balance": 21.526883830767854
+  },
+  "share of the left half at its inner end": 1.6747708639698602e-05,
+  "next level, hops": 0.5984529548161588
+ },
+ "plain, off by 0.58": {
+  "weight in hops": 1.3994369158181988e-09,
+  "loss from the coat, nepers": 13.479440605235379,
+  "held by each kind of part, in weights": {
+   "strong steps": -123.4010147120396,
+   "weak steps": -108.41776664930991,
+   "miss of the balance": 231.8187813613521,
+   "the coat's joint": 0.9999999999973807
+  },
+  "the same from the change of the weight": {
+   "strong steps": -123.40101484108186,
+   "weak steps": -108.41776647055906,
+   "the coat's joint": 1.0000000001007883,
+   "miss of the balance": 231.81878128762827
+  },
+  "share of the left half at its inner end": 1.3994369158150935e-06,
+  "next level, hops": 0.5276184842407308
+ }
+}

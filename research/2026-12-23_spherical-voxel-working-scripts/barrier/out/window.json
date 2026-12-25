@@ -1,0 +1,306 @@
+{
+ "wound, steepness 2.05": {
+  "window for the full loss": 0.0,
+  "light half up to": 0.4609756097560975,
+  "by miss": {
+   "0.0": {
+    "fall for each depth": 0.3589198965751583,
+    "over the still one": 0.9999999999999999,
+    "top speed over the balanced one's": 1.0000000000000013,
+    "store over four": 1.0
+   },
+   "0.1": {
+    "fall for each depth": 0.27946008898834934,
+    "over the still one": 0.7786140909294227,
+    "top speed over the balanced one's": 0.9999999999999997,
+    "store over four": 1.025
+   },
+   "0.22": {
+    "fall for each depth": 0.18480537897534183,
+    "over the still one": 0.5148931021622628,
+    "top speed over the balanced one's": 0.9999999999999997,
+    "store over four": 1.055
+   },
+   "0.4": {
+    "fall for each depth": 0.045883692567912,
+    "over the still one": 0.12783825306353247
+   },
+   "0.57": {
+    "fall for each depth": -0.0802262056674112,
+    "over the still one": -0.22352119911137808
+   },
+   "0.8": {
+    "fall for each depth": -0.24082197645678122,
+    "over the still one": -0.6709630164131977
+   },
+   "1.0": {
+    "fall for each depth": -0.37017933457494273,
+    "over the still one": -1.0313703366885558
+   },
+   "1.2": {
+    "fall for each depth": -0.4899271180129221,
+    "over the still one": -1.3650040654971898
+   }
+  }
+ },
+ "wound, steepness 1.5": {
+  "window for the full loss": 0.0,
+  "light half up to": 0.30000000000000004,
+  "by miss": {
+   "0.0": {
+    "fall for each depth": 0.2027325540540822,
+    "over the still one": 1.0,
+    "top speed over the balanced one's": 0.9999999999999997,
+    "store over four": 1.0
+   },
+   "0.1": {
+    "fall for each depth": 0.13474356429951212,
+    "over the still one": 0.6646370383296561,
+    "top speed over the balanced one's": 1.0,
+    "store over four": 1.025
+   },
+   "0.22": {
+    "fall for each depth": 0.05359498272593658,
+    "over the still one": 0.2643629829259649,
+    "top speed over the balanced one's": 0.9999999999999991,
+    "store over four": 1.055
+   },
+   "0.4": {
+    "fall for each depth": -0.06618020469821195,
+    "over the still one": -0.32644093597596224
+   },
+   "0.57": {
+    "fall for each depth": -0.17598511585460136,
+    "over the still one": -0.8680654011178416
+   },
+   "0.8": {
+    "fall for each depth": -0.31777473421519153,
+    "over the still one": -1.5674578545013544
+   },
+   "1.0": {
+    "fall for each depth": -0.4338145794264455,
+    "over the still one": -2.1398367985376363
+   },
+   "1.2": {
+    "fall for each depth": -0.542765600443322,
+    "over the still one": -2.677249359264376
+   }
+  }
+ },
+ "plain, steepness 2.05": {
+  "window for the full loss": 1.2571745323852408,
+  "light half up to": 1.3390243902439025,
+  "by miss": {
+   "0.0": {
+    "fall for each depth": 0.3589198965751583,
+    "over the still one": 0.9999999999999999,
+    "top speed over the balanced one's": 1.0000000000000007,
+    "store over four": 1.0
+   },
+   "0.1": {
+    "fall for each depth": 0.3589198965751583,
+    "over the still one": 0.9999999999999999,
+    "top speed over the balanced one's": 1.0000000000000007,
+    "store over four": 1.025
+   },
+   "0.22": {
+    "fall for each depth": 0.35891989657515816,
+    "over the still one": 0.9999999999999993,
+    "top speed over the balanced one's": 1.0000000000000004,
+    "store over four": 1.055
+   },
+   "0.4": {
+    "fall for each depth": 0.3589198965751583,
+    "over the still one": 0.9999999999999999,
+    "top speed over the balanced one's": 1.0,
+    "store over four": 1.1
+   },
+   "0.57": {
+    "fall for each depth": 0.35891989657515816,
+    "over the still one": 0.9999999999999993,
+    "top speed over the balanced one's": 1.0000000000000007,
+    "store over four": 1.1425
+   },
+   "0.8": {
+    "fall for each depth": 0.3589198965751583,
+    "over the still one": 0.9999999999999999,
+    "top speed over the balanced one's": 1.0000000000000016,
+    "store over four": 1.2
+   },
+   "1.0": {
+    "fall for each depth": 0.3589198965751583,
+    "over the still one": 0.9999999999999999,
+    "top speed over the balanced one's": 1.0000000000000009,
+    "store over four": 1.25
+   },
+   "1.2": {
+    "fall for each depth": 0.3589198965751585,
+    "over the still one": 1.0000000000000002,
+    "top speed over the balanced one's": 1.0000000000000007,
+    "store over four": 1.3
+   }
+  }
+ },
+ "plain, steepness 1.5": {
+  "window for the full loss": 1.469693845669907,
+  "light half up to": 1.5,
+  "by miss": {
+   "0.0": {
+    "fall for each depth": 0.2027325540540822,
+    "over the still one": 1.0,
+    "top speed over the balanced one's": 1.0000000000000009,
+    "store over four": 1.0
+   },
+   "0.1": {
+    "fall for each depth": 0.2027325540540822,
+    "over the still one": 1.0,
+    "top speed over the balanced one's": 1.0000000000000004,
+    "store over four": 1.025
+   },
+   "0.22": {
+    "fall for each depth": 0.20273255405408233,
+    "over the still one": 1.0000000000000007,
+    "top speed over the balanced one's": 0.9999999999999994,
+    "store over four": 1.055
+   },
+   "0.4": {
+    "fall for each depth": 0.20273255405408233,
+    "over the still one": 1.0000000000000007,
+    "top speed over the balanced one's": 1.0000000000000007,
+    "store over four": 1.1
+   },
+   "0.57": {
+    "fall for each depth": 0.20273255405408205,
+    "over the still one": 0.9999999999999993,
+    "top speed over the balanced one's": 1.0,
+    "store over four": 1.1425
+   },
+   "0.8": {
+    "fall for each depth": 0.2027325540540822,
+    "over the still one": 1.0,
+    "top speed over the balanced one's": 1.0000000000000004,
+    "store over four": 1.2
+   },
+   "1.0": {
+    "fall for each depth": 0.20273255405408247,
+    "over the still one": 1.0000000000000013,
+    "top speed over the balanced one's": 1.0000000000000004,
+    "store over four": 1.25
+   },
+   "1.2": {
+    "fall for each depth": 0.2027325540540822,
+    "over the still one": 1.0,
+    "top speed over the balanced one's": 0.9999999999999998,
+    "store over four": 1.3
+   }
+  }
+ },
+ "ports, steepness 2.05": {
+  "window for the full loss": 1.2571745323852408,
+  "light half up to": 1.3390243902439025,
+  "by miss": {
+   "0.0": {
+    "fall for each depth": 0.3589198965751583,
+    "over the still one": 0.9999999999999999,
+    "top speed over the balanced one's": 0.9999999999999953,
+    "store over four": 1.0
+   },
+   "0.1": {
+    "fall for each depth": 0.3589198965751583,
+    "over the still one": 0.9999999999999999,
+    "top speed over the balanced one's": 1.025000000000001,
+    "store over four": 1.025
+   },
+   "0.22": {
+    "fall for each depth": 0.35891989657515816,
+    "over the still one": 0.9999999999999993,
+    "top speed over the balanced one's": 1.0550000000000017,
+    "store over four": 1.055
+   },
+   "0.4": {
+    "fall for each depth": 0.3589198965751583,
+    "over the still one": 0.9999999999999999,
+    "top speed over the balanced one's": 1.100000000000002,
+    "store over four": 1.1
+   },
+   "0.57": {
+    "fall for each depth": 0.35891989657515816,
+    "over the still one": 0.9999999999999993,
+    "top speed over the balanced one's": 1.1425000000000003,
+    "store over four": 1.1425
+   },
+   "0.8": {
+    "fall for each depth": 0.3589198965751583,
+    "over the still one": 0.9999999999999999,
+    "top speed over the balanced one's": 1.2000000000000004,
+    "store over four": 1.2
+   },
+   "1.0": {
+    "fall for each depth": 0.3589198965751583,
+    "over the still one": 0.9999999999999999,
+    "top speed over the balanced one's": 1.2500000000000009,
+    "store over four": 1.25
+   },
+   "1.2": {
+    "fall for each depth": 0.3589198965751585,
+    "over the still one": 1.0000000000000002,
+    "top speed over the balanced one's": 1.3000000000000014,
+    "store over four": 1.3
+   }
+  }
+ },
+ "ports, steepness 1.5": {
+  "window for the full loss": 1.469693845669907,
+  "light half up to": 1.5,
+  "by miss": {
+   "0.0": {
+    "fall for each depth": 0.2027325540540822,
+    "over the still one": 1.0,
+    "top speed over the balanced one's": 1.000000000000001,
+    "store over four": 1.0
+   },
+   "0.1": {
+    "fall for each depth": 0.2027325540540822,
+    "over the still one": 1.0,
+    "top speed over the balanced one's": 1.0250000000316695,
+    "store over four": 1.025
+   },
+   "0.22": {
+    "fall for each depth": 0.20273255405408233,
+    "over the still one": 1.0000000000000007,
+    "top speed over the balanced one's": 1.0549999999828372,
+    "store over four": 1.055
+   },
+   "0.4": {
+    "fall for each depth": 0.20273255405408233,
+    "over the still one": 1.0000000000000007,
+    "top speed over the balanced one's": 1.1000000000274257,
+    "store over four": 1.1
+   },
+   "0.57": {
+    "fall for each depth": 0.20273255405408205,
+    "over the still one": 0.9999999999999993,
+    "top speed over the balanced one's": 1.1424999999673877,
+    "store over four": 1.1425
+   },
+   "0.8": {
+    "fall for each depth": 0.2027325540540822,
+    "over the still one": 1.0,
+    "top speed over the balanced one's": 1.2000000000277848,
+    "store over four": 1.2
+   },
+   "1.0": {
+    "fall for each depth": 0.20273255405408247,
+    "over the still one": 1.0000000000000013,
+    "top speed over the balanced one's": 1.24999999999479,
+    "store over four": 1.25
+   },
+   "1.2": {
+    "fall for each depth": 0.2027325540540822,
+    "over the still one": 1.0,
+    "top speed over the balanced one's": 1.2999999999927812,
+    "store over four": 1.3
+   }
+  }
+ }
+}

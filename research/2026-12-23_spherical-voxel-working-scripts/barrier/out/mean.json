@@ -1,0 +1,93 @@
+{
+ "crossings weakened to": {
+  "left quark": 0.9586407844154375,
+  "right up": 0.9638482151522743,
+  "right down": 0.9663756295098285,
+  "left electron": 0.9841719676575837,
+  "right electron": 0.9921204713982205
+ },
+ "wound": {
+  "still": 6.119766467826522,
+  "left quark": {
+   "the mean alone, own number of waves": 4.6365584757565514,
+   "the mean alone, over the neighbors": 4.584194820211836,
+   "draws on 16 voxels": 3.0439884791936134
+  },
+  "right up": {
+   "the mean alone, own number of waves": 4.891942343955904,
+   "the mean alone, over the neighbors": 4.857241988541438,
+   "draws on 16 voxels": 3.4428225404613566
+  },
+  "right down": {
+   "the mean alone, own number of waves": 5.0148376177812635,
+   "the mean alone, over the neighbors": 4.990953561344192,
+   "draws on 16 voxels": 3.6444128344144033
+  },
+  "left electron": {
+   "the mean alone, own number of waves": 5.800689736658953,
+   "the mean alone, over the neighbors": 5.967443242708734,
+   "draws on 16 voxels": 5.155733847568815
+  },
+  "right electron": {
+   "the mean alone, own number of waves": 6.033950637868084,
+   "the mean alone, over the neighbors": 6.487800471911147,
+   "draws on 16 voxels": 5.779817457633555
+  }
+ },
+ "plain": {
+  "still": 6.5521083165848975,
+  "left quark": {
+   "the mean alone, own number of waves": 7.083748241452943,
+   "the mean alone, over the neighbors": 6.902593263692763,
+   "draws on 16 voxels": 7.320952003395771
+  },
+  "right up": {
+   "the mean alone, own number of waves": 7.672805871521987,
+   "the mean alone, over the neighbors": 7.160597561119019,
+   "draws on 16 voxels": 7.5019965305635985
+  },
+  "right down": {
+   "the mean alone, own number of waves": 8.204293856313095,
+   "the mean alone, over the neighbors": 7.310637098369632,
+   "draws on 16 voxels": 7.525855438744415
+  },
+  "left electron": {
+   "the mean alone, own number of waves": 6.933369038514469,
+   "the mean alone, over the neighbors": 6.94122212379944,
+   "draws on 16 voxels": 7.552306082090227
+  },
+  "right electron": {
+   "the mean alone, own number of waves": 6.63720544643489,
+   "the mean alone, over the neighbors": 7.0659049013841155,
+   "draws on 16 voxels": 6.83213184414576
+  }
+ },
+ "ports": {
+  "still": 6.840586231265238,
+  "left quark": {
+   "the mean alone, own number of waves": 7.503677944584249,
+   "the mean alone, over the neighbors": 7.542467694510117,
+   "draws on 16 voxels": 8.338073587465074
+  },
+  "right up": {
+   "the mean alone, own number of waves": 7.927564936797138,
+   "the mean alone, over the neighbors": 7.583491428355575,
+   "draws on 16 voxels": 8.160511517218671
+  },
+  "right down": {
+   "the mean alone, own number of waves": 8.28978124893478,
+   "the mean alone, over the neighbors": 7.775632596184652,
+   "draws on 16 voxels": 8.153478040157433
+  },
+  "left electron": {
+   "the mean alone, own number of waves": 7.388638810635465,
+   "the mean alone, over the neighbors": 7.371436776008101,
+   "draws on 16 voxels": 8.090749799733512
+  },
+  "right electron": {
+   "the mean alone, own number of waves": 6.994294572879649,
+   "the mean alone, over the neighbors": 7.407895965771534,
+   "draws on 16 voxels": 7.353168803179803
+  }
+ }
+}

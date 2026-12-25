@@ -6,6 +6,8 @@ the voxels' net and right ones on the gaps'. The strong force has half of its li
 the charge has 2/3 of a unit for each family on the voxels' and 8/3 on the gaps', by the squares of its charges, so 1/5 and 4/5.
 A half with the charges C, w and Y feels  C 2 a_s + w a_w + Y^2 (5 or 5/4) a_y.
 What a row can take: 2 (a b)^(1/2) for the full loss, a + b for a light half at all, with a and b its two steps.
+[Put right, 2026-12-25, 19:24Z: the steps used below are wrong. They are .9 S and .9 S/R, and for all rows but the last with opposite signs. Then there is no window
+ for the full loss, and .9 S - .9 S/R for a light half at all. ../barrier/br_miss.py has the right ones. This script is kept as it was when section 9DO landed.]
 The jitter blurs the part of a step that goes through the ports and leaves the part inside the voxel alone. The two add up for one way along the row and
 are set against each other for the other way. So where the part inside is the larger one the weak step grows and loss is given up. Where the part through
 the ports is the larger one the weak step shrinks and the loss grows; the first order is then no guide for a quark.      Writes out/window.json."""

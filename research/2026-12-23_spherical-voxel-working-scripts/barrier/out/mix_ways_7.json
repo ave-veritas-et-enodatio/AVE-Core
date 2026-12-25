@@ -1,0 +1,2766 @@
+{
+ "nature": {
+  "u": 3.260167388950523e-06,
+  "c": 0.0016534447335874683,
+  "t": 0.49900498541632426,
+  "d": 7.266363634588809e-06,
+  "s": 0.00014540960651507058,
+  "b": 0.006936928514211819,
+  "e": 2.781052991144547e-06,
+  "mu": 0.0005858648140525134,
+  "tau": 0.009952170390764402,
+  "V_us": 0.22707216833972685,
+  "V_cb": 0.04669869327618758,
+  "V_ub": 0.004127397648516804,
+  "sin2 12": 0.3075,
+  "sin2 23": 0.47,
+  "sin2 13": 0.022,
+  "ratio": 0.029558011049723762
+ },
+ "nature, logarithms": [
+  -12.633732017599993,
+  -6.404894449997317,
+  -0.6951391924662491,
+  -11.83225457936897,
+  -8.835955925480155,
+  -4.970896179632528,
+  -12.79268092818541,
+  -7.442421487744077,
+  -4.6099646218734,
+  -1.4824873898258488,
+  -3.064039095936721,
+  -5.490108179929469,
+  -0.4059165754074605,
+  0.030009004863126475,
+  -1.8972336083382508,
+  -3.5214004703579103
+ ],
+ "factors a side": 7,
+ "draws": 20000,
+ "steepness": 1.6,
+ "ways, best mixing for each": [
+  {
+   "with the mixing barrier": "QUE",
+   "mixing": 1.0,
+   "height": -20.22056158067641,
+   "p": 0.3252,
+   "distance squared": 14.496108144616544,
+   "times less likely than the best": 1.0
+  },
+  {
+   "with the mixing barrier": "QULE",
+   "mixing": 0.7,
+   "height": -20.467143665937833,
+   "p": 0.39145,
+   "distance squared": 13.391068652290128,
+   "times less likely than the best": 1.2796442188368373
+  },
+  {
+   "with the mixing barrier": "QUDLE",
+   "mixing": 0.7,
+   "height": -22.92178617453877,
+   "p": 0.24875,
+   "distance squared": 16.000824272793494,
+   "times less likely than the best": 14.89796451461935
+  },
+  {
+   "with the mixing barrier": "QUDE",
+   "mixing": 0.85,
+   "height": -24.434861960231352,
+   "p": 0.08455,
+   "distance squared": 21.36170090484634,
+   "times less likely than the best": 67.64682221170447
+  },
+  {
+   "with the mixing barrier": "QUL",
+   "mixing": 0.85,
+   "height": -33.24951616076348,
+   "p": 0.00385,
+   "distance squared": 39.69783052129722,
+   "times less likely than the best": 455410.54148225125
+  },
+  {
+   "with the mixing barrier": "QUDL",
+   "mixing": 0.7,
+   "height": -35.95214400543834,
+   "p": 0.00185,
+   "distance squared": 44.69553918012805,
+   "times less likely than the best": 6794217.391498576
+  },
+  {
+   "with the mixing barrier": "QDE",
+   "mixing": 1.0,
+   "height": -41.13904413674201,
+   "p": 0.0004,
+   "distance squared": 56.31400254042488,
+   "times less likely than the best": 1215574396.1581857
+  },
+  {
+   "with the mixing barrier": "QDLE",
+   "mixing": 0.85,
+   "height": -41.385615425913144,
+   "p": 0.00035,
+   "distance squared": 52.940051588160195,
+   "times less likely than the best": 1555485955.3524375
+  },
+  {
+   "with the mixing barrier": "QE",
+   "mixing": 1.7,
+   "height": -42.91244816487773,
+   "p": 0.0002,
+   "distance squared": 62.58065710290433,
+   "times less likely than the best": 7160793130.50691
+  },
+  {
+   "with the mixing barrier": "QLE",
+   "mixing": 0.85,
+   "height": -43.587017637276375,
+   "p": 0.00035,
+   "distance squared": 60.707391094413055,
+   "times less likely than the best": 14057980190.883911
+  },
+  {
+   "with the mixing barrier": "QDL",
+   "mixing": 0.85,
+   "height": -53.82642147910998,
+   "p": 5e-05,
+   "distance squared": 80.88066123174248,
+   "times less likely than the best": 393404672262540.6
+  },
+  {
+   "with the mixing barrier": "QL",
+   "mixing": 0.85,
+   "height": -56.25154670356871,
+   "p": 5e-05,
+   "distance squared": 89.09597099891148,
+   "times less likely than the best": 4446906687145743.0
+  },
+  {
+   "with the mixing barrier": "QU",
+   "mixing": 0.7,
+   "height": -84.22458555786422,
+   "p": 0.0,
+   "distance squared": 149.42401333627498,
+   "times less likely than the best": 6.260289727245362e+27
+  },
+  {
+   "with the mixing barrier": "QUD",
+   "mixing": 0.7,
+   "height": -86.73966377597915,
+   "p": 0.0,
+   "distance squared": 152.15441357103006,
+   "times less likely than the best": 7.742460967091688e+28
+  },
+  {
+   "with the mixing barrier": "UDE",
+   "mixing": 1.0,
+   "height": -88.37546927452408,
+   "p": 0.0,
+   "distance squared": 154.00963351969503,
+   "times less likely than the best": 3.9746631287086206e+29
+  },
+  {
+   "with the mixing barrier": "UDLE",
+   "mixing": 1.0,
+   "height": -89.42053206813749,
+   "p": 0.0,
+   "distance squared": 150.83996582970568,
+   "times less likely than the best": 1.1302260959706596e+30
+  },
+  {
+   "with the mixing barrier": "UDL",
+   "mixing": 1.0,
+   "height": -100.39681182204865,
+   "p": 0.0,
+   "distance squared": 176.11760637239257,
+   "times less likely than the best": 6.608502513602617e+34
+  },
+  {
+   "with the mixing barrier": "QD",
+   "mixing": 0.85,
+   "height": -105.49989304776271,
+   "p": 0.0,
+   "distance squared": 190.7350031798146,
+   "times less likely than the best": 1.0872841986938544e+37
+  },
+  {
+   "with the mixing barrier": "Q",
+   "mixing": 1.7,
+   "height": -106.3764642088508,
+   "p": 0.0,
+   "distance squared": 194.90760564779276,
+   "times less likely than the best": 2.6123604181250884e+37
+  },
+  {
+   "with the mixing barrier": "UD",
+   "mixing": 1.7,
+   "height": -151.07095384982733,
+   "p": 0.0,
+   "distance squared": 283.54246475691775,
+   "times less likely than the best": 6.7236224306881595e+56
+  },
+  {
+   "with the mixing barrier": "UE",
+   "mixing": 1.0,
+   "height": -173.40991293938777,
+   "p": 0.0,
+   "distance squared": 329.0887129787846,
+   "times less likely than the best": 3.382906398102321e+66
+  },
+  {
+   "with the mixing barrier": "ULE",
+   "mixing": 1.0,
+   "height": -173.9955112831063,
+   "p": 0.0,
+   "distance squared": 325.0002294019745,
+   "times less likely than the best": 6.075920891537895e+66
+  },
+  {
+   "with the mixing barrier": "UL",
+   "mixing": 1.0,
+   "height": -184.8449493262949,
+   "p": 0.0,
+   "distance squared": 350.02346554033744,
+   "times less likely than the best": 3.129415178113206e+71
+  },
+  {
+   "with the mixing barrier": "U",
+   "mixing": 1.7,
+   "height": -235.70467370312807,
+   "p": 0.0,
+   "distance squared": 458.1421383015014,
+   "times less likely than the best": 3.8331942905215804e+93
+  },
+  {
+   "with the mixing barrier": "DLE",
+   "mixing": 0.85,
+   "height": -330.8517920460828,
+   "p": 0.0,
+   "distance squared": 639.7027086664531,
+   "times less likely than the best": 8.043207964767184e+134
+  },
+  {
+   "with the mixing barrier": "DE",
+   "mixing": 0.85,
+   "height": -330.9206934043048,
+   "p": 0.0,
+   "distance squared": 644.8488695833211,
+   "times less likely than the best": 8.616934219526293e+134
+  },
+  {
+   "with the mixing barrier": "DL",
+   "mixing": 0.85,
+   "height": -341.9643614370886,
+   "p": 0.0,
+   "distance squared": 664.9869426238507,
+   "times less likely than the best": 5.389604093809767e+139
+  },
+  {
+   "with the mixing barrier": "D",
+   "mixing": 0.5,
+   "height": -389.35139056845344,
+   "p": 0.0,
+   "distance squared": 768.0467077603064,
+   "times less likely than the best": 2.0487177481221045e+160
+  },
+  {
+   "with the mixing barrier": "LE",
+   "mixing": 0.5,
+   "height": -412.07508965367083,
+   "p": 0.0,
+   "distance squared": 810.0022412170146,
+   "times less likely than the best": 1.5144650344174336e+170
+  },
+  {
+   "with the mixing barrier": "E",
+   "mixing": 1.0,
+   "height": -412.7040415750326,
+   "p": 0.0,
+   "distance squared": 812.621407355831,
+   "times less likely than the best": 2.8405968409804856e+170
+  },
+  {
+   "with the mixing barrier": "L",
+   "mixing": 1.0,
+   "height": -422.86792617126804,
+   "p": 0.0,
+   "distance squared": 831.0148397776535,
+   "times less likely than the best": 7.371037057209809e+174
+  },
+  {
+   "with the mixing barrier": "none",
+   "mixing": 0.5,
+   "height": -468.8625608672321,
+   "p": 0.0,
+   "distance squared": 929.8834240249543,
+   "times less likely than the best": 6.962170266992869e+194
+  }
+ ],
+ "grid": [
+  {
+   "with the mixing barrier": "none",
+   "mixing": 0.2,
+   "height": -476.58982824483076,
+   "p": 0.0,
+   "distance squared": 945.3563722108519
+  },
+  {
+   "with the mixing barrier": "Q",
+   "mixing": 0.2,
+   "height": -237.00373527616784,
+   "p": 0.0,
+   "distance squared": 463.6423635363912
+  },
+  {
+   "with the mixing barrier": "U",
+   "mixing": 0.2,
+   "height": -363.01753333281005,
+   "p": 0.0,
+   "distance squared": 717.4033029424371
+  },
+  {
+   "with the mixing barrier": "D",
+   "mixing": 0.2,
+   "height": -429.8535581297797,
+   "p": 0.0,
+   "distance squared": 851.053656329407
+  },
+  {
+   "with the mixing barrier": "L",
+   "mixing": 0.2,
+   "height": -449.80167130181036,
+   "p": 0.0,
+   "distance squared": 890.2940606856266
+  },
+  {
+   "with the mixing barrier": "E",
+   "mixing": 0.2,
+   "height": -452.0122197516204,
+   "p": 0.0,
+   "distance squared": 895.4056463963515
+  },
+  {
+   "with the mixing barrier": "QU",
+   "mixing": 0.2,
+   "height": -199.27501558745692,
+   "p": 0.0,
+   "distance squared": 387.7303968647179
+  },
+  {
+   "with the mixing barrier": "QD",
+   "mixing": 0.2,
+   "height": -229.10529510491185,
+   "p": 0.0,
+   "distance squared": 447.34090319507817
+  },
+  {
+   "with the mixing barrier": "QL",
+   "mixing": 0.2,
+   "height": -207.24468123291038,
+   "p": 0.0,
+   "distance squared": 402.6381250403265
+  },
+  {
+   "with the mixing barrier": "QE",
+   "mixing": 0.2,
+   "height": -210.34498029731455,
+   "p": 0.0,
+   "distance squared": 409.52955709276324
+  },
+  {
+   "with the mixing barrier": "UD",
+   "mixing": 0.2,
+   "height": -320.63701384083225,
+   "p": 0.0,
+   "distance squared": 631.8683521339909
+  },
+  {
+   "with the mixing barrier": "UL",
+   "mixing": 0.2,
+   "height": -335.2410308811995,
+   "p": 0.0,
+   "distance squared": 660.3646784571199
+  },
+  {
+   "with the mixing barrier": "UE",
+   "mixing": 0.2,
+   "height": -336.54700505233757,
+   "p": 0.0,
+   "distance squared": 663.6666753939292
+  },
+  {
+   "with the mixing barrier": "DL",
+   "mixing": 0.2,
+   "height": -403.31628823293056,
+   "p": 0.0,
+   "distance squared": 796.4931999239091
+  },
+  {
+   "with the mixing barrier": "DE",
+   "mixing": 0.2,
+   "height": -404.6433270843465,
+   "p": 0.0,
+   "distance squared": 799.8377354299571
+  },
+  {
+   "with the mixing barrier": "LE",
+   "mixing": 0.2,
+   "height": -438.10471957174093,
+   "p": 0.0,
+   "distance squared": 866.220496480814
+  },
+  {
+   "with the mixing barrier": "QUD",
+   "mixing": 0.2,
+   "height": -190.2284132926072,
+   "p": 0.0,
+   "distance squared": 369.08108162866273
+  },
+  {
+   "with the mixing barrier": "QUL",
+   "mixing": 0.2,
+   "height": -170.2626844096155,
+   "p": 0.0,
+   "distance squared": 328.2193561886239
+  },
+  {
+   "with the mixing barrier": "QUE",
+   "mixing": 0.2,
+   "height": -172.68931174232725,
+   "p": 0.0,
+   "distance squared": 333.76370583331584
+  },
+  {
+   "with the mixing barrier": "QDL",
+   "mixing": 0.2,
+   "height": -199.72336791165307,
+   "p": 0.0,
+   "distance squared": 387.0913943210741
+  },
+  {
+   "with the mixing barrier": "QDE",
+   "mixing": 0.2,
+   "height": -202.4091108132543,
+   "p": 0.0,
+   "distance squared": 393.1530330794756
+  },
+  {
+   "with the mixing barrier": "QLE",
+   "mixing": 0.2,
+   "height": -195.27898997162154,
+   "p": 0.0,
+   "distance squared": 378.0271487540218
+  },
+  {
+   "with the mixing barrier": "UDL",
+   "mixing": 0.2,
+   "height": -293.89445226083143,
+   "p": 0.0,
+   "distance squared": 576.8975679362056
+  },
+  {
+   "with the mixing barrier": "UDE",
+   "mixing": 0.2,
+   "height": -293.47544147908764,
+   "p": 0.0,
+   "distance squared": 576.7494738135861
+  },
+  {
+   "with the mixing barrier": "ULE",
+   "mixing": 0.2,
+   "height": -322.07934686074873,
+   "p": 0.0,
+   "distance squared": 633.3615736337478
+  },
+  {
+   "with the mixing barrier": "DLE",
+   "mixing": 0.2,
+   "height": -390.9744038342726,
+   "p": 0.0,
+   "distance squared": 771.1297854777881
+  },
+  {
+   "with the mixing barrier": "QUDL",
+   "mixing": 0.2,
+   "height": -161.66846456266342,
+   "p": 0.0,
+   "distance squared": 310.47543020278573
+  },
+  {
+   "with the mixing barrier": "QUDE",
+   "mixing": 0.2,
+   "height": -163.59454122380149,
+   "p": 0.0,
+   "distance squared": 315.0179095405875
+  },
+  {
+   "with the mixing barrier": "QULE",
+   "mixing": 0.2,
+   "height": -157.55133589141198,
+   "p": 0.0,
+   "distance squared": 302.11686181295454
+  },
+  {
+   "with the mixing barrier": "QDLE",
+   "mixing": 0.2,
+   "height": -187.57108062406218,
+   "p": 0.0,
+   "distance squared": 362.10711347691654
+  },
+  {
+   "with the mixing barrier": "UDLE",
+   "mixing": 0.2,
+   "height": -279.52865099942784,
+   "p": 0.0,
+   "distance squared": 547.4859136708549
+  },
+  {
+   "with the mixing barrier": "QUDLE",
+   "mixing": 0.2,
+   "height": -148.76417417417085,
+   "p": 0.0,
+   "distance squared": 283.98686821588416
+  },
+  {
+   "with the mixing barrier": "none",
+   "mixing": 0.3,
+   "height": -473.39859439655635,
+   "p": 0.0,
+   "distance squared": 939.0931984576915
+  },
+  {
+   "with the mixing barrier": "Q",
+   "mixing": 0.3,
+   "height": -166.7055698196543,
+   "p": 0.0,
+   "distance squared": 321.4809979482176
+  },
+  {
+   "with the mixing barrier": "U",
+   "mixing": 0.3,
+   "height": -313.76919430522037,
+   "p": 0.0,
+   "distance squared": 618.3453716601557
+  },
+  {
+   "with the mixing barrier": "D",
+   "mixing": 0.3,
+   "height": -411.19483095287086,
+   "p": 0.0,
+   "distance squared": 813.1599313868196
+  },
+  {
+   "with the mixing barrier": "L",
+   "mixing": 0.3,
+   "height": -438.2745004760932,
+   "p": 0.0,
+   "distance squared": 866.3368460718996
+  },
+  {
+   "with the mixing barrier": "E",
+   "mixing": 0.3,
+   "height": -436.7319545685412,
+   "p": 0.0,
+   "distance squared": 864.2754067166038
+  },
+  {
+   "with the mixing barrier": "QU",
+   "mixing": 0.3,
+   "height": -133.35225848516936,
+   "p": 0.0,
+   "distance squared": 253.8474231403946
+  },
+  {
+   "with the mixing barrier": "QD",
+   "mixing": 0.3,
+   "height": -163.37962324869616,
+   "p": 0.0,
+   "distance squared": 313.91203479491344
+  },
+  {
+   "with the mixing barrier": "QL",
+   "mixing": 0.3,
+   "height": -128.20037457238192,
+   "p": 0.0,
+   "distance squared": 241.96358435769676
+  },
+  {
+   "with the mixing barrier": "QE",
+   "mixing": 0.3,
+   "height": -127.73063862929259,
+   "p": 0.0,
+   "distance squared": 242.04675486064428
+  },
+  {
+   "with the mixing barrier": "UD",
+   "mixing": 0.3,
+   "height": -249.38605605225493,
+   "p": 0.0,
+   "distance squared": 488.0745286887867
+  },
+  {
+   "with the mixing barrier": "UL",
+   "mixing": 0.3,
+   "height": -275.7834687348669,
+   "p": 0.0,
+   "distance squared": 539.8657515040509
+  },
+  {
+   "with the mixing barrier": "UE",
+   "mixing": 0.3,
+   "height": -274.93124194105064,
+   "p": 0.0,
+   "distance squared": 539.1854325745073
+  },
+  {
+   "with the mixing barrier": "DL",
+   "mixing": 0.3,
+   "height": -376.59851351435833,
+   "p": 0.0,
+   "distance squared": 741.4590206347166
+  },
+  {
+   "with the mixing barrier": "DE",
+   "mixing": 0.3,
+   "height": -375.46184503122424,
+   "p": 0.0,
+   "distance squared": 740.2087137700429
+  },
+  {
+   "with the mixing barrier": "LE",
+   "mixing": 0.3,
+   "height": -425.2964572087066,
+   "p": 0.0,
+   "distance squared": 839.2939625954469
+  },
+  {
+   "with the mixing barrier": "QUD",
+   "mixing": 0.3,
+   "height": -128.61031769589135,
+   "p": 0.0,
+   "distance squared": 243.48141602840028
+  },
+  {
+   "with the mixing barrier": "QUL",
+   "mixing": 0.3,
+   "height": -94.2895963870429,
+   "p": 0.0,
+   "distance squared": 173.21528455695022
+  },
+  {
+   "with the mixing barrier": "QUE",
+   "mixing": 0.3,
+   "height": -93.56797476784759,
+   "p": 0.0,
+   "distance squared": 172.79454099218077
+  },
+  {
+   "with the mixing barrier": "QDL",
+   "mixing": 0.3,
+   "height": -124.84814758233487,
+   "p": 0.0,
+   "distance squared": 234.34110255763093
+  },
+  {
+   "with the mixing barrier": "QDE",
+   "mixing": 0.3,
+   "height": -124.28764192255483,
+   "p": 0.0,
+   "distance squared": 234.24358216758048
+  },
+  {
+   "with the mixing barrier": "QLE",
+   "mixing": 0.3,
+   "height": -114.83192758328313,
+   "p": 0.0,
+   "distance squared": 214.13990959017391
+  },
+  {
+   "with the mixing barrier": "UDL",
+   "mixing": 0.3,
+   "height": -211.39111050518719,
+   "p": 0.0,
+   "distance squared": 409.57703284687705
+  },
+  {
+   "with the mixing barrier": "UDE",
+   "mixing": 0.3,
+   "height": -210.7355640151653,
+   "p": 0.0,
+   "distance squared": 409.2893365762958
+  },
+  {
+   "with the mixing barrier": "ULE",
+   "mixing": 0.3,
+   "height": -262.4451489166417,
+   "p": 0.0,
+   "distance squared": 512.1027783937257
+  },
+  {
+   "with the mixing barrier": "DLE",
+   "mixing": 0.3,
+   "height": -363.2016401639644,
+   "p": 0.0,
+   "distance squared": 713.5786909221679
+  },
+  {
+   "with the mixing barrier": "QUDL",
+   "mixing": 0.3,
+   "height": -89.5433757699655,
+   "p": 0.0,
+   "distance squared": 162.8396426489234
+  },
+  {
+   "with the mixing barrier": "QUDE",
+   "mixing": 0.3,
+   "height": -88.86314829826424,
+   "p": 0.0,
+   "distance squared": 162.50252176419676
+  },
+  {
+   "with the mixing barrier": "QULE",
+   "mixing": 0.3,
+   "height": -80.47180797850274,
+   "p": 0.0,
+   "distance squared": 144.49327716091716
+  },
+  {
+   "with the mixing barrier": "QDLE",
+   "mixing": 0.3,
+   "height": -111.25985629978118,
+   "p": 0.0,
+   "distance squared": 206.07755970606925
+  },
+  {
+   "with the mixing barrier": "UDLE",
+   "mixing": 0.3,
+   "height": -197.8320007551982,
+   "p": 0.0,
+   "distance squared": 381.3726974184661
+  },
+  {
+   "with the mixing barrier": "QUDLE",
+   "mixing": 0.3,
+   "height": -75.62124726260856,
+   "p": 0.0,
+   "distance squared": 133.90873949856962
+  },
+  {
+   "with the mixing barrier": "none",
+   "mixing": 0.4,
+   "height": -483.3471169444682,
+   "p": 0.0,
+   "distance squared": 958.9612198834214
+  },
+  {
+   "with the mixing barrier": "Q",
+   "mixing": 0.4,
+   "height": -139.3505240018971,
+   "p": 0.0,
+   "distance squared": 265.3573330327642
+  },
+  {
+   "with the mixing barrier": "U",
+   "mixing": 0.4,
+   "height": -286.5798162518095,
+   "p": 0.0,
+   "distance squared": 563.2781705094604
+  },
+  {
+   "with the mixing barrier": "D",
+   "mixing": 0.4,
+   "height": -406.6134703371996,
+   "p": 0.0,
+   "distance squared": 803.3465552501784
+  },
+  {
+   "with the mixing barrier": "L",
+   "mixing": 0.4,
+   "height": -435.29274213628315,
+   "p": 0.0,
+   "distance squared": 859.3448294490998
+  },
+  {
+   "with the mixing barrier": "E",
+   "mixing": 0.4,
+   "height": -430.37587849413836,
+   "p": 0.0,
+   "distance squared": 850.8264477720554
+  },
+  {
+   "with the mixing barrier": "QU",
+   "mixing": 0.4,
+   "height": -109.40044553170024,
+   "p": 0.0,
+   "distance squared": 204.09003369455192
+  },
+  {
+   "with the mixing barrier": "QD",
+   "mixing": 0.4,
+   "height": -137.38628481441512,
+   "p": 0.0,
+   "distance squared": 260.0395673412675
+  },
+  {
+   "with the mixing barrier": "QL",
+   "mixing": 0.4,
+   "height": -90.32911813377366,
+   "p": 0.0,
+   "distance squared": 163.8073490829159
+  },
+  {
+   "with the mixing barrier": "QE",
+   "mixing": 0.4,
+   "height": -85.74648091893741,
+   "p": 0.0,
+   "distance squared": 155.9576628566414
+  },
+  {
+   "with the mixing barrier": "UD",
+   "mixing": 0.4,
+   "height": -208.9693510534679,
+   "p": 0.0,
+   "distance squared": 405.86081010054767
+  },
+  {
+   "with the mixing barrier": "UL",
+   "mixing": 0.4,
+   "height": -239.51653026633338,
+   "p": 0.0,
+   "distance squared": 465.6441569368115
+  },
+  {
+   "with the mixing barrier": "UE",
+   "mixing": 0.4,
+   "height": -234.31872201201838,
+   "p": 0.0,
+   "distance squared": 456.56300857635694
+  },
+  {
+   "with the mixing barrier": "DL",
+   "mixing": 0.4,
+   "height": -359.9395635174563,
+   "p": 0.0,
+   "distance squared": 706.4923995611882
+  },
+  {
+   "with the mixing barrier": "DE",
+   "mixing": 0.4,
+   "height": -356.48033564060125,
+   "p": 0.0,
+   "distance squared": 700.8882129270752
+  },
+  {
+   "with the mixing barrier": "LE",
+   "mixing": 0.4,
+   "height": -420.1117558765674,
+   "p": 0.0,
+   "distance squared": 827.464902227664
+  },
+  {
+   "with the mixing barrier": "QUD",
+   "mixing": 0.4,
+   "height": -106.80984443138601,
+   "p": 0.0,
+   "distance squared": 197.68887536994785
+  },
+  {
+   "with the mixing barrier": "QUL",
+   "mixing": 0.4,
+   "height": -59.95995128633935,
+   "p": 0.0,
+   "distance squared": 101.7017832881275
+  },
+  {
+   "with the mixing barrier": "QUE",
+   "mixing": 0.4,
+   "height": -56.12789449051837,
+   "p": 5e-05,
+   "distance squared": 95.35281690280235
+  },
+  {
+   "with the mixing barrier": "QDL",
+   "mixing": 0.4,
+   "height": -88.28768837035123,
+   "p": 0.0,
+   "distance squared": 158.33591027110486
+  },
+  {
+   "with the mixing barrier": "QDE",
+   "mixing": 0.4,
+   "height": -83.80757119032923,
+   "p": 0.0,
+   "distance squared": 150.6900138165601
+  },
+  {
+   "with the mixing barrier": "QLE",
+   "mixing": 0.4,
+   "height": -74.96294756580369,
+   "p": 0.0,
+   "distance squared": 131.55732868662042
+  },
+  {
+   "with the mixing barrier": "UDL",
+   "mixing": 0.4,
+   "height": -161.82459106091468,
+   "p": 0.0,
+   "distance squared": 308.06390379065584
+  },
+  {
+   "with the mixing barrier": "UDE",
+   "mixing": 0.4,
+   "height": -158.58062000447498,
+   "p": 0.0,
+   "distance squared": 302.8907431066568
+  },
+  {
+   "with the mixing barrier": "ULE",
+   "mixing": 0.4,
+   "height": -224.772563175039,
+   "p": 0.0,
+   "distance squared": 434.63767846051206
+  },
+  {
+   "with the mixing barrier": "DLE",
+   "mixing": 0.4,
+   "height": -345.89583712203716,
+   "p": 0.0,
+   "distance squared": 676.8871916675724
+  },
+  {
+   "with the mixing barrier": "QUDL",
+   "mixing": 0.4,
+   "height": -57.613336121695625,
+   "p": 0.0,
+   "distance squared": 95.78940344299383
+  },
+  {
+   "with the mixing barrier": "QUDE",
+   "mixing": 0.4,
+   "height": -53.7886416474834,
+   "p": 0.0,
+   "distance squared": 89.45419759028066
+  },
+  {
+   "with the mixing barrier": "QULE",
+   "mixing": 0.4,
+   "height": -45.17427051424421,
+   "p": 0.0001,
+   "distance squared": 70.61230379127421
+  },
+  {
+   "with the mixing barrier": "QDLE",
+   "mixing": 0.4,
+   "height": -72.98846270111594,
+   "p": 0.0,
+   "distance squared": 126.21896502528837
+  },
+  {
+   "with the mixing barrier": "UDLE",
+   "mixing": 0.4,
+   "height": -148.20229781308274,
+   "p": 0.0,
+   "distance squared": 279.3011854899096
+  },
+  {
+   "with the mixing barrier": "QUDLE",
+   "mixing": 0.4,
+   "height": -42.88379690363354,
+   "p": 0.00025,
+   "distance squared": 64.81161010962904
+  },
+  {
+   "with the mixing barrier": "none",
+   "mixing": 0.5,
+   "height": -468.8625608672321,
+   "p": 0.0,
+   "distance squared": 929.8834240249543
+  },
+  {
+   "with the mixing barrier": "Q",
+   "mixing": 0.5,
+   "height": -118.92826454711815,
+   "p": 0.0,
+   "distance squared": 223.27576143481383
+  },
+  {
+   "with the mixing barrier": "U",
+   "mixing": 0.5,
+   "height": -263.19396268508825,
+   "p": 0.0,
+   "distance squared": 515.7542818771714
+  },
+  {
+   "with the mixing barrier": "D",
+   "mixing": 0.5,
+   "height": -389.35139056845344,
+   "p": 0.0,
+   "distance squared": 768.0467077603064
+  },
+  {
+   "with the mixing barrier": "L",
+   "mixing": 0.5,
+   "height": -424.32276684459634,
+   "p": 0.0,
+   "distance squared": 836.439818072657
+  },
+  {
+   "with the mixing barrier": "E",
+   "mixing": 0.5,
+   "height": -418.03932084637904,
+   "p": 0.0,
+   "distance squared": 825.4021802555831
+  },
+  {
+   "with the mixing barrier": "QU",
+   "mixing": 0.5,
+   "height": -93.15520903021905,
+   "p": 0.0,
+   "distance squared": 169.87042576991036
+  },
+  {
+   "with the mixing barrier": "QD",
+   "mixing": 0.5,
+   "height": -117.56199020047754,
+   "p": 0.0,
+   "distance squared": 218.69050745354917
+  },
+  {
+   "with the mixing barrier": "QL",
+   "mixing": 0.5,
+   "height": -70.08968093649112,
+   "p": 0.0,
+   "distance squared": 121.23547755436863
+  },
+  {
+   "with the mixing barrier": "QE",
+   "mixing": 0.5,
+   "height": -62.882628648841276,
+   "p": 0.0,
+   "distance squared": 108.35007049966173
+  },
+  {
+   "with the mixing barrier": "UD",
+   "mixing": 0.5,
+   "height": -183.33568368556695,
+   "p": 0.0,
+   "distance squared": 353.1841195709872
+  },
+  {
+   "with the mixing barrier": "UL",
+   "mixing": 0.5,
+   "height": -217.93123196536163,
+   "p": 0.0,
+   "distance squared": 420.86499083917704
+  },
+  {
+   "with the mixing barrier": "UE",
+   "mixing": 0.5,
+   "height": -209.0502431237197,
+   "p": 0.0,
+   "distance squared": 404.63196703796547
+  },
+  {
+   "with the mixing barrier": "DL",
+   "mixing": 0.5,
+   "height": -343.8912879507267,
+   "p": 0.0,
+   "distance squared": 672.7637558106553
+  },
+  {
+   "with the mixing barrier": "DE",
+   "mixing": 0.5,
+   "height": -338.31138396825185,
+   "p": 0.0,
+   "distance squared": 663.1332681363
+  },
+  {
+   "with the mixing barrier": "LE",
+   "mixing": 0.5,
+   "height": -412.07508965367083,
+   "p": 0.0,
+   "distance squared": 810.0022412170146
+  },
+  {
+   "with the mixing barrier": "QUD",
+   "mixing": 0.5,
+   "height": -92.13029442408383,
+   "p": 0.0,
+   "distance squared": 166.1757498324672
+  },
+  {
+   "with the mixing barrier": "QUL",
+   "mixing": 0.5,
+   "height": -43.96565729383012,
+   "p": 0.00015,
+   "distance squared": 67.12811029016068
+  },
+  {
+   "with the mixing barrier": "QUE",
+   "mixing": 0.5,
+   "height": -36.53247489679918,
+   "p": 0.00055,
+   "distance squared": 53.791000113011066
+  },
+  {
+   "with the mixing barrier": "QDL",
+   "mixing": 0.5,
+   "height": -68.53395767217697,
+   "p": 0.0,
+   "distance squared": 116.2710847625461
+  },
+  {
+   "with the mixing barrier": "QDE",
+   "mixing": 0.5,
+   "height": -61.622651134566524,
+   "p": 0.0,
+   "distance squared": 103.9784402249637
+  },
+  {
+   "with the mixing barrier": "QLE",
+   "mixing": 0.5,
+   "height": -56.12128233418386,
+   "p": 0.0,
+   "distance squared": 91.35703057085442
+  },
+  {
+   "with the mixing barrier": "UDL",
+   "mixing": 0.5,
+   "height": -136.0604285266305,
+   "p": 0.0,
+   "distance squared": 254.26976746520197
+  },
+  {
+   "with the mixing barrier": "UDE",
+   "mixing": 0.5,
+   "height": -127.6199239077424,
+   "p": 0.0,
+   "distance squared": 238.9182311734488
+  },
+  {
+   "with the mixing barrier": "ULE",
+   "mixing": 0.5,
+   "height": -203.64984512914668,
+   "p": 0.0,
+   "distance squared": 390.3605140695255
+  },
+  {
+   "with the mixing barrier": "DLE",
+   "mixing": 0.5,
+   "height": -332.3007902433786,
+   "p": 0.0,
+   "distance squared": 647.6406832337285
+  },
+  {
+   "with the mixing barrier": "QUDL",
+   "mixing": 0.5,
+   "height": -43.005194099096116,
+   "p": 5e-05,
+   "distance squared": 63.562684340950874
+  },
+  {
+   "with the mixing barrier": "QUDE",
+   "mixing": 0.5,
+   "height": -35.84314758012207,
+   "p": 0.00055,
+   "distance squared": 50.768011163129344
+  },
+  {
+   "with the mixing barrier": "QULE",
+   "mixing": 0.5,
+   "height": -29.848180244014788,
+   "p": 0.00555,
+   "distance squared": 36.951732291686795
+  },
+  {
+   "with the mixing barrier": "QDLE",
+   "mixing": 0.5,
+   "height": -54.60569098565399,
+   "p": 0.0,
+   "distance squared": 86.47310915843052
+  },
+  {
+   "with the mixing barrier": "UDLE",
+   "mixing": 0.5,
+   "height": -121.82467053566225,
+   "p": 0.0,
+   "distance squared": 223.85657966362507
+  },
+  {
+   "with the mixing barrier": "QUDLE",
+   "mixing": 0.5,
+   "height": -29.022162093731275,
+   "p": 0.0085,
+   "distance squared": 33.65505916326269
+  },
+  {
+   "with the mixing barrier": "none",
+   "mixing": 0.6,
+   "height": -478.18816038987035,
+   "p": 0.0,
+   "distance squared": 948.600676875949
+  },
+  {
+   "with the mixing barrier": "Q",
+   "mixing": 0.6,
+   "height": -112.49588006019458,
+   "p": 0.0,
+   "distance squared": 209.52097043151187
+  },
+  {
+   "with the mixing barrier": "U",
+   "mixing": 0.6,
+   "height": -256.16540140899815,
+   "p": 0.0,
+   "distance squared": 501.0415049708546
+  },
+  {
+   "with the mixing barrier": "D",
+   "mixing": 0.6,
+   "height": -393.1767818456175,
+   "p": 0.0,
+   "distance squared": 775.0251611695103
+  },
+  {
+   "with the mixing barrier": "L",
+   "mixing": 0.6,
+   "height": -427.0776348632895,
+   "p": 0.0,
+   "distance squared": 841.1939415869447
+  },
+  {
+   "with the mixing barrier": "E",
+   "mixing": 0.6,
+   "height": -417.8446388515777,
+   "p": 0.0,
+   "distance squared": 824.444941187187
+  },
+  {
+   "with the mixing barrier": "QU",
+   "mixing": 0.6,
+   "height": -87.47221410284129,
+   "p": 0.0,
+   "distance squared": 157.0835718479717
+  },
+  {
+   "with the mixing barrier": "QD",
+   "mixing": 0.6,
+   "height": -110.88782075602839,
+   "p": 0.0,
+   "distance squared": 203.89386409224258
+  },
+  {
+   "with the mixing barrier": "QL",
+   "mixing": 0.6,
+   "height": -61.49518959787872,
+   "p": 0.0,
+   "distance squared": 102.33370761745523
+  },
+  {
+   "with the mixing barrier": "QE",
+   "mixing": 0.6,
+   "height": -51.38418213322154,
+   "p": 5e-05,
+   "distance squared": 83.82900965112988
+  },
+  {
+   "with the mixing barrier": "UD",
+   "mixing": 0.6,
+   "height": -171.33962602984874,
+   "p": 0.0,
+   "distance squared": 327.9092351473026
+  },
+  {
+   "with the mixing barrier": "UL",
+   "mixing": 0.6,
+   "height": -203.95148176631878,
+   "p": 0.0,
+   "distance squared": 391.42751981133745
+  },
+  {
+   "with the mixing barrier": "UE",
+   "mixing": 0.6,
+   "height": -194.81694204493232,
+   "p": 0.0,
+   "distance squared": 374.876536382197
+  },
+  {
+   "with the mixing barrier": "DL",
+   "mixing": 0.6,
+   "height": -343.36782101944857,
+   "p": 0.0,
+   "distance squared": 670.221322228278
+  },
+  {
+   "with the mixing barrier": "DE",
+   "mixing": 0.6,
+   "height": -333.62104366825025,
+   "p": 0.0,
+   "distance squared": 652.4450551926999
+  },
+  {
+   "with the mixing barrier": "LE",
+   "mixing": 0.6,
+   "height": -415.217042892822,
+   "p": 0.0,
+   "distance squared": 815.1534747657092
+  },
+  {
+   "with the mixing barrier": "QUD",
+   "mixing": 0.6,
+   "height": -88.60086389680652,
+   "p": 0.0,
+   "distance squared": 157.32103986132157
+  },
+  {
+   "with the mixing barrier": "QUL",
+   "mixing": 0.6,
+   "height": -36.19932722611753,
+   "p": 0.0014,
+   "distance squared": 49.35227350427423
+  },
+  {
+   "with the mixing barrier": "QUE",
+   "mixing": 0.6,
+   "height": -26.44015245642828,
+   "p": 0.0138,
+   "distance squared": 31.55096562676242
+  },
+  {
+   "with the mixing barrier": "QDL",
+   "mixing": 0.6,
+   "height": -59.68910612568632,
+   "p": 0.0,
+   "distance squared": 96.31032134036609
+  },
+  {
+   "with the mixing barrier": "QDE",
+   "mixing": 0.6,
+   "height": -49.711424269085796,
+   "p": 5e-05,
+   "distance squared": 78.07231577116816
+  },
+  {
+   "with the mixing barrier": "QLE",
+   "mixing": 0.6,
+   "height": -47.56469773081362,
+   "p": 0.0001,
+   "distance squared": 72.15323710510134
+  },
+  {
+   "with the mixing barrier": "UDL",
+   "mixing": 0.6,
+   "height": -118.69875389065636,
+   "p": 0.0,
+   "distance squared": 217.44108838055234
+  },
+  {
+   "with the mixing barrier": "UDE",
+   "mixing": 0.6,
+   "height": -109.00343917798186,
+   "p": 0.0,
+   "distance squared": 199.76779731832644
+  },
+  {
+   "with the mixing barrier": "ULE",
+   "mixing": 0.6,
+   "height": -190.51803633288432,
+   "p": 0.0,
+   "distance squared": 362.24112432382424
+  },
+  {
+   "with the mixing barrier": "DLE",
+   "mixing": 0.6,
+   "height": -331.40383642448575,
+   "p": 0.0,
+   "distance squared": 643.9745681830733
+  },
+  {
+   "with the mixing barrier": "QUDL",
+   "mixing": 0.6,
+   "height": -37.33536129074193,
+   "p": 0.001,
+   "distance squared": 49.60440892740353
+  },
+  {
+   "with the mixing barrier": "QUDE",
+   "mixing": 0.6,
+   "height": -27.47871900661727,
+   "p": 0.01195,
+   "distance squared": 31.608218690757155
+  },
+  {
+   "with the mixing barrier": "QULE",
+   "mixing": 0.6,
+   "height": -22.50996372128576,
+   "p": 0.12165,
+   "distance squared": 19.65364486531423
+  },
+  {
+   "with the mixing barrier": "QDLE",
+   "mixing": 0.6,
+   "height": -45.8196482264548,
+   "p": 0.0002,
+   "distance squared": 66.25156965422751
+  },
+  {
+   "with the mixing barrier": "UDLE",
+   "mixing": 0.6,
+   "height": -104.85957202897383,
+   "p": 0.0,
+   "distance squared": 187.44337775480128
+  },
+  {
+   "with the mixing barrier": "QUDLE",
+   "mixing": 0.6,
+   "height": -23.65115124404671,
+   "p": 0.11625,
+   "distance squared": 19.916246906516182
+  },
+  {
+   "with the mixing barrier": "none",
+   "mixing": 0.7,
+   "height": -481.60461472751393,
+   "p": 0.0,
+   "distance squared": 955.3279252709951
+  },
+  {
+   "with the mixing barrier": "Q",
+   "mixing": 0.7,
+   "height": -108.05508984067855,
+   "p": 0.0,
+   "distance squared": 199.92969854723881
+  },
+  {
+   "with the mixing barrier": "U",
+   "mixing": 0.7,
+   "height": -247.91870599885013,
+   "p": 0.0,
+   "distance squared": 484.0715151065242
+  },
+  {
+   "with the mixing barrier": "D",
+   "mixing": 0.7,
+   "height": -396.9630515246747,
+   "p": 0.0,
+   "distance squared": 782.0811653878122
+  },
+  {
+   "with the mixing barrier": "L",
+   "mixing": 0.7,
+   "height": -427.9050446422946,
+   "p": 0.0,
+   "distance squared": 842.0447278157518
+  },
+  {
+   "with the mixing barrier": "E",
+   "mixing": 0.7,
+   "height": -415.3675522913806,
+   "p": 0.0,
+   "distance squared": 818.811790294502
+  },
+  {
+   "with the mixing barrier": "QU",
+   "mixing": 0.7,
+   "height": -84.22458555786422,
+   "p": 0.0,
+   "distance squared": 149.42401333627498
+  },
+  {
+   "with the mixing barrier": "QD",
+   "mixing": 0.7,
+   "height": -106.47939071924505,
+   "p": 0.0,
+   "distance squared": 193.93748526262058
+  },
+  {
+   "with the mixing barrier": "QL",
+   "mixing": 0.7,
+   "height": -58.46277961273478,
+   "p": 0.0,
+   "distance squared": 94.8616272242212
+  },
+  {
+   "with the mixing barrier": "QE",
+   "mixing": 0.7,
+   "height": -46.43712227377955,
+   "p": 0.0001,
+   "distance squared": 72.65188857594916
+  },
+  {
+   "with the mixing barrier": "UD",
+   "mixing": 0.7,
+   "height": -159.357893144067,
+   "p": 0.0,
+   "distance squared": 302.87013239785074
+  },
+  {
+   "with the mixing barrier": "UL",
+   "mixing": 0.7,
+   "height": -195.5733197490562,
+   "p": 0.0,
+   "distance squared": 373.49644211766565
+  },
+  {
+   "with the mixing barrier": "UE",
+   "mixing": 0.7,
+   "height": -184.48858839150506,
+   "p": 0.0,
+   "distance squared": 353.1689754961987
+  },
+  {
+   "with the mixing barrier": "DL",
+   "mixing": 0.7,
+   "height": -345.38761782477746,
+   "p": 0.0,
+   "distance squared": 673.0464030768744
+  },
+  {
+   "with the mixing barrier": "DE",
+   "mixing": 0.7,
+   "height": -333.1545200389656,
+   "p": 0.0,
+   "distance squared": 650.4218893541448
+  },
+  {
+   "with the mixing barrier": "LE",
+   "mixing": 0.7,
+   "height": -413.818621036635,
+   "p": 0.0,
+   "distance squared": 811.2386935432356
+  },
+  {
+   "with the mixing barrier": "QUD",
+   "mixing": 0.7,
+   "height": -86.73966377597915,
+   "p": 0.0,
+   "distance squared": 152.15441357103006
+  },
+  {
+   "with the mixing barrier": "QUL",
+   "mixing": 0.7,
+   "height": -33.51048421985953,
+   "p": 0.0032,
+   "distance squared": 42.11199771251091
+  },
+  {
+   "with the mixing barrier": "QUE",
+   "mixing": 0.7,
+   "height": -22.21466922686185,
+   "p": 0.0888,
+   "distance squared": 21.362162296101324
+  },
+  {
+   "with the mixing barrier": "QDL",
+   "mixing": 0.7,
+   "height": -56.021259019449644,
+   "p": 0.0,
+   "distance squared": 87.13675399926086
+  },
+  {
+   "with the mixing barrier": "QDE",
+   "mixing": 0.7,
+   "height": -44.14864282792648,
+   "p": 0.0002,
+   "distance squared": 65.23423141471028
+  },
+  {
+   "with the mixing barrier": "QLE",
+   "mixing": 0.7,
+   "height": -45.17495290674897,
+   "p": 0.0002,
+   "distance squared": 65.65141379818594
+  },
+  {
+   "with the mixing barrier": "UDL",
+   "mixing": 0.7,
+   "height": -108.43027110743392,
+   "p": 0.0,
+   "distance squared": 195.13005562854698
+  },
+  {
+   "with the mixing barrier": "UDE",
+   "mixing": 0.7,
+   "height": -97.82382981999109,
+   "p": 0.0,
+   "distance squared": 175.7594995886591
+  },
+  {
+   "with the mixing barrier": "ULE",
+   "mixing": 0.7,
+   "height": -182.23322836031122,
+   "p": 0.0,
+   "distance squared": 344.18223362828417
+  },
+  {
+   "with the mixing barrier": "DLE",
+   "mixing": 0.7,
+   "height": -332.1652028354702,
+   "p": 0.0,
+   "distance squared": 643.9674895100285
+  },
+  {
+   "with the mixing barrier": "QUDL",
+   "mixing": 0.7,
+   "height": -35.95214400543834,
+   "p": 0.00185,
+   "distance squared": 44.69553918012805
+  },
+  {
+   "with the mixing barrier": "QUDE",
+   "mixing": 0.7,
+   "height": -24.612804123487585,
+   "p": 0.05115,
+   "distance squared": 23.858976764109507
+  },
+  {
+   "with the mixing barrier": "QULE",
+   "mixing": 0.7,
+   "height": -20.467143665937833,
+   "p": 0.39145,
+   "distance squared": 13.391068652290128
+  },
+  {
+   "with the mixing barrier": "QDLE",
+   "mixing": 0.7,
+   "height": -42.857109753130146,
+   "p": 0.0005,
+   "distance squared": 58.174564704740156
+  },
+  {
+   "with the mixing barrier": "UDLE",
+   "mixing": 0.7,
+   "height": -95.98040308733526,
+   "p": 0.0,
+   "distance squared": 167.59638319469133
+  },
+  {
+   "with the mixing barrier": "QUDLE",
+   "mixing": 0.7,
+   "height": -22.92178617453877,
+   "p": 0.24875,
+   "distance squared": 16.000824272793494
+  },
+  {
+   "with the mixing barrier": "none",
+   "mixing": 0.85,
+   "height": -476.84769227379513,
+   "p": 0.0,
+   "distance squared": 945.8885959857281
+  },
+  {
+   "with the mixing barrier": "Q",
+   "mixing": 0.85,
+   "height": -108.24675662997133,
+   "p": 0.0,
+   "distance squared": 199.5940690871749
+  },
+  {
+   "with the mixing barrier": "U",
+   "mixing": 0.85,
+   "height": -239.58942897366512,
+   "p": 0.0,
+   "distance squared": 466.8169971495727
+  },
+  {
+   "with the mixing barrier": "D",
+   "mixing": 0.85,
+   "height": -396.7665877063223,
+   "p": 0.0,
+   "distance squared": 781.0989554200064
+  },
+  {
+   "with the mixing barrier": "L",
+   "mixing": 0.85,
+   "height": -423.5697920601167,
+   "p": 0.0,
+   "distance squared": 832.8245970418551
+  },
+  {
+   "with the mixing barrier": "E",
+   "mixing": 0.85,
+   "height": -412.9112165762523,
+   "p": 0.0,
+   "distance squared": 813.4568064559194
+  },
+  {
+   "with the mixing barrier": "QU",
+   "mixing": 0.85,
+   "height": -84.41197795707626,
+   "p": 0.0,
+   "distance squared": 148.53042756201637
+  },
+  {
+   "with the mixing barrier": "QD",
+   "mixing": 0.85,
+   "height": -105.49989304776271,
+   "p": 0.0,
+   "distance squared": 190.7350031798146
+  },
+  {
+   "with the mixing barrier": "QL",
+   "mixing": 0.85,
+   "height": -56.25154670356871,
+   "p": 5e-05,
+   "distance squared": 89.09597099891148
+  },
+  {
+   "with the mixing barrier": "QE",
+   "mixing": 0.85,
+   "height": -43.692000960831365,
+   "p": 0.00015,
+   "distance squared": 65.92603926071817
+  },
+  {
+   "with the mixing barrier": "UD",
+   "mixing": 0.85,
+   "height": -158.1781198364479,
+   "p": 0.0,
+   "distance squared": 299.40483991503675
+  },
+  {
+   "with the mixing barrier": "UL",
+   "mixing": 0.85,
+   "height": -190.0961895763009,
+   "p": 0.0,
+   "distance squared": 361.3233081200667
+  },
+  {
+   "with the mixing barrier": "UE",
+   "mixing": 0.85,
+   "height": -177.81359746887586,
+   "p": 0.0,
+   "distance squared": 338.7066139434766
+  },
+  {
+   "with the mixing barrier": "DL",
+   "mixing": 0.85,
+   "height": -341.9643614370886,
+   "p": 0.0,
+   "distance squared": 664.9869426238507
+  },
+  {
+   "with the mixing barrier": "DE",
+   "mixing": 0.85,
+   "height": -330.9206934043048,
+   "p": 0.0,
+   "distance squared": 644.8488695833211
+  },
+  {
+   "with the mixing barrier": "LE",
+   "mixing": 0.85,
+   "height": -412.4480493136307,
+   "p": 0.0,
+   "distance squared": 807.5213406323612
+  },
+  {
+   "with the mixing barrier": "QUD",
+   "mixing": 0.85,
+   "height": -88.64724134830293,
+   "p": 0.0,
+   "distance squared": 154.345429058965
+  },
+  {
+   "with the mixing barrier": "QUL",
+   "mixing": 0.85,
+   "height": -33.24951616076348,
+   "p": 0.00385,
+   "distance squared": 39.69783052129722
+  },
+  {
+   "with the mixing barrier": "QUE",
+   "mixing": 0.85,
+   "height": -20.361111527282887,
+   "p": 0.25165,
+   "distance squared": 15.869437657861383
+  },
+  {
+   "with the mixing barrier": "QDL",
+   "mixing": 0.85,
+   "height": -53.82642147910998,
+   "p": 5e-05,
+   "distance squared": 80.88066123174248
+  },
+  {
+   "with the mixing barrier": "QDE",
+   "mixing": 0.85,
+   "height": -41.50065515636017,
+   "p": 0.00015,
+   "distance squared": 58.17843751162188
+  },
+  {
+   "with the mixing barrier": "QLE",
+   "mixing": 0.85,
+   "height": -43.587017637276375,
+   "p": 0.00035,
+   "distance squared": 60.707391094413055
+  },
+  {
+   "with the mixing barrier": "UDL",
+   "mixing": 0.85,
+   "height": -106.05892901394401,
+   "p": 0.0,
+   "distance squared": 188.6593812579779
+  },
+  {
+   "with the mixing barrier": "UDE",
+   "mixing": 0.85,
+   "height": -94.55267854110764,
+   "p": 0.0,
+   "distance squared": 167.59608087369472
+  },
+  {
+   "with the mixing barrier": "ULE",
+   "mixing": 0.85,
+   "height": -178.2266676649735,
+   "p": 0.0,
+   "distance squared": 334.5236670193739
+  },
+  {
+   "with the mixing barrier": "DLE",
+   "mixing": 0.85,
+   "height": -330.8517920460828,
+   "p": 0.0,
+   "distance squared": 639.7027086664531
+  },
+  {
+   "with the mixing barrier": "QUDL",
+   "mixing": 0.85,
+   "height": -37.073244224290704,
+   "p": 0.00135,
+   "distance squared": 44.68956467049869
+  },
+  {
+   "with the mixing barrier": "QUDE",
+   "mixing": 0.85,
+   "height": -24.434861960231352,
+   "p": 0.08455,
+   "distance squared": 21.36170090484634
+  },
+  {
+   "with the mixing barrier": "QULE",
+   "mixing": 0.85,
+   "height": -20.6635347869465,
+   "p": 0.5361,
+   "distance squared": 11.465241813123486
+  },
+  {
+   "with the mixing barrier": "QDLE",
+   "mixing": 0.85,
+   "height": -41.385615425913144,
+   "p": 0.00035,
+   "distance squared": 52.940051588160195
+  },
+  {
+   "with the mixing barrier": "UDLE",
+   "mixing": 0.85,
+   "height": -94.68269604893052,
+   "p": 0.0,
+   "distance squared": 162.84669608147746
+  },
+  {
+   "with the mixing barrier": "QUDLE",
+   "mixing": 0.85,
+   "height": -24.614165404854106,
+   "p": 0.21265,
+   "distance squared": 16.711140743521742
+  },
+  {
+   "with the mixing barrier": "none",
+   "mixing": 1.0,
+   "height": -478.8345479283047,
+   "p": 0.0,
+   "distance squared": 949.8485723618877
+  },
+  {
+   "with the mixing barrier": "Q",
+   "mixing": 1.0,
+   "height": -110.53488366077721,
+   "p": 0.0,
+   "distance squared": 203.7723791565404
+  },
+  {
+   "with the mixing barrier": "U",
+   "mixing": 1.0,
+   "height": -236.36916198995257,
+   "p": 0.0,
+   "distance squared": 459.9729959069505
+  },
+  {
+   "with the mixing barrier": "D",
+   "mixing": 1.0,
+   "height": -398.97526012902983,
+   "p": 0.0,
+   "distance squared": 785.2089561246142
+  },
+  {
+   "with the mixing barrier": "L",
+   "mixing": 1.0,
+   "height": -422.86792617126804,
+   "p": 0.0,
+   "distance squared": 831.0148397776535
+  },
+  {
+   "with the mixing barrier": "E",
+   "mixing": 1.0,
+   "height": -412.7040415750326,
+   "p": 0.0,
+   "distance squared": 812.621407355831
+  },
+  {
+   "with the mixing barrier": "QU",
+   "mixing": 1.0,
+   "height": -86.52198489399414,
+   "p": 0.0,
+   "distance squared": 152.06457448929243
+  },
+  {
+   "with the mixing barrier": "QD",
+   "mixing": 1.0,
+   "height": -108.69694825959573,
+   "p": 0.0,
+   "distance squared": 196.39699501373124
+  },
+  {
+   "with the mixing barrier": "QL",
+   "mixing": 1.0,
+   "height": -56.68448044945178,
+   "p": 5e-05,
+   "distance squared": 89.17033360933634
+  },
+  {
+   "with the mixing barrier": "QE",
+   "mixing": 1.0,
+   "height": -43.167601488908026,
+   "p": 0.0001,
+   "distance squared": 64.07093857509415
+  },
+  {
+   "with the mixing barrier": "UD",
+   "mixing": 1.0,
+   "height": -153.11252348549823,
+   "p": 0.0,
+   "distance squared": 288.449448762755
+  },
+  {
+   "with the mixing barrier": "UL",
+   "mixing": 1.0,
+   "height": -184.8449493262949,
+   "p": 0.0,
+   "distance squared": 350.02346554033744
+  },
+  {
+   "with the mixing barrier": "UE",
+   "mixing": 1.0,
+   "height": -173.40991293938777,
+   "p": 0.0,
+   "distance squared": 329.0887129787846
+  },
+  {
+   "with the mixing barrier": "DL",
+   "mixing": 1.0,
+   "height": -343.16256957806246,
+   "p": 0.0,
+   "distance squared": 666.6841037976642
+  },
+  {
+   "with the mixing barrier": "DE",
+   "mixing": 1.0,
+   "height": -331.1571651297503,
+   "p": 0.0,
+   "distance squared": 644.6067372850043
+  },
+  {
+   "with the mixing barrier": "LE",
+   "mixing": 1.0,
+   "height": -412.80248889279744,
+   "p": 0.0,
+   "distance squared": 807.5593073556821
+  },
+  {
+   "with the mixing barrier": "QUD",
+   "mixing": 1.0,
+   "height": -91.52657672933326,
+   "p": 0.0,
+   "distance squared": 159.15803728796038
+  },
+  {
+   "with the mixing barrier": "QUL",
+   "mixing": 1.0,
+   "height": -33.66080718602709,
+   "p": 0.0041,
+   "distance squared": 39.44129161305947
+  },
+  {
+   "with the mixing barrier": "QUE",
+   "mixing": 1.0,
+   "height": -20.22056158067641,
+   "p": 0.3252,
+   "distance squared": 14.496108144616544
+  },
+  {
+   "with the mixing barrier": "QDL",
+   "mixing": 1.0,
+   "height": -54.63421143940333,
+   "p": 5e-05,
+   "distance squared": 81.37074485817097
+  },
+  {
+   "with the mixing barrier": "QDE",
+   "mixing": 1.0,
+   "height": -41.13904413674201,
+   "p": 0.0004,
+   "distance squared": 56.31400254042488
+  },
+  {
+   "with the mixing barrier": "QLE",
+   "mixing": 1.0,
+   "height": -44.69906592486319,
+   "p": 0.0001,
+   "distance squared": 61.87480951244916
+  },
+  {
+   "with the mixing barrier": "UDL",
+   "mixing": 1.0,
+   "height": -100.39681182204865,
+   "p": 0.0,
+   "distance squared": 176.11760637239257
+  },
+  {
+   "with the mixing barrier": "UDE",
+   "mixing": 1.0,
+   "height": -88.37546927452408,
+   "p": 0.0,
+   "distance squared": 154.00963351969503
+  },
+  {
+   "with the mixing barrier": "ULE",
+   "mixing": 1.0,
+   "height": -173.9955112831063,
+   "p": 0.0,
+   "distance squared": 325.0002294019745
+  },
+  {
+   "with the mixing barrier": "DLE",
+   "mixing": 1.0,
+   "height": -331.9318334699796,
+   "p": 0.0,
+   "distance squared": 640.8973843865998
+  },
+  {
+   "with the mixing barrier": "QUDL",
+   "mixing": 1.0,
+   "height": -38.692392641311386,
+   "p": 0.001,
+   "distance squared": 46.58979224109039
+  },
+  {
+   "with the mixing barrier": "QUDE",
+   "mixing": 1.0,
+   "height": -25.504023687591346,
+   "p": 0.07065,
+   "distance squared": 22.1471020397679
+  },
+  {
+   "with the mixing barrier": "QULE",
+   "mixing": 1.0,
+   "height": -21.972647954493308,
+   "p": 0.4339,
+   "distance squared": 12.740633714013399
+  },
+  {
+   "with the mixing barrier": "QDLE",
+   "mixing": 1.0,
+   "height": -42.56433646055286,
+   "p": 0.00055,
+   "distance squared": 53.90586926583505
+  },
+  {
+   "with the mixing barrier": "UDLE",
+   "mixing": 1.0,
+   "height": -89.42053206813749,
+   "p": 0.0,
+   "distance squared": 150.83996582970568
+  },
+  {
+   "with the mixing barrier": "QUDLE",
+   "mixing": 1.0,
+   "height": -27.075281133823395,
+   "p": 0.11055,
+   "distance squared": 20.030626737768632
+  },
+  {
+   "with the mixing barrier": "none",
+   "mixing": 1.3,
+   "height": -477.0981494821717,
+   "p": 0.0,
+   "distance squared": 946.4102542539902
+  },
+  {
+   "with the mixing barrier": "Q",
+   "mixing": 1.3,
+   "height": -107.02135762120052,
+   "p": 0.0,
+   "distance squared": 196.347463066011
+  },
+  {
+   "with the mixing barrier": "U",
+   "mixing": 1.3,
+   "height": -239.71226590926813,
+   "p": 0.0,
+   "distance squared": 466.397085785413
+  },
+  {
+   "with the mixing barrier": "D",
+   "mixing": 1.3,
+   "height": -393.9153330457098,
+   "p": 0.0,
+   "distance squared": 774.818328944327
+  },
+  {
+   "with the mixing barrier": "L",
+   "mixing": 1.3,
+   "height": -427.39059931808947,
+   "p": 0.0,
+   "distance squared": 839.7352409235095
+  },
+  {
+   "with the mixing barrier": "E",
+   "mixing": 1.3,
+   "height": -414.7657588494537,
+   "p": 0.0,
+   "distance squared": 816.4924215382081
+  },
+  {
+   "with the mixing barrier": "QU",
+   "mixing": 1.3,
+   "height": -85.89113138015688,
+   "p": 0.0,
+   "distance squared": 150.14748556957844
+  },
+  {
+   "with the mixing barrier": "QD",
+   "mixing": 1.3,
+   "height": -105.64169222601002,
+   "p": 0.0,
+   "distance squared": 189.66062801278568
+  },
+  {
+   "with the mixing barrier": "QL",
+   "mixing": 1.3,
+   "height": -57.42799435070022,
+   "p": 5e-05,
+   "distance squared": 89.90133607279681
+  },
+  {
+   "with the mixing barrier": "QE",
+   "mixing": 1.3,
+   "height": -43.0828176055589,
+   "p": 0.00025,
+   "distance squared": 63.2169968574697
+  },
+  {
+   "with the mixing barrier": "UD",
+   "mixing": 1.3,
+   "height": -154.1062333356025,
+   "p": 0.0,
+   "distance squared": 289.9422895804712
+  },
+  {
+   "with the mixing barrier": "UL",
+   "mixing": 1.3,
+   "height": -189.85442758720103,
+   "p": 0.0,
+   "distance squared": 359.42190465109843
+  },
+  {
+   "with the mixing barrier": "UE",
+   "mixing": 1.3,
+   "height": -175.68984932735347,
+   "p": 0.0,
+   "distance squared": 333.09889843823663
+  },
+  {
+   "with the mixing barrier": "DL",
+   "mixing": 1.3,
+   "height": -344.24882541881504,
+   "p": 0.0,
+   "distance squared": 668.2263386558026
+  },
+  {
+   "with the mixing barrier": "DE",
+   "mixing": 1.3,
+   "height": -331.9061077263328,
+   "p": 0.0,
+   "distance squared": 645.5464333302534
+  },
+  {
+   "with the mixing barrier": "LE",
+   "mixing": 1.3,
+   "height": -417.7462625764845,
+   "p": 0.0,
+   "distance squared": 816.8637762607833
+  },
+  {
+   "with the mixing barrier": "QUD",
+   "mixing": 1.3,
+   "height": -91.9261585505225,
+   "p": 0.0,
+   "distance squared": 159.06073457316222
+  },
+  {
+   "with the mixing barrier": "QUL",
+   "mixing": 1.3,
+   "height": -35.49566582152366,
+   "p": 0.00215,
+   "distance squared": 42.09628231925236
+  },
+  {
+   "with the mixing barrier": "QUE",
+   "mixing": 1.3,
+   "height": -21.01817154451627,
+   "p": 0.2934,
+   "distance squared": 15.147424013868456
+  },
+  {
+   "with the mixing barrier": "QDL",
+   "mixing": 1.3,
+   "height": -56.57109817889439,
+   "p": 5e-05,
+   "distance squared": 84.26004037371594
+  },
+  {
+   "with the mixing barrier": "QDE",
+   "mixing": 1.3,
+   "height": -42.17477784242065,
+   "p": 0.0003,
+   "distance squared": 57.473308452977136
+  },
+  {
+   "with the mixing barrier": "QLE",
+   "mixing": 1.3,
+   "height": -46.05750796882333,
+   "p": 0.0002,
+   "distance squared": 63.577935988994106
+  },
+  {
+   "with the mixing barrier": "UDL",
+   "mixing": 1.3,
+   "height": -104.71902524417409,
+   "p": 0.0,
+   "distance squared": 183.90900341356203
+  },
+  {
+   "with the mixing barrier": "UDE",
+   "mixing": 1.3,
+   "height": -89.99780876424967,
+   "p": 0.0,
+   "distance squared": 156.47181618624506
+  },
+  {
+   "with the mixing barrier": "ULE",
+   "mixing": 1.3,
+   "height": -178.54746626469475,
+   "p": 0.0,
+   "distance squared": 333.2248049211542
+  },
+  {
+   "with the mixing barrier": "DLE",
+   "mixing": 1.3,
+   "height": -335.1181243472653,
+   "p": 0.0,
+   "distance squared": 646.381894609295
+  },
+  {
+   "with the mixing barrier": "QUDL",
+   "mixing": 1.3,
+   "height": -42.07428244925565,
+   "p": 0.0005,
+   "distance squared": 52.09726433239069
+  },
+  {
+   "with the mixing barrier": "QUDE",
+   "mixing": 1.3,
+   "height": -27.564322030510546,
+   "p": 0.03755,
+   "distance squared": 25.08272632783192
+  },
+  {
+   "with the mixing barrier": "QULE",
+   "mixing": 1.3,
+   "height": -24.114199306424005,
+   "p": 0.26215,
+   "distance squared": 15.750426218657894
+  },
+  {
+   "with the mixing barrier": "QDLE",
+   "mixing": 1.3,
+   "height": -45.243567524847776,
+   "p": 0.00015,
+   "distance squared": 58.022599451492695
+  },
+  {
+   "with the mixing barrier": "UDLE",
+   "mixing": 1.3,
+   "height": -93.57568495042725,
+   "p": 0.0,
+   "distance squared": 158.03896186893328
+  },
+  {
+   "with the mixing barrier": "QUDLE",
+   "mixing": 1.3,
+   "height": -30.87209139835353,
+   "p": 0.0302,
+   "distance squared": 26.110067827005757
+  },
+  {
+   "with the mixing barrier": "none",
+   "mixing": 1.7,
+   "height": -483.5285068925398,
+   "p": 0.0,
+   "distance squared": 959.2515656569137
+  },
+  {
+   "with the mixing barrier": "Q",
+   "mixing": 1.7,
+   "height": -106.3764642088508,
+   "p": 0.0,
+   "distance squared": 194.90760564779276
+  },
+  {
+   "with the mixing barrier": "U",
+   "mixing": 1.7,
+   "height": -235.70467370312807,
+   "p": 0.0,
+   "distance squared": 458.1421383015014
+  },
+  {
+   "with the mixing barrier": "D",
+   "mixing": 1.7,
+   "height": -397.7851734008748,
+   "p": 0.0,
+   "distance squared": 782.3283725135132
+  },
+  {
+   "with the mixing barrier": "L",
+   "mixing": 1.7,
+   "height": -434.69140993411855,
+   "p": 0.0,
+   "distance squared": 854.2470590973925
+  },
+  {
+   "with the mixing barrier": "E",
+   "mixing": 1.7,
+   "height": -418.81067945598795,
+   "p": 0.0,
+   "distance squared": 824.4163821850847
+  },
+  {
+   "with the mixing barrier": "QU",
+   "mixing": 1.7,
+   "height": -85.07048398976468,
+   "p": 0.0,
+   "distance squared": 148.19451561565842
+  },
+  {
+   "with the mixing barrier": "QD",
+   "mixing": 1.7,
+   "height": -106.2411469981002,
+   "p": 0.0,
+   "distance squared": 190.54917035309393
+  },
+  {
+   "with the mixing barrier": "QL",
+   "mixing": 1.7,
+   "height": -57.8824068451962,
+   "p": 0.0,
+   "distance squared": 90.5896197460253
+  },
+  {
+   "with the mixing barrier": "QE",
+   "mixing": 1.7,
+   "height": -42.91244816487773,
+   "p": 0.0002,
+   "distance squared": 62.58065710290433
+  },
+  {
+   "with the mixing barrier": "UD",
+   "mixing": 1.7,
+   "height": -151.07095384982733,
+   "p": 0.0,
+   "distance squared": 283.54246475691775
+  },
+  {
+   "with the mixing barrier": "UL",
+   "mixing": 1.7,
+   "height": -188.47384063545113,
+   "p": 0.0,
+   "distance squared": 356.34907708625883
+  },
+  {
+   "with the mixing barrier": "UE",
+   "mixing": 1.7,
+   "height": -173.91352491345964,
+   "p": 0.0,
+   "distance squared": 329.15938948595084
+  },
+  {
+   "with the mixing barrier": "DL",
+   "mixing": 1.7,
+   "height": -348.88038884235266,
+   "p": 0.0,
+   "distance squared": 677.1884413713001
+  },
+  {
+   "with the mixing barrier": "DE",
+   "mixing": 1.7,
+   "height": -333.5703431433437,
+   "p": 0.0,
+   "distance squared": 648.4990292859192
+  },
+  {
+   "with the mixing barrier": "LE",
+   "mixing": 1.7,
+   "height": -422.61708137939314,
+   "p": 0.0,
+   "distance squared": 826.3928448445724
+  },
+  {
+   "with the mixing barrier": "QUD",
+   "mixing": 1.7,
+   "height": -92.28604335017296,
+   "p": 0.0,
+   "distance squared": 159.416299228083
+  },
+  {
+   "with the mixing barrier": "QUL",
+   "mixing": 1.7,
+   "height": -36.11361476077049,
+   "p": 0.0023,
+   "distance squared": 42.949319372543464
+  },
+  {
+   "with the mixing barrier": "QUE",
+   "mixing": 1.7,
+   "height": -21.64257038985037,
+   "p": 0.24835,
+   "distance squared": 15.938876606000601
+  },
+  {
+   "with the mixing barrier": "QDL",
+   "mixing": 1.7,
+   "height": -57.246819675535065,
+   "p": 5e-05,
+   "distance squared": 85.23019636857063
+  },
+  {
+   "with the mixing barrier": "QDE",
+   "mixing": 1.7,
+   "height": -42.3817065163809,
+   "p": 0.00035,
+   "distance squared": 57.43123545627286
+  },
+  {
+   "with the mixing barrier": "QLE",
+   "mixing": 1.7,
+   "height": -46.693961816719664,
+   "p": 0.0001,
+   "distance squared": 64.50669877624657
+  },
+  {
+   "with the mixing barrier": "UDL",
+   "mixing": 1.7,
+   "height": -102.67878360760454,
+   "p": 0.0,
+   "distance squared": 179.4257043498694
+  },
+  {
+   "with the mixing barrier": "UDE",
+   "mixing": 1.7,
+   "height": -89.22430534332845,
+   "p": 5e-05,
+   "distance squared": 154.44858453022718
+  },
+  {
+   "with the mixing barrier": "ULE",
+   "mixing": 1.7,
+   "height": -178.88509759743417,
+   "p": 0.0,
+   "distance squared": 333.4664422483147
+  },
+  {
+   "with the mixing barrier": "DLE",
+   "mixing": 1.7,
+   "height": -336.7543896264611,
+   "p": 0.0,
+   "distance squared": 649.23015473498
+  },
+  {
+   "with the mixing barrier": "QUDL",
+   "mixing": 1.7,
+   "height": -43.324332750255664,
+   "p": 0.00045,
+   "distance squared": 54.16187133357107
+  },
+  {
+   "with the mixing barrier": "QUDE",
+   "mixing": 1.7,
+   "height": -29.045440890060153,
+   "p": 0.02365,
+   "distance squared": 27.535532726863497
+  },
+  {
+   "with the mixing barrier": "QULE",
+   "mixing": 1.7,
+   "height": -25.642701112186348,
+   "p": 0.15795,
+   "distance squared": 18.302001999720975
+  },
+  {
+   "with the mixing barrier": "QDLE",
+   "mixing": 1.7,
+   "height": -46.24054639668715,
+   "p": 0.00015,
+   "distance squared": 59.51145293422377
+  },
+  {
+   "with the mixing barrier": "UDLE",
+   "mixing": 1.7,
+   "height": -93.10684142603225,
+   "p": 5e-05,
+   "distance squared": 156.57648057524793
+  },
+  {
+   "with the mixing barrier": "QUDLE",
+   "mixing": 1.7,
+   "height": -32.99712097462674,
+   "p": 0.01615,
+   "distance squared": 29.80177745923479
+  },
+  {
+   "with the mixing barrier": "none",
+   "mixing": 2.5,
+   "height": -480.1979486880415,
+   "p": 0.0,
+   "distance squared": 952.5724361837717
+  },
+  {
+   "with the mixing barrier": "Q",
+   "mixing": 2.5,
+   "height": -109.62430583533649,
+   "p": 0.0,
+   "distance squared": 201.439075450874
+  },
+  {
+   "with the mixing barrier": "U",
+   "mixing": 2.5,
+   "height": -236.49820605524715,
+   "p": 0.0,
+   "distance squared": 459.8482783691084
+  },
+  {
+   "with the mixing barrier": "D",
+   "mixing": 2.5,
+   "height": -398.83106149355,
+   "p": 0.0,
+   "distance squared": 784.4117148275706
+  },
+  {
+   "with the mixing barrier": "L",
+   "mixing": 2.5,
+   "height": -430.41267355135165,
+   "p": 0.0,
+   "distance squared": 845.5391776265495
+  },
+  {
+   "with the mixing barrier": "E",
+   "mixing": 2.5,
+   "height": -416.47819361341976,
+   "p": 0.0,
+   "distance squared": 819.6896007539762
+  },
+  {
+   "with the mixing barrier": "QU",
+   "mixing": 2.5,
+   "height": -88.1442235475878,
+   "p": 0.0,
+   "distance squared": 154.3206573312781
+  },
+  {
+   "with the mixing barrier": "QD",
+   "mixing": 2.5,
+   "height": -109.05284422576514,
+   "p": 0.0,
+   "distance squared": 196.0992988077592
+  },
+  {
+   "with the mixing barrier": "QL",
+   "mixing": 2.5,
+   "height": -58.37933670377765,
+   "p": 0.0,
+   "distance squared": 91.48557896304787
+  },
+  {
+   "with the mixing barrier": "QE",
+   "mixing": 2.5,
+   "height": -43.83563760318022,
+   "p": 5e-05,
+   "distance squared": 64.41725118456469
+  },
+  {
+   "with the mixing barrier": "UD",
+   "mixing": 2.5,
+   "height": -156.73114989711084,
+   "p": 0.0,
+   "distance squared": 294.8411772799855
+  },
+  {
+   "with the mixing barrier": "UL",
+   "mixing": 2.5,
+   "height": -187.47667794698114,
+   "p": 0.0,
+   "distance squared": 354.34203715031794
+  },
+  {
+   "with the mixing barrier": "UE",
+   "mixing": 2.5,
+   "height": -173.4529598059722,
+   "p": 0.0,
+   "distance squared": 328.3138475202331
+  },
+  {
+   "with the mixing barrier": "DL",
+   "mixing": 2.5,
+   "height": -347.190286195944,
+   "p": 0.0,
+   "distance squared": 673.667550935106
+  },
+  {
+   "with the mixing barrier": "DE",
+   "mixing": 2.5,
+   "height": -333.14395798409276,
+   "p": 0.0,
+   "distance squared": 647.5939061742234
+  },
+  {
+   "with the mixing barrier": "LE",
+   "mixing": 2.5,
+   "height": -420.3239623396241,
+   "p": 0.0,
+   "distance squared": 821.6354088477966
+  },
+  {
+   "with the mixing barrier": "QUD",
+   "mixing": 2.5,
+   "height": -96.1623933216591,
+   "p": 0.0,
+   "distance squared": 167.05631270555045
+  },
+  {
+   "with the mixing barrier": "QUL",
+   "mixing": 2.5,
+   "height": -36.5665838397928,
+   "p": 0.002,
+   "distance squared": 43.701913272856615
+  },
+  {
+   "with the mixing barrier": "QUE",
+   "mixing": 2.5,
+   "height": -22.184321191388854,
+   "p": 0.20515,
+   "distance squared": 16.956161599764194
+  },
+  {
+   "with the mixing barrier": "QDL",
+   "mixing": 2.5,
+   "height": -57.56833642956218,
+   "p": 0.0,
+   "distance squared": 85.66704918113268
+  },
+  {
+   "with the mixing barrier": "QDE",
+   "mixing": 2.5,
+   "height": -43.18510000548244,
+   "p": 0.0002,
+   "distance squared": 58.91980321376995
+  },
+  {
+   "with the mixing barrier": "QLE",
+   "mixing": 2.5,
+   "height": -48.11811205036793,
+   "p": 5e-05,
+   "distance squared": 67.23612813644449
+  },
+  {
+   "with the mixing barrier": "UDL",
+   "mixing": 2.5,
+   "height": -105.3748181729393,
+   "p": 0.0,
+   "distance squared": 184.66532388869882
+  },
+  {
+   "with the mixing barrier": "UDE",
+   "mixing": 2.5,
+   "height": -90.62967665058835,
+   "p": 0.0,
+   "distance squared": 157.1944597960647
+  },
+  {
+   "with the mixing barrier": "ULE",
+   "mixing": 2.5,
+   "height": -177.63466226820017,
+   "p": 0.0,
+   "distance squared": 330.93063039932474
+  },
+  {
+   "with the mixing barrier": "DLE",
+   "mixing": 2.5,
+   "height": -336.78576956090296,
+   "p": 0.0,
+   "distance squared": 649.1322703388648
+  },
+  {
+   "with the mixing barrier": "QUDL",
+   "mixing": 2.5,
+   "height": -44.370318892216275,
+   "p": 0.0006,
+   "distance squared": 56.00911040704272
+  },
+  {
+   "with the mixing barrier": "QUDE",
+   "mixing": 2.5,
+   "height": -30.038867891778665,
+   "p": 0.01675,
+   "distance squared": 29.36528438655344
+  },
+  {
+   "with the mixing barrier": "QULE",
+   "mixing": 2.5,
+   "height": -26.226569043045068,
+   "p": 0.1314,
+   "distance squared": 19.29433657431062
+  },
+  {
+   "with the mixing barrier": "QDLE",
+   "mixing": 2.5,
+   "height": -47.41387931334471,
+   "p": 0.00025,
+   "distance squared": 61.6312689997002
+  },
+  {
+   "with the mixing barrier": "UDLE",
+   "mixing": 2.5,
+   "height": -94.99214234732939,
+   "p": 0.0,
+   "distance squared": 160.17340028524305
+  },
+  {
+   "with the mixing barrier": "QUDLE",
+   "mixing": 2.5,
+   "height": -34.04708853680927,
+   "p": 0.01,
+   "distance squared": 31.63553720927832
+  }
+ ],
+ "seconds": 41.8
+}

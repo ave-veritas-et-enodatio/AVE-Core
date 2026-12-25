@@ -1,0 +1,104 @@
+{
+ "wound, crossings 1": {
+  "levels at rest": [
+   0.002198969433193626,
+   0.002198969433194979,
+   0.0021989694331956975,
+   0.002198969433197356,
+   0.5021827726148846,
+   0.5021827726148848
+  ],
+  "least level over top speed times wave number": 0.6017934652485902,
+  "at the wave number": 2.3561944901923444,
+  "least level beyond a wave number of one": 1.4835611184631765,
+  "largest wave number": 3.041834006980208,
+  "both sides joined, levels at rest": [
+   6.344618405618934e-06,
+   6.344618409329631e-06,
+   0.39025367343706147,
+   0.3902536734370635
+  ]
+ },
+ "wound, crossings 0.854": {
+  "levels at rest": [
+   0.20687230711737337,
+   0.20687230711737578,
+   0.2068723071173785,
+   0.20687230711737906,
+   0.39448447330318104,
+   0.39448447330318126
+  ],
+  "least level over top speed times wave number": 0.7340174553019179,
+  "at the wave number": 2.3561944901923444,
+  "least level beyond a wave number of one": 1.447829211488204,
+  "largest wave number": 3.041834006980208
+ },
+ "plain, crossings 1": {
+  "levels at rest": [
+   0.0014271036380699093,
+   0.001427103638071363,
+   0.0014271036380730192,
+   0.0014271036380740208,
+   0.5714652314997959,
+   0.5714652314997972
+  ],
+  "least level over top speed times wave number": 0.439882216067534,
+  "at the wave number": 2.3561944901923444,
+  "least level beyond a wave number of one": 1.4579809955310308,
+  "largest wave number": 3.041834006980208,
+  "both sides joined, levels at rest": [
+   2.4448466426868805e-06,
+   2.444846645676999e-06,
+   0.4309184644794947,
+   0.4309184644794961
+  ]
+ },
+ "plain, crossings 0.854": {
+  "levels at rest": [
+   0.0001700068700830548,
+   0.000170006870083664,
+   0.00017000687008483241,
+   0.00017000687008509205,
+   0.4896843606501157,
+   0.4896843606501162
+  ],
+  "least level over top speed times wave number": 0.5336359534693134,
+  "at the wave number": 2.3561944901923444,
+  "least level beyond a wave number of one": 1.245206704544538,
+  "largest wave number": 3.041834006980208
+ },
+ "ports, crossings 1": {
+  "levels at rest": [
+   0.0010694762554115484,
+   0.0010694762554120552,
+   0.0010694762554149645,
+   0.0010694762554150352,
+   0.5848633946029914,
+   0.5848633946029917
+  ],
+  "least level over top speed times wave number": 0.6334664385306179,
+  "at the wave number": 2.3561944901923444,
+  "least level beyond a wave number of one": 1.9088381420267608,
+  "largest wave number": 3.041834006980208,
+  "both sides joined, levels at rest": [
+   1.3504637593010088e-06,
+   1.3504637604495046e-06,
+   0.4389876868456357,
+   0.43898768684563616
+  ]
+ },
+ "ports, crossings 0.854": {
+  "levels at rest": [
+   0.00014565478107749774,
+   0.00014565478107814365,
+   0.0001456547810781857,
+   0.0001456547810791728,
+   0.4368905505530351,
+   0.43689055055303516
+  ],
+  "least level over top speed times wave number": 0.6313208208092062,
+  "at the wave number": 2.3561944901923444,
+  "least level beyond a wave number of one": 1.9088144378215308,
+  "largest wave number": 3.041834006980208
+ }
+}
