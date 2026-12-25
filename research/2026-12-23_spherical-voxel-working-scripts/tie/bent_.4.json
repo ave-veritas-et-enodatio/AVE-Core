@@ -1,0 +1,70 @@
+{
+ "share": 0.4,
+ "average bend": 0.1797540676459842,
+ "bend, root mean square": 0.18856236964873538,
+ "rest rate with all waves in place": 0.17970255320816608,
+ "rest rate over average bend": 0.9997134171232244,
+ "twins out: level of the left half on A": [
+  2.0297589474966936e-16,
+  7.418896669205728e-16
+ ],
+ "and of the right half on B": [
+  6.05784714004812e-17,
+  2.581926532764829e-16
+ ],
+ "next level": 0.5260238868306902,
+ "grips": {
+  "on the spot": {
+   "0.05": {
+    "weight over level": 1.4590549092460699e-15,
+    "share": 8.11695072247043e-15,
+    "halves lifted by": 9.146091813736408e-17
+   },
+   "1.0": {
+    "weight over level": 3.185737068160935e-16,
+    "share": 1.7722753703883183e-15,
+    "halves lifted by": 2.916640416133668e-16
+   },
+   "by all levels": 6.453334600823088e-15
+  },
+  "along": {
+   "0.05": {
+    "weight over level": 0.14032565731359273,
+    "share": 0.7806535849300302,
+    "halves lifted by": 9.479107867577664e-17
+   },
+   "1.0": {
+    "weight over level": 0.10429912421298916,
+    "share": 0.5802323451083209,
+    "halves lifted by": 6.979984253998348e-17
+   },
+   "by all levels": 0.14032565871726013
+  },
+  "bulge": {
+   "0.05": {
+    "weight over level": 0.14035294681870453,
+    "share": 0.7808054007162829,
+    "halves lifted by": 8.48845153910662e-17
+   },
+   "1.0": {
+    "weight over level": 0.14031143051615377,
+    "share": 0.7805744390301612,
+    "halves lifted by": 1.0281273727752325e-16
+   },
+   "by all levels": 0.14035271446158062
+  },
+  "one side": {
+   "0.05": {
+    "weight over level": 0.7808302342264136,
+    "share": 4.343880750249369,
+    "halves lifted by": 9.267775367638464e-17
+   },
+   "1.0": {
+    "weight over level": 0.780827054008848,
+    "share": 4.343863058201521,
+    "halves lifted by": 4.962685036322829e-16
+   },
+   "by all levels": 0.7807729822598569
+  }
+ }
+}

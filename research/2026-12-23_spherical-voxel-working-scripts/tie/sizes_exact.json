@@ -1,0 +1,130 @@
+{
+ "film": "exact",
+ "rows": [
+  {
+   "top": 5.0,
+   "hide": 0.1,
+   "level of a hidden twin": 0.09993500984825816,
+   "one side": 0.9952697545394625,
+   "along": 9.5349310163442e-10,
+   "bulge": 0.0
+  },
+  {
+   "top": 5.0,
+   "hide": 0.25,
+   "level of a hidden twin": 0.24898449222134628,
+   "one side": 0.9711523488089393,
+   "along": 9.303879157164676e-10,
+   "bulge": 0.0
+  },
+  {
+   "top": 5.0,
+   "hide": 0.5,
+   "level of a hidden twin": 0.49187904871251864,
+   "one side": 0.8938000809359301,
+   "along": 8.562809902457126e-10,
+   "bulge": 0.0
+  },
+  {
+   "top": 5.0,
+   "hide": 1.0,
+   "level of a hidden twin": 0.935621962398473,
+   "one side": 0.6778390270534963,
+   "along": 6.493691621500063e-10,
+   "bulge": 0.0
+  },
+  {
+   "top": 5.0,
+   "hide": 2.0,
+   "level of a hidden twin": 1.5422459277868683,
+   "one side": 0.3446923491439478,
+   "along": 3.3013554767416063e-10,
+   "bulge": 0.0
+  },
+  {
+   "top": 7.0,
+   "hide": 0.1,
+   "level of a hidden twin": 0.09993500988981742,
+   "one side": 0.9952697543027186,
+   "along": 9.534931013881972e-10,
+   "bulge": 0.0
+  },
+  {
+   "top": 7.0,
+   "hide": 0.25,
+   "level of a hidden twin": 0.24898449625185198,
+   "one side": 0.9711523399731914,
+   "along": 9.303878886127791e-10,
+   "bulge": 0.0
+  },
+  {
+   "top": 7.0,
+   "hide": 0.5,
+   "level of a hidden twin": 0.4918791742859599,
+   "one side": 0.8937999598644297,
+   "along": 8.562806049048404e-10,
+   "bulge": 0.0
+  },
+  {
+   "top": 7.0,
+   "hide": 1.0,
+   "level of a hidden twin": 0.9356254772312432,
+   "one side": 0.677837870357379,
+   "along": 6.493653362948996e-10,
+   "bulge": 0.0
+  },
+  {
+   "top": 7.0,
+   "hide": 2.0,
+   "level of a hidden twin": 1.5422958898653587,
+   "one side": 0.34468713323777767,
+   "along": 3.301243583869305e-10,
+   "bulge": 0.0
+  },
+  {
+   "top": 9.0,
+   "hide": 0.1,
+   "level of a hidden twin": 0.09992943821996794,
+   "one side": 0.9948831795784773,
+   "along": 9.53122829880043e-10,
+   "bulge": 0.0
+  },
+  {
+   "top": 9.0,
+   "hide": 0.25,
+   "level of a hidden twin": 0.2488982032054687,
+   "one side": 0.9688569780752424,
+   "along": 9.281919164182182e-10,
+   "bulge": 0.0
+  },
+  {
+   "top": 9.0,
+   "hide": 0.5,
+   "level of a hidden twin": 0.4912109085141493,
+   "one side": 0.8860780233826,
+   "along": 8.489264010086973e-10,
+   "bulge": 0.0
+  },
+  {
+   "top": 9.0,
+   "hide": 1.0,
+   "level of a hidden twin": 0.9309937160449739,
+   "one side": 0.6604381982574254,
+   "along": 6.331731647627859e-10,
+   "bulge": 0.0
+  },
+  {
+   "top": 9.0,
+   "hide": 2.0,
+   "level of a hidden twin": 1.5228408855627646,
+   "one side": 0.3274371595160123,
+   "along": 3.1628885818465566e-10,
+   "bulge": 0.0
+  }
+ ],
+ "twins struck out": {
+  "one side": 1.0000000000005267,
+  "along": 9.580247844769455e-10,
+  "bulge": 0.0
+ }
+}

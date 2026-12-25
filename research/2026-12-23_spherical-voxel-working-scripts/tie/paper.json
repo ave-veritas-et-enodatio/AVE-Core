@@ -1,0 +1,91 @@
+{
+ "voxel's own level, GeV": 1025341067270.844,
+ "bend needed for a share of one": 2.9350887421022404e-06,
+ "bend needed if the bend itself were the weight": 4.983697293230023e-16,
+ "the switch, by ripples a voxel": {
+  "10": {
+   "stillness": 51421.358011050404,
+   "against before": 1.6979715883004198e-10,
+   "boundary for each voxel, micrograms": 0.48095224582913976,
+   "electron behind light": 2.618923625009978e-06,
+   "over what light of 3.7 PeV allows": 69957460275603.67
+  },
+  "20": {
+   "stillness": 241163.0137523915,
+   "against before": 1.69797158830042e-10,
+   "boundary for each voxel, micrograms": 2.255636520727646,
+   "electron behind light": 1.6376001417322494e-06,
+   "over what light of 3.7 PeV allows": 43744057966608.44
+  },
+  "30": {
+   "stillness": 571175.9688542061,
+   "against before": 1.6979715883004204e-10,
+   "boundary for each voxel, micrograms": 5.342300857263059,
+   "electron behind light": 1.173618172551775e-06,
+   "over what light of 3.7 PeV allows": 31350034762737.52
+  },
+  "40": {
+   "stillness": 1039465.6409003823,
+   "against before": 1.69797158830042e-10,
+   "boundary for each voxel, micrograms": 9.722289604755861,
+   "electron behind light": 9.158360374456264e-07,
+   "over what light of 3.7 PeV allows": 24464082341585.88
+  }
+ },
+ "the bend joins each half to its hidden twin by, GeV": 3009467.02336175,
+ "an uneven hiding lifts a half by, GeV, for twins at 1e11 and 1e12 GeV": [
+  90.56891764701832,
+  9.056891764701833
+ ],
+ "over what dysprosium allows": [
+  1.2938416806716904e+16,
+  1293841680671690.2
+ ],
+ "uneven hiding, from the films": {
+  "without a bend, over the hold and the unevenness": 0.10619491220141236,
+  "the bend's part, over its square, the hold and the unevenness, .495": 0.9526968329742429,
+  "the bend's part, over its square, the hold and the unevenness, .49": 0.9517281366589297,
+  "unevenness allowed for one strand against the other, twins at half the voxel's own level": 1.2857483429076965e-25
+ },
+ "one bend": {
+  "energy of the voxel's scale, GeV": 394653960800.0,
+  "weights there over the coat's level": {
+   "muon": 0.0005908812352404853,
+   "charm": 0.0017440768562961442,
+   "strange": 0.00015278867980232088,
+   "tau": 0.01003723298148445,
+   "top": 0.5227090943455491,
+   "bottom": 0.00734680466308962,
+   "up": 3.4369076609813913e-06,
+   "down": 7.651330380093199e-06,
+   "electron": 2.804875716089846e-06
+  },
+  "shares, electron's set to one": {
+   "electron": 1.0,
+   "up": 1.2253333155782864,
+   "down": 2.727867882417115,
+   "strange": 54.47253114491535,
+   "muon": 210.66218080571744,
+   "charm": 621.8018311083976,
+   "bottom": 2619.297753888175,
+   "tau": 3578.494734688963,
+   "top": 186357.31036034456
+  },
+  "strange over down": 19.96890373468095,
+  "muon over electron there": 210.66218080571744,
+  "muon over electron at rest": 206.76828298766566,
+  "tau over electron at rest": 3477.36526660182,
+  "largest bend a share of one could give the top with": 0.5227090943455491
+ },
+ "the coat has to grip both sides alike to, half the difference over the grip": 2.9350887421022404e-06,
+ "two depths, outermost store as named": {
+  "3.99119": {
+   "top speeds of the halves differ by": -0.0004431197021482758,
+   "over what light of 3.7 PeV allows": 1.183674417395705e+16
+  },
+  "4.45": {
+   "top speeds of the halves differ by": -0.0003625493491753451,
+   "over what light of 3.7 PeV allows": 9684525142570180.0
+  }
+ }
+}

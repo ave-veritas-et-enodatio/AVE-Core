@@ -1,0 +1,30 @@
+{
+ "stores of B over A": 0.7504024160562747,
+ "rows": {
+  "alike": {
+   "lowest levels over the coat's level": [
+    0.9995696122763074,
+    0.9995696122766352,
+    0.9995696122786879,
+    0.9995696122799629
+   ],
+   "next level": 0.25032576639103665,
+   "by ti_depth.py": 0.9995696122776475
+  },
+  "electron": {
+   "lowest levels over the coat's level": [
+    2.935086232907339e-06,
+    2.9350862891091078e-06,
+    2.9350904140990734e-06,
+    2.93509142255804e-06
+   ],
+   "next level": 0.25132292809789125,
+   "by ti_depth.py": 2.935088855558723e-06
+  }
+ },
+ "top speeds over a single sheet's, twins out": {
+  "A": 1.1977265690738603,
+  "B": 1.197815233608036
+ },
+ "they differ by": 7.402735855177589e-05
+}

@@ -1,0 +1,46 @@
+{
+ "stores falling from 5.4 to 4.0": {
+  "6": {
+   "twin in place": 0.03243288250556971,
+   "twin taken out": 8.97832763443278e-16,
+   "next level then": 0.7371987888826368
+  },
+  "12": {
+   "twin in place": 0.0037671257778942465,
+   "twin taken out": 4.135016424410157e-16,
+   "next level then": 0.5114509106044441
+  },
+  "24": {
+   "twin in place": 5.28966338669798e-05,
+   "twin taken out": 2.822903758553193e-16,
+   "next level then": 0.35627228955019424
+  },
+  "48": {
+   "twin in place": 1.1940783914103942e-08,
+   "twin taken out": 7.771561148706806e-16,
+   "next level then": 0.25049271140797186
+  }
+ },
+ "stores all 4.2": {
+  "6": {
+   "twin in place": 0.005421710763724044,
+   "twin taken out": 2.306875867931514e-16,
+   "next level then": 0.6757891912212806
+  },
+  "12": {
+   "twin in place": 5.251331529539453e-05,
+   "twin taken out": 2.2535103584422416e-16,
+   "next level then": 0.624065582617393
+  },
+  "24": {
+   "twin in place": 5.026257705042151e-09,
+   "twin taken out": 6.663744198774947e-16,
+   "next level then": 0.6067227613973015
+  },
+  "48": {
+   "twin in place": 2.1460607263541719e-16,
+   "twin taken out": 3.3306690738754696e-15,
+   "next level then": 0.6017694484879227
+  }
+ }
+}

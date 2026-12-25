@@ -8,6 +8,8 @@ Prereg-commit: `<<COMMIT1>>` (eight lines, Q550 to Q557)
 Second prereg-file: `<<SECOND>>`
 Its commit: `<<COMMIT2>>` (two lines, Q558 and Q559, fixed after the first eight were worked)
 
+**Since then** (*added 2026-12-25, section 9DH of the living document*): how the boundary trembles, and the small bend it leaves, stand. That this bend is the electron's weight does not. The weak force grips the left half only, and a bend turns each half into its own twin. It can still switch on a coat that takes up the weak charge. It would then have to be $2.9\times10^{-6}$ and not $5\times10^{-16}$.
+
 **Tags.** *Kind:* the boundary between voxels and gaps, how it is made, and its shaking at rest. *Where:* local, ripples from next neighbors down to a fraction of a voxel; the net's long waves are waves of the bulk. *How fast:* the ripples' own rates; the bend is steady. *How strong:* small signal, to first order in Planck's constant. *Depends on our net:* the numbers do, by some ten per cent (section 3). That the trembling lines up the heavy ends does not need the net.
 **Inputs, named as Grant's ruling asks.** **Planck's constant, which causes all the shaking.** Also light's speed, the electron's weight, and the electron's top speed set equal to light's.
 **Put in by hand:** a boundary with a stiffness $\kappa$ and a mass $\sigma$ for each piece of surface. In sections 5 and 6 also: that it is made of pieces with a heavy and a light end, the same springs for both, that a piece can turn over, and that the springs within a face are stronger than those from face to face. The two-part wave with spin tied to motion, exclusion's sign, a half-full sea.

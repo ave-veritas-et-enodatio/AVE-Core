@@ -1,0 +1,21 @@
+{
+ "film": ".49",
+ "average bend": 0.017630673613403616,
+ "rows": [
+  {
+   "unevenness": 0.003,
+   "left half lifted by": 0.00016106667200189897,
+   "over the hold and the unevenness": 0.10737778133459931
+  },
+  {
+   "unevenness": 0.01,
+   "left half lifted by": 0.000536891276898765,
+   "over the hold and the unevenness": 0.10737825537975301
+  },
+  {
+   "unevenness": 0.03,
+   "left half lifted by": 0.0016107363435596518,
+   "over the hold and the unevenness": 0.10738242290397679
+  }
+ ]
+}

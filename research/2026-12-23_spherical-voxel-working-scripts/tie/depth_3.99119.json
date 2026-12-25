@@ -1,0 +1,467 @@
+{
+ "sheets": 86,
+ "stores of A": [
+  7.499987344710085,
+  3.9911899999999996
+ ],
+ "A": {
+  "level of the light half": 0.0,
+  "next level": 0.25048377148128464,
+  "light half, middle and spread": [
+   55.689956396923264,
+   3.957361121187582
+  ],
+  "of it where the twin is hidden": 5.782029281882896e-17,
+  "twin, middle and spread": [
+   85.97490314085671,
+   0.22548750279052143
+  ]
+ },
+ "A passes 4.8 at sheet": 55.38711928271575,
+ "rows": [
+  {
+   "stores of B over A": 1.0,
+   "B ends at": 3.9911899999999996,
+   "weight over level": 1.0000000000000013,
+   "overlap": 1.0000000000000007,
+   "level of B's light half": 8.881784197001252e-16,
+   "next level on B": 0.2504837714812824,
+   "light half of B, middle and spread": [
+    55.68995639692326,
+    3.9573611211875246
+   ],
+   "twin of B, middle and spread": [
+    85.97490314085671,
+    0.22548750279052143
+   ],
+   "top speed of B's half over A's, less one": 0.0
+  },
+  {
+   "stores of B over A": 0.99,
+   "B ends at": 3.9512780999999997,
+   "weight over level": 0.9818063096743862,
+   "overlap": 0.9818074307293482,
+   "level of B's light half": 8.881784197001252e-16,
+   "next level on B": 0.25172937660371675,
+   "light half of B, middle and spread": [
+    54.17924459314658,
+    3.9374281140029512
+   ],
+   "twin of B, middle and spread": [
+    85.97135127885298,
+    0.23447205137293411
+   ],
+   "top speed of B's half over A's, less one": -1.3445495261832363e-05
+  },
+  {
+   "stores of B over A": 0.98,
+   "B ends at": 3.9113661999999993,
+   "weight over level": 0.9288463484434631,
+   "overlap": 0.9288503657804851,
+   "level of B's light half": 0.0,
+   "next level on B": 0.2529937466163652,
+   "light half of B, middle and spread": [
+    52.66853284153536,
+    3.9173936802853735
+   ],
+   "twin of B, middle and spread": [
+    85.9615509723592,
+    0.2614024912877947
+   ],
+   "top speed of B's half over A's, less one": -2.7165971852260995e-05
+  },
+  {
+   "stores of B over A": 0.95,
+   "B ends at": 3.7916304999999992,
+   "weight over level": 0.6261468717759442,
+   "overlap": 0.6261588091735024,
+   "level of B's light half": 0.0,
+   "next level on B": 0.25690429025617423,
+   "light half of B, middle and spread": [
+    48.13639791667144,
+    3.8566659727445636
+   ],
+   "twin of B, middle and spread": [
+    85.89204287473574,
+    0.41250456654678297
+   ],
+   "top speed of B's half over A's, less one": -7.006431847045302e-05
+  },
+  {
+   "stores of B over A": 0.9,
+   "B ends at": 3.592071,
+   "weight over level": 0.14694492693418654,
+   "overlap": 0.14694991573296262,
+   "level of B's light half": 1.3322676295501878e-15,
+   "next level on B": 0.2638451334956655,
+   "light half of B, middle and spread": [
+    40.58284092200604,
+    3.753270221303587
+   ],
+   "twin of B, middle and spread": [
+    85.58992107787319,
+    0.8319864548722637
+   ],
+   "top speed of B's half over A's, less one": -0.00014793161569948143
+  },
+  {
+   "stores of B over A": 0.85,
+   "B ends at": 3.3925114999999995,
+   "weight over level": 0.012110708555369725,
+   "overlap": 0.012111211092471326,
+   "level of B's light half": 0.0,
+   "next level on B": 0.2713805809989438,
+   "light half of B, middle and spread": [
+    33.02928568405948,
+    3.646944166548982
+   ],
+   "twin of B, middle and spread": [
+    84.75902424879206,
+    1.6205098892912242
+   ],
+   "top speed of B's half over A's, less one": -0.00023498231307383932
+  },
+  {
+   "stores of B over A": 0.8,
+   "B ends at": 3.192952,
+   "weight over level": 0.0003299163597596961,
+   "overlap": 0.0003299317043684416,
+   "level of B's light half": 4.440892098500626e-16,
+   "next level on B": 0.16779737394668492,
+   "light half of B, middle and spread": [
+    25.47573254442625,
+    3.5374235716003946
+   ],
+   "twin of B, middle and spread": [
+    82.04527143768358,
+    3.2752109089817605
+   ],
+   "top speed of B's half over A's, less one": -0.00033294286451945876
+  },
+  {
+   "stores of B over A": 0.78,
+   "B ends at": 3.1131282,
+   "weight over level": 5.654759215030594e-05,
+   "overlap": 5.655029429215089e-05,
+   "level of B's light half": 0.0,
+   "next level on B": 0.11057536821048242,
+   "light half of B, middle and spread": [
+    22.454311989608993,
+    3.4926537747904094
+   ],
+   "twin of B, middle and spread": [
+    79.61701901492255,
+    4.142331100020941
+   ],
+   "top speed of B's half over A's, less one": -0.0003756532945448088
+  },
+  {
+   "stores of B over A": 0.75,
+   "B ends at": 2.9933924999999997,
+   "weight over level": 2.8105687567642177e-06,
+   "overlap": 2.8107064821167767e-06,
+   "level of B's light half": 4.440892098500626e-16,
+   "next level on B": 0.0430803614902735,
+   "light half of B, middle and spread": [
+    17.92218979512215,
+    3.424381457865809
+   ],
+   "twin of B, middle and spread": [
+    74.0747441187376,
+    4.964193938057025
+   ],
+   "top speed of B's half over A's, less one": -0.00044408351592561957
+  },
+  {
+   "stores of B over A": 0.72,
+   "B ends at": 2.8736567999999996,
+   "weight over level": 9.026191483019842e-08,
+   "overlap": 9.02663814330831e-08,
+   "level of B's light half": 4.440892098500626e-16,
+   "next level on B": 0.008974002390941926,
+   "light half of B, middle and spread": [
+    13.391202621481964,
+    3.3524833776084932
+   ],
+   "twin of B, middle and spread": [
+    67.42228906125854,
+    5.04508165500062
+   ],
+   "top speed of B's half over A's, less one": -0.0005300705024636754
+  },
+  {
+   "stores of B over A": 1.01,
+   "B ends at": 4.0311018999999995,
+   "weight over level": 0.9819870605039017,
+   "overlap": 0.9819881817590971,
+   "level of B's light half": 8.881784197001252e-16,
+   "next level on B": 0.2492564717407113,
+   "light half of B, middle and spread": [
+    57.200668251271374,
+    3.9771942268922946
+   ],
+   "twin of B, middle and spread": [
+    85.97217810130172,
+    0.23682121925695382
+   ],
+   "top speed of B's half over A's, less one": 1.317869872585753e-05
+  },
+  {
+   "stores of B over A": 1.02,
+   "B ends at": 4.071013799999999,
+   "weight over level": 0.9302149791489389,
+   "overlap": 0.9302190066701734,
+   "level of B's light half": 2.6645352591003757e-15,
+   "next level on B": 0.2480470334708471,
+   "light half of B, middle and spread": [
+    58.71138015465828,
+    3.996928918322358
+   ],
+   "twin of B, middle and spread": [
+    85.96294268169687,
+    0.2672773362867308
+   ],
+   "top speed of B's half over A's, less one": 2.60984640387818e-05
+  },
+  {
+   "stores of B over A": 1.05,
+   "B ends at": 4.1907495,
+   "weight over level": 0.6406998301099964,
+   "overlap": 0.6407122630857024,
+   "level of B's light half": 8.881784197001252e-16,
+   "next level on B": 0.24452167132837666,
+   "light half of B, middle and spread": [
+    63.243516121584484,
+    4.055556772187763
+   ],
+   "twin of B, middle and spread": [
+    85.88983105098978,
+    0.44607836472895074
+   ],
+   "top speed of B's half over A's, less one": 6.337808815026769e-05
+  },
+  {
+   "stores of B over A": 1.1,
+   "B ends at": 4.390309,
+   "weight over level": 0.17645122774273256,
+   "overlap": 0.17645765770256833,
+   "level of B's light half": 2.6645352591003757e-15,
+   "next level on B": 0.2390332286994834,
+   "light half of B, middle and spread": [
+    70.79627230089554,
+    4.149909114141593
+   ],
+   "twin of B, middle and spread": [
+    85.47577202528903,
+    1.1677193681640718
+   ],
+   "top speed of B's half over A's, less one": 0.00011554842202121662
+  },
+  {
+   "stores of B over A": 1.15,
+   "B ends at": 4.589868499999999,
+   "weight over level": 0.022543178524004073,
+   "overlap": 0.022544219006784463,
+   "level of B's light half": 1.7763568394002505e-15,
+   "next level on B": 0.2448155584300773,
+   "light half of B, middle and spread": [
+    78.09193877830742,
+    3.9825238231266145
+   ],
+   "twin of B, middle and spread": [
+    84.19926649331936,
+    2.4349842086395226
+   ],
+   "top speed of B's half over A's, less one": -0.001220633951769745
+  },
+  {
+   "stores of B over A": 1.2,
+   "B ends at": 4.789427999999999,
+   "weight over level": 0.001760348224594402,
+   "overlap": 0.0017604385135678322,
+   "level of B's light half": 1.7763568394002505e-15,
+   "next level on B": 0.3173857159599125,
+   "light half of B, middle and spread": [
+    82.79184881817922,
+    2.7496342984094464
+   ],
+   "twin of B, middle and spread": [
+    83.42699126810402,
+    2.5336259744059597
+   ],
+   "top speed of B's half over A's, less one": -0.013563854497602112
+  },
+  {
+   "stores of B over A": 1.25,
+   "B ends at": 4.9889874999999995,
+   "weight over level": 0.00015610360511790803,
+   "overlap": 0.00015611160393885505,
+   "level of B's light half": 3.552713678800501e-15,
+   "next level on B": 0.456497408949458,
+   "light half of B, middle and spread": [
+    84.51311994042193,
+    1.7165508453958676
+   ],
+   "twin of B, middle and spread": [
+    83.2516160407122,
+    2.3553905084012685
+   ],
+   "top speed of B's half over A's, less one": -0.033159945472629015
+  },
+  {
+   "stores of B over A": 1.3,
+   "B ends at": 5.188547,
+   "weight over level": 2.11824472273737e-05,
+   "overlap": 2.1183485102036005e-05,
+   "level of B's light half": 1.7763568394002505e-15,
+   "next level on B": 0.6261608863409283,
+   "light half of B, middle and spread": [
+    85.15227433173197,
+    1.186798067764549
+   ],
+   "twin of B, middle and spread": [
+    83.24114067101944,
+    2.201809379092399
+   ],
+   "top speed of B's half over A's, less one": -0.05078222365670049
+  },
+  {
+   "stores of B over A": 1.35,
+   "B ends at": 5.3881065,
+   "weight over level": 4.391950612812841e-06,
+   "overlap": 4.3921518355881195e-06,
+   "level of B's light half": 2.6645352591003757e-15,
+   "next level on B": 0.8091688002102595,
+   "light half of B, middle and spread": [
+    85.446622259727,
+    0.9004948812520762
+   ],
+   "twin of B, middle and spread": [
+    83.27613819199031,
+    2.084869303921093
+   ],
+   "top speed of B's half over A's, less one": -0.06498210975392682
+  }
+ ],
+ "alike stores, for a coat as strong as": {
+  "0.001": 1.0000000000000013,
+  "0.01": 1.0000000000000007,
+  "0.1": 0.9999999999999999
+ },
+ "found": {
+  "B smaller": {
+   "electron's weight over the level": 2.9350887421022404e-06,
+   "stores of B over A": 0.7504044691306597,
+   "smaller below larger by": 0.24959553086934028,
+   "larger above smaller by": 0.3326146646734336,
+   "light half of B, middle and spread": [
+    17.98329278214912,
+    3.4253121003194664
+   ],
+   "of it where its twin is hidden": 2.8445041175632137e-89,
+   "twin of B, middle and spread": [
+    74.16048958784577,
+    4.9592267722739285
+   ],
+   "sheets apart": 37.70666361477414,
+   "a change of the stores of B changes the weight this many times as much": 80.3544577465496,
+   "1 per cent of store changes the weight by a factor": 2.2334435281303993,
+   "top speed of B's half over A's, less one": -0.0004431197021482758,
+   "the nine: weight over level at the voxel's scale, smaller store below larger by": {
+    "top": [
+     0.5227090943455491,
+     0.05873313227465371
+    ],
+    "tau": [
+     0.01003723298148445,
+     0.15305478240059134
+    ],
+    "bottom": [
+     0.00734680466308962,
+     0.1579881741805229
+    ],
+    "charm": [
+     0.0017440768562961442,
+     0.17881883695674272
+    ],
+    "muon": [
+     0.0005908812352404853,
+     0.19288050043191085
+    ],
+    "strange": [
+     0.00015278867980232088,
+     0.2089922174752622
+    ],
+    "down": [
+     7.651330380093199e-06,
+     0.24045910260446557
+    ],
+    "up": [
+     3.4369076609813913e-06,
+     0.24811661238635108
+    ],
+    "electron": [
+     2.804875716089846e-06,
+     0.25001889967388846
+    ]
+   }
+  },
+  "B larger": {
+   "electron's weight over the level": 2.9350887421022404e-06,
+   "stores of B over A": 1.3651415593631955,
+   "smaller below larger by": 0.2674752349738183,
+   "larger above smaller by": 0.3651415593631955,
+   "light half of B, middle and spread": [
+    85.50468937915247,
+    0.8394143274784832
+   ],
+   "of it where its twin is hidden": 0.6009377755654957,
+   "twin of B, middle and spread": [
+    83.28997376322754,
+    2.0550785858168976
+   ],
+   "sheets apart": 29.814732982229202,
+   "a change of the stores of B changes the weight this many times as much": 34.93493164330805,
+   "1 per cent of store changes the weight by a factor": 1.4181444850027616,
+   "top speed of B's half over A's, less one": -0.0686848620733922,
+   "the nine: weight over level at the voxel's scale, smaller store below larger by": {
+    "top": [
+     0.5227090943455491,
+     0.05706837867363612
+    ],
+    "tau": [
+     0.01003723298148445,
+     0.14263575786046134
+    ],
+    "bottom": [
+     0.00734680466308962,
+     0.14709794610227211
+    ],
+    "charm": [
+     0.0017440768562961442,
+     0.16679167917155546
+    ],
+    "muon": [
+     0.0005908812352404853,
+     0.18141121961429285
+    ],
+    "strange": [
+     0.00015278867980232088,
+     0.2003091645752152
+    ],
+    "down": [
+     7.651330380093199e-06,
+     0.24862779776491883
+    ],
+    "up": [
+     3.4369076609813913e-06,
+     0.26420288204263076
+    ],
+    "electron": [
+     2.804875716089846e-06,
+     0.2684298983200868
+    ]
+   }
+  }
+ }
+}

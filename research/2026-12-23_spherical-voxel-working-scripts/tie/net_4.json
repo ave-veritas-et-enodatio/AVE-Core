@@ -1,0 +1,297 @@
+{
+ "places a side": 4,
+ "still waves on a strand": 8,
+ "a level difference between voxel and gap joins, on one strand": {
+  "left with right": [
+   1.0000000000000007,
+   0.9999999999999997
+  ],
+  "left with left, right with right": 8.205242041370298e-16
+ },
+ "a level alike on both joins": {
+  "left with right": [
+   6.869356135735162e-16,
+   1.2617660228537169e-16
+  ],
+  "left with left, right with right": 1.0000000000000004
+ },
+ "the triple step against the hand": 1.4432899320127035e-15,
+ "rest rate from a level difference of 0.03, all waves in place": 0.029999999999998896,
+ "added after: no coat, twins out, lowest level for level differences of 0.1, 0.5 and 2": [
+  2.591993482436059e-16,
+  2.0144267825386493e-16,
+  1.2603198978142875e-15
+ ],
+ "rows": {
+  "on the spot, alike | level difference 0 | coat 0.05": {
+   "weight over level": 9.023183609482397e-16,
+   "least over level": 6.315181614857479e-17,
+   "halves lifted by": 2.1685939924777498e-17
+  },
+  "along the links, alike | level difference 0 | coat 0.05": {
+   "weight over level": 3.9156863781746014e-17,
+   "least over level": 4.501136585718688e-18,
+   "halves lifted by": 2.190279932402527e-17
+  },
+  "along the links, level difference in it | level difference 0 | coat 0.05": {
+   "weight over level": 3.9156863781746014e-17,
+   "least over level": 4.501136585718688e-18,
+   "halves lifted by": 2.190279932402527e-17
+  },
+  "opposite on voxel and gap | level difference 0 | coat 0.05": {
+   "weight over level": 1.0000000000000007,
+   "least over level": 0.9999999999999996,
+   "halves lifted by": 2.20396960947047e-17
+  },
+  "voxel 1, gap 0.6 | level difference 0 | coat 0.05": {
+   "weight over level": 0.19872813990461058,
+   "least over level": 0.19872813990461036,
+   "halves lifted by": 2.1535442950856516e-17
+  },
+  "voxel 1, gap 0 | level difference 0 | coat 0.05": {
+   "weight over level": 0.4987531172069824,
+   "least over level": 0.49875311720698234,
+   "halves lifted by": 2.3534773273685422e-17
+  },
+  "on the spot, alike | level difference 0 | coat 0.3": {
+   "weight over level": 6.419737067352964e-16,
+   "least over level": 1.4165276540918108e-16,
+   "halves lifted by": 4.249934964135083e-17
+  },
+  "along the links, alike | level difference 0 | coat 0.3": {
+   "weight over level": 4.086733013634956e-17,
+   "least over level": 1.3270042474950762e-18,
+   "halves lifted by": 2.1902799324025208e-17
+  },
+  "along the links, level difference in it | level difference 0 | coat 0.3": {
+   "weight over level": 4.086733013634956e-17,
+   "least over level": 1.3270042474950762e-18,
+   "halves lifted by": 2.1902799324025208e-17
+  },
+  "opposite on voxel and gap | level difference 0 | coat 0.3": {
+   "weight over level": 1.0000000000000007,
+   "least over level": 1.0,
+   "halves lifted by": 2.887427717338217e-17
+  },
+  "voxel 1, gap 0.6 | level difference 0 | coat 0.3": {
+   "weight over level": 0.1625487646293889,
+   "least over level": 0.16254876462938858,
+   "halves lifted by": 5.704596253839373e-17
+  },
+  "voxel 1, gap 0 | level difference 0 | coat 0.3": {
+   "weight over level": 0.4587155963302751,
+   "least over level": 0.45871559633027464,
+   "halves lifted by": 7.813711818254666e-17
+  },
+  "on the spot, alike | level difference 0 | coat 0.9": {
+   "weight over level": 2.3656242620641903e-16,
+   "least over level": 3.353362277962059e-17,
+   "halves lifted by": 1.0669272441706246e-16
+  },
+  "along the links, alike | level difference 0 | coat 0.9": {
+   "weight over level": 3.910348011444037e-17,
+   "least over level": 7.479740539309284e-18,
+   "halves lifted by": 2.1902799324025322e-17
+  },
+  "along the links, level difference in it | level difference 0 | coat 0.9": {
+   "weight over level": 3.910348011444037e-17,
+   "least over level": 7.479740539309284e-18,
+   "halves lifted by": 2.1902799324025322e-17
+  },
+  "opposite on voxel and gap | level difference 0 | coat 0.9": {
+   "weight over level": 1.0000000000000007,
+   "least over level": 0.9999999999999996,
+   "halves lifted by": 1.9671363490754504e-16
+  },
+  "voxel 1, gap 0.6 | level difference 0 | coat 0.9": {
+   "weight over level": 0.06507027589796993,
+   "least over level": 0.06507027589796976,
+   "halves lifted by": 2.082442334319286e-16
+  },
+  "voxel 1, gap 0 | level difference 0 | coat 0.9": {
+   "weight over level": 0.27624309392265184,
+   "least over level": 0.2762430939226517,
+   "halves lifted by": 2.1649476458251087e-16
+  },
+  "on the spot, alike | level difference 0.03 | coat 0.05": {
+   "weight over level": 8.974632544516344e-16,
+   "least over level": 6.139029761087808e-17,
+   "halves lifted by": 2.6478000512653533e-17
+  },
+  "along the links, alike | level difference 0.03 | coat 0.05": {
+   "weight over level": 3.901640472473701e-17,
+   "least over level": 4.484990619488512e-18,
+   "halves lifted by": 2.672481446869093e-17
+  },
+  "along the links, level difference in it | level difference 0.03 | coat 0.05": {
+   "weight over level": 0.02989238740534077,
+   "least over level": 0.02989238740534076,
+   "halves lifted by": 2.6730738056471183e-17
+  },
+  "opposite on voxel and gap | level difference 0.03 | coat 0.05": {
+   "weight over level": 0.9964129135113599,
+   "least over level": 0.9964129135113587,
+   "halves lifted by": 2.6706311246784275e-17
+  },
+  "voxel 1, gap 0.6 | level difference 0.03 | coat 0.05": {
+   "weight over level": 0.19803769351419914,
+   "least over level": 0.19803769351419845,
+   "halves lifted by": 9.411692365032275e-05
+  },
+  "voxel 1, gap 0 | level difference 0.03 | coat 0.05": {
+   "weight over level": 0.49698616740440377,
+   "least over level": 0.49698616740440255,
+   "halves lifted by": 0.00014819187975484175
+  },
+  "on the spot, alike | level difference 0.03 | coat 0.3": {
+   "weight over level": 6.385440506969346e-16,
+   "least over level": 1.4109486664944263e-16,
+   "halves lifted by": 1.255988525182235e-16
+  },
+  "along the links, alike | level difference 0.03 | coat 0.3": {
+   "weight over level": 4.0720735488590655e-17,
+   "least over level": 1.3222441684884862e-18,
+   "halves lifted by": 2.672505929556782e-17
+  },
+  "along the links, level difference in it | level difference 0.03 | coat 0.3": {
+   "weight over level": 0.02989238740534082,
+   "least over level": 0.02989238740534078,
+   "halves lifted by": 2.884600187245559e-17
+  },
+  "opposite on voxel and gap | level difference 0.03 | coat 0.3": {
+   "weight over level": 0.9964129135113592,
+   "least over level": 0.9964129135113586,
+   "halves lifted by": 1.4961028596934878e-16
+  },
+  "voxel 1, gap 0.6 | level difference 0.03 | coat 0.3": {
+   "weight over level": 0.16242845118864488,
+   "least over level": 0.16242845118864419,
+   "halves lifted by": 0.0022745248270176553
+  },
+  "voxel 1, gap 0 | level difference 0.03 | coat 0.3": {
+   "weight over level": 0.4577015467164956,
+   "least over level": 0.4577015467164952,
+   "halves lifted by": 0.00452009574299394
+  },
+  "on the spot, alike | level difference 0.03 | coat 0.9": {
+   "weight over level": 2.3675265620543746e-16,
+   "least over level": 3.3215952533337806e-17,
+   "halves lifted by": 1.4085598363512738e-16
+  },
+  "along the links, alike | level difference 0.03 | coat 0.9": {
+   "weight over level": 3.8963212549263e-17,
+   "least over level": 7.452910063082186e-18,
+   "halves lifted by": 2.674206091116504e-17
+  },
+  "along the links, level difference in it | level difference 0.03 | coat 0.9": {
+   "weight over level": 0.029892387405340753,
+   "least over level": 0.02989238740534074,
+   "halves lifted by": 3.644356947651015e-17
+  },
+  "opposite on voxel and gap | level difference 0.03 | coat 0.9": {
+   "weight over level": 0.9964129135113595,
+   "least over level": 0.9964129135113582,
+   "halves lifted by": 7.427696815000315e-16
+  },
+  "voxel 1, gap 0.6 | level difference 0.03 | coat 0.9": {
+   "weight over level": 0.06519974998146047,
+   "least over level": 0.06519974998146037,
+   "halves lifted by": 0.0032951595986991018
+  },
+  "voxel 1, gap 0 | level difference 0.03 | coat 0.9": {
+   "weight over level": 0.27667590172667256,
+   "least over level": 0.27667590172667234,
+   "halves lifted by": 0.014828461429109416
+  },
+  "on the spot, alike | level difference 0.1 | coat 0.05": {
+   "weight over level": 8.435340943110762e-16,
+   "least over level": 7.023184780403204e-17,
+   "halves lifted by": 6.540223298705848e-17
+  },
+  "along the links, alike | level difference 0.1 | coat 0.05": {
+   "weight over level": 3.765083055937125e-17,
+   "least over level": 4.328015947806416e-18,
+   "halves lifted by": 6.685647482879096e-17
+  },
+  "along the links, level difference in it | level difference 0.1 | coat 0.05": {
+   "weight over level": 0.09615384615384617,
+   "least over level": 0.09615384615384612,
+   "halves lifted by": 6.724122283889925e-17
+  },
+  "opposite on voxel and gap | level difference 0.1 | coat 0.05": {
+   "weight over level": 0.961538461538462,
+   "least over level": 0.9615384615384612,
+   "halves lifted by": 7.16874510456648e-17
+  },
+  "voxel 1, gap 0.6 | level difference 0.1 | coat 0.05": {
+   "weight over level": 0.19131041196678805,
+   "least over level": 0.19131041196678752,
+   "halves lifted by": 0.0002925235656985121
+  },
+  "voxel 1, gap 0 | level difference 0.1 | coat 0.05": {
+   "weight over level": 0.47979289515317103,
+   "least over level": 0.47979289515317075,
+   "halves lifted by": 0.00046023299295273
+  },
+  "on the spot, alike | level difference 0.1 | coat 0.3": {
+   "weight over level": 5.941675973274847e-16,
+   "least over level": 1.383164136136399e-16,
+   "halves lifted by": 2.0189176931026214e-16
+  },
+  "along the links, alike | level difference 0.1 | coat 0.3": {
+   "weight over level": 3.9295509746490014e-17,
+   "least over level": 1.2759656225914291e-18,
+   "halves lifted by": 6.703917497813151e-17
+  },
+  "along the links, level difference in it | level difference 0.1 | coat 0.3": {
+   "weight over level": 0.09615384615384627,
+   "least over level": 0.09615384615384616,
+   "halves lifted by": 6.941368503054686e-17
+  },
+  "opposite on voxel and gap | level difference 0.1 | coat 0.3": {
+   "weight over level": 0.961538461538462,
+   "least over level": 0.9615384615384609,
+   "halves lifted by": 1.509654423879139e-16
+  },
+  "voxel 1, gap 0.6 | level difference 0.1 | coat 0.3": {
+   "weight over level": 0.16111071430890414,
+   "least over level": 0.16111071430890386,
+   "halves lifted by": 0.007304767903174674
+  },
+  "voxel 1, gap 0 | level difference 0.1 | coat 0.3": {
+   "weight over level": 0.44752475247524776,
+   "least over level": 0.44752475247524737,
+   "halves lifted by": 0.014257425742574388
+  },
+  "on the spot, alike | level difference 0.1 | coat 0.9": {
+   "weight over level": 2.3599276831128295e-16,
+   "least over level": 3.3755898534405933e-17,
+   "halves lifted by": 7.280414093599412e-16
+  },
+  "along the links, alike | level difference 0.1 | coat 0.9": {
+   "weight over level": 3.758156316062874e-17,
+   "least over level": 7.176162066170319e-18,
+   "halves lifted by": 6.248586103921767e-17
+  },
+  "along the links, level difference in it | level difference 0.1 | coat 0.9": {
+   "weight over level": 0.0961538461538463,
+   "least over level": 0.09615384615384617,
+   "halves lifted by": 1.0132805016961592e-16
+  },
+  "opposite on voxel and gap | level difference 0.1 | coat 0.9": {
+   "weight over level": 0.9615384615384623,
+   "least over level": 0.9615384615384613,
+   "halves lifted by": 4.396038702487595e-16
+  },
+  "voxel 1, gap 0.6 | level difference 0.1 | coat 0.9": {
+   "weight over level": 0.06651052301742597,
+   "least over level": 0.06651052301742578,
+   "halves lifted by": 0.01107369447977741
+  },
+  "voxel 1, gap 0 | level difference 0.1 | coat 0.9": {
+   "weight over level": 0.2809074068450301,
+   "least over level": 0.28090740684503,
+   "halves lifted by": 0.04919675665826518
+  }
+ }
+}
