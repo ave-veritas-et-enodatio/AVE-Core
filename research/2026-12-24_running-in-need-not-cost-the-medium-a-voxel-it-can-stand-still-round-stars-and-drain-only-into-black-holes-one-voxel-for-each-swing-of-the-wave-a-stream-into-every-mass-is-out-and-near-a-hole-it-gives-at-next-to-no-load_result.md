@@ -101,6 +101,7 @@ Here $2\pi y_e/\mu$ is the number of voxels to a swing. Past the rule, $\nu$ is 
 
 ## 6. What stays open, and what is put in
 
+- *Worked on 2026-12-25:* on paper one stuff can do both, if two rules hold, and a melt that keeps light's lines is no mirror. See `research/2026-12-25_a-vacuum-that-flows-can-still-carry-light-and-gravitys-waves-on-paper-if-lines-never-end-and-no-angle-is-missing-where-there-is-no-mass-its-contacts-cannot-be-identical-parts-and-such-a-stuff-has-no-yield-point_result.md`.
 - **Can one stuff do both?** Soft to every slow change of shape, and still a carrier of light and gravity's waves. A melt at rest cannot: it carries no sideways wave and is a mirror (section 9EC). Two leads, *not worked:*
   - In the standard theory an even stretch costs nothing, and only an uneven one does. That is the stiffness of a liquid crystal and not of a solid.
   - There are [published models](https://arxiv.org/abs/cond-mat/0407140) in which light is a wave in a pattern of lines and not in a shape.

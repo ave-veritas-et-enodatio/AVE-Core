@@ -18,6 +18,7 @@ Prereg-commit: `db1274c`
 ## 1. In short
 
 - **A melted skin alone does not do it.** A melt cannot carry a sideways wave, and what cannot carry a wave sends it back. A deep melt returns all of a merger's wave. A skin of a dozen voxels, with its relaxation time set as well as it can be, returns 7 per cent of the power if the last voxel is free and 25 per cent if it is held.
+- *Narrowed on 2026-12-25:* a melt is a mirror only if it lets go of light's lines, or if light is the voxels' own sideways motion. A melt that keeps its lines carries light. What has to be alike in free space is light's speed, and not how the voxels lie. See `research/2026-12-25_a-vacuum-that-flows-can-still-carry-light-and-gravitys-waves-on-paper-if-lines-never-end-and-no-angle-is-missing-where-there-is-no-mass-its-contacts-cannot-be-identical-parts-and-such-a-stuff-has-no-yield-point_result.md`.
 - **The limit is now 0.35 per cent.** A [search made public in October 2026](https://arxiv.org/pdf/2610.12429) is 27 times tighter than the figure I used in section 9EA of the living document. It rests on one event.
 - **Voxels out of order do better than I expected and still not well enough.** If neighbors' clock rates differ at random by up to eight times either way, the skin takes in 94 per cent of the power and loses nothing. That is the best scramble I found.
 - **Light never gets to such a skin.** In an orderly medium at rest it turns back $6\times10^{13}$ voxels before the edge at our own galaxy's black hole, and $9\times10^{16}$ at M87*'s.

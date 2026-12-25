@@ -1,0 +1,110 @@
+[
+ {
+  "flat_voxels": true,
+  "corners": 1728,
+  "voxels": 11318,
+  "seed": 0,
+  "reach": 0.3,
+  "waves": 74,
+  "share": 0.9750938666936999,
+  "middle": 0.9429512876255969,
+  "spread": 0.033074334786431556,
+  "carried_by": 18.18575691265524
+ },
+ {
+  "flat_voxels": true,
+  "corners": 1000,
+  "voxels": 6478,
+  "seed": 0,
+  "reach": 0.3,
+  "waves": 69,
+  "share": 0.9671985707550408,
+  "middle": 0.9248981807632657,
+  "spread": 0.04554911765985851,
+  "carried_by": 21.465749783708887
+ },
+ {
+  "flat_voxels": true,
+  "corners": 1000,
+  "voxels": 6553,
+  "seed": 1,
+  "reach": 0.3,
+  "waves": 58,
+  "share": 0.9643036187829973,
+  "middle": 0.920492991200847,
+  "spread": 0.03964957912112209,
+  "carried_by": 17.664674387030338
+ },
+ {
+  "flat_voxels": false,
+  "corners": 1000,
+  "voxels": 6510,
+  "seed": 0,
+  "reach": 0.3,
+  "waves": 12,
+  "share": 0.9887108220980272,
+  "middle": 0.9335126398440002,
+  "spread": 0.0023859482439629112,
+  "carried_by": 11.999941682046297
+ },
+ {
+  "flat_voxels": true,
+  "corners": 512,
+  "voxels": 3325,
+  "seed": 0,
+  "reach": 0.3,
+  "waves": 51,
+  "share": 0.9469741944890582,
+  "middle": 0.8894374800609682,
+  "spread": 0.055091027112072054,
+  "carried_by": 21.070487880928255
+ },
+ {
+  "flat_voxels": true,
+  "corners": 512,
+  "voxels": 3348,
+  "seed": 1,
+  "reach": 0.3,
+  "waves": 69,
+  "share": 0.9493783239549193,
+  "middle": 0.8888276688630858,
+  "spread": 0.06351332910775542,
+  "carried_by": 24.998207416319637
+ },
+ {
+  "flat_voxels": false,
+  "corners": 512,
+  "voxels": 3328,
+  "seed": 0,
+  "reach": 0.3,
+  "waves": 12,
+  "share": 0.9809400645758002,
+  "middle": 0.8996493178489874,
+  "spread": 0.00498696186443221,
+  "carried_by": 11.999713547601472
+ },
+ {
+  "flat_voxels": true,
+  "corners": 216,
+  "voxels": 1413,
+  "seed": 0,
+  "reach": 0.3,
+  "waves": 64,
+  "share": 0.9012571459080139,
+  "middle": 0.8361189171983997,
+  "spread": 0.08673587160164908,
+  "carried_by": 27.79642545987092
+ },
+ {
+  "flat_voxels": true,
+  "corners": 216,
+  "voxels": 1427,
+  "seed": 1,
+  "reach": 0.3,
+  "waves": 84,
+  "share": 0.8532188821856147,
+  "middle": 0.8357608450279996,
+  "spread": 0.10120632664186541,
+  "carried_by": 35.126015544212734
+ }
+]
