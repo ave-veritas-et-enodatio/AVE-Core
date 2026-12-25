@@ -79,7 +79,7 @@ In standard words: the drift is the shift, half its curl is the frame dragging a
 
 ## 4. What has to be true of the vacuum
 
-1. **A voxel is a bubble,** a cell that fills its room up to its neighbors, and not a corner with four ports. Only then is an electron handed through a swap.
+1. **A voxel is a bubble,** a cell that fills its room up to its neighbors, and not a corner with four ports. Then an electron is handed through a swap on the plain hop and on the tied one. On corners it takes the second tie, and the filled sea then draws two corners together without limit.
 2. **Its arrangement is not settled.** A foam that has settled is some $10^{79}$ times stiffer than gravity's waves allow, unless something cancels that to as many places.
 3. **It is in its lowest state, and nothing really jiggles:** under $5\times10^{-8}$ m/s.
 4. **Nothing rubs and nothing is left behind.** Friction under $4\times10^{7}$ Pa s, and under $10^{-86}$ of a beat for each swap.
@@ -109,7 +109,7 @@ In standard words: the drift is the shift, half its curl is the frame dragging a
 - **Section 9WA** needs voxels handed along with a mass. Now that does an electron no harm, and what it asks of the vacuum is listed in section 4.
 - **Section 9UA** needs voxels that take in new ones without a pattern in the way. It is the same vacuum. A new bubble that swells in from nothing should be as seamless as a swap (*the other lane's*).
 - **Steps that use four ports at a voxel** stand on the corner as the voxel: the largest spacing of $3.5\times10^{-29}$ m, the exclusion by a notch at each crossing (sections 9CG to 9CL), the sums on what a small bias costs (section 9KB). If a voxel is a bubble with 14 or 15 contacts, each of them has to be asked again.
-- **The step on foam and thirds** (Q1500 to Q1512) needs three voxels at a seam and four at a corner. Both counts stay. Its tie between the foam's 120 degrees and the 120 degrees of three phases needs the angles, which nothing holds if the walls have no pull.
+- **The step on foam and thirds** (section 9GN) needs three voxels at a seam and four at a corner. Both counts stay. Its tie between the foam's 120 degrees and the 120 degrees of three phases needs the angles, which nothing holds if the walls have no pull.
 
 ## 7. What I had wrong
 
@@ -135,7 +135,7 @@ In standard words: the drift is the shift, half its curl is the frame dragging a
 Nothing on `main` is edited. These are leads for whoever owns the lines named.
 
 - **The books call the vacuum a crystal** and have set aside words for a liquid: "Implies BEC/QFT field condensation or Volovik superfluid", which "contradicts Axiom 1" (`manuscript/ave-kb/common/vocabulary-register.md:100`). That stays free of what is said here, as long as gravity does not move the nodes. As I read it they have it so: frame dragging comes from a node's impedance alone, and "fluid acceleration vectors" are not used (`manuscript/ave-kb/vol4/future-geometries/ch13-future-geometries/k4-tlm-simulator.md:64`).
-- **But a static impedance can not turn a gyroscope.** It has no direction to turn it in. Section 9WA found that a law for the flow is missing in their source law. If that law is one day met by nodes that move, the crystal has to go: the turning Earth winds it up by its whole size every 300,000 years.
+- **But a static impedance can not turn a gyroscope.** It has no direction to turn it in. Section 9WA found that a law for the flow is missing in their source law. If that law is one day met by nodes that move, the crystal has to go: the turning Earth would shear it by a whole spacing a layer every 300,000 years.
 - **The seamless swap needs contacts by area.** On their net of nodes with four like ports a swap makes or ends a node, and Q1722 says what that costs.
 
 ## 10. How it was worked, and second ways
