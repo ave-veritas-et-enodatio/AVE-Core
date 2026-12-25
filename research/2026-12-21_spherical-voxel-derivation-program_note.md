@@ -1855,3 +1855,7 @@ Nine lines: seven hold, one fails, one fails in its second half. It does not. Th
 **2026-12-25, 09:35Z, voxel and gap as the left-wound and the right-wound form of one stuff: test note.**
 `research/2026-12-25_voxel-and-gap-as-the-left-wound-and-the-right-wound-form-of-one-stuff-what-has-to-be-wound-how-the-two-forms-meet-and-what-kind-of-stuff-it-takes-definitions-and-tests_prereg.md`.
 Eight lines fixed, none worked by script; what is expected by head is said. Not chosen by Grant.
+
+**2026-12-25, 09:36Z, where does half a unit come from: test note (the coordinator's pick at 08:38Z).**
+`research/2026-12-25_where-does-half-a-unit-come-from-a-pointer-on-each-voxel-that-stands-at-one-of-its-four-ports-and-has-whole-units-only-definitions-and-tests_prereg.md`.
+Nine lines fixed, none worked by script; what is known by hand, by a small script or by head is said.
