@@ -1,0 +1,52 @@
+{
+ "ways found": 16,
+ "different ones, up to signs at the contacts": 4,
+ "way 1": {
+  "voxel at even counts": "half",
+  "voxel at odd counts": "half",
+  "charges with half a unit": {
+   "whole states of 32": 16,
+   "whole by turns and film together, best of the film's ways": 16
+  },
+  "charges without": {
+   "whole states of 32": 0,
+   "whole by turns and film together, best of the film's ways": 0
+  }
+ },
+ "way 2": {
+  "voxel at even counts": "half",
+  "voxel at odd counts": "half",
+  "charges with half a unit": {
+   "whole states of 32": 16,
+   "whole by turns and film together, best of the film's ways": 16
+  },
+  "charges without": {
+   "whole states of 32": 0,
+   "whole by turns and film together, best of the film's ways": 0
+  }
+ },
+ "way 3": {
+  "voxel at even counts": "half",
+  "voxel at odd counts": "whole",
+  "charges with half a unit": {
+   "whole states of 32": 0,
+   "whole by turns and film together, best of the film's ways": 0
+  },
+  "charges without": {
+   "whole states of 32": 16,
+   "whole by turns and film together, best of the film's ways": 16
+  }
+ },
+ "way 4": {
+  "voxel at even counts": "whole",
+  "voxel at odd counts": "half",
+  "charges with half a unit": {
+   "whole states of 32": 32,
+   "whole by turns and film together, best of the film's ways": 16
+  },
+  "charges without": {
+   "whole states of 32": 16,
+   "whole by turns and film together, best of the film's ways": 16
+  }
+ }
+}

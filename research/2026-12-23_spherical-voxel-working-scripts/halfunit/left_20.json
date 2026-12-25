@@ -1,0 +1,67 @@
+{
+ "mirror images": [
+  {
+   "level": -21.166010488516804,
+   "times": 3,
+   "left-over halves": -0.7499999999999991
+  },
+  {
+   "level": -21.042056724484063,
+   "times": 3,
+   "left-over halves": 0.24999999999999964
+  },
+  {
+   "level": -20.946670948050738,
+   "times": 3,
+   "left-over halves": 0.24999999999999964
+  },
+  {
+   "level": -20.90270663483921,
+   "times": 3,
+   "left-over halves": 0.24999999999999986
+  },
+  {
+   "level": -16.4629276437218,
+   "times": 3,
+   "left-over halves": 0.25000000000000006
+  },
+  {
+   "level": -16.00000000000006,
+   "times": 4,
+   "left-over halves": -0.7499999999999991
+  },
+  {
+   "level": -15.839114468175557,
+   "times": 1,
+   "left-over halves": 0.24999999999999964
+  }
+ ],
+ "both the same way round": [
+  {
+   "level": -20.038289777780115,
+   "times": 8,
+   "left-over halves": 0.23961570076607108
+  },
+  {
+   "level": -19.896345933970544,
+   "times": 4,
+   "left-over halves": -0.6269746966824818
+  },
+  {
+   "level": -19.803873851010284,
+   "times": 4,
+   "left-over halves": 0.14802187677891554
+  },
+  {
+   "level": -14.122659718055505,
+   "times": 3,
+   "left-over halves": 0.2264867605976457
+  },
+  {
+   "level": -14.097159995602624,
+   "times": 3,
+   "left-over halves": 0.23205395311823818
+  }
+ ],
+ "closed block of 4, lowest level": -42.07893948353584
+}

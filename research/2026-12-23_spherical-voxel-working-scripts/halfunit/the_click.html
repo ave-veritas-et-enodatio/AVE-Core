@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swap two electrons</title>
+<meta name="claude:search" content="An interactive explainer of a voxel with a pointer that stands at one of its four ports. You send two electrons through it by tapping, or let the page play it, and see the pointer click at each crossing and come back with a minus when the two have changed places. A slider turns the voxel all the way round. White page with a large three-dimensional drawing, blue spheres and a red minus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#eef1f6);--soft:light-dark(#555c69,#a9b2c0);--line:light-dark(#c9d1dc,#38414f);--blue:light-dark(#0b4f8a,#7db6ea);--red:light-dark(#c1121f,#ff6b6f);--shell:light-dark(#dce9f5,#1c2c3d);--shell2:light-dark(#b4cde4,#2f4a66);--on:light-dark(#ffffff,#0f1217)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Literata,Georgia,serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:28px 24px 64px}
+h1{font-size:clamp(32px,4.6vw,52px);line-height:1.05;font-weight:600;margin:0 0 12px;text-wrap:balance}
+h2{font-size:clamp(25px,3vw,34px);line-height:1.12;font-weight:600;margin:0 0 12px;text-wrap:balance}
+p{margin:0 0 14px;max-width:66ch}
+.lead{font-size:19px;max-width:62ch}
+.stage{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:12px 40px;align-items:start;margin-top:16px}
+canvas{display:block;width:100%;height:min(66vh,600px);min-height:360px;touch-action:pan-y;cursor:grab}
+canvas.hot{cursor:pointer}
+button{font:600 16px/1.2 Literata,Georgia,serif;min-height:44px;padding:10px 16px;border:1.5px solid var(--blue);background:transparent;color:var(--blue);border-radius:6px;cursor:pointer}
+button.main{background:var(--blue);color:var(--on)}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible,input:focus-visible,label:focus-within,canvas:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+.read{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 18px;align-items:center;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:12px 0;margin:0 0 16px;min-height:122px}
+.sign svg{display:block;width:72px;height:72px;margin:auto}
+.read p{margin:0}
+.read p+p{color:var(--soft);font-size:16px}
+fieldset{border:0;padding:0;margin:0 0 6px;display:flex;flex-wrap:wrap;gap:4px 18px}
+legend{font-weight:600;padding:0;margin-bottom:2px}
+label{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+input[type=radio]{width:20px;height:20px;accent-color:var(--blue);margin:0}
+.note{color:var(--soft);font-size:15px}
+section{margin-top:56px}
+.runs{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 22px;align-items:center;margin:18px 0 14px}
+.runs h3{grid-column:1/-1;font-size:18px;margin:8px 0 0;font-weight:600}
+.chips{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.chips span{padding:10px 4px;text-align:center;border-radius:5px;font-size:16px;line-height:1.25;color:#10131a}
+.chips small{display:block;font-size:13px}
+.end svg{display:block;width:40px;height:40px}
+.turn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 36px;margin-top:20px}
+.turn figure{margin:0;border-top:2px solid var(--ink);padding-top:12px}
+.turn svg{display:block;width:100%;height:170px}
+.turn figcaption{font-size:16px}
+.turn b{font-weight:600}
+input[type=range]{width:100%;height:44px;accent-color:var(--blue);margin:0}
+.deg{font-size:34px;font-weight:600;line-height:1.1;margin:0}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin-top:20px}
+.three h3{font-size:20px;line-height:1.2;margin:0 0 8px;border-top:2px solid var(--ink);padding-top:12px}
+ul{margin:0;padding-left:1.1em}li{margin:0 0 8px}
+a{color:var(--blue)}
+@media(max-width:900px){.stage{grid-template-columns:minmax(0,1fr)}canvas{height:min(52vh,460px);min-height:320px}.three,.turn{grid-template-columns:minmax(0,1fr)}.turn svg{height:150px}section{margin-top:44px}}
+@media(max-width:560px){main{padding:22px 16px 48px}.runs{grid-template-columns:minmax(0,1fr) 34px;gap:8px 8px}.chips{gap:4px}.chips span{font-size:14px;padding:8px 2px}.end svg{width:30px;height:30px}.row button{flex:1 1 44%}}
+</style>
+</head>
+<body>
+<main>
+<h1>Swap two electrons, and the voxel counts minus</h1>
+<p class="lead">Every voxel has a pointer that stands at one of its four ports. When an electron crosses a port, the pointer clicks: it goes round by a third of a turn about that port. If it stands at that very port it stays, and its sign turns over.</p>
+
+<div class="stage">
+<canvas id="c" tabindex="0" role="img" aria-label="A voxel with four neighbors, two electrons and the voxel's pointer. The buttons beside it do the same as tapping."></canvas>
+<div>
+<div class="row"><button class="main" id="two">Let two change places</button><button class="main" id="one">Send one round alone</button></div>
+<div class="read" aria-live="polite"><div class="sign" id="sign"></div><div><p id="say"></p><p id="where"></p></div></div>
+<p>Or do it by hand. Tap an electron and it goes in. Then tap an empty neighbor and it goes out there. Drag to look from another side.</p>
+<div class="row" id="moves"></div>
+<div class="row"><button id="undo">Undo</button><button id="again">Start again</button></div>
+<fieldset><legend>What the pointer does at a crossing</legend>
+<label><input type="radio" name="k" value="both" checked id="k0">the whole click</label>
+<label><input type="radio" name="k" value="turn" id="k1">only the third of a turn</label>
+<label><input type="radio" name="k" value="sign" id="k2">only the sign</label>
+</fieldset>
+<p class="note">With only one of the two parts every path ends with plus. It takes both.</p>
+</div>
+</div>
+
+<section>
+<h2>The same six crossings, in another order</h2>
+<p>When two electrons change places by way of a voxel, its ports are crossed six times. One electron that goes the same way round alone makes the very same six crossings. Only the order differs, and the pointer can tell.</p>
+<div class="runs" id="runs"></div>
+<p>That minus is what keeps two electrons out of the same state. Two that are alike in everything would look the same after they change places, and yet they would have to count minus. Only nothing equals its own minus, so it does not happen. Worked out on small groups of voxels, charges with this pointer have exactly the levels of charges that exclude each other.</p>
+</section>
+
+<section>
+<h2>Half a unit, out of a whole one</h2>
+<p>Four places to stand are two halves put together. Turn the voxel all the way round: each half then counts minus, and the pointer, being both, is back as it was. The click uses one of the two halves. That is how a voxel with whole units only can do the work of half a unit.</p>
+<p class="deg" id="deg"></p>
+<input type="range" id="t" min="0" max="720" step="5" value="360" aria-label="How far the voxel is turned, in degrees">
+<div class="turn">
+<figure><svg id="h1" viewBox="-100 -80 200 160" aria-hidden="true"></svg><figcaption><b>One half.</b> <span id="v1"></span> This is the one that clicks.</figcaption></figure>
+<figure><svg id="h2" viewBox="-100 -80 200 160" aria-hidden="true"></svg><figcaption><b>The other half.</b> <span id="v2"></span> The click leaves it alone. On paper it makes up a whole together with an electron's own half.</figcaption></figure>
+<figure><svg id="h4" viewBox="-100 -80 200 160" aria-hidden="true"></svg><figcaption><b>Both, the pointer.</b> <span id="v4"></span> Discs show how much of it stands at each port. By quantum rules it can be spread.</figcaption></figure>
+</div>
+</section>
+
+<section>
+<h2>What is put in, and what comes out</h2>
+<div class="three">
+<div><h3>Put in by hand</h3><ul><li>Charges, and that they come whole</li><li>That no two of them share a place on a voxel</li><li>Two patterns in which a charge can lie on a voxel, and how much a voxel stores</li><li>A pointer on each voxel, and that a crossing can move it without loss</li></ul></div>
+<div><h3>Comes out, on paper</h3><ul><li>Exclusion</li><li>The click itself: one voxel among its four neighbors, with as many charges as the vacuum at rest has, left to find its lowest level, ended at it from 24 of 24 random starts</li><li>The electron's own half unit, if a film of the vacuum run backwards may look different unless electrons and positrons are exchanged too</li></ul></div>
+<div><h3>Not known</h3><ul><li>What becomes of the half that is left over on every voxel. This is the weak spot</li><li>Whether the endless vacuum settles on the click. On five voxels the click wins only if the charges just fill their levels, as they do at rest. With one fewer another way lies a little lower</li><li>Why a voxel has a pointer, and what in a port turns it</li><li>Whether any of this survives a check: nobody else has made one yet</li></ul></div>
+</div>
+<p class="note" style="margin-top:22px">The page plays the table of ports and signs from section 9CJ of the living document, on the branch <a href="https://github.com/ave-veritas-et-enodatio/AVE-Core/tree/analysis/voxel-pitch-kill-tests/research">analysis/voxel-pitch-kill-tests</a>. It is not a film of anything in time. The neighbors are drawn small, and the electrons carry letters only so that you can follow them.</p>
+</section>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i), css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const probe=document.createElement('i');probe.style.display='none';document.body.append(probe);
+const color=n=>{probe.style.color=`var(${n})`;return getComputedStyle(probe).color};
+// the four ports, and where the pointer goes if port a is crossed and it stands at b (section 9CJ, table of the click)
+const P=[[1,1,1],[1,-1,-1],[-1,1,-1],[-1,-1,1]].map(v=>v.map(x=>x/Math.sqrt(3)));
+const TURN=[[0,2,3,1],[3,1,0,2],[1,3,2,0],[2,0,1,3]];
+const calm=matchMedia('(prefers-reduced-motion:reduce)');
+let S={at:{A:1,B:2},ptr:3,sign:1,kind:'both',log:[],from:null}, begin=null, anim=null, queue=[], view={yaw:.32,pitch:.18};
+const MID=9, other=x=>x==='A'?'B':'A';
+const inside=()=>['A','B'].find(x=>S.at[x]===MID);
+const fresh=(at={A:1,B:2})=>({at,ptr:3,sign:1,kind:S.kind,log:[]});
+
+function click(ptr,port,odd,kind){
+  if(kind==='sign')return[ptr,ptr===port?-1:1];
+  const to=odd?TURN[port][ptr]:TURN[port].indexOf(ptr);
+  return[to,ptr===port&&kind==='both'?-1:1];
+}
+function can(){                                   // moves that are open now: [who, port, true if it goes in]
+  const m=inside();
+  if(m)return[0,1,2,3].filter(k=>S.at[other(m)]!==k).map(k=>[m,k,false]);
+  return['A','B'].filter(x=>S.at[x]!==null).map(x=>[x,S.at[x],true]);
+}
+function move([who,port,goesIn],then){
+  const before=JSON.parse(JSON.stringify(S)),[to,s]=click(S.ptr,port,goesIn,S.kind);
+  const last={...S,at:{...S.at,[who]:goesIn?MID:port},ptr:to,sign:S.sign*s,log:[...S.log,{who,port,goesIn,ptr:before.ptr,sign:before.sign,at:before.at}]};
+  const done=()=>{S=last;anim=null;tell();draw();if(then)then()};
+  if(calm.matches)return done();
+  anim={who,port,goesIn,from:before.ptr,to,flip:s<0,t0:performance.now(),done};tell();requestAnimationFrame(step);
+}
+function step(now){if(!anim)return;anim.t=Math.min(1,(now-anim.t0)/900);draw();anim.t<1?requestAnimationFrame(step):anim.done()}
+function play(list){if(!list.length)return;const[m,...rest]=list;move(m,()=>{if(queue===list)return;if(rest.length)timer=setTimeout(()=>play(rest),calm.matches?0:260)})}
+let timer=0;
+function halt(){clearTimeout(timer);if(anim){const d=anim;anim=null;S=begin||S}}
+const bars=neg=>`<svg viewBox="0 0 20 20" role="img" aria-label="${neg?'minus':'plus'}"><path d="M2 10H18${neg?'':'M10 2V18'}" stroke="var(${neg?'--red':'--ink'})" stroke-width="3.4"/></svg>`;
+function tell(){
+  const start=S.log.length?S.log[0].at:S.at, m=inside(), back=S.ptr===3, neg=S.sign<0, n=S.log.length;
+  $('sign').innerHTML=bars(neg);
+  let t;
+  const swapped=S.at.A===start.B&&S.at.B===start.A, home=S.at.A===start.A&&S.at.B===start.B;
+  if(!n)t='Nothing has crossed yet.';
+  else if(anim||m)t=`${m||anim.who} is on its way.`;
+  else if(S.at.B===null)t=home?'It went round alone and is back. The pointer is back too, with a plus.':'It went out by another port.';
+  else if(swapped)t=neg?'They have changed places. The pointer is back where it stood, and it counts minus.':'They have changed places, and it counts plus.';
+  else if(home)t=neg?'Both are where they began, with a minus.':'Both are where they began. It counts plus.';
+  else t='They stand at other ports now.';
+  $('say').textContent=t;
+  $('where').textContent=`Pointer at port ${S.ptr+1}${back?', where it began':''}. ${n?n+(n===1?' crossing':' crossings')+' so far.':''}`;
+  $('moves').replaceChildren(...(anim?[]:can()).map(x=>{const b=document.createElement('button');b.textContent=`${S.at.B===null?'It':x[0]} ${x[2]?'goes in by':'goes out by'} ${x[1]+1}`;b.onclick=()=>{clearTimeout(timer);move(x)};return b}));
+  $('undo').disabled=!n||!!anim;
+}
+// ------------------------------------------------------------ the drawing
+const cv=$('c'),g=cv.getContext('2d');let W,H,U,spots=[];
+const turnBy=(v,k,t)=>{const c=Math.cos(t),s=Math.sin(t),d=v[0]*k[0]+v[1]*k[1]+v[2]*k[2],x=[k[1]*v[2]-k[2]*v[1],k[2]*v[0]-k[0]*v[2],k[0]*v[1]-k[1]*v[0]];return v.map((a,i)=>a*c+x[i]*s+k[i]*d*(1-c))};
+function eye(v){                                  // looks along a line between two ports, tipped by the view
+  let[x,y,z]=v;[x,y]=[(x-y)*Math.SQRT1_2,(x+y)*Math.SQRT1_2];
+  let a=view.yaw;[x,z]=[x*Math.cos(a)+z*Math.sin(a),z*Math.cos(a)-x*Math.sin(a)];a=view.pitch;[y,z]=[y*Math.cos(a)-z*Math.sin(a),z*Math.cos(a)+y*Math.sin(a)];
+  const f=14/(14-z);return[W/2+x*U*f,H/2-y*U*f,z,f];
+}
+function ball(x,y,r,a,b,edge,w=1.5){const q=g.createRadialGradient(x-r*.35,y-r*.4,r*.1,x,y,r);q.addColorStop(0,a);q.addColorStop(1,b);g.fillStyle=q;g.beginPath();g.arc(x,y,r,0,7);g.fill();g.strokeStyle=edge;g.lineWidth=w;g.stroke()}
+function letter(x,y,t,size,fill){g.fillStyle=fill;g.font=`600 ${size}px Literata,Georgia,serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(t,x,y+size*.05)}
+function mark(x,y,r,neg,fill){g.strokeStyle=fill;g.lineWidth=r*.42;g.lineCap='butt';g.beginPath();g.moveTo(x-r,y);g.lineTo(x+r,y);if(!neg){g.moveTo(x,y-r);g.lineTo(x,y+r)}g.stroke()}
+const far=2.25,small=.62;
+function place(w,k){const c=eye(P[k].map(a=>a*far));return[c[0],c[1],c[2],c[3]]}
+function draw(){
+  const dpr=Math.min(devicePixelRatio||1,3);W=cv.clientWidth;H=cv.clientHeight;if(!W)return;
+  if(cv.width!==Math.round(W*dpr)){cv.width=Math.round(W*dpr)}if(cv.height!==Math.round(H*dpr))cv.height=Math.round(H*dpr);
+  g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);U=Math.min(W,H)/5.9;
+  const ink=color('--ink'),blue=color('--blue'),red=color('--red'),s1=color('--shell'),s2=color('--shell2'),bg=color('--bg'),soft=color('--soft'),on=color('--on');
+  const e=anim?anim.t||0:0,ease=x=>x<.5?2*x*x:1-2*(1-x)**2,part=(a,b)=>Math.max(0,Math.min(1,(e-a)/(b-a)));
+  spots=[];const items=[],mid=eye([0,0,0]);
+  const at={...S.at};
+  P.forEach((p,k)=>{const c=place(0,k);spots.push([c[0],c[1],small*U*c[3]*1.15,k]);
+    items.push([c[2],()=>{const who=['A','B'].find(x=>at[x]===k&&!(anim&&anim.who===x));const a=eye(p.map(v=>v*1.2)),b=eye(p.map(v=>v*(far-small)));g.strokeStyle=soft;g.lineWidth=3*c[3];g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();
+      ball(c[0],c[1],small*U*c[3],bg,s1,blue);if(who)electron(c[0],c[1],who,c[3])}])});
+  function electron(x,y,who,f=1){const r=.25*U*f;ball(x,y,r,blue,blue,bg,2);letter(x,y,S.at.B===null?'e':who,r*1.15,on)}
+  // the pointer, before, during or after a click
+  let dir=P[S.ptr],neg=S.sign<0;
+  if(anim){const w=part(.42,1);dir=anim.from===anim.to?P[anim.from]:turnBy(P[anim.from],P[anim.port],(anim.goesIn?1:-1)*ease(w)*2*Math.PI/3);if(anim.flip&&w>.5)neg=!neg}
+  const front=[],behind=[];
+  P.forEach((p,k)=>{const c=eye(p);(c[2]>0?front:behind).push(()=>{g.fillStyle=bg;g.strokeStyle=blue;g.lineWidth=1.6;g.beginPath();g.arc(c[0],c[1],.17*U*c[3],0,7);g.fill();g.stroke();letter(c[0],c[1],k+1,.19*U*c[3],soft)})});
+  const tip=eye(dir),hand=()=>{const col=neg?red:ink;g.strokeStyle=col;g.lineCap='round';g.lineWidth=.075*U;g.beginPath();g.moveTo(mid[0],mid[1]);g.lineTo(tip[0],tip[1]);g.stroke();g.fillStyle=col;g.beginPath();g.arc(mid[0],mid[1],.08*U,0,7);g.fill();
+    const r=.215*U*tip[3];if(anim&&anim.flip){const q=part(.42,1);g.globalAlpha=Math.sin(Math.PI*q)*.5;g.fillStyle=red;g.beginPath();g.arc(tip[0],tip[1],r*(1+q*1.4),0,7);g.fill();g.globalAlpha=1}
+    g.fillStyle=col;g.beginPath();g.arc(tip[0],tip[1],r,0,7);g.fill();g.strokeStyle=bg;g.lineWidth=2;g.stroke();mark(tip[0],tip[1],r*.62,neg,bg)};
+  (tip[2]>0?front:behind).push(hand);
+  const seat=[mid[0]+.1*U,mid[1]+.42*U];
+  items.push([0,()=>{ball(mid[0],mid[1],U*1.0,s1,s2,blue,2);behind.forEach(f=>f());g.globalAlpha=.28;ball(mid[0],mid[1],U*1.0,s1,s2,blue,0);g.globalAlpha=1;front.forEach(f=>f());
+    const m=inside();if(m&&!(anim&&anim.who===m))electron(seat[0],seat[1],m)}]);
+  items.sort((a,b)=>a[0]-b[0]).forEach(x=>x[1]());
+  if(anim){const c=place(0,anim.port),q=eye(P[anim.port]),u=anim.goesIn?e:1-e,mix=(a,b,t)=>a+(b-a)*t,[a,b,t]=u<.5?[c,q,ease(u*2)]:[q,[...seat,0,1],ease(u*2-1)];electron(mix(a[0],b[0],t),mix(a[1],b[1],t),anim.who,mix(a[3],b[3],t))}
+}
+// ------------------------------------------------------------ hands on
+let drag=null;
+cv.addEventListener('pointerdown',v=>{drag={x:v.clientX,y:v.clientY,yaw:view.yaw,pitch:view.pitch,far:0}});
+addEventListener('pointermove',v=>{if(!drag){const r=cv.getBoundingClientRect();if(v.target===cv)cv.className=hit(v.clientX-r.left,v.clientY-r.top)?'hot':'';return}
+  const dx=v.clientX-drag.x,dy=v.clientY-drag.y;drag.far=Math.max(drag.far,Math.hypot(dx,dy));if(drag.far>6){view.yaw=drag.yaw+dx*.008;view.pitch=Math.max(-1.3,Math.min(1.3,drag.pitch+dy*.008));draw()}});
+addEventListener('pointerup',v=>{const d=drag;drag=null;if(!d||d.far>6||anim)return;const r=cv.getBoundingClientRect(),m=hit(v.clientX-r.left,v.clientY-r.top);if(m){clearTimeout(timer);move(m)}});
+addEventListener('pointercancel',()=>drag=null);
+function hit(x,y){const s=spots.filter(q=>Math.hypot(q[0]-x,q[1]-y)<q[2])[0];return s&&!anim?can().find(m=>m[1]===s[3]):null}
+const TWO=[['A',1,true],['A',0,false],['B',2,true],['B',1,false],['A',0,true],['A',2,false]];
+const ONE=[['A',1,true],['A',0,false],['A',0,true],['A',2,false],['A',2,true],['A',1,false]];
+function run(list,at){clearTimeout(timer);anim=null;S=fresh(at);tell();draw();play(list)}
+$('two').onclick=()=>run(TWO,{A:1,B:2});
+$('one').onclick=()=>run(ONE,{A:1,B:null});
+$('again').onclick=()=>{clearTimeout(timer);anim=null;S=fresh();tell();draw()};
+$('undo').onclick=()=>{clearTimeout(timer);const l=S.log.at(-1);if(l&&!anim){S={...S,at:l.at,ptr:l.ptr,sign:l.sign,log:S.log.slice(0,-1)};tell();draw()}};
+document.querySelectorAll('[name=k]').forEach(r=>r.onchange=()=>{clearTimeout(timer);anim=null;S.kind=r.value;S=fresh();tell();draw()});
+// ------------------------------------------------------------ the two orders
+const tone={'true1':'#cfe3f5','false0':'#f6d9b8','true2':'#d6ecd0','false1':'#e6d6f0','true0':'#f9d0d2','false2':'#efe7b0'};
+const ends=l=>l.reduce(([p,s,n],[,k,i])=>{const[q,t]=click(p,k,i,'both');return[q,s*t,n]},[3,1,0]);
+$('runs').innerHTML=[['Two change places',TWO],['One goes round alone',ONE]].map(([h,l])=>`<h3>${h}</h3><div class="chips">${l.map(([w,k,i])=>`<span style="background:${tone[i+''+k]}"><small>${h[0]==='T'?w:'it'}</small>${i?'in':'out'} by ${k+1}</span>`).join('')}</div><div class="end">${bars(ends(l)[1]<0)}</div>`).join('');
+// ------------------------------------------------------------ all the way round
+const num=x=>(Math.abs(x)<.005?'0':(x<0?'−':'+')+Math.abs(x).toFixed(2));
+function dial(id,a){$(id).innerHTML=`<circle r="66" fill="none" stroke="var(--line)" stroke-width="2"/><text y="-50" text-anchor="middle" font-size="15" fill="var(--soft)">+</text><text y="60" text-anchor="middle" font-size="15" fill="var(--soft)">−</text><g transform="rotate(${a})"><path d="M0 0V-44" stroke="${Math.cos(a*Math.PI/180)<-.005?'var(--red)':'var(--ink)'}" stroke-width="7" stroke-linecap="round"/></g><circle r="6" fill="var(--ink)"/>`}
+function round(){
+  const t=+$('t').value,h=t*Math.PI/360,c=Math.cos(h),a=[-Math.sin(2*h)/2,Math.sin(2*h)/2,Math.sin(h)**2,c*c];
+  $('deg').textContent=t===0?'Not turned':t===360?'Once all the way round':t===720?'Twice all the way round':`Turned by ${t} degrees`;
+  dial('h1',t/2);dial('h2',t/2);$('v1').textContent=`It counts ${num(c)}.`;$('v2').textContent=`It counts ${num(c)}.`;$('v4').textContent=`It counts ${num(c)} times ${num(c)}, that is ${num(c*c)}.`;
+  $('h4').innerHTML=[[-42,-38],[42,-38],[-42,38],[42,38]].map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="32" fill="none" stroke="var(--line)" stroke-width="2"/><circle cx="${x}" cy="${y}" r="${(Math.abs(a[i])*30).toFixed(1)}" fill="${a[i]<0?'var(--red)':'var(--ink)'}"/><text x="${x*1.95}" y="${y+5}" text-anchor="middle" font-size="15" fill="var(--soft)">${i+1}</text>`).join('');
+}
+$('t').oninput=round;round();
+const ro=new ResizeObserver(draw);ro.observe(cv);
+new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',draw);
+document.fonts?.ready.then(draw);
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({S:{...S},t:$('t').value}));
+const boot=d=>{if(d&&d.S&&d.S.log){S=d.S;$('t').value=d.t;round();const r=document.querySelector(`[name=k][value=${S.kind}]`);if(r)r.checked=true}tell();draw()};
+hot?.ready?hot.ready(boot):boot(hot?.data);
+window.probe={click,TWO,ONE,TURN,state:()=>S};
+}
+</script>
+</body>
+</html>

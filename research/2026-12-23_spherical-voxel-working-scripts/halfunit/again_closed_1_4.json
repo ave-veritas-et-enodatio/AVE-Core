@@ -1,0 +1,69 @@
+{
+ "largest difference": 1.7188723688832397e-07,
+ "each": {
+  "block alike 2": {
+   "first way": -42.33202097703104,
+   "second way": -42.33202097702998
+  },
+  "block half 1": {
+   "first way": -42.33202097593411,
+   "second way": -42.33202080404687
+  },
+  "block half 2": {
+   "first way": -42.33202097259417,
+   "second way": -42.332020915438044
+  },
+  "block half 3": {
+   "first way": -42.3320209506035,
+   "second way": -42.33202093186994
+  },
+  "pair alike 13": {
+   "first way": -21.25020292813043,
+   "second way": -21.25020292813041
+  },
+  "pair alike 14": {
+   "first way": -21.243727374635423,
+   "second way": -21.2437273746354
+  },
+  "pair alike 15": {
+   "first way": -21.206142155580814,
+   "second way": -21.20614215558081
+  },
+  "pair alike 16": {
+   "first way": -21.179091817774893,
+   "second way": -21.179091817774886
+  },
+  "pair alike 17": {
+   "first way": -21.208529763046077,
+   "second way": -21.208529763046077
+  },
+  "pair alike 18": {
+   "first way": -21.437487728412403,
+   "second way": -21.437487728412396
+  },
+  "pair half 1": {
+   "first way": -21.31428552126304,
+   "second way": -21.314285521263038
+  },
+  "pair half 2": {
+   "first way": -21.43748772840973,
+   "second way": -21.437487728409724
+  },
+  "pair half 3": {
+   "first way": -21.289650773086226,
+   "second way": -21.2896507730862
+  },
+  "pair half 4": {
+   "first way": -21.289650775370145,
+   "second way": -21.289650775370138
+  },
+  "pair half 5": {
+   "first way": -21.289650782759974,
+   "second way": -21.28965078275997
+  },
+  "pair half 6": {
+   "first way": -21.43748772828552,
+   "second way": -21.437487728285515
+  }
+ }
+}

@@ -1,0 +1,10 @@
+TEST|So I expect that the electron's half unit cannot be had for nothing here.
+TEST|With 5 it found ways that lie 0.05 hop lower.
+9CG|A voxel with half a unit counts one full turn as minus, and so the swap counts minus.
+9CG|nothing says why a crossing should turn a voxel, or why a voxel has half a unit.
+9CH|At 120 degrees a whole unit does no better than no turn at all.
+9CH|The two half units together have one left that nothing takes hold of.
+9CH|A voxel at rest has two charges with half a unit each and a seat with half a unit, three halves in all. Out of nothing that cannot come alone.
+9CI|Where half a unit of turning comes from, on the voxel or on the charge.
+LIVING|electron”. What does standard physics say that we aren’t looking at through a physical vacuum lens?"
+LIVING|around the expansion of the universe. And if the way that the new voxels are being permutated throughout the material could

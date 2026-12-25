@@ -1,0 +1,37 @@
+{
+ "largest difference": 9.972609404940158e-08,
+ "each": {
+  "swap 0.5 seed 1": {
+   "first way": -40.523631615587966,
+   "second way": -40.52363151586187
+  },
+  "swap 0.5 seed 2": {
+   "first way": -40.52363162888984,
+   "second way": -40.523631602353696
+  },
+  "swap 1.0 seed 1": {
+   "first way": -41.99312429529846,
+   "second way": -41.99312425395282
+  },
+  "swap 1.0 seed 2": {
+   "first way": -41.993124300726144,
+   "second way": -41.9931242628907
+  },
+  "swap 2.0 seed 1": {
+   "first way": -46.876187108804,
+   "second way": -46.87618710851503
+  },
+  "swap 2.0 seed 2": {
+   "first way": -46.87618710860439,
+   "second way": -46.87618710474084
+  },
+  "swap 3.0 seed 1": {
+   "first way": -53.16601048848744,
+   "second way": -53.166010488381765
+  },
+  "swap 3.0 seed 2": {
+   "first way": -53.1660104884701,
+   "second way": -53.166010488406094
+  }
+ }
+}

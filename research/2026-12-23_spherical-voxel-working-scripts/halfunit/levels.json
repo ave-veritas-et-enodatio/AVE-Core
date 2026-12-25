@@ -1,0 +1,311 @@
+{
+ "two charges change places by way of one voxel": {
+  "choices of three ports": 24,
+  "the pointer is back and counts minus in all of them": true,
+  "one charge alone: back and plus in all of them": true,
+  "way of the pointer": [
+   {
+    "crossing": "start",
+    "port": 4,
+    "sign": 1
+   },
+   {
+    "crossing": "in by port 2",
+    "port": 3,
+    "sign": 1
+   },
+   {
+    "crossing": "out by port 1",
+    "port": 2,
+    "sign": 1
+   },
+   {
+    "crossing": "in by port 3",
+    "port": 4,
+    "sign": 1
+   },
+   {
+    "crossing": "out by port 2",
+    "port": 1,
+    "sign": 1
+   },
+   {
+    "crossing": "in by port 1",
+    "port": 1,
+    "sign": -1
+   },
+   {
+    "crossing": "out by port 3",
+    "port": 4,
+    "sign": -1
+   }
+  ]
+ },
+ "moves from port to port that make crossings count minus": {
+  "turn: none, sign at the port crossed: like the others": false,
+  "turn: none, sign at the port crossed: unlike the others": false,
+  "turn: right, sign at the port crossed: like the others": false,
+  "turn: right, sign at the port crossed: unlike the others": true,
+  "turn: left, sign at the port crossed: like the others": false,
+  "turn: left, sign at the port crossed: unlike the others": true
+ },
+ "the click with the junction against a turn of one half": 5.551115123125783e-17,
+ "the click by port": {
+  "port 1": [
+   {
+    "from port": 1,
+    "to port": 1,
+    "sign": -1
+   },
+   {
+    "from port": 2,
+    "to port": 3,
+    "sign": 1
+   },
+   {
+    "from port": 3,
+    "to port": 4,
+    "sign": 1
+   },
+   {
+    "from port": 4,
+    "to port": 2,
+    "sign": 1
+   }
+  ],
+  "port 2": [
+   {
+    "from port": 1,
+    "to port": 4,
+    "sign": 1
+   },
+   {
+    "from port": 2,
+    "to port": 2,
+    "sign": -1
+   },
+   {
+    "from port": 3,
+    "to port": 1,
+    "sign": 1
+   },
+   {
+    "from port": 4,
+    "to port": 3,
+    "sign": 1
+   }
+  ],
+  "port 3": [
+   {
+    "from port": 1,
+    "to port": 2,
+    "sign": 1
+   },
+   {
+    "from port": 2,
+    "to port": 4,
+    "sign": 1
+   },
+   {
+    "from port": 3,
+    "to port": 3,
+    "sign": -1
+   },
+   {
+    "from port": 4,
+    "to port": 1,
+    "sign": 1
+   }
+  ],
+  "port 4": [
+   {
+    "from port": 1,
+    "to port": 3,
+    "sign": 1
+   },
+   {
+    "from port": 2,
+    "to port": 1,
+    "sign": 1
+   },
+   {
+    "from port": 3,
+    "to port": 2,
+    "sign": 1
+   },
+   {
+    "from port": 4,
+    "to port": 4,
+    "sign": -1
+   }
+  ]
+ },
+ "two voxels, mirror images, 1 charges": {
+  "levels": 128,
+  "lowest": -7.000000000000017,
+  "signs that multiply to plus": 2.9999999999999982,
+  "signs that multiply to minus": 2.3092638912203256e-14
+ },
+ "two voxels, mirror images, 2 charges": {
+  "levels": 448,
+  "lowest": -16.000000000000025,
+  "signs that multiply to plus": 7.815970093361102e-14,
+  "signs that multiply to minus": 3.9999999999999964
+ },
+ "two voxels, mirror images, 3 charges": {
+  "levels": 896,
+  "lowest": -17.00000000000012,
+  "signs that multiply to plus": 3.00000000000008,
+  "signs that multiply to minus": 1.5276668818842154e-13
+ },
+ "two voxels, mirror images, 4 charges": {
+  "levels": 1120,
+  "lowest": -21.166010488516818,
+  "signs that multiply to plus": 1.3677947663381929e-13,
+  "signs that multiply to minus": 4.583005244258322
+ },
+ "two voxels, mirror images, 5 charges": {
+  "levels": 896,
+  "lowest": -17.000000000000092,
+  "signs that multiply to plus": 3.000000000000071,
+  "signs that multiply to minus": 1.2434497875801753e-13
+ },
+ "two voxels, mirror images, 6 charges": {
+  "levels": 448,
+  "lowest": -16.000000000000014,
+  "signs that multiply to plus": 6.394884621840902e-14,
+  "signs that multiply to minus": 3.999999999999993
+ },
+ "two voxels, mirror images, 7 charges": {
+  "levels": 128,
+  "lowest": -7.000000000000018,
+  "signs that multiply to plus": 2.9999999999999987,
+  "signs that multiply to minus": 2.398081733190338e-14
+ },
+ "two voxels, both to the right, 1 charges": {
+  "levels": 128,
+  "lowest": -8.00000000000001,
+  "signs that multiply to plus": 1.9539925233402755e-14,
+  "signs that multiply to minus": 3.0000000000000004
+ },
+ "two voxels, both to the right, 2 charges": {
+  "levels": 448,
+  "lowest": -14.000000000000037,
+  "signs that multiply to plus": 4.000000000000006,
+  "signs that multiply to minus": 6.572520305780927e-14
+ },
+ "two voxels, both to the right, 3 charges": {
+  "levels": 896,
+  "lowest": -16.000000000000064,
+  "signs that multiply to plus": 7.815970093361102e-14,
+  "signs that multiply to minus": 2.999999999999999
+ },
+ "two voxels, both to the right, 4 charges": {
+  "levels": 1120,
+  "lowest": -20.00000000000007,
+  "signs that multiply to plus": 4.583005244258346,
+  "signs that multiply to minus": 1.4921397450962104e-13
+ },
+ "two voxels, both to the right, 5 charges": {
+  "levels": 896,
+  "lowest": -16.000000000000025,
+  "signs that multiply to plus": 7.815970093361102e-14,
+  "signs that multiply to minus": 3.0000000000000018
+ },
+ "two voxels, both to the right, 6 charges": {
+  "levels": 448,
+  "lowest": -14.00000000000002,
+  "signs that multiply to plus": 4.000000000000008,
+  "signs that multiply to minus": 6.572520305780927e-14
+ },
+ "two voxels, both to the right, 7 charges": {
+  "levels": 128,
+  "lowest": -8.000000000000009,
+  "signs that multiply to plus": 1.865174681370263e-14,
+  "signs that multiply to minus": 2.999999999999996
+ },
+ "two voxels, no pointer, 1 charges: difference from charges that exclude": 0.0,
+ "two voxels, no pointer, 2 charges: difference from charges that exclude": 1.0658141036401503e-14,
+ "two voxels, no pointer, 3 charges: difference from charges that exclude": 4.263256414560601e-14,
+ "two voxels, no pointer, 4 charges: difference from charges that exclude": 2.1316282072803006e-14,
+ "two voxels, no pointer, 5 charges: difference from charges that exclude": 1.7319479184152442e-14,
+ "two voxels, no pointer, 6 charges: difference from charges that exclude": 1.0658141036401503e-14,
+ "two voxels, no pointer, 7 charges: difference from charges that exclude": 5.329070518200751e-15,
+ "block of 4, no pointer, 2 charges, lowest for the best signs": -14.281322503260387,
+ "block of 4, no pointer, 3 charges, lowest for the best signs": -20.772371033437427,
+ "block of 4, no pointer, 8 charges, lowest for the best signs": -40.39584429250794,
+ "two voxels, pointer for port and place, no own rule, 1 charges": {
+  "levels": 128,
+  "lowest": -7.000000000000021,
+  "signs that multiply to plus": 2.9999999999999987,
+  "signs that multiply to minus": 2.220446049250313e-14
+ },
+ "two voxels, pointer for port and place, no own rule, 2 charges": {
+  "levels": 448,
+  "lowest": -16.000000000000014,
+  "signs that multiply to plus": 8.171241461241152e-14,
+  "signs that multiply to minus": 3.999999999999992
+ },
+ "two voxels, pointer for port and place, no own rule, 3 charges": {
+  "levels": 896,
+  "lowest": -17.000000000000096,
+  "signs that multiply to plus": 3.000000000000112,
+  "signs that multiply to minus": 1.1191048088221578e-13
+ },
+ "two voxels, pointer for port and place, no own rule, 4 charges": {
+  "levels": 1120,
+  "lowest": -21.166010488516772,
+  "signs that multiply to plus": 1.2434497875801753e-13,
+  "signs that multiply to minus": 4.583005244258324
+ },
+ "two voxels, pointer for port and place, no own rule, 5 charges": {
+  "levels": 896,
+  "lowest": -17.000000000000092,
+  "signs that multiply to plus": 3.000000000000094,
+  "signs that multiply to minus": 1.2079226507921703e-13
+ },
+ "two voxels, pointer for port and place, no own rule, 6 charges": {
+  "levels": 448,
+  "lowest": -16.00000000000003,
+  "signs that multiply to plus": 6.394884621840902e-14,
+  "signs that multiply to minus": 3.9999999999999925
+ },
+ "two voxels, pointer for port and place, no own rule, 7 charges": {
+  "levels": 128,
+  "lowest": -7.000000000000011,
+  "signs that multiply to plus": 2.9999999999999987,
+  "signs that multiply to minus": 1.9539925233402755e-14
+ },
+ "block of 4, mirror images, 1 charge": {
+  "levels": 4096,
+  "lowest": -7.605705877066211,
+  "signs that multiply to plus": 1.4714708800098224,
+  "signs that multiply to minus": 1.474376176702208e-13
+ },
+ "block of 4, mirror images, 2 charges": {
+  "lowest": -15.999999999999996,
+  "excluding, signs that multiply to plus": -16.0,
+  "to minus": -15.211411754132168
+ },
+ "block of 4, mirror images, 3 charges": {
+  "lowest": -21.556338080645535,
+  "excluding, signs that multiply to plus": -21.763426958586408,
+  "to minus": -21.556338080645418
+ },
+ "block of 4, both to the right, 1 charge": {
+  "levels": 4096,
+  "lowest": -7.605705877066253,
+  "signs that multiply to plus": 1.471470880009828,
+  "signs that multiply to minus": 1.7408297026122455e-13
+ },
+ "block of 4, both to the right, 2 charges": {
+  "lowest": -15.999999999999979,
+  "excluding, signs that multiply to plus": -16.0,
+  "to minus": -15.211411754132168
+ },
+ "block of 4, both to the right, 3 charges": {
+  "lowest": -21.556338080645403,
+  "excluding, signs that multiply to plus": -21.763426958586408,
+  "to minus": -21.556338080645418
+ }
+}

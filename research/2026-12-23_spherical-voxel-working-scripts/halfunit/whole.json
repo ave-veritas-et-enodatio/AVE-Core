@@ -1,0 +1,352 @@
+{
+ "half a unit": {
+  "states of one voxel": 32,
+  "ways to turn": 16,
+  "different ones": 4,
+  "ways": [
+   {
+    "seat at even and odd counts": [
+     "half",
+     "half"
+    ],
+    "loose half": null,
+    "whole by turns, by number of charges": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "seat at even and odd counts": [
+     "half",
+     "whole"
+    ],
+    "loose half": null,
+    "whole by turns, by number of charges": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "seat at even and odd counts": [
+     "whole",
+     "half"
+    ],
+    "loose half": null,
+    "whole by turns, by number of charges": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "seat at even and odd counts": [
+     "half",
+     "half"
+    ],
+    "loose half": null,
+    "whole by turns, by number of charges": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   }
+  ],
+  "the film run backwards twice, by number of charges": [
+   -1,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "the film run backwards and charges exchanged twice, by number of charges": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "all ways to run the film backwards": {
+   "ways to turn that leave all states whole": 1,
+   "the film run backwards": {
+    "done twice, all that can be had": [
+     [
+      -1,
+      1,
+      -1,
+      1,
+      -1
+     ],
+     [
+      1,
+      -1,
+      1,
+      -1,
+      1
+     ]
+    ],
+    "those that go together with the turns": [
+     [
+      -1,
+      1,
+      -1,
+      1,
+      -1
+     ]
+    ]
+   },
+   "the film run backwards and charges exchanged": {
+    "done twice, all that can be had": [
+     [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "those that go together with the turns": [
+     [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ]
+    ]
+   }
+  },
+  "how much the rules of two joined voxels change under it": {
+   "turns": 3.019806626980426e-14,
+   "the film run backwards": 1.4210854715202004e-14,
+   "the film run backwards and charges exchanged": 1.865174681370263e-14,
+   "the mirror": 4.440892098500626e-16
+  }
+ },
+ "the pointer": {
+  "states of one voxel": 64,
+  "ways to turn": 16,
+  "different ones": 4,
+  "ways": [
+   {
+    "seat at even and odd counts": [
+     "half",
+     "half"
+    ],
+    "loose half": "whole",
+    "whole by turns, by number of charges": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "seat at even and odd counts": [
+     "half",
+     "half"
+    ],
+    "loose half": "half",
+    "whole by turns, by number of charges": [
+     true,
+     false,
+     true,
+     false,
+     true
+    ]
+   },
+   {
+    "seat at even and odd counts": [
+     "whole",
+     "half"
+    ],
+    "loose half": "whole",
+    "whole by turns, by number of charges": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "seat at even and odd counts": [
+     "whole",
+     "half"
+    ],
+    "loose half": "half",
+    "whole by turns, by number of charges": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "seat at even and odd counts": [
+     "half",
+     "whole"
+    ],
+    "loose half": "whole",
+    "whole by turns, by number of charges": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "seat at even and odd counts": [
+     "half",
+     "whole"
+    ],
+    "loose half": "half",
+    "whole by turns, by number of charges": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "seat at even and odd counts": [
+     "half",
+     "half"
+    ],
+    "loose half": "whole",
+    "whole by turns, by number of charges": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "seat at even and odd counts": [
+     "half",
+     "half"
+    ],
+    "loose half": "half",
+    "whole by turns, by number of charges": [
+     true,
+     false,
+     true,
+     false,
+     true
+    ]
+   }
+  ],
+  "the film run backwards twice, by number of charges": [
+   1,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "the film run backwards and charges exchanged twice, by number of charges": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "all ways to run the film backwards": {
+   "ways to turn that leave all states whole": 2,
+   "the film run backwards": {
+    "done twice, all that can be had": [
+     [
+      -1,
+      1,
+      -1,
+      1,
+      -1
+     ],
+     [
+      1,
+      -1,
+      1,
+      -1,
+      1
+     ]
+    ],
+    "those that go together with the turns": [
+     [
+      -1,
+      1,
+      -1,
+      1,
+      -1
+     ],
+     [
+      1,
+      -1,
+      1,
+      -1,
+      1
+     ]
+    ]
+   },
+   "the film run backwards and charges exchanged": {
+    "done twice, all that can be had": [
+     [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "those that go together with the turns": [
+     [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ]
+   }
+  },
+  "how much the rules of two joined voxels change under it": {
+   "turns": 2.0961010704922955e-13,
+   "the film run backwards": 1.4210854715202004e-14,
+   "the film run backwards and charges exchanged": 1.865174681370263e-14,
+   "the mirror": 0.0
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "charges that exclude": -44.18416859016502,
+ "no pointer": -43.430243609075085,
+ "the third of a turn alone": -43.43024360908031,
+ "the minus alone": -43.43024360907828,
+ "both": -44.184168590192975,
+ "4 charges": {
+  "charges that exclude": -23.042487946811303,
+  "no pointer": -20.650224149257447
+ },
+ "5 charges": {
+  "charges that exclude": -27.042487946811306,
+  "no pointer": -24.752393506290556
+ },
+ "6 charges": {
+  "charges that exclude": -31.042487946811306,
+  "no pointer": -28.833975480026602
+ },
+ "7 charges": {
+  "charges that exclude": -35.042487946811306,
+  "no pointer": -32.907964862485464
+ },
+ "8 charges": {
+  "charges that exclude": -39.0424879468113,
+  "no pointer": -36.84318479581355
+ },
+ "9 charges": {
+  "charges that exclude": -41.61332826848816,
+  "no pointer": -40.377673627826304
+ }
+}

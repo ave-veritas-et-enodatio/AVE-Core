@@ -1,0 +1,35 @@
+{
+ "the whole click": {
+  "changed places": {
+   "plus": 0,
+   "minus": 8532
+  },
+  "where they began": {
+   "plus": 12712,
+   "minus": 0
+  },
+  "pointer not back": 0
+ },
+ "the third of a turn alone": {
+  "changed places": {
+   "plus": 8643,
+   "minus": 0
+  },
+  "where they began": {
+   "plus": 12080,
+   "minus": 0
+  },
+  "pointer not back": 0
+ },
+ "the minus alone": {
+  "changed places": {
+   "plus": 8357,
+   "minus": 0
+  },
+  "where they began": {
+   "plus": 12498,
+   "minus": 0
+  },
+  "pointer not back": 0
+ }
+}

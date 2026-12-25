@@ -1,0 +1,89 @@
+{
+ "largest difference": 2.793854037008714e-11,
+ "each": {
+  "two voxels, mirror images, 1 charges": {
+   "first way": -7.000000000000017,
+   "second way": -7.0
+  },
+  "two voxels, mirror images, 2 charges": {
+   "first way": -16.000000000000025,
+   "second way": -15.999999999999998
+  },
+  "two voxels, mirror images, 3 charges": {
+   "first way": -17.00000000000012,
+   "second way": -17.000000000000004
+  },
+  "two voxels, mirror images, 4 charges": {
+   "first way": -21.166010488516818,
+   "second way": -21.166010488516726
+  },
+  "two voxels, mirror images, 5 charges": {
+   "first way": -17.000000000000092,
+   "second way": -17.000000000000004
+  },
+  "two voxels, mirror images, 6 charges": {
+   "first way": -16.000000000000014,
+   "second way": -16.0
+  },
+  "two voxels, mirror images, 7 charges": {
+   "first way": -7.000000000000018,
+   "second way": -7.000000000000001
+  },
+  "block of 4, mirror images, 2 charges": {
+   "first way": -15.999999999999996,
+   "second way": -16.0
+  },
+  "block of 4, mirror images, 3 charges": {
+   "first way": -21.556338080645535,
+   "second way": -21.55633808064538
+  },
+  "two voxels, both to the right, 1 charges": {
+   "first way": -8.00000000000001,
+   "second way": -8.000000000000002
+  },
+  "two voxels, both to the right, 2 charges": {
+   "first way": -14.000000000000037,
+   "second way": -14.000000000000002
+  },
+  "two voxels, both to the right, 3 charges": {
+   "first way": -16.000000000000064,
+   "second way": -15.999999999999996
+  },
+  "two voxels, both to the right, 4 charges": {
+   "first way": -20.00000000000007,
+   "second way": -20.000000000000004
+  },
+  "two voxels, both to the right, 5 charges": {
+   "first way": -16.000000000000025,
+   "second way": -15.999999999999998
+  },
+  "two voxels, both to the right, 6 charges": {
+   "first way": -14.00000000000002,
+   "second way": -14.000000000000002
+  },
+  "two voxels, both to the right, 7 charges": {
+   "first way": -8.000000000000009,
+   "second way": -8.000000000000002
+  },
+  "block of 4, both to the right, 2 charges": {
+   "first way": -15.999999999999979,
+   "second way": -15.999999999999996
+  },
+  "block of 4, both to the right, 3 charges": {
+   "first way": -21.556338080645403,
+   "second way": -21.556338080645382
+  },
+  "the third of a turn alone": {
+   "first way": -43.43024360908031,
+   "second way": -43.43024360907437
+  },
+  "the minus alone": {
+   "first way": -43.43024360907828,
+   "second way": -43.43024360907435
+  },
+  "both": {
+   "first way": -44.184168590192975,
+   "second way": -44.18416859016504
+  }
+ }
+}
