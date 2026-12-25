@@ -1,0 +1,180 @@
+{
+ "cubic: light waves": {
+  "waves with no energy at all": 8,
+  "lowest level further than 0.3 from them": 0.3007674663608706
+ },
+ "cubic, hands": {
+  "0.01": {
+   "pull, hops": 0.5529315485102102,
+   "ripple over twice the gap, less 1": 1.3566925360919413e-13,
+   "lowest pair of loose parts over twice the gap": 32.470797829376295
+  },
+  "0.03": {
+   "pull, hops": 0.5532129628398303,
+   "ripple over twice the gap, less 1": -1.1046719095020308e-13,
+   "lowest pair of loose parts over twice the gap": 10.864584215985792
+  },
+  "0.1": {
+   "pull, hops": 0.5563590583134255,
+   "ripple over twice the gap, less 1": 8.881784197001252e-16,
+   "lowest pair of loose parts over twice the gap": 3.396104697556052
+  },
+  "0.3": {
+   "pull, hops": 0.5810582098843218,
+   "ripple over twice the gap, less 1": 0.0,
+   "lowest pair of loose parts over twice the gap": 1.4732250004199885
+  },
+  "1.0": {
+   "pull, hops": 0.7709226009387135,
+   "ripple over twice the gap, less 1": -1.1102230246251565e-16,
+   "lowest pair of loose parts over twice the gap": 1.0513492622186122
+  }
+ },
+ "cubic, loads": {
+  "0.01": {
+   "pull, hops": 0.27646577425510505,
+   "ripple over twice the gap, less 1": 1.418198891656175e-12,
+   "lowest pair of loose parts over twice the gap": 32.470797829376295
+  },
+  "0.03": {
+   "pull, hops": 0.2766064814199152,
+   "ripple over twice the gap, less 1": -9.059419880941277e-14,
+   "lowest pair of loose parts over twice the gap": 10.864584215985788
+  },
+  "0.1": {
+   "pull, hops": 0.27817952915671273,
+   "ripple over twice the gap, less 1": 0.0,
+   "lowest pair of loose parts over twice the gap": 3.396104697556051
+  },
+  "0.3": {
+   "pull, hops": 0.2905291049421609,
+   "ripple over twice the gap, less 1": -2.220446049250313e-16,
+   "lowest pair of loose parts over twice the gap": 1.473225000419988
+  },
+  "1.0": {
+   "pull, hops": 0.3854613004693567,
+   "ripple over twice the gap, less 1": -1.1102230246251565e-16,
+   "lowest pair of loose parts over twice the gap": 1.051349262218612
+  }
+ },
+ "cubic: small gaps": {
+  "mean of 1/energy": 0.9105460700688993,
+  "C": 0.22255037273330056,
+  "K, hops, from gaps of 0.15, 0.2 and 0.25": [
+   4.51806932380725,
+   4.517038521618135,
+   4.475859134905397
+  ]
+ },
+ "cubic: trim at 5e-28 m": {
+  "top quark's weight": {
+   "hop, GeV": 394653960800.0,
+   "gap, hops": 4.372691449749666e-10,
+   "pull over threshold, less 1": 9.812013068298732e-19
+  },
+  "half the ripple": {
+   "hop, GeV": 394653960800.0,
+   "gap, hops": 1.5853128617580568e-10,
+   "pull over threshold, less 1": 1.3464532680289713e-19
+  }
+ },
+ "four-port: light waves": {
+  "waves with no energy at all": 1,
+  "lowest level further than 0.3 from them": 0.4056014642489012
+ },
+ "four-port, hands": {
+  "0.01": {
+   "pull, hops": 2.462595362689442,
+   "ripple over twice the gap, less 1": "none, the balance does not hold",
+   "lowest pair of loose parts over twice the gap": 13.07849758424917
+  },
+  "0.03": {
+   "pull, hops": 2.4424163336873637,
+   "ripple over twice the gap, less 1": "none, the balance does not hold",
+   "lowest pair of loose parts over twice the gap": 4.4281620227312715
+  },
+  "0.1": {
+   "pull, hops": 2.378219663776172,
+   "ripple over twice the gap, less 1": "none, the balance does not hold",
+   "lowest pair of loose parts over twice the gap": 1.6077442083829285
+  },
+  "0.3": {
+   "pull, hops": 2.2274204445689203,
+   "ripple over twice the gap, less 1": "none, the balance does not hold",
+   "lowest pair of loose parts over twice the gap": 1.0712339456564843
+  },
+  "1.0": {
+   "pull, hops": 1.8698998250690388,
+   "ripple over twice the gap, less 1": "none, the balance does not hold",
+   "lowest pair of loose parts over twice the gap": 1.0021397408173836
+  },
+  "-0.03": {
+   "pull, hops": 2.505738912007441,
+   "ripple over twice the gap, less 1": 2.3697552023876516,
+   "lowest pair of loose parts over twice the gap": 4.52383968463651
+  },
+  "-0.1": {
+   "pull, hops": 2.588509689295497,
+   "ripple over twice the gap, less 1": 0.6174078667539966,
+   "lowest pair of loose parts over twice the gap": 1.685761984848856
+  },
+  "-0.3": {
+   "pull, hops": 2.848610701022874,
+   "ripple over twice the gap, less 1": 0.10839088705461086,
+   "lowest pair of loose parts over twice the gap": 1.110492231701352
+  },
+  "-1.0": {
+   "pull, hops": 3.831852351503589,
+   "ripple over twice the gap, less 1": 0.014844645802101653,
+   "lowest pair of loose parts over twice the gap": 1.014879238279544
+  }
+ },
+ "four-port, loads": {
+  "0.01": {
+   "pull, hops": 0.43873208146693643,
+   "ripple over twice the gap, less 1": 4.3225423240755845e-12,
+   "lowest pair of loose parts over twice the gap": 18.8742866388575
+  },
+  "0.03": {
+   "pull, hops": 0.4388208720539232,
+   "ripple over twice the gap, less 1": 3.2374103398069565e-13,
+   "lowest pair of loose parts over twice the gap": 6.36167951379155
+  },
+  "0.1": {
+   "pull, hops": 0.43974140963153696,
+   "ripple over twice the gap, less 1": -9.547918011776346e-15,
+   "lowest pair of loose parts over twice the gap": 2.1336323397571397
+  },
+  "0.3": {
+   "pull, hops": 0.4452852093475292,
+   "ripple over twice the gap, less 1": 6.661338147750939e-16,
+   "lowest pair of loose parts over twice the gap": 1.1809782649828664
+  },
+  "1.0": {
+   "pull, hops": 0.4805746614676993,
+   "ripple over twice the gap, less 1": 2.6645352591003757e-15,
+   "lowest pair of loose parts over twice the gap": 1.0176069327655795
+  }
+ },
+ "four-port: small gaps": {
+  "mean of 1/energy": 0.2845800656648624,
+  "C": 0.05781328980130613,
+  "K, hops, from gaps of 0.15, 0.2 and 0.25": [
+   4.306385384336091,
+   4.252014169414482,
+   4.233162986572276
+  ]
+ },
+ "four-port: trim at 5e-28 m": {
+  "top quark's weight": {
+   "hop, GeV": 295990470600.0,
+   "gap, hops": 5.830255266332888e-10,
+   "pull over threshold, less 1": 4.465461719386539e-19
+  },
+  "half the ripple": {
+   "hop, GeV": 295990470600.0,
+   "gap, hops": 2.113750482344076e-10,
+   "pull over threshold, less 1": 6.131543923449163e-20
+  }
+ }
+}

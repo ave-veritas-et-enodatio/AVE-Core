@@ -1,0 +1,99 @@
+{
+ "coat": {
+  "level as one wave, GeV": 246.21964,
+  "as we count": 174.10357710531048,
+  "W's push gets in, m": 2.4554609475812725e-18,
+  "Z's": 2.163960135061779e-18,
+  "ripple's length, m": 1.5769757883800847e-18,
+  "ripple's length in voxels of 5e-28 m": 3153951576.7601695,
+  "kind (border 0.707): Z, W": [
+   0.9703071518246684,
+   1.1010144225213587
+  ],
+  "ripple's height over its width": 41710.0,
+  "sets in at, degrees": 1852081148540969.8,
+  "depth of the trough, J per cubic metre, if it has the textbook's form": 2.4741684776928897e+45
+ },
+ "Q851": {
+  "half the ripple, GeV": 62.565,
+  "labelled leptons excluded up to, GeV": 100.8,
+  "that over this": 1.6111244305921841,
+  "twice the top quark, GeV": 345.14,
+  "over the ripple": 2.7582514185247344,
+  "second ripple by Nambu's rule, GeV": 321.65836332979126,
+  "strands with a gap of half the ripple that would give the level, if they made all of the stiffness from 5e-28 m on": 26.79911383204764
+ },
+ "Q857": {
+  "share of the W's weight squared": [
+   1.2485131509477967e-07,
+   1.4052643151985803e-07
+  ],
+  "level 0.087 GeV": {
+   "scaled ripple, TeV": [
+    1.1320443218390805,
+    1.270719751264368,
+    1.556560942528736
+   ],
+   "scaled width, TeV": [
+    1.1320443218390805,
+    1.556560942528736,
+    1.9810775632183908
+   ]
+  },
+  "level 0.0923 GeV": {
+   "scaled ripple, TeV": [
+    1.067040693391116,
+    1.1977531783315276,
+    1.4671809534127846
+   ],
+   "scaled width, TeV": [
+    1.067040693391116,
+    1.4671809534127846,
+    1.867321213434453
+   ]
+  },
+  "measured ripple, GeV": 125.13,
+  "measured width, GeV": 0.003,
+  "its own height over width": 0.8163636363636363,
+  "scaled over measured, height": 10.155196605645072,
+  "scaled over measured, width": 518853.6475095786,
+  "W by it alone, MeV": 28.395531323171454
+ },
+ "Q858": {
+  "answer of W and Z at two uncertainties below": 0.9729999999999999,
+  "level of the new push at least, GeV": 1066.7859010212912,
+  "level squared over that, the trim it asks for": 0.05327100000000029,
+  "at one uncertainty below": "1.0040, no limit",
+  "if the answer cannot be over 1: limit at 95 per cent of what is left, GeV": 858.1587163629239
+ },
+ "Q859": {
+  "scale of no self-push, power of ten": {
+   "as measured": 10.444839519172776,
+   "top 172.28": 10.888014482329114,
+   "top 172.85999999999999": 10.059556406713606,
+   "top 171.5": 12.572246938851597,
+   "top 172.7": 10.265856853095022,
+   "strong push 0.1171": 10.022790596720343,
+   "strong push 0.1189": 10.946960398830482,
+   "ripple 125.02": 10.358261341715664,
+   "ripple 125.24": 10.533602475370904,
+   "top 171.5, strong push 0.1189": 13.790813637841444,
+   "top 172.86, strong push 0.1171": 9.688980282529435
+  },
+  "second weak force weighs, GeV, at the lowest and the highest": [
+   1465890523.396586,
+   8355275487.628832,
+   18532537712739.46
+  ],
+  "allowed by a mirror alone (section 9DI), GeV": 63000000.0,
+  "as measured over allowed": 132.6234204385529,
+  "how far the strong coat has to lean, parts": 8.840629146144721e-09,
+  "that squared, the trim": 7.815672369966353e-17,
+  "length at which it would set in, m": 7.085115769988811e-27
+ },
+ "trim of a coat on the voxels": {
+  "level's restoring force, GeV": 88.48027152987268,
+  "over what the top quark's trembling alone adds at 5e-28 m": 5.3416006749576745e-18,
+  "the same at the Planck length": 9.550863574564891e-33
+ }
+}

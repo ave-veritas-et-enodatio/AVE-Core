@@ -1,0 +1,164 @@
+# The vacuum's coat is not made of pairs of anything known, nor of anything that fills up at a voxel. It answers like a plain wave with four numbers, or like the slide of something stiffer. And at one voxel its level lies 176 dB under its own noise
+
+**Date:** 2026-12-25, {CLOCK} by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: sums over the waves of fixed nets, levels of one voxel, the known growth of measured strengths, arithmetic. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `{PREREG}`
+Prereg-commit: `a74646f3b` (ten lines, Q850 to Q859)
+
+**Tags.** *Kind:* what is in step everywhere in the vacuum at 174 GeV and turns an electron's left half into its right one. *Where:* bulk, alike at every voxel. *How fast:* from standing still up to its own ripple, $3.0\times10^{25}$ swings a second, three billion times slower than what a voxel does at $5\times10^{-28}$ m. *How strong:* the level is a steady bias, small signal. What is asked of one voxel in section 5 is large signal, one or two whole units on it. *Depends on our net:* sections 5 and 6 do, by factors of a few. Section 4 is worked on two nets. The rest does not.
+**Inputs, named as Grant's ruling asks.** **Planck's constant.** Also light's speed; the coat's level (*standard*, from the measured strength of the weak force); the weights of the W, the Z, the top quark and the Higgs particle; the strengths of light, the weak push and the strong push; and how the Higgs particle is seen to answer to the W and the Z.
+**Put in, not derived:** that there is a coat; the spacing of the voxels, for which $5\times10^{-28}$ m is only an example, the largest that light allows (four ports ask for $3.5\times10^{-29}$ m or finer, by an estimate); and **that nothing unknown takes part between 174 GeV and the voxel's scale.** Sections 3, 5, 6 and 8 fall if something does.
+**Nothing is said of what is inside a voxel:** "we don't know what's inside of the voxel" (*Grant*, 2026-12-24, question 46 of the living document). "A coil and a capacitor" says how a voxel answers when it is loaded with one unit and then with a second.
+**Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *Mine*: un-audited. *By head*: worked without a script. *Arithmetic*: could hardly have failed. *Added after*: not among the fixed lines.
+
+**Grant has not chosen this step.** It was the option I recommended on a card. The project's coordinator picked it at 09:47Z, on paper only, and *Grant* can redirect it.
+
+## 1. In short
+
+- **For the question what an electron is.** An electron is two weightless halves, and its weight says how often the vacuum turns the one into the other (*standard*). What turns them is the coat, which is in step everywhere. That is measured for the tau, the muon and the bottom quark. For the electron it is a conclusion from likeness (section 9HE, **which nobody independent has checked**). This step asks what the coat itself is made of.
+- **Its ripple tells.** The coat can ripple, and the ripple is the Higgs particle, at 125.1 GeV. Where a medium rings, measured against its level, says what kind of thing it is made of.
+- **Out: pairs, as in a plain superconductor.** Such a coat rings at twice what it costs to break a pair. Pairs of the heaviest thing we know, the top quark, would ring at {tt} GeV, or at {tp} to {t0} with all known pushes counted. Pairs of something unknown would need parts of {half} GeV, and things of that weight with the weak label are excluded. With the top quark in the same coat, as it has to be, they would ring at {u0} GeV or more, whatever their number of strands.
+- **Out: anything that fills up at a voxel.** A voxel that turns, a voxel with room for one load and no second, or pairs bound tight. All of them push hard on themselves, and seen from far away they look alike. They would ring at {b0} GeV for voxels $5\times10^{-28}$ m apart, and at {bp} for voxels as fine as the Planck length.
+- **What passes is a plain linear thing:** *in circuit words,* a coil and a capacitor for each of four numbers on every voxel. The known matter supplies the rest of the nonlinearity on the way to us. Such a coat would ring at {p0} GeV, give or take 1. For the measured ripple a second unit on a voxel has to cost the same as the first to about 2 parts in 10,000. A **slide** of something stiffer that is in step already does the same by a rule.
+- **At one voxel the coat's level is buried in its own noise,** by {db} dB. Level and noise are equal only for an average over {vox} million voxels each way. So no single voxel turns an electron's left half into its right one. The average over very many does, and over an electron's own length the level is more than a million million times the noise.
+- **The coat is a stuff of its own,** and no by-product of the matter we know. The top quark's trembling makes {sh} per cent of its stiffness. The rest is there at the voxel's scale already.
+- **Why its level is so low stays open,** for every make at the voxel's scale. One make here explains it: a slide of a new strong push whose own level lies above some 1,000 GeV. That would be no matter of the voxel.
+- **Of the ten fixed lines nine hold,** three of them only just at one edge (Q853, Q858 and Q859). Q850 fails in one of its four cases. Most of this was known by head, and much of it is published.
+- **This is no support for voxels.** That a coat without a push on itself rings near 126 GeV was published before the ripple was found. Any medium with a plain wave passes.
+
+In standard words: if nothing new enters between $m_t$ and the cutoff, the Higgs doublet is neither a pair condensate that forms at the weak scale nor a strongly self-coupled field at the cutoff (an O(4) rotor, hard-core or tightly bound bosons at criticality). The former gives $m_H=2m_f$, or {tp} to {t0} GeV with the full running for top pairs, the latter the triviality value, {bp} to {b0} GeV. What fits is $\lambda(\Lambda)\approx0$: a nearly Gaussian doublet at the cutoff, or a pseudo-Goldstone boson. The top loop makes {shf} of $Z_H$. On a lattice of spacing $5\times10^{-28}$ m the expectation value is $1.6\times10^{-9}$ of the field's own fluctuation at one site.
+
+![Where the coat's ripple would lie for each make, and the coat's level against its own noise](2026-12-23_spherical-voxel-working-scripts/stuff/what_the_coat_is_made_of.png)
+
+**Words and quantities.** **Coat:** the Higgs field (*standard*). It has four real numbers at every place, which is one quaternion with a length. Three of them go into the W and the Z and make them heavy; the length is what ripples. **Level:** 246.2 GeV as the height of one plain wave, 174.1 as this lane counts. **Gap:** what it costs to take one part out of a pair. **Self-push** ($\lambda$, a plain number): how much stiffer the coat gets as its level rises, which is the nonlinearity of its store. The ripple's weight squared is $2\lambda$ times 246.2 GeV squared. **The voxel's scale:** $\hbar c$ over the spacing, $3.9\times10^{11}$ GeV at $5\times10^{-28}$ m. **Brink:** where a medium is just about to go in step. **Unit:** one quantum of the coat's sway on one voxel. **Slide:** a wave that costs nothing when it is long, because it only leans what is in step already. **Trembling,** or noise: the zero-point motion of a wave (*standard*). **Label:** what the W takes hold of.
+
+The *strong* coat of sections 9GE to 9GH is another thing. It sits at the voxel's own scale and holds the ground from which charge is measured. Those sections are **un-audited** too, and a check of three of them is running. "Coat" here means the faint one, at 174 GeV.
+
+## 2. The fixed lines and what became of them
+
+{LINES}
+
+*Could have gone otherwise:* the four-port net in Q850, and the figures of Q852, Q854, Q855 and the first clause of Q856. The rest I knew by head, or it is arithmetic on published numbers.
+
+## 3. The makes, one by one
+
+The rule was fixed beforehand. **Out** is a make whose ripple misses 125.1 GeV by more than 15 at every spacing between $5\times10^{-28}$ m and the Planck length, or one that needs a thing with the label lighter than 100 GeV. A make that passes is a candidate and no finding. Three numbers in a row stand for voxels $5\times10^{-28}$ m apart, $3.5\times10^{-29}$ m apart, and as fine as the Planck length.
+
+| What the coat is made of | Where it would ring, GeV | By the rule |
+|---|---|---|
+| pairs of top quarks, as in a plain superconductor | {tt} | **out** |
+| the same, with all known pushes counted | {tp3} | **out** |
+| pairs of something unknown, counted plainly | 125.1, if its parts weigh {half}. Excluded up to 100.8 | **out** |
+| the same, with the top quark in the same coat and all known pushes counted (*added after*) | {u0} or more, for 1 to 80 strands | **out** |
+| anything on a voxel that pushes hard on itself: a voxel that turns, room for one load, pairs bound tight (*by head*) | {b3} | **out** |
+| a scaled copy of the strong force's own pairs | {tc0} to {tc1}, and about as broad as it is high | **out** |
+| a plain linear thing with four numbers on every voxel | {p3} | candidate |
+| a slide of the strong coat of section 9GF, or the label's own push laid across a layer | 125.1, if it sets in at $10^{{SET}}$ GeV | candidate |
+| a slide of a new strong push | not worked here; its level lies above {f0} GeV | candidate |
+| **measured** | **125.13 ± 0.11** | |
+
+**How well the linear coat fits.** At the three spacings it misses by {o3} uncertainties if the top quark weighs what is measured directly, and by {o3b} if it weighs what follows from how often it is made. The uncertainty of 1.0 to 1.6 GeV is my estimate: the top quark, the strong push, and half a GeV for the way of working. So the finer the voxels, the less well a coat fits that is strictly linear on them.
+
+## 4. Pairs
+
+- **They ring at twice the gap on nets as well.** Pairs of two loads on the cubic net and on the four-port net, and pairs of the two hands on the cubic net, do so to better than 1 part in 100 billion at every gap from 0.01 to 1 hop. This is no feature of the nets. Ten media made of chance numbers do the same, as long as the arrow of time can be swapped.
+- **The fourth case fails.** On the four-port net with one light wave (section 9HA), a coat of pairs of a left and a right half does not ring at twice the gap. That net has one light wave because it tells the two hands apart at short lengths, and such a coat feels it. On one side of the miss it sets in by a jump. On the other it rings {w1}, {w3}, {w10} and {w30} per cent above twice the gap, for gaps of 1, 0.3, 0.1 and 0.03 of a hop. It is never below. So the verdict on pairs stands, and unknown parts would have to be lighter still. I should have seen this beforehand.
+- **Unknown parts, with the growth counted in** (*added after*). The plain count could mislead here, since growth pulls a coat's ripple down against its gap. And the top quark has to sit in the same coat, at its known weight. With both counted, one step deep, pairs of unknown parts ring at {u0} GeV or more for any number of strands from 1 to 80, at all three spacings. If the parts weigh over 100.8 GeV it is {u1} or more. So they are out twice over. What the unknown parts themselves add to the growth of the three pushes is left out.
+- **Pairs do not make the level small.** In a metal a weak pull gives a small gap, since there are electrons at every energy. Light waves in a vacuum have next to none at low energy. So a weak pull does nothing at all, and a strong enough one has to sit only {trc} above its threshold on the cubic net for a gap like the top quark's weight ({trf} on the four-port net).
+- **A second ripple.** *Published:* in some media of pairs there are two, and their squares add up to four times the gap's. If the measured one had such a brother, it would lie at {r2} GeV. One kind is seen.
+
+## 5. What one voxel may and may not do
+
+This part is mine, as a reading. A stuff that sits on voxels shows by its ripple how one voxel answers when it is loaded with one unit and then with a second.
+
+| on every voxel, $5\times10^{-28}$ m apart | second unit costs, over the first | self-push seen from far away | the coat rings at, GeV |
+|---|---|---|---|
+| room for one unit | no second | {s1} | {r1} |
+| a turn in four directions | 5/3 | {s2} | {rt} |
+{STORE}
+| *what is allowed:* 15 GeV above the measured ripple | {lim} | {lims} | 140.1 |
+| **what the measured ripple says** | **{co}** ({col} to {coh} for all spreads) | {ls} | 125.1 |
+| a plain coil and capacitor | 1 | 0 | {p0} |
+
+*Added after:* the three stores that stiffen, and the row on what is allowed.
+
+- **So the coat is a linear store at a voxel.** *In circuit words:* it is a coil and a capacitor, and not a junction or a small island on which each further load costs more.
+- **This bears on *Grant's* idea of 2026-12-24, 01:56Z,** that "it’s actually the surface or the pores saturating". The coat that turns an electron's halves is not what saturates. If it did, it would ring far too high. For the load that is the electron, and for the strong coat, this says nothing.
+- **A way round, by head.** A turning voxel could still do it if a second push cancelled its own to about 1 part in {canc}. That is one more dial, set closely.
+- **The self-push comes out slightly below nought** at the voxel's scale, {ls} at $5\times10^{-28}$ m and {lp} at the Planck length. Moving one input at a time by its uncertainty takes the first from {ls0} to {ls1}, so nought is within reach. *Standard:* if it really is below nought there, the level at which we live is not the lowest one, and only lasts very long.
+
+## 6. The level under the noise
+
+| voxels apart by | the coat's trembling at one voxel | the level under it | equal for an average over | taking the level away at one voxel costs |
+|---|---|---|---|---|
+| $5\times10^{-28}$ m | $1.6\times10^{11}$ GeV | {db} dB | {vox} million voxels | {eb} eV |
+| $3.5\times10^{-29}$ m | $2.2\times10^{12}$ GeV | {db2} dB | {vox2} million voxels | {eb2} eV |
+
+- **What that means.** At one voxel the coat points any way at all, and the level shows only as a tiny lean of the average, 1 part in 630 million. *In circuit words:* a steady bias far below the noise of one node. One node cannot tell you that it is there. An average over $6\times10^{-20}$ m, in space and in time, can.
+- **The electron averages well.** Its own length is $3.9\times10^{-13}$ m. Over that the level is $1.5\times10^{12}$ times the noise (*added after, by head and script*: if it averages evenly over its own length and time). So its weight is steady, although it comes from something that no single voxel knows about.
+- **For *Grant's* picture of 2026-12-24, 04:49Z.** The coat "would evenly coat every single voxel and port out there, right?" And "Something has to break that surface of superconduction." For *this* coat: evenly only on average. At one voxel it points the wrong way about half of the time by itself, and taking it away there costs {eb} eV, less than a thousandth of an electron. A ball with the coat taken away that cost an electron's whole weight would have a radius of {ball} m, some 530 voxels, and to hold anything so small costs a million million electrons (*by head*). So an electron is no ball of missing coat, if "coat" means this one. *Grant's* picture fits the strong coat better, whose level is as large as the voxel's own scale, or the layer between voxel and gap. That is question 135 of the living document, and *Grant's* to say.
+
+## 7. Why the level is so low
+
+Open, as before, for every make at the voxel's scale. The restoring force that holds the level is {trim} of what the top quark's trembling alone adds at $5\times10^{-28}$ m. Something has to be set that closely, or be kept so by a rule. Pairs do not help (section 4).
+
+**A slide of a new strong push does explain it.** Then nothing has to be set closer than some 5 parts in 100. By the rule fixed beforehand, which allows 1 part in 1,000, the low level counts as explained for a new push with its own level anywhere up to {fmax} GeV.
+
+- *It may not be a copy of the strong force's pairs themselves.* Those are the one coat of pairs in the vacuum that is known through and through. They make {share0} to {share1} of the W's weight squared, so the W would weigh 28 MeV by them alone. Scaled up to the coat's level they would ring {hi} times too high and {br} times too broad.
+- *It may be a slide of such a thing.* The W and the Z answer to the ripple with 1.035 ± 0.031 of what is expected. That leaves the new push's level free above {f0} GeV, counted plainly at two uncertainties, or above {f1} GeV if answers over 1 are cut off.
+- It would be a matter of 1,000 GeV and not of the voxel. *From memory:* it would bring heavy partners of the top quark, which have been looked for and not seen.
+
+## 8. The two makes that do not push on themselves by a rule
+
+A slide of the strong coat (section 9GF, after a published proposal), and the label's own push laid across a layer (*published*). Both set in where the self-push vanishes, at $10^{{SET}}$ GeV, or $10^{{SETL}}$ to $10^{{SETH}}$ with one input moved at a time. That is a length of {len} m, or 14 voxels at $5\times10^{-28}$ m, and between {lenL} and {lenH} m for that range.
+
+- **The first cannot go with equal speeds by a mirror alone.** The second weak force that comes with it would weigh {wr} GeV. A mirror alone keeps the electron's two halves equally fast enough only if it weighs under $6.3\times10^{7}$ GeV (section 9DI). That is {over} times less. So these two leads exclude each other.
+- **The second is a lead,** *by head, and not worked,* **and it needs a layer with a depth.** That says something about a voxel's inside, so it is *Grant's* to allow (questions 46 and 50 of the living document). In sections 9DI and 9DJ the electron's halves sit on the two faces of a thin layer. If the coat is the label's own push along the way through that layer, then it turns the halves one for one, which is what section 9HE found measured. The layer's thickness does not follow it. It has no push on itself. And it might say why only the left half has the label: the two faces could take different parts of one larger label. In quaternions that larger label is a table of two by two, with the left face's turns and the right face's turns on the diagonal, and the coat, one quaternion, off it. The first thing to ask is whether the lengths fit: the layer of section 9DJ would be some $6\times10^{-29}$ m thick on such voxels, at the thin end of the range.
+
+## 9. What would tell the makes apart
+
+*Added after, by script and by head.*
+
+- **The top quark's weight.** With no push of the coat on itself at the voxel, it has to be {m3} GeV for the three spacings, give or take 0.3 for the strong push. Measured are 172.57 ± 0.29 directly and 172.1 ± 0.6 by how often it is made. To 0.1 GeV it would say how fine the voxels of a linear coat can be.
+- **The answer of the W and the Z to the ripple.** A slide of a new push at {f0} GeV makes it 2.7 per cent smaller than expected. A coat at the voxel's scale does not change it.
+
+## 10. How it was checked
+
+- **Growth of the strengths:** against the published values at the Planck scale; again with small fixed steps by hand, and with the quark lane's own script. The first two agree to a billionth, the third to 1 part in 10,000. All share the published equations.
+- **The boundless self-push:** again from a self-push of 200 by hand: {h3} GeV. For $10^{19}$ GeV and a top quark of 175 mine gives {c0} one step deep and {c1} two, where the published limit is 180 ± 4 ± 5. So mine lies 6 to 9 GeV lower, and that does not touch the verdict.
+- **Pairs of top quarks:** at $10^{19}$, $10^{17}$ and $10^{15}$ GeV mine gives {bhl}. Published are 218 and 239, 223 and 246, 229 and 256.
+- **Unknown parts:** with small fixed steps, and with a ready-made solver for 1, 5 and 10 strands. The two agree to 0.1 GeV.
+- **The share of the coat's stiffness:** as growth and as a sum over all scales, the same. If the top quark's pull were boundless at the voxel, the same measure would give nearly all, as it must: {z1}, {z10} and {z100} per cent for pulls squared of 1, 10 and 100.
+- **One voxel:** the self-push from the answer to a steady push, to the fourth order, and from the lowest level under a small push. The store with a quartic part also against the plain wave.
+- **The noise:** on a closed block of 1,024 voxels all at once, and as a sum over its waves. The cost of taking the level away at one voxel: from the waves, and shape by shape over all voxels within 12 contacts, drawn out to no edge ({x0} against {x1}).
+
+## 11. What went wrong on the way
+
+- My first four-port net for Q850 had whole lines of waves without energy. I replaced it by the one of section 9HA.
+- By head I had said that the top quark makes half of the coat's stiffness. It is {sh} per cent. The fixed line was wide enough.
+- I first gave the noise over an electron's length as if the ripple had no weight of its own. That was some 240,000 times too much. The note and the picture have it right.
+
+## 12. What this does not show
+
+- **Why there is a coat, why its level is what it is, and why it grips the electron so weakly,** 2.9 parts in a million.
+- **That nothing unknown takes part in between.** The self-push at the voxel's scale is worked out over nine powers of ten in which nobody has looked. A single new thing that feels the coat could move it. And the coat's trough is measured only at its bottom. That it has the textbook's form is put in.
+- **That the coat is made of voxels.** The textbook's coat has four numbers and nothing underneath, and it passes as well.
+- **Which of the candidates it is.** And anything in time, and anything about the electron's unseen twins.
+
+## 13. What it changes, and what comes next
+
+- **For the quark lane** (sections 9GF to 9GH): a coat that voxels make by drawing loads in, with room for one kind and no second, is of the kind that pushes hard on itself (*by head*). So it can be the strong coat. The faint one could then only be its slide, and section 8 names the price.
+- **For the weight lane** (sections 9DI and 9DJ): the lead in section 8, if *Grant* allows a layer with a depth. Then layer and coat could be one thing.
+- **For the one-page answer:** what turns an electron's left half into its right half is a small steady bias of a plain linear stuff, and no single voxel does it.
+- **What I would do next.** An independent check of sections 9HE and 9HF, since the one-page answer now leans on both. And in this lane a part of the standard answer that this branch has not looked at: the electron in the vacuum's noise, what its own field weighs, and why its magnet is stronger than the plain count by 1.16 parts in 1,000. That is the most closely measured thing about an electron, and it asks nothing of a voxel's inside.
+
+## 14. Sources
+
+From the branch:
+
+{SOURCES}
+
+Published, looked up before the lines were fixed:
+
+{PUBLISHED}

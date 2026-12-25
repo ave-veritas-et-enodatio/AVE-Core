@@ -1,0 +1,154 @@
+{
+ "Q850: ten media of chance numbers, ripple over twice the gap, less 1, at the most": 7.549516567451064e-15,
+ "Q850: K from a coarser sum": {
+  "cubic": 4.4401810514861095,
+  "four-port": 4.388901884591232
+ },
+ "Q853: self-push at the three spacings: first way, by hand, by the quark lane's script": {
+  "5e-28 m": [
+   -0.004114652440463976,
+   -0.004114652448009523,
+   -0.0041146524473216475
+  ],
+  "3.5e-29 m": [
+   -0.00709187387769069,
+   -0.0070918738862241985,
+   -0.007091873885379671
+  ],
+  "Planck length": [
+   -0.011194576996696185,
+   -0.011194577006992284,
+   -0.01119367429064213
+  ]
+ },
+ "Q854: from a self-push of 200, by hand, one step deep": {
+  "5e-28 m": 203.14914341804715,
+  "3.5e-29 m": 195.41759210187018,
+  "Planck length": 172.5761148983924
+ },
+ "Q852: share if the strong push and all other growth were left out": {
+  "5e-28 m": 0.7125578661874442,
+  "3.5e-29 m": 0.8004852507191585,
+  "Planck length": 1.2828370637122624
+ },
+ "Q852: the same measure for pulls squared of 1, 10 and 100 at the voxel's scale": {
+  "1.0": 0.5834968016132644,
+  "10.0": 0.8920702241526723,
+  "100.0": 0.9762389994703665
+ },
+ "Q856: trembling on a closed block of 2 x 8^3 voxels, all at once and by waves": [
+  0.15424859864975668,
+  0.1542485986497565
+ ],
+ "Q856: blotting the level out at one voxel: from the waves, and shape by shape with the edge at 8 and 12 contacts, and drawn out to no edge": [
+  1.6732843426374964,
+  1.760517246698378,
+  1.7310862868457964,
+  1.6750808846181522
+ ],
+ "Q856: mean square of an average of width 1, over 1/(16 pi^2)": 0.9999999983333332,
+ "at the electron's own length": {
+  "trembling, eV": [
+   0.16606140490659888,
+   0.1660614051196812
+  ],
+  "level over it": 1482702378306.9045,
+  "dB": 243.421079683672,
+  "trembling if the ripple had no weight, eV": 40664.004445959894
+ },
+ "width at which level and trembling are equal, with the ripple's weight, m": 6.347210598769096e-20,
+ "top quark that a coat without a self-push asks for, GeV: strong push 0.1180, 0.1171, 0.1189": {
+  "5e-28 m": [
+   171.89752807607738,
+   171.56871045983885,
+   172.2264187624769
+  ],
+  "3.5e-29 m": [
+   171.44053544917864,
+   171.10623490567545,
+   171.77489081181977
+  ],
+  "Planck length": [
+   170.8270416463806,
+   170.47144722369364,
+   171.18263979794324
+  ]
+ },
+ "self-push at the voxel for a ripple 15 GeV under and 15 GeV over the measured one": {
+  "5e-28 m": [
+   -0.04730747882541067,
+   0.05369768898111066
+  ],
+  "3.5e-29 m": [
+   -0.04909487978959383,
+   0.05146473821544535
+  ],
+  "Planck length": [
+   -0.04517651376518968,
+   0.04758555645163406
+  ]
+ },
+ "ripple for a store with a quartic part on each voxel 5e-28 m apart, GeV: quartic part, second unit over the first, self-push, ripple": [
+  [
+   0.01,
+   1.004671595158738,
+   0.21065047526117733,
+   159.4768219651856
+  ],
+  [
+   0.1,
+   1.030276725695833,
+   1.3343973242185536,
+   191.35550812825323
+  ],
+  [
+   1.0,
+   1.0767285163334708,
+   3.2171760787544206,
+   200.67546661855056
+  ]
+ ],
+ "second unit over the first, less 1, for a ripple 15 GeV over the measured one at 5e-28 m": 0.0011781799346008812,
+ "ripple of a coat without a self-push, its uncertainty, and how many of them it is off: top quark 172.57 +- 0.29, and 172.1 +- 0.6": {
+  "5e-28 m": [
+   [
+    126.36274876940531,
+    0.951192996778657,
+    1.296002781328488
+   ],
+   [
+    125.49655016675706,
+    1.3571583972566839,
+    0.2700865039025643
+   ]
+  ],
+  "3.5e-29 m": [
+   [
+    127.25267764068867,
+    0.9784257121639187,
+    2.169482684581228
+   ],
+   [
+    126.36159457423202,
+    1.3960818016239291,
+    0.8821793771678871
+   ]
+  ],
+  "Planck length": [
+   [
+    128.77226900405557,
+    1.0941210053801356,
+    3.328945323364967
+   ],
+   [
+    127.77858906729875,
+    1.5589563236084993,
+    1.6989501419565736
+   ]
+  ]
+ },
+ "ripple for a turn in four directions and for one unit and no second, 5e-28 m, one step deep, GeV": [
+  201.76070045955336,
+  202.31423214871788
+ ]
+}

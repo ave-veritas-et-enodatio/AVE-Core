@@ -1,0 +1,140 @@
+{
+ "a turn in four directions": {
+  "self-push": 14.14213562373095,
+  "the same from the lowest level under a push": 14.142134466631079,
+  "second unit over the first, less 1": 0.6666666666666667
+ },
+ "one unit and no second": {
+  "self-push": 22.62741699796952,
+  "the same from the lowest level under a push": 22.627413536552307,
+  "second unit over the first, less 1": "boundless"
+ },
+ "a store with a quartic part": {
+  "0.0001": {
+   "self-push": 0.002261046116372879,
+   "first unit costs": 1.0001499606449555,
+   "second unit over the first, less 1": 4.9964405470337425e-05
+  },
+  "0.001": {
+   "self-push": 0.022459171723816153,
+   "first unit costs": 1.0014960823372943,
+   "second unit over the first, less 1": 0.0004964677099648096
+  },
+  "0.01": {
+   "self-push": 0.21065047526117733,
+   "first unit costs": 1.0146249888418337,
+   "second unit over the first, less 1": 0.00467159515873794
+  },
+  "0.1": {
+   "self-push": 1.3343973242185536,
+   "first unit costs": 1.1229684331129435,
+   "second unit over the first, less 1": 0.03027672569583295
+  },
+  "1.0": {
+   "self-push": 3.2171760787544206,
+   "first unit costs": 1.6479017528405921,
+   "second unit over the first, less 1": 0.07672851633347078
+  },
+  "10.0": {
+   "self-push": 4.075230967282996,
+   "first unit costs": 3.137850588069565,
+   "second unit over the first, less 1": 0.0998770867992953
+  },
+  "100.0": {
+   "self-push": 4.296014955702213,
+   "first unit costs": 6.5636913136916775,
+   "second unit over the first, less 1": 0.10607814079634403
+  },
+  "1000.0": {
+   "self-push": 4.346059098221064,
+   "first unit costs": 14.048618761789964,
+   "second unit over the first, less 1": 0.10790721942918458
+  }
+ },
+ "the same from the plain wave": {
+  "0.0001": 0.0022627416997969526,
+  "0.001": 0.022627416997969524,
+  "0.01": 0.22627416997969524
+ },
+ "the vacuum's coat: second unit over the first, less 1": {
+  "5e-28 m": {
+   "as measured": -9.02795080234556e-05,
+   "top 172.28": -5.116440476574006e-05,
+   "top 172.85999999999999": -0.00012967248249970602,
+   "top 171.5": 5.267039415084254e-05,
+   "top 172.7": -0.00010790400803095084,
+   "strong push 0.1171": -0.0001353616825790834,
+   "strong push 0.1189": -4.58072314187438e-05,
+   "ripple 125.02": -9.82309600473166e-05,
+   "ripple 125.24": -8.231114433015279e-05,
+   "top 171.5, strong push 0.1189": 9.558452997198038e-05,
+   "top 172.86, strong push 0.1171": -0.00017518939340715407
+  },
+  "3.5e-29 m": {
+   "as measured": -0.00015560266484381752,
+   "top 172.28": -0.00011526993639194079,
+   "top 172.85999999999999": -0.00019619923003905365,
+   "top 171.5": -8.093037363045279e-06,
+   "top 172.7": -0.00017376846040977005,
+   "strong push 0.1171": -0.00020307652762839646,
+   "strong push 0.1189": -0.00010877743468634305,
+   "ripple 125.02": -0.0001634687805078611,
+   "ripple 125.24": -0.00014771751672641617,
+   "top 171.5, strong push 0.1189": 3.7152877297459463e-05,
+   "top 172.86, strong push 0.1171": -0.000244113188895365
+  },
+  "Planck length": {
+   "as measured": -0.0002456199930408856,
+   "top 172.28": -0.00020449155245051316,
+   "top 172.85999999999999": -0.0002868522524042342,
+   "top 171.5": -9.4386711367907e-05,
+   "top 172.7": -0.0002640905882246766,
+   "strong push 0.1171": -0.0002975581660048029,
+   "strong push 0.1189": -0.00019431525878165526,
+   "ripple 125.02": -0.0002525425441662071,
+   "ripple 125.24": -0.0002386702052661852,
+   "top 171.5, strong push 0.1189": -4.424143633102076e-05,
+   "top 172.86, strong push 0.1171": -0.00033911275614992054
+  }
+ },
+ "trembling of one number at one voxel, mean square in (hbar c/d)^2": {
+  "24": 0.15592464553646923,
+  "48": 0.15594021696439556,
+  "96": 0.1559441114454726,
+  "endless net": 0.15594540960583161
+ },
+ "answer at one voxel to a steady push there": {
+  "24": 0.29495134508147547,
+  "48": 0.2968822025433286,
+  "96": 0.2978478659378179,
+  "endless net": 0.29881352933230726
+ },
+ "at 5e-28 m": {
+  "trembling, GeV": 155848549109.58237,
+  "level over trembling": 1.5798648200880887e-09,
+  "in dB": -176.02760143054928,
+  "width of the average at which they are equal, m": 6.377550616201361e-20,
+  "in voxels": 127551012.32402721,
+  "to blot out the level at one voxel, eV": 395.7371031526628,
+  "restoring force of the even sway over a voxel's own": -8.377389565518403e-21
+ },
+ "at 3.5e-29 m": {
+  "trembling, GeV": 2226407844422.6055,
+  "level over trembling": 1.105905374061662e-10,
+  "in dB": -199.12564063026417,
+  "width of the average at which they are equal, m": 6.377550616201361e-20,
+  "in voxels": 1822157318.9146748,
+  "to blot out the level at one voxel, eV": 27.7015972206864,
+  "restoring force of the even sway over a voxel's own": -4.104920887104015e-23
+ },
+ "at 1.61626e-35 m": {
+  "trembling, GeV": 4.821285908151324e+18,
+  "level over trembling": 5.106928829582948e-17,
+  "in dB": -325.83680388904065,
+  "width of the average at which they are equal, m": 6.377550616201361e-20,
+  "in voxels": 3945881445812301.0,
+  "to blot out the level at one voxel, eV": 1.2792241433120141e-05,
+  "restoring force of the even sway over a voxel's own": -8.753635639733798e-36
+ },
+ "to blot out a ball: radius whose cost is the electron's rest energy, m": 2.647166301153514e-25
+}
