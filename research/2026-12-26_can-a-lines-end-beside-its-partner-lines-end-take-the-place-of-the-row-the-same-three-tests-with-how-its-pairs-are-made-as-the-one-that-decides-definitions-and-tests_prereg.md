@@ -54,3 +54,19 @@ Why the vacuum should be filled with such pairs, or what holds a pair together: 
 
 - Sections 9CN, 9CO, 9CP, 9PG, 9PJ and 9CU of `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`.
 - 't Hooft, Topology of the gauge condition and new confinement phases, Nucl. Phys. B 190, 455 (1981), and Gor'kov and Rashba, Phys. Rev. Lett. 87, 037004 (2001): *from memory, not opened for this note.*
+
+## 8. Added 07:20Z: Q2098 fails, so I go on, with two more lines fixed before they are worked
+
+**What came of Q2098** (07:10Z). Seven of the twelve plain parts lie between 0.48 and 0.63, as I expected. Three lie higher, up to 0.96: partner's ends that push each other hard. **And two are nought:** partner's ends at the ends of a seam with line ends that may not share a voxel. By my own rule in section 5 I go on.
+
+**What those two are, by hand.** Their state changes sign when the plus and the minus of light trade places. All the others stay as they are.
+
+- *Two half units that make nought and point nowhere are always even under that trade,* since double ends exclude each other: the plain way is even in the way from one to the other, the half-turned one is odd, and both come out even under the trade. So in a vacuum that points nowhere, a liquid for one, an odd pair can not be the filling at all. On Kelvin's foam it can, since the foam itself has directions.
+- *What an odd filling does at rest* (by hand, from the turns of the foam and the swaps of charge): it makes no plain pair, and it does not tie a double end to its opposite either. The price alone can then make an electron light. But a double end and its opposite come down together, and they carry the same light charge. **That is two alike electrons and not one.**
+
+**What I had left out.** A filling needs something that draws like ends together (section 9CN found nothing that does), and I had asked only for pushes. *By hand:* if a strong draw puts both line ends on one voxel of the seam, or both partner's ends on one corner of the wall's rim, the plain part is $\cos^2\theta/(1+\cos^2\theta)$, with $\theta$ the angle at which one double end leans off the way to the other. That is 0.10 for an even corner's seam, 0.37 for a large wall and 0.44 for a small one.
+
+- Q2098b: "with a draw in place of the push: when two line ends on one voxel, or two partner's ends on one corner, are lowered by 1, 5, 20 and 1000 crossings, the plain part of the lowest state is between 0.05 and 0.55 in all sixteen cases (seam with walls alike, seam by area, large wall, small wall)"
+- Q2099b: "two and not one: with the odd fillings of Q2098, on Kelvin's foam, what the turns and the swaps of charge allow at rest has neither a plain pair nor a tie between a double end and its opposite; at the price where levels come to nought there are eight and not four, for every strength of the filling and of the cuts from 0.1 to 1"
+
+**What decides now.** If both hold, every filling made of such pairs fails test 2, in one of two ways: a rest that the price can not take away, or two electrons. If a plain part under 0.01 turns up with an even pair, a light electron is possible, and I go on.
