@@ -1,28 +1,43 @@
 {
  "price": 6.242753270713153,
  "four levels": [
-  0.0008563028770332203,
-  0.0008563028770334839,
-  0.0008565028770339803,
-  0.0008565028770341834
+  0.0008563028770332227,
+  0.0008563028770334857,
+  0.0008565028770339811,
+  0.0008565028770341808
  ],
  "entries that move charge against the way across their wall, worst miss": 6.661338147750939e-16,
- "speed, hops times d": 0.22655613548858017,
- "slopes square to one and count opposite in the two orders, miss": 0.2479105350812797,
- "price against slopes: count opposite, miss": 0.1371174803161559,
+ "speed, hops times d": 0.22655613548858,
+ "slopes square to one and count opposite in the two orders, miss": 0.24795800266888193,
+ "price against slopes: count opposite, miss": 0.1367878956169486,
+ "on the four states, wire 1 against wire 2: size, part that keeps the halves, part that trades them": [
+  0.03219534957480545,
+  0.01292230169465294,
+  0.029257222194289313
+ ],
+ "on the four states, end against missing opposite end: size, part that keeps the halves, part that trades them": [
+  0.8775421680566939,
+  0.14429967475182703,
+  0.8597885697817624
+ ],
+ "on the four states, both together: size, part that keeps the halves, part that trades them": [
+  1.1590725788041774,
+  0.18956154108933498,
+  1.1338989329062457
+ ],
  "halves: sizes of the sorting table": [
-  -0.9788166443844265,
-  -0.9788166443844258,
-  0.9788166443844215,
-  0.9788166443844256
+  -0.9788166443844263,
+  -0.9788166443844247,
+  0.9788166443844242,
+  0.9788166443844262
  ],
  "share of a wall's strength in the two parts, 10, 50, 90 walls in 100": [
-  0.4177040038189648,
-  0.745380205889655,
-  0.9260118733514846
+  0.41770400381896655,
+  0.7453802058896544,
+  0.9260118733514847
  ],
- "share over all walls together": 0.7482186402872539,
- "turned part alone, over all walls": 0.30113612359832487,
- "turned part by wall, middle": 0.0012548590889273187,
+ "share over all walls together": 0.7482186402872535,
+ "turned part alone, over all walls": 0.3011361235983246,
+ "turned part by wall, middle": 0.0012548590889273155,
  "walls in 100 where the turned part has the sign of all": 86.28318584070797
 }

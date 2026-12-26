@@ -18,9 +18,11 @@ for at in "0 5.70" "1 5.87" "2 5.75" "3 5.74" "0 6.84" "1 6.97" "2 6.86" "3 6.84
   set -- $at
   for q in 0 1 2 3; do python3 jo_light.py index $1 30 $2 4 $q 4 & done; wait
 done
+for s in 0 1 2 3; do python3 jo_light.py larger $s 60 & done; wait
 python3 jo_crossing.py kelvin
 for s in 0 1 2 3; do
   python3 jo_crossing.py uneven $s 30 $(python3 -c "import json; print(json.load(open('out/light_uneven_${s}_30.json'))['balance'])") &
+  python3 jo_crossing.py uneven $s 60 $(python3 -c "import json; print(json.load(open('out/light_larger_${s}_60.json'))['balance'])") &
 done; wait
 python3 jo_vacuum.py kelvin &
 for s in 0 1; do python3 jo_vacuum.py uneven $s 30 & done; wait

@@ -103,6 +103,16 @@ def main():
     L = up / np.sqrt(np.trace(up @ up).real / 4)
     out["price against slopes: count opposite, miss"] = np.abs(np.einsum("aij,jk->aik", g, L) + np.einsum("ij,ajk->aik", L, g)).max()
     halves = -1j * g[0] @ g[1] @ g[2]
+    # added after, on the other lane's word: which of the end's own marks goes with the halves
+    m = t.n // 4
+    mark = {"wire 1 against wire 2": np.r_[np.ones(m), -np.ones(m), np.ones(m), -np.ones(m)],
+            "end against missing opposite end": np.r_[np.ones(2 * m), -np.ones(2 * m)],
+            "both together": np.r_[np.ones(m), -np.ones(m), -np.ones(m), np.ones(m)]}
+    for q, d_ in mark.items():
+        A = V.conj().T @ (d_[:, None] * V)
+        size_ = np.linalg.norm(A)
+        out["on the four states, " + q + ": size, part that keeps the halves, part that trades them"] = \
+            [size_, np.linalg.norm(A + halves @ A @ halves) / 2, np.linalg.norm(A - halves @ A @ halves) / 2]
     out["halves: sizes of the sorting table"] = np.sort(np.linalg.eigvals(halves).real)
     M = split(t, V, W, len(way), way)
     b, c, rest, all_ = judge(M, way, g, L)
@@ -112,6 +122,14 @@ def main():
         for kind, k in (("six sides", d < d.mean()), ("four sides", d > d.mean())):
             out["wall with %s: turned, swapped, rest" % kind] = [[b[k].real.min(), b[k].real.max(), np.abs(b[k].imag).max()], [c[k].real.min(), c[k].real.max(), np.abs(c[k].imag).max()], rest[k].max()]
         out["walls"] = len(way)
+        # added after: which kind of step brings the turn and which the swap
+        for kind, kw in (("walking", dict(tie=(0, 0), cut=0)), ("change of wires", dict(walk=(0, 0), cut=0)), ("cut", dict(walk=(0, 0), tie=(0, 0)))):
+            u = jo.fold(pl.table(0., **kw), name, 24, foam.n)
+            mv = (np.linalg.norm(u.D, axis=1) > 1e-9) & (np.abs(u.V) > 1e-12)
+            u = jo.Table(u.R[mv], u.C[mv], u.V[mv], u.D[mv], u.n)
+            wall_u = np.array([np.argmin(np.linalg.norm(way - q, axis=1)) for q in u.D])
+            b1, c1, r1, _ = judge(split(u, V, wall_u, len(way), way), way, g, L)
+            out["by kind, %s: turned and swapped at a wall with six sides, with four sides, rest" % kind] = [b1[k].real.mean(), c1[k].real.mean(), b1[~k].real.mean(), c1[~k].real.mean(), r1.max()] if (k := d < d.mean()).any() else None
         out["speed from the turned parts of all walls"] = (b.real * d * (way[:, 0] / d) ** 2).sum()
     else:
         w = all_ ** 2 / (all_ ** 2).sum()

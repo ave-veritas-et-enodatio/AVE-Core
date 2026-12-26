@@ -10,6 +10,21 @@
  "speed, hops times d": 0.3888947438529822,
  "slopes square to one and count opposite in the two orders, miss": 2.88682094181426e-14,
  "price against slopes: count opposite, miss": 1.3688838092259902e-14,
+ "on the four states, wire 1 against wire 2: size, part that keeps the halves, part that trades them": [
+  2.5569995418706547e-15,
+  1.7128628698416581e-15,
+  1.898511903108468e-15
+ ],
+ "on the four states, end against missing opposite end: size, part that keeps the halves, part that trades them": [
+  1.1189299158215626,
+  1.2104429810347299e-14,
+  1.1189299158215622
+ ],
+ "on the four states, both together: size, part that keeps the halves, part that trades them": [
+  1.6570483025247964,
+  1.5373372971536296e-14,
+  1.6570483025247957
+ ],
  "halves: sizes of the sorting table": [
   -1.0000000000000013,
   -0.9999999999999977,
@@ -43,5 +58,26 @@
   4.561659926711787e-15
  ],
  "walls": 14,
+ "by kind, walking: turned and swapped at a wall with six sides, with four sides, rest": [
+  0.00238635802708933,
+  -0.08353363086486845,
+  -0.003896906339975736,
+  -0.05007105263743397,
+  3.5257264479964795e-15
+ ],
+ "by kind, change of wires: turned and swapped at a wall with six sides, with four sides, rest": [
+  -0.20696399871469018,
+  -0.1979535812179034,
+  -0.13808735854373289,
+  -0.14361880308238753,
+  5.461686663772738e-15
+ ],
+ "by kind, cut: turned and swapped at a wall with six sides, with four sides, rest": [
+  0.34640824543854065,
+  0.2103803788507474,
+  0.15777343242010233,
+  0.1097049920243967,
+  8.316868999086781e-15
+ ],
  "speed from the turned parts of all walls": 0.3888947438529818
 }

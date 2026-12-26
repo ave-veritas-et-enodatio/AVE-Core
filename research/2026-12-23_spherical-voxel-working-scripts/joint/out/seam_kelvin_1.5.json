@@ -1,0 +1,25 @@
+{
+ "ratio": 1.5,
+ "balances from the top, opposite signs": [
+  [
+   7.247007956246437,
+   4
+  ],
+  [
+   4.997199836309419,
+   8
+  ],
+  [
+   4.116124226036835,
+   8
+  ]
+ ],
+ "index 0.4 hops under and over the first": [
+  -0.996,
+  -0.006
+ ],
+ "price 7.25: opposite minus like, hops a voxel": 0.08512019661337433,
+ "price 9.25: opposite minus like, hops a voxel": 0.11177319374832838,
+ "price 20.00: opposite minus like, hops a voxel": -0.009518380665016198,
+ "price 30.00: opposite minus like, hops a voxel": -0.0035211654793703964
+}

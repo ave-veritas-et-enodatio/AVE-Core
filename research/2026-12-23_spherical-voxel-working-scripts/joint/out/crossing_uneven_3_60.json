@@ -1,0 +1,43 @@
+{
+ "price": 6.3714107233715565,
+ "four levels": [
+  0.0015909986712572429,
+  0.0015909986712575048,
+  0.0015911986712578042,
+  0.0015911986712578608
+ ],
+ "entries that move charge against the way across their wall, worst miss": 4.440892098500626e-16,
+ "speed, hops times d": 0.24886612984580705,
+ "slopes square to one and count opposite in the two orders, miss": 0.18657632701015103,
+ "price against slopes: count opposite, miss": 0.03471158760677696,
+ "on the four states, wire 1 against wire 2: size, part that keeps the halves, part that trades them": [
+  0.016261543079100226,
+  0.006588867230117893,
+  0.014802993059241487
+ ],
+ "on the four states, end against missing opposite end: size, part that keeps the halves, part that trades them": [
+  0.9188195212842735,
+  0.05758683904646691,
+  0.913873890734023
+ ],
+ "on the four states, both together: size, part that keeps the halves, part that trades them": [
+  1.2118019695046938,
+  0.0707750099652027,
+  1.2050887578529694
+ ],
+ "halves: sizes of the sorting table": [
+  -0.9944613064428188,
+  -0.9944613064428168,
+  0.9944613064428195,
+  0.9944613064428236
+ ],
+ "share of a wall's strength in the two parts, 10, 50, 90 walls in 100": [
+  0.4999201158963394,
+  0.7777914730095236,
+  0.9420016854625523
+ ],
+ "share over all walls together": 0.7887537420918074,
+ "turned part alone, over all walls": 0.3209732410964285,
+ "turned part by wall, middle": 0.0007639181021394164,
+ "walls in 100 where the turned part has the sign of all": 89.56916099773242
+}

@@ -70,25 +70,31 @@ def main():
     fig.text(0.353, 0.1, "Open and full dots: the two opposite ends of what fills\nthe vacuum. An end changes wires by closing with one\nof them and leaving the other.", fontsize=10.5, color=SOFT, va="center", linespacing=1.45)
 
     # 3. price
-    speed = json.loads((OUT / "speed.json").read_text())
-    one = json.loads((OUT / "light_kelvin.json").read_text())["balances at rest from the top, opposite signs"][0][0]
-    v = json.loads((OUT / "crossing_kelvin.json").read_text())["speed, hops times d"]
+    read = lambda f: json.loads((OUT / f).read_text())
+    one = read("light_kelvin.json")["balances at rest from the top, opposite signs"][0][0]
+    v = read("crossing_kelvin.json")["speed, hops times d"]
+    uneven = np.array([[read("light_%s_%d_%d.json" % (w, k, n))["balance"], read("crossing_uneven_%d_%d.json" % (k, n))["speed, hops times d"]]
+                       for w, n in (("uneven", 30), ("larger", 60)) for k in range(4)])
+    then = uneven[:, 0] * 2 / uneven[:, 1]
     ax = fig.add_axes([0.69, 0.27, 0.29, 0.48])
-    ax.set_xlim(0, 45), ax.set_ylim(0, 10)
-    for s in ("top", "right", "left"):
-        ax.spines[s].set_visible(False)
+    ax.set_xlim(0, 62), ax.set_ylim(0, 10)
+    for q in ("top", "right", "left"):
+        ax.spines[q].set_visible(False)
     ax.spines["bottom"].set_color(REST)
-    ax.set_yticks([]), ax.set_xticks([0, 10, 20, 30, 40]), ax.tick_params(axis="x", color=REST, labelcolor=SOFT, labelsize=10.5)
+    ax.set_yticks([]), ax.set_xticks(range(0, 61, 10)), ax.tick_params(axis="x", color=REST, labelcolor=SOFT, labelsize=10.5)
     ax.set_xlabel("hops (one is 452 J for voxels of 3.5e-29 m)", fontsize=10.5, color=SOFT)
-    ax.add_patch(Rectangle((28, 0), 13, 8.7, color="#e3e8ed", lw=0))
-    ax.text(34.5, 9.35, "what an end costs", ha="center", va="center", fontsize=10.8)
-    for y, x, lab in ((5.6, one, "steps of one hop: weightless at %.1f,\nbut only %.2f of light's speed" % (one, v / 2)), (1.6, one * 2 / v, "steps of %.1f hops: weightless at %.0f,\nand as fast as light" % (2 / v, one * 2 / v))):
-        ax.plot([0, x], [y, y], color=TURN, lw=2.2, solid_capstyle="round")
-        ax.plot(x, y, "o", ms=11, color=TURN, mec="white", mew=1.5, zorder=4)
-        ax.text(0.3, y + .55, lab, va="bottom", fontsize=10.8, linespacing=1.4)
+    ax.add_patch(Rectangle((28, 0), 13, 8.9, color="#e3e8ed", lw=0))
+    ax.text(34.5, 9.45, "what an end costs", ha="center", va="center", fontsize=10.8)
+    low, high = min(one, uneven[:, 0].min()), max(one, uneven[:, 0].max())
+    for y, l, h, lab in ((7.0, low, high, "steps of one hop, far too slow"), (4.1, one * 2 / v, one * 2 / v, "as fast as light, ordered foam"), (1.2, then.min(), then.max(), "as fast as light, uneven foams")):
+        ax.plot([0, l], [y, y], color=TURN, lw=2.2, solid_capstyle="round")
+        ax.plot([l, h], [y, y], color=TURN, lw=7, solid_capstyle="round", zorder=3)
+        ax.plot((l + h) / 2, y, "o", ms=11, color=TURN, mec="white", mew=1.5, zorder=4)
+        ax.text(0.3, y + .5, lab + (": %.0f" % l if round(l) == round(h) else ": %.0f to %.0f" % (l, h)), va="bottom", fontsize=10.8)
     fig.text(0.69, 0.1, "How strong the steps are is put in. To weigh as\nlittle as an electron, cost and moves must match\nto one part in 2e17, and nothing here does that.", fontsize=10.5, color=SOFT, va="center", linespacing=1.45)
     fig.savefig(jo.HERE / "joint_at_a_wall.png")
-    print("middle wall of %d uneven foams: %.3f and %.3f; balance %.3f hops, speed %.4f, as fast as light: strengths %.3f, balance %.2f" % (foams, change, cut, one, v, 2 / v, one * 2 / v))
+    print("middle wall of %d uneven foams: %.3f and %.3f; Kelvin: balance %.3f hops, speed %.4f, as fast as light: strengths %.3f, balance %.2f" % (foams, change, cut, one, v, 2 / v, one * 2 / v))
+    print("eight uneven foams: balance %.2f to %.2f, strengths %.2f to %.2f, balance then %.1f to %.1f" % (uneven[:, 0].min(), uneven[:, 0].max(), (2 / uneven[:, 1]).min(), (2 / uneven[:, 1]).max(), then.min(), then.max()))
 
 
 main()

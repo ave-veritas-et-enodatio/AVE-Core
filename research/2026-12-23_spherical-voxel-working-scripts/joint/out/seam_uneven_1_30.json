@@ -1,0 +1,10 @@
+{
+ "ratio 1.5, price 10: opposite minus like, hops a voxel": 0.35830815912936487,
+ "ratio 1.5, price 30: opposite minus like, hops a voxel": 0.004696223372320674,
+ "ratio 2.0, price 10: opposite minus like, hops a voxel": 0.24164119577847032,
+ "ratio 2.0, price 30: opposite minus like, hops a voxel": 0.0008402058790579758,
+ "ratio 3.0, price 10: opposite minus like, hops a voxel": -0.33751018758505325,
+ "ratio 3.0, price 30: opposite minus like, hops a voxel": -0.010630415624063971,
+ "ratio 4.0, price 10: opposite minus like, hops a voxel": -0.75637990328471,
+ "ratio 4.0, price 30: opposite minus like, hops a voxel": -0.027496725136643363
+}

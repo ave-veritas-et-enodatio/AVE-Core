@@ -1,28 +1,43 @@
 {
  "price": 6.237122030735374,
  "four levels": [
-  0.00061099034436307,
-  0.0006109903443631652,
+  0.0006109903443630719,
+  0.0006109903443631646,
   0.0006111903443637263,
-  0.0006111903443638577
+  0.0006111903443638569
  ],
  "entries that move charge against the way across their wall, worst miss": 4.440892098500626e-16,
  "speed, hops times d": 0.23188162380848826,
- "slopes square to one and count opposite in the two orders, miss": 0.11504510367463694,
- "price against slopes: count opposite, miss": 0.05358734725143191,
+ "slopes square to one and count opposite in the two orders, miss": 0.11504510367463983,
+ "price against slopes: count opposite, miss": 0.05378666017955916,
+ "on the four states, wire 1 against wire 2: size, part that keeps the halves, part that trades them": [
+  0.02437774683817118,
+  0.01262366442997985,
+  0.020821041146883806
+ ],
+ "on the four states, end against missing opposite end: size, part that keeps the halves, part that trades them": [
+  0.8122255449794784,
+  0.048730026821116254,
+  0.8113674815495879
+ ],
+ "on the four states, both together: size, part that keeps the halves, part that trades them": [
+  1.2022056644306975,
+  0.051857740404689344,
+  1.1978075569441204
+ ],
  "halves: sizes of the sorting table": [
   -0.9963557062530791,
-  -0.9963557062530782,
-  0.9963557062530756,
-  0.9963557062530762
+  -0.9963557062530762,
+  0.9963557062530788,
+  0.9963557062530789
  ],
  "share of a wall's strength in the two parts, 10, 50, 90 walls in 100": [
-  0.40090633737644166,
-  0.7280087720893716,
-  0.9103949194072979
+  0.4009063373764381,
+  0.7280087720893663,
+  0.9103949194072974
  ],
- "share over all walls together": 0.7336439292908269,
- "turned part alone, over all walls": 0.33712831669814025,
- "turned part by wall, middle": 0.0013145807394660254,
+ "share over all walls together": 0.7336439292908264,
+ "turned part alone, over all walls": 0.3371283166981406,
+ "turned part by wall, middle": 0.0013145807394660297,
  "walls in 100 where the turned part has the sign of all": 90.7488986784141
 }

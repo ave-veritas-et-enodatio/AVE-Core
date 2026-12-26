@@ -149,6 +149,18 @@ def uneven(foam, tag):
     return out
 
 
+def larger(foam):
+    """Added after: the same balance in a larger box, looked for between 5.8 and 6.8 hops only."""
+    pl = jo.Places(foam)
+
+    def low(price, m=6):
+        H = pl.table(price).at(dense=False).tocsc()
+        return np.sort(np.abs(spl.eigsh(H + 1e-7 * sp.eye(H.shape[0]), k=m, sigma=0, which="LM", return_eigenvectors=False)))
+
+    r = so.minimize_scalar(lambda p: low(p, 4)[0], bounds=(5.8, 6.8), method="bounded", options={"xatol": 1e-4, "maxiter": 14})
+    return {"voxels": foam.n, "corners": foam.nc, "balance": float(r.x), "lowest sizes there": low(float(r.x), 8), "looks": int(r.nfev)}
+
+
 def uneven_index(foam, price, m, part, parts):
     """The index of an uneven foam at one price, a share of its waves. Half the waves do, since the film image gives the same."""
     pl = jo.Places(foam)
@@ -170,6 +182,8 @@ if __name__ == "__main__":
         out = kelvin(True)
     elif a == "wp":
         out = uneven(te.Foam(*te.weaire_phelan(2)), "wp")
+    elif a == "larger":
+        out = larger(te.Foam(*te.evened(int(sys.argv[3]), int(sys.argv[2]))))
     elif a == "index":                                      # index <seed or wp> <voxels> <price> <waves a side> <part> <parts>
         foam = te.Foam(*(te.weaire_phelan(2) if sys.argv[2] == "wp" else te.evened(int(sys.argv[3]), int(sys.argv[2]))))
         out = uneven_index(foam, float(sys.argv[4]), *map(int, sys.argv[5:8]))
