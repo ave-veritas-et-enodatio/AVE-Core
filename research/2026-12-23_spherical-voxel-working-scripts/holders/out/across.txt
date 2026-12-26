@@ -1,0 +1,11 @@
+strongest step by distance: {0.0: 2.0, 0.94: 0.71, 1.08: 0.62, 1.53: 0.084, 1.8: 0.044, 1.88: 0.027, 2.17: 0.014, 2.36: 0.013, 2.42: 0.012}
+price 6.60: at rest [1.779671, 1.779671, 1.779671, 1.779671, 1.779671], least of 999 other waves 1.247, speed four ways [1778.446 1778.446 1778.446 1778.446]
+price 6.45: at rest [0.0, 0.0, 0.0, 0.0, 1.958221], least of 999 other waves 1.099, speed four ways [22.089 22.089 22.089 22.089]
+price 6.00: at rest [0.0, 0.0, 0.0, 0.0, 1.950947], least of 999 other waves 0.649, speed four ways [1.188 1.188 1.188 1.188]
+price 5.40: at rest [0.0, 0.0, 0.0, 0.0, 1.931057], least of 999 other waves 0.387, speed four ways [0.561 0.561 0.561 0.561]
+price 4.80: at rest [0.0, 0.0, 0.0, 0.0, 1.887211], least of 999 other waves 0.285, speed four ways [0.396 0.396 0.396 0.396]
+price 4.40: at rest [0.0, 0.0, 0.0, 0.0, 1.810907], least of 999 other waves 0.252, speed four ways [0.35 0.35 0.35 0.35]
+price 4.20: at rest [0.0, 0.0, 0.0, 0.0, 0.0], least of 999 other waves 0.243, speed four ways [0.131 0.338 0.338 0.338]
+lowest at rest if the two parts are unlike by so much: {0.0: 2.23445e-16, 1e-08: 1e-08, 0.0001: 0.0001, 0.01: 0.01, -0.01: 0.01, 0.1: 0.1}
+foam without order 3: at rest [0.01   0.01   0.01   0.01   0.6502 0.6502], least along one way within 0.06 of rest 0.0013
+foam without order 4: at rest [0.0008 0.0008 0.0008 0.0008 0.6853 0.6853], least along one way within 0.06 of rest 0.0008

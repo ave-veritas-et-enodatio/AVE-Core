@@ -1,0 +1,140 @@
+C15: light holds a voxel with 81 +- 7 beats/s^2; its waves at 5, 25, 50, 75, 95 in 100: [ 2.   3.5  4.8  6.4 13.6] beats
+    light 1/137, weight 0      hold over light's  1.00 +- 0.00, level   16.2 beats a voxel
+    light 1/137, weight 2      hold over light's  0.99 +- 0.00, level   18.6 beats a voxel
+    light 1/137, weight 6      hold over light's  0.96 +- 0.01, level   28.4 beats a voxel
+    light 1/137, weight 10     hold over light's  1.00 +- 0.01, level   40.7 beats a voxel
+    light 1/137, weight 20     hold over light's  1.29 +- 0.03, level   74.8 beats a voxel
+    light 1/137, weight 50     hold over light's  2.81 +- 0.18, level  182.5 beats a voxel
+    strands 1/40, weight 0     hold over light's  0.66 +- 0.06, level   14.2 beats a voxel
+    strands 1/40, weight 2     hold over light's  0.65 +- 0.06, level   16.6 beats a voxel
+    strands 1/40, weight 6     hold over light's  0.62 +- 0.06, level   26.3 beats a voxel
+    strands 1/40, weight 10    hold over light's  0.65 +- 0.07, level   38.6 beats a voxel
+    strands 1/40, weight 20    hold over light's  0.93 +- 0.10, level   72.4 beats a voxel
+    strands 1/40, weight 50    hold over light's  2.27 +- 0.23, level  179.2 beats a voxel
+    0.030, weight 0            hold over light's  0.60 +- 0.06, level   13.8 beats a voxel
+    0.030, weight 2            hold over light's  0.59 +- 0.06, level   16.2 beats a voxel
+    0.030, weight 6            hold over light's  0.56 +- 0.05, level   25.9 beats a voxel
+    0.030, weight 10           hold over light's  0.59 +- 0.06, level   38.2 beats a voxel
+    0.030, weight 20           hold over light's  0.86 +- 0.10, level   71.9 beats a voxel
+    0.030, weight 50           hold over light's  2.18 +- 0.24, level  178.6 beats a voxel
+    0.042, weight 0            hold over light's  0.49 +- 0.05, level   13.0 beats a voxel
+    0.042, weight 2            hold over light's  0.47 +- 0.05, level   15.4 beats a voxel
+    0.042, weight 6            hold over light's  0.43 +- 0.04, level   25.1 beats a voxel
+    0.042, weight 10           hold over light's  0.46 +- 0.05, level   37.4 beats a voxel
+    0.042, weight 20           hold over light's  0.71 +- 0.09, level   70.9 beats a voxel
+    0.042, weight 50           hold over light's  1.96 +- 0.24, level  177.2 beats a voxel
+    0.14, no line              hold over light's  0.28 +- 0.03, level    6.9 beats a voxel
+    0.8, no line               hold over light's  0.05 +- 0.01, level    1.2 beats a voxel
+    1.0, no line               hold over light's  0.04 +- 0.00, level    1.0 beats a voxel
+bcc: light holds a voxel with 80 +- 7 beats/s^2; its waves at 5, 25, 50, 75, 95 in 100: [ 2.2  3.4  4.8  6.5 13.5] beats
+    light 1/137, weight 0      hold over light's  1.00 +- 0.00, level   16.3 beats a voxel
+    light 1/137, weight 2      hold over light's  0.99 +- 0.00, level   18.7 beats a voxel
+    light 1/137, weight 6      hold over light's  0.95 +- 0.00, level   28.5 beats a voxel
+    light 1/137, weight 10     hold over light's  0.98 +- 0.01, level   40.9 beats a voxel
+    light 1/137, weight 20     hold over light's  1.24 +- 0.03, level   75.2 beats a voxel
+    light 1/137, weight 50     hold over light's  2.56 +- 0.09, level  183.3 beats a voxel
+    strands 1/40, weight 0     hold over light's  0.60 +- 0.02, level   14.3 beats a voxel
+    strands 1/40, weight 2     hold over light's  0.59 +- 0.02, level   16.7 beats a voxel
+    strands 1/40, weight 6     hold over light's  0.54 +- 0.02, level   26.5 beats a voxel
+    strands 1/40, weight 10    hold over light's  0.54 +- 0.02, level   38.8 beats a voxel
+    strands 1/40, weight 20    hold over light's  0.74 +- 0.05, level   72.8 beats a voxel
+    strands 1/40, weight 50    hold over light's  1.97 +- 0.19, level  180.2 beats a voxel
+    0.030, weight 0            hold over light's  0.54 +- 0.02, level   13.9 beats a voxel
+    0.030, weight 2            hold over light's  0.53 +- 0.02, level   16.3 beats a voxel
+    0.030, weight 6            hold over light's  0.48 +- 0.02, level   26.1 beats a voxel
+    0.030, weight 10           hold over light's  0.48 +- 0.02, level   38.4 beats a voxel
+    0.030, weight 20           hold over light's  0.65 +- 0.05, level   72.3 beats a voxel
+    0.030, weight 50           hold over light's  1.82 +- 0.19, level  179.5 beats a voxel
+    0.042, weight 0            hold over light's  0.43 +- 0.02, level   13.1 beats a voxel
+    0.042, weight 2            hold over light's  0.42 +- 0.02, level   15.5 beats a voxel
+    0.042, weight 6            hold over light's  0.36 +- 0.02, level   25.3 beats a voxel
+    0.042, weight 10           hold over light's  0.35 +- 0.02, level   37.6 beats a voxel
+    0.042, weight 20           hold over light's  0.49 +- 0.04, level   71.3 beats a voxel
+    0.042, weight 50           hold over light's  1.52 +- 0.16, level  178.1 beats a voxel
+    0.14, no line              hold over light's  0.29 +- 0.01, level    6.8 beats a voxel
+    0.8, no line               hold over light's  0.05 +- 0.00, level    1.2 beats a voxel
+    1.0, no line               hold over light's  0.04 +- 0.00, level    1.0 beats a voxel
+uneven 1: light holds a voxel with 57 +- 7 beats/s^2; its waves at 5, 25, 50, 75, 95 in 100: [ 2.   3.5  5.   6.9 14.6] beats
+    light 1/137, weight 0      hold over light's  1.00 +- 0.00, level   17.3 beats a voxel
+    light 1/137, weight 2      hold over light's  0.99 +- 0.00, level   19.7 beats a voxel
+    light 1/137, weight 6      hold over light's  0.95 +- 0.01, level   29.4 beats a voxel
+    light 1/137, weight 10     hold over light's  0.97 +- 0.01, level   41.8 beats a voxel
+    light 1/137, weight 20     hold over light's  1.23 +- 0.05, level   76.1 beats a voxel
+    light 1/137, weight 50     hold over light's  2.54 +- 0.25, level  185.2 beats a voxel
+    strands 1/40, weight 0     hold over light's  0.63 +- 0.05, level   14.9 beats a voxel
+    strands 1/40, weight 2     hold over light's  0.62 +- 0.05, level   17.3 beats a voxel
+    strands 1/40, weight 6     hold over light's  0.57 +- 0.05, level   27.0 beats a voxel
+    strands 1/40, weight 10    hold over light's  0.57 +- 0.06, level   39.3 beats a voxel
+    strands 1/40, weight 20    hold over light's  0.78 +- 0.11, level   73.4 beats a voxel
+    strands 1/40, weight 50    hold over light's  1.98 +- 0.28, level  181.5 beats a voxel
+    0.030, weight 0            hold over light's  0.58 +- 0.05, level   14.5 beats a voxel
+    0.030, weight 2            hold over light's  0.57 +- 0.05, level   16.9 beats a voxel
+    0.030, weight 6            hold over light's  0.51 +- 0.05, level   26.6 beats a voxel
+    0.030, weight 10           hold over light's  0.51 +- 0.06, level   38.8 beats a voxel
+    0.030, weight 20           hold over light's  0.70 +- 0.10, level   72.8 beats a voxel
+    0.030, weight 50           hold over light's  1.88 +- 0.29, level  180.8 beats a voxel
+    0.042, weight 0            hold over light's  0.49 +- 0.05, level   13.6 beats a voxel
+    0.042, weight 2            hold over light's  0.47 +- 0.05, level   16.0 beats a voxel
+    0.042, weight 6            hold over light's  0.42 +- 0.05, level   25.6 beats a voxel
+    0.042, weight 10           hold over light's  0.41 +- 0.05, level   37.9 beats a voxel
+    0.042, weight 20           hold over light's  0.55 +- 0.09, level   71.7 beats a voxel
+    0.042, weight 50           hold over light's  1.63 +- 0.29, level  179.2 beats a voxel
+    0.14, no line              hold over light's  0.38 +- 0.04, level    7.3 beats a voxel
+    0.8, no line               hold over light's  0.07 +- 0.01, level    1.3 beats a voxel
+    1.0, no line               hold over light's  0.05 +- 0.01, level    1.0 beats a voxel
+uneven 2: light holds a voxel with 43 +- 8 beats/s^2; its waves at 5, 25, 50, 75, 95 in 100: [ 1.9  3.6  5.   7.  14.7] beats
+    light 1/137, weight 0      hold over light's  1.00 +- 0.00, level   17.5 beats a voxel
+    light 1/137, weight 2      hold over light's  0.98 +- 0.00, level   19.9 beats a voxel
+    light 1/137, weight 6      hold over light's  0.91 +- 0.02, level   29.6 beats a voxel
+    light 1/137, weight 10     hold over light's  0.90 +- 0.03, level   42.1 beats a voxel
+    light 1/137, weight 20     hold over light's  1.09 +- 0.08, level   76.6 beats a voxel
+    light 1/137, weight 50     hold over light's  2.47 +- 0.39, level  186.2 beats a voxel
+    strands 1/40, weight 0     hold over light's  0.77 +- 0.08, level   15.1 beats a voxel
+    strands 1/40, weight 2     hold over light's  0.75 +- 0.08, level   17.5 beats a voxel
+    strands 1/40, weight 6     hold over light's  0.67 +- 0.08, level   27.2 beats a voxel
+    strands 1/40, weight 10    hold over light's  0.65 +- 0.08, level   39.5 beats a voxel
+    strands 1/40, weight 20    hold over light's  0.84 +- 0.14, level   73.7 beats a voxel
+    strands 1/40, weight 50    hold over light's  2.03 +- 0.40, level  182.4 beats a voxel
+    0.030, weight 0            hold over light's  0.72 +- 0.08, level   14.6 beats a voxel
+    0.030, weight 2            hold over light's  0.70 +- 0.08, level   17.0 beats a voxel
+    0.030, weight 6            hold over light's  0.61 +- 0.07, level   26.7 beats a voxel
+    0.030, weight 10           hold over light's  0.58 +- 0.08, level   39.0 beats a voxel
+    0.030, weight 20           hold over light's  0.75 +- 0.14, level   73.2 beats a voxel
+    0.030, weight 50           hold over light's  1.95 +- 0.40, level  181.6 beats a voxel
+    0.042, weight 0            hold over light's  0.62 +- 0.07, level   13.7 beats a voxel
+    0.042, weight 2            hold over light's  0.59 +- 0.07, level   16.1 beats a voxel
+    0.042, weight 6            hold over light's  0.50 +- 0.06, level   25.8 beats a voxel
+    0.042, weight 10           hold over light's  0.46 +- 0.06, level   38.0 beats a voxel
+    0.042, weight 20           hold over light's  0.58 +- 0.11, level   72.0 beats a voxel
+    0.042, weight 50           hold over light's  1.71 +- 0.38, level  180.0 beats a voxel
+    0.14, no line              hold over light's  0.48 +- 0.07, level    7.2 beats a voxel
+    0.8, no line               hold over light's  0.08 +- 0.01, level    1.3 beats a voxel
+    1.0, no line               hold over light's  0.07 +- 0.01, level    1.0 beats a voxel
+uneven 3: light holds a voxel with 57 +- 12 beats/s^2; its waves at 5, 25, 50, 75, 95 in 100: [ 1.9  3.6  5.   7.  14.6] beats
+    light 1/137, weight 0      hold over light's  1.00 +- 0.00, level   17.4 beats a voxel
+    light 1/137, weight 2      hold over light's  0.98 +- 0.00, level   19.8 beats a voxel
+    light 1/137, weight 6      hold over light's  0.94 +- 0.02, level   29.5 beats a voxel
+    light 1/137, weight 10     hold over light's  0.94 +- 0.03, level   42.0 beats a voxel
+    light 1/137, weight 20     hold over light's  1.14 +- 0.08, level   76.4 beats a voxel
+    light 1/137, weight 50     hold over light's  2.22 +- 0.30, level  185.8 beats a voxel
+    strands 1/40, weight 0     hold over light's  0.60 +- 0.07, level   15.0 beats a voxel
+    strands 1/40, weight 2     hold over light's  0.58 +- 0.07, level   17.4 beats a voxel
+    strands 1/40, weight 6     hold over light's  0.52 +- 0.06, level   27.1 beats a voxel
+    strands 1/40, weight 10    hold over light's  0.51 +- 0.06, level   39.5 beats a voxel
+    strands 1/40, weight 20    hold over light's  0.65 +- 0.09, level   73.6 beats a voxel
+    strands 1/40, weight 50    hold over light's  1.56 +- 0.18, level  182.1 beats a voxel
+    0.030, weight 0            hold over light's  0.54 +- 0.07, level   14.6 beats a voxel
+    0.030, weight 2            hold over light's  0.53 +- 0.07, level   17.0 beats a voxel
+    0.030, weight 6            hold over light's  0.46 +- 0.06, level   26.7 beats a voxel
+    0.030, weight 10           hold over light's  0.45 +- 0.06, level   39.0 beats a voxel
+    0.030, weight 20           hold over light's  0.57 +- 0.09, level   73.1 beats a voxel
+    0.030, weight 50           hold over light's  1.45 +- 0.20, level  181.4 beats a voxel
+    0.042, weight 0            hold over light's  0.44 +- 0.06, level   13.7 beats a voxel
+    0.042, weight 2            hold over light's  0.43 +- 0.06, level   16.1 beats a voxel
+    0.042, weight 6            hold over light's  0.36 +- 0.05, level   25.8 beats a voxel
+    0.042, weight 10           hold over light's  0.34 +- 0.05, level   38.0 beats a voxel
+    0.042, weight 20           hold over light's  0.42 +- 0.07, level   71.9 beats a voxel
+    0.042, weight 50           hold over light's  1.21 +- 0.22, level  179.8 beats a voxel
+    0.14, no line              hold over light's  0.38 +- 0.06, level    7.2 beats a voxel
+    0.8, no line               hold over light's  0.07 +- 0.01, level    1.3 beats a voxel
+    1.0, no line               hold over light's  0.05 +- 0.01, level    1.0 beats a voxel
