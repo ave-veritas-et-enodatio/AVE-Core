@@ -91,3 +91,22 @@ Going over section 4 again I found two things by hand.
 - Q2089: "turning a row over: at seams with two equal sides and arms that are each other's image, the lowest states of the row with and without the third voxel have opposite signs under half a turn about the line through it, in all of 40 cases: rolling and grown together, evenness 1 and 0.9, ten shapes of the arms"
 
 *Could hardly fail,* if the hand work is right: all three. They are there to catch me if it is not.
+
+## 9. Added 05:58Z, before any of it is worked by me: the half unit and exclusion may need each other on a foam, and four more lines
+
+**Found by the second reader,** the thread "Find where spin and exclusion originate" (05:49Z), and gone over by me by hand. It changes what sections 4 and 8 say about the positron and about exclusion.
+
+**The model.** One move per wall, the same for every end. It takes a line on or off the wall. If that line is the first to reach a voxel, the wall hands the voxel one whole unit with the arrow straight across, out of the wall; if it is the last to leave, the unit goes back the same way. *Plain rule:* as it stands. *Port rule* (section 9CL): with an extra minus for each line on the lower-numbered ports of the two voxels, so that two moves over walls which share a voxel trade places with a minus. That is exclusion, read from the lines and from nothing else.
+
+**Six orders.** The three walls of a ring of three can take their lines in six orders. Each leaves arrows on the three voxels, and their shares in the ring's lowest state are plus or minus the cosines of the three angles, plus for even orders and minus for odd ones. So with the plain rule the six add up to nought. The port rule gives each order that same sign once more, and all six add up. For any ring (*by hand, mine*): the share of an order is $-(-1)^L\,n_{\rm first}\cdot n_{\rm last}$ with $L$ the steps taken at the left end; trading first and last wall turns the sign over on every ring with an odd number of voxels.
+
+**A row read from its other end** (*by hand, mine*). A row of $N$ voxels has $N$ units and $N-1$ contacts. Read backward it changes by $-(-1)^{N-1}$ through the units and by $(-1)^{N-2}$ through the port rule. Each by itself changes with every voxel more. Together they give plus for every length. *So with half a unit and exclusion both, a row need not know which way it runs. With only one of the two it must, wherever a net has rings with an odd number of voxels.* A foam has them, three voxels round every seam. Cubes, diamond and srs have none.
+
+**What that does to section 8.** The arrow that turns round with the charge is one cure, for rows from a positron to an electron. For a row between two electrons it does not work. The port rule cures all rows, with the same arrow for every end. *And a slip in my words:* the walls treat both ends alike, so a lone positron can not be heavier than a lone electron. What stands 28 steps up in Q2088 is the partner that a light electron is made with in a pair.
+
+- Q2090: "six orders: at 100 triangles of foams without order with all angles under 90 degrees, contacts alike and the three units worked in full, the shares that the six orders leave in the ring's lowest state add up to less than 1e-9 of the sum of their sizes with the plain rule, and all have one sign with the port rule"
+- Q2091: "three voxels round a seam in full, lines and units, ten triangles, an end's price and a unit's price both 1, moves of 0.1, 0.3 and 1: with units and contacts of 0.7135, 1 and 1.5 the lowest level with the port rule lies under that with the plain rule in all 90 cases; without units it lies above it in all 30"
+- Q2092: "four voxels at a corner, any sign for a move that may depend on the lines at the other ports of its two voxels: at prices 1, contacts of 1 and moves of 0.5, on the even corner and three uneven ones, the lowest level found from 200 random starts is that of the port rule, to 1e-6, and lies under that of the plain rule"
+- Q2093: "five voxels, the three round a seam and one at each of its ends, taken from three foams without order: at the same strengths the port rule lies under the plain rule"
+
+*Could hardly fail,* if the hand work is right: Q2090. *Open to me:* Q2091 (with weak contacts it should fail, since then the arrows alone count and they favor the plain rule), Q2092 and Q2093. If Q2092 holds, a vacuum of such rows would save energy by exclusion. That would go against what section 9CM found for lines without units.
