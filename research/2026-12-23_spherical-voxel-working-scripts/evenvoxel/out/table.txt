@@ -1,0 +1,178 @@
+Q2145, all levels against those of free ends with each wall open, turned over or shut (pairs):
+   two voxels           steps 0.85, price 1.5:    320 levels, apart by at most 1e-14; walls lit in the lowest state 0.260355 of the time
+   two voxels           steps 0.85, price 4.0:    320 levels, apart by at most 2e-14; walls lit in the lowest state 0.057093 of the time
+   two voxels           steps 1.00, price 4.0:    320 levels, apart by at most 2e-14; walls lit in the lowest state 0.057093 of the time
+   three round a seam   steps 0.85, price 1.5:  64000 levels, apart by at most 1e-13; walls lit in the lowest state 0.500000 of the time
+   three round a seam   steps 0.85, price 4.0:  64000 levels, apart by at most 2e-13; walls lit in the lowest state 0.500000 of the time
+   three round a seam   steps 1.00, price 4.0:  64000 levels, apart by at most 2e-13; walls lit in the lowest state 0.500000 of the time
+   four round a corner  steps 1.00, price 3.3: 250000 levels, apart by at most 1e-13; walls lit in the lowest state 0.500000 of the time
+   four round a corner  steps 1.00, price 4.0: 250000 levels, apart by at most 9e-14; walls lit in the lowest state 0.500000 of the time
+   four round a corner  steps 0.85, price 3.0: 250000 levels, apart by at most 6e-14; walls lit in the lowest state 0.500000 of the time
+Q2146, the electron alone, steps at light's cap: which signs lie lowest (pairs a voxel above no wrong ring)
+   Kelvin's foam, area  steps 0.849, cell 001      : 8192 patterns, level -1.70466 a voxel, the lowest with wrong rings +0.0972 (4 a cell), the highest +0.463
+   Kelvin's foam, area  steps 0.849, cell 111      : 8192 patterns, level -1.70466 a voxel, the lowest with wrong rings +0.0992 (4 a cell), the highest +0.463
+   Kelvin's foam, area  steps 0.849, cell one      :  128 patterns, level -1.70466 a voxel, the lowest with wrong rings +0.1794 (4 a cell), the highest +0.463
+   Kelvin's foam, alike steps 0.850, cell 001      : 8192 patterns, level -1.49535 a voxel, the lowest with wrong rings +0.1275 (4 a cell), the highest +0.477
+   Kelvin's foam, alike steps 0.850, cell 111      : 8192 patterns, level -1.49535 a voxel, the lowest with wrong rings +0.1274 (4 a cell), the highest +0.477
+   Kelvin's foam, alike steps 0.850, cell one      :  128 patterns, level -1.49535 a voxel, the lowest with wrong rings +0.2086 (4 a cell), the highest +0.477
+   Kelvin's foam, 16 voxels, walls alike steps 0.850, cell 001: 8192 patterns, level -1.50431 a voxel, the lowest with wrong rings +0.1267 (4 a cell), the highest +0.485
+   Kelvin's foam, 16 voxels, walls alike steps 0.850, cell 111: 8192 patterns, level -1.50431 a voxel, the lowest with wrong rings +0.1267 (4 a cell), the highest +0.485
+   Kelvin's foam, 16 voxels, walls area  steps 0.849, cell 001: 8192 patterns, level -1.70960 a voxel, the lowest with wrong rings +0.0971 (4 a cell), the highest +0.469
+   Kelvin's foam, 16 voxels, walls area  steps 0.849, cell 111: 8192 patterns, level -1.70960 a voxel, the lowest with wrong rings +0.0990 (4 a cell), the highest +0.469
+   16 voxels, foam kelvin area  steps 0.849: 200 starts, 185 end without a wrong ring,  15 with some; lowest of those +0.0984 a voxel (16 wrong rings), lowest of all -4e-15; a wrong ring costs 0.080 to 0.102; one link turned over 0.2094 to 0.4878; random signs +0.348, at least +0.314
+   16 voxels, foam 1      area  steps 0.849: 200 starts, 162 end without a wrong ring,  38 with some; lowest of those +0.0846 a voxel (18 wrong rings), lowest of all -4e-15; a wrong ring costs 0.067 to 0.104; one link turned over 0.0001 to 0.9222; random signs +0.361, at least +0.288
+   16 voxels, foam 2      area  steps 0.849: 200 starts, 147 end without a wrong ring,  53 with some; lowest of those +0.0837 a voxel (24 wrong rings), lowest of all -4e-15; a wrong ring costs 0.056 to 0.103; one link turned over 0.0000 to 1.0757; random signs +0.378, at least +0.318
+   16 voxels, foam 3      area  steps 0.849: 200 starts, 153 end without a wrong ring,  47 with some; lowest of those +0.0607 a voxel (12 wrong rings), lowest of all +0e+00; a wrong ring costs 0.071 to 0.096; one link turned over 0.0002 to 0.9706; random signs +0.357, at least +0.306
+   16 voxels, foam kelvin alike steps 0.850: 200 starts, 178 end without a wrong ring,  22 with some; lowest of those +0.0894 a voxel (16 wrong rings), lowest of all -4e-15; a wrong ring costs 0.089 to 0.101; one link turned over 0.3038 to 0.3812; random signs +0.338, at least +0.307
+   16 voxels, foam 1      alike steps 0.850: 200 starts, 183 end without a wrong ring,  17 with some; lowest of those +0.0470 a voxel (10 wrong rings), lowest of all -7e-15; a wrong ring costs 0.066 to 0.090; one link turned over 0.1766 to 0.4594; random signs +0.309, at least +0.271
+   16 voxels, foam 2      alike steps 0.850: 200 starts, 186 end without a wrong ring,  14 with some; lowest of those +0.0524 a voxel (10 wrong rings), lowest of all +0e+00; a wrong ring costs 0.071 to 0.090; one link turned over 0.1613 to 0.4145; random signs +0.306, at least +0.277
+   16 voxels, foam 3      alike steps 0.850: 200 starts, 185 end without a wrong ring,  15 with some; lowest of those +0.0584 a voxel (12 wrong rings), lowest of all -1e-14; a wrong ring costs 0.074 to 0.091; one link turned over 0.1845 to 0.4396; random signs +0.310, at least +0.269
+   54 voxels, foam kelvin area  steps 0.849:  10 starts,   8 end without a wrong ring,   2 with some; lowest of those +0.0474 a voxel (24 wrong rings), lowest of all +0e+00; a wrong ring costs 0.104 to 0.107; one link turned over 0.2089 to 0.4898; random signs +0.341, at least +0.329
+   54 voxels, foam 1      area  steps 0.849:  10 starts,   3 end without a wrong ring,   7 with some; lowest of those +0.0423 a voxel (34 wrong rings), lowest of all -4e-15; a wrong ring costs 0.067 to 0.092; one link turned over 0.0000 to 1.0979; random signs +0.350, at least +0.341
+   54 voxels, foam kelvin alike steps 0.850:  10 starts,   7 end without a wrong ring,   3 with some; lowest of those +0.0459 a voxel (24 wrong rings), lowest of all +0e+00; a wrong ring costs 0.103 to 0.104; one link turned over 0.3053 to 0.3833; random signs +0.330, at least +0.318
+   54 voxels, foam 1      alike steps 0.850:  10 starts,   7 end without a wrong ring,   3 with some; lowest of those +0.0434 a voxel (25 wrong rings), lowest of all +0e+00; a wrong ring costs 0.091 to 0.098; one link turned over 0.1705 to 0.4655; random signs +0.304, at least +0.297
+   net of cubes, 64 voxels, steps 0.20: level -3.0474 a voxel, all rings wrong +0.5030, chance signs +0.3265 to +0.3588
+   net of cubes, 64 voxels, steps 0.50: level -1.8781 a voxel, all rings wrong +0.2870, chance signs +0.1716 to +0.1911
+   net of cubes, 64 voxels, steps 0.85: level -1.2723 a voxel, all rings wrong +0.1946, chance signs +0.1153 to +0.1282
+   net of cubes, 64 voxels, steps 1.00: level -1.1146 a voxel, all rings wrong +0.1723, chance signs +0.1028 to +0.1141
+   net of cubes, 64 voxels, steps 1.50: level -0.7846 a voxel, all rings wrong +0.1263, chance signs +0.0774 to +0.0853
+   the same net, things that hop without a half unit, half full: all rings wrong -0.7412 (of a step)
+Q2147, other steps
+   Kelvin's foam, alike steps 0.500, cell 001      : 8192 patterns, level -2.20217 a voxel, the lowest with wrong rings +0.1155 (4 a cell), the highest +0.554
+   Kelvin's foam, alike steps 0.500, cell 111      : 8192 patterns, level -2.20217 a voxel, the lowest with wrong rings +0.1129 (4 a cell), the highest +0.554
+   Kelvin's foam, alike steps 0.500, cell one      :  128 patterns, level -2.20217 a voxel, the lowest with wrong rings +0.1769 (4 a cell), the highest +0.554
+   Kelvin's foam, area  steps 0.500, cell 001      : 8192 patterns, level -2.51659 a voxel, the lowest with wrong rings +0.0896 (4 a cell), the highest +0.519
+   Kelvin's foam, area  steps 0.500, cell 111      : 8192 patterns, level -2.51659 a voxel, the lowest with wrong rings +0.0929 (4 a cell), the highest +0.519
+   Kelvin's foam, area  steps 0.500, cell one      :  128 patterns, level -2.51659 a voxel, the lowest with wrong rings +0.1647 (4 a cell), the highest +0.519
+   Kelvin's foam, alike steps 0.700, cell 001      : 8192 patterns, level -1.73594 a voxel, the lowest with wrong rings +0.1274 (4 a cell), the highest +0.515
+   Kelvin's foam, alike steps 0.700, cell 111      : 8192 patterns, level -1.73594 a voxel, the lowest with wrong rings +0.1265 (4 a cell), the highest +0.515
+   Kelvin's foam, alike steps 0.700, cell one      :  128 patterns, level -1.73594 a voxel, the lowest with wrong rings +0.2070 (4 a cell), the highest +0.515
+   Kelvin's foam, area  steps 0.700, cell 001      : 8192 patterns, level -1.97926 a voxel, the lowest with wrong rings +0.0973 (4 a cell), the highest +0.495
+   Kelvin's foam, area  steps 0.700, cell 111      : 8192 patterns, level -1.97926 a voxel, the lowest with wrong rings +0.0996 (4 a cell), the highest +0.495
+   Kelvin's foam, area  steps 0.700, cell one      :  128 patterns, level -1.97926 a voxel, the lowest with wrong rings +0.1804 (4 a cell), the highest +0.495
+   Kelvin's foam, alike steps 1.000, cell 001      : 8192 patterns, level -1.31181 a voxel, the lowest with wrong rings +0.1243 (4 a cell), the highest +0.439
+   Kelvin's foam, alike steps 1.000, cell 111      : 8192 patterns, level -1.31181 a voxel, the lowest with wrong rings +0.1247 (4 a cell), the highest +0.439
+   Kelvin's foam, alike steps 1.000, cell one      :  128 patterns, level -1.31181 a voxel, the lowest with wrong rings +0.2031 (4 a cell), the highest +0.439
+   Kelvin's foam, area  steps 1.000, cell 001      : 8192 patterns, level -1.49287 a voxel, the lowest with wrong rings +0.0946 (4 a cell), the highest +0.430
+   Kelvin's foam, area  steps 1.000, cell 111      : 8192 patterns, level -1.49287 a voxel, the lowest with wrong rings +0.0966 (4 a cell), the highest +0.430
+   Kelvin's foam, area  steps 1.000, cell one      :  128 patterns, level -1.49287 a voxel, the lowest with wrong rings +0.1738 (4 a cell), the highest +0.430
+   Kelvin's foam, alike steps 1.500, cell 001      : 8192 patterns, level -0.92685 a voxel, the lowest with wrong rings +0.1070 (4 a cell), the highest +0.338
+   Kelvin's foam, alike steps 1.500, cell 111      : 8192 patterns, level -0.92685 a voxel, the lowest with wrong rings +0.1079 (4 a cell), the highest +0.338
+   Kelvin's foam, alike steps 1.500, cell one      :  128 patterns, level -0.92685 a voxel, the lowest with wrong rings +0.1718 (4 a cell), the highest +0.338
+   Kelvin's foam, area  steps 1.500, cell 001      : 8192 patterns, level -1.05323 a voxel, the lowest with wrong rings +0.0819 (4 a cell), the highest +0.335
+   Kelvin's foam, area  steps 1.500, cell 111      : 8192 patterns, level -1.05323 a voxel, the lowest with wrong rings +0.0836 (4 a cell), the highest +0.335
+   Kelvin's foam, area  steps 1.500, cell one      :  128 patterns, level -1.05323 a voxel, the lowest with wrong rings +0.1473 (4 a cell), the highest +0.335
+   16 voxels, foam kelvin alike steps 0.500: 200 starts, 176 end without a wrong ring,  24 with some; lowest of those +0.0902 a voxel (16 wrong rings), lowest of all -4e-15; a wrong ring costs 0.086 to 0.099; one link turned over 0.2896 to 0.3914; random signs +0.373, at least +0.333
+   16 voxels, foam kelvin area  steps 0.500: 200 starts, 180 end without a wrong ring,  20 with some; lowest of those +0.1091 a voxel (16 wrong rings), lowest of all +0e+00; a wrong ring costs 0.101 to 0.110; one link turned over 0.1965 to 0.5334; random signs +0.397, at least +0.354
+   16 voxels, foam kelvin alike steps 0.700: 200 starts, 185 end without a wrong ring,  15 with some; lowest of those +0.0915 a voxel (16 wrong rings), lowest of all -4e-15; a wrong ring costs 0.092 to 0.101; one link turned over 0.3050 to 0.3917; random signs +0.359, at least +0.324
+   16 voxels, foam kelvin area  steps 0.700: 200 starts, 181 end without a wrong ring,  19 with some; lowest of those +0.1033 a voxel (16 wrong rings), lowest of all +0e+00; a wrong ring costs 0.085 to 0.107; one link turned over 0.2097 to 0.5082; random signs +0.372, at least +0.334
+   16 voxels, foam kelvin alike steps 1.000: 200 starts, 175 end without a wrong ring,  25 with some; lowest of those +0.0862 a voxel (16 wrong rings), lowest of all -7e-15; a wrong ring costs 0.086 to 0.095; one link turned over 0.2973 to 0.3669; random signs +0.317, at least +0.289
+   16 voxels, foam kelvin area  steps 1.000: 200 starts, 187 end without a wrong ring,  13 with some; lowest of those +0.0934 a voxel (16 wrong rings), lowest of all -4e-15; a wrong ring costs 0.076 to 0.098; one link turned over 0.2048 to 0.4661; random signs +0.324, at least +0.294
+   16 voxels, foam kelvin alike steps 1.500: 200 starts, 181 end without a wrong ring,  19 with some; lowest of those +0.0733 a voxel (16 wrong rings), lowest of all +0e+00; a wrong ring costs 0.073 to 0.081; one link turned over 0.2619 to 0.3133; random signs +0.251, at least +0.231
+   16 voxels, foam kelvin area  steps 1.500: 200 starts, 186 end without a wrong ring,  14 with some; lowest of those +0.0776 a voxel (16 wrong rings), lowest of all +0e+00; a wrong ring costs 0.072 to 0.082; one link turned over 0.1799 to 0.3952; random signs +0.256, at least +0.234
+Q2148, along the seams (rings are walls)
+   Kelvin's foam, 16 voxels, along alike steps 0.750, cell 001: 8192 patterns, level -34.42057 a voxel, the lowest with wrong rings +0.2198 (2 a cell), the highest +2.583
+   Kelvin's foam, 16 voxels, along alike steps 0.750, cell 111: 8192 patterns, level -34.42057 a voxel, the lowest with wrong rings +0.3996 (4 a cell), the highest +2.583
+   Kelvin's foam, 16 voxels, seams alike steps 0.750, cell 001: 8192 patterns, level -7.98212 a voxel, the lowest with wrong rings +0.0910 (2 a cell), the highest +0.823
+   Kelvin's foam, 16 voxels, seams alike steps 0.750, cell 111: 8192 patterns, level -7.98212 a voxel, the lowest with wrong rings +0.1490 (4 a cell), the highest +0.823
+   16 voxels, foam kelvin alike steps 0.750: 200 starts,   2 end without a wrong ring, 198 with some; lowest of those +0.0211 a voxel (4 wrong rings), lowest of all +7e-15; a wrong ring costs 0.076 to 0.090; one link turned over 0.3934 to 0.4011; random signs +0.451, at least +0.347
+   16 voxels, foam 1      alike steps 0.750: 200 starts,  16 end without a wrong ring, 184 with some; lowest of those +0.0130 a voxel (4 wrong rings), lowest of all -1e-04; a wrong ring costs 0.052 to 0.123; one link turned over 0.1475 to 0.5676; random signs +0.421, at least +0.306
+   16 voxels, foam 2      alike steps 0.750: 200 starts,   0 end without a wrong ring, 200 with some; lowest of those +0.0141 a voxel (5 wrong rings), lowest of all +1e-02; a wrong ring costs 0.041 to 0.085; one link turned over 0.1366 to 0.6473; random signs +0.506, at least +0.374
+   54 voxels, foam kelvin alike steps 0.750:  10 starts,   0 end without a wrong ring,  10 with some; lowest of those +0.0461 a voxel (30 wrong rings), lowest of all +5e-02; a wrong ring costs 0.081 to 0.085; one link turned over 0.3966 to 0.3980; random signs +0.463, at least +0.438
+   54 voxels, foam 1      alike steps 0.750:  10 starts,   0 end without a wrong ring,  10 with some; lowest of those +0.0389 a voxel (35 wrong rings), lowest of all +4e-02; a wrong ring costs 0.060 to 0.072; one link turned over 0.1548 to 0.6691; random signs +0.469, at least +0.454
+   16 voxels, foam kelvin alike steps 0.750: 200 starts,   1 end without a wrong ring, 199 with some; lowest of those +0.0523 a voxel (4 wrong rings), lowest of all +0e+00; a wrong ring costs 0.203 to 0.215; one link turned over 1.1402 to 1.1438; random signs +1.382, at least +1.075
+   16 voxels, foam 1      alike steps 0.750: 200 starts,   9 end without a wrong ring, 191 with some; lowest of those +0.0284 a voxel (4 wrong rings), lowest of all +0e+00; a wrong ring costs 0.093 to 0.242; one link turned over 0.3432 to 1.5804; random signs +1.009, at least +0.735
+   16 voxels, foam 2      alike steps 0.750: 200 starts,   4 end without a wrong ring, 196 with some; lowest of those +0.0255 a voxel (4 wrong rings), lowest of all -1e-03; a wrong ring costs 0.083 to 0.179; one link turned over 0.2913 to 1.5320; random signs +1.097, at least +0.812
+The same, added after: the two other ways to make the electron's pairs
+   Kelvin's foam, 16 voxels, apart alike steps 0.750, cell 001: 8192 patterns, level -13.11883 a voxel, the lowest with wrong rings +0.0934 (2 a cell), the highest +0.968
+   Kelvin's foam, 16 voxels, apart alike steps 0.750, cell 111: 8192 patterns, level -13.11883 a voxel, the lowest with wrong rings +0.1606 (4 a cell), the highest +0.968
+   Kelvin's foam, 16 voxels, ends  alike steps 0.750, cell 001: 8192 patterns, level -19.91731 a voxel, the lowest with wrong rings +0.1094 (2 a cell), the highest +1.308
+   Kelvin's foam, 16 voxels, ends  alike steps 0.750, cell 111: 8192 patterns, level -19.91731 a voxel, the lowest with wrong rings +0.1907 (4 a cell), the highest +1.308
+   16 voxels, foam kelvin alike steps 0.750:   4 starts,   0 end without a wrong ring,   4 with some; lowest of those +0.0840 a voxel (12 wrong rings), lowest of all +8e-02; a wrong ring costs 0.101 to 0.112; one link turned over 0.5738 to 0.5849; random signs +0.711, at least +0.657
+   16 voxels, foam 2      alike steps 0.750:   6 starts,   0 end without a wrong ring,   6 with some; lowest of those +0.0265 a voxel (7 wrong rings), lowest of all +3e-02; a wrong ring costs 0.061 to 0.081; one link turned over 0.1482 to 0.7894; random signs +0.660, at least +0.575
+   16 voxels, foam 3      alike steps 0.750:   6 starts,   0 end without a wrong ring,   6 with some; lowest of those +0.0439 a voxel (10 wrong rings), lowest of all +4e-02; a wrong ring costs 0.064 to 0.110; one link turned over 0.1992 to 0.8560; random signs +0.695, at least +0.598
+   16 voxels, foam kelvin alike steps 0.750:   4 starts,   0 end without a wrong ring,   4 with some; lowest of those +0.0719 a voxel (12 wrong rings), lowest of all +7e-02; a wrong ring costs 0.085 to 0.096; one link turned over 0.4452 to 0.4559; random signs +0.535, at least +0.496
+   16 voxels, foam 2      alike steps 0.750:   6 starts,   0 end without a wrong ring,   6 with some; lowest of those +0.0367 a voxel (12 wrong rings), lowest of all +4e-02; a wrong ring costs 0.046 to 0.063; one link turned over 0.1286 to 0.6744; random signs +0.554, at least +0.493
+   16 voxels, foam 3      alike steps 0.750:   6 starts,   0 end without a wrong ring,   6 with some; lowest of those +0.0290 a voxel (9 wrong rings), lowest of all +3e-02; a wrong ring costs 0.052 to 0.099; one link turned over 0.1858 to 0.6746; random signs +0.567, at least +0.489
+   a long wave against the half unit alone, both light: seams 1.0000, along 0.6000, ends 1.0000, apart 1.0000
+Added after: Kelvin's foam along the seams, by mirrors: a pattern (L, R) against the mean of its two mirrored ones, on an open slab (pairs):
+   seams steps  0.50, price 2.00: it lies +0.0333 to +1.9772 higher, lower in 0 of 40 draws
+   seams steps  0.75, price 3.00: it lies +0.0195 to +1.5917 higher, lower in 0 of 40 draws
+   seams steps  1.00, price 4.00: it lies +0.0150 to +1.3511 higher, lower in 0 of 40 draws
+   seams steps  0.75, price 0.00: it lies +1.4186 to +5.7452 higher, lower in 0 of 24 draws
+   seams steps  1.00, price 0.00: it lies +1.1248 to +5.0083 higher, lower in 0 of 24 draws
+   seams steps  3.00, price 0.00: it lies -4.9586 to +0.4782 higher, lower in 23 of 24 draws
+   seams steps 10.00, price 0.00: it lies -30.7271 to +2.0289 higher, lower in 23 of 24 draws
+   along steps  0.75, price 1.75: it lies +1.6347 to +4.8350 higher, lower in 0 of 6 draws
+   ends  steps  0.75, price 2.25: it lies +0.7976 to +2.3665 higher, lower in 0 of 6 draws
+   apart steps  0.75, price 2.38: it lies +0.5901 to +1.7625 higher, lower in 0 of 6 draws
+Q2149, what a pair of halves may cost a voxel before the full vacuum is no longer the lower one:
+   fixed    foam kelvin alike  1 kinds: 0.0270 beats = 1/37.1 =   24 J   (price 11.344 pairs, inertia if a flywheel 27.79)
+   fixed    foam kelvin alike  2 kinds: 0.0548 beats = 1/18.2 =   50 J   (price 11.354 pairs, inertia if a flywheel 13.68)
+   fixed    foam kelvin alike  4 kinds: 0.1130 beats = 1/8.8 =  102 J   (price 11.371 pairs, inertia if a flywheel 6.64)
+   fixed    foam kelvin alike  8 kinds: 0.2407 beats = 1/4.2 =  217 J   (price 11.395 pairs, inertia if a flywheel 3.12)
+   fixed    foam kelvin alike 24 kinds: 0.9207 beats = 1/1.1 =  832 J   (price 11.414 pairs, inertia if a flywheel 0.81)
+   fixed    foam kelvin area   1 kinds: 0.0300 beats = 1/33.3 =   27 J   (price 11.294 pairs, inertia if a flywheel 25.00)
+   fixed    foam kelvin area   2 kinds: 0.0616 beats = 1/16.2 =   56 J   (price 11.294 pairs, inertia if a flywheel 12.18)
+   fixed    foam kelvin area   4 kinds: 0.1288 beats = 1/7.8 =  116 J   (price 11.295 pairs, inertia if a flywheel 5.82)
+   fixed    foam kelvin area   8 kinds: 0.2818 beats = 1/3.5 =  255 J   (price 11.284 pairs, inertia if a flywheel 2.66)
+   fixed    foam kelvin area  24 kinds: 1.2141 beats = 1/0.8 = 1097 J   (price 11.122 pairs, inertia if a flywheel 0.62)
+   fixed    foam 1      alike  1 kinds: 0.0215 beats = 1/46.5 =   19 J   (price 12.086 pairs, inertia if a flywheel 34.84)
+   fixed    foam 1      area   1 kinds: 0.0300 beats = 1/33.3 =   27 J   (price 12.144 pairs, inertia if a flywheel 25.00)
+   fixed    foam 2      alike  1 kinds: 0.0215 beats = 1/46.4 =   19 J   (price 12.172 pairs, inertia if a flywheel 34.81)
+   fixed    foam 2      area   1 kinds: 0.0360 beats = 1/27.8 =   33 J   (price 12.028 pairs, inertia if a flywheel 20.83)
+   fixed    foam 3      alike  1 kinds: 0.0231 beats = 1/43.2 =   21 J   (price 11.855 pairs, inertia if a flywheel 32.43)
+   fixed    foam 3      area   1 kinds: 0.0360 beats = 1/27.8 =   33 J   (price 11.951 pairs, inertia if a flywheel 20.83)
+   flywheel foam kelvin alike  1 kinds: 0.0340 beats = 1/29.4 =   31 J   (price 11.323 pairs, inertia if a flywheel 22.06)
+   flywheel foam kelvin alike  1 kinds: 0.0342 beats = 1/29.3 =   31 J   (price 11.281 pairs, inertia if a flywheel 21.95, with the electron's own level)
+   flywheel foam kelvin alike  2 kinds: 0.0703 beats = 1/14.2 =   64 J   (price 11.283 pairs, inertia if a flywheel 10.66, with the electron's own level)
+   flywheel foam kelvin alike  4 kinds: 0.1491 beats = 1/6.7 =  135 J   (price 11.305 pairs, inertia if a flywheel 5.03, with the electron's own level)
+   flywheel foam kelvin alike  8 kinds: 0.3341 beats = 1/3.0 =  302 J   (price 11.412 pairs, inertia if a flywheel 2.25, with the electron's own level)
+   flywheel foam kelvin alike 24 kinds: 1.3845 beats = 1/0.7 = 1251 J   (price 12.607 pairs, inertia if a flywheel 0.54, with the electron's own level)
+   flywheel foam kelvin area   1 kinds: 0.0367 beats = 1/27.2 =   33 J   (price 11.321 pairs, inertia if a flywheel 20.43)
+   flywheel foam kelvin area   1 kinds: 0.0371 beats = 1/26.9 =   34 J   (price 11.274 pairs, inertia if a flywheel 20.21, with the electron's own level)
+   flywheel foam kelvin area   2 kinds: 0.0768 beats = 1/13.0 =   69 J   (price 11.276 pairs, inertia if a flywheel 9.77, with the electron's own level)
+   flywheel foam kelvin area   4 kinds: 0.1644 beats = 1/6.1 =  148 J   (price 11.296 pairs, inertia if a flywheel 4.56, with the electron's own level)
+   flywheel foam kelvin area   8 kinds: 0.3757 beats = 1/2.7 =  339 J   (price 11.409 pairs, inertia if a flywheel 2.00, with the electron's own level)
+   flywheel foam kelvin area  24 kinds: 1.6256 beats = 1/0.6 = 1468 J   (price 12.786 pairs, inertia if a flywheel 0.46, with the electron's own level)
+   flywheel foam 1      alike  1 kinds: 0.0272 beats = 1/36.8 =   25 J   (price 12.064 pairs, inertia if a flywheel 27.61)
+   flywheel foam 1      area   1 kinds: 0.0347 beats = 1/28.8 =   31 J   (price 12.148 pairs, inertia if a flywheel 21.63)
+   flywheel foam 2      alike  1 kinds: 0.0270 beats = 1/37.0 =   24 J   (price 12.169 pairs, inertia if a flywheel 27.75)
+   flywheel foam 2      area   1 kinds: 0.0417 beats = 1/24.0 =   38 J   (price 12.049 pairs, inertia if a flywheel 17.99)
+   flywheel foam 3      alike  1 kinds: 0.0291 beats = 1/34.3 =   26 J   (price 11.860 pairs, inertia if a flywheel 25.75)
+   flywheel foam 3      area   1 kinds: 0.0432 beats = 1/23.1 =   39 J   (price 11.913 pairs, inertia if a flywheel 17.34)
+   Kelvin's foam, alike, one kind, fixed price: the next order adds -0.00483 pairs a voxel to the full vacuum, -1.1 in 100 of what the lit walls cost, and -0.00044 to the dark one: the level moves by +1.9 in 100
+   Kelvin's foam, area, one kind, fixed price: the next order adds -0.00625 pairs a voxel to the full vacuum, -1.3 in 100 of what the lit walls cost, and -0.00030 to the dark one: the level moves by +2.6 in 100
+   ledger, foam kelvin, alike, 1 kinds, two more cost 10 J: put in 35 J a voxel, back 2, round trips bring 293 against 231 in the dark vacuum, stored less 30
+   ledger, foam kelvin, alike, 1 kinds, two more cost 20 J: put in 70 J a voxel, back 9, round trips bring 303 against 234 in the dark vacuum, stored less 8
+   ledger, foam kelvin, alike, 1 kinds, two more cost 5 J: put in 18 J a voxel, back 1, round trips bring 291 against 234 in the dark vacuum, stored less 39
+   ledger, foam kelvin, area, 1 kinds, two more cost 10 J: put in 35 J a voxel, back 3, round trips bring 344 against 278 in the dark vacuum, stored less 34
+   ledger, foam kelvin, area, 1 kinds, two more cost 20 J: put in 70 J a voxel, back 10, round trips bring 354 against 281 in the dark vacuum, stored less 13
+   ledger, foam kelvin, area, 1 kinds, two more cost 5 J: put in 18 J a voxel, back 1, round trips bring 341 against 281 in the dark vacuum, stored less 44
+   four voxels round a corner, every state counted; c against what turning one wall over costs, and by how much the sum lies too high, in 100 of what the lit walls cost:
+      price 3.3: 0.05: +0.3 (lit 0.47), 0.10: +1.2 (lit 0.43), 0.20: +5.4 (lit 0.32), 0.25: +8.4 (lit 0.26), 0.30: +11.5 (lit 0.21), 0.50: +21.0 (lit 0.09), 0.80: +25.1 (lit 0.05), 1.20: +23.5 (lit 0.04)
+         the sums for the full and for the dark vacuum are level at 0.234 of it; with every state counted the walls are lit 0.28 of the time there, and a quarter of the time at 0.258
+      price 4.0: 0.05: +0.3 (lit 0.47), 0.10: +1.2 (lit 0.43), 0.20: +5.4 (lit 0.32), 0.25: +8.4 (lit 0.26), 0.30: +11.7 (lit 0.20), 0.50: +21.6 (lit 0.09), 0.80: +26.0 (lit 0.05), 1.20: +24.6 (lit 0.03)
+         the sums for the full and for the dark vacuum are level at 0.244 of it; with every state counted the walls are lit 0.26 of the time there, and a quarter of the time at 0.256
+Added after: what a pair of halves may cost a voxel (walls) or a corner (seams; along, ends, apart: with the charge going along), by two plain states of the vacuum
+   walls foam kelvin 16 voxels, alike, a pair 194 J.  1 kinds: floor 19 J (0.02 beats), level 23 J, 0.40 of a link turned over, sea for 1.0 of the price. 24 kinds: floor 453 J (0.50 beats), level 1059 J, 0.75 of a link turned over, sea for 1.3 of the price
+   walls foam kelvin 16 voxels, area , a pair 199 J.  1 kinds: floor 20 J (0.02 beats), level 27 J, 0.64 of a link turned over, sea for 1.0 of the price. 24 kinds: floor 477 J (0.53 beats), level not found
+   walls foam 1      16 voxels, alike, a pair 185 J.  1 kinds: floor 16 J (0.02 beats), level 20 J, 0.39 of a link turned over, sea for 1.0 of the price. 24 kinds: floor 380 J (0.42 beats), level 883 J, 0.72 of a link turned over, sea for 1.1 of the price
+   walls foam 1      16 voxels, area , a pair 210 J.  1 kinds: floor 21 J (0.02 beats), level not found. 24 kinds: floor 505 J (0.56 beats), level not found
+   walls foam 2      16 voxels, alike, a pair 175 J.  1 kinds: floor 14 J (0.02 beats), level 17 J, 0.32 of a link turned over, sea for 1.0 of the price. 24 kinds: floor 331 J (0.37 beats), level 609 J, 0.48 of a link turned over, sea for 1.1 of the price
+   walls foam 2      16 voxels, area , a pair 207 J.  1 kinds: floor 20 J (0.02 beats), level 29 J, 0.33 of a link turned over, sea for 1.0 of the price. 24 kinds: floor 479 J (0.53 beats), level not found
+   walls foam 3      16 voxels, alike, a pair 184 J.  1 kinds: floor 16 J (0.02 beats), level 19 J, 0.31 of a link turned over, sea for 1.0 of the price. 24 kinds: floor 380 J (0.42 beats), level 726 J, 0.48 of a link turned over, sea for 1.1 of the price
+   walls foam 3      16 voxels, area , a pair 208 J.  1 kinds: floor 20 J (0.02 beats), level 27 J, 0.20 of a link turned over, sea for 1.0 of the price. 24 kinds: floor 488 J (0.54 beats), level 1483 J, 0.45 of a link turned over, sea for 1.3 of the price
+   seams foam kelvin 16 voxels, alike, a pair 1769 J.  1 kinds: floor 133 J (0.15 beats), level 200 J, 0.29 of a link turned over, sea for 1.0 of the price. 24 kinds: floor 3180 J (3.52 beats), level not found
+   seams foam kelvin 54 voxels, alike, a pair 1769 J.  1 kinds: floor 131 J (0.14 beats), level 196 J, 0.28 of a link turned over, sea for 1.0 of the price. 24 kinds: floor 3142 J (3.48 beats), level not found
+   seams foam 1      16 voxels, alike, a pair 1876 J.  1 kinds: floor 125 J (0.14 beats), level 190 J, 0.29 of a link turned over, sea for 1.0 of the price. 24 kinds: floor 3011 J (3.33 beats), level not found
+   seams foam 2      16 voxels, alike, a pair 2034 J.  1 kinds: floor 149 J (0.17 beats), level 251 J, 0.52 of a link turned over, sea for 1.0 of the price. 24 kinds: floor 3579 J (3.96 beats), level not found
+   along foam kelvin 16 voxels, alike, a pair 2949 J.  1 kinds: floor 676 J (0.75 beats), level not found. 24 kinds: floor 16229 J (17.97 beats), level not found
+   along foam 1      16 voxels, alike, a pair 3126 J.  1 kinds: floor 502 J (0.56 beats), level not found. 24 kinds: floor 12047 J (13.34 beats), level not found
+   along foam 2      16 voxels, alike, a pair 3390 J.  1 kinds: floor 539 J (0.60 beats), level not found. 24 kinds: floor 12946 J (14.33 beats), level not found
+   ends  foam kelvin 16 voxels, alike, a pair 1769 J.  1 kinds: floor 203 J (0.22 beats), level not found. 24 kinds: floor 4862 J (5.38 beats), level not found
+   ends  foam 2      16 voxels, alike, a pair 2034 J.  1 kinds: floor 189 J (0.21 beats), level not found. 24 kinds: floor 4526 J (5.01 beats), level not found
+   ends  foam 3      16 voxels, alike, a pair 1892 J.  1 kinds: floor 187 J (0.21 beats), level not found. 24 kinds: floor 4476 J (4.96 beats), level not found
+   apart foam kelvin 16 voxels, alike, a pair 1769 J.  1 kinds: floor 153 J (0.17 beats), level 345 J, 0.43 of a link turned over, sea for 1.0 of the price. 24 kinds: floor 3668 J (4.06 beats), level not found
+   apart foam 2      16 voxels, alike, a pair 2034 J.  1 kinds: floor 158 J (0.17 beats), level not found. 24 kinds: floor 3784 J (4.19 beats), level not found
+   apart foam 3      16 voxels, alike, a pair 1892 J.  1 kinds: floor 153 J (0.17 beats), level 409 J, 0.56 of a link turned over, sea for 1.0 of the price. 24 kinds: floor 3683 J (4.08 beats), level not found

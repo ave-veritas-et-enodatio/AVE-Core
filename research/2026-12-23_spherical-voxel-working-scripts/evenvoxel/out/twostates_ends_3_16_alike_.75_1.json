@@ -1,0 +1,33 @@
+{
+ "net": "ends",
+ "foam": 3,
+ "voxels": 16,
+ "by_area": false,
+ "steps": 0.75,
+ "price": 2.25,
+ "factor": 1.0,
+ "links": 12.75,
+ "draws": 20,
+ "over_right": 0.6285180583774448,
+ "error": 0.015674930785393826,
+ "overlap": 0.5241384932550124,
+ "turned": [
+  0.30302164011800414,
+  0.5489128848835207
+ ],
+ "pair_in_joules": 1891.798331701339,
+ "rows": [
+  {
+   "kinds": 1,
+   "floor": 0.09859106798077566,
+   "level": null,
+   "share": null
+  },
+  {
+   "kinds": 24,
+   "floor": 2.366185631538616,
+   "level": null,
+   "share": null
+  }
+ ]
+}

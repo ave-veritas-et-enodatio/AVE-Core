@@ -1,0 +1,37 @@
+{
+ "net": "apart",
+ "foam": "kelvin",
+ "voxels": 16,
+ "places": 96,
+ "links": 192,
+ "rings": 112,
+ "by_area": false,
+ "steps": 0.75,
+ "price": 2.3838,
+ "level": -13.118834676658082,
+ "one_link": [
+  0.4452408496609545,
+  0.45593119101567575
+ ],
+ "starts": 2,
+ "seed": 1,
+ "ends_right": 0,
+ "ends_wrong": 2,
+ "lowest_wrong": 0.07191132559006519,
+ "wrong_rings_there": 12,
+ "right_spread": null,
+ "chance": [
+  0.5734811277694689,
+  0.5734811277694689
+ ],
+ "all": [
+  [
+   0.07675086956389521,
+   14
+  ],
+  [
+   0.07191132559006519,
+   12
+  ]
+ ]
+}
