@@ -11,6 +11,8 @@ Prereg-commit: `8e510c0ea` (Q2117 to Q2124)
 **Put in by hand:** the list is section 7.
 **Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *Mine*: un-audited. *By hand*: worked on paper. *By head*: an estimate. *Added after*: not among the fixed lines. At $3.5\times10^{-29}$ m a hop is 452 J, a step of the light electron 194 J, a whole unit on a voxel 903 J.
 
+**Corrected 2026-12-26, 09:27Z,** after an independent check of the row's note and after I had found a slip of my own: `research/2026-12-26_what-an-independent-check-corrects-in-the-row-of-voxels-and-in-the-vacuum-full-of-rings_note.md`. Each place below has its remark. The answer stays.
+
 **Where this stands with Grant.** Question 259 comes out of the result that *Grant* was told at 06:44Z (section 9PJ). *Taking it next was my pick, offered to the coordinator at 07:46Z, and not Grant's.* *Grant* can redirect it. It belongs to *Grant's* bonds that "remember the twist, but converge with 2 full rotations" (18:39Z on the 25th).
 
 ## 1. In short
@@ -37,10 +39,10 @@ Prereg-commit: `8e510c0ea` (Q2117 to Q2124)
 
 ## 4. The fixed lines and what became of them
 
-Six hold. Two fail in a number, and neither carries the answer.
+Seven hold. One fails in a number, and it does not carry the answer. (*Corrected 09:27Z.* At first two were listed as failing. Q2118 had failed by a slip in my script.)
 
 - Frozen (Q2117): "contacts alone leave a leash: on Kelvin's foam, where rows do not cross, with six-sided and square walls alike or unlike by any factor and at any strength, a long row costs at least 0.03 of a unit's price a voxel (27 J) more than the vacuum it runs through. Where rows may cross, with walls alike, at every strength at which a row could pay for itself a unit standing on every voxel with all walls lit lies at least 0.5 of a unit's price a voxel lower than rings and than nothing" **Holds.** 0.066 of a unit's price (59 J) with walls alike, 0.034 (31 J) at the least. Units that stand on every voxel lie 0.59 lower, 1.5 in the best pattern I found.
-- Frozen (Q2118): "the ends' own pairs do not free the row: in the vacuum of Q2095 on Kelvin's foam, at the price where the electron is light, one wall of the wrong sign costs more than nought and, shared among its seams, gives a hold under 8 J, half of what a leash of 59 J asks for" **Fails in the number.** The hold is 10 to 15 J with an electron and a positron counted, half that for one kind of end. That is two thirds to all of what a leash of 59 J asks for (section 5).
+- Frozen (Q2118): "the ends' own pairs do not free the row: in the vacuum of Q2095 on Kelvin's foam, at the price where the electron is light, one wall of the wrong sign costs more than nought and, shared among its seams, gives a hold under 8 J, half of what a leash of 59 J asks for" **Holds** (*corrected 09:27Z*). The hold is 5.0 to 7.6 J for an electron with its positron. *At first this said 10 to 15 J and "fails":* my script had counted the pair twice. A count of all states of two and of three voxels settles it (`rg_count.py`), and the independent check has 5 to 6.5 J with other code.
 - Frozen (Q2119): "the tipping point: with walls alike on Kelvin's foam the two sums cross at a hold between 0.22 and 0.30 of a lit wall's cost, and on cubes at 0.500" **Holds.** 0.256 and 0.500.
 - Frozen (Q2120): "the second line's own ring current frees the row: on Kelvin's foam with its own areas, gaps and seams, with the strong push as in section 9CM and with the line, its label and its two halves all paid for, the hold is at least 10 times what the tipping point asks for, at $3.5\times10^{-29}$ m and at $10^{-31}$ m" **Holds.** 13.7 to 17.7 times and 17.5 to 23.1 times.
 - Frozen (Q2121): "the pairs stay tied: four voxels round a corner of Kelvin's foam, lines and pairs in full, contacts that give nothing, costs as in Q2120: the pair of a lit wall is tied with a probability of at least 0.98, with no end there and with two. The four states of two ends that stand still lie within 0.1 hop, and the next level at least 10 hops above" **Holds.** At least 0.997, within 0.03 hop, and 32 hops.
@@ -57,7 +59,8 @@ Six hold. Two fail in a number, and neither carries the answer.
 - **Rings that form and part take the leash away** (*standard* for lines that count odd or even). In a still, dark vacuum a line costs something for every wall. In a vacuum where about every second wall is lit at any moment one path more makes no difference. The change comes where the ring current's hold passes about a quarter of what a lit wall costs.
 - **What drives the rings.** The second line is the strands' own line, and their ring current is as strong as the strong push that is measured (section 9CM). On Kelvin's foam a ring in the wrong step costs 34 to 37 hops, a line 1.6 to 6.6 hops for each wall, and its two halves 1.5 hops more. That is 14 to 18 times over the change at $3.5\times10^{-29}$ m, and more for finer voxels.
 - **So the vacuum was full of rings all along,** and not because a ring of three is 108 J cheaper. *Section 9CM had said it for lines without units. I had not put the two together in section 9PJ.*
-- *The ends' own pairs* (Q2118) are stronger than I had thought. Where rows may not cross, and at one strength of contact, they might just about free a row by themselves. I leave that open, since nothing hangs on it.
+- *The ends' own pairs* (Q2118) hold a seam with 5.0 to 7.6 J. That is a third to a half of what a leash of 59 J asks for. For the least leash, 31 J, it is two thirds to nearly all, so where rows may not cross, and at one strength of contact, it stays close. I leave that open, since nothing hangs on it. (*Corrected 09:27Z,* the numbers were twice as high.)
+- *Contacts that store* (*added 09:27Z, the independent check's point*). "Plain" is here a contact that pushes units and stores nothing. A contact that mostly stores, with some 15 times a voxel's own inertia, brings a wall's cost under the 20 to 25 J that the ends' own pairs can carry. The row is then soft and lags two voxels behind. That is a second way to free a row, besides the one exact make. It asks for heavy contacts.
 
 ## 6. What has to come along
 
@@ -72,7 +75,7 @@ Six hold. Two fail in a number, and neither carries the answer.
 - *What follows.* No leash and no trail. An electron's two states are alike to the last digit. Its half sits on its own voxel, where the row that lay still had spread it over six. One light electron and its positron come out as in section 9PJ, at the same price.
 - **The rings do the tying themselves.** An untied pair stops the ring moves at all seams of its wall. That costs 30,000 to 50,000 J (*by hand*), against 900 J for what could untie it. So the contacts need not give anything, and it does not matter how firmly walls hold twisting.
 - **A voxel is an ordinary thing then.** Four voxels round a corner were built from moves inside single voxels only, and no voxel ever changes the sign of what another does. Out come ends with half a unit that can not share a state. *So what is left of exclusion is a rule inside one voxel:* two halves on it trade places with a minus.
-- **Without that minus there is no ring current to begin with,** on a foam whose walls are alike from both sides. The half turn that swaps two voxels of a seam then turns the sign of its ring move over. That is section 9CU once more, from another side.
+- **Without that minus there is no ring current to begin with,** on a foam whose walls are alike from both sides. *Narrowed 09:27Z, the independent check's point:* that takes a line that reads the same when its wall is turned round, as put in here. With a line that turns its sign as well, halves that trade places plainly light every wall by one rule, too. If the line is nothing but the pair, that way is shut again. The half turn that swaps two voxels of a seam then turns the sign of its ring move over. That is section 9CU once more, from another side.
 - **The sign of the ring current matters too** (*the second reader's, by hand; worked once more here*). As put in, it goes with the minus, and one light electron comes out at a price of 14 steps. Turned over, two come out, at 6.
 - **Two ends on one voxel pull on each other** (*added after* Q2124 failed). Their halves can add to nought, and then the voxel saves 680 J, 3.5 steps. Pairs of electrons would gather by themselves only from 27 steps on (*the usual simple reckoning*). So the electron stays light, with 0.1 step less on a price that is set by hand anyway. *By head:* a pull that reaches one voxel far is nothing that could be measured.
 
@@ -88,6 +91,7 @@ Six hold. Two fail in a number, and neither carries the answer.
 | lines that count odd or even, walls alike from both sides | the same |
 | | the strands' ring current takes the pairs along, and its sign agrees with the minus |
 | the price of an end, from the measured weight; Planck's constant | the same |
+| steps as strong as pairs (*missing here until 09:27Z*) | the same |
 
 *So the second line and the tie are one thing.* A line that crosses a wall is a tie that is switched on. That comes close to *Grant's* words of 18:39Z on the 25th, bonds of "fixed orientation/phase" that "remember the twist, but converge with 2 full rotations". If it is so there are no bare lines, and "no line without its pair" needs no reason of its own. *That is my reading, and it is not shown.*
 
@@ -97,7 +101,7 @@ At $3.5\times10^{-29}$ m, counted from a dark vacuum in which nothing is lit and
 
 - **Each voxel of the vacuum.** *In:* 4,800 to 6,400 J for its lines and 2,400 J for its halves. *Out:* 92,000 to 99,000 J from the ring current. *Stored:* 83,000 to 92,000 J less than the dark vacuum. **No gap,** as long as no line can cross a wall without its pair. What pays is the strands' own ring current, as strong as the strong push that is measured. *That there are strands is put in, and so is the pair.* If a wall could leave the pair out, bare lines would have the same ring current and lie 2,300 J a voxel lower, and nobody would pay that.
 - **The electron's row.** *In, stored, out:* nothing for its length. The 903 J a voxel of section 9PJ fall away with the row.
-- **An electron at rest.** *In:* 2,710 J, its price, with the 340 J for its own half in it. *Won back by its moves:* all but $8.2\times10^{-14}$ J, which is *stored*. **The match, to 1 part in $3.3\times10^{16}$, is set by hand** to the measured weight, as before.
+- **An electron at rest.** *In:* 2,710 J, its price, with the 340 J for its own half in it. *Won back by its moves:* all but $8.2\times10^{-14}$ J, which is *stored*. **The match, to 1 part in $3.3\times10^{16}$, is set by hand** to the measured weight, as before. *Corrected 09:27Z, the independent check's point:* light's speed fixes how strong a pair is, 194 J, and not a step. The price is 14 steps. So 2,710 J is for steps as strong as pairs, and that is put in. With steps a tenth as strong it is 271 J, at the same speed of light.
 - **With contacts alone.** 31 to 59 J for every voxel between the electron and its positron, **paid by nobody.**
 - *What such a sum weighs,* 90,000 J less in every voxel, is the old question of what an empty vacuum weighs. It is as open here as for light's own waves, and parked.
 
@@ -114,7 +118,7 @@ At $3.5\times10^{-29}$ m, counted from a dark vacuum in which nothing is lit and
 ## 10. What failed, and what I had overlooked
 
 - **The pull between two ends on one voxel** (Q2124). Halves that cost something on a voxel cost less when they cancel. I had counted the cost and not that.
-- **The ends' own pairs** are four times stronger than my estimate by head (Q2118).
+- **The ends' own pairs** are twice as strong as my estimate by head (Q2118), and my script had them twice as strong again: it counted an electron with its positron two times (*corrected 09:27Z*).
 - **In the script for Q2117** I first took the wrong ring of six-sided walls to fill the foam. Flat rings fill it, and they gain more.
 - **Who pays for the halves.** I had said that the ring current does, and left out that bare lines would have it for less. The second reader caught it.
 - **"Contacts alone never free a row"** was too strong. I sent it so to the second reader, and then found the one make of contact that does.

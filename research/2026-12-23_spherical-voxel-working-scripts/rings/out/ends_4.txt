@@ -1,8 +1,8 @@
-128 voxels, walls alike  , price 14.00, wall with 4 corners: wrong sign costs 0.5996 steps, hold 0.0750 steps = 14.54 J
-128 voxels, walls alike  , price 14.00, wall with 6 corners: wrong sign costs 0.7402 steps, hold 0.0617 steps = 11.97 J
-128 voxels, walls alike  , price 18.20, wall with 4 corners: wrong sign costs 0.2723 steps, hold 0.0340 steps = 6.60 J
-128 voxels, walls alike  , price 18.20, wall with 6 corners: wrong sign costs 0.3503 steps, hold 0.0292 steps = 5.66 J
-128 voxels, walls by area, price 14.00, wall with 4 corners: wrong sign costs 0.4100 steps, hold 0.0512 steps = 9.94 J
-128 voxels, walls by area, price 14.00, wall with 6 corners: wrong sign costs 0.9402 steps, hold 0.0783 steps = 15.20 J
-128 voxels, walls by area, price 18.20, wall with 4 corners: wrong sign costs 0.2004 steps, hold 0.0250 steps = 4.86 J
-128 voxels, walls by area, price 18.20, wall with 6 corners: wrong sign costs 0.4210 steps, hold 0.0351 steps = 6.81 J
+128 voxels, walls alike  , price 14.00, wall with 4 corners: wrong sign costs 0.2998 steps, hold 0.0375 steps = 7.27 J
+128 voxels, walls alike  , price 14.00, wall with 6 corners: wrong sign costs 0.3701 steps, hold 0.0308 steps = 5.98 J
+128 voxels, walls alike  , price 18.20, wall with 4 corners: wrong sign costs 0.1362 steps, hold 0.0170 steps = 3.30 J
+128 voxels, walls alike  , price 18.20, wall with 6 corners: wrong sign costs 0.1751 steps, hold 0.0146 steps = 2.83 J
+128 voxels, walls by area, price 14.00, wall with 4 corners: wrong sign costs 0.2050 steps, hold 0.0256 steps = 4.97 J
+128 voxels, walls by area, price 14.00, wall with 6 corners: wrong sign costs 0.4701 steps, hold 0.0392 steps = 7.60 J
+128 voxels, walls by area, price 18.20, wall with 4 corners: wrong sign costs 0.1002 steps, hold 0.0125 steps = 2.43 J
+128 voxels, walls by area, price 18.20, wall with 6 corners: wrong sign costs 0.2105 steps, hold 0.0175 steps = 3.40 J

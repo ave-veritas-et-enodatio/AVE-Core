@@ -14,6 +14,8 @@ Prereg-commits: `47b4f5411` (Q2079 to Q2086), `80810c53f` (Q2087 to Q2089), `811
 
 **Whose choice.** *Grant*, 18:39Z on the 25th: "what if the bonds are fixed orientation/phase, and they remember the twist, but converge with 2 full rotations?" One reading of it, a wall that swaps two wires, is out (section 9PI). This is the other: a wall that turns the electron by half a turn. *The pick, and the three tests, are the coordinator's* (04:28Z on the 26th), after *Grant's* "Ok, so if weight is a proposed measurement, what's next" (04:27Z).
 
+**Corrected 2026-12-26, 09:27Z,** after an independent check: `research/2026-12-26_what-an-independent-check-corrects-in-the-row-of-voxels-and-in-the-vacuum-full-of-rings_note.md`. Its three results stand, each with a condition. Each place below has its remark.
+
 ## 1. In short
 
 ![A row of voxels through a foam, with half a unit left over at both ends, and a row closed round three voxels](2026-12-23_spherical-voxel-working-scripts/row-end/half_left_over_in_foam.png)
@@ -24,7 +26,7 @@ Prereg-commits: `47b4f5411` (Q2079 to Q2086), `80810c53f` (Q2087 to Q2089), `811
 |---|---|---|
 | The half unit travels with the electron | **Yes** | walls hold twisting about as firmly as sliding. Plain flat walls do not |
 | One light electron, with a matching positron | **Yes** | voxels roll on each other at their walls, and two electrons can't share a place |
-| Two electrons can't share a place | **The row asks for it. Nothing here supplies it** | on a foam, a row that ends in half a unit can close round three voxels only if its ends exclude each other. What in a voxel does that is open |
+| Two electrons can't share a place | **The row asks for it. Nothing here supplies it** | on a foam, a row that ends in half a unit can close round three voxels only if its ends exclude each other. What in a voxel does that is open. *Condition added 09:27Z:* what runs along with the row must read the same when a wall is turned round, as put in here. A line that turns its sign would let ends close every seam that share a place. For ends of one and the same kind the rule holds whatever sits on the wall |
 
 - **Two things put in by hand become one.** The half unit does not bring exclusion by itself. But on a foam three voxels meet at every seam, and there the row can not do without it. With two units on each voxel a row ends in a whole unit, and then it is the other way round: the ends must *not* exclude. *What ends in half a turn excludes and what ends in a whole turn does not* is nature's own rule.
 - **It also makes the positron match.** With exclusion a wall can hand on the same arrow whoever walks through, and electron and positron come out alike. *Measured:* alike to 8 parts in a billion.
@@ -39,6 +41,8 @@ Prereg-commits: `47b4f5411` (Q2079 to Q2086), `80810c53f` (Q2087 to Q2089), `811
 | An electron at rest | 2,710 J, its price (2,840 to 3,030 J without order) | all but $8.2\times10^{-14}$ J, by its moves | $8.2\times10^{-14}$ J, its weight | no gap, but the match, to 1 part in $3.3\times10^{16}$, is set by hand to the measured weight |
 | Each voxel on a row | 903 J for its unit, if its inertia is $\hbar d/c$ | nothing, by contacts that store; 1.4 times its strength by a contact of the magnet kind | the rest | **nobody.** A contact would have to give 645 J at each wall that the row crosses |
 | Exclusion | nothing | nothing | nothing | no gap. A vacuum with it lies 10 to 36 J a voxel lower than one without, but that is a difference between two kinds of hardware and is never given off |
+
+*Corrected 09:27Z, all three from the independent check.* Light's speed fixes how strong a pair is, 194 J, and not a step. The price is 14 steps, so 2,710 J is for steps as strong as pairs, *which is put in*; at a tenth of that it is 271 J. Contacts that store do win something back: they cut the 903 J to 220, 71, 11 and 3 J at 1, 4, 30 and 100 times a voxel's own inertia, and never under nought. A contact of the magnet kind strong enough to pay would fill the whole foam with rows, 1,000 to 1,700 J a voxel lower. *Since section 9PL the row that lies still is gone in any case.*
 
 ## 2. The fixed lines and what became of them
 
@@ -84,6 +88,7 @@ Thirteen hold and six fail. *Could hardly fail:* Q2083 (it did, as written), Q20
 | Lines that count only odd or even, and walls that treat their two sides alike | put in (section 9CM for the lines) |
 | A line that just pays for itself | put in, and nobody pays |
 | The price of an end | set by the measured weight |
+| Steps as strong as pairs (*missing here until 09:27Z*) | put in |
 | Planck's constant | an input |
 
 **Which lines the row runs along** is not free either. *Found by the thread "Document the key vacuum framings":* a W ends one of light's lines and has a whole unit. So the row can not run along light's own lines. It has to run along the second line, the one that electrons, neutrinos and quarks end (section 9CM).
@@ -130,9 +135,11 @@ Thirteen hold and six fail. *Could hardly fail:* Q2083 (it did, as written), Q20
 
 1. *The units do not.* If walls hand out arrows and a voxel can hold two units, all moves of lines commute (*by hand*; Levin and Wen's test, Q2085).
 2. *Two units that cancel at a crossing* give the sign of exclusion, though not a clean one (0.64 and not 1). **But what pays for a row keeps them from cancelling** (*by hand, and Q2086*).
-3. *A rule told voxel by voxel* does not (*by hand, read by nobody else*). Take any vacuum whose state follows from a rule at each voxel that reads only which of its walls carry a row and how the halves there lie. Then two ends at two places, with their halves, are one definite state, whichever of them came from where, and a swap brings it back with a plus. *A minus asks for a vacuum whose signs can not be told voxel by voxel.*
+3. *A rule told voxel by voxel* does not (*by hand, read by nobody else*). Take any vacuum whose state follows from a rule at each voxel that reads only which of its walls carry a row and how the halves there lie. Then two ends at two places, with their halves, are one definite state, whichever of them came from where, and a swap brings it back with a plus. *A minus asks for a vacuum whose signs can not be told voxel by voxel.* (*Narrowed 09:27Z, the independent check's point:* that is true for voxels that read only their own walls and halves. With one yes or no more on each seam, read by its three voxels, the minus can be told place by place. Levin and Wen's net of 2003 does it. So one way is shut, and not the near ways in general.)
 
 **And it can not be left out** (*standard*). Half a unit and a vacuum that holds ask for exclusion: that is Pauli's reason of 1940. Section 4 is another one, for a foam at rest.
+
+*Corrected 09:27Z, the independent check's point.* Pauli's reason takes relativity as given, and a foam at rest does not have it. Half units that share places can be light on a foam with a vacuum that holds, if their pairs are made plainly. What does ask for exclusion is *the electron's own equation,* in which pairs are odd in the wave: without exclusion the levels of a wave and of its opposite would have to stay over nought together, and an odd part can not do that. This holds on every net.
 
 ## 7. What I had wrong
 

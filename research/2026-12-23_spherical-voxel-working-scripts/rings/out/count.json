@@ -1,0 +1,23 @@
+[
+ {
+  "case": "two voxels",
+  "price": 14.0,
+  "electron_and_positron": -0.14267539047279637,
+  "its_own_opposite": -0.07133769523638635,
+  "formula": -0.14267539047279598
+ },
+ {
+  "case": "one seam, last wall +1",
+  "price": 5.0,
+  "electron_and_positron": -1.2873015219859125,
+  "its_own_opposite": -0.6436507609929533,
+  "formula": -1.2873015219859099
+ },
+ {
+  "case": "one seam, last wall -1",
+  "price": 5.0,
+  "electron_and_positron": -1.065125189341598,
+  "its_own_opposite": -0.5325625946707944,
+  "formula": -1.0651251893415896
+ }
+]

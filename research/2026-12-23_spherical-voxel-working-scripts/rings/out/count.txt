@@ -1,0 +1,3 @@
+two voxels             price 14.0: electron and positron -0.142675, its own opposite -0.071338, the sum of re_rule -0.142675
+one seam, last wall +1 price  5.0: electron and positron -1.287302, its own opposite -0.643651, the sum of re_rule -1.287302
+one seam, last wall -1 price  5.0: electron and positron -1.065125, its own opposite -0.532563, the sum of re_rule -1.065125
