@@ -1,0 +1,4 @@
+walls alike    13824 waves: pull 3.49 steps (677 J); pairs gather above 27.0 steps; an end of each half on 0.033 of the voxels, which takes 0.12 steps off the price of 14.0
+walls alike   110592 waves: pull 3.49 steps (677 J); pairs gather above 27.0 steps; an end of each half on 0.033 of the voxels, which takes 0.12 steps off the price of 14.0
+walls by area  13824 waves: pull 3.49 steps (677 J); pairs gather above 26.9 steps; an end of each half on 0.037 of the voxels, which takes 0.13 steps off the price of 14.0
+walls by area 110592 waves: pull 3.49 steps (677 J); pairs gather above 26.8 steps; an end of each half on 0.037 of the voxels, which takes 0.13 steps off the price of 14.0

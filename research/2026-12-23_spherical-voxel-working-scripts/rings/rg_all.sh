@@ -12,3 +12,4 @@ for part in tied table walk; do
     python3 rg_corner.py $part      | tee "$RG_OUT/corner_$part.txt"
 done
 python3 rg_blind.py                 | tee "$RG_OUT/blind.txt"
+python3 rg_pull.py                  | tee "$RG_OUT/pull.txt"

@@ -1,0 +1,42 @@
+[
+ {
+  "walls": "alike",
+  "waves": 13824,
+  "pull": 3.4921135179229332,
+  "pull_J": 677.470022477049,
+  "price": 14.0,
+  "gathers_above": 27.010522032925756,
+  "ends_a_voxel_for_each_half": 0.03295377837531161,
+  "added_to_the_price": -0.1150783349310621
+ },
+ {
+  "walls": "alike",
+  "waves": 110592,
+  "pull": 3.4921135179229332,
+  "pull_J": 677.470022477049,
+  "price": 14.0,
+  "gathers_above": 26.982023066118323,
+  "ends_a_voxel_for_each_half": 0.03295582041235339,
+  "added_to_the_price": -0.11508546595621981
+ },
+ {
+  "walls": "by area",
+  "waves": 13824,
+  "pull": 3.4921135179229332,
+  "pull_J": 677.470022477049,
+  "price": 14.000000000000005,
+  "gathers_above": 26.865431116937906,
+  "ends_a_voxel_for_each_half": 0.03680200596444838,
+  "added_to_the_price": -0.1285167825151306
+ },
+ {
+  "walls": "by area",
+  "waves": 110592,
+  "pull": 3.4921135179229332,
+  "pull_J": 677.470022477049,
+  "price": 14.000000000000005,
+  "gathers_above": 26.836993099584276,
+  "ends_a_voxel_for_each_half": 0.03680403226550909,
+  "added_to_the_price": -0.12852385858845608
+ }
+]
