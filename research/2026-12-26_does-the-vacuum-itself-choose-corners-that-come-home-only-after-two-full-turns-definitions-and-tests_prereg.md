@@ -45,3 +45,23 @@ All levels of questions 157 to 159 and 157b, among them on the smallest whole fo
 **What would change.** *If Q2400 holds:* the half unit at a corner need not be put in. It is enough that a corner clicks by a third and remembers a full turn, and the vacuum's energy picks corners that need two. *If it misses:* the half unit stays put in as it was. *Either way* the minus for two different ends at one corner is put in, no part of a voxel is named that clicks, it is no support for voxels, and a second reader goes over it.
 
 *Not asked here:* how a corner gets its kind. A corner keeps it as long as it lives, so the vacuum can only choose where corners are made, when voxels swap neighbors or a new voxel arrives.
+
+## 6. Added 18:01Z, before its runs: the whole flip rule as a plain gate (question 157d)
+
+**By hand.** *The rule as a row of switches.* Give each corner eight switches, its four seams (lit or dark) and the four states an end can be in (electron or positron, up or down). A crossing flips two of them at each of its two corners, its seam and its state, and counts a minus for every switch that is on and stands between the two in the row. By `co_flip.py rule` this alone gives the levels of ends that exclude each other everywhere, on four corners with 0, 2 and 4 electrons more, six levels each, to $10^{-13}$. It holds the half unit at the corner and the minus for two different ends in one rule.
+
+*The minus as a bit.* Now put in no minus at all. Give the corner **one bit of memory** instead, and let each crossing *turn that bit over* where the rule above counts a minus. That is a plain gate, an XOR of the switches between the two: on or off goes in, on or off comes out. Turning the bit over by itself, on top, changes nothing in the rule. So each corner again keeps a sign for good. If the bit's two states go together with a plus, the gate does nothing: electrons share, footprints or not. If they go together with a minus, every turn of the bit counts one, and that is the flip rule: electrons exclude, exactly. **No sign is put in, and both cases are states of one and the same hardware.** Which one a vacuum is made of is a matter of energy.
+
+*Many kinds.* Let every kind have its own four switches in the row. Where all bits count a plus, and where all count a minus, the kinds do not feel each other, and the energy is that of one kind times their number. So the lead for each kind is that of one kind.
+
+*What this asks again.* It is question 156 (does a vacuum of half units settle on exclusion by itself), in which both sides now belong to one hardware and mixes are possible. Its deciding lines miss as written, since the endless net can't be had by adding up small pieces. *So here too the endless net stays open.*
+
+**Seen before:** four corners, uneven seams (draw 1726): all minus -4.6079, all plus -4.1462, for the piece as a whole. Smallest whole foam, step 0.75, price 3: all minus -1.3407, all plus -1.1967 for one corner (from question 157, a plus and no turn). Kelvin's voxel closed on itself: all minus -1.3113 on the mean over the ways to close, all plus -1.2209 in the like mean. *Not seen:* any mix.
+
+**Lines, fixed before the run.** *Which decides:* **Q2405.**
+
+- **Q2405, it decides.** Smallest whole foam, step 0.75, price 3, one kind: with 1, 2, 3, 4 or 5 corners whose bit counts a plus the lowest level lies at least 0.02 above that with none.
+- **Q2406.** Every further such corner raises it.
+- **Q2407.** Four corners, uneven seams, three draws, all sixteen patterns: turning any one corner from minus to plus raises the lowest level.
+
+**What would change.** *If Q2405 holds:* on every piece tried the vacuum picks the minus everywhere, and what is put in for exclusion is a gate and a bit, with no sign and no half unit. *If it misses:* the vacuum is a mix, or its corners share, and the sign stays put in. *Put in either way:* which switches there are and what flips them; that the bit's two states weigh the same; never two ends in one and the same state at one corner, which is what a switch says.
