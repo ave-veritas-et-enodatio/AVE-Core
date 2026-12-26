@@ -1,0 +1,4 @@
+walls alike steps 0.850 of a pair, price 12.220: upper limit -24.363 (ends -33.397, halves 9.260, ends that share -0.225), dark -24.963, the limit lies 0.601 OVER it {'A square': 0.982, 'A six': 0.9837, 'B six': 0.985, 'C square': 0.9837}
+walls alike steps 1.000 of a pair, price 14.138: upper limit -20.749 (ends -29.711, halves 9.117, ends that share -0.155), dark -21.958, the limit lies 1.209 OVER it {'A square': 0.98, 'A six': 0.9818, 'B six': 0.9832, 'C square': 0.9816}
+walls area  steps 0.849 of a pair, price 12.273: upper limit -29.584 (ends -37.873, halves 8.555, ends that share -0.266), dark -29.324, the limit lies 0.261 under it {'A square': 0.9378, 'A six': 0.9916, 'B six': 0.9937, 'C square': 0.9287}
+walls area  steps 1.000 of a pair, price 14.212: upper limit -25.391 (ends -33.636, halves 8.426, ends that share -0.181), dark -25.771, the limit lies 0.380 OVER it {'A square': 0.9335, 'A six': 0.9906, 'B six': 0.9927, 'C square': 0.9234}

@@ -3,6 +3,26 @@
 **Date:** 2026-12-26, 10:27Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited; what a second lane read and found is in section 10 (added 10:41Z, with the numbers that it changes). Paper only: levels of small pieces, sums over foams. No engine, nothing followed in time, no file on `main` edited, no claim minted.
 
+> **Corrected 2026-12-26, 12:54Z, after an independent check (12:10Z, points F1 to F20; I dispute none).** The footprint stands, *on two inputs and not on one.* That 24 kinds are enough *leans to yes and is not decided.* All points, one by one: `research/2026-12-26_what-an-independent-check-corrects-in-the-footprint-step-it-stands-on-two-inputs-and-twenty-four-kinds-lean-to-yes-but-do-not-decide_note.md`. The text below is left as it was, and a "→ top" marks what has changed.
+>
+> | in this note | right |
+> |---|---|
+> | the footprint follows from "whole units only" | from that *and* from "an electron keeps its own half when it steps". And a step and the making of a pair have to leave the same state at a wall, or 24 kinds lose by 14 to 31 steps (F1) |
+> | the electron is light at a price of 13.55 and 13.59 | 14.14 and 14.21, *the check* 14.05 to 14.25. Its own half turns against the halves on its voxel, and I had counted that for the vacuum only (F2) |
+> | 15.6 and 14.3 kinds, or "fifteen to twenty" | 17.2 and 15.7, *the check* 17.7 to 18.1 and 16.0 to 16.7: some 16 to 18, give or take 3 (F3). With the jump 19 to 22 (F20) |
+> | with 24 kinds lower by 2.83 and 3.43 steps, "holds" | by 1.95 and 2.46, where the two ways of adding up differ by 2.33 and 2.70. **Q2128 is not decided** (F3) |
+> | Q2127 holds | only by the way of adding up that I brought in after Q2131 had failed (F3) |
+> | steps half as strong, one and a half times, twice: 8.1 and 9.1, 0.2 and 0.6, −1.3 and −0.9 | 6.0 and 6.8, −0.2 and +0.2, −1.5 and −1.1 (F5). The middle row was added after the lines (F17) |
+> | level at an inertia of 0.31, none by area | 0.65 and 0.57, *the check* 0.70 and 0.59 (F5) |
+> | a voxel's rim needs half of $\hbar d/c$ | some 1.0, with all halves that it holds (section 9PN) |
+> | a true upper limit 0.65 under the dark sum by area, 0.26 over it with walls alike | 0.38 and 1.21 over it (F6) |
+> | a corner of four voxels speaks for the rings | it says nothing at the foam's own ratio of steps to walls (F7) |
+> | foams without order: 1.7 to 1.8 and 4.2 to 5.0 | 0.80, 0.86, 0.75 and 3.53, 2.84, 3.72. By area is the case that counts for a foam that rearranges (F8) |
+> | in 2,370 J, back 950 (960), out 1,970 (2,100), stored 548 (684) less | in 2,370 J (2,370), back 970 (985), out 1,780 (1,875), stored 380 (490) less, give or take 200. Two states are compared, so *nobody pays* (F14) |
+> | an electron at rest: 2,620 J (2,710) | 2,740 J (2,840), matched to 1 part in $3.3\times10^{16}$ |
+> | halves that share make no ring | if a wall reads alike from both sides. With an arrow on each wall they do (F13) |
+> | light, the neutrino and the W fit | they could not have done otherwise (F12) |
+
 Prereg-file: `research/2026-12-26_is-the-tied-pair-at-a-wall-the-footprint-of-a-half-that-stepped-over-it-and-can-the-round-trips-of-all-known-particles-keep-such-rings-going-definitions-and-tests_prereg.md`
 Prereg-commit: `76f0e41ad` (Q2125 to Q2132)
 
@@ -16,9 +36,9 @@ Prereg-commit: `76f0e41ad` (Q2125 to Q2132)
 ## 1. In short
 
 - **If a voxel can hold whole units only, a wall holds a tied pair because something with half a unit stepped over it.** An electron is one loose half. A step leaves a half behind on one side of the wall and calls for one more on the other. That is the tied pair. *It is the electron's footprint and no part of its own.* The rule "no line without its pair" goes, and so does the worry that bare lines would be cheaper.
-- **What is still put in** is what the footprint follows from: voxels that hold whole units only, and ends with half a unit that step. *That first rule does the work, and why a contact between two voxels should do such a thing is not answered.*
+- **What is still put in** is what the footprint follows from: voxels that hold whole units only, and ends with half a unit that step *and keep their half* (→ top). *That first rule does the work, and why a contact between two voxels should do such a thing is not answered.*
 - **A trail of footprints must cost nothing, or the electron hangs on it.** So rings of them have to form and part everywhere, all the time. What does it is every known thing with half a unit: pairs that appear out of the vacuum, walk round and vanish. *The strands, what fills the vacuum for them, and their ring current have no part in it any more.*
-- **The electron alone is far from enough. With walls alike it takes 15.6 kinds of particle, by area 14.3. Known are 24.** With 24 the vacuum full of rings lies 2.8 and 3.4 steps a voxel (548 and 684 J) under the dark one. *The second reader's own way* gives 17 to 20 and 15 to 18.
+- **The electron alone is far from enough. With walls alike it takes 15.6 kinds of particle, by area 14.3. Known are 24.** With 24 the vacuum full of rings lies 2.8 and 3.4 steps a voxel (548 and 684 J) under the dark one. *The second reader's own way* gives 17 to 20 and 15 to 18. (→ top: some 16 to 18, give or take 3, and the lead is not decided.)
 - **The margin is small, and it hangs on two numbers that nobody has measured.** If steps are over some one and a half times as strong as pairs, 24 kinds are not enough. And a voxel must not be too easy to turn.
 - **The same settings for the other photos:** light leaves no footprint and runs free, a neutrino leaves one and has half a unit without a charge, a W has a charge and a whole unit and leaves none. *And for the first time here the electron needs the others:* without the quarks its half unit would hang on a string.
 
@@ -47,14 +67,14 @@ Six hold. Two fail: one in a number, and one says how far my sums can be trusted
 
 - Frozen (Q2125): "the footprint is all it takes: in boxes of Kelvin's foam and of five foams without order, after 1,000 steps and pairs in any order from a dark start, with no rule about lines, every closed surface that I draw round one loose half is crossed by an odd number of tied pairs, and round none by an even one; and one seam of three voxels, all states of ends and walls counted and started dark, has as its 20 lowest levels, where turning costs nothing, those of free ends round a ring that counts plus or minus, to $10^{-8}$ of a step" **Holds.** Six foams with 200 regions each, none wrong. The seam reaches 800 of its 4,096 states, and the levels agree to $10^{-13}$.
 - Frozen (Q2126): "halves that share places get no ring from round trips: on one seam with walls that treat both sides alike the level with three quarter turns and the one with minus three are equal to $10^{-10}$ of a step at prices from 5 to 20, and with a minus between halves the two signs of the ring lie apart by more than $10^{-3}$ of a step" **Holds.** They are equal to $6\times10^{-14}$, and the two signs lie 0.222, 0.091, 0.030 and 0.015 step apart at prices of 5, 8, 14 and 20.
-- Frozen (Q2127): "one kind alone does not keep the rings going: with walls alike and by area it takes more than ten kinds" **Holds.** 15.6 and 14.3.
-- Frozen (Q2128), *the one that decides:* "with 24 kinds, steps as strong as pairs, a voxel's inertia of $\hbar d/c$ and the price at which the electron is light there, the vacuum full of rings lies lower than the dark one on Kelvin's foam, with walls alike and with walls by area" **Holds, by a small margin.** 2.83 steps lower with walls alike and 3.43 by area. *I had said beforehand* that it counts as "not decided" if the two are nearer than the sums may be off, and that this is the difference between two ways of adding up. That difference is 2.00 and 2.30.
+- Frozen (Q2127): "one kind alone does not keep the rings going: with walls alike and by area it takes more than ten kinds" **Holds.** 15.6 and 14.3 (→ top).
+- Frozen (Q2128), *the one that decides:* "with 24 kinds, steps as strong as pairs, a voxel's inertia of $\hbar d/c$ and the price at which the electron is light there, the vacuum full of rings lies lower than the dark one on Kelvin's foam, with walls alike and with walls by area" **Holds, by a small margin** (→ top: *not decided*)**.** 2.83 steps lower with walls alike and 3.43 by area. *I had said beforehand* that it counts as "not decided" if the two are nearer than the sums may be off, and that this is the difference between two ways of adding up. That difference is 2.00 and 2.30.
 - Frozen (Q2129): "the two free numbers: with 24 kinds the two vacua are level at a voxel's inertia between 0.4 and 1.0 of $\hbar d/c$, with walls alike and by area; with steps half as strong as pairs it takes less inertia, and with steps twice as strong more than $\hbar d/c$" **Fails in its first part,** and to the good side. With walls alike they are level at 0.31. By area the rings win at every inertia down to 0.25, where I stopped, since most of the cost is given back there and I would not trust the sums. The other two parts hold: with steps half as strong the rings win by 8 and 9 steps, and with steps twice as strong it takes 1.41 and 1.31 of $\hbar d/c$.
 - Frozen (Q2130): "it does not hang on Kelvin's order: on five foams without order the drive of one kind, a voxel, lies within 15 in 100 of that on Kelvin's foam" **Holds,** 9 in 100 under it to 6 over it. (In joules one of the ten cases lies 15.2 under it.)
 - Frozen (Q2131): "the ways of summing hold on small pieces: one seam with one kind, all states of ends and of tied and untied pairs counted, has its lowest level where the sums of section 4 put it, to 10 in 100 of what the pairs cost, at the ratio of inertia to drive that 24 kinds have on the foam; and one voxel with 14 walls counted in full gives what the sum over all rounds gives, to 20 in 100" **Fails, in both parts.** On one seam the sums miss by 25 to 28 in 100, since the piece has gone over to its dark state there. And the sum over all rounds gives back 3.05 and 2.98 steps a voxel, where the full count gives 1.79 and 1.45. Section 7 says what I put in its place.
 - Frozen (Q2132), *the other photos:* "the same count gives a neutrino one loose half and no charge, a W a charge and none left over, and light none, with nothing set anew" **Holds,** by hand (section 8).
 
-## 5. The balance
+## 5. The balance (→ top: every number in it but the halves' cost has changed)
 
 What a voxel of the vacuum full of rings costs and brings, against the dark vacuum, on Kelvin's foam with 24 kinds, steps as strong as pairs and a voxel's inertia of $\hbar d/c$. In steps; minus is lower.
 
@@ -76,7 +96,7 @@ What a voxel of the vacuum full of rings costs and brings, against the dark vacu
 - **The change is a jump.** Each side can hang on for a while past the point where the two are level. *The independent check* found up to a fifth for lines of this sort (its R1). That would be some 17 to 18 kinds, and 24 are known.
 - **On foams without order** (*added after,* three of them, one mean sort of voxel) the rings lie 1.7 to 1.8 steps lower with walls alike and 4.2 to 5.0 by area. *With walls alike that is less than the sums may be off by.*
 
-## 6. The two numbers that it hangs on
+## 6. The two numbers that it hangs on (→ top, and section 9PN for the two remarks)
 
 | steps against pairs | with a voxel's inertia of $\hbar d/c$ the rings lie lower by | level at an inertia of |
 |---|---|---|
@@ -92,7 +112,7 @@ What a voxel of the vacuum full of rings costs and brings, against the dark vacu
 - **"As strong" is a special case.** A wall then has one way through and not two: of the two arrows along its own line it lets one pass in each direction and stops the other (*standard,* Wilson's choice for electrons on a grid). In one dimension the electron's own waves are then exactly those of a ladder of coils and capacitors, $E=2\sin(kd/2)$, with nothing left to choose.
 - **A voxel's inertia has a floor if its unit is a turning of its body.** With $\hbar d/c$ one whole unit moves the rim at half of light's speed. A rim that must not outrun light needs half that inertia at the least, and there the rings still win, by some 1.1 and 2.2 steps between my rows for 0.4 and 0.6.
 
-## 7. How far the sums can be trusted
+## 7. How far the sums can be trusted (→ top)
 
 - **A true upper limit** (*added after,* `fp_limit.py`). For one written-down state of ends and walls I can work out the energy in full, so the lowest level lies there or lower. By area it lies 0.65 step *under* the dark sum, with nothing else needed. With walls alike it lies 0.26 *over* it, and the sums say that the rings win back another 3.0.
 - **A corner of four voxels** (*added after,* 250,000 states, `fp_corner.py`). My ring sums come out too high, by 1 to 4 in 100 of what the pairs cost as long as the piece is full of rings, and my dark sums too low, by 1 to 2 in 100. *Both errors speak against the rings,* so the margin should be larger and not smaller.
@@ -109,7 +129,7 @@ What a voxel of the vacuum full of rings costs and brings, against the dark vacu
 - **All fourteen known particles** of section 9CA fit, and so do neutrons and atoms: whatever has half a unit never shares a place, whatever has a whole one can. One particle that breaks this, seen once, would end the picture. *It is no support:* every picture with exclusion tied to half a unit has it.
 - **What it leaves alone:** why there are three families, and the weak force's grip on one half only.
 
-## 9. Energy in, stored and out, and who pays
+## 9. Energy in, stored and out, and who pays (→ top)
 
 At $3.5\times10^{-29}$ m. Walls alike, and by area in brackets. **The zero is the dark vacuum. It is a second state of the same hardware, and nobody starts from it.** So only the difference between the two says something: which of them the vacuum settles in. What an empty vacuum weighs is parked.
 
@@ -125,7 +145,7 @@ The lane that works on question 154 was asked at 10:14Z to break the two steps t
 - *The balance holds, by a smaller margin than mine.* The reader went another way: the settled cost of turning one wall over (with 24 kinds 7.9 and 9.7 steps for walls alike, 5.3 and 12.3 by area), split over the wall's seams, against the point where rings take over, which the independent check of section 9PL had sampled at 0.254 of a lit wall's cost. **That gives 17 to 20 kinds with walls alike and 15 to 18 by area,** where I have 15.6 and 14.3. By area even my upper limit lies under the dark vacuum. With walls alike it does not, "so there it rests on the sums".
 - *Ties inside a voxel cost the rings.* A half that is tied across a wall gives up its share of a tie inside its voxel, three eighths of one. My sum fails once such a tie is worth over 3.2 times 903 J. That lane's own way to the minus needs 14 to 35 times. **So those are two rival vacua,** and at most one of them is ours. In mine a voxel that firm would also swallow the electron's own half.
 
-An independent check started from the first version of this note at 10:32Z. What it finds is added here.
+An independent check started from the first version of this note at 10:32Z. What it finds stands at the top.
 
 ## 11. What is put in now
 
@@ -144,7 +164,7 @@ An independent check started from the first version of this note at 10:32Z. What
 | the price of an end, from the measured weight; Planck's constant | the same, for each kind of particle |
 | | 24 kinds of particle with half a unit, as known |
 
-*So five things leave the list and one joins it.* It does not explain why there are halves at all.
+*So five things leave the list and one joins it.* It does not explain why there are halves at all. (*Corrected, F11:* three leave for good, no line without its pair, that the strands' current takes pairs along, and that current's sign. If the strands are kept, an electron still ends a line on one, and what fills the vacuum with them is needed as before. What joins are whole units only, the end keeps its half, step and pair leave the same state, and the 24 kinds.)
 
 ## 12. What failed, and what I had overlooked
 

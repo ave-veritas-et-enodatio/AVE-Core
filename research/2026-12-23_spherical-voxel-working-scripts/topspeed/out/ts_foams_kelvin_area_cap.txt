@@ -1,0 +1,1 @@
+walls area  foam kelvin  steps 0.849 of a pair: price 12.271 (electron's level there -0.0000; 11.887 with all walls open), rings -32.76 (ends -39.30, halves +11.89, given back -2.00 -1.42 -1.63, sharing -0.29), dark -29.25: rings lower by 3.51 = 700 J; 100 in 100 walls strong, [6, 8] in the voxel's sum

@@ -1,0 +1,5 @@
+walls alike: against all determinants 4.1e-14 (the largest is 0.136); ends' halves 6.9e-18 (0.0149)
+walls area: against all determinants 4.7e-14 (the largest is 0.186); ends' halves 1.4e-17 (0.0147)
+54 voxels: electron's level 0.0720 = bare 0.200, steps lost 0.6416, own half -0.5794, walls shut -0.0918, sharing -0.0984; rings -23.6433
+128 voxels: electron's level 0.0719 = bare 0.200, steps lost 0.6420, own half -0.5731, walls shut -0.0920, sharing -0.1051; rings -23.6199
+star: level 20.175560, before 20.175560; turned over [0.0554  0.04342] [0.0554  0.04342]; shut [0.04144 0.04877] [0.04144 0.04877]; by the hop 7.53802 7.53802; by the ends' halves -1.92398 -1.92398 and their rate 0.01009 0.01009

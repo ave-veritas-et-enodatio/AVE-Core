@@ -1,0 +1,2 @@
+walls alike, steps 0.8504 of a pair, a pair 193.6 J, a hop 2.3333 of it
+  24.0 kinds, inertia 1.045: price 12.199, rings -28.05, dark -25.00: rings lower by 3.04 = 589 J (second order 6.26, all rounds 4.44, these differ by 1.83); J(J+1) 4.37, rim at 1.000 of light

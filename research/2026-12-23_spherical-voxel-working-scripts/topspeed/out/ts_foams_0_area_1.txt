@@ -1,0 +1,1 @@
+walls area  foam 0       steps 1.000 of a pair: price 15.303 (electron's level there -0.0005; 15.215 with all walls open), rings -39.47 (ends -46.11, halves +12.51, given back -3.38 -0.91 -1.30, sharing -0.28), dark -35.95: rings lower by 3.53 = 722 J; 73 in 100 walls strong, [6, 5] in the voxel's sum

@@ -1,0 +1,9 @@
+walls alike, steps 0.8504 of a pair, a pair 193.6 J, a hop 2.3333 of it
+  24.0 kinds, inertia 0.400: price 12.768, rings -20.87, dark -22.69: rings lower by -1.82 = -351 J (second order 33.05, all rounds 9.53, these differ by 23.51); J(J+1) 2.73, rim at 2.067 of light
+  24.0 kinds, inertia 0.500: price 12.664, rings -22.54, dark -23.02: rings lower by -0.47 = -91 J (second order 20.15, all rounds 6.83, these differ by 13.32); J(J+1) 3.08, rim at 1.754 of light
+  24.0 kinds, inertia 0.600: price 12.545, rings -24.02, dark -23.46: rings lower by 0.56 = 108 J (second order 13.76, all rounds 5.51, these differ by 8.24); J(J+1) 3.38, rim at 1.532 of light
+  24.0 kinds, inertia 0.700: price 12.437, rings -25.24, dark -23.88: rings lower by 1.36 = 263 J (second order 10.33, all rounds 4.88, these differ by 5.46); J(J+1) 3.65, rim at 1.365 of light
+  24.0 kinds, inertia 0.800: price 12.348, rings -26.25, dark -24.27: rings lower by 1.98 = 384 J (second order 8.38, all rounds 4.58, these differ by 3.80); J(J+1) 3.89, rim at 1.233 of light
+  24.0 kinds, inertia 1.000: price 12.220, rings -27.77, dark -24.89: rings lower by 2.88 = 558 J (second order 6.49, all rounds 4.43, these differ by 2.06); J(J+1) 4.29, rim at 1.035 of light
+  24.0 kinds, inertia 2.000: price 12.006, rings -31.22, dark -26.45: rings lower by 4.77 = 923 J (second order 5.35, all rounds 5.06, these differ by 0.29); J(J+1) 5.45, rim at 0.584 of light
+  level at 0.55 of hbar d / c in full; second order nan, all rounds nan
