@@ -27,4 +27,6 @@ $PY -B sm_box.py uneven 5 9 > "$OUT/uneven_5_9.txt" &
 $PY -B sm_box.py heads alike > "$OUT/heads_alike.txt" &
 ($PY -B sm_box.py field > "$OUT/field.txt"; $PY -B sm_box.py heads area > "$OUT/heads_area.txt") &
 wait
-$PY -B sm_least.py > "$OUT/least.txt"
+$PY -B sm_least.py > "$OUT/least.txt" &
+$PY -B sm_strengths.py > "$OUT/strengths.txt" &
+wait
