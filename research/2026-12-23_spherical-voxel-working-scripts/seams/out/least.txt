@@ -1,0 +1,56 @@
+even seam, end with 0   unit, does not, line even                                      | pair out of nothing 4.4e-01 to 1.8e+00 | closed ring 7.4e-04 to 2.3e-02 | BOTH
+even seam, end with 0   unit, does not, line odd                                       | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+even seam, end with 0   unit, excludes, line even                                      | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+even seam, end with 0   unit, excludes, line odd                                       | pair out of nothing 2.7e-01 to 2.7e+00 | closed ring 9.5e-20 to 7.6e-18 | no ring
+even seam, end with 1/2 unit, does not, line even                                      | pair out of nothing 1.4e-16 to 7.5e-16 | closed ring 3.9e-35 to 5.4e-34 | no pair
+even seam, end with 1/2 unit, does not, line odd                                       | pair out of nothing 1.1e+00 to 3.1e+00 | closed ring 7.9e-19 to 9.7e-18 | no ring
+even seam, end with 1/2 unit, excludes, line even                                      | pair out of nothing 7.5e-01 to 4.2e+00 | closed ring 1.2e-03 to 2.0e-02 | BOTH
+even seam, end with 1/2 unit, excludes, line odd                                       | pair out of nothing 2.7e-16 to 7.1e-16 | closed ring 1.3e-35 to 1.5e-33 | no pair
+even seam, end with 1   unit, does not, line even                                      | pair out of nothing 1.2e+00 to 3.4e+00 | closed ring 5.5e-04 to 2.0e-02 | BOTH
+even seam, end with 1   unit, does not, line odd                                       | pair out of nothing 1.6e-15 to 3.0e-15 | closed ring 4.4e-34 to 1.1e-32 | no pair
+even seam, end with 1   unit, excludes, line even                                      | pair out of nothing 1.2e-15 to 4.0e-15 | closed ring 5.0e-34 to 1.0e-32 | no pair
+even seam, end with 1   unit, excludes, line odd                                       | pair out of nothing 1.1e+00 to 3.3e+00 | closed ring 2.0e-18 to 1.1e-17 | no ring
+even seam, end with 3/2 unit, does not, line even                                      | pair out of nothing 1.1e-15 to 2.3e-15 | closed ring 2.1e-33 to 2.0e-32 | no pair
+even seam, end with 3/2 unit, does not, line odd                                       | pair out of nothing 1.6e+00 to 4.6e+00 | closed ring 1.0e-18 to 1.1e-17 | no ring
+even seam, end with 3/2 unit, excludes, line even                                      | pair out of nothing 1.5e+00 to 3.8e+00 | closed ring 9.2e-04 to 1.9e-02 | BOTH
+even seam, end with 3/2 unit, excludes, line odd                                       | pair out of nothing 1.3e-15 to 2.5e-15 | closed ring 2.2e-34 to 9.0e-33 | no pair
+uneven seam, end with 0   unit, does not, line even                                    | pair out of nothing 6.7e-02 to 1.3e+00 | closed ring 1.0e+00 to 1.0e+00 | BOTH
+uneven seam, end with 0   unit, does not, line odd                                     | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+uneven seam, end with 0   unit, excludes, line even                                    | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+uneven seam, end with 0   unit, excludes, line odd                                     | pair out of nothing 1.6e-02 to 2.4e+00 | closed ring 0.0e+00 to 6.4e-17 | no ring
+uneven seam, end with 1/2 unit, does not, line even                                    | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+uneven seam, end with 1/2 unit, does not, line odd                                     | pair out of nothing 8.3e-02 to 2.1e+00 | closed ring 1.4e-19 to 2.5e-16 | no ring
+uneven seam, end with 1/2 unit, excludes, line even                                    | pair out of nothing 2.1e-01 to 2.4e+00 | closed ring 1.1e-01 to 1.0e+00 | BOTH
+uneven seam, end with 1/2 unit, excludes, line odd                                     | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+uneven seam, end with 1   unit, does not, line even                                    | pair out of nothing 5.0e-01 to 3.0e+00 | closed ring 3.2e-02 to 1.0e+00 | BOTH
+uneven seam, end with 1   unit, does not, line odd                                     | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+uneven seam, end with 1   unit, excludes, line even                                    | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+uneven seam, end with 1   unit, excludes, line odd                                     | pair out of nothing 1.6e-01 to 3.2e+00 | closed ring 6.8e-17 to 1.6e-15 | no ring
+uneven seam, end with 3/2 unit, does not, line even                                    | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+uneven seam, end with 3/2 unit, does not, line odd                                     | pair out of nothing 4.3e-01 to 2.5e+00 | closed ring 6.2e-17 to 1.5e-15 | no ring
+uneven seam, end with 3/2 unit, excludes, line even                                    | pair out of nothing 3.2e-01 to 2.9e+00 | closed ring 1.9e-01 to 1.0e+00 | BOTH
+uneven seam, end with 3/2 unit, excludes, line odd                                     | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+uneven seam, end with 0   unit, does not, line even, lines cost                        | pair out of nothing 4.3e-02 to 1.7e+00 | closed ring 1.0e+00 to 1.0e+00 | BOTH
+uneven seam, end with 0   unit, does not, line odd, lines cost                         | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+uneven seam, end with 0   unit, excludes, line even, lines cost                        | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+uneven seam, end with 0   unit, excludes, line odd, lines cost                         | pair out of nothing 8.8e-03 to 1.9e+00 | closed ring 2.0e-07 to 5.1e-05 | ring to 0.1 in 1000
+uneven seam, end with 1/2 unit, does not, line even, lines cost                        | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+uneven seam, end with 1/2 unit, does not, line odd, lines cost                         | pair out of nothing 1.3e-01 to 2.3e+00 | closed ring 1.2e-05 to 2.8e-03 | ring to 2.8 in 1000
+uneven seam, end with 1/2 unit, excludes, line even, lines cost                        | pair out of nothing 1.9e-01 to 2.3e+00 | closed ring 2.4e-01 to 1.0e+00 | BOTH
+uneven seam, end with 1/2 unit, excludes, line odd, lines cost                         | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+uneven seam, end with 1   unit, does not, line even, lines cost                        | pair out of nothing 2.1e-01 to 2.3e+00 | closed ring 3.0e-02 to 1.0e+00 | BOTH
+uneven seam, end with 1   unit, does not, line odd, lines cost                         | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+uneven seam, end with 1   unit, excludes, line even, lines cost                        | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+uneven seam, end with 1   unit, excludes, line odd, lines cost                         | pair out of nothing 4.0e-01 to 3.1e+00 | closed ring 4.5e-06 to 5.9e-03 | ring to 5.9 in 1000
+uneven seam, end with 3/2 unit, does not, line even, lines cost                        | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+uneven seam, end with 3/2 unit, does not, line odd, lines cost                         | pair out of nothing 3.5e-01 to 2.3e+00 | closed ring 2.9e-05 to 8.9e-03 | ring to 8.9 in 1000
+uneven seam, end with 3/2 unit, excludes, line even, lines cost                        | pair out of nothing 5.2e-01 to 2.3e+00 | closed ring 7.7e-02 to 1.0e+00 | BOTH
+uneven seam, end with 3/2 unit, excludes, line odd, lines cost                         | pair out of nothing 0.0e+00 to 0.0e+00 | closed ring 0.0e+00 to 0.0e+00 | no pair
+even seam, end with 1/2 unit, does not, line even, with light's plus or minus          | pair out of nothing 8.6e-01 to 3.3e+00 | closed ring 1.6e-03 to 2.5e-02 | BOTH
+even seam, end with 1/2 unit, does not, line odd, with light's plus or minus           | pair out of nothing 5.8e-01 to 3.0e+00 | closed ring 5.2e-19 to 1.1e-17 | no ring
+even seam, end with 1/2 unit, excludes, line even, with light's plus or minus          | pair out of nothing 6.8e-01 to 2.7e+00 | closed ring 7.9e-04 to 2.2e-02 | BOTH
+even seam, end with 1/2 unit, excludes, line odd, with light's plus or minus           | pair out of nothing 9.1e-01 to 3.2e+00 | closed ring 8.9e-19 to 6.9e-18 | no ring
+even seam, end with 1/2 unit, does not, line even, with light's plus or minus, which may trade | pair out of nothing 3.3e-16 to 8.8e-16 | closed ring 4.4e-35 to 9.9e-34 | no pair
+even seam, end with 1/2 unit, does not, line odd, with light's plus or minus, which may trade | pair out of nothing 9.2e-01 to 2.9e+00 | closed ring 4.5e-19 to 7.8e-18 | no ring
+even seam, end with 1/2 unit, excludes, line even, with light's plus or minus, which may trade | pair out of nothing 6.5e-01 to 3.1e+00 | closed ring 1.4e-03 to 1.8e-02 | BOTH
+even seam, end with 1/2 unit, excludes, line odd, with light's plus or minus, which may trade | pair out of nothing 2.6e-16 to 1.0e-15 | closed ring 1.5e-34 to 8.2e-34 | no pair

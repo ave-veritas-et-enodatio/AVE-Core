@@ -1,5 +1,5 @@
 #!/bin/sh
-# Runs everything again, four at a time; usage: sh sm_all.sh [folder for the outputs]      about six minutes on four cores
+# Runs everything again, four at a time; usage: sh sm_all.sh [folder for the outputs]      about seven minutes on four cores
 set -e
 cd "$(dirname "$0")"
 [ -n "$1" ] && export SM_OUT="$1"
@@ -27,3 +27,4 @@ $PY -B sm_box.py uneven 5 9 > "$OUT/uneven_5_9.txt" &
 $PY -B sm_box.py heads alike > "$OUT/heads_alike.txt" &
 ($PY -B sm_box.py field > "$OUT/field.txt"; $PY -B sm_box.py heads area > "$OUT/heads_area.txt") &
 wait
+$PY -B sm_least.py > "$OUT/least.txt"
