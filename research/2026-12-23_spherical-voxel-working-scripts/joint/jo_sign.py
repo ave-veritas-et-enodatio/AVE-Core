@@ -213,6 +213,9 @@ def slide():
             t = jo.fold(pl.table(price, minus=1, tie=(np.exp(.5j * np.pi * w),) * 2), name, 24, foam.n)
             E.append(np.mean([np.minimum(np.linalg.eigvalsh(t.at(k)), 0).sum() for k in ks]))
         out["price %.2f: energy a voxel above like signs, eighths of the way to opposite signs" % price] = np.array(E) - E[0]
+        t = jo.fold(pl.table(price, tie=(0, 0)), name, 24, foam.n)
+        none = np.mean([np.minimum(np.linalg.eigvalsh(t.at(k)), 0).sum() for k in ks])
+        out["price %.2f: what changing wires wins, hops a voxel: like signs, opposite signs" % price] = [none - E[0], none - E[-1]]
     return out
 
 
@@ -233,7 +236,8 @@ def lopsided(strength):
     return out
 
 
-out = {"count": count, "steps": steps, "levels": levels, "slide": slide, "lopsided": lopsided}[sys.argv[1]](*map(int, sys.argv[2:]))
-jo.save("sign_%s.json" % "_".join(sys.argv[1:]), out)
-for q, v in out.items():
-    print(q, "|", v)
+if __name__ == "__main__":
+    out = {"count": count, "steps": steps, "levels": levels, "slide": slide, "lopsided": lopsided}[sys.argv[1]](*map(int, sys.argv[2:]))
+    jo.save("sign_%s.json" % "_".join(sys.argv[1:]), out)
+    for q, v in out.items():
+        print(q, "|", v)

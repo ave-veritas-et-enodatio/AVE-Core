@@ -10,6 +10,10 @@
   1.3426897033799605,
   1.3100041604469652
  ],
+ "price 6.47: what changing wires wins, hops a voxel: like signs, opposite signs": [
+  4.288258479112585,
+  2.97825431866562
+ ],
  "price 10.00: energy a voxel above like signs, eighths of the way to opposite signs": [
   0.0,
   0.009117841929423776,
@@ -21,6 +25,10 @@
   0.23214868164467362,
   0.2413809295450733
  ],
+ "price 10.00: what changing wires wins, hops a voxel: like signs, opposite signs": [
+  0.6003430348935694,
+  0.35896210534849615
+ ],
  "price 20.00: energy a voxel above like signs, eighths of the way to opposite signs": [
   0.0,
   0.0003761163004583068,
@@ -31,5 +39,9 @@
   0.008433478594724875,
   0.009504164748364019,
   0.00988012798291038
+ ],
+ "price 20.00: what changing wires wins, hops a voxel: like signs, opposite signs": [
+  0.04268895709503795,
+  0.03280882911212757
  ]
 }

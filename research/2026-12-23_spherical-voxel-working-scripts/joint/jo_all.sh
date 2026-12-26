@@ -1,5 +1,5 @@
 #!/bin/sh
-# Everything of this step, some 12 minutes on four cores. Each part takes one to two minutes at most.
+# Everything of this step, some 14 minutes on four cores. Each part takes one to two minutes at most.
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 mkdir -p out
 python3 jo_turns.py &
@@ -31,4 +31,8 @@ for s in 2 3 4 5; do python3 jo_vacuum.py uneven $s 30 & done; wait
 python3 jo_sign.py count & python3 jo_sign.py steps & python3 jo_sign.py slide & wait
 for q in 0 1 2 3; do python3 jo_sign.py levels $q 4 & done; wait
 for q in 1 2 4 8; do python3 jo_sign.py lopsided $q & done; wait
+for q in 1.2 1.5 2 3; do python3 jo_seam.py kelvin $q & done; wait
+for s in 0 1 2 3; do python3 jo_seam.py uneven $s 30 & done; wait
+for q in 0 1 2 3; do python3 jo_nought.py $q 4 & done; wait
+for q in 0 1 2 3; do python3 jo_nought.py window $q 4 & done; wait
 python3 jo_picture.py
