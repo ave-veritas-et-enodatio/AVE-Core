@@ -1,0 +1,79 @@
+# Does a bond that turns an electron by half a turn at each wall make the electron, with its two states from a row of voxels, and who pays for the row? Definitions and tests
+
+**Date:** 2026-12-26, 04:50Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** test note, hypothesis level, *mine* and un-audited. Eight lines, Q2079 to Q2086. **None is worked by script at this commit;** section 4 says what I have by hand. Paper only: lowest states of rows, levels of tables of numbers. No engine, nothing followed in time, no file on `main` edited, no claim minted.
+
+**Tags.** *Kind:* the end of a line of the second kind (section 9CM of the living document), and the row of voxels along that line. *Where:* a contact is local; the half unit belongs to the end of a row and fades over some six voxels; whether an end is light is a matter of the whole net. *How fast:* at rest, and waves up to a step. *How strong:* whole units; steps and pairs of any strength. *Depends on our net:* that a line can go round a seam does (rings of three voxels); the half unit does not.
+**Inputs, named as Grant's ruling asks.** Planck's constant. The electron's weight, a measured number since 04:27Z.
+**Put in by hand:** one whole unit of turning on each voxel along a line; what a contact holds and how firmly; how a voxel gets its unit; exclusion, where it is said.
+**Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *By hand*: worked on paper before this commit. *By head*: an estimate.
+
+## 1. What was asked
+
+*Grant*, 18:39Z on the 25th: "what if the bonds are fixed orientation/phase, and they remember the twist, but converge with 2 full rotations?" One reading of it, a wall that swaps two wires, is out (section 9PI). This is the other one: **a wall that turns the electron itself by half a turn.** Two walls make one whole turn and four make two.
+
+*Grant*, 04:27Z on the 26th: "Ok, so if weight is a proposed measurement, what's next". The coordinator told *Grant* what this step has to pass:
+
+1. the half unit travels with the electron,
+2. one light electron comes out, with a matching positron,
+3. two electrons can't share a place,
+
+and that the energy for lining up the rows, and who pays it, is part of the test. It also asks me to say whether the whole unit in each voxel is the only thing put in. *The pick is the coordinator's,* and *Grant* can redirect it.
+
+## 2. Words, defined
+
+- **Row:** the voxels along one line, each with one whole unit of turning. It ends in half a unit (section 9CB).
+- **Contact:** what holds two neighbors of a row at their wall. It resists *sliding* (across the line $n$ from middle to middle), *twisting* (about $n$) and *rolling*. *Even:* twisting is resisted as firmly as sliding. It *rolls* if rolling is resisted less than sliding; otherwise the two voxels are *grown together*.
+- **Flat wall:** a wall glued evenly over its whole area. With area $A$, $a^2=A/\pi$ and $r$ half the way from middle to middle, sliding, twisting and rolling are resisted as $Ar^2$, $Aa^2/2$ and $Aa^2/4$. *By hand:* it rolls, since $a<2r$, and it is far from even: $a^2/2r^2$ is 0.28 for the large walls of Kelvin's foam and 0.08 for the small ones.
+- **How a voxel gets its unit** when a line reaches it. *From the wall:* the wall gives it, straight across, like an arrow. *Handed on:* it follows the turning of the voxel before.
+- **Step:** the end moves on by one voxel. **Pair:** an end and an opposite end, made on the two sides of one wall. Both can be *plain* or *half-turned*, $i\,\sigma\cdot n$ or $\sigma\cdot n$.
+- **Round a seam:** three voxels meet at a seam. A line from one to the second can cross their wall or go round through the third.
+- **Price** of an end, **strength** of a step and of a pair, all in steps. An end is *light* if its lowest level at rest can be brought to nought by the price alone.
+- **Pays:** what gives the energy back.
+
+## 3. What is known already
+
+- *On this branch.* The half unit at the end of a row, on any shape of row if contacts are nearly even; how it is handed on (section 9CB). A light electron on foam without order from plain steps and half-turned pairs, both put in there (section 9UB, in other words: *tie* and *plain hop*). A line that every electron, neutrino and quark ends, counted odd or even (section 9CM).
+- *Found this morning by the thread "Document the key vacuum framings", on its own and while I was writing this* (04:41Z, `/mnt/project-files/key-framings/end-of-a-row/`): of the four cases only plain steps with half-turned pairs leave one light electron at rest on Kelvin's foam; rolling contacts with units from the wall give just that, in 72 of 72 small rows; without exclusion the vacuum runs away before the end is light; and a W ends one of light's lines but has a whole unit, so the row can not run along light's own line. **So the row has to run along the second line.**
+- *Published.* Vacua in which charges have such a half unit and exclude, and others in which they have it and do not (Wang and Senthil). That a positive energy asks for exclusion where spin is a half (Pauli 1940). How to read from three moves whether ends exclude (Levin and Wen).
+
+## 4. By hand, before the lines were fixed
+
+- **A mirror decides where the half turn may sit.** A mirror that contains $n$ turns $\sigma\cdot n$ over and leaves 1 as it is. A contact has no hand, so a step or a pair is wholly plain or wholly half-turned. Which it is hangs on two yes-or-no choices:
+
+| | unit from the wall | unit handed on |
+|---|---|---|
+| **contacts roll** | step plain, pair half-turned | step half-turned, pair half-turned |
+| **grown together** | step half-turned, pair plain | step plain, pair plain |
+
+- **On foam the step has to be plain.** Going round a seam adds one voxel and one contact to a row. All three directions lie in one plane. In the mirror of that plane the row with one contact more reads the same if the step is plain, and turned over if it is half-turned. So in the second case a line can not move across a seam. It is stuck there, or the foam has to have a hand, which is ruled out (section 9CR).
+- **So one choice is left on foam: do the contacts roll or are they grown together?** If they roll, electron and positron are odd together in a mirror, as is measured. If they are grown together they are even, and nothing light is left at rest.
+- **Exclusion.** If the wall gives the units, all moves of lines commute with one another. By Levin and Wen's test the ends then do not exclude. For a voxel that can hold no more than one unit in all the moves do not commute, and the test at one voxel gives no clean answer.
+- **Pay.** A contact that only stores (as a flywheel or a coil) can lower what a row costs, but never below nought. If contacts lower the energy like magnets that point opposite ways, by $J$, a row in good order gives $1.4015\,J$ a voxel (*standard*) and pays for itself from $J=0.71$ of a unit's price.
+
+## 5. The lines, fixed before any is worked by script
+
+- Q2079: "uneven walls: with even contacts whose strength goes as each wall's area times r squared, at least eight of ten endless rows, each a random path of eight walls through a foam without order, repeated, have half a unit at an end"
+- Q2080: "flat walls: with flat walls at most three of ten such rows through Kelvin's foam, and at most three of ten through foams without order, have half a unit at an end"
+- Q2081: "round a seam: with even contacts, on 100 rows through foams without order, a move round a seam keeps at least 0.2 of its bare probability where the step is plain, and at most 0.05 where the step is half-turned; where all directions of the row lie in the seam's plane it keeps less than 1e-20 in the second case"
+- Q2082: "one light electron without order: with plain steps and half-turned pairs of equal strength, on each of ten foams of 16 voxels there is one price at which four levels at rest (electron and positron, two states each) come below 0.05 steps, and the next level lies at least 1 step higher, both with all walls alike and with strengths by area"
+- Q2083: "not in the other three cases: there no level at rest comes below 0.5 steps on those foams at any price from 1 to 30 steps"
+- Q2084: "no light electron without exclusion: for ends that do not exclude, with half-turned pairs as strong as the steps, the vacuum holds only from a price at least 1.5 steps above the one at which the electron would be light, on Kelvin's foam and on each of the ten foams"
+- Q2085: "a swap: three moves in two orders give the same state with a plus, to 1e-12, whether the two halves are alike or opposite, where two units on one voxel add up; where they cancel, the two orders disagree in sign for alike halves and agree for opposite ones"
+- Q2086: "where two rows meet: on a cross of two rows with one voxel in the middle, contacts of the magnet kind make that voxel take both units, adding up, at every J at which a row pays for itself; and contacts that only store, which never pay, make the two units cancel at every strength from 0.1 to 30"
+
+**What each outcome would show.** Q2079 failing: the half unit asks for walls that are nearly alike, and a foam without order has none. Q2080 failing, on the good side: a plain wall would do, and nothing has to be asked of it. Q2081 failing in its second part: a half-turned step could live on foam after all. Q2082 failing: the disorder spoils the count. Q2084 failing: exclusion would not be needed for a light electron. Q2086 failing in its first part: contacts that pay for the row could bring exclusion with them, the best news possible.
+*Could hardly fail:* Q2083 and Q2085. *Open to me:* Q2079, Q2080, the second part of Q2081, and Q2086.
+
+## 6. What it can not show
+
+Why a voxel on a line should carry a unit. What the row does where a voxel has many lines at once, as it must if lines come and go freely. Foams that move. That there are voxels. Why the weight is what it is.
+
+## 7. Sources
+
+- `research/2026-12-24_a-row-of-touching-voxels-that-turn-in-whole-units-has-half-a-unit-at-its-end-because-each-shares-its-unit-with-two-neighbors-and-voxels-that-roll-tie-it-to-motion-but-exclusion-does-not-come-with-it_result.md`: "A contact with no left or right hand can only do the one or the other."
+- Sections 9CB, 9CL, 9CM, 9CR, 9PI and 9UB of `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`.
+- Wang and Senthil, [arXiv 1505.03520](https://arxiv.org/abs/1505.03520), the table of families: E boson with $T^2=-1$, and E fermion with $T^2=-1$ (*as summarized to me by a page reader*).
+- Pauli, [Phys. Rev. 58, 716 (1940)](https://ui.adsabs.harvard.edu/abs/1940PhRv...58..716P/abstract): "the necessity of Fermi-Dirac statistics for particles with arbitrary half-integral spin" from "the energy must be positive" (*from its abstract*).
+- Levin and Wen, [cond-mat/0302460](https://arxiv.org/abs/cond-mat/0302460), equation 4 (*as summarized to me*).
+- $1.4015\,J$: White and Huse 1993, as cited in the note on rows above.
