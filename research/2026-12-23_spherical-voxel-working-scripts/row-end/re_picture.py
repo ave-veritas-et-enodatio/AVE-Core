@@ -1,5 +1,6 @@
-"""One picture of the result: a row of voxels through a foam, the half unit left over at both ends, and which of the three tests it passes.
-Writes half_left_over_in_foam.png. The foam is a flat one, drawn to look at; nothing is worked out on it."""
+"""One picture of the result: a row of voxels through a foam with half a unit left over at both ends, a row closed round three voxels, and
+how the row does in the three tests. Writes half_left_over_in_foam.png. The foam is a flat one, drawn to look at; nothing is worked out on
+it. In a flat foam three voxels meet at a point, in a real one along a seam."""
 import heapq
 
 import matplotlib
@@ -12,11 +13,11 @@ from scipy.spatial import Voronoi
 import re_common as re
 
 INK, SOFT, LINE, CELL, ROW = "#191919", "#666666", "#b9c2cc", "#f7f8fa", "#dfe9f6"
-SHARED, LEFT, GOOD, BAD = "#257de0", "#f47230", "#1c7f46", "#c23a2b"
-WIDE, HIGH = 15.0, 4.3
+SHARED, LEFT, GOOD, OPEN = "#257de0", "#f47230", "#1c7f46", "#b7791f"
+WIDE, HIGH = 15.0, 5.3
 
 
-def flat_foam(count=88, seed=30, rounds=30):
+def flat_foam(count=108, seed=30, rounds=30):
     """Cells of a flat foam that fill the strip: points evened out, with their images over the four sides."""
     p = np.random.default_rng(seed).uniform([0, 0], [WIDE, HIGH], (count, 2))
     for _ in range(rounds + 1):
@@ -56,56 +57,65 @@ def way_through(p, walls, start, stop, follow):
     return row[::-1]
 
 
+def closed_row(walls, row, p, near):
+    """Three voxels that all touch, away from the row and from the picture's rim, closest to a given place."""
+    touch = {}
+    for i, j in walls:
+        touch.setdefault(i, set()).add(j), touch.setdefault(j, set()).add(i)
+    taken = set(row) | {j for i in row for j in touch[i]}
+    trios = [(i, j, k) for i, j in walls for k in touch[i] & touch[j] if k > max(i, j) and not {i, j, k} & taken and p[[i, j, k], 1].min() > .9]
+    return min(trios, key=lambda t: np.linalg.norm(p[list(t)].mean(0) - near))
+
+
 def draw_row(ax):
     p, cells, walls = flat_foam()
-    row = way_through(p, walls, [1.9, 1.7], [13.1, 2.5], lambda x: 2.15 + .55 * np.sin((x - 1.5) * .8))
+    row = way_through(p, walls, [1.9, 3.2], [13.1, 3.7], lambda x: 3.75 + .3 * np.sin((x - 1.5) * .8))
+    ring = closed_row(walls, row, p, [7.6, 1.5])
     for i, c in enumerate(cells):
-        ax.add_patch(Polygon(c, closed=True, facecolor=ROW if i in row else CELL, edgecolor=LINE, lw=1.3, zorder=1))
-    gate = [walls[tuple(sorted(e))].mean(0) for e in zip(row, row[1:])]
+        ax.add_patch(Polygon(c, closed=True, facecolor=ROW if i in row or i in ring else CELL, edgecolor=LINE, lw=1.3, zorder=1))
+    wall = lambda i, j: walls[tuple(sorted((i, j)))].mean(0)
     dot = lambda i, g: p[i] + .56 * (g - p[i])
-    for i, j, g in zip(row, row[1:], gate):
-        a, b = dot(i, g), dot(j, g)
+    gate = [wall(i, j) for i, j in zip(row, row[1:])]
+    for i, j in list(zip(row, row[1:])) + [(ring[0], ring[1]), (ring[1], ring[2]), (ring[2], ring[0])]:
+        a, b = dot(i, wall(i, j)), dot(j, wall(i, j))
         ax.plot(*np.array([a, b]).T, color=SHARED, lw=5, solid_capstyle="round", zorder=4)
         for q in (a, b):
             ax.add_patch(Circle(q, .125, color=SHARED, zorder=5))
-    ends = [2 * p[row[0]] - gate[0]] + gate + [2 * p[row[-1]] - gate[-1]]
-    for i, a, b in zip(row, ends, ends[1:]):                            # every voxel's arrow, along the row
-        way = (b - a) / np.linalg.norm(b - a)
-        under = p[i] - [0, .33]
-        ax.add_patch(FancyArrowPatch(under - .3 * way, under + .3 * way, arrowstyle="-|>", mutation_scale=11, color=SOFT, lw=1.3, zorder=3))
     for i, g in ((row[0], gate[0]), (row[-1], gate[-1])):
         q = p[i] - .42 * (g - p[i]) / np.linalg.norm(g - p[i])
         ax.add_patch(Circle(q, .27, color=LEFT, alpha=.25, zorder=4))
         ax.add_patch(Circle(q, .16, color=LEFT, zorder=5))
     ax.set_xlim(.45, WIDE - .45), ax.set_ylim(.3, HIGH - .3), ax.set_aspect("equal"), ax.axis("off")
-    return p[row[0]], p[row[-1]]
+    return p[list(ring)].mean(0)
 
 
 def mark(fig, x, y, good):
     ax = fig.add_axes([x, y, .03, .03 * fig.get_figwidth() / fig.get_figheight()])
     ax.set_xlim(-1, 1), ax.set_ylim(-1, 1), ax.axis("off")
-    ax.add_patch(Circle((0, 0), .95, color=GOOD if good else BAD))
-    for a in ([[(-.45, .02), (-.12, -.36), (.48, .38)]] if good else [[(-.38, -.38), (.38, .38)], [(-.38, .38), (.38, -.38)]]):
-        ax.plot(*np.array(a).T, color="white", lw=3, solid_capstyle="round", solid_joinstyle="round")
+    ax.add_patch(Circle((0, 0), .95, color=GOOD if good else OPEN))
+    if good:
+        ax.plot([-.45, -.12, .48], [.02, -.36, .38], color="white", lw=3, solid_capstyle="round", solid_joinstyle="round")
+    else:
+        ax.text(0, -.06, "?", color="white", fontsize=17, weight="bold", ha="center", va="center")
 
 
 def main():
     plt.rcParams.update({"font.family": "DejaVu Sans"})
-    fig = plt.figure(figsize=(12.4, 6.5), dpi=160, facecolor="white")
-    fig.text(.03, .945, "Each voxel of a row shares its one whole unit of turning with its two neighbors. At both ends half a unit is left over.",
+    fig = plt.figure(figsize=(12.4, 7.3), dpi=160, facecolor="white")
+    fig.text(.03, .952, "Each voxel of a row shares its one whole unit of turning with its two neighbors. At both ends half a unit is left over.",
              fontsize=12.6, weight="bold", color=INK, va="center")
-    ax = fig.add_axes([.03, .385, .94, .50])
-    draw_row(ax)
-    fig.text(.03, .35, "positron, with half a unit", fontsize=11.5, color=LEFT, weight="bold", va="center")
-    fig.text(.97, .35, "electron, with half a unit", fontsize=11.5, color=LEFT, weight="bold", va="center", ha="right")
-    fig.add_artist(FancyArrowPatch((.31, .35), (.69, .35), transform=fig.transFigure, arrowstyle="-|>", mutation_scale=15, color=SOFT, lw=1.3))
-    fig.text(.5, .372, "the voxels' arrows have to point this way, as the electric field does", fontsize=10.5, color=SOFT, ha="center", va="bottom")
+    ax = fig.add_axes([.03, .375, .94, .535])
+    ring = draw_row(ax)
+    fig.text(.03, .343, "positron, with half a unit", fontsize=11.5, color=LEFT, weight="bold", va="center")
+    fig.text(.97, .343, "electron, with half a unit", fontsize=11.5, color=LEFT, weight="bold", va="center", ha="right")
+    at = fig.transFigure.inverted().transform(ax.transData.transform(ring))
+    fig.text(at[0], .343, "a row closed round three voxels", fontsize=11.5, color=SHARED, weight="bold", va="center", ha="center")
     tests = ((True, "The half unit travels\nwith the electron", "if walls hold twisting about\nas firmly as sliding"),
-             (True, "One light electron, with\na matching positron", "if voxels roll on each other\nand the arrows follow the field"),
-             (False, "Two electrons can't\nshare a place", "not in it: this has\nto be put in"))
+             (True, "One light electron, with\na matching positron", "if voxels roll on each other\nand electrons can't share a place"),
+             (False, "Two electrons can't\nshare a place", "a row can't close round three\nvoxels without it. What in a\nvoxel does it is still open"))
     for i, (good, head, small) in enumerate(tests):
         x = .03 + i * .325
-        mark(fig, x, .197, good)
+        mark(fig, x, .205, good)
         fig.text(x + .042, .262, head, fontsize=12.4, weight="bold", color=INK, va="top", linespacing=1.35)
         fig.text(x + .042, .163, small, fontsize=11, color=SOFT, va="top", linespacing=1.4)
     fig.savefig(re.HERE / "half_left_over_in_foam.png")

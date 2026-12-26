@@ -1,4 +1,4 @@
-"""Reads the numbers in the output folder and says which of the lines Q2079 to Q2089 hold."""
+"""Reads the numbers in the output folder and says which of the lines Q2079 to Q2097 hold."""
 import json
 
 import numpy as np
@@ -66,3 +66,32 @@ c = [r["same for both"] for r in load("match_count.json") if r["foam"] != "kelvi
 say("Q2088", all(r["under_0p05"] == 2 and r["at_rest"][2] - r["at_rest"][1] >= 20 for r in c), "two levels under 0.05 steps on %d of %d, the positron from %.1f to %.1f steps up" % (sum(r["under_0p05"] == 2 for r in c), len(c), min(r["at_rest"][2] for r in c), max(r["at_rest"][2] for r in c)))
 o = [r["without"] * r["with_third"] for r in load("match_over.json")]
 say("Q2089", max(o) < 0, "product of the two signs %.6f to %.6f in %d cases" % (min(o), max(o), len(o)))
+
+six = load("both_six.json")
+say("Q2090", max(r["plain"] for r in six) < 1e-9 and min(r["port"] for r in six) > 1 - 1e-9, "plain rule leaves up to %.4f of the sizes; port rule %.6f at least" % (max(r["plain"] for r in six), min(r["port"] for r in six)))
+three = load("both_three.json")
+with_units, without = [r for r in three if r["units"] and r["J"] > .7], [r for r in three if not r["units"]]
+lower = sum(r["port_minus_plain"] < 0 for r in with_units)
+say("Q2091", lower == len(with_units) and all(r["port_minus_plain"] > 0 for r in without), "with units the port rule is lower in %d of %d cases, without them higher in %d of %d" % (lower, len(with_units), sum(r["port_minus_plain"] > 0 for r in without), len(without)))
+corners = [load("both_corner_%d.json" % i) for i in range(4)]
+best = [min(c["units"]["lowest_found"][0], c["units"]["from_port"]) for c in corners]
+say("Q2092", all(abs(b - c["units"]["port"]) < 1e-6 and c["units"]["port"] < c["units"]["plain"] for b, c in zip(best, corners)), "port %s, plain %s, lowest found %s" % tuple(
+    np.round(x, 3).tolist() for x in ([c["units"]["port"] for c in corners], [c["units"]["plain"] for c in corners], best)))
+five = [load("both_five_%d.json" % i)["units"] for i in (1, 2, 3)]
+say("Q2093", all(r["port"] < r["plain"] for r in five), "port less plain %s" % [round(r["port"] - r["plain"], 3) for r in five])
+pairs = load("rule_pairs.json")["foams"]
+by_area = [r for r in pairs if r["by_area"] and r["J"] == 0]
+say("Q2094", all(r["port_minus_plain_per_voxel"] < 0 for r in pairs) and all(r["voxels_for_exclusion"] == r["voxels"] for r in by_area), "port less plain from %.4f to %.4f a voxel; for exclusion %d of %d voxels by area and without contacts, %d of %d over all" % (
+    min(r["port_minus_plain_per_voxel"] for r in pairs), max(r["port_minus_plain_per_voxel"] for r in pairs), sum(r["voxels_for_exclusion"] for r in by_area), sum(r["voxels"] for r in by_area), sum(r["voxels_for_exclusion"] for r in pairs), sum(r["voxels"] for r in pairs)))
+free = [load("rule_free_%s_%s.json" % (w, k)) for w in foams for k in ("alike", "area")]
+gain = [r["exclusion_minus_none"] for r in free]
+say("Q2095", max(gain) <= -.03, "exclusion lower by %.3f to %.3f steps a voxel, on a finer mesh %.3f to %.3f; without it the vacuum breaks up %.2f to %.2f steps under the light price" % (
+    -max(gain), -min(gain), -max(r["on_a_finer_mesh"] for r in free), -min(r["on_a_finer_mesh"] for r in free),
+    min(r["price"] - max(r["breaks_up_at_most"], r["breaks_up_at_lowest"]) for r in free), max(r["price"] - max(r["breaks_up_at_most"], r["breaks_up_at_lowest"]) for r in free)))
+say("Q2096", all(r["exclusion_other_signs"][0] > r["exclusion_all_plus"] - 1e-9 for r in free), "none lower than all plus; %d of %d searches end on it, the others at least %.3f steps a voxel higher" % (
+    sum(x < r["exclusion_all_plus"] + 1e-6 for r in free for x in r["exclusion_other_signs"]), sum(len(r["exclusion_other_signs"]) for r in free), min(x - r["exclusion_all_plus"] for r in free for x in r["exclusion_other_signs"] if x > r["exclusion_all_plus"] + 1e-6)))
+say("Q2097", min(r["best_over_port"] for r in pairs) >= 3, "a sign for every two walls gains %.2f to %.2f times as much" % (min(r["best_over_port"] for r in pairs), max(r["best_over_port"] for r in pairs)))
+brink = [load("brink_%s_%s.json" % (w, k)) for w in foams for k in ("alike", "area")]
+second = {o: [x for r in brink if (r["foam"] == "kelvin") == o for x in r["second_state_at"]] for o in (True, False)}
+print("added after: without exclusion the vacuum breaks up at the latest %.2f to %.2f steps under the light price; an electron's second state there: foams without order at least %.2f steps above nought (%d patterns), Kelvin's foam %d of %d patterns with both under 0.2" % (
+    min(r["under_the_light_price"] for r in brink), max(r["under_the_light_price"] for r in brink), min(second[False]), len(second[False]), sum(x < .2 for x in second[True]), len(second[True])))
