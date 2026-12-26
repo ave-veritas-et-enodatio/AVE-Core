@@ -92,3 +92,15 @@ $$\sqrt2\,(E_2-E_1)\,\psi_1(a)\,\psi_2(a).$$
 - **Q2436.** The crooked corners of Q2433 once more, the same 40 draws, now with each corner's hand drawn by lot on top: in at least 36 of the 40 two that trade count a minus beside one alone for every wall and way round, and in all 40 on the mean.
 
 *If they hold,* a corner has to turn always the same way round for its own passing ends, but no corner has to know which way round another one does it.
+
+## 9. Added at 22:02Z, before the runs named here
+
+*Seen meanwhile:* Q2435 holds, all 16 patterns give the same levels to four digits. Q2436 holds with 40 of 40. Q2431 holds in both classes.
+
+**A larger whole foam.** All pieces with four seams at every corner so far have five corners. The next one that I can still count in full has eight: two tetrahedra, one over the other, on a closed space, 16 seams, eight walls of three corners and six of four, six voxels. If the two tetrahedra stand at the right height, every corner has its seams at exactly 109.47 degrees. The parts take up all patterns of ring signs with the same product of all 16, so there are two halves, told apart by that product. *Room for one end at a corner, price 6, step 0.75.*
+
+*Seen of it, at exactly a third of a turn only, where the answer is known:* with two electrons more in the half with all seams alike one lowest state, 0.5137 pairs a corner, the next 0.52 pairs above it, one alone 1.00 and the trade -1.00 on all walls of three corners. The other half and the vacuum are running, at a third of a turn, too. *No other angle has been tried.*
+
+- **Q2437.** In the half, or the halves, of ring signs in which the vacuum lies lowest at a third of a turn, two electrons more: at 90, 105, 135 and 150 degrees two that trade count a minus beside one alone for every wall of three corners and both ways round, at least 0.3 on the mean. And in steps of 15 from 120 to 90 and to 150 the lowest state stays the same one, at least 0.7 of it kept, with the next level never nearer than 0.1.
+
+*If it misses,* the range of angles for the electron alone belongs to the smallest foam, and nothing can be said of larger ones.
