@@ -1,6 +1,6 @@
 # Light's speed caps what it costs a voxel to turn, and sets no least inertia. At that cap the footprints' lead is too close to call if walls are all alike and leans to yes if they hold by area. Some weight at the rim makes it clear. The electron alone would ask for a voxel some twenty times harder to turn
 
-**Date:** 2026-12-26, 14:52Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-26, 14:52Z by the clock, one point put right 14:59Z · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine*; what a second lane worked blind is in section 10. Paper only: levels of waves on a foam and sums over a foam. No engine, nothing followed in time, no file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-26_near-lights-speed-a-flywheel-turns-by-another-law-do-the-footprints-still-keep-going-and-how-heavy-must-a-voxel-be-definitions-and-tests_prereg.md`
@@ -17,7 +17,7 @@ Prereg-commit: `b2d4b50a6` (Q2140 to Q2144)
 
 - **The hole.** An electron leaves a footprint, a tied pair of halves, on every wall that it crosses. It runs free only if the known kinds of particle keep the vacuum full of footprints, and that is the easier the less it costs a voxel to turn. Section 9PN took the slow flywheel's energy right up to where its rim runs with light, and read a least inertia off that. *That is wrong.* I found it myself at 13:36Z.
 - **What light's speed really sets is the most that a turn can cost.** Each unit that a voxel takes on costs its turning rate, and a rim at half of $d$ can not outrun light. So $J$ units cost $2\sqrt{J(J+1)}$ beats at the most, 2.8 for the first, *whatever the voxel weighs and whatever its rim is made of.* It has to turn as one, and its neighbors have to keep it at its size.
-- **At that cap the footprints still lead, but not clearly if walls are all alike:** by 0.6 pairs a voxel, where the two ways of adding up differ by 1.5. If walls hold by area they lead by 2.2 against 1.6, *which leans to yes.* A second lane worked it blind, five sums by different hands, and settles on about 1 and about 2.5, give or take 1 (14:38Z).
+- **At that cap the footprints still lead, but not clearly if walls are all alike:** by 0.6 pairs a voxel, where the two ways of adding up differ by 1.5. If walls hold by area they lead by 2.2 against 1.6, *which leans to yes.* A second lane worked it blind, by several hands (14:38Z): 0.2 and 1.6, give or take 1, for the footprint as it is meant here (section 10).
 - **Weight at the rim makes it clear.** With the stiffest rim that relativity allows the lead is more than the two ways differ from 0.8 beats on with walls all alike, with the easiest from 0.4 on. *By the second lane's stricter yardstick* it takes some 1.4. **So from two beats on it is clear whatever the rim is made of,** 1,800 J at $3.5\times10^{-29}$ m. From two to three on it stays so with 1.0 taken off for kinds that nobody has seen and for the quarks' flicker.
 - **The known waves alone would make a voxel weigh more than that,** 12.4 beats, if it turns with what it drags along when it sways (section 9WC). Spread over its skin they count like some 8 at the rim. Then the lead is 5.0 and 5.5, and foams without order are out of the open too, with walls of both sorts.
 - **The electron alone, without any other kind, would do it from 20 to 22 $\hbar d/c$ on.** The known waves would give a voxel some 2.
@@ -91,7 +91,7 @@ A voxel that sways drags along 0.91 beats of light's inertia for each kind of wa
   | 2 beats, easiest rim | 16.4 | 14.7 |
   | the known waves' 12.4 beats on the skin | 8.1 | 7.4 |
 
-  24 are known, and 22.5 have been seen, since nobody has seen a neutrino's second hand. *So with walls alike and without weight nothing is left over.*
+  24 are known, and 22.5 have been seen, since nobody has seen a neutrino's second hand. With the slip of section 8 put right it takes about one more at the cap. *So with walls alike and without weight nothing is left over.*
 
 ## 6. The electron alone
 
@@ -123,11 +123,8 @@ Three hold. Two fail in a part.
 - **The new counting** gives section 9PN back where the old law is put in (Q2142). It counts one voxel with all its walls in full and with the halves of the ends that sit there, pointing by chance.
 - **On a small piece with all states** (four voxels round a corner, 250,000 states) it lies 0.2 to 2.3 in 100 of what the lit walls cost under the exact level *as long as that is full of footprints,* with the old law, at 2 beats and without weight. Where a hop costs a tenth of a shut wall or more that piece goes dark, as in section 9PM, and says nothing about the full vacuum: the miss grows to 100 in 100 there, and the dark count is right to 3. *So the second half of Q2142 fails as worded.*
 - **What that is worth.** On the foam, without weight, 2.3 in 100 of what the lit walls cost would be 0.2 of a pair a voxel, less than the lead. *That proves nothing by itself:* on the small piece one kind makes the round trips, on the foam 24. So I keep to the yardstick that was fixed beforehand, by how much the two ways of adding up differ, and call nothing clear under it.
-- **Two slips in the count of the dark vacuum, found by the second lane (14:38Z). Both are in every number of this note, and in those of sections 9PM and 9PN.** They pull against each other.
-  *One.* A pair is made half turned, so its two ends make one whole unit together, and the two halves of the footprint make none. Then it can not be that neither voxel has a unit. One side only has it half of the time, a quarter each way, and both the other half. I had none on a quarter and both on three quarters. *I checked it by hand and on my own four voxels with all states* (`fw_shares.py`): where that piece has gone dark, the right shares bring the dark count nearer to the exact level in 11 rows of 12. The dark vacuum lies higher for it, by 0.77 (by area 0.64) of a pair without weight, 0.33 (0.27) at 2 beats, 0.07 (0.06) at 8, and 0.28 (0.24) by the slow law.
-  *The other.* On the far voxel of a wall every unit pays here as if it were the first, and a second one is much cheaper. The dark vacuum lies lower for it, by 0.3 to 0.45 (0.4 to 0.6) without weight and by 0.1 or less from 2 beats on. By the slow law a second unit costs as much as the first, on the mean, and nothing changes.
-  *Together they would add between nought and half a pair to the leads of this note.* The second lane's sum with both put right has 0.9 (2.15) without weight, 2.9 (3.7) at 2 beats and 5.0 (5.5) at 8. *I state them and have not worked my tables again.*
-- **The second lane's own countings,** with other choices for the ends' halves, agree at all five weights to 0.3 (section 10).
+- **A slip in the count of the dark vacuum, found by the second lane (14:38Z), is in every number of this note.** On the far voxel of a wall every unit pays here as if it were the first, and a second one is much cheaper. So the dark vacuum lies lower than I have it. *By the second lane's own sum* the leads of this note come down by 0.4 (by area 0.6) without weight, 0.3 (0.35) at 2 beats and 0.1 at 8. With the slow law a second unit costs as much as the first, on the mean, and sections 9PM and 9PN stay as they are. *I state it and have not worked my tables again.* Nothing that is called clear here stops being clear, and at the cap the lead by area is then as large as the two ways differ and no larger.
+- **A second slip that it lists is none** (*corrected 14:59Z:* the first version of this note, 14:52Z, had taken it over). Its sheet lets the two halves of a footprint cancel. *Here they are half-turned against each other about the wall's line,* as the pair of ends is (section 9PL's words, and all exact pieces since). Then a pair on a dark wall leaves no unit on either voxel one time in four and one on both three times in four, as counted. For a footprint whose halves cancel it would be on one side only half of the time and on both the other half, and the dark vacuum would lie 0.8 (0.6) higher without weight and 0.3 at 2 beats. *By explicit states:* `fw_shares.py`.
 - **What no sum here can show** is a whole foam, as before.
 
 ## 9. What is put in now
@@ -153,17 +150,19 @@ Three hold. Two fail in a part.
 | by area: second lane | 2.2 to 2.4 | 3.2 to 3.4 | 3.8 to 4.0 | 4.6 to 4.7 | 5.5 |
 | by area: mine | 2.15 | 3.17 | 3.80 | 4.64 | 5.54 |
 
-- **Its settled list, 14:38Z** (L1 to L9, `/mnt/project-files/independent-audit/footprints-2026-12-26/light-ring/CHECK.md`): three more workers, blind, and for each of them another who tried to refute it. *The numbers and the conclusion stand.* What it says now, in pairs:
+- **Its settled list, 14:38Z** (L1 to L9, `/mnt/project-files/independent-audit/footprints-2026-12-26/light-ring/CHECK.md`): three more workers, blind, and for each of them another who tried to refute it. *The conclusion stands.* Its summary is for a footprint whose halves cancel (section 8). For the one that is meant here its own table has, in pairs:
 
   | weight at the rim, easiest law | 0 | 1 | 2 | 4 | 8 |
   |---|---|---|---|---|---|
-  | walls alike | 1 ± 1 | 2.2 ± 0.8 | 3.0 ± 0.7 | 4.0 ± 0.6 | 5.1 ± 0.5 |
-  | by area | 2.5 ± 1 | 3.3 ± 0.8 | 3.9 ± 0.7 | 4.7 ± 0.6 | 5.6 ± 0.5 |
+  | walls alike | 0.2 | 1.7 | 2.6 | 3.8 | 4.9 |
+  | by area | 1.6 | 2.7 | 3.5 | 4.4 | 5.4 |
+  | *give or take* | 1 | 0.8 | 0.7 | 0.6 | 0.5 |
+  | *for halves that cancel:* walls alike, by area | 1, 2.5 | 2.2, 3.3 | 3.0, 3.9 | 4.0, 4.7 | 5.1, 5.6 |
 
-- *By limits alone,* with nothing summed on the side of the footprints, they lie lower from 2 beats on with walls alike and from 1 on by area. Without weight the limits decide nothing. (The dark side is an estimate there, no limit.)
+- *By limits alone,* with nothing summed on the side of the footprints, the two are about level at 2 beats with walls alike, and by area the footprints lie lower from between 1 and 2 on. Without weight the limits decide nothing. (The dark side is an estimate there, no limit.)
 - *Without weight it is not decided with walls alike, and by area it leans to yes and no more.* Its first blind value there, 2.7 with walls alike, came from a slip in the electron's price and is withdrawn.
 - *Its doubt* was what holds the ring in. It tried beads, the stiffest ring, a hoop, spokes and a bag, and found none that costs more, on the conditions listed in section 3.
-- *What it found amiss here:* the two slips of section 8.
+- *What it found amiss here:* the slip of section 8.
 
 *No person has checked any of this.*
 
@@ -179,14 +178,14 @@ Kelvin's foam, 24 kinds. *Two states of the same hardware are compared, so only 
 | **stored,** less | 120 J (430) | 410 J (640) | 980 J (1,100) |
 | *give or take, by how much the two ways differ* | 280 J (320) | 210 J (240) | 30 J (30) |
 
-- **No gap.** The flicker of the known particles covers the halves, and their number is an input. *The two slips of section 8 would make it up to 100 J less stored still.*
+- **No gap.** The flicker of the known particles covers the halves, and their number is an input. *The slip of section 8 takes some 75 J (115) off what is stored less at the cap and some 55 (70) at 2 beats.*
 - *The voxel's own weight,* 11,200 J if it is 12.4 beats, is stored in both vacua alike and drops out. That it must not pull is section 9WC's floor, put in there.
 - *The electron's trail.* Nothing for its length.
 - *An electron at rest.* **In:** its price, 2,350 J (2,430) at 2 beats. **Won back** by its steps and its own half: all but $8.2\times10^{-14}$ J, which is **stored.** *The match is set by hand* to the measured weight.
 
 ## 12. What it changes elsewhere
 
-- **Section 9PN.** "A voxel's inertia at least 1.03 to 1.05 of $\hbar d/c$" is taken back, with the lower line on its map, and "at both bounds" with it. The cap on the electron's steps stands, which has to do with waves and not with how a voxel turns, and so do its sums for given numbers, *less the first slip of section 8,* which adds 0.28 with walls alike and 0.24 by area to the leads there and in section 9PM.
+- **Section 9PN.** "A voxel's inertia at least 1.03 to 1.05 of $\hbar d/c$" is taken back, with the lower line on its map, and "at both bounds" with it. The cap on the electron's steps stands, which has to do with waves and not with how a voxel turns, and so do its sums for given numbers.
 - **Question 259,** fourth part: answered here.
 - **On the scorecard** spin a half stays "with voxels of whole units and loose halves put in, and free if the known particles keep the rings going".
 - **Question 214** (does the foam flow or stand still) stays open. What the footprints ask of a foam that flows, light and one or two kinds on its walls, is some ten times $\hbar d/c$, over 40 beats at the rim, and by all signs so heavy a voxel does not flow. *Unless its unit is an inner label.*

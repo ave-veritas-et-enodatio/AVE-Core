@@ -24,5 +24,5 @@ mkdir -p "$FW_OUT"
   for w in alike area; do echo "fw_foams.py kelvin $w 2.067"; done
   for m in slow 0 2; do echo "fw_corner.py $m"; done
 } | xargs -P 4 -L 1 sh -c 'python3 "$0" "$@" > "$FW_OUT/$(echo ${0%.py} $* | tr " ," "__").txt"'
-python3 fw_shares.py "$FW_OUT" > "$FW_OUT/fw_shares.txt"
+python3 fw_shares.py > "$FW_OUT/fw_shares.txt"
 echo "all done"

@@ -1,43 +1,36 @@
-"""A slip in the count of the dark vacuum, tried on the four voxels round a corner. Found by a second lane, 2026-12-26, 14:38Z.
+"""Which units does a pair leave on the two voxels of a dark wall? By explicit states.
 
-Usage: fw_shares.py [folder]     after fw_corner.py; prints one row for each price, law and hop at which the piece has gone dark
-A pair is made half turned, so its two ends make one whole unit together, and the footprint's two halves make none. Then a pair on a dark wall
-leaves a unit on one side only half of the time and on both sides the other half. fp_dark.py and fw_common.one_wall have none on either side a
-quarter of the time and both three quarters. The mean is the same, the lowest level is not.
+Usage: fw_shares.py
+A pair of ends is made half-turned about the wall's line, and the wall is left with its footprint. Each voxel then holds an end and one half of the
+footprint, together no unit or a whole one. Sections 9PL to 9PO have the footprint half-turned about the same line (fp_small.py, fp_corner.py):
+the two voxels then have no unit one time in four and both a whole one three times in four, and that is what fp_dark.py and fw_common.py count.
+By hand: turning all that sits on one voxel by half a turn about that line makes both pairs into halves that cancel, and changes no unit.
+A footprint whose two halves cancel, as a second lane had read it (2026-12-26, 14:38Z), would leave a unit on one side only half of the time.
 """
-import json
-import sys
-from pathlib import Path
-
 import numpy as np
 
-from fw_common import ring, slow
+SIGMA = np.array([[[0, 1], [1, 0]], [[0, -1j], [1j, 0]], [[1, 0], [0, -1]]])
+CANCEL = np.array([[0, 1], [-1, 0]])
 
-HAD, RIGHT = ((.25, 0), (.75, 2)), ((.5, 1), (.5, 2))   # share of the time, units on the two voxels together
 
-
-def wall(P, one, shares):
-    """Lowest level of one wall with at most one pair, for the piece of fw_corner.py: P the bare price of an end, one the cost of a unit."""
-    H = np.zeros((3, 3))
-    for i, (share, units) in enumerate(shares, 1):
-        H[i, i] = 2 * P + units * one
-        H[0, i] = H[i, 0] = np.sqrt(2 * share)
-    return float(np.linalg.eigvalsh(H)[0])
+def shares(way, foot):
+    """No unit on either voxel, one on the first only, one on the second only, one on both."""
+    ends = np.tensordot(way, SIGMA, 1) @ CANCEL
+    state = np.einsum("ab,cd->acbd", ends, foot).reshape(4, 4) / 2                          # (end, half) here, (end, half) there
+    total = [np.kron(s, np.eye(2)) + np.kron(np.eye(2), s) for s in SIGMA / 2]
+    size, v = np.linalg.eigh(sum(t @ t for t in total))
+    whole = v[:, size > 1] @ v[:, size > 1].conj().T
+    none = np.eye(4) - whole
+    return [float(np.linalg.norm(a @ state @ b.T) ** 2) for a, b in ((none, none), (whole, none), (none, whole), (whole, whole))]
 
 
 if __name__ == "__main__":
-    folder = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).parent / "out")
-    nearer = rows = 0
-    for what in ("slow", "2", "0"):
-        F = slow(1.) if what == "slow" else ring(float(what))
-        for r in json.loads((folder / ("corner_%s.json" % what)).read_text()):
-            if r["share"] < .2:                         # full of footprints, or a blend
-                continue
-            hop = (r["price"] - r["bare"]) / r["one_more"]
-            one = 2 * hop * float(F(np.arange(2))[1])
-            had, right = (6 * wall(r["bare"], one, x) for x in (HAD, RIGHT))
-            off, now = (100 * (x / r["exact"] - 1) for x in (r["dark"], r["dark"] + right - had))
-            rows, nearer = rows + 1, nearer + (abs(now) < abs(off))
-            print("weight %4s, price %.1f, hop %.2f of a shut wall: exact %.4f | dark count too low by %+.2f in 100 as it was, %+.2f with the right shares" % (
-                what, r["price"], r["share"], r["exact"], off, now))
-    print("nearer in %d rows of %d" % (nearer, rows))
+    rng = np.random.default_rng(1)
+    for name, turned in (("half-turned, sections 9PL to 9PO", True), ("halves that cancel", False)):
+        rows = []
+        for _ in range(20):
+            way = rng.normal(size=3)
+            way /= np.linalg.norm(way)
+            rows.append(shares(way, np.tensordot(way, SIGMA, 1) @ CANCEL if turned else CANCEL))
+        assert np.ptp(rows, 0).max() < 1e-12                                                # the same for every way across
+        print("%-33s no unit on either %.4f, on one side only %.4f and %.4f, on both %.4f" % (name, *rows[0]))

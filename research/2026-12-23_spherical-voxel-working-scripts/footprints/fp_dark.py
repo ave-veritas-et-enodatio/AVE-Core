@@ -2,8 +2,7 @@
 
 Usage: fp_dark.py     prints the parts for 24 kinds on Kelvin's foam
 A pair at a wall costs its two prices, its footprint, and what the units on its two voxels cost. An end and the half that the footprint leaves
-beside it make no unit on a voxel (one time in four) or a whole one. (A slip, found 2026-12-26, 14:38Z, by a second lane and left as it was:
-the two ends together make a whole unit, so a pair never leaves both voxels without one. See flywheel/fw_shares.py.) Parts, a voxel:
+beside it make no unit on a voxel (one time in four) or a whole one. Parts, a voxel:
   one wall    all kinds on one wall, up to six pairs at a time, counted in full (a second pair takes the footprint of the first away)
   more walls  what one kind gains by moves over more than one wall, from random ring signs: mean level less that of single walls
   voxel       pairs on several walls of one voxel at a time (one voxel in ten has two or more with 24 kinds): their units turn against each

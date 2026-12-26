@@ -326,8 +326,8 @@ def halves(star, over, shut, F, ends, far=None, pairs_off=False, rounds=30):
 # ---- the dark vacuum
 
 def one_wall(P, F, N, t):
-    """fp_dark.one_wall with any law: P the bare price of an end. (Found 2026-12-26, 14:38Z, by a second lane, and left as it was: a pair never
-    leaves both voxels without a unit, see fw_shares.py; and on the far voxel a second unit pays here as much as a first.)"""
+    """fp_dark.one_wall with any law: P the bare price of an end. (A slip, found 2026-12-26, 14:38Z, by a second lane and left as it was: a second
+    unit on the far voxel pays here as much as a first one, and near light's speed it is cheaper.)"""
     modes, table = 4 * N, F(np.arange(5))
     by_chance = lambda h: sum(x * table[a // 2] for a, x in add(0, h).items())
     H = np.zeros((8, 8))
