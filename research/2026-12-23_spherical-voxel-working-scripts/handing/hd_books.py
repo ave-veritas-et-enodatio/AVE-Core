@@ -72,6 +72,7 @@ for name, suns in SUNS.items():
     r0, C0 = findroot(lambda r, CC: [F(r, CC), dF(r, CC)], (mpf("1.4999"), mpf("1.2989")))
     grow[name] = dict(h=float(h), strength=float(C / (mpf(27) ** mpf("0.5") / 4) - 1), choke=float(r0 / mpf("1.5") - 1), second=float(C0 / C - 1))
     # creep of the mass, |dM/dT| = (price/6) C |dK/dT| (Jacobson and Pulakkat, their eq. 5.46), dK/dT = 3 dH/dT, dH/dT = -1.5 * 0.315 H^2
+    # too small by 3: PRICE limits lambda - 1, a third of the price that belongs in 5.46. Left as it was run, put right in hd_check.py
     creep = PRICE / 6 * FULL * 3 * 1.5 * 0.315 * float(h) * HUBBLE
     grow[name]["creep"] = creep
     print("%-20s H m/c = %.2e: strength up by %.2e, choke out by %.2e (second way agrees to %.0e); mass creeps by %.1e of itself a second" % (name, h, grow[name]["strength"], grow[name]["choke"], abs(grow[name]["second"]), creep))

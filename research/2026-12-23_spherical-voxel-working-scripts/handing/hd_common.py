@@ -11,6 +11,7 @@ research/2026-12-26_one-rule-for-handing-voxels-along-kirchhoffs-two-laws-for-vo
   hd_second.py   the main numbers a second way
   hd_lines.py    the twenty-three lines against the numbers
   hd_picture.py  the two pictures
+  hd_check.py    what an independent check found, worked again (added 2026-12-26, 02:30Z)
 
 The rule. Voxels: what comes into a place goes out of it (none made, lost or stored). Beats: added up round a closed loop
 the differences come to nought. In standard words: maximal slicing, voxels at right angles to the slices.

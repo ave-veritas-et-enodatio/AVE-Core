@@ -1,4 +1,4 @@
-"""Two pictures.
+"""Two pictures. Titles and lines of the first one put right 2026-12-26 after an independent check (hd_check.py): momentum goes with the flow, and no voxel was measured.
 momentum_hands_voxels_along.png   one rule, three flows: a mass under way, a turning one, one that falls in (drawn from the formulas, lengths not to scale)
 the_drain_starts_and_chokes.png   strength of the drain for whatever falls; where voxels and the star's skin go
 Usage: python hd_picture.py   (about ten seconds)
@@ -25,10 +25,10 @@ def flows():
     fig, axes = plt.subplots(1, 3, figsize=(15.6, 5.9), dpi=200)
     fig.subplots_adjust(left=0.012, right=0.988, top=0.80, bottom=0.075, wspace=0.05)
     shapes = [
-        ("Momentum in a line carries them along", "The Earth under way at 370 km/s: 0.9 mm a second beside it, 1.0\nahead and behind. Without it the orbits of planets come out wrong.",
+        ("Momentum in a line: they go along", "The Earth under way at 370 km/s: 0.9 mm a second beside it, 1.0\nahead and behind, by the law that the orbits of planets ask for.",
          lambda n: 3.5 * np.array([1, 0]) + 0.5 * n * n[0], 1),
-        ("Momentum round an axis whirls them", "The turning Earth: 0.2 millionths of a meter a second at the equator.\nIt has turned gyroscopes in orbit, as measured.", lambda n: np.array([-n[1], n[0]]), 2),
-        ("Inward momentum drains them", "A star that falls in: 0.32 of light's speed at the edge, once settled.\nWhat stays behind is a black hole that goes on draining.", lambda n: -n, 2)]
+        ("Momentum round an axis: they whirl", "The turning Earth: 0.2 millionths of a meter a second at the equator.\nMeasured are gyroscopes that turn in orbit. No voxel was seen to move.", lambda n: np.array([-n[1], n[0]]), 2),
+        ("Inward momentum: they run in", "A star that falls in: 0.32 of light's speed at the edge, once settled.\nWhat stays behind is a black hole that goes on draining.", lambda n: -n, 2)]
     for ax, (t, sub, f, power) in zip(axes, shapes):
         ax.set_xlim(-4.75, 4.75)
         ax.set_ylim(-4.1, 4.1)

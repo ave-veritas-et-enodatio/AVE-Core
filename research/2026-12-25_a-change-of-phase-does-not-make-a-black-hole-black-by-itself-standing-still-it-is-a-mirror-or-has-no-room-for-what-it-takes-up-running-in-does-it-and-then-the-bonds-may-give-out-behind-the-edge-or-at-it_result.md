@@ -242,13 +242,13 @@ The first four were asked for before, from other sides (sections 9EE, 9WA, 9WB).
 ## 14. What it does not show, and what could end it
 
 - **No support for voxels.** The smooth standard theory passes all of this. There too a hole is black because everything runs in.
-- **What drives the vacuum in.** All of the weight now rests on that, and it is put in. *Worked since (2026-12-26, section 9WE):* the inward momentum of what falls, by one rule for handing voxels along.
+- **What drives the vacuum in.** All of the weight now rests on that, and it is put in. *Worked since (2026-12-26, section 9WE, corrected after an independent check):* how strongly it runs in follows, if voxels keep their number and share one now. That it runs in at all is still put in.
 - **The limit is one for gravity's waves.** A row does not know which wave runs on it, but where I speak of light's lines I hold light against a limit that was found with gravity's waves. For light itself the darkness of our galaxy's hole says that a surface there gives off under 0.4 per cent of what falls in (*published;* 0.4 in that paper's abstract, 0.3 in its conclusions and in my test note).
 - How the foam goes from one phase to another. Whether swaps in the real vacuum hand lines on. What sudden swaps cost if they are not made blindly. Holes that turn. Anything about the inside that could be seen from here.
 - **What could end it.** *An echo:* a return that does not depend on the rate, above 0.35 per cent, says that something stands at the edge. Upright it is an open end, upside down a short. *A glow* of our galaxy's hole in the infrared would tell where bonds give out. *A search for echoes that fall off with the rate* has not been made, and would test the melts of section 3.
 - Nobody but me has checked any of it.
 
-*What I would take next:* the running in itself. Is there one rule for how voxels are handed along that gives stars at rest, the Earth's slow whirl and the drain into holes? *Worked since: yes* (section 9WE).
+*What I would take next:* the running in itself. Is there one rule for how voxels are handed along that gives stars at rest, the Earth's slow whirl and the drain into holes? *Worked since: yes,* beside gravity's own two laws (section 9WE).
 
 ## 15. Scripts, second ways and sources
 

@@ -39,7 +39,7 @@ for cs in (0.1, 0.2, 1 / math.sqrt(3), 1.0, 2.0, 10.0, 200.0, math.inf):
           % (cs, rc, rc / 2, C, nr[0], nr[2], rows[-1]["give"], 3.5 + 1.5 * rows[-1]["give"]))
 out["dial"] = rows
 
-# ------------------------------------------------ clocks (Q1790)
+# ------------------------------------------------ clocks (Q1790). Falling platinum and titanium are nearly 10,000 times the tighter: hd_check.py
 # 1/alpha as seen from afar = its value at a voxel + (what pairs load on the line between a voxel and the electron). If a voxel's own
 # number is fixed, d ln(alpha)/d ln(s) = alpha * b, b = -d(1/alpha)/d ln(scale)
 worst = CLOCKS[0] + 2 * CLOCKS[1]

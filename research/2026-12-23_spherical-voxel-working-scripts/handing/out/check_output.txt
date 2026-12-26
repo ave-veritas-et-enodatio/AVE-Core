@@ -1,0 +1,52 @@
+a hole with nobody inside, no matter and no momentum anywhere, clocks at both far ends running forward alike:
+  strength 0.300000 at far time   0.307, narrowest place 1.9886; grows by 0.929238 a unit of time, by the pace 0.929238
+  strength 0.700000 at far time   0.812, narrowest place 1.9321; grows by 0.642471 a unit of time, by the pace 0.642471
+  strength 1.000000 at far time   1.443, narrowest place 1.8393; grows by 0.333513 a unit of time, by the pace 0.333513
+  strength 1.199000 at far time   2.426, narrowest place 1.7150; grows by 0.110998 a unit of time, by the pace 0.110998
+  strength 1.290000 at far time   4.613, narrowest place 1.5699; grows by 0.009873 a unit of time, by the pace 0.009873
+  strength 1.298000 at far time   6.598, narrowest place 1.5242; grows by 0.001131 a unit of time, by the pace 0.001131
+  strength 1.299037 at far time  12.885, narrowest place 1.5008; grows by 0.000001 a unit of time, by the pace 0.000001
+  what is left of the difference falls by e in 0.9186 (section 9ED's 0.92; twice that with a star inside, 1.8371)
+  with the far side's clocks running backward the still now, strength nought, keeps its count for ever: N = W changes its sign at the neck
+where the skin stops, times the momentum there, is always the choke's 1.299038:
+  from rest at 2.5 m     stops at 1.5486 with 0.8388 Mc (0.5225 at the edge); product 1.299038
+  from rest at 3 m       stops at 1.5130 with 0.8586 Mc (0.5981 at the edge); product 1.299038
+  from rest at 5 m       stops at 1.4717 with 0.8827 Mc (0.6825 at the edge); product 1.299038
+  from rest at 10 m      stops at 1.4522 with 0.8946 Mc (0.7214 at the edge); product 1.299038
+  from rest at 100 m     stops at 1.4388 with 0.9029 Mc (0.7475 at the edge); product 1.299038
+  from rest far away     stops at 1.4375 with 0.9037 Mc (0.7500 at the edge); product 1.299038
+  coming in with 0.99 c  stops at 1.3020 with 0.9977 Mc (0.9950 at the edge); product 1.299038
+a voxel's own beat 8.57e+36 a second by its own clock; at the ground a voxel gains one on the voxel below it every 353 days, whatever the spacing
+the partner of the count: 3.3e-48 a second at 8.2e+03 J/m^3, 3.9e-85 of a beat. Were the partner the voxel's own beat, the vacuum would hold 2.1e+88 J/m^3, 2.6e+84 times that
+electric share of the weight, platinum less titanium: 1.90e-03 as printed for the alloys, 2.04e-03 by the formula for the pure metals
+  clocks   a voxel gives by under 8.45e-06 of the sag, swelling over 199 c, stiffness over weight at least 3.9e+04
+  falling  a voxel gives by under 8.64e-10 of the sag, swelling over 19640 c, stiffness over weight at least 3.9e+08
+  falling bodies are 9783 times the tighter; at 8.5e-06 the two metals would fall apart by 6.8e-11, 9783 times what is allowed
+  all this with the weights of particles staying put. If they all go as one over the voxel's width, 1/137 does not move and nothing here limits the give
+energy and pressure together that would double a hole in 1e10 years: ten suns 5.3e+12, our galaxy's hole 1.2e+07, M87* 8.2e+03, the heaviest known 8e+02 J/m^3
+  the growth of space: 7.67e-10 J/m^3 is all there is; at 8.2e+03, unless something pays against it, growth would turn round in 7.9 hours
+  the planets: under 1.1e-20 g/cm^3 of even mass at Saturn (as the check quotes it), 1.0 J/m^3
+  a vacuum that weighs 8.2e+03 J/m^3 would need 3.2e+08 Pa by clocks, 3.2e+12 Pa by falling bodies, 2e-76 of a beat a voxel
+  a vacuum that weighs 8e+02 J/m^3 would need 3.2e+07 Pa by clocks, 3.1e+11 Pa by falling bodies, 1e-77 of a beat a voxel
+  a vacuum that weighs 1 J/m^3 would need 3.9e+04 Pa by clocks, 3.9e+08 Pa by falling bodies, 2e-80 of a beat a voxel
+  a vacuum that weighs 2.4e-10 J/m^3 would need 9.5e-06 Pa by clocks, 0.093 Pa by falling bodies, 4e-90 of a beat a voxel
+the whirl by letters: after the change to the drain's nows dr dphi has 0 left over, and dT dphi keeps -2j sin^2/r: 2GJ/c^2r^3 at every r, the edge included
+  behind the edge, r 1.811  angle 2.15  C 1.238: left over at turns 0, 1e-3, 1e-4: 1.4e-38  9.284e-06  9.284e-08  (ratio 100.0)
+  behind the edge, r 1.971  angle 2.15  C 1.276: left over at turns 0, 1e-3, 1e-4: 7.1e-40  2.306e-06  2.306e-08  (ratio 100.0)
+  behind the edge, r 1.936  angle 0.82  C 1.064: left over at turns 0, 1e-3, 1e-4: 1.4e-38  3.878e-06  3.878e-08  (ratio 100.0)
+  behind the edge, r 1.991  angle 2.48  C 1.087: left over at turns 0, 1e-3, 1e-4: 5.9e-39  1.538e-06  1.538e-08  (ratio 100.0)
+  behind the edge, r 1.981  angle 1.65  C 1.203: left over at turns 0, 1e-3, 1e-4: 3.2e-39  3.517e-06  3.517e-08  (ratio 100.0)
+  behind the edge, r 1.983  angle 2.53  C 1.089: left over at turns 0, 1e-3, 1e-4: 1.9e-39  1.411e-06  1.411e-08  (ratio 100.0)
+creep of the heaviest hole: 6.7e-33 a second as first printed (the price on swelling put in where three times it belongs), 2.0e-32 now, 1.4e-31 for a tenth
+a floor for 10 beats a voxel has to be right to 1 part in 3e+85 at 8.2e+03 J/m^3, in 3e+86 for the heaviest hole
+a ball of voxels at one pace loses 1 per cent of its room in 66 s at 5514 kg/m^3, 85 s at 3300 kg/m^3, 94 s at 2700 kg/m^3
+sliding outside the edge: 0.2159 of M c^2 by rulers and clocks on the spot, 0.1055 as seen from far away
+star from far away: a voxel that stood at r0 ends, less 3/2, at: 1.45: -6.2e-02, 1.6: -5.2e-02, 1.8: -4.0e-02, 2: -2.9e-02, 2.5: -9.5e-03, 3: -1.9e-03, 5: -2.2e-09
+the hardest cosmic ray, a proton:                  voxels at rest under 1.6e-38 m; 3.5e-29 m is 2e+09 times too wide, 5e+18 in light's lag
+the hardest cosmic ray, iron, one of its 56 alone: voxels at rest under 5.1e-35 m; 3.5e-29 m is 7e+05 times too wide, 5e+11 in light's lag
+the hardest cosmic ray, iron, as one body:         voxels at rest under 9.0e-37 m; 3.5e-29 m is 4e+07 times too wide, 2e+15 in light's lag
+  section 9PD, worked with the parts a proton is made of: 1.2e-38 to 1.8e-38 for a proton, 2e-36 to 1.4e-35 for iron on six ports, foams 1.5 to 4 times more; the Crab's electrons 1.4e-32
+  3.5e-29 m against foam's 4.8e-35: 5e+11 in light's lag; against the Crab's 1.35e-32: 2593 times too wide
+Q1796, first clause, "nothing measured sees that state of rest but the growth of space": NOT at 3.5e-29 m, the fastest particles do. So of the 23 lines 20 hold and 3 miss in a part
+Q1777, 60 to 70 s "in the Earth's rock": for the mean Earth, not for the rock under us
+Q1793, creep under 1e-30 of itself a second: still so, True
