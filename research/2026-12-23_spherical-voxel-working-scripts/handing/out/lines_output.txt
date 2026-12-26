@@ -1,0 +1,24 @@
+23 lines: 21 hold, 2 miss in a part, 0 fail
+Q1777  holds             pace of a star at 0.5 off the textbook's by 5.0e-13, under 1e-6; weak load: pull is GM to 4e-11; free ball loses 1 per cent in 65.8 s, 60 to 70
+Q1778  holds             by letters: an uneven push grows without end to a star's middle and to the choke; by letters: the swelling obeys the same equation at any price on its rate  [identity]
+Q1779  holds             under a tenth of a turn up to c_s = 4.5e+84 c, over 1e80
+Q1780  holds             the only smooth neighboring now is the same one shifted, to 1.8e-15, stars up to 0.88; a shell that shrinks slowly: strength R v to 0.51 per cent; none once it stands
+Q1781  holds             drift [{a: 7/2, b: 1/2}]; the Earth: 0.901 and 1.030 mm/s
+Q1782  holds             whirl 2.140e-07 m/s; still voxels miss by 9.54e-17 s, 8.2e+20 beats; gyroscopes 39.1, measured 37.2 +- 7.2
+Q1783  holds             left over at no turn under 1e-30, at a turn as its square (ratios 100.0, 100.0, 100.0, 100.0, 100.0, 100.0); swelling nought
+Q1784  holds             strength 1.5000 at the edge; within 1 per cent after 6.17, 5 to 12; stays: off by 1e-10 at 40
+Q1785  holds             shells off by at most 3e-10 at 40; balls off by at most 6e-11 at 40; from below only those let go at 2.5 and 3 m
+Q1786  holds             folds 1.8371 to 1.8371, formula 1.8371; ten suns 90.5 microseconds
+Q1787  holds             a second shell: 1.2100 times; comes to it from 1.3136 at the new edge; the now with the most room has the same strength, off by 7e-12
+Q1788  misses in a part  own clock 1.187; 25.1 s and 58.5 microseconds; last beat after 6.9 ms and 3474 s; skins stop at 1.3020 to 1.5486, 1.3 to 2; NOT: no voxel further in than 3/2: right behind the skin of a shell from far away one ends at 3/2 -0.029, at most -0.068  [true for a voxel that passes the edge later; one that stood at 5 m ends 2e-09 m inside 3/2]
+Q1789  holds             1 c: 4.00 at 2.00; no end: 1.299 at 1.50; 0.1 c: 1146; two ways
+Q1790  misses in a part  electron alone: 23.2 millionths, 120 c; all charged matter kinds: 2.9 millionths, 339 c; NOT: with the W: 8.5 millionths, 199 c; light's speed is out by 1e+04 times  [the W is a charged kind too, and I had left it out]
+Q1791  holds             1.97e+29 m^3 and 4.6e+114 voxels a second; made good inside 0.0625 pc; 7.3e+15 balls in 1e10 years; room for each unit of time as published
+Q1792  holds             sliding outside the edge 0.216 of Mc^2, 0.1 to 0.3; balanced by the bending place by place; the mass does not know the strength; unrest that weighed: 5e+64 times the mass a second
+Q1793  holds             strength +1.8e-12, choke +9.2e-13; mass creeps by 7e-33 a second
+Q1794  holds             identity: a count under nought nowhere, nought on average, is nought  [identity]
+Q1795  holds             by letters to first order in the speed; for strong fields published  [published]
+Q1796  holds             section 9UD: 2,000 to 2,900 times, over 1,000; the rest published  [published, and 9UD's number]
+Q1797  holds             published for the flashes; for the rest an identity  [published, identity]
+Q1798  holds             free fall loses 2.6e-03 of the voxels at the ground each second; staying put misses 8e+20 beats round the equator; light-speed swelling is out by clocks
+Q1799  holds             every number tried is the standard theory's to 1e-6

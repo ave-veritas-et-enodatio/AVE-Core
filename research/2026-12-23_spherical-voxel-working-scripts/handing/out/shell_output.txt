@@ -1,0 +1,37 @@
+a shell that shrinks slowly: C over R v is 1 to 0.51 per cent for R from 100 on and v up to 0.01; at v = 0 C = 0
+from rest far away: strength 1.5000 at the edge; skin stops at 1.437500 = 23/16
+  within 1 per cent of the full strength 6.172 m/c after the skin has passed the edge, at R = 1.4714
+  R  10.00  T   -27.246  C 3.20156  pace inside 0.89052
+  R   4.00  T    -7.171  C 2.06155  pace inside 0.69600
+  R   3.00  T    -3.953  C 1.80278  pace inside 0.57595
+  R   2.00  T     0.000  C 1.50000  pace inside 0.31900
+  R   1.70  T     1.978  C 1.39642  pace inside 0.17702
+  R   1.50  T     4.994  C 1.32288  pace inside 0.04830
+  R   1.45  T     8.048  C 1.30384  pace inside 0.01004
+  pace, two ways: 0.8080255 0.8080255  0.5759481 0.5759481  0.3190046 0.3190046  0.1169782 0.1169782  0.0179286 0.0179286
+from rest at 2.5 m       strength at the edge 1.0451; 40 m/c later off the full one by -9.1e-11 of it; skin stops at 1.5486 m; folds: strength 1.8371, pace 1.8371; from below
+from rest at 3 m         strength at the edge 1.1962; 40 m/c later off the full one by -2.3e-11 of it; skin stops at 1.5130 m; folds: strength 1.8371, pace 1.8371; from below
+from rest at 5 m         strength at the edge 1.3649; 40 m/c later off the full one by +4.9e-11 of it; skin stops at 1.4717 m; folds: strength 1.8371, pace 1.8371; from above
+from rest at 10 m        strength at the edge 1.4427; 40 m/c later off the full one by +8.1e-11 of it; skin stops at 1.4522 m; folds: strength 1.8371, pace 1.8371; from above
+from rest at 100 m       strength at the edge 1.4949; 40 m/c later off the full one by +1.0e-10 of it; skin stops at 1.4388 m; folds: strength 1.8371, pace 1.8371; from above
+from rest far away       strength at the edge 1.5000; 40 m/c later off the full one by +1.0e-10 of it; skin stops at 1.4375 m; folds: strength 1.8371, pace 1.8371; from above
+coming in with 0.99 c    strength at the edge 1.9901; 40 m/c later off the full one by +3.0e-10 of it; skin stops at 1.3020 m; folds: strength 1.8371, pace 1.8371; from above
+  fold by the formula 3 sqrt6/4 = 1.8371; for ten suns 90.5 microseconds
+  the skin can stop between 1.2990 (light-fast) and 1.7691 (let go just outside the edge)
+a second shell with a tenth more of the first mass: strength 1.0736 m^2 before (in the new m), 1.3136 as it passes the new edge, then down to 1.2990: 1.2100 times; its skin stops at 1.4960; fold 1.8371
+a second shell with as much again of the first mass: strength 0.3248 m^2 before (in the new m), 1.3876 as it passes the new edge, then down to 1.2990: 4.0000 times; its skin stops at 1.4745; fold 1.8371
+ten suns             a voxel's own clock from the edge to the end: 5.846e-05 s; under one beat left after 0.006906 s of ours
+our galaxy's hole    a voxel's own clock from the edge to the end: 25.14 s; under one beat left after 3474 s of ours
+M87*                 a voxel's own clock from the edge to the end: 3.8e+04 s; under one beat left after 5.682e+06 s of ours
+the heaviest known   a voxel's own clock from the edge to the end: 3.858e+05 s; under one beat left after 5.908e+07 s of ours
+from rest at 2.5 m       skin stops at 1.5486; voxels that stood at 2 end at 3/2 +0.028
+from rest at 3 m         skin stops at 1.5130; voxels that stood at 2, 2.5 end at 3/2 +0.007, +0.0024
+from rest at 5 m         skin stops at 1.4717; voxels that stood at 2, 2.5, 3, 4 end at 3/2 -0.014, -0.0047, -0.00096, -5.4e-06
+from rest at 10 m        skin stops at 1.4522; voxels that stood at 2, 2.5, 3, 4, 5 end at 3/2 -0.023, -0.0076, -0.0015, -8.7e-06, -1.7e-09
+from rest at 100 m       skin stops at 1.4388; voxels that stood at 2, 2.5, 3, 4, 5 end at 3/2 -0.028, -0.0094, -0.0019, -1.1e-05, -2.1e-09
+from rest far away       skin stops at 1.4375; voxels that stood at 2, 2.5, 3, 4, 5 end at 3/2 -0.029, -0.0095, -0.0019, -1.1e-05, -2.2e-09
+coming in with 0.99 c    skin stops at 1.3020; voxels that stood at 2, 2.5, 3, 4, 5 end at 3/2 -0.068, -0.021, -0.0042, -2.3e-05, -4.7e-09
+as fast as light         skin stops at 1.2990; voxels that stood at 2, 2.5, 3, 4, 5 end at 3/2 -0.068, -0.021, -0.0042, -2.4e-05, -4.7e-09
+  from far away, a voxel that stood at 2: followed to -0.0288 of 3/2, by the end formula -0.0288; its own clock from the edge on runs 1.153 m/c
+  from far away, a voxel that stood at 3: followed to -0.001911 of 3/2, by the end formula -0.001911; its own clock from the edge on runs 1.182 m/c
+  from far away, a voxel that stood at 4: followed to -1.084e-05 of 3/2, by the end formula -1.084e-05; its own clock from the edge on runs 1.187 m/c

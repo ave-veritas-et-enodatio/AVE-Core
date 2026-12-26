@@ -1,0 +1,12 @@
+let go at 5 m          strength 1.3038 as its skin passes the edge, then from above to 1.299038; within 1 per cent after 0 (never farther off) m/c; skin stops at 1.4943 m; folds: strength 1.8371, pace 1.8371 (formula 1.8371); last now worked 41.1 m/c after the edge, off by +4.6e-12; radius times momentum gives the strength to 9e-14
+    T   2.76: pace in the middle 0.0930121 by the pace law, 0.0930121 from two nows; rate of the strength -1.565462e-03 and -1.565462e-03
+    T   7.25: pace in the middle 0.0100308 by the pace law, 0.0100308 from two nows; rate of the strength -3.085889e-04 and -3.085889e-04
+    T  13.62: pace in the middle 0.0003199 by the pace law, 0.0003199 from two nows; rate of the strength -1.032003e-05 and -1.032003e-05
+let go at 10 m         strength 1.3808 as its skin passes the edge, then from above to 1.299038; within 1 per cent after 4.28 m/c; skin stops at 1.4738 m; folds: strength 1.8371, pace 1.8371 (formula 1.8371); last now worked 41.1 m/c after the edge, off by +2.1e-11; radius times momentum gives the strength to 2e-13
+    T   2.78: pace in the middle 0.0926031 by the pace law, 0.0926031 from two nows; rate of the strength -1.243959e-02 and -1.243959e-02
+    T   7.27: pace in the middle 0.0099575 by the pace law, 0.0099575 from two nows; rate of the strength -1.457747e-03 and -1.457747e-03
+    T  13.64: pace in the middle 0.0003176 by the pace law, 0.0003176 from two nows; rate of the strength -4.690635e-05 and -4.690635e-05
+from rest far away     strength 1.4385 as its skin passes the edge, then from above to 1.299038; within 1 per cent after 5.20 m/c; skin stops at 1.4582 m; folds: strength 1.8371, pace 1.8371 (formula 1.8371); last now worked 41.2 m/c after the edge, off by +3.3e-11; radius times momentum gives the strength to 1e-13
+    T   2.79: pace in the middle 0.0923152 by the pace law, 0.0923152 from two nows; rate of the strength -2.045623e-02 and -2.045623e-02
+    T   7.29: pace in the middle 0.0099041 by the pace law, 0.0099041 from two nows; rate of the strength -2.299980e-03 and -2.299980e-03
+    T  13.66: pace in the middle 0.0003159 by the pace law, 0.0003159 from two nows; rate of the strength -7.371980e-05 and -7.371980e-05

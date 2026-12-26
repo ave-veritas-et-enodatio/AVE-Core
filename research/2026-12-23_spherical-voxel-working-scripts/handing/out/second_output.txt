@@ -1,0 +1,14 @@
+most room for the far time of R = 6.00: at R = 6.000000 (off -8.6e-12), strength 2.500000; by the sliding law 2.500000 there; the room bends down there (-572.3), so it is a most
+most room for the far time of R = 3.00: at R = 3.000000 (off -4.7e-12), strength 1.802776; by the sliding law 1.802776 there; the room bends down there (-192.4), so it is a most
+most room for the far time of R = 2.00: at R = 2.000000 (off -9.3e-12), strength 1.500000; by the sliding law 1.500000 there; the room bends down there (-124.7), so it is a most
+most room for the far time of R = 1.60: at R = 1.600000 (off 1.1e-11), strength 1.360147; by the sliding law 1.360147 there; the room bends down there (-113.7), so it is a most
+within 1 per cent after 6.172060 m/c by the pace, 6.172060 by light rays
+a cloud of 1,000 slow masses, at 30: straight, turning, inward and shape-changing momentum give the drift to 1.4e-02 of the last three (their shares 0.84, 0.45, 0.08)
+a cloud of 1,000 slow masses, at 100: straight, turning, inward and shape-changing momentum give the drift to 3.8e-03 of the last three (their shares 0.85, 0.46, 0.09)
+a cloud of 1,000 slow masses, at 300: straight, turning, inward and shape-changing momentum give the drift to 1.5e-03 of the last three (their shares 0.85, 0.45, 0.09)
+  inward momentum D = -9.1897e-02, strength of the drain -D
+ten suns             last beat after 0.00690578 s and 0.00690578 s
+our galaxy's hole    last beat after 3474.21 s and 3474.21 s
+M87*                 last beat after 5.68232e+06 s and 5.68232e+06 s
+the heaviest known   last beat after 5.90817e+07 s and 5.90817e+07 s
+room taken in each m/c: 16.324194 m^3, published 3 sqrt3 pi = 16.324194

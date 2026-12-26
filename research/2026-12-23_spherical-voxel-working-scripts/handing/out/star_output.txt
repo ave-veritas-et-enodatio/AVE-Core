@@ -1,0 +1,9 @@
+star of even density, 2GM/Rc^2 = 0.001: pace in the middle 0.999250, at the skin 0.999500; off the textbook's by 2.7e-14; pull 1.000000000 of GM; a neighboring now is the same one shifted, to 3.3e-16
+star of even density, 2GM/Rc^2 = 0.100: pace in the middle 0.923025, at the skin 0.948683; off the textbook's by 1.0e-14; pull 1.000000000 of GM; a neighboring now is the same one shifted, to 4.4e-16
+star of even density, 2GM/Rc^2 = 0.300: pace in the middle 0.754990, at the skin 0.836660; off the textbook's by 5.9e-13; pull 1.000000000 of GM; a neighboring now is the same one shifted, to 7.8e-16
+star of even density, 2GM/Rc^2 = 0.500: pace in the middle 0.560660, at the skin 0.707107; off the textbook's by 5.0e-13; pull 1.000000000 of GM; a neighboring now is the same one shifted, to 6.7e-16
+star of even density, 2GM/Rc^2 = 0.800: pace in the middle 0.170821, at the skin 0.447214; off the textbook's by 1.8e-12; pull 1.000000000 of GM; a neighboring now is the same one shifted, to 6.7e-16
+star of even density, 2GM/Rc^2 = 0.880: pace in the middle 0.019615, at the skin 0.346410; off the textbook's by 8.1e-12; pull 1.000000000 of GM; a neighboring now is the same one shifted, to 1.8e-15
+a free ball of voxels at rest in the Earth's rock loses 1 per cent of its room in 65.76 s (first order), 65.84 s (whole way); a second later the loss runs at 4.62e-06 a second
+a push that is not even grows without end toward the middle of a star:  ['28.6', '315', '3.18e+03', '3.18e+04']
+  and toward the choke of a hole: ['34', '2.72e+03', '2.66e+05']

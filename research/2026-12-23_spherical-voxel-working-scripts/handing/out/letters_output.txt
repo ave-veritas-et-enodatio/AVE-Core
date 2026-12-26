@@ -1,0 +1,15 @@
+a mass under way: drift u (a v + b n (n.v)) with [{a: 7/2, b: 1/2}]  beside it a = 7/2 , before and behind a + b = 4
+  flux of the sliding through a sphere: [-8*pi*M*vx, -8*pi*M*vy, -8*pi*M*vz]  (8 pi M v up to sign: the same mass that brings the crowd)
+  the Earth at 370 km/s: 0.901 mm/s beside, 1.030 before and behind, sag 6.961e-10
+the Earth: whirl 2.1398e-07 m/s at the equator; voxels standing still miss by 9.541e-17 s once round, 8.17e+20 beats; turning with the ground by 207.4 ns
+  Gravity Probe B: 40.8, toward its star 39.1 thousandths of a second of arc a year (measured 37.2 +- 7.2)
+  r 3.285  angle 1.66  C 0.607: what Einstein's equation leaves over at turns 0, 1e-3, 1e-4: 1.7e-41  1.521e-07  1.521e-09  (ratio 100.0)
+  r 6.029  angle 1.86  C 0.272: what Einstein's equation leaves over at turns 0, 1e-3, 1e-4: 1.1e-41  1.144e-08  1.144e-10  (ratio 100.0)
+  r 3.257  angle 2.79  C 0.717: what Einstein's equation leaves over at turns 0, 1e-3, 1e-4: 1.8e-40  4.597e-09  4.597e-11  (ratio 100.0)
+  r 7.773  angle 1.49  C 0.902: what Einstein's equation leaves over at turns 0, 1e-3, 1e-4: 3.6e-43  4.867e-09  4.867e-11  (ratio 100.0)
+  r 2.630  angle 1.89  C 1.154: what Einstein's equation leaves over at turns 0, 1e-3, 1e-4: 2.9e-41  3.071e-07  3.071e-09  (ratio 100.0)
+  r 5.424  angle 2.15  C 0.938: what Einstein's equation leaves over at turns 0, 1e-3, 1e-4: 2.3e-41  1.012e-08  1.012e-10  (ratio 100.0)
+  swelling of the voxels' lines, drain and whirl together: 0
+the push: p' = k/(r^2 W N^2). Inside a star the middle asks for k = 0 (else p' = k/r^2 there); at a hole N = W and p = k * int dr/(r^2 W^3) has no end at the choke
+a shell of mass m that shrinks from R0 to R1: more room inside a sphere far out by 2*pi*m*(R0 - R1)*(R0 + R1) ; the drain has brought 2*pi*m*(R0 - R1)*(R0 + R1) ; difference 0
+  the Earth, gathered from twice as far out: 3.39e+12 m^3

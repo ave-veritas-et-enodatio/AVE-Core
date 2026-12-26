@@ -1,0 +1,16 @@
+ten suns             takes in 1.067e+18 m^3 a second, 2.49e+103 voxels at 3.5e-29 m; growth makes it good inside 1.1e-05 pc; in 1e10 years 3.12e+21 balls of the edge's radius
+our galaxy's hole    takes in 1.973e+29 m^3 a second, 4.60e+114 voxels at 3.5e-29 m; growth makes it good inside 0.0625 pc; in 1e10 years 7.26e+15 balls of the edge's radius
+M87*                 takes in 4.509e+35 m^3 a second, 1.05e+121 voxels at 3.5e-29 m; growth makes it good inside 8.24 pc; in 1e10 years 4.80e+12 balls of the edge's radius
+the heaviest known   takes in 4.648e+37 m^3 a second, 1.08e+123 voxels at 3.5e-29 m; growth makes it good inside 38.6 pc; in 1e10 years 4.73e+11 balls of the edge's radius
+sliding outside the edge at full strength: 0.2159 of M c^2
+  bending of the room against sliding, place by place: 1.6: 6.034970e-01 6.034970e-01  2: 1.582031e-01 1.582031e-01  3: 1.388889e-02 1.388889e-02  10: 1.012500e-05 1.012500e-05  50: 6.480001e-10 6.480000e-10
+  each m/c the neck behind the edge gains 0.2887 M c^2 of sliding and as much bending: together nought
+  pull at 10,000 m for strengths 0, 0.5, full: 1.00010003  1.00010003  1.00010003
+if a voxel's unrest of 10 beats weighed: 2.11e+89 J/m^3, and our galaxy's hole would gain 5.4e+64 times its mass a second
+  to grow by under a tenth in 1e10 years it may bring 1.23e+06 J/m^3, so the floor has to be right to 1 part in 2e+83
+  at the edge of ten suns the sliding holds 1.75e+33 J/m^3, 8.3e-56 beats a voxel; one voxel slides past its neighbor by its own width in 1.06e+33 beats
+ten suns             H m/c = 1.08e-22: strength up by 2.80e-22, choke out by 1.40e-22 (second way agrees to 2e-41); mass creeps by 1.0e-42 of itself a second
+our galaxy's hole    H m/c = 4.63e-17: strength up by 1.20e-16, choke out by 6.01e-17 (second way agrees to 1e-41); mass creeps by 4.3e-37 of itself a second
+M87*                 H m/c = 6.99e-14: strength up by 1.82e-13, choke out by 9.08e-14 (second way agrees to 2e-41); mass creeps by 6.6e-34 of itself a second
+the heaviest known   H m/c = 7.10e-13: strength up by 1.84e-12, choke out by 9.22e-13 (second way agrees to 0e+00); mass creeps by 6.7e-33 of itself a second
+count against beat: a voxel weighs under 3.5e-82 J, 3.9e-85 beats; stray^2 = 0.1924 (0.2276 on a cubic pile) times that times c_s/c; under a tenth of a turn up to c_s = 5.3e+84 c (4.5e+84)

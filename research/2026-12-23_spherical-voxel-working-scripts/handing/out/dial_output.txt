@@ -1,0 +1,14 @@
+waves of swelling at     0.1 c: choke at  51.5000 m (25.750 of the edge), strength  1145.6635  (second way  51.5000,  1145.6635); a voxel gives by 33.3 of the sag; drift beside a slow mass 53.500 u v
+waves of swelling at     0.2 c: choke at  14.0000 m (7.000 of the edge), strength   152.7223  (second way  14.0000,   152.7223); a voxel gives by 8.33 of the sag; drift beside a slow mass 16.000 u v
+waves of swelling at  0.5774 c: choke at   3.0000 m (1.500 of the edge), strength    10.3923  (second way   3.0000,    10.3923); a voxel gives by 1 of the sag; drift beside a slow mass 5.000 u v
+waves of swelling at       1 c: choke at   2.0000 m (1.000 of the edge), strength     4.0000  (second way   2.0000,     4.0000); a voxel gives by 0.333 of the sag; drift beside a slow mass 4.000 u v
+waves of swelling at       2 c: choke at   1.6250 m (0.812 of the edge), strength     2.0184  (second way   1.6250,     2.0184); a voxel gives by 0.0833 of the sag; drift beside a slow mass 3.625 u v
+waves of swelling at      10 c: choke at   1.5050 m (0.752 of the edge), strength     1.3433  (second way   1.5050,     1.3433); a voxel gives by 0.00333 of the sag; drift beside a slow mass 3.505 u v
+waves of swelling at     200 c: choke at   1.5000 m (0.750 of the edge), strength     1.2992  (second way   1.5000,     1.2992); a voxel gives by 8.33e-06 of the sag; drift beside a slow mass 3.500 u v
+waves of swelling at     inf c: choke at   1.5000 m (0.750 of the edge), strength     1.2990  (second way   1.5000,     1.2990); a voxel gives by 0 of the sag; drift beside a slow mass 3.500 u v
+the electron alone                         d ln(alpha)/d ln(width) = 0.00155; a voxel may give by 2.32e-05 of the sag; waves of swelling over 120 c; at light's speed clocks would be off by 1e+04 times the limit
+all known charged matter kinds             d ln(alpha)/d ln(width) = 0.01239; a voxel may give by 2.91e-06 of the sag; waves of swelling over 339 c; at light's speed clocks would be off by 1e+05 times the limit
+all known charged kinds, the W with them   d ln(alpha)/d ln(width) = 0.00426; a voxel may give by 8.45e-06 of the sag; waves of swelling over 199 c; at light's speed clocks would be off by 4e+04 times the limit
+a vacuum that weighs at most 8.2e+03 J/m^3 passes the clocks with a stiffness of 3.2e+08 J/m^3, which is 2e-80 of a beat a voxel
+  held at its size by a noise of 2 to 33 beats a voxel that does not weigh: waves of swelling at 1.5e+42 to 6.1e+42 c; if that noise weighed: 0.577 c, clocks off by 1e+05 times the limit
+free fall into the Earth: 2.634e-03 of the voxels at the ground lost each second
