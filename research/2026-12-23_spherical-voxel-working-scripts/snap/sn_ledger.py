@@ -52,8 +52,8 @@ def main():
     turned = lambda even, arrow: -2 * float(w @ np.sqrt(S[:, None] + np.abs(T[:, None] - s * np.cos(q) * np.exp(1j * even) + 1j * d * np.sin(q) * np.exp(1j * arrow))**2).mean(axis=1))  # noqa: E731
     out["turned"] = dict(whole=turned(np.pi / 2, np.pi / 2) - turned(0, 0), even=turned(np.pi / 2, 0) - turned(0, 0))
     print(f"if the whole step can turn as well it goes a quarter turn from the own ties, {out['turned']['whole']:+.4f} beats a place; if its even part turns by itself, {out['turned']['even']:+.4f}: the light halves are gone")
-    # how firmly light would hold a coil or a core, if it held it as it holds a voxel (section 9DU: 570 beats for each spacing squared)
-    for name, k in (("two combs, half the slide each", 570 / 4), ("a core", 570 / 2)):
+    # how firmly light would hold a coil or a core, if it held it as it holds a voxel (section 9DU: 450 beats for each spacing squared, corrected there from 570)
+    for name, k in (("two combs, half the slide each", 450 / 4), ("a core", 450 / 2)):
         print(f"if light held {name} as it holds a voxel: the lean still pays if a tie falls to 1/e within {np.sqrt(0.2078 / k):.4f} of a voxel's spacing")
     json.dump(out, open(sn.os.path.join(sn.HERE, "out", "ledger.json"), "w"), indent=1)
 

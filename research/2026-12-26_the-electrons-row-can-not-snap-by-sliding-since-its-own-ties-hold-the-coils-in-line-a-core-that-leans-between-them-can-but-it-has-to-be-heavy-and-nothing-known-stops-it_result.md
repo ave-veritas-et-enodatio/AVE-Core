@@ -1,6 +1,6 @@
 # The electron's row can not snap by sliding, since its own ties hold the coils in line. A core that leans between them can, but it has to be heavy, and nothing known stops it. Result
 
-**Date:** 2026-12-26, 02:25Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-26, 02:25Z by the clock · **Corrected:** the same day, 06:25Z, three statements taken from section 9DU, after that section's independent check; nothing of this note's own changes and the verdict stands · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine*. **Nobody has checked it.** Paper only: levels of small tables of numbers that stand still, and least energies found by going downhill. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 **Test note:** `research/2026-12-26_can-the-electrons-row-of-waves-snap-into-strong-and-weak-steps-what-holds-its-coils-in-line-which-pattern-comes-first-does-the-cut-survive-and-what-is-the-stop-definitions-and-tests_prereg.md` (commit `45076b39`, before any script ran; two words of it mended since, no line).
 
@@ -32,7 +32,7 @@ Someone who winds a transformer interleaved, left, right, left, right, can make 
 - **What was assumed of the ties.** One law of distance for all. "35" is for a bell-shaped law, the softest I know. "Never under 30" holds for every law whose steepness does not grow faster the farther two coils are apart. The strongest tie in the net is 2.109 beats.
 - **Nothing better lies farther on.** At the trial's steps the slide costs 0.068 beats a place for a bell-shaped law and 0.10 to 0.33 for coils side by side. Up to a whole notch it never comes back under nought.
 - **What comes first.** Say a step costs K beats times the square of what its length changes, in the lengths over which a tie falls to 1/e. The row gives way once K falls under 0.1217 by shrinking as a whole, under 0.1160 by places that tie up two by two, and under −0.35 by a slide, so never by that. If something holds the row's length, pairs come first. A row of 14 places in pairs has no level under 0.40 beats, so no light half. One of 15 keeps one place with both hands on it, and those are not kept apart.
-- **Light does not hold them.** If light's noise held a coil as firmly as it holds a whole voxel (570 beats for each spacing squared, section 9DU), a slide would still pay for ties that fall to 1/e within 3.8 per cent of a voxel's spacing (*by hand*). So what holds the combs are their own ties, and nothing else is needed.
+- **Light does not hold them.** If light's noise held a coil as firmly as it holds a whole voxel (on the mean some 450 beats for each spacing squared, section 9DU), a slide would still pay for ties that fall to 1/e within 4.3 per cent of a voxel's spacing (*by hand; corrected,* I had 570 beats and 3.8 per cent from that section before its check). So what holds the combs are their own ties, and nothing else is needed.
 
 One coil body for each place can not make an arrow at all (*identity*): both steps then hang on one distance.
 
@@ -66,7 +66,7 @@ An LVDT has fixed windings and a core that moves between them. One coupling grow
 | 1.8 | 674 to one | |
 | 1.3 to 2.0, a table for carbon (*published;* the ratio is mine) | | runs away |
 
-**So exclusion is not the stop,** at least not in the form of two full shells that touch. *Section 9DU,* worked in the same hour by another thread, finds that a voxel's size has no floor either, and that the row's filled levels press on it more than anything else. A stop inside the row does nothing for that (*by head*).
+**So exclusion is not the stop,** at least not in the form of two full shells that touch. *Section 9DU,* worked in the same hour by another thread, finds that nothing known holds a voxel's size either, and that the row's filled levels press on it more than anything else. (*Corrected:* I had written that its size has no floor. That hangs on a rule put in by hand there, that every voxel, however tiny, carries a full place for each wave.) A stop inside the row does nothing for that (*by head*).
 
 **How fine?** An electron on 15 places a side, for one per cent more or less:
 
@@ -145,7 +145,7 @@ For one voxel and one kind of particle, at $3.5\times10^{-29}$ m.
 - **I had not asked in a line whether a row finds its best state from uneven starts.** It mostly does not.
 - **A mend on the way:** in one table the even state of a trembling core drifted into the leaning one, so a column showed nothing gained. Held even, it shows what is gained. No limit and no lean changed.
 - **Added after the lines were fixed:** nearly even starts, what a flip costs, the way round the snap, how light would hold a coil.
-- **What I would do next: nothing more on the row's steps.** There are now three ways to have them: put in, by a pull in a window of 4 per cent, or by a heavy core with a stop. Each asks for at least one number that nothing gives. And none of them touches what counts most against the row, the partner waves at the cut, or the hold on the voxels, for which section 9DU finds the row 17 to 42 times too much. So I would set the row aside as an explanation of the electron's weight, and keep it as a yardstick for what any other has to do. That is *Grant*'s or the coordinator's to choose.
+- **What I would do next: nothing more on the row's steps.** There are now three ways to have them: put in, by a pull in a window of 4 per cent, or by a heavy core with a stop. Each asks for at least one number that nothing gives. And none of them touches what counts most against the row, the partner waves at the cut, or the hold on the voxels, for which section 9DU finds the row 27 to 59 times too much in a large foam (*corrected,* I had 17 to 42 from that section before its check). So I would set the row aside as an explanation of the electron's weight, and keep it as a yardstick for what any other has to do. That is *Grant*'s or the coordinator's to choose.
 
 ## 10. What it does not show
 

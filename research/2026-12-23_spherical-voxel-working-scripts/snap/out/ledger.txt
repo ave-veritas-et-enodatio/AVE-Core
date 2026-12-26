@@ -4,5 +4,5 @@ a voxel, one kind, two pieces of 15: levels give 1.238 beats, 1118 J; with nothi
 the levels press on a hard stop with 0.2102 beats for each unit of lean, 190 J; one per cent of its place costs 0.85 J
 ladder with rails as strong as the trial's arrow: energy a place against rails without a phase, by phase in degrees: 0: +0.0000, 15: -0.0021, 30: -0.0080, 45: -0.0159, 60: -0.0239, 75: -0.0296, 90: -0.0317; a quarter turn gives 28.7 J a place
 if the whole step can turn as well it goes a quarter turn from the own ties, -0.0827 beats a place; if its even part turns by itself, -0.0994: the light halves are gone
-if light held two combs, half the slide each as it holds a voxel: the lean still pays if a tie falls to 1/e within 0.0382 of a voxel's spacing
-if light held a core as it holds a voxel: the lean still pays if a tie falls to 1/e within 0.0270 of a voxel's spacing
+if light held two combs, half the slide each as it holds a voxel: the lean still pays if a tie falls to 1/e within 0.0430 of a voxel's spacing
+if light held a core as it holds a voxel: the lean still pays if a tie falls to 1/e within 0.0304 of a voxel's spacing
