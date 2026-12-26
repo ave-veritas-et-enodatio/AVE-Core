@@ -1,0 +1,5452 @@
+{
+ "seam, walls alike, may share a voxel": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 2.828393117319659,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.100009523455801,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.01386989180108299,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 1.4042546471632735,
+    "at price": -1.98,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 2.8283931173196484,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.100009523455832,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.01386989180107031,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.8679242519576791,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 2.8283931173196684,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.100009523455821,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.013869891801057759,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 10.100009523455821,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 2.82839311731968,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.366695236926411,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.013869891801084779,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 1.305412732072966,
+    "at price": -1.83,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 2.8283931173196772,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.3666952369264065,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.013869891801083126,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 1.191031689065848,
+    "at price": -1.63,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 2.828393117319687,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.3666952369264,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.013869891801075038,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 3.107500190026131,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 2.010047853633973,
+    "at price": 2.01,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.0100952301137578,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.013869891801084926,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.8077864156442253,
+    "at price": -1.01,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 2.010047853633974,
+    "at price": 2.01,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.010095230113755,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.013869891801086373,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.8224998096767114,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 2.010047853633973,
+    "at price": 2.01,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.010095230113755,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.013869891801084323,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.7107822078560949,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "seam, walls alike, draw 1": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 2.5794023333646035,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.100009055783824,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.013525047714727139,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 1.2783555768635717,
+    "at price": -1.98,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 2.579402333364543,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.100009055783824,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.013525047714712145,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.7373859406012232,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 2.57940233336458,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.100009055783813,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.013525047714700773,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 10.100009055783822,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 2.5794023333646083,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.3666938339207637,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.013525047714731172,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 1.171775268939112,
+    "at price": -1.8,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 2.5794023333646052,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.366693833920765,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.013525047714732298,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 1.1160837167354476,
+    "at price": -1.7,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 2.5794023333646057,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.366693833920764,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.013525047714727793,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 2.9666619561951015,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 2.010045503692807,
+    "at price": 2.01,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.0100905538196443,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.013525047714733942,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.8951785820302971,
+    "at price": -1.01,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 2.010045503692805,
+    "at price": 2.01,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.0100905538196414,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.013525047714734117,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.712337861675438,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 2.0100455036928015,
+    "at price": 2.01,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.0100905538196465,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.013525047714732398,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.753335925344289,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "seam, walls alike, draw 5": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 1.9292705183808307,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.100920055663389,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.06433375672258865,
+    "at price": -0.02,
+    "levels alike there": 16
+   },
+   "below": {
+    "least level over the strength": 0.9531859824792634,
+    "at price": -1.98,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 1.929270518380829,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.100920055663396,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.13633037410468868,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.46171132167016044,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 1.9292705183808427,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.10092005566341,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.13633037410470653,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 10.10092005566341,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 1.9292705183808645,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.3694258287351917,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.05001732763697533,
+    "at price": -0.23,
+    "levels alike there": 16
+   },
+   "below": {
+    "least level over the strength": 0.8396461573094801,
+    "at price": -1.74,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 1.9292705183808578,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.3694258287352086,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.025627797363897666,
+    "at price": -0.18,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.8655180429017447,
+    "at price": -1.8,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 1.9292705183808598,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.369425828735206,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.13633037410472132,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 2.6854964587506687,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 1.9292705183808654,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.0191594433176454,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.13633037410473195,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 1.0191594433176443,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 1.9292705183808674,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.019159443317646,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.129522200923911,
+    "at price": -0.35,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.44341386538295186,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 1.9292705183808683,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.0191594433176445,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.04838884295204363,
+    "at price": -0.04,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.8620990563341469,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "seam, walls alike, draw 20": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 1.4344791210244983,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.103289947075817,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.12302800990526785,
+    "at price": -0.03,
+    "levels alike there": 16
+   },
+   "below": {
+    "least level over the strength": 0.7069012489022586,
+    "at price": -1.97,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 1.4344791210245016,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.10328994707578,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.2412767556640937,
+    "at price": -0.85,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.3011044066419343,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 1.434479121024498,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.103289947075826,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.2578134105969053,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 10.103289947075803,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 1.4344791210245087,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.3765236855570886,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.018749316505030693,
+    "at price": -0.27,
+    "levels alike there": 16
+   },
+   "below": {
+    "least level over the strength": 0.6005525040029684,
+    "at price": -1.71,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 1.4344791210245198,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.376523685557092,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.06340963126398563,
+    "at price": -0.16,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.6492240134284102,
+    "at price": -1.83,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 1.4344791210245096,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.376523685557069,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.25781341059692464,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 2.5410919213685395,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 1.4344791210245296,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.042385607481039,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.2578134105969327,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 1.042385607481041,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 1.4344791210245253,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.042385607481038,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.1351770031149618,
+    "at price": -0.56,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.2758787600932548,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 1.4344791210245287,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.0244208660534173,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.12358855636724375,
+    "at price": -0.01,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.71031628747388,
+    "at price": -1.98,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "seam, walls alike, draw 1000": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 1.2303184177515099,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.105459067158868,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.15756434748148335,
+    "at price": -0.03,
+    "levels alike there": 16
+   },
+   "below": {
+    "least level over the strength": 0.604994829960496,
+    "at price": -1.97,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 1.230318417751502,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.105459067158874,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.1686971776197469,
+    "at price": -0.84,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.24243184413032584,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 1.2303184177515107,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.105459067158868,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.3321188913985129,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 10.105459067158877,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 1.2303184177515345,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.3830086317460335,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.05714356261786096,
+    "at price": -0.28,
+    "levels alike there": 16
+   },
+   "below": {
+    "least level over the strength": 0.5034546234017145,
+    "at price": -1.7,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 1.2303184177515272,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.3830086317460317,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.10771700783430999,
+    "at price": -0.15,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.555718178589378,
+    "at price": -1.84,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 1.2303184177515298,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.3830086317460357,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.3321188913985271,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 2.497304020850172,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 1.2303184177515403,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.0632040998904095,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.3321188913985286,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 1.0632040998904093,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 1.2303184177515372,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.0632040998904133,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.12675994732331206,
+    "at price": -0.66,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.21437012953088747,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 1.2303184177515363,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.0271442150891943,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.16313774465299305,
+    "at price": -0.01,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.6116539173945964,
+    "at price": -1.99,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "seam, walls by area, may share a voxel": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 2.767569256920782,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.116845378285987,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.3039873622898096,
+    "at price": -0.02,
+    "levels alike there": 16
+   },
+   "below": {
+    "least level over the strength": 1.3762707815015933,
+    "at price": -1.98,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 2.7675692569207726,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.116845378285968,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.5835755376528616,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.9795886378997768,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 2.7675692569207424,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.116845378285989,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.5835755376528656,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 10.116845378285968,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 2.7675692569207917,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.416870622746972,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.36760712268006723,
+    "at price": -0.14,
+    "levels alike there": 16
+   },
+   "below": {
+    "least level over the strength": 1.2998357730202268,
+    "at price": -1.83,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 2.7675692569207904,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.4168706227469725,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.44066714711268967,
+    "at price": -0.26,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 1.2121496240081904,
+    "at price": -1.65,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 2.7675692569207824,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.4168706227469654,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.583575537652878,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 3.167251681817765,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 2.093002725308028,
+    "at price": 2.01,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.1664734922606879,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.5835755376528795,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.97627241351608,
+    "at price": -1.01,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 2.0704857016581757,
+    "at price": 2.01,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.10860763576564,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.34086412218318235,
+    "at price": -0.08,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.8919509361373023,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 2.0930027253080294,
+    "at price": 2.01,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.1645657426255331,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.3916197812436469,
+    "at price": -0.15,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.806910748754867,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "seam, walls by area, draw 1": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 2.48727778933294,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.109875176570378,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.23336141248226686,
+    "at price": -0.02,
+    "levels alike there": 16
+   },
+   "below": {
+    "least level over the strength": 1.2344253132335916,
+    "at price": -1.98,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 2.487277789332937,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.109875176570403,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.4467393936455948,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.8105239431623007,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 2.487277789332971,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.1098751765704,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.4467393936455889,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 10.109875176570412,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 2.4872777893329885,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.396177340817061,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.3104040000553276,
+    "at price": -0.17,
+    "levels alike there": 16
+   },
+   "below": {
+    "least level over the strength": 1.1483785803962443,
+    "at price": -1.8,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 2.487277789332975,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.3961773408170637,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.3421216212171875,
+    "at price": -0.23,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 1.1118568433159706,
+    "at price": -1.72,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 2.4872777893329823,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.3961773408170632,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.446739393645599,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 2.9852297821539837,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 2.0590473733828554,
+    "at price": 2.01,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.104389462931822,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.44673939364560566,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 1.0386225163372487,
+    "at price": -1.01,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 2.0590473733828545,
+    "at price": 2.01,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.104389462931823,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.3110604649695613,
+    "at price": -0.15,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.7571065887767602,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 2.0590473733828523,
+    "at price": 2.01,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.1025412354244808,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.2811724335866958,
+    "at price": -0.1,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.8164358428274292,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "seam, walls by area, draw 5": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 1.720718917811264,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.100145685355129,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.04864456585282511,
+    "at price": -0.02,
+    "levels alike there": 16
+   },
+   "below": {
+    "least level over the strength": 0.8506958811189339,
+    "at price": -1.98,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 1.7207189178112519,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.100145685355075,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.0542481833620918,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.42150219176990866,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 1.7207189178112625,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.100145685355123,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.05424818336208966,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 10.10014568535513,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 1.72071891781127,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.3671036975184507,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.05424818336209983,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.745663868530485,
+    "at price": -1.73,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 1.7207189178112856,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.367103697518464,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.047982720173795734,
+    "at price": -0.17,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.7821447060971014,
+    "at price": -1.82,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 1.7207189178112967,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.3671036975184587,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.05424818336208676,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 2.6246536330607477,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 1.7207189178112938,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.011455814852076,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.054248183362105004,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 1.0114558148520776,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 1.7207189178112916,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.0114558148520796,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.05424818336210301,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.39639239996532216,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 1.7207189178112874,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.0114558148520767,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.016931373948943423,
+    "at price": -0.02,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.8444348545626239,
+    "at price": -1.95,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "seam, walls by area, draw 20": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 1.2520776453615592,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.109255665316462,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.20681882262805695,
+    "at price": -0.03,
+    "levels alike there": 16
+   },
+   "below": {
+    "least level over the strength": 0.6152399657969274,
+    "at price": -1.97,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 1.2520776453615907,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.109255665316464,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.1474129477755418,
+    "at price": -0.85,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.22106779403605253,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 1.2520776453615718,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 10.10925566531648,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.43249289789957773,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 10.10925566531647,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 1.2520776453615954,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.3943327107368235,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.10022620813124562,
+    "at price": -0.28,
+    "levels alike there": 16
+   },
+   "below": {
+    "least level over the strength": 0.5068388555189924,
+    "at price": -1.71,
+    "levels alike there": 16
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 1.2520776453616054,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.394332710736829,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.152666840241055,
+    "at price": -0.15,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.5610233867469031,
+    "at price": -1.84,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 1.2520776453616074,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 3.3943327107368244,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.4324928978995891,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 2.502482320107149,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 1.252077645361615,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.0987038303080545,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.43249289789960094,
+    "at price": -0.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 1.0987038303080527,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 1.2520776453616131,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.0987038303080572,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.09043039049556352,
+    "at price": -0.66,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.19275095982253498,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 1.2520776453616098,
+    "at price": 4.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 1.0369430770517483,
+    "at price": 1.01,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 0.21252988224545327,
+    "at price": -0.01,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 0.6216177196311371,
+    "at price": -1.99,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "large wall, push 0": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 5.656854249492374,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.78460969082652,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.1230187169049,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.20655777961224,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 5.656854249492376,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.784609690826514,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.12301871690488,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.2065577796122,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 5.656854249492375,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.784609690826525,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.12301871690482,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.20655777961218,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 5.656854249492378,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.743251365735997,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.701004310859666,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.35210466747585,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 5.65685424949238,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.743251365735997,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.701004310859666,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.352104667475835,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 5.656854249492375,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.743251365735999,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.70100431085967,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.352104667475835,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 5.65685424949238,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 5.999999999999999,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.177446878757822,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 16.040576672925436,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 5.656854249492378,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 5.999999999999998,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.17744687875782,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 16.040576672925443,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 5.656854249492379,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 6.0,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.17744687875782,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 16.040576672925432,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "large wall, push 1": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 5.90171519352247,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.852583586343762,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.1338935182738,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.21597865149178,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 5.90171519352247,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.85258358634377,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.1338935182738,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.2159786514918,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 5.90171519352247,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.85258358634377,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.13389351827385,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.2159786514918,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 5.901715193522476,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.90363334094,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.733374212416194,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.38020133613894,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 5.9017151935224685,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.903633340940003,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.733374212416194,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.380201336138974,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 5.901715193522471,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.90363334094,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.733374212416216,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.38020133613895,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 5.901715193522474,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 6.231391676459921,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.276912909500211,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 16.128556731011418,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 5.901715193522475,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 6.231391676459921,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.276912909500213,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 16.12855673101142,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 5.901715193522474,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 6.231391676459923,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.276912909500219,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 16.12855673101142,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "large wall, push 5": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 7.418483869308557,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 21.331523689581832,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.21149681544708,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.28321231235094,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 7.418483869308556,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 21.331523689581815,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.211496815447,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.2832123123509,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 7.418483869308557,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 21.33152368958183,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.21149681544702,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.28321231235103,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 7.418483869308556,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 9.973883263986785,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.96375416973587,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.58031580925165,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 7.418483869308554,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 9.973883263986785,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.96375416973585,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.58031580925165,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 7.418483869308556,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 9.973883263986778,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.96375416973584,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.58031580925165,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 7.418483869308557,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.683352322989701,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.967762121278884,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 16.743177802292816,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 7.418483869308553,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.683352322989701,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.967762121278886,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 16.74317780229282,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 7.41848386930855,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.683352322989701,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.967762121278886,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 16.74317780229281,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "large wall, push 20": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 6.362143309946156,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.987540768186545,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.15558715436023,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.23477249790167,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 6.3621433099461555,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.987540768186552,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.15558715436032,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.23477249790167,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 6.362143309946149,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.98754076818654,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.1555871543603,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.23477249790162,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 6.362143309946155,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 9.215276010013856,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.79788402735992,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.436210324931594,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 6.362143309946155,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 9.215276010013856,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.79788402735991,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.43621032493157,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 6.362143309946155,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 9.215276010013866,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.79788402735989,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.436210324931594,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 6.3621433099461555,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 6.669097952219073,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.473315704989387,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 16.302667496342202,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 6.362143309946155,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 6.669097952219072,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.473315704989378,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 16.302667496342195,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 6.362143309946153,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 6.66909795221907,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.473315704989385,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 16.302667496342202,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "large wall, draw 1": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 5.447008669202474,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.72848049043553,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.11406497163304,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.1988012716557,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 5.447008669202473,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.728480490435526,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.11406497163313,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.1988012716557,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 5.4470086692024715,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.728480490435537,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.11406497163304,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.19880127165578,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 5.447008669202472,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.60896903739416,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.67433664316084,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.328961323345524,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 5.447008669202472,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.608969037394159,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.674336643160856,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.328961323345524,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 5.447008669202474,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.60896903739416,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.67433664316085,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.32896132334553,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 5.447008669202475,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 5.802577310330895,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.09503116145426,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.967780166396537,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 5.447008669202477,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 5.802577310330894,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.095031161454262,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.967780166396535,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 5.447008669202474,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 5.802577310330894,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.095031161454264,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.967780166396537,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "large wall, draw 5": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.972494678225022,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.608874382774424,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.09506410054516,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.1823415163213,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.972494678225021,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.608874382774413,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.09506410054516,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.1823415163213,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.972494678225023,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.608874382774424,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.0950641005452,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.1823415163213,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.972494678225021,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.31685924910483,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.61769687985317,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.27981849379946,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.972494678225023,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.31685924910483,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.61769687985316,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.279818493799446,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.972494678225023,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.316859249104834,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.61769687985316,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.279818493799475,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.972494678225019,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 5.35963649186921,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.918538117380562,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.812204252569463,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.972494678225018,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 5.359636491869212,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.918538117380571,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.812204252569467,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.972494678225019,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 5.359636491869214,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.91853811738057,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.812204252569463,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "large wall, draw 20": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.836290476467473,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.576435686793996,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.08992930112905,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.17789353154726,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.836290476467473,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.576435686793996,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.08992930112896,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.17789353154728,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.836290476467472,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.576435686794,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.08992930112902,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.17789353154728,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.836290476467475,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.236148979785057,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.602379331299645,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.26653111183637,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.836290476467473,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.236148979785057,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.602379331299645,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.26653111183636,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.836290476467468,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.236148979785057,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.60237933129963,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.266531111836336,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.836290476467473,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 5.23351751432724,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.870461620752563,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.769901888495372,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.836290476467472,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 5.233517514327239,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.87046162075256,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.76990188849537,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.836290476467473,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 5.2335175143272386,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.870461620752565,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.769901888495362,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "large wall, draw 1000": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.846119241833467,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.57874805973552,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.0902950711776,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.17821037589323,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.846119241833468,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.578748059735513,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.09029507117754,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.17821037589314,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.846119241833469,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.57874805973551,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.0902950711776,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.17821037589323,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.846119241833468,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.241924299004024,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.603470612829035,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.26747771820772,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.846119241833467,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.241924299004024,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.603470612829035,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.267477718207694,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.846119241833468,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.241924299004026,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.603470612829014,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.26747771820772,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.846119241833469,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 5.242601616189102,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.873891728929863,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.772918934238783,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.8461192418334695,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 5.242601616189101,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.873891728929863,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.772918934238781,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.846119241833466,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 5.242601616189104,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.87389172892986,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.772918934238781,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "small wall, push 0": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.242640687119282,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.445048300260858,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.06921234481268,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.1599480553985,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.24264068711928,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.44504830026087,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.06921234481263,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.1599480553985,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.242640687119279,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.445048300260872,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.06921234481277,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.15994805539853,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.24264068711928,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.902179727419795,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.54053028820133,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.21289121773851,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.242640687119278,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.902179727419787,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.54053028820132,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.21289121773849,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.2426406871192786,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.902179727419796,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.54053028820132,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.21289121773853,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.242640687119279,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.690415759823425,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.674794331177331,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.598080010052517,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.2426406871192786,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.690415759823426,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.674794331177338,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.598080010052504,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.24264068711928,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.690415759823425,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.674794331177337,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.598080010052515,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "small wall, push 1": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.378712106976435,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.47371777952851,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.0737218646248,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.16385423834774,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.378712106976437,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.473717779528506,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.0737218646248,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.16385423834774,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.378712106976436,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.473717779528496,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.07372186462476,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.1638542383477,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.378712106976436,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.976061945611159,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.553999787546026,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.22457131882983,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.378712106976435,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.976061945611157,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.55399978754601,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.224571318829824,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.378712106976435,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.976061945611157,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.553999787546005,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.224571318829824,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.378712106976436,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.813846665171422,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.717620774601617,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.63563940860053,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.378712106976437,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.813846665171421,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.71762077460162,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.635639408600527,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.378712106976435,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.813846665171421,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.717620774601615,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.63563940860052,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "small wall, push 5": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 5.863919877206325,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.84191824967882,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.13218493641872,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.21449848908148,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 5.86391987720632,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.841918249678823,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.13218493641867,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.21449848908145,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 5.863919877206324,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.841918249678823,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.13218493641867,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.21449848908154,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 5.863919877206325,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.878626063234092,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.7282898602732,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.37578784268034,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 5.8639198772063255,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.878626063234101,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.72828986027317,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.37578784268029,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 5.863919877206322,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.8786260632341,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.72828986027317,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.37578784268034,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 5.863919877206322,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 6.195607825411112,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.261330804882666,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 16.114765165099218,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 5.86391987720632,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 6.195607825411112,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.261330804882666,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 16.11476516509922,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 5.863919877206322,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 6.195607825411109,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 14.261330804882665,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 16.114765165099218,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "small wall, push 20": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.7445359003358,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.555063145356062,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.0865504996944,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.17496669188762,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.7445359003358005,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.55506314535606,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.0865504996944,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.1749666918876,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.7445359003358005,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.555063145356065,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.08655049969448,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.17496669188756,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.744535900335801,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.18260749113751,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.59229746970618,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.25778611672043,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.744535900335801,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.18260749113751,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.59229746970617,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.257786116720446,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.7445359003358005,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 8.182607491137505,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.59229746970618,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.257786116720446,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.7445359003358,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 5.148846561082901,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.838736246838986,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.742004983787012,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.744535900335799,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 5.1488465610829035,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.838736246838986,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.742004983787016,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.7445359003358005,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 5.148846561082901,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.838736246838979,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.742004983787005,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "small wall, draw 1": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.1589688055079295,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.427849165420913,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.0665099921004,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.15760727157692,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.158968805507928,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.427849165420906,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.06650999210046,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.15760727157704,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.1589688055079295,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.427849165420913,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.0665099921005,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.15760727157704,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.1589688055079295,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.8575737966392945,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.532456848918656,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.205890749688216,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.158968805507929,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.8575737966392945,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.53245684891863,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.205890749688244,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.1589688055079295,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.857573796639296,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.53245684891865,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.205890749688244,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.158968805507931,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.614869610854467,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.649066690627162,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.575529574469945,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.1589688055079295,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.614869610854466,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.649066690627166,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.575529574469943,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.15896880550793,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.614869610854466,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.649066690627157,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.575529574469936,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "small wall, draw 5": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.048504075152064,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.405645915935196,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.06302466591535,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.15458829235462,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.048504075152065,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.40564591593518,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.0630246659153,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.1545882923546,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.048504075152065,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.405645915935178,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.06302466591526,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.1545882923546,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.048504075152065,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.7996685628920925,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.522042266239055,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.19686075533972,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.048504075152065,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.799668562892099,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.52204226623906,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.19686075533973,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.048504075152064,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.799668562892096,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.52204226623906,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.19686075533971,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.048504075152065,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.515571419712334,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.615813793032078,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.54639782221344,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.048504075152063,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.515571419712332,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.615813793032085,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.546397822213436,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.0485040751520645,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.51557141971233,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.615813793032089,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.546397822213443,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "small wall, draw 20": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.043508371373548,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.40465534992855,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.06286925925227,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.15445368003353,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.043508371373552,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.40465534992853,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.06286925925232,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.15445368003347,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.043508371373552,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.404655349928547,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.06286925925227,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.15445368003347,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.0435083713735525,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.797076656915233,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.5215778405051,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.196458086142016,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.043508371373554,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.797076656915234,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.52157784050511,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.196458086141995,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.043508371373553,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.797076656915229,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.5215778405051,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.196458086142,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.0435083713735525,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.511092988330877,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.61432921408058,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.545097617878369,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.043508371373554,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.511092988330876,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.614329214080582,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.545097617878373,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.043508371373554,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.511092988330877,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.61432921408057,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.545097617878373,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ],
+ "small wall, draw 1000": [
+  {
+   "strength": 0.1,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.060271710764599,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.407983887812996,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.0633914918615,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.15490603495184,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.060271710764599,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.407983887812982,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.06339149186147,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.15490603495186,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.1,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.0602717107645985,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 20.40798388781301,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 130.06339149186152,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 150.1549060349519,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.0602717107645985,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.805783164403152,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.52313849141641,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.19781121532767,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.0602717107645985,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.805783164403154,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.52313849141641,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.1978112153277,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 0.3,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.060271710764599,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 7.805783164403155,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 43.523138491416404,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 50.1978112153277,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.0,
+   "first dip from above": {
+    "least level over the strength": 4.060271710764601,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.526124872916708,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.619317397183869,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.549466433457942,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 0.5,
+   "first dip from above": {
+    "least level over the strength": 4.060271710764601,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.52612487291671,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.619317397183874,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.549466433457937,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  },
+  {
+   "strength": 1.0,
+   "cut": 1.0,
+   "first dip from above": {
+    "least level over the strength": 4.0602717107646,
+    "at price": 14.0,
+    "levels alike there": 8
+   },
+   "between": {
+    "least level over the strength": 4.526124872916708,
+    "at price": 12.0,
+    "levels alike there": 8
+   },
+   "around a price of nought": {
+    "least level over the strength": 13.61931739718387,
+    "at price": 1.0,
+    "levels alike there": 8
+   },
+   "below": {
+    "least level over the strength": 15.549466433457942,
+    "at price": -1.01,
+    "levels alike there": 8
+   }
+  }
+ ]
+}
