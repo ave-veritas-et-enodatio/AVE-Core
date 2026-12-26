@@ -1,0 +1,97 @@
+{
+ "plain, both ends at one place, strength 1 with an eighth of a turn of phase": {
+  "balances from the top": [],
+  "least level at rest, prices 0 to 30": 0.05142588925554136,
+  "lowest end and lowest opposite end together, turned inside out, at a price of 12": [
+   [
+    1.0,
+    -0.0
+   ],
+   [
+    1.0,
+    -0.0
+   ]
+  ]
+ },
+ "plain, both ends at one place, strength 2.0": {
+  "balances from the top": [],
+  "least level at rest, prices 0 to 30": 0.6135032054509036,
+  "lowest end and lowest opposite end together, turned inside out, at a price of 12": [
+   [
+    1.0,
+    -0.0
+   ],
+   [
+    1.0,
+    -0.0
+   ]
+  ],
+  "index half a hop under and over the first balance, or over and under 4": [
+   -0.0,
+   -0.0
+  ]
+ },
+ "plain, a wall apart, strength 2.0": {
+  "balances from the top": [],
+  "least level at rest, prices 0 to 30": 0.35178294718579795,
+  "lowest end and lowest opposite end together, turned inside out, at a price of 12": [
+   [
+    1.0,
+    -0.0
+   ],
+   [
+    1.0,
+    -0.0
+   ]
+  ],
+  "index half a hop under and over the first balance, or over and under 4": [
+   -0.0,
+   0.0
+  ]
+ },
+ "plain, a seam apart, strength 2.0": {
+  "balances from the top": [],
+  "least level at rest, prices 0 to 30": 0.15066483308600576,
+  "lowest end and lowest opposite end together, turned inside out, at a price of 12": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    -0.0
+   ]
+  ],
+  "index half a hop under and over the first balance, or over and under 4": [
+   -0.0,
+   -0.0
+  ]
+ },
+ "odd, a wall and a seam apart, strength 2.0": {
+  "balances from the top": [
+   [
+    1.42994350175012,
+    4
+   ],
+   [
+    0.7352035520046601,
+    8
+   ]
+  ],
+  "least level at rest, prices 0 to 30": 0.03278909930652081,
+  "lowest end and lowest opposite end together, turned inside out, at a price of 12": [
+   [
+    -1.0,
+    -0.0
+   ],
+   [
+    -1.0,
+    0.0
+   ]
+  ],
+  "index half a hop under and over the first balance, or over and under 4": [
+   -13.5423,
+   -0.2234
+  ]
+ }
+}

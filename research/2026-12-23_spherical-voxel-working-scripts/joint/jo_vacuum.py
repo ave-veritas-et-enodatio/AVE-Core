@@ -17,6 +17,12 @@ def sum_under(H):
     return e[e < 0].sum()
 
 
+def sum_by_halves(t, k, minus):
+    """The same sum, four times as fast: levels come in pairs of plus and minus, the sizes of the table's two halves."""
+    q = jo.Sides(t.n // 4, minus).q(t.at(k, dense=False)).toarray()
+    return -np.linalg.svd(q, compute_uv=False).sum()
+
+
 def main():
     a = sys.argv[1]
     out = {}
@@ -48,7 +54,7 @@ def main():
         pl = jo.Places(foam)
         k = np.array([.25, .25, .25]) * te.TURN / foam.side     # one wave that stands for all of them
         for price in PRICES:
-            e = [sum_under(pl.table(price, minus=s).at(k)) / foam.n for s in (-1, 1)]
+            e = [sum_by_halves(pl.table(price, minus=s), k, s) / foam.n for s in (-1, 1)]
             out["price %.2f" % price] = {"opposite minus like, hops a voxel": e[0] - e[1], "each, less the price": [x + 2 * pl.n * price / foam.n for x in e]}
     jo.save("vacuum_%s.json" % "_".join(sys.argv[1:]), out)
     for q, v in out.items():

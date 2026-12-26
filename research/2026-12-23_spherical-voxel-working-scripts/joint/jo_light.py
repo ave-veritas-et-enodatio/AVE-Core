@@ -89,14 +89,14 @@ def kelvin(like=False):
             rows.append([float(u), r[0] if r else None])
         out["first balance by strength of the tie, cut at one"] = rows
 
-        def has(u):
+        def has(u):                                                 # the leans' own balance: fourfold and above 4.5 hops
             r = balances(small(price=0., tie=(u, u)))
-            return bool(r) and r[0][0] > 3.0
+            return any(x > 4.5 and m == 4 for x, m in r)
         lo, hi = .5, 1.2
         for _ in range(16):
             mid = (lo + hi) / 2
             lo, hi = (lo, mid) if has(mid) else (mid, hi)
-        out["least tie for a balance"] = hi
+        out["least tie for the leans' own balance"] = hi
         rows = {}
         for nm, kw in {"tie 2": dict(tie=(2, 2)), "cut 0.5": dict(cut=.5), "partner's end 3 times slower": dict(walk=(1, 1 / 3), tie=(1, 1 / 3)),
                        "partner's end 3 times faster": dict(walk=(1, 3), tie=(1, 3)), "all at 4": dict(walk=(4, 4), tie=(4, 4), cut=4.)}.items():

@@ -1,0 +1,62 @@
+{
+ "Kelvin; plain, both ends at one place": {
+  "largest": 0.9128709291752773,
+  "like signs, worst miss": 0.0,
+  "opposite signs, worst miss": 1.8257418583505547
+ },
+ "Kelvin; plain, a wall apart": {
+  "largest": 0.5773502691896261,
+  "like signs, worst miss": 2.237726045655905e-16,
+  "opposite signs, worst miss": 1.1547005383792521
+ },
+ "Kelvin; plain, a seam apart": {
+  "largest": 1.388730149658828,
+  "like signs, worst miss": 4.742874840267547e-16,
+  "opposite signs, worst miss": 2.777460299317656
+ },
+ "Kelvin; odd, a wall and a seam apart": {
+  "largest": 0.468485579284205,
+  "like signs, worst miss": 0.93697115856841,
+  "opposite signs, worst miss": 2.8305244335018383e-16
+ },
+ "without order 0; plain, both ends at one place": {
+  "largest": 0.9999999809923706,
+  "like signs, worst miss": 0.0,
+  "opposite signs, worst miss": 1.9999999619847413
+ },
+ "without order 0; plain, a wall apart": {
+  "largest": 0.8490780009979467,
+  "like signs, worst miss": 2.9893669801409083e-16,
+  "opposite signs, worst miss": 1.6981560019958934
+ },
+ "without order 0; plain, a seam apart": {
+  "largest": 1.999544652663467,
+  "like signs, worst miss": 4.965068306494546e-16,
+  "opposite signs, worst miss": 3.999089305326934
+ },
+ "without order 0; odd, a wall and a seam apart": {
+  "largest": 0.8114663414560628,
+  "like signs, worst miss": 1.6229326829121258,
+  "opposite signs, worst miss": 4.518280359883027e-16
+ },
+ "without order 1; plain, both ends at one place": {
+  "largest": 0.9999732054349875,
+  "like signs, worst miss": 0.0,
+  "opposite signs, worst miss": 1.999946410869975
+ },
+ "without order 1; plain, a wall apart": {
+  "largest": 0.8230915051643438,
+  "like signs, worst miss": 3.376611507232129e-16,
+  "opposite signs, worst miss": 1.6461830103286876
+ },
+ "without order 1; plain, a seam apart": {
+  "largest": 1.9988760409001773,
+  "like signs, worst miss": 6.280369834735101e-16,
+  "opposite signs, worst miss": 3.9977520818003547
+ },
+ "without order 1; odd, a wall and a seam apart": {
+  "largest": 0.8479248408839568,
+  "like signs, worst miss": 1.6958496817679134,
+  "opposite signs, worst miss": 4.347204570675246e-16
+ }
+}

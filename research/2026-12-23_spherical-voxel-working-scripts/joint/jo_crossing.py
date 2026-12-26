@@ -82,6 +82,8 @@ def main():
             at += m
         assert at == len(t.R)
         way = foam.way
+    along = t.D[W >= 0]
+    out_ways = np.abs(np.abs((along * way[W[W >= 0]]).sum(1)) - (way[W[W >= 0]] ** 2).sum(1)).max()        # every entry runs straight across its wall's way
     e, V = four(t)
     # the three slopes and the swap
     if a == "kelvin":
@@ -91,7 +93,7 @@ def main():
         G = [V.conj().T @ (t.at(along=k, dense=False) @ V) for k in range(3)]
         up = V.conj().T @ (np.r_[np.ones(t.n // 2), -np.ones(t.n // 2)][:, None] * V)
     G = np.array(G)
-    out = {"price": price, "four levels": np.sort(np.abs(e))}
+    out = {"price": price, "four levels": np.sort(np.abs(e)), "entries that move charge against the way across their wall, worst miss": out_ways}
     size = np.sqrt(np.einsum("aij,aji->", G, G).real / 12)
     out["speed, hops times d"] = size
     g = G / size
@@ -109,7 +111,8 @@ def main():
         d = np.linalg.norm(way, axis=1)
         for kind, k in (("six sides", d < d.mean()), ("four sides", d > d.mean())):
             out["wall with %s: turned, swapped, rest" % kind] = [[b[k].real.min(), b[k].real.max(), np.abs(b[k].imag).max()], [c[k].real.min(), c[k].real.max(), np.abs(c[k].imag).max()], rest[k].max()]
-        out["checks: walls"] = len(way)
+        out["walls"] = len(way)
+        out["speed from the turned parts of all walls"] = (b.real * d * (way[:, 0] / d) ** 2).sum()
     else:
         w = all_ ** 2 / (all_ ** 2).sum()
         out["share of a wall's strength in the two parts, 10, 50, 90 walls in 100"] = np.percentile(share, (10, 50, 90))

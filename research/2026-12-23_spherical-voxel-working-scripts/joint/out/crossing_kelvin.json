@@ -6,6 +6,7 @@
   2.4706037488416527e-14,
   2.9248282007161016e-14
  ],
+ "entries that move charge against the way across their wall, worst miss": 0.0,
  "speed, hops times d": 0.3888947438529822,
  "slopes square to one and count opposite in the two orders, miss": 2.88682094181426e-14,
  "price against slopes: count opposite, miss": 1.3688838092259902e-14,
@@ -41,5 +42,6 @@
   ],
   4.561659926711787e-15
  ],
- "checks: walls": 14
+ "walls": 14,
+ "speed from the turned parts of all walls": 0.3888947438529818
 }

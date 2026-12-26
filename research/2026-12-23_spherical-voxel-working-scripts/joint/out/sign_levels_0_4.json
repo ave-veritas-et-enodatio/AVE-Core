@@ -1,0 +1,133 @@
+{
+ "no foursomes, ends change wires with opposite signs": {
+  "balances from the top": [
+   [
+    6.474574615743421,
+    4
+   ],
+   [
+    4.338798864669043,
+    8
+   ],
+   [
+    3.349903364875908,
+    8
+   ]
+  ],
+  "least level at rest, prices 0 to 30": 0.014289510624868992,
+  "lowest end and lowest opposite end together, turned inside out, at a price of 12": [
+   [
+    -1.0,
+    -0.0
+   ],
+   [
+    -1.0,
+    0.0
+   ]
+  ],
+  "index half a hop under and over the first balance, or over and under 4": [
+   -0.9906,
+   -0.0152
+  ]
+ },
+ "odd, a wall and a seam apart, strength 1 with an eighth of a turn of phase": {
+  "balances from the top": [
+   [
+    0.6727693172271343,
+    8
+   ],
+   [
+    0.20470336943516912,
+    8
+   ]
+  ],
+  "least level at rest, prices 0 to 30": 0.02373226578454768,
+  "lowest end and lowest opposite end together, turned inside out, at a price of 12": [
+   [
+    -1.0,
+    -0.0
+   ],
+   [
+    -1.0,
+    -0.0
+   ]
+  ]
+ },
+ "plain, both ends at one place, strength 4.0": {
+  "balances from the top": [],
+  "least level at rest, prices 0 to 30": 1.1755981541630154,
+  "lowest end and lowest opposite end together, turned inside out, at a price of 12": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    -0.0
+   ]
+  ],
+  "index half a hop under and over the first balance, or over and under 4": [
+   0.0,
+   0.0
+  ]
+ },
+ "plain, a wall apart, strength 4.0": {
+  "balances from the top": [],
+  "least level at rest, prices 0 to 30": 1.1707475040700621,
+  "lowest end and lowest opposite end together, turned inside out, at a price of 12": [
+   [
+    1.0,
+    -0.0
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ],
+  "index half a hop under and over the first balance, or over and under 4": [
+   0.0,
+   -0.0
+  ]
+ },
+ "plain, a seam apart, strength 4.0": {
+  "balances from the top": [],
+  "least level at rest, prices 0 to 30": 0.11675820013434327,
+  "lowest end and lowest opposite end together, turned inside out, at a price of 12": [
+   [
+    1.0,
+    -0.0
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ],
+  "index half a hop under and over the first balance, or over and under 4": [
+   -0.0,
+   0.0
+  ]
+ },
+ "odd, a wall and a seam apart, strength 4.0": {
+  "balances from the top": [
+   [
+    1.668293807524653,
+    4
+   ]
+  ],
+  "least level at rest, prices 0 to 30": 0.1420620667549101,
+  "lowest end and lowest opposite end together, turned inside out, at a price of 12": [
+   [
+    -1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    -0.0
+   ]
+  ],
+  "index half a hop under and over the first balance, or over and under 4": [
+   -3.0038,
+   -0.9072
+  ]
+ }
+}

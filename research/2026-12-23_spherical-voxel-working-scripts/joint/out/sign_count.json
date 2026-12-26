@@ -1,0 +1,4 @@
+{
+ "all 256 states of two places against the table, worst miss, 20 random cases": 1.1368683772161603e-13,
+ "states with an odd number of ends stand in twos, worst miss": 8.881784197001252e-14
+}

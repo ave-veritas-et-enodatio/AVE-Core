@@ -1,0 +1,110 @@
+{
+ "no foursomes, like signs, a quarter turn of phase on every change of wires": {
+  "balances from the top": [
+   [
+    6.474574615743391,
+    4
+   ],
+   [
+    4.338798864669017,
+    8
+   ],
+   [
+    3.349903364875913,
+    8
+   ]
+  ],
+  "least level at rest, prices 0 to 30": 0.014289510624867954,
+  "lowest end and lowest opposite end together, turned inside out, at a price of 12": [
+   [
+    -1.0,
+    -0.0
+   ],
+   [
+    -1.0,
+    -0.0
+   ]
+  ]
+ },
+ "plain, both ends at one place, strength 1.0": {
+  "balances from the top": [],
+  "least level at rest, prices 0 to 30": 0.05142588925553965,
+  "lowest end and lowest opposite end together, turned inside out, at a price of 12": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    -0.0
+   ]
+  ],
+  "index half a hop under and over the first balance, or over and under 4": [
+   0.0,
+   0.0
+  ]
+ },
+ "plain, a wall apart, strength 1.0": {
+  "balances from the top": [],
+  "least level at rest, prices 0 to 30": 0.1930748990554061,
+  "lowest end and lowest opposite end together, turned inside out, at a price of 12": [
+   [
+    1.0,
+    -0.0
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ],
+  "index half a hop under and over the first balance, or over and under 4": [
+   -0.0,
+   0.0
+  ]
+ },
+ "plain, a seam apart, strength 1.0": {
+  "balances from the top": [],
+  "least level at rest, prices 0 to 30": 0.11269945197310177,
+  "lowest end and lowest opposite end together, turned inside out, at a price of 12": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ],
+  "index half a hop under and over the first balance, or over and under 4": [
+   -0.0,
+   0.0
+  ]
+ },
+ "odd, a wall and a seam apart, strength 1.0": {
+  "balances from the top": [
+   [
+    0.6727693172271344,
+    8
+   ],
+   [
+    0.2047033694351711,
+    8
+   ]
+  ],
+  "least level at rest, prices 0 to 30": 0.023732265784547495,
+  "lowest end and lowest opposite end together, turned inside out, at a price of 12": [
+   [
+    -1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0
+   ]
+  ],
+  "index half a hop under and over the first balance, or over and under 4": [
+   -7.6534,
+   6.1423
+  ]
+ }
+}

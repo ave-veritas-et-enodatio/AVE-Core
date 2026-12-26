@@ -1,9 +1,9 @@
 {
  "price 8.00": {
-  "opposite minus like, hops a voxel": 1.1604905167604898,
+  "opposite minus like, hops a voxel": 1.160490516760376,
   "each, less the price": [
-   -16.671766076354857,
-   -17.832256593115346
+   -16.671766076354913,
+   -17.83225659311529
   ]
  },
  "price 10.00": {
@@ -14,17 +14,17 @@
   ]
  },
  "price 20.00": {
-  "opposite minus like, hops a voxel": 0.035279512342413,
+  "opposite minus like, hops a voxel": 0.03527951234264037,
   "each, less the price": [
-   -6.037227501102734,
-   -6.072507013445147
+   -6.037227501102279,
+   -6.07250701344492
   ]
  },
  "price 30.00": {
-  "opposite minus like, hops a voxel": 0.008980311599316337,
+  "opposite minus like, hops a voxel": 0.008980311598634216,
   "each, less the price": [
-   -3.9882215975662803,
-   -3.9972019091655966
+   -3.9882215975665076,
+   -3.997201909165142
   ]
  }
 }
