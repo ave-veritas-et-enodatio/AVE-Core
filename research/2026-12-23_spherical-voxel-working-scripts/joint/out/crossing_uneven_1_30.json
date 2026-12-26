@@ -1,0 +1,27 @@
+{
+ "price": 6.36570359831917,
+ "four levels": [
+  0.0054490241189708724,
+  0.005449024118971039,
+  0.00544922411897155,
+  0.005449224118971685
+ ],
+ "speed, hops times d": 0.24370555618231315,
+ "slopes square to one and count opposite in the two orders, miss": 0.3094589585459979,
+ "price against slopes: count opposite, miss": 0.06595337409488383,
+ "halves: sizes of the sorting table": [
+  -0.9827887143788918,
+  -0.98278871437889,
+  0.9827887143788943,
+  0.9827887143788965
+ ],
+ "share of a wall's strength in the two parts, 10, 50, 90 walls in 100": [
+  0.47338493159696665,
+  0.8105264821300299,
+  0.941483729990274
+ ],
+ "share over all walls together": 0.8115900333163573,
+ "turned part alone, over all walls": 0.3079582091238136,
+ "turned part by wall, middle": 0.0013451633910737141,
+ "walls in 100 where the turned part has the sign of all": 90.45454545454545
+}

@@ -1,0 +1,46 @@
+{
+ "Kelvin": {
+  "histories": 200,
+  "off by, in whole turns: mean, 90 in 100, worst": [
+   0.01675820661718096,
+   0.03354488201552244,
+   0.3888872065484587
+  ],
+  "nearer to the other sign": 1,
+  "sizes differ by at most": 1.5087930904655877e-13,
+  "3,000 more": {
+   "nearer to the other sign": 0,
+   "off by more than a tenth": 0,
+   "of these the closest pass, least and most": null,
+   "closest pass of all histories, 10, 50, 90 in 100": [
+    0.6053616099506856,
+    0.6053616099506864,
+    0.6053616099506877
+   ],
+   "with no pass closer than 0.5: worst": 0.07530885144100731,
+   "how many": 2999
+  }
+ },
+ "without order": {
+  "histories": 200,
+  "off by, in whole turns: mean, 90 in 100, worst": [
+   0.014897288932956849,
+   0.033312900262190866,
+   0.05569305186658939
+  ],
+  "nearer to the other sign": 0,
+  "sizes differ by at most": 1.701971896750365e-13,
+  "3,000 more": {
+   "nearer to the other sign": 0,
+   "off by more than a tenth": 0,
+   "of these the closest pass, least and most": null,
+   "closest pass of all histories, 10, 50, 90 in 100": [
+    0.5359900150125747,
+    0.5815424458442056,
+    0.6330016454961273
+   ],
+   "with no pass closer than 0.5: worst": 0.09336725626147604,
+   "how many": 2961
+  }
+ }
+}

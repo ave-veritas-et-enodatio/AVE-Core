@@ -1,0 +1,96 @@
+{
+ "levels without a tie, lowest eight": [
+  -4.561670414430042,
+  -4.56167041443004,
+  -4.561670414430037,
+  -4.561670414430033,
+  -2.037069000492259,
+  -2.0370690004922576,
+  -2.037069000492257,
+  -2.0370690004922567
+ ],
+ "a turn commutes with all steps to": 3.0303191209571215e-15,
+ "traces over the two leans of each wire against 2 cos(half the angle), worst miss": 1.3325567187647329e-15,
+ "quarter turns": [
+  6,
+  1.4142135623730951
+ ],
+ "four quarter turns on the leans": [
+  -1.0000000000000004,
+  8.886119947416683e-16
+ ],
+ "a mirror that swaps the wires commutes with all steps to": [
+  1.4133557720257279e-15,
+  1.6946818973100074e-15
+ ],
+ "a mirror that does not, misses by": 1.996901594971523,
+ "ties picked by chance, 20 of each": {
+  "even": {
+   "0.1": {
+    "second above the first, at most": 5.329070518200751e-15,
+    "fourth above the first, least and most": [
+     1.7763568394002505e-15,
+     9.769962616701378e-15
+    ],
+    "times that the lowest four stay together": 20
+   },
+   "1.0": {
+    "second above the first, at most": 6.217248937900877e-15,
+    "fourth above the first, least and most": [
+     1.7763568394002505e-15,
+     1.2434497875801753e-14
+    ],
+    "times that the lowest four stay together": 20
+   },
+   "10.0": {
+    "second above the first, at most": 1.0658141036401503e-14,
+    "fourth above the first, least and most": [
+     5.329070518200751e-15,
+     1.5987211554602254e-14
+    ],
+    "times that the lowest four stay together": 20
+   }
+  },
+  "odd": {
+   "0.1": {
+    "second above the first, at most": 7.105427357601002e-15,
+    "fourth above the first, least and most": [
+     0.024739327431366753,
+     0.15858087363540552
+    ],
+    "times that the lowest four stay together": 0
+   },
+   "1.0": {
+    "second above the first, at most": 1.1546319456101628e-14,
+    "fourth above the first, least and most": [
+     0.24655623628049206,
+     1.5774582453199897
+    ],
+    "times that the lowest four stay together": 0
+   },
+   "10.0": {
+    "second above the first, at most": 2.3092638912203256e-14,
+    "fourth above the first, least and most": [
+     1.0658141036401503e-14,
+     6.452144391080718
+    ],
+    "times that the lowest four stay together": 3
+   }
+  }
+ },
+ "levels with the tie of the steps at one hop, lowest eight": [
+  -7.976618651081254,
+  -7.97661865108125,
+  -4.898637204393141,
+  -4.898637204393135,
+  -4.8986372043931325,
+  -4.898637204393132,
+  -3.9460304500311914,
+  -3.94603045003119
+ ],
+ "share of the formula's leans in the lowest four": 0.9995016702622617,
+ "levels of the formula's leans: walking, tie": [
+  4.558174553718852,
+  3.392303827533398
+ ]
+}

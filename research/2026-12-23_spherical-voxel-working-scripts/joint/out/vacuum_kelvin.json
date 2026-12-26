@@ -1,0 +1,62 @@
+{
+ "price 8.00, 6^3 waves": {
+  "opposite minus like, hops a voxel": 0.734087939864537,
+  "each, less the price": [
+   -14.512364568539908,
+   -15.246452508404445
+  ]
+ },
+ "price 8.00, 10^3 waves": {
+  "opposite minus like, hops a voxel": 0.7340879827982008,
+  "each, less the price": [
+   -14.512364516600712,
+   -15.246452499398913
+  ]
+ },
+ "price 10.00, 6^3 waves": {
+  "opposite minus like, hops a voxel": 0.2413809295450733,
+  "each, less the price": [
+   -11.040688619213938,
+   -11.282069548759011
+  ]
+ },
+ "price 20.00, 6^3 waves": {
+  "opposite minus like, hops a voxel": 0.009880127982796694,
+  "each, less the price": [
+   -5.314168166891136,
+   -5.324048294873933
+  ]
+ },
+ "price 30.00, 6^3 waves": {
+  "opposite minus like, hops a voxel": 0.0020288895582325495,
+  "each, less the price": [
+   -3.5346924505163315,
+   -3.536721340074564
+  ]
+ },
+ "price 6.47, 6^3 waves": {
+  "opposite minus like, hops a voxel": 1.3100041604469084,
+  "each, less the price": [
+   -20.18897894833225,
+   -21.498983108779157
+  ]
+ },
+ "price 8, change of wires along seams r times as strong as across walls": {
+  "0.00": 0.9860626564126278,
+  "0.50": 0.9469686792419907,
+  "1.00": 0.734068232607342,
+  "1.10": 0.6614067418284435,
+  "1.20": 0.5752265873820761,
+  "1.50": 0.21237032157739577,
+  "2.00": -0.8982089286136556
+ },
+ "price 30, change of wires along seams r times as strong as across walls": {
+  "0.00": 0.0064703110624577675,
+  "0.50": 0.005347820029328432,
+  "1.00": 0.0020288895063913515,
+  "1.10": 0.0010988824571995792,
+  "1.20": 7.931793038551405e-05,
+  "1.50": -0.0035211655583680113,
+  "2.00": -0.01136052406491217
+ }
+}

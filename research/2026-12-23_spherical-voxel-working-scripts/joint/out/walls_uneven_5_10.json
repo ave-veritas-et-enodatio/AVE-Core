@@ -1,0 +1,302 @@
+{
+ "without order 5": {
+  "walls": 1500,
+  "walk: part about the wall's own line, at most": 2.5467465838843164e-15,
+  "walk: rest over the part without a turn, at most": null,
+  "walk: turn alike in both wires, degrees, at 10, 50, 90 walls in 100": [
+   9.46831885913325,
+   33.85590487507327,
+   126.10246252798864
+  ],
+  "walk: turn in wire 1 alone (nearest pure turn)": [
+   9.47779571868202,
+   34.027366144753884,
+   129.84749616864585
+  ],
+  "walk: part unlike in the two wires over the part without a turn": [
+   0.1328828466446798,
+   0.4207505117343927,
+   2.118114480793668
+  ],
+  "change: half turn about the wall's line against half the number of corners, worst miss": 2.581268532253489e-15,
+  "change: part without a turn over the half turn": [
+   0.6205770390037372,
+   0.8122846935104817,
+   0.950838703639942
+  ],
+  "change: largest of that": 0.9975570720120291,
+  "change: rest over the half turn": [
+   0.06201099121665484,
+   0.16046304374012887,
+   0.30282493684315726
+  ],
+  "cut: part without a turn over the half turn": [
+   0.48433312825731206,
+   0.7709728623411414,
+   0.9479881180036516
+  ],
+  "cut: walls in 100 where the half turn is larger": 100.0,
+  "cut: walls in 100 where the part along the wall's line alone is larger": 100.0,
+  "cut: its line off the wall's, degrees": [
+   0.0,
+   0.0,
+   8.537736462515939e-07
+  ],
+  "cut: rest over the half turn": [
+   0.09200771048675413,
+   0.24471423268805564,
+   0.42701331479289745
+  ],
+  "cut: strength squared, half turn and without a turn, a voxel": [
+   190.79914396861503,
+   95.22038367990115
+  ],
+  "corners in 100 that lie among their four voxels": 61.61538461538461,
+  "shares alike in all directions add up to one there, worst miss": 6.661338147750939e-16,
+  "own field against even field there, a seam's share of a whole turn, off by": [
+   0.0047989584244899465,
+   0.024902776570513166,
+   0.07779486019112296
+  ]
+ },
+ "without order 6": {
+  "walls": 1488,
+  "walk: part about the wall's own line, at most": 2.837048893407221e-15,
+  "walk: rest over the part without a turn, at most": null,
+  "walk: turn alike in both wires, degrees, at 10, 50, 90 walls in 100": [
+   9.028867371863523,
+   33.05887488254906,
+   127.21469426061478
+  ],
+  "walk: turn in wire 1 alone (nearest pure turn)": [
+   9.049404335298203,
+   33.147135224514265,
+   131.01680315104693
+  ],
+  "walk: part unlike in the two wires over the part without a turn": [
+   0.12534813438801434,
+   0.4117183900659217,
+   2.187815978728354
+  ],
+  "change: half turn about the wall's line against half the number of corners, worst miss": 1.776573666601473e-15,
+  "change: part without a turn over the half turn": [
+   0.6286886247020749,
+   0.8068156063465604,
+   0.9489896343729084
+  ],
+  "change: largest of that": 0.998697423662397,
+  "change: rest over the half turn": [
+   0.06057161537126218,
+   0.16028411623762787,
+   0.3057208657672819
+  ],
+  "cut: part without a turn over the half turn": [
+   0.48145787486368424,
+   0.7688993673565818,
+   0.9491379484923238
+  ],
+  "cut: walls in 100 where the half turn is larger": 100.0,
+  "cut: walls in 100 where the part along the wall's line alone is larger": 100.0,
+  "cut: its line off the wall's, degrees": [
+   0.0,
+   0.0,
+   8.537736462515939e-07
+  ],
+  "cut: rest over the half turn": [
+   0.0908474701969124,
+   0.24067866867180782,
+   0.4259943700131666
+  ],
+  "cut: strength squared, half turn and without a turn, a voxel": [
+   185.15158172644718,
+   93.17807286126288
+  ],
+  "corners in 100 that lie among their four voxels": 60.09316770186336,
+  "shares alike in all directions add up to one there, worst miss": 7.771561172376096e-16,
+  "own field against even field there, a seam's share of a whole turn, off by": [
+   0.005106002401341819,
+   0.026358332110889685,
+   0.07792080516184222
+  ]
+ },
+ "without order 7": {
+  "walls": 1495,
+  "walk: part about the wall's own line, at most": 1.7028447152542779e-15,
+  "walk: rest over the part without a turn, at most": null,
+  "walk: turn alike in both wires, degrees, at 10, 50, 90 walls in 100": [
+   9.748978573568216,
+   35.32433701336734,
+   129.65531123696593
+  ],
+  "walk: turn in wire 1 alone (nearest pure turn)": [
+   9.74903671187048,
+   35.453919014239396,
+   134.46487113496858
+  ],
+  "walk: part unlike in the two wires over the part without a turn": [
+   0.12972691951774484,
+   0.4378062694857596,
+   2.2922979908157295
+  ],
+  "change: half turn about the wall's line against half the number of corners, worst miss": 1.7772239894833365e-15,
+  "change: part without a turn over the half turn": [
+   0.6157163811294235,
+   0.8139705979019629,
+   0.9524557714980957
+  ],
+  "change: largest of that": 0.9995383788019908,
+  "change: rest over the half turn": [
+   0.06477093078924018,
+   0.16662190415787792,
+   0.3018416249485404
+  ],
+  "cut: part without a turn over the half turn": [
+   0.4633692269217723,
+   0.7770272806306587,
+   0.9499915713453522
+  ],
+  "cut: walls in 100 where the half turn is larger": 100.0,
+  "cut: walls in 100 where the part along the wall's line alone is larger": 100.0,
+  "cut: its line off the wall's, degrees": [
+   0.0,
+   0.0,
+   8.537736462515939e-07
+  ],
+  "cut: rest over the half turn": [
+   0.0954818731454809,
+   0.2461113410718271,
+   0.44212926312345097
+  ],
+  "cut: strength squared, half turn and without a turn, a voxel": [
+   189.06996374966843,
+   94.83177744219326
+  ],
+  "corners in 100 that lie among their four voxels": 57.992277992278,
+  "shares alike in all directions add up to one there, worst miss": 4.440892098500626e-16,
+  "own field against even field there, a seam's share of a whole turn, off by": [
+   0.00596606784361704,
+   0.02857616502902055,
+   0.08519325828882156
+  ]
+ },
+ "without order 8": {
+  "walls": 1487,
+  "walk: part about the wall's own line, at most": 1.893542652666086e-15,
+  "walk: rest over the part without a turn, at most": null,
+  "walk: turn alike in both wires, degrees, at 10, 50, 90 walls in 100": [
+   9.719269505863906,
+   31.554458081602224,
+   122.63283825978672
+  ],
+  "walk: turn in wire 1 alone (nearest pure turn)": [
+   9.735683665611537,
+   31.6736878549322,
+   126.4498461813277
+  ],
+  "walk: part unlike in the two wires over the part without a turn": [
+   0.13937157042946297,
+   0.3959671072175154,
+   2.0026825601986267
+  ],
+  "change: half turn about the wall's line against half the number of corners, worst miss": 1.887379141862766e-15,
+  "change: part without a turn over the half turn": [
+   0.6231584975794522,
+   0.8113457851315652,
+   0.9478442535032929
+  ],
+  "change: largest of that": 0.9987461101685277,
+  "change: rest over the half turn": [
+   0.061526124407157205,
+   0.1581270960857638,
+   0.2906067664372394
+  ],
+  "cut: part without a turn over the half turn": [
+   0.4802541167057617,
+   0.7754153457801186,
+   0.9466417944566218
+  ],
+  "cut: walls in 100 where the half turn is larger": 100.0,
+  "cut: walls in 100 where the part along the wall's line alone is larger": 100.0,
+  "cut: its line off the wall's, degrees": [
+   0.0,
+   0.0,
+   8.537736462515939e-07
+  ],
+  "cut: rest over the half turn": [
+   0.09402180790549698,
+   0.23811933573849434,
+   0.4213734672844861
+  ],
+  "cut: strength squared, half turn and without a turn, a voxel": [
+   183.86971668977299,
+   91.88513645994648
+  ],
+  "corners in 100 that lie among their four voxels": 63.32556332556333,
+  "shares alike in all directions add up to one there, worst miss": 8.881784197001252e-16,
+  "own field against even field there, a seam's share of a whole turn, off by": [
+   0.005239167699293614,
+   0.02660693766767329,
+   0.07671569241250797
+  ]
+ },
+ "without order 9": {
+  "walls": 1505,
+  "walk: part about the wall's own line, at most": 3.3270820471338057e-15,
+  "walk: rest over the part without a turn, at most": null,
+  "walk: turn alike in both wires, degrees, at 10, 50, 90 walls in 100": [
+   9.800492171327559,
+   33.99871288389994,
+   132.23127601926933
+  ],
+  "walk: turn in wire 1 alone (nearest pure turn)": [
+   9.831710058613098,
+   34.05933814904302,
+   140.79213151670695
+  ],
+  "walk: part unlike in the two wires over the part without a turn": [
+   0.14006690836166674,
+   0.4292839029750172,
+   2.4365649648962915
+  ],
+  "change: half turn about the wall's line against half the number of corners, worst miss": 3.195147797709499e-15,
+  "change: part without a turn over the half turn": [
+   0.620957599604256,
+   0.8085131178230411,
+   0.9521228264055588
+  ],
+  "change: largest of that": 0.9971913118473101,
+  "change: rest over the half turn": [
+   0.06587422883721333,
+   0.17010941206646862,
+   0.3142561684738091
+  ],
+  "cut: part without a turn over the half turn": [
+   0.47300550748461406,
+   0.772590749844425,
+   0.9525579413380101
+  ],
+  "cut: walls in 100 where the half turn is larger": 100.0,
+  "cut: walls in 100 where the part along the wall's line alone is larger": 100.0,
+  "cut: its line off the wall's, degrees": [
+   0.0,
+   0.0,
+   8.537736462515939e-07
+  ],
+  "cut: rest over the half turn": [
+   0.09979350588341163,
+   0.25258715710811735,
+   0.43484167798013074
+  ],
+  "cut: strength squared, half turn and without a turn, a voxel": [
+   193.30586627208504,
+   96.70563941762028
+  ],
+  "corners in 100 that lie among their four voxels": 56.55172413793104,
+  "shares alike in all directions add up to one there, worst miss": 1.1102230246251565e-15,
+  "own field against even field there, a seam's share of a whole turn, off by": [
+   0.005010542409270195,
+   0.026556336756273877,
+   0.07781402005884014
+  ]
+ }
+}
