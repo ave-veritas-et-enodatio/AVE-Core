@@ -1,0 +1,26 @@
+{
+ "units put together to 2, voxel knows its total only": {
+  "alike": 1.0,
+  "opposite": 1.0
+ },
+ "units put together to 2, voxel keeps its two units apart": {
+  "alike": 1.0,
+  "opposite": 1.0
+ },
+ "units put together to 1, voxel knows its total only": {
+  "alike": 0.2,
+  "opposite": -1.0000000000000002
+ },
+ "units put together to 1, voxel keeps its two units apart": {
+  "alike": 0.2,
+  "opposite": -1.0
+ },
+ "units put together to 0, voxel knows its total only": {
+  "alike": -0.6363636363636364,
+  "opposite": 0.9999999999999998
+ },
+ "units put together to 0, voxel keeps its two units apart": {
+  "alike": -0.6363636363636364,
+  "opposite": 1.0
+ }
+}

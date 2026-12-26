@@ -1,0 +1,360 @@
+[
+ {
+  "row": 0,
+  "foam": 0,
+  "angle_at_x": 130.44741843888286,
+  "rolling": {
+   "kept": {
+    "from the walls": 0.2547804867840393,
+    "along v to w": 0.12930607638924288,
+    "handed on, v": 7.158215167128966e-31,
+    "handed on, w": 5.2423606199214955e-31,
+    "handed on, sum": 3.104165603931596e-32,
+    "handed on, difference": 1.4579633870596834e-30
+   },
+   "gap": 0.5827101284805529
+  },
+  "grown together": {
+   "kept": {
+    "from the walls": 2.1740710213147575e-32,
+    "along v to w": 2.6343519246074137e-32,
+    "handed on, v": 0.41809991502392524,
+    "handed on, w": 0.41809991502392474,
+    "handed on, sum": 1.073674031492517e-34,
+    "handed on, difference": 0.49173728938728656
+   },
+   "gap": 0.5827101284805618
+  },
+  "rolling, evenness 0.9": {
+   "kept": {
+    "from the walls": 0.24688222438059013,
+    "along v to w": 0.12131393408852013,
+    "handed on, v": 4.173042268156548e-09,
+    "handed on, w": 3.2453820540651506e-07,
+    "handed on, sum": 1.6268609733455412e-07,
+    "handed on, difference": 1.6705928004134426e-07
+   },
+   "gap": 0.5185008301011056
+  },
+  "grown together, evenness 0.9": {
+   "kept": {
+    "from the walls": 1.1416466849470279e-06,
+    "along v to w": 1.1501207062310335e-06,
+    "handed on, v": 0.41671443528110697,
+    "handed on, w": 0.4173157517910844,
+    "handed on, sum": 3.6153783822801003e-07,
+    "handed on, difference": 0.49054406769803777
+   },
+   "gap": 0.5108310256258566
+  },
+  "rolling, in the plane": {
+   "kept": {
+    "from the walls": 0.2547804867840382,
+    "along v to w": 0.12930607638924124,
+    "handed on, v": 1.715086130618101e-29,
+    "handed on, w": 1.5016794758534368e-29,
+    "handed on, sum": 4.997215992964487e-32,
+    "handed on, difference": 4.072514028756263e-29
+   },
+   "gap": 0.5827101284805778
+  },
+  "grown together, in the plane": {
+   "kept": {
+    "from the walls": 2.1740710213147575e-32,
+    "along v to w": 2.6343519246074137e-32,
+    "handed on, v": 0.41809991502392524,
+    "handed on, w": 0.41809991502392474,
+    "handed on, sum": 1.073674031492517e-34,
+    "handed on, difference": 0.49173728938728656
+   },
+   "gap": 0.5827101284805618
+  }
+ },
+ {
+  "row": 1,
+  "foam": 1,
+  "angle_at_x": 120.96117628899461,
+  "rolling": {
+   "kept": {
+    "from the walls": 0.25973141122307636,
+    "along v to w": 0.1424231517653825,
+    "handed on, v": 1.7477635570172886e-31,
+    "handed on, w": 4.4725209060086543e-32,
+    "handed on, sum": 5.015847596418863e-32,
+    "handed on, difference": 1.281481186110422e-31
+   },
+   "gap": 0.5827101284805796
+  },
+  "grown together": {
+   "kept": {
+    "from the walls": 2.2499844421679027e-32,
+    "along v to w": 2.2885162693627982e-32,
+    "handed on, v": 0.41809991502392524,
+    "handed on, w": 0.41809991502392474,
+    "handed on, sum": 1.073674031492517e-34,
+    "handed on, difference": 0.49173728938728656
+   },
+   "gap": 0.5827101284805618
+  }
+ },
+ {
+  "row": 2,
+  "foam": 2,
+  "angle_at_x": 145.85395088597747,
+  "rolling": {
+   "kept": {
+    "from the walls": 0.2933133293432099,
+    "along v to w": 0.24811914849502817,
+    "handed on, v": 3.940284147346171e-30,
+    "handed on, w": 5.64550252010663e-31,
+    "handed on, sum": 3.211807498665551e-30,
+    "handed on, difference": 9.81967221707547e-31
+   },
+   "gap": 0.582710128480544
+  },
+  "grown together": {
+   "kept": {
+    "from the walls": 2.1442651616626561e-32,
+    "along v to w": 1.917886087482044e-32,
+    "handed on, v": 0.41809991502392524,
+    "handed on, w": 0.41809991502392474,
+    "handed on, sum": 1.073674031492517e-34,
+    "handed on, difference": 0.49173728938728656
+   },
+   "gap": 0.5827101284805618
+  }
+ },
+ {
+  "row": 3,
+  "foam": 3,
+  "angle_at_x": 91.28873453698439,
+  "rolling": {
+   "kept": {
+    "from the walls": 0.30317427363051463,
+    "along v to w": 0.28469193487683325,
+    "handed on, v": 2.944126976267244e-30,
+    "handed on, w": 1.6243884659719327e-30,
+    "handed on, sum": 3.627601991453414e-30,
+    "handed on, difference": 2.4679130626802346e-31
+   },
+   "gap": 0.5827101284805636
+  },
+  "grown together": {
+   "kept": {
+    "from the walls": 1.0944654713415394e-32,
+    "along v to w": 7.732548826183946e-33,
+    "handed on, v": 0.41809991502392524,
+    "handed on, w": 0.41809991502392474,
+    "handed on, sum": 1.073674031492517e-34,
+    "handed on, difference": 0.49173728938728656
+   },
+   "gap": 0.5827101284805618
+  }
+ },
+ {
+  "row": 4,
+  "foam": 4,
+  "angle_at_x": 145.8085959085996,
+  "rolling": {
+   "kept": {
+    "from the walls": 0.22400510164647622,
+    "along v to w": 0.061978711270292315,
+    "handed on, v": 2.171341567550784e-30,
+    "handed on, w": 2.5296055384497675e-30,
+    "handed on, sum": 3.201833134415563e-30,
+    "handed on, difference": 7.3863403292995876e-31
+   },
+   "gap": 0.582710128480576
+  },
+  "grown together": {
+   "kept": {
+    "from the walls": 1.4752533551175672e-32,
+    "along v to w": 1.8664521840757864e-32,
+    "handed on, v": 0.41809991502392524,
+    "handed on, w": 0.41809991502392474,
+    "handed on, sum": 1.073674031492517e-34,
+    "handed on, difference": 0.49173728938728656
+   },
+   "gap": 0.5827101284805618
+  }
+ },
+ {
+  "row": 5,
+  "foam": 5,
+  "angle_at_x": 132.93871959104078,
+  "rolling": {
+   "kept": {
+    "from the walls": 0.25230297345707214,
+    "along v to w": 0.12297995371151674,
+    "handed on, v": 1.546733898563391e-30,
+    "handed on, w": 6.729886008263484e-31,
+    "handed on, sum": 1.5048509486537748e-30,
+    "handed on, difference": 7.938593527701676e-32
+   },
+   "gap": 0.5827101284805707
+  },
+  "grown together": {
+   "kept": {
+    "from the walls": 2.3256670099599526e-32,
+    "along v to w": 2.010786011116202e-32,
+    "handed on, v": 0.41809991502392524,
+    "handed on, w": 0.41809991502392474,
+    "handed on, sum": 1.073674031492517e-34,
+    "handed on, difference": 0.49173728938728656
+   },
+   "gap": 0.5827101284805618
+  },
+  "rolling, evenness 0.9": {
+   "kept": {
+    "from the walls": 0.24202628514469365,
+    "along v to w": 0.11387225850296143,
+    "handed on, v": 9.251587162345806e-07,
+    "handed on, w": 2.2306421360449038e-07,
+    "handed on, sum": 8.339668752401319e-07,
+    "handed on, difference": 1.562615329360106e-07
+   },
+   "gap": 0.5255639338295897
+  },
+  "grown together, evenness 0.9": {
+   "kept": {
+    "from the walls": 5.694116154174589e-07,
+    "along v to w": 5.289118712485023e-07,
+    "handed on, v": 0.417423476432982,
+    "handed on, w": 0.41678746811356754,
+    "handed on, sum": 4.0425189495665936e-07,
+    "handed on, difference": 0.49067566294914267
+   },
+   "gap": 0.5203914242769816
+  },
+  "rolling, in the plane": {
+   "kept": {
+    "from the walls": 0.25230297345707253,
+    "along v to w": 0.12297995371151803,
+    "handed on, v": 1.4606557856566323e-30,
+    "handed on, w": 1.8101943441081052e-30,
+    "handed on, sum": 1.1567585052964411e-32,
+    "handed on, difference": 4.315085907812419e-30
+   },
+   "gap": 0.5827101284805334
+  },
+  "grown together, in the plane": {
+   "kept": {
+    "from the walls": 2.3256670099599526e-32,
+    "along v to w": 2.010786011116202e-32,
+    "handed on, v": 0.41809991502392524,
+    "handed on, w": 0.41809991502392474,
+    "handed on, sum": 1.073674031492517e-34,
+    "handed on, difference": 0.49173728938728656
+   },
+   "gap": 0.5827101284805618
+  }
+ },
+ {
+  "row": 6,
+  "foam": 6,
+  "angle_at_x": 123.61129532925692,
+  "rolling": {
+   "kept": {
+    "from the walls": 0.3014048894475931,
+    "along v to w": 0.2779445199546436,
+    "handed on, v": 6.783072601984966e-32,
+    "handed on, w": 1.6485508934124087e-31,
+    "handed on, sum": 8.472811965203162e-32,
+    "handed on, difference": 1.6861416012194632e-31
+   },
+   "gap": 0.5827101284805654
+  },
+  "grown together": {
+   "kept": {
+    "from the walls": 1.4685282724273413e-32,
+    "along v to w": 8.458397085475728e-33,
+    "handed on, v": 0.41809991502392524,
+    "handed on, w": 0.41809991502392474,
+    "handed on, sum": 1.073674031492517e-34,
+    "handed on, difference": 0.49173728938728656
+   },
+   "gap": 0.5827101284805618
+  }
+ },
+ {
+  "row": 7,
+  "foam": 7,
+  "angle_at_x": 149.39922958565614,
+  "rolling": {
+   "kept": {
+    "from the walls": 0.30903586049874393,
+    "along v to w": 0.3076227340807509,
+    "handed on, v": 3.032512114386924e-31,
+    "handed on, w": 2.445332937846096e-31,
+    "handed on, sum": 2.881184830433199e-33,
+    "handed on, difference": 6.862630571177208e-31
+   },
+   "gap": 0.5827101284805636
+  },
+  "grown together": {
+   "kept": {
+    "from the walls": 1.441076748920471e-32,
+    "along v to w": 1.7313334713152176e-32,
+    "handed on, v": 0.41809991502392524,
+    "handed on, w": 0.41809991502392474,
+    "handed on, sum": 1.073674031492517e-34,
+    "handed on, difference": 0.49173728938728656
+   },
+   "gap": 0.5827101284805618
+  }
+ },
+ {
+  "row": 8,
+  "foam": 8,
+  "angle_at_x": 129.24737955753935,
+  "rolling": {
+   "kept": {
+    "from the walls": 0.3085103862405664,
+    "along v to w": 0.3055308164116321,
+    "handed on, v": 4.882645771610132e-31,
+    "handed on, w": 3.734454768582698e-31,
+    "handed on, sum": 6.597809601896359e-31,
+    "handed on, difference": 3.9009347934428204e-31
+   },
+   "gap": 0.5827101284805618
+  },
+  "grown together": {
+   "kept": {
+    "from the walls": 1.2261854550313642e-32,
+    "along v to w": 1.8024765283161363e-32,
+    "handed on, v": 0.41809991502392524,
+    "handed on, w": 0.41809991502392474,
+    "handed on, sum": 1.073674031492517e-34,
+    "handed on, difference": 0.49173728938728656
+   },
+   "gap": 0.5827101284805618
+  }
+ },
+ {
+  "row": 9,
+  "foam": 9,
+  "angle_at_x": 142.8292834936184,
+  "rolling": {
+   "kept": {
+    "from the walls": 0.15363868417810758,
+    "along v to w": 1.607423976993148e-05,
+    "handed on, v": 6.5162214664952e-30,
+    "handed on, w": 5.63035397142738e-30,
+    "handed on, sum": 8.75507415342393e-30,
+    "handed on, difference": 2.0034494765451462e-30
+   },
+   "gap": 0.5827101284805654
+  },
+  "grown together": {
+   "kept": {
+    "from the walls": 1.4355021452552588e-32,
+    "along v to w": 1.78398698702311e-32,
+    "handed on, v": 0.41809991502392524,
+    "handed on, w": 0.41809991502392474,
+    "handed on, sum": 1.073674031492517e-34,
+    "handed on, difference": 0.49173728938728656
+   },
+   "gap": 0.5827101284805618
+  }
+ }
+]

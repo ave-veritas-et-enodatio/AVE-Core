@@ -1,0 +1,322 @@
+[
+ {
+  "shape": 0,
+  "rolls": true,
+  "evenness": 1.0,
+  "without": -0.9999999999999944,
+  "with_third": 0.9999999999999963,
+  "gap": 0.6246674930002669
+ },
+ {
+  "shape": 0,
+  "rolls": true,
+  "evenness": 0.9,
+  "without": -0.9999999999999984,
+  "with_third": 0.9999999999999976,
+  "gap": 0.5166127248221191
+ },
+ {
+  "shape": 0,
+  "rolls": false,
+  "evenness": 1.0,
+  "without": -0.9999999999999978,
+  "with_third": 0.999999999999997,
+  "gap": 0.6246674930002705
+ },
+ {
+  "shape": 0,
+  "rolls": false,
+  "evenness": 0.9,
+  "without": -0.9999999999999983,
+  "with_third": 0.999999999999997,
+  "gap": 0.5146276196577872
+ },
+ {
+  "shape": 1,
+  "rolls": true,
+  "evenness": 1.0,
+  "without": -0.9999999999999971,
+  "with_third": 0.9999999999999958,
+  "gap": 0.6246674930002705
+ },
+ {
+  "shape": 1,
+  "rolls": true,
+  "evenness": 0.9,
+  "without": -0.9999999999999973,
+  "with_third": 0.9999999999999981,
+  "gap": 0.5448122766786447
+ },
+ {
+  "shape": 1,
+  "rolls": false,
+  "evenness": 1.0,
+  "without": -0.9999999999999978,
+  "with_third": 0.999999999999997,
+  "gap": 0.6246674930002705
+ },
+ {
+  "shape": 1,
+  "rolls": false,
+  "evenness": 0.9,
+  "without": -0.9999999999999977,
+  "with_third": 0.9999999999999984,
+  "gap": 0.5565156013805996
+ },
+ {
+  "shape": 2,
+  "rolls": true,
+  "evenness": 1.0,
+  "without": -0.9999999999999964,
+  "with_third": 0.9999999999999976,
+  "gap": 0.6246674930002829
+ },
+ {
+  "shape": 2,
+  "rolls": true,
+  "evenness": 0.9,
+  "without": -0.9999999999999984,
+  "with_third": 0.9999999999999973,
+  "gap": 0.5136505860195353
+ },
+ {
+  "shape": 2,
+  "rolls": false,
+  "evenness": 1.0,
+  "without": -0.9999999999999978,
+  "with_third": 0.999999999999997,
+  "gap": 0.6246674930002705
+ },
+ {
+  "shape": 2,
+  "rolls": false,
+  "evenness": 0.9,
+  "without": -0.9999999999999957,
+  "with_third": 0.9999999999999976,
+  "gap": 0.518886788983794
+ },
+ {
+  "shape": 3,
+  "rolls": true,
+  "evenness": 1.0,
+  "without": -0.9999999999999969,
+  "with_third": 0.999999999999996,
+  "gap": 0.6246674930002296
+ },
+ {
+  "shape": 3,
+  "rolls": true,
+  "evenness": 0.9,
+  "without": -0.9999999999999963,
+  "with_third": 0.999999999999998,
+  "gap": 0.5359461719537695
+ },
+ {
+  "shape": 3,
+  "rolls": false,
+  "evenness": 1.0,
+  "without": -0.9999999999999978,
+  "with_third": 0.999999999999997,
+  "gap": 0.6246674930002705
+ },
+ {
+  "shape": 3,
+  "rolls": false,
+  "evenness": 0.9,
+  "without": -0.9999999999999977,
+  "with_third": 0.9999999999999971,
+  "gap": 0.551602822663595
+ },
+ {
+  "shape": 4,
+  "rolls": true,
+  "evenness": 1.0,
+  "without": -0.9999999999999957,
+  "with_third": 0.9999999999999948,
+  "gap": 0.6246674930002118
+ },
+ {
+  "shape": 4,
+  "rolls": true,
+  "evenness": 0.9,
+  "without": -0.9999999999999984,
+  "with_third": 0.9999999999999991,
+  "gap": 0.5690818108816273
+ },
+ {
+  "shape": 4,
+  "rolls": false,
+  "evenness": 1.0,
+  "without": -0.9999999999999978,
+  "with_third": 0.999999999999997,
+  "gap": 0.6246674930002705
+ },
+ {
+  "shape": 4,
+  "rolls": false,
+  "evenness": 0.9,
+  "without": -0.9999999999999967,
+  "with_third": 0.9999999999999978,
+  "gap": 0.6085649822092503
+ },
+ {
+  "shape": 5,
+  "rolls": true,
+  "evenness": 1.0,
+  "without": -0.9999999999999969,
+  "with_third": 0.999999999999998,
+  "gap": 0.624667493000274
+ },
+ {
+  "shape": 5,
+  "rolls": true,
+  "evenness": 0.9,
+  "without": -0.9999999999999978,
+  "with_third": 0.9999999999999971,
+  "gap": 0.5172229831531059
+ },
+ {
+  "shape": 5,
+  "rolls": false,
+  "evenness": 1.0,
+  "without": -0.9999999999999978,
+  "with_third": 0.999999999999997,
+  "gap": 0.6246674930002705
+ },
+ {
+  "shape": 5,
+  "rolls": false,
+  "evenness": 0.9,
+  "without": -0.9999999999999972,
+  "with_third": 0.9999999999999981,
+  "gap": 0.521335517922914
+ },
+ {
+  "shape": 6,
+  "rolls": true,
+  "evenness": 1.0,
+  "without": -0.9999999999999958,
+  "with_third": 0.9999999999999968,
+  "gap": 0.6246674930002598
+ },
+ {
+  "shape": 6,
+  "rolls": true,
+  "evenness": 0.9,
+  "without": -0.9999999999999983,
+  "with_third": 0.9999999999999987,
+  "gap": 0.5696173570234109
+ },
+ {
+  "shape": 6,
+  "rolls": false,
+  "evenness": 1.0,
+  "without": -0.9999999999999978,
+  "with_third": 0.999999999999997,
+  "gap": 0.6246674930002705
+ },
+ {
+  "shape": 6,
+  "rolls": false,
+  "evenness": 0.9,
+  "without": -0.9999999999999999,
+  "with_third": 0.9999999999999971,
+  "gap": 0.5647977873520542
+ },
+ {
+  "shape": 7,
+  "rolls": true,
+  "evenness": 1.0,
+  "without": -0.9999999999999958,
+  "with_third": 0.9999999999999956,
+  "gap": 0.6246674930002829
+ },
+ {
+  "shape": 7,
+  "rolls": true,
+  "evenness": 0.9,
+  "without": -0.9999999999999987,
+  "with_third": 0.9999999999999973,
+  "gap": 0.5266957675895458
+ },
+ {
+  "shape": 7,
+  "rolls": false,
+  "evenness": 1.0,
+  "without": -0.9999999999999978,
+  "with_third": 0.999999999999997,
+  "gap": 0.6246674930002705
+ },
+ {
+  "shape": 7,
+  "rolls": false,
+  "evenness": 0.9,
+  "without": -0.9999999999999976,
+  "with_third": 0.9999999999999962,
+  "gap": 0.5495735785710636
+ },
+ {
+  "shape": 8,
+  "rolls": true,
+  "evenness": 1.0,
+  "without": -0.9999999999999948,
+  "with_third": 0.9999999999999949,
+  "gap": 0.6246674930002527
+ },
+ {
+  "shape": 8,
+  "rolls": true,
+  "evenness": 0.9,
+  "without": -0.9999999999999992,
+  "with_third": 0.999999999999997,
+  "gap": 0.5213426847423968
+ },
+ {
+  "shape": 8,
+  "rolls": false,
+  "evenness": 1.0,
+  "without": -0.9999999999999978,
+  "with_third": 0.999999999999997,
+  "gap": 0.6246674930002705
+ },
+ {
+  "shape": 8,
+  "rolls": false,
+  "evenness": 0.9,
+  "without": -0.9999999999999976,
+  "with_third": 0.9999999999999982,
+  "gap": 0.5226212041294822
+ },
+ {
+  "shape": 9,
+  "rolls": true,
+  "evenness": 1.0,
+  "without": -0.9999999999999957,
+  "with_third": 0.9999999999999967,
+  "gap": 0.62466749300029
+ },
+ {
+  "shape": 9,
+  "rolls": true,
+  "evenness": 0.9,
+  "without": -0.9999999999999944,
+  "with_third": 0.9999999999999971,
+  "gap": 0.5558982354194928
+ },
+ {
+  "shape": 9,
+  "rolls": false,
+  "evenness": 1.0,
+  "without": -0.9999999999999978,
+  "with_third": 0.999999999999997,
+  "gap": 0.6246674930002705
+ },
+ {
+  "shape": 9,
+  "rolls": false,
+  "evenness": 0.9,
+  "without": -0.9999999999999977,
+  "with_third": 0.9999999999999982,
+  "gap": 0.5309876645433835
+ }
+]

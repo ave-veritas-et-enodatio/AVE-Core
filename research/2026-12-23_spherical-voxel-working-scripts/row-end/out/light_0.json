@@ -1,0 +1,191 @@
+{
+ "foam": "0",
+ "voxels": 16,
+ "walls": 122,
+ "alike, pairs 0.5": {
+  "step plain, pair half-turned": {
+   "price": 15.495547875296587,
+   "lowest": 0.0005025299391711925,
+   "fourth": 0.0005025299391716053,
+   "next": 12.653308036239837,
+   "in_step": 0.9823961837998382
+  },
+  "both plain": {
+   "price": 1.1404631030840913,
+   "lowest": 0.5702315515012477,
+   "fourth": 0.5702315515012496,
+   "next": 0.6993608293475636,
+   "in_step": 0.0006802577915781306
+  },
+  "step half-turned, pair plain": {
+   "price": 4.533736792341066,
+   "lowest": 0.09973196197398687,
+   "fourth": 0.0997319619739898,
+   "next": 0.6880352868625541,
+   "in_step": 0.0024441496713195373
+  },
+  "both half-turned": {
+   "price": 1.0,
+   "lowest": 0.49693505453718023,
+   "fourth": 0.4969350545371806,
+   "next": 0.7347084968904605,
+   "in_step": 0.09566258241248639
+  },
+  "without exclusion the vacuum holds from": 16.218531583561372
+ },
+ "alike, pairs 1": {
+  "step plain, pair half-turned": {
+   "price": 15.411407485366164,
+   "lowest": 0.0038211302919021932,
+   "fourth": 0.0038211302919029925,
+   "next": 13.215555833030876,
+   "in_step": 0.9776678080691856
+  },
+  "both plain": {
+   "price": 1.0,
+   "lowest": 0.7675674806787866,
+   "fourth": 0.7675674806788111,
+   "next": 1.149080490050706,
+   "in_step": 0.0005451798803077758
+  },
+  "step half-turned, pair plain": {
+   "price": 4.618090609688268,
+   "lowest": 0.12929400746240943,
+   "fourth": 0.12929400746241224,
+   "next": 0.9388598907679001,
+   "in_step": 0.0015871245579271078
+  },
+  "both half-turned": {
+   "price": 1.0,
+   "lowest": 0.7228831426711824,
+   "fourth": 0.7228831426711828,
+   "next": 0.7733164560583088,
+   "in_step": 0.09566258241248528
+  },
+  "without exclusion the vacuum holds from": 18.057678936521963
+ },
+ "alike, pairs 2": {
+  "step plain, pair half-turned": {
+   "price": 15.106767023058499,
+   "lowest": 0.025888412893081802,
+   "fourth": 0.025888412893083117,
+   "next": 14.74997203236927,
+   "in_step": 0.9607607022989884
+  },
+  "both plain": {
+   "price": 1.0,
+   "lowest": 0.9162318913201815,
+   "fourth": 0.9162318913201949,
+   "next": 1.2404173345662894,
+   "in_step": 0.0005451798803077729
+  },
+  "step half-turned, pair plain": {
+   "price": 3.806402012166472,
+   "lowest": 0.27215080815208853,
+   "fourth": 0.27215080815211234,
+   "next": 1.8544484588055212,
+   "in_step": 0.0007983307936804216
+  },
+  "both half-turned": {
+   "price": 1.0,
+   "lowest": 0.9115401277183308,
+   "fourth": 0.9115401277183319,
+   "next": 1.2747636628329744,
+   "in_step": 0.2720973261600566
+  },
+  "without exclusion the vacuum holds from": 23.609977711597168
+ },
+ "by area, pairs 0.5": {
+  "step plain, pair half-turned": {
+   "price": 15.285212584090635,
+   "lowest": 9.248055885759176e-06,
+   "fourth": 9.2480558864767e-06,
+   "next": 12.049335330760977,
+   "in_step": 0.9976312570716492
+  },
+  "both plain": {
+   "price": 1.786352103507642,
+   "lowest": 0.8931760502793715,
+   "fourth": 0.8931760502793761,
+   "next": 1.039586057333001,
+   "in_step": 0.0009482929593233192
+  },
+  "step half-turned, pair plain": {
+   "price": 6.104387375539337,
+   "lowest": 0.3097485152825233,
+   "fourth": 0.30974851528252606,
+   "next": 0.8100495644051378,
+   "in_step": 0.00013480509046903352
+  },
+  "both half-turned": {
+   "price": 1.3759326816792763,
+   "lowest": 0.6879663408359286,
+   "fourth": 0.687966340835929,
+   "next": 1.0951777672161134,
+   "in_step": 6.359456035236726e-30
+  },
+  "without exclusion the vacuum holds from": 15.908115422008244
+ },
+ "by area, pairs 1": {
+  "step plain, pair half-turned": {
+   "price": 15.282120327192263,
+   "lowest": 6.303227725885307e-05,
+   "fourth": 6.303227726068009e-05,
+   "next": 12.861345181022632,
+   "in_step": 0.9978612335918329
+  },
+  "both plain": {
+   "price": 1.7863520413270486,
+   "lowest": 1.7863521005587522,
+   "fourth": 1.7863521005587586,
+   "next": 2.037992488528606,
+   "in_step": 0.0009482929593233227
+  },
+  "step half-turned, pair plain": {
+   "price": 4.758328079171462,
+   "lowest": 0.7904170688684201,
+   "fourth": 0.7904170688684263,
+   "next": 2.0985552832151493,
+   "in_step": 0.00019171221056462473
+  },
+  "both half-turned": {
+   "price": 1.0,
+   "lowest": 0.7667096382597064,
+   "fourth": 0.766709638259707,
+   "next": 1.0000000000000002,
+   "in_step": 1.791137964321437e-29
+  },
+  "without exclusion the vacuum holds from": 17.570113881396455
+ },
+ "by area, pairs 2": {
+  "step plain, pair half-turned": {
+   "price": 15.274944708273138,
+   "lowest": 0.0003202704981994277,
+   "fourth": 0.0003202704982000514,
+   "next": 14.840491785352164,
+   "in_step": 0.9983856153584638
+  },
+  "both plain": {
+   "price": 1.0,
+   "lowest": 2.6706654079880727,
+   "fourth": 2.670665407988079,
+   "next": 3.65821881996359,
+   "in_step": 4.0117268566634164e-05
+  },
+  "step half-turned, pair plain": {
+   "price": 1.0,
+   "lowest": 2.1559366536820974,
+   "fourth": 2.1559366536821014,
+   "next": 3.0259843988270405,
+   "in_step": 0.00013757388660266037
+  },
+  "both half-turned": {
+   "price": 1.0,
+   "lowest": 0.9169967670243461,
+   "fourth": 0.9169967670243466,
+   "next": 0.9999999999999997,
+   "in_step": 3.598278325084313e-28
+  },
+  "without exclusion the vacuum holds from": 22.795387625166505
+ }
+}
