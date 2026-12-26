@@ -6,9 +6,11 @@
    voxels may have gone through one such swap since that light set out?
 3. An electron of 2.3 PeV (the fastest known, the Crab) carries E. A swap that passes there and back in N beats has a split of 2 pi/N beats. Below which N can no such electron set
    one going?
-4. A frozen foam does not let voxels pass. The turning Earth drags space round, by 39 thousandths of an arc second a year at 642 km (*measured* to a
-   fifth, Gravity Probe B, from memory), less farther out, so space is sheared. What does a frozen foam store of that in a day, and how long does the
-   whole energy of the Earth's turning last, spread over a shell as thick as the Earth's radius?
+4. A frozen foam does not let voxels pass. The turning Earth drags space round, less farther out, so space is sheared. Gyroscopes in a polar orbit at
+   642 km turned by 39 thousandths of an arc second a year (*measured* to a fifth, Gravity Probe B, from memory). That is a quarter of the whirl of
+   space there (*standard*), and at the ground the whirl is (7013/6371)^3 times faster. What does a frozen foam store of that in a day at the equator, and
+   how long does the whole energy of the Earth's turning last, with the strain added up over all space outside?
+   (*Corrected 2026-12-26, 03:02Z:* I had taken the turning of the gyroscopes for the whirl. The thread on gravity found that.)
 Reads the swaps for the size of the difference, and gravity.json for the spring. Writes out/glow.json."""
 import glob
 import json
@@ -41,14 +43,18 @@ def main():
               "{all_once:.2g} J/m3; share allowed {share_allowed:.1g}; an electron of 2.3 PeV sets no swap going that takes under {beats_no_electron:.2g} beats".format(**r))
     f = os.path.join(HERE, "out", "gravity.json")
     if os.path.exists(f):
-        G = float(np.mean([r["carried"] for k, r in json.load(open(f))["spring"]["area0.3"].items() if not k.startswith("uneven")]))
-        s, R = 3.5e-29, 6.371e6
-        shear = 3 * 39.2e-3 / 206264.8 / (365.25 * 86400)                    # the drag falls as one over the cube of the distance
+        spring = json.load(open(f))["spring"]
+        G = [r["eased"] if k.startswith("uneven") else r["carried"] for n in ("area0.3", "area0.81") for k, r in spring[n].items()]
+        G, s, R = np.array([min(G), max(G)]), 3.5e-29, 6.371e6
+        whirl = 4 * 39.2e-3 / 206264.8 / (365.25 * 86400) * ((R + 6.42e5) / R) ** 3
+        shear = 3 * whirl                                                    # at the equator; the whirl falls as one over the cube of the distance
         day = 0.5 * G * (shear * 86400) ** 2 * HBAR * C / s ** 4
         turning = 0.5 * 8.0e37 * 7.292e-5 ** 2
-        shell = 4 * np.pi / 3 * ((2 * R) ** 3 - R ** 3)
-        out["frozen"] = dict(spring=G, shear_a_day=shear * 86400, stored_a_day=day, earth_turning=turning, seconds_it_lasts=float(np.sqrt(turning / shell / day) * 86400))
-        print("frozen: shear of {shear_a_day:.2g} a day stores {stored_a_day:.2g} J/m3 with a spring of {spring:.0f} beats; the Earth's turning holds {earth_turning:.2g} J and would be used up in {seconds_it_lasts:.1g} s".format(**out["frozen"]))
+        room = 8 * np.pi / 9 * R ** 3                                        # all space outside, weighed with sin^2 of the angle to the pole and r^-6
+        lasts = np.sqrt(turning / room / day) * 86400
+        out["frozen"] = dict(spring=G.tolist(), whirl_at_the_ground=whirl, shear_a_day=shear * 86400, stored_a_day=day.tolist(), earth_turning=turning, seconds_it_lasts=lasts.tolist())
+        print(f"frozen: a shear of {shear * 86400:.2g} a day stores {day[0]:.2g} to {day[1]:.2g} J/m3 with springs of {G[0]:.0f} to {G[1]:.0f} beats; the Earth's turning holds {turning:.2g} J and "
+              f"would be used up in {lasts[1]:.2g} to {lasts[0]:.2g} s")
     json.dump(out, open(os.path.join(HERE, "out", "glow.json"), "w"), indent=1)
 
 

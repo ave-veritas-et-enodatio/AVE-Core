@@ -2,6 +2,7 @@
 
 **Date:** 2026-12-26, 02:49Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: lowest states of small systems, levels of nets that stand still and how they answer to a slow change, closed formulas. No engine, no net stepped in time, no file on `main` edited, no claim minted. One film of another thread, a row of 14 places, was worked again.
+**Corrected 2026-12-26, 02:59Z:** the figure for a frozen foam that the turning Earth drags along (sections 8 and 10). No verdict hangs on it.
 
 Prereg-file: `research/2026-12-25_how-many-beats-does-a-voxel-pattern-hold-before-voxels-swap-both-ends-of-the-window-what-a-foam-with-all-known-waves-has-by-itself-and-what-holds-its-voxels-definitions-and-tests_prereg.md`
 Prereg-commit: `ff0244553` (Q1452 to Q1462, none worked by a script before it)
@@ -145,7 +146,7 @@ One beat is 903 J at $3.5\times10^{-29}$ m.
 | someone from outside moves the zero of a row in 100 beats, by 0.09 beat | $8\times10^{-9}$ beat a pass, $8\times10^{-6}$ J | as electrons and empty places, $2\times10^{-8}$ of one each | the same, when they meet again | **no gap:** the mover pays 0.43 beat for each |
 | slow sliding of a foam that swaps in $N$ beats | from what slides it | $G(N/2\pi)^2$ times half the rate squared, as motion | the same | **no gap** |
 | a downhill swap in a frozen foam | nothing | | the difference of its two sides, some 12 beats, 11,000 J, as waves | **no gap:** the noise pays |
-| a frozen foam that the turning Earth drags along for a day | $4\times10^{72}$ J/m³ would be asked | the same, as strain | | **the Earth could not pay it:** all its turning would be gone in $2\times10^{-28}$ s. So ordinary space is not frozen |
+| a frozen foam that the turning Earth drags along for a day | $7\times10^{73}$ to $2\times10^{74}$ J/m³ would be asked at the equator (*corrected*) | the same, as strain | | **the Earth could not pay it:** all its turning would be gone in 1.0 to $1.7\times10^{-28}$ s. So ordinary space is not frozen |
 
 ## 9. The eleven lines
 
@@ -171,6 +172,7 @@ One beat is 903 J at $3.5\times10^{-29}$ m.
 - **How heavy a voxel is.** I first took the mean of the drag. What counts is the mean of its inverse, and there the few ways in which voxels hardly drag any light along weigh most. With the first, light alone seemed to hold a pattern.
 - **A recipe that feeds on itself** (*added after*). A quicker sway drags fewer waves along. I put that back in, round after round, and nothing came to rest, not even with all known waves: a voxel with no inertia of its own has nothing that limits how quickly it may tremble. So all strays here are taken as for slow walls, and that is a mark (section 11).
 - **3.7 PeV** is light and not an electron.
+- **The turning Earth** (*found by the thread on gravity after this note was out*). I had taken the turning of Gravity Probe B's gyroscopes for the whirl of space. In a polar orbit they turn at a quarter of it, and at the ground it is 1.33 times faster still. So a frozen foam asks for some 20 to 50 times more than the $4\times10^{72}$ J/m³ a day I had written, which only makes the verdict firmer.
 
 **Changed after the lines were fixed:** 32 voxels and not 40; four foams a mix, two of them the same start settled with two widths of sway, and four tries in each, not six and six; the level along a way averaged over 160 draws of the sway, across the way only; the push held for the pair alone. The solid with a width for every motion, the liquid, the ring of three, the foams with a wider sway and the count of kinds were added.
 
