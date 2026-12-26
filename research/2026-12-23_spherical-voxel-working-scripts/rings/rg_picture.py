@@ -71,7 +71,7 @@ def main():
     for at, name in ((a, "positron"), (b, "electron")):
         x = .03 + .94 * (at[0] - .45) / (WIDE - .9)
         fig.text(x, .318, name + ", with half a unit", fontsize=13, weight="bold", color=LEFT, ha="center", va="center")
-    cards = (("x", BAD, "Contacts pay for a row\nthat lies still", "The electron hangs on a string:\nat least 31 J for every voxel"),
+    cards = (("x", BAD, "Plain contacts pay for\na row that lies still", "The electron hangs on a string:\nat least 31 J for every voxel"),
              ("x", BAD, "Rings change, their\nhalves stay behind", "The electron runs free,\nbut its half unit is gone"),
              ("v", GOOD, "Rings change and take\ntheir halves along", "The electron runs free and keeps\nits half unit. The rings pay"))
     for n, (mark, color, head, text) in enumerate(cards):
