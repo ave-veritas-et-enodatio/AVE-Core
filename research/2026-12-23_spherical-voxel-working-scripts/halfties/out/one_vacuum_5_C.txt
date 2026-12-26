@@ -1,0 +1,1 @@
+5 voxels, make C: vacuum, 32 states, 7 seams: 0.1329 of the bare lines' ring energy left; 1.0000 of what all signs alike would give | 0 s

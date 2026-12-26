@@ -1,0 +1,1 @@
+make C, six more lines through each of four voxels, 40 draws, up to 8 states: ring energy left 0.0555 (0.0428 to 0.0788); without them 0.1593 | 8 s

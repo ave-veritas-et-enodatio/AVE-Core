@@ -1,0 +1,28 @@
+Q1854, Q1855: see same.txt
+Q1856, Q1857: two electrons
+  4 voxels, make A,  60 draws: next level at least 0.132 up; an extra minus lifts by 0.0659 to 0.201, by strength of steps at least {0.3: 0.0659, 1.0: 0.1137, 3.0: 0.0785}; under 0.05 in 0; S(S+1) at most 8e-30, with the extra minus 2 in {0.3: '0 of 20', 1.0: '5 of 20', 3.0: '20 of 20'} draws
+  4 voxels, make B,  60 draws: next level at least 0.140 up; an extra minus lifts by 0.0696 to 0.203, by strength of steps at least {0.3: 0.0696, 1.0: 0.12, 3.0: 0.0829}; under 0.05 in 0; S(S+1) at most 3e-29, with the extra minus 2 in {0.3: '0 of 20', 1.0: '7 of 20', 3.0: '20 of 20'} draws
+  4 voxels, make C,  60 draws: next level at least 0.061 up; an extra minus lifts by 0.0695 to 0.234, by strength of steps at least {0.3: 0.0695, 1.0: 0.1679, 3.0: 0.0826}; under 0.05 in 0
+  5 voxels, make A,  60 draws: next level at least 0.107 up; an extra minus lifts by 0.0503 to 0.180, by strength of steps at least {0.3: 0.0503, 1.0: 0.1454, 3.0: 0.0539}; under 0.05 in 0; S(S+1) at most 3e-16, with the extra minus 2 in {0.3: '0 of 20', 1.0: '16 of 20', 3.0: '20 of 20'} draws
+  5 voxels, make B,  60 draws: next level at least 0.130 up; an extra minus lifts by 0.0500 to 0.179, by strength of steps at least {0.3: 0.0701, 1.0: 0.134, 3.0: 0.05}; under 0.05 in 1; S(S+1) at most 2e-16, with the extra minus 2 in {0.3: '0 of 20', 1.0: '17 of 20', 3.0: '20 of 20'} draws
+  5 voxels, make C,  60 draws: next level at least 0.033 up; an extra minus lifts by 0.0715 to 0.192, by strength of steps at least {0.3: 0.0953, 1.0: 0.1454, 3.0: 0.0715}; under 0.05 in 0
+  6 voxels, make A,  12 draws: next level at least 0.089 up; an extra minus lifts by 0.0514 to 0.125, by strength of steps at least {0.3: 0.0654, 1.0: 0.1132, 3.0: 0.0514}; under 0.05 in 0; S(S+1) at most 2e-17, with the extra minus 2 in {0.3: '0 of 4', 1.0: '4 of 4', 3.0: '4 of 4'} draws
+  6 voxels, make B,  12 draws: next level at least 0.093 up; an extra minus lifts by 0.0397 to 0.104, by strength of steps at least {0.3: 0.0651, 1.0: 0.0918, 3.0: 0.0397}; under 0.05 in 4; S(S+1) at most 1e-17, with the extra minus 2 in {0.3: '0 of 4', 1.0: '4 of 4', 3.0: '4 of 4'} draws
+  6 voxels, make C,  12 draws: next level at least 0.022 up; an extra minus lifts by 0.0655 to 0.139, by strength of steps at least {0.3: 0.1007, 1.0: 0.128, 3.0: 0.0655}; under 0.05 in 0
+  under 0.05 in 5 of 396 draws
+Q1858: one electron held
+  8 voxels, make A: next level 0.2093 up
+  8 voxels, make B: next level 0.2703 up
+  8 voxels, make C: next level 0.2934 up
+  9 voxels, make A: next level 0.0859 up
+  9 voxels, make B: next level 0.0857 up
+  9 voxels, make C: next level 0.1337 up
+Q1859, Q1860: vacuum, ring energy left and share of what all signs alike would give
+  make A: {4: (0.1654, 1.0), 5: (0.1494, 0.9516), 6: (0.1366, 0.9235), 8: (0.1328, 0.8198)} ; with six more lines 0.1654 (0.1654 to 0.1654)
+  make B: {4: (0.1654, 1.0), 5: (0.1447, 1.0), 6: (0.1249, 0.9919), 8: (0.1192, 0.9886), 9: (0.1298, 0.9727)} ; with six more lines 0.0563 (0.0216 to 0.0921)
+  make C: {4: (0.1593, 1.0), 5: (0.1329, 1.0), 6: (0.1121, 0.9848), 8: (0.0962, 0.9772), 9: (0.1071, 0.9513)} ; with six more lines 0.0555 (0.0428 to 0.0788)
+Q1861: how firm
+  make A: 2.62 mean ties won, 29256 to 31482 J, 32 to 35 times 903 J; by the lower ring energy 14 to 22 times
+  make B: 4.81 mean ties won, 18060 to 19434 J, 20 to 22 times 903 J; by the lower ring energy 9 to 14 times
+  make C: 6.83 mean ties won, 12729 to 13697 J, 14 to 15 times 903 J; by the lower ring energy 6 to 10 times
+Q1862: half of the ring energy gone at a spread of {'A': 0.356, 'B': 0.285, 'C': 0.269} of a bare ring move

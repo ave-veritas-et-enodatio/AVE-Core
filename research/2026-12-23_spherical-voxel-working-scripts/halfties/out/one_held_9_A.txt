@@ -1,0 +1,1 @@
+9 voxels, make A: electron held on a voxel with 8 ports, 185342 states: levels [0.0, 0.0, 0.0859] above the lowest | 24 s

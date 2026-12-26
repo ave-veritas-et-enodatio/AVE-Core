@@ -1,0 +1,10 @@
+4 voxels, make A, 312 states, 888 of 1776 entries of the moves change sign: all levels, with halves that change places with a plus and with a minus, agree to 0e+00
+4 voxels, make B, 192 states, 372 of 744 entries of the moves change sign: all levels, with halves that change places with a plus and with a minus, agree to 0e+00
+4 voxels, make C, 192 states, 928 of 1856 entries of the moves change sign: all levels, with halves that change places with a plus and with a minus, agree to 0e+00
+5 voxels, make A, 3516 states, 19888 of 39832 entries of the moves change sign: all levels, with halves that change places with a plus and with a minus, agree to 0e+00
+5 voxels, make B, 1280 states, 4036 of 8152 entries of the moves change sign: all levels, with halves that change places with a plus and with a minus, agree to 2e-14
+5 voxels, make C, 1280 states, 8976 of 17952 entries of the moves change sign: all levels, with halves that change places with a plus and with a minus, agree to 0e+00
+Q1854 holds
+one line, plain ties: the trade is -1 for all 2184 choices of ports to 2e-16 and for 2,000 triples at random to 2e-16; strength 0.015625 to 0.015625
+one line, turned ties: the trade is +1 for all 2184 choices of ports to 7e-16 and for 2,000 triples at random to 9e-16; strength 0.015625 to 0.015625
+Q1855 holds

@@ -1,0 +1,1 @@
+make B: a voxel wins 4.81 mean ties by tying its halves inside (by number of halves: {2: 0.75, 4: 2.15, 6: 3.9, 8: 5.62, 10: 7.71, 12: 9.57}); 0.056 of the ring energy is left. Level at a mean tie of 18060 to 19434 J, 20 to 22 times 903 J; with the lower ring energy of the independent check, 40,000 to 63,000 J, 9 to 14 times | 0 s

@@ -1,0 +1,1 @@
+4 voxels, make C, 192 states, draws 0 to 59: next level up by 0.061 to 0.318 of the depth of the lowest; an extra minus lifts it by 0.069 to 0.234, under 0.05 in 0 | 1 s

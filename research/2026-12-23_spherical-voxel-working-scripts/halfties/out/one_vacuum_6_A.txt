@@ -1,0 +1,1 @@
+6 voxels, make A: vacuum, 908 states, 12 seams: 0.1366 of the bare lines' ring energy left; 0.9235 of what all signs alike would give | 0 s

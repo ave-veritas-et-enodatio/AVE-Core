@@ -1,0 +1,1 @@
+make A, six voxels, 40 draws: share of the ring energy that stays, by spread of a voxel's cost: {0.02: 0.998, 0.05: 0.99, 0.1: 0.958, 0.2: 0.796, 0.3: 0.581, 0.5: 0.341, 1.0: 0.173, 2.0: 0.09}; half of it at a spread of 0.356 of a bare ring move, 2849 J | 60 s

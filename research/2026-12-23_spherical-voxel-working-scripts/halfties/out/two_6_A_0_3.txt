@@ -1,0 +1,1 @@
+6 voxels, make A, 106908 states, draws 0 to 2: next level up by 0.096 to 0.150 of the depth of the lowest; an extra minus lifts it by 0.054 to 0.121, under 0.05 in 0; S(S+1) of the lowest at most 2e-18; with the extra minus, by strength of steps: {0.3: [0.0], 1.0: [2.0], 3.0: [2.0]} | 70 s
