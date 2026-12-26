@@ -78,3 +78,17 @@ $$\sqrt2\,(E_2-E_1)\,\psi_1(a)\,\psi_2(a).$$
 
 - **Q2433.** Smallest whole foam, room for one, second class, prices 3 and 6, two electrons more, 20 draws each: in at least 36 of the 40 two that trade count a minus beside one alone for every wall and way round, and in all 40 on the mean.
 - **Q2434.** Four corners, the rule of section 9CX at one corner, first class, price 3, two electrons more, 20 draws: a minus on the mean in all 20.
+
+## 8. Added at 21:27Z, before the runs named here
+
+*Seen meanwhile:* Q2433 holds with 40 of 40 and Q2434 with 20 of 20. Q2431 holds in the second class at 90, 105, 135 and 150 degrees, the third class is still running.
+
+**Hands by lot.** So far an end that comes in turns the half unit *the same way round at every corner.* That gives the whole vacuum a hand, and a vacuum with a hand turns light's direction of swing, which nobody sees (derivation 1 of this branch). Is one hand for all corners needed? *By hand, no:*
+
+1. The trade through one corner (section 2) is even in φ. It is the same minus for either hand.
+2. At exactly a third of a turn the four turns of a corner, each tied to whether the number of ends there is even or odd, are four things that change sign with each other and each undo themselves. All sets of four such things look alike but for one sign: the product of all four is the number of ends there, even or odd, times the corner's hand. So a corner of the other hand is the same corner with one sign changed, and that sign can be moved over to the seams. All that is left of the hands of a whole piece is their product, which goes into the product of all ring signs. *With footprints along the seams, which can take up any signs of seams, nothing is left at all.*
+
+- **Q2435** *(hardly can fail).* Smallest whole foam, room for one, exactly a third of a turn, prices 3 and 6, each corner's hand one way or the other, all 16 patterns that are different (all flipped at once counts as the same): the vacuum and the state with two more lie where they lie with all hands alike, within 0.001 for one corner, if the class of ring signs is taken from the half that goes with the product of the hands.
+- **Q2436.** The crooked corners of Q2433 once more, the same 40 draws, now with each corner's hand drawn by lot on top: in at least 36 of the 40 two that trade count a minus beside one alone for every wall and way round, and in all 40 on the mean.
+
+*If they hold,* a corner has to turn always the same way round for its own passing ends, but no corner has to know which way round another one does it.
