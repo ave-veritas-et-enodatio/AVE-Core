@@ -1,0 +1,71 @@
+# Does it matter what two electrons do at one and the same corner? Definitions and tests
+
+**Date:** 2026-12-26, 21:09Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** test note, hypothesis level, written before the runs named in section 6. Paper sums only. No engine, nothing followed in time, no sampling, no file on `main` edited, no claim minted.
+
+**Tags.** *Kind:* which of the things put in are needed. *Where:* the rule in question is local, one corner; that electrons keep apart is a matter of waves far wider than a corner. *How fast:* at rest. *How strong:* in full. *Depends on the net:* four seams at every corner for the click; the sums for two ends alone hold on any net.
+
+## 1. What is asked
+
+Sections 9CW and 9CX left two things put in for exclusion:
+
+1. *something at each corner that counts:* in its shortest form half a unit of turning that sits there and that each passing end turns, always the same way round;
+2. *a rule for one and the same corner:* never two alike there, and a minus for two that are unlike.
+
+Because of the second the scorecard says "put in". **Is the second one needed at all?** This is question 157h, a step in question 154 (what in a voxel keeps two electrons from sharing a place?). *My own step, not Grant's pick and not the coordinator's.*
+
+## 2. By hand, before the runs
+
+**A trade never has to touch one corner twice.** Take two ends alike at corners 1 and 2, and a third neighbor 3 of the corner 0 between them, with nothing at 0 and 3. One goes from 1 by 0 to 3, the other from 2 by 0 to 1, the first on from 3 by 0 to 2. They have traded places. *At no moment were two at one corner.* Every seam was crossed forth and back, so no ring is closed and no footprint is left. The parts at 1, 2 and 3 come home. The half unit at corner 0 has been turned by $M=U_2^\dagger U_3U_1^\dagger U_2U_3^\dagger U_1$, with $U_k$ the turn by φ about seam $k$. That is Levin and Wen's test for what a particle is ([Levin and Wen 2003](https://arxiv.org/abs/cond-mat/0302460)). By hand its even part is
+
+$$\tfrac12\mathrm{tr}\,M=1-2(1-g)^2(1+2g),\qquad g=\tfrac13(1+2\cos\varphi),$$
+
+*whatever the state and whatever the rule for one corner.* At a third of a turn it is exactly **-1**, and nothing is left over in the part. At no turn it is 1. It passes through nought at $g=\frac12$, $\cos\varphi=\frac14$, **75.5 degrees**, and stays a minus from there to half a turn (-0.19). *(co_corner.py through.)*
+
+**So with the exact click two ends that are not at one corner are fermions,** and the wave of two alike changes sign when they trade. What a corner does with two at once can only add a contact at zero distance.
+
+**What two alike see of such a contact.** Let two of them be in the waves $\psi_1$ and $\psi_2$ of one end alone, with energies $E_1$ and $E_2$, on any net with any crossings and prices. Let both be allowed at one corner $a$, as two things that share, at a cost $U$ of their own. The amplitude with which they get there is
+
+$$\sqrt2\,(E_2-E_1)\,\psi_1(a)\,\psi_2(a).$$
+
+*(One line: the crossings into $a$ add up to the wave's own equation at $a$, and the two orders come with opposite signs. co_corner.py touch: the same to $10^{-14}$ on nets with crossings and prices drawn by lot.)* It is nought if the two have the same energy, and else small as their difference is small against a pair. For two electrons whose energies differ by 1 MeV that is $1.6\times10^{-13}$ J against some 1,800 J, one part in $10^{16}$.
+
+**Two alike in one and the same wave** leave only the piece with both at one corner. That costs twice the price of a held end, some 8,000 to 15,000 J, and not twice an electron's weight. *So "never two in one state" holds for every wave wider than a corner without being said for a corner.*
+
+**Two that are unlike** (one up and one down, an electron and its positron, two kinds) with a plus at one corner in place of a minus: a wave that is even can't come to that corner. That works as a hard core of about the size of a seam, $1.3\times10^{-29}$ m for the widest voxel. A level then moves by about (seam)/(size of the wave) of its own depth. For an electron and a positron bound to each other that is one part in $10^{19}$, some $3\times10^{-18}$ eV. *Nothing measured comes near that;* colliders look down to some $10^{-20}$ m, a thousand million seams.
+
+**What is needed at one corner:** two alike there must not be free. All that ends can win from steps and pairs grows at the most in proportion to their number, so any cost that grows faster keeps corners from filling up without end. *Two like charges in one place have such a cost.* Over a tenth of a seam it is $\frac43\cdot\frac{10}{137}=0.1$ pairs, some 170 J.
+
+*What this does not say.* If a vacuum is to **choose** the click by its energy, the minus at one corner is still needed (section 9CX, and Q1989, Q1990). It is not needed only if the click is given, that is if the half unit sits at the corner from the start. And with a click that is not exact I can't say by hand whether another rule for one corner tips the vacuum over. That is what the runs are for.
+
+## 3. Rules for one corner that are tried
+
+*minus:* the rule of section 9CX, never two alike, a minus for two unlike. *plus:* never two alike, a plus for two unlike. *room for one:* a corner takes one end only. Then no sign for one corner is put in at all.
+
+## 4. What I had seen
+
+- All of section 9CX and its notes, among them the vacuum's level over the angle with "plus" (lowest at no turn) and with "room for one" (nearly level).
+- At 120 degrees, worked without parts, how many states lie alike on the smallest whole foam with room for one: vacuum and two more **one alone** each in the second and third class at prices 3 and 6; the next level 0.04 and 1.15 above at price 3 for the whole piece, 0.09 and 1.16 at price 6.
+- *Checks at 120 degrees with the script:* four corners with seams of strengths drawn by lot, two more, and the smallest whole foam with room for one: one alone 1.00 and the trade -1.00 for all three rules.
+- From the runs of question 157g so far (minus at one corner): four corners from 15 to 180 degrees, and the smallest whole foam at price 6 from 120 down to 90 degrees.
+- The sums for two ends alone where the answer is known: ends that exclude, and a minus at one corner, both to $10^{-14}$.
+
+*Not seen:* any trade or next level off 120 degrees with "plus" or "room for one"; any level of two ends alone with something else at one corner.
+
+## 5. Words
+
+*Exclusion's cost:* what two alike have to pay because they can't both be in the lowest wave, $E_2-E_1$. *Won back:* the part of it that they get back if both may stand at one corner. *Box:* cubes a side of a net closed on itself, eight corners a cube for the net of four ports, twelve for Kelvin's foam. *The lowest states, kept, the next level, a trade beside one alone:* as in the test note of question 157g, section 7. *Unit there:* a pair; step 0.75.
+
+## 6. The lines, fixed before the run
+
+*Which decide:* **Q2430 and Q2431.**
+
+- **Q2428.** Two ends alike, nothing flickers, both at one corner allowed at no cost at all. Net of four ports, boxes of 2 to 5 cubes; Kelvin's foam, boxes of 1 to 4: what they win back is under a thousandth from 500 corners on, and falls from each net's last box but one to its last with a power of the box between 4 and 6. *(By hand 5.)*
+- **Q2429.** Two unlike with a plus at one corner, net of four ports, boxes of 2 to 5: the lowest level moves by less than a fifth of the first step between waves at 4 cubes, and falls from 4 to 5 cubes with a power between 0.7 and 1.3. *(By hand 1.)*
+- **Q2430, it decides.** Smallest whole foam, *room for one*, second and third class, prices 3 and 6, two electrons more, at 90, 105, 135 and 150 degrees: two that trade count a minus beside one alone for every wall and way round, at least 0.3 on the mean. And from 120 degrees in steps of 15 to 90 and to 150 the lowest state stays the same one, at least 0.7 of it kept, with the next level never nearer than 0.1.
+- **Q2431, it decides.** The same with *plus* at one corner, price 6, in the class or classes in which its vacuum lies lowest at 120 degrees, for as many states as lie alike there.
+- **Q2432.** The vacuum itself on the smallest whole foam with *room for one*, second and third class, prices 3 and 6: from 120 to 90 and to 150 its lowest state stays the same one, at least 0.7 kept at each step. *(No line for the next level, which is close at 120 already.)*
+
+**What would change.** *If Q2430 and Q2431 hold:* of the two things put in for exclusion the second can go, as long as the first is given. What is left is one part: half a unit of turning at each corner, that every passing end turns the same way round, by roughly a third. The rule for one corner is then a matter of cost and not of exclusion. *If one misses:* the rule for one corner matters as soon as the click is not exact, and stays on the list. *Either way:* no part of a voxel is named that holds such a half unit; footprints along the seams stay put in; it is no support for voxels; a second reader goes over it.
+
+*Energy.* Nothing is paid in or out: vacua and states at rest are compared. An electron that is held at one corner costs what it did. Two held at one and the same corner cost twice that and their push.

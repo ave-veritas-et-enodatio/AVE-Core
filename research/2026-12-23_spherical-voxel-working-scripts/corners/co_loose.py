@@ -3,7 +3,9 @@
 Usage: co_loose.py kept whole|four more price class many angle ...    follows the many lowest states from the first angle on, with so many electrons more than positrons,
                                                                  and says how much of them is kept from angle to angle and how far the next level is. With two more
                                                                  it also lets two electrons, both up, trade places round every wall of three corners. The first
-                                                                 angle named once more: go back to it and start from there (Q2419 to Q2423, Q2426, Q2427)
+                                                                 angle named once more: go back to it and start from there (Q2419 to Q2423, Q2426, Q2427).
+                                                                 The word plus or room at the end: two unlike ends at one corner count a plus, or a corner has room
+                                                                 for one end only (question 157h). tight: levels to a thousandth. drawn: the seams' strengths by lot
        co_loose.py alike price ...                               at a third of a turn on the smallest whole foam, worked without parts: how many states lie equally low
        co_loose.py many 1|2|3 angle ...                          very many kinds on a foam without order: the level over the angle, and the lowest level of the
                                                                  corners' windings against the least that is possible by hand (Q2424, Q2425)
@@ -41,16 +43,25 @@ def mix(u, a, piece=1 << 17):
     return out
 
 
+def mix_here(u, a, held, piece=1 << 17):
+    """The same, put in the place of the first rows of a."""
+    for k in range(0, a.shape[1], piece):
+        a[:len(u), k:k + piece] = u.astype(a.dtype) @ a[:held, k:k + piece]
+
+
 class Kept:
-    def __init__(self, net, more, price, s, step=.75):
+    def __init__(self, net, more, price, s, step=.75, own=-1, draw=None):
         self.net, self.s = net, s
         step, pair, _ = even(net, step)
-        self.table = Turning(net, -1, more=more)
+        if draw is not None:
+            rng = np.random.default_rng([157, draw])
+            step, pair = step * rng.uniform(.7, 1.3, len(step)), rng.uniform(.7, 1.3, len(step))
+        self.table = Turning(net, own, more=more)
         self.table.ready(s, step, pair, np.full(net.n, price))
         self.size = (len(self.table.states), 1 << net.n)
         self.pick = {}
 
-    def lowest(self, degrees, start, many, spare=3, close=.02, most=80):
+    def lowest(self, degrees, start, many, spare=3, close=.02, most=150):
         """The many lowest levels of the whole piece and their states, copies of equal levels too: Davidson's way with a whole block of states at a time.
         start: states from before; some drawn by lot always go with them, so nothing is left out."""
         angle, rng = np.full(self.net.n, np.radians(degrees)), np.random.default_rng([157, 7])
@@ -64,32 +75,33 @@ class Kept:
                 new[k] = (rng.normal(size=size).astype(np.float32) + 1j * rng.normal(size=size).astype(np.float32)) / (1 + still) / np.sqrt(size)
         held, G = 0, np.zeros((4 * block,) * 2, complex)
         for turn in range(most):
+            count = block
             for _ in range(2):                          # at right angles to all before and to each other
                 if held:
-                    new -= mix(dots(V[:held], new).T, V[:held])
-                w, u = np.linalg.eigh(dots(new, new))
+                    new[:count] -= mix(dots(V[:held], new[:count]).T, V[:held])
+                w, u = np.linalg.eigh(dots(new[:count], new[:count]))
                 good = w > 1e-9 * w[-1]
-                new = mix((u[:, good] / np.sqrt(w[good])).T, new)
-            V[held:held + len(new)] = new
-            for k in range(len(new)):
+                mix_here((u[:, good] / np.sqrt(w[good])).T, new, count)
+                count = int(good.sum())
+            V[held:held + count] = new[:count]
+            for k in range(count):
                 H[held + k] = self.table.times(new[k].reshape(self.size), angle).ravel()
-            last, held = held, held + len(new)
+            last, held = held, held + count
             G[:held, last:held] = dots(V[:held], H[last:held])
             G[last:held, :last] = G[:last, last:held].conj().T
             E, u = np.linalg.eigh((G[:held, :held] + G[:held, :held].conj().T) / 2)
             E, u = E[:block], u[:, :block]
-            X, new = mix(u.T, V[:held]), mix(u.T, H[:held])
-            for k in range(block):                      # what is left over, and with it the next states to try
-                new[k] -= np.float32(E[k]) * X[k]
+            for k in range(0, size, 1 << 17):           # what is left over, and with it the next states to try
+                new[:block, k:k + (1 << 17)] = u.T.astype(np.complex64) @ H[:held, k:k + (1 << 17)] - (E[:, None] * u.T).astype(np.complex64) @ V[:held, k:k + (1 << 17)]
             off = np.linalg.norm(new, axis=1)
-            if off[:many].max() < close and off[many] < 5 * close:
+            if off[:many].max() < close and off[many] < 2 * close:
                 break
-            del X
             now = u
             if held + block > len(V):                   # begin anew with the lowest states of this round and of the round before
                 both = np.linalg.qr(np.hstack([u, np.vstack([before, np.zeros((held - len(before), before.shape[1]))])]))[0]
                 few = both.shape[1]
-                V[:few], H[:few], G[:few, :few] = mix(both.T, V[:held]), mix(both.T, H[:held]), both.conj().T @ G[:held, :held] @ both
+                mix_here(both.T, V, held), mix_here(both.T, H, held)
+                G[:few, :few] = both.conj().T @ G[:held, :held] @ both
                 held, now = few, both.conj().T @ u
             before = now
             for k in range(block):
@@ -97,7 +109,9 @@ class Kept:
         else:
             raise RuntimeError(f"no level found, {off}")
         self.rounds = turn + 1
-        return E, X
+        del H, new
+        mix_here(u.T, V, held)
+        return E, V[:block].copy()
 
     def crossing(self, i, j, angle, odd_i, odd_j):
         """One electron from corner i to corner j at full strength: what it does to the parts at i and j, and its sign. odd: the number of ends there before."""
@@ -198,15 +212,16 @@ def foam(which, voxels=16):
 
 if __name__ == "__main__":
     what, arg = sys.argv[1], sys.argv[2:]
+    word = [x for x in arg if x.isalpha() and x not in NETS]
     if what == "kept":
         net, more, price, which, many = NETS[arg[0]](), int(arg[1]), float(arg[2]), int(arg[3]), int(arg[4])
         s, orbit = classes(net)[which]
-        piece, last, rows = Kept(net, more, price, s), None, []
-        for x in map(float, arg[5:]):
+        piece, last, rows = Kept(net, more, price, s, own=1 if "plus" in word else 0 if "room" in word else -1, draw=7 if "drawn" in word else None), None, []
+        for x in map(float, [x for x in arg[5:] if x not in word]):
             if rows and x == rows[0]["angle"]:
                 last = first
                 continue
-            E, X = piece.lowest(x, last, many)
+            E, X = piece.lowest(x, last, many, close=.003 if "tight" in word else .02)
             X = X[:many]
             low = int(np.sum(E < E[0] + HOLD))
             kept = None if last is None else float(np.linalg.norm(dots(last, X)) ** 2 / many)
@@ -217,10 +232,10 @@ if __name__ == "__main__":
                 a, b = np.array([r[3] for r in t]), np.array([r[4] for r in t])
                 rows[-1].update(trades=t)
                 tell = f"; one alone counts {a.min():.2f} to {a.max():.2f}, two that trade {b.min():.2f} to {b.max():.2f} beside it, mean {b.mean():.2f}"
-            print(f"{arg[0]}, {more} more, price {price:g}, signs {which}, {x:g} degrees: {rows[-1]['level']:.4f}, {low} alike, the lowest {many} within {E[many - 1] - E[0]:.3f}, the next {E[many] - E[many - 1]:.3f} above"
+            print(f"{' '.join([arg[0]] + word)}, {more} more, price {price:g}, signs {which}, {x:g} degrees: {rows[-1]['level']:.4f}, {low} alike, the lowest {many} within {E[many - 1] - E[0]:.3f}, the next {E[many] - E[many - 1]:.3f} above"
                   + ("" if last is None else f", kept {kept:.3f}") + tell, flush=True)
             last, first = X, X if last is None else first
-            save(f"loose_kept_{'_'.join(arg)}.json", dict(piece=arg[0], more=more, price=price, signs=s, alike=orbit, many=many, rows=rows))
+            save(f"loose_kept_{'_'.join(arg)}.json", dict(piece=arg[0], more=more, price=price, signs=s, alike=orbit, many=many, word=word, rows=rows))
     elif what == "alike":
         rows = {x: alike(float(x)) for x in arg}
         for x, r in rows.items():
