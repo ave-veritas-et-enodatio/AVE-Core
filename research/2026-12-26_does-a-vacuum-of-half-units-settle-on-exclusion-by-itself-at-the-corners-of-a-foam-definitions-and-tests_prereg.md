@@ -28,6 +28,8 @@ Section 9CW: a part at each corner of a foam, turned by a third at every crossin
 
 All at a step of 0.75. On one voxel by itself with four corners, three seams at each: at its light price *sharing* lies lower, by 0.20; at 4 and more excluding does, by 0.02 to 0.03. On the smallest whole foam, positrons as electrons: excluding lower by 0.14 at the light price 3 and by 0.05 at 6. On Kelvin's voxel closed on itself: excluding −1.311 (mean over the eight ways; endless foam −1.330); sharing, positrons as electrons, all walls +: −1.120 to −1.155 in all eight ways; hexagons −: −1.133, −1.133, −1.156; all walls −: −1.212 in one way; positrons with the other sign, all walls +: −1.202 and −1.206 in five ways. **So the first look says yes, by some 0.1.** *What I had not seen:* the thirteen other sets of wall signs, other steps, the endless net for ends that share, uneven strengths.
 
+*Remark of 16:22Z, added after the note was fixed:* a sixth of those ways came out while I wrote this and I had not looked at it. It lies at −1.283, only 0.028 above −1.311. So Q1887 as written was as good as missed before its run. I leave the line as it stands and count it as a miss if it comes out so.
+
 ## 4. The lines, fixed before the run
 
 *Which decide:* **Q1887 and Q1888.**
