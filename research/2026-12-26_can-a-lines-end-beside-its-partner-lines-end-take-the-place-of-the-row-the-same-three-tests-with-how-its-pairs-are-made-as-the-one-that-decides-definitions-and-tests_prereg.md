@@ -71,7 +71,7 @@ Why the vacuum should be filled with such pairs, or what holds a pair together: 
 
 **What decides now.** If both hold, every filling made of such pairs fails test 2, in one of two ways: a rest that the price can not take away, or two electrons. If a plain part under 0.01 turns up with an even pair, a light electron is possible, and I go on.
 
-## 9. Added 07:19Z: Q2098b fails in one case of sixteen, and one more line, fixed before it is worked
+## 9. Added 07:16Z: Q2098b fails in one case of sixteen, and one more line, fixed before it is worked
 
 **What came of Q2098b** (07:15Z). Fifteen of the sixteen plain parts lie between 0.09 and 0.49, as said. In one, a seam with walls by area and a draw of 1000 crossings, the plain part is nought, with a pair that is *even* when light's plus and minus trade places. By the rule in section 8 I go on.
 

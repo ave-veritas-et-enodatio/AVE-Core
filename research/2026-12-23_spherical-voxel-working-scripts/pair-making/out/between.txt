@@ -1,0 +1,4 @@
+seam, walls alike    even kind from a draw of 1000 to a push of 2.95: plain part 0.0946 to 0.7580, plain number 0.140 to 0.589
+seam, walls by area  even kind from a draw of 42 to a push of 2.07: plain part 0.0843 to 0.6523, plain number 0.140 to 0.519
+large wall           even kind from a draw of 1000 to a push of 1000.00: plain part 0.3656 to 0.9941, plain number 0.096 to 0.679
+small wall           even kind from a draw of 1000 to a push of 1000.00: plain part 0.4532 to 0.8129, plain number 0.096 to 0.600
