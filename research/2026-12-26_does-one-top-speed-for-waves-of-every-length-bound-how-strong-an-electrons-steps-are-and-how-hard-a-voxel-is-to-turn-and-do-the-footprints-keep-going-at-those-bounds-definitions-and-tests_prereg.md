@@ -60,3 +60,11 @@ That short waves keep to light's speed: it is a rule put in. That a voxel's unit
 
 - Sections 9PM, 9PL, 9PD and 9SA of `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`, question 259, and the result note of section 9PM.
 - *From memory, not opened for this note:* that steps let short waves run ahead on a grid is known from Wilson's choice for electrons on a grid.
+
+## 8. A change in the way of adding up, before anything was run (12:06Z)
+
+At 12:04:42Z, one minute after the lines were fixed and with no script of mine run, "Audit branch results independently" told me that **the price at which the electron is light is too low in section 9PM.** I had left out that a lone electron's own half turns against the halves that sit on its voxel already. That lowers its level by some 0.6 to 0.7, so its price has to be higher by as much: 14.1 to 14.25, where I had 13.55 and 13.59. At that price the margin at $r=1$ falls to 1.6 to 1.8 with walls alike and 2.2 to 2.4 by area, it takes some 18 and 16 kinds, and the rings are level at an inertia of some 0.7 and 0.6 of $\hbar d/c$. Two of its readers found this on their own, and two challengers upheld it.
+
+- *So in every row the price is now set from the electron's own level, with the voxel's halves in it.*
+- **The lines of section 5 stay as they are.** They are harder to meet now. My estimates by head in section 4 for the balance (4 to 4.5 at the cap) and the numbers of section 3 rest on the old price and are too high.
+- "The two ways of adding up" are both taken at the new price.
