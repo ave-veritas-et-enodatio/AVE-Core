@@ -1,7 +1,7 @@
 # On voxels without a pattern the same electron runs true, and equally far in every direction. The slowness stays: it no longer belongs to one direction, it is the same every way, and it shrinks with the voxels
 
 **Date:** 2026-12-25, 23:40Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
-**Lane class:** result note, hypothesis level, *mine* and un-audited. **A run, on Grant's word** of 2026-12-25, 22:38Z: "yes, rerun". Five runs, those named in the test note, each made once, and no others. No engine, no file on `main` edited, no claim minted.
+**Lane class:** result note, hypothesis level, *mine*. **Checked on 2026-12-26 by another Claude thread, which replayed the saved runs and used its own code, and corrected in place at 01:51Z** (`research/2026-12-26_what-an-independent-check-corrects-in-the-two-stepped-blocks-and-in-the-electron-trapped-inside-a-port_note.md`, points B1 to B15). Every saved number came back, and one figure of mine on real voxels was a hundred times too kind (section 5). No person has checked it. **A run, on Grant's word** of 2026-12-25, 22:38Z: "yes, rerun". Five runs, those named in the test note, each made once, and no others. No engine, no file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-25_the-same-electron-and-light-stepped-on-voxels-without-a-pattern-does-it-still-run-true-and-does-the-miss-along-a-contact-go-definitions-and-tests_prereg.md`
 Prereg-commit: `395d68f5`, with the stepper, its checks and what single waves say beforehand; none of these was changed afterwards · First run, on neat rows: section 9ZB of the living document, `1d8f19fe` · Moving picture of both recorded runs: https://claude.ai/artifact/3wnJc7RSBjmx72BH11Geaj (private to Grant)
@@ -9,7 +9,7 @@ Prereg-commit: `395d68f5`, with the stepper, its checks and what single waves sa
 **Tags.** *Kind:* one electron's wave and light, on foam. *Where:* the bulk, a block of 360,448 bubbles, and one of 1,051,177. *How fast:* one tick is an eighth of the electron's rest beat (a twelfth on the finer foam). *How strong:* a push of a fifth of the level that makes pairs. *Depends on our net:* no pattern is left. The rule at a voxel is the first run's, with each wall weighed by its area.
 **Inputs, named as Grant's ruling asks.** Planck's constant, light's speed, 1/137, the electron's weight.
 **Put in, not derived:** that a wall passes a wave of two halves; the tie between them; no losses; light as capacitors in the walls (area over gap, *the coordinator's pick, not yet ruled on by Grant*) and coils round the seams; that the foam stands still.
-**Dials, set before the runs:** light's speed, once for each foam (10.9 per cent above what the rule has by itself, 7.9 on the finer one); a quarter turn for the numbers at a voxel that an electron does not use; how the middles are thrown (none nearer to another than 0.8 of the mean spacing).
+**Dials, set before the runs:** light's speed, once for each foam (10.9 per cent above what the rule has by itself, 7.9 on the finer one); a quarter turn, −90 degrees, for the numbers at a voxel that an electron does not use; light's setting goes with the particle's weight times the voxel's size, so another kind of particle would need another (*added*); how the middles are thrown (none nearer to another than 0.8 of the mean spacing).
 **Working assumption (Grant, 2026-12-25), used throughout:** no voxel has a state of its own, only the whole does.
 **Labels.** *Grant*: Grant's own words. *Standard*: textbook. *Identity*: could hardly have failed. *Added after*: not in the test note.
 
@@ -22,7 +22,7 @@ Prereg-commit: `395d68f5`, with the stepper, its checks and what single waves sa
 - **But it is now 5 per cent slow every way.** Neat rows lost 4.2 per cent of the speed along a contact and nothing along an axis. This foam, with as much room for each voxel, loses 4.7 to 5.0 per cent in all three directions.
 - **It shrinks with the voxels.** With voxels 0.7 times as wide the speed is 2.3 per cent low, and the way 1.9 instead of 3.5.
 - **At rest it stays put, light goes through it and stays ahead, and the books close** to 0.12 keV in 487.
-- **So giving up the pattern cures the direction and makes no room for larger voxels.** *On paper* (added after) the Crab nebula's electrons of 2.3 PeV leave this rule voxels under about $4.0\times10^{-32}$ m on foam that stands still, and $3.3\times10^{-32}$ m on neat rows. Section 9UB had found the same with another rule for the hop.
+- **So giving up the pattern cures the direction and makes no room for larger voxels.** *On paper* (added after) the Crab nebula's electrons of 2.3 PeV leave this rule voxels under about $4.0\times10^{-32}$ m on foam that stands still, and $3.3\times10^{-32}$ m on neat rows, *by pace alone.* **Corrected: on foam such an electron is thrown off its way long before that. For one round in the Crab it asks for voxels under 2 to 4 parts in $10^{34}$ of a meter,** a hundred times finer (section 5).
 - **Score.** Of nine lines seven hold and two fail in one clause each. The electron's equation and light's went in through the rule, so this says that the rule can carry both on a foam too. *It is no support for voxels, with a pattern or without one.*
 
 ## 2. The nine lines
@@ -56,7 +56,7 @@ Prereg-commit: `395d68f5`, with the stepper, its checks and what single waves sa
 | a light flash, over long light | 0.982 | | 0.991 | not run |
 | light's speed, set by hand | 8.5 up | 8.5 up | 10.9 up | 7.9 up |
 
-Foam is the better medium for light here, with half the lag, and the worse one for the electron: over all directions neat rows lose 2 per cent of the speed on the mean (*paper*).
+Foam is the better medium for light here, with half the lag, and the worse one for the electron: over all directions neat rows lose 2 per cent of the speed on the mean (*paper*). *Corrected:* most of that is the number of walls, 4 against some 14, and not the lost pattern. Neat rows with 12 or 14 walls lose 4.0 and 4.1 per cent at the same room (the check's figures).
 
 ## 4. Energy ledger, keV
 
@@ -82,7 +82,9 @@ Calibrate once, and everything else must come out with the same number. One numb
 | the field that a moving charge takes along, 1 per cent | power factor against speed, 0.871 and 0.818 (0.866 and 0.839) |
 | light ahead of the electron | the slide to the side, a quarter short (a fifth) |
 
-**What it leaves for a real voxel** (*added after*, *paper*, `fr_grain.py`). A single even wave on foam turns as $\omega^2=\omega_0^2+c^2k^2\,(1-\beta k^2d^2)$, with $d$ the spacing and $\beta=0.074$ for waves far faster than the rest rate. So the fastest electrons would lag behind light by $\tfrac32\beta k^2d^2$. Where that is as much as Einstein's own lag $1/2\gamma^2$, the Crab's electrons of 2.3 PeV would not shine as they do: $d=4.0\times10^{-32}$ m. On neat rows the same sum along a contact gives $3.3\times10^{-32}$. Both hold for voxels that stand still, for this rule with its quarter turn, and to a factor of about two.
+**What it leaves for a real voxel** (*added after*, *paper*, `fr_grain.py`). A single even wave on foam turns as $\omega^2=\omega_0^2+c^2k^2\,(1-\beta k^2d^2)$, with $d$ the spacing and $\beta=0.074$ for waves far faster than the rest rate. So the fastest electrons would lag behind light by $\tfrac32\beta k^2d^2$. Where that is as much as Einstein's own lag $1/2\gamma^2$, the Crab's electrons of 2.3 PeV would not shine as they do: $d=4.0\times10^{-32}$ m. On neat rows the same sum along a contact gives $3.3\times10^{-32}$. Both hold for voxels that stand still, for this rule with its quarter turn, and to a factor of about two. *As sides of a cube* they are 4.0 and 3.8.
+
+**Corrected, 2026-12-26: that is the limit by pace alone, and not the one that counts** (`fr_audit.py`). A random foam has a little more wall in one room and a little less in the next, and this rule weighs what comes in by the wall. So a wave of wave number $k$ is thrown off its way at a rate of $s_0k^4d^3/2\pi$ for each meter. On four foams of 40,000 bubbles I find $s_0=0.0105\pm0.0007$, the check 0.0085 to 0.0096. An electron of 2.3 PeV has to get round in the Crab's field, $4.3\times10^{15}$ m. That asks for $d$ under $2.0\times10^{-34}$ m, and $3.6\times10^{-34}$ if a sixth of a round is enough. At $4.0\times10^{-32}$ m it would be hit every $5\times10^{8}$ m. Neat rows throw nothing off. The fog of section 9UB goes with $k^6$ and belongs to another rule for the hop. *A way round* (the check's, on paper, not worked further): a small closed stub at each voxel that makes up for the missing wall.
 
 ## 6. What this does not show
 
@@ -92,7 +94,7 @@ Calibrate once, and everything else must come out with the same number. One numb
 - **One throw of each foam.** Two throws of 60,000 bubbles gave the same levels beforehand to 2 parts in 10,000, but each run was made on one throw.
 - **One electron.** No second one, no exclusion, no pairs, no light in whole counts. The cloud feels its own field, 0.44 keV at most.
 - **The numbers at a voxel that an electron does not use** are sent on with a quarter turn, by hand, so that their waves stay far from an electron's level.
-- Nobody else has checked it.
+- No person has checked it.
 
 ## Files
 

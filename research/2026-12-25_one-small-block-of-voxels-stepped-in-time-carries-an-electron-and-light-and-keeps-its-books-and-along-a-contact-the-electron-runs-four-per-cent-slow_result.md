@@ -1,7 +1,7 @@
 # One small block of voxels, stepped in time with the port rule, carries an electron and light and keeps its books. Along an axis of the net the electron keeps Einstein's law to 0.2 per cent; along a contact it runs 4.4 per cent slow, and that shrinks with the voxels
 
 **Date:** 2026-12-25, 22:19Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
-**Lane class:** result note, hypothesis level, *mine* and un-audited. **A run, on Grant's word** of 2026-12-25, 21:41Z: "yes run the sim, but i want a visual if it's a cool result, good or bad outcome". Five runs, those named in the test note and no others. No engine, no file on `main` edited, no claim minted.
+**Lane class:** result note, hypothesis level, *mine*. **Checked on 2026-12-26 by another Claude thread, which replayed the saved runs and used its own code, and corrected in place at 01:51Z** (`research/2026-12-26_what-an-independent-check-corrects-in-the-two-stepped-blocks-and-in-the-electron-trapped-inside-a-port_note.md`, points B1 to B15). Every saved number came back. No person has checked it. **A run, on Grant's word** of 2026-12-25, 21:41Z: "yes run the sim, but i want a visual if it's a cool result, good or bad outcome". Five runs, those named in the test note and no others. No engine, no file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-25_one-small-block-of-voxels-stepped-in-time-with-the-port-rule-an-electron-at-rest-one-that-is-pushed-and-light-beside-it-definitions-and-tests_prereg.md`
 Prereg-commit: `17142b9e` · Stepper, checks and outputs: `a7ef6bb4` · Moving picture of the recorded runs: https://claude.ai/artifact/3wnJc7RSBjmx72BH11Geaj (private to Grant)
@@ -9,7 +9,7 @@ Prereg-commit: `17142b9e` · Stepper, checks and outputs: `a7ef6bb4` · Moving p
 **Tags.** *Kind:* one electron's wave and light, on one net. *Where:* the bulk, a block of 360,448 voxels with four ports each. *How fast:* one tick is a tenth of the electron's rest beat. *How strong:* a push of a fifth of the level that makes pairs. *Depends on our net:* yes, on four alike ports in good order.
 **Inputs, named as Grant's ruling asks.** Planck's constant, light's speed, 1/137, the electron's weight.
 **Put in, not derived:** that a port passes a wave of two halves; the tie between them; no losses; four alike ports; light as capacitors on the contacts and coils round the rings.
-**Two dials, set before the run:** light's speed on the contacts, by hand and once (8.5 per cent above what the port rule has by itself), and the answer to the four numbers an electron does not use (a quarter turn).
+**Two dials, set before the run:** light's speed on the contacts, by hand and once (8.5 per cent above what the port rule has by itself), and the answer to the four numbers an electron does not use (a quarter turn, *added:* of −90 degrees; with +90 the electron is 4.7 per cent off along an axis). *Corrected:* light's speed is set once for each block, and what it takes goes with the particle's weight times the voxel's size, so another kind of particle would need another setting.
 **Working assumption (Grant, 2026-12-25), used throughout:** no voxel has a state of its own. The eight numbers at a voxel are the whole wave's numbers at that place.
 **Labels.** *Grant*: Grant's own words. *Standard*: textbook. *Identity*: could hardly have failed. *Added after*: not in the test note.
 
@@ -20,7 +20,7 @@ Prereg-commit: `17142b9e` · Stepper, checks and outputs: `a7ef6bb4` · Moving p
 - **The block runs as a machine.** The same net carries an electron and light at once, 150 ticks long, with nothing that grows by itself, drifts or goes missing.
 - **At rest** the electron stands still, 0.000 of a contact in 150 ticks, and gives nothing off.
 - **Pushed along an axis of the net** it goes 31.95 contacts where Einstein's law says 32.00, and ends at 0.860 of light's speed where the law says 0.858.
-- **The weight is the reactive power** in the run too: it stays put to 1.3 per cent while the power factor climbs from 0 to 0.861, and that is the measured speed.
+- **The weight is the reactive power** in the run too: it stays put to 1.3 per cent while the power factor climbs from 0 to 0.861, and that is the measured speed. *Corrected:* along an axis. Along a contact it falls by 4.9 per cent, 2.4 on the finer block.
 - **Light goes through the electron and stays ahead.** What the push pays is what is stored, to 0.05 keV in 498.
 - **The bad part is the grain.** Pushed along a contact the electron ends 4.4 per cent slower than along an axis. With voxels half as large it is 1.4. Light's speed had to be set by hand once, and with that the slide to the side that comes from the spin is still a fifth short (a tenth on the finer block).
 - **Score.** Of nine lines five hold, three fail in one clause each, one fails as I said it would. The electron's equation and light's went in through the rule, so this says that the rule can carry both and keep its books. *It is no support for voxels.*
@@ -54,16 +54,16 @@ Prereg-commit: `17142b9e` · Stepper, checks and outputs: `a7ef6bb4` · Moving p
 | Along an axis, voxels half as large | 498.30 | −0.11 | +497.92 | +0.27 | 0 | 0.009 |
 | Along a contact, voxels half as large | 495.38 | none there | +495.07 | +0.31 | 0 | 0.010 |
 
-*In* is current times voltage at every contact, tick by tick. *Stored in the electron* is how fast its wave turns, read from three ticks in a row, so the two sides of the book are taken from different things. *Out* is nothing, because the block closes on itself. **What pays for the gap:** nothing physical; it is the finite tick, and it falls to about a fifth when the tick is halved. The minus sign of the flash says that the electron worked on the flash's field and not the other way round. The flash itself holds 1,827 keV, spread over the whole cross-section of the block, and keeps it to $10^{-12}$. At rest the cloud's own field pays for its spreading; a real single electron does not repel itself so (section 7).
+*In* is current times voltage at every contact, tick by tick. *Stored in the electron* is how fast its wave turns, read from three ticks in a row, so the two sides of the book are taken from different things. *Out* is nothing, because the block closes on itself. **What pays for the gap:** nothing physical; it is the finite tick, and it falls to about a fifth when the tick is halved (*added:* two errors of opposite sign, one in how the energy is read and one while the push sets in). The minus sign of the flash says that the electron worked on the flash's field and not the other way round. The flash itself holds 1,827 keV, spread over the whole cross-section of the block, and keeps it to $10^{-12}$ (*added:* it is stepped as a field of its own that the electron can not change, which is allowed because light adds up). At rest the cloud's own field pays for its spreading; a real single electron does not repel itself so (section 7).
 Where the electron keeps it, along an axis: in the tie 495 keV at the start and 299 at the end, in motion 35 and 729. The tie gives 196 back while the push gives 498.
 
 ## 4. Against Dirac's equation (*added after*)
 
 Dirac's equation solved for the same cloud and the same push, no net and no light, goes 8.814 electron lengths. The run goes 8.833 along an axis and 8.570 along a contact, 0.2 per cent more and 2.8 less. On the finer block it is 0.1 more and 0.8 less. The electron alone on the net, wave by wave and with no light, goes 31.954 contacts and the run 31.950: light's back action is that small.
 
-**The slide.** The electron spins, so a push along $x$ with the spin along $z$ carries it sideways, toward $-y$. *Standard:* half of $v/c$ in electron lengths. For this cloud Dirac's equation gives 0.418, the run 0.340, the finer run 0.378. At rest the net's own figure is 0.837 of the standard one at this voxel size, and 0.910, 0.953, 0.976 at a half, a quarter and an eighth of it. So the miss goes down with the first power of the voxel's size.
+**The slide.** The electron spins, so a push along $x$ with the spin along $z$ carries it sideways, toward $-y$. *Standard:* half of $v/c$ in electron lengths. For this cloud Dirac's equation gives 0.418, the run 0.340, the finer run 0.378. At rest the net's own figure is 0.837 of the standard one at this voxel size, and 0.910, 0.953, 0.976 at a half, a quarter and an eighth of it. So the miss goes down with the first power of the voxel's size. *Added:* so does the largest miss of all, which I had not looked at: the electron's magnet, by the levels $g=1.54$ on this block and 1.74 on the finer one, and 2 for fine voxels (the check's figures).
 
-**The shake.** After the push 0.05 per cent of the wave is left on another level and the share in step swings a little, at twice the rest rate. Dirac's equation leaves 0.06. It is the push that was not slow, not the net.
+**The shake.** After the push 0.05 per cent of the wave is left on another level and the share in step swings a little, at about four times the rest rate (*corrected;* I had put twice). Dirac's equation leaves 0.06. It is the push that was not slow, not the net.
 
 ## 5. What the datasheet rule says
 
@@ -90,7 +90,7 @@ So on voxels this coarse the part does not meet its datasheet in every direction
 - **One electron.** No second one, no exclusion, no pairs, no light in whole counts. The flash is a classical wave that fills the whole cross-section.
 - **The cloud feels its own field.** A single electron in the usual theory does not. Here that field holds 0.14 keV at the start and 0.41 at the end, so it can move no line above by more than a part in a thousand.
 - **Voxels in good order.** Whether voxels without a pattern even out the directions was not tried. That is where the direction miss would have to go away by itself, and it is a further run that needs Grant's word.
-- Nobody else has checked it.
+- No person has checked it.
 
 ## Files
 
