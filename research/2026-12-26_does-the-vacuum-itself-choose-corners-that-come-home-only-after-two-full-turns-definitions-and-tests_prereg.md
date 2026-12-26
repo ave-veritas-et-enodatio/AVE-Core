@@ -1,6 +1,6 @@
 # Does the vacuum itself choose corners that come home only after two full turns? Definitions and tests
 
-**Date:** 2026-12-26, 18:04Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-26, 17:53Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** test note, hypothesis level, written before the runs on the smallest whole foam. Paper sums only. No engine, nothing followed in time, no sampling, no file on `main` edited, no claim minted.
 
 **Tags.** *Kind:* which of two kinds of corner a vacuum is made of. *Where:* the kind is local, one corner; the energy is a matter of the bulk. *How fast:* at rest. *How strong:* in full, one kind of particle on small pieces; very many by hand. *Depends on the net:* four seams at every corner at 109.47 degrees.
