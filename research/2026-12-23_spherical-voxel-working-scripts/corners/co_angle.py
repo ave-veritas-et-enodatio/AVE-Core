@@ -145,7 +145,7 @@ class Turning:
     wrong, count = 0., 0                                # co_angle.py clean: with which strength a crossing also turns its corners the wrong way round, and
                                                         # whether a corner counts a third of a cycle for each third of a turn (1, -1) or none (0)
 
-    def __init__(self, net, own, kind=np.complex64, kinds=1):
+    def __init__(self, net, own, kind=np.complex64, kinds=1, more=0):       # more: so many electrons more than positrons
         self.net, self.kind, n = net, kind, net.n
         sorts = [(4 * n * q + f, k) for q in range(kinds) for f in (0, 2 * n) for k in (0, 1)]                 # electron up, down, positron up, down
         if own == 0:                                    # corner by corner: empty, or one end of one sort
@@ -157,7 +157,7 @@ class Turning:
             state = np.arange(1 << 4 * n * kinds, dtype=np.int64)
         for q in range(kinds):
             count = [sum((state >> 4 * n * q + k & 1).astype(np.int8) for k in range(f, f + 2 * n)) for f in (0, 2 * n)]
-            state = state[count[0] == count[1]]
+            state = state[count[0] - count[1] == more]
         self.states = st = state
 
         def where(x):
