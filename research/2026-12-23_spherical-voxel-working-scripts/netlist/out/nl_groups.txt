@@ -1,0 +1,19 @@
+net                           wires  order  plain wave  light  half  | what stays the same at powers 4, 6, 8, 10, 12 (a round law has 1 each) | mirror square to a wire
+cube                              8    384   1.000    1.000  1.000 |  2.00  3.00  5.00  6.00  9.00  first uneven power 4 | yes    (det averages to +0.00)
+24 neighbors                     24   1152   1.000    1.000  1.000 |  1.00  2.00  3.00  3.00  5.00  first uneven power 6 | yes    (det averages to +0.00)
+five directions, differences     20    240   1.000    1.000  1.000 |  2.00  3.00  5.00  7.00 10.00  first uneven power 4 | yes    (det averages to +0.00)
+five directions, themselves      10    240   1.000    1.000  1.000 |  2.00  3.00  5.00  7.00 10.00  first uneven power 4 | no    (det averages to +0.00)
+two planes side by side          12    288   1.000    2.000  1.000 |  2.00  3.00  5.00  6.00 10.00  first uneven power 4 | yes    (det averages to +0.00)
+two planes multiplied            18    144   1.000    2.000  1.000 |  2.00  4.00  6.00  8.00 13.00  first uneven power 4 | no    (det averages to +0.00)
+wires that one wire becomes under changes of names (all of them: no wire can be marked): cube 8; 24 neighbors 24; five directions, differences 20; five directions, themselves 10; two planes side by side 12; two planes multiplied 18
+120 directions, never repeats   120  14400   1.000    1.000  1.000 |  1.00  1.00  1.00  1.00  2.00  first uneven power 12
+
+second way: spread over directions of the sum over wires of (p.q)^n, largest over smallest
+   8 wires   n=2: 8.9e-16  n=4: 3.0e+00  n=6: 1.5e+01  n=8: 6.0e+01  n=10: 2.4e+02  n=12: 9.2e+02
+   24 wires  n=2: 8.9e-16  n=4: 2.0e-15  n=6: 4.9e-01  n=8: 1.7e+00  n=10: 4.3e+00  n=12: 9.4e+00
+   120 wires n=2: 8.9e-16  n=4: 2.0e-15  n=6: 2.9e-15  n=8: 3.6e-14  n=10: 1.2e-13  n=12: 9.9e-03
+
+light on the two-plane nets, its two numbers a (inside the planes) and b (across): speeds of the two waves
+   a/b = 1.0: along the plane that holds time [1. 1.], square to it [1. 1.], slantwise [1. 1.]
+   a/b = 1.1: along the plane that holds time [1. 1.], square to it [0.9535 1.0488], slantwise [0.9692 1.0328]
+   a/b = 2.0: along the plane that holds time [1. 1.], square to it [0.7071 1.4142], slantwise [0.8165 1.291 ]

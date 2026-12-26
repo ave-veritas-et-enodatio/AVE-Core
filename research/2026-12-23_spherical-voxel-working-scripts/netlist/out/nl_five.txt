@@ -1,0 +1,19 @@
+beat along the own wire. E for a plain wave; b = one wire = one beat. By hand: grows or fades by s^3 (sum of c^3) k^3/30, s^2 = 15/16
+   along a port               by hand -0.02690: kb=0.01: speed 0.999995, grows +0.02690 (kb)^3 [second way 5e-14]; kb=0.1: speed 0.999515, grows +0.02692 (kb)^3 [second way 2e-15]; kb=0.2: speed 0.998070, grows +0.02701 (kb)^3 [second way 2e-15]; kb=0.3: speed 0.995695, grows +0.02715 (kb)^3 [second way 3e-16]
+   the other way              by hand +0.02690: kb=0.01: speed 0.999995, grows -0.02690 (kb)^3 [second way 4e-14]; kb=0.1: speed 0.999515, grows -0.02692 (kb)^3 [second way 1e-15]; kb=0.2: speed 0.998070, grows -0.02701 (kb)^3 [second way 1e-15]; kb=0.3: speed 0.995695, grows -0.02715 (kb)^3 [second way 8e-16]
+   along an edge of the cube  by hand -0.00000: kb=0.01: speed 0.999997, grows +0.00000 (kb)^3 [second way 5e-14]; kb=0.1: speed 0.999688, grows +0.00000 (kb)^3 [second way 2e-15]; kb=0.2: speed 0.998765, grows +0.00000 (kb)^3 [second way 3e-15]; kb=0.3: speed 0.997262, grows +0.00000 (kb)^3 [second way 4e-16]
+   along a face's diagonal    by hand -0.00000: kb=0.01: speed 0.999996, grows +0.00000 (kb)^3 [second way 4e-15]; kb=0.1: speed 0.999558, grows +0.00000 (kb)^3 [second way 1e-15]; kb=0.2: speed 0.998245, grows +0.00000 (kb)^3 [second way 6e-17]; kb=0.3: speed 0.996096, grows +0.00000 (kb)^3 [second way 1e-15]
+   some direction             by hand +0.00850: kb=0.01: speed 0.999996, grows -0.00850 (kb)^3 [second way 2e-14]; kb=0.1: speed 0.999560, grows -0.00851 (kb)^3 [second way 3e-16]; kb=0.2: speed 0.998253, grows -0.00854 (kb)^3 [second way 2e-15]; kb=0.3: speed 0.996114, grows -0.00858 (kb)^3 [second way 6e-16]
+
+beat laid so that the net is its own mirror image in time (along the difference of two wires)
+   steps in time of the five wires: [ 0.      0.7906 -0.7906  0.      0.    ] -> wires that join a voxel to itself later: 0 ; the own next beat lies two wires away, after 1.5811 wire lengths
+   kb=0.01: speed from 0.999995 to 1.000005 over 200 directions, grows by at most 0e+00
+   kb=0.1: speed from 0.999462 to 1.000551 over 200 directions, grows by at most 0e+00
+   kb=0.3: speed from 0.995138 to 1.004955 over 200 directions, grows by at most 0e+00
+   kb=1.0: speed from 0.947047 to 1.048707 over 200 directions, grows by at most 0e+00
+   kb=3.0: speed from 0.532068 to 0.864789 over 200 directions, grows by at most 0e+00
+
+what that growth would mean, beat along the own wire, wave along a port: e-folds on the way
+   3.5e-29 m: X-ray 10 keV over 13 billion light years 5.3e-01, gamma ray 1 GeV over 10 billion 4.1e+14, 1 TeV over 400 million 1.6e+22, electron beam 100 GeV round 27 km a million times 1.2e+05
+   1e-31 m: X-ray 10 keV over 13 billion light years 4.3e-06, gamma ray 1 GeV over 10 billion 3.3e+09, 1 TeV over 400 million 1.3e+17, electron beam 100 GeV round 27 km a million times 9.5e-01
+   1.616e-35 m: X-ray 10 keV over 13 billion light years 1.1e-13, gamma ray 1 GeV over 10 billion 8.6e+01, 1 TeV over 400 million 3.5e+09, electron beam 100 GeV round 27 km a million times 2.5e-08

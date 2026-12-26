@@ -1,0 +1,9 @@
+share of wave numbers at which the books do not close, of 127
+   8 neighbors, simple springs              early and late 100% (worst -1); places, sideways 0% (worst -4.9e-14); places, lengthwise 0% (worst -4.9e-14); all places together 0% (worst -4.9e-14)
+                                            early and late: the answer after one beat or more has the wrong sign everywhere: True
+   24 neighbors, simple springs             early and late 100% (worst -1); places, sideways 0% (worst -5.4e-15); places, lengthwise 0% (worst -5.4e-15); all places together 0% (worst -5.5e-15)
+                                            early and late: the answer after one beat or more has the wrong sign everywhere: True
+   24 neighbors, springs along the wires    early and late 100% (worst -1); places, sideways 94% (worst -0.11); places, lengthwise 100% (worst -1); all places together 100% (worst -1)
+                                            early and late: the answer after one beat or more has the wrong sign everywhere: True
+
+long lengthwise waves of places, springs along the wires: the answer turns over at k t = 2.00; by hand 2/alpha - 1 = 2 for a round medium

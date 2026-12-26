@@ -1,0 +1,31 @@
+Q970  holds  plain wave and half have one number on all six: [(1.0, 1.0), (1.0, 1.0), (1.0, 1.0), (1.0, 1.0), (1.0, 1.0), (1.0, 1.0)]
+Q970  holds  light has two on the two that are made of planes, one on the rest: {'cube': 1.0, '24 neighbors': 1.0, 'five directions, differences': 1.0, 'five directions, themselves': 1.0, 'two planes side by side': 2.0, 'two planes multiplied': 2.0}
+Q970  holds  there light splits unless a = b: [0.9535 1.0488]
+Q971  holds  first uneven power: {'cube': 4, '24 neighbors': 6, 'five directions, differences': 4, 'five directions, themselves': 4, 'two planes side by side': 4, 'two planes multiplied': 4, '120 directions, never repeats': 12}
+Q972  holds  grows by 0.027 (kb)^3 within a tenth, kb up to 0.3: [0.0269, 0.02692, 0.02701, 0.02715]
+Q972  holds  laid as its own mirror image, no wire joins a voxel to its own next beat, nothing grows: wires 0, growth 0
+Q973  holds  one pattern up to names, eight walls a phase, own beats with the six square walls: 1; 8 8 8; phase 0 and 0, [0]
+Q973  holds  one part in twelve is left over without the own beats: -0.08333
+Q973  FAILS  tie through three 0.0037 x^3 within 2 per cent: [0.00517, 0.005168, 0.005138, 0.004974, 0.004695]
+Q973  holds  all halves at one pace to 1e-10: 1e-15
+Q974  holds  five voxels at a corner: 7 of 10 seams: 7 of 10; always five
+Q974  holds  odd-sided walls between 42 and 56 per cent: [52.2, 51.2]
+Q974  holds  a wall that opens in a swap spoils its seams: 0 of 3
+Q975  holds  own wall 1.3 to 1.7 times as many seams at one spacing a beat: [1.34, 1.342, 1.326]
+Q975  holds  one size and equal seams more than 0.1 apart: [0.15, 0.16, 0.17]
+Q976  holds  ten, two, one: 10; 2; 1 six times
+Q977  holds  1.9e16 eV at 3.5e-29 m; measured under some 1e-23: 1.85e16; 1.92e-23
+Q978  holds  early and late fail at every wave number on both nets; places pass with simple springs; lengthwise fail with springs along the wires: 100, 100, 100; 0; 100
+Q979  holds  plain at 0.5774, the rest by a chance table: 0.5773 to 0.5774
+Q979  holds  plain at 0.5774, the rest straight back with chance phases: 0.5773 to 0.5774
+Q979  holds  plain at 0.5774, the rest straight back and turned over: 0.5774 to 0.5774
+Q979  holds  half at 0.3333, the rest by a chance table: 0.3333 to 0.3334
+Q979  holds  half at 0.3333, the rest straight back with chance phases: 0.3333 to 0.3333
+Q979  FAILS  half at 0.3333, the rest straight back and turned over: 0.3074 to 0.3795
+Q979  holds  light at 0.5000, the rest by a chance table: 0.4996 to 0.5001
+Q979  holds  light at 0.5000, the rest straight back with chance phases: 0.4985 to 0.5001
+Q979  FAILS  light at 0.5000, the rest straight back and turned over: 0.4064 to 0.6233
+Q980  holds  halves' ties differ from a plain wave's by more than a fifth: [-0.24, 4.09, -1.99]
+Q981  holds  evened 2, 4, 10 do not close; 1/2, pure chance and the perfect step do: as fixed
+Q982  see the table in the note
+3 clauses fail

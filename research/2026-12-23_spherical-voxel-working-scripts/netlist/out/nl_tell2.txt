@@ -1,0 +1,8 @@
+voxels that last, a beat every 0.7: last and next beat found 96 in 100; neighbors that touch both: at most 0; the two touch 93 in 100 of the others, the next best pair 79; 1500 voxel-beats  [4 s]
+voxels that last, a beat every 1.0: last and next beat found 82 in 100; neighbors that touch both: at most 0; the two touch 86 in 100 of the others, the next best pair 77; 1000 voxel-beats  [7 s]
+voxels that last, a beat every 1.15: last and next beat found 68 in 100; neighbors that touch both: at most 0; the two touch 81 in 100 of the others, the next best pair 76; 750 voxel-beats  [9 s]
+voxels that last, a beat every 1.5: last and next beat found 29 in 100; neighbors that touch both: at most 0; the two touch 68 in 100 of the others, the next best pair 72; 750 voxel-beats  [11 s]
+voxels that last, a beat every 1.9: last and next beat found 4 in 100; neighbors that touch both: at most 0; the two touch 48 in 100 of the others, the next best pair 68; 750 voxel-beats  [13 s]
+flashes, none nearer than 0.0: 38.5 walls; best pair touches 68 in 100 of the others, the next best 64  [14 s]
+flashes, none nearer than 0.7: 36.8 walls; best pair touches 72 in 100 of the others, the next best 68  [15 s]
+the net with 24 neighbors: 12 pairs alike, each touches 73 in 100 of the others; so nothing tells

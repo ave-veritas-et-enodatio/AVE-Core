@@ -1,0 +1,14 @@
+laws of two steps for which a change of names costs nothing: 10 free numbers of 550 (smallest kept constraint 1.5e-01 of the largest)
+laws built from a symmetric table of 4 by 4: 10 independent, together with the free ones still 10. So the two are the same set: True
+voxels that last, x, y and z alike: 2 numbers; under the rule: cube 1, 24 neighbors 1, five directions, differences 1, five directions, themselves 1, two planes side by side 1, two planes multiplied 1
+
+pace of gravity's waves (square), voxels that last, table diag(Nt, Ns, Ns, Ns); by hand Nt/Ns
+   Nt/Ns = 1.0: answers that cost nothing off the pace [4], at it [6], in six directions; so waves 2; paces found by a scan [1.]
+   Nt/Ns = 0.7: answers that cost nothing off the pace [4], at it [6], in six directions; so waves 2; paces found by a scan [0.7]
+   Nt/Ns = 1.3: answers that cost nothing off the pace [4], at it [6], in six directions; so waves 2; paces found by a scan [1.3]
+   a table of ten chance numbers: one cone, given by the table turned over; waves on it 2
+
+what gravity's wave weighs where a pattern can be felt, over the root of the pattern's stiffness in beats a voxel
+   3.5e-29 m: 1.85e+16 eV; over the measured bound, 1.92e-23 eV (GWTC-4.0), by 1e+39; so the stiffness must be under 1e-78 beats a voxel
+   1e-31 m: 2.26e+21 eV; over the measured bound, 1.92e-23 eV (GWTC-4.0), by 1e+44; so the stiffness must be under 7e-89 beats a voxel
+   1.61626e-35 m: 8.66e+28 eV; over the measured bound, 1.92e-23 eV (GWTC-4.0), by 5e+51; so the stiffness must be under 5e-104 beats a voxel

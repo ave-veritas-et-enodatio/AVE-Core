@@ -1,0 +1,15 @@
+voxels that all meet at one corner
+   3: 1 of 1 seams can have three different phases, in 1 way(s) up to names
+   4: 4 of 4 seams can have three different phases, in 1 way(s) up to names
+   5: 7 of 10 seams can have three different phases, in 30 way(s) up to names
+   8, as on the net with 24 neighbors: 32 of 32
+
+a swap of neighbors. Before it, nine walls and 7 seams: 7 of 7 can be right, in 1 way(s)
+   the wall that opens then has three seams. Right among them, whatever phase it takes: [0] of 3
+
+number of sides of a wall in foams strewn in space
+   by pure chance: odd 52.2 +- 0.2 per cent, sides on the mean 5.23; shares of 3 to 8 sides 14 23 25 19 12 6
+   none nearer than 0.8 of a cube's side: odd 51.2 +- 0.5 per cent, sides on the mean 5.20; shares of 3 to 8 sides 11 22 28 23 12 4
+
+strewn in four directions: voxels at a corner 5 (no corner has more: [5])
+   corners looked at 3935; so at least 3 of 10 seams go wrong at every one

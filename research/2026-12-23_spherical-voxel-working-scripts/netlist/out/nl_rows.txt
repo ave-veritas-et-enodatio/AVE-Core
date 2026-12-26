@@ -1,0 +1,14 @@
+rows of beats, mean spacing 1. Mirrored table of (chance of a beat at t, given one at -t') less pure chance; smallest and largest value
+   bunched, 1/2     -0.0000 +1.2811   closes;  chance of a second beat near by, against pure chance: 1.824 at 0.1
+   pure chance, 1   -0.0000 +0.0000   closes;  chance of a second beat near by, against pure chance: 1.000 at 0.1
+   evened, 2        -0.9592 +0.0000   does not close;  chance of a second beat near by, against pure chance: 0.330 at 0.1
+   evened, 4        -1.6665 +0.2537   does not close;  chance of a second beat near by, against pure chance: 0.029 at 0.1
+   evened, 10       -2.5076 +1.1321   does not close;  chance of a second beat near by, against pure chance: 0.000 at 0.1
+   by hand, shape 2: 1 - exp(-4t); off by 1e-16
+   by hand, shape 1/2: 1 + the sum over rates u > 1/2 of sqrt(2u-1)/(2u)/pi exp(-u t); off by 6e-14
+   the perfect step: the same answer at every beat, a table of ones: smallest value -2e-15, closes
+
+flashes strewn in four directions: two spots mirrored on each other, a distance r apart, give (pair chance at r) - 1, which has to be nought or more for every r
+   none nearer than 0.0: pair chance 1.04 0.98 1.00 1.01 1.00 1.00 between r = 0.0 0.5 0.7 0.9 1.1 1.5 2.0: closes, and has no grain
+   none nearer than 0.5: pair chance 0.00 1.04 0.99 1.01 1.00 1.00 between r = 0.0 0.5 0.7 0.9 1.1 1.5 2.0: does not close
+   none nearer than 0.7: pair chance 0.00 0.00 1.17 1.03 1.00 1.00 between r = 0.0 0.5 0.7 0.9 1.1 1.5 2.0: does not close

@@ -1,0 +1,11 @@
+ties past the neighbors, as a share of a neighbor's, for the wave's rate squared; grid of 96 (48 agrees to 2e-16)
+   steps           (1, 0, 0)   (1, 1, 0)   (2, 0, 0)   (1, 1, 1)   (2, 1, 0)   (3, 0, 0)
+   plain wave, light        +1.0000     +0.0754     +0.0384     +0.0132     +0.0068     +0.0024
+   electron's halves        +1.0000     -0.0183     +0.1570     -0.0263     +0.0158     +0.0265
+   plain, second formula    +1.0000     +0.0754     +0.0384     +0.0132     +0.0068     +0.0024
+   halves over plain:         -0.24        4.09       -1.99  for (1,1,0), (2,0,0), (1,1,1)
+   plain wave: top speed with ties up to 1, 2, 3, 5 steps along each axis: 0.8632, 0.9730, 0.9948, 0.9998
+   electron's halves: top speed with ties up to 1, 2, 3, 5 steps along each axis: 0.4877, 0.7407, 0.8821, 0.9798
+
+in ticks, with neighbors only: V(next) = sum of six neighbors - 4 V(now) - V(before); the shortest wave grows 9.899 times a tick; with 24 equal wires:
+   one step is half a beat: largest cosh(E/2) in size 5.000, so 9.90 times a half beat, 98 times a beat; as a sum all levels are real, cosh(E/2) from 1.000000 up

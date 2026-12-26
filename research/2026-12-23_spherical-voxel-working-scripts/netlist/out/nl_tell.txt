@@ -1,0 +1,4 @@
+T=0.7: own wires found 98 in 100 (chance 6), 750 voxel-beats; of a voxel's pairs 0 in 100 look more like last and next beat than the real one does; last and next beat touch each other at 0 in 100   [9 s]
+T=1.0: own wires found 95 in 100 (chance 6), 500 voxel-beats; of a voxel's pairs 0 in 100 look more like last and next beat than the real one does; last and next beat touch each other at 0 in 100   [6 s]
+T=1.15: own wires found 96 in 100 (chance 6), 375 voxel-beats; of a voxel's pairs 0 in 100 look more like last and next beat than the real one does; last and next beat touch each other at 0 in 100   [5 s]
+T=1.5: own wires found 82 in 100 (chance 6), 375 voxel-beats; of a voxel's pairs 0 in 100 look more like last and next beat than the real one does; last and next beat touch each other at 0 in 100   [4 s]

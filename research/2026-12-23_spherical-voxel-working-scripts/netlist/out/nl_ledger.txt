@@ -1,0 +1,18 @@
+one beat: 3.5e-29 m: 5.64e+21 eV = 903 J, 1e-31 m: 1.97e+24 eV = 3.16e+05 J, 1.61626e-35 m: 1.22e+28 eV = 1.96e+09 J
+   3.5e-29 m: light's noise at 2.0 beats a voxel (section 9PD, 8 equal wires) 4.2e+88 J/m^3; the price of a beat has to cancel it to 1 part in 8e+97
+   1e-31 m: light's noise at 2.0 beats a voxel (section 9PD, 8 equal wires) 6.3e+98 J/m^3; the price of a beat has to cancel it to 1 part in 1e+108
+   1.61626e-35 m: light's noise at 2.0 beats a voxel (section 9PD, 8 equal wires) 9.3e+113 J/m^3; the price of a beat has to cancel it to 1 part in 2e+123
+
+five wires, four ports and the own beat: a wave along a port grows by 0.0269 (kb)^3 a beat, its energy by twice that
+   3.5e-29 m: 1 GeV gamma ray over 10 billion light years 4e+14 e-folds; 100 GeV electron over a million rounds of 27 km 1e+05; energy where 13 billion light years make one e-fold 1.2e+04 eV
+   1e-31 m: 1 GeV gamma ray over 10 billion light years 3e+09 e-folds; 100 GeV electron over a million rounds of 27 km 9e-01; energy where 13 billion light years make one e-fold 6.1e+05 eV
+   1.61626e-35 m: 1 GeV gamma ray over 10 billion light years 9e+01 e-folds; 100 GeV electron over a million rounds of 27 km 2e-08; energy where 13 billion light years make one e-fold 2.1e+08 eV
+
+early and late waves: a pair with nothing in and nothing out; in print they need a cutoff under 3 MeV; ours, one beat at 3.5e-29 m, is 2e+15 times that
+
+a foam that lasts, three foams: own wall over a neighbor's at one spacing a beat: seams 1.340 1.342 1.326 size 3.16 3.19 3.18
+   of one size at a beat of 1.49 1.47 1.49 ; equally many seams at 1.64 1.63 1.66 ; apart 0.15 0.16 0.17
+   other settings on record: light's noise loads own beat and wall alike at 1.14 to 1.19 (section 9PD), gravity's waves keep pace at 0.21 (section 9UD)
+
+flashes with a chance phase each: an electron spreads over some 1e+64 of them; direct tie left by chance 7e-34 of a beat = 4e-12 eV
+a netlist wired by chance, five wires a node: steps from one end to the other of 367 for all voxel-beats of the seen universe

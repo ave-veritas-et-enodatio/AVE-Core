@@ -1,0 +1,19 @@
+walls 24, seams of one voxel 96; each wall has 8 to 8 seams
+walls of each phase: [8, 8, 8]; own next and last beat have phase 0 and 0, the six square walls [0]
+seams whose three walls (to one neighbor, to the other, between the two) have three different phases: 96 of 96
+it is the threefold sign of the group of the 24 units: True
+patterns in which walls that share a seam differ: 6, up to names of the phases 1
+sum over all walls 2.9e-15; without the two own beats -0.08333 of a voxel's walls (1/12 = 0.08333)
+sum of phase times (wall's direction)^2, largest entry: 7.7e-16 ; so slow waves feel no direct tie down to the fourth power of k
+waves in the pattern, by h^2: 2: 0 of 24 (size 0.00), 4: 24 of 24 (size 8.00), 6: 0 of 96 (size 0.00), 8: 0 of 24 (size 0.00), 10: 0 of 144 (size 0.00), 12: 96 of 96 (size 8.00)
+   the 24 shortest have the phases [8, 8, 8]
+
+tie through three crossings, 313 waves here against 313 in section 9XG
+   swing 0.05: one crossing 2e-22, two 8e-21, three / x^3 = 0.005170 (section 9XG's pattern made finer by root 2: 0.005170; fixed beforehand, with one root of 2 forgotten: 0.00366); top speeds off by at most 9e-16
+   swing 0.1: one crossing 1e-21, two 7e-20, three / x^3 = 0.005168 (section 9XG's pattern made finer by root 2: 0.005168; fixed beforehand, with one root of 2 forgotten: 0.00366); top speeds off by at most 4e-16
+   swing 0.4: one crossing 9e-20, two 6e-19, three / x^3 = 0.005138 (section 9XG's pattern made finer by root 2: 0.005138; fixed beforehand, with one root of 2 forgotten: 0.00366); top speeds off by at most 7e-16
+   swing 1.0: one crossing 1e-18, two 6e-18, three / x^3 = 0.004974 (section 9XG's pattern made finer by root 2: 0.004974; fixed beforehand, with one root of 2 forgotten: 0.00366); top speeds off by at most 7e-16
+   swing 1.6: one crossing 5e-18, two 2e-17, three / x^3 = 0.004695 (section 9XG's pattern made finer by root 2: 0.004695; fixed beforehand, with one root of 2 forgotten: 0.00366); top speeds off by at most 1e-15
+
+swings the three weights ask for: electron 0.0828 of a beat, muon 0.4896 of a beat, tau 1.2544 of a beat
+direct tie left without the own beats, at the electron's swing: 0.00690 of a beat, 3.9e+10 GeV at 3.5e-29 m; the own beat has to match a wall to 1e-14 or better
