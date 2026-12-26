@@ -1,21 +1,24 @@
-"""How exact does a corner's click have to be? (question 157g, Q2419 to Q2424)
+"""How exact does a corner's click have to be? (question 157g, Q2419 to Q2427)
 
-Usage: co_loose.py kept whole|four more price class angle ...    follows the lowest states from the first angle on, with so many electrons more than positrons, and says
-                                                                 how much of them is kept from angle to angle and how far the next level is. With two more it also
-                                                                 lets two electrons, both up, trade places round every wall of three corners (Q2419 to Q2422)
+Usage: co_loose.py kept whole|four more price class many angle ...    follows the many lowest states from the first angle on, with so many electrons more than positrons,
+                                                                 and says how much of them is kept from angle to angle and how far the next level is. With two more
+                                                                 it also lets two electrons, both up, trade places round every wall of three corners. The first
+                                                                 angle named once more: go back to it and start from there (Q2419 to Q2423, Q2426, Q2427)
+       co_loose.py alike price ...                               at a third of a turn on the smallest whole foam, worked without parts: how many states lie equally low
        co_loose.py many 1|2|3 angle ...                          very many kinds on a foam without order: the level over the angle, and the lowest level of the
-                                                                 corners' windings against the least that is possible by hand (Q2423, Q2424)
+                                                                 corners' windings against the least that is possible by hand (Q2424, Q2425)
 A trade: one electron at corner 2 goes to 3, the one at 1 to 2, the one at 3 to 1, each step a crossing at full strength with its turns of the corners. Beside
 it one electron alone goes round, 1 to 2 to 3 to 1, over the same seams. Both are read off the same states: the first where 1 and 2 hold one electron each,
 up, and nothing else and 3 is empty, the second where 1 holds one and 2 and 3 are empty. Ends that share count both alike, ends that exclude count a minus
-between them, both in full.
+between them, both in full. States that lie equally low may count a ring with opposite signs, so both are tables over these states, and the trade is laid
+beside the lone trip state by state: trace of (lone trip)^+ (trade). It does not depend on how the states are mixed.
 Unit: a pair. Step 0.75. One kind of particle and its opposite, two spins, a minus for two different ends at one corner.
 """
+import collections
 import itertools
 import sys
 
 import numpy as np
-import scipy.sparse.linalg as spl
 
 from co_angle import NETS, Turning, classes, even
 from co_common import net as straight, save
@@ -23,6 +26,19 @@ from co_settle import FOUR, SIGMA, Net
 from co_windings import Many, overlap
 
 HOLD = .003                                             # levels of the whole piece that lie closer than this are taken as one
+
+
+def dots(a, b, piece=1 << 17):
+    """All products of the rows of a with those of b, bit by bit so that little is held at a time."""
+    return sum((a[:, k:k + piece].conj() @ b[:, k:k + piece].T).astype(complex) for k in range(0, a.shape[1], piece))
+
+
+def mix(u, a, piece=1 << 17):
+    """Mixtures of the rows of a, one for each row of u."""
+    out = np.empty((len(u), a.shape[1]), a.dtype)
+    for k in range(0, a.shape[1], piece):
+        out[:, k:k + piece] = u.astype(a.dtype) @ a[:, k:k + piece]
+    return out
 
 
 class Kept:
@@ -34,18 +50,54 @@ class Kept:
         self.size = (len(self.table.states), 1 << net.n)
         self.pick = {}
 
-    def lowest(self, degrees, start, many=4, rounds=16):
-        """The lowest levels of the whole piece and their states. start: states from before; something drawn by lot always goes with them, so nothing is left out."""
+    def lowest(self, degrees, start, many, spare=3, close=.02, most=80):
+        """The many lowest levels of the whole piece and their states, copies of equal levels too: Davidson's way with a whole block of states at a time.
+        start: states from before; some drawn by lot always go with them, so nothing is left out."""
         angle, rng = np.full(self.net.n, np.radians(degrees)), np.random.default_rng([157, 7])
-        op = spl.LinearOperator((self.size[0] * self.size[1],) * 2, dtype=np.complex64,
-                                matvec=lambda v: self.table.times(np.ascontiguousarray(v.reshape(self.size)).astype(np.complex64), angle).ravel())
-        v = (rng.normal(size=op.shape[0]) + 1j * rng.normal(size=op.shape[0])).astype(np.complex64)
-        v /= np.linalg.norm(v)
-        if start is not None:
-            v = v + start.sum(1)
-        E, V = spl.eigsh(op, k=many, which="SA", tol=1e-4, ncv=rounds, v0=v)
-        o = np.argsort(E)
-        return E[o], V[:, o]
+        size, block, still = self.size[0] * self.size[1], many + spare, np.repeat(self.table.still.real, self.size[1])
+        V, H = (np.empty((4 * block, size), np.complex64) for _ in range(2))
+        new = np.empty((block, size), np.complex64)
+        for k in range(block):
+            if start is not None and k < len(start):
+                new[k] = start[k]
+            else:
+                new[k] = (rng.normal(size=size).astype(np.float32) + 1j * rng.normal(size=size).astype(np.float32)) / (1 + still) / np.sqrt(size)
+        held, G = 0, np.zeros((4 * block,) * 2, complex)
+        for turn in range(most):
+            for _ in range(2):                          # at right angles to all before and to each other
+                if held:
+                    new -= mix(dots(V[:held], new).T, V[:held])
+                w, u = np.linalg.eigh(dots(new, new))
+                good = w > 1e-9 * w[-1]
+                new = mix((u[:, good] / np.sqrt(w[good])).T, new)
+            V[held:held + len(new)] = new
+            for k in range(len(new)):
+                H[held + k] = self.table.times(new[k].reshape(self.size), angle).ravel()
+            last, held = held, held + len(new)
+            G[:held, last:held] = dots(V[:held], H[last:held])
+            G[last:held, :last] = G[:last, last:held].conj().T
+            E, u = np.linalg.eigh((G[:held, :held] + G[:held, :held].conj().T) / 2)
+            E, u = E[:block], u[:, :block]
+            X, new = mix(u.T, V[:held]), mix(u.T, H[:held])
+            for k in range(block):                      # what is left over, and with it the next states to try
+                new[k] -= np.float32(E[k]) * X[k]
+            off = np.linalg.norm(new, axis=1)
+            if off[:many].max() < close and off[many] < 5 * close:
+                break
+            del X
+            now = u
+            if held + block > len(V):                   # begin anew with the lowest states of this round and of the round before
+                both = np.linalg.qr(np.hstack([u, np.vstack([before, np.zeros((held - len(before), before.shape[1]))])]))[0]
+                few = both.shape[1]
+                V[:few], H[:few], G[:few, :few] = mix(both.T, V[:held]), mix(both.T, H[:held]), both.conj().T @ G[:held, :held] @ both
+                held, now = few, both.conj().T @ u
+            before = now
+            for k in range(block):
+                new[k] /= still - np.float32(E[k])
+        else:
+            raise RuntimeError(f"no level found, {off}")
+        self.rounds = turn + 1
+        return E, X
 
     def crossing(self, i, j, angle, odd_i, odd_j):
         """One electron from corner i to corner j at full strength: what it does to the parts at i and j, and its sign. odd: the number of ends there before."""
@@ -69,7 +121,7 @@ class Kept:
         return self.pick[key]
 
     def counts(self, V, angle, steps, held, empty):
-        """Mean over these states of three crossings one after the other, held as before at the end."""
+        """Three crossings one after the other between these states, held as before at the end: a table over the states, and what it is without the crossings."""
         odd = {c: 1 if c in held else 0 for c in held + empty}
         psi = V[self.there(held, empty)]                # ends, parts, one column for each of the lowest states
         out, sign = psi, 1
@@ -78,16 +130,56 @@ class Kept:
             sign, odd[i], odd[j] = sign * x, 1 - odd[i], 1 - odd[j]
             for c, m in turns.items():
                 out = np.einsum("ij,rajbk->raibk", m, out.reshape(len(psi), 1 << c, 2, -1, V.shape[2])).reshape(psi.shape)
-        return sign * np.vdot(psi, out) / np.vdot(psi, psi)
+        flat = psi.reshape(-1, V.shape[2]).conj().T
+        return sign * flat @ out.reshape(-1, V.shape[2]), flat @ psi.reshape(-1, V.shape[2])
 
-    def trades(self, V, degrees):
-        """For every wall of three corners, both ways round and each corner as the first: a trade of two, and one alone."""
-        V, angle, rows = V.reshape(*self.size, -1), np.radians(degrees), []
+    def trades(self, X, degrees):
+        """For every wall of three corners, both ways round and each corner as the first: how much one alone counts, and two that trade beside it."""
+        V, angle, rows = X.T.reshape(*self.size, -1), np.radians(degrees), []
         for one, two, three in itertools.permutations(range(self.net.n), 3):
-            both = self.counts(V, angle, ((two, three), (one, two), (three, one)), (one, two), (three,))
-            alone = self.counts(V, angle, ((one, two), (two, three), (three, one)), (one,), (two, three))
-            rows.append((one, two, three, complex(both), complex(alone)))
+            if not {tuple(sorted(x)) for x in ((one, two), (two, three), (three, one))} <= {tuple(sorted(x)) for x in self.net.seams}:
+                continue
+            both, B = self.counts(V, angle, ((two, three), (one, two), (three, one)), (one, two), (three,))
+            alone, A = self.counts(V, angle, ((one, two), (two, three), (three, one)), (one,), (two, three))
+            lone = np.sqrt((np.vdot(alone, alone) / np.vdot(A, A)).real)
+            rows.append((one, two, three, float(lone), float((np.vdot(alone, both) / np.vdot(A, B)).real / lone)))
         return rows
+
+
+def alike(price, step=.75):
+    """The smallest whole foam at a third of a turn, worked without parts: ends that exclude, once with every set of ring signs that the parts can take. That is
+    half of all 64 sets, told apart by the product of all ten signs, since every corner has four seams. For each half the levels for one corner and how often
+    each is found, for the vacuum and with two electrons more."""
+    net, out = NETS["whole"](), {}
+    step, pair, _ = even(net, step)
+    for half in (1, -1):
+        seen = {}
+        for s in itertools.product((1, -1), repeat=len(net.seams)):
+            way = np.zeros((net.n,) * 2, int)
+            for (a, b), x in zip(net.seams, s):
+                way[a, b] = way[b, a] = x
+            name = tuple(way[a, b] * way[b, c] * way[a, c] for a, b, c in itertools.combinations(range(net.n), 3))
+            if np.prod(s) == half and name not in seen:
+                w = levels(net, s, step, pair, np.full(net.n, price))
+                seen[name] = w[w < 0].sum() / net.n + 2 * price, w[w > 0][:2].sum() / net.n
+        assert len(seen) == 32
+        out[half] = [sorted(collections.Counter(round(float(v + more * x), 4) for v, x in seen.values()).items()) for more in (0, 1)]
+    return out
+
+
+def levels(net, s, step, pair, price):
+    """All levels of one free end: electrons, and the places that positrons leave (as co_settle.exclude)."""
+    n = net.n
+    h = np.diag(np.r_[np.repeat(price, 2), -np.repeat(price, 2)]).astype(complex)
+    for e, (a, b) in enumerate(net.seams):
+        for f, t in ((0, -step[e]), (2 * n, step[e])):
+            for i, j in ((a, b), (b, a)):
+                h[f + 2 * j:f + 2 * j + 2, f + 2 * i:f + 2 * i + 2] += t * s[e] * np.eye(2)
+        for i, j, sign in ((a, b, 1), (b, a, -1)):
+            x = sign * s[e] * pair[e] * net.turn[e]
+            h[2 * i:2 * i + 2, 2 * n + 2 * j:2 * n + 2 * j + 2] += x
+            h[2 * n + 2 * j:2 * n + 2 * j + 2, 2 * i:2 * i + 2] += x.conj().T
+    return np.linalg.eigvalsh(h)
 
 
 def foam(which, voxels=16):
@@ -107,24 +199,34 @@ def foam(which, voxels=16):
 if __name__ == "__main__":
     what, arg = sys.argv[1], sys.argv[2:]
     if what == "kept":
-        net, more, price, which = NETS[arg[0]](), int(arg[1]), float(arg[2]), int(arg[3])
-        s, many = classes(net)[which]
+        net, more, price, which, many = NETS[arg[0]](), int(arg[1]), float(arg[2]), int(arg[3]), int(arg[4])
+        s, orbit = classes(net)[which]
         piece, last, rows = Kept(net, more, price, s), None, []
-        for x in map(float, arg[4:]):
-            E, V = piece.lowest(x, last)
+        for x in map(float, arg[5:]):
+            if rows and x == rows[0]["angle"]:
+                last = first
+                continue
+            E, X = piece.lowest(x, last, many)
+            X = X[:many]
             low = int(np.sum(E < E[0] + HOLD))
-            assert low < len(E), "more levels alike than were asked for"
-            rows.append(dict(angle=x, level=float(E[0]) / net.n, above=[float(y - E[0]) for y in E], low=low, kept=None if last is None else float(np.linalg.norm(last.conj().T @ V[:, :low]) ** 2 / min(low, last.shape[1]))))
+            kept = None if last is None else float(np.linalg.norm(dots(last, X)) ** 2 / many)
+            rows.append(dict(angle=x, level=float(E[0]) / net.n, above=[float(y - E[0]) for y in E], low=low, next=float(E[many] - E[many - 1]), kept=kept, rounds=piece.rounds))
             tell = ""
             if more == 2:
-                t = piece.trades(V[:, :low], x)
+                t = piece.trades(X, x)
                 a, b = np.array([r[3] for r in t]), np.array([r[4] for r in t])
-                side = (a * b.conj()).real / abs(b)
-                rows[-1].update(both=[[z.real, z.imag] for z in a], alone=[[z.real, z.imag] for z in b])
-                tell = f"; one alone counts {abs(b).min():.2f} to {abs(b).max():.2f}, two that trade {side.min():.2f} to {side.max():.2f} beside it"
-            print(f"{arg[0]}, {more} more, price {price:g}, signs {which} ({many} alike), {x:g} degrees: {rows[-1]['level']:.4f}, {low} alike, the next {E[low] - E[0]:.3f} above" + ("" if last is None else f", kept {rows[-1]['kept']:.3f}") + tell, flush=True)
-            last = V[:, :low]
-            save(f"loose_kept_{'_'.join(arg)}.json", dict(piece=arg[0], more=more, price=price, signs=s, alike=many, rows=rows))
+                rows[-1].update(trades=t)
+                tell = f"; one alone counts {a.min():.2f} to {a.max():.2f}, two that trade {b.min():.2f} to {b.max():.2f} beside it, mean {b.mean():.2f}"
+            print(f"{arg[0]}, {more} more, price {price:g}, signs {which}, {x:g} degrees: {rows[-1]['level']:.4f}, {low} alike, the lowest {many} within {E[many - 1] - E[0]:.3f}, the next {E[many] - E[many - 1]:.3f} above"
+                  + ("" if last is None else f", kept {kept:.3f}") + tell, flush=True)
+            last, first = X, X if last is None else first
+            save(f"loose_kept_{'_'.join(arg)}.json", dict(piece=arg[0], more=more, price=price, signs=s, alike=orbit, many=many, rows=rows))
+    elif what == "alike":
+        rows = {x: alike(float(x)) for x in arg}
+        for x, r in rows.items():
+            for half, (vacuum, two) in r.items():
+                print(f"price {x}, product of the ring signs {half:+d}: vacuum {vacuum}; two more {two}", flush=True)
+        save("loose_alike.json", {x: {str(h): v for h, v in r.items()} for x, r in rows.items()})
     elif what == "many":
         net = foam(arg[0])
         pulls, W = Many(net, np.full(len(net.seams), .75), np.ones(len(net.seams)), np.full(net.n, 3.)), lambda x: overlap(net, x)

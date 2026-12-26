@@ -1,0 +1,114 @@
+[
+ {
+  "wrong": 0.1,
+  "home": 1,
+  "count": 0,
+  "signs": 0,
+  "level": -1.282647131781888
+ },
+ {
+  "wrong": 0.1,
+  "home": 1,
+  "count": 0,
+  "signs": 1,
+  "level": -1.2847652942270134
+ },
+ {
+  "wrong": 0.1,
+  "home": 1,
+  "count": 0,
+  "signs": 2,
+  "level": -1.2629198436058366
+ },
+ {
+  "wrong": 0.1,
+  "home": 1,
+  "count": 0,
+  "signs": 3,
+  "level": -1.264286485164025
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": 0,
+  "signs": 0,
+  "level": -1.1095219440283535
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": 0,
+  "signs": 1,
+  "level": -1.0922907571586684
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": 0,
+  "signs": 2,
+  "level": -1.092309663043995
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": 0,
+  "signs": 3,
+  "level": -1.108046173588731
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": 1,
+  "signs": 0,
+  "level": -1.4962544507783657
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": 1,
+  "signs": 1,
+  "level": -1.4558945219684953
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": 1,
+  "signs": 2,
+  "level": -1.4570108654116123
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": 1,
+  "signs": 3,
+  "level": -1.4964061860578903
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": -1,
+  "signs": 0,
+  "level": -1.4962790431310964
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": -1,
+  "signs": 1,
+  "level": -1.4558928591681153
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": -1,
+  "signs": 2,
+  "level": -1.4570117150690367
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": -1,
+  "signs": 3,
+  "level": -1.496413452561995
+ }
+]

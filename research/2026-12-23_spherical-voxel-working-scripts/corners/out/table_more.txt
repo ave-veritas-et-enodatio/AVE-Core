@@ -1,3 +1,9 @@
+Q1881 HOLDS: two and four electrons, nothing turning, 8 levels, off by 1e-11 at the most
+Q1882 HOLDS: two electrons at A/K 0.3: 10 of 10
+Q1883 HOLDS: it decides, four electrons at A/K 0.3: 10 of 10
+Q1884 HOLDS: four electrons: {'A/K 0.3': '10 of 10', 'A/K 0.45': '5 of 5', 'A/K 0.6': '3 of 3', 'A/K 1': '0 of 3, worst by 0.56', 'A/K 1.5': '0 of 5, worst by 2.53'}
+Q1885 HOLDS: first firmness tried with under half of its size: 1; (A, whole unit, no unit) [(0.01, -1.0, 1.0), (0.1, -0.99, 0.99), (0.3, -0.95, 0.95), (0.6, -0.84, 0.8), (1.0, -0.65, 0.49), (2.0, -0.3, 0.12), (3.0, -0.19, 0.08), (5.0, -0.14, 0.06), (10.0, -0.11, 0.06), (30.0, -0.1, 0.05)]
+Q1886 MISSES: a lit seam whose halves are not tied costs {'A/K 0': 3.0, 'A/K 0.1': 3.016, 'A/K 0.3': 3.009, 'A/K 0.6': 2.954, 'A/K 1': 2.934, 'A/K 3': 5.94}
 Q1887 MISSES: it decides: excluding -1.3113 (mean over the ways to close), the lowest sharing state -1.2828 at ('+++++++', 4, -1), 94 states; higher by 0.029
    Like with like: lowest against lowest -1.4347, -1.2828; mean over ways to close against the best such mean -1.3113, {1: -1.2209, -1: -1.2386}
 Q1888 MISSES: it decides: endless net, pieces up to five seams, ends that share {'positrons +1, squares +': [-1.3346, -1.142, -1.3691, -0.5774, -3.1411], 'positrons +1, squares -': [-1.3346, -1.142, -1.3691, -0.7052, -3.1922], 'positrons -1, squares +': [-1.2669, -1.219, -1.3942, -0.7506, -3.0134], 'positrons -1, squares -': [-1.2669, -1.219, -1.3942, -0.7463, -3.0109]}
@@ -26,6 +32,7 @@ Q1895 HOLDS: it decides: with a plus the best is -1.1967 at 0 degrees, 0.144 abo
 Q1896 MISSES: other steps and prices, first class
    No line: a click that can go the wrong way round, four, price 3: home after one full turn lies higher by {0.0: 0.2579, 0.1: 0.1199, 0.2: -0.0023, 0.25: -0.0625} ; level at [0.198]
    No line: a click that can go the wrong way round, four, price 6: home after one full turn lies higher by {0.0: 0.0668, 0.05: 0.014, 0.1: -0.0332} ; level at [0.065]
+   No line: a click that can go the wrong way round, whole, price 3: home after one full turn lies higher by {0.1: 0.2116, 0.2: 0.0329} ; level at []
 Q1897 HOLDS: Kelvin's foam, 24 kinds, pairs a radian squared a corner: {'box of 2': '18.5 = 24 x 1.335 - 13.57', 'box of 3': '18.5 = 24 x 1.336 - 13.56'} ; level at 10.2 kinds
 Q1898 HOLDS: one wall, bend with one kind and with two: [(3.0, 0.085, 0.26), (3.0, 0.085, 0.284), (1.5, 0.286, 0.681), (1.5, 0.286, 0.682)]
 Q1899 HOLDS: room for one, Kelvin's voxel, all 16 sets of wall signs at a third of a turn: off by 3e-08 from ends that exclude, worked without parts

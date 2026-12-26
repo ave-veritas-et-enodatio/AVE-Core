@@ -1,0 +1,40 @@
+{
+ "electrons": 4,
+ "round_voxels": [
+  1
+ ],
+ "rows": [
+  {
+   "extra": true,
+   "alike": false,
+   "found": -11.485346033633656,
+   "want": -11.485346033647467,
+   "sets": 64,
+   "states": 80
+  },
+  {
+   "extra": true,
+   "alike": true,
+   "found": -11.485346033647426,
+   "want": -11.485346033647467,
+   "sets": 64,
+   "states": 5
+  },
+  {
+   "extra": false,
+   "alike": false,
+   "found": -10.523052605216881,
+   "want": -10.52305260522229,
+   "sets": 64,
+   "states": 80
+  },
+  {
+   "extra": false,
+   "alike": true,
+   "found": -9.9987588379007,
+   "want": -9.998758837900807,
+   "sets": 64,
+   "states": 5
+  }
+ ]
+}

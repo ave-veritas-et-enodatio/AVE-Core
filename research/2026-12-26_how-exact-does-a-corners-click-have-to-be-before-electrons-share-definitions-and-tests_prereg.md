@@ -54,3 +54,26 @@ Two electrons, both up, stand at corners 1 and 2 of a three-cornered wall, corne
 **What would change.** *If Q2419 and Q2420 hold:* the click need not be a third of a turn. A half unit at each corner that a passing end turns always the same way round, by anything from a fifth of a turn to well over a third, keeps electrons apart, and what is asked of a part in a voxel becomes much less. *If one misses:* the angle is asked for more closely than that, and the numbers say how closely. *Either way:* the half unit at the corner and never two alike there stay put in, no part is named, it is no support for voxels, and a second reader goes over it.
 
 *Energy.* Nothing is paid in or out here: vacua and states at rest are compared. What a click that is off by some degrees costs the vacuum is in section 9CX: $(18+4t^2)g^2/x^3$ for a dear electron, by numbers 0.03 pairs a corner at 150 degrees and 0.05 at 90 for a light one.
+
+## 7. Added at 21:01Z, before any other angle was worked on the smallest whole foam
+
+**My first yardstick was wrong, seen at 120 degrees, where the answer is known.** The first run (price 3, first class, two more) gave there "one alone 0.01 to 0.63, two that trade -0.54 to 0.09" in place of 1 and -1. I stopped it. *No other angle had been worked on this piece.*
+
+- *Why.* At a third of a turn everything can be worked without parts: ends that exclude, with every set of ring signs that the parts can take (*co_loose.py alike*). With two more at price 3 the lowest level is **ten states alike**, one for each of ten sets of ring signs. My solver had found two of them, and a mean over states that count a ring with opposite signs blurs both numbers. *An old lesson of mine (section 9CV): a search for lowest states drops copies of equal levels.*
+- *The counts, for one corner:* two more at price 3, fitting classes: -0.8193, ten alike, the next 0.95 above for the whole piece. The vacuum there: -1.3407, six alike, the next 0.22 above. At price 6: two more 0.6403, **one alone**, the next 1.52 above; the vacuum -0.6973, **one alone**, the next 0.12 above.
+
+**What I do instead.**
+
+1. *The solver* takes a whole block of states at a time, so copies are found. *Checked at 120 degrees:* with two more at price 3, both fitting classes, it finds -0.8193, ten alike, the next 0.947 above for the whole piece, and the yardstick of point 3 gives one alone 1.00 and the trade -1.00 for every wall. At price 6, second class, it finds 0.6403, one alone, the next 1.52 above, again 1.00 and -1.00, and for the vacuum -0.6973, one alone, the next 0.12 above. *All as counted without parts.*
+2. *"The lowest states"* in Q2419 to Q2421 are as many as lie alike at 120 degrees: ten with two more, six for the vacuum, and one each at price 6. They are followed as a group. "The next level" is the first one above the group, measured from the highest of the group.
+3. *The trade beside the lone trip* is laid state by state: with $A$ and $B$ the tables of the lone trip and of the trade between the states of the group, and $P_A$, $P_B$ the same without the crossings, it is $\mathrm{tr}(A^\dagger B)/\mathrm{tr}(P_A^\dagger P_B)$, divided by the size of the lone trip. It does not depend on how the states of the group are mixed. Excluding gives -1, sharing 1.
+4. *Classes.* The fitting classes are those in which the vacuum lies lowest *at that price*: the first and the fourth at price 3, the second and the third at price 6 (Q2423).
+
+*Seen meanwhile:* four corners at 105 degrees with the new yardstick, -0.90 beside 0.94 for one alone.
+
+**Two lines more,** since price 6 turns out to be the clean case, one state alone:
+
+- **Q2426, it decides for the clean case.** Smallest whole foam, price 6, second and third class, from 120 degrees down to 60 and up to 165 in steps of 15: the lowest state stays the same one, at least 0.7 of it kept at each step, and the next level never comes nearer than 0.3 with two more and 0.03 for the vacuum.
+- **Q2427.** Four corners, price 3, two more: the trade beside the lone trip turns from minus to plus once between 120 degrees and nought, and that below 75 degrees.
+
+*If Q2419 or Q2420 miss while Q2423 and Q2426 hold,* the crowd of ten is the likely reason, and the range is that of the clean case only. I will say so.
