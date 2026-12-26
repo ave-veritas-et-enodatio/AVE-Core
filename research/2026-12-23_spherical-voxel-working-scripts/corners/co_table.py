@@ -86,6 +86,19 @@ def vacuum():
     print("   every kind with its charge, no line:", [(f"charge along {x['along']:g}, wall steps {x['wall_step']:.2f}", {m: {k: round(v, 1) for k, v in y.items()} for m, y in x["lead"].items()}) for x in load("balance_whole.json")])
 
 
+def third():
+    """A closer look at the other vacuum, no line."""
+    two = lambda d: {k: round(float(v), 2) for k, v in d.items()}
+    for r in load("third_sums.json"):
+        print(f"   m {r['m']}: halves that turn against each other win", two(r["wins"]), "(adding up rounds:", two(r["rounds"]), "); the other vacuum then lies higher by", two(r["lead"]), "instead of", two(r["lead_before"]),
+              "; corners that never turn lie higher by", two(r["never_turn"]), "; so many strong seams at a corner, the others dark:", two(r["strong_seams"]))
+    for w in ("kelvin", "1"):
+        rows = [load(p.name) for p in sorted(OUT.glob(f"third_patterns_{w}_*.json"))]
+        print(f"   level of one kind on {w}, 16 voxels: all rings even {rows[0]['even']:.4f}; whole patterns, these odd:", {k: "not allowed" if v is None else round(v, 4) for k, v in rows[0]["odd"].items()},
+              "; downhill from signs at random (start, end, share of rings still odd):", [(round(r["first"], 4), round(r["last"], 4), round(r["odd"], 2)) for r in rows[1:]])
+    print("   the sign of one seam turned over at once, what is left of the sea of one kind and of all:", {k: (round(v["one_kind"], 3), round(v["all_kinds"], 4)) for k, v in load("third_unlocked.json").items()})
+
+
 def electron():
     f = load("foams.json")["rows"]
     even = max(x[k]["unevenness"] for x in f.values() for k in ("bare half", "charge and half"))
@@ -107,4 +120,4 @@ def electron():
 
 
 if __name__ == "__main__":
-    rule(), few(draws()), vacuum(), electron()
+    rule(), few(draws()), vacuum(), third(), electron()

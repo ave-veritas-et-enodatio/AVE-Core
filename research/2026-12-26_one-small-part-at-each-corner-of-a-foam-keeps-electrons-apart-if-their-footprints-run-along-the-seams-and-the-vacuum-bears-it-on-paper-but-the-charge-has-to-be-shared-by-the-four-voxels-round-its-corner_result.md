@@ -92,8 +92,14 @@ Two vacua are compared, corner for corner, with 24 kinds of particle that carry 
 
 - **Q1875 and Q1876 hold,** *and they decide.* Turning costs a corner 7.1 pairs at m 0 and 2.4 at m 8, but it costs both vacua nearly the same, since both have some ten ends at every corner at any time. *So the weight of what turns hardly matters here, unlike on walls,* where a voxel without weight at its rim leaves it too close to call (section 9PO). The two ways of reckoning the other vacuum differ by 0.2 to 0.3, a small part of the lead.
 - **Q1877 holds:** the two are level at 6.5, 5.7, 5.1, 4.2 and 3.0 kinds. With lit seams that cost the other vacuum nothing at all it would be 12.7 to 5.9. *So the known kinds are two to eight times what is needed.*
-- *Added after:* halves that turn against each other win a little more in the full vacuum than in the one with random signs (0.41 against 0.34 pairs at m 0), so that does not eat the lead. (For the count from the empty side I have not worked it.) A smaller ring at the corner does not either (1.77 and 2.35 at a quarter of a seam), as long as lit seams are not free for the other vacuum. If every kind has its charge with it (section 7), the lead grows to between 4 and 14 pairs, 9.5 if the charges go along.
-- *What it is not:* a proof. The other vacuum is made of trial states, two sorts of them. A third sort could lie lower.
+- *Added after:* a smaller ring at the corner does not eat the lead (1.77 and 2.35 at a quarter of a seam), as long as lit seams are not free for the other vacuum. If every kind has its charge with it (section 7), the lead grows to between 4 and 14 pairs, 9.5 if the charges go along.
+- **A third sort?** (*added after, 15:11Z; co_third.py.*) I looked for states that lie lower still, on Kelvin's foam unless said otherwise, and found none that matters:
+  - *Halves that turn against each other,* one corner at a time: at m 0 they win 0.45 pairs in the full vacuum, 0.39 with random signs and 0.46 from the empty side. So the lead stays, at 1.9 and 2.1. (Reckoned a second way, by adding up all rounds of the pull, 0.41 and 0.34 in the first two.)
+  - *Corners that never turn at all,* so that turning costs nothing: 19 to 29 pairs higher, since only a quarter of each step is left.
+  - *Some seams strong and the rest dark:* 22, 16 and 8 pairs higher with one, two and three strong seams at a corner.
+  - *Another pattern of ring signs:* every pattern tried lies higher than the even one, 1.1 pairs or more for the three that repeat on Kelvin's foam. Downhill from random signs, six times there and four times on a foam without order, one stops 0.06 to 0.7 pairs above it, with 3 to 36 in 100 of the rings still odd.
+  - *Signs that change over among themselves:* the rate for that is half of what a lit seam costs, 0.33 pairs at the most, and with 24 kinds the sea keeps only 0.6 in 100 of itself when one seam's sign turns over at once. In the full vacuum the same turn costs 9.5 pairs. *So the full vacuum is firm by itself,* and signs at random win next to nothing by changing over.
+- *What it is not:* a proof. All of these are trial states, and a sort that I have not thought of could lie lower.
 
 ## 7. The electron, and the catch (Q1878 to Q1880)
 
@@ -115,7 +121,7 @@ Two vacua are compared, corner for corner, with 24 kinds of particle that carry 
 | by itself, 4.2 | 1.39 | 15.5 | 3.0 | 1.0001 | push, 11 |
 | along, and 0.46 by itself | 1.54 | 4.4 (7,800 J) | 2.8 | 0.9999 | push, 0.2 |
 
-- *Along with the half* needs nothing extra, as long as each of the two other voxels round a seam is taken at least half as readily as the charge's own. *By hand,* on Kelvin's foam, the price is then $(4r+\sqrt{25r^2-9})/3$ of its own pairs, with steps *r* of 0.6 or more: 1.75 at $r=0.75$, and the script has the same to all digits.
+- *Along with the half* needs nothing extra, as long as each of the two other voxels round a seam is taken at least about half as readily as the charge's own. *By hand,* on Kelvin's foam, the price is then $(4r+\sqrt{25r^2-9})/3$ of its own pairs, with steps *r* of 0.6 or more: 1.75 at $r=0.75$, and the script has the same to all digits.
 - *Its own pairs* are chosen so that its long waves run at light's speed. **That is one more match by hand:** on the same hardware as a bare half it would run at six tenths of light's speed. If the charge steps by itself very quickly, the electron is just the bare half with ¾ of its own strength, since the two corners of a seam have three of their four voxels in common (*by hand*; 4/3 against the 1.39 in the table).
 - *No second light wave:* away from rest the level is never under 0.48 of light's line, on 729 waves of Kelvin's zone, and since no level climbs faster than light that leaves no room for a nought between them. *A foam without order:* one price serves again, 1.78 for 1.75, and the next level lies 0.5 of its pairs up.
 - *What holds charge and half together,* if a charge alone and a half alone are light as well (*by hand and rough*). If the charge goes along, a contact at the corner has to pull with some 1.3 pairs, 2,400 J, about as my test note had it. If it steps by itself, the sharing holds the two together. But then a charge steps some fourteen times more strongly beside a half unit than alone (0.045 pairs), and nothing here says why it should.
@@ -169,9 +175,9 @@ Of thirteen, twelve hold and one misses. *Six of the twelve could hardly fail, a
 - That our vacuum is built so. The part is put in, not found. Exclusion stays *set by hand* on the scorecard.
 - Why half units would run along seams while charge goes over walls.
 - The rule in a large piece. The small ones have four to six corners, one electron a corner at the most (Q1872 aside) and three seams at a corner where a foam has four.
-- The vacuum beyond trial states, and with light's own noise in it. Both estimates of the other vacuum are trial states, so both could still come down.
+- The vacuum beyond trial states, and with light's own noise in it.
 - How the light line that joins the charge to the rest of the world changes when the charge goes along; that is counted as free here.
-- The two bounds of section 7 (0.64, and half as readily) on other foams than Kelvin's. Without order I have looked at one case of each way, away from the bounds.
+- The two bounds of section 7 (0.64, and about half as readily) on other foams than Kelvin's. Without order I have looked at one case of each way, away from the bounds.
 - The weak force, weights, thirds of a charge.
 
 ## 12. Slips, readers, sources, scripts
@@ -180,7 +186,7 @@ Of thirteen, twelve hold and one misses. *Six of the twelve could hardly fail, a
 - *Not foreseen in the test note:* the catch of section 7, the five-cornered piece, the size of what turns. At first I had only the charge that steps by itself, and took its 0.64 pairs for something that has to be put in. It does not: going along is enough (14:46Z).
 - *Who has read it:* nobody yet. A second reader goes over it before Grant hears of it.
 - *Not new:* a part whose states follow Dirac's rule of signs at places with four contacts makes ends exclude (Ryu 2009, section 9CG). The rule for space cut into tetrahedra, of which a foam is the mirror image (Chen and Kapustin 2018, <https://arxiv.org/abs/1807.07081>). That ordinary parts can have ends that exclude (Levin and Wen, <https://arxiv.org/abs/cond-mat/0302460>). That a wave with half a unit on a closed ball can not be free of energy. *Mine* is only what follows for a foam of voxels, with half units and footprints along its seams and the charge in the voxels, and it may well be known.
-- *Scripts and outputs:* `research/2026-12-23_spherical-voxel-working-scripts/corners/` (co_all.sh, some 20 minutes on four cores): co_rule.py for section 4, co_few.py for section 5, co_balance.py for section 6, co_electron.py for section 7, co_table.py reads all lines out, co_picture.py draws. *Everything has been run once in full. A second full run, from nothing, is under way as this is written, and what comes of it will be added here.*
+- *Scripts and outputs:* `research/2026-12-23_spherical-voxel-working-scripts/corners/` (co_all.sh, some 20 minutes on four cores): co_rule.py for section 4, co_few.py for section 5, co_balance.py for section 6, co_electron.py for section 7, co_table.py reads all lines out, co_picture.py draws. co_third.py for the third sort. *Everything has been run twice from nothing: 152 files, all numbers alike to $5\times10^{-14}$ (15:11Z).*
 
 ## 13. Next
 

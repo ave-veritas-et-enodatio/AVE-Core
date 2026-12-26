@@ -13,6 +13,9 @@ $(for c in 0 1 2 3 4; do echo "co_few.py levels $c"; done)"
 side 4 <<< "co_balance.py sums
 co_balance.py whole
 co_balance.py rims
+co_third.py sums
+co_third.py unlocked
+$(for s in 0 1 2 3 4 5 6; do echo "co_third.py patterns kelvin $s"; done; for s in 0 1 2 3 4; do echo "co_third.py patterns 1 $s"; done)
 $(for p in four five six; do for h in 0 10; do echo "co_few.py trade $p $h"; done; done)
 $(for A in 0 .3 .45 1 3; do for h in 0 10; do for e in 2 3; do echo "co_few.py alike four $e $A 10 0 .6 $h"; done; for e in 2 3 4; do echo "co_few.py alike five $e $A 10 0 .6 $h"; done; done; done)
 $(for t in 2.4 5 10 30; do echo "co_few.py alike five 4 .3 10 0 $t 0"; done; for A in .1 .15 .2; do echo "co_few.py alike five 4 $A 10 0 .6 0"; done)
