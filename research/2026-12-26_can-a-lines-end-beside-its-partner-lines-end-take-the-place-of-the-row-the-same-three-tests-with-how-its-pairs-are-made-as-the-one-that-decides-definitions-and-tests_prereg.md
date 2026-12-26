@@ -55,7 +55,7 @@ Why the vacuum should be filled with such pairs, or what holds a pair together: 
 - Sections 9CN, 9CO, 9CP, 9PG, 9PJ and 9CU of `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`.
 - 't Hooft, Topology of the gauge condition and new confinement phases, Nucl. Phys. B 190, 455 (1981), and Gor'kov and Rashba, Phys. Rev. Lett. 87, 037004 (2001): *from memory, not opened for this note.*
 
-## 8. Added 07:20Z: Q2098 fails, so I go on, with two more lines fixed before they are worked
+## 8. Added 07:13Z: Q2098 fails, so I go on, with two more lines fixed before they are worked
 
 **What came of Q2098** (07:10Z). Seven of the twelve plain parts lie between 0.48 and 0.63, as I expected. Three lie higher, up to 0.96: partner's ends that push each other hard. **And two are nought:** partner's ends at the ends of a seam with line ends that may not share a voxel. By my own rule in section 5 I go on.
 
@@ -70,3 +70,15 @@ Why the vacuum should be filled with such pairs, or what holds a pair together: 
 - Q2099b: "two and not one: with the odd fillings of Q2098, on Kelvin's foam, what the turns and the swaps of charge allow at rest has neither a plain pair nor a tie between a double end and its opposite; at the price where levels come to nought there are eight and not four, for every strength of the filling and of the cuts from 0.1 to 1"
 
 **What decides now.** If both hold, every filling made of such pairs fails test 2, in one of two ways: a rest that the price can not take away, or two electrons. If a plain part under 0.01 turns up with an even pair, a light electron is possible, and I go on.
+
+## 9. Added 07:19Z: Q2098b fails in one case of sixteen, and one more line, fixed before it is worked
+
+**What came of Q2098b** (07:15Z). Fifteen of the sixteen plain parts lie between 0.09 and 0.49, as said. In one, a seam with walls by area and a draw of 1000 crossings, the plain part is nought, with a pair that is *even* when light's plus and minus trade places. By the rule in section 8 I go on.
+
+**What it is, by hand.** That state changes sign under the half turn that swaps the pair's two ends. So there are four kinds of pair: even or odd under the trade of light's signs, and even or odd under that half turn. Only a pair that is even under both has a plain part that adds up at rest.
+
+**One proof for the other three** (*by hand*). A filling that changes sign under one of these is still an even vacuum, if the change of sign is taken along by a change of names: a quarter turn of phase for each double end, and the opposite quarter for its opposite. At rest a plain pair of two double ends, and a tie between a double end and its opposite, both change sign under that change of names, and under nothing else that goes with it. So neither is allowed. *A double end and its opposite stay apart and alike, and come down together.*
+
+- Q2099c: "four kinds of pair: at rest, on Kelvin's foam, a filling that is even both under the trade of light's signs and under the half turn that swaps a pair's ends allows a plain pair and a tie; each of the three other kinds allows neither, so that at the price where levels come to nought there are eight and not four"
+
+If this holds, no filling made of pairs of double ends that leaves all turns of the foam as they are gives one light electron by the price alone, whatever pushes or draws.
