@@ -16,7 +16,8 @@ Prereg-commit: `f1efa0d` (Q1868 to Q1880)
 
 - **A foam has one kind of place that fits.** Section 9CV left this: two electrons keep apart if their two crossings act on one thing that minds the order. One small part does that for four ways in and out, and no more. A voxel has some fourteen walls. At a corner of a foam just four seams meet, always at the same angle, and at that angle, and at no other, each way through turns the part by exactly half a turn. *As I read it,* the part is *Grant's* bond: "what if the bonds are fixed orientation/phase, and they remember the twist, but converge with 2 full rotations?"
 - **It works on every foam I tried, on one condition:** the electron's half unit of turning and its footprints run along the seams, from corner to corner, and not over the walls. The part needs the footprints, and the footprints need the part. Either alone goes wrong on every wall with an odd number of corners, which is half of all walls in a foam without order.
-- **Two, three and four electrons** keep apart on the two small pieces that I had fixed. *On a third piece, added after, four do not,* unless a lit seam holds its two halves together at least a quarter as firmly as the vacuum seems to.
+- **Two, three and four electrons** keep apart on the two small pieces that I had fixed. *On a third piece, added after, four do not,* unless a lit seam holds its two halves together at least a quarter as firmly as the vacuum seems to. **On the smallest whole foam,** five voxels with four seams at every corner, two and four electrons keep apart in ten draws of ten with nothing held by hand (*added after, with its own lines, section 5*).
+- **Put in as well, and not named here until 16:23Z:** what two *different* ends do at one and the same corner. They count a minus for their order, Pauli's rule for one place. My scripts have it from the start, this note did not say so. Without it the part would keep an electron away from its positron, too (section 10). With electrons alone nothing changes.
 - **The vacuum** stays full of such footprints, by 1.7 to 2.1 pairs a corner, on four foams, however light the thing is that turns at a corner. That needs some 3 to 7 kinds of particle, and 24 are known. *Sums with trial states, by one worker.*
 - **A catch that no line had asked for.** If the electron's charge stays in one voxel, the electron can not be light, at any price. *In a picture:* a half unit at a corner weighs next to nothing because the four seams pull it evenly to all sides. With its charge stuck in one voxel it has only three of the four, and their pulls do not cancel. **So the charge has to be shared by the four voxels round the corner.** It may simply go along: each time the half unit steps along a seam, the charge may end in any of the three voxels round that seam. Then nothing extra is needed. Or it steps by itself, and then strongly.
 - **What it would change.** Exclusion would still be set by hand, but as one small local part at a corner and no longer as a law for the whole vacuum. In return come three conditions, two on the electron and one on the voxel (section 10).
@@ -47,7 +48,7 @@ Kelvin's foam and three foams without order, 54 voxels each, 324 to 351 corners,
 
 ## 5. Two, three and four electrons (Q1872 to Q1874)
 
-**With nothing turning** (Q1872), on one voxel with four corners, with steps, ring moves and pairs of any number: the lowest 20 levels for a charge of 0 to 4 are those of electrons that exclude each other, to $10^{-13}$.
+**With nothing turning** (Q1872), on one voxel with four corners, with steps, ring moves and pairs of any number: the lowest 20 levels for a charge of 0 to 4 are those of electrons that exclude each other, to $10^{-13}$. *Here two different ends at one corner count a minus by hand (said at 16:23Z, section 10).*
 
 **With corners that turn** (Q1873, *it decides*). Halves at one corner also like to cancel among themselves, with a firmness A that is measured against K, what the vacuum pays for one ring's sign. *The vacuum's own A/K is 0.27 at the most* (0.16 if what turns there is heavy). The test is that of section 9CV: put one more minus in by hand for every trade. Electrons that exclude then share, and all spins alike must lie lowest. Ten draws of uneven strengths each, and the table says in how many it is so (*"2 of 2" where there were fewer*). *Held:* a lit seam costs 10 K if its two halves are not tied to each other. In the vacuum it is some 12 K, since such a seam is shut for everything that goes round.
 
@@ -72,6 +73,20 @@ Kelvin's foam and three foams without order, 54 voxels each, 324 to 351 corners,
 - **The third piece must be told with it.** With five corners and four electrons it fails in all ten draws, by up to 0.40 K. It passes in seven if a seam is held with 2 K, in all ten from 3 K on, or if the electrons' steps are 5 K or more. It has two ring moves for five corners, where a foam has 1.17 for each corner, so it is the piece that is held together least. *That is my reading, not a proof.* What it shows is that the signs alone are not enough: ring moves or firmly held seams are needed, too.
 - **Q1874 misses.** I had said that the sign of a trade gets lost at a firmness between 1 and 10 K. It is never lost, up to 30 K. It only fades, below half its size from 0.6 on, and from between 1 and 2 on if seams are held. *But the harder test goes earlier.* With nothing held, the fixed pieces pass at 0.45 and fail at 0.6 (four electrons) or 1 (two and three), and the five-cornered one goes between 0.1 and 0.45. With seams held as in the vacuum, two and three electrons are safe up to 1; four are up to 1 on six corners, and up to 0.45 on five. **So the margin over the vacuum's 0.27 is a factor of some one and a half to four,** and not the four to forty that the line allows.
 - *Added after:* that margin sets a size. What turns at a corner was taken as a ring half a seam in radius. A smaller ring is harder to turn: a third of a seam makes A/K 0.41, a quarter 0.55. *So whatever turns at a corner must reach out some third of a seam or more,* that is an eighth of the way from voxel to voxel.
+
+**On a whole foam** (*added after, 16:23Z; six lines fixed and pushed at 15:28Z, before the run:* `research/2026-12-26_do-electrons-keep-apart-on-the-smallest-whole-foam-where-every-corner-has-its-four-seams-definitions-and-tests_prereg.md`, commit `6c75aaf`; *co_smallest.py*). The pieces above have three seams at a corner at the most. A foam has four, and the rule reads all four. So I took the smallest foam there is: five voxels, each a tetrahedron that touches the four others, five corners, ten seams, ten walls, nothing outside. Some six million states with four electrons, all of them counted in. *Nothing is held by hand.*
+
+| line | what it says, in short | outcome |
+|---|---|---|
+| Q1881 | nothing turning, two and four electrons, with and without the extra minus: levels of halves that share or exclude | **holds,** all eight to $10^{-8}$ |
+| Q1882 | two electrons at A/K 0.3 | **holds,** 10 of 10 |
+| **Q1883** | *it decides:* four electrons at A/K 0.3, at least 9 of 10 | **holds,** 10 of 10 |
+| Q1884 | four electrons: at least 4 of 5 at 0.45, at most 1 of 5 at 1.5 | **holds,** 5 of 5 and 0 of 5. *Added after:* 3 of 3 at 0.6, 0 of 3 at 1 |
+| Q1885 | a trade never changes its sign up to 30 and falls below half its size between 0.3 and 2 | **holds,** below half from 1 on. At 0.3 it counts −0.95 and +0.95 |
+| Q1886 | a lit seam whose halves are not tied costs 3 K with nothing turning, and 1.5 to 3 K at A/K 0.3 | **misses, by a hair:** 3.009 K at 0.3. A corner that is harder to turn does not loosen a seam |
+
+- *So the five-cornered piece failed for its loose rims,* as I had read it, and not for the rule. Here every seam has its three walls, as in any foam, and that holds it with 3 K. The clause "unless a seam is held" belongs to pieces with a rim.
+- *What is left open:* a large piece, and a foam that does not close on itself.
 
 ## 6. The vacuum (Q1875 to Q1877)
 
@@ -162,11 +177,12 @@ Of thirteen, twelve hold and one misses. *Six of the twelve could hardly fail, a
 
 *New:*
 - the part, or the reading rule, at each corner; and steps alike on every seam;
+- **what two different ends do at one and the same corner** (*named only at 16:23Z; my omission*): they count a minus for their order, which is Pauli's rule for one place. The part and the reading rule mind the order in which seams are crossed, and not whose ends cross. So they count a minus also for an electron and its positron, or for two kinds of particle, that come to one corner by two seams. Left alone, that keeps them apart as well, and on a tiny piece the vacuum then lies 0.21 pairs a corner higher (−0.817 for −1.027), higher even than with no part at all (−0.927). A second minus for the order of two different ends undoes it. For two electrons it says that they can stand at one corner only if their halves cancel, one up and one down. *With electrons alone and never two at one corner nothing changes* (Q1873, Q1874, Q1881 to Q1886). *It is needed for the levels with pairs* (Q1872), *for the vacuum* (section 6, there for all 24 kinds) *and for the electron with its pairs* (section 7). Section 9CL has the same clause for voxels: "never two electrons are on one voxel, or a rule for those two is put in";
 - *on the electron:* its charge is not tied to one voxel but goes along with the half, or steps by itself with 0.64 pairs or more;
 - *on the electron:* its own pairs are set so that it keeps to light's speed;
 - *on the voxel:* it is not the voxel as a whole that turns in whole units, but something at each of its corners, a patch that four voxels share. It reaches out a third of a seam or more.
 
-*Gone, if it holds:* "two electrons never share a place" as a law for the whole vacuum. The good order of the foam, which an electron on walls needs. A voxel with weight at its rim, some two $\hbar c/d$ or more, which the footprints on walls ask for (section 9PO).
+*Gone, if it holds:* "two electrons never share a place" as a law for the whole vacuum (*what is left of it is a rule for one corner, 16:23Z*). The good order of the foam, which an electron on walls needs. A voxel with weight at its rim, some two $\hbar c/d$ or more, which the footprints on walls ask for (section 9PO).
 
 *What would follow for the picture in use:* the footprints would lie along the seams and not on the walls (sections 9PM and 9PN, the framings doc and the electron's page). *Nothing of that is changed yet.*
 
@@ -174,7 +190,7 @@ Of thirteen, twelve hold and one misses. *Six of the twelve could hardly fail, a
 
 - That our vacuum is built so. The part is put in, not found. Exclusion stays *set by hand* on the scorecard.
 - Why half units would run along seams while charge goes over walls.
-- The rule in a large piece. The small ones have four to six corners, one electron a corner at the most (Q1872 aside) and three seams at a corner where a foam has four.
+- The rule in a large piece. The small ones have four to six corners and one electron a corner at the most (Q1872 aside). Four seams at every corner have been tried on one foam only, the smallest (section 5).
 - The vacuum beyond trial states, and with light's own noise in it.
 - How the light line that joins the charge to the rest of the world changes when the charge goes along; that is counted as free here.
 - The two bounds of section 7 (0.64, and about half as readily) on other foams than Kelvin's. Without order I have looked at one case of each way, away from the bounds.
@@ -182,12 +198,34 @@ Of thirteen, twelve hold and one misses. *Six of the twelve could hardly fail, a
 
 ## 12. Slips, readers, sources, scripts
 
-- *Slips that my own lines or checks caught:* (1) an extra minus for every closed ring, found by Q1869, since voxels with an odd number of walls came out at −1; (2) the steps of a round trip multiplied in the wrong order in two scripts, which turned the sign of odd walls; (3) a search for lowest levels that lost copies of equal levels at charge 3, off by 0.70, *the same slip as in section 9CV*, now with a search that takes out what it has found; (4) a crash for odd charges, since one line has to leave the piece; (5) first a wave too long and then one too mixed in the test of momentum, now a third of a wave across the box; (6) my table first called Q1874 a hit.
+- *Slips that my own lines or checks caught:* (1) an extra minus for every closed ring, found by Q1869, since voxels with an odd number of walls came out at −1; (2) the steps of a round trip multiplied in the wrong order in two scripts, which turned the sign of odd walls; (3) a search for lowest levels that lost copies of equal levels at charge 3, off by 0.70, *the same slip as in section 9CV*, now with a search that takes out what it has found; (4) a crash for odd charges, since one line has to leave the piece; (5) first a wave too long and then one too mixed in the test of momentum, now a third of a wave across the box; (6) my table first called Q1874 a hit; (7) a rule that is in the scripts and was not in this note until 16:23Z, what two different ends do at one corner (section 10).
 - *Not foreseen in the test note:* the catch of section 7, the five-cornered piece, the size of what turns. At first I had only the charge that steps by itself, and took its 0.64 pairs for something that has to be put in. It does not: going along is enough (14:46Z).
 - *Who has read it:* nobody yet. A second reader goes over it before Grant hears of it.
 - *Not new:* a part whose states follow Dirac's rule of signs at places with four contacts makes ends exclude (Ryu 2009, section 9CG). The rule for space cut into tetrahedra, of which a foam is the mirror image (Chen and Kapustin 2018, <https://arxiv.org/abs/1807.07081>). That ordinary parts can have ends that exclude (Levin and Wen, <https://arxiv.org/abs/cond-mat/0302460>). That a wave with half a unit on a closed ball can not be free of energy. *Mine* is only what follows for a foam of voxels, with half units and footprints along its seams and the charge in the voxels, and it may well be known.
-- *Scripts and outputs:* `research/2026-12-23_spherical-voxel-working-scripts/corners/` (co_all.sh, some 20 minutes on four cores): co_rule.py for section 4, co_few.py for section 5, co_balance.py for section 6, co_electron.py for section 7, co_table.py reads all lines out, co_picture.py draws. co_third.py for the third sort. *Everything has been run twice from nothing: 152 files, all numbers alike to $5\times10^{-14}$ (15:11Z).*
+- *Scripts and outputs:* `research/2026-12-23_spherical-voxel-working-scripts/corners/` (co_all.sh, some 20 minutes on four cores): co_rule.py for section 4, co_few.py for section 5, co_balance.py for section 6, co_electron.py for section 7, co_table.py reads all lines out, co_picture.py draws. co_third.py for the third sort. *All of that has been run twice from nothing: 152 files, all numbers alike to $5\times10^{-14}$ (15:11Z).* co_smallest.py for the whole foam of section 5, added at 16:23Z.
 
-## 13. Next
+## 13. By hand: the road that was still owed, and what the part could be made of
 
-A second reader, blind. If it stands: which hardware does the reading, or what holds the part that is left over, and what makes the electron's own pairs just strong enough for light's speed. *Still owed from question 154:* a yes or no on each seam that its three voxels read (point V10).
+*Added after, 16:23Z. Pencil work, no lines fixed, no such part found.*
+
+**The road that was owed** (point V10 of the independent check of section 9CU, 08:58Z): footprints on the walls, as before, and a yes or no on each seam that its three voxels read.
+
+- *It does what the check says.* Light a wall if an odd number of its seams say yes. Let all sets of answers count alike. Let each voxel count a minus for certain pairs of its own yes seams. Added up over all answers that is the vacuum of section 9CL, told place by place. *Those are its three rules.*
+- *But it is no maker.* A crossing touches its wall, that wall's seams and the two voxels. Two walls of one voxel need not have a seam in common; the six squares of Kelvin's voxel have none. If the crossings of three such walls act on nothing in common but halves that cancel (which do not do it, section 9CV), their order leaves no mark, and two electrons that change places through them share. So each crossing would have to read the answers along a closed line round the voxel, over seams that it does not touch. That is no less than reading the other lit walls.
+- **So on walls a voxel has to do it as a whole, for all of its fourteen walls. A corner does it for four seams.** That road is closed as a way to leave the footprints on the walls.
+
+**Would the vacuum take up the rule by itself?** That is question 156 of its own, with six lines fixed before the run (`research/2026-12-26_does-a-vacuum-of-half-units-settle-on-exclusion-by-itself-at-the-corners-of-a-foam-definitions-and-tests_prereg.md`, commit `e437515`).
+
+**What the part has to do, in a picture.** Take the terminal box of a motor. Swap two of its live leads, and the motor runs backward. A corner has to do the same with its seams: swap two lit ones and its state turns over, with two, three or four of them lit. *That is all of the rule.* Two halves tied to nought turn over for two lit seams. For three no tie of halves can, since a half has only two states, and that is why ties fail with three electrons.
+
+**Three parts that would do it** (*each checked by a small sum of all orders of two crossings*). Each has one minus of its own, and that minus is put in. Parts that only store energy and give it back have none, and then everything counts plus in the lowest state (*standard*).
+
+- *A half unit that sits at every corner* and is turned by a third at each crossing. Its minus is the full turn. That is *Grant's* bond as I read it. It leaves one two-state part over at each corner, and a new voxel brings three corners, an odd number of half units, so it can not come in alone.
+- *A pointer that stands at one of the four seams* and clicks on by a third of a turn, with a minus if it stands at the seam that is crossed. Its minus is the short circuit, a wave that comes back upside down. It has whole units only, and a new voxel can come in alone (section 9CJ, there for a voxel with four ports). *A likeness, no more:* a third of a turn about a seam moves on the three voxels round it, so the four places can as well be the four voxels round the corner, the same four that have to share the electron's charge.
+- *A node that holds one charge more or none, and a phase of nought or half a turn.* The first seam changes nothing, the second moves the charge, the third shifts the phase, the fourth does both, each of the last three with a quarter of a cycle, forward when a half unit comes in and back when it leaves. Its minus is one charge carried round half a flux quantum.
+
+None of them is found in anything we know of the vacuum. *Which one,* and whether what is left over at a corner can be held or got rid of, is the next thing to ask.
+
+## 14. Next
+
+A second reader, blind. If it stands: which hardware does the reading, or what holds the part that is left over, and what makes the electron's own pairs just strong enough for light's speed.

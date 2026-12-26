@@ -340,7 +340,7 @@ def trade(name, A, hold=0.):
     pairs = sorted({tuple(sorted(p)) for h in hops for p in h[:2]})
     out = {}
     for unit, up2 in ((1, 2), (0, 0)):
-        h = Halves(x, list(itertools.combinations(range(x.n), 2)), up2)
+        h = Halves(x, pairs, up2)                       # only the three places that the trade goes through
         still = h.rings(np.ones(len(x.walls))) + A * h.turning() + hold * h.untied()
         state, gap = {}, []
         for P in pairs:
