@@ -84,8 +84,8 @@ for i, ax in enumerate((number, steps, pull)):
             good = says[i].startswith("yes")
             fig.text(left + 0.079, y, "✓" if good else "✗", family="DejaVu Sans", fontsize=13, va="center", color=GOOD if good else BAD)
         fig.text(left + 0.094, y, says[i], fontsize=11, va="center", weight="semibold")
-fig.text(0.045, 0.083, "The far end: no way of finishing the row for the electron alone gets rid of the partner waves. A whole family of 15 or 16 at one star point might, "
-         "but that is unproven.", fontsize=11, va="center")
+fig.text(0.045, 0.083, "The far end: no ending for the electron alone gets rid of the partner waves. Nor does one star point for its whole family: "
+         "a strong one only takes a stage off the row.", fontsize=11, va="center")
 fig.text(0.045, 0.036, "By a mean reckoning on a cubic net, for one kind of particle at a time. A beat is 5.6×10¹² GeV for voxels 3.5×10⁻²⁹ m apart. No voxel size is agreed. Known physics "
          "with a row put in,\nno evidence for voxels.", fontsize=9.5, color=SOFT, linespacing=1.4, va="center")
 fig.savefig(os.path.join(HERE, "can_a_port_build_the_transformer.png"), facecolor="white")

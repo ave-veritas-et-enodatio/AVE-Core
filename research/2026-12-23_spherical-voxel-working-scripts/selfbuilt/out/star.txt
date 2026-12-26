@@ -1,0 +1,6 @@
+ties of one lepton and three quarks that keep color, the weak force and charge: QQQL, QQue, QQdn, QudL, uude, uddn
+six sorts have six phases of their own; the ties leave 2 free
+they are charge's (its weak share left out) and quarks less leptons: True
+  charge: rest over all sixteen ['0', '0', '0', '0', '0', '0'], without the right neutrino ['0', '0', '0', '0', '0', '0']
+  quarks less leptons: rest over all sixteen ['0', '0', '0', '0', '0', '0'], without the right neutrino ['-1', '-1', '0', '0', '0', '0']
+without the right neutrino: 4 ties, 2 phases free, the same two

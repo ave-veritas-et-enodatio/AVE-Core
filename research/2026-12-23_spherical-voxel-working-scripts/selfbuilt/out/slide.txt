@@ -1,0 +1,13 @@
+even factor, grid 16: the even row gives way once a slide of one length costs under 0.2077 beats, 188 J; at the trial's steps (slide 0.448) 0.2346 would balance; the balancing stiffness grows all the way, so no place of rest
+    at the trial's steps the levels have given up 0.0444 beats a place, 40.1 J; seats just soft enough hold 0.0417, 37.7 J; slope checked by differences 1.000000
+even factor, grid 24: the even row gives way once a slide of one length costs under 0.2078 beats, 188 J; at the trial's steps (slide 0.448) 0.2346 would balance; the balancing stiffness grows all the way, so no place of rest
+    at the trial's steps the levels have given up 0.0444 beats a place, 40.1 J; seats just soft enough hold 0.0417, 37.7 J; slope checked by differences 1.000000
+even factor, grid 32: the even row gives way once a slide of one length costs under 0.2078 beats, 188 J; at the trial's steps (slide 0.448) 0.2346 would balance; the balancing stiffness grows all the way, so no place of rest
+    at the trial's steps the levels have given up 0.0444 beats a place, 40.1 J; seats just soft enough hold 0.0417, 37.7 J; slope checked by differences 1.000000
+straight line, grid 16: the even row gives way once a slide of one length costs under 0.1814 beats, 164 J; at the trial's steps (slide 0.420) 0.1781 would balance; the balancing stiffness falls all the way, so one place of rest
+    at the trial's steps the levels have given up 0.0317 beats a place, 28.7 J; seats just soft enough hold 0.0320, 28.9 J; slope checked by differences 1.000000
+straight line, grid 24: the even row gives way once a slide of one length costs under 0.1814 beats, 164 J; at the trial's steps (slide 0.420) 0.1781 would balance; the balancing stiffness falls all the way, so one place of rest
+    at the trial's steps the levels have given up 0.0317 beats a place, 28.7 J; seats just soft enough hold 0.0320, 28.9 J; slope checked by differences 1.000000
+straight line, grid 32: the even row gives way once a slide of one length costs under 0.1814 beats, 164 J; at the trial's steps (slide 0.420) 0.1781 would balance; the balancing stiffness falls all the way, so one place of rest
+    at the trial's steps the levels have given up 0.0317 beats a place, 28.7 J; seats just soft enough hold 0.0320, 28.9 J; slope checked by differences 1.000000
+an electron on 15 places a side with a joint of 174.1 GeV: 0.517 MeV; one per cent more slide -11.5 per cent, one per cent less +13.0

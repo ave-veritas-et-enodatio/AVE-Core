@@ -1,6 +1,6 @@
 # A port can allow 28 stages but not choose them. The strong and the weak steps settle by themselves once voxels are joined, if something pulls hard enough. No ending for the electron alone is free of partners. Result
 
-**Date:** 2026-12-26, 01:25Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-26, 01:25Z by the clock, corrected in one point at 01:37Z (section 5) · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine*. **Nobody has checked it.** Paper only: levels of small tables of numbers that stand still, and least energies found by going downhill. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
 **Test note:** `research/2026-12-26_would-a-port-build-the-electrons-row-of-waves-by-itself-what-sets-the-28-stages-do-filled-levels-choose-the-strong-and-the-weak-step-and-is-there-an-ending-that-leaves-no-partner-wave-definitions-and-tests_prereg.md` (commit `308101dc`, before any script ran).
 
@@ -16,7 +16,7 @@
 - **That is the work of the walls.** One voxel by itself ties its places two by two and keeps no half at its ends. Joined to others it makes the arrow, once the walls grip with more than about a quarter of the net's own strength. So on *Grant's* question, in this reckoning the half turn is **emergent at the junctions**. Three things have to be there already: the places, an even tie, and the pull.
 - **The pull is the weak spot.** It has to lie in a window 4 per cent wide, and 1 per cent more makes the electron 56 times lighter. Color pulls 37 times too weakly and light 156 times. So this explains the shape of the electron's weight and not its size.
 - **There is a rival I had not thought of.** If a step can carry a phase, another pattern comes first, and it has no light halves. For steps that are plain numbers, such as a distance, there is no such rival.
-- **The ending: none for the electron alone.** Of seven ways to finish the row five fail, one works for the right neutrino's partner only, and one, a strong tie of many waves at once, has to take a whole family, 15 or 16 waves. Whether that works in three directions nobody has shown.
+- **The ending: none for the electron alone.** Of seven ways to finish the row five fail, one works for the right neutrino's partner only, and one, a strong tie of many waves at once, has to take a whole family, 15 or 16 waves. *Corrected 01:37Z:* I had left that last one open. It is the node of sections 9HB and 9DQ, which this branch had worked before, and it does not come free either: strong, it only makes the row a place shorter, with the partners back at the new end.
 
 ## 2. What sets the 28 stages?
 
@@ -27,7 +27,7 @@
 | Light's line | An upper end, no choice: it is full at 12 to 15 places a side, 24 to 30 in all (section 9DM) |
 | The electron's weight | Fixes no number, only number and pull together. With the coat's joint it asks for 1.017 of the pull that fits with 11 places a side, 1.009 with 13, 1.003 with 15 and 0.999 with 17. With 9 a side the two partners would tie to each other before (section 4). It is measured and put in |
 | Odd or even | The energy can not tell them apart. But a piece that the weak force has cut needs an odd number (section 9ZD). So it would be 26 or 30, twice 13 or twice 15, and not 28. I keep the name |
-| A count that is kept exactly | The only sort that could. Leads *by head*: whole lines of magnetic flux through the port, one light wave for each; a gyrator in whole units, from the thread on spin; the size of a family. **None of them names 28** |
+| A count that is kept exactly | The only sort that could. Leads *by head*: whole lines of magnetic flux through the port, one light wave for each; a gyrator in whole units, from the thread on spin (*since, by its hand:* whole only in a line with one wire, with two alike wires it is a free setting); the size of a family. **None of them names 28** |
 
 **Why it has to be the same everywhere.** The light half sits on every second place counted from its end. In a voxel with one place more, the end lies on the other set, and the wave that comes by piles up there. In a block with one such voxel in 64, that half runs at 0.36 of light's speed and the other half at 0.9999. One in 216 still takes it to 0.64. That is with ties that count only the difference between a place and the same place next door. If the lone place keeps its whole tie, the miss is 0.13 per cent for one voxel in 64, and with one place less 2.3 to 2.7 per cent. As a rule: the half is slowed by the share of odd voxels times 104 to 121 in the first case and times 0.09 in the mildest. The electron's top speed is allowed to miss light's by $10^{-19}$ (row 236). **That leaves room for one odd voxel in $10^{18}$ to $10^{21}$.** An energy that merely prefers 28 would have to prefer it that sharply.
 
@@ -77,9 +77,20 @@ The rule is that of a carbon chain, which buckles into short and long bonds by i
 | The two partners tie to each other | Comes by itself 1.8 per cent over the pull that fits. The W gets $10^{10}$ GeV and more | **no** |
 | The weak label changes in 28 small steps | With ties as strong as the coat the partners weigh 408 to 747 GeV, and up to 1,900 at the most that the W allows, where about 1,000 are asked for. But the W gets copies, the lightest at 904 GeV at most. They shift the W's and Z's own grip by S = 1.5 and more, where $0.05\pm0.08$ is measured (*published*) | **no,** as long as the halves sit at the ends, which is what the transformer is for |
 | A coat of pairs on one partner | It does not keep charge. The right neutrino's partner has none. It can be as heavy as one likes, and the light half at the other end gets less than $10^{-7}$ of the coat | **only the neutrino's** |
-| A strong tie of many waves at once | It has to keep every count. Of 63 ways to pick from the six sorts of one family three do: the right neutrino alone, the fifteen others, all sixteen | **open,** for a whole family only |
+| A strong tie of many waves at once | It has to keep every count. Of 63 ways to pick from the six sorts of one family three do: the right neutrino alone, the fifteen others, all sixteen | **not for free** (*corrected, see below*) |
 
-**In words of a motor drive** the last one is a star point. It carries no net current only if every phase of a balanced set is tied to it. The electron alone brings −1. The balance is the electron's −1, three times up at +2/3 and three times down at −1/3, and the neutrino's nought. **So an electron's transformer can not end by itself. It would have to end together with its quarks'.** That the charges of a family balance is known. That it decides how a row can end is what this step adds to our picture.
+**In words of a motor drive** the last one is a star point. It carries no net current only if every phase of a balanced set is tied to it. The electron alone brings −1. The balance is the electron's −1, three times up at +2/3 and three times down at −1/3, and the neutrino's nought. **So an electron's transformer can not end by itself. If it can end at all, then only together with its quarks'.**
+
+**Corrected 01:37Z: this branch had worked that star point before, and I had missed it.** I had called it open, and what this step adds. It is neither. Section 9HB has it as a *node*, a voxel in which one wave from each of four strands ends at once, "Kirchhoff's current law with nothing going out". It has the sixteen waves of a family too. Sections 9HC and 9DQ to 9DS then tried it out.
+
+- *On one voxel it works.* All waves are bound into one lowest state, and nothing is left over.
+- *Between voxels a weak one does nothing.* A stronger one makes neighbors fall in step. Then most of color's waves, or else the W and the Z, weigh about as much as a hop.
+- *A still stronger one takes its own place out of the row,* whatever it is made of. The row is then one place shorter, and the partners sit without weight at its new end. A row that builds itself gives no other answer (*by head*), since a shorter one settles like any other. And of 15 places a side 14 are left. An even number ties the electron's light half to its partner, by 0.0019 beats at 14 places, some $10^{10}$ GeV. So the port would need 16 a side, the last one held.
+- *What is left:* a strip at the strong edge, 1 per cent of the strength wide or 0.03, into which only a run could look. And large rotors, one for some 5,000 voxels, which take two rules put in by hand.
+
+**So none of the seven endings is free.** The weak force stays the picture's open conflict, as those sections say.
+
+*What such a tie is made of, by count* (*added 01:29Z, on a hint of the thread on spin*). That thread has a bundle that light and color do not notice, one line's end on each of the four strands. In waves it is one lepton and three quarks of three colors, spins adding to nought. By script (sb_star.py) just six such ties keep color, the weak force and charge. Together they leave two phases free, charge's and that of quarks less leptons. Both add up to nought over all sixteen waves of a family, and without the right neutrino the second one does not. So ties of this one form can serve all sixteen and not the fifteen.
 
 *Published* on that star point: in one direction it works, for four waves whose charges balance, with a tie of 5.7 hops (arXiv 2202.12355). In three directions a phase that would do it is seen for eight kinds with three colors, and its limit for fine nets is open (arXiv 2511.22678, 2604.02424). Under stated conditions the light waves still come in both hands (arXiv 2603.15985).
 
@@ -125,15 +136,17 @@ For one voxel and one kind of particle, at $3.5\times10^{-29}$ m.
 | *The even tie* | 0.265 beats a step | in the vacuum | nothing | put in |
 | *A border between arrow up and arrow down* | $10^{60}$ J a square meter | in the border | nothing | none may be in sight |
 | *An electron on it* | nothing | its 0.511 MeV, at the joint | nothing | none |
+| *A row that snaps to a stop at the trial's steps* (*added 01:37Z,* for each place) | 0.044 beats, 40 J, given up by the filled levels | at most 0.042 beats, 38 J, in the seats | at least 0.003 beats, 2 J, at the stop | none in the sum. What holds the seats and what the stop is, nothing here names |
 
 ## 9. What I got wrong, what I added, what comes next
 
+- **I had called the star point open and asked for it as the next step.** Sections 9HB, 9HC and 9DQ to 9DS had worked it hours before, on this branch, and neither my test note nor my first text names them. I found it when I followed the hint of the thread on spin. No line changes by it: Q2275 is a count, and it holds.
 - **I had mixed two marks.** My first text set the row's 108.7 dB, which count from one beat, beside the electron's 110.6, which count from 174 GeV. From one beat an electron is 320.9 dB down. An independent check found the same slip in section 9UC in the same night, and I saw mine by it. So I added the joint (sb_joint.py), and with it the last column but one of section 4 and what the weight says about the number.
 - **I had missed the rival with a phase.** My line asked for patterns that repeat after 2, 3 or 4 places, and this one is the same at every place. I had fixed the steps as plain numbers, "so that a film run backwards looks the same", and only then asked what follows if one drops that. It changes the answer for any pull that comes from swapping waves.
 - **The cut, first try.** I took its two steps one at a time and found that it stays open up to 1.38 times the pull. Taken together they tie from 1.018 on. The line holds because of the second, right, reckoning.
 - **The label in small steps is not dead by weight alone.** I had reckoned with ties as strong as the coat. Section 9HC allows twice that, and over 28 steps this comes to 1,900 GeV. What stands against it is S, which I added afterwards. A half that leans over the label's steps by the right 1.3 per cent would cancel S (*by head*), so for other rows than ours it is not closed.
 - **Added after the lines were fixed:** the joint, steps with a phase, uneven filling, how firmly voxels must be joined, how much even tie is needed, the borders, the own tie's swing, S.
-- **Next, if it is wanted:** the star point. On one voxel, can a tie that keeps every count leave the 16 partners of a family with one lone lowest level and nothing else near it? That is a small table of numbers, still paper. If the answer is no, the row has no clean end at all and the weak force stays the picture's open conflict (question 274).
+- **Next, if it is wanted:** *not* the star point (*corrected*), but the open item of the ledger, what pulls. By section 3 it has to be something that shifts, since a tie that swaps waves brings the rival. In circuit words the row is an interleaved winding, left, right, left, right, and it gets its arrow when all the right coils slide along it a little. *Added 01:37Z, a quick sum (sb_slide.py):* say a tie falls by the same factor for each equal distance. Then the even row gives way as soon as a slide by the length over which a tie falls to 1/e costs less than 0.21 beat, 188 J. But it does not come to rest at the trial's steps. It snaps through, like a relay's armature whose pull grows while the gap closes, until something stops it. **That could take away the narrow window of section 4:** the stop would set the two steps then, and not the pull. One per cent more slide makes an electron 12 per cent lighter, and one per cent more pull 56 times. What holds the seats, what the stop is, whether pairs snap first and whether the cut stays open is not worked.
 
 ## 10. What it does not show
 
@@ -145,6 +158,6 @@ That there are voxels, that a port has places in a row, or what they are made of
 
 ## 12. Where things are
 
-Scripts in `research/2026-12-23_spherical-voxel-working-scripts/selfbuilt/`: sb_row.py (shared), sb_number.py, sb_odd.py, sb_steps.py, sb_rivals.py, sb_map.py, sb_open.py, sb_cut.py, sb_joint.py, sb_ends.py, sb_ledger.py, sb_check.py, sb_picture.py; `sb_all.sh` runs them in four parts, some three minutes on four cores. Outputs in `out/`. Picture: can_a_port_build_the_transformer.png.
+Scripts in `research/2026-12-23_spherical-voxel-working-scripts/selfbuilt/`: sb_row.py (shared), sb_number.py, sb_odd.py, sb_steps.py, sb_rivals.py, sb_map.py, sb_open.py, sb_cut.py, sb_joint.py, sb_ends.py, sb_star.py, sb_slide.py, sb_ledger.py, sb_check.py, sb_picture.py; `sb_all.sh` runs them in four parts, some three minutes on four cores. Outputs in `out/`. Picture: can_a_port_build_the_transformer.png.
 
 Nothing here is a ruling.
