@@ -1,7 +1,8 @@
 # The row of waves that isolates the electron's two halves needs no voxels in good order, and light's noise does not spoil it. But its filled levels push voxels out of their places 8 to 15 times harder than light holds them
 
 **Date:** 2026-12-25, 22:25Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
-**Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: levels of fixed nets by linear algebra, and closed formulas. No engine, nothing stepped in time, no file on `main` edited, no claim minted. **Nobody but me has checked any of it.**
+**Lane class:** result note, hypothesis level, *mine*. Paper only: levels of fixed nets by linear algebra, and closed formulas. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+**Corrected 2026-12-26, 00:53Z, after an independent check: section 13.** The main result stands: the row needs no voxels in good order, and brings one light electron and no second. What changes: 125 to 139 dB and 110.6 count from two different marks; the 8 to 15 times of the title are for one bubble with its neighbors held fast, and with all of them free it is 15 to 33; a stiffer hold alone would not be enough; and by the letter of the rule fixed beforehand the answer came out undecided. No person has checked it.
 
 Prereg-file: `research/2026-12-25_does-the-row-of-waves-that-isolates-the-electrons-two-halves-need-voxels-in-good-order-voxels-as-they-fell-two-kinds-of-tie-lights-noise-and-the-push-of-its-filled-levels-definitions-and-tests_prereg.md`
 Prereg-commit: `d796af3b6` (twelve lines, Q1430 to Q1441, before any script of this step).
@@ -16,11 +17,11 @@ Prereg-commit: `d796af3b6` (twelve lines, Q1430 to Q1441, before any script of t
 
 ## 1. In short
 
-- **The row needs no pattern.** On voxels that lie as they fell, four ports or bubbles, 14 places isolate the electron's halves by 60 dB at rest, just as with no net at all, and just as well in flight. The noise of light and of the other known forces takes nothing away. With it 14 places give 63 to 66 dB on bubbles, and 28 places 125 to 139 dB, where the electron asks for 110.6.
+- **The row needs no pattern.** On voxels that lie as they fell, four ports or bubbles, 14 places isolate the electron's halves by 60 dB at rest, just as with no net at all, and just as well in flight. The noise of light and of the other known forces takes nothing away. With it 14 places give 63 to 66 dB on bubbles, and 28 places 125 to 139 dB, where the electron asks for 110.6. *(Two different marks: section 13, 1 and 2.)*
 - **There is one light electron and no second.** The first odd wave of the net comes only when the row reaches 1.9 to 2.4 beats, by the kind of tie. The trial's row reaches to 0.89. Among 768,000 bubbles and 264,000 four-port voxels there is none that brings one.
 - **It works by a ratio and not by a balance.** What isolates is how much stronger one step is than the other. The place of zero may be off by 0.8 beat either way. An electron tied directly needs its zero right to $10^{-16}$ beat (*arithmetic*).
-- **It has a price, and that is a mark against it.** Each place of the row has filled levels of its own, and they push voxels out of their places. 24 kinds of particle with 28 places each push with 4,200 to 7,900. Light and all waves like it hold with 508. So the row fits voxels that something else holds still. On voxels that are free to move it throws the foam apart, unless something that nobody has named holds them.
-- **A shorter row does not get round that.** The best one I found has 9 to 11 one-way steps, and still pushes twice as hard as light holds (*added after*).
+- **It has a price, and that is a mark against it.** Each place of the row has filled levels of its own, and they push voxels out of their places. 24 kinds of particle with 28 places each push with 4,200 to 7,900. Light and all waves like it hold with 508. So the row fits voxels that something else holds still. On voxels that are free to move it throws the foam apart, unless something that nobody has named holds them. *(Worse than that, and a hold alone is not enough: section 13, 3 and 4.)*
+- **A shorter row does not get round that.** The best one I found has 9 to 11 one-way steps, and still pushes twice as hard as light holds (*added after*). *(4 to 5 times: section 13, 3.)*
 - **It does not allow larger voxels.** The Crab's electrons still ask for a cube under some $2\times10^{-32}$ m.
 - **The electron does not need question 210.** A tie by a contact's area alone serves it as well as area over gap, with a row and without one. Light still leans on that question.
 - **Of the twelve fixed lines five hold whole, six hold in part, and one fails in its figures, on the good side.** No miss changes what its line was for.
@@ -96,9 +97,9 @@ In standard words: a domain-wall fermion whose Wilson term is a graph Laplacian 
 ## 6. The push, and two ways round it (*added after*)
 
 - **Where it comes from.** Each place is a full set of filled levels, and they lie lower when voxels lie less evenly. 28 places push 28 times as hard as one electron without a row.
-- **A shorter row.** With one-way steps the isolation is no longer set by the ratio of two steps but by the step against the noise. The step may not be too large either, or the net's other waves carry the leak along. In between, at best, a place gives 8 to 9 dB with the noise of the left half and 12 to 13 with light's. So 9 to 11 places would do in place of 28. They push with 1,100 to 1,400, and light holds with 508. **That is still 2 to 3 times too much.** It would also part with section 9TE, where 1/137 asks for 13.6 waves on each side of a port.
+- **A shorter row.** With one-way steps the isolation is no longer set by the ratio of two steps but by the step against the noise. The step may not be too large either, or the net's other waves carry the leak along. In between, at best, a place gives 8 to 9 dB with the noise of the left half and 12 to 13 with light's. So 9 to 11 places would do in place of 28. They push with 1,100 to 1,400, and light holds with 508. **That is still 2 to 3 times too much** *(4 to 5 times: section 13, 3)***.** It would also part with section 9TE, where 1/137 asks for 13.6 waves on each side of a port.
 - **A counterweight.** Computer runs of the strong force have the same trouble and put in a second row by hand, of waves that count the other way: it "is designed to cancel the contribution of the heavy fermions" ([Unquenched domain wall quarks with multi-bosons, 2002](https://arxiv.org/pdf/hep-lat/0204019)). Worked here, with a like row tied into a ring, all but 0.1 beat of the sea goes, and all but 0.2 of the push. But in nature that would be a second row as long as the first for each kind, with the electron's levels and light's sort of noise. Nothing hints at it.
-- **What has to be true** for a row in a foam: voxels are held at least 8 times more stiffly than light does it, or there is a counterweight. *Section 9WC* has the smaller form of this from one electron's filled levels.
+- **What has to be true** for a row in a foam: voxels are held at least 8 times more stiffly than light does it, or there is a counterweight *(15 to 33 times, and something that holds its size as well: section 13)*. *Section 9WC* has the smaller form of this from one electron's filled levels.
 
 ## 7. The tie by area alone, without a row
 
@@ -138,7 +139,7 @@ So the two are not twins. The mix goes with a vacuum that keeps an order all thr
 
 - **Where the odd waves start.** I had taken it from the cubic net, at twice the tie. Without order it is three times the tie, because the odd waves of a cubic net need its straight lines.
 - **How the noise acts.** I had allowed the even row to lose up to 2 dB. It gains.
-- **Which draw is typical.** With 28 places single draws lie 40 dB apart, all on the good side.
+- **Which draw is typical.** With 28 places single draws lie 40 dB apart, all on the good side. *(Because light's noise happens to sit near a nought of the leak: section 13, 5.)*
 - **A first idea of today,** one half on each face of a wall, was wrong. Each face has both halves (commit `ef7c69c1b`).
 
 ## 11. What it does not show
@@ -153,7 +154,25 @@ So the two are not twins. The mix goes with a vacuum that keeps an order all thr
 
 ## 12. Next, if it goes on
 
-What holds voxels in place is now asked from three sides: the electron's own tie (section 9UB), all known waves together (section 9WC) and the row. The test I would take next is whether anything in the model can hold a voxel at least 8 times more stiffly than light's noise does. If not, the row goes, and with it the only barrier found so far that needs neither a pattern nor a trim.
+What holds voxels in place is now asked from three sides: the electron's own tie (section 9UB), all known waves together (section 9WC) and the row. The test I would take next is whether anything in the model can hold a voxel at least 8 times more stiffly than light's noise does *(15 to 33 times, and its size too: section 13)*. If not, the row goes, and with it the only barrier found so far that needs neither a pattern nor a trim.
 
 **Scripts:** `research/2026-12-23_spherical-voxel-working-scripts/stages/`: `st_lib.py` (the row, folded at its middle and solved from there, checked against whole matrices to $10^{-13}$), `st_start.py`, `st_noise.py`, `st_flight.py`, `st_pace.py`, `st_sea.py`, `st_direct.py`, `st_short.py`, `st_pictures.py`, `st_mknote.py`; outputs in `out/`. The nets are those of section 9UB. All of it takes some 25 minutes on four cores.
 **Read today:** [RBC and UKQCD, 2007](https://arxiv.org/pdf/0705.2340); [Agarwala and Shenoy, 2017](https://arxiv.org/pdf/1701.00374); [Unquenched domain wall quarks with multi-bosons, 2002](https://arxiv.org/pdf/hep-lat/0204019); [The Möbius domain wall fermion algorithm, 2012](https://arxiv.org/pdf/1206.5214), "The Pauli-Villars term is doing its job by canceling all the heavy cut-off modes in the interior".
+
+## 13. What an independent check corrects (2026-12-26, 00:53Z by the clock)
+
+The thread that checks this branch reran every script of this step and worked the main points with code of its own, twice. All stored outputs came back exactly. I agree with every point. Those with a star I have worked again by a few lines of my own (`stages/st_corrections.py`, `out/corrections.json`). The others are the checker's, and I have not repeated them.
+
+| | I wrote | what holds |
+|---|---|---|
+| 1* | 28 places give 125 to 139 dB, "where the electron asks for 110.6" | **Two different marks.** 125 to 139 dB count from one beat, 110.6 from 174 GeV. From one beat of a $4.0\times10^{-29}$ m cube down to the electron it is 319.7 dB. As run, with 28 like steps in one row, the electron would weigh $5.5\times10^{14}$ to $2.8\times10^{15}$ eV |
+| 2* | (the note did not say it) | It takes **a joint of 174 GeV in the middle** (section 9DP), and the two partner waves at that joint have to be gone. Nobody has shown how (section 9DQ). Then 14 places a side give 0.3 to 1.3 MeV, that is 115 to 103 dB under 174 GeV, for a zero shifted by 0.03 to 0.09 beat: right for an electron, with no margin. **With no noise at all the weight is exactly nought,** because an even row's light wave has no share at its fourteenth place. 13 a side give 3.05 MeV at rest and 15 a side 0.51. So whether the number is odd or even has to be said, and with an even one the noise makes the whole weight. With the partner waves left in, the row stops at 60 dB (*the checker's figure*) |
+| 3* | light and its like hold with 508, the row pushes with 4,200 and 7,900, so 8 to 15 times | That is one bubble moved while all others lie still. **With all of them free it is 15 times** with the tie by area **and 33 times** with area over gap (16 and 54 bubbles in good order; the checker has 15 and 30). The best short row is then 4 to 5 times too much. All that is for the body-centered foam. It does not carry over to voxels as they fell |
+| 4* | what has to be true: a stiffer hold | Needed and **not enough.** With the row's levels a bubble goes downhill from the first step. Pushed a tenth of the spacing toward its neighbor, light and its like take 2.5 beats and the row's levels give 21; at half the spacing 97 against 560. So the question is what holds a voxel's place **and** its size |
+| 5 | the row needs no trim, and noise takes nothing from it | That goes for the bound: never under 59.0 dB for 14 places and 112.7 for 28, as long as the zero is off by less than 0.8 beat. **The weight itself follows the noise and the ratio of the steps,** by 1.6 and by 11 to 15 per cent for one per cent. The 139 dB are a near miss: an even row of 28 without a joint passes nought at a shift of 0.0438, and light's noise makes 0.043 |
+| 6 | title and section 9UC: it needs none | **By the letter of the rule fixed beforehand the answer came out undecided.** Section 4 says so, the title and section 9UC did not |
+| 7* | needing a hold is the row's price | With a tie by area over gap of 0.7 or more, 24 electrons without any row already loosen the body-centered foam: 24 filled seas push up to 1.16 times as hard as light and its like hold. With the tie by area it is 0.54 |
+| 8 | the row fits voxels that something holds still | Section 9WC asks for voxels that slide. Both can be true, stiff against a kick and slowly creeping, but neither text put the two side by side. Section 9UE does |
+| 9 | small ones | On bubbles 63 to 66 and 125 to 139 dB are for the tie by area; with area over gap it is 62 to 78 and 118 to 124. The push of charge on charge and the row's own load on light's line are left out; both stay far inside the 0.8 beat. A second light wave needs a bubble of 13 to 15 times the usual room, not 8, and up to some 90 such bubbles in a million would do no harm. The gain in flight (Q1435) goes as a power of 2.2 to 3.6 of the wave number, not as the fourth. The foam that comes loose frees 180 to 350 beats a bubble if light on small walls is counted by whole lines. And the figures in eV are for cubes of $4.0\times10^{-29}$ m, some 2,000 times wider than this note's own limit from the electron's pace |
+
+**The fixed lines.** Q1439 holds as it was written. Q1435's clause on the fourth power was not part of the frozen text. It stays at five that hold, six that hold in part and one that fails.
