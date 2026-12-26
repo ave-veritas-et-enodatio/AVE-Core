@@ -1,7 +1,7 @@
-# If a voxel holds whole units only, the tied pair at a wall is the footprint of a half that stepped over it. Rings of footprints cost nothing if enough kinds of particle make them: some fifteen are needed, twenty-four are known, if steps are about as strong as pairs
+# If a voxel holds whole units only, the tied pair at a wall is the footprint of a half that stepped over it. Rings of footprints cost nothing if enough kinds of particle make them: some fifteen to twenty are needed, twenty-four are known, if steps are about as strong as pairs
 
 **Date:** 2026-12-26, 10:27Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
-**Lane class:** result note, hypothesis level, *mine* and un-audited; what a second lane read is in section 10. Paper only: levels of small pieces, sums over foams. No engine, nothing followed in time, no file on `main` edited, no claim minted.
+**Lane class:** result note, hypothesis level, *mine* and un-audited; what a second lane read and found is in section 10 (added 10:41Z, with the numbers that it changes). Paper only: levels of small pieces, sums over foams. No engine, nothing followed in time, no file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-26_is-the-tied-pair-at-a-wall-the-footprint-of-a-half-that-stepped-over-it-and-can-the-round-trips-of-all-known-particles-keep-such-rings-going-definitions-and-tests_prereg.md`
 Prereg-commit: `76f0e41ad` (Q2125 to Q2132)
@@ -18,7 +18,7 @@ Prereg-commit: `76f0e41ad` (Q2125 to Q2132)
 - **If a voxel can hold whole units only, a wall holds a tied pair because something with half a unit stepped over it.** An electron is one loose half. A step leaves a half behind on one side of the wall and calls for one more on the other. That is the tied pair. *It is the electron's footprint and no part of its own.* The rule "no line without its pair" goes, and so does the worry that bare lines would be cheaper.
 - **What is still put in** is what the footprint follows from: voxels that hold whole units only, and ends with half a unit that step. *That first rule does the work, and why a contact between two voxels should do such a thing is not answered.*
 - **A trail of footprints must cost nothing, or the electron hangs on it.** So rings of them have to form and part everywhere, all the time. What does it is every known thing with half a unit: pairs that appear out of the vacuum, walk round and vanish. *The strands, what fills the vacuum for them, and their ring current have no part in it any more.*
-- **The electron alone is far from enough. With walls alike it takes 15.6 kinds of particle, by area 14.3. Known are 24.** With 24 the vacuum full of rings lies 2.8 and 3.4 steps a voxel (548 and 684 J) under the dark one.
+- **The electron alone is far from enough. With walls alike it takes 15.6 kinds of particle, by area 14.3. Known are 24.** With 24 the vacuum full of rings lies 2.8 and 3.4 steps a voxel (548 and 684 J) under the dark one. *The second reader's own way* gives 17 to 20 and 15 to 18.
 - **The margin is small, and it hangs on two numbers that nobody has measured.** If steps are over some one and a half times as strong as pairs, 24 kinds are not enough. And a voxel must not be too easy to turn.
 - **The same settings for the other photos:** light leaves no footprint and runs free, a neutrino leaves one and has half a unit without a charge, a W has a charge and a whole unit and leaves none. *And for the first time here the electron needs the others:* without the quarks its half unit would hang on a string.
 
@@ -31,6 +31,8 @@ Prereg-commit: `76f0e41ad` (Q2125 to Q2132)
 ## 3. The footprint
 
 *By hand, on any net.* Let every voxel hold whole units only. An end is a loose half, so its voxel must hold one half more, and that one sits at a wall. If the end steps over a wall, the voxel that it leaves has to keep a half there, and the voxel that it reaches has to add one: a tied pair. If anything with half a unit steps over that wall again, the pair is gone.
+
+*What the count does not say* (*the second reader's point,* 10:41Z): it fixes how many halves sit at walls, and not that a wall's two are tied to each other. The step leaves them tied. What keeps them so is the round trips: a wall whose pair has come apart is shut for all that goes round, and that costs.
 
 Now count the halves in any region. Those inside voxels are even, and each pair inside counts two. **So a closed surface round one loose half is crossed by an odd number of tied pairs, and one round none by an even number.** The pairs form lines by themselves, with a loose half at each end. Nothing else has to run along the wall.
 
@@ -117,7 +119,13 @@ At $3.5\times10^{-29}$ m. Walls alike, and by area in brackets. **The zero is th
 
 ## 10. What a second lane read
 
-*Nobody yet,* at the time of writing. The lane that works on question 154 was asked at 10:14Z to break the two steps that carry this note, the footprint (section 3) and the balance (section 5). An independent check starts from this commit. What they find is added here, each with its time.
+The lane that works on question 154 was asked at 10:14Z to break the two steps that carry this note, the footprint (section 3) and the balance (section 5). It answered at 10:40Z: "I can't break either."
+
+- *The footprint holds.* It fixes how many halves there are, not that a wall's two are tied to each other. The round trips pay for that. *Taken over in section 3.*
+- *The balance holds, by a smaller margin than mine.* The reader went another way: the settled cost of turning one wall over (with 24 kinds 7.9 and 9.7 steps for walls alike, 5.3 and 12.3 by area), split over the wall's seams, against the point where rings take over, which the independent check of section 9PL had sampled at 0.254 of a lit wall's cost. **That gives 17 to 20 kinds with walls alike and 15 to 18 by area,** where I have 15.6 and 14.3. By area even my upper limit lies under the dark vacuum. With walls alike it does not, "so there it rests on the sums".
+- *Ties inside a voxel cost the rings.* A half that is tied across a wall gives up its share of a tie inside its voxel, three eighths of one. My sum fails once such a tie is worth over 3.2 times 903 J. That lane's own way to the minus needs 14 to 35 times. **So those are two rival vacua,** and at most one of them is ours. In mine a voxel that firm would also swallow the electron's own half.
+
+An independent check started from the first version of this note at 10:32Z. What it finds is added here.
 
 ## 11. What is put in now
 
@@ -149,7 +157,7 @@ At $3.5\times10^{-29}$ m. Walls alike, and by area in brackets. **The zero is th
 ## 13. What it changes elsewhere
 
 - **Section 9PL:** "no line without its pair" falls away, and with it the question who forbids bare lines. The electron runs free with its half unit as before, over a much smaller margin.
-- **Question 259's** second part, why a wall holds a pair, is answered on two conditions that are put in. **Question 154,** the minus, stays. *A tie:* if a voxel gets its minus by holding its halves together firmly, as that thread now looks into, the cost of a lit wall changes, and the sum of section 5 has to be done again.
+- **Question 259's** second part, why a wall holds a pair, is answered on two conditions that are put in. **Question 154,** the minus, stays. *A clash* (10:41Z, from the second reader's answer): a voxel that gets its minus by holding its halves together firmly, as that lane now looks into, is out in the vacuum of this note. It would take ties of 14 to 35 times 903 J, and the rings stop at 3.2 times. So here the minus has to come from something else, or this vacuum goes.
 - **On the scorecard** spin a half moves from "with a tied pair at each lit wall put in" to "with voxels of whole units and loose halves put in, and free if the particles known keep the rings going". Exclusion stays "set by hand".
 
 ## 14. What is not shown

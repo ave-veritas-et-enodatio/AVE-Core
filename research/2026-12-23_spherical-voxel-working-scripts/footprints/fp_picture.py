@@ -74,9 +74,9 @@ def main():
         ax.text((start + x - 1) / 2, -.95, name, fontsize=12.5, color=SOFT, ha="center", va="center")
         x += .55
     for n, s in enumerate(spots):
-        ax.add_patch(Circle((s, 0), .36, color=SHARED if n < 15 else "#b9d3f3", zorder=3))
+        ax.add_patch(Circle((s, 0), .36, color=SHARED if n < 14 else "#8dbaf0" if n < 20 else "#dbe8f8", zorder=3))
     ax.add_patch(Circle((spots[0], 0), .36, color=LEFT, zorder=4))
-    for a, b, y, label, color in ((spots[0], spots[14], .85, "some 14 to 16 kinds are enough", INK), (spots[0], spots[23], 1.75, "24 kinds are known", INK)):
+    for a, b, y, label, color in ((spots[0], spots[19], .85, "some 14 to 20 kinds are needed, by two ways of reckoning", INK), (spots[0], spots[23], 1.75, "24 kinds are known", INK)):
         ax.plot([a - .3, a - .3, b + .3, b + .3], [y - .22, y, y, y - .22], color=LINE, lw=1.6)
         ax.text((a + b) / 2, y + .3, label, fontsize=14, weight="bold", color=color, ha="center", va="center")
     ax.set_xlim(-.6, x), ax.set_ylim(-1.35, 2.4), ax.set_aspect("equal"), ax.set_anchor("W"), ax.axis("off")
