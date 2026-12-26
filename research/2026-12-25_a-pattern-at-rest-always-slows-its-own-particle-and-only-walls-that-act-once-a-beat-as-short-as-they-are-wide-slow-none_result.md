@@ -4,6 +4,7 @@
 **Whose choice.** The coordinator's pick, not *Grant's*. It goes on from *Grant's* neutral current (21:39Z).
 **Outcome.** Nine lines hold whole. Two hold with one wrong number in a clause (Q1690, Q1695). The size of the third harmonic, the two loads and the symmetry were worked by hand before the lines were fixed.
 **Added 22:41Z the same day.** The one way out was tried and does not come by itself: when a window acts comes with the definition of time, for how long does not. So the third harmonic is **marked as out for the weights** until someone finds a reason why a voxel can not tell its own next beat from a wall. See `2026-12-25_once-a-beat-comes-with-the-definition-of-time-but-the-length-of-the-act-does-not-so-the-third-harmonic-is-out-for-the-weights_result.md`. *And section 7:* the independent check has settled the size for 24 equal grips: under 5.4e-30 m if the hardest cosmic ray was iron, under 1.3e-32 m if it was a proton. So this net is out at 3.5e-29 m.
+**Added 2026-12-26, 02:32Z.** The halves run through smooth space here, with the windows laid on it. On the wires of the net with 24 neighbors itself, one place for each half in a voxel, the pattern gives an electron at rest no weight at all. So the one way out would need waves finer than a voxel as well. See the corrected note `2026-12-26_a-voxel-that-lasts-can-tell-its-own-next-beat-from-a-neighbor-three-nets-in-good-order-can-not-and-one-of-them-pays-two-debts-of-three-and-spoils-gravitys-waves-and-what-makes-a-space-is-the-mark-that-spoils-one-top-speed_result.md`.
 
 ## In short
 

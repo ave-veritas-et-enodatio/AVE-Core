@@ -29,7 +29,7 @@ a.text(0, -1.52, "At rest each neighbor's beat comes before mine or after\nit, a
 b = fig.add_axes([.335, .05, .655, .83]); b.set_xlim(0, 100); b.set_ylim(0, 100); b.axis("off")
 cols = ["One\ntop speed", "Gravity's waves\nat light's pace", "Small weights by\nthird harmonic", "Books\nclose", "Makes a space\nby itself"]
 rows = [("Voxels that last and flow", "our working picture", [("by hand", WARN), ("by hand", WARN), ("fails", BAD), ("yes", GOOD), ("put in", WARN)]),
-        ("Good order, 24 neighbors", "own beat = a wall, exactly", [("yes", GOOD), ("fails", BAD), ("yes, exactly", GOOD), ("yes, for light", GOOD), ("put in", WARN)]),
+        ("Good order, 24 neighbors", "own beat = a wall, exactly", [("slow waves", GOOD), ("fails, if felt", BAD), ("no, own wires", BAD), ("light only", BAD), ("put in", WARN)]),
         ("Four ports, own beat as fifth wire", "the cousin of diamond", [("yes", GOOD), ("fails", BAD), ("fails", BAD), ("no", BAD), ("put in", WARN)]),
         ("A foam that only reflects", "voxels hold nothing", [("by hand", WARN), ("by hand", WARN), ("not worked", OPEN), ("yes", GOOD), ("put in", WARN)]),
         ("Flashes with a room of their own", "strewn alike in space and time", [("on the mean", GOOD), ("on the mean", GOOD), ("on the mean?", OPEN), ("no, if felt", BAD), ("put in", WARN)]),
@@ -44,5 +44,5 @@ for i, (name, sub, cells) in enumerate(rows):
     for j, (t, c) in enumerate(cells):
         b.add_patch(FancyBboxPatch((x0 + j*(w+g) + .3, y + .3), w - .6, h - .6, boxstyle="round,pad=0.3,rounding_size=1.1", facecolor=c, edgecolor="none"))
         ink = "white" if c in (GOOD, BAD) else "#0b0b0b"; b.text(x0 + j*(w+g) + w/2, y + h*.67, mark[c], ha="center", va="center", fontsize=11, color=ink, fontfamily="DejaVu Sans", fontweight="bold"); b.text(x0 + j*(w+g) + w/2, y + h*.28, t, ha="center", va="center", fontsize=9, color=ink)
-b.text(0, .4, "By hand: it fits only because a number is set. What makes a space, a mark on the wires that run in time, is what spoils one top speed.\nPaper only, and nobody has checked this yet.", fontsize=9.6, color=SOFT, va="bottom", linespacing=1.35)
+b.text(0, -2.6, "By hand: it fits only because a number is set. What makes a space, a mark on the wires that run in time, is what spoils one top speed.\nOwn wires: with one place for each half in a voxel the pattern gives a resting electron no weight.\nPaper only. Checked by another Claude thread on 26 December and corrected. No person has checked it.", fontsize=9.6, color=SOFT, va="bottom", linespacing=1.35)
 fig.savefig(os.path.join(HERE, "own_beat.png"), facecolor="white")

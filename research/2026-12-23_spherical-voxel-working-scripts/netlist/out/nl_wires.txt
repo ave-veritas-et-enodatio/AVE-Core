@@ -1,0 +1,32 @@
+(a) bare wires, 24 neighbors
+   weightless kinds in one repeat: 72; hands add up to +0
+    32 with top speeds (0.5, 0.5, 0.25, 0.25) (net's own: 1), hand +1, tie by the three phases 0.000 times the tie on one wall
+    12 with top speeds (1.0, 0.3333, 0.3333, 0.3333) (net's own: 1), hand -1, tie by the three phases 0.000 times the tie on one wall
+     1 with top speeds (1.0, 1.0, 1.0, 1.0) (net's own: 1), hand +1, tie by the three phases 0.000 times the tie on one wall
+    24 with top speeds (0.3333, 0.3333, 0.3333, 0.3333) (net's own: 1), hand -1, tie by the three phases 4.000 times the tie on one wall
+     3 with top speeds (0.3333, 0.3333, 0.3333, 0.3333) (net's own: 1), hand +1, tie by the three phases 16.000 times the tie on one wall
+(b) the three phases on the net's own wires
+   tie of a half at rest: 2.8e-15; every voxel has the same pattern, so a half at rest has no other wave to go to, and any number of crossings gives nought
+   slow wave k = 0.4: largest tie 1.582e-03 = 0.0618 k^4; three in a row over the two halves between them: 7.1e-10
+   slow wave k = 0.2: largest tie 9.588e-05 = 0.0599 k^4; three in a row over the two halves between them: 6.2e-13
+   slow wave k = 0.1: largest tie 6.111e-06 = 0.0611 k^4; three in a row over the two halves between them: 6.4e-16
+   slow wave k = 0.05: largest tie 3.684e-07 = 0.0590 k^4; three in a row over the two halves between them: 5.6e-19
+   Kelvin's foam at rest (section 9XF) with one place a voxel: tie of a half at rest 7.0e-16, of a slow wave up to 0.999 k^2 times the tie on one window
+   time laid along an own wire: every voxel has an own beat [True]; run backwards the pattern shows its three phases ['shifted by a third and turned round', 'turned the other way round']
+   time laid along no wire (between two of them): every voxel has an own beat [False]; run backwards the pattern shows its three phases ['as they are']
+(c) wires that mix the two halves, weight set to nought, own beat as the direction of time
+   mixing 1.0, 8 neighbors: waves 300, with a level that is not real 0, with a level of negative weight 0
+   mixing 1.0, 20 neighbors: waves 300, with a level that is not real 0, with a level of negative weight 300, the lowest of those between 2.69 and 14.09 beats
+   mixing 1.0, 24 neighbors: waves 300, with a level that is not real 0, with a level of negative weight 300, the lowest of those between 2.58 and 7.26 beats
+   mixing 0.5, 8 neighbors: waves 100, with a level that is not real 0, with a level of negative weight 100, the lowest of those between 1.10 and 2.34 beats
+   mixing 0.5, 20 neighbors: waves 100, with a level that is not real 100, with a level of negative weight 0
+   mixing 0.5, 24 neighbors: waves 100, with a level that is not real 100, with a level of negative weight 0
+   mixing 2.0, 8 neighbors: waves 100, with a level that is not real 0, with a level of negative weight 100, the lowest of those between 1.10 and 2.86 beats
+   mixing 2.0, 20 neighbors: waves 100, with a level that is not real 3, with a level of negative weight 100, the lowest of those between 1.05 and 4.25 beats
+   mixing 2.0, 24 neighbors: waves 100, with a level that is not real 0, with a level of negative weight 100, the lowest of those between 1.05 and 3.40 beats
+   a wave at rest, full mixing, energies of its levels in beats and the sign of their weight:
+      own beat as time (a layer is 0.5000 of a wire): 0.001 a layer = 0.003 a wire, z 0.999-0.000j, +, 1.291 a layer = 2.583 a wire, z 0.275-0.000j, -, 1.984 a layer = 3.969 a wire, z -0.137+0.000j, +
+      time where no voxel has an own wire (a layer is 0.7071 of a wire): 0.002 a layer = 0.003 a wire, z 0.998+0.000j, +, 1.763 a layer = 2.493 a wire, z 0.172+0.000j, -
+   three phases as the mixing 1.0, 24 neighbors: waves 100, with a level that is not real 100, with a level of negative weight 84, the lowest of those between 0.44 and 4.62 beats
+   three phases as the mixing 0.5, 24 neighbors: waves 100, with a level that is not real 100, with a level of negative weight 81, the lowest of those between 0.48 and 2.92 beats
+   three phases as the mixing 2.0, 24 neighbors: waves 100, with a level that is not real 100, with a level of negative weight 75, the lowest of those between 0.42 and 4.78 beats
