@@ -1,0 +1,1 @@
+the same, 1/distance^2: 0 other lines +1.00 (+-0.00, size 1.00), 1 other lines +1.03 (+-0.02, size 0.81), 2 other lines +1.00 (+-0.01, size 0.75), 3 other lines +1.00 (+-0.00, size 0.81)

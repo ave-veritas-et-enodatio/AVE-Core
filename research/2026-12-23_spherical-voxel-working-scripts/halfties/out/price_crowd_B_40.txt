@@ -1,1 +1,1 @@
-make B, six more lines through each of four voxels, 40 draws, up to 8 states: ring energy left 0.0563 (0.0216 to 0.0921); without them 0.1654 | 7 s
+make B, six more lines through each of four voxels, 40 draws, up to 8 states: ring energy left 0.0563 (0.0216 to 0.0921); without them 0.1654 | 9 s

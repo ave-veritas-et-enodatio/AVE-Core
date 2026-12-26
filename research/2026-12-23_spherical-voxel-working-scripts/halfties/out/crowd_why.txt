@@ -1,0 +1,1 @@
+make A: the trade is -1 where the other lines halves cancel among themselves and +1 where they make a whole unit, to 1e-14

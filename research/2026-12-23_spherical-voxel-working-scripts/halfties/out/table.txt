@@ -1,13 +1,13 @@
 Q1854, Q1855: see same.txt
 Q1856, Q1857: two electrons
-  4 voxels, make A,  60 draws: next level at least 0.132 up; an extra minus lifts by 0.0659 to 0.201, by strength of steps at least {0.3: 0.0659, 1.0: 0.1137, 3.0: 0.0785}; under 0.05 in 0; S(S+1) at most 8e-30, with the extra minus 2 in {0.3: '0 of 20', 1.0: '5 of 20', 3.0: '20 of 20'} draws
-  4 voxels, make B,  60 draws: next level at least 0.140 up; an extra minus lifts by 0.0696 to 0.203, by strength of steps at least {0.3: 0.0696, 1.0: 0.12, 3.0: 0.0829}; under 0.05 in 0; S(S+1) at most 3e-29, with the extra minus 2 in {0.3: '0 of 20', 1.0: '7 of 20', 3.0: '20 of 20'} draws
+  4 voxels, make A,  60 draws: next level at least 0.132 up; an extra minus lifts by 0.0659 to 0.201, by strength of steps at least {0.3: 0.0659, 1.0: 0.1137, 3.0: 0.0785}; under 0.05 in 0; S(S+1) at most 5e-30, with the extra minus 2 in {0.3: '0 of 20', 1.0: '5 of 20', 3.0: '20 of 20'} draws
+  4 voxels, make B,  60 draws: next level at least 0.140 up; an extra minus lifts by 0.0696 to 0.203, by strength of steps at least {0.3: 0.0696, 1.0: 0.12, 3.0: 0.0829}; under 0.05 in 0; S(S+1) at most 2e-29, with the extra minus 2 in {0.3: '0 of 20', 1.0: '7 of 20', 3.0: '20 of 20'} draws
   4 voxels, make C,  60 draws: next level at least 0.061 up; an extra minus lifts by 0.0695 to 0.234, by strength of steps at least {0.3: 0.0695, 1.0: 0.1679, 3.0: 0.0826}; under 0.05 in 0
-  5 voxels, make A,  60 draws: next level at least 0.107 up; an extra minus lifts by 0.0503 to 0.180, by strength of steps at least {0.3: 0.0503, 1.0: 0.1454, 3.0: 0.0539}; under 0.05 in 0; S(S+1) at most 3e-16, with the extra minus 2 in {0.3: '0 of 20', 1.0: '16 of 20', 3.0: '20 of 20'} draws
-  5 voxels, make B,  60 draws: next level at least 0.130 up; an extra minus lifts by 0.0500 to 0.179, by strength of steps at least {0.3: 0.0701, 1.0: 0.134, 3.0: 0.05}; under 0.05 in 1; S(S+1) at most 2e-16, with the extra minus 2 in {0.3: '0 of 20', 1.0: '17 of 20', 3.0: '20 of 20'} draws
+  5 voxels, make A,  60 draws: next level at least 0.107 up; an extra minus lifts by 0.0503 to 0.180, by strength of steps at least {0.3: 0.0503, 1.0: 0.1454, 3.0: 0.0539}; under 0.05 in 0; S(S+1) at most 6e-16, with the extra minus 2 in {0.3: '0 of 20', 1.0: '16 of 20', 3.0: '20 of 20'} draws
+  5 voxels, make B,  60 draws: next level at least 0.130 up; an extra minus lifts by 0.0500 to 0.179, by strength of steps at least {0.3: 0.0701, 1.0: 0.134, 3.0: 0.05}; under 0.05 in 1; S(S+1) at most 9e-17, with the extra minus 2 in {0.3: '0 of 20', 1.0: '17 of 20', 3.0: '20 of 20'} draws
   5 voxels, make C,  60 draws: next level at least 0.033 up; an extra minus lifts by 0.0715 to 0.192, by strength of steps at least {0.3: 0.0953, 1.0: 0.1454, 3.0: 0.0715}; under 0.05 in 0
-  6 voxels, make A,  12 draws: next level at least 0.089 up; an extra minus lifts by 0.0514 to 0.125, by strength of steps at least {0.3: 0.0654, 1.0: 0.1132, 3.0: 0.0514}; under 0.05 in 0; S(S+1) at most 2e-17, with the extra minus 2 in {0.3: '0 of 4', 1.0: '4 of 4', 3.0: '4 of 4'} draws
-  6 voxels, make B,  12 draws: next level at least 0.093 up; an extra minus lifts by 0.0397 to 0.104, by strength of steps at least {0.3: 0.0651, 1.0: 0.0918, 3.0: 0.0397}; under 0.05 in 4; S(S+1) at most 1e-17, with the extra minus 2 in {0.3: '0 of 4', 1.0: '4 of 4', 3.0: '4 of 4'} draws
+  6 voxels, make A,  12 draws: next level at least 0.089 up; an extra minus lifts by 0.0514 to 0.125, by strength of steps at least {0.3: 0.0654, 1.0: 0.1132, 3.0: 0.0514}; under 0.05 in 0; S(S+1) at most 3e-18, with the extra minus 2 in {0.3: '0 of 4', 1.0: '4 of 4', 3.0: '4 of 4'} draws
+  6 voxels, make B,  12 draws: next level at least 0.093 up; an extra minus lifts by 0.0397 to 0.104, by strength of steps at least {0.3: 0.0651, 1.0: 0.0918, 3.0: 0.0397}; under 0.05 in 4; S(S+1) at most 2e-17, with the extra minus 2 in {0.3: '0 of 4', 1.0: '4 of 4', 3.0: '4 of 4'} draws
   6 voxels, make C,  12 draws: next level at least 0.022 up; an extra minus lifts by 0.0655 to 0.139, by strength of steps at least {0.3: 0.1007, 1.0: 0.128, 3.0: 0.0655}; under 0.05 in 0
   under 0.05 in 5 of 396 draws
 Q1858: one electron held
@@ -18,11 +18,76 @@ Q1858: one electron held
   9 voxels, make B: next level 0.0857 up
   9 voxels, make C: next level 0.1337 up
 Q1859, Q1860: vacuum, ring energy left and share of what all signs alike would give
-  make A: {4: (0.1654, 1.0), 5: (0.1494, 0.9516), 6: (0.1366, 0.9235), 8: (0.1328, 0.8198)} ; with six more lines 0.1654 (0.1654 to 0.1654)
-  make B: {4: (0.1654, 1.0), 5: (0.1447, 1.0), 6: (0.1249, 0.9919), 8: (0.1192, 0.9886), 9: (0.1298, 0.9727)} ; with six more lines 0.0563 (0.0216 to 0.0921)
+  make A: {4: (0.1654, 1.0), 5: (0.1494, 0.9639), 6: (0.1366, 0.9117), 8: (0.1328, 0.7695)} ; with six more lines 0.1654 (0.1654 to 0.1654)
+  make B: {4: (0.1654, 1.0), 5: (0.1447, 1.0), 6: (0.1249, 0.9919), 8: (0.1192, 0.9884), 9: (0.1298, 0.9669)} ; with six more lines 0.0563 (0.0216 to 0.0921)
   make C: {4: (0.1593, 1.0), 5: (0.1329, 1.0), 6: (0.1121, 0.9848), 8: (0.0962, 0.9772), 9: (0.1071, 0.9513)} ; with six more lines 0.0555 (0.0428 to 0.0788)
 Q1861: how firm
   make A: 2.62 mean ties won, 29256 to 31482 J, 32 to 35 times 903 J; by the lower ring energy 14 to 22 times
   make B: 4.81 mean ties won, 18060 to 19434 J, 20 to 22 times 903 J; by the lower ring energy 9 to 14 times
   make C: 6.83 mean ties won, 12729 to 13697 J, 14 to 15 times 903 J; by the lower ring energy 6 to 10 times
 Q1862: half of the ring energy gone at a spread of {'A': 0.356, 'B': 0.285, 'C': 0.269} of a bare ring move
+
+Q1863, Q1864: how many states of two electrons lie under 0.8 of one electron's next level
+  5 voxels, make A: 30 with one and three (C: three and one) in 0 of 60 cases, both signs of the steps; spin nought as it is in 60, spin one with the extra minus in 60
+  5 voxels, make B: 30 with one and three (C: three and one) in 17 of 60 cases, both signs of the steps; spin nought as it is in 60, spin one with the extra minus in 60
+  5 voxels, make C: 30 with one and three (C: three and one) in 57 of 60 cases, both signs of the steps
+  6 voxels, make A: 4 with one and three (C: three and one) in 4 of 8 cases, both signs of the steps; spin nought as it is in 8, spin one with the extra minus in 8
+  6 voxels, make B: 8 with one and three (C: three and one) in 4 of 16 cases, both signs of the steps; spin nought as it is in 16, spin one with the extra minus in 16
+  6 voxels, make C: 8 with one and three (C: three and one) in 6 of 16 cases, both signs of the steps
+Q1865: least ring energy left between plain and turned {5: '0.0232 at 0.40', 6: '0.0205 at 0.40'}
+Q1866: in a crowd on four voxels
+  make A, 2 more lit walls at each voxel, 10 draws: spin nought as it is in 10, spin one with the extra minus in 10, both in 10
+  make B, 2 more lit walls at each voxel, 20 draws: spin nought as it is in 8, spin one with the extra minus in 7, both in 7
+  make B, 4 more lit walls at each voxel, 20 draws: spin nought as it is in 9, spin one with the extra minus in 8, both in 8
+  make B, 6 more lit walls at each voxel, 20 draws: spin nought as it is in 4, spin one with the extra minus in 4, both in 4
+Q1867: one electron on the move, share of what all signs alike would give, by strength and sign of the steps {5: {'1': 0.991, '-1': 0.798, '10': 0.993, '-10': 0.928}, 6: {'1': 0.983, '-1': 0.799, '10': 0.99, '-10': 0.91}, 8: {'1': 0.971, '-1': 0.827, '10': 0.98, '-10': 0.886}}
+no line fixed: the trade in a crowded voxel, see crowd_table.txt; other pulls:
+  turned about the middle direction, all alike: 0 other lines +0.30 (+-0.15, size 1.00), 1 other lines +0.66 (+-0.04, size 0.69), 2 other lines +0.69 (+-0.04, size 0.61), 3 other lines +0.68 (+-0.05, size 0.51)
+  plain, far first, distance^16: 0 other lines -1.00 (+-0.00, size 1.00), 1 other lines +0.49 (+-0.10, size 0.75), 2 other lines +0.82 (+-0.12, size 0.74), 3 other lines +0.68 (+-0.11, size 0.52)
+  plain, far first, distance^4: 0 other lines -1.00 (+-0.00, size 1.00), 1 other lines +0.53 (+-0.09, size 0.91), 2 other lines +0.44 (+-0.10, size 0.51), 3 other lines +0.36 (+-0.08, size 0.36)
+  plain, only between neighbors on a closed thread: 0 other lines -1.00 (+-0.00, size 1.00), 1 other lines -0.13 (+-0.05, size 0.60), 2 other lines -0.11 (+-0.05, size 0.32), 3 other lines -0.16 (+-0.05, size 0.22)
+  plain, 1/distance^16: 0 other lines -1.00 (+-0.00, size 1.00), 1 other lines +0.16 (+-0.10, size 0.71), 2 other lines +0.67 (+-0.13, size 0.82), 3 other lines +1.09 (+-0.14, size 0.87)
+  plain, 1/distance^8: 0 other lines -1.00 (+-0.00, size 1.00), 1 other lines +0.13 (+-0.10, size 0.61), 2 other lines +0.80 (+-0.14, size 0.78), 3 other lines +1.00 (+-0.12, size 0.82)
+  turned about the direction square to both, all alike: 0 other lines +0.50 (+-0.12, size 1.00), 1 other lines +0.89 (+-0.03, size 1.08), 2 other lines +0.84 (+-0.03, size 0.58), 3 other lines +0.79 (+-0.04, size 0.47)
+  plain, ports on a ring, 1/distance^2: 0 other lines -1.00 (+-0.00, size 1.00), 1 other lines -0.37 (+-0.08, size 0.57), 2 other lines -0.00 (+-0.09, size 0.41), 3 other lines +0.14 (+-0.09, size 0.32)
+  plain, only between neighbors on an open thread through all ports: 0 other lines -1.00 (+-0.00, size 1.00), 1 other lines -0.49 (+-0.08, size 0.36), 2 other lines -0.11 (+-0.09, size 0.20), 3 other lines -0.14 (+-0.09, size 0.15)
+  the same, 1/distance^2: 0 other lines +1.00 (+-0.00, size 1.00), 1 other lines +1.03 (+-0.02, size 0.81), 2 other lines +1.00 (+-0.01, size 0.75), 3 other lines +1.00 (+-0.00, size 0.81)
+  turned about the line that joins the two, all alike: 0 other lines +1.00 (+-0.00, size 1.00), 1 other lines +1.05 (+-0.02, size 0.92), 2 other lines +1.00 (+-0.00, size 0.85), 3 other lines +1.00 (+-0.00, size 0.88)
+no line fixed: three lit walls, a dark voxel, lines with a direction:
+  any voxel state at all, 2000 draws: the three trades add up to half the sum of the squares to 2e-15, least sum +0.0136; at least one of the three is a plus in 2000
+  two lit walls, any turned ties, 2000 draws: the trade is -cos(angle turned on the way round) to 2e-15; seen from -0.971 to +1.000
+  make A, all 364 choices of three ports: 0 have none, 0 one, 0 two, 364 three pluses among the three trades; each between +0.800 and +0.800, mean +0.800
+  make B, all 364 choices of three ports: 0 have none, 96 one, 252 two, 16 three pluses among the three trades; each between -0.471 and +0.960, mean +0.377
+  ordinary halves, any ties, 500 draws: the two orders of crossing a dark voxel differ by 2e-16 at most
+  ends set up by hand: the way with the pair counts Xp Xq+ if they share and minus that if they exclude, to 2e-16
+  four walls that let one spin state through each: ends that share can take the sign of ends that exclude, to 8e-17 of 0.29; five or more walls can not (rank)
+  16384 ways to light 14 walls: four quarter turns do not come home with plus in 0, half turns about two axes at right angles differ by their order in 0
+  for one half unit the two half turns differ by a minus, to 0e+00. So an odd number of halves keeps its minus: the end has half a unit and excludes
+  5 ports, at most 2 in and 2 out, pull stronger between like walls: 141 sets, 390 moves (0 of them nought), all of one spin pattern to 2e-16
+    electrons, never two on the voxel: 0 of 145 moves clash with ends that exclude
+    electrons, never two on the voxel: 60 of 145 moves clash with ends that share
+    electrons, up to two: 0 of 195 moves clash with ends that exclude
+    electrons, up to two: 100 of 195 moves clash with ends that share
+    electrons and positrons, one at a time: 80 of 290 moves clash with ends that exclude
+    electrons and positrons, one at a time: 120 of 290 moves clash with ends that share
+  5 ports, at most 2 in and 2 out, pull stronger between unlike walls: 141 sets, 390 moves (60 of them nought), all of one spin pattern to 2e-16
+    electrons, never two on the voxel: 60 of 145 moves clash with ends that exclude
+    electrons, never two on the voxel: 0 of 145 moves clash with ends that share
+    electrons, up to two: 60 of 165 moves clash with ends that exclude
+    electrons, up to two: 10 of 165 moves clash with ends that share
+    electrons and positrons, one at a time: 140 of 290 moves clash with ends that exclude
+    electrons and positrons, one at a time: 0 of 290 moves clash with ends that share
+  6 ports, at most 2 in and 2 out, pull stronger between like walls: 283 sets, 852 moves (0 of them nought), all of one spin pattern to 2e-16
+    electrons, never two on the voxel: 0 of 336 moves clash with ends that exclude
+    electrons, never two on the voxel: 150 of 336 moves clash with ends that share
+    electrons, up to two: 0 of 426 moves clash with ends that exclude
+    electrons, up to two: 225 of 426 moves clash with ends that share
+    electrons and positrons, one at a time: 210 of 672 moves clash with ends that exclude
+    electrons and positrons, one at a time: 300 of 672 moves clash with ends that share
+  7 ports, at most 2 in and 2 out, pull stronger between like walls: 519 sets, 1652 moves (0 of them nought), all of one spin pattern to 2e-16
+    electrons, never two on the voxel: 0 of 679 moves clash with ends that exclude
+    electrons, never two on the voxel: 315 of 679 moves clash with ends that share
+    electrons, up to two: 0 of 826 moves clash with ends that exclude
+    electrons, up to two: 441 of 826 moves clash with ends that share
+    electrons and positrons, one at a time: 462 of 1358 moves clash with ends that exclude
+    electrons and positrons, one at a time: 630 of 1358 moves clash with ends that share

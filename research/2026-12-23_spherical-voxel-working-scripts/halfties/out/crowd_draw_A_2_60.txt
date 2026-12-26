@@ -1,0 +1,1 @@
+make A, 2 other lines, 60 draws of ports: trade +0.2000, mean of each +0.2000, spread 0.000; keeps apart in 0 of 100, shares in 100; size against an empty voxel 5.000; states of the voxel: {'minus 2, plus 3, all 5': 60}

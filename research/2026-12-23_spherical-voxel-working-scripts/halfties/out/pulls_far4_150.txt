@@ -1,0 +1,1 @@
+plain, far first, distance^4: 0 other lines -1.00 (+-0.00, size 1.00), 1 other lines +0.53 (+-0.09, size 0.91), 2 other lines +0.44 (+-0.10, size 0.51), 3 other lines +0.36 (+-0.08, size 0.36)

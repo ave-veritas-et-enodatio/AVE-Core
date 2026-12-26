@@ -1,0 +1,4 @@
+any voxel state at all, 2000 draws: the three trades add up to half the sum of the squares to 2e-15, least sum +0.0136; at least one of the three is a plus in 2000
+two lit walls, any turned ties, 2000 draws: the trade is -cos(angle turned on the way round) to 2e-15; seen from -0.971 to +1.000
+make A, all 364 choices of three ports: 0 have none, 0 one, 0 two, 364 three pluses among the three trades; each between +0.800 and +0.800, mean +0.800
+make B, all 364 choices of three ports: 0 have none, 96 one, 252 two, 16 three pluses among the three trades; each between -0.471 and +0.960, mean +0.377

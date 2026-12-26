@@ -1,0 +1,1 @@
+5 voxels, make B, draws 15 to 29, two electrons 1280 states: count as it is [1, 4, 5], with an extra minus [3, 4, 5]; 12 of 30 with 1 and 3; S(S+1) of the lowest as it is [0.0], with the extra minus [2.0] | 154 s

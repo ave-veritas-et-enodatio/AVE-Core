@@ -1,0 +1,1 @@
+make B, 3 other lines, 250 draws of ports: trade +0.2480, mean of each +0.2290, spread 0.705; keeps apart in 31 of 100, shares in 55; size against an empty voxel 0.299

@@ -1,0 +1,1 @@
+6 voxels, make C, draws 0 to 3, two electrons 15360 states: count as it is [2, 3], with an extra minus [1]; 4 of 8 with 3 and 1 | 15 s

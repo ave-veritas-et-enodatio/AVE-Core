@@ -1,0 +1,3 @@
+ordinary halves, any ties, 500 draws: the two orders of crossing a dark voxel differ by 2e-16 at most
+ends set up by hand: the way with the pair counts Xp Xq+ if they share and minus that if they exclude, to 2e-16
+four walls that let one spin state through each: ends that share can take the sign of ends that exclude, to 8e-17 of 0.29; five or more walls can not (rank)

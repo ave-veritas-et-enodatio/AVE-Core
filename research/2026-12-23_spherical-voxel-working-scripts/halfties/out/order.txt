@@ -1,0 +1,2 @@
+16384 ways to light 14 walls: four quarter turns do not come home with plus in 0, half turns about two axes at right angles differ by their order in 0
+for one half unit the two half turns differ by a minus, to 0e+00. So an odd number of halves keeps its minus: the end has half a unit and excludes

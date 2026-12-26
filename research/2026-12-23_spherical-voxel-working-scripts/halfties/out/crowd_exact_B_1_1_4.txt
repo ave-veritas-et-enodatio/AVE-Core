@@ -1,0 +1,1 @@
+make B, 1 other lines, part 1: 340 kinds of choices, 29952 choices

@@ -1,0 +1,30 @@
+{
+ "sets": 283,
+ "moves": 852,
+ "off": 2.220446049250313e-16,
+ "nought": 0,
+ "electrons, never two on the voxel, exclude": [
+  0,
+  336
+ ],
+ "electrons, never two on the voxel, share": [
+  150,
+  336
+ ],
+ "electrons, up to two, exclude": [
+  0,
+  426
+ ],
+ "electrons, up to two, share": [
+  225,
+  426
+ ],
+ "electrons and positrons, one at a time, exclude": [
+  210,
+  672
+ ],
+ "electrons and positrons, one at a time, share": [
+  300,
+  672
+ ]
+}

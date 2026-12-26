@@ -41,7 +41,10 @@ class Ties:
         if k not in s.c:
             if len(A) == 0: s.c[k] = np.ones((1, 1), complex)
             else:
-                e, v = np.linalg.eigh(tie_energy(s.make, A).toarray()); s.c[k] = v[:, :int((e < e[0]+1e-7).sum())]
+                e, v = np.linalg.eigh(tie_energy(s.make, A).toarray()); v = v[:, :int((e < e[0]+1e-7).sum())]
+                if s.make in 'AB':                                                                                      # plain ties keep the whole spin: states that point up or down
+                    m = np.array([len(A)/2-bin(i).count('1') for i in range(2**len(A))]); v = v@np.linalg.eigh(v.conj().T@(m[:, None]*v))[1]
+                s.c[k] = v
         return s.c[k]
     def dim(s, A): return s.st(A).shape[1]
     def two(s, A, a, b):

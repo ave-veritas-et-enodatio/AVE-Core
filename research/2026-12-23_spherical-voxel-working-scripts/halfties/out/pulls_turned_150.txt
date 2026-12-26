@@ -1,0 +1,1 @@
+turned about the line that joins the two, all alike: 0 other lines +1.00 (+-0.00, size 1.00), 1 other lines +1.05 (+-0.02, size 0.92), 2 other lines +1.00 (+-0.00, size 0.85), 3 other lines +1.00 (+-0.00, size 0.88)

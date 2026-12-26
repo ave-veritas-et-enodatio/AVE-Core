@@ -1,0 +1,7 @@
+5 ports, at most 2 in and 2 out, pull stronger between unlike walls: 141 sets, 390 moves (60 of them nought), all of one spin pattern to 2e-16
+  electrons, never two on the voxel: 60 of 145 moves clash with ends that exclude
+  electrons, never two on the voxel: 0 of 145 moves clash with ends that share
+  electrons, up to two: 60 of 165 moves clash with ends that exclude
+  electrons, up to two: 10 of 165 moves clash with ends that share
+  electrons and positrons, one at a time: 140 of 290 moves clash with ends that exclude
+  electrons and positrons, one at a time: 0 of 290 moves clash with ends that share

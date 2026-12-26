@@ -17,3 +17,17 @@ print('Q1859, Q1860: vacuum, ring energy left and share of what all signs alike 
 for m in 'ABC': print('  make %s:' % m, {z: (round(load('vacuum_%d%s' % (z, m))['left'], 4), round(load('vacuum_%d%s' % (z, m))['share'], 4)) for z in (4, 5, 6, 8, 9) if os.path.exists(os.path.join(OUT, 'vacuum_%d%s.json' % (z, m)))}, '; with six more lines %.4f (%.4f to %.4f)' % (np.mean(load('crowd_'+m)['left']), min(load('crowd_'+m)['left']), max(load('crowd_'+m)['left'])))
 print('Q1861: how firm'); [print('  make %s: %.2f mean ties won, %.0f to %.0f J, %.0f to %.0f times 903 J; by the lower ring energy %.0f to %.0f times' % (m, load('firm_'+m)['gain'], *load('firm_'+m)['joules'], *load('firm_'+m)['times'], *load('firm_'+m)['times_lower'])) for m in 'ABC']
 print('Q1862: half of the ring energy gone at a spread of', {m: round(load('even_'+m)['half'], 3) for m in 'ABC'}, 'of a bare ring move')
+print('\nQ1863, Q1864: how many states of two electrons lie under 0.8 of one electron\'s next level'); C = {}
+for f in glob.glob(os.path.join(OUT, 'count_*.json')):
+    m = re.search(r'count_(\d)([ABC])_(\d*)_\d+', f); C.setdefault((m[1], m[2], m[3] or '0'), []).extend(json.load(open(f)))
+near = lambda x, y: abs(x-y) < 1e-6
+for (z, m, o), R in sorted(C.items()):
+    if o != '0': continue
+    w = (3, 1) if m == 'C' else (1, 3); print('  %s voxels, make %s: %d with one and three (C: three and one) in %d of %d cases, both signs of the steps' % (z, m, len({r['draw'] for r in R}), sum(r['as_is_count'] == w[0] and r['extra_count'] == w[1] for r in R), len(R)), end='')
+    print('' if m == 'C' else '; spin nought as it is in %d, spin one with the extra minus in %d' % (sum(near(r['as_is_spin'], 0) for r in R), sum(near(r['extra_spin'], 2) for r in R)))
+print('Q1865: least ring energy left between plain and turned', {z: '%.4f at %s' % min((v, k) for k, v in load('turn_%d' % z).items()) for z in (5, 6)})
+print('Q1866: in a crowd on four voxels'); [print('  make %s, %s more lit walls at each voxel, %d draws: spin nought as it is in %d, spin one with the extra minus in %d, both in %d' % (m, o, len(R), sum(near(r['as_is_spin'], 0) for r in R), sum(near(r['extra_spin'], 2) for r in R),
+    sum(near(r['as_is_spin'], 0) and near(r['extra_spin'], 2) for r in R))) for (z, m, o), R in sorted(C.items()) if o != '0']
+print('Q1867: one electron on the move, share of what all signs alike would give, by strength and sign of the steps', {z: {k: round(v[2], 3) for k, v in load('walk_%d' % z).items()} for z in (5, 6, 8)})
+print('no line fixed: the trade in a crowded voxel, see crowd_table.txt; other pulls:'); [print('  '+open(f).read().strip()) for f in sorted(glob.glob(os.path.join(OUT, 'pulls_*.txt')))]
+print('no line fixed: three lit walls, a dark voxel, lines with a direction:'); [print('  '+l) for f in ['three', 'dark', 'order']+sorted(os.path.basename(g)[:-5] for g in glob.glob(os.path.join(OUT, 'arrows_*.json'))) for l in open(os.path.join(OUT, f+'.txt')).read().strip().split('\n')]

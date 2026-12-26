@@ -1,1 +1,1 @@
-9 voxels, make C: electron held on a voxel with 8 ports, 25286 states: levels [0.0, -0.0, 0.1337] above the lowest | 3 s
+9 voxels, make C: electron held on a voxel with 8 ports, 25286 states: levels [0.0, -0.0, 0.1337] above the lowest | 5 s

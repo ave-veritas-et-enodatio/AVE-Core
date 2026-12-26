@@ -1,1 +1,1 @@
-9 voxels, make B: vacuum, 13515 states, 12 seams: 0.1298 of the bare lines' ring energy left; 0.9727 of what all signs alike would give | 3 s
+9 voxels, make B: vacuum, 13515 states, 12 seams: 0.1298 of the bare lines' ring energy left; 0.9669 of what all signs alike would give | 4 s

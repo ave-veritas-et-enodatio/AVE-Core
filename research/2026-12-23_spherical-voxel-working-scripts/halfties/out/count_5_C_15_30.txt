@@ -1,0 +1,1 @@
+5 voxels, make C, draws 15 to 29, two electrons 1280 states: count as it is [2, 3], with an extra minus [1, 2]; 28 of 30 with 3 and 1 | 148 s

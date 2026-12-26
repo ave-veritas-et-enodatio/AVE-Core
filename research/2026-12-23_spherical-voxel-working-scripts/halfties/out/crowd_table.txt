@@ -1,0 +1,11 @@
+other lines 0 to 5, make A by hand: [-1.0, 0.0, 0.2, 0.2857, 0.3333, 0.3636]
+other lines 0 to 3, make B: trade, size against an empty voxel, choices: [(-1.0, 1.0, 2184, 'all'), (-0.107, 0.588, 120120, 'all'), (0.122, 0.401, 720720, 'all'), (0.215, 0.295, 1000, 'draws')]
+  2 of 100 walls lit, 0.3 of 14: make A -0.98, make B -0.99
+  4 of 100 walls lit, 0.6 of 14: make A -0.91, make B -0.95
+ 10 of 100 walls lit, 1.4 of 14: make A -0.57, make B -0.73
+ 15 of 100 walls lit, 2.1 of 14: make A -0.31, make B -0.51
+ 20 of 100 walls lit, 2.8 of 14: make A -0.12, make B -0.32
+ 27 of 100 walls lit, 3.8 of 14: make A +0.04, make B -0.13
+ 35 of 100 walls lit, 4.9 of 14: make A +0.14, make B +0.01 (four and five other lines counted as three)
+ 40 of 100 walls lit, 5.6 of 14: make A +0.19, make B +0.07 (four and five other lines counted as three)
+ 50 of 100 walls lit, 7.0 of 14: make A +0.25, make B +0.15 (four and five other lines counted as three)

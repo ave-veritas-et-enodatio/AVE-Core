@@ -1,1 +1,1 @@
-make A, six more lines through each of four voxels, 3 draws, up to 170753 states: ring energy left 0.1654 (0.1654 to 0.1654); without them 0.1654 | 2 s
+make A, six more lines through each of four voxels, 3 draws, up to 170753 states: ring energy left 0.1654 (0.1654 to 0.1654); without them 0.1654 | 3 s

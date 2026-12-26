@@ -1,1 +1,1 @@
-8 voxels, make B: electron held on a voxel with 7 ports, 8704 states: levels [0.0, -0.0, 0.2703] above the lowest | 4 s
+8 voxels, make B: electron held on a voxel with 7 ports, 8704 states: levels [0.0, -0.0, 0.2703] above the lowest | 6 s
