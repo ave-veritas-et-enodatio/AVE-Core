@@ -14,3 +14,4 @@ for part in tied table walk; do
 done
 python3 rg_blind.py                 | tee "$RG_OUT/blind.txt"
 python3 rg_pull.py                  | tee "$RG_OUT/pull.txt"
+python3 rg_reader.py                | tee "$RG_OUT/reader.txt"

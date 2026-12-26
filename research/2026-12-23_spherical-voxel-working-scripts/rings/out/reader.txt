@@ -1,0 +1,4 @@
+at 3.5e-29 m, the lower hold: the halves cost 5.09 hops a voxel, 2301 J; a hold 0.424 hop higher makes up for it
+at 3.5e-29 m, the upper hold: the halves cost 5.10 hops a voxel, 2306 J; a hold 0.425 hop higher makes up for it
+ring current's sign as it is: 1 light electron, at a price of 14.0000 steps, wave (in pi) [[-2.0, -2.0, 0.0]]
+ring current's sign turned over: 2 light electrons, at a price of 6.0000 steps, wave (in pi) [[-1.0, -1.0, -1.0], [-1.0, -1.0, 1.0]]

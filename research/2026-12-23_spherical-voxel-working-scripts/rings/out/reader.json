@@ -1,0 +1,41 @@
+{
+ "at 3.5e-29 m, the lower hold": {
+  "hold": 16.9,
+  "halves_hops": 5.091288965937131,
+  "joules": 2301.262612603583,
+  "hold_that_makes_up_for_it": 0.4242740804947609
+ },
+ "at 3.5e-29 m, the upper hold": {
+  "hold": 18.25,
+  "halves_hops": 5.102599636683301,
+  "joules": 2306.375035780852,
+  "hold_that_makes_up_for_it": 0.4252166363902751
+ },
+ "sign as it is": {
+  "price": 14.0,
+  "light": 1,
+  "waves": [
+   [
+    -2.0,
+    -2.0,
+    0.0
+   ]
+  ]
+ },
+ "sign turned over": {
+  "price": 6.0,
+  "light": 2,
+  "waves": [
+   [
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   [
+    -1.0,
+    -1.0,
+    1.0
+   ]
+  ]
+ }
+}
