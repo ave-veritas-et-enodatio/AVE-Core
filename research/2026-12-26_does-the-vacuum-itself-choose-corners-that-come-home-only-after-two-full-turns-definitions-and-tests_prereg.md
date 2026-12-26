@@ -116,3 +116,21 @@ And the endless Kelvin foam, by adding up connected pieces with up to 1, 2, 3 an
 - **Q2416.** Four corners, a mix of (- - -) and (+ - +), all sixteen patterns, even seams and the three uneven draws of Q2404: none lies lower than (- - -) everywhere.
 
 **What would change.** *If Q2411 holds with Q2413 to Q2415:* what has to be put in for exclusion is "never two alike at one corner, in all directions alike," a corner that can count both ways, and half-unit footprints. The minus between corners is the vacuum's own choice, *also on an endless foam,* as far as sums of pieces up to five seams can tell. *If Q2411 misses:* the endless net stays open as before.
+
+## 9. Added 19:07Z, before its runs: a closer rival that section 8 leaves out
+
+**What was left out.** Section 8 puts in that a positron steps with the same sign as an electron. Exclusion with the other sign lies higher (section 7's remarks). But I had not asked the same of its rivals. *By hand, for an electron that costs much to make* (price x, pair = 1, step t, a corner whose four seams pull evenly), above exclusion with steps alike, times x cubed:
+
+| positrons step | (- - -) | (- - +) | (+ - -) | (+ - +) |
+|---|---|---|---|---|
+| alike | 0 | 12 | 18 + 4t² | 6 + 4t² |
+| with the other sign | 4t² | 12 + 4t² | 18 | **6** |
+
+**So the closest rival is (+ - +) with positrons of the other sign.** *Is it a fair one?* On a net without odd rings, like Kelvin's foam and the net of four ports, yes: there the sign can be moved into a sign for every second corner, and a positron is an electron's twin again. On a foam with three-sided or five-sided walls it can't, and electron and positron could not both be light in one vacuum. *That they have the same weight is measured,* so on such a foam the sign is not open. I run it there all the same.
+
+*The first line of the table was worked before section 8's runs came in, by hand, and checked by numbers at 18:59Z. The second at 19:07Z.* *Seen when I wrote this:* that table, and of section 8 that Q2411, Q2412, Q2413 and Q2416 hold (the endless Kelvin foam: (+ - +) with steps alike 0.210 above exclusion at price 3 and 0.045 at price 6). Not seen: any light vacuum with the other sign for (- - +), (+ - -) or (+ - +).
+
+- **Q2417, it decides.** Endless Kelvin foam, pieces up to five seams, squares of the better sign, positrons with the other sign: (+ - +) lies at least 0.05 above -1.3303 at price 3 and at least 0.01 above -0.6653 at price 6.
+- **Q2418.** Smallest whole foam, price 3, all 64 sets of ring signs, positrons with the other sign: (- - +), (+ - -) and (+ - +) all lie at least 0.03 above -1.3407.
+
+**What would change.** If Q2417 misses, the vacuum's choice hangs on electrons and positrons stepping alike, which is put in, and I say so. If it holds, that input is not needed for the choice.
