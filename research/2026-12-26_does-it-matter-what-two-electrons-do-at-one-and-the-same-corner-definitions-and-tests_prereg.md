@@ -69,3 +69,12 @@ $$\sqrt2\,(E_2-E_1)\,\psi_1(a)\,\psi_2(a).$$
 **What would change.** *If Q2430 and Q2431 hold:* of the two things put in for exclusion the second can go, as long as the first is given. What is left is one part: half a unit of turning at each corner, that every passing end turns the same way round, by roughly a third. The rule for one corner is then a matter of cost and not of exclusion. *If one misses:* the rule for one corner matters as soon as the click is not exact, and stays on the list. *Either way:* no part of a voxel is named that holds such a half unit; footprints along the seams stay put in; it is no support for voxels; a second reader goes over it.
 
 *Energy.* Nothing is paid in or out: vacua and states at rest are compared. An electron that is held at one corner costs what it did. Two held at one and the same corner cost twice that and their push.
+
+## 7. Added at 21:19Z, before the runs named here
+
+*Seen meanwhile:* Q2428, Q2429, Q2430 and Q2432 have run. The first three hold. Q2432 misses at price 3, where the lowest state of the vacuum changes to another one between 105 and 90 and between 135 and 150 degrees, and holds at price 6. From question 157g the smallest whole foam at price 6 with two more is through.
+
+**Crooked corners.** So far every click was off by the same angle at every corner. A part in a voxel would be off differently at each corner and each seam. So now each of the four clicks of each corner has an angle of its own, drawn evenly between 90 and 150 degrees, and an axis of its own, tilted by up to 25 degrees off its seam. *By hand* (test note of question 157g, section 2) four such acts are still no mixes of each other, so for very many kinds nothing changes. For one kind:
+
+- **Q2433.** Smallest whole foam, room for one, second class, prices 3 and 6, two electrons more, 20 draws each: in at least 36 of the 40 two that trade count a minus beside one alone for every wall and way round, and in all 40 on the mean.
+- **Q2434.** Four corners, the rule of section 9CX at one corner, first class, price 3, two electrons more, 20 draws: a minus on the mean in all 20.

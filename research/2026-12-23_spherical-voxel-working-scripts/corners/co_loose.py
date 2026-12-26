@@ -6,6 +6,8 @@ Usage: co_loose.py kept whole|four more price class many angle ...    follows th
                                                                  angle named once more: go back to it and start from there (Q2419 to Q2423, Q2426, Q2427).
                                                                  The word plus or room at the end: two unlike ends at one corner count a plus, or a corner has room
                                                                  for one end only (question 157h). tight: levels to a thousandth. drawn: the seams' strengths by lot
+       co_loose.py crooked whole|four more price class many draws tilt [plus|room]     every click at every corner off by itself, by an angle and a tilt drawn by lot
+                                                                 (Q2433, Q2434): the lowest states, the next level, and two that trade
        co_loose.py alike price ...                               at a third of a turn on the smallest whole foam, worked without parts: how many states lie equally low
        co_loose.py many 1|2|3 angle ...                          very many kinds on a foam without order: the level over the angle, and the lowest level of the
                                                                  corners' windings against the least that is possible by hand (Q2424, Q2425)
@@ -61,18 +63,32 @@ class Kept:
         self.size = (len(self.table.states), 1 << net.n)
         self.pick = {}
 
+    def crooked(self, draw, tilt):
+        """Every click at every corner off by itself: an angle between 90 and 150 degrees, about an axis up to tilt degrees off its seam, all drawn by lot."""
+        rng = np.random.default_rng([157, 8, draw])
+        tips = []
+        for pair in self.net.tips:
+            two = []
+            for tip in pair:
+                tip = np.array(tip, float)
+                side = np.cross(tip, rng.normal(size=3))
+                x = np.radians(rng.uniform(0, tilt))
+                two.append(np.cos(x) * tip + np.sin(x) * side / np.linalg.norm(side))
+            tips.append(tuple(two))
+        self.net.tips = tips
+        return rng.uniform(90, 150, (len(tips), 2))
+
     def lowest(self, degrees, start, many, spare=3, close=.02, most=150):
         """The many lowest levels of the whole piece and their states, copies of equal levels too: Davidson's way with a whole block of states at a time.
-        start: states from before; some drawn by lot always go with them, so nothing is left out."""
-        angle, rng = np.full(self.net.n, np.radians(degrees)), np.random.default_rng([157, 7])
+        start: states from before; something drawn by lot is always mixed in, so nothing is left out."""
+        angle, rng = np.radians(degrees if np.ndim(degrees) else np.full(self.net.n, degrees)), np.random.default_rng([157, 7])
         size, block, still = self.size[0] * self.size[1], many + spare, np.repeat(self.table.still.real, self.size[1])
         V, H = (np.empty((4 * block, size), np.complex64) for _ in range(2))
         new = np.empty((block, size), np.complex64)
         for k in range(block):
+            new[k] = (rng.normal(size=size).astype(np.float32) + 1j * rng.normal(size=size).astype(np.float32)) / (1 + still) / np.sqrt(size)
             if start is not None and k < len(start):
-                new[k] = start[k]
-            else:
-                new[k] = (rng.normal(size=size).astype(np.float32) + 1j * rng.normal(size=size).astype(np.float32)) / (1 + still) / np.sqrt(size)
+                new[k] = start[k] + (.1 if k < many else .5) * new[k]
         held, G = 0, np.zeros((4 * block,) * 2, complex)
         for turn in range(most):
             count = block
@@ -117,8 +133,8 @@ class Kept:
         """One electron from corner i to corner j at full strength: what it does to the parts at i and j, and its sign. odd: the number of ends there before."""
         e = next(e for e, x in enumerate(self.net.seams) if set(x) == {i, j})
         a, b = self.net.seams[e]
-        half = [np.cos(angle / 2) * np.eye(2) - 1j * way * np.sin(angle / 2) * np.tensordot(tip, SIGMA, 1)
-                for tip, way in zip(self.net.tips[e], (1 - 2 * (odd_i if a == i else odd_j), 2 * (odd_j if a == i else odd_i) - 1))]
+        half = [np.cos(x / 2) * np.eye(2) - 1j * way * np.sin(x / 2) * np.tensordot(tip, SIGMA, 1)
+                for tip, way, x in zip(self.net.tips[e], (1 - 2 * (odd_i if a == i else odd_j), 2 * (odd_j if a == i else odd_i) - 1), angle[e] if np.ndim(angle) else (angle, angle))]
         return (1j if i == a else -1j) * self.s[e], dict(zip((a, b), half))
 
     def there(self, held, empty):
@@ -221,10 +237,10 @@ if __name__ == "__main__":
             if rows and x == rows[0]["angle"]:
                 last = first
                 continue
-            E, X = piece.lowest(x, last, many, close=.003 if "tight" in word else .02)
-            X = X[:many]
+            E, more_of = piece.lowest(x, last, many, close=.003 if "tight" in word else .02)
+            X = more_of[:many]
             low = int(np.sum(E < E[0] + HOLD))
-            kept = None if last is None else float(np.linalg.norm(dots(last, X)) ** 2 / many)
+            kept = None if last is None else float(np.linalg.norm(dots(last[:many], X)) ** 2 / many)
             rows.append(dict(angle=x, level=float(E[0]) / net.n, above=[float(y - E[0]) for y in E], low=low, next=float(E[many] - E[many - 1]), kept=kept, rounds=piece.rounds))
             tell = ""
             if more == 2:
@@ -234,8 +250,25 @@ if __name__ == "__main__":
                 tell = f"; one alone counts {a.min():.2f} to {a.max():.2f}, two that trade {b.min():.2f} to {b.max():.2f} beside it, mean {b.mean():.2f}"
             print(f"{' '.join([arg[0]] + word)}, {more} more, price {price:g}, signs {which}, {x:g} degrees: {rows[-1]['level']:.4f}, {low} alike, the lowest {many} within {E[many - 1] - E[0]:.3f}, the next {E[many] - E[many - 1]:.3f} above"
                   + ("" if last is None else f", kept {kept:.3f}") + tell, flush=True)
-            last, first = X, X if last is None else first
+            last, first = more_of, more_of if last is None else first
             save(f"loose_kept_{'_'.join(arg)}.json", dict(piece=arg[0], more=more, price=price, signs=s, alike=orbit, many=many, word=word, rows=rows))
+    elif what == "crooked":
+        net, more, price, which, many = NETS[arg[0]](), int(arg[1]), float(arg[2]), int(arg[3]), int(arg[4])
+        s, orbit = classes(net)[which]
+        straight_tips, rows = net.tips, []
+        for draw in range(int(arg[5])):
+            net.tips = straight_tips
+            piece = Kept(net, more, price, s, own=1 if "plus" in word else 0 if "room" in word else -1)
+            exact = piece.lowest(120., None, many)[1][:many] if draw == 0 else exact
+            angle = piece.crooked(draw, float(arg[6]))
+            E, X = piece.lowest(angle, exact, many)
+            t = np.array([r[3:] for r in piece.trades(X[:many], angle)]) if more == 2 else np.zeros((1, 2))
+            rows.append(dict(draw=draw, level=float(E[0]) / net.n, next=float(E[many] - E[many - 1]), kept=float(np.linalg.norm(dots(exact, X[:many])) ** 2 / many), alone=[float(t[:, 0].min()), float(t[:, 0].max())],
+                             trade=[float(t[:, 1].min()), float(t[:, 1].max()), float(t[:, 1].mean())]))
+            r = rows[-1]
+            print(f"{' '.join([arg[0]] + word)}, {more} more, price {price:g}, signs {which}, draw {draw}: {r['level']:.4f}, the next {r['next']:.3f} above, {r['kept']:.3f} of what it is at a third of a turn; "
+                  f"one alone {r['alone'][0]:.2f} to {r['alone'][1]:.2f}, two that trade {r['trade'][0]:.2f} to {r['trade'][1]:.2f}, mean {r['trade'][2]:.2f}", flush=True)
+            save(f"loose_crooked_{'_'.join(arg)}.json", dict(piece=arg[0], more=more, price=price, signs=s, tilt=float(arg[6]), word=word, rows=rows))
     elif what == "alike":
         rows = {x: alike(float(x)) for x in arg}
         for x, r in rows.items():

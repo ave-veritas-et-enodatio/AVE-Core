@@ -212,9 +212,11 @@ class Turning:
         return np.einsum("rij,rajb->raib", table, psi.reshape(len(psi), 1 << c, 2, -1)).reshape(psi.shape)
 
     def times(self, psi, angle):
+        """angle: one for each corner, or two for each seam, one at either end."""
         out, w = self.still * psi, np.exp(2j * np.pi / 3 * self.count)
         for e, (a, b) in enumerate(self.net.seams):
-            one = [[np.cos(x / 2) * np.eye(2) - 1j * way * np.sin(x / 2) * np.tensordot(tip, SIGMA, 1) for way in ways] for tip, ways, x in zip(self.net.tips[e], ((1, -1), (-1, 1)), (angle[a], angle[b]))]
+            one = [[np.cos(x / 2) * np.eye(2) - 1j * way * np.sin(x / 2) * np.tensordot(tip, SIGMA, 1) for way in ways]
+                   for tip, ways, x in zip(self.net.tips[e], ((1, -1), (-1, 1)), angle[e] if np.ndim(angle) == 2 else (angle[a], angle[b]))]
             if self.wrong or self.count:
                 one = [[w * x + self.wrong * w.conjugate() * y, w.conjugate() * y + self.wrong * w * x] for x, y in one]
             if not self.fast:
