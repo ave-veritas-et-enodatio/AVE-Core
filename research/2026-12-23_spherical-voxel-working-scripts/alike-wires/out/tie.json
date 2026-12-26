@@ -1,0 +1,1540 @@
+{
+ "foams": 10,
+ "corners": 13021,
+ "crossings alike": {
+  "one wire: split": {
+   "least": 0.02498224190608922,
+   "tenth": 0.3352394004145849,
+   "middle": 0.6758229117005616,
+   "ninth tenth": 1.3050405412018673,
+   "most": 2.905258098663034,
+   "root of the mean square": 0.8600391158238944
+  },
+  "one wire: the two states lean apart by": {
+   "least": 0.5289176055445426,
+   "tenth": 0.6435951293973828,
+   "middle": 0.7255618959356189,
+   "ninth tenth": 0.812810856193586,
+   "most": 0.9864976293624128,
+   "root of the mean square": 0.7302378861384577
+  },
+  "lowest level": {
+   "least": -2.828938278984581,
+   "tenth": -2.29864838689186,
+   "middle": -2.0381269069478876,
+   "ninth tenth": -1.8912096366114945,
+   "most": -1.7444969179101408,
+   "root of the mean square": 2.077478682887096
+  },
+  "corners by split, from 0 in steps of 0.1 hop": {
+   "one wire": [
+    44,
+    249,
+    671,
+    1158,
+    1482,
+    1659,
+    1578,
+    1299,
+    1053,
+    887,
+    656,
+    526,
+    431,
+    337,
+    231,
+    199,
+    157,
+    113,
+    71,
+    68,
+    48,
+    48,
+    23,
+    11,
+    7,
+    8,
+    3,
+    1,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "even tie of one hop": [
+    0,
+    0,
+    0,
+    19,
+    153,
+    525,
+    992,
+    1381,
+    1437,
+    1283,
+    1159,
+    899,
+    831,
+    722,
+    604,
+    556,
+    459,
+    429,
+    336,
+    755,
+    481,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "odd": {
+   "tie of 0 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "all, two by two, apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "third above the lowest": {
+     "least": 0.02498224190608922,
+     "tenth": 0.3352394004145849,
+     "middle": 0.6758229117005616,
+     "ninth tenth": 1.3050405412018673,
+     "most": 2.905258098663034,
+     "root of the mean square": 0.8600391158238944
+    },
+    "lean apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.017444969179101655,
+     "tenth": 0.018912096366114906,
+     "middle": 0.02038126906947957,
+     "ninth tenth": 0.022986483868919105,
+     "most": 0.028289382789848272,
+     "root of the mean square": 0.020774786828871097
+    }
+   },
+   "tie of 0.01 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 4.440892098500626e-16,
+     "ninth tenth": 1.5543122344752192e-15,
+     "most": 5.329070518200751e-15,
+     "root of the mean square": 9.319183058387549e-16
+    },
+    "all, two by two, apart": {
+     "least": 0.0,
+     "tenth": 4.440892098500626e-16,
+     "middle": 1.1102230246251565e-15,
+     "ninth tenth": 1.7763568394002505e-15,
+     "most": 5.329070518200751e-15,
+     "root of the mean square": 1.3005905675966386e-15
+    },
+    "third above the lowest": {
+     "least": 0.03200175636827374,
+     "tenth": 0.33583545910211865,
+     "middle": 0.6761187824483414,
+     "ninth tenth": 1.305193784148723,
+     "most": 2.9053269385470477,
+     "root of the mean square": 0.8602716319553646
+    },
+    "lean apart": {
+     "least": 3.469446951953614e-18,
+     "tenth": 1.8371696240517996e-16,
+     "middle": 4.079219866531555e-16,
+     "ninth tenth": 8.585461769559078e-16,
+     "most": 8.076105900039449e-15,
+     "root of the mean square": 6.474303486847846e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.012846104374476308,
+     "tenth": 0.01888190213927632,
+     "middle": 0.02037376361329235,
+     "ninth tenth": 0.02298457634600659,
+     "most": 0.028289059911573933,
+     "root of the mean square": 0.020759423837240686
+    }
+   },
+   "tie of 0.1 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 8.881784197001252e-16,
+     "ninth tenth": 1.9984014443252818e-15,
+     "most": 5.773159728050814e-15,
+     "root of the mean square": 1.2142596634362643e-15
+    },
+    "all, two by two, apart": {
+     "least": 0.0,
+     "tenth": 8.881784197001252e-16,
+     "middle": 1.5543122344752192e-15,
+     "ninth tenth": 2.4424906541753444e-15,
+     "most": 5.773159728050814e-15,
+     "root of the mean square": 1.7096706019881465e-15
+    },
+    "third above the lowest": {
+     "least": 0.201554241857258,
+     "tenth": 0.39036579715739905,
+     "middle": 0.704795436974039,
+     "ninth tenth": 1.3202767945322929,
+     "most": 2.912134031916656,
+     "root of the mean square": 0.8829877013566758
+    },
+    "lean apart": {
+     "least": 0.0,
+     "tenth": 2.387624894196368e-16,
+     "middle": 4.990217849044965e-16,
+     "ninth tenth": 1.0415739712921642e-15,
+     "most": 5.928755975330022e-15,
+     "root of the mean square": 7.184843381121272e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.002274466296399824,
+     "tenth": 0.01649737000059459,
+     "middle": 0.019687378311179504,
+     "ninth tenth": 0.02280125160061175,
+     "most": 0.028257207014747987,
+     "root of the mean square": 0.01979246774800224
+    }
+   },
+   "tie of 1 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 1.3322676295501878e-15,
+     "ninth tenth": 3.1086244689504383e-15,
+     "most": 7.549516567451064e-15,
+     "root of the mean square": 1.7801768240932003e-15
+    },
+    "all, two by two, apart": {
+     "least": 2.220446049250313e-16,
+     "tenth": 9.992007221626409e-16,
+     "middle": 1.7763568394002505e-15,
+     "ninth tenth": 3.1086244689504383e-15,
+     "most": 7.549516567451064e-15,
+     "root of the mean square": 2.229395876745193e-15
+    },
+    "third above the lowest": {
+     "least": 2.000156022016948,
+     "tenth": 2.0279017371634005,
+     "middle": 2.111098436354735,
+     "ninth tenth": 2.388122864129997,
+     "most": 3.5271127880813746,
+     "root of the mean square": 2.177077692859662
+    },
+    "lean apart": {
+     "least": 5.594315114139762e-17,
+     "tenth": 2.1747095713418623e-16,
+     "middle": 3.66121187763494e-16,
+     "ninth tenth": 5.960990477592168e-16,
+     "most": 1.2539303185025442e-15,
+     "root of the mean square": 4.199354877495455e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.0003423146032379698,
+     "tenth": 0.004539992112999602,
+     "middle": 0.008842615990999114,
+     "ninth tenth": 0.015554454072047363,
+     "most": 0.025880958642582108,
+     "root of the mean square": 0.010447919203524295
+    }
+   },
+   "tie of 10 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 1.7763568394002505e-15,
+     "middle": 5.329070518200751e-15,
+     "ninth tenth": 1.2434497875801753e-14,
+     "most": 3.019806626980426e-14,
+     "root of the mean square": 7.649790222941488e-15
+    },
+    "all, two by two, apart": {
+     "least": 6.661338147750939e-16,
+     "tenth": 3.552713678800501e-15,
+     "middle": 7.105427357601002e-15,
+     "ninth tenth": 1.2434497875801753e-14,
+     "most": 3.019806626980426e-14,
+     "root of the mean square": 8.767043108469122e-15
+    },
+    "third above the lowest": {
+     "least": 12.53911755646028,
+     "tenth": 12.892333830817096,
+     "middle": 13.094789556959409,
+     "ninth tenth": 13.282492725173144,
+     "most": 13.451536987240639,
+     "root of the mean square": 13.089988802827193
+    },
+    "lean apart": {
+     "least": 6.945533583112541e-17,
+     "tenth": 1.97758476261356e-16,
+     "middle": 3.2592495070968173e-16,
+     "ninth tenth": 5.132905769563414e-16,
+     "most": 1.2274195285218967e-15,
+     "root of the mean square": 3.669075042549128e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.00014665405162084255,
+     "tenth": 0.001966580425039055,
+     "middle": 0.003956596917305433,
+     "ninth tenth": 0.007605060835132349,
+     "most": 0.016514477868572186,
+     "root of the mean square": 0.005011545031659265
+    }
+   }
+  },
+  "odd, by chance": {
+   "tie of 0 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "all, two by two, apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "third above the lowest": {
+     "least": 0.02498224190608922,
+     "tenth": 0.3352394004145849,
+     "middle": 0.6758229117005616,
+     "ninth tenth": 1.3050405412018673,
+     "most": 2.905258098663034,
+     "root of the mean square": 0.8600391158238944
+    },
+    "lean apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.017444969179101655,
+     "tenth": 0.018912096366114906,
+     "middle": 0.02038126906947957,
+     "ninth tenth": 0.022986483868919105,
+     "most": 0.028289382789848272,
+     "root of the mean square": 0.020774786828871097
+    }
+   },
+   "tie of 0.01 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 4.440892098500626e-16,
+     "ninth tenth": 1.3322676295501878e-15,
+     "most": 4.440892098500626e-15,
+     "root of the mean square": 8.674562629438685e-16
+    },
+    "all, two by two, apart": {
+     "least": 0.0,
+     "tenth": 4.440892098500626e-16,
+     "middle": 1.1102230246251565e-15,
+     "ninth tenth": 1.7763568394002505e-15,
+     "most": 4.6629367034256575e-15,
+     "root of the mean square": 1.2542411560570433e-15
+    },
+    "third above the lowest": {
+     "least": 0.025016600612558504,
+     "tenth": 0.335304370698958,
+     "middle": 0.6758519328773163,
+     "ninth tenth": 1.3050536906948775,
+     "most": 2.9052423627970727,
+     "root of the mean square": 0.860078840750696
+    },
+    "lean apart": {
+     "least": 0.0,
+     "tenth": 1.8599601239288903e-16,
+     "middle": 4.1191555942998253e-16,
+     "ninth tenth": 8.432397852733038e-16,
+     "most": 8.20291156969755e-15,
+     "root of the mean square": 6.307243810618092e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.01707712266340322,
+     "tenth": 0.01890908027665361,
+     "middle": 0.020380720334233438,
+     "ninth tenth": 0.022986131252905828,
+     "most": 0.02828927369364198,
+     "root of the mean square": 0.020772053606283744
+    }
+   },
+   "tie of 0.1 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 8.881784197001252e-16,
+     "ninth tenth": 1.7763568394002505e-15,
+     "most": 4.884981308350689e-15,
+     "root of the mean square": 1.1462524851679984e-15
+    },
+    "all, two by two, apart": {
+     "least": 0.0,
+     "tenth": 8.881784197001252e-16,
+     "middle": 1.3322676295501878e-15,
+     "ninth tenth": 2.220446049250313e-15,
+     "most": 4.884981308350689e-15,
+     "root of the mean square": 1.63406110430596e-15
+    },
+    "third above the lowest": {
+     "least": 0.05469294421447013,
+     "tenth": 0.3450115280781978,
+     "middle": 0.6809988169797969,
+     "ninth tenth": 1.308094390837068,
+     "most": 2.9003291195106873,
+     "root of the mean square": 0.8639633790303027
+    },
+    "lean apart": {
+     "least": 6.938893903907228e-18,
+     "tenth": 2.1854762094519229e-16,
+     "middle": 4.706698331666709e-16,
+     "ninth tenth": 9.828766250677842e-16,
+     "most": 1.1244442780414532e-14,
+     "root of the mean square": 7.340051628855414e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.004415456822416619,
+     "tenth": 0.01842063779805292,
+     "middle": 0.02025921031497413,
+     "ninth tenth": 0.022947931579584413,
+     "most": 0.028282358999988766,
+     "root of the mean square": 0.02055256499594004
+    }
+   },
+   "tie of 1 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 8.881784197001252e-16,
+     "ninth tenth": 2.220446049250313e-15,
+     "most": 5.773159728050814e-15,
+     "root of the mean square": 1.4058263360705076e-15
+    },
+    "all, two by two, apart": {
+     "least": 0.0,
+     "tenth": 8.881784197001252e-16,
+     "middle": 1.7763568394002505e-15,
+     "ninth tenth": 2.6645352591003757e-15,
+     "most": 5.773159728050814e-15,
+     "root of the mean square": 1.95712326635367e-15
+    },
+    "third above the lowest": {
+     "least": 0.13164659178069793,
+     "tenth": 0.6297653308859152,
+     "middle": 1.08384204974395,
+     "ninth tenth": 1.6349472563158454,
+     "most": 2.9129295129102992,
+     "root of the mean square": 1.1836950078093733
+    },
+    "lean apart": {
+     "least": 5.594315114139762e-17,
+     "tenth": 2.7265526925652344e-16,
+     "middle": 4.90457592513324e-16,
+     "ninth tenth": 9.122468574731976e-16,
+     "most": 4.667250864908788e-15,
+     "root of the mean square": 6.292267673995757e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.0010346271818328923,
+     "tenth": 0.008229255755678455,
+     "middle": 0.015339062858831909,
+     "ninth tenth": 0.021068039114435333,
+     "most": 0.02749047348593825,
+     "root of the mean square": 0.015771148374127027
+    }
+   },
+   "tie of 10 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 3.552713678800501e-15,
+     "ninth tenth": 1.0658141036401503e-14,
+     "most": 2.6645352591003757e-14,
+     "root of the mean square": 6.133560559147541e-15
+    },
+    "all, two by two, apart": {
+     "least": 8.881784197001252e-16,
+     "tenth": 3.552713678800501e-15,
+     "middle": 7.105427357601002e-15,
+     "ninth tenth": 1.2434497875801753e-14,
+     "most": 2.6645352591003757e-14,
+     "root of the mean square": 8.259610599383158e-15
+    },
+    "third above the lowest": {
+     "least": 0.9085142904416958,
+     "tenth": 5.2095410934066235,
+     "middle": 7.354054822331102,
+     "ninth tenth": 9.162087973853282,
+     "most": 11.973837294890382,
+     "root of the mean square": 7.414526284153447
+    },
+    "lean apart": {
+     "least": 6.509259464525837e-17,
+     "tenth": 2.1098830561239192e-16,
+     "middle": 3.757268488191713e-16,
+     "ninth tenth": 6.337322610657444e-16,
+     "most": 4.1404967755345e-15,
+     "root of the mean square": 4.453489891682416e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.000201101226849687,
+     "tenth": 0.005402281382830054,
+     "middle": 0.01053191896656358,
+     "ninth tenth": 0.015162868742773838,
+     "most": 0.021933070319422043,
+     "root of the mean square": 0.01104973160396891
+    }
+   }
+  },
+  "even, on the spot": {
+   "tie of 0 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "all, two by two, apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "third above the lowest": {
+     "least": 0.02498224190608922,
+     "tenth": 0.3352394004145849,
+     "middle": 0.6758229117005616,
+     "ninth tenth": 1.3050405412018673,
+     "most": 2.905258098663034,
+     "root of the mean square": 0.8600391158238944
+    },
+    "lean apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.017444969179101655,
+     "tenth": 0.018912096366114906,
+     "middle": 0.02038126906947957,
+     "ninth tenth": 0.022986483868919105,
+     "most": 0.028289382789848272,
+     "root of the mean square": 0.020774786828871097
+    }
+   },
+   "tie of 0.01 hops": {
+    "two lowest apart": {
+     "least": 0.01999999999999824,
+     "tenth": 0.019999999999999574,
+     "middle": 0.020000000000000018,
+     "ninth tenth": 0.020000000000000462,
+     "most": 0.02000000000000135,
+     "root of the mean square": 0.019999999999999987
+    },
+    "all, two by two, apart": {
+     "least": 0.01999999999999824,
+     "tenth": 0.019999999999999574,
+     "middle": 0.020000000000000018,
+     "ninth tenth": 0.020000000000000462,
+     "most": 0.02000000000000135,
+     "root of the mean square": 0.019999999999999987
+    },
+    "third above the lowest": {
+     "least": 0.02953105890812968,
+     "tenth": 0.34114892985995215,
+     "middle": 0.6809396391220721,
+     "ninth tenth": 1.3138198664526075,
+     "most": 2.9150092855209184,
+     "root of the mean square": 0.8660576440867453
+    },
+    "lean apart": {
+     "least": 4.8074067159589095e-17,
+     "tenth": 2.7088361131887196e-16,
+     "middle": 4.996003610813204e-16,
+     "ninth tenth": 9.500521593571747e-16,
+     "most": 2.0742860134398653e-14,
+     "root of the mean square": 7.591342761538776e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.02653915879713975,
+     "tenth": 0.027525758644609377,
+     "middle": 0.028555141899182512,
+     "ninth tenth": 0.030469303251896118,
+     "most": 0.03464518983395104,
+     "root of the mean square": 0.02883733288265462
+    }
+   },
+   "tie of 0.1 hops": {
+    "two lowest apart": {
+     "least": 0.06869070887417728,
+     "tenth": 0.1999999999999993,
+     "middle": 0.19999999999999996,
+     "ninth tenth": 0.20000000000000062,
+     "most": 0.20000000000000262,
+     "root of the mean square": 0.1996940226287041
+    },
+    "all, two by two, apart": {
+     "least": 0.06869070887417728,
+     "tenth": 0.1999999999999993,
+     "middle": 0.19999999999999996,
+     "ninth tenth": 0.20000000000000062,
+     "most": 0.20000000000000262,
+     "root of the mean square": 0.19969420879702227
+    },
+    "third above the lowest": {
+     "least": 0.14360907182064842,
+     "tenth": 0.3880394051742515,
+     "middle": 0.7307128986186646,
+     "ninth tenth": 1.386981357302506,
+     "most": 2.997245048260442,
+     "root of the mean square": 0.918385435789086
+    },
+    "lean apart": {
+     "least": 7.110250420355456e-17,
+     "tenth": 3.256293606244218e-16,
+     "middle": 5.980344393700999e-16,
+     "ninth tenth": 1.2907275274602184e-15,
+     "most": 0.7443389137886156,
+     "root of the mean square": 0.0563144048394028
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.0685277406024376,
+     "tenth": 0.20089217851614039,
+     "middle": 0.2010358080762782,
+     "ninth tenth": 0.2013166124309076,
+     "most": 0.20199081458974932,
+     "root of the mean square": 0.20076549694843204
+    }
+   },
+   "tie of 1 hops": {
+    "two lowest apart": {
+     "least": 0.331259702363333,
+     "tenth": 0.6655011615913109,
+     "middle": 1.06031494165026,
+     "ninth tenth": 1.8783049796121514,
+     "most": 2.0000000000000044,
+     "root of the mean square": 1.2354002327034437
+    },
+    "all, two by two, apart": {
+     "least": 0.455337966650575,
+     "tenth": 0.7239897134347948,
+     "middle": 1.2710811424111494,
+     "ninth tenth": 1.895909604243793,
+     "most": 2.0000000000000044,
+     "root of the mean square": 1.3505452772139317
+    },
+    "third above the lowest": {
+     "least": 0.8449271369513625,
+     "tenth": 1.432902898504081,
+     "middle": 1.7998612828133373,
+     "ninth tenth": 2.000000000000001,
+     "most": 3.416222375179953,
+     "root of the mean square": 1.8059876702110915
+    },
+    "lean apart": {
+     "least": 1.7457904046571e-16,
+     "tenth": 0.5810223304725237,
+     "middle": 0.7089053145191384,
+     "ninth tenth": 0.8212230143038185,
+     "most": 1.0388113159822978,
+     "root of the mean square": 0.6985236591066194
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.3318824111787464,
+     "tenth": 0.667632984866724,
+     "middle": 1.0644254123139847,
+     "ninth tenth": 1.8858406451564873,
+     "most": 2.0002000622884277,
+     "root of the mean square": 1.2392072008612245
+    }
+   },
+   "tie of 10 hops": {
+    "two lowest apart": {
+     "least": 0.6874884354568511,
+     "tenth": 0.9747886855327383,
+     "middle": 1.5464358758132715,
+     "ninth tenth": 2.4785171897621385,
+     "most": 3.6664315944306622,
+     "root of the mean square": 1.741802839203404
+    },
+    "all, two by two, apart": {
+     "least": 0.8754225708067676,
+     "tenth": 1.111283551903929,
+     "middle": 1.773328167835957,
+     "ninth tenth": 2.6989393269463973,
+     "most": 3.7317553840698645,
+     "root of the mean square": 1.937527119856137
+    },
+    "third above the lowest": {
+     "least": 1.7666446753103529,
+     "tenth": 2.4535259027474723,
+     "middle": 2.785131345747505,
+     "ninth tenth": 3.0320005417754192,
+     "most": 3.6956410175721306,
+     "root of the mean square": 2.7724556503264477
+    },
+    "lean apart": {
+     "least": 0.5056135368709954,
+     "tenth": 0.6776316036229446,
+     "middle": 0.7891183751207359,
+     "ninth tenth": 0.9076328251463255,
+     "most": 1.1526975403371484,
+     "root of the mean square": 0.7966136727137079
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.6905209201656781,
+     "tenth": 0.9793847859782048,
+     "middle": 1.5535719369842855,
+     "ninth tenth": 2.4901763487131348,
+     "most": 3.6841569683149196,
+     "root of the mean square": 1.7499699373342654
+    }
+   }
+  }
+ },
+ "crossings by wall area": {
+  "one wire: split": {
+   "least": 0.06974283815713456,
+   "tenth": 1.0799377475826706,
+   "middle": 2.12901493452164,
+   "ninth tenth": 3.2199885571538838,
+   "most": 4.888467106572526,
+   "root of the mean square": 2.2931031207974297
+  },
+  "one wire: the two states lean apart by": {
+   "least": 0.5456562046388236,
+   "tenth": 0.6983159831869752,
+   "middle": 0.81746038862665,
+   "ninth tenth": 0.9628747649626169,
+   "most": 1.3249776922695213,
+   "root of the mean square": 0.833129768730245
+  },
+  "lowest level": {
+   "least": -5.625188233413381,
+   "tenth": -4.050380255181231,
+   "middle": -3.2849147061996105,
+   "ninth tenth": -2.522124473143715,
+   "most": -0.8288995910810685,
+   "root of the mean square": 3.3413457010987693
+  },
+  "corners by split, from 0 in steps of 0.1 hop": {
+   "one wire": [
+    2,
+    14,
+    19,
+    52,
+    74,
+    123,
+    122,
+    177,
+    260,
+    251,
+    274,
+    366,
+    378,
+    444,
+    431,
+    482,
+    547,
+    547,
+    599,
+    618,
+    567,
+    578,
+    565,
+    606,
+    582,
+    523,
+    473,
+    495,
+    414,
+    407,
+    371,
+    307,
+    276,
+    243,
+    159,
+    160,
+    129,
+    113,
+    79,
+    54,
+    41,
+    34,
+    22,
+    11,
+    15,
+    7,
+    6,
+    3,
+    1,
+    0
+   ],
+   "even tie of one hop": [
+    0,
+    3,
+    11,
+    19,
+    26,
+    56,
+    59,
+    94,
+    131,
+    154,
+    231,
+    218,
+    301,
+    326,
+    367,
+    403,
+    438,
+    457,
+    563,
+    4467,
+    4697,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "odd": {
+   "tie of 0 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "all, two by two, apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "third above the lowest": {
+     "least": 0.06974283815713456,
+     "tenth": 1.0799377475826706,
+     "middle": 2.12901493452164,
+     "ninth tenth": 3.2199885571538838,
+     "most": 4.888467106572526,
+     "root of the mean square": 2.2931031207974297
+    },
+    "lean apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.008288995910810781,
+     "tenth": 0.025221244731437054,
+     "middle": 0.03284914706199471,
+     "ninth tenth": 0.04050380255181363,
+     "most": 0.05625188233413603,
+     "root of the mean square": 0.033413457010987725
+    }
+   },
+   "tie of 0.01 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 8.881784197001252e-16,
+     "ninth tenth": 2.6645352591003757e-15,
+     "most": 7.105427357601002e-15,
+     "root of the mean square": 1.4992692517942942e-15
+    },
+    "all, two by two, apart": {
+     "least": 0.0,
+     "tenth": 8.881784197001252e-16,
+     "middle": 1.5543122344752192e-15,
+     "ninth tenth": 2.6645352591003757e-15,
+     "most": 7.105427357601002e-15,
+     "root of the mean square": 1.89234034372143e-15
+    },
+    "third above the lowest": {
+     "least": 0.07255386601837843,
+     "tenth": 1.0801229275660857,
+     "middle": 2.1291088726075476,
+     "ninth tenth": 3.220050668576805,
+     "most": 4.888508019021916,
+     "root of the mean square": 2.2931903371963944
+    },
+    "lean apart": {
+     "least": 0.0,
+     "tenth": 1.442222014787673e-16,
+     "middle": 3.3429341157592284e-16,
+     "ninth tenth": 6.826968921430001e-16,
+     "most": 6.158298636222158e-15,
+     "root of the mean square": 4.80266583470314e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.008243591010357432,
+     "tenth": 0.025217748046749477,
+     "middle": 0.03284761046652296,
+     "ninth tenth": 0.040502973947710075,
+     "most": 0.05625143804623356,
+     "root of the mean square": 0.033411554250303885
+    }
+   },
+   "tie of 0.1 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 8.881784197001252e-16,
+     "ninth tenth": 2.6645352591003757e-15,
+     "most": 7.993605777301127e-15,
+     "root of the mean square": 1.7730329618314938e-15
+    },
+    "all, two by two, apart": {
+     "least": 0.0,
+     "tenth": 8.881784197001252e-16,
+     "middle": 1.7763568394002505e-15,
+     "ninth tenth": 3.552713678800501e-15,
+     "most": 7.993605777301127e-15,
+     "root of the mean square": 2.3646051818769135e-15
+    },
+    "third above the lowest": {
+     "least": 0.2118113865546718,
+     "tenth": 1.0983012057964474,
+     "middle": 2.138388316329891,
+     "ninth tenth": 3.226193780324103,
+     "most": 4.8925566580308075,
+     "root of the mean square": 2.301808402671889
+    },
+    "lean apart": {
+     "least": 1.962615573354719e-17,
+     "tenth": 1.594436429147036e-16,
+     "middle": 3.7030556577017743e-16,
+     "ninth tenth": 7.639403912596468e-16,
+     "most": 6.857077308702604e-15,
+     "root of the mean square": 5.608335508479417e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.005836983769638482,
+     "tenth": 0.024864008010700545,
+     "middle": 0.03270815307200481,
+     "ninth tenth": 0.040430988811117174,
+     "most": 0.0562075344192321,
+     "root of the mean square": 0.033246874844067194
+    }
+   },
+   "tie of 1 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 4.440892098500626e-16,
+     "middle": 1.7763568394002505e-15,
+     "ninth tenth": 3.552713678800501e-15,
+     "most": 1.2434497875801753e-14,
+     "root of the mean square": 2.2955346264719324e-15
+    },
+    "all, two by two, apart": {
+     "least": 2.220446049250313e-16,
+     "tenth": 1.3322676295501878e-15,
+     "middle": 2.4424906541753444e-15,
+     "ninth tenth": 4.440892098500626e-15,
+     "most": 1.2434497875801753e-14,
+     "root of the mean square": 2.886846093555083e-15
+    },
+    "third above the lowest": {
+     "least": 1.9039227014826043,
+     "tenth": 2.2722737805732596,
+     "middle": 2.9209778616144764,
+     "ninth tenth": 3.790557519442479,
+     "most": 5.281771544855151,
+     "root of the mean square": 3.0425622124935336
+    },
+    "lean apart": {
+     "least": 3.925231146709438e-17,
+     "tenth": 2.0862889719104477e-16,
+     "middle": 3.8152875725063997e-16,
+     "ninth tenth": 6.769690298153197e-16,
+     "most": 2.005388357681274e-15,
+     "root of the mean square": 4.643012635414147e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.001116682304996175,
+     "tenth": 0.01526595217703175,
+     "middle": 0.026501676265536123,
+     "ninth tenth": 0.03623831417103407,
+     "most": 0.0524894558208544,
+     "root of the mean square": 0.02734063746219679
+    }
+   },
+   "tie of 10 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 1.7763568394002505e-15,
+     "middle": 5.329070518200751e-15,
+     "ninth tenth": 1.2434497875801753e-14,
+     "most": 3.197442310920451e-14,
+     "root of the mean square": 8.018921320286933e-15
+    },
+    "all, two by two, apart": {
+     "least": 4.440892098500626e-16,
+     "tenth": 3.552713678800501e-15,
+     "middle": 7.105427357601002e-15,
+     "ninth tenth": 1.4210854715202004e-14,
+     "most": 3.197442310920451e-14,
+     "root of the mean square": 9.109198589397663e-15
+    },
+    "third above the lowest": {
+     "least": 10.77882704213282,
+     "tenth": 12.77869742821719,
+     "middle": 13.88447636545352,
+     "ninth tenth": 14.959301452426743,
+     "most": 17.335518067029486,
+     "root of the mean square": 13.90313340182057
+    },
+    "lean apart": {
+     "least": 4.96749206466014e-17,
+     "tenth": 1.8200548080610225e-16,
+     "middle": 3.091508911360544e-16,
+     "ninth tenth": 5.057306561942087e-16,
+     "most": 1.5161761050816639e-15,
+     "root of the mean square": 3.552614968802849e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.00042556223803202897,
+     "tenth": 0.0065467255564044535,
+     "middle": 0.01297094206171856,
+     "ninth tenth": 0.01976030662809336,
+     "most": 0.03056920622688608,
+     "root of the mean square": 0.01403952980941301
+    }
+   }
+  },
+  "odd, by chance": {
+   "tie of 0 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "all, two by two, apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "third above the lowest": {
+     "least": 0.06974283815713456,
+     "tenth": 1.0799377475826706,
+     "middle": 2.12901493452164,
+     "ninth tenth": 3.2199885571538838,
+     "most": 4.888467106572526,
+     "root of the mean square": 2.2931031207974297
+    },
+    "lean apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.008288995910810781,
+     "tenth": 0.025221244731437054,
+     "middle": 0.03284914706199471,
+     "ninth tenth": 0.04050380255181363,
+     "most": 0.05625188233413603,
+     "root of the mean square": 0.033413457010987725
+    }
+   },
+   "tie of 0.01 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 8.881784197001252e-16,
+     "ninth tenth": 2.220446049250313e-15,
+     "most": 7.105427357601002e-15,
+     "root of the mean square": 1.4169011603096212e-15
+    },
+    "all, two by two, apart": {
+     "least": 0.0,
+     "tenth": 8.881784197001252e-16,
+     "middle": 1.3322676295501878e-15,
+     "ninth tenth": 2.6645352591003757e-15,
+     "most": 7.105427357601002e-15,
+     "root of the mean square": 1.8422898576699347e-15
+    },
+    "third above the lowest": {
+     "least": 0.06980779513363977,
+     "tenth": 1.0799656605243064,
+     "middle": 2.129013061916471,
+     "ninth tenth": 3.220013970333971,
+     "most": 4.888466825727314,
+     "root of the mean square": 2.2931127201921253
+    },
+    "lean apart": {
+     "least": 0.0,
+     "tenth": 1.4438902883526792e-16,
+     "middle": 3.376656067372904e-16,
+     "ninth tenth": 6.77586631471348e-16,
+     "most": 1.436358412759714e-14,
+     "root of the mean square": 4.997909673093471e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.008286922339662994,
+     "tenth": 0.025221012572042678,
+     "middle": 0.03284891967213888,
+     "ninth tenth": 0.0405035689292248,
+     "most": 0.056251834562313086,
+     "root of the mean square": 0.03341310025143447
+    }
+   },
+   "tie of 0.1 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 8.881784197001252e-16,
+     "ninth tenth": 2.6645352591003757e-15,
+     "most": 8.881784197001252e-15,
+     "root of the mean square": 1.7131892039136372e-15
+    },
+    "all, two by two, apart": {
+     "least": 1.6653345369377348e-16,
+     "tenth": 8.881784197001252e-16,
+     "middle": 1.7763568394002505e-15,
+     "ninth tenth": 3.552713678800501e-15,
+     "most": 8.881784197001252e-15,
+     "root of the mean square": 2.3080266206356637e-15
+    },
+    "third above the lowest": {
+     "least": 0.09172240109823226,
+     "tenth": 1.0818436264065854,
+     "middle": 2.1300334474132754,
+     "ninth tenth": 3.220153691444616,
+     "most": 4.888508598653654,
+     "root of the mean square": 2.294066262902218
+    },
+    "lean apart": {
+     "least": 6.938893903907228e-18,
+     "tenth": 1.642041997679149e-16,
+     "middle": 3.632164660233972e-16,
+     "ninth tenth": 7.54012280790646e-16,
+     "most": 9.738613993529285e-15,
+     "root of the mean square": 5.67792509104055e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.007682508100566032,
+     "tenth": 0.025153174477024365,
+     "middle": 0.03281557855224371,
+     "ninth tenth": 0.04048783489631447,
+     "most": 0.05624411132887808,
+     "root of the mean square": 0.0333785355528644
+    }
+   },
+   "tie of 1 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 4.440892098500626e-16,
+     "middle": 1.3322676295501878e-15,
+     "ninth tenth": 3.552713678800501e-15,
+     "most": 1.0658141036401503e-14,
+     "root of the mean square": 2.0286384796784907e-15
+    },
+    "all, two by two, apart": {
+     "least": 2.220446049250313e-16,
+     "tenth": 1.3322676295501878e-15,
+     "middle": 2.220446049250313e-15,
+     "ninth tenth": 3.9968028886505635e-15,
+     "most": 1.0658141036401503e-14,
+     "root of the mean square": 2.690835359962133e-15
+    },
+    "third above the lowest": {
+     "least": 0.3086825285103503,
+     "tenth": 1.3135263095996532,
+     "middle": 2.248001883614464,
+     "ninth tenth": 3.266641668788224,
+     "most": 4.961865530133824,
+     "root of the mean square": 2.392556009642488
+    },
+    "lean apart": {
+     "least": 2.0816681711721685e-17,
+     "tenth": 2.1854762094519229e-16,
+     "middle": 4.126162952233366e-16,
+     "ninth tenth": 7.771561172376096e-16,
+     "most": 3.973242398992004e-15,
+     "root of the mean square": 5.3721651753964e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.001745309002413542,
+     "tenth": 0.02136927888851936,
+     "middle": 0.03104297378624077,
+     "ninth tenth": 0.039402132724380756,
+     "most": 0.054856413892797384,
+     "root of the mean square": 0.03148095783505875
+    }
+   },
+   "tie of 10 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 3.552713678800501e-15,
+     "ninth tenth": 1.0658141036401503e-14,
+     "most": 2.6645352591003757e-14,
+     "root of the mean square": 6.286608037985357e-15
+    },
+    "all, two by two, apart": {
+     "least": 8.881784197001252e-16,
+     "tenth": 3.552713678800501e-15,
+     "middle": 7.105427357601002e-15,
+     "ninth tenth": 1.2434497875801753e-14,
+     "most": 2.6645352591003757e-14,
+     "root of the mean square": 8.513980980645717e-15
+    },
+    "third above the lowest": {
+     "least": 1.5465147547380838,
+     "tenth": 5.165024987501872,
+     "middle": 7.360320741848874,
+     "ninth tenth": 9.504603102316814,
+     "most": 13.0369936864886,
+     "root of the mean square": 7.536896260207415
+    },
+    "lean apart": {
+     "least": 2.7755575615628914e-17,
+     "tenth": 2.1544120232613906e-16,
+     "middle": 3.787898901196402e-16,
+     "ninth tenth": 6.440848624374048e-16,
+     "most": 2.8262004986124362e-15,
+     "root of the mean square": 4.502085036254786e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.0006664534477049955,
+     "tenth": 0.008243589477874735,
+     "middle": 0.016016439024879148,
+     "ninth tenth": 0.0250468431473152,
+     "most": 0.04460088675403817,
+     "root of the mean square": 0.017590016801552543
+    }
+   }
+  },
+  "even, on the spot": {
+   "tie of 0 hops": {
+    "two lowest apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "all, two by two, apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "third above the lowest": {
+     "least": 0.06974283815713456,
+     "tenth": 1.0799377475826706,
+     "middle": 2.12901493452164,
+     "ninth tenth": 3.2199885571538838,
+     "most": 4.888467106572526,
+     "root of the mean square": 2.2931031207974297
+    },
+    "lean apart": {
+     "least": 0.0,
+     "tenth": 0.0,
+     "middle": 0.0,
+     "ninth tenth": 0.0,
+     "most": 0.0,
+     "root of the mean square": 0.0
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.008288995910810781,
+     "tenth": 0.025221244731437054,
+     "middle": 0.03284914706199471,
+     "ninth tenth": 0.04050380255181363,
+     "most": 0.05625188233413603,
+     "root of the mean square": 0.033413457010987725
+    }
+   },
+   "tie of 0.01 hops": {
+    "two lowest apart": {
+     "least": 0.019999999999997797,
+     "tenth": 0.01999999999999913,
+     "middle": 0.020000000000000018,
+     "ninth tenth": 0.020000000000000462,
+     "most": 0.02000000000000135,
+     "root of the mean square": 0.01999999999999986
+    },
+    "all, two by two, apart": {
+     "least": 0.019999999999997797,
+     "tenth": 0.01999999999999913,
+     "middle": 0.020000000000000018,
+     "ninth tenth": 0.020000000000000462,
+     "most": 0.02000000000000135,
+     "root of the mean square": 0.01999999999999986
+    },
+    "third above the lowest": {
+     "least": 0.07826310948384485,
+     "tenth": 1.083038334002568,
+     "middle": 2.1315246889847064,
+     "ninth tenth": 3.223977217692422,
+     "most": 4.888844743644222,
+     "root of the mean square": 2.2961054303523323
+    },
+    "lean apart": {
+     "least": 0.0,
+     "tenth": 2.5324586304240974e-16,
+     "middle": 4.878984946956307e-16,
+     "ninth tenth": 9.364165225365838e-16,
+     "most": 8.153433598698211e-15,
+     "root of the mean square": 6.711800029641335e-16
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.02164965249627393,
+     "tenth": 0.032188681019933885,
+     "middle": 0.0384586331361465,
+     "ninth tenth": 0.04517253613819072,
+     "most": 0.05970154324749544,
+     "root of the mean square": 0.038941739938337654
+    }
+   },
+   "tie of 0.1 hops": {
+    "two lowest apart": {
+     "least": 0.12635455473833934,
+     "tenth": 0.1999999999999993,
+     "middle": 0.20000000000000018,
+     "ninth tenth": 0.20000000000000107,
+     "most": 0.20000000000000373,
+     "root of the mean square": 0.19997780811870372
+    },
+    "all, two by two, apart": {
+     "least": 0.12635455473833934,
+     "tenth": 0.1999999999999993,
+     "middle": 0.20000000000000018,
+     "ninth tenth": 0.20000000000000107,
+     "most": 0.20000000000000373,
+     "root of the mean square": 0.19997781639222803
+    },
+    "third above the lowest": {
+     "least": 0.18203330815660523,
+     "tenth": 1.1115669090678688,
+     "middle": 2.1622698732734063,
+     "ninth tenth": 3.246676724303658,
+     "most": 4.89199177641604,
+     "root of the mean square": 2.321661214014649
+    },
+    "lean apart": {
+     "least": 6.206335383118183e-17,
+     "tenth": 2.8609792490763985e-16,
+     "middle": 5.172153026307198e-16,
+     "ninth tenth": 9.566618574882216e-16,
+     "most": 1.1230622142908673,
+     "root of the mean square": 0.02393451724779619
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.12704275266255527,
+     "tenth": 0.2015837418666191,
+     "middle": 0.20267967467658643,
+     "ninth tenth": 0.20406018235108103,
+     "most": 0.20776013637397917,
+     "root of the mean square": 0.20274934045596496
+    }
+   },
+   "tie of 1 hops": {
+    "two lowest apart": {
+     "least": 0.13145805346915784,
+     "tenth": 1.2999399580666071,
+     "middle": 1.9999999999999987,
+     "ninth tenth": 2.0000000000000018,
+     "most": 2.000000000000008,
+     "root of the mean square": 1.8541048013284605
+    },
+    "all, two by two, apart": {
+     "least": 0.13145805346915784,
+     "tenth": 1.3017779359109845,
+     "middle": 1.9999999999999987,
+     "ninth tenth": 2.0000000000000018,
+     "most": 2.000000000000008,
+     "root of the mean square": 1.8544614443155418
+    },
+    "third above the lowest": {
+     "least": 0.9173944162531515,
+     "tenth": 1.999999999999999,
+     "middle": 2.348710654613729,
+     "ninth tenth": 3.393886506464378,
+     "most": 5.1729797649388125,
+     "root of the mean square": 2.587960344440087
+    },
+    "lean apart": {
+     "least": 9.418765739911841e-17,
+     "tenth": 4.726604209672303e-16,
+     "middle": 1.2551536537447354e-15,
+     "ninth tenth": 0.9008668820619445,
+     "most": 1.3249807154118114,
+     "root of the mean square": 0.49222603443927876
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.13210127454920784,
+     "tenth": 1.3058699174434034,
+     "middle": 2.000252291393491,
+     "ninth tenth": 2.0004089998901566,
+     "most": 2.0007909121810172,
+     "root of the mean square": 1.8562838721868997
+    }
+   },
+   "tie of 10 hops": {
+    "two lowest apart": {
+     "least": 0.14058470965714776,
+     "tenth": 1.5246229857075182,
+     "middle": 2.598500936816226,
+     "ninth tenth": 3.6031762007037162,
+     "most": 5.5689221102897,
+     "root of the mean square": 2.707031689538646
+    },
+    "all, two by two, apart": {
+     "least": 0.14834877628669574,
+     "tenth": 1.6238200146251849,
+     "middle": 2.7313791082954477,
+     "ninth tenth": 3.735676013654258,
+     "most": 5.685595993492692,
+     "root of the mean square": 2.828249535133278
+    },
+    "third above the lowest": {
+     "least": 1.0685247799899997,
+     "tenth": 3.260247168944879,
+     "middle": 4.4049689660898395,
+     "ninth tenth": 5.6275429156193955,
+     "most": 8.166943244687133,
+     "root of the mean square": 4.529060899207622
+    },
+    "lean apart": {
+     "least": 0.5651672323930168,
+     "tenth": 0.735152562301658,
+     "middle": 0.8497690712008807,
+     "ninth tenth": 0.9935572133445156,
+     "most": 1.3249916851385972,
+     "root of the mean square": 0.8646525761462328
+    },
+    "wire 2 one part in 100 stronger: apart": {
+     "least": 0.14127501298462697,
+     "tenth": 1.5320643777682594,
+     "middle": 2.6108226281085773,
+     "ninth tenth": 3.6207231161502254,
+     "most": 5.596301004462971,
+     "root of the mean square": 2.720304754646865
+    }
+   }
+  }
+ }
+}

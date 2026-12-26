@@ -1,0 +1,80 @@
+{
+ "crossings alike": {
+  "corners": 1305,
+  "seams": 2610,
+  "names of voxels do not close by at most, radians": 0.019780544400664256,
+  "one turn over the corners, radians": 0.004814701384811944,
+  "seam by seam the even kind is never ahead: even over odd at most": 1.0000000000000009,
+  "carried over, middle": 0.4773526944082786,
+  "split, middle": 0.6856904430395563,
+  "the two line ends share a voxel, odd: least, middle, most": [
+   0.5000784771367631,
+   0.5063526017426372,
+   0.5280365665064484
+  ],
+  "even, at its best: least, middle, most": [
+   0.17313209400461685,
+   0.21720358623033365,
+   0.2589460571188914
+  ],
+  "odd is ahead in this at a share of the corners": 1.0,
+  "the split is small": {
+   "odd": 1.9506597084861756,
+   "even": 1.9159739819145098,
+   "odd over even": 1.018103443417852,
+   "reach, odd and even": [
+    0.9510518622005785,
+    0.49640947604233265
+   ]
+  },
+  "the split is large": {
+   "odd": 1.9904906443625494,
+   "even": 1.313933912234982,
+   "odd over even": 1.5149092551974357,
+   "reach, odd and even": [
+    0.7835942784577944,
+    0.004924438101266198
+   ],
+   "sum over seams, even over odd": 0.08545816334416899
+  }
+ },
+ "crossings by wall area": {
+  "corners": 1305,
+  "seams": 2610,
+  "names of voxels do not close by at most, radians": 0.019780544400664256,
+  "one turn over the corners, radians": 0.004814701384811944,
+  "seam by seam the even kind is never ahead: even over odd at most": 1.0000000000000007,
+  "carried over, middle": 0.5510932562358928,
+  "split, middle": 2.1763431810676024,
+  "the two line ends share a voxel, odd: least, middle, most": [
+   0.5000000002276139,
+   0.5019696272447891,
+   0.6507792308907949
+  ],
+  "even, at its best: least, middle, most": [
+   0.20130480808775128,
+   0.34255980418977794,
+   0.6312647192549526
+  ],
+  "odd is ahead in this at a share of the corners": 1.0,
+  "the split is small": {
+   "odd": 2.1616013245699857,
+   "even": 1.9744717956348332,
+   "odd over even": 1.094774475557898,
+   "reach, odd and even": [
+    0.7476195735432083,
+    0.10390799325691623
+   ]
+  },
+  "the split is large": {
+   "odd": 2.306485878755295,
+   "even": 1.6241202536057642,
+   "odd over even": 1.420144766765015,
+   "reach, odd and even": [
+    0.21854787878211782,
+    0.003356895495622257
+   ],
+   "sum over seams, even over odd": 0.14033905689270929
+  }
+ }
+}

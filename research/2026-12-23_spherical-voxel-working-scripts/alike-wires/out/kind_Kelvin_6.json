@@ -1,0 +1,60 @@
+{
+ "crossings alike": {
+  "corners": 2592,
+  "seams": 5184,
+  "names of voxels do not close by at most, radians": 0.0024240684055513166,
+  "one turn over the corners, radians": 0.0024240684055476798,
+  "seam by seam the even kind is never ahead: even over odd at most": 1.0000000000000007,
+  "carried over, middle": 0.4953567750492951,
+  "split, middle": 1.3322676295501878e-15,
+  "the two line ends share a voxel, odd: least, middle, most": [
+   0.49999999999999906,
+   0.5,
+   0.5000000000000009
+  ],
+  "even, at its best: least, middle, most": [
+   0.16666666666666644,
+   0.1666666666666668,
+   0.1666666666666672
+  ],
+  "odd is ahead in this at a share of the corners": 1.0,
+  "the split is small": {
+   "odd": 1.981356810149501,
+   "even": 1.9705191184907596,
+   "odd over even": 1.0054999170305143,
+   "reach, odd and even": [
+    0.9999999792221282,
+    0.5277301702723448
+   ]
+  }
+ },
+ "crossings by wall area": {
+  "corners": 2592,
+  "seams": 5184,
+  "names of voxels do not close by at most, radians": 0.0024240684055513166,
+  "one turn over the corners, radians": 0.0024240684055476798,
+  "seam by seam the even kind is never ahead: even over odd at most": 1.0000000000000009,
+  "carried over, middle": 0.5321334073635251,
+  "split, middle": 3.552713678800501e-15,
+  "the two line ends share a voxel, odd: least, middle, most": [
+   0.4999999999999989,
+   0.5,
+   0.5000000000000009
+  ],
+  "even, at its best: least, middle, most": [
+   0.23275862068965475,
+   0.23275862068965528,
+   0.23275862068965586
+  ],
+  "odd is ahead in this at a share of the corners": 1.0,
+  "the split is small": {
+   "odd": 2.128769458977468,
+   "even": 1.963560321280975,
+   "odd over even": 1.0841375413354835,
+   "reach, odd and even": [
+    0.9999997973621677,
+    0.46477911252999626
+   ]
+  }
+ }
+}

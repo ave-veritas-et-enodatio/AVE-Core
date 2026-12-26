@@ -1,0 +1,42 @@
+{
+ "points": 7,
+ "sets": 10,
+ "levels": 42,
+ "turns": {
+  "0": {
+   "levels two by two apart by at most, over all sets": 1.6058931480425915,
+   "the least that two neighboring levels are apart, over all sets": 1.7151949701421643e-05,
+   "sets where all come in equal pairs, to 1e-9": 0,
+   "sets where no two are equal, to 1e-9": 10,
+   "b hops one part in 100 stronger: pairs apart by, middle": 0.146401624244434
+  },
+  "1": {
+   "levels two by two apart by at most, over all sets": 1.0658141036401503e-14,
+   "the least that two neighboring levels are apart, over all sets": 0.0,
+   "sets where all come in equal pairs, to 1e-9": 10,
+   "sets where no two are equal, to 1e-9": 0,
+   "b hops one part in 100 stronger: pairs apart by, middle": 0.007187990319784343
+  },
+  "2": {
+   "levels two by two apart by at most, over all sets": 0.7009570422456344,
+   "the least that two neighboring levels are apart, over all sets": 0.00992783370679734,
+   "sets where all come in equal pairs, to 1e-9": 0,
+   "sets where no two are equal, to 1e-9": 10,
+   "b hops one part in 100 stronger: pairs apart by, middle": 0.20114454841972235
+  },
+  "3": {
+   "levels two by two apart by at most, over all sets": 1.1102230246251565e-14,
+   "the least that two neighboring levels are apart, over all sets": 0.0,
+   "sets where all come in equal pairs, to 1e-9": 10,
+   "sets where no two are equal, to 1e-9": 0,
+   "b hops one part in 100 stronger: pairs apart by, middle": 0.006069941155111058
+  },
+  "4": {
+   "levels two by two apart by at most, over all sets": 0.8174443808612066,
+   "the least that two neighboring levels are apart, over all sets": 0.006342751497926624,
+   "sets where all come in equal pairs, to 1e-9": 0,
+   "sets where no two are equal, to 1e-9": 10,
+   "b hops one part in 100 stronger: pairs apart by, middle": 0.16425837480670136
+  }
+ }
+}

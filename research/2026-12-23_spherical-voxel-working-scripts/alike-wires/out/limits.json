@@ -1,0 +1,270 @@
+{
+ "Q1836, wires alike to": {
+  "the Planck length": {
+   "no tie": [
+    3.676667466066617e-17,
+    1.15671228450061e-16
+   ],
+   "odd tie of one hop": [
+    4.4933177030336584e-17,
+    2.3000226805669315e-16
+   ],
+   "odd tie of one hop, by chance": [
+    3.902364437726925e-17,
+    1.523696978988495e-16
+   ]
+  },
+  "2.4 Planck lengths": {
+   "no tie": [
+    2.3732786442697725e-17,
+    7.466545690373996e-17
+   ],
+   "odd tie of one hop": [
+    2.900424105511388e-17,
+    1.484658256289178e-16
+   ],
+   "odd tie of one hop, by chance": [
+    2.518965413024743e-17,
+    9.835421707148324e-17
+   ]
+  },
+  "4.7 Planck lengths": {
+   "no tie": [
+    1.6959202394954682e-17,
+    5.335515905810995e-17
+   ],
+   "odd tie of one hop": [
+    2.0726129043186085e-17,
+    1.0609213509986227e-16
+   ],
+   "odd tie of one hop, by chance": [
+    1.800026489452591e-17,
+    7.028290073481095e-17
+   ]
+  },
+  "1e-31 m": {
+   "no tie": [
+    4.67422157996794e-19,
+    1.4705516808162711e-18
+   ],
+   "odd tie of one hop": [
+    5.712445514046213e-19,
+    2.9240652702875855e-18
+   ],
+   "odd tie of one hop, by chance": [
+    4.961154696765866e-19,
+    1.937106732184121e-18
+   ]
+  },
+  "3.5e-29 m": {
+   "no tie": [
+    2.4984765288721718e-20,
+    7.860429370227196e-20
+   ],
+   "odd tie of one hop": [
+    3.0534305648820966e-20,
+    1.5629786311400983e-19
+   ],
+   "odd tie of one hop, by chance": [
+    2.6518487311546045e-20,
+    1.0354271019208928e-19
+   ]
+  }
+ },
+ "Q1837": {
+  "LZ's xenon, a quark of 1 GeV": {
+   "GeV": 1.0,
+   "k d": {
+    "the Planck length": 8.190745232414116e-20,
+    "2.4 Planck lengths": 1.9657788557793877e-19,
+    "4.7 Planck lengths": 3.8496502592346345e-19,
+    "1e-31 m": 5.067730716156396e-16,
+    "3.5e-29 m": 1.7737057506547382e-13
+   },
+   "share that may stand still": {
+    "the Planck length": [
+     5.347504001773747e-17,
+     2.7837151671727633e-16
+    ],
+    "2.4 Planck lengths": [
+     3.4517989904412075e-17,
+     1.7968804138408515e-16
+    ],
+    "4.7 Planck lengths": [
+     2.4666196633478163e-17,
+     1.2840320579901095e-16
+    ],
+    "1e-31 m": [
+     6.798389801293733e-19,
+     3.538993294055827e-18
+    ],
+    "3.5e-29 m": [
+     3.633892202597046e-20,
+     1.8916714857782043e-19
+    ]
+   },
+   "lets a foam stand still": {
+    "the Planck length": true,
+    "2.4 Planck lengths": true,
+    "4.7 Planck lengths": true,
+    "1e-31 m": false,
+    "3.5e-29 m": false
+   },
+   "asks for voxels under, m": [
+    1.2163587631820765e-33,
+    3.6535142589300996e-33
+   ]
+  },
+  "the hardest ray as iron": {
+   "GeV": 952380952.3809524,
+   "k d": {
+    "the Planck length": 7.800709745156301e-11,
+    "2.4 Planck lengths": 1.872170338837512e-10,
+    "4.7 Planck lengths": 3.666333580223461e-10,
+    "1e-31 m": 4.826410205863234e-07,
+    "3.5e-29 m": 0.00016892435720521315
+   },
+   "share that may stand still": {
+    "the Planck length": [
+     6.590530505680797e-17,
+     3.430789340651837e-16
+    ],
+    "2.4 Planck lengths": [
+     4.254169148528945e-17,
+     2.2145649967817487e-16
+    ],
+    "4.7 Planck lengths": [
+     3.039985034478462e-17,
+     1.5825051174620807e-16
+    ],
+    "1e-31 m": [
+     8.378674491888908e-19,
+     4.3616317549530144e-18
+    ],
+    "3.5e-29 m": [
+     4.4785899005643616e-20,
+     2.33139023918682e-19
+    ]
+   },
+   "lets a foam stand still": {
+    "the Planck length": false,
+    "2.4 Planck lengths": false,
+    "4.7 Planck lengths": false,
+    "1e-31 m": false,
+    "3.5e-29 m": false
+   },
+   "asks for voxels under, m": [
+    1.444444053355694e-39,
+    4.338602314465226e-39
+   ]
+  },
+  "the Crab's electrons": {
+   "GeV": 2300000.0,
+   "k d": {
+    "the Planck length": 1.8838714034552466e-13,
+    "2.4 Planck lengths": 4.521291368292592e-13,
+    "4.7 Planck lengths": 8.85419559623966e-13,
+    "1e-31 m": 1.165578064715971e-09,
+    "3.5e-29 m": 4.079523226505898e-07
+   },
+   "share that may stand still": {
+    "the Planck length": [
+     3.042576976577814e-11,
+     1.5838543878005424e-10
+    ],
+    "2.4 Planck lengths": [
+     1.9639749933066646e-11,
+     1.0223736111281744e-10
+    ],
+    "4.7 Planck lengths": [
+     1.4034361068616017e-11,
+     7.305775508597424e-11
+    ],
+    "1e-31 m": [
+     3.8680895386626575e-13,
+     2.013586060559458e-12
+    ],
+    "3.5e-29 m": [
+     2.067580827862877e-14,
+     1.076307022485334e-13
+    ]
+   },
+   "lets a foam stand still": {
+    "the Planck length": true,
+    "2.4 Planck lengths": true,
+    "4.7 Planck lengths": true,
+    "1e-31 m": false,
+    "3.5e-29 m": false
+   },
+   "asks for voxels under, m": [
+    4.793323810930645e-34,
+    1.4397460207455947e-33
+   ]
+  }
+ },
+ "price, hops": {
+  "3.5e-29 m": {
+   "a partner's end": [
+    28.09662619712655,
+    41.240877225111205
+   ],
+   "a foursome, two of them": [
+    56.1932523942531,
+    82.48175445022241
+   ],
+   "a pair of double ends in one wire, at least": 56.1932523942531,
+   "a foursome if both wires share one hold, at most": [
+    112.3865047885062,
+    164.96350890044482
+   ],
+   "GeV": [
+    158406354530649.1,
+    232512507837828.94
+   ]
+  },
+  "1e-31 m": {
+   "a partner's end": [
+    33.26879549434347,
+    48.83270684470544
+   ],
+   "a foursome, two of them": [
+    66.53759098868694,
+    97.66541368941088
+   ],
+   "a pair of double ends in one wire, at least": 66.53759098868694,
+   "a foursome if both wires share one hold, at most": [
+    133.0751819773739,
+    195.33082737882177
+   ],
+   "GeV": [
+    6.564830958416845e+16,
+    9.636010589320037e+16
+   ]
+  }
+ },
+ "a foursome's step would have to be worth, hops": {
+  "3.5e-29 m": [
+   12.916460720358826,
+   21.163903518202854
+  ],
+  "1e-31 m": [
+   15.294188248846945,
+   25.05986210120542
+  ]
+ },
+ "rule for the dipole of unlike wires is off by": 0.00014996625839602817,
+ "in a quiet liquid the wires may differ by this share for each hop of the tie, at most (electron's dipole)": {
+  "the Planck length": [
+   13254.125038073535,
+   18776.677137270843
+  ],
+  "1e-31 m": [
+   2.142204618712639,
+   3.0347898765095715
+  ],
+  "3.5e-29 m": [
+   0.006120584624893254,
+   0.008670828218598778
+  ]
+ }
+}

@@ -1,0 +1,240 @@
+{
+ "films": {
+  "one wire": {
+   "0 pairs of wires swapped": {
+    "ways of the film": 2,
+    "ways that let some end exclude": 0,
+    "ends that are their own film image": 98,
+    "of these exclude": 0,
+    "an odd number of whole turns between a part and its film image": 0
+   }
+  },
+  "two wires": {
+   "0 pairs of wires swapped": {
+    "ways of the film": 12,
+    "ways that let some end exclude": 0,
+    "ends that are their own film image": 5580,
+    "of these exclude": 0,
+    "an odd number of whole turns between a part and its film image": 0
+   },
+   "1 pairs of wires swapped": {
+    "ways of the film": 10,
+    "ways that let some end exclude": 10,
+    "ends that are their own film image": 5066,
+    "of these exclude": 832,
+    "an odd number of whole turns between a part and its film image": 0
+   }
+  },
+  "three wires": {
+   "0 pairs of wires swapped": {
+    "ways of the film": 8,
+    "ways that let some end exclude": 0,
+    "ends that are their own film image": 18504,
+    "of these exclude": 0,
+    "an odd number of whole turns between a part and its film image": 0
+   },
+   "1 pairs of wires swapped": {
+    "ways of the film": 156,
+    "ways that let some end exclude": 156,
+    "ends that are their own film image": 322236,
+    "of these exclude": 55776,
+    "an odd number of whole turns between a part and its film image": 0
+   }
+  }
+ },
+ "bundles": [
+  {
+   "up to": 1,
+   "bundles": 8,
+   "neither": 4,
+   "a line's end excludes": 2,
+   "a partner's end excludes": 2,
+   "both": 0,
+   "smallest, ends in all and which (line ends in wire 1 and 2, partner ends in wire 1 and 2)": {
+    "neither": [
+     2,
+     [
+      0,
+      0,
+      1,
+      -1
+     ]
+    ],
+    "a line's end excludes": [
+     4,
+     [
+      1,
+      -1,
+      -1,
+      -1
+     ]
+    ],
+    "a partner's end excludes": [
+     4,
+     [
+      1,
+      1,
+      -1,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "up to": 2,
+   "bundles": 16,
+   "neither": 12,
+   "a line's end excludes": 2,
+   "a partner's end excludes": 2,
+   "both": 0,
+   "smallest, ends in all and which (line ends in wire 1 and 2, partner ends in wire 1 and 2)": {
+    "neither": [
+     2,
+     [
+      0,
+      0,
+      1,
+      -1
+     ]
+    ],
+    "a line's end excludes": [
+     4,
+     [
+      1,
+      -1,
+      -1,
+      -1
+     ]
+    ],
+    "a partner's end excludes": [
+     4,
+     [
+      1,
+      1,
+      -1,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "up to": 3,
+   "bundles": 32,
+   "neither": 20,
+   "a line's end excludes": 6,
+   "a partner's end excludes": 6,
+   "both": 0,
+   "smallest, ends in all and which (line ends in wire 1 and 2, partner ends in wire 1 and 2)": {
+    "neither": [
+     2,
+     [
+      0,
+      0,
+      1,
+      -1
+     ]
+    ],
+    "a line's end excludes": [
+     4,
+     [
+      1,
+      -1,
+      -1,
+      -1
+     ]
+    ],
+    "a partner's end excludes": [
+     4,
+     [
+      1,
+      1,
+      -1,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "up to": 4,
+   "bundles": 48,
+   "neither": 36,
+   "a line's end excludes": 6,
+   "a partner's end excludes": 6,
+   "both": 0,
+   "smallest, ends in all and which (line ends in wire 1 and 2, partner ends in wire 1 and 2)": {
+    "neither": [
+     2,
+     [
+      0,
+      0,
+      1,
+      -1
+     ]
+    ],
+    "a line's end excludes": [
+     4,
+     [
+      1,
+      -1,
+      -1,
+      -1
+     ]
+    ],
+    "a partner's end excludes": [
+     4,
+     [
+      1,
+      1,
+      -1,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "up to": 5,
+   "bundles": 80,
+   "neither": 52,
+   "a line's end excludes": 14,
+   "a partner's end excludes": 14,
+   "both": 0,
+   "smallest, ends in all and which (line ends in wire 1 and 2, partner ends in wire 1 and 2)": {
+    "neither": [
+     2,
+     [
+      0,
+      0,
+      1,
+      -1
+     ]
+    ],
+    "a line's end excludes": [
+     4,
+     [
+      1,
+      -1,
+      -1,
+      -1
+     ]
+    ],
+    "a partner's end excludes": [
+     4,
+     [
+      1,
+      1,
+      -1,
+      1
+     ]
+    ]
+   }
+  }
+ ],
+ "what is loose": {
+  "ends of a sort in each wire up to": 5,
+  "foursomes alone: kinds that adding foursomes does not make alike": 221,
+  "with pairs as well: loose things": 121,
+  "each is a number of ends in wire 1 and in wire 2 and nothing else": true,
+  "it excludes its like just if the number of ends is odd": true
+ },
+ "the foursome added -9 to 9 times: the end still excludes": true
+}
