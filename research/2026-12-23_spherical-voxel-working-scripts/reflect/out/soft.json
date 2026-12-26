@@ -1,0 +1,74 @@
+{
+ "k = +0.00": {
+  "ways that lower the energy, of 304": 0,
+  "steepest": -1.524271335703491e-14,
+  "steepest is the ohms as a whole (all walls one way, all seams the other)": true,
+  "most that the hum charges for a falling way, over its charge for the roughest": null
+ },
+ "k = -0.05": {
+  "ways that lower the energy, of 304": 5,
+  "steepest": -0.01873169095844352,
+  "steepest is the ohms as a whole (all walls one way, all seams the other)": true,
+  "most that the hum charges for a falling way, over its charge for the roughest": 0.028171481605121323
+ },
+ "k = -0.10": {
+  "ways that lower the energy, of 304": 7,
+  "steepest": -0.03760648192906112,
+  "steepest is the ohms as a whole (all walls one way, all seams the other)": true,
+  "most that the hum charges for a falling way, over its charge for the roughest": 0.060645230710136146,
+  "the falling ways, steepest first: waves of the ohms over the depth, share of the pattern": [
+   [
+    0,
+    0.9992969767143832
+   ],
+   [
+    1,
+    0.999306867307586
+   ],
+   [
+    1,
+    0.9993068673075849
+   ],
+   [
+    2,
+    0.9992059126664273
+   ],
+   [
+    2,
+    0.999205912666435
+   ],
+   [
+    3,
+    0.9986356822076611
+   ],
+   [
+    3,
+    0.9986356822076586
+   ]
+  ]
+ },
+ "k = -0.25": {
+  "ways that lower the energy, of 304": 13,
+  "steepest": -0.09513260287783393,
+  "steepest is the ohms as a whole (all walls one way, all seams the other)": true,
+  "most that the hum charges for a falling way, over its charge for the roughest": 0.20175407938615358
+ },
+ "k = -0.50": {
+  "ways that lower the energy, of 304": 94,
+  "steepest": -0.19426290645777614,
+  "steepest is the ohms as a whole (all walls one way, all seams the other)": true,
+  "most that the hum charges for a falling way, over its charge for the roughest": 0.5385434034547897
+ },
+ "k = -0.75": {
+  "ways that lower the energy, of 304": 112,
+  "steepest": -0.2978487483583908,
+  "steepest is the ohms as a whole (all walls one way, all seams the other)": true,
+  "most that the hum charges for a falling way, over its charge for the roughest": 0.8177065704007619
+ },
+ "k = -1.00": {
+  "ways that lower the energy, of 304": 303,
+  "steepest": -0.4061875459719427,
+  "steepest is the ohms as a whole (all walls one way, all seams the other)": true,
+  "most that the hum charges for a falling way, over its charge for the roughest": 0.906708383304065
+ }
+}

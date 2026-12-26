@@ -1,0 +1,18 @@
+{
+ "hump 8 voxel layers wide: largest miss over the top, walls and seams": [
+  0.07244761135853098,
+  0.06560092745412807
+ ],
+ "hump 16 voxel layers wide: largest miss over the top, walls and seams": [
+  0.062134215288775926,
+  0.06055865580210141
+ ],
+ "hump 24 voxel layers wide: largest miss over the top, walls and seams": [
+  0.06016210691218479,
+  0.05947329206244474
+ ],
+ "hump 32 voxel layers wide: largest miss over the top, walls and seams": [
+  0.05949383482528884,
+  0.059109138497743866
+ ]
+}

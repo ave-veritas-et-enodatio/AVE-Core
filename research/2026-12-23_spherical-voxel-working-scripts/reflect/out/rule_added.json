@@ -1,0 +1,80 @@
+{
+ "down the slope, start 3, 30 colors": {
+  "at 1,000 times less": {
+   "power back, start over now": 1000.000000000002,
+   "ohms uneven, now over start": 0.09527244269860853,
+   "delays, correlation with the start": 0.9979882497101303
+  },
+  "at the end of the run": {
+   "power back, start over now": 99999.99999998898,
+   "ohms uneven, now over start": 0.029011503562431953,
+   "delays, correlation with the start": 0.9898480064620268
+  }
+ },
+ "down the slope, start 3, 200 colors": {
+  "at 1,000 times less": {
+   "power back, start over now": 1000.0000000000006,
+   "ohms uneven, now over start": 0.10163173235871062,
+   "delays, correlation with the start": 0.9951275405106768
+  },
+  "at the end of the run": {
+   "power back, start over now": 100000.00000000664,
+   "ohms uneven, now over start": 0.030277997035308323,
+   "delays, correlation with the start": 0.9851893974927133
+  }
+ },
+ "down the slope, start 4, 30 colors": {
+  "at 1,000 times less": {
+   "power back, start over now": 1000.0000000000001,
+   "ohms uneven, now over start": 0.1390412729717205,
+   "delays, correlation with the start": 0.9943337173289247
+  },
+  "at the end of the run": {
+   "power back, start over now": 100000.00000000358,
+   "ohms uneven, now over start": 0.03847369843055079,
+   "delays, correlation with the start": 0.9950455019153664
+  }
+ },
+ "down the slope, start 4, 200 colors": {
+  "at 1,000 times less": {
+   "power back, start over now": 1000.0000000000011,
+   "ohms uneven, now over start": 0.12846649087735357,
+   "delays, correlation with the start": 0.9962443361932218
+  },
+  "at the end of the run": {
+   "power back, start over now": 99999.99999999252,
+   "ohms uneven, now over start": 0.03806421652054693,
+   "delays, correlation with the start": 0.9891094147514821
+  }
+ },
+ "down the slope, start 5, 30 colors": {
+  "at 1,000 times less": {
+   "power back, start over now": 999.9999999999943,
+   "ohms uneven, now over start": 0.101442979466636,
+   "delays, correlation with the start": 0.9960304700977965
+  },
+  "at the end of the run": {
+   "power back, start over now": 99999.9999999854,
+   "ohms uneven, now over start": 0.023175146122449537,
+   "delays, correlation with the start": 0.9948130876184993
+  }
+ },
+ "down the slope, start 5, 200 colors": {
+  "at 1,000 times less": {
+   "power back, start over now": 1000.0000000000076,
+   "ohms uneven, now over start": 0.10295847246658722,
+   "delays, correlation with the start": 0.9970305127859242
+  },
+  "at the end of the run": {
+   "power back, start over now": 99999.99999998836,
+   "ohms uneven, now over start": 0.02634714793198444,
+   "delays, correlation with the start": 0.9919113617667386
+  }
+ },
+ "fast search with 200 colors, start 3, to the end": {
+  "power back, start over now": 147490688527.89893,
+  "ohms uneven, now over start": 0.7565875256574757,
+  "delays, correlation with the start": 0.27328323352386963,
+  "steps": 6000
+ }
+}

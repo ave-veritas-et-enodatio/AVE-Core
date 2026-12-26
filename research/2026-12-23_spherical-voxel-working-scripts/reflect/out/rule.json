@@ -1,0 +1,107 @@
+{
+ "Q2510": {
+  "free walls and seams": {
+   "largest step of the ohms left, start and end": [
+    0.42311884506542186,
+    1.1900203045200897e-15
+   ],
+   "ohms off the outside line's, start and end": [
+    0.4075327105296199,
+    1.787459069646502e-14
+   ],
+   "largest change of a cell's delay": 1.8041124150158794e-16,
+   "largest difference between a wall's rise and its seam's fall": 3.608224830031759e-16
+  },
+  "walls carry a load and are held": {
+   "seams' rise over walls' rise, least and most": [
+    0.9999999999950441,
+    0.9999999999998901
+   ],
+   "delay's rise over the load": [
+    0.999999999997522,
+    0.999999999999945
+   ],
+   "walls alone would give": 0.5
+  }
+ },
+ "Q2511": {
+  "ring 1": {
+   "mean of ln Z at the start": 0.1,
+   "ln Z at the end, least and most": [
+    0.09999999999999859,
+    0.10000000000000137
+   ],
+   "in ohms, if 0 is 376.73": 416.3510399666387
+  },
+  "ring 2": {
+   "mean of ln Z at the start": -0.3,
+   "ln Z at the end, least and most": [
+    -0.3000000000000055,
+    -0.2999999999999945
+   ],
+   "in ohms, if 0 is 376.73": 279.0884482774236
+  }
+ },
+ "Q2512": {
+  "half-width of the patch in cells, ticks to halve it": [
+   [
+    8,
+    384
+   ],
+   [
+    12,
+    864
+   ],
+   [
+    16,
+    1536
+   ],
+   [
+    24,
+    3456
+   ],
+   [
+    32,
+    6144
+   ]
+  ],
+  "power": 2.0000000000000004,
+  "half-width that is halved in 13.8 billion years at one tick per voxel time, m, at 3.5e-29 m": 0.03902939207688585,
+  "at the Planck length": 2.6522393152306027e-05,
+  "ticks to halve a patch as wide as the Earth, years, at 3.5e-29 m": 3.7106967244205076e+26
+ },
+ "Q2513": {
+  "slope by differences and by the formula": [
+   0.0013180068889583063,
+   0.0013180069005511762
+  ],
+  "30 colors from 0.05 to 1.5 of the voxel's rate": {
+   "power back, start, end, start over end": [
+    0.005371086238574977,
+    5.400364006234075e-16,
+    9945785566259.422
+   ],
+   "ohms uneven (root mean square about nought), start, end, end over start": [
+    0.09510583727177808,
+    0.0396570424019436,
+    0.4169780061829235
+   ],
+   "delays, start against end: correlation": 0.18780499273610374,
+   "steps downhill": 20000
+  },
+  "one color, 0.5": {
+   "power back, start, end, start over end": [
+    0.00034043773591335073,
+    4.067438346567121e-30,
+    8.369831498507578e+25
+   ],
+   "ohms uneven (root mean square about nought), start, end, end over start": [
+    0.09510583727177808,
+    0.09510672950673149,
+    1.0000093814951743
+   ],
+   "delays, start against end: correlation": 0.999997807992469,
+   "steps downhill": 5
+  }
+ }
+}

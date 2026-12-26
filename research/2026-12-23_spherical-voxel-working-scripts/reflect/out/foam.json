@@ -1,0 +1,159 @@
+{
+ "light's speed, two waves, in half edges times 1/sqrt(LC)": {
+  "along an edge": [
+   0.9999999583331709,
+   0.9999999583333435
+  ],
+  "face diagonal": [
+   0.9999999583333047,
+   0.999999979166655
+  ],
+  "body diagonal": [
+   0.9999999722220343,
+   0.9999999722222768
+  ]
+ },
+ "a voxel's width in half edges": 1.5874010519681994,
+ "Q2508": {
+  "uneven": {
+   "hum per voxel of the even foam": 7.090770454501276,
+   "pushes on a six-sided wall, a four-sided wall, a seam": [
+    0.5526766991928543,
+    0.44489281015973997,
+    0.2954487689375532
+   ],
+   "push of all walls against all seams": 1.0,
+   "uneven sets with less than the even one, of 200": 0,
+   "cost per voxel over the square of the unevenness, least and mean": {
+    "0.01": [
+     2.033435146078233,
+     2.39579126560745
+    ],
+    "0.1": [
+     1.7436778761953593,
+     2.388687122167109
+    ],
+    "0.5": [
+     2.084663577001912,
+     2.4510324199354145
+    ],
+    "1.0": [
+     1.992157895503893,
+     2.7938736120943304
+    ]
+   },
+   "search downhill from 20 per cent": {
+    "steps": 23,
+    "energy above the even state per voxel, start and end": [
+     0.1020666412143223,
+     0.0
+    ],
+    "unevenness of six-sided walls, four-sided walls, seams, before": [
+     0.20514361132177714,
+     0.20194080153834695,
+     0.19772992972548045
+    ],
+    "after": [
+     3.168200963926611e-08,
+     3.3557182314661615e-08,
+     3.3568221949962175e-08
+    ],
+    "means after": [
+     -0.015921398850889563,
+     -0.015921399284064667,
+     0.015921399235929
+    ],
+    "ohms value left over (ln L + ln C would be the delay)": [
+     0.01592139913623252,
+     9.969648197272196e-11
+    ]
+   }
+  },
+  "ripple": {
+   "6 voxel layers to a ripple": {
+    "q times a voxel's width": 1.6623224943880013,
+    "cost per voxel over the mean square of s, ohms and delay": [
+     0.1897775458618393,
+     3.5355667556421126
+    ],
+    "kappa": 0.13735493203607968
+   },
+   "8 voxel layers to a ripple": {
+    "q times a voxel's width": 1.2467418707910012,
+    "cost per voxel over the mean square of s, ohms and delay": [
+     0.11012596356607673,
+     3.5412206143092817
+    ],
+    "kappa": 0.14169894825329107
+   },
+   "12 voxel layers to a ripple": {
+    "q times a voxel's width": 0.8311612471940006,
+    "cost per voxel over the mean square of s, ohms and delay": [
+     0.050224524065593336,
+     3.54403673128445
+    ],
+    "kappa": 0.1454036315675889
+   },
+   "16 voxel layers to a ripple": {
+    "q times a voxel's width": 0.6233709353955006,
+    "cost per voxel over the mean square of s, ohms and delay": [
+     0.028545540149416126,
+     3.544716354153543
+    ],
+    "kappa": 0.1469180522199887
+   },
+   "24 voxel layers to a ripple": {
+    "q times a voxel's width": 0.4155806235970003,
+    "cost per voxel over the mean square of s, ohms and delay": [
+     0.012790400697089883,
+     3.545078974636813
+    ],
+    "kappa": 0.14811654227983326
+   }
+  }
+ },
+ "hbar c over a voxel's width, in the unit of the hum": 0.6299604986989791,
+ "kappa in hbar c over the width squared": {
+  "6 voxel layers to a ripple": 0.21803737269201937,
+  "8 voxel layers to a ripple": 0.22493306889230943,
+  "12 voxel layers to a ripple": 0.23081388732766991,
+  "16 voxel layers to a ripple": 0.23321788036457847,
+  "24 voxel layers to a ripple": 0.23512036482561965
+ },
+ "Q2515": {
+  "walls and seams the voxel has a share in": [
+   14,
+   36
+  ],
+  "straight back": {
+   "both over walls alone": 4.251820592346501e-05,
+   "by the law (1+cos)^2/((1+cos^2)/2)": 0.0,
+   "seams alone over walls alone": 0.9870013210333526
+  },
+  "sideways": {
+   "both over walls alone": 1.9934960763768803,
+   "by the law (1+cos)^2/((1+cos^2)/2)": 2.0,
+   "seams alone over walls alone": 0.9934820946064379
+  },
+  "sideways, 45 degrees round": {
+   "both over walls alone": 1.9947156697872117,
+   "by the law (1+cos)^2/((1+cos^2)/2)": 2.0,
+   "seams alone over walls alone": 0.9947056878914096
+  },
+  "60 degrees off straight on": {
+   "both over walls alone": 3.5973166607066354,
+   "by the law (1+cos)^2/((1+cos^2)/2)": 3.6,
+   "seams alone over walls alone": 0.9987538609538286
+  },
+  "120 degrees": {
+   "both over walls alone": 0.39833695090426774,
+   "by the law (1+cos)^2/((1+cos^2)/2)": 0.3999999999999998,
+   "seams alone over walls alone": 0.9893229342425492
+  },
+  "straight on": {
+   "both over walls alone": 4.000000000000009,
+   "by the law (1+cos)^2/((1+cos^2)/2)": 4.0,
+   "seams alone over walls alone": 1.0000000000000044
+  }
+ }
+}

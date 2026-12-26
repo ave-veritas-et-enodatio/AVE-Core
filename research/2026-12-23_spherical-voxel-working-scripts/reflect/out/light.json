@@ -1,0 +1,75 @@
+{
+ "Q2500": {
+  "air to glass (n = 1.5): share back, through, first-order change of the action over its size": [
+   0.040075108541670415,
+   0.95992489145833,
+   1.0030483881018267e-16
+  ],
+  "with a quarter-wave coat of 26 cells": [
+   1.4502104030443518e-09,
+   0.9999999985497892,
+   3.069633316330955e-15
+  ],
+  "the first again at the coat's rate": [
+   0.04007308059492687,
+   0.9599269194050732,
+   5.368264707528621e-15
+  ]
+ },
+ "Q2501": {
+  "largest difference between the push from the fields and from the outgoing phase, share": 5.426121578558726e-10,
+  "pieces in which light pushes the mismatch up, of 50": 50,
+  "pieces in which more mismatch means more back": 50,
+  "correlation of push and slope of the share sent back": 0.31501262583452255
+ },
+ "Q2502": {
+  "change of rate: found, law, ratio": {
+   "q = 0.50 k": [
+    1.6681897673758567e-06,
+    1.6666666666666667e-06,
+    1.0009138604255141
+   ],
+   "q = 1.00 k": [
+    8.34091353077222e-06,
+    8.333333333333334e-06,
+    1.0009096236926662
+   ],
+   "q = 1.50 k": [
+    3.217066769160481e-05,
+    3.2142857142857144e-05,
+    1.0008652170721497
+   ],
+   "q = 1.75 k": [
+    8.171788122865114e-05,
+    8.166666666666667e-05,
+    1.000627117085524
+   ],
+   "q = 2.25 k": [
+    -0.00011916243555060861,
+    -0.00011911764705882355,
+    1.0003760021532573
+   ],
+   "q = 2.50 k": [
+    -6.949576463671909e-05,
+    -6.944444444444444e-05,
+    1.000739010768755
+   ],
+   "q = 3.00 k": [
+    -4.5038045068853405e-05,
+    -4.5e-05,
+    1.00084544597452
+   ],
+   "q = 5.00 k": [
+    -2.9788373865584365e-05,
+    -2.9761904761904762e-05,
+    1.0008893618836348
+   ]
+  },
+  "largest miss": 0.0009138604255141125
+ },
+ "Q2504": {
+  "spring on the ohms from Euler and Heisenberg, J/m3": 7.509186482021732e+28,
+  "one beam of 1e23 W/cm2, J/m3": 3.3356409519815204e+18,
+  "two such beams that meet: largest push, w_m - w_e = 2 w, over the spring": 8.884160647674982e-11
+ }
+}

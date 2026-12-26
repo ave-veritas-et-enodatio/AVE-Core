@@ -1,0 +1,26 @@
+{
+ "walls less seams over the mean rise, k = +0.0, 16 layers: from the small nets' stiffnesses, from the search downhill": [
+  0.23717678539738568,
+  0.2377471910461812
+ ],
+ "walls less seams over the mean rise, k = +0.1, 16 layers: from the small nets' stiffnesses, from the search downhill": [
+  0.017673894650881507,
+  0.017485996096533847
+ ],
+ "walls less seams over the mean rise, k = +1.0, 16 layers: from the small nets' stiffnesses, from the search downhill": [
+  0.0018944421793743074,
+  0.0018461690266133892
+ ],
+ "walls less seams over the mean rise, k = +1.0, 24 layers: from the small nets' stiffnesses, from the search downhill": [
+  0.0008462389240030025,
+  0.0008245269746336379
+ ],
+ "gap build, softest pattern: second derivative from the pushes, from energies alone": [
+  -0.25445978227610727,
+  -0.2544280683234946
+ ],
+ "voxel build, softest pattern: second derivative from the pushes, from energies alone": [
+  -0.3128154955782554,
+  -0.3128063612201082
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "pulls": {
+  "k = -1.00: uneven sets below the even one, of 200; mean cost per voxel": [
+   200,
+   -1.1701541271497027
+  ],
+  "k = -0.75: uneven sets below the even one, of 200; mean cost per voxel": [
+   200,
+   -0.2823795792893256
+  ],
+  "k = -0.50: uneven sets below the even one, of 200; mean cost per voxel": [
+   0,
+   0.6029418885554932
+  ],
+  "k = -0.25: uneven sets below the even one, of 200; mean cost per voxel": [
+   0,
+   1.4866481047018447
+  ],
+  "k = +0.00: uneven sets below the even one, of 200; mean cost per voxel": [
+   0,
+   2.369572672461194
+  ],
+  "k = +0.50: uneven sets below the even one, of 200; mean cost per voxel": [
+   0,
+   4.136400821795262
+  ],
+  "k = +1.00: uneven sets below the even one, of 200; mean cost per voxel": [
+   0,
+   5.9100780550314225
+  ],
+  "overall ohms up or down by 10 per cent, k = -0.5, 0, 0.5: cost per voxel over s^2": [
+   -1.7730619553636968,
+   8.881784197001251e-14,
+   1.7730619553638634
+  ]
+ },
+ "kappa of a ripple of the ohms along the depth, hbar c over the width squared, 8, 16 and 24 layers": {
+  "free": [
+   0.22475539729528005,
+   0.23318492533699497,
+   0.23502695513680694
+  ],
+  "gap": [
+   0.01793874646854836,
+   0.026324167268406466,
+   0.028198947645516934
+  ],
+  "voxel": [
+   0.014073337194035617,
+   0.030761599808894157,
+   0.034573304977830406
+  ]
+ },
+ "chance sets, hum alone: below the even one, of, least, mean, most (per voxel over the square of the unevenness)": {
+  "gap": [
+   60,
+   60,
+   -0.4354204620955925,
+   -0.3222610355325272,
+   -0.23328394768213906
+  ],
+  "voxel": [
+   60,
+   60,
+   -0.09486308163140221,
+   -0.04207047134381506,
+   -0.011484739150979804
+  ]
+ },
+ "all voxels alike, gap build": {
+  "first push on each wall's thickness": [
+   -0.03822321403177398,
+   -0.038223214031707364,
+   -0.03822321403179618,
+   -0.03822321403181839,
+   0.05095738044618159,
+   0.050957380445870726,
+   0.050957380445870726
+  ],
+  "even way": [
+   -2.071478917287095e-05,
+   -2.5138621343298185e-10
+  ],
+  "six ways to trade, second derivative": [
+   -0.15809882320623542,
+   -0.14804146883397468,
+   -0.14804146881841126,
+   -0.14804146881704577,
+   -0.04709586306272941,
+   -0.04709586306087904,
+   8.875371135680882e-21
+  ]
+ }
+}

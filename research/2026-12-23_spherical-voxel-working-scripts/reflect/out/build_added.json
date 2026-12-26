@@ -1,0 +1,215 @@
+{
+ "softest": {
+  "gap, 16 voxels": {
+   "lowest three": [
+    -0.2544597822843254,
+    -0.1992578216958264,
+    -0.19925782088587948
+   ],
+   "highest": [
+    -0.0005957338145058745
+   ],
+   "even way": 0.0,
+   "of the lowest, mean over the kind (six-sided, four-sided)": [
+    0.9999999999999994,
+    2.692551833717199e-18
+   ]
+  },
+  "gap, 54 voxels": {
+   "lowest three": [
+    -0.25467052880757723,
+    -0.22661245275554695,
+    -0.22661245264713817
+   ],
+   "highest": [
+    0.0029664138393735813
+   ],
+   "even way": 2.882027362204854e-15,
+   "of the lowest, mean over the kind (six-sided, four-sided)": [
+    0.9999999999999982,
+    3.2313785555767427e-19
+   ]
+  },
+  "voxel, 16 voxels": {
+   "lowest three": [
+    -0.31281549763976796,
+    -0.13419525781017438,
+    -0.13419525181771605
+   ],
+   "highest": [
+    -4.005940708619965e-12
+   ],
+   "even way": -3.0444397003392965e-13,
+   "of the lowest, mean over the kind (six-sided, four-sided)": null
+  },
+  "voxel, 54 voxels": {
+   "lowest three": [
+    -0.31286803841047645,
+    -0.1823920589896945,
+    -0.18239205859192506
+   ],
+   "highest": [
+    0.003485284240699675
+   ],
+   "even way": 2.6085101157280876e-13,
+   "of the lowest, mean over the kind (six-sided, four-sided)": null
+  }
+ },
+ "light sent in: runs slower, of, mean change of rate over the mean square, highest": {
+  "free": [
+   20,
+   20,
+   -0.09940448818351326,
+   -0.055472888236360304
+  ],
+  "gap": [
+   20,
+   20,
+   -0.3424657256848366,
+   -0.26825750552835337
+  ],
+  "voxel": [
+   20,
+   20,
+   -0.14219726809739225,
+   -0.08314037688050001
+  ]
+ },
+ "even push": {
+  "k = +0.0, 16 layers, eased on both": {
+   "asked at the top (ln)": 0.1,
+   "rise at the top against far away, walls and seams": [
+    0.11191119697804501,
+    0.08813141270696558
+   ],
+   "far away, walls and seams": [
+    0.011227402506274697,
+    -0.011248433168470262
+   ],
+   "largest miss from the hump's own shape": [
+    0.0007125440659248305,
+    0.00037645835955182894
+   ],
+   "steps, slope left": [
+    35,
+    1.4432403716568842e-08
+   ],
+   "per voxel: hum, store of the even prestrain, paid by what eases it": [
+    -0.34163526646707076,
+    0.3545714503150057,
+    0.012936183847934934
+   ]
+  },
+  "k = +0.1, 16 layers, eased on both": {
+   "asked at the top (ln)": 0.1,
+   "rise at the top against far away, walls and seams": [
+    0.10088405166837086,
+    0.09913528301561314
+   ],
+   "far away, walls and seams": [
+    -0.000431016853737277,
+    0.00042145178717586994
+   ],
+   "largest miss from the hump's own shape": [
+    0.000558104340668289,
+    0.0002856205855150673
+   ],
+   "steps, slope left": [
+    28,
+    2.98743720872352e-08
+   ],
+   "per voxel: hum, store of the even prestrain, paid by what eases it": [
+    -0.341635322014306,
+    0.35590437910327116,
+    0.014269057088965142
+   ]
+  },
+  "k = +1.0, 16 layers, eased on both": {
+   "asked at the top (ln)": 0.1,
+   "rise at the top against far away, walls and seams": [
+    0.1000976427003642,
+    0.0999130159588596
+   ],
+   "far away, walls and seams": [
+    -4.7623269841377393e-05,
+    4.235502264713446e-05
+   ],
+   "largest miss from the hump's own shape": [
+    0.0001865487691231904,
+    9.970798496278244e-05
+   ],
+   "steps, slope left": [
+    14,
+    8.860963351953188e-09
+   ],
+   "per voxel: hum, store of the even prestrain, paid by what eases it": [
+    -0.34163559054124626,
+    0.3682452588504277,
+    0.026609668309181433
+   ]
+  },
+  "k = +1.0, 24 layers, eased on both": {
+   "asked at the top (ln)": 0.1,
+   "rise at the top against far away, walls and seams": [
+    0.10004298060127617,
+    0.09996052645798033
+   ],
+   "far away, walls and seams": [
+    -2.0959927377732482e-05,
+    1.9226490578839964e-05
+   ],
+   "largest miss from the hump's own shape": [
+    8.351016842184089e-05,
+    6.20666075890619e-05
+   ],
+   "steps, slope left": [
+    13,
+    2.6556768006891218e-08
+   ],
+   "per voxel: hum, store of the even prestrain, paid by what eases it": [
+    -0.34163538568616997,
+    0.36824458521638737,
+    0.026609199530217398
+   ]
+  },
+  "k = +1.0, 16 layers, eased on walls": {
+   "asked at the top (ln)": 0.1,
+   "rise at the top against far away, walls and seams": [
+    0.14930362827060295,
+    -0.04920207151767438
+   ],
+   "far away, walls and seams": [
+    0.00034592269577550825,
+    -0.00039185248588346035
+   ],
+   "largest miss from the hump's own shape": [
+    7.983480196321088e-05,
+    0.00021064526654744967
+   ],
+   "steps, slope left": [
+    12,
+    1.7800806717538364e-07
+   ],
+   "per voxel: hum, store of the even prestrain, paid by what eases it": [
+    -0.1739916192914368,
+    0.19447631968849496,
+    0.02048470039705816
+   ]
+  },
+  "k = -0.1, 16 layers, eased on both": {
+   "runs away until I stop it at +-4 (ln): walls least and most, seams least and most": [
+    -4.0,
+    4.0,
+    -4.0,
+    4.0
+   ],
+   "energy less than in the even foam, per voxel": -4.792250077523748,
+   "steps": 50
+  }
+ },
+ "zigzag of the ohms on the chain, hum and prestrain over the hum, at s = 0.3": {
+  "k = -1": -0.01686070071030313,
+  "k = +0": 0.02847781341855735,
+  "k = +1": 0.07381632754741779
+ }
+}

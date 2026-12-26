@@ -1,0 +1,47 @@
+{
+ "kappa, hbar c over the width squared": 0.2366423523944526,
+ "in newton at 3.5e-29 m": 6.107356182693012e+30,
+ "gravity's own stiffness c^4/(4 pi G), N": 9.630907773444846e+42,
+ "share of weight: hydrogen, iron": [
+  0.0006799999999999999,
+  0.0025767889130950228
+ ],
+ "limit from clocks on d ln Z/d(sag), two errors": 3.6000000000000005e-08,
+ "limit from falling weights, two errors": 6.991812087098393e-15,
+ "3.5e-29 m": {
+  "shift of ln Z over the Sun's sag if only the hum held the ohms": 1072316251.0974978,
+  "over the clocks' limit": 2.978656253048605e+16,
+  "Pt against Ti in the Earth's pull, over the limit": 1.1042227020026808e+21,
+  "strength of that push against gravity, iron to iron": 10470602.233935459
+ },
+ "Planck length": {
+  "shift of ln Z over the Sun's sag if only the hum held the ohms": 0.0002286686220945162,
+  "over the clocks' limit": 6351.906169292115,
+  "Pt against Ti in the Earth's pull, over the limit": 235472588.88784528,
+  "strength of that push against gravity, iron to iron": 2.2328284056902616e-06
+ },
+ "width at which the hum would do, clocks, over the Planck length": 0.012547233003894267,
+ "and falling weights": 6.516731394263154e-05,
+ "Q2519": {
+  "price of ohms that hold a wave of the electron's size, J, at 3.5e-29 m": 1.975778774413578e+19,
+  "the same at the Planck length": 9.265196374435077e+31,
+  "the electron, J": 8.18710578796845e-14,
+  "price over the electron": 2.413281110056167e+32
+ },
+ "sizes at 3.5e-29 m": {
+  "hbar c over the width, J": 903.293363302732,
+  "one sharp step on a chain that sends back all but nothing: J per unit of Gamma^2": 225.823340825683,
+  "the same for a step like glass, 4 per cent back, J": 9.032933633027321,
+  "foam: cost per voxel of random walls and seams 1 per cent uneven, J": 0.3435298490224796,
+  "hum per voxel, in hbar c over the width": 11.255896947737886,
+  "steady counter-pull per voxel on all walls together and on all seams together, in hbar c over the width": [
+   5.627948473868943,
+   5.627948473868943
+  ],
+  "light's own push against the hum's stiffness: energy density of light that would undo the hum's hold on a ripple 2 voxels long, J/m3": 4.9205868946716135e+88,
+  "strongest laser, J/m3": 3.669205047179672e+18,
+  "electron's tie: ohms e-fold every, voxels": 5516560959980433.0,
+  "share sent back from voxel to voxel by the electron's tie, amplitude": 9.06361777975845e-17,
+  "in decibel": -320.8539683463041
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "foam, 8 voxel layers": {
+  "stiffness of the delay, of the ohms, mixed term, per voxel": [
+   7.082177360544506,
+   0.220077953114739,
+   0.026941336552788187
+  ],
+  "shift of the ohms (ln) for each unit of the delay's shift": -0.12241724430589444
+ },
+ "foam, 12 voxel layers": {
+  "stiffness of the delay, of the ohms, mixed term, per voxel": [
+   7.088110007907507,
+   0.10043719652112296,
+   0.012020615140310609
+  ],
+  "shift of the ohms (ln) for each unit of the delay's shift": -0.11968290191953489
+ },
+ "foam, 16 voxel layers": {
+  "stiffness of the delay, of the ohms, mixed term, per voxel": [
+   7.089487979685671,
+   0.057083013009773254,
+   0.006769382763227583
+  ],
+  "shift of the ohms (ln) for each unit of the delay's shift": -0.11858839269869284
+ },
+ "foam, 24 voxel layers": {
+  "stiffness of the delay, of the ohms, mixed term, per voxel": [
+   7.090205972062336,
+   0.025570638536957326,
+   0.003010823571199639
+  ],
+  "shift of the ohms (ln) for each unit of the delay's shift": -0.11774534166786982
+ },
+ "cubic net, 8 layers": {
+  "stiffness of the delay, of the ohms, mixed term, per voxel": [
+   2.386127166225105,
+   0.06662524540512749,
+   -5.551115123125783e-13
+  ],
+  "shift of the ohms (ln) for each unit of the delay's shift": 8.331849420397884e-12
+ },
+ "cubic net, 16 layers": {
+  "stiffness of the delay, of the ohms, mixed term, per voxel": [
+   2.3875641584325535,
+   0.01727841468568414,
+   5.551115123125783e-13
+  ],
+  "shift of the ohms (ln) for each unit of the delay's shift": -3.212745627482308e-11
+ },
+ "cubic net, 24 layers": {
+  "stiffness of the delay, of the ohms, mixed term, per voxel": [
+   2.387653907107712,
+   0.007738518803535044,
+   0.0
+  ],
+  "shift of the ohms (ln) for each unit of the delay's shift": -0.0
+ }
+}

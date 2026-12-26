@@ -1,0 +1,29 @@
+{
+ "pull eased on walls and seams by the same share": {
+  "steps downhill": 34,
+  "slope left": 1.6042189465714785e-08,
+  "hum per voxel less that of the even foam": -0.3416003316395102,
+  "store of the even counter-pull per voxel": 0.354535212827606,
+  "paid by what eases the pull, per voxel": 0.012934881188095826,
+  "asked for at the top (ln)": 0.1,
+  "walls less what is asked for at their place, largest": 0.006188563537027984,
+  "seams less what is asked for at theirs, largest": 0.006029991171567599,
+  "unevenness at the start": 0.2
+ },
+ "eased on the walls alone": {
+  "steps downhill": 34,
+  "slope left": 1.1455296988760466e-08,
+  "hum per voxel less that of the even foam": -1.2877619859352762e-08,
+  "store of the even counter-pull per voxel": 0.1649197435514436,
+  "paid by what eases the pull, per voxel": 0.16491973067382373,
+  "asked for at the top, walls (ln)": 0.1,
+  "walls, least and most": [
+   -3.4606059925156027,
+   3.521027508314527
+  ],
+  "seams, least and most": [
+   -3.444189158665783,
+   3.384073172817077
+  ]
+ }
+}
