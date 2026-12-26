@@ -1,0 +1,11 @@
+tipping point: cubes 0.5000, Kelvin's foam 0.2558 (by hand 0.2558) of a lit wall's cost
+d = 3.5e-29 m, strands alone      : 1/strong push 35.5, wrong ring 36.5 hops, line 1.64 and 4.91 hops (six-sided, square), lit wall 3.14 and 6.41; 17.7 times the tipping point; a voxel: rings -219, lines +10.6, halves +5.2, rest -0.26 hops
+    in joules a voxel: {'rings': -98838, 'lines': 4805, 'halves': 2371, 'rest': -116, 'in_all': -91778}
+d = 3.5e-29 m, the dearest choices: 1/strong push 35.5, wrong ring 33.9 hops, line 2.19 and 6.58 hops (six-sided, square), lit wall 3.69 and 8.08; 13.7 times the tipping point; a voxel: rings -203, lines +14.3, halves +5.2, rest -0.43 hops
+    in joules a voxel: {'rings': -91791, 'lines': 6436, 'halves': 2371, 'rest': -193, 'in_all': -83177}
+d = 1e-30 m, strands alone      : 1/strong push 39.4, wrong ring 40.5 hops, line 1.47 and 4.42 hops (six-sided, square), lit wall 2.97 and 5.92; 20.9 times the tipping point; a voxel: rings -243, lines +9.6, halves +5.2, rest -0.20 hops
+d = 1e-30 m, the dearest choices: 1/strong push 39.4, wrong ring 37.3 hops, line 2.01 and 6.02 hops (six-sided, square), lit wall 3.51 and 7.52; 16.0 times the tipping point; a voxel: rings -224, lines +13.0, halves +5.2, rest -0.34 hops
+d = 1e-31 m, strands alone      : 1/strong push 42.0, wrong ring 43.2 hops, line 1.38 and 4.15 hops (six-sided, square), lit wall 2.88 and 5.65; 23.1 times the tipping point; a voxel: rings -259, lines +9.0, halves +5.2, rest -0.17 hops
+d = 1e-31 m, the dearest choices: 1/strong push 42.0, wrong ring 39.6 hops, line 1.90 and 5.70 hops (six-sided, square), lit wall 3.40 and 7.20; 17.5 times the tipping point; a voxel: rings -237, lines +12.4, halves +5.2, rest -0.29 hops
+d = 1.62e-35 m, strands alone      : 1/strong push 51.7, wrong ring 53.2 hops, line 1.12 and 3.37 hops (six-sided, square), lit wall 2.62 and 4.87; 31.8 times the tipping point; a voxel: rings -319, lines +7.3, halves +5.2, rest -0.11 hops
+d = 1.62e-35 m, the dearest choices: 1/strong push 51.7, wrong ring 47.7 hops, line 1.59 and 4.78 hops (six-sided, square), lit wall 3.09 and 6.28; 23.5 times the tipping point; a voxel: rings -286, lines +10.4, halves +5.2, rest -0.19 hops

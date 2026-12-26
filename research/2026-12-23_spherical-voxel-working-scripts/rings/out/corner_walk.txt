@@ -1,0 +1,9 @@
+44900 states
+the dearest choices walls alike   free levels [0.    1.718 3.436]
+     in full: spread 3.9667 against 3.4359, stretch 1.0730, worst level off by 0.243 of the spread; with the pull between two ends on one voxel taken out: stretch 0.9957, worst 0.0056
+the dearest choices walls by area free levels [0.    1.615 2.333 3.231 3.948 4.666]
+     in full: spread 4.9636 against 4.6659, stretch 1.0693, worst level off by 0.165 of the spread; with the pull between two ends on one voxel taken out: stretch 0.9972, worst 0.0031
+strands alone       walls alike   free levels [0.    1.718 3.436]
+     in full: spread 3.9498 against 3.4359, stretch 1.0706, worst level off by 0.235 of the spread; with the pull between two ends on one voxel taken out: stretch 0.9972, worst 0.0054
+strands alone       walls by area free levels [0.    1.615 2.333 3.231 3.948 4.666]
+     in full: spread 4.9508 against 4.6659, stretch 1.0663, worst level off by 0.160 of the spread; with the pull between two ends on one voxel taken out: stretch 0.9980, worst 0.0039

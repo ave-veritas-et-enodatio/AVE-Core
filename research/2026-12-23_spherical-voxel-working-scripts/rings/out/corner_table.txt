@@ -1,0 +1,6 @@
+250000 states
+the 128 states of the table are at right angles to 1: worst 6.0e-15
+walls alike   price 1.5: everything at once does what the table does, to 8.9e-14; the rest starts at -53.302, above the lowest 128 levels of the table (-103.999 to -84.001)
+walls alike   price 3.0: everything at once does what the table does, to 8.9e-14; the rest starts at -51.835, above the lowest 128 levels of the table (-102.323 to -73.677)
+walls by area price 1.5: everything at once does what the table does, to 8.9e-14; the rest starts at -54.583, above the lowest 128 levels of the table (-104.900 to -83.100)
+walls by area price 3.0: everything at once does what the table does, to 8.9e-14; the rest starts at -52.651, above the lowest 128 levels of the table (-102.902 to -73.098)

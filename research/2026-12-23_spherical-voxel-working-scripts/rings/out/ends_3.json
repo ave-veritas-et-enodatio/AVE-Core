@@ -1,0 +1,82 @@
+[
+ {
+  "voxels": 54,
+  "by_area": false,
+  "price": 14.0,
+  "corners_of_the_wall": 4,
+  "strength": 1.0,
+  "cost_steps": 0.5994295898540258,
+  "hold_steps": 0.07492869873175323,
+  "hold_J": 14.536167553960126
+ },
+ {
+  "voxels": 54,
+  "by_area": false,
+  "price": 14.0,
+  "corners_of_the_wall": 6,
+  "strength": 1.0,
+  "cost_steps": 0.7396546498848693,
+  "hold_steps": 0.061637887490405774,
+  "hold_J": 11.95775017313872
+ },
+ {
+  "voxels": 54,
+  "by_area": false,
+  "price": 18.2,
+  "corners_of_the_wall": 4,
+  "strength": 1.0,
+  "cost_steps": 0.27386081905706305,
+  "hold_steps": 0.03423260238213288,
+  "hold_J": 6.641124862133779
+ },
+ {
+  "voxels": 54,
+  "by_area": false,
+  "price": 18.2,
+  "corners_of_the_wall": 6,
+  "strength": 1.0,
+  "cost_steps": 0.3515773011545207,
+  "hold_steps": 0.02929810842954339,
+  "hold_J": 5.683833035331418
+ },
+ {
+  "voxels": 54,
+  "by_area": true,
+  "price": 14.0,
+  "corners_of_the_wall": 4,
+  "strength": 0.5226882213928573,
+  "cost_steps": 0.40996736424131086,
+  "hold_steps": 0.05124592053016386,
+  "hold_J": 9.941708582851788
+ },
+ {
+  "voxels": 54,
+  "by_area": true,
+  "price": 14.0,
+  "corners_of_the_wall": 6,
+  "strength": 1.357983833955357,
+  "cost_steps": 0.9394301503912175,
+  "hold_steps": 0.07828584586593479,
+  "hold_J": 15.187454097991349
+ },
+ {
+  "voxels": 54,
+  "by_area": true,
+  "price": 18.2,
+  "corners_of_the_wall": 4,
+  "strength": 0.5226882213928573,
+  "cost_steps": 0.2010175062187045,
+  "hold_steps": 0.025127188277338064,
+  "hold_J": 4.874674525803584
+ },
+ {
+  "voxels": 54,
+  "by_area": true,
+  "price": 18.2,
+  "corners_of_the_wall": 6,
+  "strength": 1.357983833955357,
+  "cost_steps": 0.42237360522221934,
+  "hold_steps": 0.035197800435184945,
+  "hold_J": 6.828373284425879
+ }
+]

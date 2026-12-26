@@ -1,0 +1,298 @@
+{
+ "long row, J a voxel": -1.401484038971,
+ "rings": [
+  {
+   "voxels": 3,
+   "walls": "hhs",
+   "twist": 180.0,
+   "J_a_voxel": -1.457427107756338
+  },
+  {
+   "voxels": 4,
+   "walls": "hhhh",
+   "twist": 77.8849,
+   "J_a_voxel": -1.4515444993452546
+  },
+  {
+   "voxels": 4,
+   "walls": "hhhh",
+   "twist": 167.2413,
+   "J_a_voxel": -1.3483366510259625
+  },
+  {
+   "voxels": 4,
+   "walls": "hhss",
+   "twist": 180.0,
+   "J_a_voxel": -1.3454104346415112
+  },
+  {
+   "voxels": 4,
+   "walls": "hshs",
+   "twist": 96.3794,
+   "J_a_voxel": -1.4284757526339786
+  },
+  {
+   "voxels": 4,
+   "walls": "hshs",
+   "twist": 141.0576,
+   "J_a_voxel": -1.3700303860846559
+  },
+  {
+   "voxels": 4,
+   "walls": "ssss",
+   "twist": 0.0,
+   "J_a_voxel": -1.4999999999999998
+  },
+  {
+   "voxels": 5,
+   "walls": "hhhhs",
+   "twist": 54.5321,
+   "J_a_voxel": -1.3410078323457968
+  },
+  {
+   "voxels": 5,
+   "walls": "hhhhs",
+   "twist": 127.2244,
+   "J_a_voxel": -1.4035738994643325
+  },
+  {
+   "voxels": 5,
+   "walls": "hhhhs",
+   "twist": 180.0,
+   "J_a_voxel": -1.4191839953882242
+  },
+  {
+   "voxels": 5,
+   "walls": "hhsss",
+   "twist": 0.0,
+   "J_a_voxel": -1.306225774829856
+  },
+  {
+   "voxels": 5,
+   "walls": "hhsss",
+   "twist": 180.0,
+   "J_a_voxel": -1.4191839953882217
+  },
+  {
+   "voxels": 5,
+   "walls": "hshss",
+   "twist": 96.3794,
+   "J_a_voxel": -1.381191712786038
+  },
+  {
+   "voxels": 5,
+   "walls": "hshss",
+   "twist": 141.0576,
+   "J_a_voxel": -1.41061410351851
+  },
+  {
+   "voxels": 5,
+   "walls": "hshss",
+   "twist": 180.0,
+   "J_a_voxel": -1.4191839953882253
+  },
+  {
+   "voxels": 6,
+   "walls": "hhhhhh",
+   "twist": 0.0,
+   "J_a_voxel": -1.436237196969037
+  },
+  {
+   "voxels": 6,
+   "walls": "hhhhhh",
+   "twist": 122.4356,
+   "J_a_voxel": -1.3993136860038706
+  },
+  {
+   "voxels": 6,
+   "walls": "hhhhhh",
+   "twist": 131.9158,
+   "J_a_voxel": -1.3953261543343551
+  },
+  {
+   "voxels": 6,
+   "walls": "hhhhhh",
+   "twist": 158.6561,
+   "J_a_voxel": -1.386722105750162
+  },
+  {
+   "voxels": 6,
+   "walls": "hhhhhh",
+   "twist": 167.2413,
+   "J_a_voxel": -1.3851935885254736
+  },
+  {
+   "voxels": 6,
+   "walls": "hhhhss",
+   "twist": 0.0,
+   "J_a_voxel": -1.436237196969034
+  },
+  {
+   "voxels": 6,
+   "walls": "hhhhss",
+   "twist": 54.5321,
+   "J_a_voxel": -1.4274664240858923
+  },
+  {
+   "voxels": 6,
+   "walls": "hhhhss",
+   "twist": 127.2244,
+   "J_a_voxel": -1.3972603525644567
+  },
+  {
+   "voxels": 6,
+   "walls": "hhhhss",
+   "twist": 167.2413,
+   "J_a_voxel": -1.3851935885254656
+  },
+  {
+   "voxels": 6,
+   "walls": "hhhhss",
+   "twist": 180.0,
+   "J_a_voxel": -1.3843204355565153
+  },
+  {
+   "voxels": 6,
+   "walls": "hhhshs",
+   "twist": 96.3794,
+   "J_a_voxel": -1.411067164233564
+  },
+  {
+   "voxels": 6,
+   "walls": "hhhshs",
+   "twist": 112.502,
+   "J_a_voxel": -1.4037425647942445
+  },
+  {
+   "voxels": 6,
+   "walls": "hhhshs",
+   "twist": 141.0576,
+   "J_a_voxel": -1.3918512430737746
+  },
+  {
+   "voxels": 6,
+   "walls": "hhhshs",
+   "twist": 154.3208,
+   "J_a_voxel": -1.3877559723415736
+  },
+  {
+   "voxels": 6,
+   "walls": "hhshhs",
+   "twist": 0.0,
+   "J_a_voxel": -1.4362371969690315
+  },
+  {
+   "voxels": 6,
+   "walls": "hhshhs",
+   "twist": 54.5321,
+   "J_a_voxel": -1.4274664240858943
+  },
+  {
+   "voxels": 6,
+   "walls": "hhshhs",
+   "twist": 77.8849,
+   "J_a_voxel": -1.4190313269526849
+  },
+  {
+   "voxels": 6,
+   "walls": "hhshhs",
+   "twist": 127.2244,
+   "J_a_voxel": -1.397260352564455
+  },
+  {
+   "voxels": 6,
+   "walls": "hhshhs",
+   "twist": 167.2413,
+   "J_a_voxel": -1.3851935885254767
+  },
+  {
+   "voxels": 6,
+   "walls": "hhshhs",
+   "twist": 180.0,
+   "J_a_voxel": -1.3843204355565184
+  },
+  {
+   "voxels": 6,
+   "walls": "hhssss",
+   "twist": 180.0,
+   "J_a_voxel": -1.3843204355565162
+  },
+  {
+   "voxels": 6,
+   "walls": "hshsss",
+   "twist": 96.3794,
+   "J_a_voxel": -1.4110671642335635
+  },
+  {
+   "voxels": 6,
+   "walls": "hshsss",
+   "twist": 141.0576,
+   "J_a_voxel": -1.3918512430737746
+  },
+  {
+   "voxels": 6,
+   "walls": "hshsss",
+   "twist": 180.0,
+   "J_a_voxel": -1.3843204355565177
+  },
+  {
+   "voxels": 6,
+   "walls": "hsshss",
+   "twist": 0.0,
+   "J_a_voxel": -1.4362371969690344
+  },
+  {
+   "voxels": 6,
+   "walls": "hsshss",
+   "twist": 96.3794,
+   "J_a_voxel": -1.411067164233559
+  },
+  {
+   "voxels": 6,
+   "walls": "hsshss",
+   "twist": 141.0576,
+   "J_a_voxel": -1.3918512430737782
+  },
+  {
+   "voxels": 6,
+   "walls": "hsshss",
+   "twist": 180.0,
+   "J_a_voxel": -1.3843204355565184
+  },
+  {
+   "voxels": 6,
+   "walls": "ssssss",
+   "twist": 0.0,
+   "J_a_voxel": -1.4362371969690397
+  }
+ ],
+ "chains, to see the row's value come": {
+  "4": -1.4999999999999998,
+  "6": -1.4362371969690397
+ },
+ "rings of four six-sided walls fill the foam": true,
+ "four square walls, J a voxel": -1.4999999999999998,
+ "four six-sided walls, J a voxel": -1.4515444993452546,
+ "least leash": {
+  "square walls the stronger, or alike": {
+   "least_leash": 0.06567730735266664,
+   "at_J": 0.6666666666666667,
+   "joules": 59.32631173166377
+  },
+  "six-sided walls the stronger": {
+   "least_leash": 0.034487720078051565,
+   "at_J": 0.6889213527047005,
+   "joules": 31.152757546503977
+  }
+ },
+ "standing units, all walls lit, J a voxel": {
+  "alike everywhere (by hand -7/3)": -2.3333333333333335,
+  "best of 12 starts": -3.6666666666666763
+ },
+ "where a row just pays": {
+  "J": 0.7135293533090978,
+  "rings": -0.07029402996364675,
+  "standing_alike": -0.664901824387895,
+  "standing_best": -1.6162742954666989
+ }
+}

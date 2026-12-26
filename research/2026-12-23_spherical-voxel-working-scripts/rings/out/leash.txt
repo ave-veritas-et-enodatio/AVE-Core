@@ -1,0 +1,8 @@
+rings of 3:  1 kinds, best -1.4574 J a voxel (walls hhs, twist 180.0)
+rings of 4:  6 kinds, best -1.5000 J a voxel (walls ssss, twist 0.0)
+rings of 5:  8 kinds, best -1.4192 J a voxel (walls hshss, twist 180.0)
+rings of 6: 29 kinds, best -1.4362 J a voxel (walls ssssss, twist 0.0)
+square walls the stronger, or alike: leash at least 0.0657 U a voxel, 59.3 J, at J = 0.6667 U
+six-sided walls the stronger: leash at least 0.0345 U a voxel, 31.2 J, at J = 0.6889 U
+standing units: -2.3333 J alike, best found -3.6667 J a voxel
+where a row just pays (J = 0.7135 U): nothing 0, rings -0.0703, standing -0.6649 or lower (-1.6163) U a voxel
