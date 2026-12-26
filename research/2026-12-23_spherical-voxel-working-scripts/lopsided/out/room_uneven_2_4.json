@@ -1,0 +1,20 @@
+{
+ "the two strongest": [
+  {
+   "answer": 1.2327551595638477,
+   "kept by the film": 8.512709493751113e-26,
+   "turned into its opposite": 1.0000000000000002,
+   "share more than a quarter turn apart": 0.02899589875463521
+  },
+  {
+   "answer": 1.1924981289760679,
+   "kept by the film": 7.201136815498847e-14,
+   "turned into its opposite": 0.9999999999999301,
+   "share more than a quarter turn apart": 0.013884872158913953
+  }
+ ],
+ "up and down apart in the first, lowest pair and largest, steps for a filling of one step": [
+  0.19303354569936615,
+  0.5562019777718952
+ ]
+}

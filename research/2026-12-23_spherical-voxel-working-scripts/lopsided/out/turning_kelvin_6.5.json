@@ -1,0 +1,23 @@
+{
+ "places": 24,
+ "voxels": 1,
+ "waves": 64,
+ "price 6.5": {
+  "least strength": 12.044938975644097,
+  "the next ones": [
+   12.04493912020692,
+   12.047186013289583,
+   12.04718618449017,
+   12.246663506955679,
+   12.24666363417958
+  ],
+  "share of the weight on one place": 1.0351002959805308e-09,
+  "share more than a quarter turn apart": 0.9999873721658146,
+  "share that the film keeps": 0.9999999999999998,
+  "share that points nowhere": 4.462852917580116e-26,
+  "least strength, right": 13.094318423309451,
+  "least strength, right late": 13.088891642958155,
+  "least strength, image": 15.863592610976536,
+  "least strength, like": 15.87722590604876
+ }
+}

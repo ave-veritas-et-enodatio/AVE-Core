@@ -1,0 +1,42 @@
+{
+ "places": 404,
+ "voxels": 16,
+ "waves": 1,
+ "pull of fading over a quarter, least weight of the table over its largest": -5.899968522672312e-16,
+ "fading over a quarter, price 2.5": {
+  "least pull": 2.331892202290288,
+  "least pull for a filling that the film keeps": 2.4104298379061295,
+  "more, parts in 100": 3.367978825895346,
+  "turned into its opposite by the film, miss": 6.621803237612913e-14,
+  "least weight over the largest": 0.00039098698632374833,
+  "share on the spot": 0.5020937180122397,
+  "least and largest strength on the spot": [
+   0.15894640935394364,
+   9.746242031939236
+  ]
+ },
+ "fading over a quarter, price 4.0": {
+  "least pull": 4.322862844815848,
+  "least pull for a filling that the film keeps": 4.342771598625139,
+  "more, parts in 100": 0.46054558111103816,
+  "turned into its opposite by the film, miss": 3.3346030676078625e-13,
+  "least weight over the largest": 8.300907931550266e-05,
+  "share on the spot": 0.4809560799978982,
+  "least and largest strength on the spot": [
+   0.0660670714271689,
+   23.47627908967376
+  ]
+ },
+ "fading over a quarter, price 6.5": {
+  "least pull": 8.18718116200615,
+  "least pull for a filling that the film keeps": 8.210726473385122,
+  "more, parts in 100": 0.28758752143214217,
+  "turned into its opposite by the film, miss": 4.195991985237218e-14,
+  "least weight over the largest": 1.5886931206756008e-06,
+  "share on the spot": 0.47791469803156983,
+  "least and largest strength on the spot": [
+   0.0020212864576677836,
+   44.92250898631806
+  ]
+ }
+}

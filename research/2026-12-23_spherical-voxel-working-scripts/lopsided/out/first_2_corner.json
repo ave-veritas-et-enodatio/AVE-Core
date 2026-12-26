@@ -1,0 +1,42 @@
+{
+ "places": 432,
+ "voxels": 16,
+ "waves": 1,
+ "pull of one corner, least weight of the table over its largest": -1.41500039778456e-16,
+ "one corner, price 2.5": {
+  "least pull": 2.395275021263337,
+  "least pull for a filling that the film keeps": 2.5390505498483105,
+  "more, parts in 100": 6.002464322829293,
+  "turned into its opposite by the film, miss": 4.343353164989356e-14,
+  "least weight over the largest": 0.0002726700172479181,
+  "share on the spot": 0.5925419030897214,
+  "least and largest strength on the spot": [
+   0.09544275575859128,
+   25.880045573944198
+  ]
+ },
+ "one corner, price 4.0": {
+  "least pull": 4.377105137165698,
+  "least pull for a filling that the film keeps": 4.428888084564945,
+  "more, parts in 100": 1.1830409774616024,
+  "turned into its opposite by the film, miss": 2.8533823684199724e-14,
+  "least weight over the largest": 3.138646143028484e-05,
+  "share on the spot": 0.5597395047630874,
+  "least and largest strength on the spot": [
+   0.02358135577545754,
+   42.41182272839908
+  ]
+ },
+ "one corner, price 6.5": {
+  "least pull": 8.343074444148819,
+  "least pull for a filling that the film keeps": 8.416126454757617,
+  "more, parts in 100": 0.8756006085985701,
+  "turned into its opposite by the film, miss": 4.504846879160553e-14,
+  "least weight over the largest": 6.408198144170527e-07,
+  "share on the spot": 0.5397526568774319,
+  "least and largest strength on the spot": [
+   0.0009150447156737294,
+   50.138379148848955
+  ]
+ }
+}

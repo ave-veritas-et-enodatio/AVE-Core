@@ -1,0 +1,7 @@
+{
+ "box of 64 voxels": {
+  "wire 2 against wire 1 turned upside down, worst miss": 2.220446049250313e-15,
+  "wire 2 against the film image of wire 1, worst miss": 0.0,
+  "the tie under a film run backwards, plus itself": 0.0
+ }
+}

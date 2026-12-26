@@ -1,0 +1,77 @@
+{
+ "foam 0": {
+  "wire 2 against wire 1 turned upside down, worst miss": 1.6011864169946886e-15,
+  "wire 2 against the film image of wire 1, worst miss": 0.0,
+  "the tie under a film run backwards, plus itself": 0.0,
+  "levels against sqrt(E^2+F^2), worst miss": 5.506706202140776e-13,
+  "least level without a tie, and with F": [
+   0.002355382891932553,
+   [
+    [
+     2.0,
+     2.0000013869566575
+    ]
+   ]
+  ]
+ },
+ "foam 1": {
+  "wire 2 against wire 1 turned upside down, worst miss": 2.59080123555984e-15,
+  "wire 2 against the film image of wire 1, worst miss": 0.0,
+  "the tie under a film run backwards, plus itself": 0.0,
+  "levels against sqrt(E^2+F^2), worst miss": 7.958078640513122e-13,
+  "least level without a tie, and with F": [
+   0.03708655223166276,
+   [
+    [
+     2.0,
+     2.000343823535449
+    ]
+   ]
+  ]
+ },
+ "foam 2": {
+  "wire 2 against wire 1 turned upside down, worst miss": 1.9860273225978185e-15,
+  "wire 2 against the film image of wire 1, worst miss": 0.0,
+  "the tie under a film run backwards, plus itself": 0.0,
+  "levels against sqrt(E^2+F^2), worst miss": 5.897504706808832e-13,
+  "least level without a tie, and with F": [
+   0.023410440518469078,
+   [
+    [
+     2.0,
+     2.0001370074885503
+    ]
+   ]
+  ]
+ },
+ "foam 3": {
+  "wire 2 against wire 1 turned upside down, worst miss": 1.7235296186091125e-15,
+  "wire 2 against the film image of wire 1, worst miss": 0.0,
+  "the tie under a film run backwards, plus itself": 0.0,
+  "levels against sqrt(E^2+F^2), worst miss": 9.734435479913373e-13,
+  "least level without a tie, and with F": [
+   0.026359225094304942,
+   [
+    [
+     2.0,
+     2.000173694644436
+    ]
+   ]
+  ]
+ },
+ "foam 4": {
+  "wire 2 against wire 1 turned upside down, worst miss": 1.2994827337208943e-15,
+  "wire 2 against the film image of wire 1, worst miss": 0.0,
+  "the tie under a film run backwards, plus itself": 0.0,
+  "levels against sqrt(E^2+F^2), worst miss": 1.3145040611561853e-12,
+  "least level without a tie, and with F": [
+   0.01933978425502749,
+   [
+    [
+     2.0,
+     2.0000935046279804
+    ]
+   ]
+  ]
+ }
+}

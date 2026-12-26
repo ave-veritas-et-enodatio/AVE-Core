@@ -1,0 +1,135 @@
+{
+ "wave 0": {
+  "wire 2 against wire 1 turned upside down, worst miss": 9.155133597044475e-16,
+  "wire 2 against the film image of wire 1, worst miss": 0.0,
+  "the tie under a film run backwards, plus itself": 0.0,
+  "levels against sqrt(E^2+F^2), worst miss": 5.3290705182007514e-14,
+  "least level without a tie, and with F": [
+   0.9028944499006828,
+   [
+    [
+     0.3,
+     0.9514296546048178
+    ],
+    [
+     2.0,
+     2.1943605874289336
+    ],
+    [
+     9.0,
+     9.045176526064116
+    ]
+   ]
+  ]
+ },
+ "wave 1": {
+  "wire 2 against wire 1 turned upside down, worst miss": 9.155133597044475e-16,
+  "wire 2 against the film image of wire 1, worst miss": 0.0,
+  "the tie under a film run backwards, plus itself": 0.0,
+  "levels against sqrt(E^2+F^2), worst miss": 9.947598300641403e-14,
+  "least level without a tie, and with F": [
+   0.836101352392199,
+   [
+    [
+     0.3,
+     0.8882935727967685
+    ],
+    [
+     2.0,
+     2.1677327952199397
+    ],
+    [
+     9.0,
+     9.038753535276419
+    ]
+   ]
+  ]
+ },
+ "wave 2": {
+  "wire 2 against wire 1 turned upside down, worst miss": 9.485749680535094e-16,
+  "wire 2 against the film image of wire 1, worst miss": 0.0,
+  "the tie under a film run backwards, plus itself": 0.0,
+  "levels against sqrt(E^2+F^2), worst miss": 1.0302869668521453e-13,
+  "least level without a tie, and with F": [
+   0.4975624497881392,
+   [
+    [
+     0.3,
+     0.5810063609283229
+    ],
+    [
+     2.0,
+     2.060962976726942
+    ],
+    [
+     9.0,
+     9.0137433062762
+    ]
+   ]
+  ]
+ },
+ "wave 3": {
+  "wire 2 against wire 1 turned upside down, worst miss": 8.881784197001252e-16,
+  "wire 2 against the film image of wire 1, worst miss": 0.0,
+  "the tie under a film run backwards, plus itself": 0.0,
+  "levels against sqrt(E^2+F^2), worst miss": 8.881784197001252e-14,
+  "least level without a tie, and with F": [
+   1.1562361597347484,
+   [
+    [
+     0.3,
+     1.1945216854783987
+    ],
+    [
+     2.0,
+     2.3101692702220213
+    ],
+    [
+     9.0,
+     9.073967272206692
+    ]
+   ]
+  ]
+ },
+ "wave 4": {
+  "wire 2 against wire 1 turned upside down, worst miss": 1.1102230246251565e-15,
+  "wire 2 against the film image of wire 1, worst miss": 0.0,
+  "the tie under a film run backwards, plus itself": 0.0,
+  "levels against sqrt(E^2+F^2), worst miss": 1.2789769243681803e-13,
+  "least level without a tie, and with F": [
+   0.2678693157129605,
+   [
+    [
+     0.3,
+     0.40218648696907955
+    ],
+    [
+     2.0,
+     2.0178587587590253
+    ],
+    [
+     9.0,
+     9.003985449249704
+    ]
+   ]
+  ]
+ },
+ "mirror": {
+  "sign +1": {
+   "mirror leaves the wires, worst miss": 1.847779371410367e-15,
+   "the filling against its mirror image, worst miss, up to one phase": 3.3306690738754696e-16,
+   "that phase": [
+    -1.0,
+    0.0
+   ]
+  },
+  "sign -1": {
+   "mirror leaves the wires, worst miss": 1.8257418583505545,
+   "the filling against its mirror image, worst miss, up to one phase": 3.3306690738754696e-16,
+   "that phase": [
+    1.0,
+    0.0
+   ]
+  }
+ }
+}

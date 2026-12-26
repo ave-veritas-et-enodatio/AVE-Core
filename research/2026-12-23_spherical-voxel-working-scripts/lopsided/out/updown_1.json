@@ -1,0 +1,31 @@
+{
+ "places": 404,
+ "no tie": {
+  "lowest level, steps": 2.767502015505291,
+  "up and down apart, lowest pair, steps": 3.9968028886505635e-15,
+  "largest": 6.394884621840902e-14,
+  "middle": 4.440892098500626e-15,
+  "of the ten lowest, largest": 2.220446049250313e-14
+ },
+ "first filling": {
+  "lowest level, steps": 2.9778682885427807,
+  "up and down apart, lowest pair, steps": 0.03112091826752028,
+  "largest": 0.036116088202788,
+  "middle": 0.0067248169024600735,
+  "of the ten lowest, largest": 0.036116088202788
+ },
+ "best that the film keeps": {
+  "lowest level, steps": 2.766187992211736,
+  "up and down apart, lowest pair, steps": 1.9095836023552692e-14,
+  "largest": 3.552713678800501e-14,
+  "middle": 3.552713678800501e-15,
+  "of the ten lowest, largest": 2.353672812205332e-14
+ },
+ "any tie that the film keeps, by chance": {
+  "lowest level, steps": 2.521869512470078,
+  "up and down apart, lowest pair, steps": 3.108624468950438e-14,
+  "largest": 1.1546319456101628e-13,
+  "middle": 6.217248937900877e-15,
+  "of the ten lowest, largest": 5.1958437552457326e-14
+ }
+}

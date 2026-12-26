@@ -1,0 +1,985 @@
+{
+ "energy where it settles, steps a voxel": -0.5078033823591852,
+ "strength where it settles, steps": 2.080290766934818,
+ "still to win": 8.268799075320313e-07,
+ "as it settles": {
+  "weight, steps": 3.336156272471346,
+  "ends alike": 2,
+  "mirror, miss": 3.483240009966992e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 9.525713551283843e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "0.000": {
+  "weight, steps": 3.4264500804850413,
+  "ends alike": 4,
+  "mirror, miss": 3.552713678800501e-15,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.3322676295501878e-15,
+  "pairs at rest, mirror sign odd and even": [
+   8,
+   8
+  ]
+ },
+ "0.125": {
+  "weight, steps": 3.421899681097023,
+  "ends alike": 2,
+  "mirror, miss": 2.0930006907637335e-07,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 8.415490526658687e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "0.250": {
+  "weight, steps": 3.4165307535691762,
+  "ends alike": 2,
+  "mirror, miss": 4.186001381527467e-07,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 8.459899447643693e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "0.375": {
+  "weight, steps": 3.410407407471868,
+  "ends alike": 2,
+  "mirror, miss": 6.279002072556367e-07,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 8.526512829121202e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "0.500": {
+  "weight, steps": 3.4036227644486057,
+  "ends alike": 2,
+  "mirror, miss": 8.372002763054934e-07,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 8.58202398035246e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "0.625": {
+  "weight, steps": 3.3962974382874473,
+  "ends alike": 2,
+  "mirror, miss": 1.0465003454023876e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 8.837375276016246e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "0.750": {
+  "weight, steps": 3.388577624546664,
+  "ends alike": 2,
+  "mirror, miss": 1.2558004145112735e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 8.615330671091215e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "0.875": {
+  "weight, steps": 3.380632852170001,
+  "ends alike": 2,
+  "mirror, miss": 1.465100483576242e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 8.615330671091215e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "1.000": {
+  "weight, steps": 3.372653452812212,
+  "ends alike": 2,
+  "mirror, miss": 1.6744005526109868e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 8.615330671091215e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "1.125": {
+  "weight, steps": 3.364847803865213,
+  "ends alike": 2,
+  "mirror, miss": 1.8837006217279002e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 8.926193117986259e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "1.250": {
+  "weight, steps": 3.3574393990405147,
+  "ends alike": 2,
+  "mirror, miss": 2.093000690804775e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 8.804068585277491e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "1.375": {
+  "weight, steps": 3.350663796645921,
+  "ends alike": 2,
+  "mirror, miss": 2.302300759852169e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 8.992806499463768e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "1.500": {
+  "weight, steps": 3.344765491289152,
+  "ends alike": 2,
+  "mirror, miss": 2.511600829022547e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 9.137135492665038e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "1.625": {
+  "weight, steps": 3.339994750492447,
+  "ends alike": 2,
+  "mirror, miss": 2.7209008980848733e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 9.092726571680032e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "1.750": {
+  "weight, steps": 3.336604454288343,
+  "ends alike": 2,
+  "mirror, miss": 2.930200967152484e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 9.137135492665038e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "1.875": {
+  "weight, steps": 3.334846973720512,
+  "ends alike": 2,
+  "mirror, miss": 3.139501036312552e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 9.214851104388799e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "2.000": {
+  "weight, steps": 3.3349711234418757,
+  "ends alike": 2,
+  "mirror, miss": 3.3488011052219736e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 9.303668946358812e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "2.125": {
+  "weight, steps": 3.337219224131981,
+  "ends alike": 2,
+  "mirror, miss": 3.5581011743286946e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 9.348077867343818e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "2.250": {
+  "weight, steps": 3.3418243118361888,
+  "ends alike": 2,
+  "mirror, miss": 3.7674012434558004e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 9.57012247226885e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "2.375": {
+  "weight, steps": 3.349007532943553,
+  "ends alike": 2,
+  "mirror, miss": 3.976701312430634e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 9.625633623500107e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "2.500": {
+  "weight, steps": 3.358975764641164,
+  "ends alike": 2,
+  "mirror, miss": 4.18600138160955e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 9.636735853746359e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "2.625": {
+  "weight, steps": 3.3719195005743168,
+  "ends alike": 2,
+  "mirror, miss": 4.395301450879053e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 9.892087149410145e-14,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "2.750": {
+  "weight, steps": 3.388011039468093,
+  "ends alike": 2,
+  "mirror, miss": 4.604601519704338e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.0036416142611415e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "2.875": {
+  "weight, steps": 3.407403010191526,
+  "ends alike": 2,
+  "mirror, miss": 4.813901588828076e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.0103029524088925e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "3.000": {
+  "weight, steps": 3.430227260009859,
+  "ends alike": 2,
+  "mirror, miss": 5.023201658045094e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.0225154056797692e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "3.125": {
+  "weight, steps": 3.4565941237271676,
+  "ends alike": 2,
+  "mirror, miss": 5.232501726931825e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.0391687510491465e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "3.250": {
+  "weight, steps": 3.486592080530642,
+  "ends alike": 2,
+  "mirror, miss": 5.4418017961697466e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.0458300891968975e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "3.375": {
+  "weight, steps": 3.520287793325594,
+  "ends alike": 2,
+  "mirror, miss": 5.651101865121916e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.0558220964185239e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "3.500": {
+  "weight, steps": 3.5577265130766063,
+  "ends alike": 2,
+  "mirror, miss": 5.860401934304968e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.0735856648125264e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "3.625": {
+  "weight, steps": 3.598932819077531,
+  "ends alike": 2,
+  "mirror, miss": 6.069702003235141e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.1024514634527804e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "3.750": {
+  "weight, steps": 3.6439116560250318,
+  "ends alike": 2,
+  "mirror, miss": 6.279002072625104e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.0969003483296547e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "3.875": {
+  "weight, steps": 3.692649620961313,
+  "ends alike": 2,
+  "mirror, miss": 6.488302141257796e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.1213252548714081e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "4.000": {
+  "weight, steps": 3.7451164480312733,
+  "ends alike": 2,
+  "mirror, miss": 6.697602210443947e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.1324274851176597e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "4.125": {
+  "weight, steps": 3.801266636742294,
+  "ends alike": 2,
+  "mirror, miss": 6.90690227979303e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.1579626146840383e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "4.250": {
+  "weight, steps": 3.8610411699267595,
+  "ends alike": 2,
+  "mirror, miss": 7.116202348657389e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.162403506782539e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "4.375": {
+  "weight, steps": 3.9243692705678868,
+  "ends alike": 2,
+  "mirror, miss": 7.325502417875923e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.1812772982011666e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "4.500": {
+  "weight, steps": 3.9911701515757705,
+  "ends alike": 2,
+  "mirror, miss": 7.534802486911601e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.1934897514720433e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "4.625": {
+  "weight, steps": 4.061354718922966,
+  "ends alike": 2,
+  "mirror, miss": 7.744102556085314e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.2045919817182948e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "4.750": {
+  "weight, steps": 4.134827195679861,
+  "ends alike": 2,
+  "mirror, miss": 7.953402624861268e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.233457780358549e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "4.875": {
+  "weight, steps": 4.211486641885474,
+  "ends alike": 2,
+  "mirror, miss": 8.162702694382627e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.247890679678676e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "5.000": {
+  "weight, steps": 4.2912283523874155,
+  "ends alike": 2,
+  "mirror, miss": 8.3720027632191e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.2745360322696797e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "5.125": {
+  "weight, steps": 4.373945121431645,
+  "ends alike": 2,
+  "mirror, miss": 8.58130283238863e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.2811973704174306e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "5.250": {
+  "weight, steps": 4.459528368637253,
+  "ends alike": 2,
+  "mirror, miss": 8.790602901758107e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.3022916078853086e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "5.375": {
+  "weight, steps": 4.547869125918064,
+  "ends alike": 2,
+  "mirror, miss": 8.999902970882653e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.312283615106935e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "5.500": {
+  "weight, steps": 4.638858888867631,
+  "ends alike": 2,
+  "mirror, miss": 9.209203039408675e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 1.3555823130673161e-13,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "5.625": {
+  "weight, steps": 4.655286754890576,
+  "ends alike": 2,
+  "mirror, miss": 9.418503108643664e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5431657607887246e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "5.750": {
+  "weight, steps": 4.668633960128231,
+  "ends alike": 2,
+  "mirror, miss": 9.627803177656153e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.542832693881337e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "5.875": {
+  "weight, steps": 4.682654672072876,
+  "ends alike": 2,
+  "mirror, miss": 9.837103247070386e-06,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5442759838133497e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "6.000": {
+  "weight, steps": 4.697345510795716,
+  "ends alike": 2,
+  "mirror, miss": 1.0046403316090188e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.544942117628125e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "6.125": {
+  "weight, steps": 4.712702938268282,
+  "ends alike": 2,
+  "mirror, miss": 1.025570338449854e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.544942117628125e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "6.250": {
+  "weight, steps": 4.728723262973798,
+  "ends alike": 2,
+  "mirror, miss": 1.046500345386365e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5464964298626e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "6.375": {
+  "weight, steps": 4.7454026446596815,
+  "ends alike": 2,
+  "mirror, miss": 1.0674303523338014e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5456082514429e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "6.500": {
+  "weight, steps": 4.762737099217201,
+  "ends alike": 2,
+  "mirror, miss": 1.0883603592339493e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5474956305847627e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "6.625": {
+  "weight, steps": 4.780722503674505,
+  "ends alike": 2,
+  "mirror, miss": 1.109290366158522e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5477176751896877e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "6.750": {
+  "weight, steps": 4.799354601288896,
+  "ends alike": 2,
+  "mirror, miss": 1.1302203730243833e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5474956305847627e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "6.875": {
+  "weight, steps": 4.818629006724792,
+  "ends alike": 2,
+  "mirror, miss": 1.1511503799384276e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5481617643995378e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "7.000": {
+  "weight, steps": 4.838541211303306,
+  "ends alike": 2,
+  "mirror, miss": 1.1720803868609935e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5502711881463256e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "7.125": {
+  "weight, steps": 4.8590865883103485,
+  "ends alike": 2,
+  "mirror, miss": 1.1930103937860515e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5502711881463256e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "7.250": {
+  "weight, steps": 4.880260398349685,
+  "ends alike": 2,
+  "mirror, miss": 1.2139404006470282e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.549494032029088e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "7.375": {
+  "weight, steps": 4.902057794728097,
+  "ends alike": 2,
+  "mirror, miss": 1.2348704075416554e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.550826299658638e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "7.500": {
+  "weight, steps": 4.924473828860091,
+  "ends alike": 2,
+  "mirror, miss": 1.2558004145250208e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5500491435414006e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "7.625": {
+  "weight, steps": 4.947503455679788,
+  "ends alike": 2,
+  "mirror, miss": 1.2767304214215755e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5516034557758758e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "7.750": {
+  "weight, steps": 4.971141539048242,
+  "ends alike": 2,
+  "mirror, miss": 1.2976604282515593e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5514924334734133e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "7.875": {
+  "weight, steps": 4.995382857144751,
+  "ends alike": 2,
+  "mirror, miss": 1.3185904352115055e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.554045946430051e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "8.000": {
+  "weight, steps": 5.02022210783139,
+  "ends alike": 2,
+  "mirror, miss": 1.3395204420887894e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5530467457078885e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "8.125": {
+  "weight, steps": 5.0456539139800896,
+  "ends alike": 2,
+  "mirror, miss": 1.360450449038561e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.552935723405426e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "8.250": {
+  "weight, steps": 5.071672828752743,
+  "ends alike": 2,
+  "mirror, miss": 1.381380455958606e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5547120802448262e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "8.375": {
+  "weight, steps": 5.098273340824679,
+  "ends alike": 2,
+  "mirror, miss": 1.402310462854194e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.554045946430051e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "8.500": {
+  "weight, steps": 5.125449879542888,
+  "ends alike": 2,
+  "mirror, miss": 1.4232404697314778e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5558223032694514e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "8.625": {
+  "weight, steps": 5.153196820010729,
+  "ends alike": 2,
+  "mirror, miss": 1.4441704766493162e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5547120802448262e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "8.750": {
+  "weight, steps": 5.181508488091431,
+  "ends alike": 2,
+  "mirror, miss": 1.4651004835751846e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5578207047137766e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "8.875": {
+  "weight, steps": 5.210379165323324,
+  "ends alike": 2,
+  "mirror, miss": 1.4860304904522317e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.557043548596539e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "9.000": {
+  "weight, steps": 5.239803093740281,
+  "ends alike": 2,
+  "mirror, miss": 1.5069604973823202e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5575986601088516e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "9.125": {
+  "weight, steps": 5.269774480591363,
+  "ends alike": 2,
+  "mirror, miss": 1.5278905042495827e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5587088831334768e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "9.250": {
+  "weight, steps": 5.300287502954326,
+  "ends alike": 2,
+  "mirror, miss": 1.5488205112170627e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5582647939236267e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "9.375": {
+  "weight, steps": 5.331336312238115,
+  "ends alike": 2,
+  "mirror, miss": 1.569750518163565e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.559597061553177e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "9.500": {
+  "weight, steps": 5.362915038570008,
+  "ends alike": 2,
+  "mirror, miss": 1.5906805249722537e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.559375016948252e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "9.625": {
+  "weight, steps": 5.3950177950637155,
+  "ends alike": 2,
+  "mirror, miss": 1.6116105319654398e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.560485239972877e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "9.750": {
+  "weight, steps": 5.427638681965037,
+  "ends alike": 2,
+  "mirror, miss": 1.6325405388765255e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.561373418392577e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "9.875": {
+  "weight, steps": 5.460771790672392,
+  "ends alike": 2,
+  "mirror, miss": 1.6534705457400512e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5631497752319774e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "10.000": {
+  "weight, steps": 5.494411207629972,
+  "ends alike": 2,
+  "mirror, miss": 1.67440055264382e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.56326079753444e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "10.125": {
+  "weight, steps": 5.528551018091483,
+  "ends alike": 2,
+  "mirror, miss": 1.695330559580398e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5624836414172023e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "10.250": {
+  "weight, steps": 5.56318530975338,
+  "ends alike": 2,
+  "mirror, miss": 1.716260566477726e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5635938644418275e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "10.375": {
+  "weight, steps": 5.598308176256248,
+  "ends alike": 2,
+  "mirror, miss": 1.7371905733550098e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.564815109768915e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "10.500": {
+  "weight, steps": 5.633913720554159,
+  "ends alike": 2,
+  "mirror, miss": 1.7581205803516214e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5653702212812277e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "10.625": {
+  "weight, steps": 5.669996058151455,
+  "ends alike": 2,
+  "mirror, miss": 1.779050587228905e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5654812435836902e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "10.750": {
+  "weight, steps": 5.706549320207255,
+  "ends alike": 2,
+  "mirror, miss": 1.7999805941765306e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.566702488910778e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "10.875": {
+  "weight, steps": 5.743567656508242,
+  "ends alike": 2,
+  "mirror, miss": 1.8209106009638406e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5670355558181654e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "11.000": {
+  "weight, steps": 5.781045238310355,
+  "ends alike": 2,
+  "mirror, miss": 1.841840607881735e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.566924533515703e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "11.125": {
+  "weight, steps": 5.818976261050591,
+  "ends alike": 2,
+  "mirror, miss": 1.862770614839193e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.567812711935403e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "11.250": {
+  "weight, steps": 5.857354946930223,
+  "ends alike": 2,
+  "mirror, miss": 1.8837006217287328e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.568700890355103e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "11.375": {
+  "weight, steps": 5.896175547370982,
+  "ends alike": 2,
+  "mirror, miss": 1.9046306286548262e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5689229349600282e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "11.500": {
+  "weight, steps": 5.935432345346195,
+  "ends alike": 2,
+  "mirror, miss": 1.9255606355312305e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.569922135682191e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "11.625": {
+  "weight, steps": 5.975119657588578,
+  "ends alike": 2,
+  "mirror, miss": 1.9464906424905025e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.570366224892041e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "11.750": {
+  "weight, steps": 6.015231836677252,
+  "ends alike": 2,
+  "mirror, miss": 1.967420649414077e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.570810314101891e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "11.875": {
+  "weight, steps": 6.055763273006051,
+  "ends alike": 2,
+  "mirror, miss": 1.9883506563052016e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.5711433810092785e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ },
+ "12.000": {
+  "weight, steps": 6.096708396635891,
+  "ends alike": 2,
+  "mirror, miss": 2.0092806632180375e-05,
+  "mirror signs of an end and of the filled level, off from plus or minus one": 3.572364626336366e-12,
+  "pairs at rest, mirror sign odd and even": [
+   4,
+   0
+  ]
+ }
+}

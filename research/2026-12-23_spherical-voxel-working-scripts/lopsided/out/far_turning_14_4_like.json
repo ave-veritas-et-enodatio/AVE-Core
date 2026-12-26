@@ -1,0 +1,15 @@
+{
+ "foam's turns and upside-down table, worst miss": [
+  6.217248937900877e-15,
+  1.87637750235242e-15
+ ],
+ "least level without a tie": 3.409533939391829,
+ "like": {
+  "energy, steps a voxel": 1.6554745956282527e-06,
+  "largest tie": 0.0008705972829572155,
+  "least level, all waves": 3.4092230806499626,
+  "least level at rest": 3.4253499772336955,
+  "still to win": 9.018078778139369e-07,
+  "rounds": 38
+ }
+}

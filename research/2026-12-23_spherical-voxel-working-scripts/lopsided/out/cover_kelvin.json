@@ -1,0 +1,331 @@
+{
+ "no step trades, against the table of section 9PG": 0.0,
+ "walls trade, minus ends as plus ends do": {
+  "line turned round, miss": 7.021666937153402e-16,
+  "and twice counts": 1.0,
+  "mirror, miss": 1.8209011484034673e-15,
+  "dips of the weight at rest": [
+   {
+    "price": 1.9539611518730025,
+    "weight": 0.39232043644185877,
+    "levels there": 8
+   }
+  ],
+  "pairs at rest, mirror sign odd and even": {
+   "price 0.0": [
+    0,
+    16
+   ],
+   "price 1.0": [
+    0,
+    16
+   ],
+   "price 2.0": [
+    0,
+    16
+   ],
+   "price 4.0": [
+    0,
+    16
+   ],
+   "price 6.5": [
+    0,
+    4
+   ],
+   "price 10.0": [
+    0,
+    4
+   ]
+  }
+ },
+ "walls trade, minus ends with an extra minus": {
+  "line turned round, miss": 7.021666937153402e-16,
+  "and twice counts": -1.0,
+  "mirror, miss": 1.8209011484034673e-15,
+  "dips of the weight at rest": [
+   {
+    "price": 1.0970623166820763,
+    "weight": 2.93113491485015e-09,
+    "levels there": 8,
+    "speeds in four directions, least and most": [
+     0.00010601634522377633,
+     0.00045562154344114963
+    ],
+    "least level of any other wave, and which": [
+     1.0713232520648344e-12,
+     [
+      6.104719335423139,
+      2.8488803232125552,
+      5.802162800773399
+     ]
+    ]
+   },
+   {
+    "price": 1.7821537414393787,
+    "weight": 4.498891771820326e-09,
+    "levels there": 8,
+    "speeds in four directions, least and most": [
+     0.00010966110326023473,
+     0.0004707898320398162
+    ],
+    "least level of any other wave, and which": [
+     5.5477148335174735e-12,
+     [
+      1.9844552332557779,
+      1.4021040907693885,
+      1.4021040879841618
+     ]
+    ]
+   },
+   {
+    "price": 1.8350758651448,
+    "weight": 9.872339957637366e-09,
+    "levels there": 4,
+    "speeds in four directions, least and most": [
+     0.00012748754347085244,
+     0.00012748877004433614
+    ],
+    "least level of any other wave, and which": [
+     5.267295887834439e-11,
+     [
+      0.9073320578131984,
+      0.7126591079076314,
+      0.7126588918203753
+     ]
+    ]
+   },
+   {
+    "price": 2.8388962882176756,
+    "weight": 0.37325595696549074,
+    "levels there": 4
+   }
+  ],
+  "pairs at rest, mirror sign odd and even": {
+   "price 0.0": [
+    16,
+    0
+   ],
+   "price 1.0": [
+    16,
+    0
+   ],
+   "price 2.0": [
+    16,
+    0
+   ],
+   "price 4.0": [
+    4,
+    0
+   ],
+   "price 6.5": [
+    4,
+    0
+   ],
+   "price 10.0": [
+    4,
+    0
+   ]
+  }
+ },
+ "seams trade, minus ends as plus ends do": {
+  "line turned round, miss": 8.300030970468207e-16,
+  "and twice counts": 1.0,
+  "mirror, miss": 1.7235296186091125e-15,
+  "dips of the weight at rest": [
+   {
+    "price": 1.3832643924623789,
+    "weight": 0.08242445159553559,
+    "levels there": 4
+   },
+   {
+    "price": 2.2447961667208434,
+    "weight": 0.6182712955129572,
+    "levels there": 8
+   },
+   {
+    "price": 3.8844030680365225,
+    "weight": 0.6381531599307639,
+    "levels there": 8
+   }
+  ],
+  "pairs at rest, mirror sign odd and even": {
+   "price 0.0": [
+    0,
+    16
+   ],
+   "price 1.0": [
+    0,
+    4
+   ],
+   "price 2.0": [
+    0,
+    4
+   ],
+   "price 4.0": [
+    0,
+    16
+   ],
+   "price 6.5": [
+    0,
+    16
+   ],
+   "price 10.0": [
+    0,
+    16
+   ]
+  }
+ },
+ "seams trade, minus ends with an extra minus": {
+  "line turned round, miss": 8.300030970468207e-16,
+  "and twice counts": -1.0,
+  "mirror, miss": 1.7235296186091125e-15,
+  "dips of the weight at rest": [
+   {
+    "price": 1.6219855361246143,
+    "weight": 0.31522579237469356,
+    "levels there": 4
+   },
+   {
+    "price": 3.360076222942057,
+    "weight": 0.06541316969692877,
+    "levels there": 8
+   }
+  ],
+  "pairs at rest, mirror sign odd and even": {
+   "price 0.0": [
+    16,
+    0
+   ],
+   "price 1.0": [
+    4,
+    0
+   ],
+   "price 2.0": [
+    4,
+    0
+   ],
+   "price 4.0": [
+    16,
+    0
+   ],
+   "price 6.5": [
+    16,
+    0
+   ],
+   "price 10.0": [
+    16,
+    0
+   ]
+  }
+ },
+ "every step trades, minus ends as plus ends do": {
+  "line turned round, miss": 3.7238012298709097e-16,
+  "and twice counts": 1.0,
+  "mirror, miss": 1.7554167342883507e-15,
+  "dips of the weight at rest": [
+   {
+    "price": 1.3504534428977317,
+    "weight": 0.35454797106219527,
+    "levels there": 8
+   },
+   {
+    "price": 2.8185512905747276,
+    "weight": 0.5075083422102072,
+    "levels there": 8
+   }
+  ],
+  "pairs at rest, mirror sign odd and even": {
+   "price 0.0": [
+    32,
+    32
+   ],
+   "price 1.0": [
+    0,
+    16
+   ],
+   "price 2.0": [
+    0,
+    16
+   ],
+   "price 4.0": [
+    0,
+    16
+   ],
+   "price 6.5": [
+    0,
+    16
+   ],
+   "price 10.0": [
+    0,
+    16
+   ]
+  }
+ },
+ "every step trades, minus ends with an extra minus": {
+  "line turned round, miss": 3.7238012298709097e-16,
+  "and twice counts": 1.0,
+  "mirror, miss": 1.7554167342883507e-15,
+  "dips of the weight at rest": [
+   {
+    "price": 1.6736718248349667,
+    "weight": 2.1278514627731997e-09,
+    "levels there": 4,
+    "speeds in four directions, least and most": [
+     0.26854128466036836,
+     0.2685414126891029
+    ],
+    "least level of any other wave, and which": [
+     0.08055132930952175,
+     [
+      8.703244450901721,
+      8.703244045993658,
+      8.703244322281762
+     ]
+    ]
+   },
+   {
+    "price": 1.9138472038513865,
+    "weight": 1.1803878370867551e-08,
+    "levels there": 4,
+    "speeds in four directions, least and most": [
+     0.3900751095786158,
+     0.390075164468666
+    ],
+    "least level of any other wave, and which": [
+     0.011186613197897486,
+     [
+      3.7859425989097817,
+      2.01622060595627,
+      3.785942036633064
+     ]
+    ]
+   }
+  ],
+  "pairs at rest, mirror sign odd and even": {
+   "price 0.0": [
+    4,
+    0
+   ],
+   "price 1.0": [
+    4,
+    0
+   ],
+   "price 2.0": [
+    4,
+    0
+   ],
+   "price 4.0": [
+    16,
+    0
+   ],
+   "price 6.5": [
+    16,
+    0
+   ],
+   "price 10.0": [
+    16,
+    0
+   ]
+  }
+ }
+}

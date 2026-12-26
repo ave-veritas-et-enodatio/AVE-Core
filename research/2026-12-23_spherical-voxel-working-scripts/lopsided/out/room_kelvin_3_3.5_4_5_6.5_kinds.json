@@ -1,0 +1,412 @@
+{
+ "price 3.00": [
+  {
+   "answer": 1.3861199357211094,
+   "alike": 2,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 1.3605974533581922,
+   "alike": 1,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 1.3404852451020983,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 1.0,
+   "kept by the film": 1.0,
+   "right sign": false
+  },
+  {
+   "answer": 1.3269773065251036,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 1.3040827751076054,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 1.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 1.2970446619100988,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 1.2631612426108323,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 1.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 1.2551740024765594,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 1.0,
+   "right sign": false
+  },
+  {
+   "answer": 1.2114042687364865,
+   "alike": 1,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 1.0,
+   "right sign": false
+  },
+  {
+   "answer": 1.206032921011591,
+   "alike": 1,
+   "points nowhere": 1.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  }
+ ],
+ "price 3.50": [
+  {
+   "answer": 1.2354937252853921,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 1.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 1.2174384245652605,
+   "alike": 2,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 1.1892501624073086,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 1.0,
+   "kept by the film": 1.0,
+   "right sign": false
+  },
+  {
+   "answer": 1.1774561246383655,
+   "alike": 1,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 1.134689408589271,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 1.1203423601626712,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 1.075596359358154,
+   "alike": 1,
+   "points nowhere": 1.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 1.0,
+   "right sign": true
+  },
+  {
+   "answer": 1.0742619992391327,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 1.0,
+   "right sign": false
+  },
+  {
+   "answer": 1.051910147697733,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 1.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  }
+ ],
+ "price 4.00": [
+  {
+   "answer": 1.0990282464926113,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 1.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.9859319154817678,
+   "alike": 2,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.9644258492651236,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 1.0,
+   "kept by the film": 1.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.9586664285717692,
+   "alike": 1,
+   "points nowhere": 1.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 1.0,
+   "right sign": true
+  },
+  {
+   "answer": 0.9447743247248546,
+   "alike": 1,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.8984134996735066,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.8943501926208942,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.8669212067392289,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 1.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.8358034103316632,
+   "alike": 1,
+   "points nowhere": 1.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 1.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.8228851275738877,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 1.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  }
+ ],
+ "price 5.00": [
+  {
+   "answer": 0.7116656402162814,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 1.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.6232748752990809,
+   "alike": 1,
+   "points nowhere": 1.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 1.0,
+   "right sign": true
+  },
+  {
+   "answer": 0.5558920582007039,
+   "alike": 2,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.5405747712570311,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 1.0,
+   "kept by the film": 1.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.5377215765098423,
+   "alike": 1,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.500826613724845,
+   "alike": 2,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.4947652369045301,
+   "alike": 3,
+   "points nowhere": 1.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 1.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.4833657629478378,
+   "alike": 2,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.4655915025101278,
+   "alike": 2,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 1.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.4590256011217436,
+   "alike": 2,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 1.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.44095460024393124,
+   "alike": 2,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 1.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  }
+ ],
+ "price 6.50": [
+  {
+   "answer": 0.32141780595668024,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 1.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.2813663214805827,
+   "alike": 1,
+   "points nowhere": 1.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 1.0,
+   "right sign": true
+  },
+  {
+   "answer": 0.23918942537272725,
+   "alike": 2,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.2382384946503094,
+   "alike": 1,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.23021705616554775,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 1.0,
+   "kept by the film": 1.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.21547861806383697,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.21392558604078565,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 1.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.21074241514346642,
+   "alike": 1,
+   "points nowhere": 1.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 1.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.20366527476378563,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 0.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  },
+  {
+   "answer": 0.19964082631974248,
+   "alike": 3,
+   "points nowhere": 0.0,
+   "points one way, as an arrow does": 1.0,
+   "kept by the film": 0.0,
+   "right sign": false
+  }
+ ]
+}

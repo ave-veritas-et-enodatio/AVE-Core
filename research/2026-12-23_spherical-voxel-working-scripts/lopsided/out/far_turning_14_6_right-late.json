@@ -1,0 +1,18 @@
+{
+ "foam's turns and upside-down table, worst miss": [
+  6.217248937900877e-15,
+  1.87637750235242e-15
+ ],
+ "least level without a tie": 3.407125510239449,
+ "right late": {
+  "energy, steps a voxel": -0.5101454464534498,
+  "largest tie": 1.9639724798476943,
+  "least level, all waves": 3.4472265754790867,
+  "least level at rest": 3.824450253275029,
+  "still to win": 1.930712123930818e-07,
+  "rounds": 6,
+  "points nowhere": 0.9999999999999992,
+  "points one way, as an arrow does": 1.1511304838518213e-31,
+  "kept by the film": 7.829722269056114e-32
+ }
+}

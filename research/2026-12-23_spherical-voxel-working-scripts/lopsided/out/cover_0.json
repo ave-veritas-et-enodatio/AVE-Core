@@ -1,0 +1,18 @@
+{
+ "walls trade, minus ends as plus ends do": {
+  "line turned round, miss": 2.482534153247273e-16,
+  "best price": 1.9178663930955953,
+  "weight there": 0.0018718117547053966,
+  "next pair up": 0.038185443536661694,
+  "spin up against down": 1.1191048088221578e-13,
+  "ends against opposite ends": 8.348877145181177e-14
+ },
+ "every step trades, minus ends with an extra minus": {
+  "line turned round, miss": 2.482534153247273e-16,
+  "best price": 1.8922914851307633,
+  "weight there": 0.0005013886147112184,
+  "next pair up": 0.021261463764062464,
+  "spin up against down": 1.2434497875801753e-13,
+  "ends against opposite ends": 9.85878045867139e-14
+ }
+}
