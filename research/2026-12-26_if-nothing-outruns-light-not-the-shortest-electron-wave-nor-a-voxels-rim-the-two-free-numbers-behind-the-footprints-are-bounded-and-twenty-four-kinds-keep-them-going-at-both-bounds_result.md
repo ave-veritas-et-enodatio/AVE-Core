@@ -53,7 +53,7 @@ A voxel's rim is half a distance $d$ from its middle. With the units that it hol
 **So the least inertia is 1.045 and 1.028 of $\hbar d/c$.** The second reader has 1.035 and 1.065. *What it hangs on:*
 - *How it is counted.* With the walls' halves alone it would be some 0.84 (*another lane's recount,* section 9), and if one unit of $\hbar$ had to move the rim no faster than light, 0.5. At 0.8 the lead would be 2.0 and 2.6 and no longer clear, and at 0.5 about nothing. *Read strictly* it is higher (*the second reader's point*): a voxel that holds two units, some 20 in 100, still has its rim at 1.18 times light's speed at this inertia, and a corner sits farther out than half of $d$. Then it is 1.2 or more, which helps the footprints.
 - **A unit that is no turning of the voxel's body has no rim. Then its inertia stays a free number,** and what is left to ask of it is over half of $\hbar d/c$ (section 5). *Nature has such a case:* an electron's own half, if it were the turning of a ball of its classical size, would have a rim at 170 times light's speed (*standard*), and nobody takes that as a reason against it.
-- *One reading gives both* (*mine, by hand, added 13:15Z*). An ordinary body, made of parts without half units, is back where it was after one full turn, so its turning comes in whole units only (*standard*). That is the first input of section 9PM. And such a body has a rim. **So if voxels are ordinary bodies that turn, "whole units only" and the condition on the rim are one statement and not two.** If a voxel's unit is an inner label, neither follows. (An ordinary body can also turn by itself, with none of its walls lit, for some 4.5 pairs at this inertia. The sums leave that out.)
+- *One reading gives both* (*mine, by hand, added 13:15Z*). An ordinary body, made of parts without half units, is back where it was after one full turn, so its turning comes in whole units only (*standard*). That is the first input of section 9PM. And such a body has a rim. **So if voxels are ordinary bodies that turn, "whole units only" and the condition on the rim are one statement and not two.** If a voxel's unit is an inner label, neither follows. (An ordinary body can also turn by itself, with none of its walls lit, for some 4.5 pairs at this inertia. And it has more states for each number of units than the table counts, *the second reader's point, 13:17Z.* The sums leave both out.)
 
 ## 5. The balance at both bounds
 
@@ -75,7 +75,14 @@ Kelvin's foam, 24 kinds. In pairs, a voxel; minus is lower. The electron's price
 - *All three ways of adding up agree on the sign.* The table has the most careful one, a voxel counted in full. The sum over all rounds gives 4.4 and 5.3, second order 6.3 and 7.6.
 - *How much room there is.* At the cap the two vacua would be level at an inertia of 0.55 and 0.47, half of the bound. At $\hbar d/c$ they would be level with steps 1.45 and 1.58 times as strong as pairs. At the cap and $\hbar d/c$ it takes 15.05 and 13.5 kinds, at $r=1$ 17.2 and 15.7.
 - *With nothing turning at all* (*added after,* `ts_still.py`): every lit wall costs its 1.5 hops and no half turns against another, in both vacua and in the electron's price, which is then 11.6 and 11.5. At the values of section 9PM the footprints lead by 0.12 and 1.14 then, at both bounds by 1.30 and 2.31. *At the table's own price* of 12.2 to 12.3 only 0.25 and 1.0 are left, so there most of the lead is the halves' turning.
-- *Sampled, by the second reader,* with nothing turning, walls alike, 16 voxels, at the cap and a price of 11.95: the full vacuum at −25.7 ± 0.1 and the dark one at −25.45 ± 0.05, where my sums have −25.4 and −24.8. **So the dark vacuum lies some 0.6 lower than I count and the full one 0.3,** and that takes 0.3 off the lead with walls alike. By area the sampling had not settled.
+- *Sampled, by the second reader,* with nothing turning, 16 voxels, steps at the cap (*corrected 13:17Z, with half the slice width*):
+
+| with nothing turning | full of footprints: sampled | my sum | dark: sampled | my sum | lead: sampled | my sum |
+|---|---|---|---|---|---|---|
+| walls alike, price 11.95, a lit wall 3.38 | −25.7 ± 0.1 | −25.4 | −25.0 ± 0.1 | −24.8 | 0.7 ± 0.2 | 0.6 |
+| by area, price 11.90, a lit wall 3.19 | −31.4 ± 0.1 | −31.4 | some −29.8 ± 0.3 | −29.6 | some 1.5 ± 0.3 | 1.8 |
+
+  **So as long as nothing turns, the sums hold to about 0.3 on both sides.** *By area the dark vacuum did not even last there:* two runs that started dark went over to the footprints by themselves. (At 12:50Z the dark vacuum had seemed to lie 0.6 lower than I count, and I had taken 0.3 off the lead for it. That was the slice width.)
 
 ## 6. The fixed lines and what became of them
 
@@ -85,7 +92,7 @@ Five hold. Two fail in part, both with walls alike.
 - Frozen (Q2134): "on five foams without order the cap for long waves, on the mean over directions, lies between 0.85 and 1.05, with walls alike and by area" **Holds,** 0.913 to 0.935.
 - Frozen (Q2135): "the floor for a voxel's inertia lies between 0.7 and 1.2 of $\hbar d/c$, in the vacuum full of rings with 24 kinds and steps at the cap of Kelvin's foam, with walls alike and by area" **Holds,** 1.045 and 1.028.
 - Frozen (Q2136), *the one that decides:* "with steps at the cap and a voxel's inertia at the floor, 24 kinds keep the vacuum full of rings under the dark one on Kelvin's foam, by more than the two ways of adding up differ there, with walls alike and by area" **Holds,** 3.04 against 1.83 and 3.55 against 2.29.
-- Frozen (Q2137): "at the cap, with $\hbar d/c$, a true upper limit for the vacuum full of rings lies under the dark sum with walls alike and by area, and it takes fewer than 15 kinds with walls alike and fewer than 14 by area" **Fails with walls alike, in both parts, and holds by area.** The upper limit lies 0.60 *over* the dark sum with walls alike and 0.26 under it by area, at prices of 12.22 and 12.27. (The dark sum is an estimate and no floor, and by the sampling of section 5 it is too high.) It takes 15.05 and 13.5 kinds.
+- Frozen (Q2137): "at the cap, with $\hbar d/c$, a true upper limit for the vacuum full of rings lies under the dark sum with walls alike and by area, and it takes fewer than 15 kinds with walls alike and fewer than 14 by area" **Fails with walls alike, in both parts, and holds by area.** The upper limit lies 0.60 *over* the dark sum with walls alike and 0.26 under it by area, at prices of 12.22 and 12.27. (The dark sum is an estimate and no floor. With nothing turning, sampling puts it some 0.2 too high, section 5.) It takes 15.05 and 13.5 kinds.
 - Frozen (Q2138): "on three foams without order, at Kelvin's cap and with $\hbar d/c$, the rings lie lower by more than 2.0 with walls alike" **Fails.** 1.66 to 1.76.
 - Frozen (Q2139): "where 24 kinds are no longer enough, the fastest electron waves on Kelvin's foam outrun light by more than 10 in 100" **Holds,** by 83 and 100 in 100.
 
@@ -101,7 +108,7 @@ Five hold. Two fail in part, both with walls alike.
 
   *With walls alike this is not decided.* By area it is as clear as on Kelvin's foam or clearer, and a foam that rearranges asks for walls by area, or a wall would vanish with a jump (section 9PA).
 - **Kinds that count for less.** Seen are 22.5, and with these the lead at the cap and $\hbar d/c$ is 2.4 and 2.9, against 2.3 and 2.7 for the difference of the two ways. A quark's round trip counts some three quarters, since the strands flicker; the independent check puts that at 0.5 to 0.6 of a pair (*its* F9). *With both taken off it leans to yes and is no longer clear.*
-- **What my sums leave out.** Round trips round seams bring the dark vacuum some 0.08 more, two voxels that share a wall bring the footprints 0.17 (*the check's* F19). The sampling of section 5 says that in all the dark side is short by some 0.3 more than the full one.
+- **What my sums leave out.** Round trips round seams bring the dark vacuum some 0.08 more, two voxels that share a wall bring the footprints 0.17 (*the check's* F19). With nothing turning, the sampling of section 5 finds both sides up to 0.3 lower than my sums, and the same lead within what it can tell.
 - **What no sum here can show** is a whole foam. The halves' turning, 2.8 of the 3.0 pairs with walls alike and 2.6 of the 3.6 by area at the table's own price, has been counted on single voxels, and the full table can not be sampled in the plain way, since the walls' own weights cancel (*the check's* F4).
 - **How the new part of the sums was checked** (`ts_check.py`): what one more electron changes in the answers of its kind's sea agrees with determinants of all filled levels to $5\times10^{-14}$; a box of 54 and one of 128 voxels give the same level for it to $10^{-4}$; its price comes out the same from slopes and from differences of the whole sum, to $10^{-3}$. It agrees with four sums of the independent check, 14.14 and 14.21 against 14.05 to 14.25.
 
@@ -126,7 +133,7 @@ Five hold. Two fail in part, both with walls alike.
 - *The least inertia:* 1.035 with walls alike and 1.065 by area, with $\langle J(J+1)\rangle$ of 4.28 and 4.56. I have 1.045 and 1.028.
 - *The balance at both:* light at 12.30 and 12.27, the full vacuum lower by 2.6 to 2.8 and 3.3 to 3.6, the two ways 1.9 and 2.1 apart. **"Q2136 holds by your yardstick, as I work it", by 0.7 and 1.2 at the least.** "Take it as 3, give or take 1."
 - *The upper limit:* mine "is a true limit". It had a plainer state in mind first and took that back.
-- *Its objections* are in sections 3 and 4: where the cap is a rule and where a measurement, and that a rim belongs to a turning body only. *And its sampling* in section 5, which says that my dark sums are too high.
+- *Its objections* are in sections 3 and 4: where the cap is a rule and where a measurement, and that a rim belongs to a turning body only. *And its sampling* in section 5, which bears my sums out as long as nothing turns.
 
 **The lane "Document the key vacuum framings"** went over the two bounds and the balance with simpler numbers of its own (12:31Z, not blind): caps of 0.855 and 0.853, a least inertia of 0.84 if only the walls' halves turn a voxel and 1.17 with the ends' halves on top at random, and a lead that grows by some 0.9 from the values of section 9PM to both bounds. I have 1.1. It asked me to say that the ends' halves are counted in and that the rule is put in by hand, and both are said.
 
@@ -160,4 +167,4 @@ At both bounds, on Kelvin's foam, 24 kinds, walls alike and by area in brackets.
 
 - Sections 9PM, 9PA, 9PD, 9SA and 9UB of `research/2026-12-23_spherical-voxel-effort_WHERE-IT-STANDS.md`, question 259. The independent check's list, points F1 to F20, in `research/2026-12-26_what-an-independent-check-corrects-in-the-footprint-step-it-stands-on-two-inputs-and-twenty-four-kinds-lean-to-yes-but-do-not-decide_note.md`.
 - *From memory, not opened for this note:* that steps let short waves run ahead on a grid is known from Wilson's choice for electrons on a grid.
-- Scripts and outputs: `research/2026-12-23_spherical-voxel-working-scripts/topspeed/`, `ts_all.sh`, some twenty minutes on four cores. *Run twice in full,* all 3,565 saved numbers alike.
+- Scripts and outputs: `research/2026-12-23_spherical-voxel-working-scripts/topspeed/`, `ts_all.sh`, some twenty minutes on four cores. *Run twice in full,* all 3,572 saved numbers alike.

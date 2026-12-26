@@ -4,7 +4,8 @@ Usage: ts_still.py
 The independent check of section 9PM sampled both vacua with a fixed cost for each lit wall and found them level at r = 1 with walls alike: all
 of the lead came from halves on one voxel that turn against each other, which has been counted on single voxels only. Here the same is asked
 at the cap: every lit wall costs 1.5 hops, whatever its halves do, and no half turns against another, in both vacua. Twice: with the electron's
-price set anew for that, and at the price of the full table. The last line is the second reader's sampler: steps at the cap, inertia 1.035, 11.95.
+price set anew for that, and at the price of the full table. The last two lines are the second reader's samplings of 16 voxels: steps at the cap,
+walls alike with 3.38 a lit wall and a price of 11.95, and walls by area with 3.19 and 11.90.
 """
 import json
 
@@ -56,5 +57,7 @@ if __name__ == "__main__":
             assert x["kinds"] == KINDS
             row(which, r, x["inertia"])
             row(which, r, x["inertia"], x["price"])
-    row("alike", json.loads((OUT / "cap.json").read_text())["alike"]["cap"], 1.035, 11.95)
+    caps = json.loads((OUT / "cap.json").read_text())
+    row("alike", caps["alike"]["cap"], 1.035, 11.95)
+    row("area", caps["area"]["cap"], 1.065, 11.90)
     save("still.json", out)

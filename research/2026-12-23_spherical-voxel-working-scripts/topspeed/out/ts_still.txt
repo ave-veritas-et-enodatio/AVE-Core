@@ -11,3 +11,4 @@ walls area  steps 0.849 of a pair, inertia 1.000, nothing turning: price 12.273 
 walls area  steps 0.849 of a pair, inertia 1.028, nothing turning: price 11.506 (set anew), rings -32.74, dark -30.43: rings lower by 2.31 = 460 J
 walls area  steps 0.849 of a pair, inertia 1.028, nothing turning: price 12.259 (of the full table), rings -29.68, dark -28.69: rings lower by 0.99 = 197 J
 walls alike steps 0.850 of a pair, inertia 1.035, nothing turning: price 11.950 (of the full table), rings -25.41, dark -24.82: rings lower by 0.59 = 115 J
+walls area  steps 0.849 of a pair, inertia 1.065, nothing turning: price 11.900 (of the full table), rings -31.36, dark -29.60: rings lower by 1.76 = 350 J
