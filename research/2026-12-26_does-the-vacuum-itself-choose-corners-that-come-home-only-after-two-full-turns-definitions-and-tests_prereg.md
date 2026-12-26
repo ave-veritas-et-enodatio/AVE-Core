@@ -65,3 +65,19 @@ All levels of questions 157 to 159 and 157b, among them on the smallest whole fo
 - **Q2407.** Four corners, uneven seams, three draws, all sixteen patterns: turning any one corner from minus to plus raises the lowest level.
 
 **What would change.** *If Q2405 holds:* on every piece tried the vacuum picks the minus everywhere, and what is put in for exclusion is a gate and a bit, with no sign and no half unit. *If it misses:* the vacuum is a mix, or its corners share, and the sign stays put in. *Put in either way:* which switches there are and what flips them; that the bit's two states weigh the same; never two ends in one and the same state at one corner, which is what a switch says.
+
+## 7. Added 18:27Z: something is put in that section 6 does not name, and what it is good for (question 157e)
+
+**A correction to section 6.** "No sign is put in" is not the whole truth. In `co_flip.py` every crossing also counts *a quarter of a cycle,* forward one way over the seam and back the other way. That is the mark of the footprint, not of the corner: a tied pair of half units looks the same from its other end but for a minus. (Which way is forward does not matter, since the seam's own switch, on or off, turns it over.) Round a wall with an even number of corners the quarters add up to plus or minus one, and such a wall can't tell. Round a wall with an odd number they leave a quarter over, and *that helps the minus.* So the gate has to be told together with its footprints: *half units.*
+
+**What if the footprints are whole units?** Then a crossing counts nothing, forward or back. (A pair still counts a minus if it is looked at from its other end, since it is made with half a turn about its seam; that is asked by the seam's own likeness from both ends and holds for both.) On a net with even walls only, nothing changes at all. On a net with odd walls it is another hardware.
+
+**What I had seen when I wrote this.** Four corners, three seams at each, walls with three corners, one kind, lowest level for one corner. *Footprints of half units:* all corners minus against all plus -1.0268 and -0.9285 (step 0.75, price 3), -1.3384 and -1.2393 (0.5, 2), -1.8136 and -1.6065 (0.75, 1.5). *Footprints of whole units:* -0.9873 and **-1.0616,** -1.3427 and **-1.4116,** -1.8297 and **-1.8693.** So on this piece the vacuum takes the minus for half units and the plus for whole ones. *That is nature's own rule.* On the smallest whole foam I had seen only half units (all minus -1.3407, all plus -1.2022) and two conventions for whole ones in which a pair does *not* look alike from both ends (all plus -1.3211 and -1.2732). *Not seen:* the whole foam with whole units as defined here, and uneven seams.
+
+**Lines, fixed before the run.** One kind, only vacua with all corners alike. *Which decides:* **Q2408.** *Which can hardly fail:* Q2410.
+
+- **Q2408, it decides.** Smallest whole foam, step 0.75, price 3, footprints of whole units: all corners plus lies at least 0.02 *below* all corners minus.
+- **Q2409.** Four corners with uneven seams, three draws (those of Q2404 and Q2407): with half units all minus lies lower, with whole units all plus, in every draw.
+- **Q2410.** The net of four ports with four corners, whose rings are all even: with whole units both levels are the same as with half units, to 1e-4 (all minus -1.5719, all plus -1.4930).
+
+**What would change.** *If Q2408 and Q2409 hold:* on small nets with walls of three corners one and the same hardware gives half units that exclude and whole units that share, and the vacuum's energy does the picking. *It would not say* what an ordinary foam does: its odd walls have five corners and more, they tell the two apart far more weakly, and where all walls are even the footprint makes no difference. *If they miss:* the four-cornered piece was a chance.
