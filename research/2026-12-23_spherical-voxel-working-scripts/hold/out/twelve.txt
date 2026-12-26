@@ -1,0 +1,18 @@
+check on Kelvin's foam, cube's corner (hd_long.py has 21.1 16.2 11.4 24.8 21.0 17.5): 21.1 16.2 11.4 24.8 21.0 17.5
+12 walls: one kind of light, plain, seas: 9.375 1.075 -2.260 -3.156 -4.680 -2.126 -2.902 -3.761
+electron-like waves borne by 12 and 4, long waves, corners kept whole            A.3     A.5   A.812     G.3     G.5   G.703
+cube's edge          ways left 3; the hold itself [ 7.9 69.3 69.3]         21.3    15.1    10.1    24.6    18.6    14.7
+diagonal of a face   ways left 2; the hold itself [ 7.8 69.3]              21.3    15.4    10.4    23.9    18.3    14.5
+cube's corner        ways left 2; the hold itself [  7.7 182.5]            17.1    12.9     9.0    20.4    16.9    13.9
+between, 2 1 0       ways left 2; the hold itself [ 7.9 69.3]              21.5    15.4    10.4    24.3    18.6    14.7
+between, 2 1 1       ways left 2; the hold itself [  7.8 139.1]            17.8    13.3     9.2    21.2    17.4    14.2
+between, 2 2 1       ways left 2; the hold itself [  7.7 138.9]            17.6    13.2     9.2    20.9    17.2    14.1
+between, 3 2 1       ways left 2; the hold itself [  7.8 116.6]            18.3    13.7     9.5    21.6    17.6    14.4
+electron-like waves borne by 12 and 4, long waves, corners kept whole, walls halfway            A.3     A.5   A.812     G.3     G.5   G.703
+cube's edge          ways left 2; the hold itself [69.3 69.3]              49.7    49.9    43.8    36.4    30.5    25.1
+diagonal of a face   ways left 1; the hold itself [69.3]                   49.7    49.9    43.9    36.4    30.5    25.1
+cube's corner        ways left 1; the hold itself [144.3]                  50.4    44.4    34.5    34.0    25.2    19.4
+between, 2 1 0       ways left 1; the hold itself [69.3]                   49.7    49.9    43.9    36.4    30.5    25.1
+between, 2 1 1       ways left 1; the hold itself [119.3]                  50.3    45.3    36.0    34.5    26.1    20.3
+between, 2 2 1       ways left 1; the hold itself [119.3]                  50.3    45.3    36.0    34.5    26.1    20.3
+between, 3 2 1       ways left 1; the hold itself [104.7]                  50.2    46.2    37.2    34.8    26.8    21.1

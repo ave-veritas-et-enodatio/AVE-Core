@@ -24,12 +24,13 @@ def own(F, i):
     a, b = F.i == i, F.j == i; return flat(np.r_[F.u[a], -F.u[b]], np.r_[F.hi[a], F.hj[b]], np.r_[F.A[a], F.A[b]])
 if __name__ == '__main__':
     import glob
+    MENDED = {l.split()[0]: float(l.split()[3]) for l in open('out/states_mended.txt').read().splitlines()[1:] if len(l.split()) == 10}   # energies with the mended part of hd_lib.py
     e = np.eye(3); q = np.r_[e, -e]
     for a in ((1, 1, 1), (10 ** .5, 10 ** .5, .1), (1.1, 1.1, .004)):
         a = np.array(a); print('check, box %s: %.3f (%.3f)' % (a.round(3).tolist(), flat(q, np.r_[a, a] / 2, np.tile(np.prod(a) / a, 2)), np.pi * np.sqrt((1 / a ** 2).sum())))
     F0 = Foam(X0, np.zeros(N), L0); z = [own(F0, i) for i in range(N)]; print('even foam: %.3f a voxel' % np.mean(z)); top = {}
     for f in sorted(sum((glob.glob('out/%s_*.npz' % k) for k in sys.argv[1:] or ('exact', 'path', 'back', 'low')), []), key=lambda f: (f.split('_')[1], -np.load(f)['V'][0])):
-        s = np.load(f); en = float(s['e'])
+        s = np.load(f); en = MENDED[f[4:-4]]
         if s['V'][0] <= 0: continue
         try: F = Foam(s['X'], s['w'], L0); o = np.array([own(F, i) for i in range(N)])
         except Exception as e: print('%s: %s' % (f, str(e)[:60].replace('\n', ' '))); continue

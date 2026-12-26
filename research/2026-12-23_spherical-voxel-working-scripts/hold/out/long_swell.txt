@@ -1,0 +1,7 @@
+all lengths by the same factor: second slope for ln(length) a voxel, over 12 and 4 and 24; the same if each energy goes as one over the length, that is its level itself; the push outward
+A.3   level of the 24 and the hold   +92.2   second slope against room   +41.0, 4/9 of the level   +41.0; even swelling bears  65.1; outward push  +30.7, second slope with that push held  +41.0
+A.5   level of the 24 and the hold   +70.9   second slope against room   +31.5, 4/9 of the level   +31.5; even swelling bears  46.6; outward push  +23.6, second slope with that push held  +31.5
+A.812 level of the 24 and the hold   +34.5   second slope against room   +15.3, 4/9 of the level   +15.3; even swelling bears  31.4; outward push  +11.5, second slope with that push held  +15.3
+G.3   level of the 24 and the hold   +95.4   second slope against room   +24.5, 4/9 of the level   +42.4; even swelling bears  38.5; outward push  +23.3, second slope with that push held  +24.5
+G.5   level of the 24 and the hold   +77.0   second slope against room    +0.6, 4/9 of the level   +34.2; even swelling bears  24.2; outward push   +9.4, second slope with that push held   +0.6
+G.703 level of the 24 and the hold   +56.6   second slope against room   -24.4, 4/9 of the level   +25.1; even swelling bears  17.5; outward push   -5.3, second slope with that push held  -24.4

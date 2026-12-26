@@ -32,7 +32,7 @@ Q993, strengths carried up to a voxel's own scale (standard running, one loop, k
     0.0600  level 10.292 a voxel, spring 25.19
     0.0800  level 9.670 a voxel, spring 16.01
     0.0900  level 9.306 a voxel, spring 6.86
-    0.0970  level 7.814 a voxel, spring 32.75
+    0.0970  level 7.815 a voxel, spring 32.76
 
 Q994, places a kind needs if each step isolates by so many dB, 174 GeV in one step; three colors for quarks, one place for a neutrino
    9.5 dB: {'e': 13, 'mu': 8, 'tau': 6, 'u': 12, 'd': 11, 's': 8, 'c': 6, 'b': 5, 't': 2}; in all 162

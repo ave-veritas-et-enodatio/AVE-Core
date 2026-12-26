@@ -1,5 +1,6 @@
 """How heavy a voxel is when it shrinks: the inertia that the filled waves have for a slow change of the foam (second order, each state paid by the cube of its energy),
-and the time to get through the hump by chance, e^(2 S) beats with S the sum of sqrt(2 M (E - E0)) along the road. Check: a middle that is moved."""
+and the time to get through the hump by chance, e^(2 S) beats with S the sum of sqrt(2 M (E - E0)) along the road. Check: a middle that is moved.
+Corrected 2026-12-26: this sum stops where the road stops, not where the energy is back at nought. The check has whole roads, at most e^80 to e^107 beats (challenge-fall/CHALLENGE.md there)."""
 from hd_shrink import *
 import glob
 def pair(D, A, w):
@@ -15,7 +16,7 @@ def inertia(X, w, dX, dw, ks=KS, L=L0, eps=1e-4, kinds=(('A', .5),), whole=True)
     if whole: E, th, n = F.lightw(ks, tol=1e-7, it=100, full=True); f = np.exp(-th / 2); K = K * f; dK = dK * f
     ml = mp = 0; ms = np.zeros(len(kinds)); q = len(ks)
     for k in ks:
-        B = F.curl(k) / np.sqrt(C); o2, U = np.linalg.eigh(B.conj().T @ (K[:, None] * B)); ok = o2 > 1e-9 * o2[-1]; U = U[:, ok]; Y = B @ U
+        B = F.curl(k) / np.sqrt(C); o2, U = np.linalg.eigh(B.conj().T @ (K[:, None] * B)); ok = F.real(o2); U = U[:, ok]; Y = B @ U
         ml += pair(Y.conj().T @ (dK[:, None] * Y), -U.conj().T @ ((dC / C)[:, None] * U), np.sqrt(o2[ok])) / q
         def S(c):
             W = np.zeros((F.n, F.n), complex); g = -c * F.ph(k); np.add.at(W, (F.i, F.j), g); np.add.at(W, (F.j, F.i), g.conj()); np.add.at(W, (F.i, F.i), c); np.add.at(W, (F.j, F.j), c); return W

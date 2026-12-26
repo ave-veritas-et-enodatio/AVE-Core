@@ -7,6 +7,10 @@ Energies are for ONE kind of wave and for the whole box:
   lightw   the same with whole lines on each wall (compact phases), in the best Gaussian state
   plain    a plain wave: capacitor on each voxel by its room, A/l between
   sea      an electron-like wave, two halves with a hop by area and a tie (kind 'A' by area, 'G' by area over gap); row=(a, b) for one place of a row
+
+Mended 2026-12-26, after the independent check of section 9DU: light used to leave out every wave slower than a cut-off, to be rid of the ones that shake nothing
+(one for each voxel). In a voxel with very small walls the cut-off also threw out real waves of loops that shake very hard, with their energy, so that 33 of the 97
+states of hd_shrink.py came out too low. Now just the lowest n of the m waves are left out, n the count of voxels, and a loop is softened by e^-20 at the most.
 """
 import os
 for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS"):
@@ -19,6 +23,7 @@ SIG = np.array([[[0, 1], [1, 0]], [[0, -1j], [1j, 0]], [[1, 0], [0, -1]]], compl
 ROW = (.6327, .2582)            # the trial's two steps (section 9UC)
 TIE = {'A': .812, 'G': .703}    # the trial's ties by area and by area over gap
 ALPHA = 1 / 137.036
+CAP = 40.                       # a loop's shaking counts up to here where it softens its coil
 
 
 def bcc(m, f=1.):
@@ -153,9 +158,13 @@ class Foam:
         np.add.at(B, (np.arange(q)[:, None, None], np.arange(s.nt)[None, :, None], s.tc[None]), s.tg[None] * ph)
         return B
 
+    def real(s, w2):
+        """which waves shake something: all but the lowest n, for they come in rising order and each voxel has one that shakes nothing (wave numbers off the center)"""
+        return np.broadcast_to(np.arange(s.m) >= (s.V > 0).sum(), w2.shape)
+
     def light(s, ks, m0=0., grad=False, full=False):
         C = s.A / s.l; B = s.curls(ks) / np.sqrt(C); q = len(ks)
-        w2, U = np.linalg.eigh(np.swapaxes(B.conj(), 1, 2) @ (s.K[None, :, None] * B)); ok = w2 > 1e-9 * w2[:, -1:]; w2 = np.where(ok, w2, 0.)
+        w2, U = np.linalg.eigh(np.swapaxes(B.conj(), 1, 2) @ (s.K[None, :, None] * B)); ok = s.real(w2); w2 = np.where(ok, np.maximum(w2, 1e-15 * w2[:, -1:]), 0.)
         O = np.sqrt(w2 + m0 ** 2); E = .5 * O[ok].sum() / q
         if full: return E, np.sqrt(w2)
         if not grad: return E
@@ -168,11 +177,11 @@ class Foam:
         g = 4 * np.pi * al; C = s.A / s.l; q = len(ks); B = s.curls(ks) / np.sqrt(C); Bh = np.swapaxes(B.conj(), 1, 2)
         z = np.zeros(s.nt) if z0 is None else z0.copy(); E0 = None
         for n in range(it):
-            Ke = s.K * np.exp(-z / 2); w2, U = np.linalg.eigh(Bh @ (Ke[None, :, None] * B)); ok = w2 > 1e-10 * np.maximum(w2[:, -1:], 1e-12)
-            w = np.sqrt(np.where(ok, w2, 1.)); Y = abs(B @ U) ** 2
+            Ke = s.K * np.exp(-z / 2); w2, U = np.linalg.eigh(Bh @ (Ke[None, :, None] * B)); ok = s.real(w2)
+            w = np.sqrt(np.where(ok, np.maximum(w2, 1e-16 * w2[:, -1:]), 1.)); Y = abs(B @ U) ** 2
             th = g * np.einsum('qtn,qn->t', Y, ok / (2 * w)) / q; kin = .25 * np.einsum('qcn,qn->c', abs(U) ** 2, ok * w) / q
             E = kin.sum() + (s.K / g * (1 - np.exp(-th / 2))).sum()
-            z = np.minimum(th, 60) if n <= 3 else .5 * z + .5 * np.minimum(th, 60)
+            z = np.minimum(th, CAP) if n <= 3 else .5 * z + .5 * np.minimum(th, CAP)
             if E0 is not None and abs(E - E0) < tol: break
             E0 = E
         if full: return E, th, n
@@ -183,10 +192,10 @@ class Foam:
     def lightbest(s, ks, al=ALPHA, tol=1e-7, it=150, starts=(0., 1., 4.), grad=False):
         """whole lines from several starts (every loop quiet, or loops shaking by a multiple of what springs would give); the lowest is kept"""
         g = 4 * np.pi * al; C = s.A / s.l; B = s.curls(ks) / np.sqrt(C); w2, U = np.linalg.eigh(np.swapaxes(B.conj(), 1, 2) @ (s.K[None, :, None] * B))
-        ok = w2 > 1e-9 * w2[:, -1:]; w = np.sqrt(np.where(ok, w2, 1.)); th = g * np.einsum('qtn,qn->t', abs(B @ U) ** 2, ok / (2 * w)) / len(ks)
-        r = [s.lightw(ks, al=al, tol=tol, it=it, full=True, z0=np.minimum(f * th, 60.)) for f in starts]
+        ok = s.real(w2); w = np.sqrt(np.where(ok, np.maximum(w2, 1e-15 * w2[:, -1:]), 1.)); th = g * np.einsum('qtn,qn->t', abs(B @ U) ** 2, ok / (2 * w)) / len(ks)
+        r = [s.lightw(ks, al=al, tol=tol, it=it, full=True, z0=np.minimum(f * th, CAP)) for f in starts]
         b = min(r, key=lambda x: x[0])
-        return s.lightw(ks, al=al, tol=tol, it=it, grad=True, z0=np.minimum(b[1], 60.)) if grad else b[0]
+        return s.lightw(ks, al=al, tol=tol, it=it, grad=True, z0=np.minimum(b[1], CAP)) if grad else b[0]
 
     def plain(s, ks, m0=0., grad=False):
         C = s.A / s.l; V = s.V; i, j = s.i, s.j; p = 1 / np.sqrt(V[i] * V[j]); E = 0; EC = np.zeros(s.m); EV = np.zeros(s.n)

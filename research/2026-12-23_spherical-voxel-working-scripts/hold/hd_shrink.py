@@ -1,5 +1,7 @@
 """One voxel made smaller in a box of 16 cells of Kelvin's foam. 'still': its neighbors keep their middles and their w. 'free': at each size the least energy over all else.
-The sum of 12 light-like waves (whole lines), 4 plain and n electron-like, in beats for the whole box, from the even foam. Usage: hd_shrink.py still | free KIND TIE [n] | back KIND TIE t,t | low KIND TIE file widths [widths] | exact KIND TIE file widths"""
+The sum of 12 light-like waves (whole lines), 4 plain and n electron-like, in beats for the whole box, from the even foam. Usage: hd_shrink.py still | free KIND TIE [n] | back KIND TIE t,t | low KIND TIE file widths [widths] | exact KIND TIE file widths
+Remark of 2026-12-26: the searches in out/shrink_free.txt and out/shrink_exact.txt were made while the light part of hd_lib.py dropped loops that shake very hard. That part is mended now and the searches
+were not made again. The energies of all 97 saved states with the mended part are in out/states_mended.txt; the box is small as well (hd_long.py)."""
 from hd_lib import *
 import sys, time
 from scipy.optimize import minimize

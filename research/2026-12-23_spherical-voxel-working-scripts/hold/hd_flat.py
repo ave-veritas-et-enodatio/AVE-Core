@@ -1,5 +1,6 @@
 """All voxels pressed flat or drawn out alike at the same room. Three arrangements: Kelvin's lattice pressed or drawn along a cube's edge ('edge') and along its
-corner ('corner'), and a foam of 16 voxels as they fell, pressed or drawn as a whole with every room kept ('fell'; 'long' in a leaning box, for long voxels). Energies a voxel, in beats, from the even foam."""
+corner ('corner'), and a foam of 16 voxels as they fell, pressed or drawn as a whole with every room kept ('fell'; 'long' in a leaning box, for long voxels). Energies a voxel, in beats, from the even foam.
+Corrected 2026-12-26: by its edge the foam is drawn to 1.22 only and there it still climbs. hd_drawn.py goes on: at 1.26 it is the foam with 12 walls, some 29 beats lower than the even one."""
 from hd_lib import *
 import sys
 from multiprocessing import Pool
@@ -29,8 +30,8 @@ def point(a):
         return [f] + [np.nan] * 13
 if __name__ == '__main__':
     kind = sys.argv[1]; base = fell() if kind == 'fell' else fell(3, .5) if kind == 'long' else None
-    lo, hi = {'edge': (.06, 1.22), 'corner': (.06, 1.55), 'fell': (.1, 2.9), 'long': (1., 12.)}[kind]
-    fs = np.unique(np.r_[np.geomspace(lo, 1, 18), np.geomspace(1, hi, {'fell': 8, 'long': 14}.get(kind, 5))])
+    lo, hi = {'edge': (.06, 1.22), 'corner': (.06, 1.55), 'fell': (.1, 7.), 'long': (1., 12.)}[kind]
+    fs = np.unique(np.r_[np.geomspace(lo, 1, 18), np.geomspace(1, hi, {'fell': 14, 'long': 14}.get(kind, 5))])
     with Pool(4) as p: o = np.array(p.map(point, [(kind, f, base) for f in fs], chunksize=1))
     np.save('out/flat_%s.npy' % kind, o); i0 = np.argmin(abs(o[:, 0] - 1)); nm = ['%s.%s' % (k, str(r)[2:]) for k, r in KIN]
     print(kind, 'pressed f<1, drawn f>1; first the energies of one kind a voxel')

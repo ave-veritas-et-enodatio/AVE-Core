@@ -3,25 +3,25 @@ one voxel moved, middles of the others kept: spring with rooms as they come
 
 voxels in the box 54, patterns: {(0.0, 0.0, 0.0): 4, (0.333, 0.0, 0.0): 24, (0.667, 0.0, 0.0): 24, (1.0, 0.0, 0.0): 4, (0.333, 0.333, 0.0): 48, (0.667, 0.333, 0.0): 48, (0.333, 0.333, 0.333): 32, (0.667, 0.333, 0.333): 32}
 second slopes a voxel. place: least and greatest over the patterns; size: the same, for room as a number (1 = a voxel's mean room)
-light                place    18.51 to   111.89    size, middles kept    5.92 to   12.37
-plain                place     0.54 to     2.99    size, middles kept    0.28 to    0.34
-row A.81             place   -17.12 to    -3.35    size, middles kept   -3.07 to   -2.75
-row G.70             place   -22.29 to    -4.02    size, middles kept   -2.44 to   -2.01
-A.81                 place   -17.23 to    -3.34    size, middles kept   -3.10 to   -2.78
-G.70                 place   -22.65 to    -4.10    size, middles kept   -2.49 to   -2.05
-G1                   place   -31.29 to    -5.36    size, middles kept   -3.41 to   -2.81
-hold of 12 light-like and 4 plain waves: softest place 226, softest size 72
+light                place    16.62 to    79.02    size, middles kept    5.90 to   12.37
+plain                place     0.54 to     2.60    size, middles kept    0.27 to    0.34
+row A.81             place   -10.39 to    -1.90    size, middles kept   -3.07 to   -2.74
+row G.70             place   -20.30 to    -4.01    size, middles kept   -2.44 to   -2.01
+A.81                 place   -10.34 to    -1.92    size, middles kept   -3.10 to   -2.77
+G.70                 place   -20.57 to    -4.09    size, middles kept   -2.49 to   -2.04
+G1                   place   -27.44 to    -5.35    size, middles kept   -3.41 to   -2.80
+hold of 12 light-like and 4 plain waves: softest place 204, softest size 72
 
-electron-like waves borne   place, rooms kept        size, middles kept       both free
-row A.81               45.0 at (1.0, 0.0, 0.0)      24.3 at (0.333, 0.333, 0.0)     16.0 at (0.333, 0.0, 0.0)
-row G.70               21.9 at (0.667, 0.333, 0.0)     31.2 at (0.333, 0.333, 0.0)     20.9 at (0.333, 0.333, 0.333)
-A.81                   45.2 at (1.0, 0.0, 0.0)      24.1 at (0.333, 0.333, 0.0)     15.8 at (0.333, 0.0, 0.0)
-G.70                   21.3 at (0.667, 0.333, 0.0)     30.5 at (0.333, 0.333, 0.0)     20.2 at (0.333, 0.333, 0.333)
-G1                     15.1 at (0.667, 0.333, 0.0)     22.1 at (0.333, 0.333, 0.0)     14.1 at (0.333, 0.333, 0.333)
+electron-like waves borne   place, rooms kept        size, middles kept       both free                each wall halfway (added after the check)
+row A.81               45.0 at (1.0, 0.0, 0.0)      24.3 at (0.333, 0.333, 0.0)     15.6 at (0.333, 0.0, 0.0)     45.0 at (1.0, 0.0, 0.0) 
+row G.70               21.9 at (0.667, 0.333, 0.0)     31.1 at (0.333, 0.333, 0.0)     20.7 at (0.333, 0.333, 0.333)     21.9 at (0.667, 0.333, 0.0)
+A.81                   45.2 at (1.0, 0.0, 0.0)      24.0 at (0.333, 0.333, 0.0)     15.3 at (0.333, 0.0, 0.0)     45.2 at (1.0, 0.0, 0.0) 
+G.70                   21.3 at (0.667, 0.333, 0.0)     30.4 at (0.333, 0.333, 0.0)     20.0 at (0.333, 0.333, 0.333)     21.3 at (0.667, 0.333, 0.0)
+G1                     15.1 at (0.667, 0.333, 0.0)     22.1 at (0.333, 0.333, 0.0)     14.0 at (0.333, 0.333, 0.333)     15.1 at (0.667, 0.333, 0.0)
 
 known list, 24 tied directly: softest second slopes (place with rooms kept; size with middles kept; both free)
-A.81       x  24      123.1       0.2      -5.4
-G.70       x  24      -35.8      15.4     -35.8
-G1         x  24     -190.8      -6.2    -190.8
-row A.81   x 672   -10151.8   -1982.4  -11733.8
-row G.70   x 672   -13876.4   -1558.1  -14877.4
+A.81       x  24      122.8      -0.0     -23.3
+G.70       x  24      -35.2      15.2     -35.2
+G1         x  24     -190.8      -6.4    -190.8
+row A.81   x 672    -6515.7   -1983.1   -6515.7
+row G.70   x 672   -13175.3   -1558.9  -13175.3

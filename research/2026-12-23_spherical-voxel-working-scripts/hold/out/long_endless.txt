@@ -1,0 +1,14 @@
+electron-like waves borne in the limit of very long waves; both free, and with every wall halfway between two middles (w alike)
+way of the wave, light as             A.3     A.5   A.812     G.3     G.5   G.703  |  halfway     A.3     A.5   A.812     G.3     G.5   G.703  | rows: hold over 672
+cube's edge, springs                 25.2    17.8    11.9    30.1    23.0    18.2  |             56.7    59.9    54.6    42.3    37.1    31.2  | 56 36 times
+diagonal of a face, springs          22.7    16.9    11.7    27.1    22.0    17.9  |             56.7    59.9    54.6    42.3    37.1    31.2  | 57 37 times
+cube's corner, springs               21.1    16.2    11.4    24.8    21.0    17.5  |             59.1    54.9    44.3    41.0    31.8    25.0  | 59 38 times
+      it gives at A.3: middles stretch by -0.56 of what the walls do, sideways part 1e-12
+      it gives at A.812: middles stretch by -0.64 of what the walls do, sideways part 1e-12
+      it gives at G.703: middles stretch by -0.70 of what the walls do, sideways part 9e-13
+cube's edge, whole lines             23.5    16.6    11.1    28.2    21.6    17.2  |             55.5    58.6    53.4    41.4    36.3    30.5  | 60 38 times
+diagonal of a face, whole lines      21.0    15.7    10.8    25.1    20.5    16.7  |             55.5    58.6    53.4    41.4    36.3    30.5  | 61 39 times
+cube's corner, whole lines           19.6    15.1    10.6    23.1    19.5    16.2  |             58.0    53.9    43.4    40.3    31.2    24.5  | 63 40 times
+      it gives at A.3: middles stretch by -0.56 of what the walls do, sideways part 1e-12
+      it gives at A.812: middles stretch by -0.64 of what the walls do, sideways part 1e-12
+      it gives at G.703: middles stretch by -0.68 of what the walls do, sideways part 2e-12

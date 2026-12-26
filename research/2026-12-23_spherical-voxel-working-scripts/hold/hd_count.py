@@ -1,5 +1,6 @@
 """How many waves of its own (one filled level each, shut in by the walls) must every voxel bring, so that no road leads under the even foam? For each road: the energy of the
-known waves from the even foam (from the earlier outputs, or worked here), the level of an own wave in the cells met there, and the greatest of minus one over the other. Usage: hd_count.py small | edge | corner | boxes"""
+known waves from the even foam (from the earlier outputs, or worked here), the level of an own wave in the cells met there, and the greatest of minus one over the other. Usage: hd_count.py small | edge | corner | boxes
+Remark of 2026-12-26: 'small' is one voxel alone. Two neighbors that collapse together ask for more, and so do some of the saved states when they are read at every tie: hd_own_ties.py."""
 from hd_shrink import *
 from hd_own import level, cell
 from hd_flat import fell

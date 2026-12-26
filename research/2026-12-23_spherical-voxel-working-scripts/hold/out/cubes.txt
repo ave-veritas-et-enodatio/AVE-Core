@@ -23,8 +23,8 @@ cubes pressed (c<1) or drawn (c>1) along one edge, same room, from the cube; by 
 
 cubes with a new wall at every seam: each voxel thrown off its place by up to d; one light-like kind a voxel, springs and whole lines, and the narrowest wall
  0.300     22.50    20.63  8.7e-04  walls a voxel 7.75
- 0.100     46.38    27.52  1.4e-05  walls a voxel 8.12
- 0.030     70.34    37.48  3.7e-05  walls a voxel 8.25
- 0.010    116.45    54.51  4.9e-06  walls a voxel 8.25
- 0.003    209.42    74.93  4.5e-07  walls a voxel 8.25
- 0.001    360.50   106.52  5.0e-08  walls a voxel 8.25
+ 0.100     46.38    27.87  1.4e-05  walls a voxel 8.12
+ 0.030     70.34    42.14  3.7e-05  walls a voxel 8.25
+ 0.010    116.45    58.62  4.9e-06  walls a voxel 8.25
+ 0.003    209.42    85.18  4.5e-07  walls a voxel 8.25
+ 0.001    360.50   118.47  5.0e-08  walls a voxel 8.25

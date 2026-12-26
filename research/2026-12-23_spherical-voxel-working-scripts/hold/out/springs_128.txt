@@ -1,0 +1,30 @@
+one voxel moved, middles of the others kept: spring with rooms as they come
+{'light': 41.8, 'plain': 1.54, 'A.81': -6.23, 'A.5': -5.04, 'A.3': -4.51, 'G.70': -11.88, 'G.5': -9.22, 'G.3': -6.75}
+
+voxels in the box 128, patterns: {(0.0, 0.0, 0.0): 4, (0.25, 0.0, 0.0): 24, (0.5, 0.0, 0.0): 24, (0.75, 0.0, 0.0): 24, (1.0, 0.0, 0.0): 4, (0.25, 0.25, 0.0): 48, (0.5, 0.25, 0.0): 96, (0.75, 0.25, 0.0): 48, (0.5, 0.5, 0.0): 24, (0.25, 0.25, 0.25): 32, (0.5, 0.25, 0.25): 96, (0.75, 0.25, 0.25): 32, (0.5, 0.5, 0.25): 48, (0.5, 0.5, 0.5): 8}
+second slopes a voxel. place: least and greatest over the patterns; size: the same, for room as a number (1 = a voxel's mean room)
+light                place    11.02 to    85.09    size, middles kept    5.89 to   12.37
+plain                place     0.36 to     2.60    size, middles kept    0.27 to    0.34
+A.81                 place   -10.34 to    -1.12    size, middles kept   -3.21 to   -2.77
+A.5                  place    -8.80 to    -0.81    size, middles kept   -2.21 to   -1.70
+A.3                  place    -9.18 to    -0.64    size, middles kept   -1.64 to   -0.99
+G.70                 place   -20.57 to    -2.65    size, middles kept   -2.64 to   -2.05
+G.5                  place   -16.13 to    -1.93    size, middles kept   -2.07 to   -1.50
+G.3                  place   -12.23 to    -1.23    size, middles kept   -1.57 to   -0.87
+hold of 12 light-like and 4 plain waves: softest place 134, softest size 72
+
+electron-like waves borne   place, rooms kept        size, middles kept       both free                each wall halfway (added after the check)
+A.81                   45.2 at (1.0, 0.0, 0.0)      23.1 at (0.25, 0.25, 0.0)     13.8 at (0.25, 0.0, 0.0)     45.2 at (1.0, 0.0, 0.0) 
+A.5                    54.2 at (1.0, 0.0, 0.0)      33.6 at (0.25, 0.25, 0.25)     21.2 at (0.25, 0.0, 0.0)     54.2 at (1.0, 0.0, 0.0) 
+A.3                    57.2 at (0.25, 0.25, 0.0)     45.1 at (0.25, 0.25, 0.25)     31.3 at (0.25, 0.0, 0.0)     57.2 at (0.25, 0.25, 0.0)
+G.70                   21.4 at (0.75, 0.25, 0.0)     28.1 at (0.25, 0.25, 0.25)     19.7 at (0.25, 0.25, 0.25)     21.4 at (0.75, 0.25, 0.0)
+G.5                    28.7 at (0.75, 0.25, 0.0)     35.9 at (0.25, 0.25, 0.25)     25.9 at (0.25, 0.0, 0.0)     28.7 at (0.75, 0.25, 0.0)
+G.3                    38.6 at (1.0, 0.0, 0.0)      47.1 at (0.25, 0.25, 0.25)     36.6 at (0.25, 0.0, 0.0)     38.6 at (1.0, 0.0, 0.0) 
+
+known list, 24 tied directly: softest second slopes (place with rooms kept; size with middles kept; both free)
+A.81       x  24       78.1      -2.9     -24.1
+A.5        x  24       84.4      21.0      -4.3
+A.3        x  24       82.5      34.7       7.5
+G.70       x  24      -40.7      10.8     -40.7
+G.5        x  24       46.8      24.5       2.4
+G.3        x  24       61.7      36.4      10.9
