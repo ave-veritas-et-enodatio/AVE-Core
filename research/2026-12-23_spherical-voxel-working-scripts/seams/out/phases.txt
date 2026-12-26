@@ -1,0 +1,2 @@
+corner of Kelvin's foam, price 4, 96 phases: none -0.270409, exclusion -0.302899, lowest of any phases -0.307589 (2 of 6 starts); it trades with half a turn, to 30 degrees, in 0.98 of the cases without a third line at the voxel and 0.88 with one
+corner of Kelvin's foam, price 8, 96 phases: none -0.138023, exclusion -0.145049, lowest of any phases -0.145640 (2 of 6 starts); it trades with half a turn, to 30 degrees, in 1.00 of the cases without a third line at the voxel and 0.92 with one

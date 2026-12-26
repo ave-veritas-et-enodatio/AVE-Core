@@ -1,0 +1,26 @@
+1 rings a little out of shape; what is left of the sizes of all orders
+  3 voxels, a row ends in 1/2: without exclusion 1.1e-16 to 0.000, with exclusion 1.0e+00 to 1.000
+  3 voxels, a row ends in 1  : without exclusion 1.0e+00 to 1.000, with exclusion 4.2e-16 to 0.000
+  3 voxels, a row ends in 3/2: without exclusion 6.9e-08 to 0.001, with exclusion 1.0e+00 to 1.000
+  4 voxels, a row ends in 1/2: without exclusion 8.6e-01 to 0.976, with exclusion 8.8e-01 to 0.989
+  4 voxels, a row ends in 1  : without exclusion 4.0e-01 to 0.500, with exclusion 1.0e+00 to 1.000
+  4 voxels, a row ends in 3/2: without exclusion 6.7e-01 to 0.966, with exclusion 6.5e-01 to 0.965
+  5 voxels, a row ends in 1/2: without exclusion 2.2e-17 to 0.000, with exclusion 9.2e-01 to 0.936
+  5 voxels, a row ends in 1  : without exclusion 4.3e-01 to 0.790, with exclusion 1.1e-15 to 0.000
+  5 voxels, a row ends in 3/2: without exclusion 1.1e-04 to 0.029, with exclusion 1.7e-03 to 0.340
+  6 voxels, a row ends in 1/2: without exclusion 3.3e-01 to 0.427, with exclusion 9.5e-01 to 0.978
+  6 voxels, a row ends in 1  : without exclusion 6.1e-01 to 0.753, with exclusion 6.7e-01 to 0.900
+2 100 seams with no angle over 85 degrees
+  a row ends in 1/2: without exclusion 5.8e-17 to 1.4e-15 of the sizes, with exclusion 1.0e+00 to 1.0e+00 | Kelvin's seam 0.0000 and 1.1248
+  a row ends in 1  : without exclusion 3.6e-01 to 1.0e+00 of the sizes, with exclusion 1.5e-16 to 2.6e-15 | Kelvin's seam 0.5960 and 0.0000
+  a row ends in 3/2: without exclusion 1.1e-05 to 2.8e-02 of the sizes, with exclusion 1.0e-01 to 1.0e+00 | Kelvin's seam 0.0000 and 0.8103
+  a row ends in 2  : without exclusion 3.1e-02 to 1.0e+00 of the sizes, with exclusion 4.8e-17 to 4.7e-15 | Kelvin's seam 0.3041 and 0.0000
+3 the six orders one by one, one unit a voxel, bare arrows on the ring's lowest state
+  contacts even : Kelvin's seam, even orders [0.2141 0.2311 0.1335], odd ones [-0.2141 -0.1335 -0.2311] | 100 seams: added up at most 2.4e-02, with exclusion 0.945 to 1.167
+  contacts 1987 : Kelvin's seam, even orders [0.2182 0.2182 0.126 ], odd ones [-0.2182 -0.126  -0.2182] | 100 seams: added up at most 8.4e-15, with exclusion 0.951 to 1.133
+  contacts grown: Kelvin's seam, even orders [-0.  0.  0.], odd ones [-0.  0.  0.] | 100 seams: added up at most 1.3e-15, with exclusion 0.000 to 0.000
+4 one electron once round, one way against the other (1 = alike, -1 = opposite), 60 rings each
+  ring of 3, without exclusion: from -0.986 to -0.973
+  ring of 3, exclusion        : from +0.972 to +0.989
+  ring of 4, without exclusion: from +0.976 to +0.987
+  ring of 4, exclusion        : from +0.977 to +0.991

@@ -1,0 +1,12 @@
+corner of Kelvin's foam, 4 voxels    units    price  4: 512 rules | sides alike: none -0.270409, exclusion -0.302899 | lowest of all -0.302899: exclusion, sides alike; next -0.297174
+corner of Kelvin's foam, 4 voxels    units    price  8: 512 rules | sides alike: none -0.138023, exclusion -0.145049 | lowest of all -0.145049: exclusion, sides alike; next -0.142975
+corner of Kelvin's foam, 4 voxels    no units price  4: 512 rules | sides alike: none -1.229254, exclusion -0.717798 | lowest of all -1.229254: none, sides alike; next -1.013793
+corner of Kelvin's foam, 4 voxels    no units price  8: 512 rules | sides alike: none -0.487686, exclusion -0.370706 | lowest of all -0.487686: none, sides alike; next -0.442973
+even corner, 4 voxels                units    price  4: 512 rules | sides alike: none -0.267880, exclusion -0.303064 | lowest of all -0.303064: exclusion, sides alike; next -0.289627
+even corner, 4 voxels                units    price  8: 512 rules | sides alike: none -0.137265, exclusion -0.145023 | lowest of all -0.145023: exclusion, sides alike; next -0.141386
+even corner, 4 voxels                no units price  4: 512 rules | sides alike: none -1.229254, exclusion -0.717798 | lowest of all -1.229254: none, sides alike; next -1.013793
+even corner, 4 voxels                no units price  8: 512 rules | sides alike: none -0.487686, exclusion -0.370706 | lowest of all -0.487686: none, sides alike; next -0.442973
+a seam with both its ends, 5 voxels  units    price  4: 82 rules | sides alike: none -0.418655, exclusion -0.443644 | lowest of all -0.443644: exclusion, sides alike; next -0.426900
+a seam with both its ends, 5 voxels  no units price  4: 82 rules | sides alike: none -2.200320, exclusion -1.049315 | lowest of all -2.200320: none, sides alike; next -1.516517
+5 voxels that all touch              units    price  4: 82 rules | sides alike: none -0.421570, exclusion -0.426695 | lowest of all -0.434465: none, sides with heads; next -0.430988
+5 voxels that all touch              no units price  4: 82 rules | sides alike: none -2.794765, exclusion -1.154730 | lowest of all -2.794765: none, sides alike; next -1.744265

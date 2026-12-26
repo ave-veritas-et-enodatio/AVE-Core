@@ -1,0 +1,6 @@
+price   60: with exclusion -0.12215 (signs alike; best of 150 other patterns -0.12215), without -0.11727 (best of 500, 500 hold): lower by 0.0049 step a voxel, 17.6 over the price squared; twice that with charge
+price   30: with exclusion -0.25784 (signs alike; best of 150 other patterns -0.25784), without -0.23836 (best of 500, 500 hold): lower by 0.0195 step a voxel, 17.5 over the price squared; twice that with charge
+price   20: with exclusion -0.41270 (signs alike; best of 150 other patterns -0.41270), without -0.36832 (best of 500, 500 hold): lower by 0.0444 step a voxel, 17.8 over the price squared; twice that with charge
+price   16: with exclusion -0.54712 (signs alike; best of 150 other patterns -0.54712), without -0.47664 (best of 500, 500 hold): lower by 0.0705 step a voxel, 18.0 over the price squared; twice that with charge
+price   14: with exclusion -0.65630 (signs alike; best of 150 other patterns -0.65630), without -0.56407 (best of 500, 500 hold): lower by 0.0922 step a voxel, 18.1 over the price squared; twice that with charge
+price   12: with exclusion -0.81923 (signs alike; best of 150 other patterns -0.81923), without -0.70754 (best of 500, 500 hold): lower by 0.1117 step a voxel, 16.1 over the price squared; twice that with charge

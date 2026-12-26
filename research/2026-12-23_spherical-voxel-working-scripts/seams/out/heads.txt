@@ -1,0 +1,8 @@
+price  60: with exclusion, walls alike -0.12215 | without, walls with heads: 250 of 250 patterns hold, best -0.11927
+price  30: with exclusion, walls alike -0.25784 | without, walls with heads: 250 of 250 patterns hold, best -0.24948
+price  22: with exclusion, walls alike -0.36807 | without, walls with heads: 250 of 250 patterns hold, best -0.36313
+price  21: with exclusion, walls alike -0.38904 | without, walls with heads: 250 of 250 patterns hold, best -0.38805
+price  20: with exclusion, walls alike -0.41262 | without, walls with heads: 250 of 250 patterns hold, best -0.42116
+price  18: with exclusion, walls alike -0.46993 | without, walls with heads: 210 of 250 patterns hold, best -0.45151
+price  16: with exclusion, walls alike -0.54676 | without, walls with heads:  63 of 250 patterns hold, best -0.48359
+price  14: with exclusion, walls alike -0.65578 | without, walls with heads:   0 of 250 patterns hold, best nan
