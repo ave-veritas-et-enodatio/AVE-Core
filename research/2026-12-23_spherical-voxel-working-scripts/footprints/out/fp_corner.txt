@@ -1,0 +1,17 @@
+250000 states, 2 s
+price 3.3: a wall turned over costs 0.4807, two shut 0.9207, level -2.1201; counted without turning costs -2.1201
+  hop 0.03 of a shut wall: exact -2.0604 | full of rings: limit -2.0580, second order -2.0598, best -2.0597, miss +1.1 in 100 of the pairs' cost | dark -2.5908, miss -853.5 | 15 s
+  hop 0.10 of a shut wall: exact -1.9391 | full of rings: limit -1.9130, second order -1.9332, best -1.9316, miss +3.6 in 100 of the pairs' cost | dark -1.9706, miss -15.2 | 18 s
+  hop 0.20 of a shut wall: exact -1.8199 | full of rings: limit -1.7058, second order -1.7867, best -1.7748, miss +10.9 in 100 of the pairs' cost | dark -1.8250, miss -1.2 | 21 s
+  hop 0.27 of a shut wall: exact -1.7703 | full of rings: limit -1.5608, second order -1.7083, best -1.6804, miss +16.1 in 100 of the pairs' cost | dark -1.7810, miss -1.9 | 25 s
+  hop 0.40 of a shut wall: exact -1.7159 | full of rings: limit -1.2915, second order -1.6150, best -1.5328, miss +22.1 in 100 of the pairs' cost | dark -1.7316, miss -1.9 | 29 s
+  hop 0.70 of a shut wall: exact -1.6502 | full of rings: limit -0.6700, second order -1.6597, best -1.2959, miss +24.4 in 100 of the pairs' cost | dark -1.6661, miss -1.1 | 32 s
+  hop 1.20 of a shut wall: exact -1.5866 | full of rings: limit 0.3658, second order -2.5396, best -1.0910, miss +19.9 in 100 of the pairs' cost | dark -1.5994, miss -0.5 | 34 s
+price 4.0: a wall turned over costs 0.3497, two shut 0.7398, level -1.7460; counted without turning costs -1.7460
+  hop 0.03 of a shut wall: exact -1.6979 | full of rings: limit -1.6960, second order -1.6976, best -1.6976, miss +0.7 in 100 of the pairs' cost | dark -2.0019, miss -608.7 | 49 s
+  hop 0.10 of a shut wall: exact -1.6019 | full of rings: limit -1.5795, second order -1.5970, best -1.5955, miss +3.8 in 100 of the pairs' cost | dark -1.6064, miss -2.7 | 53 s
+  hop 0.20 of a shut wall: exact -1.5138 | full of rings: limit -1.4130, second order -1.4828, best -1.4723, miss +12.5 in 100 of the pairs' cost | dark -1.5142, miss -0.1 | 57 s
+  hop 0.27 of a shut wall: exact -1.4802 | full of rings: limit -1.2965, second order -1.4236, best -1.3992, miss +18.0 in 100 of the pairs' cost | dark -1.4865, miss -1.4 | 60 s
+  hop 0.40 of a shut wall: exact -1.4448 | full of rings: limit -1.0801, second order -1.3591, best -1.2868, miss +23.7 in 100 of the pairs' cost | dark -1.4554, miss -1.6 | 64 s
+  hop 0.70 of a shut wall: exact -1.4023 | full of rings: limit -0.5807, second order -1.4346, best -1.1123, miss +24.9 in 100 of the pairs' cost | dark -1.4140, miss -1.0 | 67 s
+  hop 1.20 of a shut wall: exact -1.3591 | full of rings: limit 0.2516, second order -2.2564, best -0.9672, miss +19.6 in 100 of the pairs' cost | dark -1.3694, miss -0.5 | 70 s

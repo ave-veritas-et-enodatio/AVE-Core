@@ -5,7 +5,8 @@ Trial state: the ends of all kinds in their lowest state for walls open by u, ti
 sorts A, B, C, D, none next to its like; A meets 6 B through square walls, 4 C and 4 D through six-sided ones. The walls' state is a product
 of stars: A with all its 14 walls, B with its 8 to C and D, C with its 6 to D. In each star the halves on the middle voxel turn against each
 other as in the lowest state of star(). A half at the far side of a wall stands in no fixed way to any other, so it costs its 3/4 A and no
-more. The energy of such a state is worked out in full, so the true lowest level lies under it or at it.
+more. Ends of one kind that share a voxel do not turn at random against each other, since they exclude, and that is counted as well; a price
+holds 3/4 A for each of them. The energy of such a state is worked out in full, so the true lowest level lies under it or at it.
 """
 import sys
 
@@ -48,7 +49,9 @@ def limit(sea, E, N, A, rounds=12):
             break
     per_wall = sum(u[k] * g for k, g in groups.items())
     ends = N * sea.level(E, per_wall) / f.n
-    return dict(price=E, kinds=N, hop=A, ends=ends, halves_cost=cost / 4, upper_limit=ends + cost / 4, openness=u, field=field,
+    number = (sea.level(E + 1e-3, per_wall) - sea.level(E - 1e-3, per_wall)) / 2e-3 / f.n                                 # ends of one kind, a voxel
+    share = N * A * (3 * float(sea.halves(E, np.zeros(1), per_wall)[0]) - .75 * number)
+    return dict(ends_of_one_kind_that_share=share, number_of_ends=number, price=E, kinds=N, hop=A, ends=ends, halves_cost=cost / 4, upper_limit=ends + cost / 4 + share, openness=u, field=field,
                 mean_strength=float(2 * (per_wall * sea.t).sum() / f.n), plain_product=N * sea.level(E) / f.n + 5.25 * A)
 
 
@@ -61,6 +64,6 @@ if __name__ == "__main__":
             r = limit(sea, E, KINDS, sea.hop)
             r.update(by_area=by_area, voxels=sea.n, dark=dark(sea, E, KINDS, sea.hop)["best"])
             out.append(r)
-            print("walls", "by area" if by_area else "alike  ", "price %.2f: plain product %.3f, upper limit %.3f (ends %.3f, halves %.3f), dark %.3f, difference %+.3f; strengths there %.3f" % (
-                E, r["plain_product"], r["upper_limit"], r["ends"], r["halves_cost"], r["dark"], r["upper_limit"] - r["dark"], r["mean_strength"]), {k: round(v, 4) for k, v in r["openness"].items()}, flush=True)
+            print("walls", "by area" if by_area else "alike  ", "price %.2f: plain product %.3f, upper limit %.3f (ends %.3f, halves %.3f, ends that share %.3f), dark %.3f, difference %+.3f; strengths there %.3f" % (
+                E, r["plain_product"], r["upper_limit"], r["ends"], r["halves_cost"], r["ends_of_one_kind_that_share"], r["dark"], r["upper_limit"] - r["dark"], r["mean_strength"]), {k: round(v, 4) for k, v in r["openness"].items()}, flush=True)
     save("limit_%d.json" % m, out)

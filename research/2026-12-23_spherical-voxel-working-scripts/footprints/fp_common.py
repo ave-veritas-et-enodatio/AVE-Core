@@ -121,12 +121,13 @@ class Sea:
                     logs[a, k] += (base - tau * cost + np.linalg.slogdet(np.eye(2 * self.n) + K @ K.conj().T)[1]) / len(self.phase)
         return logs, costs
 
-    def halves(self, E, taus):
+    def halves(self, E, taus, u=None):
         """The ends' own turning on one voxel, one kind: <M(tau) M(0)> for one of its three parts, mean over all voxels."""
+        u = np.ones(self.nw) if u is None else u
         out = np.zeros(len(taus))
         sz = np.tile([1., -1.], self.n)
         for ph in self.phase:
-            W, s, Vh = np.linalg.svd(self.table(E, np.ones(self.nw), ph))
+            W, s, Vh = np.linalg.svd(self.table(E, u, ph))
             V = Vh.conj().T
             for v in range(self.n):
                 at = slice(2 * v, 2 * v + 2)

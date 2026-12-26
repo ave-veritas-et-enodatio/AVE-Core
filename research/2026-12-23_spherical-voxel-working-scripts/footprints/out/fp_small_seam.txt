@@ -1,4 +1,4 @@
-started dark: 800 of 4096 states with dark or tied walls are reached, moves leave them by 1e-14; 20 lowest levels -1.2873 to 7.2012, against free ends worst miss 9.9e-14
+started dark: 800 of 4096 states with dark or tied walls are reached, moves leave them by 1e-14; 20 lowest levels -1.2873 to 7.2012, against free ends worst miss 1.3e-13
 price 2.6: one kind, a wall turned over costs 1.0554, two shut 2.1925, level -2.4885
   hop 0.03 of a shut wall: exact -2.4217 | full of rings: limit -2.4145, second order -2.4166, best -2.4166, miss +6.9 in 100 of the pairs' cost | dark -2.9582
   hop 0.10 of a shut wall: exact -2.3027 | full of rings: limit -2.2419, second order -2.2653, best -2.2643, miss +15.6 in 100 of the pairs' cost | dark -2.3694
