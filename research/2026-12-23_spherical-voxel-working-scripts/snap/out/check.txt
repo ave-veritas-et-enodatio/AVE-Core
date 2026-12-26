@@ -1,0 +1,12 @@
+filled levels of the even row, beats a place: second code -5.01223816, first -5.01223816, apart -2.7e-15
+  at the trial's lean: second code -5.05658742, first -5.05658742, apart +1.8e-15
+loss for each unit of ln(own ties): second code 3.58284795, first 3.58284722, apart +7.3e-07
+a slide or a lean alike everywhere gives way under: second code 0.207646698, first 0.207620856, apart +2.6e-05
+a lean that turns over from gap to gap: second code 0.190248482, first 0.190228255, apart +2.0e-05
+whole places in turn, pairs: second code 0.115892842, first 0.115876431, apart +1.6e-05
+a flip in an open row of 15, joined voxels: second code 0.00484807507, first 0.00484807507, apart -5.7e-14
+the same for one voxel alone: second code 0.561456799, first 0.561456799, apart -2.4e-10
+push falling 3.0078 times as fast: least energy at a lean of 0.4481 (first code 0.4480)
+push falling 2.4475 times as fast: least energy at a lean of 1.1513 (first code 1.1512)
+a core takes a side from an inertia of 963.4 on (first code 963)
+an electron on two pieces of 15 with the trial's steps, all levels with 60 digits: 0.5156 MeV, its partner 145.1 GeV (formula 0.5168 MeV)

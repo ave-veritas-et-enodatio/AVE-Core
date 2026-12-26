@@ -1,0 +1,41 @@
+grid 16: even step 0.4042: the levels lose 3.5829 beats for each unit of ln(own ties), gain 0.2077 x^2 by a slide (0.1492 arrow, 0.0586 bend); even at eta 0.0580 (bell-shaped 0.0561); contact tie needed 30.1 beats at least, bell-shaped 34.7
+grid 24: even step 0.4042: the levels lose 3.5829 beats for each unit of ln(own ties), gain 0.2078 x^2 by a slide (0.1492 arrow, 0.0586 bend); even at eta 0.0580 (bell-shaped 0.0562); contact tie needed 30.1 beats at least, bell-shaped 34.7
+grid 32: even step 0.4042: the levels lose 3.5829 beats for each unit of ln(own ties), gain 0.2078 x^2 by a slide (0.1492 arrow, 0.0586 bend); even at eta 0.0580 (bell-shaped 0.0562); contact tie needed 30.1 beats at least, bell-shaped 34.7
+strongest own tie in the net 2.109 beats. With it as the contact tie, for even steps from weak to strong: hold over gain
+  c 0.0500: loses 3.661, gains 0.0032; eta by the net's own contact tie 0.0668, allowed 0.0009: 77.67 times too much; contact tie needed 8.23e+124
+  c 0.1000: loses 3.657, gains 0.0126; eta by the net's own contact tie 0.0820, allowed 0.0034: 23.85 times too much; contact tie needed 3.82e+30
+  c 0.1500: loses 3.651, gains 0.0283; eta by the net's own contact tie 0.0946, allowed 0.0077: 12.24 times too much; contact tie needed 1.68e+13
+  c 0.2000: loses 3.643, gains 0.0504; eta by the net's own contact tie 0.1061, allowed 0.0137: 7.73 times too much; contact tie needed 1.61e+07
+  c 0.2500: loses 3.632, gains 0.0789; eta by the net's own contact tie 0.1172, allowed 0.0215: 5.47 times too much; contact tie needed 2.88e+04
+  c 0.3000: loses 3.619, gains 0.1138; eta by the net's own contact tie 0.1282, allowed 0.0309: 4.15 times too much; contact tie needed 981
+  c 0.3500: loses 3.603, gains 0.1552; eta by the net's own contact tie 0.1392, allowed 0.0421: 3.31 times too much; contact tie needed 133
+  c 0.4000: loses 3.585, gains 0.2034; eta by the net's own contact tie 0.1504, allowed 0.0550: 2.73 times too much; contact tie needed 37.7
+  c 0.4500: loses 3.563, gains 0.2585; eta by the net's own contact tie 0.1619, allowed 0.0697: 2.32 times too much; contact tie needed 16.3
+  c 0.5000: loses 3.539, gains 0.3206; eta by the net's own contact tie 0.1737, allowed 0.0861: 2.02 times too much; contact tie needed 9.11
+  c 0.5500: loses 3.512, gains 0.3900; eta by the net's own contact tie 0.1860, allowed 0.1044: 1.78 times too much; contact tie needed 6.03
+  c 0.6000: loses 3.482, gains 0.4669; eta by the net's own contact tie 0.1989, allowed 0.1244: 1.60 times too much; contact tie needed 4.48
+  c 0.6500: loses 3.448, gains 0.5515; eta by the net's own contact tie 0.2124, allowed 0.1462: 1.45 times too much; contact tie needed 3.59
+  c 0.4042: loses 3.583, gains 0.2078; eta by the net's own contact tie 0.1513, allowed 0.0562: 2.69 times too much; contact tie needed 34.7
+  c 0.7029: loses 3.409, gains 0.6497; eta by the net's own contact tie 0.2276, allowed 0.1712: 1.33 times too much; contact tie needed 3.03
+the whole way of a slide with the net's own contact tie, energy over the even row
+  bell: least +0.0000 at 0.00 of a notch, highest +0.4573 at 0.52; where a over b is the trial's (0.13 of a notch, own ties at 0.971) +0.0654; at a full notch +0.0926
+  side by side, 1 length: least +0.0000 at 0.00 of a notch, highest +0.9473 at 0.52; where a over b is the trial's (0.20 of a notch, own ties at 0.892) +0.3320; at a full notch +0.0926
+  side by side, 3 lengths: least +0.0000 at 0.00 of a notch, highest +0.6852 at 0.52; where a over b is the trial's (0.17 of a notch, own ties at 0.944) +0.1564; at a full notch +0.0927
+  side by side, 10 lengths: least +0.0000 at 0.00 of a notch, highest +0.5357 at 0.52; where a over b is the trial's (0.15 of a notch, own ties at 0.961) +0.0974; at a full notch +0.0926
+stiffness along a step (energy K y^2 for a place, y the change of a step's length) under which the even row gives way, by wavelength along the row (P/pi):
+  0.000: slide or lean 0.2078, whole places 0.1217
+  0.083: slide or lean 0.2073, whole places 0.1216
+  0.167: slide or lean 0.2061, whole places 0.1213
+  0.250: slide or lean 0.2043, whole places 0.1207
+  0.333: slide or lean 0.2021, whole places 0.1201
+  0.417: slide or lean 0.1999, whole places 0.1193
+  0.500: slide or lean 0.1976, whole places 0.1184
+  0.583: slide or lean 0.1955, whole places 0.1177
+  0.667: slide or lean 0.1937, whole places 0.1170
+  0.750: slide or lean 0.1922, whole places 0.1165
+  0.833: slide or lean 0.1911, whole places 0.1162
+  0.917: slide or lean 0.1904, whole places 0.1160
+  1.000: slide or lean 0.1902, whole places 0.1160
+so pairs from 0.1160, a slide from 0.2078 less the own ties' hold 0.5599: it comes at -0.3522; shrinking as a whole from 0.1217. The slide comes before pairs only if eta is under 0.0248, a contact tie over 9.65e+03 beats
+14 places in pairs, strong first: least levels at rest 4.02e-01, 0.402, 0.475; the least one's left and right wave are strongest at places 8 and 7
+15 places in pairs, strong first: least levels at rest 0.00e+00, 0.406, 0.406; the least one's left and right wave are strongest at places 15 and 15

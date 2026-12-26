@@ -1,0 +1,28 @@
+pull on one step in the even row 0.0586 beats for each unit of ln(step); the even row gives way for beta under 3.5466
+reach a + b over 1.4059 from a lean of 1.1512 on: steps 1.2781 and 0.1278, 10.0 to one
+the trial's steps come to rest at beta 3.0078; a second light electron from beta 2.4475 down
+  beta 4.000: lean 0.0000, steps 0.404 and 0.4042, 1.0 to one, +0.0000 beats
+  beta 3.600: lean 0.0000, steps 0.404 and 0.4042, 1.0 to one, +0.0000 beats
+  beta 3.500: lean 0.0965, steps 0.445 and 0.3670, 1.2 to one, -0.0000 beats
+  beta 3.400: lean 0.1810, steps 0.484 and 0.3373, 1.4 to one, -0.0001 beats
+  beta 3.200: lean 0.3142, steps 0.553 and 0.2952, 1.9 to one, -0.0010 beats
+  beta 3.008: lean 0.4480, steps 0.633 and 0.2582, 2.4 to one, -0.0033 beats
+  beta 2.900: lean 0.5346, steps 0.690 and 0.2368, 2.9 to one, -0.0057 beats
+  beta 2.800: lean 0.6271, steps 0.757 and 0.2159, 3.5 to one, -0.0093 beats
+  beta 2.600: lean 0.8709, steps 0.966 and 0.1692, 5.7 to one, -0.0242 beats
+  beta 2.448: lean 1.1512, steps 1.278 and 0.1278, 10.0 to one, -0.0543 beats
+  beta 2.200: lean 1.8908, steps 2.678 and 0.0610, 43.9 to one, -0.3077 beats
+  beta 2.000: lean 2.5370, steps 5.109 and 0.0320, 159.8 to one, -1.4038 beats
+  beta 1.800: lean 3.2569, steps 10.496 and 0.0156, 674.4 to one, -4.9951 beats
+  beta 1.500: none up to 5
+one per cent more push's rate: lean 0.4257, an electron on 15 a side 1.834 of its weight; one per cent less: 0.4711, 0.534
+one per cent more push's strength: lean 0.4332, an electron on 15 a side 1.495 of its weight; one per cent less: 0.4626, 0.672
+one per cent more even step, push kept: lean 0.4769, an electron on 15 a side 0.456 of its weight; one per cent less: 0.4175, 2.292
+one per cent on a hard stop's place: 0.885 and 1.130
+  push falling  2.0 times as fast: the trial's steps need 1.7575 of the balance (the even row gives way under 1.7733); a rest; one per cent more push makes the electron 1687.334 times as heavy
+  push falling  2.5 times as fast: the trial's steps need 1.3102 of the balance (the even row gives way under 1.4186); a rest; one per cent more push makes the electron 2.266 times as heavy
+  push falling  3.0 times as fast: the trial's steps need 1.0040 of the balance (the even row gives way under 1.1822); a rest; one per cent more push makes the electron 1.496 times as heavy
+  push falling  4.0 times as fast: the trial's steps need 0.6149 of the balance (the even row gives way under 0.8866); a rest; one per cent more push makes the electron 1.204 times as heavy
+  push falling  6.0 times as fast: the trial's steps need 0.2451 of the balance (the even row gives way under 0.5911); a rest; one per cent more push makes the electron 1.086 times as heavy
+  push falling 10.0 times as fast: the trial's steps need 0.0407 of the balance (the even row gives way under 0.3547); a rest; one per cent more push makes the electron 1.038 times as heavy
+  push falling 20.0 times as fast: the trial's steps need 0.0005 of the balance (the even row gives way under 0.1773); a rest; one per cent more push makes the electron 1.016 times as heavy

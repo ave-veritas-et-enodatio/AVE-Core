@@ -1,0 +1,17 @@
+stops at 0.448, no holder: a core takes a side from an inertia of 963 hbar^2 per beat on; its first swing then has 0.0191 beats
+stops at 0.800, no holder: a core takes a side from an inertia of 90 hbar^2 per beat on; its first swing then has 0.0640 beats
+stops at 1.150, no holder: a core takes a side from an inertia of 20 hbar^2 per beat on; its first swing then has 0.1422 beats
+stops at 0.448 and a holder at half the threshold: from 1394 on
+    0.90 times that: mean steps 0.4099 and 0.4099, as a lean of 0.0000; 0.00000 beats under the even state; an electron on 15 a side 2.18e+04 MeV
+    1.00 times that: mean steps 0.4120 and 0.4080, as a lean of 0.0048; -0.00000 beats under the even state; an electron on 15 a side 2.03e+04 MeV
+    1.05 times that: mean steps 0.4402 and 0.3809, as a lean of 0.0723; 0.00002 beats under the even state; an electron on 15 a side 6.41e+03 MeV
+    1.20 times that: mean steps 0.4667 and 0.3573, as a lean of 0.1335; 0.00029 beats under the even state; an electron on 15 a side 1.74e+03 MeV
+    1.50 times that: mean steps 0.4906 and 0.3379, as a lean of 0.1864; 0.00124 beats under the even state; an electron on 15 a side 497 MeV
+    2.00 times that: mean steps 0.5102 and 0.3235, as a lean of 0.2278; 0.00300 beats under the even state; an electron on 15 a side 177 MeV
+    4.00 times that: mean steps 0.5410 and 0.3036, as a lean of 0.2889; 0.00820 beats under the even state; an electron on 15 a side 36.6 MeV
+   10.00 times that: mean steps 0.5674 and 0.2886, as a lean of 0.3379; 0.01471 beats under the even state; an electron on 15 a side 10 MeV
+  100.00 times that: mean steps 0.6033 and 0.2709, as a lean of 0.4004; 0.02733 beats under the even state; an electron on 15 a side 1.88 MeV
+  1000.00 times that: mean steps 0.6185 and 0.2642, as a lean of 0.4253; 0.02795 beats under the even state; an electron on 15 a side 0.959 MeV
+if a tie falls to 1/e on a whole voxel's spacing: a core weighs at least 963 beats, 9.7e-12 kg
+if a tie falls to 1/e on a tenth of it: a core weighs at least 9.63e+04 beats, 9.7e-10 kg
+if a tie falls to 1/e on a 56th, 28 places along one side and two lengths apart: a core weighs at least 3.02e+06 beats, 3e-08 kg

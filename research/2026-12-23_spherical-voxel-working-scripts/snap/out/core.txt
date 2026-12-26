@@ -1,0 +1,25 @@
+a core's lean gives way under (energy K x^2 for a gap): Q/pi [0.0, 0.0, 0.0], P/pi 0.00: 0.2077; Q/pi [0.0, 0.0, 0.0], P/pi 0.25: 0.2043; Q/pi [0.0, 0.0, 0.25], P/pi 0.00: 0.2018; Q/pi [0.0, 0.0, 0.25], P/pi 0.25: 0.1991
+  one that turns over from gap to gap: 0.1902 ; from voxel to voxel along one axis: 0.1790 ; weakest of all: 0.1453 at [1.0, 1.0, 1.0], 1.00
+alone, 14 places: all up comes to rest as +++++++++++++, -2.9118 beats against the even row; levels at rest 1.0e-03, 0.402; light left and right wave at places [(14, 1)]
+    24 starts leaning up to 1 of the stop: 4 end all alike, 0 lie lower; the next +0.2846 +------------; +0.3548 +++++++++++-+; +0.5181 ++++++++-----
+    24 starts leaning up to 0.05 of the stop: 11 end all alike, 0 lie lower; the next +0.2846 ++++++++++++-; +0.3434 ++-----------; +0.3434 -----------++
+alone, 15 places: all up comes to rest as ++++++++++++++, -3.2428 beats against the even row; levels at rest 0.0e+00, 0.406; light left and right wave at places [(15, 1)]
+    24 starts leaning up to 1 of the stop: 3 end all alike, 0 lie lower; the next +0.2862 +++++++++++++-; +0.2862 -------------+; +0.3460 ++------------
+    24 starts leaning up to 0.05 of the stop: 12 end all alike, 0 lie lower; the next +0.2862 -------------+; +0.3460 ++++++++++++--; +0.4866 ----++++++++++
+alone, 28 places: all up comes to rest as +++++++++++++++++++++++++++, -6.4485 beats against the even row; levels at rest 1.9e-06, 0.383; light left and right wave at places [(28, 1)]
+    24 starts leaning up to 1 of the stop: 0 end all alike, 0 lie lower; the next +0.3460 +++++++++++++++++++++++++--; +0.6366 +++++++++++++++++++++++--++; +0.8278 ++----+++++++++++++++++++++
+    24 starts leaning up to 0.05 of the stop: 4 end all alike, 0 lie lower; the next +0.2862 ++++++++++++++++++++++++++-; +0.3460 +++++++++++++++++++++++++--; +0.4567 ++++++++++++++++++++++++---
+joined, 14 places: all up comes to rest as +++++++++++++, -0.0866 beats against the even row; levels at rest 1.0e-03, 0.402; light left and right wave at places [(14, 1)]
+    12 starts leaning up to 1 of the stop: 0 end all alike, 0 lie lower; the next +0.0049 +++++--------; +0.0049 ++++++++-----; +0.0096 --++---------
+    12 starts leaning up to 0.05 of the stop: 1 end all alike, 0 lie lower; the next +0.0049 ----+++++++++; +0.0049 ++++++++-----; +0.0049 ++++++++-----
+joined, 15 places: all up comes to rest as ++++++++++++++, -0.0934 beats against the even row; levels at rest 0.0e+00, 0.406; light left and right wave at places [(15, 1)]
+    12 starts leaning up to 1 of the stop: 0 end all alike, 0 lie lower; the next +0.0049 +++++---------; +0.0095 ++++++++-----+; +0.0142 --++---------+
+    12 starts leaning up to 0.05 of the stop: 1 end all alike, 0 lie lower; the next +0.0049 ++++++--------; +0.0049 ++++++++------; +0.0088 --+-----------
+a flip in the middle of a joined row of 30 costs +0.00492 beats a voxel, 4.4 J; to move it on by a gap one core has to pass upright: +0.00439 beats above that with the holder
+an electron on 15 a side: cores as they came to rest 0.5168 MeV, all at their stops 0.5168 (formula 0.5168)
+one piece up against down, joined voxels: +0.0e+00 beats
+two pieces, up or down, without a joint: (1, 1): +0.0e+00, (1, -1): +0.0e+00, (-1, 1): +0.0e+00, (-1, -1): +0.0e+00
+  joint 0.01: energy over its square (1, 1): -0.3564, (1, -1): -0.3527, (-1, 1): -0.3527, (-1, -1): -0.3564
+  joint 0.02: energy over its square (1, 1): -0.3564, (1, -1): -0.3527, (-1, 1): -0.3527, (-1, -1): -0.3564
+  joint 0.04: energy over its square (1, 1): -0.3564, (1, -1): -0.3527, (-1, 1): -0.3527, (-1, -1): -0.3564
+the coat's joint is 3.088e-11 beats: it prefers the pieces that fit by 3.52e-24 beats a voxel, 3.2e-21 J
