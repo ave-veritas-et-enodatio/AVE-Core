@@ -69,3 +69,22 @@ What a wave takes, holds and gives back on a quiet liquid that trembles under it
 - What a sum beyond the second order gives. With light alone voxels tremble so quickly that the second order is a rough guide.
 - What becomes of the electron's row, or of any other barrier between its halves, on a liquid.
 - Quarks: how much they slow. The ray's limit is taken over from the independent check of section 9PD.
+
+## 9. Where this step stands (added 2026-12-26, 03:22Z, after the lines were fixed)
+
+**Stopped before any sum. None of the nine lines has been worked, and there is no script yet.** The coordinator had proposed to put everything on the test of the transposed line and on the electron's weight, and to park gravity and black holes until that is settled. *Grant*, 03:21Z: "Yeah let's narrow down". What follows is what I found while setting up the sums, by head, for whoever takes this up again.
+
+1. **The lines leave out a rule, and it decides.** They speak of a wave whose value stays on its voxel, or on its contact, when the voxel moves (*held*). Section 9WB held light's values too. But it had plain waves and the electron *handed on* with the room that a wall sweeps. The two rules answer differently:
+   - *Held:* trembling stiffens the net, and each kind of wave gains top speed by its own amount (section 3). So the three part.
+   - *Handed on without a flaw:* only the foam of the moment counts. An even slope then runs at $c$ on every foam, however quickly voxels move, so all three keep one top speed. Whether section 9WB's rule is without a flaw for an even slope has to be tried.
+
+   So Q1465, Q1466, Q1467 and Q1471 are fixed for the first rule only. A second set for the other rule has to be written before any sum.
+2. **The sign of the slowing decides as well.** With $b$ over nought the hardest cosmic ray leaves (2 to 14)$\times10^{-36}$ m times $\sqrt{0.083/b}$. That is 0.2 to 1.4 Planck lengths at $b=0.03$, and gravity asks for 206, or for 12 with all three of its terms matched by hand. Then a liquid whose voxels last has no size left. If light runs ahead by $b=-0.01$, that ray says nothing, and the highest light seen leaves sizes up to $1.0\times10^{-31}$ m.
+3. **Without following,** and with gaps of $1.25\,s^2$ in the mean square, $b$ is 0.010 for light, 0.031 for a plain wave and 0.125 for an electron's hop, less $r^2/8$ with its second tie of strength $r$ (this last one fits section 9UB, where it goes through nought at 1.01). So a foam that changes quickly under waves that are handed on still slows light, by about a third of what the check has for foams strewn by chance.
+4. **The sum for held values.** Let the even wave have the rate $\omega_0$ and a short wave $n$ of the foam at rest the rate $\omega$. Move one voxel by a hair in one direction: $K'$ and $C'$ are how the springs and the stores between the two waves change, each wave scaled to a store of one. With $S=\Omega+\omega$ and $\nu^2=-\omega_0^2$ the square of the even wave's rate gains, over all voxels, directions and short waves,
+
+   $$-u^2\sum\Big\{|K'|^2\Big[\frac{S}{\omega(S^2+\nu^2)}-\frac{1}{\omega^2+\nu^2}\Big]+2\nu^2\,\mathrm{Re}(K'C'^*)\Big[\frac{1}{S^2+\nu^2}-\frac{1}{\omega^2+\nu^2}\Big]+\nu^2|C'|^2\Big[1-\frac{\omega S}{S^2+\nu^2}-\frac{\nu^2}{\omega^2+\nu^2}\Big]\Big\}.$$
+
+   What a slow sway does is taken off already, so no second slopes are needed. *Not checked against anything yet.* For a plain wave and long waves it has to come back to the gain in section 3.
+5. **A voxel without any inertia of its own has no rate at which it trembles.** Its spring stops growing once it moves faster than light's short waves, so the sum over all rates does not end, and with held values the gain in top speed grows without limit. So the answer hangs on an inertia of its own, or on a shortest beat (question 253). *Put in, either way.*
+6. **Tools at hand:** `liquid()` in `holdtime/ht_liquid.py` for the places, `flowing_net/fn_common.py` for the foam and its sizes, `moved()` and `hand_on()` in `whirl/wh_lib.py`. A twist on the box has to be added: phases from the middle of each contact to the middle of each line's face.
