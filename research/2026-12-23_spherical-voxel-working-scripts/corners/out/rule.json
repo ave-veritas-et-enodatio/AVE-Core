@@ -1,0 +1,164 @@
+{
+ "angle_off_0": {
+  "half": 4.420193221598004e-16,
+  "minus": 8.326672684688674e-16
+ },
+ "angle_off_1": {
+  "half": 0.012605348568314065,
+  "minus": 0.025210697136628157
+ },
+ "angle_off_5": {
+  "half": 0.06804051004164574,
+  "minus": 0.13608102008329148
+ },
+ "angle_off_10": {
+  "half": 0.14730685973015312,
+  "minus": 0.2946137194603062
+ },
+ "kelvin": {
+  "rows": [
+   {
+    "corners": 324,
+    "walls": 378,
+    "rule": "part",
+    "rings_that_disagree": 0,
+    "steps_that_disagree": 0,
+    "squares_not_one": 0,
+    "voxels_not_plus_one": 0,
+    "left_over": 327
+   },
+   {
+    "corners": 324,
+    "walls": 378,
+    "rule": "reading",
+    "rings_that_disagree": 0,
+    "steps_that_disagree": 0,
+    "squares_not_one": 0,
+    "voxels_not_plus_one": 0,
+    "left_over": 3
+   }
+  ],
+  "odd": 0,
+  "clash": {
+   "both": 0,
+   "part alone": 0,
+   "footprints alone": 0,
+   "neither": 0
+  }
+ },
+ "1": {
+  "rows": [
+   {
+    "corners": 347,
+    "walls": 401,
+    "rule": "part",
+    "rings_that_disagree": 0,
+    "steps_that_disagree": 0,
+    "squares_not_one": 0,
+    "voxels_not_plus_one": 0,
+    "left_over": 350
+   },
+   {
+    "corners": 347,
+    "walls": 401,
+    "rule": "reading",
+    "rings_that_disagree": 0,
+    "steps_that_disagree": 0,
+    "squares_not_one": 0,
+    "voxels_not_plus_one": 0,
+    "left_over": 3
+   }
+  ],
+  "odd": 200,
+  "clash": {
+   "both": 0,
+   "part alone": 200,
+   "footprints alone": 200,
+   "neither": 0
+  }
+ },
+ "2": {
+  "rows": [
+   {
+    "corners": 351,
+    "walls": 405,
+    "rule": "part",
+    "rings_that_disagree": 0,
+    "steps_that_disagree": 0,
+    "squares_not_one": 0,
+    "voxels_not_plus_one": 0,
+    "left_over": 354
+   },
+   {
+    "corners": 351,
+    "walls": 405,
+    "rule": "reading",
+    "rings_that_disagree": 0,
+    "steps_that_disagree": 0,
+    "squares_not_one": 0,
+    "voxels_not_plus_one": 0,
+    "left_over": 3
+   }
+  ],
+  "odd": 204,
+  "clash": {
+   "both": 0,
+   "part alone": 204,
+   "footprints alone": 204,
+   "neither": 0
+  }
+ },
+ "3": {
+  "rows": [
+   {
+    "corners": 345,
+    "walls": 399,
+    "rule": "part",
+    "rings_that_disagree": 0,
+    "steps_that_disagree": 0,
+    "squares_not_one": 0,
+    "voxels_not_plus_one": 0,
+    "left_over": 348
+   },
+   {
+    "corners": 345,
+    "walls": 399,
+    "rule": "reading",
+    "rings_that_disagree": 0,
+    "steps_that_disagree": 0,
+    "squares_not_one": 0,
+    "voxels_not_plus_one": 0,
+    "left_over": 3
+   }
+  ],
+  "odd": 200,
+  "clash": {
+   "both": 0,
+   "part alone": 200,
+   "footprints alone": 200,
+   "neither": 0
+  }
+ },
+ "local": {
+  "swap": {
+   "tried": 29,
+   "far": 0
+  },
+  "new voxel": {
+   "tried": 24,
+   "far": 0
+  }
+ },
+ "swaps_1": {
+  "tried": 5,
+  "good": 5
+ },
+ "swaps_2": {
+  "tried": 5,
+  "good": 5
+ },
+ "swaps_3": {
+  "tried": 5,
+  "good": 5
+ }
+}

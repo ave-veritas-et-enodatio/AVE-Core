@@ -1,0 +1,92 @@
+[
+ {
+  "piece": "five",
+  "A": 0.0,
+  "hold": 10.0,
+  "whole unit": -0.9999999999999996,
+  "next level (whole unit)": 1.9999999999999802,
+  "no unit": 1.0,
+  "next level": 1.7763568394002505e-15
+ },
+ {
+  "piece": "five",
+  "A": 0.1,
+  "hold": 10.0,
+  "whole unit": -0.9934672029724754,
+  "next level (whole unit)": 1.9494002640117625,
+  "no unit": 0.9933516207245342,
+  "next level": 0.000848497454580599
+ },
+ {
+  "piece": "five",
+  "A": 0.3,
+  "hold": 10.0,
+  "whole unit": -0.9408983984141277,
+  "next level (whole unit)": 1.9483336656083494,
+  "no unit": 0.9365748137882415,
+  "next level": 0.00921288093355116
+ },
+ {
+  "piece": "five",
+  "A": 0.6,
+  "hold": 10.0,
+  "whole unit": -0.7829159113708916,
+  "next level (whole unit)": 2.0664359827316083,
+  "no unit": 0.7493846442421631,
+  "next level": 0.04989810995805166
+ },
+ {
+  "piece": "five",
+  "A": 1.0,
+  "hold": 10.0,
+  "whole unit": -0.5431936720418306,
+  "next level (whole unit)": 2.3265418809554856,
+  "no unit": 0.44828828263096937,
+  "next level": 0.18460631079731482
+ },
+ {
+  "piece": "five",
+  "A": 2.0,
+  "hold": 10.0,
+  "whole unit": -0.19740870007633377,
+  "next level (whole unit)": 3.1225593130001874,
+  "no unit": 0.07690335648494626,
+  "next level": 1.0493532729186494
+ },
+ {
+  "piece": "five",
+  "A": 3.0,
+  "hold": 10.0,
+  "whole unit": -0.08342102899183708,
+  "next level (whole unit)": 3.8384494796089275,
+  "no unit": 0.01407908043758776,
+  "next level": 2.5745306775649466
+ },
+ {
+  "piece": "five",
+  "A": 5.0,
+  "hold": 10.0,
+  "whole unit": -0.023769667711335325,
+  "next level (whole unit)": 4.777322674554156,
+  "no unit": 0.0014192256683046001,
+  "next level": 6.264966469762074
+ },
+ {
+  "piece": "five",
+  "A": 10.0,
+  "hold": 10.0,
+  "whole unit": -0.004352275538330255,
+  "next level (whole unit)": 5.648660942621472,
+  "no unit": 0.00012664978724913407,
+  "next level": 6.970437969473389
+ },
+ {
+  "piece": "five",
+  "A": 30.0,
+  "hold": 10.0,
+  "whole unit": -0.0006753412711864809,
+  "next level (whole unit)": 5.442254693596723,
+  "no unit": 1.6233895763456888e-05,
+  "next level": 7.340162848746519
+ }
+]

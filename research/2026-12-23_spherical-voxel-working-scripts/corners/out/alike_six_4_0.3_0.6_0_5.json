@@ -1,0 +1,14 @@
+{
+ "piece": "six",
+ "electrons": 4,
+ "A": 0.3,
+ "step": 0.6,
+ "hold": 0.0,
+ "size": 3180960,
+ "rows": [
+  {
+   "draw": 5,
+   "extra minus": 3.552713678800501e-15
+  }
+ ]
+}
