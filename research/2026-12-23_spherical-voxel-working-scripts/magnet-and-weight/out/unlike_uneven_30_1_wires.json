@@ -1,0 +1,55 @@
+{
+ "what": "wires",
+ "how much": 0.1,
+ "price where the four levels are nearest": 6.367541643435834,
+ "their middle": 1.3877787807814457e-17,
+ "their distances from it": [
+  -0.12721816353338827,
+  -0.11994055171046111,
+  0.11994055171046111,
+  0.12721816353338827
+ ],
+ "charge of each half": [
+  1.0000000000000002,
+  1.0000000000000004
+ ],
+ "share of a half that sits elsewhere than the other's": 2.6296917117821228e-15,
+ "mean speed of each half": [
+  0.22872129325784593,
+  0.2287212932578458
+ ],
+ "above the balance": [
+  {
+   "above": 0.0,
+   "rest energy, half of a pair's cost": 0.12357935762192489,
+   "the two spins at rest apart: end, opposite end": [
+    0.0072776118229270215,
+    0.007277611822927063
+   ]
+  },
+  {
+   "above": 0.01,
+   "rest energy, half of a pair's cost": 0.12366917791125781,
+   "the two spins at rest apart: end, opposite end": [
+    0.007194450495803015,
+    0.007194450495802501
+   ]
+  },
+  {
+   "above": 0.1,
+   "rest energy, half of a pair's cost": 0.13275652168703453,
+   "the two spins at rest apart: end, opposite end": [
+    0.006871170908057167,
+    0.006871170908057167
+   ]
+  },
+  {
+   "above": 1.0,
+   "rest energy, half of a pair's cost": 0.6213399365982939,
+   "the two spins at rest apart: end, opposite end": [
+    0.012323656114846648,
+    0.012323656114846981
+   ]
+  }
+ ]
+}

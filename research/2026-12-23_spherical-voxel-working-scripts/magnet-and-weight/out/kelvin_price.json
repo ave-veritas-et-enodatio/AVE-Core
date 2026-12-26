@@ -1,0 +1,193 @@
+{
+ "balance and levels there": [
+  6.474574615743421,
+  4
+ ],
+ "own top speed": 0.3888947438529823,
+ "above": [
+  {
+   "above": 0.001,
+   "rest energy": 0.0005595657546634883,
+   "inertia times own speed squared over rest energy": 1.0000756034912837,
+   "half of g": 1.001318653590478,
+   "half of g along the body's diagonal": 1.001318653590478
+  },
+  {
+   "above": 0.002,
+   "rest energy": 0.0011193330365001184,
+   "inertia times own speed squared over rest energy": 1.0001510021622588,
+   "half of g": 1.0026377694620916,
+   "half of g along the body's diagonal": 1.0026377694620916
+  },
+  {
+   "above": 0.005,
+   "rest energy": 0.002799843052335316,
+   "inertia times own speed squared over rest energy": 1.0003759671293342,
+   "half of g": 1.006597877169602,
+   "half of g along the body's diagonal": 1.006597877169602
+  },
+  {
+   "above": 0.01,
+   "rest energy": 0.005604714359349033,
+   "inertia times own speed squared over rest energy": 1.0007467929696932,
+   "half of g": 1.013207175257715,
+   "half of g along the body's diagonal": 1.0132071752577154
+  },
+  {
+   "above": 0.02,
+   "rest energy": 0.011229492186869144,
+   "inertia times own speed squared over rest energy": 1.0014729189677196,
+   "half of g": 1.0264593507837034,
+   "half of g along the body's diagonal": 1.0264593507837037
+  },
+  {
+   "above": 0.05,
+   "rest energy": 0.028223218846809162,
+   "inertia times own speed squared over rest energy": 1.0035253091636678,
+   "half of g": 1.0664720934321246,
+   "half of g along the body's diagonal": 1.0664720934321248
+  },
+  {
+   "above": 0.1,
+   "rest energy": 0.056938194062791166,
+   "inertia times own speed squared over rest energy": 1.0065147754125021,
+   "half of g": 1.1339298889777747,
+   "half of g along the body's diagonal": 1.1339298889777747
+  },
+  {
+   "above": 0.2,
+   "rest energy": 0.11579509159780557,
+   "inertia times own speed squared over rest energy": 1.0108029341198912,
+   "half of g": 1.271084354088175,
+   "half of g along the body's diagonal": 1.2710843540881758
+  },
+  {
+   "above": 0.3,
+   "rest energy": 0.17647612259793752,
+   "inertia times own speed squared over rest energy": 1.0127298800569102,
+   "half of g": 1.4099924043536232,
+   "half of g along the body's diagonal": 1.4099924043536214
+  },
+  {
+   "above": 0.5,
+   "rest energy": 0.3029497715547864,
+   "inertia times own speed squared over rest energy": 1.0092300876871523,
+   "half of g": 1.6871195582746183,
+   "half of g along the body's diagonal": 1.6871195582746212
+  },
+  {
+   "above": 0.7,
+   "rest energy": 0.4356741885819187,
+   "inertia times own speed squared over rest energy": 0.9960146643146003,
+   "half of g": 1.9539238931797573,
+   "half of g along the body's diagonal": 1.953923893179758
+  },
+  {
+   "above": 1.0,
+   "rest energy": 0.6451294040624769,
+   "inertia times own speed squared over rest energy": 0.9598638587736248,
+   "half of g": 2.314294948478472,
+   "half of g along the body's diagonal": 2.3142949484784747
+  },
+  {
+   "above": 1.5,
+   "rest energy": 1.0174445320600252,
+   "inertia times own speed squared over rest energy": 0.8690617894385309,
+   "half of g": 2.764837259025802,
+   "half of g along the body's diagonal": 2.7648372590258004
+  },
+  {
+   "above": 2.0,
+   "rest energy": 1.4129160281254054,
+   "inertia times own speed squared over rest energy": 0.7628336135679775,
+   "half of g": 3.0210098404975074,
+   "half of g along the body's diagonal": 3.0210098404974968
+  },
+  {
+   "above": 3.0,
+   "rest energy": 2.253664925093647,
+   "inertia times own speed squared over rest energy": 0.5696691542403571,
+   "half of g": 3.1327952957361846,
+   "half of g along the body's diagonal": 3.132795295736184
+  },
+  {
+   "above": 4.0,
+   "rest energy": 3.1393267434120693,
+   "inertia times own speed squared over rest energy": 0.430692397219721,
+   "half of g": 3.009393401187477,
+   "half of g along the body's diagonal": 3.009393401187475
+  },
+  {
+   "above": 6.0,
+   "rest energy": 4.988016320624467,
+   "inertia times own speed squared over rest energy": 0.2717434863857819,
+   "half of g": 2.6648988836343874,
+   "half of g along the body's diagonal": 2.6648988836343883
+  },
+  {
+   "above": 10.0,
+   "rest energy": 8.828953644528308,
+   "inertia times own speed squared over rest energy": 0.14638032738430407,
+   "half of g": 2.1996736672901624,
+   "half of g along the body's diagonal": 2.1996736672901758
+  },
+  {
+   "above": 20.0,
+   "rest energy": 18.679661679974366,
+   "inertia times own speed squared over rest energy": 0.06462534904762472,
+   "half of g": 1.753146250199144,
+   "half of g along the body's diagonal": 1.7531462501991302
+  },
+  {
+   "above": 50.0,
+   "rest energy": 48.57492367628036,
+   "inertia times own speed squared over rest energy": 0.02356354590600904,
+   "half of g": 1.4576921838503514,
+   "half of g along the body's diagonal": 1.4576921838503532
+  },
+  {
+   "above": 100.0,
+   "rest energy": 98.53718537736802,
+   "inertia times own speed squared over rest energy": 0.011391881883764346,
+   "half of g": 1.3563648368206553,
+   "half of g along the body's diagonal": 1.3563648368206407
+  },
+  {
+   "above": 1000.0,
+   "rest energy": 998.5019472572199,
+   "inertia times own speed squared over rest energy": 0.0011039848517603002,
+   "half of g": 1.2643916262950192,
+   "half of g along the body's diagonal": 1.264391626295339
+  }
+ ],
+ "below": [
+  {
+   "below": 0.001,
+   "rest energy": 0.0005593641280414661,
+   "inertia times own speed squared over rest energy": 0.9999241918852104,
+   "half of g": 0.9986818100486987,
+   "half of g along the body's diagonal": 0.9986818100486987
+  },
+  {
+   "below": 0.01,
+   "rest energy": 0.005584551678719961,
+   "inertia times own speed squared over rest energy": 0.9992327453478079,
+   "half of g": 0.986839187730225,
+   "half of g along the body's diagonal": 0.986839187730225
+  },
+  {
+   "below": 0.1,
+   "rest energy": 0.05492168310034075,
+   "inertia times own speed squared over rest energy": 0.9914426525967923,
+   "half of g": 0.8706972651547705,
+   "half of g along the body's diagonal": 0.8706972651547707
+  },
+  {
+   "below": 0.5,
+   "rest energy": 0.25239349405822803,
+   "inertia times own speed squared over rest energy": 0.941817444611719,
+   "half of g": 0.4233008525057565,
+   "half of g along the body's diagonal": 0.4233008525057562
+  }
+ ]
+}

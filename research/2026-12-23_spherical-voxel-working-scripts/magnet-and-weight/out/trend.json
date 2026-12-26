@@ -1,0 +1,176 @@
+{
+ "by the number of voxels": [
+  {
+   "voxels": 30,
+   "foams": 16,
+   "offset, root mean square": 0.004064153851633924,
+   "offset, mean": 0.0011429015402861786,
+   "offset, least and largest size": [
+    0.0006110903301598999,
+    0.007408860161615438
+   ],
+   "balance, mean": 6.278019812377017,
+   "balance, spread": 0.05213947293056682,
+   "rest energy for each step of price": 0.4196918736759472,
+   "spread of the rest energy times the root of the voxels": 0.1198554603249083,
+   "own top speed": 0.22823475470469992,
+   "largest less least of a foam's three speeds, over the mean": 0.12812525961875923,
+   "speeds that only a hand allows, over the own, root mean square": 0.03977833442152283,
+   "half of g less one, for each step of rest energy: mean, least, largest": [
+    3.21609784976982,
+    2.7795407711472815,
+    3.596235358283017
+   ],
+   "room of a voxel": 0.5314784954422306
+  },
+  {
+   "voxels": 60,
+   "foams": 12,
+   "offset, root mean square": 0.003150094653003741,
+   "offset, mean": -0.0004823803677566929,
+   "offset, least and largest size": [
+    0.00042116459788520263,
+    0.0051867600227305174
+   ],
+   "balance, mean": 6.291701987029611,
+   "balance, spread": 0.039381231183107365,
+   "rest energy for each step of price": 0.4188431803097084,
+   "spread of the rest energy times the root of the voxels": 0.12776631324322654,
+   "own top speed": 0.22855948400434012,
+   "largest less least of a foam's three speeds, over the mean": 0.09133307744502701,
+   "speeds that only a hand allows, over the own, root mean square": 0.03347936840646318,
+   "half of g less one, for each step of rest energy: mean, least, largest": [
+    3.214500847807203,
+    2.881521997077918,
+    3.564991323012911
+   ],
+   "room of a voxel": 0.5353298831875962
+  },
+  {
+   "voxels": 120,
+   "foams": 8,
+   "offset, root mean square": 0.0013868243776307713,
+   "offset, mean": 0.0006806179010102961,
+   "offset, least and largest size": [
+    0.00021609701903280368,
+    0.0026505730745110135
+   ],
+   "balance, mean": 6.2678542762844085,
+   "balance, spread": 0.03596400710145421,
+   "rest energy for each step of price": 0.40474367249620646,
+   "spread of the rest energy times the root of the voxels": 0.1594552290658754,
+   "own top speed": 0.22843952538034287,
+   "largest less least of a foam's three speeds, over the mean": 0.06608489867040246,
+   "speeds that only a hand allows, over the own, root mean square": 0.02216292665821603,
+   "half of g less one, for each step of rest energy: mean, least, largest": [
+    3.252434595962805,
+    3.046323534827699,
+    3.7326835328421732
+   ],
+   "room of a voxel": 0.5344816889185519
+  },
+  {
+   "voxels": 240,
+   "foams": 4,
+   "offset, root mean square": 0.0016505870597480344,
+   "offset, mean": -0.0003022600526218321,
+   "offset, least and largest size": [
+    0.0002896645985492045,
+    0.002694084824616136
+   ],
+   "balance, mean": 6.283958137673565,
+   "balance, spread": 0.020830451905395807,
+   "rest energy for each step of price": 0.404284436441985,
+   "spread of the rest energy times the root of the voxels": 0.13046419398087142,
+   "own top speed": 0.22162251711766232,
+   "largest less least of a foam's three speeds, over the mean": 0.05577061261484868,
+   "speeds that only a hand allows, over the own, root mean square": 0.016301681044691364,
+   "half of g less one, for each step of rest energy: mean, least, largest": [
+    3.2865483272489127,
+    3.1824780384548386,
+    3.4376148236647803
+   ],
+   "room of a voxel": 0.533640438771639
+  }
+ ],
+ "power of the offset": [
+  -0.570229139642101,
+  0.16129820911147805
+ ],
+ "power of the balance's spread": [
+  -0.3649944065815585,
+  0.1752390443667579
+ ],
+ "power of the unlike speeds": [
+  -0.4310280587929386,
+  0.1140550574559719
+ ],
+ "power of the speeds that only a hand allows": [
+  -0.4261593180745233,
+  0.16129820911147805
+ ],
+ "offset times the root of the voxels: mean, its error, root mean square": [
+  0.002405920989662484,
+  0.003517650382290709,
+  0.02209907600054055
+ ],
+ "rest energy's spread times the root of the voxels: all, largest over least of the four sizes": [
+  0.1320253248214378,
+  1.3303960339697387
+ ],
+ "an uneven foam and its image: offsets added, largest": 2.727852665973529e-16,
+ "moved along a screw by thousandths, left and right: offsets": {
+  "25": [
+   -0.0007002497160610939,
+   0.0007002497160610804
+  ],
+  "50": [
+   -0.002641389599581159,
+   0.002641389599581143
+  ],
+  "100": [
+   -0.008891523406540189,
+   0.008891523406540182
+  ]
+ },
+ "power of the offset with the shift: all three, each pair": [
+  1.8332446111457619,
+  1.915355713352221,
+  1.7511335089393123
+ ],
+ "foams that are their own image: least level, offset, speeds only a hand allows, largest": [
+  1.0113865395361399e-07,
+  4.61258331776355e-16,
+  1.0990556946572113e-15
+ ],
+ "weight that unlike wires leave, for each part of difference in their steps": 1.251390951752994,
+ "a real electron": {
+  "3.5e-29 m": {
+   "hop, J": 451.64668142857147,
+   "step over hop": 9.024353779621471,
+   "rest energy in steps": 2.0087017904852795e-17,
+   "half of g less one, left over": 6.556012634051598e-17,
+   "free path of a slow electron, m": 70677.1932500857,
+   "seconds between hits at the Sun's speed against the sky's glow": 0.19111241482365932,
+   "hits a month": 13562698.176315,
+   "free path of the Crab's fastest, m": 6.977400241681187e-15,
+   "offset by chance over an electron's own length, eV": 0.0003543687358975672,
+   "wires alike in their steps to": 1.6051752553200236e-17,
+   "offset of 30 voxels that repeat, eV": 1.0338908276599054e+20
+  },
+  "Planck length": {
+   "hop, J": 978040832.0469232,
+   "step over hop": 9.024353779621471,
+   "rest energy in steps": 9.275926606802246e-24,
+   "half of g less one, left over": 3.0274823428140195e-23,
+   "free path of a slow electron, m": 153051453127.94073,
+   "seconds between hits at the Sun's speed against the sky's glow": 413853.91035622935,
+   "hits a month": 6.263079640274287,
+   "free path of the Crab's fastest, m": 1.5109559349164672e-08,
+   "offset by chance over an electron's own length, eV": 2.408109981900922e-07,
+   "wires alike in their steps to": 7.412492949392187e-24,
+   "offset of 30 voxels that repeat, eV": 2.2388904577617197e+26
+  }
+ },
+ "size at which the magnet's left over reaches 1e-12, m": 5.338610822409304e-25
+}

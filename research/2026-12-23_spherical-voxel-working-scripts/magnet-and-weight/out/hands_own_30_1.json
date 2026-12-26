@@ -1,0 +1,39 @@
+{
+ "voxels": 30,
+ "balance": 6.384322890529193,
+ "strongest change of a step": 0.1,
+ "the same for plus and minus": {
+  "price where the four levels are nearest": 6.395554270033123,
+  "their distances from the middle": [
+   -0.0007651101886580673,
+   -0.0007651101886580419,
+   0.000765110188658038,
+   0.0007651101886580715
+  ],
+  "hand of the four states": [
+   -1.0,
+   -0.9999999999999972,
+   0.9999999999999983,
+   1.0
+  ],
+  "offset": -0.000765090684662044,
+  "what is left without it": 5.46306065578145e-06
+ },
+ "opposite for plus and minus": {
+  "price where the four levels are nearest": 6.354543203569921,
+  "their distances from the middle": [
+   -0.016262360051353987,
+   -0.01626236005135398,
+   0.016262360051353977,
+   0.01626236005135401
+  ],
+  "hand of the four states": [
+   -1.0,
+   -0.9999999999999964,
+   0.9476126393231857,
+   0.9476126393231895
+  ],
+  "offset": -4.210926332321857e-16,
+  "what is left without it": 0.01626236005135399
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "what": "wires",
+ "how much": 0.01,
+ "price where the four levels are nearest": 6.38440858219842,
+ "their middle": -6.938893903907228e-18,
+ "their distances from it": [
+  -0.014715555988750545,
+  -0.014715555988750503,
+  0.01471555598875051,
+  0.014715555988750543
+ ],
+ "charge of each half": [
+  1.0,
+  1.0
+ ],
+ "share of a half that sits elsewhere than the other's": 2.2386741982752256e-15,
+ "mean speed of each half": [
+  0.2776821888835533,
+  0.2776821888835531
+ ],
+ "above the balance": [
+  {
+   "above": 0.0,
+   "rest energy, half of a pair's cost": 0.014715555988750639,
+   "the two spins at rest apart: end, opposite end": [
+    1.6653345369377348e-16,
+    1.9081958235744878e-17
+   ],
+   "end": {
+    "inertia times own speed squared over rest energy": [
+     1.000029592439352,
+     1.0000802396109862,
+     1.0001699948177845
+    ],
+    "half of g along three axes": [
+     1.0000613139930161,
+     1.0000822418890905,
+     1.0000720724748642
+    ]
+   },
+   "opposite end": {
+    "inertia times own speed squared over rest energy": [
+     1.0000295924393605,
+     1.0000802396109927,
+     1.0001699948177951
+    ],
+    "half of g along three axes": [
+     1.0000613139930166,
+     1.0000822418890911,
+     1.0000720724748646
+    ]
+   }
+  },
+  {
+   "above": 0.01,
+   "rest energy, half of a pair's cost": 0.015565368190592921,
+   "the two spins at rest apart: end, opposite end": [
+    1.9949319973733282e-16,
+    1.1796119636642288e-16
+   ],
+   "end": {
+    "inertia times own speed squared over rest energy": [
+     0.9951336536532565,
+     0.9968775148662719,
+     0.9977785369972715
+    ],
+    "half of g along three axes": [
+     1.0139141864313828,
+     1.014270636634904,
+     1.014393579802109
+    ]
+   },
+   "opposite end": {
+    "inertia times own speed squared over rest energy": [
+     0.9951336536532894,
+     0.9968775148663047,
+     0.9977785369973067
+    ],
+    "half of g along three axes": [
+     1.0139141864313832,
+     1.0142706366349044,
+     1.0143935798021098
+    ]
+   }
+  },
+  {
+   "above": 0.1,
+   "rest energy, half of a pair's cost": 0.054206104628137436,
+   "the two spins at rest apart: end, opposite end": [
+    3.0531133177191805e-16,
+    2.0816681711721685e-16
+   ],
+   "end": {
+    "inertia times own speed squared over rest energy": [
+     0.9557875619264427,
+     0.9700113399877008,
+     0.9784416087643978
+    ],
+    "half of g along three axes": [
+     1.140305334456501,
+     1.1439129381755706,
+     1.1452793645104804
+    ]
+   },
+   "opposite end": {
+    "inertia times own speed squared over rest energy": [
+     0.9557875619264503,
+     0.9700113399877042,
+     0.9784416087644033
+    ],
+    "half of g along three axes": [
+     1.1403053344565028,
+     1.143912938175572,
+     1.1452793645104822
+    ]
+   }
+  },
+  {
+   "above": 1.0,
+   "rest energy, half of a pair's cost": 0.6293334496260059,
+   "the two spins at rest apart: end, opposite end": [
+    1.6653345369377348e-15,
+    0.0
+   ],
+   "end": {
+    "inertia times own speed squared over rest energy": [
+     0.7476077294311685,
+     0.765725677222876,
+     0.814167528509153
+    ],
+    "half of g along three axes": [
+     2.4027814913145367,
+     2.4032735388058764,
+     2.418507854888733
+    ]
+   },
+   "opposite end": {
+    "inertia times own speed squared over rest energy": [
+     0.7476077294311715,
+     0.7657256772228799,
+     0.8141675285091586
+    ],
+    "half of g along three axes": [
+     2.4027814913145495,
+     2.4032735388058883,
+     2.418507854888743
+    ]
+   }
+  }
+ ]
+}

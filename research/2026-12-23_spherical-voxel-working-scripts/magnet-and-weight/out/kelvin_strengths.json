@@ -1,0 +1,226 @@
+{
+ "all alike": {
+  "balances from the top, and levels there": [
+   [
+    6.474574615743421,
+    4
+   ],
+   [
+    4.338798864669043,
+    8
+   ],
+   [
+    3.349903364875908,
+    8
+   ]
+  ],
+  "first with a twofold level": 6.474574615743421,
+  "own top speed": 0.3888947438529823,
+  "a thousandth of a step above": {
+   "rest energy": 0.0005595657546634883,
+   "inertia times own speed squared over rest energy": 1.0000756034912837,
+   "half of g": 1.001318653590478,
+   "half of g along the body's diagonal": 1.001318653590478
+  },
+  "three tenths above": {
+   "rest energy": 0.17647612259793752,
+   "inertia times own speed squared over rest energy": 1.0127298800569102,
+   "half of g": 1.4099924043536232,
+   "half of g along the body's diagonal": 1.4099924043536214
+  },
+  "half of g less one, for each step of rest energy": 2.3565659254307008,
+  "inertia's miss, for each step of rest energy": 0.13511100465597023
+ },
+ "changes of wire twice as strong": {
+  "balances from the top, and levels there": [
+   [
+    10.784364884811424,
+    4
+   ],
+   [
+    7.787611573937035,
+    8
+   ],
+   [
+    5.810021758420068,
+    4
+   ]
+  ],
+  "first with a twofold level": 10.784364884811424,
+  "own top speed": 0.38780035433866167,
+  "a thousandth of a step above": {
+   "rest energy": 0.0009098184356886072,
+   "inertia times own speed squared over rest energy": 0.9996252439459558,
+   "half of g": 1.0011808031491465,
+   "half of g along the body's diagonal": 1.0011808031491467
+  },
+  "three tenths above": {
+   "rest energy": 0.2740383978497942,
+   "inertia times own speed squared over rest energy": 0.8951700919783343,
+   "half of g": 1.3094138175241998,
+   "half of g along the body's diagonal": 1.3094138175242014
+  },
+  "half of g less one, for each step of rest energy": 1.2978448257676551,
+  "inertia's miss, for each step of rest energy": -0.4119020228037108
+ },
+ "pairs half as strong": {
+  "balances from the top, and levels there": [
+   [
+    7.669956705057829,
+    4
+   ],
+   [
+    4.774416873757631,
+    8
+   ],
+   [
+    3.803366321382959,
+    4
+   ]
+  ],
+  "first with a twofold level": 7.669956705057829,
+  "own top speed": 0.19413757564427483,
+  "a thousandth of a step above": {
+   "rest energy": 0.0009100582882550691,
+   "inertia times own speed squared over rest energy": 0.9975987390558398,
+   "half of g": 1.0028514222035263,
+   "half of g along the body's diagonal": 1.0028514222035267
+  },
+  "three tenths above": {
+   "rest energy": 0.2751115181103861,
+   "inertia times own speed squared over rest energy": 0.5711091252523248,
+   "half of g": 1.4726381840887395,
+   "half of g along the body's diagonal": 1.4726381840887337
+  },
+  "half of g less one, for each step of rest energy": 3.1332302999993216,
+  "inertia's miss, for each step of rest energy": -2.6385792812944913
+ },
+ "steps without a change of wire: none": {
+  "balances from the top, and levels there": [
+   [
+    1.913847225100118,
+    4
+   ],
+   [
+    1.673671820943852,
+    4
+   ],
+   [
+    -1.673671820943845,
+    4
+   ]
+  ],
+  "first with a twofold level": 1.913847225100118,
+  "own top speed": 0.39007561888775194,
+  "a thousandth of a step above": {
+   "rest energy": 0.0005556112353351084,
+   "inertia times own speed squared over rest energy": 0.99948517314447,
+   "half of g": 0.9998603257765821,
+   "half of g along the body's diagonal": 0.9998603257765821
+  },
+  "three tenths above": {
+   "rest energy": 0.17532452414970193,
+   "inertia times own speed squared over rest energy": 1.8723619183561269,
+   "half of g": 2.66083555411464,
+   "half of g along the body's diagonal": 2.660835554114635
+  },
+  "half of g less one, for each step of rest energy": -0.2513884071002118,
+  "inertia's miss, for each step of rest energy": -0.9265954732168771
+ },
+ "partner's end three times as fast": {
+  "balances from the top, and levels there": [
+   [
+    14.767913747962297,
+    4
+   ],
+   [
+    9.416007476242978,
+    8
+   ],
+   [
+    5.89153175674308,
+    4
+   ]
+  ],
+  "first with a twofold level": 14.767913747962297,
+  "own top speed": 0.6790505855809594,
+  "a thousandth of a step above": {
+   "rest energy": 0.0008460368500774692,
+   "inertia times own speed squared over rest energy": 0.9997750787491472,
+   "half of g": 1.0003928215464915,
+   "half of g along the body's diagonal": 1.0003928215464915
+  },
+  "three tenths above": {
+   "rest energy": 0.25612114147709564,
+   "inertia times own speed squared over rest energy": 0.9321259890111179,
+   "half of g": 1.1052437609959562,
+   "half of g along the body's diagonal": 1.105243760995956
+  },
+  "half of g less one, for each step of rest energy": 0.46430784481252946,
+  "inertia's miss, for each step of rest energy": -0.26585278269171386
+ },
+ "partner's end three times as slow": {
+  "balances from the top, and levels there": [
+   [
+    3.880365643600876,
+    8
+   ],
+   [
+    3.497354547407458,
+    4
+   ],
+   [
+    3.1273684732032554,
+    8
+   ]
+  ],
+  "first with a twofold level": 3.497354547407458,
+  "own top speed": 0.05609011846784796,
+  "a thousandth of a step above": {
+   "rest energy": 0.0008223967407810978,
+   "inertia times own speed squared over rest energy": 1.0431015295335893,
+   "half of g": 1.0519598072050498,
+   "half of g along the body's diagonal": 1.051959807205051
+  },
+  "three tenths above": {
+   "rest energy": 0.05359834715975798,
+   "states in the level": 4
+  },
+  "half of g less one, for each step of rest energy": 63.18094981225154,
+  "inertia's miss, for each step of rest energy": 52.40965509256784
+ },
+ "fourfold level, all alike": {
+  "balance": 4.338798864669043,
+  "rest energy": 0.0006221878776537878,
+  "states in the level": 4,
+  "one over the inertia along an axis, times rest energy": [
+   9.887403220641095e-05,
+   9.887403220648631e-05,
+   0.37868644168771437,
+   0.3786864416878822
+  ],
+  "magnet along an axis, times rest energy": [
+   -0.07236898913765605,
+   -0.02224850446297892,
+   0.022248504463011087,
+   0.07236898913755715
+  ]
+ },
+ "fourfold level, partner's end three times as slow": {
+  "balance": 3.880365643600876,
+  "rest energy": 0.00068501415300863,
+  "states in the level": 4,
+  "one over the inertia along an axis, times rest energy": [
+   0.0007680005395805552,
+   0.0007680005395816557,
+   0.10772867029588816,
+   0.10772867029596656
+  ],
+  "magnet along an axis, times rest energy": [
+   -0.023496103059216043,
+   -0.003282847079883205,
+   0.0032828470798874124,
+   0.023496103059202838
+  ]
+ }
+}

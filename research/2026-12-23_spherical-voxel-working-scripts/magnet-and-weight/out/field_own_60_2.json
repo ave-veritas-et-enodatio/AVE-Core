@@ -1,0 +1,87 @@
+{
+ "voxels": 60,
+ "side": 3.1693949448586567,
+ "rest energy": 0.021074561745905204,
+ "next level": 0.3004830086966589,
+ "half of g": 1.0650761087762006,
+ "fields": [
+  {
+   "whole turns": 1,
+   "lowest levels, sizes": [
+    0.02811159174017437
+   ],
+   "next": [
+    0.20325475565143394,
+    0.23904434696774912,
+    0.25596079974135033
+   ],
+   "how each moves with the price, over the rest energy": [
+    -1.0448006201664772,
+    0.22875483622395032,
+    0.4002237960873849,
+    0.3292569214201674
+   ],
+   "one circling, for slow ones": 1.4372787476441276,
+   "lowest without the magnet": 0.7397139355679689,
+   "lowest with it": -0.025691692315800124,
+   "mean of the found, with the law's sign": -0.02811159174017437,
+   "miss over half a circling": -0.0033673348727110215,
+   "next with g = 2, all speeds": 0.24703071991027536,
+   "the exchange fails by": 5.978733960281817e-16
+  },
+  {
+   "whole turns": 2,
+   "lowest levels, sizes": [
+    0.04060341346687217,
+    0.09191059290440542
+   ],
+   "next": [
+    0.22216192182673475,
+    0.27912667542549136,
+    0.2796633612182187
+   ],
+   "how each moves with the price, over the rest energy": [
+    -0.984265858773046,
+    -1.004273548324437,
+    0.23625468277598496,
+    0.40037054214017787,
+    0.4505679556444321
+   ],
+   "one circling, for slow ones": 2.874557495288255,
+   "lowest without the magnet": 1.4583533093900327,
+   "lowest with it": -0.07245794637750545,
+   "mean of the found, with the law's sign": -0.06625700318563879,
+   "miss over half a circling": 0.004314363655644914,
+   "next with g = 2, all speeds": 0.34871796054404175,
+   "the exchange fails by": 1.167055121521967e-15
+  },
+  {
+   "whole turns": 3,
+   "lowest levels, sizes": [
+    0.06153431906426847,
+    0.06459477633084806,
+    0.13558696718900942
+   ],
+   "next": [
+    0.22911844912976584,
+    0.2644502695419412,
+    0.3024471722130149
+   ],
+   "how each moves with the price, over the rest energy": [
+    -0.9392815910495467,
+    -0.9929000992356408,
+    -0.9793204598968384,
+    0.29503767843514095,
+    0.2447183189899541,
+    0.5253255904949599
+   ],
+   "one circling, for slow ones": 4.311836242932382,
+   "lowest without the magnet": 2.1769926832120965,
+   "lowest with it": -0.11922420043921077,
+   "mean of the found, with the law's sign": -0.08723868752804198,
+   "miss over half a circling": 0.014836144560729497,
+   "next with g = 2, all speeds": 0.42683047622282405,
+   "the exchange fails by": 1.7878124442192073e-15
+  }
+ ]
+}

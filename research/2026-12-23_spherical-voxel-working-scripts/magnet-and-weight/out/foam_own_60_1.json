@@ -1,0 +1,155 @@
+{
+ "voxels": 60,
+ "corners": 380,
+ "side": 3.199106262364197,
+ "room of a voxel": 0.5456758674546179,
+ "balance": 6.284060501936506,
+ "least level": 8.051970671432906e-08,
+ "rest energy for each step of price": 0.4025984956942029,
+ "offset, counted along the hand": -2.8826824432754663e-16,
+ "own top speeds": [
+  0.258355601489741,
+  0.240212351635235,
+  0.22198705904942173
+ ],
+ "speeds that only a hand allows, over the own": 7.614577618036986e-16,
+ "has to be nought": 5.387050347403372e-17,
+ "half of g less one, for each step of rest energy, from the far levels": [
+  3.107649975020443,
+  3.1062120625646723,
+  3.429715897507179
+ ],
+ "grip": {
+  "hand of the four states": [
+   -1.0,
+   -0.9999999999999991,
+   0.9999999999999991,
+   0.9999999999999999
+  ],
+  "charge of each half": [
+   0.9999999999999996,
+   0.9999999999999996
+  ],
+  "charge at a place, largest": 0.00469429841575345,
+  "one half less the other at a place, largest": 8.673617379884035e-19,
+  "ends less missing ends, one half and the other": [
+   2.220446049250313e-16,
+   -2.220446049250313e-16
+  ],
+  "walls": 440,
+  "voxels' walls": 440,
+  "current through a wall, largest": 0.010952123695541901,
+  "the two halves' currents added, largest": 1.605433928905693e-17,
+  "currents times ways less the speed, largest": 1.3877787807814457e-16
+ },
+ "above the balance": [
+  {
+   "above": 0.001,
+   "rest energy": 0.00040272159578388835,
+   "inertia times own speed squared over rest energy": [
+    0.999430946024501,
+    0.9995140328602745,
+    0.9995910050684007
+   ],
+   "half of g along three axes": [
+    1.0012513325369405,
+    1.0012507320511137,
+    1.0013808702051867
+   ],
+   "sign of the magnet against the spin": 1.0,
+   "speed at rest, over own top speed": 8.139338651509577e-13,
+   "unlike for the two spins": 3.2185237748159644e-10,
+   "expected rest energy": 0.0004025984956942029
+  },
+  {
+   "above": 0.01,
+   "rest energy": 0.004046225489224143,
+   "inertia times own speed squared over rest energy": [
+    0.9943705048848426,
+    0.9952015295790395,
+    0.9959543358210827
+   ],
+   "half of g along three axes": [
+    1.0125575617102396,
+    1.0125495939718014,
+    1.0138444119300443
+   ],
+   "sign of the magnet against the spin": 1.0,
+   "speed at rest, over own top speed": 1.1010198585389275e-13,
+   "unlike for the two spins": 3.0615392902599894e-12,
+   "expected rest energy": 0.004025984956942029
+  },
+  {
+   "above": 0.1,
+   "rest energy": 0.04225054793329081,
+   "inertia times own speed squared over rest energy": [
+    0.9491018370765133,
+    0.9575013573057719,
+    0.9633641443511877
+   ],
+   "half of g along three axes": [
+    1.1296144308470029,
+    1.1293547140306723,
+    1.1416650166234295
+   ],
+   "sign of the magnet against the spin": 1.0,
+   "speed at rest, over own top speed": 1.8854298177740427e-14,
+   "unlike for the two spins": 2.9018611872857284e-14,
+   "expected rest energy": 0.040259849569420296
+  },
+  {
+   "above": 0.3,
+   "rest energy": 0.13786026223486744,
+   "inertia times own speed squared over rest energy": [
+    0.8744968895803239,
+    0.9010426554237471,
+    0.9082331196730515
+   ],
+   "half of g along three axes": [
+    1.4121760190159405,
+    1.4102238281390607,
+    1.4449254765860347
+   ],
+   "sign of the magnet against the spin": 1.0,
+   "speed at rest, over own top speed": 3.1424447166979542e-15,
+   "unlike for the two spins": 3.401587164635662e-15,
+   "expected rest energy": 0.12077954870826087
+  },
+  {
+   "above": 1.0,
+   "rest energy": 0.5621423406946439,
+   "inertia times own speed squared over rest energy": [
+    0.732171676592059,
+    0.7859023088548801,
+    0.8426925557615047
+   ],
+   "half of g along three axes": [
+    2.4949955513370496,
+    2.4700298571984134,
+    2.671466570530837
+   ],
+   "sign of the magnet against the spin": 1.0,
+   "speed at rest, over own top speed": 1.0546569037169075e-15,
+   "unlike for the two spins": 1.053119301615972e-15,
+   "expected rest energy": 0.4025984956942029
+  },
+  {
+   "above": 3.0,
+   "rest energy": 2.155210328375463,
+   "inertia times own speed squared over rest energy": [
+    0.38101348547870195,
+    0.45578811036755523,
+    0.5550108811766058
+   ],
+   "half of g along three axes": [
+    3.8094904850024904,
+    3.6575995894058844,
+    4.51169342577095
+   ],
+   "sign of the magnet against the spin": 1.0,
+   "speed at rest, over own top speed": 1.7078336224816216e-15,
+   "unlike for the two spins": 6.761100490583344e-16,
+   "expected rest energy": 1.2077954870826089
+  }
+ ]
+}

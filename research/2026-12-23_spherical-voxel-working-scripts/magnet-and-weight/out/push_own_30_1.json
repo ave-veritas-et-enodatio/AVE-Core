@@ -1,0 +1,48 @@
+{
+ "voxels": 30,
+ "rest energy": 0.0050734038525729296,
+ "pushed": [
+  {
+   "speed over own top speed": 0.1,
+   "energy over the law's, less one: least and largest": [
+    1.3886695086284817e-05,
+    2.2918322205134345e-05
+   ]
+  },
+  {
+   "speed over own top speed": 0.3,
+   "energy over the law's, less one: least and largest": [
+    0.00012481339695513682,
+    0.0002060841567104177
+   ]
+  },
+  {
+   "speed over own top speed": 0.5,
+   "energy over the law's, less one: least and largest": [
+    0.0003454929570783083,
+    0.0005711648030002348
+   ]
+  },
+  {
+   "speed over own top speed": 0.7,
+   "energy over the law's, less one: least and largest": [
+    0.0006709053065887538,
+    0.0011129561645533137
+   ]
+  },
+  {
+   "speed over own top speed": 0.9,
+   "energy over the law's, less one: least and largest": [
+    0.0010553299424758134,
+    0.0017850349235373209
+   ]
+  },
+  {
+   "speed over own top speed": 0.99,
+   "energy over the law's, less one: least and largest": [
+    0.0003948485587716988,
+    0.001267599427340338
+   ]
+  }
+ ]
+}

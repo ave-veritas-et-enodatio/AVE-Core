@@ -1,0 +1,103 @@
+{
+ "own top speed": 0.3888947438529823,
+ "rest energy 0.00560": [
+  {
+   "speed over own top speed": 0.1,
+   "wave number": 0.001448451017636167,
+   "energy over the law's, less one: least and largest": [
+    -3.7319863441798162e-06,
+    -3.731807338591686e-06
+   ]
+  },
+  {
+   "speed over own top speed": 0.3,
+   "wave number": 0.004532334650903101,
+   "energy over the law's, less one: least and largest": [
+    -3.365178147307635e-05,
+    -3.3636118626390044e-05
+   ]
+  },
+  {
+   "speed over own top speed": 0.5,
+   "wave number": 0.00832071761125272,
+   "energy over the law's, less one: least and largest": [
+    -9.394493622927325e-05,
+    -9.379827834510301e-05
+   ]
+  },
+  {
+   "speed over own top speed": 0.7,
+   "wave number": 0.014126493126172014,
+   "energy over the law's, less one: least and largest": [
+    -0.00018657974157465507,
+    -0.00018575114777230617
+   ]
+  },
+  {
+   "speed over own top speed": 0.9,
+   "wave number": 0.029756861217284013,
+   "energy over the law's, less one: least and largest": [
+    -0.0003296720994377944,
+    -0.0003235935968048942
+   ]
+  },
+  {
+   "speed over own top speed": 0.99,
+   "wave number": 0.1011416575890261,
+   "energy over the law's, less one: least and largest": [
+    -0.0007487772191869801,
+    -0.0006637745165941622
+   ]
+  }
+ ],
+ "rest energy 0.05694": [
+  {
+   "speed over own top speed": 0.1,
+   "wave number": 0.014714788273740727,
+   "energy over the law's, less one: least and largest": [
+    -3.244328386464712e-05,
+    -3.242620378973715e-05
+   ]
+  },
+  {
+   "speed over own top speed": 0.3,
+   "wave number": 0.04604390756866451,
+   "energy over the law's, less one: least and largest": [
+    -0.00029833630038622605,
+    -0.0002968307942121662
+   ]
+  },
+  {
+   "speed over own top speed": 0.5,
+   "wave number": 0.08453002306904679,
+   "energy over the law's, less one: least and largest": [
+    -0.0008752124701346675,
+    -0.0008611098032152986
+   ]
+  },
+  {
+   "speed over own top speed": 0.7,
+   "wave number": 0.14351079385570834,
+   "energy over the law's, less one: least and largest": [
+    -0.001959019818753349,
+    -0.0018792663445104107
+   ]
+  },
+  {
+   "speed over own top speed": 0.9,
+   "wave number": 0.3022994268856991,
+   "energy over the law's, less one: least and largest": [
+    -0.005353226192041816,
+    -0.004766494339887073
+   ]
+  },
+  {
+   "speed over own top speed": 0.99,
+   "wave number": 1.0274963108566355,
+   "energy over the law's, less one: least and largest": [
+    -0.04083558270392651,
+    -0.032415977914836414
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "weight": 0.3,
+  "speed": 0.7,
+  "half of g along three axes and a diagonal": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "inertia times speed squared over weight": [
+   1.0000000000000004,
+   1.0000000000000004,
+   1.0000000000000004
+  ],
+  "unlike for the two spins": 0.0
+ },
+ {
+  "weight": 0.001,
+  "speed": 0.23,
+  "half of g along three axes and a diagonal": [
+   0.9999999999999994,
+   0.9999999999999994,
+   0.9999999999999994,
+   0.9999999999999993
+  ],
+  "inertia times speed squared over weight": [
+   1.0000000000000004,
+   1.0000000000000004,
+   1.0000000000000004
+  ],
+  "unlike for the two spins": 0.0
+ },
+ {
+  "weight": 3.0,
+  "speed": 0.4,
+  "half of g along three axes and a diagonal": [
+   1.0000000000000002,
+   1.0000000000000002,
+   1.0000000000000002,
+   1.0000000000000002
+  ],
+  "inertia times speed squared over weight": [
+   1.0000000000000002,
+   1.0000000000000002,
+   1.0000000000000002
+  ],
+  "unlike for the two spins": 0.0
+ }
+]

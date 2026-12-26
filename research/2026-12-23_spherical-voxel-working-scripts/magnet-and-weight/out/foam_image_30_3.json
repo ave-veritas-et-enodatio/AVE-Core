@@ -1,0 +1,45 @@
+{
+ "voxels": 30,
+ "corners": 197,
+ "side": 2.517942217277809,
+ "room of a voxel": 0.5321278924560183,
+ "balance": 6.237121706292693,
+ "least level": 0.0006110903301598526,
+ "rest energy for each step of price": 0.40611264993186624,
+ "offset, counted along the hand": -0.0006110903301598517,
+ "own top speeds": [
+  0.23885348640238502,
+  0.2326579672331384,
+  0.22366678788514446
+ ],
+ "speeds that only a hand allows, over the own": 0.024863333598723007,
+ "has to be nought": 7.088800353647074e-17,
+ "half of g less one, for each step of rest energy, from the far levels": [
+  3.165711369779167,
+  3.016320949833506,
+  3.2423104821877042
+ ],
+ "grip": {
+  "hand of the four states": [
+   -0.9999999999999997,
+   -0.999999999999999,
+   0.9999999999999988,
+   1.0
+  ],
+  "charge of each half": [
+   1.0000000000000002,
+   1.0000000000000002
+  ],
+  "charge at a place, largest": 0.010455803479733714,
+  "one half less the other at a place, largest": 1.734723475976807e-18,
+  "ends less missing ends, one half and the other": [
+   0.0035509633115128336,
+   -0.0035509633115128336
+  ],
+  "walls": 227,
+  "voxels' walls": 227,
+  "current through a wall, largest": 0.02226387048219914,
+  "the two halves' currents added, largest": 2.3882521606269486e-17,
+  "currents times ways less the speed, largest": 3.3765831586641743e-16
+ }
+}

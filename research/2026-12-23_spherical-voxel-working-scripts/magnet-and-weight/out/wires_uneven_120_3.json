@@ -1,0 +1,11 @@
+{
+ "voxels": 120,
+ "balance": 6.286747100241676,
+ "own top speed": 0.23982375286381877,
+ "steps across walls": -0.3765651404235393,
+ "steps along seams": -0.9141228843126821,
+ "making pairs": -0.6051642366756974,
+ "price of an end": 1.8958522614119186,
+ "steps across walls and seams alike": -1.2906880247362214,
+ "all four alike, has to be nought": -2.220446049250313e-16
+}
