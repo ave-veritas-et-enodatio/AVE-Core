@@ -1,0 +1,2 @@
+no exclusion, breaks up at 12.6745, field along z: levels squared over field [ 2.861  4.818 10.427 12.501] | from the magnet 0.511 by second order: [ 2.868  4.76  10.27  12.162]
+with exclusion, light at 14, field along z: levels squared over field and speed squared [0.006 0.006 1.785 1.785 2.239 2.239 3.71  3.71 ] | a magnet of 2 asks for 0, 0, 2, 2, 2, 2, 4, 4

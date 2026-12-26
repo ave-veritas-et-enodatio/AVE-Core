@@ -1,0 +1,14 @@
+walls area: of 8192 patterns 1536 have two states alike and a partner where they break up. (The first of all breaks up at 12.6745)
+   breaks up at 12.675, speeds (1.59, 2.09, 2.09), magnet (0.75, 0.0, 0.0): 64
+   breaks up at 12.386, speeds (1.48, 1.6, 1.94), magnet (0.93, 0.0, 0.0): 192
+   breaks up at 12.001, speeds (0.89, 1.41, 1.55), magnet (1.52, 0.0, 0.0): 192
+   breaks up at 11.412, speeds (2.19, 2.45, 2.45), magnet (1.31, 0.0, 0.0): 128
+   breaks up at 11.063, speeds (1.48, 2.13, 2.13), magnet (1.47, 0.0, 0.0): 128
+   breaks up at 11.019, speeds (1.6, 2.1, 2.26), magnet (1.93, 0.0, 0.0): 384
+   breaks up at 10.161, speeds (1.75, 2.31, 2.98), magnet (1.24, 0.0, 0.0): 96
+   breaks up at 10.119, speeds (0.7, 2.22, 3.03), magnet (1.56, 0.0, 0.0): 96
+   breaks up at 10.032, speeds (1.77, 1.92, 2.97), magnet (1.55, 0.0, 0.0): 96
+   breaks up at 8.453, speeds (1.23, 1.24, 1.28), magnet (1.44, 0.0, 0.0): 48
+   breaks up at 8.306, speeds (0.14, 0.17, 0.17), magnet (1.77, 0.0, 0.0): 16
+   breaks up at 7.947, speeds (0.56, 0.59, 0.75), magnet (1.41, 0.64, 0.61): 96
+   largest magnet 1.926, largest across that axis 0.635, least spread of the speeds 1.04

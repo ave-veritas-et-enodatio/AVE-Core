@@ -1,0 +1,2 @@
+Kelvin's foam, 16 voxels, walls alike: at most 14.00 by hand. 200 climbs: the vacuum breaks up at 12.3374 at the latest (found 23 times), median 12.146. A thousandth above: second state 5.76, over all climbs 0.06 at the least; missing opposite ends are 0.500 of the light state
+Kelvin's foam, 16 voxels, walls by area: at most 14.00 by hand. 200 climbs: the vacuum breaks up at 12.8312 at the latest (found 21 times), median 12.530. A thousandth above: second state 5.03, over all climbs 0.06 at the least; missing opposite ends are 0.500 of the light state

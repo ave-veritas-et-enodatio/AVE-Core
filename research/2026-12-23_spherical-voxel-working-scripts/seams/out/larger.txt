@@ -1,0 +1,11 @@
+walls alike: of 400 climbs in the box of 16 voxels 26 end with two states alike and a partner
+   breaks up at 12.325, speeds (1.91, 2.12, 2.12), magnet (1.05, 0.0, 0.0): 17
+   breaks up at 12.309, speeds (2.47, 2.69, 3.38), magnet (1.02, 0.0, 0.0): 2
+   breaks up at 12.309, speeds (1.81, 2.28, 2.28), magnet (0.59, 0.0, 0.0): 6
+   breaks up at 11.414, speeds (1.01, 2.77, 2.89), magnet (0.56, 0.0, 0.0): 1
+   largest magnet 1.050, largest across that axis 0.000, least spread of the speeds 1.11
+walls by area: of 400 climbs in the box of 16 voxels 119 end with two states alike and a partner
+   breaks up at 12.675, speeds (1.59, 2.09, 2.09), magnet (0.75, 0.0, 0.0): 117
+   breaks up at 12.205, speeds (2.4, 2.56, 3.27), magnet (0.87, 0.0, 0.0): 1
+   breaks up at 12.001, speeds (0.89, 1.41, 1.55), magnet (1.52, 0.0, 0.0): 1
+   largest magnet 1.524, largest across that axis 0.000, least spread of the speeds 1.32
