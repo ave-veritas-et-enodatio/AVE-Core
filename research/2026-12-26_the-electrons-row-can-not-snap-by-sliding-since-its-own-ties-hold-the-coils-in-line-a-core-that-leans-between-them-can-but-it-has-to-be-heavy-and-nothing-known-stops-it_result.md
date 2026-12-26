@@ -15,7 +15,7 @@
 - **A core that leans between fixed coils has neither trouble,** on paper. That is how an LVDT works. It can not make pairs, the same lean everywhere comes before any other, and even one voxel by itself leans. It would keep the electron's two halves apart as the trial does.
 - **The cut in the middle survives.** Two pieces of 15 places lean right up to the cut, and an electron on them weighs 0.517 MeV. But the two pieces choose their ways separately, and from uneven starts flips get stuck in the row. **The two partner waves at the cut stay as well,** and those are ruled out if the coat gives them their weight (independent check, note of 01:51Z). Nothing here touches that.
 - **The price is a heavy core and a stop.** A core has to weigh $10^{-11}$ kg or more, 870 kJ. Lighter, it trembles across the middle and takes no side. And a push that brings it to rest at the right place has to fall three times as fast with distance as the ties do. The two pushes that I know fall 1.3 to 2 times as fast. With those the row runs far past the mark.
-- **What it buys:** the narrow window of section 9ZE. One per cent on a hard stop's place moves the electron's weight by 12 to 13 per cent, where one per cent on the pull moved it 56 times.
+- **What it buys:** the narrow window of section 9ZE is gone. One per cent on a hard stop's place moves the electron's weight by 12 to 13 per cent, where one per cent on the pull moved it 56 times.
 - **So the lead changes one number put in by hand for another,** and adds a part. On *Grant*'s question the answer hangs on what a step is made of. If a step answers to its own traffic the half turn comes from the junctions between voxels (section 9ZE). With a core each port would have it by itself.
 
 ## 2. Coils that slide
