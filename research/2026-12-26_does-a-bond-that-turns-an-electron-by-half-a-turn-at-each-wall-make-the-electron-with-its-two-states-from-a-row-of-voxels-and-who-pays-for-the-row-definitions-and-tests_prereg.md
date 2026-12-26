@@ -77,3 +77,17 @@ Why a voxel on a line should carry a unit. What the row does where a voxel has m
 - Pauli, [Phys. Rev. 58, 716 (1940)](https://ui.adsabs.harvard.edu/abs/1940PhRv...58..716P/abstract): "the necessity of Fermi-Dirac statistics for particles with arbitrary half-integral spin" from "the energy must be positive" (*from its abstract*).
 - Levin and Wen, [cond-mat/0302460](https://arxiv.org/abs/cond-mat/0302460), equation 4 (*as summarized to me*).
 - $1.4015\,J$: White and Huse 1993, as cited in the note on rows above.
+
+## 8. Added 05:21Z, before any of it is worked by script: a slip in section 4, and three more lines
+
+Going over section 4 again I found two things by hand.
+
+**The slip.** I said that a half-turned step leaves a line stuck at a seam and that a plain one does not. The first half of that is true for one more voxel, and so is the opposite of the second. Take a seam whose third voxel lies evenly between the two others, and turn the row over by half a turn about the line through that third voxel. The row with one voxel more changes sign against the row without it, *whatever the step is*: three whole units that add up to nought change sign when two of them trade places, two units do not. So **a row that does not know which way it runs can not take in one voxel more at such a seam, in any of the four cases.** It can take in two, or trade one voxel for another. So seams do not decide where the half turn may sit. Only the count of light electrons does (Q2082, Q2083). Q2081 stays as fixed, but it shows less than I said: it puts the new voxel's arrow *along the row*, and a row without a direction has no such arrow.
+
+**What I had left out: which way the wall's arrow points.** *The same for both:* a wall hands its arrow into the new voxel for an electron and for a positron alike. *Turned round with the charge:* into it for the one and out of it for the other, as an electric field does. Make a pair at one wall of a ring of three and close the ring through the third voxel, once by the electron's step and once by the positron's. In the table of Q2082, which has a light electron with a matching positron, the two ways have the same sign. With the same arrow for both they have opposite signs, by the same half turn as above. So **the matching positron asks for an arrow that turns round with the charge.**
+
+- Q2087: "which way the arrow points: at 100 seams of foams without order, with even contacts that roll, the electron's way and the positron's way of closing the ring of three leave its lowest state with opposite signs if the arrow is the same for both, and with the same sign if it turns round with the charge, wherever both angles at the pair are under 80 degrees"
+- Q2088: "no match without it: with the same arrow for both, at the price where the electron is light on each of the ten foams, two levels at rest and not four lie under 0.05 steps, and the next one that has all voxels in step lies at least 20 steps higher"
+- Q2089: "turning a row over: at seams with two equal sides and arms that are each other's image, the lowest states of the row with and without the third voxel have opposite signs under half a turn about the line through it, in all of 40 cases: rolling and grown together, evenness 1 and 0.9, ten shapes of the arms"
+
+*Could hardly fail,* if the hand work is right: all three. They are there to catch me if it is not.
