@@ -1,0 +1,3 @@
+4 voxels, make X, 2 electrons, 192 states, steps  3: all spins alike lie above the lowest by 2.999 to 5.997 as it is, by -0.000 to 0.000 with an extra minus; lowest then in 5 of 5
+4 voxels, make X, 2 electrons, 192 states, steps 10: all spins alike lie above the lowest by 7.092 to 12.111 as it is, by -0.000 to 0.000 with an extra minus; lowest then in 5 of 5
+4 voxels, make X, 2 electrons, 192 states, steps 30: all spins alike lie above the lowest by 15.665 to 29.579 as it is, by -0.000 to 0.000 with an extra minus; lowest then in 5 of 5

@@ -1,0 +1,3 @@
+6 voxels, make B, 3 electrons, 40960 states, steps  3: all spins alike lie above the lowest by 0.822 to 0.895 as it is, by 0.354 to 0.369 with an extra minus; lowest then in 0 of 2
+6 voxels, make B, 3 electrons, 40960 states, steps 10: all spins alike lie above the lowest by 1.536 to 1.620 as it is, by 0.539 to 0.550 with an extra minus; lowest then in 0 of 2
+6 voxels, make B, 3 electrons, 40960 states, steps 30: all spins alike lie above the lowest by 3.311 to 3.912 as it is, by 1.073 to 1.121 with an extra minus; lowest then in 0 of 2

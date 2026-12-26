@@ -1,0 +1,8 @@
+make A, 0 other lit walls, 300 draws: the two orders +1.000 on the mean, +1.00 at the least; opposite in 0 of 100 choices of walls, which carry 0 of 100 of the weight
+make A, 2 other lit walls, 300 draws: the two orders +1.000 on the mean, +1.00 at the least; opposite in 0 of 100 choices of walls, which carry 0 of 100 of the weight
+make A, 4 other lit walls, 300 draws: the two orders +1.000 on the mean, +1.00 at the least; opposite in 0 of 100 choices of walls, which carry 0 of 100 of the weight
+make A, 6 other lit walls, 300 draws: the two orders +1.000 on the mean, +1.00 at the least; opposite in 0 of 100 choices of walls, which carry 0 of 100 of the weight
+make B, 0 other lit walls, 300 draws: the two orders +1.000 on the mean, +1.00 at the least; opposite in 0 of 100 choices of walls, which carry 0 of 100 of the weight
+make B, 2 other lit walls, 300 draws: the two orders +0.847 on the mean, -1.00 at the least; opposite in 22 of 100 choices of walls, which carry 7 of 100 of the weight
+make B, 4 other lit walls, 300 draws: the two orders +0.752 on the mean, -1.00 at the least; opposite in 26 of 100 choices of walls, which carry 10 of 100 of the weight
+make B, 6 other lit walls, 100 draws: the two orders +0.618 on the mean, -1.00 at the least; opposite in 35 of 100 choices of walls, which carry 18 of 100 of the weight

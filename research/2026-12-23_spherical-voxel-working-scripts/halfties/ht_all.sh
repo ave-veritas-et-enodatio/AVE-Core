@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Everything in this folder, on four cores in some twelve minutes: bash ht_all.sh [python]
+# Everything in this folder, on four cores in some twenty minutes: bash ht_all.sh [python]
 cd "$(dirname "$0")"; export PY="${1:-python3}" OMP_NUM_THREADS=1; mkdir -p out
 job() { "$PY" -B "$@" > "out/$(echo "$*" | sed 's/^ht_//; s/\.py//; s/ /_/g').txt" 2>&1 || echo "failed: $*"; }; export -f job
 side() { xargs -P "$1" -I{} bash -c 'job {}'; }
@@ -24,7 +24,11 @@ $(for z in 5 6 8; do echo "ht_count.py walk $z"; done; for z in 5 6; do echo "ht
 ht_crowd.py why
 ht_three.py
 ht_dark.py
+ht_dark.py crowd
 ht_order.py
+$(for m in X A B; do for e in 2 3; do echo "ht_more.py 4 $m $e 5"; done; for e in 2 3 4; do echo "ht_more.py 5 $m $e 5"; done; done)
+ht_more.py 6 B 3 2
+ht_more.py 6 B 4 2
 $(for a in '5 2 like' '5 2 unlike' '6 2 like' '7 2 like'; do echo "ht_arrows.py $a"; done)
 ht_crowd.py draw A 0 200
 ht_crowd.py draw A 1 200

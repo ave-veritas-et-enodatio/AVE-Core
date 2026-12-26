@@ -1,0 +1,3 @@
+4 voxels, make A, 2 electrons, 312 states, steps  3: all spins alike lie above the lowest by 0.820 to 1.107 as it is, by -0.000 to 0.000 with an extra minus; lowest then in 5 of 5
+4 voxels, make A, 2 electrons, 312 states, steps 10: all spins alike lie above the lowest by 1.367 to 2.055 as it is, by -0.000 to -0.000 with an extra minus; lowest then in 5 of 5
+4 voxels, make A, 2 electrons, 312 states, steps 30: all spins alike lie above the lowest by 2.863 to 4.733 as it is, by -0.000 to -0.000 with an extra minus; lowest then in 5 of 5

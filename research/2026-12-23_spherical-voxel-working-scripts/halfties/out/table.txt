@@ -28,11 +28,11 @@ Q1861: how firm
 Q1862: half of the ring energy gone at a spread of {'A': 0.356, 'B': 0.285, 'C': 0.269} of a bare ring move
 
 Q1863, Q1864: how many states of two electrons lie under 0.8 of one electron's next level
-  5 voxels, make A: 30 with one and three (C: three and one) in 0 of 60 cases, both signs of the steps; spin nought as it is in 60, spin one with the extra minus in 60
+  5 voxels, make A: 30 with one and three (C: three and one) in 59 of 60 cases, both signs of the steps; spin nought as it is in 60, spin one with the extra minus in 60
   5 voxels, make B: 30 with one and three (C: three and one) in 17 of 60 cases, both signs of the steps; spin nought as it is in 60, spin one with the extra minus in 60
   5 voxels, make C: 30 with one and three (C: three and one) in 57 of 60 cases, both signs of the steps
-  6 voxels, make A: 4 with one and three (C: three and one) in 4 of 8 cases, both signs of the steps; spin nought as it is in 8, spin one with the extra minus in 8
-  6 voxels, make B: 8 with one and three (C: three and one) in 4 of 16 cases, both signs of the steps; spin nought as it is in 16, spin one with the extra minus in 16
+  6 voxels, make A: 4 with one and three (C: three and one) in 8 of 8 cases, both signs of the steps; spin nought as it is in 8, spin one with the extra minus in 8
+  6 voxels, make B: 8 with one and three (C: three and one) in 8 of 16 cases, both signs of the steps; spin nought as it is in 16, spin one with the extra minus in 16
   6 voxels, make C: 8 with one and three (C: three and one) in 6 of 16 cases, both signs of the steps
 Q1865: least ring energy left between plain and turned {5: '0.0232 at 0.40', 6: '0.0205 at 0.40'}
 Q1866: in a crowd on four voxels
@@ -40,6 +40,10 @@ Q1866: in a crowd on four voxels
   make B, 2 more lit walls at each voxel, 20 draws: spin nought as it is in 8, spin one with the extra minus in 7, both in 7
   make B, 4 more lit walls at each voxel, 20 draws: spin nought as it is in 9, spin one with the extra minus in 8, both in 8
   make B, 6 more lit walls at each voxel, 20 draws: spin nought as it is in 4, spin one with the extra minus in 4, both in 4
+no line fixed, and what decides: with an extra minus all spins alike have to lie lowest if ends exclude
+  ends that really exclude: {2: '30 of 30, at most 0.00 ring moves above', 3: '30 of 30, at most 0.00 ring moves above', 4: '15 of 15, at most 0.00 ring moves above'}
+  make A: {2: '30 of 30, at most 0.00 ring moves above', 3: '0 of 30, at most 3.93 ring moves above', 4: '0 of 15, at most 2.68 ring moves above'}
+  make B: {2: '30 of 30, at most 0.00 ring moves above', 3: '3 of 36, at most 1.12 ring moves above', 4: '0 of 21, at most 2.70 ring moves above'}
 Q1867: one electron on the move, share of what all signs alike would give, by strength and sign of the steps {5: {'1': 0.991, '-1': 0.798, '10': 0.993, '-10': 0.928}, 6: {'1': 0.983, '-1': 0.799, '10': 0.99, '-10': 0.91}, 8: {'1': 0.971, '-1': 0.827, '10': 0.98, '-10': 0.886}}
 no line fixed: the trade in a crowded voxel, see crowd_table.txt; other pulls:
   turned about the middle direction, all alike: 0 other lines +0.30 (+-0.15, size 1.00), 1 other lines +0.66 (+-0.04, size 0.69), 2 other lines +0.69 (+-0.04, size 0.61), 3 other lines +0.68 (+-0.05, size 0.51)
@@ -61,6 +65,14 @@ no line fixed: three lit walls, a dark voxel, lines with a direction:
   ordinary halves, any ties, 500 draws: the two orders of crossing a dark voxel differ by 2e-16 at most
   ends set up by hand: the way with the pair counts Xp Xq+ if they share and minus that if they exclude, to 2e-16
   four walls that let one spin state through each: ends that share can take the sign of ends that exclude, to 8e-17 of 0.29; five or more walls can not (rank)
+  make A, 0 other lit walls, 300 draws: the two orders +1.000 on the mean, +1.00 at the least; opposite in 0 of 100 choices of walls, which carry 0 of 100 of the weight
+  make A, 2 other lit walls, 300 draws: the two orders +1.000 on the mean, +1.00 at the least; opposite in 0 of 100 choices of walls, which carry 0 of 100 of the weight
+  make A, 4 other lit walls, 300 draws: the two orders +1.000 on the mean, +1.00 at the least; opposite in 0 of 100 choices of walls, which carry 0 of 100 of the weight
+  make A, 6 other lit walls, 300 draws: the two orders +1.000 on the mean, +1.00 at the least; opposite in 0 of 100 choices of walls, which carry 0 of 100 of the weight
+  make B, 0 other lit walls, 300 draws: the two orders +1.000 on the mean, +1.00 at the least; opposite in 0 of 100 choices of walls, which carry 0 of 100 of the weight
+  make B, 2 other lit walls, 300 draws: the two orders +0.847 on the mean, -1.00 at the least; opposite in 22 of 100 choices of walls, which carry 7 of 100 of the weight
+  make B, 4 other lit walls, 300 draws: the two orders +0.752 on the mean, -1.00 at the least; opposite in 26 of 100 choices of walls, which carry 10 of 100 of the weight
+  make B, 6 other lit walls, 100 draws: the two orders +0.618 on the mean, -1.00 at the least; opposite in 35 of 100 choices of walls, which carry 18 of 100 of the weight
   16384 ways to light 14 walls: four quarter turns do not come home with plus in 0, half turns about two axes at right angles differ by their order in 0
   for one half unit the two half turns differ by a minus, to 0e+00. So an odd number of halves keeps its minus: the end has half a unit and excludes
   5 ports, at most 2 in and 2 out, pull stronger between like walls: 141 sets, 390 moves (0 of them nought), all of one spin pattern to 2e-16

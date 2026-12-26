@@ -1,0 +1,137 @@
+[
+ {
+  "size": 4,
+  "make": "B",
+  "electrons": 3,
+  "draw": 0,
+  "steps": 3.0,
+  "as it is": 0.669472546287023,
+  "extra minus": 0.16181888867614136
+ },
+ {
+  "size": 4,
+  "make": "B",
+  "electrons": 3,
+  "draw": 0,
+  "steps": 10.0,
+  "as it is": 0.5388477792205162,
+  "extra minus": 0.0004560133263815658
+ },
+ {
+  "size": 4,
+  "make": "B",
+  "electrons": 3,
+  "draw": 0,
+  "steps": 30.0,
+  "as it is": 0.3426435429378003,
+  "extra minus": -3.289812866569264e-12
+ },
+ {
+  "size": 4,
+  "make": "B",
+  "electrons": 3,
+  "draw": 1,
+  "steps": 3.0,
+  "as it is": 0.5664266080548046,
+  "extra minus": 0.08166622016209057
+ },
+ {
+  "size": 4,
+  "make": "B",
+  "electrons": 3,
+  "draw": 1,
+  "steps": 10.0,
+  "as it is": 0.47463677975376584,
+  "extra minus": 0.0412595778917062
+ },
+ {
+  "size": 4,
+  "make": "B",
+  "electrons": 3,
+  "draw": 1,
+  "steps": 30.0,
+  "as it is": 0.36004308346462466,
+  "extra minus": -1.2789769243681803e-12
+ },
+ {
+  "size": 4,
+  "make": "B",
+  "electrons": 3,
+  "draw": 2,
+  "steps": 3.0,
+  "as it is": 0.6079632441708038,
+  "extra minus": 0.1350954107955502
+ },
+ {
+  "size": 4,
+  "make": "B",
+  "electrons": 3,
+  "draw": 2,
+  "steps": 10.0,
+  "as it is": 0.5002710698719834,
+  "extra minus": 0.09328637641457149
+ },
+ {
+  "size": 4,
+  "make": "B",
+  "electrons": 3,
+  "draw": 2,
+  "steps": 30.0,
+  "as it is": 0.3839336183362292,
+  "extra minus": 0.016666040528008352
+ },
+ {
+  "size": 4,
+  "make": "B",
+  "electrons": 3,
+  "draw": 3,
+  "steps": 3.0,
+  "as it is": 0.5154830943835851,
+  "extra minus": 0.06230733144015099
+ },
+ {
+  "size": 4,
+  "make": "B",
+  "electrons": 3,
+  "draw": 3,
+  "steps": 10.0,
+  "as it is": 0.4184405091646983,
+  "extra minus": 0.04123710738651809
+ },
+ {
+  "size": 4,
+  "make": "B",
+  "electrons": 3,
+  "draw": 3,
+  "steps": 30.0,
+  "as it is": 0.34370219750447717,
+  "extra minus": 0.006028789492631859
+ },
+ {
+  "size": 4,
+  "make": "B",
+  "electrons": 3,
+  "draw": 4,
+  "steps": 3.0,
+  "as it is": 0.35949616604206414,
+  "extra minus": 0.04926009422927047
+ },
+ {
+  "size": 4,
+  "make": "B",
+  "electrons": 3,
+  "draw": 4,
+  "steps": 10.0,
+  "as it is": 0.1713261290133321,
+  "extra minus": 0.0046271493532952235
+ },
+ {
+  "size": 4,
+  "make": "B",
+  "electrons": 3,
+  "draw": 4,
+  "steps": 30.0,
+  "as it is": 0.08811542090101199,
+  "extra minus": -4.956035581926699e-12
+ }
+]

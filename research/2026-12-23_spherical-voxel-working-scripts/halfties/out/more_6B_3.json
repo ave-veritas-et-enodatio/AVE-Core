@@ -1,0 +1,56 @@
+[
+ {
+  "size": 6,
+  "make": "B",
+  "electrons": 3,
+  "draw": 0,
+  "steps": 3.0,
+  "as it is": 0.8947084491471582,
+  "extra minus": 0.3543665516480816
+ },
+ {
+  "size": 6,
+  "make": "B",
+  "electrons": 3,
+  "draw": 0,
+  "steps": 10.0,
+  "as it is": 1.5364501411952425,
+  "extra minus": 0.5503144009872365
+ },
+ {
+  "size": 6,
+  "make": "B",
+  "electrons": 3,
+  "draw": 0,
+  "steps": 30.0,
+  "as it is": 3.311022024440817,
+  "extra minus": 1.1210654278805379
+ },
+ {
+  "size": 6,
+  "make": "B",
+  "electrons": 3,
+  "draw": 1,
+  "steps": 3.0,
+  "as it is": 0.8217139369266544,
+  "extra minus": 0.3692753183196249
+ },
+ {
+  "size": 6,
+  "make": "B",
+  "electrons": 3,
+  "draw": 1,
+  "steps": 10.0,
+  "as it is": 1.6200541524775858,
+  "extra minus": 0.5393784886232105
+ },
+ {
+  "size": 6,
+  "make": "B",
+  "electrons": 3,
+  "draw": 1,
+  "steps": 30.0,
+  "as it is": 3.911602310848508,
+  "extra minus": 1.07251381637478
+ }
+]

@@ -10,8 +10,13 @@ def leads_out(F, ext):
     return {v: tuple(sorted(ext[v]+((p,) if v == far else ()))) for v in range(F.V)}
 def low(H, k): return lowest(H, k, True) if H.shape[0] < 1500 else (lambda r: (r[0], r[1]))(lowest_firm(H, k))
 def lowest_firm(H, k):
-    """the k lowest states, with a search space wide enough that copies of one level do not hide"""
-    e, v = sl.eigsh(H, k=k, which='SA', v0=np.random.default_rng(0).normal(size=H.shape[0]).astype(complex), tol=1e-8, ncv=48); o = np.argsort(e); return e[o], v[:, o]
+    """the k lowest states one after the other, each with all before it taken out, so that copies of one level can not hide
+    (put right 2026-12-26, 13:10Z, after the independent check: a single search with a wide space, as this stood, can miss a copy)"""
+    n = H.shape[0]; V = np.zeros((n, 0), complex); up = None
+    for i in range(k):
+        op = H if i == 0 else sl.LinearOperator((n, n), matvec=lambda x: H@x.ravel()+up*(V@(V.conj().T@x.ravel())), dtype=complex)
+        e, v = sl.eigsh(op, k=1, which='SA', v0=np.random.default_rng(i).normal(size=n).astype(complex), tol=1e-9, ncv=32); up = up or 4*abs(e[0]); V = np.linalg.qr(np.column_stack([V, v]))[0]
+    e, u = np.linalg.eigh(V.conj().T@(H@V)); return e, V@u
 if sys.argv[1] == 'walk':
     size = int(sys.argv[2]); F = Foam(size, 'B'); F.ext = leads_out(F, {v: () for v in range(F.V)}); F.space(places(size, 1)).build(); rows = {}
     for t in (1., 10.):
@@ -25,7 +30,7 @@ for d in range(d0, d1):
         F = Foam(size, make, ext); F.T = T; F.space(places(size, 2)).build(); S = F.spins() if make in 'AB' else None; O = Foam(size, make, leads_out(F, ext)); O.T = T; O.space(places(size, 1)).build()
     g = rng.uniform(.5, 1.5, len(F.se)); w = 10*rng.uniform(.5, 1.5, len(F.w))
     for sg in ((1, -1) if not other else (1,)):
-        e = low(O.H(g, sg*w), 3)[0]; gap = e[2]-e[0]; r = dict(draw=d, sign=sg, twin=e[1]-e[0], gap=gap)
+        e = low(O.H(g, sg*w), 6)[0]; gap = next(x-e[0] for x in e if x-e[0] > 1e-6); r = dict(draw=d, sign=sg, copies=int((e-e[0] < 1e-6).sum()), gap=gap)      # in a crowd make A has the electron's level four times over, not twice
         for name, ex in (('as_is', False), ('extra', True)):
             e, v = low(F.H(g, sg*w, extra=ex), 5); r[name] = [float(x-e[0]) for x in e]; r[name+'_count'] = int((e-e[0] < .8*gap).sum())
             if S: r[name+'_spin'] = float(sum(np.linalg.norm(M@v[:, 0])**2 for M in S))
