@@ -1,0 +1,130 @@
+{
+ "one wire, by the units that the gyrators bring": {
+  "0": {
+   "own film images": [
+    25
+   ],
+   "of these exclude": [
+    0
+   ]
+  },
+  "2": {
+   "own film images": [
+    25
+   ],
+   "of these exclude": [
+    6
+   ]
+  },
+  "4": {
+   "own film images": [
+    19
+   ],
+   "of these exclude": [
+    0
+   ]
+  },
+  "6": {
+   "own film images": [
+    17
+   ],
+   "of these exclude": [
+    2
+   ]
+  }
+ },
+ "strands": {
+  "1": {
+   "gyrators tried in one lane": 5,
+   "one lane: on a strand, between strands, partner ends": [
+    [
+     -2,
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     -1
+    ]
+   ],
+   "two lanes, no gyrator: partner ends": [
+    -3,
+    -1,
+    1,
+    3
+   ]
+  },
+  "2": {
+   "gyrators tried in one lane": 45,
+   "one lane: on a strand, between strands, partner ends": [
+    [
+     -4,
+     3,
+     1
+    ],
+    [
+     -2,
+     1,
+     1
+    ],
+    [
+     -2,
+     3,
+     -1
+    ],
+    [
+     0,
+     -1,
+     1
+    ],
+    [
+     0,
+     1,
+     -1
+    ],
+    [
+     2,
+     -3,
+     1
+    ],
+    [
+     2,
+     -1,
+     -1
+    ],
+    [
+     4,
+     -3,
+     -1
+    ]
+   ],
+   "two lanes, no gyrator: partner ends": [
+    -3,
+    -1,
+    1,
+    3
+   ]
+  },
+  "3": {
+   "gyrators tried in one lane": 45,
+   "one lane: on a strand, between strands, partner ends": [],
+   "two lanes, no gyrator: partner ends": [
+    -3,
+    -1,
+    1,
+    3
+   ]
+  },
+  "4": {
+   "gyrators tried in one lane": 45,
+   "one lane: on a strand, between strands, partner ends": [],
+   "two lanes, no gyrator: partner ends": [
+    -3,
+    -1,
+    1,
+    3
+   ]
+  }
+ }
+}

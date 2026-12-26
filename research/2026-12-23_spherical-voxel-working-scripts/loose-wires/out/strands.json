@@ -1,0 +1,202 @@
+{
+ "bundles that light and color do not notice": 25356,
+ "of these spoil the loose ends": 24888,
+ "from a push by the common count of": 0.538904278003292,
+ "with a plain end of one strand as a rival": 0.7261053297318133,
+ "price of a foursome at the two, hops": [
+  3.1848268386531817,
+  2.4251396078560554
+ ],
+ "cheapest spoilers at 0.539": [
+  [
+   "lines (0, 0, 0, 0) and (0, 0, 0, 0), partner ends -1 and 0",
+   3.184826838653197
+  ],
+  [
+   "lines (0, 0, 0, 0) and (0, 0, 0, 0), partner ends 0 and -1",
+   3.184826838653197
+  ],
+  [
+   "lines (0, 0, 0, 0) and (0, 0, 0, 0), partner ends 0 and 1",
+   3.184826838653197
+  ]
+ ],
+ "cheapest of all that light and color do not notice at 0.539": [
+  [
+   "lines (-1, 0, 0, 1) and (1, 0, 0, -1), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (-1, 0, 1, 0) and (1, 0, -1, 0), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (-1, 1, 0, 0) and (1, -1, 0, 0), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, -1, 0, 1) and (0, 1, 0, -1), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, -1, 1, 0) and (0, 1, -1, 0), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, 0, -1, 1) and (0, 0, 1, -1), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, 0, 1, -1) and (0, 0, -1, 1), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, 1, -1, 0) and (0, -1, 1, 0), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, 1, 0, -1) and (0, -1, 0, 1), partner ends 0 and 0",
+   0.6351814251238402
+  ]
+ ],
+ "cheapest spoilers at 0.726": [
+  [
+   "lines (0, 0, 0, 0) and (0, 0, 0, 0), partner ends -1 and 0",
+   3.399516377362653
+  ],
+  [
+   "lines (0, 0, 0, 0) and (0, 0, 0, 0), partner ends 0 and -1",
+   3.399516377362653
+  ],
+  [
+   "lines (0, 0, 0, 0) and (0, 0, 0, 0), partner ends 0 and 1",
+   3.399516377362653
+  ]
+ ],
+ "cheapest of all that light and color do not notice at 0.726": [
+  [
+   "lines (-1, 0, 0, 1) and (1, 0, 0, -1), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (-1, 0, 1, 0) and (1, 0, -1, 0), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (-1, 1, 0, 0) and (1, -1, 0, 0), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, -1, 0, 1) and (0, 1, 0, -1), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, -1, 1, 0) and (0, 1, -1, 0), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, 0, -1, 1) and (0, 0, 1, -1), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, 0, 1, -1) and (0, 0, -1, 1), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, 1, -1, 0) and (0, -1, 1, 0), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, 1, 0, -1) and (0, -1, 0, 1), partner ends 0 and 0",
+   0.6351814251238402
+  ]
+ ],
+ "cheapest spoilers at 2.000": [
+  [
+   "lines (0, 0, 0, 0) and (0, 0, 0, 0), partner ends -1 and 0",
+   6.748802641940802
+  ],
+  [
+   "lines (0, 0, 0, 0) and (0, 0, 0, 0), partner ends 0 and -1",
+   6.748802641940802
+  ],
+  [
+   "lines (0, 0, 0, 0) and (0, 0, 0, 0), partner ends 0 and 1",
+   6.748802641940802
+  ]
+ ],
+ "cheapest of all that light and color do not notice at 2.000": [
+  [
+   "lines (-1, 0, 0, 1) and (1, 0, 0, -1), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (-1, 0, 1, 0) and (1, 0, -1, 0), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (-1, 1, 0, 0) and (1, -1, 0, 0), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, -1, 0, 1) and (0, 1, 0, -1), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, -1, 1, 0) and (0, 1, -1, 0), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, 0, -1, 1) and (0, 0, 1, -1), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, 0, 1, -1) and (0, 0, -1, 1), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, 1, -1, 0) and (0, -1, 1, 0), partner ends 0 and 0",
+   0.6351814251238402
+  ],
+  [
+   "lines (0, 1, 0, -1) and (0, -1, 0, 1), partner ends 0 and 0",
+   0.6351814251238402
+  ]
+ ],
+ "the cheapest bundle of all in one lane, light and color do notice it": [
+  "lines (-1, 0, 0, 1) and (0, 0, 0, 0), partner ends 0 and 0",
+  0.3175907125619201
+ ],
+ "one line end with the opposite of one on another strand, once the foursomes are in": 0.15879535628096003,
+ "a pair once the foursomes are in, what the differences between strands cost, hops": {
+  "twice on one strand": [
+   0.23819303442144005,
+   0.23819303442144005
+  ],
+  "on two strands": [
+   0.07939767814048002,
+   0.07939767814048002
+  ],
+  "cheaper on two by": 0.15879535628096003
+ },
+ "which second filling": {
+  "one end on each strand, two in each lane": {
+   "light and color notice it": false,
+   "the loose ends notice it": false,
+   "excludes its like": false,
+   "price at the second push once the foursomes are in, hops": 8.74778629373846
+  },
+  "two ends on one strand": {
+   "light and color notice it": true,
+   "the loose ends notice it": false,
+   "excludes its like": false,
+   "price at the second push once the foursomes are in, hops": 2.4251396078560554
+  },
+  "two ends on two strands": {
+   "light and color notice it": true,
+   "the loose ends notice it": false,
+   "excludes its like": false,
+   "price at the second push once the foursomes are in, hops": 2.266344251575095
+  }
+ }
+}

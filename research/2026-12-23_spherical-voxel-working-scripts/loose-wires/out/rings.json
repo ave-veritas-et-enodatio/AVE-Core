@@ -1,0 +1,35 @@
+{
+ "cubic net, 8 to a side": {
+  "cheaper by, hops times a": 0.04623284027164898,
+  "share of the price left": 0.941770538692771,
+  "stays": true,
+  "largest turn, degrees": 59.882812500000036
+ },
+ "cubic net, 12 to a side": {
+  "cheaper by, hops times a": 0.04651132314817488,
+  "share of the price left": 0.941419794334689,
+  "stays": true,
+  "largest turn, degrees": 59.96527777777781
+ },
+ "Kelvin's foam, 54 voxels": {
+  "cheaper by, hops times a": 0.14269564366940035,
+  "share of the price left": 0.896992462620851,
+  "stays": true,
+  "largest turn, degrees": 89.72222222222236
+ },
+ "Kelvin's foam, 128 voxels": {
+  "cheaper by, hops times a": 0.1439730683925776,
+  "share of the price left": 0.896070329530183,
+  "stays": true,
+  "largest turn, degrees": 89.88281250000009
+ },
+ "two foams without order, 100 voxels": {
+  "corners tried": 82,
+  "hold an end": 13,
+  "share of the price left there: middle, least, most": [
+   0.9136111852905023,
+   0.8821574071530653,
+   0.9661964018625867
+  ]
+ }
+}

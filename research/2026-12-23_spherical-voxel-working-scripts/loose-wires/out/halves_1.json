@@ -1,0 +1,83 @@
+{
+ "balance": 6.36570359831917,
+ "speeds, hops times d": [
+  0.23946631487098669,
+  0.22858461329975077,
+  0.26188194467565845
+ ],
+ "hand": [
+  -0.9925538809772821,
+  -0.9925538809772795,
+  0.9925538809772798,
+  0.9925538809772816
+ ],
+ "wire 1 less wire 2 in each half, both spins": [
+  -1.1102230246251565e-16,
+  -2.7755575615628914e-17
+ ],
+ "ends less missing ends in each half": [
+  -0.02143767281092468,
+  0.021437672810925013
+ ],
+ "one half less the other: largest difference in where they sit": 0.0009043825778978134,
+ "share of a half that sits elsewhere than the other: by place and wire and kind, by place and wire, by place": [
+  0.10831533626481755,
+  2.6545080830707793e-15,
+  2.066367368012967e-15
+ ],
+ "largest difference between the wires at one place, in each half": [
+  4.0332320816460765e-17,
+  6.440160904563896e-17
+ ],
+ "one half less the other: between ends, between missing ends, between the two": [
+  0.8767456144501949,
+  0.8767456144501946,
+  1.1096472987135821
+ ],
+ "the two states at rest: ends less missing ends": [
+  -0.4819089905505465,
+  -0.4819089905505457,
+  0.48190899055054587,
+  0.4819089905505469
+ ],
+ "do they make the halves as equal shares with opposite signs, remainder of 2": 0.08896979816223971,
+ "price from corner to corner, spread over the mean": 0.15122845182187852,
+ "balance with this share of the uneven price": {
+  "0.5": {
+   "balance, mean price in steps": 6.199713157264735,
+   "lowest sizes there": [
+    0.0010391615086764794,
+    0.0010391615086765644,
+    0.0010393615086768566,
+    0.0010393615086769388,
+    0.42791902290503225,
+    0.42791902290503536,
+    0.42791922290503204,
+    0.4279192229050378
+   ],
+   "speeds": [
+    0.28718158736964744,
+    0.2670232130763092,
+    0.2994866287238056
+   ]
+  },
+  "1.0": {
+   "balance, mean price in steps": 6.101534830490006,
+   "lowest sizes there": [
+    0.004035496755152051,
+    0.004035496755152227,
+    0.004035696755152673,
+    0.004035696755152784,
+    0.3204545779763629,
+    0.3204545779763643,
+    0.32045477797636246,
+    0.3204547779763629
+   ],
+   "speeds": [
+    0.2828851067842585,
+    0.2618027554986414,
+    0.29020258820613254
+   ]
+  }
+ }
+}

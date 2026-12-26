@@ -1,0 +1,162 @@
+{
+ "voxels and corners": [
+  300,
+  1947
+ ],
+ "a unit of line, cost over 4 pi a: mean, least, most": [
+  0.3324475325683188,
+  0.301245076764346,
+  0.37091723633312906
+ ],
+ "a partner's end, cost times a over pi: mean, least, most": [
+  0.425137767790163,
+  0.2664518050516624,
+  0.6849411744580565
+ ],
+ "no gyrator": {
+  "cheapest over all pushes": [
+   "(0, 0, 0, 1)",
+   "(0, 1, 0, 0)"
+  ],
+  "partner ends are cheaper than line ends from a push of": 0.5654227666766737,
+  "on the grid from": 0.5956621435290109,
+  "foursome or pair over the cheapest, least over all pushes": 4.021978709227457,
+  "the same with the cheapest place for each": 4.076869377554121
+ },
+ "one unit, whole in place": {
+  "foursome and pair are the two cheapest from a push of": 0.7996285455085211,
+  "times the strands' push": 31.985141820340843,
+  "from this on the dearest corner still beats the cheapest rival": 1.0662318716027586,
+  "price of foursome and of pair there, hops": [
+   3.3405753097615163,
+   3.3405753097615163
+  ],
+  "price of one end there, mean and least and most over the corners, hops": [
+   1.6702876548807581,
+   1.0468398583165912,
+   2.6910071856553857
+  ],
+  "the four cheapest at the strands' push": [
+   [
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    0.10444147260206839
+   ],
+   [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    0.10444147260206839
+   ],
+   [
+    [
+     1,
+     -1,
+     0,
+     0
+    ],
+    0.20888294520413678
+   ],
+   [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    0.20888294520413678
+   ]
+  ],
+  "at 1.5 times the start": [
+   [
+    [
+     1,
+     -1,
+     -1,
+     -1
+    ],
+    2.227050206507678
+   ],
+   [
+    [
+     1,
+     1,
+     -1,
+     1
+    ],
+    2.227050206507678
+   ],
+   [
+    [
+     0,
+     2,
+     0,
+     2
+    ],
+    4.454100413015356
+   ],
+   [
+    [
+     2,
+     0,
+     -2,
+     0
+    ],
+    4.454100413015356
+   ]
+  ],
+  "the same start if plain line ends are kept out by hand": 0.5654227672421188,
+  "one wire alone, two ends on one corner, from": 1.1308455333533474,
+  "one wire alone, two ends on neighboring corners, from": 0.990703578425223
+ },
+ "units that do, by push, up to two partner ends in a wire": {
+  "0.96": [
+   0.7145,
+   1.2855
+  ],
+  "1.6": [
+   0.631,
+   1.369
+  ],
+  "1e+03": [
+   0.7075,
+   1.414
+  ]
+ },
+ "how far the unit may be off, up to 40 partner ends in a wire": {
+  "most": 0.3735,
+  "at a push of": 1.6788040181225607,
+  "at 1.2 and 2 times the start": [
+   0.28550000000000003,
+   0.369
+  ],
+  "at a push of 10, 100, 1000": [
+   0.193,
+   0.064,
+   0.024
+  ]
+ },
+ "a line's end on another voxel of the corner than the gyrator's unit, at the start, costs more by hops: middle, least, most": [
+  4.948056732710911,
+  3.4454676487811806,
+  5.820666180863857
+ ],
+ "shared evenly": {
+  "the laid unit alone, over a unit on one voxel": 0.4463857045793583,
+  "with a line's end beside it": 0.5142781008720907,
+  "corners where a foursome beats a lone partner's end at some push": 0,
+  "corners": 1947
+ },
+ "share of the unit that has to go to one voxel, very loose wires: middle, least, most": [
+  0.5199999999999996,
+  0.4499999999999995,
+  0.5799999999999996
+ ]
+}

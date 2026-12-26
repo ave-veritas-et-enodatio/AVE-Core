@@ -1,0 +1,158 @@
+# On loose wires with a gyrator at each corner the fillings that give an electron its spin are the cheapest of all. But cheapest is not enough: nothing holds a foursome together, and so cheap an end runs far too slowly. Neither strands nor wires are the electron's two halves
+
+**Date:** 2026-12-26, <<CLOCK>> by the clock (the evening of the 25th for *Grant*) · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: counts in whole numbers, fields at rest on nets that stand still, levels of tables of numbers, closed formulas. No engine, nothing stepped in time, no file on `main` edited, no claim minted.
+
+Prereg-file: `<<PREREG>>`
+Prereg-commit: `<<COMMIT>>`
+
+**Tags.** *Kind:* the double end of section 9CN with the two wires of section 9CP, and bundles of such parts that a vacuum could take in. *Where:* a price is local, at one corner and its voxels. What fills the vacuum is a matter of the bulk. *How fast:* at rest, but for section 6. *How strong:* large signal at the corner. *Depends on our net:* the counts do not. The pushes at which one bundle gets cheaper than another do, by some tens of per cent.
+**Inputs, named as *Grant*'s ruling asks.** Planck's constant: it makes line ends and partner ends come in whole units. The strands' push at the voxels' level, 1/40 (section 9CM). The speed of light, in section 6.
+**Working choices of *Grant* that it rests on, all of 2026-12-25:** an electron is the end of a field line (16:59Z); several lanes, one line in each (16:28Z); no voxel has a state of its own (15:55Z, a working assumption); foam (18:34Z, a lean and not a ruling).
+**Put in by hand:** two alike wires; how loose they are; a gyrator at each corner; that nothing which light or color would notice fills the vacuum. *No minus and no half unit.*
+**Labels.** *Grant*: Grant's own words. *Standard*: textbook or published. *Mine*: un-audited. *By hand*, *by head*: worked without a script, on paper or roughly. *Added after*: not among the fixed lines. One hop is $\hbar c/2d$, with $d$ the mean distance of neighbors: 452 J at $3.5\times10^{-29}$ m.
+**Words.** *Wire:* a line with a partner line of its own. *End:* one line's end on a voxel beside one partner's end at one of its corners, in one wire. *Foursome:* an end in wire 2 with the opposite of an end in wire 1. It lets an end change wires. *Pair:* two ends. *Push* of a wire: how strongly two of its line ends push each other, light's is 1/137. A wire with a large push is *loose:* its rings hold weakly. *Gyrator* at a corner: a partner's end that sits there brings one unit of line with it, laid on a voxel of the corner, in wire 2 the opposite one.
+
+**Where this stands with *Grant*.** The coordinator, another Claude, asked for it on 2026-12-26 at 00:14Z: the bill first, then the four strands. It is not *Grant's* choice, and *Grant* can redirect it. *Grant*, in the project chat at 00:04Z: "Let’s stay on electron".
+
+## 1. In short
+
+- **Can the two fillings of section 9CP be paid for? In price, yes.** On two wires some 32 times as loose as the strands, with a gyrator of one whole unit at each corner, no bundle is cheaper than a foursome or a pair. So it is on the cubic net, on Kelvin's foam and on ten foams without order. Without a gyrator never: one plain end is always at least four times cheaper.
+- **But that does not make the vacuum fill so.** Two things are missing, and I had seen neither when I fixed the lines.
+  - *Nothing holds a foursome together.* In my reckoning the two wires do not notice each other, so a foursome costs just what its two ends cost apart. Then each wire settles for itself, and an end never changes wires. "Test phase handover in foam swaps" found this. **So I take back that these fillings come by themselves.**
+  - *So cheap an end is too slow.* It costs <<ENDK>> hops. Made as light as an electron, it would run at <<SPEEDK>> parts in 100 of light's speed on Kelvin's foam and at <<SPEEDU>> without order. To run as fast as light it would have to cost 20 to 30 times as much, about what it does cost on wires as stiff as the strands. There nobody pays for the filling.
+- **The four strands.** Two of them can not be the two wires, since light tells them apart. Each strand needs two wires of its own, so eight in all, in two lanes.
+- **Left and right.** Neither the strands nor the wires are the light electron's two halves. Both halves sit at the same places, in both wires alike, and hold as many ends as missing opposite ends. *Only phases tell left from right.* So nothing that grips a wire or a strand can grip the left half alone.
+- **A gap in section 9CP is closed.** With a gyrator one wire can give an end that excludes and is its own film image, up to a pair. There I had said that one wire never can.
+- **<<TALLY>>** (section 3).
+
+## 2. The picture
+
+![<<ALT>>](2026-12-23_spherical-voxel-working-scripts/loose-wires/loose_wires.png)
+
+*From the saved outputs of Q1840 and Q1841, the mean of ten foams without order. "Most a filling can win" is the rule of thumb of section 4 on the cubic net. The curves are prices only.*
+
+## 3. The fixed lines and what became of them
+
+<<FROZEN>>
+
+*Known before by a short script or by hand:* Q1838, Q1839, the cubic net in Q1840 and Q1841, Q1844 on Kelvin's foam, and most of Q1842 and Q1843. For these the scripts are checks. *News:* the ten foams, that the gyrator has to be more exact than I had it, and what the numbers do not mean.
+
+## 4. The price
+
+- **The rule of thumb** (*published*, Cardy and Rabinovici, 1982): a bundle fills the vacuum if the energy of its fields is less than what it can win by running about, 6.35 hops on the cubic net. Of several the cheapest comes. As a later paper says, "the argument is heuristic".
+- **Without a gyrator** a foursome holds one line's end and one partner's end in each wire, and either alone is cheaper. On stiff wires the line's end comes first, on loose ones the partner's end. Both spoil the ends that we want.
+- **With one unit, whole in place,** the line's end and what the gyrator brings cancel. An end then costs its partner's end and no more. Foursome and pair cost two of these: <<FOURK>> hops on Kelvin's foam at the push where they take over. A plain line's end costs as much there, and more on looser wires.
+- **Where that is.** At a push of <<STARTC>> on the cubic net, <<STARTK>> on Kelvin's foam and <<STARTU>> on the ten without order. That is an impedance of <<OHM>> kilohm, where one charge for each turn of phase is 25.8, light 0.377 and the strands 1.3.
+- **At a single corner** of an uneven foam an end costs <<CORNERS>> hops there. The dearest corner beats the cheapest rival from <<DEAREST>> on.
+- **If the rings give way** instead of holding by the square of their turn, a partner's end is <<GIVEC>> parts in 100 cheaper on the cubic net and <<GIVEK>> on Kelvin's foam, and the takeover comes at a push some 3 to 5 parts in 100 lower. *But without order such an end rests at only <<REST>> of <<TRIED>> corners tried.* From the others it slides along a soft seam to the next.
+- **The twin of section 9CP is out** (*by hand*). With the wires traded a foursome costs <<TWIN>> hops more.
+
+**How exact does the gyrator have to be?** Less exact than one would fear and more than I had fixed.
+
+- With pushes of 1.5 to 1.7 its unit may be off by <<SLACK>> parts in 100 either way. Looser wires forgive less: <<SLACK10>> at a push of 10, <<SLACK1000>> at 1000. There bundles with many partner ends come in, whose lines nearly cancel.
+- *Half of it at least has to go to one voxel.* Spread evenly over the voxels round the corner it never does, at any push, on any of the twelve nets.
+- *By hand:* with one wire a film run backwards allows only whole units, so nothing has to be set. With two wires that the film swaps the strength is a free setting.
+
+## 5. What "cheapest" does not say
+
+*Found by "Test phase handover in foam swaps", told to me at 01:20Z, after the lines were worked.* In its words, with two such wires "the vacuum of both is the vacuum of one beside that of the other, and the number of ends in wire 1 is kept, whatever the price".
+
+- **It is right, and exact** (*by hand*). The energies of the two wires add up and nothing links them. Then the lowest state is one wire's state beside the other's. An end alone can not fill the vacuum, since it excludes its like. So nothing made of one end in each wire can fill it either. I had used the rule of thumb for a thing whose two parts do not pull on each other. It is not made for that.
+- **What can still come by itself is each wire's own filling:** two ends of the same wire. It takes a push of <<OWNF>> for two on neighboring corners of these foams, and <<OWNS>> for two on one. The paper that has this for one wire (von Keyserlingk and Burnell, 2014) stands. It leaves two separate kinds of end, and no spin that could turn.
+- **Light and color do not hold a foursome either** (*by hand*). In my reckoning each wire has its own, with twice the push, and *one light for both spins comes only with the foursomes.* If they were common to both wires from the start, their pull would be worth 0.1 to 0.2 hop, beside a price of <<FOURK>>.
+- **So the filling needs one part more: something that ties the two wires.** Two plain ways come to mind (*by hand*): one core for both wires, wound in opposite sense, or that both slip together at a seam. Both hold a foursome on a single corner, and by that lane's first look such a one is of the wrong kind: it leaves no pair of spin states. That lane has taken up which tie would do.
+- **Could the first filling be enough?** That lane asked. After foursomes alone two ends push each other with half of what one wire gives, $1/8a$. At a push of 17 that is 1/137, and what is left could look like light. *I think it can not be light* (section 9CN): a W has light's charge and does not exclude its like, and neutrons and neutrinos exclude theirs without it. On four strands it would be a push between all line ends alike, and tests on falling bodies leave no room for one (section 9GL).
+
+## 6. So cheap an end is too slow (*added after*)
+
+- **The other lane's new result** (section 9PG): with steps of one hop a weightless end runs at a fifth of light's speed or less. I had asked in Q1845 only whether an end can be weightless.
+- **At the price of loose wires** and with all steps alike it is weightless with steps of <<STEPK>> hop on Kelvin's foam and <<STEPU>> without order, and then runs at <<SPEEDK>> and <<SPEEDU>> parts in 100 of light's speed.
+- **To run as fast as light** it would have to cost <<NEEDK>> hops on Kelvin's foam and <<NEEDU>> on four foams without order. On the strands' own wires it costs 28 to 41 (section 9CN).
+
+| | the filling | a light end |
+|---|---|---|
+| wires as stiff as the strands | nobody pays | price and light's speed roughly fit |
+| wires 32 times as loose | cheapest of all, but not held together | crawls |
+
+- **Is there a way out?** On Kelvin's foam one: if walking in its own wire counts against the other steps, at <<AGAINST>> times their strength, the same cheap end runs as fast as light, with steps of <<STEPAGAINST>> hops, and nothing else is light. Between 0.32 and 0.36 its speed goes from <<EDGES>> times light's. So it is one more setting, and a fine one. *On the four foams without order I did not find it:* as walking gets weaker, at 0.4 of the other steps, the light end is already lost among other levels.
+- **And that is generous.** The table lets the line's end sit on any of a corner's four voxels at one price. With the gyrator's unit on one of them the others cost <<PINNED>> hops more, so an end is pinned and moves less.
+- **What does not spoil it:** that the price differs from corner to corner, by <<SPREAD>> parts in 100. With one price for all the balance lies at <<BALA>> steps, with each corner's own at <<BALB>>, and it stays clean.
+
+## 7. The four strands and the two halves
+
+**Strands.**
+
+- **Two of the four can not be the two wires.** The wires have to be alike in everything that shows, and light tells the fourth strand from the other three.
+- **One lane is not enough either.** With three or four strands no gyrator gives an end that excludes and is its own film image, as long as light and color do not notice the filling. Two lanes do it without any gyrator.
+- **Which filling is cheapest?** Of all <<BLIND>> bundles that light and color do not notice, none that spoils the loose ends is cheaper than the four foursomes on like strands, from a push of <<COMMON>> by the common count on. *But that light and color stay free is put in.* By the same rule an end of one strand with the opposite of one on another would come first of all, at <<COLOR>> hop.
+- **The second filling comes out wrong.** Two ends on two different strands are <<WRONG>> hop cheaper than two on one, and they would make light or color heavy. So section 9GD's filling, which marks the fourth strand, stays put in.
+- **What would leave light and color alone** (*added after*): one end on each of the four strands, at <<FOURTIMES>> times the price. But it would let a hydrogen atom vanish by itself (section 9GL). Twelve at a time would not, at some 36 times the price (*by hand*).
+
+**Halves.**
+
+- **In the other lane's table, at the price where one light electron comes down,** the two halves sit at the same places and in the same wires, and each sits in both wires alike, both spins taken together. *That is exact, on foams without order too* (place by place to <<PLACES>>). By hand: a film run backwards trades the wires and keeps the half. Trading ends for missing opposite ends trades the halves and keeps the place.
+- **Each half is half an end and half a missing opposite end,** on Kelvin's foam exactly and on four foams without order to <<HOLES>> parts in 100. There the shares differ from place to place: <<KINDS>> parts in 100 of a half are an end where the other has a missing one, or the other way round.
+- **What does tell them apart.** Take the two states that the electron has at rest. In the one it is mostly an end, <<MOSTLY>> parts in 100, in the other mostly a missing opposite end. Each half is an equal share of these two, once with plus and once with minus. *For bare ends and bare missing ends this is not quite so,* as my line had it: their phases among themselves differ too.
+- **For the weak force,** which grips the left half only: it can not do so by a strand, a wire or a place. It has to notice a phase.
+
+## 8. Energy in, stored and out
+
+At $3.5\times10^{-29}$ m, on Kelvin's foam, at the push where the right bundles take over.
+
+| | in | stored | out | gap, and who pays |
+|---|---|---|---|---|
+| an end at rest | its price, <<ENDK>> hops, <<ENDJ>> J | its partner line in the rings, once. The gyrator's unit and the line's end cancel, so no line is there to pay for | nothing | as light as an electron only if its moves give back all but $8.2\times10^{-14}$ J, that is all but 1 part in $10^{16}$. **Set by hand** |
+| a foursome as it comes in | <<FOURK>> hops, <<FOURJ>> J | the same, in both wires | at most 6.35 hops by the rule of thumb | **no gap in price.** But nothing holds it together, and what does will have a price of its own. **Not found** |
+| the same on wires as stiff as the strands | 56 to 82 hops (section 9CP) | the same | at most 6.35 | **50 hops and more, paid by nobody** |
+| the vacuum, once filled | | | some hops for each corner, set free once | it belongs to the vacuum's own energy, which nobody balances yet |
+
+## 9. In the motor view
+
+- **On such loose wires the phase slips all the time,** and the gyrator makes each slip hand over one whole charge. A pair is two slips that go together.
+- **The two wires are two motors on two shafts.** Each may slip as it likes. For an end to change from one to the other they need a common shaft, and that is the part that is missing.
+
+## 10. What this corrects
+
+- **Section 9CP and its result note.** "With one wire such an end never excludes" is right only without gyrators. "Three to four times as strong", for the push that lets both fillings come, is not enough: it takes some 32 times, and a gyrator, and a tie between the wires. *Both slips were mine.*
+- **Section 9CN.** There the same three to four times was for partner ends that fill the vacuum at all. That stands, but what then comes is not the right filling.
+- **The test note of section 9PG** took the wires for the two halves. Its result has it right.
+- **What stands in section 9CP:** two alike wires do it without a gyrator, and no uneven foam parts the two spin states. *The filling is still put in.*
+
+## 11. What counts against it, and what is not shown
+
+- **Honest weighing.** The minus is not put in. But two loose wires are, a gyrator at each corner, and a tie between the wires that nobody has. A gyrator whose unit sits whole on one voxel is close to putting in the double end itself. That is more to put in than "an end excludes its like and has two states".
+- **The rule of thumb is no proof,** and section 5 shows where it fails.
+- **Who could be so loose?** Not light and not what tells strands apart, which are measured. The common count of the strands is neither. Nothing measured says how loose it is.
+- *Not worked:* foams that move, what a gyrator at a corner is made of, the up and down of the weak label, families.
+- **Nothing here is evidence for voxels.** The counts hold on any net. *Not new* are the count, the gyrator, and pairs on one loose wire. *Mine* are the foams, the prices, the strands and the halves.
+- One other lane has read the main step and found the gap of section 5. Nobody has checked the rest.
+
+## 12. Next
+
+- **For the spin:** what ties the two wires, and with which sign. "Test phase handover in foam swaps" has taken it up. *By hand:* where the wires do not notice each other the ends can not bring a tie by their own motion, however strongly they move.
+- **What I would do next, on paper:** put spin and exclusion on the scorecard as "form known, filling put in", and ask of the electron with two wires what else an electron does. *Is its magnet the right one ($g=2$)? Does light grip both halves alike? Does it weigh as much when pushed as at rest, on foams without order too?* That is what is left of the working list of behaviors (section 2.2 of the living document), and section 9PG names how light grips such an electron as not shown (question <<QUESTION>>).
+
+## 13. Checks
+
+- <<TWICE>>
+- The counts by trying every film image and every end, without the formulas of the test note.
+- On the cubic net the takeover comes at $1/\sqrt2$, as by hand, to 1 part in $10^9$.
+- What turned up after the lines were fixed, sections 5 and 6, goes against what I had hoped for, and it changes three verdicts.
+
+## 14. Sources
+
+From the branch, with line numbers as in this note's own commit:
+
+<<QUOTES>>
+
+*Looked up on 2026-12-26, read in parts and not in full, quotes taken from the papers as fetched:*
+
+- What comes first: Cardy and Rabinovici, 1982, Nuclear Physics B 205, as used by Honda and Tanizaki, 2020, <https://arxiv.org/abs/2009.10183>, section 2.2: "the argument is heuristic and details on quantitative structures should not be taken seriously."
+- One loose wire with a gyrator: von Keyserlingk and Burnell, 2014, <https://arxiv.org/abs/1405.2988>, section II, with $k$ whole units: "If k is odd, the neutral monopole is a fermion, and must pair in order to condense."
+- A term put in so that each partner's end binds a charge, worked on a computer: Geraedts and Motrunich, 2014, <https://arxiv.org/abs/1408.1096>, section II: "When the real number $\lambda$ is large, this term will bind bosons and hedgehogs together."
+- That such an end excludes at one whole unit: Metlitski, Kane and Fisher, 2013, <https://arxiv.org/abs/1302.6535>, section IV: "Now, the neutral monopole in the bulk is a fermion."
+
+*Standard, from memory:* a line's end and a partner's end push with strengths that multiply to a quarter (Dirac); a charge beside a pole has half a unit and excludes its like (Goldhaber, 1976); light's impedance is $2\alpha$ times $h/e^2$.
+
+**Scripts,** in `research/2026-12-23_spherical-voxel-working-scripts/loose-wires/`: fp_common.py, fp_count.py (Q1838, Q1839), fp_first.py (Q1840 to Q1842), fp_strands.py (Q1843), fp_halves.py (Q1844, Q1845), fp_speed.py (section 6), fp_rings.py (rings that give way), fp_all.sh, fp_picture.py, fp_mknote.py, fp_mkprereg.py and the two templates, with all outputs in `out/`. They read `twoends/` and `joint/`.

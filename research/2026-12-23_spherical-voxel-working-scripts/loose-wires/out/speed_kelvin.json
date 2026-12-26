@@ -1,0 +1,25 @@
+{
+ "price of an end, hops": 1.6962032568332357,
+ "all steps alike": {
+  "balance, in steps": 6.474574615743382,
+  "steps, hops": 0.2619791040339235,
+  "share of light's speed": 0.05094114827905243,
+  "price it would need to run as fast as light, hops": 33.29731099781144
+ },
+ "the other lane's settings: least price at which an end runs as fast as light, hops": {
+  "walking": 0.0,
+  "changing wires": 0.85,
+  "price": 6.555924200779894,
+  "settings": 20
+ },
+ "walking against the other steps": {
+  "as fast as light at": -0.3449320053105147,
+  "price in steps": 0.3329463319147418,
+  "steps, hops": 5.094526687373218,
+  "share of light's speed at -0.32 and -0.36": [
+   0.7440464725408749,
+   1.2621896607349021
+  ],
+  "least level over all waves with kd over 1, hops": 2.0293648482173325
+ }
+}

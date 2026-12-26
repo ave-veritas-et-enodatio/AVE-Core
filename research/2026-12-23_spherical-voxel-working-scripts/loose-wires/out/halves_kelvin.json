@@ -1,0 +1,312 @@
+{
+ "all at 1": {
+  "balance with four levels": 6.474574615743421,
+  "all balances from the top, and how many levels": [
+   [
+    6.474574615743421,
+    4
+   ],
+   [
+    4.338798864669043,
+    8
+   ],
+   [
+    3.349903364875908,
+    8
+   ],
+   [
+    3.34638263929831,
+    4
+   ]
+  ],
+  "speeds, hops times d": [
+   0.3888947438529823,
+   0.38889474385298234,
+   0.388894743852982
+  ],
+  "hand": [
+   -1.0000000000000007,
+   -0.9999999999999987,
+   0.9999999999999971,
+   1.0000000000000016
+  ],
+  "wire 1 less wire 2 in each half, both spins": [
+   -2.42861286636753e-17,
+   1.0928757898653885e-16
+  ],
+  "ends less missing ends in each half": [
+   -1.1102230246251565e-16,
+   3.3306690738754696e-16
+  ],
+  "one half less the other: largest difference in where they sit": 2.0355895788415346e-16,
+  "share of a half that sits elsewhere than the other: by place and wire and kind, by place and wire, by place": [
+   1.1964882481053235e-15,
+   6.436264553006527e-16,
+   4.659867056024808e-16
+  ],
+  "largest difference between the wires at one place, in each half": [
+   1.5612511283791264e-16,
+   1.734723475976807e-16
+  ],
+  "one half less the other: between ends, between missing ends, between the two": [
+   0.828854004556827,
+   0.8288540045568268,
+   1.1458625742776107
+  ],
+  "the two states at rest: ends less missing ends": [
+   -0.559464957910782,
+   -0.5594649579107804,
+   0.559464957910781,
+   0.559464957910782
+  ],
+  "do they make the halves as equal shares with opposite signs, remainder of 2": 3.5205023727354654e-15
+ },
+ "changing wires 2": {
+  "balance with four levels": 10.784364884811424,
+  "all balances from the top, and how many levels": [
+   [
+    10.784364884811424,
+    4
+   ],
+   [
+    7.787611573937035,
+    8
+   ],
+   [
+    5.810021758420068,
+    4
+   ],
+   [
+    5.657955557947751,
+    8
+   ]
+  ],
+  "speeds, hops times d": [
+   0.3878003543386617,
+   0.387800354338661,
+   0.38780035433866067
+  ],
+  "hand": [
+   -1.000000000000001,
+   -0.9999999999999978,
+   0.9999999999999989,
+   1.0000000000000022
+  ],
+  "wire 1 less wire 2 in each half, both spins": [
+   6.938893903907228e-18,
+   -2.6020852139652106e-17
+  ],
+  "ends less missing ends in each half": [
+   1.8318679906315083e-15,
+   -2.0539125955565396e-15
+  ],
+  "one half less the other: largest difference in where they sit": 2.6712031024611615e-16,
+  "share of a half that sits elsewhere than the other: by place and wire and kind, by place and wire, by place": [
+   2.0102239592398046e-15,
+   8.218019007847418e-16,
+   6.658868521177482e-16
+  ],
+  "largest difference between the wires at one place, in each half": [
+   1.491862189340054e-16,
+   1.249000902703301e-16
+  ],
+  "one half less the other: between ends, between missing ends, between the two": [
+   0.41503430942753544,
+   0.4150343094275352,
+   1.3519417598395314
+  ],
+  "the two states at rest: ends less missing ends": [
+   -0.9098057605873962,
+   -0.9098057605873949,
+   0.9098057605873948,
+   0.9098057605873957
+  ],
+  "do they make the halves as equal shares with opposite signs, remainder of 2": 6.335916596590087e-15
+ },
+ "no walking": {
+  "balance with four levels": 1.913847225100118,
+  "all balances from the top, and how many levels": [
+   [
+    1.913847225100118,
+    4
+   ],
+   [
+    1.673671820943852,
+    4
+   ],
+   [
+    -1.673671820943845,
+    4
+   ],
+   [
+    -1.9138472251001046,
+    4
+   ]
+  ],
+  "speeds, hops times d": [
+   0.39007561888775194,
+   0.3900756188877522,
+   0.39007561888775283
+  ],
+  "hand": [
+   -1.0000000000000002,
+   -0.9999999999999996,
+   0.9999999999999993,
+   1.0000000000000009
+  ],
+  "wire 1 less wire 2 in each half, both spins": [
+   1.3010426069826053e-17,
+   -8.326672684688674e-17
+  ],
+  "ends less missing ends in each half": [
+   0.0,
+   4.440892098500626e-16
+  ],
+  "one half less the other: largest difference in where they sit": 7.234203470637968e-16,
+  "share of a half that sits elsewhere than the other: by place and wire and kind, by place and wire, by place": [
+   5.3180473623864945e-15,
+   3.405775730090558e-15,
+   2.5503871125073287e-15
+  ],
+  "largest difference between the wires at one place, in each half": [
+   6.765421556309548e-16,
+   4.787836793695988e-16
+  ],
+  "one half less the other: between ends, between missing ends, between the two": [
+   0.8315097651902386,
+   0.8315097651902384,
+   1.1439368472049813
+  ],
+  "the two states at rest: ends less missing ends": [
+   -0.5555101352750231,
+   -0.5555101352750218,
+   0.5555101352750221,
+   0.5555101352750227
+  ],
+  "do they make the halves as equal shares with opposite signs, remainder of 2": 4.5056223107760494e-15
+ },
+ "cuts 0.5": {
+  "balance with four levels": 7.669956705057829,
+  "all balances from the top, and how many levels": [
+   [
+    7.669956705057829,
+    4
+   ],
+   [
+    4.774416873757631,
+    8
+   ],
+   [
+    3.803366321382959,
+    4
+   ],
+   [
+    3.361912056354253,
+    8
+   ]
+  ],
+  "speeds, hops times d": [
+   0.19413757564427486,
+   0.19413757564427506,
+   0.19413757564427478
+  ],
+  "hand": [
+   -1.0000000000000024,
+   -0.9999999999999987,
+   0.9999999999999969,
+   1.0000000000000002
+  ],
+  "wire 1 less wire 2 in each half, both spins": [
+   -1.0234868508263162e-16,
+   -1.2836953722228372e-16
+  ],
+  "ends less missing ends in each half": [
+   -7.771561172376096e-16,
+   -2.220446049250313e-16
+  ],
+  "one half less the other: largest difference in where they sit": 1.8195622959737978e-16,
+  "share of a half that sits elsewhere than the other: by place and wire and kind, by place and wire, by place": [
+   1.3417550152004902e-15,
+   1.1908959061956576e-15,
+   4.821156765922041e-16
+  ],
+  "largest difference between the wires at one place, in each half": [
+   1.8388068845354155e-16,
+   1.700029006457271e-16
+  ],
+  "one half less the other: between ends, between missing ends, between the two": [
+   0.4145356725495001,
+   0.4145356725495002,
+   1.3520947363938411
+  ],
+  "the two states at rest: ends less missing ends": [
+   -0.9100330632366794,
+   -0.9100330632366782,
+   0.9100330632366767,
+   0.9100330632366787
+  ],
+  "do they make the halves as equal shares with opposite signs, remainder of 2": 6.6338869401702425e-15
+ },
+ "partner's end 3 times slower": {
+  "balance with four levels": 3.497354547407458,
+  "all balances from the top, and how many levels": [
+   [
+    3.880365643600876,
+    8
+   ],
+   [
+    3.497354547407458,
+    4
+   ],
+   [
+    3.1273684732032554,
+    8
+   ],
+   [
+    -2.3205617036538806,
+    4
+   ]
+  ],
+  "speeds, hops times d": [
+   0.05609011846784795,
+   0.056090118467847866,
+   0.056090118467848754
+  ],
+  "hand": [
+   -1.0000000000000078,
+   -0.9999999999999815,
+   0.9999999999999942,
+   1.000000000000015
+  ],
+  "wire 1 less wire 2 in each half, both spins": [
+   1.5916087892087205e-16,
+   1.0408340855860843e-17
+  ],
+  "ends less missing ends in each half": [
+   2.4980018054066022e-15,
+   -2.55351295663786e-15
+  ],
+  "one half less the other: largest difference in where they sit": 1.0026701691145945e-15,
+  "share of a half that sits elsewhere than the other: by place and wire and kind, by place and wire, by place": [
+   5.952595187597165e-15,
+   3.7328538697589675e-15,
+   3.1088955194935597e-15
+  ],
+  "largest difference between the wires at one place, in each half": [
+   6.036837696399289e-16,
+   7.979727989493313e-16
+  ],
+  "one half less the other: between ends, between missing ends, between the two": [
+   0.56898507089753,
+   0.5689850708975301,
+   1.2947030505470096
+  ],
+  "the two states at rest: ends less missing ends": [
+   -0.8223478516392764,
+   -0.8223478516392759,
+   0.822347851639275,
+   0.8223478516392768
+  ],
+  "do they make the halves as equal shares with opposite signs, remainder of 2": 1.0823098247823518e-14
+ }
+}

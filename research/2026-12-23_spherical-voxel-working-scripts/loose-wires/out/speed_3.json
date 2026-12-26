@@ -1,0 +1,32 @@
+{
+ "price of an end, hops": 1.6678210485912643,
+ "all steps alike": {
+  "balance, in steps": 5.994309402225291,
+  "share of light's speed, three directions": [
+   0.036237339717966346,
+   0.035728621822312685,
+   0.03725309427921755
+  ],
+  "price it would need to run as fast as light, hops": 45.811265334896156
+ },
+ "walking less strong than the other steps": {
+  "0.7": {
+   "balance, in steps": 4.592104753514642,
+   "four lowest and next, in steps": [
+    0.0045480729782398175,
+    0.12054770731230834
+   ],
+   "hand": 0.9969243364813479,
+   "share of light's speed, mean": 0.03712252232691149
+  },
+  "0.4": {
+   "balance, in steps": 3.186684197398335,
+   "four lowest and next, in steps": [
+    0.002495836855353979,
+    0.016384819371113007
+   ],
+   "hand": 0.48714412220913705,
+   "share of light's speed, mean": 0.0056198385730134226
+  }
+ }
+}
