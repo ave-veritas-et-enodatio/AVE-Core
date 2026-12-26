@@ -1,0 +1,8 @@
+walls alike, steps 0.50 of a pair, a pair 193.6 J, a hop 2.3333 of it
+  24.0 kinds, inertia 0.40: price 6.61; full of rings: ends -55.88, halves +30.63, given back -6.36 -4.53 -16.32, together -52.47; dark -42.72; rings lower by 9.75 = 1888 J
+  24.0 kinds, inertia 0.70: price 6.78; full of rings: ends -54.53, halves +17.50, given back -2.22 -2.62 -7.38, together -49.25; dark -40.53; rings lower by 8.72 = 1688 J
+  24.0 kinds, inertia 1.00: price 6.85; full of rings: ends -53.96, halves +12.25, given back -1.12 -1.67 -4.36, together -48.86; dark -40.80; rings lower by 8.05 = 1559 J
+  24.0 kinds, inertia 1.50: price 6.91; full of rings: ends -53.51, halves +8.17, given back -0.51 -0.93 -2.34, together -49.12; dark -41.57; rings lower by 7.55 = 1462 J
+  24.0 kinds, inertia 2.50: price 6.96; full of rings: ends -53.17, halves +4.90, given back -0.18 -0.41 -1.02, together -49.89; dark -42.81; rings lower by 7.08 = 1371 J
+  level at nan of hbar d / c
+  the two ways of summing named beforehand differ by 1.13 there, and the second of them has the rings lower by 9.15

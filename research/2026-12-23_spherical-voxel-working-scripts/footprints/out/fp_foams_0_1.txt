@@ -1,0 +1,1 @@
+area    0       price 14.67; full of rings: ends -48.89, halves +12.51, given back -3.16 -1.27 -1.57, together -42.39; dark -37.48; rings lower by 4.91 = 1005 J

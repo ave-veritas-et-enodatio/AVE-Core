@@ -1,0 +1,1 @@
+area    kelvin  price 13.58; full of rings: ends -37.47, halves +11.89, given back -1.85 -1.89 -1.53, together -30.86; dark -26.87; rings lower by 3.99 = 796 J

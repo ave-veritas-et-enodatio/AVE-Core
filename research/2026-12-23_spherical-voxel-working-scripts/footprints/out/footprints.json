@@ -1,0 +1,62 @@
+[
+ {
+  "foam": "kelvin",
+  "voxels": 54,
+  "ends": 490,
+  "lit": 180,
+  "walls": 378,
+  "regions": 200,
+  "wrong": 0,
+  "voxels_with_odd_halves": 0
+ },
+ {
+  "foam": 0,
+  "voxels": 54,
+  "ends": 518,
+  "lit": 210,
+  "walls": 408,
+  "regions": 200,
+  "wrong": 0,
+  "voxels_with_odd_halves": 0
+ },
+ {
+  "foam": 1,
+  "voxels": 54,
+  "ends": 524,
+  "lit": 204,
+  "walls": 401,
+  "regions": 200,
+  "wrong": 0,
+  "voxels_with_odd_halves": 0
+ },
+ {
+  "foam": 2,
+  "voxels": 54,
+  "ends": 502,
+  "lit": 182,
+  "walls": 405,
+  "regions": 200,
+  "wrong": 0,
+  "voxels_with_odd_halves": 0
+ },
+ {
+  "foam": 3,
+  "voxels": 54,
+  "ends": 528,
+  "lit": 192,
+  "walls": 399,
+  "regions": 200,
+  "wrong": 0,
+  "voxels_with_odd_halves": 0
+ },
+ {
+  "foam": 4,
+  "voxels": 54,
+  "ends": 488,
+  "lit": 196,
+  "walls": 404,
+  "regions": 200,
+  "wrong": 0,
+  "voxels_with_odd_halves": 0
+ }
+]

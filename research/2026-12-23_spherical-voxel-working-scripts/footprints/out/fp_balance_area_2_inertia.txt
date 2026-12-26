@@ -1,0 +1,8 @@
+walls area, steps 2.00 of a pair, a pair 199.5 J, a hop 2.2641 of it
+  24.0 kinds, inertia 0.40: price 25.37; full of rings: ends -23.79, halves +29.72, given back -9.57 -3.07 -2.15, together -8.86; dark -14.40; rings lower by -5.54 = -1106 J
+  24.0 kinds, inertia 0.70: price 26.35; full of rings: ends -21.90, halves +16.98, given back -4.18 -2.07 -0.74, together -11.90; dark -14.41; rings lower by -2.51 = -501 J
+  24.0 kinds, inertia 1.00: price 26.78; full of rings: ends -21.18, halves +11.89, given back -2.34 -1.54 -0.39, together -13.56; dark -14.46; rings lower by -0.89 = -178 J
+  24.0 kinds, inertia 1.50: price 27.18; full of rings: ends -20.58, halves +7.92, given back -1.17 -1.04 -0.19, together -15.05; dark -14.49; rings lower by 0.56 = 111 J
+  24.0 kinds, inertia 2.50: price 27.53; full of rings: ends -20.08, halves +4.75, given back -0.46 -0.57 -0.08, together -16.44; dark -14.53; rings lower by 1.90 = 380 J
+  level at 1.31 of hbar d / c
+  the two ways of summing named beforehand differ by 3.76 there, and the second of them has the rings lower by 1.25

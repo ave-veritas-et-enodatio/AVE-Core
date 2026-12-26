@@ -1,0 +1,30 @@
+[
+ {
+  "price": 5.0,
+  "share, hand +1": -1.4046998238486736,
+  "share, hand -1": -1.4046998238486736,
+  "exclude, ring plus": -1.2873015219859099,
+  "exclude, ring minus": -1.0651251893415896
+ },
+ {
+  "price": 8.0,
+  "share, hand +1": -0.7893914982897172,
+  "share, hand -1": -0.7893914982897101,
+  "exclude, ring plus": -0.789608636681308,
+  "exclude, ring minus": -0.6987031457949442
+ },
+ {
+  "price": 14.0,
+  "share, hand +1": -0.43536396648245557,
+  "share, hand -1": -0.4353639664824698,
+  "exclude, ring plus": -0.44263035526481076,
+  "exclude, ring minus": -0.41232746604093506
+ },
+ {
+  "price": 20.0,
+  "share, hand +1": -0.30228821255873584,
+  "share, hand -1": -0.302288212558679,
+  "exclude, ring plus": -0.3070878018075973,
+  "exclude, ring minus": -0.29216244576394956
+ }
+]

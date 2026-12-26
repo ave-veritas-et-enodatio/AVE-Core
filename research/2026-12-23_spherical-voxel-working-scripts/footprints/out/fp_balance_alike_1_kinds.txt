@@ -1,0 +1,10 @@
+walls alike, steps 1.00 of a pair, a pair 193.6 J, a hop 2.3333 of it
+   8.0 kinds, inertia 1.00: price 12.34; full of rings: ends -12.59, halves +12.25, given back -4.19 -1.19 -0.45, together -6.16; dark -8.21; rings lower by -2.05 = -397 J
+  11.0 kinds, inertia 1.00: price 12.84; full of rings: ends -16.33, halves +12.25, given back -3.38 -1.47 -0.62, together -9.55; dark -10.90; rings lower by -1.35 = -261 J
+  14.0 kinds, inertia 1.00: price 13.13; full of rings: ends -20.13, halves +12.25, given back -2.78 -1.65 -0.81, together -13.11; dark -13.61; rings lower by -0.51 = -98 J
+  18.0 kinds, inertia 1.00: price 13.35; full of rings: ends -25.27, halves +12.25, given back -2.19 -1.77 -1.07, together -18.05; dark -17.28; rings lower by 0.77 = 149 J
+  22.5 kinds, inertia 1.00: price 13.51; full of rings: ends -31.07, halves +12.25, given back -1.74 -1.79 -1.38, together -23.73; dark -21.43; rings lower by 2.30 = 446 J
+  24.0 kinds, inertia 1.00: price 13.55; full of rings: ends -33.01, halves +12.25, given back -1.62 -1.79 -1.48, together -25.65; dark -22.81; rings lower by 2.83 = 548 J
+  30.0 kinds, inertia 1.00: price 13.66; full of rings: ends -40.76, halves +12.25, given back -1.26 -1.72 -1.89, together -33.38; dark -28.38; rings lower by 5.00 = 968 J
+  level at 15.59 kinds
+  the two ways of summing named beforehand differ by 2.00 there, and the second of them has the rings lower by 4.27

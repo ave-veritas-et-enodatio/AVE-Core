@@ -1,0 +1,4 @@
+{'price': 5.0, 'share, hand +1': -1.4046998238, 'share, hand -1': -1.4046998238, 'exclude, ring plus': np.float64(-1.287301522), 'exclude, ring minus': np.float64(-1.0651251893)} | hands differ by 0.0e+00, ring signs by 0.2222
+{'price': 8.0, 'share, hand +1': -0.7893914983, 'share, hand -1': -0.7893914983, 'exclude, ring plus': np.float64(-0.7896086367), 'exclude, ring minus': np.float64(-0.6987031458)} | hands differ by 7.1e-15, ring signs by 0.0909
+{'price': 14.0, 'share, hand +1': -0.4353639665, 'share, hand -1': -0.4353639665, 'exclude, ring plus': np.float64(-0.4426303553), 'exclude, ring minus': np.float64(-0.412327466)} | hands differ by 1.4e-14, ring signs by 0.0303
+{'price': 20.0, 'share, hand +1': -0.3022882126, 'share, hand -1': -0.3022882126, 'exclude, ring plus': np.float64(-0.3070878018), 'exclude, ring minus': np.float64(-0.2921624458)} | hands differ by 5.7e-14, ring signs by 0.0149
