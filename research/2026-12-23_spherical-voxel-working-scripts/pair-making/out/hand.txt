@@ -1,0 +1,26 @@
+seam, walls alike, may share a voxel        7078 J by hand,    7078 by script; across/along 0.005; 12 ways, 9 of 9 tables; cancelled by strengths set one by one: 41587 times the pairs, strongest over weakest 288.4
+seam, walls alike, draw 1                   5972 J by hand,    5972 by script; across/along 0.004; 12 ways, 9 of 9 tables; cancelled by strengths set one by one: 51095 times the pairs, strongest over weakest 319.7
+seam, walls alike, draw 5                   3900 J by hand,    3900 by script; across/along 0.039; 12 ways, 9 of 9 tables; cancelled by strengths set one by one: 661 times the pairs, strongest over weakest 36.3
+seam, walls alike, draw 20                  2726 J by hand,    2726 by script; across/along 0.069; 12 ways, 9 of 9 tables; cancelled by strengths set one by one: 210 times the pairs, strongest over weakest 20.5
+seam, walls alike, draw 1000                2297 J by hand,    2297 by script; across/along 0.088; 12 ways, 9 of 9 tables; cancelled by strengths set one by one: 131 times the pairs, strongest over weakest 16.2
+seam, walls by area, may share a voxel      6926 J by hand,    6926 by script; across/along 0.206; 12 ways, 9 of 9 tables; cancelled by strengths set one by one: 24 times the pairs, strongest over weakest 6.9
+seam, walls by area, draw 1                 5678 J by hand,    5678 by script; across/along 0.144; 12 ways, 9 of 9 tables; cancelled by strengths set one by one: 49 times the pairs, strongest over weakest 9.9
+seam, walls by area, draw 5                 3373 J by hand,    3373 by script; across/along 0.015; 12 ways, 9 of 9 tables; cancelled by strengths set one by one: 4431 times the pairs, strongest over weakest 94.1
+seam, walls by area, draw 20                2348 J by hand,    2348 by script; across/along 0.115; 12 ways, 9 of 9 tables; cancelled by strengths set one by one: 77 times the pairs, strongest over weakest 12.4
+large wall, push 0                          2890 J by hand,    2890 by script; across/along 0.000; 4 ways, 4 of 9 tables; can't be cancelled
+large wall, push 1                          3157 J by hand,    3157 by script; across/along 0.000; 4 ways, 4 of 9 tables; can't be cancelled
+large wall, push 5                          7159 J by hand,    7159 by script; across/along 0.000; 4 ways, 4 of 9 tables; can't be cancelled
+large wall, push 20                         3790 J by hand,    3790 by script; across/along 0.000; 4 ways, 4 of 9 tables; can't be cancelled
+large wall, draw 1                          2686 J by hand,    2686 by script; across/along 0.000; 4 ways, 4 of 9 tables; can't be cancelled
+large wall, draw 5                          2293 J by hand,    2293 by script; across/along 0.000; 4 ways, 4 of 9 tables; can't be cancelled
+large wall, draw 20                         2193 J by hand,    2193 by script; across/along 0.000; 4 ways, 4 of 9 tables; can't be cancelled
+large wall, draw 1000                       2200 J by hand,    2200 by script; across/along 0.000; 4 ways, 4 of 9 tables; can't be cancelled
+small wall, push 0                          2502 J by hand,    2502 by script; across/along 0.000; 3 ways, 3 of 9 tables; can't be cancelled
+small wall, push 1                          2671 J by hand,    2671 by script; across/along 0.000; 3 ways, 3 of 9 tables; can't be cancelled
+small wall, push 5                         11549 J by hand,   11549 by script; across/along 0.000; 3 ways, 3 of 9 tables; can't be cancelled
+small wall, push 20                         3233 J by hand,    3233 by script; across/along 0.000; 3 ways, 3 of 9 tables; can't be cancelled
+small wall, draw 1                          2407 J by hand,    2407 by script; across/along 0.000; 3 ways, 3 of 9 tables; can't be cancelled
+small wall, draw 5                          2288 J by hand,    2288 by script; across/along 0.000; 3 ways, 3 of 9 tables; can't be cancelled
+small wall, draw 20                         2283 J by hand,    2283 by script; across/along 0.000; 3 ways, 3 of 9 tables; can't be cancelled
+small wall, draw 1000                       2300 J by hand,    2300 by script; across/along 0.000; 3 ways, 3 of 9 tables; can't be cancelled
+by hand and by script differ by at most 2e-12 of the weight

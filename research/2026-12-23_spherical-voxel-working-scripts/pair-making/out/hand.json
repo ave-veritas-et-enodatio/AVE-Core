@@ -1,0 +1,314 @@
+{
+ "seam, walls alike, may share a voxel": {
+  "way": 0.38286429909412484,
+  "plain": 0.4968943489449095,
+  "half-turned along the way": 0.4969003233966018,
+  "half-turned across it": 0.0024366736060183066,
+  "least weight by hand, joules": 7077.827612124202,
+  "least weight by script, joules": 7077.827612124189,
+  "seams or walls in a cell": 12,
+  "tables of speeds that strengths can make, of 9": 9,
+  "a turn by a third of a round": {
+   "pairs needed, against a filling alike everywhere": 41586.683165344,
+   "strongest over weakest seam": 288.39753508238425,
+   "plain sum at rest, share of all": 6.24058256495304e-17
+  }
+ },
+ "seam, walls alike, draw 1": {
+  "way": 0.38286429909412484,
+  "plain": 0.45152875864530084,
+  "half-turned along the way": 0.5351688771069085,
+  "half-turned across it": 0.002367582569907956,
+  "least weight by hand, joules": 5971.724586027455,
+  "least weight by script, joules": 5971.724586027475,
+  "seams or walls in a cell": 12,
+  "tables of speeds that strengths can make, of 9": 9,
+  "a turn by a third of a round": {
+   "pairs needed, against a filling alike everywhere": 51095.1795366366,
+   "strongest over weakest seam": 319.67141233753637,
+   "plain sum at rest, share of all": 1.7067610910362784e-16
+  }
+ },
+ "seam, walls alike, draw 5": {
+  "way": 0.38286429909412484,
+  "plain": 0.3122880006870975,
+  "half-turned along the way": 0.5667552148131277,
+  "half-turned across it": 0.022067584383045066,
+  "least weight by hand, joules": 3900.0033037298917,
+  "least weight by script, joules": 3900.0033037298927,
+  "seams or walls in a cell": 12,
+  "tables of speeds that strengths can make, of 9": 9,
+  "a turn by a third of a round": {
+   "pairs needed, against a filling alike everywhere": 660.5997176955623,
+   "strongest over weakest seam": 36.33463107030189,
+   "plain sum at rest, share of all": 8.397627631344216e-17
+  }
+ },
+ "seam, walls alike, draw 20": {
+  "way": 0.38286429909412484,
+  "plain": 0.18965609773966619,
+  "half-turned along the way": 0.4924947717984232,
+  "half-turned across it": 0.03408616039238363,
+  "least weight by hand, joules": 2725.6518894316873,
+  "least weight by script, joules": 2725.6518894316796,
+  "seams or walls in a cell": 12,
+  "tables of speeds that strengths can make, of 9": 9,
+  "a turn by a third of a round": {
+   "pairs needed, against a filling alike everywhere": 209.75513378323427,
+   "strongest over weakest seam": 20.457764802116127,
+   "plain sum at rest, share of all": 8.529402522497488e-17
+  }
+ },
+ "seam, walls alike, draw 1000": {
+  "way": 0.38286429909412484,
+  "plain": 0.14020082103443654,
+  "half-turned along the way": 0.4320681660343629,
+  "half-turned across it": 0.03784657742523065,
+  "least weight by hand, joules": 2296.6958725033924,
+  "least weight by script, joules": 2296.695872503393,
+  "seams or walls in a cell": 12,
+  "tables of speeds that strengths can make, of 9": 9,
+  "a turn by a third of a round": {
+   "pairs needed, against a filling alike everywhere": 131.3244628448227,
+   "strongest over weakest seam": 16.176041158145825,
+   "plain sum at rest, share of all": 9.934717911532818e-17
+  }
+ },
+ "seam, walls by area, may share a voxel": {
+  "way": 0.38286429909412484,
+  "plain": 0.4611515688807888,
+  "half-turned along the way": 0.4712921285637085,
+  "half-turned across it": 0.0972394002701477,
+  "least weight by hand, joules": 6925.620765073436,
+  "least weight by script, joules": 6925.620765073385,
+  "seams or walls in a cell": 12,
+  "tables of speeds that strengths can make, of 9": 9,
+  "a turn by a third of a round": {
+   "pairs needed, against a filling alike everywhere": 24.44986117492286,
+   "strongest over weakest seam": 6.926861255038985,
+   "plain sum at rest, share of all": 3.711050530789178e-17
+  }
+ },
+ "seam, walls by area, draw 1": {
+  "way": 0.38286429909412484,
+  "plain": 0.41798068339428207,
+  "half-turned along the way": 0.5210520547724017,
+  "half-turned across it": 0.0750734147411862,
+  "least weight by hand, joules": 5677.802756334526,
+  "least weight by script, joules": 5677.802756334521,
+  "seams or walls in a cell": 12,
+  "tables of speeds that strengths can make, of 9": 9,
+  "a turn by a third of a round": {
+   "pairs needed, against a filling alike everywhere": 49.151131406452066,
+   "strongest over weakest seam": 9.866253843043925,
+   "plain sum at rest, share of all": 3.1030477853459967e-16
+  }
+ },
+ "seam, walls by area, draw 5": {
+  "way": 0.38286429909412484,
+  "plain": 0.2730490506866567,
+  "half-turned along the way": 0.5729358140719756,
+  "half-turned across it": 0.00860827112155432,
+  "least weight by hand, joules": 3373.1829982652625,
+  "least weight by script, joules": 3373.1829982652607,
+  "seams or walls in a cell": 12,
+  "tables of speeds that strengths can make, of 9": 9,
+  "a turn by a third of a round": {
+   "pairs needed, against a filling alike everywhere": 4430.75845404438,
+   "strongest over weakest seam": 94.13046802288405,
+   "plain sum at rest, share of all": 1.016289220874106e-16
+  }
+ },
+ "seam, walls by area, draw 20": {
+  "way": 0.38286429909412484,
+  "plain": 0.1629960578562134,
+  "half-turned along the way": 0.49133861713633903,
+  "half-turned across it": 0.05630212924062277,
+  "least weight by hand, joules": 2348.017904213644,
+  "least weight by script, joules": 2348.0179042136497,
+  "seams or walls in a cell": 12,
+  "tables of speeds that strengths can make, of 9": 9,
+  "a turn by a third of a round": {
+   "pairs needed, against a filling alike everywhere": 77.14444838157839,
+   "strongest over weakest seam": 12.38203833993284,
+   "plain sum at rest, share of all": 3.050362089348558e-16
+  }
+ },
+ "large wall, push 0": {
+  "way": 0.9378221735089293,
+  "plain": 0.4973545366627123,
+  "half-turned along the way": 0.4973545366627122,
+  "half-turned across it": 0.0,
+  "least weight by hand, joules": 2889.545765130488,
+  "least weight by script, joules": 2889.54576513049,
+  "seams or walls in a cell": 4,
+  "tables of speeds that strengths can make, of 9": 4,
+  "a turn by a third of a round": null
+ },
+ "large wall, push 1": {
+  "way": 0.9378221735089293,
+  "plain": 0.5182800903324144,
+  "half-turned along the way": 0.4742995250838708,
+  "half-turned across it": 0.0,
+  "least weight by hand, joules": 3157.485852229461,
+  "least weight by script, joules": 3157.4858522294603,
+  "seams or walls in a cell": 4,
+  "tables of speeds that strengths can make, of 9": 4,
+  "a turn by a third of a round": null
+ },
+ "large wall, push 5": {
+  "way": 0.9378221735089293,
+  "plain": 0.6251123637178262,
+  "half-turned along the way": 0.25231591824229144,
+  "half-turned across it": 5.268356063861754e-09,
+  "least weight by hand, joules": 7158.84592575339,
+  "least weight by script, joules": 7158.845925753376,
+  "seams or walls in a cell": 4,
+  "tables of speeds that strengths can make, of 9": 4,
+  "a turn by a third of a round": null
+ },
+ "large wall, push 20": {
+  "way": 0.9378221735089293,
+  "plain": 0.523529154854655,
+  "half-turned along the way": 0.3991030089475302,
+  "half-turned across it": 0.0,
+  "least weight by hand, joules": 3790.4035259516,
+  "least weight by script, joules": 3790.4035259515917,
+  "seams or walls in a cell": 4,
+  "tables of speeds that strengths can make, of 9": 4,
+  "a turn by a third of a round": null
+ },
+ "large wall, draw 1": {
+  "way": 0.9378221735089293,
+  "plain": 0.4726630507216376,
+  "half-turned along the way": 0.5084299197510652,
+  "half-turned across it": 1.0536712127723509e-08,
+  "least weight by hand, joules": 2686.2729030877476,
+  "least weight by script, joules": 2686.272903087745,
+  "seams or walls in a cell": 4,
+  "tables of speeds that strengths can make, of 9": 4,
+  "a turn by a third of a round": null
+ },
+ "large wall, draw 5": {
+  "way": 0.9378221735089293,
+  "plain": 0.33978558993027524,
+  "half-turned along the way": 0.42823764099751216,
+  "half-turned across it": 0.0,
+  "least weight by hand, joules": 2292.7130136164164,
+  "least weight by script, joules": 2292.7130136164133,
+  "seams or walls in a cell": 4,
+  "tables of speeds that strengths can make, of 9": 4,
+  "a turn by a third of a round": null
+ },
+ "large wall, draw 20": {
+  "way": 0.9378221735089293,
+  "plain": 0.1612137871684469,
+  "half-turned along the way": 0.21242609810655988,
+  "half-turned across it": 0.0,
+  "least weight by hand, joules": 2192.925540436917,
+  "least weight by script, joules": 2192.925540436917,
+  "seams or walls in a cell": 4,
+  "tables of speeds that strengths can make, of 9": 4,
+  "a turn by a third of a round": null
+ },
+ "large wall, draw 1000": {
+  "way": 0.9378221735089293,
+  "plain": 0.09559800311046403,
+  "half-turned along the way": 0.12556347715765362,
+  "half-turned across it": 0.0,
+  "least weight by hand, joules": 2199.961416295764,
+  "least weight by script, joules": 2199.961416295764,
+  "seams or walls in a cell": 4,
+  "tables of speeds that strengths can make, of 9": 4,
+  "a turn by a third of a round": null
+ },
+ "small wall, push 0": {
+  "way": 1.0829037686547607,
+  "plain": 0.46051402265826114,
+  "half-turned along the way": 0.4605140226582616,
+  "half-turned across it": 0.0,
+  "least weight by hand, joules": 2502.4200380007424,
+  "least weight by script, joules": 2502.4200380007387,
+  "seams or walls in a cell": 3,
+  "tables of speeds that strengths can make, of 9": 3,
+  "a turn by a third of a round": null
+ },
+ "small wall, push 1": {
+  "way": 1.0829037686547607,
+  "plain": 0.48053617132886606,
+  "half-turned along the way": 0.45017512547555993,
+  "half-turned across it": 0.0,
+  "least weight by hand, joules": 2671.1901126194,
+  "least weight by script, joules": 2671.1901126193916,
+  "seams or walls in a cell": 3,
+  "tables of speeds that strengths can make, of 9": 3,
+  "a turn by a third of a round": null
+ },
+ "small wall, push 5": {
+  "way": 1.0829037686547607,
+  "plain": 0.6710685647967964,
+  "half-turned along the way": 0.14540867483624442,
+  "half-turned across it": 0.0,
+  "least weight by hand, joules": 11548.798070755303,
+  "least weight by script, joules": 11548.798070753131,
+  "seams or walls in a cell": 3,
+  "tables of speeds that strengths can make, of 9": 3,
+  "a turn by a third of a round": null
+ },
+ "small wall, push 20": {
+  "way": 1.0829037686547607,
+  "plain": 0.5332503265846027,
+  "half-turned along the way": 0.4127939968492287,
+  "half-turned across it": 0.0,
+  "least weight by hand, joules": 3232.6446428510953,
+  "least weight by script, joules": 3232.644642851086,
+  "seams or walls in a cell": 3,
+  "tables of speeds that strengths can make, of 9": 3,
+  "a turn by a third of a round": null
+ },
+ "small wall, draw 1": {
+  "way": 1.0829037686547607,
+  "plain": 0.4395974828287841,
+  "half-turned along the way": 0.4571144193670083,
+  "half-turned across it": 0.0,
+  "least weight by hand, joules": 2406.5255942018816,
+  "least weight by script, joules": 2406.5255942018734,
+  "seams or walls in a cell": 3,
+  "tables of speeds that strengths can make, of 9": 3,
+  "a turn by a third of a round": null
+ },
+ "small wall, draw 5": {
+  "way": 1.0829037686547607,
+  "plain": 0.32710120446730806,
+  "half-turned along the way": 0.3577849706755609,
+  "half-turned across it": 0.0,
+  "least weight by hand, joules": 2287.8116064171572,
+  "least weight by script, joules": 2287.811606417152,
+  "seams or walls in a cell": 3,
+  "tables of speeds that strengths can make, of 9": 3,
+  "a turn by a third of a round": null
+ },
+ "small wall, draw 20": {
+  "way": 1.0829037686547607,
+  "plain": 0.15981226437914792,
+  "half-turned along the way": 0.17519974851221737,
+  "half-turned across it": 0.0,
+  "least weight by hand, joules": 2282.636910707464,
+  "least weight by script, joules": 2282.636910707455,
+  "seams or walls in a cell": 3,
+  "tables of speeds that strengths can make, of 9": 3,
+  "a turn by a third of a round": null
+ },
+ "small wall, draw 1000": {
+  "way": 1.0829037686547607,
+  "plain": 0.09553100189594158,
+  "half-turned along the way": 0.10393565092409096,
+  "half-turned across it": 0.0,
+  "least weight by hand, joules": 2300.0644270683124,
+  "least weight by script, joules": 2300.0644270643725,
+  "seams or walls in a cell": 3,
+  "tables of speeds that strengths can make, of 9": 3,
+  "a turn by a third of a round": null
+ },
+ "largest difference between hand and script": 1.7130741269966165e-12
+}
