@@ -1,6 +1,6 @@
-# A vacuum full of rings lets the electron run free, and the rings pay for its row. Its half unit stays if each wall that a line crosses holds a tied pair of halves that the rings take along. Contacts alone would leave it on a leash
+# A vacuum full of rings lets the electron run free, and the rings pay for its row. Its half unit stays if each wall that a line crosses holds a tied pair of halves that the rings take along. A plain contact alone would leave it on a leash
 
-**Date:** 2026-12-26, 08:32Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-26, 08:39Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited; what a second lane read is in section 9. Paper only: levels of small pieces, sums over Kelvin's foam. No engine, nothing followed in time, no file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-26_what-is-a-vacuum-full-of-rows-of-voxels-like-can-an-electron-run-free-in-it-with-its-half-unit-and-who-pays-for-the-rows-definitions-and-tests_prereg.md`
@@ -18,7 +18,7 @@ Prereg-commit: `8e510c0ea` (Q2117 to Q2124)
 - **Can the electron run free in a vacuum full of rings? Yes.** If rings of every size form and part all the time, a row costs nothing for its length, over a wide range of strengths and with nothing matched. The second line's own ring current drives them 14 to 23 times harder than it takes.
 - **Who pays for the row? The same ring current.** What was open until now, 903 J for each voxel, is no longer the electron's debt. The rings are there with or without an electron. Each voxel spends some 7,000 to 9,000 J on its lines and halves, and the ring current gives back 92,000 to 99,000 J.
 - **Is half a unit still left at the electron? Only if the rings take the halves along.** If the ring current switches the lines and leaves the units behind, the half is lost. If each wall that a line crosses holds a tied pair of halves, one on each side, whoever switches it, the half is exact. *That is put in.*
-- **What goes:** the row as I drew it for *Grant*, a whole unit on each voxel, lying still. Beside such a ring current nothing lies still, and if contacts had to pay for it the electron would hang on a string, 31 J for every voxel at the least. With it go two of the things that had to be put in, walls that hold twisting firmly and a row that just pays for itself.
+- **What goes:** the row as I drew it for *Grant*, a whole unit on each voxel, lying still. Beside such a ring current nothing lies still, and if plain contacts had to pay for it the electron would hang on a string, 31 J for every voxel at the least. With it go two of the things that had to be put in, walls that hold twisting firmly and a row that just pays for itself.
 - **What stays open:** what in a voxel makes the minus (question 154), and why a wall that a line crosses should hold such a pair.
 
 ## 2. The picture
@@ -31,7 +31,7 @@ Prereg-commit: `8e510c0ea` (Q2117 to Q2124)
 
 | what holds the row | does the electron run free? | is the half unit left? |
 |---|---|---|
-| contacts pay for a row that lies still | no. A leash of 31 to 59 J a voxel at the best strength, $10^{30}$ N | yes |
+| plain contacts pay for a row that lies still | no. A leash of 31 to 59 J a voxel at the best strength, $10^{30}$ N (*one exact make of contact would leave none,* section 5) | yes |
 | the rings change, and the units stay on their voxels | yes | **no** |
 | the rings change and take their tied pairs along | **yes** | **yes, exactly** |
 
@@ -50,8 +50,9 @@ Six hold. Two fail in a number, and neither carries the answer.
 
 ## 5. The leash, and what lets go of it
 
-- **Contacts alone never free a row.** A long row gains 1.4015 of a contact's strength a voxel (*standard*), whichever way it runs. Rings of four gain 1.45 to 1.5, and rings of four fill Kelvin's foam, each voxel in one. So whatever the strength, the vacuum is cheaper than a long row, and what is left over is the leash. *That is what lay behind the 108 J of section 9PJ.*
+- **A plain contact never frees a row.** A long row gains 1.4015 of a contact's strength a voxel (*standard*), whichever way it runs. Rings of four gain 1.45 to 1.5, and rings of four fill Kelvin's foam, each voxel in one. So whatever the strength, the vacuum is cheaper than a long row, and what is left over is the leash. *That is what lay behind the 108 J of section 9PJ.*
 - **If rows may cross** it is not even a row any more. Long before a row can pay for itself every voxel has a unit, all walls are lit and nothing moves.
+- **One exact make of contact would** (*added after,* and *standard* since 1987). Let a contact push only where two neighbors' units add up to two. It then has a second part, the square of the first and a third as strong. With it every ring and every open row gains exactly 2/3 of a contact for each of its walls, whatever its length and twist (21 kinds of rings worked), rows that cross pay for it (six small pieces worked), and no leash is left. *But it is a knife's edge.* With 0.30 or 0.37 in place of a third a long row is again 13 or 6 J a voxel dearer than the best ring. And it can not live beside the ring current below, since a unit on a voxel has two halves to give and some seven of its walls are lit. *What it teaches:* with this make each wall of a row holds just a tied pair of halves, one on each side, as in section 6. With a plain contact the units gain a little beyond their pairs, rings more of it than rows, and that little is the leash.
 - *What a free thing needs* (*by head*): a neutron ends such lines as well, and it falls as it should to a few parts in 10,000. So a leash must be under some $10^{-29}$ N, and contacts leave $10^{30}$ N.
 - **Rings that form and part take the leash away** (*standard* for lines that count odd or even). In a still, dark vacuum a line costs something for every wall. In a vacuum where about every second wall is lit at any moment one path more makes no difference. The change comes where the ring current's hold passes about a quarter of what a lit wall costs.
 - **What drives the rings.** The second line is the strands' own line, and their ring current is as strong as the strong push that is measured (section 9CM). On Kelvin's foam a ring in the wrong step costs 34 to 37 hops, a line 1.6 to 6.6 hops for each wall, and the two halves 1.5 hops more. That is 14 to 18 times over the change at $3.5\times10^{-29}$ m, and more for finer voxels.
@@ -106,6 +107,7 @@ At $3.5\times10^{-29}$ m, counted from a dark vacuum in which nothing is lit and
 - **The pull between two ends on one voxel** (Q2124). Halves that cost something on a voxel cost less when they cancel. I had counted the cost and not that.
 - **The ends' own pairs** are four times stronger than my estimate by head (Q2118).
 - **In the script for Q2117** I first took the wrong ring of six-sided walls to fill the foam. Flat rings fill it, and they gain more.
+- **"Contacts alone never free a row"** was too strong. I sent it so to the second reader, and then found the one make of contact that does.
 - **In section 9PJ** I took a row that lies still, though section 9CM already had a ring current that lets nothing lie still.
 
 ## 11. What it changes elsewhere
@@ -128,5 +130,6 @@ At $3.5\times10^{-29}$ m, counted from a dark vacuum in which nothing is lit and
 - Rings of rows of whole units whose loose ends carry half a unit and run free: Yao, Fu and Qi, [arXiv 1012.4470](https://arxiv.org/abs/1012.4470), "Ends of open loops are deconfined spinons with spin-1/2" (*as given by a page reader;* its title is "Symmetry fractional quantization in two dimensions", and not as I had it in the test note). Li, Yang, Cheng, Liu and Tu, [arXiv 1312.3922](https://arxiv.org/abs/1312.3922): on some flat nets such a vacuum is a liquid, on others it stands right at the edge. *Both are for flat nets and rows that turn alike.* The foam and the half-turned ties are mine.
 - Ends of strings that exclude in a medium of ordinary parts: Levin and Wen, [cond-mat/0302460](https://arxiv.org/abs/cond-mat/0302460) (*read through its abstract*).
 - Lines that count odd or even in space and time: the change between the two vacua sits where lines and rings trade places, [arXiv 2111.01139](https://arxiv.org/abs/2111.01139) (*as given by a page reader*).
+- The contact that pushes only where two units add up to two: Affleck, Kennedy, Lieb and Tasaki, [Phys. Rev. Lett. 59, 799 (1987)](https://doi.org/10.1103/PhysRevLett.59.799).
 - The long row's $1.401484$: White and Huse, [Phys. Rev. B 48, 3844 (1993)](https://doi.org/10.1103/PhysRevB.48.3844) (*its abstract*).
-- Scripts: `research/2026-12-23_spherical-voxel-working-scripts/rings/`, `rg_all.sh`, 70 seconds on four cores. Run once from a clean folder at this commit.
+- Scripts: `research/2026-12-23_spherical-voxel-working-scripts/rings/`, `rg_all.sh`, 80 seconds on four cores. Run twice from a clean folder; all 2,010 stored numbers came out the same.

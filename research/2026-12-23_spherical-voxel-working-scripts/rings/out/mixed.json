@@ -1,0 +1,124 @@
+{
+ "shares": [
+  {
+   "share": 0.0,
+   "long_row": -1.3849614549260227,
+   "cheapest_ring": [
+    "ssss",
+    0.0
+   ],
+   "cheapest": -1.4999999999999998,
+   "dearest": -1.306225774829856,
+   "row_less_ring": 0.11503854507397704
+  },
+  {
+   "share": 0.1,
+   "long_row": -1.1555027819745431,
+   "cheapest_ring": [
+    "ssss",
+    0.0
+   ],
+   "cheapest": -1.2373863542433783,
+   "dearest": -1.1132168761236882,
+   "row_less_ring": 0.08188357226883514
+  },
+  {
+   "share": 0.2,
+   "long_row": -0.9383095380853668,
+   "cheapest_ring": [
+    "ssss",
+    0.0
+   ],
+   "cheapest": -0.9844288770224761,
+   "dearest": -0.9211102550927974,
+   "row_less_ring": 0.04611933893710929
+  },
+  {
+   "share": 0.3,
+   "long_row": -0.7332558876219353,
+   "cheapest_ring": [
+    "ssss",
+    0.0
+   ],
+   "cheapest": -0.7437171043518953,
+   "dearest": -0.7300735254367721,
+   "row_less_ring": 0.010461216729960032
+  },
+  {
+   "share": 0.3333333333333333,
+   "long_row": -0.666666666666667,
+   "cheapest_ring": [
+    "hshss",
+    141.0576
+   ],
+   "cheapest": -0.6666666666666701,
+   "dearest": -0.66666666666666,
+   "row_less_ring": 3.1086244689504383e-15
+  },
+  {
+   "share": 0.37,
+   "long_row": -0.594096561436741,
+   "cheapest_ring": [
+    "hhss",
+    180.0
+   ],
+   "cheapest": -0.5978310271374931,
+   "dearest": -0.5832895683998305,
+   "row_less_ring": 0.0037344657007520876
+  },
+  {
+   "share": 0.4,
+   "long_row": -0.5355020489640747,
+   "cheapest_ring": [
+    "hhss",
+    180.0
+   ],
+   "cheapest": -0.5428338999645408,
+   "dearest": -0.5157401684748076,
+   "row_less_ring": 0.007331851000466072
+  },
+  {
+   "share": 0.5,
+   "long_row": -0.35725410740399766,
+   "cheapest_ring": [
+    "hhss",
+    180.0
+   ],
+   "cheapest": -0.36935402805803474,
+   "dearest": -0.2953336454431275,
+   "row_less_ring": 0.012099920654037088
+  },
+  {
+   "share": 0.7,
+   "long_row": -0.049853870833649394,
+   "cheapest_ring": [
+    "ssssss",
+    0.0
+   ],
+   "cheapest": -0.09895086574719543,
+   "dearest": 0.05628289564810335,
+   "row_less_ring": 0.049096994913546035
+  },
+  {
+   "share": 1.0,
+   "long_row": 0.29453163051664144,
+   "cheapest_ring": [
+    "ssssss",
+    0.0
+   ],
+   "cheapest": 0.23240812075600048,
+   "dearest": 0.49999999999999917,
+   "row_less_ring": 0.06212350976064096
+  }
+ ],
+ "crossed": {
+  "open row of five": -5.773159728050814e-15,
+  "ring of four": -4.440892098500626e-15,
+  "star of three": 0.3057458232339261,
+  "star of four": 0.627718676730975,
+  "ring of three with a tail": 0.6125741132772018,
+  "ring of four with a diagonal": 1.4724747683480373,
+  "two rings of three through one voxel": 1.472474768348051,
+  "four that all touch": 3.3333333333333304
+ }
+}

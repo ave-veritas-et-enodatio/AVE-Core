@@ -1,0 +1,18 @@
+share of the square 0.000: long row -1.38496, 21 kinds of rings from -1.50000 (walls ssss, twist 0) to -1.30623; the row is dearer than the cheapest ring by 0.11504
+share of the square 0.100: long row -1.15550, 21 kinds of rings from -1.23739 (walls ssss, twist 0) to -1.11322; the row is dearer than the cheapest ring by 0.08188
+share of the square 0.200: long row -0.93831, 21 kinds of rings from -0.98443 (walls ssss, twist 0) to -0.92111; the row is dearer than the cheapest ring by 0.04612
+share of the square 0.300: long row -0.73326, 21 kinds of rings from -0.74372 (walls ssss, twist 0) to -0.73007; the row is dearer than the cheapest ring by 0.01046
+share of the square 0.333: long row -0.66667, 21 kinds of rings from -0.66667 (walls hshss, twist 141) to -0.66667; the row is dearer than the cheapest ring by 0.00000
+share of the square 0.370: long row -0.59410, 21 kinds of rings from -0.59783 (walls hhss, twist 180) to -0.58329; the row is dearer than the cheapest ring by 0.00373
+share of the square 0.400: long row -0.53550, 21 kinds of rings from -0.54283 (walls hhss, twist 180) to -0.51574; the row is dearer than the cheapest ring by 0.00733
+share of the square 0.500: long row -0.35725, 21 kinds of rings from -0.36935 (walls hhss, twist 180) to -0.29533; the row is dearer than the cheapest ring by 0.01210
+share of the square 0.700: long row -0.04985, 21 kinds of rings from -0.09895 (walls ssssss, twist 0) to 0.05628; the row is dearer than the cheapest ring by 0.04910
+share of the square 1.000: long row 0.29453, 21 kinds of rings from 0.23241 (walls ssssss, twist 0) to 0.50000; the row is dearer than the cheapest ring by 0.06212
+a third, open row of five: 4 lit walls, -0.00000 above 2/3 of J for each
+a third, ring of four: 4 lit walls, -0.00000 above 2/3 of J for each
+a third, star of three: 3 lit walls, 0.30575 above 2/3 of J for each
+a third, star of four: 4 lit walls, 0.62772 above 2/3 of J for each
+a third, ring of three with a tail: 4 lit walls, 0.61257 above 2/3 of J for each
+a third, ring of four with a diagonal: 5 lit walls, 1.47247 above 2/3 of J for each
+a third, two rings of three through one voxel: 6 lit walls, 1.47247 above 2/3 of J for each
+a third, four that all touch: 6 lit walls, 3.33333 above 2/3 of J for each
