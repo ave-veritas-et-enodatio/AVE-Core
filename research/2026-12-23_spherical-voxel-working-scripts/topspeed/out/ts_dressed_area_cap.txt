@@ -1,0 +1,11 @@
+walls area, steps 0.8491 of a pair: light at rest at a price of 12.281
+  toward a six-sided wall, k d = 0.60: by itself 2.7011, in the vacuum full of rings 2.5046, 0.9273 of it
+  toward a six-sided wall, k d = 0.80: by itself 3.5854, in the vacuum full of rings 3.3376, 0.9309 of it
+  toward a six-sided wall, k d = 1.00: by itself 4.4561, in the vacuum full of rings 4.1522, 0.9318 of it
+  toward a six-sided wall, k d = 1.25: by itself 5.5212, in the vacuum full of rings 5.1398, 0.9309 of it
+  toward a six-sided wall, k d = 1.50: by itself 6.5550, in the vacuum full of rings 6.0869, 0.9286 of it
+  toward a square    wall, k d = 0.60: by itself 2.7167, in the vacuum full of rings 2.5205, 0.9278 of it
+  toward a square    wall, k d = 0.80: by itself 3.6216, in the vacuum full of rings 3.3743, 0.9317 of it
+  toward a square    wall, k d = 1.00: by itself 4.5255, in the vacuum full of rings 4.2216, 0.9328 of it
+  toward a square    wall, k d = 1.25: by itself 5.6521, in the vacuum full of rings 5.2678, 0.9320 of it
+  toward a square    wall, k d = 1.50: by itself 6.7722, in the vacuum full of rings 6.2901, 0.9288 of it
