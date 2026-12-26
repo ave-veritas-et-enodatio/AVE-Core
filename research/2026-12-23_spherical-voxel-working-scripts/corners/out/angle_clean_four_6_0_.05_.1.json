@@ -1,0 +1,142 @@
+[
+ {
+  "wrong": 0.0,
+  "home": 1,
+  "count": 0,
+  "signs": 0,
+  "level": -0.4569351693012158
+ },
+ {
+  "wrong": 0.0,
+  "home": 1,
+  "count": 0,
+  "signs": 1,
+  "level": -0.45404742342303733
+ },
+ {
+  "wrong": 0.0,
+  "home": 2,
+  "count": 0,
+  "signs": 0,
+  "level": -0.5237159883957504
+ },
+ {
+  "wrong": 0.0,
+  "home": 2,
+  "count": 0,
+  "signs": 1,
+  "level": -0.5237162476487589
+ },
+ {
+  "wrong": 0.05,
+  "home": 1,
+  "count": 0,
+  "signs": 0,
+  "level": -0.5464538505462957
+ },
+ {
+  "wrong": 0.05,
+  "home": 1,
+  "count": 0,
+  "signs": 1,
+  "level": -0.5423792187756075
+ },
+ {
+  "wrong": 0.05,
+  "home": 2,
+  "count": 0,
+  "signs": 0,
+  "level": -0.4746654793107355
+ },
+ {
+  "wrong": 0.05,
+  "home": 2,
+  "count": 0,
+  "signs": 1,
+  "level": -0.4746490461117219
+ },
+ {
+  "wrong": 0.05,
+  "home": 2,
+  "count": 1,
+  "signs": 0,
+  "level": -0.5585210759988746
+ },
+ {
+  "wrong": 0.05,
+  "home": 2,
+  "count": 1,
+  "signs": 1,
+  "level": -0.557951201138358
+ },
+ {
+  "wrong": 0.05,
+  "home": 2,
+  "count": -1,
+  "signs": 0,
+  "level": -0.5585211036512292
+ },
+ {
+  "wrong": 0.05,
+  "home": 2,
+  "count": -1,
+  "signs": 1,
+  "level": -0.5604566038472999
+ },
+ {
+  "wrong": 0.1,
+  "home": 1,
+  "count": 0,
+  "signs": 0,
+  "level": -0.646656692885135
+ },
+ {
+  "wrong": 0.1,
+  "home": 1,
+  "count": 0,
+  "signs": 1,
+  "level": -0.6410336805433244
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": 0,
+  "signs": 0,
+  "level": -0.4323975777241763
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": 0,
+  "signs": 1,
+  "level": -0.43247311565299845
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": 1,
+  "signs": 0,
+  "level": -0.6089789784833022
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": 1,
+  "signs": 1,
+  "level": -0.604071504345838
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": -1,
+  "signs": 0,
+  "level": -0.6089793130132404
+ },
+ {
+  "wrong": 0.1,
+  "home": 2,
+  "count": -1,
+  "signs": 1,
+  "level": -0.6134217123270359
+ }
+]

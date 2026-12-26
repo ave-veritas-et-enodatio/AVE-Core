@@ -1,17 +1,29 @@
-"""Puts the stored numbers of all runs side by side, one block for each line of the test note, and says which lines hold."""
+"""Puts the stored numbers of all runs side by side, one block for each line of the test notes, and says which lines hold.
+Without a word: section 9CW as first written. co_table.py more: the smallest whole foam, and questions 156 to 159 and 157b to 157f with the flip rule
+(section 9CX). A line that is judged on less than its test note asks for says UNDECIDED and what is missing."""
+import collections
 import glob
+import itertools
 import re
+import sys
 
 import numpy as np
 
 from co_common import FOAMS, KINDS, OUT, load
+from co_settle import connected, shape
 
 JOULE = 1.054571817e-34 * 299792458 / (.383 * 3.5e-29) * .75      # a pair on a seam of the widest voxel, Kelvin's foam
 
 
 def verdict(line, ok, *words):
-    print(f"{line} {'HOLDS' if ok else 'MISSES'}:", *words)
+    """ok: True, False, or None where a run is missing."""
+    print(f"{line} {'HOLDS' if ok else 'UNDECIDED' if ok is None else 'MISSES'}:", *words)
     return ok
+
+
+def gather(pattern):
+    """All stored runs of this name."""
+    return [(f.name, load(f.name)) for f in sorted(OUT.glob(pattern))]
 
 
 def draws():
@@ -119,5 +131,381 @@ def electron():
               f" levels of its long waves over the lowest: {[np.round(r[1], 3).tolist() for r in y['rows']]}")
 
 
+def smallest():
+    """Q1881 to Q1886, the smallest whole foam: five voxels, five corners, four seams at each."""
+    free = [r for e in (2, 4) for r in load(f"smallest_free_{e}.json")["rows"]]
+    verdict("Q1881", len(free) == 8 and all(abs(r["found"] - r["want"]) < 1e-6 for r in free), f"two and four electrons, nothing turning, {len(free)} levels, off by {max(abs(r['found'] - r['want']) for r in free):.0e} at the most")
+    D = {}
+    for f in OUT.glob("smallest_alike_*.json"):
+        r = load(f.name)
+        D.setdefault((r["electrons"], r["A"]), {}).update({x["draw"]: x["above"] for x in r["rows"]})
+    good = {k: (sum(v < 1e-6 for v in d.values()), len(d), max(d.values())) for k, d in sorted(D.items())}
+    tell = lambda k: f"{good[k][0]} of {good[k][1]}"
+    verdict("Q1882", good[2, .3][0] >= 9, "two electrons at A/K 0.3:", tell((2, .3)))
+    verdict("Q1883", good[4, .3][0] >= 9, "it decides, four electrons at A/K 0.3:", tell((4, .3)))
+    verdict("Q1884", good[4, .45][0] >= 4 and good[4, 1.5][0] <= 1, "four electrons:", {f"A/K {A:g}": tell((n, A)) + (f", worst by {good[n, A][2]:.2f}" if good[n, A][2] > 1e-6 else "") for n, A in good if n == 4})
+    rows = sorted((r for f in OUT.glob("smallest_trade*.json") for r in load(f.name)), key=lambda r: r["A"])
+    half = next(r["A"] for r in rows if min(-r["whole unit"], r["no unit"]) < .5)
+    verdict("Q1885", all(r["whole unit"] < 0 < r["no unit"] for r in rows) and .3 < half <= 2, f"first firmness tried with under half of its size: {half:g}; (A, whole unit, no unit)", [(r["A"], round(r["whole unit"], 2), round(r["no unit"], 2)) for r in rows])
+    hold = {r["A"]: r["untied"] for r in load("smallest_hold.json")}
+    verdict("Q1886", abs(hold[0.] - 3) < 1e-6 and 1.5 <= hold[.3] <= 3, "a lit seam whose halves are not tied costs", {f"A/K {A:g}": round(v, 3) for A, v in hold.items()})
+
+
+def adding(mirror):
+    """The endless net from its connected pieces: each brings its level less what its own smaller pieces bring. Squares all + or all -."""
+    rows = [r for f in OUT.glob(f"settle_adding_5_{mirror}_?_?.json") for r in load(f.name)]
+    out = {}
+    for side in ("share", "exclude"):
+        for square in "+-":
+            brings, total = {}, collections.Counter()
+            for r in sorted(rows, key=lambda r: r["seams"]):
+                piece = tuple(tuple(map(tuple, b)) for b in r["piece"])
+                own = r["energy"].get(square, r["energy"].get(""))[side]
+                for k in range(1, len(piece)):
+                    for part in itertools.combinations(piece, k):
+                        if connected(part):
+                            own -= brings[shape(part)]
+                brings[shape(piece)] = own
+                total[r["seams"]] += r["many"] * own
+            out[side, square] = np.cumsum([total[k] for k in sorted(total)])
+    return out
+
+
+def settle():
+    """Q1887 to Q1892, question 156: does the vacuum take up the rule by itself?"""
+    def rows(kind, *keys):
+        for f in sorted(OUT.glob(f"settle_{kind}_*.json")):
+            d = load(f.name)
+            if all(abs(np.mean(d["step"]) - k) < 1e-9 for k in keys):
+                yield d, [(r["share"], r["walls"], d["mirror"]) for r in d["rows"]]
+    box = [d for d, _ in rows("box", .75)]
+    free = box[0]["exclude"]
+    seen = {(r["walls"], r["way"], d["mirror"]): r["share"] for d in [*box, *(d for d, _ in rows("ways", .75))] for r in d["rows"]}
+    low, best = min((v, k) for k, v in seen.items()), np.mean(free["each"])
+    verdict("Q1887", low[0] > best + .05, f"it decides: excluding {best:.4f} (mean over the ways to close), the lowest sharing state {low[0]:.4f} at {low[1]}, {len(seen)} states; higher by {low[0] - best:.3f}")
+    like = {m: min(np.mean([v for (w, _, n), v in seen.items() if (w, n) == (walls, m)]) for walls in {w for w, _, n in seen if n == m}) for m in (1, -1)}
+    print("   Like with like: lowest against lowest", f"{min(free['each']):.4f}, {low[0]:.4f};", "mean over ways to close against the best such mean", f"{best:.4f},", {m: round(float(v), 4) for m, v in like.items()})
+    add = {m: adding(m) for m in (1, -1)}
+    ends = [min(add[m]["share", q][-1] for q in "+-") for m in (1, -1)]
+    verdict("Q1888", all(-1.27 <= x <= -1.10 for x in ends), "it decides: endless net, pieces up to five seams, ends that share", {f"positrons {m:+d}, squares {q}": np.round(add[m]["share", q], 4).tolist() for m in (1, -1) for q in "+-"})
+    print("   This sum is spoiled: ends that share this way single out a direction (signs), and the pieces were counted as if they did not.")
+    x = add[1]["exclude", "+"]
+    verdict("Q1889", abs(x[-1] + 1.3303) <= .05, "the same for ends that exclude, exact -1.3303:", np.round(x, 4).tolist())
+    lead = {}
+    for t in (.5, .85):
+        for d, r in rows("ways", t):
+            lead.setdefault((t, round(float(np.mean(d["exclude"]["each"])), 4)), []).extend(r)
+    verdict("Q1890", len(lead) == 2 and all(min(r)[0] > k[1] for k, r in lead.items()), "other steps, each at its light price:", {f"step {k[0]:g}: excluding {k[1]}": min(r) for k, r in lead.items()})
+    w = [r for f in sorted(OUT.glob("settle_whole_-1_*.json")) for r in load(f.name) if r["price"] == 3]
+    verdict("Q1891", min(r["share"] for r in w) > w[0]["exclude"], f"smallest whole foam, positrons with the other sign: excluding {w[0]['exclude']:.4f}, sharing {min(r['share'] for r in w):.4f}")
+    draws = {}
+    for name, d in gather("settle_uneven_*.json"):
+        got = draws.setdefault(int(name.split("_")[2]), dict(exclude=float(np.mean(d["exclude"]["each"])), share={}))
+        for r in d["rows"]:
+            got["share"][d["mirror"], r["walls"], r["way"]] = r["share"]
+    full = len(draws) == 5 and all(len(x["share"]) == 32 for x in draws.values())
+    good = all(min(x["share"].values()) > x["exclude"] for x in draws.values())
+    verdict("Q1892", good and (full or None), "uneven seams, excluding and the lowest that shares:", {k: (round(x["exclude"], 4), round(min(x["share"].values()), 4), f"{len(x['share'])} of 32 states") for k, x in draws.items()})
+
+
+def curves():
+    """(step, price, what two do at one corner, footprint signs) -> level over the angle, one kind, smallest whole foam."""
+    out = {}
+    for _, c in gather("angle_curve_whole_*.json"):
+        if c.get("mirror", 1) == 1:
+            out.setdefault((c["step"], c["price"], c["own"], tuple(c["signs"])), {}).update((float(k), v) for k, v in c["rows"])
+    return out
+
+
+show = lambda E, n=4: {f"{k:g}": round(v, n) for k, v in sorted(E.items())}
+
+
+def angle():
+    """Q1893 to Q1898, question 157: at which angle of a crossing does the vacuum lie lowest?"""
+    r = load("angle_slope_5.json")
+    slope = [(4 * x["slope"] - x["wide"]) / 3 for x in r]                   # one degree and two degrees on either side, the third power taken out
+    verdict("Q1893", len(r) == 10 and max(map(abs, slope)) < 1e-5 and all(x["bend"] > 0 and abs(x["level"] - x["exclude"]) < 1e-6 for x in r),
+            f"a third of a turn, uneven seams: slope at the most {max(map(abs, slope)):.0e} ({max(abs(x['slope']) for x in r):.0e} with the third power in), bend {min(x['bend'] for x in r):.2f} to {max(x['bend'] for x in r):.2f},",
+            f"level off by {max(abs(x['level'] - x['exclude']) for x in r):.0e}")
+    C, seven = curves(), {0., 30., 60., 90., 120., 150., 180.}
+    minus, plus = ({k[3]: E for k, E in C.items() if k[:3] == (.75, 3., own)} for own in (-1, 1))
+    full = len(minus) == 4 and all(seven <= set(E) for E in minus.values())
+    lowest = [min(E, key=E.get) == 120 for E in minus.values()]
+    lead = [(E[0] - E[120], min(E[90], E[150]) - E[120]) for E in minus.values() if {0., 90., 120., 150.} <= set(E)]
+    verdict("Q1894", all(lowest) and all(a >= .2 and b >= .02 for a, b in lead) and (full or None), f"it decides, smallest whole foam: lowest at a third of a turn in {sum(lowest)} of {len(minus)} classes of footprint signs;",
+            "nought lies higher by", [round(a, 3) for a, _ in lead], ", the better of 90 and 150 by", [round(b, 3) for _, b in lead])
+    for E in minus.values():
+        print("   minus at one corner:", show(E))
+    for E in plus.values():
+        print("   plus at one corner:", show(E))
+    full = len(plus) == 4 and all(seven <= set(E) for E in plus.values())
+    low, best = min((v, k) for E in plus.values() for k, v in E.items()), min(v for E in minus.values() for v in E.values())
+    verdict("Q1895", low[1] == 0 and low[0] > best + .1 and (full or None), f"it decides: with a plus the best is {low[0]:.4f} at {low[1]:g} degrees, {low[0] - best:.3f} above the best with a minus")
+    more = {k[:2]: E for k, E in C.items() if k[:2] != (.75, 3.) and set(k[3]) == {1}}
+    full = len(more) == 3 and all(seven - {30.} <= set(E) for E in more.values())
+    for k, E in more.items():
+        print(f"   first class, step {k[0]:g}, price {k[1]:g}:", show(E))
+    for k, E in C.items():
+        if k[:2] != (.75, 3.) and set(k[3]) != {1}:
+            print(f"   No line: another class, step {k[0]:g}, price {k[1]:g}:", show(E))
+    verdict("Q1896", all(min(E, key=E.get) == 120 for E in more.values()) and (full or None), "other steps and prices, first class")
+    clean = collections.defaultdict(dict)                   # the lowest over the classes of footprint signs, for each part r that goes the wrong way round
+    for file, d in gather("angle_clean_*.json"):
+        for x in d:
+            key = (x["home"], x["wrong"])
+            clean[tuple(file[:-5].split("_")[2:4])][key] = min(x["level"], clean[tuple(file[:-5].split("_")[2:4])].get(key, 0.))
+    for (net, price), E in clean.items():
+        lead = [(r, E[1, r] - E[2, r]) for r in sorted({r for _, r in E})]
+        level = [a + (b - a) * u / (u - v) for (a, u), (b, v) in zip(lead, lead[1:]) if u > 0 >= v]
+        print(f"   No line: a click that can go the wrong way round, {net}, price {price}: home after one full turn lies higher by", {r: round(x, 4) for r, x in lead}, "; level at", [round(r, 3) for r in level])
+    r = load("angle_kinds_24.json")
+    verdict("Q1897", r[-1]["firm"] >= 10, "Kelvin's foam, 24 kinds, pairs a radian squared a corner:", {f"box of {x['L']}": f"{x['firm']:.1f} = {x['kinds']} x {x['loss']:.3f} - {x['win']:.2f}" for x in r}, f"; level at {r[-1]['win'] / r[-1]['loss']:.1f} kinds")
+    one, two = ([x for _, d in gather(f"angle_wall_{k}_3_1.5.json") for x in d] for k in (1, 2))
+    verdict("Q1898", len(two) == 4 and all(b["bend"] > 2 * a["bend"] for a, b in zip(one, two)) if two else None, "one wall, bend with one kind and with two:", [(a["price"], round(a["bend"], 3), round(b["bend"], 3)) for a, b in zip(one, two)])
+
+
+def crossing(rows):
+    """The highest price at which one electron more costs nothing, and the deepest it gets."""
+    r = sorted((x["price"], x["electron"]) for x in rows)
+    light = [a + (b - a) * u / (u - v) for (a, u), (b, v) in zip(r, r[1:]) if u * v < 0]
+    return max(light) if light else None, min(e for _, e in r)
+
+
+def room():
+    """Q1899 and Q1984 to Q1994, questions 158 and 159: one end only at a corner, or a price for the second."""
+    d = load("angle_apart_kelvin.json")
+    off = max(abs(E - w) for _, E, w in d["rows"])
+    verdict("Q1899", len(d["rows"]) == 16 and off < 1e-6, f"room for one, Kelvin's voxel, all {len(d['rows'])} sets of wall signs at a third of a turn: off by {off:.0e} from ends that exclude, worked without parts")
+
+    def best(net, step, price, second="one"):
+        rows = [r for name, d in gather(f"room_best_{net}_{step}_{price}_{second}*.json") for r in d]
+        third = min(r["energy"] for r in rows if r["turned"])
+        return third, {m: min(r["energy"] for r in rows if not r["turned"] and r["mirror"] == m) for m in (1, -1)}, rows
+    third, nought, rows = best("kelvin", ".75", "3")
+    verdict("Q1984", min(nought.values()) - third >= .02, f"it decides: Kelvin's voxel, {sum(r['turned'] for r in rows)} sets of signs: a third of a turn {third:.4f}, nought", {f"positrons {m:+d}": round(v, 4) for m, v in nought.items()})
+    other = {k: best("kelvin", *k)[:2] for k in ((".5", "2"), (".85", "3.4"), (".75", "2"), (".75", "4.5"))}
+    verdict("Q1985", all(min(n.values()) > a for a, n in other.values()), {f"step {k[0]}, price {k[1]}": (round(a, 4), round(min(n.values()), 4)) for k, (a, n) in other.items()})
+    drawn = {name.split("_")[2][:-5]: {float(k): v for k, v in d["rows"]} for name, d in gather("angle_drawn_*.json")}
+    verdict("Q1986", len(drawn) == 5 and all(min(E, key=E.get) == 120 for E in drawn.values()), "uneven seams:", {k: show(E) for k, E in drawn.items()})
+    lot = [{float(k): v for k, v in d["rows"]} for _, d in gather("angle_room_ports_.75_3_*.json")]
+    verdict("Q1987", all(min(E, key=E.get) == 120 for E in lot) and (len(lot) == 2 or None), "net of four ports, signs by lot:", [show(E) for E in lot])
+    light = {net: [r for _, d in gather(f"room_light_{net}_.75_one_*.json") for r in d] for net in ("kelvin", "ports", "ports4", "ports6", "ports10")}
+    least = {net: min(r["electron"] for r in light[net] if -2 <= r["price"] <= 6) for net in ("kelvin", "ports")}
+    verdict("Q1988", min(least.values()) >= .5, "it decides: one electron more with room for one, the least it costs at any price from -2 to 6:", {k: round(v, 3) for k, v in least.items()}, "; light at price", {k: round(crossing(light[k])[0], 3) for k in least})
+    cost = {c: [r for _, d in gather(f"room_light_kelvin_.75_{c}_*.json") for r in d] for c in (1, 2, 4, 8)}
+    found = {c: crossing(r) for c, r in cost.items() if r}
+    verdict("Q1989", found[1][0] is not None and found[8][0] is None if 1 in found and 8 in found else None, "a cost for the second end, light price and deepest:", {c: (a and round(a, 3), round(b, 3)) for c, (a, b) in found.items()},
+            {c: [(r["price"], round(r["electron"], 3)) for r in x] for c, x in cost.items() if x})
+    some = [(name, {t: min(r["energy"] for r in d if r["turned"] == t) for t in (True, False)}) for name, d in gather("room_some_kelvin_*.json")]
+    verdict("Q1990", any(x[True] < x[False] for _, x in some) if some else None, "it decides: at the light price, a third of a turn and nought:", {name[17:-5]: (round(x[True], 4), round(x[False], 4)) for name, x in some})
+    ports = {x: best("ports", ".75", x) for x in ("3", ".553")}
+    verdict("Q1991", all(min(n.values()) - a >= .02 for a, n, _ in ports.values()), "it decides: net of four ports, eight corners:", {f"price {x}": (f"{sum(r['turned'] for r in rows)} sets", round(a, 5), {m: round(v, 5) for m, v in n.items()}) for x, (a, n, rows) in ports.items()})
+    runs = {name.split("_")[2]: d for name, d in gather("room_runs_*.json")}
+    heavy = {}
+    for net, d in runs.items():
+        rest = np.mean([r["electron"] for r in d if r["wave"] == 0])
+        heavy[net] = {w: [round(float(r["electron"] - rest) / w, 3) for r in d if r["wave"] == w] for w in sorted({r["wave"] for r in d if r["wave"]})}
+    flat = [x for h in heavy.values() for y in h.values() for x in y]
+    verdict("Q1992", all(max(sum(h.values(), [])) < 1.1 * min(sum(h.values(), [])) for h in heavy.values()) and 2 / 3 <= min(flat) and max(flat) <= 4 / 3, "it decides: the electron's level over its wave number, three ways round, free 4/3:", heavy)
+    size = {net: crossing(light[net]) for net in ("ports4", "ports6", "ports", "ports10")}
+    verdict("Q1993", all(a is not None for a, _ in size.values()) and size["ports10"][1] > size["ports6"][1], "light price and deepest over the size of the box:", {k: (round(a, 3), round(b, 3)) for k, (a, b) in size.items()})
+    pattern = {}
+    for r in ports[".553"][2]:
+        if r["turned"]:
+            pattern.setdefault(r["walls"], []).append(r["energy"])
+    mean, low = np.mean([v for p in pattern.values() for v in p]), min(np.mean(p) for p in pattern.values())
+    verdict("Q1994", 24 * (mean - low) >= .3, f"24 kinds, {len(pattern)} patterns of rings: the best lies {24 * (mean - low):.2f} pairs a corner under the mean of all")
+
+
+def windings():
+    """Q1995 to Q1999, question 157b: four windings at right angles, and very many kinds."""
+    r = load("windings_check.json")
+    off = max(abs(x["half"] - y) for x in r for y in x["windings"])
+    verdict("Q1995", len(r) == 10 and off < 1e-6, f"four windings against the half unit, one wall, uneven seams: off by {off:.0e}")
+    many = lambda box: {x["angle"]: x["level"] for _, d in gather(f"windings_many_{box}_.75_3_*.json") for x in d}
+    big = {box: many(box) for box in ("foam2", "ports2")}
+    verdict("Q1996", all(min(E, key=E.get) == 120 and E[0] - E[120] >= .8 for E in big.values()), "it decides, very many kinds:", {box: show(E) for box, E in big.items()})
+    print("   smaller boxes:", {box: show(E) for box, E in ((b, many(b)) for b in ("foam1", "ports1")) if E})
+    best = {"four": {}, "whole": {}}
+    for _, c in gather("angle_curve_*.json"):
+        if (c["step"], c["price"], c["own"], c.get("mirror", 1)) == (.75, 3., -1, 1):
+            for k, v in c["rows"]:
+                best[c["piece"]][k] = min(v, best[c["piece"]].get(k, 9.))
+    pieces = {}
+    for piece, one in best.items():
+        E = {}
+        for _, d in gather(f"windings_many_{piece}_.75_3_*.json"):
+            for x in d:
+                E[x["angle"]] = min(x["level"], E.get(x["angle"], 9.))
+        pieces[piece] = {k: (round(one[k], 4), round(E[k], 4)) for k in sorted(set(one) & set(E))}
+    verdict("Q1997", all(b >= a - 1e-4 and (k != 120 or abs(a - b) < 1e-4) for E in pieces.values() for k, (a, b) in E.items()) and (all(len(E) >= 7 for E in pieces.values()) or None), "one kind and very many:", pieces)
+    turned = {}
+    for _, d in gather("windings_mirrored_*.json"):
+        for x in d:
+            turned.setdefault((x["piece"], x["signs"]), {})[tuple(x["back"])] = {float(k): v for k, v in x["level"].items()}
+    ok = all(min(v for E in x.values() for v in E.values()) >= min(E[120.] for E in x.values()) - 1e-5 for x in turned.values())
+    verdict("Q1998", ok and (bool(turned) or None), "one kind, mirrored corners: with three seams at a corner they can't differ, so the line is empty as written. Four seams, the smallest whole foam:",
+            {str(b): show(E) for (p, _), x in turned.items() if p == "whole" for b, E in x.items()})
+    one, two = ([x for _, d in gather(f"angle_wall_{k}_3_1.5.json") for x in d] for k in (1, 2))
+    lots = {(x["signs"], price, x["angle"]): x["level"] for price in ("3", "1.5") for _, d in gather(f"windings_many_wall_.75_{price}_*.json") for x in d}
+    rows = [(price, k, one[i]["level"][k], two[i]["level"][k] / 2, lots.get((str(i % 2), "3" if price == 3 else "1.5", float(k)))) for i, price in enumerate(x["price"] for x in one) for k in one[i]["level"]] if two else []
+    verdict("Q1999", all(a <= b + 1e-4 and (c is None or b <= c + 1e-4) for _, _, a, b, c in rows) if rows else None, "one wall, for each kind (price, angle, one kind, two, very many):", [(p_, k, round(a, 4), round(b, 4), c and round(c, 4)) for p_, k, a, b, c in rows])
+
+
+def flip():
+    """Grant's flip rule and the 90 degrees, no line fixed; then Q2400 to Q2404, question 157c."""
+    for name, d in gather("flip_rule_*.json"):
+        off = {rule: max(max(abs(np.array(x["levels"]) - x["exclude"])) for x in d if x["rule"] == rule and len(x["levels"])) for rule in ("all", "seams", "none")}
+        print(f"The flip rule on {name[10:-5]}, 0, 2 and 4 electrons more, six levels each: apart from ends that exclude by", {k: f"{v:.0e}" if v < 1e-5 else f"{v:.2f}" for k, v in off.items()}, "(which switches count)")
+    g = load("flip_gearing.json")
+    third = next(x for x in g[:-1] if x["angle"] == 120)
+    print(f"The gearing: a third of a turn for each crossing, in by one seam and out by another: {min(third['turned']):.3f} to {max(third['turned']):.3f} degrees, axes at right angles to {np.abs(np.triu(np.array(third['axes']) @ np.array(third['axes']).T, 1)).max():.0e};",
+          f"two such in the other order {g[-1]['other_order']:.3f} degrees apart; the axis {g[-1]['wall_and_axis']:.1f} degrees off the wall's own")
+    for x in load("flip_loops.json"):
+        print(f"The loops, {x['net']}, {x['walls']} rings: all have definite signs at once at", [k for k, v in x["misfit"].items() if v < 1e-9], "degrees")
+    print("A corner that is its own mirror image, half a unit with one round and one pointing state, off by:", {k: f"{v:.0e}" for k, v in load("flip_nohand.json")[0].items()})
+    print("Whole walls instead of seams:", {f"{x['foam']}, {x['voxels']} voxels": f"{x['odd']} of {x['walls']} walls odd, " + ("possible" if x["clash"] == 0 else "not possible") for x in load("flip_walls.json")})
+
+    def by(piece, step, price, own):
+        out = {}
+        for _, d in gather(f"flip_kinds_{piece}_*.json"):
+            for x in d:
+                if (x["step"], x["price"], x["own"]) == (step, price, own):
+                    out[x["one_turn"]] = (x["levels"][0], len(x["levels"]))
+        return dict(sorted(out.items()))
+    up = lambda E, way: all(way * (E[b][0] - E[a][0]) > 0 for a, b in zip(list(E), list(E)[1:]))
+    whole = by("whole", .75, 3., -1)
+    flat = {s: E[0.] for (t, x, own, s), E in curves().items() if (t, x, own) == (.75, 3., -1) and 0. in E}
+    if flat:
+        whole[5] = (min(flat.values()), len(flat))
+    base = whole.get(0, (-1.3407,))[0]
+    verdict("Q2400", all(E[0] - base >= .05 for k, E in whole.items() if k) and (set(range(6)) <= set(whole) or None), "it decides, smallest whole foam, so many corners that come home after one full turn: lowest level, sets of signs:", {k: (round(E, 4), n) for k, (E, n) in whole.items()})
+    verdict("Q2401", up(whole, 1) and (set(range(6)) <= set(whole) or None), "each further one raises it")
+    E = by("four", .75, 3., 1)
+    verdict("Q2402", up(E, -1) if len(E) == 5 else None, "four corners, a plus for two different ends at one corner:", {k: round(v[0], 4) for k, v in E.items()})
+    rows = {(t, x): by("four", t, x, -1) for t, x in ((.75, 3.), (.5, 2.), (.85, 3.4), (.75, 6.), (.75, 1.5))}
+    verdict("Q2403", all(up(E, 1) for E in rows.values()) and (all(len(E) == 5 for E in rows.values()) or None), "four corners, minus, (step, price):", {k: [round(v[0], 4) for v in E.values()] for k, E in rows.items()})
+    draws = {name[11:-5]: {tuple(x["home"]): x["level"] for x in d} for name, d in gather("flip_drawn_*.json")}
+    least = {k: min(E[tuple(sorted(h + (c,)))] - E[h] for h in E for c in range(4) if c not in h) for k, E in draws.items()}
+    verdict("Q2404", all(v > 0 for v in least.values()) and (len(draws) == 3 or None), "uneven seams, all sixteen patterns: the least that one more corner of that kind raises the level:", {k: round(v, 4) for k, v in least.items()})
+
+
+def gate():
+    """Q2405 to Q2410, questions 157d and 157e: the flip rule as a plain gate, whose bit at each corner counts a plus or a minus for good."""
+    def by(piece, plain=False, mirror=1, step=.75, price=3.):
+        out = {}
+        for _, d in gather(f"flip_gate_{piece}_*.json"):
+            for x in d:
+                if (x["step"], x["price"], x.get("plain", False), x.get("mirror", 1)) == (step, price, plain, mirror):
+                    out[x["plus"]] = x["level"]
+                    if not plain and mirror > 0:
+                        out.setdefault(0, x["exclude"])                                 # the same thing: all minus are ends that exclude (checked where both are there)
+        return dict(sorted(out.items()))
+    show = lambda E: {k: round(v, 4) for k, v in E.items()}
+    up = lambda E: all(E[b] > E[a] for a, b in zip(list(E), list(E)[1:]))
+    whole = by("whole")
+    full = set(range(6)) <= set(whole) or None
+    verdict("Q2405", all(v - whole[0] >= .02 for k, v in whole.items() if k) and full if whole else None, "it decides, smallest whole foam, the bit counts a plus at so many corners:", show(whole))
+    verdict("Q2406", up(whole) and full if whole else None, "each further one raises it")
+    draws = {}
+    for name, d in gather("flip_gate_drawn_*.json"):
+        for x in d:
+            if x.get("mirror", 1) > 0:
+                draws.setdefault((x.get("plain", False), int(re.search(r"drawn_(\d+)", name).group(1))), {})[tuple(x["home"])] = x["level"]
+    ends = {k: (min(E, key=E.get), round(E[()], 4), round(E[0, 1, 2, 3], 4)) for k, E in draws.items()}
+    halves, plain = ({d: E for (p, d), E in ends.items() if p == q} for q in (False, True))
+    least = {d: min(E[tuple(sorted(h + (c,)))] - E[h] for h in E for c in range(4) if c not in h) for (p, d), E in draws.items() if not p}
+    verdict("Q2407", all(v > 0 for v in least.values()) and (len(least) == 3 or None), "uneven seams, all sixteen patterns: the least that one more plus raises the level:", {k: round(v, 4) for k, v in least.items()},
+            "; draw, lowest pattern, all minus, all plus:", halves)
+    print("   other pieces:", {piece: show(by(piece)) for piece in ("four", "ports4")}, "; positrons with the other sign, four corners:", show(by("four", mirror=-1)))
+    bare = by("whole", plain=True)
+    verdict("Q2408", bare[0] - bare[5] >= .02 if {0, 5} <= set(bare) else None, "it decides, a crossing counts nothing beside the gate, smallest whole foam:", show(bare))
+    verdict("Q2409", all(E[1] < E[2] for E in halves.values()) and all(E[1] > E[2] for E in plain.values()) and (len(halves) == len(plain) == 3 or None), "uneven seams, crossings count nothing, draw, lowest pattern, all minus, all plus:", plain)
+    a, b = by("ports4"), by("ports4", plain=True)
+    verdict("Q2410", all(abs(a[k] - b[k]) < 1e-4 for k in (0, 4)) if {0, 4} <= set(a) & set(b) else None, "even rings only, quarter cycles and none:", show(a), show(b))
+    print("   crossings count nothing, four corners:", show(by("four", plain=True)), "; positrons with the other sign:", show(by("four", plain=True, mirror=-1)))
+
+
+def summed(rows, key):
+    """An endless net from its connected pieces up to one seam, two seams and so on. key: which stored level of a piece; its pairs are (this way, exclusion)."""
+    brings, total = {}, collections.defaultdict(lambda: np.zeros(2))
+    for r in sorted(rows, key=lambda r: len(r["piece"])):
+        piece = tuple(tuple(map(tuple, b)) for b in r["piece"])
+        own = np.array(r["energy"].get(key, r["energy"].get(key.strip("+-"))))
+        for k in range(1, len(piece)):
+            for part in itertools.combinations(piece, k):
+                if connected(part):
+                    own = own - brings[shape(part)]
+        brings[shape(piece)] = own
+        total[len(piece)] += r["many"] * own
+    return np.cumsum([total[k] for k in sorted(total)], 0)
+
+
+def signs():
+    """Q2411 to Q2418, question 157f: the ways to count that single out no direction. File names have p for + and m for a doubled -."""
+    def stored(pattern, other=False):
+        return [r for name, d in gather(pattern) if name.endswith("_other.json") == other for r in d]
+    exact = {(x["net"], x["price"]): x["level"][-1] for x in stored("signs_exact_*.json")}
+    lead = {}
+    for other, (net, shapes, most), way in itertools.product((False, True), (("kelvin", 81, 5), ("ports", 36, 5), ("kelvin", 24, 4), ("ports", 0, 4)), ("p-p", "mmp", "pmm")):
+        rows = stored(f"signs_pieces_{net}_{way}_{most}_*.json", other)
+        if not rows or len(rows) < shapes:
+            continue
+        for x in (3., 6.):
+            got = {square: summed(rows, f"{x:g}{square}") for square in ("+-" if net == "kelvin" else "+")}
+            square = min(got, key=lambda q: got[q][-1, 0])
+            E = got[square][:, 0]
+            lead[net, x, way, other, most] = (E[-1] - exact[net, x], abs(E[-1] - E[-2]))
+            print(f"   {net}, price {x:g}: ({rows[0]['way']})" + (", positrons with the other sign" if other else "") + f", squares {square}, up to 1, 2, ... seams {np.round(E, 4).tolist()}; exclusion {exact[net, x]:.4f}, by the same pieces {[round(float(v[-1, 1]), 4) for v in got.values()]}; higher by {lead[net, x, way, other, most][0]:.4f}, the last pieces bring {lead[net, x, way, other, most][1]:.4f}")
+
+    def get(net, x, least, last=False, other=False):
+        a = lead.get((net, x, "p-p", other, 5))
+        return a and a[0] >= least and (not last or a[1] < a[0])
+    verdict("Q2411", get("kelvin", 3., .10), "it decides: the endless Kelvin foam, a light electron")
+    verdict("Q2412", get("kelvin", 6., .02, True), "the same, twice the price")
+    base = min(x["exclude"] for _, d in gather("flip_gate_whole_.75_3_*.json") for x in d)
+
+    def whole(line, least, other, words):
+        low = {way: [x["level"] for x in stored(f"signs_ends_whole_{way}_*.json", other)] for way in ("mmp", "pmm", "p-p")}
+        ok = all(min(v) - base >= least for v in low.values() if v) and (all(len(v) == 64 for v in low.values()) or None)
+        verdict(line, ok, f"smallest whole foam, exclusion {base:.4f}, lowest of so many sets of ring signs{words}:", {w.replace("p", "+").replace("m", "-"): (round(min(v), 4), len(v)) for w, v in low.items() if v})
+    whole("Q2413", .05, False, "")
+    box = [x["level"] for x in stored("signs_ends_kelvin_p-p_*.json")]
+    verdict("Q2414", min(box) >= -1.3113 + .05 and (len(box) == 32 or None) if box else None, "Kelvin's voxel closed on itself, exclusion -1.3113 on the mean:", f"{min(box):.4f} to {max(box):.4f} of {len(box)}" if box else "")
+    pair = [get("ports", 3., .10), get("ports", 6., .02)]
+    verdict("Q2415", None if None in pair else all(pair), "the endless net of four ports")
+    mix = {name[12:-5]: {tuple(x["home"]): x["level"] for x in d} for name, d in gather("signs_mixed_*.json")}
+    verdict("Q2416", all(min(E, key=E.get) == () for E in mix.values()) and (len(mix) == 4 or None), "four corners, (---) and (+-+) mixed: all (---), the lowest with one, two, three (+-+) and all:",
+            {k: [round(min(v for h, v in E.items() if len(h) == n), 4) for n in range(5)] for k, E in mix.items()})
+    pair = [get("kelvin", 3., .05, other=True), get("kelvin", 6., .01, other=True)]
+    verdict("Q2417", None if None in pair else all(pair), "it decides: the endless Kelvin foam, positrons with the other sign")
+    whole("Q2418", .03, True, ", positrons with the other sign")
+    for name, d in gather("signs_eight_*.json"):
+        print(f"   all eight ways, {name[12:-5]}:", {x["way"]: round(x["level"], 4) for x in d})
+    for name, d in gather("signs_turned_*.json"):
+        print(f"   turned against up and down, {name[13:-5]}: moves by", {x["way"]: f"{np.ptp(x['levels']):.0e}" for x in d})
+    off = collections.defaultdict(list)
+    for x in stored("signs_costly_*.json") + stored("signs_costly_*.json", True):
+        t = x["step"]
+        if "way" in x:
+            a, b, c = ("+-".index(k) for k in x["way"])
+            each = 8 if (a == 1) == (x["mirror"] == 1) else 4
+            off["ways"] += [abs(x[k] - (7 + 6 * (a != b) + 12 * (a != c) - each * t * t)) for k in ("corner", "kelvin")]
+            sides = 2 + 4 * t * t if x["mirror"] == 1 else 2 - 4 * t * t
+            off["flat four-sided rings"].append(abs(x["square"]["flat"] + (sides if a == 1 else -sides)))
+            off["three-sided rings"] += [abs(E + 3 * t * s * (a == 1 and x["mirror"] == 1)) for E, s in zip(x["three"], (1, -1))]
+        else:
+            off["angles"].append(abs(x["corner"] - (7 - (6 + 2 * x["mirror"]) * t * t) - (18 + 4 * x["mirror"] * t * t) * ((1 + 2 * np.cos(np.radians(x["angle"]))) / 3) ** 2))
+    print("   a costly electron, off the formulas by hand:", {k: f"{max(v):.0e} in {len(v)}" for k, v in off.items()})
+    for x in stored("signs_star_*.json") + stored("signs_star_*.json", True):
+        print(f"   one corner with its four seams in full, ({x['way']})" + (", positrons with the other sign" if x["mirror"] < 0 else "") + f", prices {', '.join(x['prices'])}: {np.round(x['full'], 3).tolist()}, by single seams and pairs of them {x['sum']:.3f}")
+    print("   No line: do electrons and positrons step alike by choice? Exclusion, alike and with the other sign:",
+          {f"{x['net']}, price {x['price']:g}": (round(exact[x["net"], x["price"]], 4), round(x["level"][-1], 4)) for x in stored("signs_exact_*.json", True)},
+          "; the other sign on one, two, three of a corner's four seams:", {f"price {x['price']:g}": np.round(x["some"], 4).tolist() for x in stored("signs_exact_*.json", True) if "some" in x})
+
+
 if __name__ == "__main__":
-    rule(), few(draws()), vacuum(), third(), electron()
+    if sys.argv[1:] == ["more"]:
+        smallest(), settle(), angle(), room(), windings(), flip(), gate(), signs()
+    else:
+        rule(), few(draws()), vacuum(), third(), electron()

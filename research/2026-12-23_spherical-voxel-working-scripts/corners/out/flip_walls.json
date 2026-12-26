@@ -1,0 +1,38 @@
+[
+ {
+  "foam": "kelvin",
+  "voxels": 16,
+  "walls": 112,
+  "odd": 0,
+  "groups": 3,
+  "seams": 192,
+  "clash": 0
+ },
+ {
+  "foam": "1",
+  "voxels": 54,
+  "walls": 401,
+  "odd": 200,
+  "groups": 1,
+  "seams": 694,
+  "clash": 694
+ },
+ {
+  "foam": "2",
+  "voxels": 54,
+  "walls": 405,
+  "odd": 204,
+  "groups": 1,
+  "seams": 702,
+  "clash": 702
+ },
+ {
+  "foam": "3",
+  "voxels": 54,
+  "walls": 399,
+  "odd": 200,
+  "groups": 1,
+  "seams": 690,
+  "clash": 690
+ }
+]

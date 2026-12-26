@@ -1,0 +1,66 @@
+[
+ {
+  "piece": "four",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": true,
+  "way": "---",
+  "level": -0.9873282752856223
+ },
+ {
+  "piece": "four",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": true,
+  "way": "--+",
+  "level": -0.830154122693987
+ },
+ {
+  "piece": "four",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": true,
+  "way": "-+-",
+  "level": -0.8896363596305209
+ },
+ {
+  "piece": "four",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": true,
+  "way": "-++",
+  "level": -0.7805006269967774
+ },
+ {
+  "piece": "four",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": true,
+  "way": "+--",
+  "level": -0.858267295777301
+ },
+ {
+  "piece": "four",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": true,
+  "way": "+-+",
+  "level": -0.9753546105664462
+ },
+ {
+  "piece": "four",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": true,
+  "way": "++-",
+  "level": -0.8991449345535957
+ },
+ {
+  "piece": "four",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": true,
+  "way": "+++",
+  "level": -1.06164737375561
+ }
+]

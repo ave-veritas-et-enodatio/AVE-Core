@@ -1,0 +1,24 @@
+[
+ {
+  "piece": "whole",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": true,
+  "mirror": 1,
+  "plus": 0,
+  "states": 11824384,
+  "level": -1.2428532165260813,
+  "exclude": -1.340709424590979
+ },
+ {
+  "piece": "whole",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": true,
+  "mirror": 1,
+  "plus": 5,
+  "states": 11824384,
+  "level": -1.5279364202407604,
+  "exclude": -1.340709424590979
+ }
+]

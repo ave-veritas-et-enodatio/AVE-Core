@@ -1,0 +1,108 @@
+Q1887 MISSES: it decides: excluding -1.3113 (mean over the ways to close), the lowest sharing state -1.2828 at ('+++++++', 4, -1), 94 states; higher by 0.029
+   Like with like: lowest against lowest -1.4347, -1.2828; mean over ways to close against the best such mean -1.3113, {1: -1.2209, -1: -1.2386}
+Q1888 MISSES: it decides: endless net, pieces up to five seams, ends that share {'positrons +1, squares +': [-1.3346, -1.142, -1.3691, -0.5774, -3.1411], 'positrons +1, squares -': [-1.3346, -1.142, -1.3691, -0.7052, -3.1922], 'positrons -1, squares +': [-1.2669, -1.219, -1.3942, -0.7506, -3.0134], 'positrons -1, squares -': [-1.2669, -1.219, -1.3942, -0.7463, -3.0109]}
+   This sum is spoiled: ends that share this way single out a direction (signs), and the pieces were counted as if they did not.
+Q1889 HOLDS: the same for ends that exclude, exact -1.3303: [-1.2982, -1.2475, -1.2562, -1.3137, -1.302]
+Q1890 HOLDS: other steps, each at its light price: {'step 0.5: excluding -1.6949': (-1.5978538634634292, '+++++++', -1), 'step 0.85: excluding -1.1996': (-1.1866522025692514, '+++++++', -1)}
+Q1891 HOLDS: smallest whole foam, positrons with the other sign: excluding -1.3407, sharing -1.2525
+Q1892 HOLDS: uneven seams, excluding and the lowest that shares: {0: (-1.3005, -1.2713, '32 of 32 states'), 1: (-1.2631, -1.2363, '32 of 32 states'), 2: (-1.4571, -1.4157, '32 of 32 states'), 3: (-1.1211, -1.1124, '32 of 32 states'), 4: (-1.4306, -1.3975, '32 of 32 states')}
+Q1893 HOLDS: a third of a turn, uneven seams: slope at the most 1e-08 (3e-05 with the third power in), bend 0.31 to 0.43, level off by 9e-14
+Q1894 MISSES: it decides, smallest whole foam: lowest at a third of a turn in 4 of 4 classes of footprint signs; nought lies higher by [0.387, 0.351, 0.365, 0.399] , the better of 90 and 150 by [0.031, 0.014, 0.01, 0.034]
+   minus at one corner: {'0': -0.954, '30': -1.013, '60': -1.144, '90': -1.2896, '120': -1.3407, '150': -1.3098, '180': -1.265}
+   minus at one corner: {'0': -0.9551, '30': -1.0169, '60': -1.1373, '90': -1.2701, '120': -1.306, '150': -1.2923, '180': -1.2692}
+   minus at one corner: {'0': -0.9414, '30': -0.9993, '60': -1.1381, '90': -1.2714, '120': -1.306, '150': -1.2961, '180': -1.2741}
+   minus at one corner: {'0': -0.9421, '30': -0.9996, '60': -1.1354, '90': -1.2834, '120': -1.3407, '150': -1.3069, '180': -1.275}
+   plus at one corner: {'0': -1.1955, '30': -1.1724, '60': -1.084, '90': -1.0226, '120': -0.9916, '150': -1.0118, '180': -1.0164}
+   plus at one corner: {'0': -1.1967, '30': -1.1761, '60': -1.0891, '90': -1.0167, '120': -0.9873, '150': -1.0046, '180': -1.0176}
+   plus at one corner: {'0': -1.1728, '30': -1.1476, '60': -1.0793, '90': -1.0181, '120': -0.9873, '150': -1.008, '180': -1.021}
+   plus at one corner: {'0': -1.1764, '30': -1.1497, '60': -1.0768, '90': -1.0185, '120': -0.9916, '150': -1.0102, '180': -1.0212}
+Q1895 HOLDS: it decides: with a plus the best is -1.1967 at 0 degrees, 0.144 above the best with a minus
+   first class, step 0.5, price 2: {'0': -1.1649, '60': -1.4342, '90': -1.6469, '120': -1.7328, '150': -1.6746, '180': -1.6086}
+   first class, step 0.75, price 6: {'0': -0.5898, '60': -0.6413, '90': -0.6738, '120': -0.6782, '150': -0.68, '180': -0.6736}
+   first class, step 0.85, price 3.4: {'0': -0.8881, '60': -1.0571, '90': -1.1847, '120': -1.226, '150': -1.2023, '180': -1.1644}
+   No line: another class, step 0.75, price 6: {'90': -0.6803, '120': -0.6973, '150': -0.6841}
+   No line: another class, step 0.75, price 6: {'90': -0.6802, '120': -0.6973, '150': -0.6841}
+   No line: another class, step 0.75, price 6: {'90': -0.6722, '120': -0.6782, '150': -0.6805}
+Q1896 MISSES: other steps and prices, first class
+   No line: a click that can go the wrong way round, four, price 3: home after one full turn lies higher by {0.0: 0.2579, 0.1: 0.1199, 0.2: -0.0023, 0.25: -0.0625} ; level at [0.198]
+   No line: a click that can go the wrong way round, four, price 6: home after one full turn lies higher by {0.0: 0.0668, 0.05: 0.014, 0.1: -0.0332} ; level at [0.065]
+Q1897 HOLDS: Kelvin's foam, 24 kinds, pairs a radian squared a corner: {'box of 2': '18.5 = 24 x 1.335 - 13.57', 'box of 3': '18.5 = 24 x 1.336 - 13.56'} ; level at 10.2 kinds
+Q1898 HOLDS: one wall, bend with one kind and with two: [(3.0, 0.085, 0.26), (3.0, 0.085, 0.284), (1.5, 0.286, 0.681), (1.5, 0.286, 0.682)]
+Q1899 HOLDS: room for one, Kelvin's voxel, all 16 sets of wall signs at a third of a turn: off by 3e-08 from ends that exclude, worked without parts
+Q1984 HOLDS: it decides: Kelvin's voxel, 128 sets of signs: a third of a turn -1.0149, nought {'positrons +1': -0.9226, 'positrons -1': -0.9472}
+Q1985 HOLDS: {'step .5, price 2': (-1.1713, -1.0961), 'step .85, price 3.4': (-0.9612, -0.8977), 'step .75, price 2': (-1.2244, -1.1465), 'step .75, price 4.5': (-0.7879, -0.7351)}
+Q1986 HOLDS: uneven seams: {'0': {'0': -1.0007, '60': -1.0545, '90': -1.0964, '120': -1.1179, '150': -1.0976, '180': -1.0717}, '1': {'0': -0.8674, '60': -0.9195, '90': -0.96, '120': -0.9806, '150': -0.9614, '180': -0.9365}, '2': {'0': -0.8655, '60': -0.9162, '90': -0.9563, '120': -0.9766, '150': -0.9576, '180': -0.9324}, '3': {'0': -0.8657, '60': -0.9173, '90': -0.9568, '120': -0.977, '150': -0.9581, '180': -0.9348}, '4': {'0': -0.8863, '60': -0.9377, '90': -0.9779, '120': -0.9984, '150': -0.9792, '180': -0.9543}}
+Q1987 MISSES: net of four ports, signs by lot: [{'0': -0.9106, '90': -0.9355, '120': -0.9415, '150': -0.9357}, {'0': -0.9142, '90': -0.9328, '120': -0.9317, '150': -0.9336}]
+Q1988 MISSES: it decides: one electron more with room for one, the least it costs at any price from -2 to 6: {'kelvin': -0.579, 'ports': -0.392} ; light at price {'kelvin': 1.377, 'ports': 0.553}
+Q1989 MISSES: a cost for the second end, light price and deepest: {1: (1.837, -0.091), 2: (1.803, -0.07), 4: (1.746, -0.29), 8: (1.662, -0.429)} {1: [(1.7, -0.091), (2.1, 0.175), (2.5, 0.462), (2.9, 0.764)], 2: [(1.7, -0.07), (2.1, 0.201), (2.5, 0.49), (2.9, 0.794)], 4: [(1.3, -0.29), (1.7, -0.032), (2.1, 0.244), (2.5, 0.536)], 8: [(1.0, -0.429), (1.5, -0.112), (2.0, 0.233)]}
+Q1990 MISSES: it decides: at the light price, a third of a turn and nought: {'.75_1.662_8_3,7_ppppppp_mmmpppp': (-1.3403, -1.5231), '.75_1.747_4_3,7_ppppppp_mmmpppp': (-1.3301, -1.6068), '.75_1.803_2_3,7_ppppppp_mmmpppp': (-1.3264, -1.6876), '.75_1.837_1_3,7_ppppppp_mmmpppp': (-1.3257, -1.752)}
+Q1991 MISSES: it decides: net of four ports, eight corners: {'price 3': ('512 sets', -0.94152, {1: -0.93215, -1: -0.98515}), 'price .553': ('512 sets', -1.56714, {1: -1.52082, -1: -1.65821})}
+Q1992 MISSES: it decides: the electron's level over its wave number, three ways round, free 4/3: {'kelvin': {0.1: [0.351, 0.352, 0.352], 0.2: [0.648, 0.649, 0.649], 0.4: [1.038, 1.041, 1.042]}, 'ports': {0.1: [0.349, 0.349, 0.348], 0.2: [0.629, 0.624, 0.623], 0.4: [0.966, 0.945, 0.938]}}
+Q1993 HOLDS: light price and deepest over the size of the box: {'ports4': (1.681, -1.181), 'ports6': (1.37, -0.529), 'ports': (0.553, -0.392), 'ports10': (0.788, -0.264)}
+Q1994 HOLDS: 24 kinds, 64 patterns of rings: the best lies 0.30 pairs a corner under the mean of all
+Q1995 HOLDS: four windings against the half unit, one wall, uneven seams: off by 5e-14
+Q1996 HOLDS: it decides, very many kinds: {'foam2': {'0': -0.3246, '15': -0.3279, '30': -0.4017, '45': -0.5697, '60': -0.77, '75': -0.9777, '90': -1.1606, '105': -1.2866, '120': -1.3315, '135': -1.2866, '150': -1.1624, '165': -0.993, '180': -0.8652}, 'ports2': {'0': -0.3246, '15': -0.3282, '30': -0.4077, '45': -0.5663, '60': -0.7565, '75': -0.9545, '90': -1.1293, '105': -1.2497, '120': -1.2927, '135': -1.2497, '150': -1.1313, '165': -0.9718, '180': -0.8484}}
+   smaller boxes: {'foam1': {'0': -0.3246, '15': -0.3277, '30': -0.4612, '45': -0.5715, '60': -0.7781, '75': -0.9874, '90': -1.1668, '105': -1.2878, '120': -1.3305, '135': -1.2878, '150': -1.1682, '165': -0.9991, '180': -0.9068}}
+Q1997 HOLDS: one kind and very many: {'four': {0.0: (-0.7689, -0.3493), 30.0: (-0.8124, -0.4465), 60.0: (-0.8976, -0.6891), 90.0: (-0.9917, -0.932), 120.0: (-1.0268, -1.0268), 150.0: (-1.0064, -0.959), 180.0: (-0.9888, -0.8908)}, 'whole': {0.0: (-0.9551, -0.2795), 30.0: (-1.0169, -0.4461), 60.0: (-1.144, -0.7919), 90.0: (-1.2896, -1.1717), 120.0: (-1.3407, -1.3407), 150.0: (-1.3098, -1.1744), 180.0: (-1.275, -0.8927)}}
+Q1998 HOLDS: one kind, mirrored corners: with three seams at a corner they can't differ, so the line is empty as written. Four seams, the smallest whole foam: {'(0, 1)': {'60': -1.1369, '90': -1.2809, '120': -1.3407, '150': -1.3018}, '(0,)': {'60': -1.1361, '90': -1.2718, '120': -1.306, '150': -1.2938}, '()': {'60': -1.144, '90': -1.2896, '120': -1.3407, '150': -1.3098}}
+Q1999 HOLDS: one wall, for each kind (price, angle, one kind, two, very many): [(3.0, '0', -0.5616, -0.5061, -0.2294), (3.0, '60', -0.634, -0.6057, -0.5306), (3.0, '110', -0.6873, -0.6866, None), (3.0, '120', -0.6888, -0.6888, -0.6888), (3.0, '130', -0.6876, -0.687, None), (3.0, '180', -0.6746, -0.6671, -0.6505), (3.0, '0', -0.5616, -0.5061, -0.2294), (3.0, '60', -0.634, -0.6057, -0.5306), (3.0, '110', -0.6873, -0.6864, None), (3.0, '120', -0.6888, -0.6888, -0.6888), (3.0, '130', -0.6876, -0.6868, None), (3.0, '180', -0.6746, -0.6672, -0.6505), (1.5, '0', -0.863, -0.7342, -0.4572), (1.5, '60', -1.1026, -1.0585, -1.0165), (1.5, '110', -1.2869, -1.286, -1.2853), (1.5, '120', -1.2917, -1.2917, -1.2917), (1.5, '130', -1.2878, -1.2871, -1.2865), (1.5, '180', -1.2439, -1.2345, -1.2263), (1.5, '0', -0.863, -0.7342, -0.4572), (1.5, '60', -1.1026, -1.0585, -1.0165), (1.5, '110', -1.2869, -1.286, -1.2853), (1.5, '120', -1.2917, -1.2917, -1.2917), (1.5, '130', -1.2878, -1.2871, -1.2865), (1.5, '180', -1.2439, -1.2345, -1.2263)]
+The flip rule on four, 0, 2 and 4 electrons more, six levels each: apart from ends that exclude by {'all': '3e-14', 'seams': '2.37', 'none': '1.12'} (which switches count)
+The flip rule on ports4, 0, 2 and 4 electrons more, six levels each: apart from ends that exclude by {'all': '1e-13', 'seams': '2.88', 'none': '1.16'} (which switches count)
+The gearing: a third of a turn for each crossing, in by one seam and out by another: 180.000 to 180.000 degrees, axes at right angles to 1e-16; two such in the other order 360.000 degrees apart; the axis 45.0 degrees off the wall's own
+The loops, kelvin, 7 rings: all have definite signs at once at ['0', '120', '240', '360'] degrees
+The loops, ports, 16 rings: all have definite signs at once at ['0', '120', '240', '360'] degrees
+A corner that is its own mirror image, half a unit with one round and one pointing state, off by: {'swapped': '0e+00', 'twice': '0e+00', 'mirror': '0e+00', 'backward': '0e+00', 'third': '1e-16'}
+Whole walls instead of seams: {'kelvin, 16 voxels': '0 of 112 walls odd, possible', '1, 54 voxels': '200 of 401 walls odd, not possible', '2, 54 voxels': '204 of 405 walls odd, not possible', '3, 54 voxels': '200 of 399 walls odd, not possible'}
+Q2400 HOLDS: it decides, smallest whole foam, so many corners that come home after one full turn: lowest level, sets of signs: {0: (-1.3407, 2), 1: (-1.2247, 2), 2: (-1.1499, 2), 3: (-1.0692, 4), 4: (-1.0076, 16), 5: (-0.9551, 4)}
+Q2401 HOLDS: each further one raises it
+Q2402 HOLDS: four corners, a plus for two different ends at one corner: {0: -0.8165, 1: -0.824, 2: -0.868, 3: -0.892, 4: -0.9285}
+Q2403 HOLDS: four corners, minus, (step, price): {(0.75, 3.0): [-1.0268, -0.923, -0.8661, -0.8142, -0.7689], (0.5, 2.0): [-1.3384, -1.2013, -1.1058, -1.0267, -0.9626], (0.85, 3.4): [-0.9363, -0.8423, -0.7954, -0.7505, -0.7102], (0.75, 6.0): [-0.5237, -0.4926, -0.4809, -0.4693, -0.4569], (0.75, 1.5): [-1.8136, -1.5489, -1.3674, -1.2336, -1.1243]}
+Q2404 HOLDS: uneven seams, all sixteen patterns: the least that one more corner of that kind raises the level: {'0': 0.0543, '1': 0.0378, '2': 0.0408}
+Q2405 HOLDS: it decides, smallest whole foam, the bit counts a plus at so many corners: {0: -1.3407, 1: -1.2622, 2: -1.2455, 3: -1.208, 4: -1.1943, 5: -1.2022}
+Q2406 MISSES: each further one raises it
+Q2407 MISSES: uneven seams, all sixteen patterns: the least that one more plus raises the level: {0: -0.0545, 1: -0.0595, 2: -0.0566} ; draw, lowest pattern, all minus, all plus: {0: ((), -1.4186, -1.274), 1: ((), -1.3857, -1.2661), 2: ((), -1.1913, -1.0873)}
+   other pieces: {'four': {0: -1.0268, 1: -0.9469, 2: -0.9314, 3: -0.9154, 4: -0.9285}, 'ports4': {0: -1.5719, 1: -1.353, 2: -1.2722, 3: -1.3204, 4: -1.493}} ; positrons with the other sign, four corners: {0: -0.9509, 4: -0.941}
+Q2408 HOLDS: it decides, a crossing counts nothing beside the gate, smallest whole foam: {0: -1.2429, 5: -1.5279}
+Q2409 HOLDS: uneven seams, crossings count nothing, draw, lowest pattern, all minus, all plus: {0: ((0, 1, 2, 3), -1.4007, -1.4612), 1: ((0, 1, 2, 3), -1.3557, -1.4349), 2: ((0, 1, 2, 3), -1.1588, -1.2258)}
+Q2410 HOLDS: even rings only, quarter cycles and none: {0: -1.5719, 1: -1.353, 2: -1.2722, 3: -1.3204, 4: -1.493} {0: -1.5719, 4: -1.493}
+   crossings count nothing, four corners: {0: -0.9873, 4: -1.0616} ; positrons with the other sign: {0: -0.985, 4: -0.9454}
+   kelvin, price 3: (+-+), squares -, up to 1, 2, ... seams [-1.3651, -0.9447, -1.1612, -1.0868, -1.1207]; exclusion -1.3303, by the same pieces [-1.302, -1.207]; higher by 0.2096, the last pieces bring 0.0339
+   kelvin, price 6: (+-+), squares -, up to 1, 2, ... seams [-0.672, -0.6167, -0.625, -0.6326, -0.6198]; exclusion -0.6652, by the same pieces [-0.6643, -0.6469]; higher by 0.0454, the last pieces bring 0.0127
+   ports, price 3: (+-+), squares +, up to 1, 2, ... seams [-1.3651, -0.945, -1.1608, -1.0323, -1.1162]; exclusion -1.2901, by the same pieces [-1.2552]; higher by 0.1739, the last pieces bring 0.0839
+   ports, price 6: (+-+), squares +, up to 1, 2, ... seams [-0.672, -0.6167, -0.625, -0.6235, -0.6114]; exclusion -0.6572, by the same pieces [-0.6556]; higher by 0.0458, the last pieces bring 0.0121
+   kelvin, price 3: (--+), squares +, up to 1, 2, ... seams [-1.3651, -0.8239, -1.184, -0.9541]; exclusion -1.3303, by the same pieces [-1.3137, -1.1942]; higher by 0.3761, the last pieces bring 0.2298
+   kelvin, price 6: (--+), squares +, up to 1, 2, ... seams [-0.672, -0.5998, -0.6144, -0.6192]; exclusion -0.6652, by the same pieces [-0.6648, -0.6465]; higher by 0.0461, the last pieces bring 0.0048
+   kelvin, price 3: (+--), squares -, up to 1, 2, ... seams [-1.2982, -0.7016, -1.1562, -0.7934]; exclusion -1.3303, by the same pieces [-1.3137, -1.1942]; higher by 0.5369, the last pieces bring 0.3628
+   kelvin, price 6: (+--), squares -, up to 1, 2, ... seams [-0.6621, -0.5696, -0.5937, -0.5939]; exclusion -0.6652, by the same pieces [-0.6648, -0.6465]; higher by 0.0714, the last pieces bring 0.0002
+   ports, price 3: (--+), squares +, up to 1, 2, ... seams [-1.3651, -0.8239, -1.1839, -0.9109]; exclusion -1.2901, by the same pieces [-1.2549]; higher by 0.3793, the last pieces bring 0.2730
+   ports, price 6: (--+), squares +, up to 1, 2, ... seams [-0.672, -0.5998, -0.6144, -0.6109]; exclusion -0.6572, by the same pieces [-0.6556]; higher by 0.0463, the last pieces bring 0.0035
+   ports, price 3: (+--), squares +, up to 1, 2, ... seams [-1.2982, -0.7017, -1.1562, -0.7564]; exclusion -1.2901, by the same pieces [-1.2549]; higher by 0.5337, the last pieces bring 0.3998
+   ports, price 6: (+--), squares +, up to 1, 2, ... seams [-0.6621, -0.5696, -0.5937, -0.5862]; exclusion -0.6572, by the same pieces [-0.6556]; higher by 0.0710, the last pieces bring 0.0075
+   kelvin, price 3: (+-+), positrons with the other sign, squares -, up to 1, 2, ... seams [-1.2982, -1.051, -1.1348, -1.1052, -1.115]; exclusion -1.3303, by the same pieces [-1.302, -1.207]; higher by 0.2153, the last pieces bring 0.0098
+   kelvin, price 6: (+-+), positrons with the other sign, squares +, up to 1, 2, ... seams [-0.6621, -0.6283, -0.6314, -0.6313, -0.6221]; exclusion -0.6652, by the same pieces [-0.6643, -0.6469]; higher by 0.0432, the last pieces bring 0.0092
+   ports, price 3: (+-+), positrons with the other sign, squares +, up to 1, 2, ... seams [-1.2982, -1.051, -1.1348, -1.102, -1.1156]; exclusion -1.2901, by the same pieces [-1.2552]; higher by 0.1746, the last pieces bring 0.0135
+   ports, price 6: (+-+), positrons with the other sign, squares +, up to 1, 2, ... seams [-0.6621, -0.6283, -0.6314, -0.6311, -0.6195]; exclusion -0.6572, by the same pieces [-0.6556]; higher by 0.0376, the last pieces bring 0.0115
+Q2411 HOLDS: it decides: the endless Kelvin foam, a light electron
+Q2412 HOLDS: the same, twice the price
+Q2413 HOLDS: smallest whole foam, exclusion -1.3407, lowest of so many sets of ring signs: {'--+': (-1.0717, 64), '+--': (-0.9551, 64), '+-+': (-1.0954, 64)}
+Q2414 HOLDS: Kelvin's voxel closed on itself, exclusion -1.3113 on the mean: -1.1101 to -1.0496 of 32
+Q2415 HOLDS: the endless net of four ports
+Q2416 HOLDS: four corners, (---) and (+-+) mixed: all (---), the lowest with one, two, three (+-+) and all: {'0': [-1.4186, -1.3019, -1.229, -1.149, -1.137], '1': [-1.3857, -1.2888, -1.2132, -1.1584, -1.1466], '2': [-1.1913, -1.0975, -1.0469, -0.9894, -0.9817], 'even': [-1.0268, -0.9405, -0.9113, -0.8804, -0.868]}
+Q2417 HOLDS: it decides: the endless Kelvin foam, positrons with the other sign
+Q2418 HOLDS: smallest whole foam, exclusion -1.3407, lowest of so many sets of ring signs, positrons with the other sign: {'--+': (-1.0322, 64), '+--': (-0.9763, 64), '+-+': (-1.1285, 64)}
+   all eight ways, four_.75_3: {'---': -1.0268, '--+': -0.8718, '-+-': -0.9263, '-++': -0.8165, '+--': -0.7689, '+-+': -0.868, '++-': -0.8015, '+++': -0.9285}
+   all eight ways, four_.75_3_other: {'---': -0.9509, '--+': -0.814, '-+-': -0.8664, '-++': -0.7662, '+--': -0.7901, '+-+': -0.8775, '++-': -0.8241, '+++': -0.941}
+   all eight ways, four_.75_3_plain: {'---': -0.9873, '--+': -0.8302, '-+-': -0.8896, '-++': -0.7805, '+--': -0.8583, '+-+': -0.9754, '++-': -0.8991, '+++': -1.0616}
+   all eight ways, ports4_.75_3: {'---': -1.5719, '--+': -1.3636, '-+-': -1.3878, '-++': -1.2538, '+--': -1.3022, '+-+': -1.4497, '++-': -1.3089, '+++': -1.493}
+   turned against up and down, four: moves by {'---': '3e-15', '--+': '6e-15', '-+-': '2e-03', '-++': '2e-03', '+--': '5e-15', '+-+': '4e-15', '++-': '4e-03', '+++': '5e-03'}
+   turned against up and down, ports4: moves by {'---': '1e-14', '--+': '5e-15', '-+-': '5e-02', '-++': '4e-02', '+--': '8e-15', '+-+': '6e-15', '++-': '5e-02', '+++': '7e-02'}
+   a costly electron, off the formulas by hand: {'ways': '1e-14 in 48', 'flat four-sided rings': '0e+00 in 24', 'three-sided rings': '6e-17 in 48', 'angles': '6e-14 in 78'}
+   one corner with its four seams in full, (---), prices 20, 40, 80: [3.499, 3.5, 3.5], by single seams and pairs of them 3.500
+   one corner with its four seams in full, (--+), prices 20, 40, 80: [13.141, 13.223, 13.243], by single seams and pairs of them 13.250
+   one corner with its four seams in full, (+--), prices 20, 40, 80: [23.38, 23.656, 23.726], by single seams and pairs of them 23.750
+   one corner with its four seams in full, (+-+), prices 20, 40, 80: [9.456, 9.489, 9.497], by single seams and pairs of them 9.500
+   one corner with its four seams in full, (---), positrons with the other sign, prices 20, 40, 80: [3.499, 3.5, 3.5], by single seams and pairs of them 3.500
+   one corner with its four seams in full, (--+), positrons with the other sign, prices 20, 40, 80: [17.536, 17.696, 17.736], by single seams and pairs of them 17.750
+   one corner with its four seams in full, (+--), positrons with the other sign, prices 20, 40, 80: [19.007, 19.189, 19.235], by single seams and pairs of them 19.250
+   one corner with its four seams in full, (+-+), positrons with the other sign, prices 20, 40, 80: [9.456, 9.489, 9.497], by single seams and pairs of them 9.500
+   No line: do electrons and positrons step alike by choice? Exclusion, alike and with the other sign: {'kelvin, price 3': (-1.3303, -1.1916), 'kelvin, price 6': (-0.6652, -0.6456), 'ports, price 3': (-1.2901, -1.2043), 'ports, price 6': (-0.6572, -0.6466)} ; the other sign on one, two, three of a corner's four seams: {'price 3': [-1.2637, -1.2452, -1.2276], 'price 6': [-0.6561, -0.6541, -0.6511]}

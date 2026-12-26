@@ -1,0 +1,66 @@
+[
+ {
+  "piece": "ports4",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": false,
+  "way": "---",
+  "level": -1.571877794400362
+ },
+ {
+  "piece": "ports4",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": false,
+  "way": "--+",
+  "level": -1.363605706413208
+ },
+ {
+  "piece": "ports4",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": false,
+  "way": "-+-",
+  "level": -1.3878243571950442
+ },
+ {
+  "piece": "ports4",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": false,
+  "way": "-++",
+  "level": -1.2537525167263797
+ },
+ {
+  "piece": "ports4",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": false,
+  "way": "+--",
+  "level": -1.302164634287976
+ },
+ {
+  "piece": "ports4",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": false,
+  "way": "+-+",
+  "level": -1.4497069909107756
+ },
+ {
+  "piece": "ports4",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": false,
+  "way": "++-",
+  "level": -1.3089240482894742
+ },
+ {
+  "piece": "ports4",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": false,
+  "way": "+++",
+  "level": -1.4929699015623217
+ }
+]

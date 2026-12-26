@@ -1,0 +1,74 @@
+[
+ {
+  "piece": "four",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": false,
+  "mirror": -1,
+  "way": "---",
+  "level": -0.9509313618645008
+ },
+ {
+  "piece": "four",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": false,
+  "mirror": -1,
+  "way": "--+",
+  "level": -0.8140321462401727
+ },
+ {
+  "piece": "four",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": false,
+  "mirror": -1,
+  "way": "-+-",
+  "level": -0.866430811276108
+ },
+ {
+  "piece": "four",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": false,
+  "mirror": -1,
+  "way": "-++",
+  "level": -0.7661826622471757
+ },
+ {
+  "piece": "four",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": false,
+  "mirror": -1,
+  "way": "+--",
+  "level": -0.7901338159524133
+ },
+ {
+  "piece": "four",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": false,
+  "mirror": -1,
+  "way": "+-+",
+  "level": -0.8774964018133107
+ },
+ {
+  "piece": "four",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": false,
+  "mirror": -1,
+  "way": "++-",
+  "level": -0.8240999178885557
+ },
+ {
+  "piece": "four",
+  "step": 0.75,
+  "price": 3.0,
+  "plain": false,
+  "mirror": -1,
+  "way": "+++",
+  "level": -0.9410343679968995
+ }
+]
