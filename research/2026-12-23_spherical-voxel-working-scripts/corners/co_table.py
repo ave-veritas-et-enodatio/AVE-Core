@@ -1,6 +1,7 @@
 """Puts the stored numbers of all runs side by side, one block for each line of the test notes, and says which lines hold.
 Without a word: section 9CW as first written. co_table.py more: the smallest whole foam, and questions 156 to 159 and 157b to 157f with the flip rule
-(section 9CX). A line that is judged on less than its test note asks for says UNDECIDED and what is missing."""
+(section 9CX). co_table.py click: questions 157g and 157h, how exact a corner's click has to be and what two ends do at one corner (section 9CY).
+A line that is judged on less than its test note asks for says UNDECIDED and what is missing."""
 import collections
 import glob
 import itertools
@@ -504,8 +505,107 @@ def signs():
           "; the other sign on one, two, three of a corner's four seams:", {f"price {x['price']:g}": np.round(x["some"], 4).tolist() for x in stored("signs_exact_*.json", True) if "some" in x})
 
 
+def click():
+    """Questions 157g and 157h, Q2419 to Q2439. runs: (piece, electrons more, price, class, rule at one corner) -> its rows, one for each angle.
+    A run may be stored in parts, and a part begins at an angle that another one has already. Then the row that says how much is kept from the angle before is taken."""
+    runs = {}
+    for name, d in gather("loose_kept_*.json"):
+        word = [w for w in d.get("word", []) if w in ("plus", "room")]
+        here = runs.setdefault((d["piece"], d["more"], d["price"], int(name.split("_")[5]), word[0] if word else "minus"), {})
+        here.update({r["angle"]: r for r in d["rows"] if r["kept"] is not None or r["angle"] not in here})
+
+    def judge(line, keys, angles, good, words):
+        """good(row) for every run named and every angle asked for; a run or an angle that is missing leaves the line open unless it has missed already."""
+        rows = [(k, x, runs.get(k, {}).get(x)) for k in keys for x in angles]
+        bad = [(k[3], k[2], x) for k, x, r in rows if r and not good(r)]
+        lacking = [(k[3], k[2], x) for k, x, r in rows if not r]
+        verdict(line, False if bad else None if lacking else True, words, *(["; not so for (class, price, angle)", bad] if bad else []), *(["; still to run", lacking] if lacking else []))
+
+    def minus(r, least=0.):
+        side = [q[4] for q in r["trades"]]
+        return max(side) < 0 and np.mean(side) <= -least
+
+    def same(least, gap):
+        return lambda r: (r["kept"] is None or r["kept"] >= least) and r["next"] >= gap
+    light, dear = [("whole", 2, 3., c, "minus") for c in (0, 3)], [("whole", 2, 6., c, "minus") for c in (1, 2)]
+    around, empty = (60., 75., 90., 105., 120., 135., 150., 165.), lambda keys: [(k[0], 0, *k[2:]) for k in keys]
+    judge("Q2419", light, (75., 90., 105., 135., 150.), lambda r: minus(r, .3), "it decides: smallest whole foam, light electron, two that trade count a minus, at least 0.3 on the mean")
+    judge("Q2420", light, around, same(.7, .1), "it decides: the lowest states with two more stay the same ones")
+    judge("Q2421", empty(light), around, same(.7, .05), "the same for the vacuum")
+    judge("Q2422", light, (15.,), lambda r: np.mean([q[4] for q in r["trades"]]) > 0, "at 15 degrees a plus on the mean")
+    judge("Q2423", dear, (90., 105., 135., 150.), minus, "price 6, a minus for every wall and way round")
+    many = {name[11]: d for name, d in gather("loose_many_[123]_*.json")}
+    verdict("Q2424", all(min(d, key=lambda r: r["level"])["angle"] == 120 for d in many.values()) and (len(many) == 3 or None), "very many kinds, foams without order, lowest at:", {k: min(d, key=lambda r: r["level"])["angle"] for k, d in many.items()})
+    verdict("Q2425", all(r["windings"] >= r["least"] - 1e-9 for d in many.values() for r in d) and (len(many) == 3 or None), "the windings' lowest level never under the one by hand; at (angle: level, by hand):",
+            {r["angle"]: (round(r["windings"], 3), round(r["least"], 3)) for r in many.get("1", [])})
+    judge("Q2426", dear + empty(dear), around, lambda r: same(.7, .3 if "trades" in r else .03)(r), "it decides for the clean case: price 6, the lowest state stays the same one, with two more and for the vacuum")
+    row = {x: np.mean([q[4] for q in r["trades"]]) for x, r in sorted(runs.get(("four", 2, 3., 0, "minus"), {}).items())}
+    signs_ = [np.sign(v) for x, v in row.items() if x <= 120]
+    verdict("Q2427", sum(a != b for a, b in zip(signs_, signs_[1:])) == 1 and row[75.] < 0 if row else None, "four corners, from minus to plus once under 120 degrees, and under 75")
+    two = {(d[0]["net"], d[0]["cost"]): {r["box"]: r for r in d} for _, d in gather("corner_alike_*.json")}
+
+    def power(rows, key):
+        a, b = sorted(rows)[-2:]
+        return float(np.log(rows[a][key] / rows[b][key]) / np.log(b / a))
+    free = [two.get((net, 0.)) for net in ("ports", "kelvin")]
+    verdict("Q2428", None if None in free else all(4 <= power(d, "won") <= 6 and all(r["won"] < 1e-3 for r in d.values() if r["corners"] >= 500) for d in free), "two alike, both at one corner for nothing, win back:",
+            {f"{r['net']}, {r['corners']} corners": f"{r['won']:.1e}" for d in free if d for r in d.values()}, "; powers of the box", [round(power(d, "won"), 2) for d in free if d])
+    apart = [{r["box"]: r for r in d} for _, d in gather("corner_unlike_ports*.json")]
+    verdict("Q2429", all(d[4]["moved"] < .2 and .7 <= power(d, "moved") <= 1.3 for d in apart) if apart else None, "two unlike, a plus at one corner, the lowest level moves by:",
+            {r["corners"]: round(r["moved"], 4) for d in apart for r in d.values()}, "of the first step; powers", [round(power(d, "moved"), 2) for d in apart])
+    room, plus = [("whole", 2, p, c, "room") for p in (3., 6.) for c in (1, 2)], [("whole", 2, 6., c, "plus") for c in (1, 2)]
+    near = (90., 105., 120., 135., 150.)
+    judge("Q2430", room, near, lambda r: minus(r, .3) and same(.7, .1)(r), "it decides: a corner has room for one end only, two that trade count a minus, and the lowest state stays the same one")
+    judge("Q2431", plus, near, lambda r: minus(r, .3) and same(.7, .1)(r), "it decides: a plus for two unlike at one corner, the same")
+    judge("Q2432", empty(room), near, same(.7, -1.), "room for one, the vacuum's lowest state stays the same one")
+    off = {(d["piece"], d["price"], tuple(d["word"])): d["rows"] for _, d in gather("loose_crooked_*.json")}
+    corners4 = off.get(("four", 3., ()), [])
+
+    def crooked(line, hands, words):
+        small = [r for k, d in off.items() if k[0] == "whole" and ("hands" in k[2]) == hands for r in d]
+        verdict(line, None if len(small) < 40 else sum(r["trade"][1] < 0 for r in small) >= 36 and all(r["trade"][2] < 0 for r in small), f"{words}: a minus for every wall in {sum(r['trade'][1] < 0 for r in small)} of {len(small)};",
+                "mean", [round(f(r["trade"][2] for r in small), 2) for f in (min, max)] if small else "", "; weakest of all walls", round(max(r["trade"][1] for r in small), 2) if small else "")
+    crooked("Q2433", False, "crooked corners, room for one")
+    verdict("Q2434", None if len(corners4) < 20 else all(r["trade"][2] < 0 for r in corners4), f"crooked corners, four of them, the rule of section 9CX at one corner: a minus on the mean in {sum(r['trade'][2] < 0 for r in corners4)} of {len(corners4)};",
+            "mean", [round(f(r["trade"][2] for r in corners4), 2) for f in (min, max)] if corners4 else "")
+    hands = collections.defaultdict(list)
+    for name, d in gather("loose_hands_*.json"):
+        for r in d:
+            hands[r["price"], r["more"]].append(r["level"])
+    verdict("Q2435", all(np.ptp(v) < 1e-3 and len(v) == 16 for v in hands.values()) if len(hands) == 4 else None, "each corner its own hand, exactly a third of a turn: levels over all 16 patterns",
+            {f"price {k[0]:g}, {k[1]} more": [round(min(v), 4), round(max(v), 4)] for k, v in hands.items()})
+    crooked("Q2436", True, "crooked corners and hands by lot, room for one")
+    for _, d in gather("loose_alike_prism_room.json"):
+        for price, halves in d.items():
+            first = min(halves, key=lambda h: halves[h][0][0][0])
+            print(f"   eight corners, room for one, price {price}, worked without parts: vacuum lowest in the half {first}, {halves[first][0][0]}, the other half {[h[0][0] for k, h in halves.items() if k != first][0]}; two more there {halves[first][1][:2]}")
+    for _, d in gather("loose_four_*.json"):
+        for r in d:
+            print("   four electrons more, room for one, price {price:g}, product of the ring signs {half:+d}: half a unit at each corner {parts:.4f}, by decree {decree:.4f}".format(**r))
+    judge("Q2437", [("prism", 2, 6., 0, "room")], near, lambda r: minus(r, .3) and same(.7, .1)(r), "a larger whole foam, eight corners, room for one: two that trade count a minus, and the lowest state stays the same one")
+    kinds = {(int(name.split("_")[1]), r["xi"]): r for name, d in gather("kinds_*.json") for r in d}
+    left = lambda xi: next((kinds[k]["left"] for k in sorted(kinds, reverse=True) if abs(k[1] - xi) < 1e-3), None)
+    verdict("Q2438", None if left(16) is None else abs((1 - left(16)) * 16 ** 2 / 6 - 1) <= .1, "very many kinds, nothing said about two unlike at one corner: dear ends lose what the hand says; lost at xi 16:", None if left(16) is None else round(1 - left(16), 4), "by hand", round(6 / 16 ** 2, 4))
+    verdict("Q2439", None if left(.6124) is None else left(.6124) <= .35, "it decides: 24 kinds at price 3, the win left:", None if left(.6124) is None else round(left(.6124), 3))
+    print("   win left, by price over the root of the number of kinds:", {f"{xi:g}": round(left(xi), 3) for xi in sorted({k[1] for k in kinds}, reverse=True)})
+    for _, d in gather("corner_worst_*.json"):
+        for r in d:
+            print("   one crooked corner at the worst, clicks from {low:g} to {high:g} degrees, axes up to {tilt:g} off: least left of the four acts {weakest:.3f}, a trade through it {trade:.2f}".format(**r))
+    for _, d in gather("gear_level_*.json"):
+        for r in d:
+            print("   four amounts geared at each corner, price {price:g}, {more} more: {level:.4f}, ends that exclude {exclude:.4f}".format(**r))
+    print("   two that trade beside one alone, mean over all walls and ways round (one alone); by hand, a trade through one corner:")
+    for x in sorted({x for r in runs.values() for x in r}):
+        g = (1 + 2 * np.cos(np.radians(x))) / 3
+        print(f"   {x:3g}: by hand {1 - 2 * (1 - g) ** 2 * (1 + 2 * g):5.2f};", {" ".join(map(str, k)): f"{np.mean([q[4] for q in r[x]['trades']]):.2f} ({np.mean([q[3] for q in r[x]['trades']]):.2f})" for k, r in runs.items() if x in r and "trades" in r[x]})
+    for k, r in runs.items():
+        print("   ", *k, {f"{x:g}": (round(q["level"], 4), None if q["kept"] is None else round(q["kept"], 2), round(q["next"], 3)) for x, q in sorted(r.items())}, "(level, kept, next)")
+
+
 if __name__ == "__main__":
     if sys.argv[1:] == ["more"]:
         smallest(), settle(), angle(), room(), windings(), flip(), gate(), signs()
+    elif sys.argv[1:] == ["click"]:
+        click()
     else:
         rule(), few(draws()), vacuum(), third(), electron()

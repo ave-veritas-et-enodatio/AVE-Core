@@ -7,6 +7,9 @@ Usage: co_corner.py through angle ...            two ends trade places through o
                                                  stand at one corner, at this cost, as two things that share. How much of what exclusion costs them do they win back?
        co_corner.py unlike net box ...           two ends of two sorts that also trade with a minus at two corners, but with a plus at one. How far does the lowest
                                                  level move, against the first step of one end's levels?
+       co_corner.py worst low high tilt ...      one crooked corner, every click between low and high degrees, every axis up to tilt degrees off: how near can one of
+                                                 its four acts come to a mix of the other three (1: a true corner, 0: a mix), and how bad can a trade through it be?
+                                                 A search from starts by lot
 net: ports (the net of four ports, eight corners a cube) or kelvin (Kelvin's foam, twelve corners a cube). box: cubes a side, closed on itself.
 Trade through one corner: ends at 1 and 2, nothing at 0 and 3, and seams from 0 to 1, 2 and 3. One goes from 1 by 0 to 3, the other from 2 by 0 to 1, the
 first on from 3 by 0 to 2. Every seam is crossed forth and back, so no ring is closed and no footprint left. The parts at 1, 2, 3 come home. The half
@@ -19,6 +22,7 @@ import sys
 import numpy as np
 import scipy.sparse as sp
 import scipy.sparse.linalg as spl
+from scipy.optimize import minimize
 
 from co_common import save
 from co_settle import FOUR, SIGMA
@@ -116,6 +120,35 @@ def through(degrees):
     return float(even.real), float(np.linalg.norm(m - even * np.eye(2), 2))
 
 
+def crooked(p, low, high, tilt):
+    """Four acts of a corner as strengths of the four things that can be done to half a unit: nothing, or half a turn about one of three axes."""
+    acts = []
+    for k, f in enumerate(np.array(FOUR, float)):
+        a = np.cross(f, [1, 0, 0])
+        a /= np.linalg.norm(a)
+        turn, lean = np.radians(low + (high - low) * (1 + np.sin(p[k])) / 2), np.radians(tilt) * (1 + np.sin(p[4 + k])) / 2
+        axis = np.cos(lean) * f + np.sin(lean) * (np.cos(p[8 + k]) * a + np.sin(p[8 + k]) * np.cross(f, a))
+        acts.append(np.r_[np.cos(turn / 2), np.sin(turn / 2) * axis])
+    return np.array(acts)
+
+
+def weakest(p, *how):
+    """The least that is left of the four acts in any mix of them: lowest level of their overlaps."""
+    w = crooked(p, *how)
+    return float(np.linalg.eigvalsh(w @ w.T)[0])
+
+
+def traded(p, *how):
+    """Even part of a trade through this corner."""
+    u = [x[0] * np.eye(2) - 1j * np.tensordot(x[1:], SIGMA, 1) for x in crooked(p, *how)]
+    return float(np.trace(u[1].conj().T @ u[2] @ u[0].conj().T @ u[1] @ u[2].conj().T @ u[0]).real / 2)
+
+
+def worst(what, *how, starts=24):
+    rng = np.random.default_rng(1572)
+    return min(minimize(what, rng.uniform(-np.pi, np.pi, 12), args=how, method="L-BFGS-B", tol=1e-11).fun for _ in range(starts))
+
+
 if __name__ == "__main__":
     what, arg = sys.argv[1], sys.argv[2:]
     rows = []
@@ -127,6 +160,10 @@ if __name__ == "__main__":
     elif what == "touch":
         rows = [touch(k) for k in range(int(arg[0]))]
         print(f"{arg[0]} draws: off by {max(r[0] for r in rows):.0e} at the most, the amplitudes go up to {max(r[1] for r in rows):.2f}", flush=True)
+    elif what == "worst":
+        for how in zip(*[iter(map(float, arg))] * 3):
+            rows.append(dict(zip(("low", "high", "tilt"), how), weakest=worst(weakest, *how), trade=-worst(lambda p, *a: -traded(p, *a), *how)))
+            print("clicks from {low:g} to {high:g} degrees, axes up to {tilt:g} off: weakest act {weakest:.3f}, a trade through one corner at the worst {trade:.3f}".format(**rows[-1]), flush=True)
     elif what in ("alike", "unlike"):
         for L in map(int, arg[2:] if what == "alike" else arg[1:]):
             n, seams = closed(arg[0], L)

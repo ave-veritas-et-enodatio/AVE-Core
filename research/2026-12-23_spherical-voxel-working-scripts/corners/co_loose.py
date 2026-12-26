@@ -1,4 +1,4 @@
-"""How exact does a corner's click have to be? (question 157g, Q2419 to Q2427)
+"""How exact does a corner's click have to be? (question 157g, Q2419 to Q2427; with other rules for one corner, crooked corners and hands question 157h)
 
 Usage: co_loose.py kept whole|four more price class many angle ...    follows the many lowest states from the first angle on, with so many electrons more than positrons,
                                                                  and says how much of them is kept from angle to angle and how far the next level is. With two more
@@ -6,9 +6,14 @@ Usage: co_loose.py kept whole|four more price class many angle ...    follows th
                                                                  angle named once more: go back to it and start from there (Q2419 to Q2423, Q2426, Q2427).
                                                                  The word plus or room at the end: two unlike ends at one corner count a plus, or a corner has room
                                                                  for one end only (question 157h). tight: levels to a thousandth. drawn: the seams' strengths by lot
-       co_loose.py crooked whole|four more price class many draws tilt [plus|room]     every click at every corner off by itself, by an angle and a tilt drawn by lot
-                                                                 (Q2433, Q2434): the lowest states, the next level, and two that trade
-       co_loose.py alike price ...                               at a third of a turn on the smallest whole foam, worked without parts: how many states lie equally low
+       co_loose.py crooked whole|four more price class many draws tilt [plus|room] [hands]     every click at every corner off by itself, by an angle and a tilt drawn
+                                                                 by lot (Q2433, Q2434): the lowest states, the next level, and two that trade. hands: which way
+                                                                 round a corner turns is drawn by lot, too, corner by corner (Q2436)
+       co_loose.py hands price ...                               the smallest whole foam at a third of a turn, a corner has room for one end only: the lowest level of
+                                                                 the vacuum and with two more for all patterns of hands (Q2435)
+       co_loose.py alike price ... [prism] [room]                at a third of a turn on the smallest whole foam or the next larger one, worked without parts: how many
+                                                                 states lie equally low (room: ends that exclude and of which a corner takes one only)
+       co_loose.py four price ...                                four electrons more, a third of a turn, room for one: with half a unit at each corner and by decree
        co_loose.py many 1|2|3 angle ...                          very many kinds on a foam without order: the level over the angle, and the lowest level of the
                                                                  corners' windings against the least that is possible by hand (Q2424, Q2425)
 A trade: one electron at corner 2 goes to 3, the one at 1 to 2, the one at 3 to 1, each step a crossing at full strength with its turns of the corners. Beside
@@ -23,6 +28,8 @@ import itertools
 import sys
 
 import numpy as np
+import scipy.sparse as sp
+import scipy.sparse.linalg as spl
 
 from co_angle import NETS, Turning, classes, even
 from co_common import net as straight, save
@@ -30,6 +37,7 @@ from co_settle import FOUR, SIGMA, Net
 from co_windings import Many, overlap
 
 HOLD = .003                                             # levels of the whole piece that lie closer than this are taken as one
+OTHER = {1: 0, 2: 3}                                    # smallest whole foam: the class of ring signs in the other half, for hands whose product is a minus
 
 
 def dots(a, b, piece=1 << 17):
@@ -78,18 +86,20 @@ class Kept:
         self.net.tips = tips
         return rng.uniform(90, 150, (len(tips), 2))
 
-    def lowest(self, degrees, start, many, spare=3, close=.02, most=150):
+    def lowest(self, degrees, start, many, spare=None, close=.02, most=200):
         """The many lowest levels of the whole piece and their states, copies of equal levels too: Davidson's way with a whole block of states at a time.
-        start: states from before; something drawn by lot is always mixed in, so nothing is left out."""
+        start: states from before; something drawn by lot is always mixed in, so nothing is left out. Many states at once are held three blocks deep in place of four,
+        which takes a few more rounds and a good deal less memory."""
+        spare, deep = (2, 3) if many > 3 else (3, 4) if spare is None else (spare, 3)
         angle, rng = np.radians(degrees if np.ndim(degrees) else np.full(self.net.n, degrees)), np.random.default_rng([157, 7])
         size, block, still = self.size[0] * self.size[1], many + spare, np.repeat(self.table.still.real, self.size[1])
-        V, H = (np.empty((4 * block, size), np.complex64) for _ in range(2))
+        V, H = (np.empty((deep * block, size), np.complex64) for _ in range(2))
         new = np.empty((block, size), np.complex64)
         for k in range(block):
             new[k] = (rng.normal(size=size).astype(np.float32) + 1j * rng.normal(size=size).astype(np.float32)) / (1 + still) / np.sqrt(size)
             if start is not None and k < len(start):
                 new[k] = start[k] + (.1 if k < many else .5) * new[k]
-        held, G = 0, np.zeros((4 * block,) * 2, complex)
+        held, G = 0, np.zeros((deep * block,) * 2, complex)
         for turn in range(most):
             count = block
             for _ in range(2):                          # at right angles to all before and to each other
@@ -176,25 +186,110 @@ class Kept:
         return rows
 
 
-def alike(price, step=.75):
-    """The smallest whole foam at a third of a turn, worked without parts: ends that exclude, once with every set of ring signs that the parts can take. That is
-    half of all 64 sets, told apart by the product of all ten signs, since every corner has four seams. For each half the levels for one corner and how often
-    each is found, for the vacuum and with two electrons more."""
-    net, out = NETS["whole"](), {}
+def prism():
+    """The next larger whole foam: eight corners, two tetrahedra one over the other on a closed space. 16 seams, eight walls of three corners and six of four,
+    six voxels. Corners as unit quaternions, directions as seen from the corner (as co_settle.whole). At this height each corner's seams stand at 109.47 degrees."""
+    q = [np.r_[side / 4, np.sqrt(15) / 4 * v] for side in (1, -1) for v in FOUR]
+    seams = [(a, b) for a, b in itertools.combinations(range(8), 2) if a // 4 == b // 4 or b - a == 4]
+    return Net(8, seams, [q[a][0] * q[b][1:] - q[b][0] * q[a][1:] - np.cross(q[a][1:], q[b][1:]) for a, b in seams])
+
+
+def turned(net, angle, hand):
+    """The angles of all clicks, one for each end of each seam, turned round at the corners with the other hand."""
+    return np.broadcast_to(np.asarray(angle, float), (len(net.seams), 2)) * np.array([[hand[a], hand[b]] for a, b in net.seams])
+
+
+PIECES = dict(NETS, prism=prism)
+
+
+def signs_of(name, net, which):
+    """One set of ring signs. The smallest whole foam: its classes by number (co_angle.classes). The next larger one: 0, all seams +, or 1, one seam changed; the
+    parts take every set of ring signs with the same product of all, so there are only these two halves."""
+    if name != "prism":
+        return classes(net)[which]
+    return tuple([1] * (len(net.seams) - 1) + [1 - 2 * which]), 1 << len(net.seams) - net.n
+
+
+def sorts(net, step, pair):
+    """Every pattern of ring signs of a piece, all seams + in a tree that reaches every corner. Patterns that turn into each other with the piece are taken as one sort:
+    a set of signs for it, and how many there are. They are told by all levels of one free end. (The closed ways out from a corner and back would not do: on the
+    smallest whole foam six patterns and their six mirror images have the same ones, and not the same levels.)"""
+    tree, reached, seen = set(), {0}, {}
+    while len(reached) < net.n:
+        e = next(e for e, (a, b) in enumerate(net.seams) if (a in reached) != (b in reached))
+        tree.add(e), reached.update(net.seams[e])
+    rest = [e for e in range(len(net.seams)) if e not in tree]
+    for x in itertools.product((1, -1), repeat=len(rest)):
+        s = np.ones(len(net.seams), int)
+        s[rest] = x
+        name = tuple(np.round(np.concatenate([levels(net, s, step, pair, np.full(net.n, p)) for p in (1.3, 4.1)]), 5) + 0.)
+        seen.setdefault((int(np.prod(s)), name), [s, 0])[1] += 1
+    return [(half, s, many) for (half, _), (s, many) in seen.items()]
+
+
+def alike(price, piece, room, step=.75):
+    """A whole foam at a third of a turn, worked without parts: ends that exclude, once with every pattern of ring signs that the parts can take. That is half of all
+    patterns, told apart by the product of all seams' signs, since every corner has four seams. For each half the levels for one corner and how often each is found,
+    for the vacuum and with two electrons more."""
+    net = PIECES[piece]()
     step, pair, _ = even(net, step)
-    for half in (1, -1):
-        seen = {}
-        for s in itertools.product((1, -1), repeat=len(net.seams)):
-            way = np.zeros((net.n,) * 2, int)
-            for (a, b), x in zip(net.seams, s):
-                way[a, b] = way[b, a] = x
-            name = tuple(way[a, b] * way[b, c] * way[a, c] for a, b, c in itertools.combinations(range(net.n), 3))
-            if np.prod(s) == half and name not in seen:
-                w = levels(net, s, step, pair, np.full(net.n, price))
-                seen[name] = w[w < 0].sum() / net.n + 2 * price, w[w > 0][:2].sum() / net.n
-        assert len(seen) == 32
-        out[half] = [sorted(collections.Counter(round(float(v + more * x), 4) for v, x in seen.values()).items()) for more in (0, 1)]
-    return out
+    each = [one_each(net, more, step, pair) for more in (0, 2)] if room else None
+    out = {half: [collections.Counter(), collections.Counter()] for half in (1, -1)}
+    for half, s, many in sorts(net, step, pair):
+        if room:
+            low = [spl.eigsh(sp.diags(price * ends) + sum(x * t for x, t in zip(s, seams)), k=1, which="SA", tol=1e-8, return_eigenvectors=False)[0] / net.n for ends, seams in each]
+        else:
+            w = levels(net, s, step, pair, np.full(net.n, price))
+            low = [w[w < 0].sum() / net.n + 2 * price, (w[w < 0].sum() + w[w > 0][:2].sum()) / net.n + 2 * price]
+        for count, x in zip(out[half], low):
+            count[round(float(x), 4)] += many
+    assert all(sum(c.values()) == 1 << len(net.seams) - net.n for half in out.values() for c in half)
+    return {half: [sorted(c.items()) for c in both] for half, both in out.items()}
+
+
+def four(price, step=.75):
+    """Four electrons more on the smallest whole foam at a third of a turn, a corner has room for one: lowest level for one corner in both halves of ring signs, once
+    with half a unit at each corner and once without parts, exclusion by decree."""
+    net, rows = NETS["whole"](), []
+    step, pair, _ = even(net, step)
+    ends, seams = one_each(net, 4, step, pair)
+    for half, which in ((1, 1), (-1, 0)):
+        decree = min(np.linalg.eigvalsh((sp.diags(price * ends) + sum(x * t for x, t in zip(s, seams))).toarray())[0] for h, s, _ in sorts(net, step, pair) if h == half)
+        parts = Kept(net, 4, price, classes(net)[which][0], own=0).lowest(120., None, 6)[0][0]
+        rows.append(dict(price=price, half=half, parts=float(parts) / net.n, decree=float(decree) / net.n))
+    return rows
+
+
+def one_each(net, more, step, pair):
+    """Ends that exclude, and a corner has room for one only: all states with so many electrons more, a digit for each corner. 0: empty, 1 and 2: electron up and
+    down, 3 and 4: positron. How many ends each state has, and for each seam what it does; signs by counting the ends at earlier corners."""
+    x = np.stack([np.arange(5 ** net.n, dtype=np.int32) // 5 ** (net.n - 1 - c) % 5 for c in range(net.n)], axis=1).astype(np.int8)
+    x = x[(x > 0).sum(1) - 2 * (x > 2).sum(1) == more]
+    size = 5 ** np.arange(net.n)[::-1]
+    code = x @ size                                     # in rising order already
+
+    def after(y, changes):
+        y, sign = y.copy(), np.ones(len(y))
+        for c, k in changes:
+            sign *= (-1.) ** (y[:, :c] > 0).sum(1)
+            y[:, c] = k
+        return np.searchsorted(code, y @ size), sign
+    out = []
+    for e, (a, b) in enumerate(net.seams):
+        row, col, val = [], [], []
+        for c, d, way in ((a, b, 1), (b, a, -1)):
+            i = np.flatnonzero((x[:, c] > 0) & (x[:, d] == 0))
+            j, sign = after(x[i], ((c, 0), (d, x[i, c])))
+            row.append(j), col.append(i), val.append(-step[e] * sign + 0j)
+            i = np.flatnonzero((x[:, c] == 0) & (x[:, d] == 0))
+            for k, l in itertools.product((0, 1), repeat=2):
+                j, sign = after(x[i], ((d, 3 + l), (c, 1 + k)))
+                amp = way * pair[e] * net.turn[e][k, l] * sign
+                row += [j, i]
+                col += [i, j]
+                val += [amp, amp.conj()]
+        out.append(sp.csr_matrix((np.concatenate(val), (np.concatenate(row), np.concatenate(col))), shape=(len(x),) * 2))
+    return (x > 0).sum(1), out
 
 
 def levels(net, s, step, pair, price):
@@ -228,10 +323,10 @@ def foam(which, voxels=16):
 
 if __name__ == "__main__":
     what, arg = sys.argv[1], sys.argv[2:]
-    word = [x for x in arg if x.isalpha() and x not in NETS]
+    word = [x for x in arg if x.isalpha() and x not in PIECES]
     if what == "kept":
-        net, more, price, which, many = NETS[arg[0]](), int(arg[1]), float(arg[2]), int(arg[3]), int(arg[4])
-        s, orbit = classes(net)[which]
+        net, more, price, which, many = PIECES[arg[0]](), int(arg[1]), float(arg[2]), int(arg[3]), int(arg[4])
+        s, orbit = signs_of(arg[0], net, which)
         piece, last, rows = Kept(net, more, price, s, own=1 if "plus" in word else 0 if "room" in word else -1, draw=7 if "drawn" in word else None), None, []
         for x in map(float, [x for x in arg[5:] if x not in word]):
             if rows and x == rows[0]["angle"]:
@@ -255,26 +350,46 @@ if __name__ == "__main__":
     elif what == "crooked":
         net, more, price, which, many = NETS[arg[0]](), int(arg[1]), float(arg[2]), int(arg[3]), int(arg[4])
         s, orbit = classes(net)[which]
-        straight_tips, rows = net.tips, []
+        straight_tips, rows, exact = net.tips, [], {}
         for draw in range(int(arg[5])):
             net.tips = straight_tips
-            piece = Kept(net, more, price, s, own=1 if "plus" in word else 0 if "room" in word else -1)
-            exact = piece.lowest(120., None, many)[1][:many] if draw == 0 else exact
-            angle = piece.crooked(draw, float(arg[6]))
+            hand = [int(x) for x in np.random.default_rng([157, 9, draw]).choice((1, -1), net.n)] if "hands" in word else [1] * net.n
+            mine = which if np.prod(hand) == 1 else OTHER[which]
+            piece = Kept(net, more, price, classes(net)[mine][0], own=1 if "plus" in word else 0 if "room" in word else -1)
+            if "hands" in word or not exact:
+                exact = piece.lowest(turned(net, 120., hand), None, many)[1][:many]
+            angle = turned(net, piece.crooked(draw, float(arg[6])), hand)
             E, X = piece.lowest(angle, exact, many)
             t = np.array([r[3:] for r in piece.trades(X[:many], angle)]) if more == 2 else np.zeros((1, 2))
-            rows.append(dict(draw=draw, level=float(E[0]) / net.n, next=float(E[many] - E[many - 1]), kept=float(np.linalg.norm(dots(exact, X[:many])) ** 2 / many), alone=[float(t[:, 0].min()), float(t[:, 0].max())],
+            rows.append(dict(draw=draw, hand=hand, level=float(E[0]) / net.n, next=float(E[many] - E[many - 1]), kept=float(np.linalg.norm(dots(exact, X[:many])) ** 2 / many), alone=[float(t[:, 0].min()), float(t[:, 0].max())],
                              trade=[float(t[:, 1].min()), float(t[:, 1].max()), float(t[:, 1].mean())]))
             r = rows[-1]
             print(f"{' '.join([arg[0]] + word)}, {more} more, price {price:g}, signs {which}, draw {draw}: {r['level']:.4f}, the next {r['next']:.3f} above, {r['kept']:.3f} of what it is at a third of a turn; "
                   f"one alone {r['alone'][0]:.2f} to {r['alone'][1]:.2f}, two that trade {r['trade'][0]:.2f} to {r['trade'][1]:.2f}, mean {r['trade'][2]:.2f}", flush=True)
             save(f"loose_crooked_{'_'.join(arg)}.json", dict(piece=arg[0], more=more, price=price, signs=s, tilt=float(arg[6]), word=word, rows=rows))
+    elif what == "hands":
+        net, rows = NETS["whole"](), []
+        for price, more in itertools.product(map(float, arg), (0, 2)):
+            for hand in itertools.product((1, -1), repeat=net.n):
+                if hand[0] == 1:
+                    mine = 1 if np.prod(hand) == 1 else OTHER[1]
+                    E = Kept(net, more, price, classes(net)[mine][0], own=0).lowest(turned(net, 120., hand), None, 1, close=.01)[0]
+                    rows.append(dict(price=price, more=more, hand=hand, signs=mine, level=float(E[0]) / net.n))
+            now = [r["level"] for r in rows if r["price"] == price and r["more"] == more]
+            print(f"price {price:g}, {more} more, all hands alike {now[0]:.4f}, all {len(now)} patterns {min(now):.4f} to {max(now):.4f}", flush=True)
+        save(f"loose_hands_{'_'.join(arg)}.json", rows)
     elif what == "alike":
-        rows = {x: alike(float(x)) for x in arg}
+        piece = next((x for x in arg if x in PIECES), "whole")
+        rows = {x: alike(float(x), piece, "room" in word) for x in arg if x not in word and x != piece}
         for x, r in rows.items():
             for half, (vacuum, two) in r.items():
                 print(f"price {x}, product of the ring signs {half:+d}: vacuum {vacuum}; two more {two}", flush=True)
-        save("loose_alike.json", {x: {str(h): v for h, v in r.items()} for x, r in rows.items()})
+        save(f"loose_alike{'' if piece == 'whole' else '_' + piece}{'_room' if word else ''}.json", {x: {str(h): v for h, v in r.items()} for x, r in rows.items()})
+    elif what == "four":
+        rows = [r for x in arg for r in four(float(x))]
+        for r in rows:
+            print("price {price:g}, four more, product of the ring signs {half:+d}: half a unit at each corner {parts:.4f}, by decree {decree:.4f}".format(**r), flush=True)
+        save(f"loose_four_{'_'.join(arg)}.json", rows)
     elif what == "many":
         net = foam(arg[0])
         pulls, W = Many(net, np.full(len(net.seams), .75), np.ones(len(net.seams)), np.full(net.n, 3.)), lambda x: overlap(net, x)
