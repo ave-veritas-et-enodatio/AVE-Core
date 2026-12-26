@@ -1,0 +1,1 @@
+foam 2      walls alike inertia 1.414: price 12.925, footprints -28.61, dark -25.73, footprints lower by 2.88 = 521 J | nothing turning: price 12.344, -27.97, -26.45, lower by 1.53

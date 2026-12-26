@@ -1,0 +1,1 @@
+foam kelvin walls alike inertia 2.067: price 11.999, footprints -31.39, dark -26.51, footprints lower by 4.88 = 944 J | nothing turning: price 11.771, -30.87, -26.80, lower by 4.07

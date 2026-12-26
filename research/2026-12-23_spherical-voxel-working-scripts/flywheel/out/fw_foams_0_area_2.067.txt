@@ -1,0 +1,1 @@
+foam 0      walls area  inertia 2.067: price 13.030, footprints -48.75, dark -43.08, footprints lower by 5.67 = 1160 J | nothing turning: price 12.732, -48.98, -43.91, lower by 5.07

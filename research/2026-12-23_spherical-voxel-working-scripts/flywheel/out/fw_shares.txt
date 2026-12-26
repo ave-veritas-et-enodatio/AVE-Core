@@ -1,0 +1,13 @@
+weight slow, price 3.3, hop 0.27 of a shut wall: exact -1.7875 | dark count too low by +0.61 in 100 as it was, +0.55 with the right shares
+weight slow, price 3.3, hop 0.50 of a shut wall: exact -1.7381 | dark count too low by +1.00 in 100 as it was, +0.77 with the right shares
+weight slow, price 4.0, hop 0.27 of a shut wall: exact -1.4940 | dark count too low by +0.42 in 100 as it was, +0.39 with the right shares
+weight slow, price 4.0, hop 0.50 of a shut wall: exact -1.4613 | dark count too low by +0.83 in 100 as it was, +0.72 with the right shares
+weight    2, price 3.3, hop 0.27 of a shut wall: exact -1.7526 | dark count too low by +0.87 in 100 as it was, +0.73 with the right shares
+weight    2, price 3.3, hop 0.50 of a shut wall: exact -1.7220 | dark count too low by +0.97 in 100 as it was, +0.46 with the right shares
+weight    2, price 4.0, hop 0.27 of a shut wall: exact -1.4711 | dark count too low by +0.71 in 100 as it was, +0.64 with the right shares
+weight    2, price 4.0, hop 0.50 of a shut wall: exact -1.4502 | dark count too low by +0.85 in 100 as it was, +0.62 with the right shares
+weight    0, price 3.3, hop 0.27 of a shut wall: exact -1.7207 | dark count too low by +0.94 in 100 as it was, +0.39 with the right shares
+weight    0, price 3.3, hop 0.50 of a shut wall: exact -1.7166 | dark count too low by +0.74 in 100 as it was, -1.37 with the right shares
+weight    0, price 4.0, hop 0.27 of a shut wall: exact -1.4493 | dark count too low by +0.84 in 100 as it was, +0.59 with the right shares
+weight    0, price 4.0, hop 0.50 of a shut wall: exact -1.4420 | dark count too low by +0.76 in 100 as it was, -0.16 with the right shares
+nearer in 11 rows of 12

@@ -1,0 +1,1 @@
+area  shell  6.00: price 12.063 (bare 11.070), one more half 0.993, ties like the slow law at 1.692; footprints -33.50, dark -29.00 (several walls -0.54): footprints lower by 4.51 = 900 J (the two ways differ by 0.56; by straight lines 3.84); 42 in 100 lit; units 0 to 4 at 6 33 36 19 5 in 100

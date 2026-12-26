@@ -1,0 +1,25 @@
+cost in beats; matter in which waves along the ring run at sqrt of 0.0 0.3 0.6 0.9 0.99 | stiffest | cap
+weight  0.50, 1 units: 2.372 2.449 2.516 2.565 2.577 | 2.578 | 2.828
+weight  0.50, 2 units: 4.424 4.516 4.586 4.636 4.648 | 4.649 | 4.899
+weight  0.50, 3 units: 6.446 6.545 6.616 6.665 6.677 | 6.678 | 6.928
+weight  0.50, 4 units: 8.458 8.560 8.632 8.681 8.693 | 8.694 | 8.944
+weight  2.00, 1 units: 1.464 1.536 1.633 1.776 1.823 | 1.828 | 2.828
+weight  2.00, 2 units: 3.292 3.459 3.656 3.846 3.894 | 3.899 | 4.899
+weight  2.00, 3 units: 5.211 5.443 5.680 5.876 5.923 | 5.928 | 6.928
+weight  2.00, 4 units: 7.165 7.439 7.695 7.892 7.939 | 7.944 | 8.944
+weight  4.18, 1 units: 0.867 0.888 0.913 0.944 0.956 | 0.957 | 2.828
+weight  4.18, 2 units: 2.260 2.359 2.493 2.704 2.798 | 2.809 | 4.899
+weight  4.18, 3 units: 3.912 4.113 4.380 4.728 4.828 | 4.838 | 6.928
+weight  4.18, 4 units: 5.693 5.990 6.356 6.744 6.844 | 6.854 | 8.944
+weight  8.00, 1 units: 0.485 0.489 0.494 0.498 0.500 | 0.500 | 2.828
+weight  8.00, 2 units: 1.381 1.410 1.444 1.484 1.498 | 1.500 | 4.899
+weight  8.00, 3 units: 2.583 2.669 2.778 2.929 2.992 | 3.000 | 6.928
+weight  8.00, 4 units: 4.000 4.170 4.396 4.752 4.924 | 4.944 | 8.944
+weight 12.40, 1 units: 0.318 0.320 0.321 0.322 0.323 | 0.323 | 2.828
+weight 12.40, 2 units: 0.933 0.942 0.953 0.964 0.967 | 0.968 | 4.899
+weight 12.40, 3 units: 1.804 1.837 1.875 1.919 1.934 | 1.935 | 6.928
+weight 12.40, 4 units: 2.889 2.966 3.059 3.177 3.221 | 3.226 | 8.944
+held by itself, density 0.90 of that at rest: radius 1.051 of that at rest, l = 0.3240 m, energy 1.051177 m = sqrt(m^2 + l^2)
+held by itself, density 0.50 of that at rest: radius 1.265 of that at rest, l = 0.7746 m, energy 1.264911 m = sqrt(m^2 + l^2)
+held by itself, density 0.10 of that at rest: radius 1.407 of that at rest, l = 0.9900 m, energy 1.407195 m = sqrt(m^2 + l^2)
+held by itself, density 0.01 of that at rest: radius 1.414 of that at rest, l = 0.9999 m, energy 1.414143 m = sqrt(m^2 + l^2)

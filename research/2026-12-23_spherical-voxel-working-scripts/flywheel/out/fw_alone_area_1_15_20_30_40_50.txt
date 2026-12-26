@@ -1,0 +1,6 @@
+area   1.0 kinds, inertia 15.000: no price at which the electron is light | missing nan
+area   1.0 kinds, inertia 20.000: price 11.268, rings -1.43, dark -1.43: rings lower by -0.00 = -1 J (second order 0.27, all rounds 0.10, these differ by 0.16); J(J+1) 2.25, rim at 0.038 of light | missing 2.5e-05
+area   1.0 kinds, inertia 30.000: price 11.506, rings -1.49, dark -1.41: rings lower by 0.08 = 16 J (second order 0.19, all rounds 0.13, these differ by 0.06); J(J+1) 2.69, rim at 0.027 of light | missing 4.0e-05
+area   1.0 kinds, inertia 40.000: price 11.620, rings -1.53, dark -1.40: rings lower by 0.13 = 26 J (second order 0.18, all rounds 0.15, these differ by 0.03); J(J+1) 3.01, rim at 0.022 of light | missing 5.0e-05
+area   1.0 kinds, inertia 50.000: price 11.687, rings -1.55, dark -1.40: rings lower by 0.16 = 32 J (second order 0.19, all rounds 0.17, these differ by 0.02); J(J+1) 3.26, rim at 0.018 of light | missing 5.7e-05
+  level at 20.2 hbar d / c

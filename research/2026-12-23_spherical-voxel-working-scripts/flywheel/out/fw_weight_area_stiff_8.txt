@@ -1,0 +1,1 @@
+area  stiff  8.00: price 12.015 (bare 11.193), one more half 0.822, ties like the slow law at 2.067; footprints -36.22, dark -30.99 (several walls -0.08): footprints lower by 5.23 = 1044 J (the two ways differ by 0.31; by straight lines 4.94); 43 in 100 lit; units 0 to 4 at 5 31 36 20 6 in 100

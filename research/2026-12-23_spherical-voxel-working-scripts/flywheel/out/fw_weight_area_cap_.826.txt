@@ -1,0 +1,1 @@
+area  cap  0.83: price 12.109 (bare 11.055), one more half 1.054, ties like the slow law at 1.459; footprints -27.28, dark -23.87 (several walls -1.31): footprints lower by 3.41 = 680 J (the two ways differ by 0.86; by straight lines 1.77); 41 in 100 lit; units 0 to 4 at 6 33 36 18 5 in 100

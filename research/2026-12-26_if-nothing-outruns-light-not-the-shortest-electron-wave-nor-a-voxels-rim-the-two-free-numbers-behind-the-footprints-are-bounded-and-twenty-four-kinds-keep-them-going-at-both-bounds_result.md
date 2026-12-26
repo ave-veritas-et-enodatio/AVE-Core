@@ -1,5 +1,7 @@
 # If nothing outruns light, not the shortest electron wave and not a voxel's rim, the two free numbers behind the footprints are bounded, and at both bounds twenty-four kinds of particle still keep the footprints going on Kelvin's foam. On foams without order that is clear only if walls hold by their area
 
+**Corrected 2026-12-26, 14:52Z, by its own author. The cap on the electron's steps stands. The bound on a voxel's inertia falls.** I had used the slow flywheel's law right up to where the rim runs with light. A flywheel gets harder to spin up on the way, so its rim never gets there, and light's speed sets no least inertia. What it sets is the most that a turn can cost. At that cap the footprints still lead, by 0.6 of a pair a voxel with walls all alike, *which is too close to call,* and by 2.2 if walls hold by area. Some two beats of weight at a voxel's rim make it clear. So where this note says "at both bounds", read "at the cap on the steps, for a voxel with an inertia of 1.03 to 1.05 $\hbar d/c$": its sums stand for such a voxel and for the slow law. The places are marked. *And a slip in the count of the dark vacuum,* found by the second lane at 14:38Z, makes all leads here 0.28 with walls alike and 0.24 by area too small. All of it: `research/2026-12-26_lights-speed-caps-what-a-voxels-turn-costs-and-sets-no-least-inertia-at-the-cap-the-footprints-lead-is-too-close-to-call-with-walls-alike-and-some-weight-at-the-rim-makes-it-clear_result.md`.
+
 **Date:** 2026-12-26, 12:54Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine*; what a second lane read and found is in section 9. Paper only: levels of waves on a foam and sums over a foam. No engine, nothing followed in time, no file on `main` edited, no claim minted.
 
@@ -16,8 +18,8 @@ Prereg-commits: `ec818b9ad` (Q2133 to Q2139), `3985755a3` (its section 8, how th
 ## 1. In short
 
 - **An electron leaves a tied pair of halves, its footprint, on every wall that it crosses. It runs free only if the known kinds of particle keep the vacuum full of footprints.** Whether they do hung on two numbers that nobody has measured: how strong an electron's steps are against its pairs, and how hard a voxel is to turn. At the values that I had taken for them the balance is open.
-- **One rule bounds both: nothing outruns light.** Steps over 0.85 of the pairs let electron waves outrun light on Kelvin's foam. A voxel with less than 1.03 to 1.05 of $\hbar d/c$ has a rim that does, *if its unit is a turning of its body.*
-- **At both bounds at once, the worst that the rule allows, the footprints win on Kelvin's foam:** by 3.0 pairs a voxel with walls alike and 3.6 by area, give or take 1, where the two ways of adding up differ by 1.8 and 2.3. *A second lane with its own code gets 2.6 to 2.8 and 3.3 to 3.6.* Most of that comes from halves that turn against each other on one voxel, and nobody has sampled that on a foam.
+- **One rule bounds both: nothing outruns light.** Steps over 0.85 of the pairs let electron waves outrun light on Kelvin's foam. A voxel with less than 1.03 to 1.05 of $\hbar d/c$ has a rim that does, *if its unit is a turning of its body.* (*The half about the rim is taken back,* 14:52Z.)
+- (*Corrected 14:52Z:* the worst that the rule allows is a voxel without weight, and there they lead by 0.6 and 2.2.) **At both bounds at once, the worst that the rule allows, the footprints win on Kelvin's foam:** by 3.0 pairs a voxel with walls alike and 3.6 by area, give or take 1, where the two ways of adding up differ by 1.8 and 2.3. *A second lane with its own code gets 2.6 to 2.8 and 3.3 to 3.6.* Most of that comes from halves that turn against each other on one voxel, and nobody has sampled that on a foam.
 - **On foams without order it is clear only if walls hold by their area,** 3.4 to 4.8. With walls alike 1.2 to 1.8 are left, less than the sums may be off by. *A foam that rearranges asks for walls by area anyway* (section 9PA).
 - **What it costs:** one rule more put in by hand, and two free numbers fewer. The rule is measured for long waves only, and other media break it: in glass an electron outruns light.
 
@@ -25,7 +27,7 @@ Prereg-commits: `ec818b9ad` (Q2133 to Q2139), `3985755a3` (its section 8, how th
 
 ![A map with the strength of an electron's steps against its pairs along the bottom and the inertia of a voxel up the side. A curve runs from the lower left to the upper right. Above it the footprints keep going, below it they stop, and along it lies a band that is too close to call. Two orange lines mark what light allows. They leave the upper left corner, which lies wholly on the side where the footprints keep going](2026-12-23_spherical-voxel-working-scripts/topspeed/two_free_numbers.png)
 
-*For an electrical engineer:* on a ladder of coils and capacitors only long waves run at top speed, and short ones lag. Steps add what stiffness adds to a piano wire: there the short waves run ahead. Where the two just cancel is the first bound. The second is a rotor whose rim must not run faster than light.
+*For an electrical engineer:* on a ladder of coils and capacitors only long waves run at top speed, and short ones lag. Steps add what stiffness adds to a piano wire: there the short waves run ahead. Where the two just cancel is the first bound. The second is a rotor whose rim must not run faster than light. (*Taken back 14:52Z:* it never does. The lower orange line in the picture is no limit.)
 
 ## 3. How strong steps may be
 
@@ -47,6 +49,8 @@ Prereg-commits: `ec818b9ad` (Q2133 to Q2139), `3985755a3` (its section 8, how th
 - *A stricter rule* (*by hand*), that an electron never sheds light by itself, puts the cap lower, at 0.58 on cubes. That is to the good side.
 
 ## 4. How easy a voxel may be to turn
+
+*Taken back 14:52Z.* What follows is right for the slow law only, and near light's speed that law no longer holds. A rim that nears light's speed gets harder to spin up, so there is no least inertia.
 
 A voxel's rim is half a distance $d$ from its middle. With the units that it holds, on the root mean square, it runs at $\frac12\sqrt{\langle J(J+1)\rangle}$ times $\hbar/I$ times $d$. *All halves count that sit on the voxel,* those of its lit walls and those of the ends that are there. In the vacuum full of footprints $\langle J(J+1)\rangle$ is 4.37 with walls alike and 4.22 by area at the cap. Halves that turned at random would have 5.25 from the walls alone; they turn against each other in part.
 
@@ -120,11 +124,11 @@ Five hold. Two fail in part, both with walls alike.
 | ends with half a unit that step plainly, *keep their own half* and are made in half-turned pairs; a step and a pair leave the same state at a wall | the same |
 | a minus between two halves on one voxel (question 154) | the same |
 | **steps as strong as pairs** | *not needed:* any strength up to the cap |
-| **a voxel's inertia of $\hbar d/c$** | *not needed:* any inertia from the floor up |
+| **a voxel's inertia of $\hbar d/c$** | *not needed:* any inertia from the floor up (*taken back 14:52Z:* there is no such floor, and some weight at the rim is needed for a clear yes with walls alike) |
 | | **nothing outruns light, not the shortest electron wave and not a voxel's rim;** *for the second half also:* a voxel's unit is a turning of its body |
 | the price of an end, from the measured weight, for each kind; Planck's constant; 24 kinds | the same |
 
-*So two numbers leave the list and one rule joins it.* The rule holds for every kind of end alike, since all have the same steps here.
+*So two numbers leave the list and one rule joins it* (*corrected 14:52Z:* one number leaves it, and a voxel's weight takes the place of the other)*.* The rule holds for every kind of end alike, since all have the same steps here.
 
 ## 9. Who has read it
 
@@ -158,6 +162,7 @@ At both bounds, on Kelvin's foam, 24 kinds, walls alike and by area in brackets.
 
 ## 12. What is not shown
 
+- (*Added 14:52Z*) That a voxel is as hard to turn as section 5 takes it to be. Light's speed does not say so.
 - That short waves keep to light's speed. That a voxel's unit is a turning of its body. *Without the second half the footprints win only if a voxel's inertia is over some half of $\hbar d/c$ for a reason of its own.*
 - Which strength of steps and which inertia it is, inside the bounds.
 - What makes the minus, why voxels hold whole units only, and why a contact lets halves step so.

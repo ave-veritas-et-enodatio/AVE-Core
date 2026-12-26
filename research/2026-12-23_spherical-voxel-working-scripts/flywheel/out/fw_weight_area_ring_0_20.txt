@@ -1,0 +1,1 @@
+area  ring  0.00: price 12.113 (bare 10.697), one more half 1.416, ties like the slow law at 1.086; footprints -18.92, dark -18.93 (several walls -0.88): footprints lower by -0.01 = -2 J (the two ways differ by 2.63; by straight lines -2.09); 37 in 100 lit; units 0 to 4 at 8 39 36 14 3 in 100
