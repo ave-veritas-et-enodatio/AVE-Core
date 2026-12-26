@@ -398,13 +398,15 @@ def far(x, y):
 
 class Swayed:
     """the noise of a mix averaged over the bubbles' own sway, a Gaussian of u for each bubble and direction. *With every step new draws are taken,* each
-    with its opposite: a foam settled under a few draws that are kept fits itself to them. A step of length h leaves the bubbles at an unrest of some
-    h times the scatter of the slopes; it is made ever smaller, so the foam is cooled"""
+    with its opposite: a foam settled under a few draws that are kept fits itself to them. A step of length h leaves the bubbles at an unrest of
+    h/2 times the square of the slopes' scatter for each direction; it is made ever smaller, so the foam is cooled.
+    One bubble's slope in a hundred is wild (light's, where three bubbles nearly line up), 3,000 beats/s where the median is 126. Slopes over
+    `steepest` are cut to it. That takes the scatter from 320 to 146, and shifts the mean slope by some 11, so the places by under 0.01"""
 
     def __init__(self, n, side, mix, u, seed=0):
         self.n, self.side, self.mix, self.u, self.F = n, side, mix, u, None
         self.rng = np.random.default_rng(77000 + seed)
-        self.steepest = 150.0 * sum(mix.get(k, 0) for k in ("light", "plain", "seas"))      # where four bubbles nearly meet round a line the slope can be wild
+        self.steepest = 25.0 * sum(mix.get(k, 0) for k in ("light", "plain", "seas"))
         self.unit = 12.0 / mix.get("light", 12)                              # light alone has a twelfth of the slopes, so the steps are twelve times as long
 
     def slope(self, x, d=None):
@@ -413,7 +415,6 @@ class Swayed:
         back = None if self.F is None else np.linalg.inv(self.F).T           # the sway is the same in the sheared space
         for s in (1, -1):
             f = Foam(x + s * (d if back is None else d @ back), self.side, F=self.F)
-            check(f)
             q = total(f, self.mix)[1]
             if self.F is not None:
                 q = q @ self.F
@@ -426,6 +427,8 @@ class Swayed:
         given: a slope already worked, for a single step"""
         acc = 0.0
         for k, h in enumerate(steps):
+            if k % 20 == 0:                                                  # the resting places may not run together; a swayed pair may come near
+                check(Foam(x, self.side, F=self.F))
             d = -self.unit * h * (self.slope(x) if given is None else given)
             most = np.linalg.norm(d, axis=1).max()
             x = x + (d if most < 0.05 else d * 0.05 / most)
@@ -439,21 +442,23 @@ class Swayed:
                 acc = acc + x
         return acc / keep if keep else x
 
-    def settle(self, x, hot=2e-4, cold=5e-6, steps=1100, rest=300):
+    def settle(self, x, hot=3e-4, cold=1e-5, steps=2500, rest=600):
         x = self.run(x, np.geomspace(hot, cold, steps))
         return self.run(x, np.full(rest, cold), keep=rest)
 
 
-def table_of_levels(xs, side, u, pairs, seed, ties, F=None, only_light=False):
-    """the levels of single waves of each kind at every pattern of xs, for the same draws of the sway: patterns x pairs x (light, plain, a sea for each tie)"""
+def table_of_levels(xs, side, u, pairs, seed, ties, F=None, only_light=False, along=None):
+    """the levels of single waves of each kind at every pattern of xs, for the same draws of the sway: patterns x pairs x (light, plain, a sea for each tie).
+    along: for each pattern a direction in which it is not swayed"""
     rng = np.random.default_rng(880000 + seed)
     out = np.zeros((len(xs), pairs, 1 if only_light else 2 + len(ties)))
     back = np.eye(3) if F is None else np.linalg.inv(F).T
     for k in range(pairs):
         d = u * even(rng.standard_normal(xs[0].shape)) @ back
         for i, x in enumerate(xs):
+            e = d if along is None else d - (d * along[i]).sum() * along[i]
             for s in (1, -1):
-                f = Foam(x + s * d, side, F=F)
+                f = Foam(x + s * e, side, F=F)
                 out[i, k] += 0.5 * np.array([light(f, False)] + ([] if only_light else [plain(f, False)] + [sea(f, q, False) for q in ties]))
     return out
 
