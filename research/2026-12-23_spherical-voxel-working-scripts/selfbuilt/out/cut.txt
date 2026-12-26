@@ -1,0 +1,43 @@
+own tie +0.0: the arrow comes at x0.9819 of the pull that fits, the cut closes at x1.0184
+   pull x0.990, 14 places a side, grid 16: loop gain of the cut's two steps together 0.9779 (mix -0.72, +0.70); alone 0.695, 0.676
+   pull x0.997, 14 places a side, grid 16: loop gain of the cut's two steps together 0.9841 (mix -0.73, +0.69); alone 0.707, 0.672
+   pull x1.004, 14 places a side, grid 16: loop gain of the cut's two steps together 0.9899 (mix -0.74, +0.68); alone 0.719, 0.669
+   pull x1.011, 14 places a side, grid 16: loop gain of the cut's two steps together 0.9953 (mix -0.74, +0.67); alone 0.729, 0.666
+   pull x1.019, 14 places a side, grid 16: loop gain of the cut's two steps together 1.0001 (mix -0.75, +0.66); alone 0.739, 0.662
+   pull x1.026, 14 places a side, grid 16: loop gain of the cut's two steps together 1.0045 (mix -0.76, +0.65); alone 0.748, 0.659
+   pull x1.033, 14 places a side, grid 16: loop gain of the cut's two steps together 1.0085 (mix -0.76, +0.65); alone 0.757, 0.656
+   pull x1.040, 14 places a side, grid 16: loop gain of the cut's two steps together 1.0120 (mix -0.77, +0.64); alone 0.765, 0.653
+   pull x1.010, 14 places a side, grid 24: loop gain of the cut's two steps together 0.9945 (mix -0.74, +0.67); alone 0.728, 0.666
+   pull x1.010, 14 places a side, grid 32: loop gain of the cut's two steps together 0.9946 (mix -0.74, +0.67); alone 0.728, 0.666
+   pull x1.010, 20 places a side, grid 16: loop gain of the cut's two steps together 0.9942 (mix -0.74, +0.67); alone 0.727, 0.666
+own tie -0.7: the arrow comes at x0.9747 of the pull that fits, the cut closes at x1.0221
+   pull x0.990, 14 places a side, grid 16: loop gain of the cut's two steps together 0.9738 (mix -0.74, +0.67); alone 0.788, 0.749
+   pull x1.003, 14 places a side, grid 16: loop gain of the cut's two steps together 0.9845 (mix -0.76, +0.65); alone 0.811, 0.742
+   pull x1.016, 14 places a side, grid 16: loop gain of the cut's two steps together 0.9950 (mix -0.78, +0.62); alone 0.832, 0.735
+   pull x1.029, 14 places a side, grid 16: loop gain of the cut's two steps together 1.0051 (mix -0.80, +0.60); alone 0.852, 0.728
+   pull x1.041, 14 places a side, grid 16: loop gain of the cut's two steps together 1.0149 (mix -0.82, +0.58); alone 0.870, 0.722
+   pull x1.054, 14 places a side, grid 16: loop gain of the cut's two steps together 1.0243 (mix -0.83, +0.56); alone 0.887, 0.715
+   pull x1.067, 14 places a side, grid 16: loop gain of the cut's two steps together 1.0333 (mix -0.84, +0.54); alone 0.902, 0.709
+   pull x1.080, 14 places a side, grid 16: loop gain of the cut's two steps together 1.0418 (mix -0.85, +0.52); alone 0.917, 0.703
+   pull x1.010, 14 places a side, grid 24: loop gain of the cut's two steps together 0.9905 (mix -0.78, +0.63); alone 0.823, 0.738
+   pull x1.010, 14 places a side, grid 32: loop gain of the cut's two steps together 0.9905 (mix -0.78, +0.63); alone 0.823, 0.738
+   pull x1.010, 20 places a side, grid 16: loop gain of the cut's two steps together 0.9904 (mix -0.78, +0.63); alone 0.823, 0.738
+pull x1.0: 20 of 20 starts, 0.000000 up: arrow +++++++++++++0-------------, step at the cut -0.0000 +0.0000; closing it gains 0.000000 beats; least levels at rest 1.94e-03, 1.94e-03
+pull x1.01: 20 of 20 starts, 0.000000 up: arrow -------------0-------------, step at the cut +0.0000 -0.0000; closing it gains 0.000000 beats; least levels at rest 3.16e-04, 3.17e-04
+pull x1.02: 12 of 20 starts, 0.000000 up: arrow ---------------------------, step at the cut -0.0771 +0.0879; closing it gains 0.000003 beats; least levels at rest 3.37e-08, 7.87e-02
+pull x1.02: 8 of 20 starts, 0.000003 up: arrow +++++++++++++0-------------, step at the cut +0.0000 -0.0000; closing it gains 0.000000 beats; least levels at rest 5.11e-05, 5.11e-05
+pull x1.02: 8 of 20 starts, 0.000003 up: arrow -------------0+++++++++++++, step at the cut -0.0000 +0.0000; closing it gains 0.000000 beats; least levels at rest 5.11e-05, 5.11e-05
+pull x1.04: 7 of 20 starts, 0.000000 up: arrow +++++++++++++++++++++++++++, step at the cut -0.3268 +0.2808; closing it gains 0.000459 beats; least levels at rest 3.02e-12, 3.10e-01
+pull x1.04: 4 of 20 starts, 0.000459 up: arrow -------------0+++++++++++++, step at the cut +0.0000 -0.0000; closing it gains -0.000000 beats; least levels at rest 7.73e-07, 7.73e-07
+pull x1.04: 4 of 20 starts, 0.000459 up: arrow -------------0+++++++++++++, step at the cut -0.0000 +0.0000; closing it gains -0.000000 beats; least levels at rest 7.73e-07, 7.73e-07
+tie at the cut 0.050 beats, 3 places a side, grid 12: coat 0.0126 beats, so the W weighs 2.32e+10 GeV
+tie at the cut 0.100 beats, 3 places a side, grid 12: coat 0.0251 beats, so the W weighs 4.62e+10 GeV
+tie at the cut 0.200 beats, 3 places a side, grid 12: coat 0.0492 beats, so the W weighs 9.04e+10 GeV
+tie at the cut 0.400 beats, 3 places a side, grid 12: coat 0.0921 beats, so the W weighs 1.69e+11 GeV
+tie at the cut 0.633 beats, 3 places a side, grid 12: coat 0.1338 beats, so the W weighs 2.46e+11 GeV
+tie at the cut 0.050 beats, 5 places a side, grid 12: coat 0.0127 beats, so the W weighs 2.33e+10 GeV
+tie at the cut 0.100 beats, 5 places a side, grid 12: coat 0.0252 beats, so the W weighs 4.62e+10 GeV
+tie at the cut 0.200 beats, 5 places a side, grid 12: coat 0.0492 beats, so the W weighs 9.05e+10 GeV
+tie at the cut 0.400 beats, 5 places a side, grid 12: coat 0.0922 beats, so the W weighs 1.69e+11 GeV
+tie at the cut 0.633 beats, 5 places a side, grid 12: coat 0.1339 beats, so the W weighs 2.46e+11 GeV
+tie at the cut 0.633 beats, 3 places a side, grid 16: coat 0.1350 beats, so the W weighs 2.48e+11 GeV

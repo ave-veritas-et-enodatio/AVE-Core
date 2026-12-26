@@ -1,0 +1,26 @@
+3^3 voxels, one with +0 place, own tie by difference (1, 0, 0): the halves run at 0.99982 and 0.99982 of c; the odd voxel weighs like 0.000 more
+3^3 voxels, one with +0 place, own tie by difference (1, 1, 1): the halves run at 0.99994 and 0.99994 of c; the odd voxel weighs like 0.000 more
+3^3 voxels, one with +1 place, own tie by difference (1, 0, 0): the halves run at 0.20559 and 0.99996 of c; the odd voxel weighs like 104.331 more
+3^3 voxels, one with +1 place, own tie by difference (1, 1, 1): the halves run at 0.20562 and 1.00009 of c; the odd voxel weighs like 104.313 more
+3^3 voxels, one with +1 place, own tie whole         (1, 0, 0): the halves run at 0.99685 and 0.99981 of c; the odd voxel weighs like 0.085 more
+3^3 voxels, one with +1 place, own tie whole         (1, 1, 1): the halves run at 0.99698 and 0.99994 of c; the odd voxel weighs like 0.082 more
+3^3 voxels, one with -1 place, own tie by difference (1, 0, 0): the halves run at 0.94361 and 0.99986 of c; the odd voxel weighs like 1.613 more
+3^3 voxels, one with -1 place, own tie by difference (1, 1, 1): the halves run at 0.94374 and 0.99999 of c; the odd voxel weighs like 1.609 more
+3^3 voxels, one with -1 place, own tie whole         (1, 0, 0): the halves run at 0.95490 and 1.00026 of c; the odd voxel weighs like 1.275 more
+3^3 voxels, one with -1 place, own tie whole         (1, 1, 1): the halves run at 0.95503 and 1.00039 of c; the odd voxel weighs like 1.271 more
+4^3 voxels, one with +0 place, own tie by difference (1, 0, 0): the halves run at 0.99990 and 0.99990 of c; the odd voxel weighs like 0.000 more
+4^3 voxels, one with +0 place, own tie by difference (1, 1, 1): the halves run at 0.99997 and 0.99997 of c; the odd voxel weighs like 0.000 more
+4^3 voxels, one with +1 place, own tie by difference (1, 0, 0): the halves run at 0.36177 and 0.99997 of c; the odd voxel weighs like 112.910 more
+4^3 voxels, one with +1 place, own tie by difference (1, 1, 1): the halves run at 0.36179 and 1.00004 of c; the odd voxel weighs like 112.898 more
+4^3 voxels, one with +1 place, own tie whole         (1, 0, 0): the halves run at 0.99864 and 0.99990 of c; the odd voxel weighs like 0.087 more
+4^3 voxels, one with +1 place, own tie whole         (1, 1, 1): the halves run at 0.99871 and 0.99997 of c; the odd voxel weighs like 0.082 more
+4^3 voxels, one with -1 place, own tie by difference (1, 0, 0): the halves run at 0.97273 and 0.99991 of c; the odd voxel weighs like 1.794 more
+4^3 voxels, one with -1 place, own tie by difference (1, 1, 1): the halves run at 0.97280 and 0.99998 of c; the odd voxel weighs like 1.790 more
+4^3 voxels, one with -1 place, own tie whole         (1, 0, 0): the halves run at 0.97689 and 1.00005 of c; the odd voxel weighs like 1.514 more
+4^3 voxels, one with -1 place, own tie whole         (1, 1, 1): the halves run at 0.97696 and 1.00012 of c; the odd voxel weighs like 1.509 more
+5^3 voxels, one with +0 place, own tie by difference (1, 0, 0): the halves run at 0.99993 and 0.99993 of c; the odd voxel weighs like 0.000 more
+5^3 voxels, one with +1 place, own tie by difference (1, 0, 0): the halves run at 0.51177 and 0.99997 of c; the odd voxel weighs like 119.248 more
+5^3 voxels, one with +1 place, own tie whole         (1, 0, 0): the halves run at 0.99929 and 0.99993 of c; the odd voxel weighs like 0.089 more
+6^3 voxels, one with +0 place, own tie by difference (1, 0, 0): the halves run at 0.99995 and 0.99995 of c; the odd voxel weighs like 0.000 more
+6^3 voxels, one with +1 place, own tie by difference (1, 0, 0): the halves run at 0.64143 and 0.99997 of c; the odd voxel weighs like 120.749 more
+6^3 voxels, one with +1 place, own tie whole         (1, 0, 0): the halves run at 0.99958 and 0.99995 of c; the odd voxel weighs like 0.090 more

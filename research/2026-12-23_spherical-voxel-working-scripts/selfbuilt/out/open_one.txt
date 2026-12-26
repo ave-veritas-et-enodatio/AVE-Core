@@ -1,0 +1,16 @@
+one: 14 places, pull 2.2282, own tie +0.0, steps are plain numbers
+  0.0000000 beats up,  7 of 47 starts, slope 2e-10: arrow 0000000000000, least levels at rest 2.03e+00 2.031; lowest left wave: share in first/last quarter 0.03/0.18, right 0.18/0.03
+  1.0488023 beats up,  2 of 47 starts, slope 8e-09: arrow 0000000++++++, least levels at rest 1.75e+00 2.031; lowest left wave: share in first/last quarter 0.00/0.87, right 0.00/0.07
+  1.0551868 beats up,  4 of 47 starts, slope 3e-08: arrow 000000000++++, least levels at rest 1.83e+00 2.031; lowest left wave: share in first/last quarter 0.00/0.95, right 0.00/0.71
+  2.0928891 beats up,  1 of 47 starts, slope 3e-08: arrow 00000++++++++, least levels at rest 1.55e+00 2.031; lowest left wave: share in first/last quarter 0.00/0.56, right 0.00/0.03
+    started from pairs: 0.0000 beats up, least levels 2.03e+00 2.031, first steps [2.48 0.48 2.47] [2.48 0.48 2.47], last [0.48 2.48] [0.48 2.48]
+    started from pairs late: 0.0000 beats up, least levels 2.03e+00 2.031, first steps [2.48 0.48 2.47] [2.48 0.48 2.47], last [0.48 2.48] [0.48 2.48]
+    started from trial: 0.0000 beats up, least levels 2.03e+00 2.031, first steps [2.48 0.48 2.47] [2.48 0.48 2.47], last [0.48 2.48] [0.48 2.48]
+one: 28 places, pull 2.2282, own tie +0.0, steps are plain numbers
+  0.0000000 beats up,  4 of 47 starts, slope 5e-09: arrow 000000000000000000000000000, least levels at rest 2.00e+00 2.000; lowest left wave: share in first/last quarter 0.07/0.16, right 0.16/0.07
+  2.1037837 beats up,  1 of 47 starts, slope 9e-08: arrow 0+++++++000000000000000++++, least levels at rest 1.73e+00 1.828; lowest left wave: share in first/last quarter 0.80/0.00, right 0.98/0.00
+  2.1946366 beats up,  2 of 47 starts, slope 3e-05: arrow +++++++++++++++++++++++++++, least levels at rest 6.38e-07 1.989; lowest left wave: share in first/last quarter 0.00/1.00, right 1.00/0.00
+  3.1410829 beats up,  1 of 47 starts, slope 3e-09: arrow 0+++++++++++++0000000000000, least levels at rest 1.53e+00 1.762; lowest left wave: share in first/last quarter 0.06/0.00, right 0.17/0.00
+    started from pairs: 0.0000 beats up, least levels 2.00e+00 2.000, first steps [2.48 0.48 2.47] [2.48 0.48 2.47], last [0.48 2.48] [0.48 2.48]
+    started from pairs late: 4.3893 beats up, least levels 6.39e-07 0.000, first steps [2.46 0.65 2.04] [2.46 0.65 2.04], last [0.65 2.46] [0.65 2.46]
+    started from trial: 2.1946 beats up, least levels 6.38e-07 1.989, first steps [2.48 0.65 2.47] [2.46 0.48 2.04], last [0.65 2.48] [0.48 2.46]

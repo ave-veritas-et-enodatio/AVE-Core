@@ -1,0 +1,66 @@
+weight of an electron in MeV, coat of 174.1 GeV at the joint between two pieces, and dB under the coat; the electron has 0.511 and 110.6
+  9 places a side, the trial's even steps:      111.8 MeV,   63.8 dB; a partner has 0.834 of itself at the joint
+  9 places a side, settled, pull x0.985  :  3.518e+04 MeV,   13.9 dB; a partner has 0.202 of itself at the joint
+  9 places a side, settled, pull x0.990  :       7050 MeV,   27.9 dB; a partner has 0.467 of itself at the joint
+  9 places a side, settled, pull x0.995  :       1573 MeV,   40.9 dB; a partner has 0.622 of itself at the joint
+  9 places a side, settled, pull x1.000  :      439.9 MeV,   51.9 dB; a partner has 0.713 of itself at the joint
+  9 places a side, settled, pull x1.005  :      134.1 MeV,   62.3 dB; a partner has 0.778 of itself at the joint
+  9 places a side, settled, pull x1.010  :      42.41 MeV,   72.3 dB; a partner has 0.828 of itself at the joint
+  9 places a side, settled, pull x1.015  :      13.54 MeV,   82.2 dB; a partner has 0.867 of itself at the joint
+  9 places a side, settled, pull x1.018  :      6.799 MeV,   88.2 dB; a partner has 0.887 of itself at the joint
+  9 places a side, settled, pull x1.025  :       1.31 MeV,  102.5 dB; a partner has 0.923 of itself at the joint
+  9 places a side, settled, pull x1.035  :     0.1034 MeV,  124.5 dB; a partner has 0.960 of itself at the joint
+  11 places a side, the trial's even steps:      18.62 MeV,   79.4 dB; a partner has 0.833 of itself at the joint
+  11 places a side, settled, pull x0.985  :  2.935e+04 MeV,   15.5 dB; a partner has 0.169 of itself at the joint
+  11 places a side, settled, pull x0.990  :       2051 MeV,   38.6 dB; a partner has 0.501 of itself at the joint
+  11 places a side, settled, pull x0.995  :      347.8 MeV,   54.0 dB; a partner has 0.630 of itself at the joint
+  11 places a side, settled, pull x1.000  :       72.7 MeV,   67.6 dB; a partner has 0.716 of itself at the joint
+  11 places a side, settled, pull x1.005  :      16.71 MeV,   80.4 dB; a partner has 0.779 of itself at the joint
+  11 places a side, settled, pull x1.010  :      4.011 MeV,   92.8 dB; a partner has 0.828 of itself at the joint
+  11 places a side, settled, pull x1.015  :      0.975 MeV,  105.0 dB; a partner has 0.867 of itself at the joint
+  11 places a side, settled, pull x1.018  :     0.4153 MeV,  112.4 dB; a partner has 0.887 of itself at the joint
+  11 places a side, settled, pull x1.025  :    0.05414 MeV,  130.1 dB; a partner has 0.923 of itself at the joint
+  11 places a side, settled, pull x1.035  :   0.002354 MeV,  157.4 dB; a partner has 0.960 of itself at the joint
+  13 places a side, the trial's even steps:      3.102 MeV,   95.0 dB; a partner has 0.833 of itself at the joint
+  13 places a side, settled, pull x0.985  :  1.191e+04 MeV,   23.3 dB; a partner has 0.247 of itself at the joint
+  13 places a side, settled, pull x0.990  :      637.9 MeV,   48.7 dB; a partner has 0.512 of itself at the joint
+  13 places a side, settled, pull x0.995  :      78.32 MeV,   66.9 dB; a partner has 0.633 of itself at the joint
+  13 places a side, settled, pull x1.000  :      12.09 MeV,   83.2 dB; a partner has 0.716 of itself at the joint
+  13 places a side, settled, pull x1.005  :      2.086 MeV,   98.4 dB; a partner has 0.779 of itself at the joint
+  13 places a side, settled, pull x1.010  :     0.3797 MeV,  113.2 dB; a partner has 0.828 of itself at the joint
+  13 places a side, settled, pull x1.015  :     0.0702 MeV,  127.9 dB; a partner has 0.867 of itself at the joint
+  13 places a side, settled, pull x1.018  :    0.02537 MeV,  136.7 dB; a partner has 0.887 of itself at the joint
+  13 places a side, settled, pull x1.025  :   0.002237 MeV,  157.8 dB; a partner has 0.923 of itself at the joint
+  13 places a side, settled, pull x1.035  :  5.356e-05 MeV,  190.2 dB; a partner has 0.960 of itself at the joint
+  15 places a side, the trial's even steps:     0.5168 MeV,  110.5 dB; a partner has 0.833 of itself at the joint
+  15 places a side, settled, pull x0.985  :       4944 MeV,   30.9 dB; a partner has 0.293 of itself at the joint
+  15 places a side, settled, pull x0.990  :      202.7 MeV,   58.7 dB; a partner has 0.515 of itself at the joint
+  15 places a side, settled, pull x0.995  :      17.72 MeV,   79.8 dB; a partner has 0.633 of itself at the joint
+  15 places a side, settled, pull x1.000  :      2.012 MeV,   98.7 dB; a partner has 0.716 of itself at the joint
+  15 places a side, settled, pull x1.005  :     0.2605 MeV,  116.5 dB; a partner has 0.779 of itself at the joint
+  15 places a side, settled, pull x1.010  :    0.03594 MeV,  133.7 dB; a partner has 0.828 of itself at the joint
+  15 places a side, settled, pull x1.015  :   0.005054 MeV,  150.7 dB; a partner has 0.867 of itself at the joint
+  15 places a side, settled, pull x1.018  :   0.001549 MeV,  161.0 dB; a partner has 0.887 of itself at the joint
+  15 places a side, settled, pull x1.025  :  9.242e-05 MeV,  185.5 dB; a partner has 0.923 of itself at the joint
+  15 places a side, settled, pull x1.035  :  1.219e-06 MeV,  223.1 dB; a partner has 0.960 of itself at the joint
+  17 places a side, the trial's even steps:     0.0861 MeV,  126.1 dB; a partner has 0.833 of itself at the joint
+  17 places a side, settled, pull x0.985  :       2312 MeV,   37.5 dB; a partner has 0.312 of itself at the joint
+  17 places a side, settled, pull x0.990  :       64.9 MeV,   68.6 dB; a partner has 0.517 of itself at the joint
+  17 places a side, settled, pull x0.995  :      4.015 MeV,   92.7 dB; a partner has 0.633 of itself at the joint
+  17 places a side, settled, pull x1.000  :     0.3351 MeV,  114.3 dB; a partner has 0.716 of itself at the joint
+  17 places a side, settled, pull x1.005  :    0.03253 MeV,  134.6 dB; a partner has 0.779 of itself at the joint
+  17 places a side, settled, pull x1.010  :   0.003402 MeV,  154.2 dB; a partner has 0.828 of itself at the joint
+  17 places a side, settled, pull x1.015  :  0.0003639 MeV,  173.6 dB; a partner has 0.867 of itself at the joint
+  17 places a side, settled, pull x1.018  :  9.465e-05 MeV,  185.3 dB; a partner has 0.887 of itself at the joint
+  17 places a side, settled, pull x1.025  :  3.819e-06 MeV,  213.2 dB; a partner has 0.923 of itself at the joint
+  17 places a side, settled, pull x1.035  :  2.773e-08 MeV,  256.0 dB; a partner has 0.960 of itself at the joint
+  with 9 places a side the electron's weight asks for 1.0287 of the pull that fits the trial's steps; the cut closes at 1.0184
+  with 11 places a side the electron's weight asks for 1.0173 of the pull that fits the trial's steps; the cut closes at 1.0184
+  with 13 places a side the electron's weight asks for 1.0091 of the pull that fits the trial's steps; the cut closes at 1.0184
+  with 15 places a side the electron's weight asks for 1.0034 of the pull that fits the trial's steps; the cut closes at 1.0184
+  with 17 places a side the electron's weight asks for 0.9992 of the pull that fits the trial's steps; the cut closes at 1.0184
+the formula against the whole joined row, joint 1e-3 beats
+  5 places a side: 1.206791e-04 by the formula, least levels 1.206791e-04, 6.070469e-04 (a partner's share by the formula 6.070474e-04), 0.466
+  7 places a side: 1.579269e-05 by the formula, least levels 1.579268e-05, 6.996140e-04 (a partner's share by the formula 6.996145e-04), 0.426
+  9 places a side: 2.526862e-06 by the formula, least levels 2.526862e-06, 7.132364e-04 (a partner's share by the formula 7.132369e-04), 0.406
+every place's own tie moved from -1 to 1 beat, 15 places a side: the light wave's share at the joint goes through nought 14 times, between -0.796 and 0.796

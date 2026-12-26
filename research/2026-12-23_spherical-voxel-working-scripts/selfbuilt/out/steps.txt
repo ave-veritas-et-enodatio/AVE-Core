@@ -1,0 +1,27 @@
+grid 16: arrow from a pull of 2.1878 beats, phase 2.1568, plain 5.034; the trial's steps fit 2.2282 (x1.0185) with 0.2654 given to every step; bare port 2.1982; own tie moves by 1.730, reach 0.891
+grid 24: arrow from a pull of 2.1874 beats, phase 2.1568, plain 5.034; the trial's steps fit 2.2282 (x1.0186) with 0.2654 given to every step; bare port 2.1968; own tie moves by 1.730, reach 0.891
+grid 32: arrow from a pull of 2.1874 beats, phase 2.1568, plain 5.034; the trial's steps fit 2.2282 (x1.0187) with 0.2654 given to every step; bare port 2.1963; own tie moves by 1.730, reach 0.891
+grid 48: arrow from a pull of 2.1873 beats, phase 2.1568, plain 5.034; the trial's steps fit 2.2282 (x1.0187) with 0.2654 given to every step; bare port 2.1960; own tie moves by 1.730, reach 0.891
+traffic of the strong and the weak step 0.1648, -0.0032
+pull x0.970: steps 0.4350 and 0.4350,  0.00 dB a place,    0.0 dB over 28
+pull x0.980: steps 0.4381 and 0.4381,  0.00 dB a place,    0.0 dB over 28
+pull x0.985: steps 0.5137 and 0.3659,  1.47 dB a place,   41.3 dB over 28
+pull x0.990: steps 0.5636 and 0.3197,  2.46 dB a place,   68.9 dB over 28
+pull x0.995: steps 0.6009 and 0.2861,  3.22 dB a place,   90.2 dB over 28
+pull x1.000: steps 0.6326 and 0.2582,  3.89 dB a place,  109.0 dB over 28
+pull x1.005: steps 0.6611 and 0.2337,  4.52 dB a place,  126.5 dB over 28
+pull x1.010: steps 0.6872 and 0.2115,  5.12 dB a place,  143.3 dB over 28
+pull x1.020: steps 0.7349 and 0.1719,  6.31 dB a place,  176.6 dB over 28
+pull x1.050: steps 0.8571 and 0.0754, 10.56 dB a place,  295.6 dB over 28
+pull x1.100: steps 1.0291 and -0.0495, 13.18 dB a place,  369.1 dB over 28
+pull x1.200: steps 1.3305 and -0.2379,  7.48 dB a place,  209.3 dB over 28
+
+answer of the even row: arrow 0.4571, phase 0.4636, plain 0.1986, shift 0.1808
+  arrow       strongest at Q/pi [0.0, 0.0, 0.0], P/pi 0.000: 0.4571 (pull 2.1878); Q/pi [0.0, 0.0, 0.0], P/pi 0.083: 0.4555 (pull 2.1956); Q/pi [0.0, 0.0, 0.0], P/pi 0.167: 0.4510 (pull 2.2175)
+  phase       strongest at Q/pi [0.0, 0.0, 0.0], P/pi 0.000: 0.4636 (pull 2.1568); Q/pi [0.0, 0.0, 0.0], P/pi 0.083: 0.4630 (pull 2.1600); Q/pi [0.0, 0.0, 0.0], P/pi 0.167: 0.4610 (pull 2.1690)
+  plain       strongest at Q/pi [0.0, 0.0, 0.0], P/pi 0.000: 0.1986 (pull 5.0341); Q/pi [0.0, 0.0, 0.0], P/pi 0.083: 0.1982 (pull 5.0454); Q/pi [0.0, 0.0, 0.0], P/pi 0.167: 0.1969 (pull 5.0789)
+  shift       strongest at Q/pi [0.0, 0.0, 0.0], P/pi 0.083: 0.1808 (pull 5.5298); Q/pi [0.0, 0.0, 0.0], P/pi 0.167: 0.1808 (pull 5.5298); Q/pi [0.0, 0.0, 0.0], P/pi 0.250: 0.1808 (pull 5.5298)
+  mixed       strongest at Q/pi [0.0, 0.0, 0.0], P/pi 0.000: 0.4636 (pull 2.1568); Q/pi [0.0, 0.0, 0.0], P/pi 0.083: 0.4630 (pull 2.1600); Q/pi [0.0, 0.0, 0.0], P/pi 0.167: 0.4610 (pull 2.1690)
+  mixed_plain strongest at Q/pi [0.0, 0.0, 0.0], P/pi 0.000: 0.1986 (pull 5.0341); Q/pi [0.0, 0.0, 0.0], P/pi 0.083: 0.1982 (pull 5.0454); Q/pi [0.0, 0.0, 0.0], P/pi 0.167: 0.1969 (pull 5.0789)
+
+if the pull is a push between neighboring places: uneven filling from a push of 1.284 beats at Q/pi [1.0, 1.0, 1.0]; the arrow needs 4.376, the phase 4.314

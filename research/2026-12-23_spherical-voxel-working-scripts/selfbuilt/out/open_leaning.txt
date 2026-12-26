@@ -1,0 +1,6 @@
+leaning: 14 places, pull 1.7955, own tie -0.7, steps may carry a phase
+  0.0000000 beats up, 11 of 24 starts, slope 6e-09: arrow +++++++++++++, least levels at rest 2.07e-02 0.215; lowest left wave: share in first/last quarter 0.00/0.43, right 0.43/0.00
+  0.0000203 beats up, 13 of 24 starts, slope 1e-08: arrow -------------, least levels at rest 2.03e-04 0.213; lowest left wave: share in first/last quarter 0.46/0.00, right 0.00/0.46
+leaning: 28 places, pull 1.7955, own tie -0.7, steps may carry a phase
+  0.0000000 beats up, 23 of 24 starts, slope 9e-09: arrow ---------------------------, least levels at rest 3.60e-05 0.189; lowest left wave: share in first/last quarter 0.95/0.00, right 0.00/0.95
+  0.0026778 beats up,  1 of 24 starts, slope 1e-08: arrow -------------0+++++++++++++, least levels at rest 9.32e-04 0.001; lowest left wave: share in first/last quarter 0.50/0.46, right 0.02/0.02

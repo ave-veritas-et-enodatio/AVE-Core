@@ -1,0 +1,10 @@
+phase: 14 places, pull 2.2282, own tie +0.0, steps may carry a phase
+  0.0000000 beats up,  5 of 12 starts, slope 3e-08: arrow 0000000000000, least levels at rest 1.09e-01 0.109; lowest left wave: share in first/last quarter 0.01/0.50, right 0.50/0.01
+  0.0023152 beats up,  2 of 12 starts, slope 2e-08: arrow 0000000000000, least levels at rest 1.11e-01 0.111; lowest left wave: share in first/last quarter 0.01/0.50, right 0.48/0.01
+  0.0023154 beats up,  1 of 12 starts, slope 1e-08: arrow 0000000000000, least levels at rest 1.03e-01 0.103; lowest left wave: share in first/last quarter 0.49/0.01, right 0.01/0.49
+  0.0023156 beats up,  2 of 12 starts, slope 1e-08: arrow 0000000000000, least levels at rest 1.09e-01 0.109; lowest left wave: share in first/last quarter 0.46/0.01, right 0.01/0.50
+phase: 28 places, pull 2.2282, own tie +0.0, steps may carry a phase
+  0.0000000 beats up,  4 of 12 starts, slope 1e-08: arrow 000000000000000000000000000, least levels at rest 5.78e-02 0.058; lowest left wave: share in first/last quarter 0.02/0.52, right 0.50/0.02
+  0.0000003 beats up,  1 of 12 starts, slope 2e-08: arrow 000000000000000000000000000, least levels at rest 5.63e-02 0.056; lowest left wave: share in first/last quarter 0.52/0.02, right 0.02/0.51
+  0.0000161 beats up,  1 of 12 starts, slope 3e-08: arrow 000000000000000000000000000, least levels at rest 5.49e-02 0.055; lowest left wave: share in first/last quarter 0.03/0.51, right 0.54/0.02
+  0.0023117 beats up,  1 of 12 starts, slope 1e-07: arrow 000000000000000000000000000, least levels at rest 5.91e-02 0.059; lowest left wave: share in first/last quarter 0.51/0.02, right 0.02/0.49

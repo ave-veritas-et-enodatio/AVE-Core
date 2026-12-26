@@ -1,0 +1,24 @@
+  2 places: arrow none, 0.0000 in the middle, 0.0000 at the end; least levels at rest 4.36e-01, 0.436
+  3 places: arrow none, 0.0000 in the middle, 0.0000 at the end; least levels at rest 0.00e+00, 0.621
+  4 places: arrow none, 0.0000 in the middle, 0.0000 at the end; least levels at rest 2.71e-01, 0.271
+  5 places: arrow all along, 0.2051 in the middle, 0.1465 at the end; least levels at rest 0.00e+00, 0.466
+  6 places: arrow all along, 0.2925 in the middle, 0.1864 at the end; least levels at rest 7.60e-02, 0.362
+  7 places: arrow all along, 0.3244 in the middle, 0.1985 at the end; least levels at rest 0.00e+00, 0.426
+  8 places: arrow all along, 0.3475 in the middle, 0.2025 at the end; least levels at rest 2.90e-02, 0.371
+  9 places: arrow all along, 0.3565 in the middle, 0.2040 at the end; least levels at rest 1.91e-18, 0.406
+ 10 places: arrow all along, 0.3646 in the middle, 0.2046 at the end; least levels at rest 1.17e-02, 0.373
+ 11 places: arrow all along, 0.3677 in the middle, 0.2048 at the end; least levels at rest 2.18e-17, 0.395
+ 12 places: arrow all along, 0.3707 in the middle, 0.2049 at the end; least levels at rest 4.76e-03, 0.373
+ 13 places: arrow all along, 0.3719 in the middle, 0.2049 at the end; least levels at rest 1.43e-20, 0.389
+ 14 places: arrow all along, 0.3730 in the middle, 0.2049 at the end; least levels at rest 1.94e-03, 0.373
+ 15 places: arrow all along, 0.3735 in the middle, 0.2049 at the end; least levels at rest 0.00e+00, 0.385
+ 16 places: arrow all along, 0.3739 in the middle, 0.2049 at the end; least levels at rest 7.93e-04, 0.374
+ 17 places: arrow all along, 0.3741 in the middle, 0.2049 at the end; least levels at rest 1.75e-19, 0.382
+ 18 places: arrow all along, 0.3742 in the middle, 0.2049 at the end; least levels at rest 3.24e-04, 0.374
+ 19 places: arrow all along, 0.3743 in the middle, 0.2049 at the end; least levels at rest 0.00e+00, 0.381
+ 20 places: arrow all along, 0.3743 in the middle, 0.2049 at the end; least levels at rest 1.32e-04, 0.374
+
+28 places, pull x1.0, grid 24: least level at rest 3.652e-06 beats = 108.7 dB; steps in the middle 0.6327, 0.2582; at the end 0.5416, 0.3366
+28 places, pull x1.0, grid 16: least level at rest 3.666e-06 beats = 108.7 dB; steps in the middle 0.6326, 0.2582; at the end 0.5416, 0.3367
+28 places, pull x0.99, grid 16: least level at rest 2.693e-04 beats = 71.4 dB; steps in the middle 0.5633, 0.3200; at the end 0.4830, 0.3904
+28 places, pull x1.01, grid 16: least level at rest 8.257e-08 beats = 141.7 dB; steps in the middle 0.6873, 0.2115; at the end 0.5976, 0.2848

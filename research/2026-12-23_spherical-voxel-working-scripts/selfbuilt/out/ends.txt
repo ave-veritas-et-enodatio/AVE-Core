@@ -1,0 +1,42 @@
+
+== forces
+light, 1/113.4: a pull of 0.0140 beats, 156 times short of the threshold; against the books' strength for ties that make themselves (pi/3): 119 times
+color, 4/3 of 1/36: a pull of 0.0588 beats, 37 times short of the threshold; against the books' strength for ties that make themselves (pi/3): 28 times
+
+== fade
+28 places, the last 14 fading, walls' ties fade too: 0 half turns: level 1.9e-06, left wave near place 28, runs at 0.03; 1 half turns: level 5.5e-03, left wave near place 28, runs at 0.03; 2 half turns: level 9.2e-03, left wave near place 28, runs at 0.03; 3 half turns: level 9.4e-02, left wave near place 28, runs at 0.03
+28 places, the last 14 fading, walls' ties stay: 0 half turns: level 1.9e-06, left wave near place 28, runs at 0.03; 1 half turns: level 5.2e-01, left wave near place 15, runs at 0.81; 2 half turns: level 1.9e+00, left wave near place 15, runs at 0.82; 3 half turns: level 3.3e+00, left wave near place 15, runs at 0.83
+56 places, the last 28 fading, walls' ties fade too: 0 half turns: level 6.7e-12, left wave near place 56, runs at 0.01; 1 half turns: level 4.7e-05, left wave near place 56, runs at 0.01; 2 half turns: level 5.5e-03, left wave near place 56, runs at 0.02; 3 half turns: level 2.5e-02, left wave near place 56, runs at 0.01
+56 places, the last 28 fading, walls' ties stay: 0 half turns: level 6.7e-12, left wave near place 56, runs at 0.01; 1 half turns: level 5.2e-01, left wave near place 29, runs at 0.83; 2 half turns: level 1.9e+00, left wave near place 29, runs at 0.84; 3 half turns: level 3.3e+00, left wave near place 29, runs at 0.84
+84 places, the last 56 fading, walls' ties fade too: 0 half turns: level 2.4e-17, left wave near place 84, runs at 0.01; 1 half turns: level 6.2e-10, left wave near place 84, runs at 0.01; 2 half turns: level 4.7e-05, left wave near place 84, runs at 0.01; 3 half turns: level 9.2e-04, left wave near place 84, runs at 0.01
+84 places, the last 56 fading, walls' ties stay: 0 half turns: level 2.4e-17, left wave near place 84, runs at 0.01; 1 half turns: level 5.2e-01, left wave near place 43, runs at 0.71; 2 half turns: level 1.9e+00, left wave near place 43, runs at 0.71; 3 half turns: level 3.3e+00, left wave near place 43, runs at 0.71
+140 places, the last 112 fading, walls' ties fade too: 0 half turns: level 3.0e-28, left wave near place 140, runs at 0.00; 1 half turns: level 1.3e-14, left wave near place 140, runs at 0.00; 2 half turns: level 6.2e-10, left wave near place 140, runs at 0.00; 3 half turns: level 9.8e-06, left wave near place 140, runs at 0.00
+140 places, the last 112 fading, walls' ties stay: 0 half turns: level 3.0e-28, left wave near place 140, runs at 0.00; 1 half turns: level 5.2e-01, left wave near place 71, runs at 0.61; 2 half turns: level 1.9e+00, left wave near place 71, runs at 0.62; 3 half turns: level 3.3e+00, left wave near place 71, runs at 0.62
+
+== half
+last place without its left wave, 0 half turns (1 of them): level 2.0e-16, sits near place 1.4, runs like a right wave
+last place without its left wave, 1 half turns (3 of them): level 2.7e-16, sits near place 27.7, runs like a left wave
+last place without its left wave, 2 half turns (3 of them): level 4.7e-16, sits near place 27.9, runs like a right wave
+last place without its left wave, 3 half turns (1 of them): level 5.4e-16, sits near place 28.0, runs like a left wave
+
+== steps
+ 1 label steps: partners 105 to 145 GeV with ties as strong as the coat, at the most the W allows (360 GeV for one step, section 9HC) 360 GeV
+ 2 label steps: partners 124 to 204 GeV with ties as strong as the coat, at the most the W allows (360 GeV for one step, section 9HC) 509 GeV; lightest copy of the W at most 3097 GeV; S at least 0.08
+ 3 label steps: partners 125 to 250 GeV with ties as strong as the coat, at the most the W allows (360 GeV for one step, section 9HC) 624 GeV; lightest copy of the W at most 2681 GeV; S at least 0.14
+ 4 label steps: partners 185 to 289 GeV with ties as strong as the coat, at the most the W allows (360 GeV for one step, section 9HC) 720 GeV; lightest copy of the W at most 2368 GeV; S at least 0.20
+14 label steps: partners 343 to 535 GeV with ties as strong as the coat, at the most the W allows (360 GeV for one step, section 9HC) 1347 GeV; lightest copy of the W at most 1288 GeV; S at least 0.74
+28 label steps: partners 408 to 747 GeV with ties as strong as the coat, at the most the W allows (360 GeV for one step, section 9HC) 1905 GeV; lightest copy of the W at most 904 GeV; S at least 1.48
+56 label steps: partners 682 to 1028 GeV with ties as strong as the coat, at the most the W allows (360 GeV for one step, section 9HC) 2694 GeV; lightest copy of the W at most 628 GeV; S at least 2.97
+
+== family
+keeps every count: neutrino (1 waves)
+keeps every count: quark pair, up, down, electron and neutrino pair, electron (15 waves)
+keeps every count: quark pair, up, down, electron and neutrino pair, electron, neutrino (16 waves)
+3 of 63
+electron, neutrino and right neutrino alone: charge 0 , cubed 3/4 , with the weak label -1/2 , pairs 1
+
+== neutral
+coat of pairs 0.01 beats on the neutral partner: the light half gets 4.2e-10 beats (4e-08 of the coat), the partner 0.008; without the coat both share 1.9e-06
+coat of pairs 0.1 beats on the neutral partner: the light half gets 4.2e-11 beats (4e-10 of the coat), the partner 0.083; without the coat both share 1.9e-06
+coat of pairs 1.0 beats on the neutral partner: the light half gets 4.2e-12 beats (4e-12 of the coat), the partner 0.383; without the coat both share 1.9e-06
+coat of pairs 3.0 beats on the neutral partner: the light half gets 1.4e-12 beats (5e-13 of the coat), the partner 0.383; without the coat both share 1.9e-06

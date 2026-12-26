@@ -1,0 +1,5 @@
+fit: 14 places, pull 2.2282, own tie +0.0, steps are plain numbers
+  0.0000000 beats up, 29 of 29 starts, slope 2e-08: arrow -------------, least levels at rest 1.94e-03 0.373; lowest left wave: share in first/last quarter 0.95/0.00, right 0.00/0.95
+fit: 28 places, pull 2.2282, own tie +0.0, steps are plain numbers
+  0.0000000 beats up, 28 of 29 starts, slope 2e-08: arrow ---------------------------, least levels at rest 3.67e-06 0.374; lowest left wave: share in first/last quarter 1.00/0.00, right 0.00/1.00
+  0.0016818 beats up,  1 of 29 starts, slope 9e-08: arrow -------------++++++++++++++, least levels at rest 1.38e-03 0.002; lowest left wave: share in first/last quarter 0.00/1.00, right 0.00/0.00

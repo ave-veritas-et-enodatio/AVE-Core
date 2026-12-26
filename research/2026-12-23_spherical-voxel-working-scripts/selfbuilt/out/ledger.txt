@@ -1,0 +1,6 @@
+a beat at 3.5e-29 m: 903 J, 5.64e+12 GeV
+row of 28, one kind, one voxel: the arrow costs 0.77231 beats in squares, the levels win 0.77869, net 0.00638 beats = 5.8 J
+   in all: squares 1.5459 beats, filled levels -141.390 beats, -5.0497 a place = 4561 J a place
+both ends together cost 0.0436 beats with the arrow, 0.0421 without
+a border between up and down is 2.08 spacings wide and costs 0.00221 beats for a face, a place and a kind; for 28 places and 24 kinds 1.1e+60 J/m2; the sky allows some 4e+12 (1 MeV cubed)
+moving every place's own tie through the reach takes the leaked weight through nought 28 times; it is 3.67e-06 beats at nought, 3.7e-06 at most within half a beat

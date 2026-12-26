@@ -1,0 +1,4 @@
+plain numbers: energy -28.023407374 and -28.023407374, traffic apart by 3.3e-16
+with phases: energy -23.028629082 and -23.028629082, slope apart by 1.1e-15
+row of 28 at rest: the two codes' traffic apart by 6.1e-16 (grid 6); step less given less pull times traffic 2.5e-08 (grid 16)
+an arrow that turns over at every wall: the levels win 0.274678 d^2/2 worked out whole, 0.274678 by the formula

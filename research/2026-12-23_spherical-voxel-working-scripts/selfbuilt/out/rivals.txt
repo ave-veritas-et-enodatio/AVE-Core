@@ -1,0 +1,72 @@
+
+own tie +0.00: arrow from 2.1878, phase from 2.1568; the trial's steps fit a pull of 2.2282 with 0.2654 given; own tie moved by 1.730
+  steps are plain numbers; energy a place against the trial's plain row
+    repeats after 1: gains 0.000281 beat a place,  8 of 8 starts, slope 1e-09: (+0.633, +0.258)
+    repeats after 2: gains 0.000281 beat a place, 20 of 20 starts, slope 8e-10: (+0.633, +0.258) (+0.633, +0.258)
+    repeats after 3: gains 0.000281 beat a place, 20 of 20 starts, slope 4e-09: (+0.633, +0.258) (+0.633, +0.258) (+0.633, +0.258)
+    repeats after 4: gains 0.000281 beat a place, 20 of 20 starts, slope 3e-09: (+0.633, +0.258) (+0.633, +0.258) (+0.633, +0.258) (+0.633, +0.258)
+  steps are numbers with a phase; energy a place against the trial's plain row
+    repeats after 1: gains 0.000913 beat a place,  8 of 8 starts, slope 2e-11: (+0.450+0.252i, +0.450+0.252i)
+    repeats after 2: gains 0.000913 beat a place, 20 of 20 starts, slope 6e-09: (+0.450-0.252i, +0.450-0.252i) (+0.450-0.252i, +0.450-0.252i)
+    repeats after 3: gains 0.000913 beat a place, 20 of 20 starts, slope 7e-10: (+0.450+0.252i, +0.450+0.252i) (+0.450+0.252i, +0.450+0.252i) (+0.450+0.252i, +0.450+0.252i)
+    repeats after 4: gains 0.000913 beat a place, 20 of 20 starts, slope 4e-09: (+0.450+0.252i, +0.450+0.252i) (+0.450+0.252i, +0.450+0.252i) (+0.450+0.252i, +0.450+0.252i) (+0.450+0.252i, +0.450+0.252i)
+
+own tie -0.50: arrow from 1.8577, phase from 1.8520; the trial's steps fit a pull of 1.9015 with 0.2109 given; own tie moved by 1.252
+  steps are plain numbers; energy a place against the trial's plain row
+    repeats after 1: gains 0.000423 beat a place,  8 of 8 starts, slope 2e-11: (+0.258, +0.633)
+    repeats after 2: gains 0.000423 beat a place, 20 of 20 starts, slope 5e-10: (+0.258, +0.633) (+0.258, +0.633)
+    repeats after 3: gains 0.000423 beat a place, 20 of 20 starts, slope 5e-09: (+0.258, +0.633) (+0.258, +0.633) (+0.258, +0.633)
+    repeats after 4: gains 0.000423 beat a place, 20 of 20 starts, slope 5e-10: (+0.258, +0.633) (+0.258, +0.633) (+0.258, +0.633) (+0.258, +0.633)
+  steps are numbers with a phase; energy a place against the trial's plain row
+    repeats after 1: gains 0.000461 beat a place,  8 of 8 starts, slope 1e-09: (+0.445+0.185i, +0.445+0.185i)
+    repeats after 2: gains 0.000461 beat a place, 20 of 20 starts, slope 7e-09: (+0.445-0.185i, +0.445-0.185i) (+0.445-0.185i, +0.445-0.185i)
+    repeats after 3: gains 0.000461 beat a place, 20 of 20 starts, slope 1e-09: (+0.445-0.185i, +0.445-0.185i) (+0.445-0.185i, +0.445-0.185i) (+0.445-0.185i, +0.445-0.185i)
+    repeats after 4: gains 0.000461 beat a place, 20 of 20 starts, slope 3e-09: (+0.445-0.185i, +0.445-0.185i) (+0.445-0.185i, +0.445-0.185i) (+0.445-0.185i, +0.445-0.185i) (+0.445-0.185i, +0.445-0.185i)
+
+own tie -0.60: arrow from 1.8020, phase from 1.8030; the trial's steps fit a pull of 1.8465 with 0.2000 given; own tie moved by 1.162
+  steps are plain numbers; energy a place against the trial's plain row
+    repeats after 1: gains 0.000457 beat a place,  8 of 8 starts, slope 1e-11: (+0.258, +0.633)
+    repeats after 2: gains 0.000457 beat a place, 20 of 20 starts, slope 1e-08: (+0.633, +0.258) (+0.633, +0.258)
+    repeats after 3: gains 0.000457 beat a place, 20 of 20 starts, slope 7e-09: (+0.633, +0.258) (+0.633, +0.258) (+0.633, +0.258)
+    repeats after 4: gains 0.000457 beat a place, 20 of 20 starts, slope 2e-09: (+0.633, +0.258) (+0.633, +0.258) (+0.633, +0.258) (+0.633, +0.258)
+  steps are numbers with a phase; energy a place against the trial's plain row
+    repeats after 1: gains 0.000457 beat a place,  8 of 8 starts, slope 6e-10: (+0.258-0.000i, +0.633-0.000i)
+    repeats after 2: gains 0.000457 beat a place, 20 of 20 starts, slope 9e-10: (+0.633-0.000i, +0.258-0.000i) (+0.633-0.000i, +0.258-0.000i)
+    repeats after 3: gains 0.000457 beat a place, 20 of 20 starts, slope 4e-09: (+0.633-0.000i, +0.258+0.000i) (+0.633-0.000i, +0.258+0.000i) (+0.633+0.000i, +0.258+0.000i)
+    repeats after 4: gains 0.000457 beat a place, 20 of 20 starts, slope 6e-09: (+0.633+0.000i, +0.258+0.000i) (+0.633+0.000i, +0.258+0.000i) (+0.633+0.000i, +0.258+0.000i) (+0.633+0.000i, +0.258+0.000i)
+
+own tie -0.70: arrow from 1.7501, phase from 1.7597; the trial's steps fit a pull of 1.7955 with 0.1895 given; own tie moved by 1.073
+  steps are plain numbers; energy a place against the trial's plain row
+    repeats after 1: gains 0.000492 beat a place,  8 of 8 starts, slope 2e-09: (+0.633, +0.258)
+    repeats after 2: gains 0.000492 beat a place, 20 of 20 starts, slope 3e-09: (+0.258, +0.633) (+0.258, +0.633)
+    repeats after 3: gains 0.000492 beat a place, 20 of 20 starts, slope 3e-10: (+0.633, +0.258) (+0.633, +0.258) (+0.633, +0.258)
+    repeats after 4: gains 0.000492 beat a place, 20 of 20 starts, slope 2e-10: (+0.633, +0.258) (+0.633, +0.258) (+0.633, +0.258) (+0.633, +0.258)
+  steps are numbers with a phase; energy a place against the trial's plain row
+    repeats after 1: gains 0.000492 beat a place,  8 of 8 starts, slope 4e-09: (+0.633+0.000i, +0.258+0.000i)
+    repeats after 2: gains 0.000492 beat a place, 20 of 20 starts, slope 2e-09: (+0.633-0.000i, +0.258-0.000i) (+0.633-0.000i, +0.258+0.000i)
+    repeats after 3: gains 0.000492 beat a place, 20 of 20 starts, slope 1e-09: (+0.633+0.000i, +0.258+0.000i) (+0.633+0.000i, +0.258+0.000i) (+0.633+0.000i, +0.258+0.000i)
+    repeats after 4: gains 0.000492 beat a place, 20 of 20 starts, slope 3e-09: (+0.633+0.000i, +0.258+0.000i) (+0.633-0.000i, +0.258-0.000i) (+0.633-0.000i, +0.258-0.000i) (+0.633-0.000i, +0.258-0.000i)
+
+own tie -0.80: arrow from 1.7022, phase from 1.7216; the trial's steps fit a pull of 1.7484 with 0.1794 given; own tie moved by 0.987
+  steps are plain numbers; energy a place against the trial's plain row
+    repeats after 1: gains 0.000529 beat a place,  8 of 8 starts, slope 3e-10: (+0.258, +0.633)
+    repeats after 2: gains 0.000529 beat a place, 20 of 20 starts, slope 2e-10: (+0.258, +0.633) (+0.258, +0.633)
+    repeats after 3: gains 0.000529 beat a place, 20 of 20 starts, slope 3e-09: (+0.633, +0.258) (+0.633, +0.258) (+0.633, +0.258)
+    repeats after 4: gains 0.000529 beat a place, 20 of 20 starts, slope 5e-09: (+0.258, +0.633) (+0.258, +0.633) (+0.258, +0.633) (+0.258, +0.633)
+  steps are numbers with a phase; energy a place against the trial's plain row
+    repeats after 1: gains 0.000529 beat a place,  8 of 8 starts, slope 4e-09: (+0.258-0.000i, +0.633+0.000i)
+    repeats after 2: gains 0.000529 beat a place, 20 of 20 starts, slope 2e-09: (+0.258-0.000i, +0.633-0.000i) (+0.258-0.000i, +0.633-0.000i)
+    repeats after 3: gains 0.000529 beat a place, 20 of 20 starts, slope 3e-09: (+0.633+0.000i, +0.258+0.000i) (+0.633+0.000i, +0.258+0.000i) (+0.633+0.000i, +0.258+0.000i)
+    repeats after 4: gains 0.000529 beat a place, 20 of 20 starts, slope 4e-09: (+0.258+0.000i, +0.633+0.000i) (+0.258+0.000i, +0.633+0.000i) (+0.258-0.000i, +0.633-0.000i) (+0.258+0.000i, +0.633+0.000i)
+
+own tie -0.88: arrow from 1.6667, phase from 1.6944; the trial's steps fit a pull of 1.7136 with 0.1718 given; own tie moved by 0.920
+  steps are plain numbers; energy a place against the trial's plain row
+    repeats after 1: gains 0.000558 beat a place,  8 of 8 starts, slope 2e-11: (+0.258, +0.633)
+    repeats after 2: gains 0.000558 beat a place, 20 of 20 starts, slope 1e-09: (+0.258, +0.633) (+0.258, +0.633)
+    repeats after 3: gains 0.000558 beat a place, 20 of 20 starts, slope 2e-09: (+0.258, +0.633) (+0.258, +0.633) (+0.258, +0.633)
+    repeats after 4: gains 0.000558 beat a place, 20 of 20 starts, slope 1e-09: (+0.633, +0.258) (+0.633, +0.258) (+0.633, +0.258) (+0.633, +0.258)
+  steps are numbers with a phase; energy a place against the trial's plain row
+    repeats after 1: gains 0.000558 beat a place,  8 of 8 starts, slope 4e-10: (+0.258-0.000i, +0.633-0.000i)
+    repeats after 2: gains 0.000558 beat a place, 20 of 20 starts, slope 5e-09: (+0.633-0.000i, +0.258+0.000i) (+0.633+0.000i, +0.258+0.000i)
+    repeats after 3: gains 0.000558 beat a place, 20 of 20 starts, slope 1e-09: (+0.258-0.000i, +0.633-0.000i) (+0.258-0.000i, +0.633-0.000i) (+0.258-0.000i, +0.633-0.000i)
+    repeats after 4: gains 0.000558 beat a place, 20 of 20 starts, slope 3e-09: (+0.258-0.000i, +0.633-0.000i) (+0.258+0.000i, +0.633-0.000i) (+0.258+0.000i, +0.633+0.000i) (+0.258-0.000i, +0.633+0.000i)

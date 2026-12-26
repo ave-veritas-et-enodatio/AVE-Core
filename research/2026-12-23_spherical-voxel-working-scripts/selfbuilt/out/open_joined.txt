@@ -1,0 +1,26 @@
+14 places, walls' grip 0.00 of the net's own: the arrow row (did not stay) lies +0.0000 beats against pairs with strong ends; least levels 2.0e+00, 2.03
+14 places, walls' grip 0.05 of the net's own: the arrow row (did not stay) lies +0.0000 beats against pairs with strong ends; least levels 2.0e+00, 2.03
+14 places, walls' grip 0.10 of the net's own: the arrow row (did not stay) lies -0.0000 beats against pairs with strong ends; least levels 2.0e+00, 2.03
+14 places, walls' grip 0.15 of the net's own: the arrow row lies +1.6287 beats against pairs with strong ends; least levels 2.7e-03, 2.02
+14 places, walls' grip 0.20 of the net's own: the arrow row lies +1.3162 beats against pairs with strong ends; least levels 1.2e-03, 2.01
+14 places, walls' grip 0.25 of the net's own: the arrow row lies +0.9374 beats against pairs with strong ends; least levels 6.8e-04, 2.00
+14 places, walls' grip 0.30 of the net's own: the arrow row lies +0.4935 beats against pairs with strong ends; least levels 4.0e-04, 1.98
+14 places, walls' grip 0.35 of the net's own: the arrow row lies -0.0126 beats against pairs with strong ends; least levels 2.4e-04, 1.95
+14 places, walls' grip 0.40 of the net's own: the arrow row lies -0.5729 beats against pairs with strong ends; least levels 1.4e-04, 1.90
+14 places, walls' grip 0.45 of the net's own: the arrow row lies -1.1642 beats against pairs with strong ends; least levels 6.6e-05, 1.79
+14 places, walls' grip 0.50 of the net's own: the arrow row lies -1.6130 beats against pairs with strong ends; least levels 2.1e-05, 0.22
+14 places, walls' grip 0.55 of the net's own: the arrow row lies -1.6735 beats against pairs with strong ends; least levels 1.6e-06, 0.27
+14 places, walls' grip 0.60 of the net's own: the arrow row lies -1.6719 beats against pairs with strong ends; least levels 4.2e-07, 0.26
+28 places, walls' grip 0.00 of the net's own: the arrow row lies +2.1946 beats against pairs with strong ends; least levels 6.4e-07, 2.00
+28 places, walls' grip 0.05 of the net's own: the arrow row lies +2.0226 beats against pairs with strong ends; least levels 3.6e-07, 2.00
+28 places, walls' grip 0.10 of the net's own: the arrow row lies +1.7393 beats against pairs with strong ends; least levels 1.3e-07, 2.00
+28 places, walls' grip 0.15 of the net's own: the arrow row lies +1.3294 beats against pairs with strong ends; least levels 2.9e-08, 1.99
+28 places, walls' grip 0.20 of the net's own: the arrow row lies +0.7865 beats against pairs with strong ends; least levels 1.3e-08, 1.98
+28 places, walls' grip 0.25 of the net's own: the arrow row lies +0.1153 beats against pairs with strong ends; least levels 7.0e-09, 1.97
+28 places, walls' grip 0.30 of the net's own: the arrow row lies -0.6794 beats against pairs with strong ends; least levels 3.9e-09, 1.95
+28 places, walls' grip 0.35 of the net's own: the arrow row lies -1.5876 beats against pairs with strong ends; least levels 2.2e-09, 1.92
+28 places, walls' grip 0.40 of the net's own: the arrow row lies -2.5882 beats against pairs with strong ends; least levels 1.1e-09, 1.86
+28 places, walls' grip 0.45 of the net's own: the arrow row lies -3.6239 beats against pairs with strong ends; least levels 4.6e-10, 1.74
+28 places, walls' grip 0.50 of the net's own: the arrow row lies +0.0000 beats against pairs with strong ends; least levels 1.1e-10, 0.00
+28 places, walls' grip 0.55 of the net's own: the arrow row lies +0.0000 beats against pairs with strong ends; least levels 5.0e-12, 0.00
+28 places, walls' grip 0.60 of the net's own: the arrow row lies -0.0000 beats against pairs with strong ends; least levels 4.7e-13, 0.00
