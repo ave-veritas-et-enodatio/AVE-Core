@@ -3,6 +3,8 @@
 **Date:** 2026-12-26, 04:30Z by the clock (the evening of the 25th for *Grant*) · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited; one other thread has read the deciding steps (section 9). Paper only: a proof by hand, levels of tables of numbers on foams that stand still, and the lines at one corner counted whole. No engine, nothing stepped in time, no file on `main` edited, no claim minted. No black holes.
 
+**Checked independently since, and corrected (remark of 2026-12-26, 07:36Z):** `research/2026-12-26_what-an-independent-check-corrects-in-the-two-steps-on-the-electrons-two-wires_note.md`. The answer stands, and firmer. *Void:* the joules of section 5's first table and of the third row of the ledger, as a difference of spin up and down. *Wrong:* "exactly alike" (opposite magnets), "two signs" (one, on foam), "nothing stored, no gap" (an end drags a trail), 17 of 25 (19).
+
 **No lines were fixed for this step.** The proof came before any sum. What the scripts do is check it, or was *added after*.
 
 **Tags.** *Where:* the whirl is a fact of one end. What ties the wires would sit in every wall, or in every wall and seam. Whether an electron is light is a fact of the bulk. *How fast:* at rest, and waves up to a step. *How strong:* small signal. *Depends on our net:* that a swap keeps the whirl does not. The numbers do.

@@ -5,6 +5,8 @@
 **Date:** 2026-12-26, 03:13Z by the clock (the evening of the 25th for *Grant*) · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: a proof by hand, levels of tables of numbers on foams that stand still, and all states of a few places counted one by one. No engine, nothing stepped in time, no file on `main` edited, no claim minted. No black holes.
 
+**Checked independently since, and corrected (remark of 2026-12-26, 07:36Z):** `research/2026-12-26_what-an-independent-check-corrects-in-the-two-steps-on-the-electrons-two-wires_note.md`. The proof covers parts that pull, alike in both wires and with no sense of their own, and not everything that both wires share. Limited room is an open, close race if a voxel's core can give way. The least pull of 8 to 10 steps leaves out the pull's direct effect.
+
 Prereg-file: `research/2026-12-26_what-makes-the-filling-of-the-vacuum-lopsided-a-part-that-both-wires-share-limited-room-or-a-voxel-that-turns-along-which-filling-comes-first-and-with-which-mirror-sign-definitions-and-tests_prereg.md`
 Prereg-commit: `22fd8a26b` (Q2073 to Q2078; what was known from quick looks is listed there)
 
