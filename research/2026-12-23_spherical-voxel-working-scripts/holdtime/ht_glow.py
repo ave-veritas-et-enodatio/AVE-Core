@@ -10,7 +10,7 @@
    642 km turned by 39 thousandths of an arc second a year (*measured* to a fifth, Gravity Probe B, from memory). That is a quarter of the whirl of
    space there (*standard*), and at the ground the whirl is (7013/6371)^3 times faster. What does a frozen foam store of that in a day at the equator, and
    how long does the whole energy of the Earth's turning last, with the strain added up over all space outside?
-   (*Corrected 2026-12-26, 03:02Z:* I had taken the turning of the gyroscopes for the whirl. The thread on gravity found that.)
+   (*Corrected 2026-12-26, 02:59Z:* I had taken the turning of the gyroscopes for the whirl. The thread on gravity found that.)
 Reads the swaps for the size of the difference, and gravity.json for the spring. Writes out/glow.json."""
 import glob
 import json
