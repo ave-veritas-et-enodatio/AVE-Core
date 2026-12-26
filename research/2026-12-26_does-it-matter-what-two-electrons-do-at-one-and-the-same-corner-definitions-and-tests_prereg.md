@@ -104,3 +104,28 @@ $$\sqrt2\,(E_2-E_1)\,\psi_1(a)\,\psi_2(a).$$
 - **Q2437.** In the half, or the halves, of ring signs in which the vacuum lies lowest at a third of a turn, two electrons more: at 90, 105, 135 and 150 degrees two that trade count a minus beside one alone for every wall of three corners and both ways round, at least 0.3 on the mean. And in steps of 15 from 120 to 90 and to 150 the lowest state stays the same one, at least 0.7 of it kept, with the next level never nearer than 0.1.
 
 *If it misses,* the range of angles for the electron alone belongs to the smallest foam, and nothing can be said of larger ones.
+
+## 10. Added at 22:32Z, before the small sum named here: section 2 was too wide
+
+*Seen meanwhile:* Q2437 holds, at 150 degrees, too. All runs of sections 6 to 9 are through.
+
+Going over my own weak places I found by hand, at 22:29Z, that section 2 says too much. **It holds for two ends alike. For two unlike ones it holds for a kind that flickers alone, and not once many kinds flicker at once.** The vacuum is taken to be full of some 24 kinds.
+
+**Two unlike on two seams that meet.** Kind A makes a pair on one seam of a corner, kind B on another. The half unit at the corner makes the two orders differ by a minus, that is what section 2 rests on. If the corner does nothing else with two ends that are unlike (the *plus* of section 3), that minus stands there unpaid. Two flickers that overlap can be nested, A on, B on, B off, A off, or interlocked, A on, B on, A off, B off, and the interlocked ones now count the wrong way. In the fourth order of pairs over price each such couple costs $4\cdot4/(4x^3)$, since a kind makes four sorts of pair on a seam. Six couples of seams meet at a corner, and for each there are $N^2$ ways to put a kind on either seam, less those with two alike at the corner. Steps left out:
+
+$$\text{lost: }\frac{24N^2-6N}{x^3}\text{ a corner, out of a win of }\frac{4N}{x}.$$
+
+For one kind that is the $18/x^3$ of section 9CX. *It grows as the square of the number of kinds:* the part of the win that is lost is $6N/x^2$, at price 3 more than all of it from two kinds on. So this sum in powers breaks down, and the vacuum has to settle otherwise.
+
+**Very many kinds.** Then so many pass each corner that one kind only sees the mean of what its half unit does. Four acts that change sign with each other: the squares of their means add up to one at the most. With four seams at a corner that is a mean of one half for each, and the flicker, which goes with the square, wins a quarter: $-N/x$ a corner in place of $-4N/x$. *Section 9CX has the mirror case in its table for very many kinds:* no turn at the corners and a minus for two unlike, -0.325 against -1.332 at price 3 on Kelvin's foam.
+
+*And a mean knows no order.* If two electrons trade places at leisure while all others flicker, the corner has long forgotten who came first. What is left of the trade is a product of means, each seam crossed forth and back, and that is a plus. The minus has not gone, it sits in something without charge that can part from the electron (*by hand, no sum behind it, and I trust it less than the rest*).
+
+**What follows.** With a minus for two unlike ends at one corner nobody gets in anybody's way and each kind wins all it can. *So that minus is needed as soon as many kinds flicker at once, and it is what costs the vacuum least,* as in section 9CX, only by much more. *For two alike* nothing changes: both orders lead to one and the same state and cancel, as for ends that exclude, so "never two alike at one corner" need not be put in.
+
+**A small sum to check the hand.** The smallest whole foam, N kinds with N very large, price $x=\xi\sqrt N$, pairs only. Then all pairs of a seam together are one oscillator: $2\xi$ for each pair that is there, pulling with strength 2 on the seam's act, all in units of $\sqrt N$ pairs. The acts of two seams that meet change sign with each other, those of two that don't meet do not mind each other. *Win left:* the vacuum's level over $-4/\xi$ a corner, which is what it is with a minus for two unlike. By hand $1-6/\xi^2$ for large $\xi$, and 0.2 for small $\xi$ on this foam (five corners, an odd number, so one is left over; 0.25 on larger ones). *Not run yet, nothing seen but the table of section 9CX.*
+
+- **Q2438.** At $\xi=16$ what is lost is $6/\xi^2$ of the win to within a tenth.
+- **Q2439, it decides.** At $\xi=0.61$, that is 24 kinds at price 3, at most 0.35 of the win is left.
+
+*If Q2439 misses,* 24 kinds are not yet many, and what they do is open. *Either way* the words "the second can go" of section 6 hold for two alike only.
