@@ -1,0 +1,39 @@
+# hd_shrink.py exact KIND TIE file widths: one voxel's room kept to the digit at every step, all else at its least energy (15 steps at most, so upper limits); known list, box of 16
+A.3 from out/low_A3_280.npz
+A.3 room kept: 0.04666  0.360     -11.8 |   6.32  1.00  -3.82 | walls 9, the largest 2.1 of its width squared, facing 0.20 0.25 0.55; 5 steps, 23 s, smallest neighbor 0.83
+A.3 room kept: 0.03277  0.320    -100.8 |  23.47  3.45 -16.51 | walls 6, the largest 7.9 of its width squared, facing 0.03 0.05 0.92; 15 steps, 14 s, smallest neighbor 0.57
+A.3 room kept: 0.02195  0.280    -258.4 |  47.89  6.08 -35.73 | walls 6, the largest 15.1 of its width squared, facing 0.01 0.02 0.97; 15 steps, 8 s, smallest neighbor 0.42
+A.3 room kept: 0.01382  0.240    -897.0 |  75.37  9.84 -76.70 | walls 7, the largest 28.8 of its width squared, facing 0.01 0.01 0.99; 12 steps, 26 s, smallest neighbor 0.42
+A.3 room kept: 0.00800  0.200   -1924.5 |  94.18 13.11 -129.46 | walls 7, the largest 41.5 of its width squared, facing 0.00 0.00 0.99; 11 steps, 43 s, smallest neighbor 0.42
+A.3 room kept: 0.00491  0.170   -5142.2 | 220.45 25.57 -328.75 | walls 11, the largest 90.8 of its width squared, facing 0.00 0.00 1.00; 13 steps, 45 s, smallest neighbor 0.20
+A.3 room kept: 0.00274  0.140  -10821.0 | 250.42 34.17 -581.78 | walls 11, the largest 133.8 of its width squared, facing 0.00 0.00 1.00; 4 steps, 17 s, smallest neighbor 0.20
+A.3 room kept: 0.00133  0.110  -24290.2 | 340.54 49.01 -1190.53 | walls 11, the largest 216.7 of its width squared, facing 0.00 0.00 1.00; 6 steps, 48 s, smallest neighbor 0.20
+A.3 room kept: 0.00051  0.080  -67625.5 | 500.09 78.94 -3080.93 | walls 11, the largest 409.7 of its width squared, facing 0.00 0.00 1.00; 1 steps, 13 s, smallest neighbor 0.20
+A.3 0.050: no start (room not met)
+
+A.5 from out/back_A5_60.npz
+A.5 room kept: 0.04666  0.360    -179.1 |  -5.62  0.71  -4.77 | walls 10, the largest 0.7 of its width squared, facing 0.33 0.33 0.34; 3 steps, 26 s, smallest neighbor 1.00
+A.5 room kept: 0.03277  0.320    -143.5 |   2.04  1.08  -7.18 | walls 7, the largest 1.7 of its width squared, facing 0.21 0.35 0.44; 7 steps, 29 s, smallest neighbor 0.84
+A.5 room kept: 0.02195  0.280    -205.5 |  -0.13  1.27  -8.71 | walls 7, the largest 1.8 of its width squared, facing 0.22 0.33 0.45; 6 steps, 24 s, smallest neighbor 0.81
+A.5 room kept: 0.01382  0.240    -228.4 |   1.78  1.46 -10.65 | walls 6, the largest 1.8 of its width squared, facing 0.21 0.32 0.46; 6 steps, 50 s, smallest neighbor 0.81
+A.5 room kept: 0.00800  0.200    -435.0 |  -3.89  2.08 -16.53 | walls 5, the largest 2.5 of its width squared, facing 0.16 0.33 0.51; 8 steps, 29 s, smallest neighbor 0.81
+A.5 room kept: 0.00491  0.170   -3427.3 | 124.59 15.10 -207.62 | walls 7, the largest 34.8 of its width squared, facing 0.00 0.00 0.99; 12 steps, 31 s, smallest neighbor 0.74
+A.5 room kept: 0.00274  0.140   -8169.8 | 196.64 22.42 -442.47 | walls 10, the largest 61.4 of its width squared, facing 0.00 0.00 1.00; 3 steps, 39 s, smallest neighbor 0.74
+A.5 room kept: 0.00133  0.110  -19068.6 | 214.70 32.48 -907.29 | walls 10, the largest 99.4 of its width squared, facing 0.00 0.00 1.00; 3 steps, 14 s, smallest neighbor 0.74
+A.5 room kept: 0.00051  0.080  -53131.5 | 256.90 52.78 -2351.06 | walls 10, the largest 187.8 of its width squared, facing 0.00 0.00 1.00; 3 steps, 11 s, smallest neighbor 0.74
+A.5 0.050: no start (room not met)
+
+G.3 from out/back_G3_60.npz
+G.3 room kept: 0.04666  0.360   -3701.8 | 105.99 12.34 -209.29 | walls 8, the largest 5.3 of its width squared, facing 0.06 0.06 0.87; 13 steps, 32 s, smallest neighbor 0.67
+G.3 room kept: 0.03277  0.320  -24590.9 | 247.78 30.13 -1153.53 | walls 7, the largest 5.0 of its width squared, facing 0.05 0.08 0.87; 4 steps, 23 s, smallest neighbor 0.66
+G.3 room kept: 0.02195  0.280  -35776.1 | 498.17 37.27 -1745.96 | walls 7, the largest 5.6 of its width squared, facing 0.04 0.07 0.89; 5 steps, 27 s, smallest neighbor 0.66
+G.3 0.240: lost (QH6348 qhull precision error (qh_mergefacet): wide merge for pinched facet f5009 into f3117 for mergetype 6 (flip).  maxdist  0 (0x) mindist -13 (207.5x) vertexdist 3.3  Allow with 'Q12' (allow-wide)
+
+G.5 from out/back_G5_60.npz
+G.5 room kept: 0.04666  0.360    -708.1 |  39.45  4.29 -49.95 | walls 6, the largest 7.1 of its width squared, facing 0.04 0.05 0.91; 12 steps, 51 s, smallest neighbor 0.57
+G.5 room kept: 0.03277  0.320   -3621.6 |  90.67  9.31 -197.79 | walls 7, the largest 7.4 of its width squared, facing 0.02 0.06 0.91; 7 steps, 34 s, smallest neighbor 0.57
+G.5 room kept: 0.02195  0.280  -102507.8 | 431.79 46.78 -4494.85 | walls 6, the largest 5.8 of its width squared, facing 0.04 0.09 0.88; 9 steps, 38 s, smallest neighbor 0.58
+G.5 room kept: 0.01382  0.240  -153763.4 | 498.61 57.11 -6665.63 | walls 7, the largest 6.5 of its width squared, facing 0.02 0.08 0.90; 6 steps, 39 s, smallest neighbor 0.58
+G.5 room kept: 0.00800  0.200  -220604.8 | 555.99 68.23 -9481.23 | walls 6, the largest 7.4 of its width squared, facing 0.02 0.07 0.91; 1 steps, 14 s, smallest neighbor 0.58
+G.5 0.170: lost (QH6417 qhull precision error (qh_merge_twisted): twisted facet f701 does not contain pinched vertices.  Too wide to merge into neighbor.  mindist -83 maxdist  0 vertexdist 33 maxpinched 33 neighbor f796 mindist -4.1e+02 max
+

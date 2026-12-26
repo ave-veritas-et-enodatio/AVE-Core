@@ -1,0 +1,3 @@
+own wave in Kelvin's cell: 5.188 beats
+own waves needed (at width or f)               A.81              A.5              A.3             G.70              G.5              G.3            row A            row G
+foam pressed or drawn, by its corner    none             none             none            168.7 at 0.06    110.3 at 0.06     53.0 at 0.06    519.9 at 0.52   5670.7 at 0.06 

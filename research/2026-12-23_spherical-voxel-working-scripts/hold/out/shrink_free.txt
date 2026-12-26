@@ -1,0 +1,87 @@
+# hd_shrink.py free KIND TIE: from the even foam down, all else at its least energy; box of 16
+A 0.500, 24 electron-like: even foam 1101.18 beats for 16
+  room   width   energy  | light  plain   sea |walls of the small one, steps, seconds, its neighbors: smallest room
+0.8627  0.952      0.1  |   0.06  0.01  -0.03 | 14 20 8 0.99 
+0.7208  0.897      1.0  |   0.32  0.03  -0.13 | 14 13 12 0.99 
+0.5743  0.831      2.7  |   0.88  0.07  -0.34 | 14 12 15 0.97 
+0.4537  0.768      5.2  |   1.68  0.13  -0.65 | 14 13 19 0.96 
+0.3508  0.705      8.4  |   2.76  0.21  -1.06 | 14 12 24 0.94 
+0.2669  0.644     12.3  |   4.10  0.31  -1.59 | 14 12 27 0.91 
+0.1921  0.577     17.0  |   5.92  0.44  -2.32 | 14 12 37 0.88 
+0.1380  0.517     21.6  |   7.95  0.59  -3.17 | 14 13 43 0.84 
+0.0942  0.455     26.1  |  10.47  0.79  -4.28 | 14 14 47 0.80 
+0.0611  0.394     29.1  |  13.55  1.03  -5.73 | 14 17 57 0.74 
+0.0388  0.338     28.8  |  16.99  1.31  -7.52 | 14 16 63 0.68 
+0.0207  0.275     18.7  |  22.41  1.79 -10.72 | 14 17 70 0.57 
+0.0000  0.003 -19685.6  |   9.07 17.02 -827.61 | 8 2 129 0.39 bad 18
+
+A 0.300, 24 electron-like: even foam 1442.45 beats for 16
+  room   width   energy  | light  plain   sea |walls of the small one, steps, seconds, its neighbors: smallest room
+0.8732  0.956      0.3  |   0.05  0.00  -0.01 | 14 19 6 1.00 
+0.7383  0.904      1.7  |   0.25  0.02  -0.06 | 14 11 11 1.01 
+0.5951  0.841      4.9  |   0.70  0.05  -0.15 | 14 11 15 1.01 
+0.4747  0.780      9.6  |   1.35  0.09  -0.29 | 14 9 20 1.01 
+0.3703  0.718     15.8  |   2.25  0.15  -0.49 | 14 9 25 1.01 
+0.2841  0.657     23.6  |   3.36  0.22  -0.73 | 14 9 29 1.00 
+0.2065  0.591     34.0  |   4.86  0.32  -1.07 | 14 12 33 1.00 
+0.1499  0.531     45.1  |   6.52  0.43  -1.45 | 14 13 41 1.00 
+0.1038  0.470     58.1  |   8.54  0.56  -1.95 | 14 12 46 0.98 
+0.0687  0.410     72.3  |  10.92  0.71  -2.57 | 14 14 51 0.96 
+0.0452  0.356     85.5  |  13.38  0.88  -3.28 | 14 16 57 0.94 
+0.0273  0.301     98.1  |  16.30  1.09  -4.25 | 14 14 62 0.90 
+0.0152  0.248    105.4  |  19.50  1.35  -5.59 | 14 16 70 0.85 
+0.0049  0.170    -36.8  |  13.83  1.78  -8.75 | 14 1 147 0.82 bad 4
+0.0000  0.031  -1646.9  | -23.56  5.37 -57.74 | 8 2 282 0.68 bad 9
+
+G 0.300, 24 electron-like: even foam 1494.22 beats for 16
+  room   width   energy  | light  plain   sea |walls of the small one, steps, seconds, its neighbors: smallest room
+0.8746  0.956      0.3  |   0.04  0.00  -0.01 | 14 19 6 1.00 
+0.7407  0.905      1.9  |   0.25  0.02  -0.05 | 14 11 9 1.01 
+0.5982  0.843      5.2  |   0.69  0.05  -0.14 | 14 10 12 1.01 
+0.4780  0.782     10.2  |   1.34  0.09  -0.26 | 14 10 16 1.01 
+0.3735  0.720     16.9  |   2.23  0.15  -0.43 | 14 9 21 1.01 
+0.2870  0.660     25.4  |   3.33  0.22  -0.64 | 14 11 26 1.01 
+0.2091  0.594     36.7  |   4.82  0.32  -0.93 | 14 11 31 1.01 
+0.1521  0.534     49.1  |   6.45  0.43  -1.25 | 14 13 39 1.00 
+0.1057  0.473     63.8  |   8.45  0.55  -1.66 | 14 11 48 0.99 
+0.0703  0.413     80.4  |  10.77  0.71  -2.15 | 14 14 55 0.97 
+0.0465  0.360     96.7  |  13.18  0.86  -2.70 | 14 13 60 0.95 
+0.0285  0.305    113.9  |  15.99  1.06  -3.43 | 14 13 66 0.93 
+0.0163  0.254    128.4  |  18.97  1.29  -4.35 | 14 13 72 0.89 
+0.0000  0.009  -3455.9  |  -0.78 10.22 -145.31 | 8 2 181 0.71 bad 14
+
+A 0.812, 24 electron-like: even foam 519.19 beats for 16
+  room   width   energy  | light  plain   sea |walls of the small one, steps, seconds, its neighbors: smallest room
+0.3779  0.723 -67577.1  | 125.86 41.52 -2885.56 | 12 19 66 0.00 bad 31
+
+# hd_shrink.py back KIND TIE: from the shape that has lost its square walls
+A.3 from still: 0.1185  0.491  still    146.4  given way     53.4 |   7.80  0.51  -1.76 | walls 14, 21 steps, 17 s, smallest neighbor 0.99
+A.5 from still: 0.1082  0.477  still    117.7  given way     24.6 |   9.54  0.71  -3.86 | walls 14, 25 steps, 20 s, smallest neighbor 0.81
+A.5 from still: 0.0552  0.381  still    -66.9  given way   -184.6 |  -6.94  0.66  -4.33 | walls 12, 3 steps, 212 s, smallest neighbor 1.00
+G.3 from still: 0.1206  0.494  still    150.5  given way     58.4 |   7.72  0.51  -1.51 | walls 14, 25 steps, 17 s, smallest neighbor 1.00
+G.3 from still: 0.0504  0.369  still    -24.8  given way   -137.1 |  -6.90  0.69  -2.38 | walls 10, 7 steps, 255 s, smallest neighbor 0.98
+G.5 from still: 0.1119  0.482  still    124.5  given way     32.2 |  10.58  0.86  -4.09 | walls 14, 25 steps, 17 s, smallest neighbor 0.75
+G.5 from still: 0.0553  0.381  still    -58.3  given way   -208.1 |  -9.66  0.66  -3.95 | walls 12, 6 steps, 203 s, smallest neighbor 0.99
+
+# hd_shrink.py low KIND TIE: the lower valley, other sizes (stopped by hand once it was clear that nothing stops a voxel under a third of its width)
+A.3 lower valley: 0.0808  0.432      38.2 |   6.99  0.54  -1.99 | walls 13, 20 steps, 97 s, smallest neighbor 1.00, walls in the box 112
+A.3 lower valley: 0.0677  0.408      38.6 |   7.47  0.59  -2.23 | walls 12, 3 steps, 15 s, smallest neighbor 0.98, walls in the box 112
+A.3 lower valley: 0.0976  0.460      37.0 |   6.52  0.49  -1.80 | walls 12, 7 steps, 49 s, smallest neighbor 0.97, walls in the box 112
+A.3 lower valley: 0.1213  0.495      42.4 |   7.14  0.53  -1.89 | walls 12, 20 steps, 6 s, smallest neighbor 0.69, walls in the box 112
+A.3 lower valley: 0.0000  0.002  -116195.0 | -10.98 64.34 -4846.69 | walls 4, 2 steps, 13 s, smallest neighbor 0.83, walls in the box 110
+A.3 lower valley: 0.0220  0.280     -79.5 |   4.64  1.39  -5.86 | walls 8, 0 steps, 19 s, smallest neighbor 0.83, walls in the box 111
+A.5 lower valley: 0.0561  0.383     -99.4 |   0.11  0.66  -4.31 | walls 11, 20 steps, 70 s, smallest neighbor 0.99, walls in the box 112
+A.5 lower valley: 0.0000  0.002  -179950.3 | -13.71 59.62 -7501.01 | walls 4, 8 steps, 20 s, smallest neighbor 0.80, walls in the box 111
+A.5 lower valley: 0.0000  0.000  -4691813.9 | -12.39 313.49 -195538.30 | walls 4, 3 steps, 13 s, smallest neighbor 0.81, walls in the box 111
+A.5 lower valley: 0.0000  0.002  -49808.7 |  -8.69 32.01 -2076.36 | walls 4, 2 steps, 10 s, smallest neighbor 0.80, walls in the box 108
+A.5 lower valley: 0.0000  0.004  -22490.8 |  -9.06 21.46 -936.17 | walls 4, 1 steps, 7 s, smallest neighbor 0.79, walls in the box 108
+A.5 lower valley: 0.0000  0.005  -21735.0 | -10.10 21.26 -904.12 | walls 5, 1 steps, 8 s, smallest neighbor 0.79, walls in the box 109
+A.5 lower valley: 0.0000  0.000  -1093084.6 |  -7.39 158.22 -45567.87 | walls 4, 3 steps, 15 s, smallest neighbor 0.79, walls in the box 109
+A.5 lower valley: 0.0709  0.414     -37.4 |   4.09  0.57  -3.70 | walls 13, 5 steps, 13 s, smallest neighbor 1.00, walls in the box 112
+A.5 lower valley: 0.0933  0.453     -51.6 |   1.67  0.49  -3.07 | walls 14, 2 steps, 11 s, smallest neighbor 0.99, walls in the box 112
+A.5 lower valley: 0.1121  0.482     -16.5 |   3.81  0.43  -2.66 | walls 13, 20 steps, 87 s, smallest neighbor 0.99, walls in the box 112
+A.5 lower valley: 0.1390  0.518     -15.0 |   3.10  0.37  -2.24 | walls 13, 20 steps, 86 s, smallest neighbor 0.99, walls in the box 112
+G.3 lower valley: 0.1018  0.467      77.1 |   9.28  0.46  -1.51 | walls 13, 7 steps, 73 s, smallest neighbor 0.99, walls in the box 112
+G.3 lower valley: 0.0913  0.450    -150.8 |  -1.75  2.05  -5.75 | walls 8, 20 steps, 18 s, smallest neighbor 0.26, walls in the box 106
+G.3 lower valley: 0.1108  0.480    -151.0 |  -1.97  2.04  -5.65 | walls 8, 20 steps, 2 s, smallest neighbor 0.25, walls in the box 106
+G.3 lower valley: 0.1404  0.520    -151.1 |  -2.18  2.01  -5.54 | walls 8, 20 steps, 2 s, smallest neighbor 0.25, walls in the box 106

@@ -1,0 +1,7 @@
+check: cube 5.4389 (pi root 3 = 5.4414), flat box .1: 30.033 (31.447)
+check: ball of radius 1, by 400 flat walls: 3.1244 (pi = 3.1416, a little under for the flat walls)
+regular tetrahedron of room 1: 6.010
+eight-sided cell of room 1: 5.330
+Kelvin's cell of room 1: 5.192
+its lowest twelve levels: 5.19 7.39 7.39 7.39 9.14 9.14 9.65 9.65 9.65 10.21 11.18 11.18
+with four unlike states to a level (spin up or down, plus or minus), beats a voxel for so many waves: 4: 21, 8: 50, 12: 80, 14: 95, 16: 109, 18: 128, 20: 146, 22: 164, 24: 183, 28: 221, 32: 260, 40: 339

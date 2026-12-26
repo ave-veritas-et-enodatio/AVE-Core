@@ -1,0 +1,20 @@
+Kelvin box of 16: walls 112, seams 192, rooms 1.000000 to 1.000000, wave numbers 4
+light    a voxel   11.820   spring on one voxel, rooms as they come    41.85   (0.08 s)
+lightw   a voxel   11.650   spring on one voxel, rooms as they come    40.17   (0.22 s)
+plain    a voxel    1.071   spring on one voxel, rooms as they come     1.53   (0.05 s)
+directA  a voxel   -4.652   spring on one voxel, rooms as they come    -6.25   (0.05 s)
+directG  a voxel   -3.732   spring on one voxel, rooms as they come   -11.91   (0.05 s)
+rowA     a voxel   -4.727   spring on one voxel, rooms as they come    -6.27   (0.06 s)
+rowG     a voxel   -3.835   spring on one voxel, rooms as they come   -11.75   (0.06 s)
+G1       a voxel   -5.038   spring on one voxel, rooms as they come   -15.97   (0.06 s)
+slopes by formula against differences, on a shaken foam with unlike rooms (0.76 to 1.17):
+light    -33.07642913 -33.07642905  sum of slopes by w -4.4e-15, by place 8.0e-15  (15 ms)
+lightw   -30.48659773 -30.48660144  sum of slopes by w 2.2e-15, by place 6.7e-15  (74 ms)
+plain    -0.46913231 -0.46913232  sum of slopes by w 4.3e-16, by place 1.9e-16  (1 ms)
+directA  3.87278894 3.87278900  sum of slopes by w -1.8e-15, by place 1.6e-15  (3 ms)
+directG  2.88129689 2.88129696  sum of slopes by w -2.2e-16, by place 2.9e-15  (2 ms)
+rowA     3.81007117 3.81007123  sum of slopes by w -2.2e-16, by place 1.4e-15  (10 ms)
+rowG     2.78663505 2.78663513  sum of slopes by w -2.8e-16, by place 1.4e-15  (8 ms)
+G1       4.39487486 4.39487497  sum of slopes by w 2.1e-15, by place 4.0e-15  (3 ms)
+rooms made alike: 1.1e-15 off
+slopes of rooms: off by 1.5e-09

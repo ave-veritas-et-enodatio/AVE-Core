@@ -1,0 +1,55 @@
+one voxel moved, middles of the others kept: spring with rooms as they come
+{'light': 41.81, 'plain': 1.53, 'light, whole lines': 40.13, 'row A.81': -6.27, 'row G.70': -11.74, 'A.81': -6.25, 'A.5': -5.09, 'A.3': -4.61, 'A1': -7.09, 'G.70': -11.91, 'G.5': -9.27, 'G.3': -6.86, 'G1': -15.97, 'light weighing 0.5': 41.59, 'plain weighing 0.5': 1.5, 'light weighing 1': 40.95, 'plain weighing 1': 1.42, 'light weighing 2': 38.68, 'plain weighing 2': 1.18, 'light weighing 4': 32.44, 'plain weighing 4': 0.79, 'light weighing 8': 22.05, 'plain weighing 8': 0.44, 'light weighing 16': 12.44, 'plain weighing 16': 0.23}
+
+voxels in the box 16, patterns: {(0.0, 0.0, 0.0): 4, (0.5, 0.0, 0.0): 24, (1.0, 0.0, 0.0): 4, (0.5, 0.5, 0.0): 24, (0.5, 0.5, 0.5): 8}
+second slopes a voxel. place: least and greatest over the patterns; size: the same, for room as a number (1 = a voxel's mean room)
+light                place    19.68 to   140.33    size, middles kept    5.90 to   12.37
+plain                place     0.71 to     3.26    size, middles kept    0.29 to    0.34
+light, whole lines   place    19.41 to   132.53    size, middles kept    5.58 to   11.58
+row A.81             place   -19.05 to    -3.01    size, middles kept   -3.03 to   -2.73
+row G.70             place   -24.57 to    -5.30    size, middles kept   -2.36 to   -2.02
+A.81                 place   -19.19 to    -3.04    size, middles kept   -3.06 to   -2.77
+A.5                  place   -13.00 to    -2.13    size, middles kept   -1.97 to   -1.73
+A.3                  place    -9.34 to    -1.57    size, middles kept   -1.28 to   -1.01
+A1                   place   -23.07 to    -3.62    size, middles kept   -3.71 to   -3.40
+G.70                 place   -24.90 to    -5.43    size, middles kept   -2.42 to   -2.06
+G.5                  place   -18.37 to    -4.27    size, middles kept   -1.79 to   -1.50
+G.3                  place   -12.21 to    -2.91    size, middles kept   -1.16 to   -0.92
+G1                   place   -34.65 to    -7.12    size, middles kept   -3.35 to   -2.90
+light weighing 0.5   place    19.52 to   139.72    size, middles kept    5.87 to   12.32
+plain weighing 0.5   place     0.70 to     3.20    size, middles kept    0.29 to    0.33
+light weighing 1     place    19.09 to   137.94    size, middles kept    5.77 to   12.15
+plain weighing 1     place     0.65 to     3.05    size, middles kept    0.27 to    0.31
+light weighing 2     place    17.63 to   131.46    size, middles kept    5.44 to   11.57
+plain weighing 2     place     0.53 to     2.59    size, middles kept    0.23 to    0.26
+light weighing 4     place    14.15 to   112.54    size, middles kept    4.54 to    9.87
+plain weighing 4     place     0.35 to     1.78    size, middles kept    0.15 to    0.17
+light weighing 8     place     9.21 to    78.26    size, middles kept    3.08 to    6.84
+plain weighing 8     place     0.19 to     1.01    size, middles kept    0.09 to    0.10
+light weighing 16    place     5.09 to    44.68    size, middles kept    1.73 to    3.90
+plain weighing 16    place     0.10 to     0.52    size, middles kept    0.04 to    0.05
+hold of 12 light-like and 4 plain waves: softest place 243, softest size 72
+
+electron-like waves borne   place, rooms kept        size, middles kept       both free
+row A.81               45.0 at (1.0, 0.0, 0.0)      25.3 at (0.5, 0.5, 0.0)      20.1 at (0.5, 0.0, 0.0) 
+row G.70               22.8 at (0.5, 0.5, 0.0)      33.3 at (0.5, 0.5, 0.0)      22.7 at (0.5, 0.0, 0.0) 
+A.81                   45.2 at (1.0, 0.0, 0.0)      24.9 at (0.5, 0.5, 0.0)      19.7 at (0.5, 0.0, 0.0) 
+A.5                    54.2 at (1.0, 0.0, 0.0)      40.4 at (0.5, 0.5, 0.0)      31.6 at (0.5, 0.0, 0.0) 
+A.3                    57.8 at (0.5, 0.5, 0.0)      66.9 at (0.5, 0.5, 0.0)      50.8 at (0.5, 0.0, 0.0) 
+A1                     40.2 at (1.0, 0.0, 0.0)      20.3 at (0.5, 0.5, 0.0)      16.1 at (0.5, 0.0, 0.0) 
+G.70                   22.1 at (0.5, 0.5, 0.0)      32.3 at (0.5, 0.5, 0.0)      21.9 at (0.5, 0.0, 0.0) 
+G.5                    29.0 at (1.0, 0.0, 0.0)      45.4 at (0.5, 0.5, 0.0)      29.0 at (1.0, 0.0, 0.0) 
+G.3                    38.8 at (1.0, 0.0, 0.0)      75.1 at (0.5, 0.5, 0.0)      38.8 at (1.0, 0.0, 0.0) 
+G1                     15.4 at (0.5, 0.5, 0.0)      22.8 at (0.5, 0.5, 0.0)      15.4 at (0.5, 0.0, 0.0) 
+
+known list, 24 tied directly: softest second slopes (place with rooms kept; size with middles kept; both free)
+A.81       x  24      169.9       2.7      -3.5
+A.5        x  24      191.9      29.3       3.7
+A.3        x  24      205.3      46.3       7.9
+A1         x  24      156.1     -13.3     -13.3
+G.70       x  24      -26.0      18.6     -26.0
+G.5        x  24       57.1      34.0       3.2
+G.3        x  24      134.2      49.1       7.6
+G1         x  24     -191.0      -3.9    -191.0
+row A.81   x 672   -11107.2   -1942.6  -12513.0
+row G.70   x 672   -14812.4   -1492.7  -15636.0

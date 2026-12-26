@@ -1,0 +1,105 @@
+# hd_exact_own.py: own waves needed in every state that hd_shrink.py found (upper valley, lower valley, room kept to the digit)
+check, box [1, 1, 1]: 5.437 (5.441)
+check, box [3.162, 3.162, 0.1]: 31.421 (31.447)
+check, box [1.1, 1.1, 0.004]: 784.741 (785.409)
+even foam: 5.188 a voxel
+path_A3_24_01    width 0.956  known waves        0.3; own level of the small one      5.4, of all together      +0.0; own waves needed   0.0
+path_A3_24_02    width 0.904  known waves        1.7; own level of the small one      5.7, of all together      +0.2; own waves needed   0.0
+path_A3_24_03    width 0.841  known waves        4.9; own level of the small one      6.2, of all together      +0.5; own waves needed   0.0
+path_A3_24_04    width 0.780  known waves        9.6; own level of the small one      6.7, of all together      +0.9; own waves needed   0.0
+path_A3_24_05    width 0.718  known waves       15.8; own level of the small one      7.2, of all together      +1.5; own waves needed   0.0
+path_A3_24_06    width 0.657  known waves       23.6; own level of the small one      7.9, of all together      +2.2; own waves needed   0.0
+path_A3_24_07    width 0.591  known waves       34.0; own level of the small one      8.8, of all together      +3.2; own waves needed   0.0
+path_A3_24_08    width 0.531  known waves       45.1; own level of the small one      9.8, of all together      +4.3; own waves needed   0.0
+path_A3_24_09    width 0.470  known waves       58.1; own level of the small one     11.1, of all together      +5.7; own waves needed   0.0
+path_A3_24_10    width 0.410  known waves       72.3; own level of the small one     12.7, of all together      +7.6; own waves needed   0.0
+path_A3_24_11    width 0.356  known waves       85.5; own level of the small one     14.6, of all together      +9.7; own waves needed   0.0
+path_A3_24_12    width 0.301  known waves       98.1; own level of the small one     17.2, of all together     +12.7; own waves needed   0.0
+path_A3_24_13    width 0.248  known waves      105.4; own level of the small one     21.0, of all together     +16.8; own waves needed   0.0
+path_A3_24_14    width 0.170  known waves      -36.8; own level of the small one     31.1, of all together     +26.8; own waves needed   1.4
+path_A3_24_15    width 0.031  known waves    -1646.9; own level of the small one    181.6, of all together    +177.3; own waves needed   9.3
+path_A5_24_01    width 0.952  known waves        0.1; own level of the small one      5.5, of all together      +0.0; own waves needed   0.0
+path_A5_24_02    width 0.897  known waves        1.0; own level of the small one      5.8, of all together      +0.2; own waves needed   0.0
+path_A5_24_03    width 0.831  known waves        2.7; own level of the small one      6.2, of all together      +0.6; own waves needed   0.0
+path_A5_24_04    width 0.768  known waves        5.2; own level of the small one      6.8, of all together      +1.1; own waves needed   0.0
+path_A5_24_05    width 0.705  known waves        8.4; own level of the small one      7.4, of all together      +1.9; own waves needed   0.0
+path_A5_24_06    width 0.644  known waves       12.3; own level of the small one      8.1, of all together      +2.8; own waves needed   0.0
+path_A5_24_07    width 0.577  known waves       17.0; own level of the small one      9.0, of all together      +4.1; own waves needed   0.0
+path_A5_24_08    width 0.517  known waves       21.6; own level of the small one     10.1, of all together      +5.5; own waves needed   0.0
+path_A5_24_09    width 0.455  known waves       26.1; own level of the small one     11.4, of all together      +7.5; own waves needed   0.0
+path_A5_24_10    width 0.394  known waves       29.1; own level of the small one     13.2, of all together     +10.0; own waves needed   0.0
+path_A5_24_11    width 0.338  known waves       28.8; own level of the small one     15.4, of all together     +13.2; own waves needed   0.0
+path_A5_24_12    width 0.275  known waves       18.7; own level of the small one     19.0, of all together     +18.8; own waves needed   0.0
+path_A5_24_13    width 0.003  known waves   -19685.6; own level of the small one   1542.8, of all together   +1543.2; own waves needed  12.8
+path_A812_24_01  width 0.723  known waves   -67577.1; own level of the small one      7.4, of all together   +2496.3; own waves needed  27.1
+path_G3_24_01    width 0.956  known waves        0.3; own level of the small one      5.4, of all together      +0.0; own waves needed   0.0
+path_G3_24_02    width 0.905  known waves        1.9; own level of the small one      5.7, of all together      +0.2; own waves needed   0.0
+path_G3_24_03    width 0.843  known waves        5.2; own level of the small one      6.2, of all together      +0.4; own waves needed   0.0
+path_G3_24_04    width 0.782  known waves       10.2; own level of the small one      6.6, of all together      +0.9; own waves needed   0.0
+path_G3_24_05    width 0.720  known waves       16.9; own level of the small one      7.2, of all together      +1.4; own waves needed   0.0
+path_G3_24_06    width 0.660  known waves       25.4; own level of the small one      7.9, of all together      +2.1; own waves needed   0.0
+path_G3_24_07    width 0.594  known waves       36.7; own level of the small one      8.8, of all together      +3.1; own waves needed   0.0
+path_G3_24_08    width 0.534  known waves       49.1; own level of the small one      9.7, of all together      +4.2; own waves needed   0.0
+path_G3_24_09    width 0.473  known waves       63.8; own level of the small one     11.0, of all together      +5.6; own waves needed   0.0
+path_G3_24_10    width 0.413  known waves       80.4; own level of the small one     12.6, of all together      +7.4; own waves needed   0.0
+path_G3_24_11    width 0.360  known waves       96.7; own level of the small one     14.4, of all together      +9.5; own waves needed   0.0
+path_G3_24_12    width 0.305  known waves      113.9; own level of the small one     17.0, of all together     +12.2; own waves needed   0.0
+path_G3_24_13    width 0.254  known waves      128.4; own level of the small one     20.4, of all together     +15.9; own waves needed   0.0
+path_G3_24_14    width 0.009  known waves    -3455.9; own level of the small one    587.1, of all together    +582.5; own waves needed   5.9
+
+low_A3_480       width 0.495  known waves       42.4; own level of the small one     10.8, of all together      +5.8; own waves needed   0.0
+back_A3_55       width 0.491  known waves       53.4; own level of the small one     10.6, of all together      +5.2; own waves needed   0.0
+low_A3_450       width 0.460  known waves       37.0; own level of the small one     11.6, of all together      +5.5; own waves needed   0.0
+low_A3_380       width 0.432  known waves       38.2; own level of the small one     12.3, of all together      +6.2; own waves needed   0.0
+low_A3_420       width 0.408  known waves       38.6; own level of the small one     13.1, of all together      +7.0; own waves needed   0.0
+low_A3_280       width 0.280  known waves      -79.5; own level of the small one     26.0, of all together     +20.2; own waves needed   3.9
+low_A3_340       width 0.002  known waves  -116195.0; own level of the small one   9534.6, of all together   +9528.8; own waves needed  12.2
+low_A5_520       width 0.518  known waves      -15.0; own level of the small one     10.2, of all together      +4.0; own waves needed   3.7
+low_A5_480       width 0.482  known waves      -16.5; own level of the small one     11.0, of all together      +4.8; own waves needed   3.4
+back_A5_55       width 0.477  known waves       24.6; own level of the small one     10.9, of all together      +6.7; own waves needed   0.0
+low_A5_450       width 0.453  known waves      -51.6; own level of the small one     11.7, of all together      +5.5; own waves needed   9.3
+low_A5_420       width 0.414  known waves      -37.4; own level of the small one     12.9, of all together      +6.7; own waves needed   5.6
+low_A5_340       width 0.383  known waves      -99.4; own level of the small one     13.9, of all together      +7.8; own waves needed  12.8
+back_A5_60       width 0.381  known waves     -184.6; own level of the small one     14.0, of all together      +7.8; own waves needed  23.7
+low_A5_080       width 0.005  known waves   -21735.0; own level of the small one   1642.7, of all together   +1637.2; own waves needed  13.3
+low_A5_120       width 0.004  known waves   -22490.8; own level of the small one   1553.4, of all together   +1547.8; own waves needed  14.5
+low_A5_280       width 0.002  known waves  -179950.3; own level of the small one   9050.0, of all together   +9044.3; own waves needed  19.9
+low_A5_170       width 0.002  known waves   -49808.7; own level of the small one   3447.6, of all together   +3442.0; own waves needed  14.5
+low_A5_220       width 0.000  known waves -4691813.9; own level of the small one 232676.8, of all together +232671.2; own waves needed  20.2
+low_A5_050       width 0.000  known waves -1093084.6; own level of the small one  66751.4, of all together  +66745.9; own waves needed  16.4
+low_G3_520       width 0.520  known waves     -151.1; own level of the small one     10.4, of all together     +19.9; own waves needed   7.6
+back_G3_55       width 0.494  known waves       58.4; own level of the small one     10.5, of all together      +5.1; own waves needed   0.0
+low_G3_480       width 0.480  known waves     -151.0; own level of the small one     11.2, of all together     +20.3; own waves needed   7.4
+low_G3_420       width 0.467  known waves       77.1; own level of the small one     11.3, of all together      +5.3; own waves needed   0.0
+low_G3_450       width 0.450  known waves     -150.8; own level of the small one     12.0, of all together     +20.4; own waves needed   7.4
+back_G3_60       width 0.369  known waves     -137.1; own level of the small one     14.5, of all together      +8.2; own waves needed  16.7
+back_G5_55       width 0.482  known waves       32.2; own level of the small one     10.8, of all together      +7.3; own waves needed   0.0
+back_G5_60       width 0.381  known waves     -208.1; own level of the small one     14.0, of all together      +7.8; own waves needed  26.8
+
+exact_A3_360     width 0.360  known waves      -11.8; own level of the small one     18.0, of all together     +12.2; own waves needed   1.0
+exact_A3_320     width 0.320  known waves     -100.8; own level of the small one     42.8, of all together     +39.3; own waves needed   2.6
+exact_A3_280     width 0.280  known waves     -258.4; own level of the small one     84.2, of all together     +82.9; own waves needed   3.1
+exact_A3_240     width 0.240  known waves     -897.0; own level of the small one    267.2, of all together    +266.8; own waves needed   3.4
+exact_A3_200     width 0.200  known waves    -1924.5; own level of the small one    604.2, of all together    +603.9; own waves needed   3.2
+exact_A3_170     width 0.170  known waves    -5142.2; own level of the small one   1286.0, of all together   +1291.6; own waves needed   4.0
+exact_A3_140     width 0.140  known waves   -10821.0; own level of the small one   2947.4, of all together   +2953.0; own waves needed   3.7
+exact_A3_110     width 0.110  known waves   -24290.2; own level of the small one   5562.3, of all together   +5567.9; own waves needed   4.4
+exact_A3_080     width 0.080  known waves   -67625.5; own level of the small one  12469.4, of all together  +12475.0; own waves needed   5.4
+exact_A5_360     width 0.360  known waves     -179.1; own level of the small one     14.8, of all together      +8.6; own waves needed  20.8
+exact_A5_320     width 0.320  known waves     -143.5; own level of the small one     17.9, of all together     +12.1; own waves needed  11.9
+exact_A5_280     width 0.280  known waves     -205.5; own level of the small one     20.6, of all together     +15.0; own waves needed  13.7
+exact_A5_240     width 0.240  known waves     -228.4; own level of the small one     24.2, of all together     +18.5; own waves needed  12.3
+exact_A5_200     width 0.200  known waves     -435.0; own level of the small one     31.8, of all together     +26.5; own waves needed  16.4
+exact_A5_170     width 0.170  known waves    -3427.3; own level of the small one    284.4, of all together    +280.1; own waves needed  12.2
+exact_A5_140     width 0.140  known waves    -8169.8; own level of the small one   1168.3, of all together   +1164.1; own waves needed   7.0
+exact_A5_110     width 0.110  known waves   -19068.6; own level of the small one   2590.5, of all together   +2586.2; own waves needed   7.4
+exact_G3_360     width 0.360  known waves    -3701.8; own level of the small one     37.8, of all together     +33.4; own waves needed 110.8
+exact_G3_320     width 0.320  known waves   -24590.9; own level of the small one     28.8, of all together     +24.4; own waves needed 1008.1
+exact_G3_280     width 0.280  known waves   -35776.1; own level of the small one     33.6, of all together     +29.2; own waves needed 1225.3
+exact_G5_360     width 0.360  known waves     -708.1; own level of the small one     32.3, of all together     +30.1; own waves needed  23.5
+exact_G5_320     width 0.320  known waves    -3621.6; own level of the small one     39.2, of all together     +37.2; own waves needed  97.4
+exact_G5_280     width 0.280  known waves  -102507.8; own level of the small one     35.9, of all together     +33.9; own waves needed 3025.1
+exact_G5_240     width 0.240  known waves  -153763.4; own level of the small one     47.1, of all together     +45.1; own waves needed 3408.3
+exact_G5_200     width 0.200  known waves  -220604.8; own level of the small one     66.1, of all together     +64.0; own waves needed 3444.5
+
+the most that any of these states asks for: A3 12.2 at width 0.00 (low_A3_340); A5 23.7 at width 0.38 (back_A5_60); A812 27.1 at width 0.72 (path_A812_24_01); G3 1225.3 at width 0.28 (exact_G3_280); G5 3444.5 at width 0.20 (exact_G5_200)

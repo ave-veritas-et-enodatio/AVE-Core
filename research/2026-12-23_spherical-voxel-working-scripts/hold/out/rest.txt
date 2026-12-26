@@ -1,0 +1,49 @@
+A beat, hbar c / s:
+  s = 3.5e-29 m: 903.3 J = 5.64e+12 GeV, 1.17e-37 s
+  s = 1e-31 m: 3.162e+05 J = 1.97e+15 GeV, 3.34e-40 s
+  s = 1.62e-35 m: 1.956e+09 J = 1.22e+19 GeV, 5.39e-44 s
+
+Q992, other pushes on one voxel at s = 3.5e-29 m, in beats
+  a charge's own field on one voxel (from section 9PA)                     0.013
+  two charges on neighbors, e^2/(4 pi eps0 1.09 s)                         0.0067
+  whole voxels that exclude each other, as they swap (9WC), up to          2.9
+  the vacuum's level, 5.3e-10 J/m3                                         2.5e-98
+  the bias of 174 GeV, one quantum of it                                   3.1e-11
+  the bowl of the bias, 2.5e45 J in a cubic meter                          1.2e-43
+  gravity between two neighbors that weigh 100 beats each                  2e-09
+  light at the field where pairs form, 1.3e18 V/m                          3.7e-64
+  matter as dense as a nucleus, 2.3e17 kg/m3                               9.8e-55
+
+Q983, the push from outside that would hold an even foam with a sum C, at s = 3.5e-29 m: p = C hbar c / (3 s^4)
+  C =  32.5: 2.3e+89 Pa
+  C =  68.8: 4.8e+89 Pa
+  C =  90.2: 6.3e+89 Pa
+
+Q993, strengths carried up to a voxel's own scale (standard running, one loop, known kinds only)
+  dead at: light (hypercharge) 0.097, weak 0.145, color 0.084 (light from section 9WD on a foam; for time cut like space, 1/(4 pi 1.0111) = 0.0787; weak beta 2.2, color beta 5.7)
+  s = 3.5e-29 m: 1/strength 71.3, 42.1, 36.2; splits at most 6.9, 6.1, 3.0; the hold is then at most 4.1 times the known one
+  s = 1e-31 m: 1/strength 64.9, 45.1, 42.7; splits at most 6.3, 6.5, 3.6; the hold is then at most 4.5 times the known one
+  s = 1.62e-35 m: 1/strength 55.4, 49.5, 52.4; splits at most 5.4, 7.2, 4.4; the hold is then at most 5.2 times the known one
+  with 1/137 for light in place of the running value: 13.3 places
+  what a hold is worth as the strength nears that point: one light-like kind, even foam, whole lines, one voxel moved, spring in beats
+    0.0073  level 11.651 a voxel, spring 39.95
+    0.0213  level 11.315 a voxel, spring 36.58
+    0.0400  level 10.841 a voxel, spring 31.59
+    0.0600  level 10.292 a voxel, spring 25.19
+    0.0800  level 9.670 a voxel, spring 16.01
+    0.0900  level 9.306 a voxel, spring 6.86
+    0.0970  level 7.814 a voxel, spring 32.75
+
+Q994, places a kind needs if each step isolates by so many dB, 174 GeV in one step; three colors for quarks, one place for a neutrino
+   9.5 dB: {'e': 13, 'mu': 8, 'tau': 6, 'u': 12, 'd': 11, 's': 8, 'c': 6, 'b': 5, 't': 2}; in all 162
+  11.0 dB: {'e': 12, 'mu': 7, 'tau': 5, 'u': 10, 'd': 10, 's': 7, 'c': 5, 'b': 4, 't': 2}; in all 141
+  14.0 dB: {'e': 9, 'mu': 6, 'tau': 4, 'u': 8, 'd': 8, 's': 6, 'c': 5, 'b': 4, 't': 2}; in all 121
+
+Q995, one voxel under S times the known pushes on place (12 light-like, 4 plain, 24 by area at a tie of .5): spring, inertia, stray over the way to its neighbor
+  springs 41.62 1.53 -5.08 -6.24, inertias 0.935 0.013 0.294 0.098
+   1 times: spring 384, inertia 18, stray 0.123 (all three ways, over 1.09)
+   5 times: spring 1918, inertia 92, stray 0.055 (all three ways, over 1.09)
+  15 times: spring 5754, inertia 275, stray 0.032 (all three ways, over 1.09)
+  30 times: spring 11508, inertia 550, stray 0.022 (all three ways, over 1.09)
+  42 times: spring 16111, inertia 770, stray 0.019 (all three ways, over 1.09)
+  light-like waves that carry a row alone, 28 x 24 seas on it: spring needed 672 x 6.2; with n light-like kinds the inertia is at least n x 0.94; n = 12 x 30: stray 0.025
