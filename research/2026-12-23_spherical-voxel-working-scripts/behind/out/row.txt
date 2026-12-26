@@ -1,0 +1,18 @@
+price 6.4746, step 0.5: lowest at rest by places {2: 0.11, 4: 0.03, 6: 0.0088, 8: 0.0027, 10: 0.00085, 12: 0.00027} (4 of them), next at rest 0.29, least of other waves 0.50, speed 0.3889 factor of a stage 0.563, by the law 0.581
+price 6.4746, step 1.0: lowest at rest by places {2: 0.22, 4: 0.064, 6: 0.022, 8: 0.0082, 10: 0.0032, 12: 0.0012} (4 of them), next at rest 0.55, least of other waves 0.50, speed 0.3889 factor of a stage 0.624, by the law 0.634
+price 6.0, step 1.0: lowest at rest by places {2: 0.31, 4: 0.12, 6: 0.054, 8: 0.025, 10: 0.012, 12: 0.0058} (4 of them), next at rest 0.48, least of other waves 0.50, speed 0.3890 factor of a stage 0.693, by the law 0.703
+price 7.0, step 1.0: lowest at rest by places {2: 0.28, 4: 0.13, 6: 0.074, 8: 0.043, 10: 0.025, 12: 0.015} (4 of them), next at rest 0.46, least of other waves 0.50, speed 0.3884 factor of a stage 0.772, by the law 0.777
+the best stage, factor, step, price: [0.543 0.4   6.435] decibels 5.3
+light electrons of one place by its price: {4.7: -1.0, 5.4: -1.0, 6.0: -1.01, 7.0: 0.0, 8.0: 0.0}
+joint 0.0 levels [2.73e-04 2.73e-04 2.73e-04 2.73e-04 2.73e-04 2.73e-04 2.73e-04 2.73e-04
+ 2.74e-01] share at the cut [0.5  0.5  0.5  0.5  0.5  0.5  0.5  0.5  0.13]
+joint 0.001 levels [9.25e-05 9.25e-05 9.25e-05 9.25e-05 8.07e-04 8.07e-04 8.07e-04 8.07e-04
+ 2.74e-01] share at the cut [0.1  0.1  0.1  0.1  0.89 0.89 0.89 0.89 0.13]
+joint 0.01 levels [1.04e-05 1.04e-05 1.04e-05 1.04e-05 7.15e-03 7.15e-03 7.15e-03 7.15e-03
+ 2.74e-01] share at the cut [0.   0.   0.   0.   0.99 0.99 0.99 0.99 0.13]
+grips of 0.5: levels at rest -0.031 to 0.040, twofold to 6e-15, speeds 0.199 to 0.381, share on the last four 0.75 at least
+grips of 2.0: levels at rest -0.095 to 0.112, twofold to 4e-15, speeds 0.217 to 0.377, share on the last four 0.94 at least
+grips of 8.0: levels at rest -0.095 to 0.076, twofold to 4e-15, speeds 0.077 to 0.258, share on the last four 0.64 at least
+filled levels, steps a voxel: one place alone -330.97 tied to the row, each further one gives off [3.564 3.577 3.587 3.586 3.587]
+foam without order 0: balance 6.4304 {2: [0.2119, 0.2119, 0.4794], 4: [0.0704, 0.0704, 0.387], 6: [0.0312, 0.0312, 0.3383]} cut in the middle: [0.0477 0.0477 0.0477 0.0477 0.4178 0.4178 0.4178 0.4178 0.4274 0.4274]
+foam without order 1: balance 6.1811 {2: [0.2653, 0.2653, 0.4039], 4: [0.1106, 0.1106, 0.3055], 6: [0.0598, 0.0598, 0.2668]} cut in the middle: [0.0579 0.0579 0.0579 0.0579 0.3121 0.3121 0.3121 0.3121 0.3861 0.3861]
