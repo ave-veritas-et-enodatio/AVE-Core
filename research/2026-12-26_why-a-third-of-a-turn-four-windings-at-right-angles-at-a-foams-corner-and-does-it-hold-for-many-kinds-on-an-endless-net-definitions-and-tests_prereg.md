@@ -7,7 +7,7 @@
 
 ## 1. What is asked
 
-Question 157 (test note `d41d4dcb`) leaves the angle open by which a crossing turns the half unit at a foam's corner. Its runs so far, one kind of particle on the smallest whole foam, find the vacuum lowest at a third of a turn if one corner keeps Pauli's rule. *Two things are missing: a reason, and a large net with the 24 known kinds.* **Question 160:** *what is it about a third of a turn, and does it stay the lowest place for many kinds on an endless net?* My pick, not Grant's and not the coordinator's.
+Question 157 (test note `d41d4dcb`) leaves the angle open by which a crossing turns the half unit at a foam's corner. Its runs so far, one kind of particle on the smallest whole foam, find the vacuum lowest at a third of a turn if one corner keeps Pauli's rule. *Two things are missing: a reason, and a large net with the 24 known kinds.* **Question 157, second part (157b):** *what is it about a third of a turn, and does it stay the lowest place for many kinds on an endless net?* My pick, not Grant's and not the coordinator's.
 
 ## 2. By hand, before any run
 
