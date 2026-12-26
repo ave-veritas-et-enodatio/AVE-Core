@@ -1,7 +1,7 @@
-# A line's end beside its partner line's end does not take the place of the row of voxels. Its pairs are made plainly in part, so the price alone leaves it far too heavy, or two alike electrons come out. The rule that two electrons can't share a place stays put in by hand
+# A line's end beside its partner line's end does not take the place of the row of voxels. A mirror makes another thing of it, so its pairs are made plainly in part, and the price of an end alone can not make it light. The rule that two electrons can't share a place stays put in by hand
 
-**Date:** 2026-12-26, 07:39Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
-**Lane class:** result note, hypothesis level, *mine* and un-audited; the deciding step is with a second reader (section 9). Paper only: lowest states of small pieces of Kelvin's foam, levels of tables of numbers. No engine, nothing followed in time, no file on `main` edited, no claim minted.
+**Date:** 2026-12-26, 07:42Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Lane class:** result note, hypothesis level, *mine* and un-audited; the deciding step was read by a second lane (section 9). Paper only: lowest states of small pieces of Kelvin's foam, levels of tables of numbers. No engine, nothing followed in time, no file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-26_can-a-lines-end-beside-its-partner-lines-end-take-the-place-of-the-row-the-same-three-tests-with-how-its-pairs-are-made-as-the-one-that-decides-definitions-and-tests_prereg.md`
 Prereg-commits: `a54539e07` (Q2098, Q2099), `346dd4612` (Q2098b, Q2099b), `8a7d8232c` (Q2099c)
@@ -16,9 +16,10 @@ Prereg-commits: `a54539e07` (Q2098, Q2099), `346dd4612` (Q2098b, Q2099b), `8a7d8
 ## 1. In short
 
 - **It fails the second test,** one light electron with a matching positron, on the best foam there is for it. So I stopped there.
-- **Why.** A pair of double ends can be made in two ways, plainly or half-turned. The half-turned part lets an electron run like light. The plain part is weight. In a row of voxels each wall has a mirror, and the mirror forbids the plain part. A vacuum filled with pairs of double ends has a hand, so nothing forbids it there. In 25 of 28 cases it is there, 0.09 to 0.96 of the pair.
+- **Why, in one sentence.** A double end is a charge beside a pole, and a mirror turns over the pole and not the charge, so it makes another thing of it; a row of voxels is its own mirror image, and only that lets one number make an end light.
+- **What that does.** A pair of double ends can be made in two ways, plainly or half-turned. The half-turned part lets an electron run like light. The plain part is weight. The mirror in each wall of a row forbids the plain part. Here nothing forbids it. In 25 of 28 cases it is there, 0.09 to 0.96 of the pair.
 - **One knob is not enough.** The price of an end and the plain part add like the two legs of a right angle. The price can null the one and not the other, as one knob can not null an AC bridge. What is left is 2,200 to 11,500 J at $3.5\times10^{-29}$ m, where an electron has $8.2\times10^{-14}$ J. A second number would have to be set by hand, to 1 part in $10^{16}$ or finer.
-- **In the three other cases the plain part is nought, but then two alike electrons come out** and not one.
+- **The three other cases do no better.** Two double ends make no plain pair there. But a double end and its own opposite charge can, again at a right angle to the price (*found by the second reader*). With that set to nought by hand as well, two electrons of the same weight come out and not one.
 - **What stays.** That a double end has half a unit and excludes its like, from one count (section 9CN). It is just not a light electron. So the row of voxels stays the better home for the electron's half unit (section 9PJ), and what makes two electrons keep apart stays open (question 154).
 
 ## 2. The picture
@@ -40,9 +41,9 @@ Prereg-commits: `a54539e07` (Q2098, Q2099), `346dd4612` (Q2098b, Q2099b), `8a7d8
 ## 4. The fixed lines and what became of them
 
 - Frozen (Q2098): "two double ends side by side: on Kelvin's foam the plain part of their lowest state lies between 0.3 and 0.7 in each of twelve cases: partner's ends at the two ends of a seam, with the line ends free on the five voxels round them (walls alike or by area, line ends that may or may not share a voxel); and line ends in the two voxels of a wall, with the partner's ends free on the corners of both (large or small wall, and pushes between the partner's ends that cost 0, 1, 5 or 20 crossings when both are on one corner)" **Fails.** Eight of twelve do. Two lie higher, 0.86 and 0.96. In two there is no plain part, those in which line ends may not share a voxel.
-- Frozen (Q2099): "no light electron: on Kelvin's foam, with double ends and their opposites, plain steps of 1, half-turned cuts at the walls of 0, 0.5 and 1, and a filling made as in Q2098 or on one place, of strength 0.1, 0.3 and 1, the lowest level at rest over all prices never comes below 0.9 of the filling's strength; with the plain part taken out by hand it comes to nought at one price" **Fails in part.** It holds for the ten pairs that have a plain part and for both on one place: never below 1.00 of the filling's strength. In the two others levels do come to nought, and eight of them, not four.
+- Frozen (Q2099): "no light electron: on Kelvin's foam, with double ends and their opposites, plain steps of 1, half-turned cuts at the walls of 0, 0.5 and 1, and a filling made as in Q2098 or on one place, of strength 0.1, 0.3 and 1, the lowest level at rest over all prices never comes below 0.9 of the filling's strength; with the plain part taken out by hand it comes to nought at one price" **Fails in part.** It holds for the ten pairs that have a plain part and for both on one place: never below 1.00 of the filling's strength. In the two others levels do come to nought, and eight of them, not four, as long as no other plain term is there (section 7).
 - Frozen (Q2098b): "with a draw in place of the push: when two line ends on one voxel, or two partner's ends on one corner, are lowered by 1, 5, 20 and 1000 crossings, the plain part of the lowest state is between 0.05 and 0.55 in all sixteen cases (seam with walls alike, seam by area, large wall, small wall)" **Fails in one of sixteen.** Fifteen lie between 0.09 and 0.48. In one, by area with a draw of 1000, it is nought.
-- Frozen (Q2099b): "two and not one: with the odd fillings of Q2098, on Kelvin's foam, what the turns and the swaps of charge allow at rest has neither a plain pair nor a tie between a double end and its opposite; at the price where levels come to nought there are eight and not four, for every strength of the filling and of the cuts from 0.1 to 1" and (Q2099c): "four kinds of pair: at rest, on Kelvin's foam, a filling that is even both under the trade of light's signs and under the half turn that swaps a pair's ends allows a plain pair and a tie; each of the three other kinds allows neither, so that at the price where levels come to nought there are eight and not four" **Both fail in one point.** For one kind the foam does allow a tie, one that counts opposite for light's plus and minus. My hand proof had missed it. What I drew from the lines holds (section 7).
+- Frozen (Q2099b): "two and not one: with the odd fillings of Q2098, on Kelvin's foam, what the turns and the swaps of charge allow at rest has neither a plain pair nor a tie between a double end and its opposite; at the price where levels come to nought there are eight and not four, for every strength of the filling and of the cuts from 0.1 to 1" and (Q2099c): "four kinds of pair: at rest, on Kelvin's foam, a filling that is even both under the trade of light's signs and under the half turn that swaps a pair's ends allows a plain pair and a tie; each of the three other kinds allows neither, so that at the price where levels come to nought there are eight and not four" **Both fail in one point.** For one kind the foam does allow a tie, one that counts opposite for light's plus and minus. My hand proof had missed it. What I drew from the lines holds but for two words (section 7).
 
 *So three of my guesses on how a pair is made were wrong, and each time the rule fixed beforehand sent me on. The answer to the test did not hang on them.*
 
@@ -64,7 +65,8 @@ Two half units can make nought together in two ways. *Plainly:* they cancel wher
 
 ## 6. Why the price can not take the plain part away
 
-- **Nothing forbids it.** A mirror turns a partner's end into its opposite and leaves a line's end as it is, and so does a film run backward. Each by itself turns this filling into another one. What leaves it alone are the turns of the foam, a mirror together with the film run backward, and swaps of all charges. They allow a plain part and a half-turned part at once (checked for every turn of Kelvin's foam).
+- **Nothing forbids it.** A mirror turns a partner's end into its opposite and leaves a line's end as it is, and so does a film run backward. Each by itself makes another thing of a double end, and of a vacuum filled with pairs of them. What leaves both alone are the turns of the foam, a mirror together with the film run backward, and swaps of all charges. They allow a plain part and a half-turned part at once (checked for every turn of Kelvin's foam). *No distance enters in this* (*the second reader's point*), so it holds for pairs farther apart too.
+- **The missing mirror had shown before** (*known,* section 9CP). For the same reason such an electron, with one wire, would have an electric dipole of 5 to $8\times10^{-28}$ e cm at $3.5\times10^{-29}$ m, where less than $4.1\times10^{-30}$ is measured. So it is out twice over.
 - **So two numbers have to match, not one** (*standard*). Two levels that each come twice meet only where five numbers are nought. The three directions of a wave take care of three. Where a mirror tells the two apart at rest one number is left, which the price can set. Without it there are two (Murakami 2007, section 13).
 - **At rest only the plain part counts.** The half-turned parts from all sides cancel, the plain ones add up. An electron's level is then
   $$E=\sqrt{(\text{price}-\text{steps})^2+(\text{plain pairs})^2}.$$
@@ -75,10 +77,13 @@ Two half units can make nought together in two ways. *Plainly:* they cancel wher
 - **If cuts at the walls give the speed instead,** the filling can be weaker, and so can the rest. But then the double end and its opposite are nearly alike, and there is a second electron close by. None is known up to some 100 GeV, 200,000 electrons (*standard*). So the plain part would still have to be some 200,000 times smaller than the tie between the two, set by hand (*by hand*).
 - **Pairs that change sign or phase from seam to seam** could cancel the plain parts among themselves (*added after*). For pairs across walls that never gives an electron that runs alike in all directions: the plain sum is the sum along the diagonal of its table of speeds, and that is never nought for a table that is alike in all directions and symmetric. For pairs along seams it can be done, but only with the twelve seams of a cell set one by one, the strongest at least 6.9 times the weakest, and at least 24 times the pairs.
 
-## 7. The three cases without a plain part: two alike electrons
+## 7. The three cases without a plain part
 
 - **Two sorts.** Trading all charges of the second line leaves every place and every wave as it is. So electrons come in two sorts, even and odd under that trade.
-- **Pairs that change sign** when light's plus and minus trade places, or when a half turn swaps the pair's two ends, have no plain part that adds up. But such a filling is left alone by that trade or turn only if the names change along: a quarter turn of phase for a double end, and the opposite one for its opposite. *That change of names carries the one sort into the other.* So both weigh the same at every price (checked with every term that the foam allows, to $10^{-9}$).
+- **Pairs that change sign** when light's plus and minus trade places, or when a half turn swaps the pair's two ends, have no plain part that adds up. But such a filling is left alone by that trade or turn only if the names change along: a quarter turn of phase for a double end, and the opposite one for its opposite. *That change of names carries the one sort into the other.* So both have the same weight at every price (checked with every term that the foam allows, to $10^{-9}$).
+- **The price alone does not make them light either** (*found by the second reader;* it was in my own table, and I had read past it). In all four kinds the foam allows one more plain pair, of a double end with its own opposite charge. It stands at a right angle to the price as well. With every allowed term switched on no level comes to nought, the least is 0.02 to 1.3 steps. So every kind takes two numbers.
+- **With that pair set to nought by hand** two electrons of the same weight come out, and nature has one.
+- **The tie that my hand proof had missed works like a voltage,** plus for the one sort and minus for the other (*the second reader's,* and checked with my own table, pm_sorts.py). With an own pair of 0.3 steps and a tie of 0.2 the one sort's electron costs 0.1 and its positron 0.5, the other sort's 0.5 and 0.1. Half their sum is 0.3 for both, and that is all that my weight showed. A tie stronger than the own pair fills the vacuum with electrons of the one sort and positrons of the other. No light electron comes of that either.
 - *In a vacuum that points nowhere there are no such pairs at all* (*by hand*). They live on the directions of Kelvin's foam.
 
 ## 8. Energy in, stored and out, and who pays
@@ -91,12 +96,28 @@ At $3.5\times10^{-29}$ m, with light's speed from the filling's pairs.
 
 ## 9. What a second lane read
 
-Asked at 07:23Z of "Find where spin and exclusion originate", whose section 9CN this closes as a home for the electron: by its own route and not with these scripts, whether anything forbids the plain part, how large it is, the sign with which the plain parts of a corner's four seams add, and the two alike sorts. *Its answer was not in when this was written.* Until it is, only one lane has read this note, and nothing of it has gone to Grant.
+*Asked at 07:23Z of* "Find where spin and exclusion originate", *whose section 9CN this closes as a home for the electron. Answered at 07:40Z.* It worked the four claims by hand and then with scripts of its own on Kelvin's foam, and read mine after that. **All four hold; two words had to change.**
+
+| what | here | second reader |
+|---|---|---|
+| plain part, partner's ends at a seam's two ends, walls alike, like ends left alone | 0.500 | 0.500 |
+| the same, like ends that draw each other with 1000 | 0.095 | 0.090 |
+| the same, walls by area, left alone | 0.479 | 0.476 |
+| line ends in a wall's two voxels, no push | 0.50 | 0.50 |
+| the same with pushes, at most | 0.96 | 0.60 |
+
+The last line differs because its push acts on one corner only and mine reaches farther.
+
+- *Whether anything forbids the plain part:* nothing does. Its reason is shorter than mine was, and stands in section 6 now.
+- *The sign:* the plain parts of a corner's four seams add. The half turn that swaps a pair's ends, taken together with the minus of a swap, leaves one kind of pair out of four whose plain parts add, the one that is even under both trades, and this pair is of that kind.
+- *Changed after it:* "two alike electrons" came out too easily, and the tie works like a voltage (section 7).
+- *Its scripts* are in the project's files, `double-end-second-reading/`. **No person has checked any of it.**
 
 ## 10. What failed, and what I had overlooked
 
 - **How a pair is made.** I had expected one kind of pair and a plain part near one half. There are four kinds. And my first list had only pushes, though a filling needs something that draws like ends together.
 - **My hand proof for the odd kinds** left out one tie. The script lists all sixteen products and found it.
+- **"Two alike electrons"** was too kind to the three other cases (section 7). The plain pair of a double end with its own opposite charge was in my list of what is allowed, and I had not drawn the conclusion.
 - **Pairs that differ from seam to seam** were not in the test note. Section 6 deals with them, added after.
 
 ## 11. What it changes elsewhere
@@ -104,12 +125,12 @@ Asked at 07:23Z of "Find where spin and exclusion originate", whose section 9CN 
 - **Section 9CN:** the double end keeps its half unit and its minus. As a home for the electron it is closed, by itself and with two wires (section 9PG).
 - **Question 154** stays open: what in a voxel makes two moves over walls that share it trade places with a minus. The one mechanism on the list that brings the minus from a count brings weight along.
 - **On the scorecard** exclusion stays "set by hand", with "the row's seams ask for it" beside it.
-- **For the search** (*my reading*): whatever supplies the minus must leave the vacuum a mirror, or something else that forbids the plain part.
+- **For the search** (*my reading*): whatever supplies the minus must leave the end its own mirror image, or bring something else that forbids plain pairs.
 
 ## 12. What is not shown
 
-- A filling whose pairs are half-turned only is not ruled out. It would have to be put in by hand, and something would have to hold it so.
-- Pairs whose two ends sit more than one step apart. Nothing forbids a plain part there either, and the formula of section 6 holds for them too.
+- A filling whose pairs are half-turned only is not ruled out. That is a second number set by hand beside the price, and something would have to hold it there.
+- Pairs whose two ends sit more than one step apart were not worked in numbers. The rule of section 6 covers them.
 - What draws like ends together. In plain foam nothing does (section 9CN).
 - Foams without order and foams that move. Kelvin's is the best case for the first test. The rule in section 6 does not hang on the foam.
 - That there are voxels.
@@ -120,4 +141,4 @@ Asked at 07:23Z of "Find where spin and exclusion originate", whose section 9CN 
 - Pairs that are plain and half-turned at once where there is no center of symmetry: Gor'kov and Rashba, [Phys. Rev. Lett. 87, 037004 (2001)](https://arxiv.org/abs/cond-mat/0103449) (*read through its abstract*). *Not new, then:* that such pairs mix. *Mine* is what it does to a double end.
 - How many numbers have to match for two levels to meet: Murakami, [New J. Phys. 9, 356 (2007)](https://arxiv.org/abs/0710.0930), "the codimension is five, which exceeds the number of tunable parameters", and one where the two levels are of opposite parity (*as given by a page reader*).
 - Vacua filled with charge-and-pole pairs whose loose ends exclude: Moy, Goldman, Sohal and Fradkin, [arXiv 2206.07725](https://arxiv.org/abs/2206.07725) ("the resulting paired state can have fermionic excitations", *as given by a page reader*).
-- Scripts: `research/2026-12-23_spherical-voxel-working-scripts/pair-making/`, `pm_all.sh`, a little over a minute on four cores. Run twice: 6,313 numbers, all alike.
+- Scripts: `research/2026-12-23_spherical-voxel-working-scripts/pair-making/`, `pm_all.sh`, a little over a minute on four cores. Run twice: 6,385 numbers, all alike.
