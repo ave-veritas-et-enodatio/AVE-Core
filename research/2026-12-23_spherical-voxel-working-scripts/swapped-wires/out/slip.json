@@ -1,0 +1,153 @@
+{
+ "as in the first look, minus ends with like signs": [],
+ "as the swap asks, minus ends with like signs": [
+  {
+   "price": 0.02643348169832807,
+   "levels": 4,
+   "speed, least and most": [
+    4.71028032362561e-14,
+    8.649221183321721e-14
+   ]
+  },
+  {
+   "price": 0.8453677575939503,
+   "levels": 4,
+   "speed, least and most": [
+    2.890174197509339e-14,
+    3.097271829391609e-13
+   ]
+  },
+  {
+   "price": 1.584001473821845,
+   "levels": 8,
+   "speed, least and most": [
+    1.2861996472727618e-14,
+    4.040071645330767e-13
+   ]
+  },
+  {
+   "price": 2.2189782710830794,
+   "levels": 8,
+   "speed, least and most": [
+    3.393112650161923e-14,
+    3.7080952944510684e-13
+   ]
+  },
+  {
+   "price": 2.608422379169946,
+   "levels": 4,
+   "speed, least and most": [
+    1.6273805977601133e-14,
+    7.780448162394095e-14
+   ]
+  },
+  {
+   "price": 2.742943256790383,
+   "levels": 8,
+   "speed, least and most": [
+    6.385275840348884e-14,
+    4.3728306563272183e-13
+   ]
+  },
+  {
+   "price": 3.377920054051626,
+   "levels": 8,
+   "speed, least and most": [
+    6.42920583344741e-14,
+    4.376471816592376e-13
+   ]
+  },
+  {
+   "price": 3.427356655065566,
+   "levels": 4,
+   "speed, least and most": [
+    4.903648678167958e-16,
+    2.813260018234133e-13
+   ]
+  }
+ ],
+ "as in the first look, minus ends with an extra minus": [
+  {
+   "price": 1.6736718209438464,
+   "levels": 4,
+   "speed, least and most": [
+    0.26854136050826805,
+    0.2685413608149655
+   ]
+  },
+  {
+   "price": 1.9138472251001093,
+   "levels": 4,
+   "speed, least and most": [
+    0.39007561850635775,
+    0.39007561863545476
+   ]
+  }
+ ],
+ "as the swap asks, minus ends with an extra minus": [
+  {
+   "price": 0.026433481698329035,
+   "levels": 4,
+   "speed, least and most": [
+    4.690333627005757e-14,
+    8.481028105035754e-14
+   ]
+  },
+  {
+   "price": 0.8453677575939539,
+   "levels": 4,
+   "speed, least and most": [
+    2.910824570109226e-14,
+    3.0976743842198926e-13
+   ]
+  },
+  {
+   "price": 1.5840014738218473,
+   "levels": 8,
+   "speed, least and most": [
+    1.268358740322456e-14,
+    4.0434949884657823e-13
+   ]
+  },
+  {
+   "price": 2.2189782710830834,
+   "levels": 8,
+   "speed, least and most": [
+    3.48852015213225e-14,
+    3.702732485969118e-13
+   ]
+  },
+  {
+   "price": 2.608422379169947,
+   "levels": 4,
+   "speed, least and most": [
+    1.2277359208201252e-14,
+    8.252991735402919e-14
+   ]
+  },
+  {
+   "price": 2.7429432567903875,
+   "levels": 8,
+   "speed, least and most": [
+    5.96773858553421e-14,
+    4.3803271118512533e-13
+   ]
+  },
+  {
+   "price": 3.3779200540516277,
+   "levels": 8,
+   "speed, least and most": [
+    6.841132100042718e-14,
+    4.3690772317384083e-13
+   ]
+  },
+  {
+   "price": 3.427356655065574,
+   "levels": 4,
+   "speed, least and most": [
+    1.4180158814559192e-15,
+    3.026218568896527e-13
+   ]
+  }
+ ]
+}

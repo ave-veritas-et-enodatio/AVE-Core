@@ -1,0 +1,10 @@
+{
+ "each step counts +1: least weight at rest over all prices, and at which": [
+  0.000484073724989781,
+  1.2000000000000002
+ ],
+ "each step counts -1: least weight at rest over all prices, and at which": [
+  0.0007219340795996586,
+  0.2
+ ]
+}

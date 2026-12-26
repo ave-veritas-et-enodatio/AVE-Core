@@ -4,6 +4,9 @@ If a line's two wires trade places where it crosses a wall, a line that goes onc
 wire; it closes after two rounds. Nothing has to fill the vacuum. Three nets: only walls trade, only steps along seams trade, every step trades.
 A cut is one step of each kind. So in the first two its two ends lie in different wires, and in the third it stays in one wire. The third is the
 table of section 9PG without the steps that keep the wire. The one dial is a sign: minus ends may trade as plus ends do, or with an extra minus.
+CORRECTION, 2026-12-26 04:30Z: the shortcut for "every step trades" in table() is a SLIP. A cut passes over a place on its way; there it lies in the wire of the
+ends, as in section 9PG, and where every step trades it has to lie in the other one. The light electron at 1.91 steps comes from that and is void. The code is left
+as it ran, so that the saved numbers can be made again. Done right: ../swapped-wires/sw_slip.py, section 9PI.
 Usage: lp_cover.py kelvin | <seed of a foam without order with 16 voxels>"""
 import sys
 

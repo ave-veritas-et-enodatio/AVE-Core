@@ -1,0 +1,72 @@
+{
+ "swaps and transformers tried": 744,
+ "turn up into down": 0,
+ "exchanges that do": [
+  {
+   "t": 4,
+   "line to line": -5,
+   "line laid by partner line": 6,
+   "partner line laid by line": 4
+  },
+  {
+   "t": 3,
+   "line to line": -4,
+   "line laid by partner line": 5,
+   "partner line laid by line": 3
+  },
+  {
+   "t": 2,
+   "line to line": -3,
+   "line laid by partner line": 4,
+   "partner line laid by line": 2
+  },
+  {
+   "t": 1,
+   "line to line": -2,
+   "line laid by partner line": 3,
+   "partner line laid by line": 1
+  },
+  {
+   "t": 0,
+   "line to line": -1,
+   "line laid by partner line": 2,
+   "partner line laid by line": 0
+  },
+  {
+   "t": -1,
+   "line to line": 0,
+   "line laid by partner line": 1,
+   "partner line laid by line": -1
+  },
+  {
+   "t": -2,
+   "line to line": 1,
+   "line laid by partner line": 0,
+   "partner line laid by line": -2
+  },
+  {
+   "t": -3,
+   "line to line": 2,
+   "line laid by partner line": -1,
+   "partner line laid by line": -3
+  },
+  {
+   "t": -4,
+   "line to line": 3,
+   "line laid by partner line": -2,
+   "partner line laid by line": -4
+  },
+  {
+   "t": -5,
+   "line to line": 4,
+   "line laid by partner line": -3,
+   "partner line laid by line": -5
+  },
+  {
+   "t": -6,
+   "line to line": 5,
+   "line laid by partner line": -4,
+   "partner line laid by line": -6
+  }
+ ]
+}

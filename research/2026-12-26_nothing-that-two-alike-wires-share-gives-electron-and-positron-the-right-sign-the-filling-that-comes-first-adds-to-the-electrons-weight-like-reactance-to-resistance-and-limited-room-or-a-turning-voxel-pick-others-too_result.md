@@ -1,5 +1,7 @@
 # Nothing that two alike wires share makes the vacuum's filling lopsided. The filling that comes first adds to the electron's weight as reactance adds to resistance, and gives electron and positron no definite mirror sign. Limited room and a voxel that turns along pick others too
 
+**Correction, 2026-12-26, 04:30Z.** The quick look at a tie that is hardware (section 11, the last point of section 1 and one row of section 7) **is wrong and is taken back.** Its one light electron came from a slip: in the table for "every step trades" the place that a cut passes on its way lies in the wire of the ends, and a swap puts it in the other one. Done right there is none. By a proof a swap also keeps the whirl of an end, so it can not tie the two wires at all. The other results, the proof of section 2 and the six fixed lines do not hang on it. See `research/2026-12-26_a-swap-of-the-electrons-two-wires-keeps-its-whirl-so-it-does-not-tie-them-what-turns-the-whirl-takes-a-gyrator-at-every-crossing-and-the-electrons-two-signs-put-in-by-hand-my-first-look-was-wrong_result.md` and section 9PI. *Found by the thread "Document the key vacuum framings".*
+
 **Date:** 2026-12-26, 03:13Z by the clock (the evening of the 25th for *Grant*) · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and un-audited. Paper only: a proof by hand, levels of tables of numbers on foams that stand still, and all states of a few places counted one by one. No engine, nothing stepped in time, no file on `main` edited, no claim minted. No black holes.
 
@@ -27,7 +29,7 @@ Prereg-commit: `22fd8a26b` (Q2073 to Q2078; what was known from quick looks is l
 - **Limited room,** which does not ask for the sign of an end, brings a third to a half of what a filling takes at the price where an electron would be light. It is enough only where an end costs a third less, and there it picks others (*added after*): one that points one way on the ordered foam, and ones that part spin up from spin down on uneven foams.
 - **A voxel that turns along with its ends** does make fillings lopsided, as in helium-3. But on the ordered foam the lowest one points one way, like an arrow. Space does not. The right sign, which points nowhere, loses by a factor of 1.5 to 4 and has an equally good twin a quarter beat late.
 - **No hand comes in,** neither with the first filling nor with the gyrators.
-- **So the tie has to be built in, and a first quick look says that this can work** (section 11). If only walls trade the two wires, one of two measured signs is always wrong. If every step of the net trades them, along seams too, both can be right. One light electron is then left, an end costs a third as much, and nothing has to fill the vacuum. *One sign is put in there as well.*
+- *(Taken back, see the correction above.)* **So the tie has to be built in, and a first quick look says that this can work** (section 11). If only walls trade the two wires, one of two measured signs is always wrong. If every step of the net trades them, along seams too, both can be right. One light electron is then left, an end costs a third as much, and nothing has to fill the vacuum. *One sign is put in there as well.*
 - Of six fixed lines four hold and two fail in one number each.
 
 ## 2. The proof
@@ -126,7 +128,7 @@ One step is one hop, 452 J. In brackets at light's speed, ordered foam, where it
 | the right sign under such a pull | 1.55 steps a voxel more, 700 J (3,600 J) | the same | nothing | **not paid.** The vacuum gets that much by going over to quadrature |
 | limited room at the price of a light electron | nothing | nothing | nothing | **no gap.** No filling comes |
 | a voxel that turns along, 14 steps | 6,300 J (32,000 J) for two ends on opposite sides | in the filled vacuum | 2.02 steps a voxel, 910 J (4,700 J), by pointing one way; 230 J (1,200 J) with the right sign | **not paid,** and the right sign is 680 J (3,500 J) a voxel short of the arrow |
-| *quick look:* an end at rest in a net whose every step trades the wires | its price, 1.91 steps, 860 J (4,400 J, where section 9PG's mix takes 15,000 J) | $8.2\times10^{-14}$ J | what its moves win back, all but one part in $5\times10^{16}$ | **no pull and no filling to pay for.** What holds the two sides so close is not found, as before |
+| *quick look, void (see the correction above):* an end at rest in a net whose every step trades the wires | its price, 1.91 steps, 860 J (4,400 J, where section 9PG's mix takes 15,000 J) | $8.2\times10^{-14}$ J | what its moves win back, all but one part in $5\times10^{16}$ | **no pull and no filling to pay for.** What holds the two sides so close is not found, as before |
 | spin up and spin down in the first filling, uneven foam | 0.02 to 0.045 steps for a filling of one step, 10 to 20 J | the same, in one of the two | the same, if it goes over | **measured none.** For two directions fixed in the sky an electron's up and down are alike to $1.5\times10^{-22}$ eV, $2.4\times10^{-41}$ J (Heckel and others 2008, from section 9PE) |
 
 ## 8. The six lines
@@ -166,7 +168,7 @@ One step is one hop, 452 J. In brackets at light's speed, ordered foam, where it
 - How far a filling goes on uneven foams once it is there. Under limited room and a turning voxel I know there only how it starts.
 - Nobody but me has checked this.
 
-**A quick look at a tie that is hardware** (*no line was fixed for it;* lp_cover.py). Let steps of the net trade the two wires, as the wires of a transposed line trade places along the way. If each of the three walls round a seam trades, a line that goes round once comes back in the other wire and closes only after two rounds. That is *Grant*'s idea of 18:39Z on the 25th, bonds that "remember the twist, but converge with 2 full rotations". Nothing has to fill the vacuum. A cut is one step across a wall and one along a seam. One sign is left open: how minus ends take a trade.
+**A quick look at a tie that is hardware** (*no line was fixed for it;* lp_cover.py; **the two rows "every step" and what follows from them are wrong, see the correction at the top**). Let steps of the net trade the two wires, as the wires of a transposed line trade places along the way. If each of the three walls round a seam trades, a line that goes round once comes back in the other wire and closes only after two rounds. That is *Grant*'s idea of 18:39Z on the 25th, bonds that "remember the twist, but converge with 2 full rotations". Nothing has to fill the vacuum. A cut is one step across a wall and one along a seam. One sign is left open: how minus ends take a trade.
 
 | What trades the wires | Minus ends trade | Lightest at rest, ordered foam | Electron and positron, mirror sign | A line turned round twice |
 |---|---|---|---|---|

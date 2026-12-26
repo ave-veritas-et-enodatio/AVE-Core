@@ -1,0 +1,31 @@
+{
+ "balances": 339,
+ "H, 4 levels, bent": {
+  "times": 25,
+  "fastest": 2.7521958751410975e-05
+ },
+ "H, 8 levels, bent": {
+  "times": 80,
+  "fastest": 2.9241271519295907e-06
+ },
+ "N, 8 levels, bent": {
+  "times": 4,
+  "fastest": 0.0009970938428928004
+ },
+ "N, 8 levels, partly": {
+  "times": 3,
+  "fastest": 0.001621187134374975
+ },
+ "N, 8 levels, straight": {
+  "times": 122,
+  "fastest": 0.6482159051742604
+ },
+ "rest, 4 levels, bent": {
+  "times": 25,
+  "fastest": 5.541067321423507e-13
+ },
+ "rest, 8 levels, bent": {
+  "times": 80,
+  "fastest": 1.5181648030999577e-12
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "weights left to a light electron alone": {
+  "turned round twice counts +1": 1,
+  "turned round twice counts -1": 0
+ },
+ "walls, like signs": {
+  "a film run backwards twice counts": [
+   -1.0
+  ],
+  "a line turned round twice counts": [
+   1.0
+  ],
+  "a mirror takes the two together to": "themselves"
+ },
+ "walls, extra minus": {
+  "a film run backwards twice counts": [
+   -1.0
+  ],
+  "a line turned round twice counts": [
+   -1.0
+  ],
+  "a mirror takes the two together to": "their opposite"
+ },
+ "seams, like signs": {
+  "a film run backwards twice counts": [
+   -1.0
+  ],
+  "a line turned round twice counts": [
+   1.0
+  ],
+  "a mirror takes the two together to": "themselves"
+ },
+ "seams, extra minus": {
+  "a film run backwards twice counts": [
+   -1.0
+  ],
+  "a line turned round twice counts": [
+   -1.0
+  ],
+  "a mirror takes the two together to": "their opposite"
+ },
+ "every step, like signs": {
+  "a film run backwards twice counts": [
+   -1.0
+  ],
+  "a line turned round twice counts": [
+   1.0
+  ],
+  "a mirror takes the two together to": "themselves"
+ },
+ "every step, extra minus": {
+  "a film run backwards twice counts": [
+   -1.0
+  ],
+  "a line turned round twice counts": [
+   1.0
+  ],
+  "a mirror takes the two together to": "their opposite"
+ },
+ "a cut whose two ways weigh the same, least and most, of 1": {
+  "Kelvin": {
+   "no swap": [
+    0.7453559924999291,
+    0.9128709291752773
+   ],
+   "walls": [
+    0.9999999999999996,
+    1.0000000000000004
+   ],
+   "seams": [
+    0.9999999999999994,
+    1.0000000000000004
+   ],
+   "every step": [
+    0.0,
+    8.627699134216879e-16
+   ]
+  },
+  "without order 0": {
+   "no swap": [
+    0.0024292453330810046,
+    0.9999970758593099
+   ],
+   "walls": [
+    0.9999999999999993,
+    1.0000000000000007
+   ],
+   "seams": [
+    0.06690469458887581,
+    0.9999999910641817
+   ],
+   "every step": [
+    0.0,
+    8.166663903106702e-14
+   ]
+  },
+  "without order 1": {
+   "no swap": [
+    0.017370027981797747,
+    0.9999995431270069
+   ],
+   "walls": [
+    0.9999999999999994,
+    1.0000000000000004
+   ],
+   "seams": [
+    0.04021480329030968,
+    0.999999996464787
+   ],
+   "every step": [
+    0.0,
+    2.56219444309658e-14
+   ]
+  },
+  "without order 2": {
+   "no swap": [
+    0.0013785171268962321,
+    0.9999999991108652
+   ],
+   "walls": [
+    0.9999999999999994,
+    1.0000000000000007
+   ],
+   "seams": [
+    0.014235527907544013,
+    0.9999999993918518
+   ],
+   "every step": [
+    0.0,
+    1.16117364867653e-12
+   ]
+  },
+  "without order 3": {
+   "no swap": [
+    0.02571548717455202,
+    0.9999982165796524
+   ],
+   "walls": [
+    0.9999999999999994,
+    1.0000000000000004
+   ],
+   "seams": [
+    0.04222572722279482,
+    0.999999997307099
+   ],
+   "every step": [
+    0.0,
+    5.655001216749846e-14
+   ]
+  },
+  "without order 4": {
+   "no swap": [
+    0.0062133057130685275,
+    0.9999993938192536
+   ],
+   "walls": [
+    0.9999999999999994,
+    1.0000000000000004
+   ],
+   "seams": [
+    0.0174939811166124,
+    0.999999998791267
+   ],
+   "every step": [
+    0.0,
+    7.464304117266442e-14
+   ]
+  },
+  "without order 5": {
+   "no swap": [
+    0.010684907721040705,
+    0.999999964950853
+   ],
+   "walls": [
+    0.9999999999999994,
+    1.0000000000000004
+   ],
+   "seams": [
+    0.11975945254045471,
+    0.9999999515430614
+   ],
+   "every step": [
+    0.0,
+    1.2891343846038125e-13
+   ]
+  }
+ }
+}

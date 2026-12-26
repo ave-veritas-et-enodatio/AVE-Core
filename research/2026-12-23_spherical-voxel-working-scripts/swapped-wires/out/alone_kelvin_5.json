@@ -1,0 +1,147 @@
+{
+ "seams 5.0, pair 0.3": {
+  "four levels, straight": [
+   {
+    "price": 3.5119070623438153,
+    "speed": [
+     0.2407777803524437,
+     0.2407777804607048
+    ],
+    "lightest at any other wave": 0.0682984032264291
+   },
+   {
+    "price": 4.837314147272464,
+    "speed": [
+     0.17157243506778377,
+     0.17157243514668422
+    ],
+    "lightest at any other wave": 0.01464093012971991
+   },
+   {
+    "price": 6.094613034220715,
+    "speed": [
+     0.18888086527813114,
+     0.18888086555911535
+    ],
+    "lightest at any other wave": 0.0015621877045215668
+   },
+   {
+    "price": 7.236491547843088,
+    "speed": [
+     0.3167579760771535,
+     0.31675797608549233
+    ],
+    "lightest at any other wave": 0.01304783109816527
+   }
+  ],
+  "balances at rest with like signs": 0
+ },
+ "seams 5.0, pair 0.6": {
+  "four levels, straight": [
+   {
+    "price": 3.424454547264709,
+    "speed": [
+     0.4854353315065653,
+     0.48543533171825237
+    ],
+    "lightest at any other wave": 0.14603997500601928
+   },
+   {
+    "price": 4.8702860590914625,
+    "speed": [
+     0.34971021672530295,
+     0.3497102168567011
+    ],
+    "lightest at any other wave": 0.015878483990089107
+   },
+   {
+    "price": 6.009643708475014,
+    "speed": [
+     0.38055646465179116,
+     0.3805564652090392
+    ],
+    "lightest at any other wave": 0.007363923589491069
+   },
+   {
+    "price": 6.665184298218726,
+    "speed": [
+     0.6254230113506544,
+     0.6254230113769732
+    ],
+    "lightest at any other wave": 0.038823968429545996
+   }
+  ],
+  "balances at rest with like signs": 0
+ },
+ "seams 5.0, pair 1.0": {
+  "four levels, straight": [
+   {
+    "price": 3.209088916725416,
+    "speed": [
+     0.8246975569066797,
+     0.8246975572410945
+    ],
+    "lightest at any other wave": 0.24612241105281005
+   },
+   {
+    "price": 5.80247182174776,
+    "speed": [
+     0.6458030683812584,
+     0.6458030692915937
+    ],
+    "lightest at any other wave": 0.016003623394583836
+   }
+  ],
+  "balances at rest with like signs": 0
+ },
+ "seams 5.0, pair 1.6": {
+  "four levels, straight": [
+   {
+    "price": 2.623127827002251,
+    "speed": [
+     1.383252811712725,
+     1.3832528121757686
+    ],
+    "lightest at any other wave": 0.41064228084975163
+   },
+   {
+    "price": 4.400010059123608,
+    "speed": [
+     1.041175479166114,
+     1.0411754798295267
+    ],
+    "lightest at any other wave": 0.2389860246749737
+   },
+   {
+    "price": 5.25727386226722,
+    "speed": [
+     1.0837761703136641,
+     1.083776171688319
+    ],
+    "lightest at any other wave": 0.22203414086726253
+   }
+  ],
+  "balances at rest with like signs": 0
+ },
+ "seams 5.0, pair 2.5": {
+  "four levels, straight": [
+   {
+    "price": 3.5686125918131526,
+    "speed": [
+     1.9554137648971481,
+     1.955413766603437
+    ],
+    "lightest at any other wave": 0.5825214657832919
+   },
+   {
+    "price": 4.260596416026341,
+    "speed": [
+     1.5000605519117685,
+     1.5000605528720767
+    ],
+    "lightest at any other wave": 0.3164288832881754
+   }
+  ],
+  "balances at rest with like signs": 0
+ }
+}
