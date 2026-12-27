@@ -144,7 +144,7 @@ For very many kinds the hand gives the end of it, too. So many pass each corner 
 | **120** | **-1.00** | **-1.00** | **-1.00** | **-1.00** | **-1.00** | **-1.00** | **-1.00** |
 | 135 | -0.88 | -0.91 | -0.88 | -0.87 | -0.88 | -0.87 | -0.89 |
 | 150 | -0.58 | -0.71 | -0.58 | -0.53 | -0.58 | -0.55 | -0.61 |
-| 165 | -0.30 | -0.53 | -0.25 | -0.15 (?) | -0.25 | -0.18 |  |
+| 165 | -0.30 | -0.53 | -0.25 | -0.14 | -0.25 | -0.18 |  |
 | 180 | -0.19 | -0.46 |  |  |  |  |  |
 
 *Whole foam:* five corners, four seams at each, ten walls of three corners. *Mean over all walls and both ways round, and over the classes of ring signs that fit.* **Between 90 and 150 degrees every single wall counts a minus,** in every run. From 90 to 150 degrees never less than 0.949 of the lowest states is kept in a step of 15 degrees, and the next level is never nearer than 0.33 pairs. (*Share kept* and *next level:* test note of question 157g, section 7.)
@@ -210,7 +210,7 @@ For very many kinds the hand gives the end of it, too. So many pass each corner 
 
 - **Q2419** *(decides).* At 75 degrees, price 3, both classes: every wall counts a minus, but between -0.19 and -0.13, on the mean -0.16. I had asked for -0.3. At 90, 105, 135 and 150 it holds.
 - **Q2420** *(decides).* The ten lowest states with two electrons more, price 3. The next level comes nearer than the 0.1 that I had asked for: 0.003 (first class) and 0.029 (fourth) at 60 degrees, 0.077 (first) at 75, 0.060 (fourth) at 165. From 90 to 150 it is 0.40 or more.
-- **Q2421.** The vacuum at price 3, first class: next level 0.005 at 75 and 0.018 at 60 degrees, asked for 0.05. At 90 and 105 it is 0.088 and 0.185. Still running at the time of writing: 135 to 165 degrees in this class, 60, 75 and 135 to 165 in the fourth, and Q2420's last point, 165 in the first. *They can't change the count,* since both lines miss already; they will be added here.
+- **Q2421.** The vacuum at price 3, first class: next level 0.005 at 75 and 0.018 at 60 degrees, asked for 0.05. At 90 and 105 it is 0.088 and 0.185. *Added on 27 December, 00:12Z, after the count was closed:* in the fourth class it is 0.030 at 75, 0.126 at 90, 0.187 at 135 and 0.077 at 150 degrees. Q2420's last point, two electrons more at 165 degrees in the first class: next level 0.031, asked for 0.1, so it misses there as well. *Five points were never reached,* 135 to 165 in the first class and 60 and 165 in the fourth: the machine was started afresh under them three times, and I let them go. They can't change the count, since both lines miss already.
 - **Q2426** *(decides for price 6).* With two electrons more it holds everywhere. The vacuum misses at the rim: at 60 degrees in the second and third class (0.53 and 0.63 kept, asked for 0.7; next level 0.008, asked for 0.03), at 75 in the third (0.020), at 165 in the third (0.42 kept, 0.017).
 - **Q2432.** Room for one end only, price 3, second and third class: the vacuum's lowest state changes to another one between 105 and 90 and between 135 and 150 degrees (0.00 and 0.29, 0.00 and 0.43 kept). At price 6 it stays the same one. *Section 9CX had it already* that such a vacuum hardly cares for the angle: its levels at price 3 differ by a hundredth of a pair.
 

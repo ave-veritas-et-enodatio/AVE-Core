@@ -1,0 +1,18 @@
+sseeee : off from ends that exclude by 2.1e-14 if only the switches between count, by 2.8e-14 if the seam's own counts too
+seseee : off from ends that exclude by 5.5e-01 if only the switches between count, by 2.8e-14 if the seam's own counts too
+seesee : off from ends that exclude by 4.5e-01 if only the switches between count, by 2.8e-14 if the seam's own counts too
+seeese : off from ends that exclude by 6.9e-01 if only the switches between count, by 2.8e-14 if the seam's own counts too
+seeees : off from ends that exclude by 5.8e-01 if only the switches between count, by 2.8e-14 if the seam's own counts too
+esseee : off from ends that exclude by 5.7e-01 if only the switches between count, by 2.8e-14 if the seam's own counts too
+esesee : off from ends that exclude by 5.8e-01 if only the switches between count, by 2.8e-14 if the seam's own counts too
+eseese : off from ends that exclude by 7.3e-01 if only the switches between count, by 2.8e-14 if the seam's own counts too
+eseees : off from ends that exclude by 6.1e-01 if only the switches between count, by 2.8e-14 if the seam's own counts too
+eessee : off from ends that exclude by 6.4e-01 if only the switches between count, by 2.8e-14 if the seam's own counts too
+eesese : off from ends that exclude by 6.8e-01 if only the switches between count, by 2.8e-14 if the seam's own counts too
+eesees : off from ends that exclude by 6.4e-01 if only the switches between count, by 2.8e-14 if the seam's own counts too
+eeesse : off from ends that exclude by 5.7e-01 if only the switches between count, by 2.8e-14 if the seam's own counts too
+eeeses : off from ends that exclude by 4.9e-01 if only the switches between count, by 2.8e-14 if the seam's own counts too
+eeeess : off from ends that exclude by 2.8e-14 if only the switches between count, by 2.8e-14 if the seam's own counts too
+price 3, positrons step with the other sign: (+-+) with plain ring signs, level and how many sets: [(-1.1324, 2), (-1.092, 20), (-1.0816, 30), (-1.0733, 12)] ; ends that exclude -1.3407
+price 3, positrons step alike: (+-+) with plain ring signs, level and how many sets: [(-1.3283, 1), (-1.1813, 10), (-1.1326, 15), (-1.1075, 6), (-1.0979, 6), (-1.0882, 15), (-1.0578, 10), (-0.9728, 1)] ; ends that exclude -1.3407
+price 6, positrons step alike: (+-+) with plain ring signs, level and how many sets: [(-0.7077, 1), (-0.6586, 10), (-0.6423, 15), (-0.6294, 6), (-0.6278, 6), (-0.6189, 15), (-0.6069, 10), (-0.5715, 1)] ; ends that exclude -0.6973
