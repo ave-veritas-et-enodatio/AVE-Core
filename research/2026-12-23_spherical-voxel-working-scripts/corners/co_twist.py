@@ -54,11 +54,11 @@ void crossings(int rows, int sorts, const int *start, const int *place, const do
 """
 
 
-def kernel():
+def kernel(text=KERNEL, name="crossings"):
     where = pathlib.Path(tempfile.mkdtemp())
-    (where / "twist.c").write_text(KERNEL)
+    (where / "twist.c").write_text(text)
     subprocess.run(["cc", "-O3", "-march=native", "-ffast-math", "-shared", "-fPIC", "-o", where / "twist.so", where / "twist.c"], check=True)
-    return ctypes.CDLL(str(where / "twist.so")).crossings
+    return getattr(ctypes.CDLL(str(where / "twist.so")), name)
 
 
 def turn(v, angle):
@@ -77,6 +77,7 @@ class Body:
             sits.append(q if np.trace(q).real > -1e-9 else -q)                              # the nearer of the two ways round
         self.round = np.array([[self.sign(self.on(click, L, e) @ sits[L], sits[L ^ 1 << e]) for e in range(many)] for L in range(1 << many)], np.int8)
         self.half = np.array([np.trace(q).real / 2 for q in sits])                          # cosine of half the angle, for the nearer way round
+        self.sits = np.array([[np.trace(m @ q).real / 2 for m in (np.eye(2), *1j * SIGMA)] for q in sits])  # the nearer way round, as four numbers of length one
 
     @staticmethod
     def on(click, L, e):
@@ -129,7 +130,7 @@ class Wound:
         o = np.argsort(r, kind="stable")
         self.start = np.r_[0, np.cumsum(np.bincount(r, minlength=len(self.states)))].astype(np.int32)
         self.place, self.val, self.wound = np.concatenate(cols)[o].astype(np.int32), np.concatenate(vals)[o], np.concatenate(turns)[o].astype(np.uint8)
-        self.shape = len(self.states), 1 << n
+        self.shape, self.sorts = (len(self.states), 1 << n), np.arange(1 << n)
         both = np.arange(1 << n)[:, None] & np.arange(1 << n)[None]
         self.sign = 1. - 2 * (np.bitwise_count(both) & 1)                                   # corners wound by a full turn, sorts
         self.fast, self.push = kernel(), None
@@ -221,7 +222,7 @@ class Wound:
 
     def favor(self, wrong, loose, values):
         """Take off so much for each corner of the first sort, and so much for the mean ring that has lost its value (values: that of each ring at no cost)."""
-        sorts = np.arange(self.shape[1])
+        sorts = self.sorts
         first = wrong * (self.n - np.bitwise_count(sorts).astype(float))
         rings = []
         for t, value in zip(self.rings(), values):
@@ -231,7 +232,7 @@ class Wound:
 
     def two(self, psi, c):
         """How much of corner c is home only after two full turns."""
-        return float((abs(psi[:, np.arange(1 << self.n) >> c & 1 == 1]) ** 2).sum())
+        return float((abs(psi[:, self.sorts >> c & 1 == 1]) ** 2).sum())
 
     def rings(self):
         """The shortest rings: round each wall of three corners. If there is none, each pair of seams that join the same two corners, and one ring of four. Each as a
