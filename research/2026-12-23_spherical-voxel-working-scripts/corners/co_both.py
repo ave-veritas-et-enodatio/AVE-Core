@@ -3,24 +3,28 @@
 Usage: co_both.py check                                  against co_settle.py (all corners finished), co_switch.py (all plain) and the slopes; many kinds against numbers by hand
        co_both.py signs net workers                      all sets of seam signs for finished corners, at most two pairs: the lowest one is used from then on
        co_both.py corner net around way degrees pairs start ...      one corner of a sort of its own in its best case, from these starts (0: up is up in space; 1, 2 ...: by lot; p2: from the best
-                                                         that was found with at most two pairs), one after the other (Q2832 to Q2835).
+                                                         that was found with at most two pairs; m0, m1 ...: from co_both_hand.py product), one after the other (Q2832 to Q2835).
                                                          net: kelvin or whole; around: finished or plain, any phase at each port of a corner that is
                                                          not finished, or finished-straight and plain-straight, no phases; way: + or -, what two unlike ends count at that corner;
                                                          degrees: how far its four ports are turned; pairs: no state with more pairs at once than that (0: none left out)
        co_both.py even net sort way degrees pairs start ...          all corners alike and free. sort: what a crossing may count at each port besides plus or minus and the quarter that all
                                                          have: none, nothing more; light, any phase, the opposite for positrons; alike, any phase, the same for both; any;
+                                                         signs, plus or minus, one for electrons and one for positrons; with .n+ or so behind it another plain rule than q+;
                                                          twist, a turn of the spin that passes, about the corner's axis
        co_both.py ports net way pairs sort start ...             half a unit at every corner, all of one way, and each port free to turn it any way, downhill
        co_both.py body net way T J kappa units pairs degrees ...  a plain body on ties at one corner among finished ones, straight ports
-       co_both.py seeds net pairs workers                       some corners finished, all others plain, straight ports: every way to choose them, axes and signs at their best (first with 2 pairs)
+       co_both.py seeds net pairs workers [rule mixed [starts]]    some corners finished, all others plain, straight ports: every way to choose them, axes and signs at their best (first with 2
+                                                         pairs). rule, mixed: the plain rule between plain corners and next to finished ones, q or n for with or without the quarter, + or -
+                                                         for the positrons' sign (q+ if not given)
        co_both.py kinds net kinds pairs way degrees ...           one corner among finished ones, straight ports, a few kinds of particle that share its half unit
+       co_both.py rules net kinds pairs way rule degrees ...      the same with another plain rule for that corner's own four seams
        co_both.py crowd kinds way T J kappa units most degrees ...   that many kinds at once, one corner with its four seams, all pairs of a seam as one oscillator, and a
                                                          plain body on ties at the corner: its level angle by angle (Q2836, Q2837). units: turning states up to this j, -.5: half a unit for good; most: pairs
+       co_both.py among finished kinds way T J kappa units most degrees ...   the same if so many of the four next corners are finished and the others plain
        co_both.py free kinds T J kappa units most start ...      the same for a minus, downhill from nearly no turn, ports free to turn any way
        co_both.py gear kinds way units most degrees ...      the same with the body in that gear for good and for nothing: what a gear costs can then be added by hand, for any price
        co_both.py few kinds pairs T J kappa units start ...      a few kinds in full on one corner, the minus given: a plain body on ties, from nearly no turn downhill, ports free to turn
                                                          any way; kappa: for one port and all kinds together
-       co_both.py table                                  all lines, put together from the outputs
 
 Four sorts of a corner. finished: a half unit, turned by a third of a turn about its seam by every end that passes, and a minus for two unlike ends that trade places there.
 plain: four on/off switches, a plus for two unlike ends, nothing turned. Between them one half alone. A corner with a plus has its switches painted along an axis, one for
@@ -46,10 +50,13 @@ from co_common import OUT, load, save
 from co_settle import FOUR, SIGMA, turned
 from co_sheet import Plain
 from co_sorts import spin
-from co_switch import ALL_FLIP, PLAIN, Switches, closed, flip_rule, pull, search, tables
+from co_switch import Switches, closed, flip_rule, pull, strengths, tables
 from co_wind import places
 
 STEP, PRICE = .75, 3.
+# the plain rules of question 157w: with the quarter of a cycle or not, positrons stepping with the electrons' sign or against it. What each multiplies an electron's step, a positron's and the
+# two ways to make a pair with, if the quarter is there otherwise. Without the quarter the two ways to make a pair have opposite signs.
+RULES = {"q+": (1, 1, 1, 1), "q-": (1, -1, 1, 1), "n+": (-1j, -1j, -1j, 1j), "n-": (-1j, 1j, -1j, 1j)}
 
 # seam: adds one seam to H psi; what a crossing does to the half units at its two corners goes by whether the corner is even or odd. seen: how much of each forward move is there.
 KERNEL = """
@@ -212,11 +219,13 @@ class Mixed:
 class Mounts:
     """The mounts of the free corners: an axis for electrons and one for positrons, as a frame each, and what a crossing counts at each port besides the seam's plus or minus and the quarter
     of a cycle that all have. sort: any, a phase of its own for electrons and for positrons; alike, the same one for both; light, the opposite one, as a field through the rings
-    would give it; twist, each port turns the spin of what passes about the corner's axis, so that up and down count opposite phases; none, no phase. All other corners stand straight."""
+    would give it; signs, plus or minus, one for electrons and one for positrons; twist, each port turns the spin of what passes about the corner's axis, so that up and down count opposite
+    phases; none, no phase. All other corners stand straight."""
 
-    def __init__(self, table, free, s, start, sort="any"):
+    def __init__(self, table, free, s, start, sort="any", rules=None):
         n, rng = table.n, np.random.default_rng([157, 25, start if isinstance(start, int) else 0])
         self.table, self.free, self.s, self.sort, at = table, free, np.array(s, float), sort, table.at
+        self.rule = np.array([RULES[r] for r in rules or ["q+"] * len(at)], complex)[:, :, None, None]
         self.frame, self.phase = np.array([[np.eye(2) + 0j] * 2] * n), np.ones((n, 2, 4), complex)
         if isinstance(start, dict):                     # one that was found before
             self.s, self.frame, self.phase = np.array(start["signs"]), np.array(start["frame"][0]) + 1j * np.array(start["frame"][1]), np.exp(1j * np.array(start["phase"]))
@@ -228,6 +237,8 @@ class Mounts:
 
     def held_to(self, z):
         """The phases of this sort that lie nearest to these."""
+        if self.sort == "signs":
+            return np.where(z.real < 0, -1., 1.) + 0j
         if self.sort not in ("any", "twist"):
             z = dict(none=np.ones((2, 4)), alike=np.array([z[0] + z[1]] * 2), light=np.array([z[0] + z[1].conj(), z[0].conj() + z[1]]))[self.sort]
         return np.where(abs(z) > 1e-9, z / np.maximum(abs(z), 1e-300), 1) if self.sort != "none" else z
@@ -250,7 +261,7 @@ class Mounts:
         return (self.updown(self.phase[c])[:, :, None, :] * A).sum(1)
 
     def amps(self):
-        return self.table.amps(self.s, *self.both())
+        return self.table.amps(self.s, *self.both()) * self.rule
 
     def energy(self, M):
         """What the moves bring, seam by seam, if the state stays as it is."""
@@ -258,7 +269,7 @@ class Mounts:
 
     def asked(self, c, M):
         """What the state asks of each port's mount at corner c: its energy is twice the real part of the sum of mount times this."""
-        (U, V), t, out = self.both(), self.table, np.zeros((2, 4, 2, 2), complex)
+        (U, V), t, out, M = self.both(), self.table, np.zeros((2, 4, 2, 2), complex), M * self.rule
         for e, k in self.ends[c]:
             p, unit, (Me, Mp, M1, M2), d = t.at[e, k, 1], 1j * self.s[e], M[e], 1 - k
             if k == 0:
@@ -292,10 +303,10 @@ def turned_by(y):
     return np.eye(2) if long < 1e-14 else np.cos(long / 2) * np.eye(2) - 1j * np.sin(long / 2) * np.tensordot(y / long, SIGMA, 1)
 
 
-def settle(table, degrees, free, s, start, rounds=6, asks=40, close=1e-5, first=None, sort="any"):
+def settle(table, degrees, free, s, start, rounds=6, asks=40, close=1e-5, first=None, sort="any", rules=None):
     """Downhill in the mounts and signs: a few rounds in which they are fitted to the state, then by the slopes. Gives the level, the mounts, the state and how often it was asked for."""
-    turns, mounts, now = table.turns(degrees), Mounts(table, free, s, start, sort), dict(x=first, asked=0)
-    tie = dict(any=((1, 0), (0, 1)), alike=((1, 1), (0, 0)), light=((1, -1), (0, 0)), none=((0, 0), (0, 0)), twist=((1, 0), (0, 1)))[sort]
+    turns, mounts, now = table.turns(degrees), Mounts(table, free, s, start, sort, rules), dict(x=first, asked=0)
+    tie = dict(any=((1, 0), (0, 1)), alike=((1, 1), (0, 0)), light=((1, -1), (0, 0)), none=((0, 0), (0, 0)), signs=((0, 0), (0, 0)), twist=((1, 0), (0, 1)))[sort]
 
     def level(tight):
         now["asked"] += 1
@@ -344,9 +355,15 @@ def signs(job):
     return dict(signs=[int(x) for x in s], level=table.ground(Mounts(table, [], s, 0).amps(), table.turns(120.))[0])
 
 
+def from_product(sort, start):
+    """m0, m1 ...: the mounts of the lowest states in which each corner is by itself, as co_both_hand.py product left them."""
+    return max((load(f.name) for f in OUT.glob(f"both_hand_product_{sort}_*.json")), key=lambda x: len(x["levels"]))["best"][int(start[1:])]
+
+
 def corner(name, around, way, degrees, pairs, starts, alike=False, asks=40):
-    """One corner of its own sort in its best case. A start like p2: the best mounts found with at most two pairs. alike: all corners of that sort, and around says what a crossing may count."""
-    n, straight = closed(name)[0].n, not alike and around.endswith("-straight")
+    """One corner of its own sort in its best case. A start like p2: the best mounts found with at most two pairs. m0: see from_product. alike: all corners of that sort, and around says what a crossing may count, and
+    after a dot the plain rule if it isn't q+."""
+    n, straight, (sort, _, rule) = closed(name)[0].n, not alike and around.endswith("-straight"), around.partition(".")
     right = around.startswith("finished")
     ways = [way] * n if alike else [way] + [-1 if right else 1] * (n - 1)
     turned = np.array([degrees] * n if alike else [degrees] + [120. if right else 0.] * (n - 1))
@@ -357,7 +374,9 @@ def corner(name, around, way, degrees, pairs, starts, alike=False, asks=40):
         if start[0] == "p":
             files = OUT.glob(f"both_{'even' if alike else 'corner'}_{name}_{around}_{'+-'[way < 0]}_{degrees:g}_{start[1:]}_*.json")
             before = min((x for f in files for x in load(f.name) if "frame" in x), key=lambda x: x["level"])
-        E, mounts, x, slope, asked = settle(table, turned, free, s, before or int(start), asks=asks, sort=around if alike else "none" if straight else "any")
+        if start[0] == "m":
+            before = from_product(around, start)
+        E, mounts, x, slope, asked = settle(table, turned, free, s, before or int(start), asks=asks, sort=sort if alike else "none" if straight else "any", rules=[rule or "q+"] * len(s))
         axes = np.einsum("kab,cqa,cqb->cqk", SIGMA, mounts.frame[..., 0].conj(), mounts.frame[..., 0]).real
         out.append(dict(net=name, around="alike" if alike else around, way=way, degrees=degrees, pairs=pairs, start=start, level=E, slope=slope, asked=asked, signs=mounts.s.tolist(), axes=axes[free].round(3).tolist(),
                         frame=np.stack([mounts.frame.real, mounts.frame.imag]).tolist(), phase=np.angle(mounts.phase).tolist()))
@@ -385,7 +404,7 @@ def ports_free(name, way, pairs, start, sort="none", asks=150):
         base = np.radians(120. if start < 0 else 0.) * tips + .1 * rng.normal(size=(E, 2, 3))
     back = lambda R: np.array([R, R.conj().T]).astype(np.complex64)
     frame, phase = mounts.frame.copy(), mounts.phase.copy()
-    tie = dict(any=((1, 0), (0, 1)), alike=((1, 1), (0, 0)), light=((1, -1), (0, 0)), none=((0, 0), (0, 0)), twist=((1, 0), (0, 1)))[sort]
+    tie = dict(any=((1, 0), (0, 1)), alike=((1, 1), (0, 0)), light=((1, -1), (0, 0)), none=((0, 0), (0, 0)), signs=((0, 0), (0, 0)), twist=((1, 0), (0, 1)))[sort]
     size = E * 6
 
     def ask(z):
@@ -488,74 +507,80 @@ def body_among(name, way, T, J, kappa, units, pairs, degrees):
 
 
 def seed(job):
-    """Some corners finished and all others plain, straight ports, axes and seam signs free: the lowest level of these starts (0: the signs that suit finished corners; else signs by lot, too)."""
-    name, pairs, right, starts, before = job
+    """Some corners finished and all others plain, straight ports, axes and seam signs free: the lowest level of these starts (0: the signs that suit finished corners; else signs by lot, too).
+    rule, mixed: the plain rule for seams between two plain corners, and for those between a plain and a finished one."""
+    name, pairs, right, starts, before, rule, mixed = job
     n = closed(name)[0].n
     table, plain, best = Mixed(name, [-1 if c in right else 1 for c in range(n)], [c in right for c in range(n)], pairs), [c for c in range(n) if c not in right], None
     turned = np.array([120. if c in right else 0. for c in range(n)])
+    rules = [("q+", mixed, rule)[sum(c in plain for c in ab)] for ab in table.net.seams]
     for k in starts:
         s = best_signs(name) if k == 0 else np.random.default_rng([157, 27, k]).choice([1., -1.], len(table.net.seams))
-        E, mounts, _, slope, _ = settle(table, turned, plain, s, before or k, rounds=12, sort="none")
+        E, mounts, _, slope, _ = settle(table, turned, plain, s, before or k, rounds=12, sort="none", rules=rules)
         if best is None or E < best["level"]:
-            best = dict(net=name, pairs=pairs, finished=list(right), level=E, slope=slope, start=k, signs=mounts.s.tolist(), frame=np.stack([mounts.frame.real, mounts.frame.imag]).tolist(),
+            best = dict(net=name, pairs=pairs, rule=rule, mixed=mixed, finished=list(right), level=E, slope=slope, start=k, signs=mounts.s.tolist(), frame=np.stack([mounts.frame.real, mounts.frame.imag]).tolist(),
                         phase=np.angle(mounts.phase).tolist())
         if before or not plain:
             break
     return best
 
 
-def seeds(name, pairs, crew, starts=8):
+def seeds(name, pairs, crew, rule="q+", mixed="q+", starts=8):
     """Every way to finish some of the corners. With more than two pairs: from the best that was found with at most two."""
-    n = closed(name)[0].n
+    n, more = closed(name)[0].n, "" if (rule, mixed) == ("q+", "q+") else f"_{rule}_{mixed}"
     if pairs == 2:
-        jobs = [(name, 2, right, range(starts), None) for k in range(n + 1) for right in itertools.combinations(range(n), k)]
+        jobs = [(name, 2, right, range(starts), None, rule, mixed) for k in range(n + 1) for right in itertools.combinations(range(n), k)]
         if name == "whole":                             # all corners alike there
             jobs = [j for j in jobs if j[2] == tuple(range(len(j[2])))]
     else:
         jobs, by = [], {}
-        for x in load(f"both_seeds_{name}_2.json"):
+        for x in load(f"both_seeds_{name}_2{more}.json"):
             by.setdefault(len(x["finished"]), []).append(x)
         for k in by:                                    # the two best of each number
-            jobs += [(name, pairs, tuple(x["finished"]), [0], x) for x in sorted(by[k], key=lambda x: x["level"])[:2]]
+            jobs += [(name, pairs, tuple(x["finished"]), [0], x, rule, mixed) for x in sorted(by[k], key=lambda x: x["level"])[:2]]
     with multiprocessing.get_context("fork").Pool(crew) as pool:
         rows = pool.map(seed, jobs, chunksize=1)
     for k in range(n + 1):
         E = sorted(x["level"] for x in rows if len(x["finished"]) == k)
-        print(f"{name}, at most {pairs or 'all'} pairs, {k} of {n} corners finished: lowest {E[0]:.4f}, middle {np.median(E):.4f}, highest {E[-1]:.4f} of {len(E)}; the best one", next(x["finished"] for x in rows if x["level"] == E[0]), flush=True)
+        print(f"{name}, plain rule {rule}, {mixed} next to finished ones, at most {pairs or 'all'} pairs, {k} of {n} corners finished: lowest {E[0]:.4f}, middle {np.median(E):.4f}, highest {E[-1]:.4f} of {len(E)}; the best one", next(x["finished"] for x in rows if x["level"] == E[0]), flush=True)
     return rows
 
 
-def kinds_in(name, kinds, pairs, way, degrees, start):
-    """One corner of its own sort among finished ones, with a few kinds of particle that share its half unit; straight ports, axes free (the same for all kinds)."""
+def kinds_in(name, kinds, pairs, way, degrees, start, rule="q+"):
+    """One corner of its own sort among finished ones, with a few kinds of particle that share its half unit; straight ports, axes free (the same for all kinds). rule: for its own four seams."""
     n = closed(name)[0].n
     table = Mixed(name, [way] + [-1] * (n - 1), [degrees > 0] + [True] * (n - 1), pairs, kinds)
-    E, mounts, _, slope, asked = settle(table, np.array([degrees] + [120.] * (n - 1)), [0], best_signs(name), start, sort="none")
-    print(f"{name}, {kinds} kinds, at most {pairs} pairs, among finished-straight, {way:+d}, {degrees:g} degrees, start {start}: {E:.4f} in all, steepest slope left {slope:.1e}, asked {asked} times", flush=True)
-    return dict(net=name, kinds=kinds, pairs=pairs, way=way, degrees=degrees, start=start, level=E, slope=slope, signs=mounts.s.tolist())
+    rules = [rule if 0 in ab else "q+" for ab in table.net.seams]
+    E, mounts, _, slope, asked = settle(table, np.array([degrees] + [120.] * (n - 1)), [0], best_signs(name), start, sort="none", rules=rules)
+    print(f"{name}, {kinds} kinds, at most {pairs or 'all'} pairs, among finished-straight, rule {rule}, {way:+d}, {degrees:g} degrees, start {start}: {E:.4f} in all, steepest slope left {slope:.1e}, asked {asked} times", flush=True)
+    return dict(net=name, kinds=kinds, pairs=pairs, way=way, rule=rule, degrees=degrees, start=start, level=E, slope=slope, signs=mounts.s.tolist())
 
 
 # ---------------------------------------------------------------- many kinds at once on one corner with its four seams
 
 class Crowd:
     """All pairs of a seam, of all kinds, as one oscillator: price 2x for each, pulled with twice the root of the number of kinds. In the middle a plain body on ties, turned by every crossing
-    about its seam, forward if the number of ends was even, else back. way -1: a crossing counts a minus for each pair on an earlier seam, that is what is left of the ends' own minus."""
+    about its seam, forward if the number of ends was even, else back. way -1: a crossing counts a minus for each pair on an earlier seam, that is what is left of the ends' own minus.
+    finished: so many of the four next corners are finished and the others plain. Two pairs on one seam trade ends at both of its corners. If one corner counts a minus there and the other a
+    plus, all pairs of that seam shut each other out, and it holds one at most. Not given: the next corners are whatever suits."""
 
-    def __init__(self, kinds, way, units, most):
+    def __init__(self, kinds, way, units, most, finished=None):
         self.kinds, self.body, modes = kinds, Plain(abs(units)), 4
         if units < 0:                                   # that gear for good, for nothing
             keep = self.body.square == abs(units) * (abs(units) + 1)
             self.body.js, self.body.square, self.body.cos = np.array([abs(units)]), self.body.square[keep], self.body.cos[keep][:, keep]
         count = np.zeros((1, 0), np.int64)
-        for _ in range(modes):
-            left = most - count.sum(1)
+        cap = [most if finished is None or (p < finished) == (way < 0) else 1 for p in range(modes)]
+        for p in range(modes):
+            left = np.minimum(most - count.sum(1), cap[p])
             rows = np.repeat(np.arange(len(count)), left + 1)
             count = np.column_stack([count[rows], np.arange(len(rows)) - np.repeat(np.cumsum(left + 1) - left - 1, left + 1)])
         key, self.total = count @ (most + 1) ** np.arange(modes)[::-1], count.sum(1)
-        low = np.flatnonzero(self.total < most)
-        self.low = [low[self.total[low] % 2 == q] for q in (0, 1)]                 # even and odd before
-        self.up, self.root = [], []
+        self.low, self.up, self.root = [], [], []
         for p in range(modes):
-            for lo in self.low:
+            for q in (0, 1):                            # even and odd before
+                lo = np.flatnonzero((self.total < most) & (count[:, p] < cap[p]) & (self.total % 2 == q))
+                self.low.append(lo)
                 self.up.append(np.searchsorted(key, key[lo] + (most + 1) ** (modes - 1 - p)))
                 self.root.append((np.sqrt(count[lo, p] + 1) * ((-1.) ** count[lo, :p].sum(1) if way < 0 else 1)).astype(np.float32))
         self.blocks, k = [], 0
@@ -589,7 +614,7 @@ class Crowd:
             for p in range(4):
                 for q in (0, 1):
                     k = 2 * p + q
-                    lo, up, root = self.low[q], self.up[k], self.root[k][:, None]
+                    lo, up, root = self.low[k], self.up[k], self.root[k][:, None]
                     out[up] += pull_ * root * cross(v[lo], D[k])
                     out[lo] += pull_ * root * cross(v[up], D[2 * p + 1 - q])        # and back
             return out.ravel()
@@ -607,7 +632,7 @@ class Crowd:
         for p in range(4):
             seen = []                                   # what the state holds of each gear's turn at this port, forward from even and from odd
             for q in (0, 1):
-                lo, up, root = self.low[q], self.up[2 * p + q], self.root[2 * p + q][:, None]
+                lo, up, root = self.low[2 * p + q], self.up[2 * p + q], self.root[2 * p + q][:, None]
                 a, b = root * x[lo], x[up]
                 seen.append([np.einsum("rmk,rnk->mn", b[:, at].reshape(-1, k, k).conj(), a[:, at].reshape(-1, k, k), optimize=True) for at, k in self.blocks])
             for i in range(3):
@@ -731,8 +756,8 @@ def few(kinds, pairs, T, J, kappa, units, seed, small=5., rounds=80):
     return out
 
 
-def crowd(kinds, way, T, J, kappa, units, most, degrees):
-    c, rows, x = Crowd(kinds, way, units, most), [], None
+def crowd(kinds, way, T, J, kappa, units, most, degrees, finished=None):
+    c, rows, x = Crowd(kinds, way, units, most, finished), [], None
     noise = np.random.default_rng(157).normal(size=c.shape).astype(np.float32) / (1 + c.total[:, None])
     for d in degrees:
         if x is not None:                               # ports turned alike keep the net's likeness, so start with a bit of everything
@@ -740,6 +765,7 @@ def crowd(kinds, way, T, J, kappa, units, most, degrees):
         E, x, share, mean, edge = c.level(T, J, c.straight(d), x)
         cost = 4 * kappa * (1 - np.cos(np.radians(d) / 2))
         rows.append(dict(degrees=d, level=E + cost, share=share, pairs=mean, edge=edge))
+        print("" if finished is None else f"{finished} of 4 next corners finished: ", end="")
         print(f"{kinds} kinds, {way:+d}, T {T:g}, J {J:g}, kappa {kappa:g}, units to {units:g}, at most {most} pairs, {d:g} degrees: {E + cost:.4f}, by units", np.round(share, 3).tolist(), f"pairs {mean:.1f}, at the edge {edge:.0e}", flush=True)
     return rows
 
@@ -788,16 +814,22 @@ def check():
         E, s, _, _ = flip_rule(net, straight, PRICE)
         if name == "whole":
             t = Mixed(name, [-1] * net.n, [True] * net.n, 0)
-            m = Mounts(t, [], s, 0)
-            print(f"{name}, all finished, every state: {t.ground(m.amps(), t.turns(120.))[0] / net.n:.5f}, ends that exclude {E:.5f}", flush=True)
-        t = Mixed(name, [-1] * net.n, [False] * net.n, 2)
-        o = Switches(net.n, net.seams, 2, way=(1, -1, -1))
-        m, X1, X2, T = Mounts(t, [], s, 0), *tables(net.way, straight)
-        from co_switch import strengths
+            print(f"{name}, all finished, every state: {t.ground(Mounts(t, [], best_signs(name), 0).amps(), t.turns(120.))[0] / net.n:.5f} a corner, ends that exclude {E:.5f}", flush=True)
+        t, o = Mixed(name, [-1] * net.n, [False] * net.n, 2), Switches(net.n, net.seams, 2, way=(1, -1, -1))
         I = np.array([np.eye(2)] * net.n) + 0j
-        print(f"{name}, a minus and no turn, at most two pairs: {t.ground(m.amps(), t.turns(0.))[0]:.5f}, co_switch.py {o.ground(strengths(net.seams, I, I, X1, X2, T, s, STEP, 1, True), [PRICE] * net.n)[0]:.5f}", flush=True)
+        a, b = t.ground(Mounts(t, [], s, 0).amps(), t.turns(0.))[0], o.ground(strengths(net.seams, I, I, *tables(net.way, straight), s, STEP, 1, True), [PRICE] * net.n)[0]
+        print(f"{name}, a minus everywhere and no turn, at most two pairs: {a:.5f}, co_switch.py {b:.5f}", flush=True)
+        t, k = (Mixed(name, [1] + [-1] * (net.n - 1), [False] + [True] * (net.n - 1), 2, 1) for _ in (0, 1))
+        k.rows = len((one := Kinds(net.n, net.seams, 1, 2, [1] + [-1] * (net.n - 1))).state)
+        k.still, k.lists, seam = (PRICE * one.many.sum(0)).astype(np.float32)[:, None], [], one.kind // 32
+        k.before = [1 - o for o in (one.many % 2).astype(np.uint8)]
+        for e in range(len(net.seams)):
+            at = np.flatnonzero(seam == e)
+            k.lists.append((np.r_[0, np.cumsum(np.bincount(one.row[at], minlength=k.rows))].astype(np.int32), one.col[at].astype(np.int32), (one.kind[at] - 32 * e).astype(np.int16), one.sign[at].astype(np.int8)))
+        turns = t.turns(np.array([0.] + [120.] * (net.n - 1)))
+        print(f"{name}, one plain corner, by the list for one kind {t.ground(Mounts(t, [], best_signs(name), 0).amps(), turns)[0]:.5f}, by the list for several {k.ground(Mounts(k, [], best_signs(name), 0).amps(), turns)[0]:.5f}", flush=True)
     t = Mixed("kelvin", [1, -1, 1, 1, -1, 1], [True, False, True, False, False, True], 2)
-    m, deg = Mounts(t, [0, 2, 3, 5], np.random.default_rng(3).choice([1, -1], 12), 7), [50., 0, 120, 0, 0, 90]
+    m, deg = Mounts(t, [0, 2, 3, 5], np.random.default_rng(3).choice([1, -1], 12), 7, rules=["q+", "n+", "q-", "n-"] * 3), [50., 0, 120, 0, 0, 90]
     E, x = t.ground(m.amps(), t.turns(deg), None, 1e-7)
     M = t.seen(x, t.turns(deg))
     still = float((abs(x.reshape(t.rows, t.parts)) ** 2).sum(1) @ t.still[:, 0])
@@ -805,8 +837,17 @@ def check():
     A = m.asked(2, M)
     want = 2 * np.real(sum(m.phase[2, q, p] * (m.frame[2, q] * A[q, p]).sum() for q in (0, 1) for p in range(4)))
     print(f"what corner 2 brings: {want:.6f}, seam by seam {m.energy(M)[[e for e, _ in m.ends[2]]].sum():.6f}", flush=True)
-    for w, d in ((1, 0), (-1, 120)):
-        print(f"24 kinds, half a unit for good, {w:+d}, {d} degrees: {(lambda c: c.level(0., 0., c.straight(d)))(Crowd(24, w, -.5, 26))[0]:.4f}; all of the win {24 * -8 / PRICE:.4f}", flush=True)
+    for way, degrees, finished in ((1, 0, None), (-1, 120, None), (1, 0, 4), (-1, 120, 0)):
+        c = Crowd(24, way, -.5, 22, finished)
+        hand = 24 * -8 / PRICE if finished is None else 4 * (PRICE - np.sqrt(PRICE ** 2 + 4 * 24))
+        print(f"24 kinds, half a unit for good, {way:+d}, {degrees} degrees, next corners {'as suits' if finished is None else 'finished' if finished else 'plain'}: {c.level(0., 0., c.straight(degrees))[0]:.4f}, by hand {hand:.4f}", flush=True)
+    c, rng = Crowd(6, -1, 1., 6), np.random.default_rng(1)
+    v = rng.normal(size=(4, 3)) / 2
+    x, i = c.level(.05, .3, v, None, 1e-9)[1], (2, 1)
+    d = np.zeros((4, 3))
+    d[i] = .03
+    up, down = (c.level(.05, .3, v + s * d, x, 1e-9)[0] for s in (1, -1))
+    print(f"slope in one port's turn: {c.slope(x, v)[i]:.5f}, by difference {(up - down) / .06:.5f}", flush=True)
 
 
 if __name__ == "__main__":
@@ -825,9 +866,11 @@ if __name__ == "__main__":
     elif what == "body":
         save(f"both_{'_'.join([what, *arg])}.json", body_among(arg[0], int(arg[1] + "1"), *map(float, arg[2:6]), int(arg[6]), [float(x) for x in arg[7:]]))
     elif what == "seeds":
-        save(f"both_seeds_{arg[0]}_{arg[1]}.json", seeds(arg[0], int(arg[1]), int(arg[2])))
+        save(f"both_seeds_{'_'.join(arg[:2] + arg[3:5])}.json", seeds(arg[0], int(arg[1]), int(arg[2]), *arg[3:5], *map(int, arg[5:])))
     elif what == "kinds":
         save(f"both_{'_'.join([what, *arg])}.json", [kinds_in(arg[0], int(arg[1]), int(arg[2]), int(arg[3] + "1"), float(d), 1) for d in arg[4:]])
+    elif what == "rules":
+        save(f"both_{'_'.join([what, *arg])}.json", [kinds_in(arg[0], int(arg[1]), int(arg[2]), int(arg[3] + "1"), float(d), 1, arg[4]) for d in arg[5:]])
     elif what == "ports":
         save(f"both_{'_'.join([what, *arg])}.json", [ports_free(arg[0], int(arg[1] + "1"), int(arg[2]), int(s), arg[3]) for s in arg[4:]])
     elif what == "few":
@@ -836,6 +879,7 @@ if __name__ == "__main__":
         save(f"both_{'_'.join([what, *arg])}.json", [crowd_down(int(arg[0]), *map(float, arg[1:5]), int(arg[5]), int(s)) for s in arg[6:]])
     elif what == "gear":
         save(f"both_{'_'.join([what, *arg])}.json", gear((int(arg[0]), int(arg[1] + "1"), float(arg[2]), int(arg[3]), [float(x) for x in arg[4:]])))
-    elif what == "crowd":
-        kinds, way, T, J, kappa, units, most = int(arg[0]), int(arg[1] + "1"), *map(float, arg[2:6]), int(arg[6])
-        save(f"both_{'_'.join([what, *arg])}.json", crowd(kinds, way, T, J, kappa, units, most, [float(x) for x in arg[7:]]))
+    elif what in ("crowd", "among"):
+        (finished, *rest) = (None, *arg) if what == "crowd" else (int(arg[0]), *arg[1:])
+        kinds, way, T, J, kappa, units, most = int(rest[0]), int(rest[1] + "1"), *map(float, rest[2:6]), int(rest[6])
+        save(f"both_{'_'.join([what, *arg])}.json", crowd(kinds, way, T, J, kappa, units, most, [float(x) for x in rest[7:]], finished))
