@@ -6,6 +6,7 @@ co_table.py ground: question 157j, can a new corner come in without leaving a tr
 co_table.py wind: question 157k, does the vacuum's flicker wind a corner up by itself.
 co_table.py five: question 157m, does the flip rule still win where walls have five sides (section 9MC).
 co_table.py pair: question 157p, what two alike ends at one corner would have to cost before the vacuum picks exclusion (section 9ME).
+co_table.py uneven: question 157q, does the flip rule still win at uneven corners, whose seams pull by their triangles (section 9MF).
 A line that is judged on less than its test note asks for says UNDECIDED and what is missing."""
 import collections
 import glob
@@ -1010,6 +1011,71 @@ def pair():
     print(f"   One pair is {JOULE:.0f} J; two like charges a tenth of a seam apart push with 1/137/0.75 x 10 = {10 / 137.036 / .75:.4f} pairs, {10 / 137.036 / .75 * JOULE:.0f} J")
 
 
+def uneven():
+    """Section 9MF, question 157q: the flip rule at uneven corners, whose seams pull by their triangles. Q2477 to Q2486."""
+    from co_uneven import RIVALS, summed
+    words = lambda way, m: f"({way}), positrons {'alike' if m > 0 else 'other'}"
+    rows = [r for _, d in gather("uneven_hand.json") for r in d]
+    verdict("Q2477", None if len(rows) < 12 else max(abs(a - b) for r in rows for a, b in r["off"].values()) < 1e-9, "the table by hand, twelve sets of pulls, steps and directions drawn by lot, seven ways each: off by at most",
+            f"{max((abs(a - b) for r in rows for a, b in r['off'].values()), default=np.nan):.0e}")
+    big = {(r["kind"], r["tie"]): r for _, d in gather("uneven_corners_*.json") for r in d}
+    ok = lambda k, r: (r["A"] == 0 and r["B"] == 0) if k[1] == "area" else (.15 <= r["A"] <= .6 and .01 <= r["B"] <= .2)
+    verdict("Q2478", all(ok(k, r) for k, r in big.items()) if len(big) == 4 else None, "corners that break (A) and (B), in 100:", {f"{k[0]}, tie by {k[1]}": (round(100 * r["A"], 2), round(100 * r["B"], 2)) for k, r in big.items()})
+    for k, r in big.items():
+        print(f"   {k[0]}, tie by {k[1]}, {r['corners']} corners: pulls {np.round(r['pulls'], 2).tolist()}, steps {np.round(r['steps'], 2).tolist()}, prices {np.round(r['prices'], 2).tolist()} (5, 50, 95 of 100 lie below); a corner's shortest seam {r['short']:.3f}, "
+              f"where (A) fails {r['short_A'] or np.nan:.3f}, where (B) fails {r['short_B'] or np.nan:.3f}, mean of all seams {r['mean']:.3f} of a voxel's side")
+    # the flip rule by itself
+    sign = {(d["kind"], d["seed"], d["tie"]): d for _, d in gather("uneven_signs_*.json")}
+    full = len(sign) == 8
+    verdict("Q2479", min(min(d["ring"]) for d in sign.values()) > 0 if full else None, "one seam's ring sign over raises the level by at least so many pairs in all:", {" ".join(map(str, k)): round(min(d["ring"]) * d["corners"], 4) for k, d in sign.items()})
+    low = {k: [e for e, x in enumerate(d["other"]) if x < -1e-9] for k, d in sign.items()}
+    share = {k: len(low[k]) / len(d["other"]) for k, d in sign.items()}
+    short = {tie: [np.array(d["length"])[low[k]] < np.mean(d["length"]) for k, d in sign.items() if k[2] == tie] for tie in ("area", "length")}
+    verdict("Q2480", all(share[k] == 0 if k[2] == "area" else .05 <= share[k] <= .4 for k in sign) and np.concatenate(short["length"]).mean() >= .9 if full else None, "a positron's sign over at one seam lowers the level at so many seams:",
+            {" ".join(map(str, k)): f"{len(low[k])} of {len(d['other'])}, by up to {max(0., -min(d['other'])) * d['corners']:.3f} pairs" for k, d in sign.items()}, "shorter than the mean:", {tie: f"{int(sum(x.sum() for x in v))} of {sum(map(len, v))}" for tie, v in short.items() if v})
+    for k, d in sign.items():
+        print(f"   {k}: flip rule {d['level']:.5f}; positrons other at all seams {d['all_other'] - d['level']:+.4f} a corner; only where it gains, {len(d['turned'])} seams, {d['best'] - d['level']:+.5f} a corner, {(d['level'] - d['best']) * JOULE:.1f} J, and one more end then costs {d['least_best']:.4f} pairs (before {d['least']:.0e})")
+    # against the rivals
+    sets = collections.defaultdict(list)
+    for _, d in gather("uneven_rivals_*.json"):
+        sets[d["times"], d["kind"], d["seed"], d["tie"]].append(d)
+    lead = {}
+    for k, v in sorted(sets.items()):
+        rows, n = [r for d in v for r in d["rows"]], v[0]["corners"]
+        if len(v) < 10:
+            print(f"   {k}: only {len(v)} of 10 parts are there")
+            continue
+        by, _ = summed(rows, n)
+        run = np.cumsum(by, 0)
+        lead[k] = run[:, 1:] - run[:, :1]
+        print(f"   price {k[0]:g} times light's, {k[1]} {k[2]}, tie by {k[3]}, {n} corners, {len(rows)} pieces: flip rule exact {v[0]['exact']:.4f}, by pieces {np.round(run[:, 0], 4).tolist()}; higher by, with up to 1, 2, 3 seams, and half-way:",
+              {words(*r): (np.round(lead[k][:, q], 4).tolist(), round(float(lead[k][1:, q].mean()), 4)) for q, r in enumerate(RIVALS)})
+    light, dear = ({k[1:]: float(x[1:].mean(0).min()) for k, x in lead.items() if k[0] == t} for t in (1., 2.))
+    verdict("Q2481", min(light.values()) >= .05 if len(light) == 8 else None, "it decides: light electron, half-way sums, the closest of the four rivals lies higher by", {" ".join(map(str, k)): f"{v:.4f}, {v * JOULE:.0f} J" for k, v in light.items()})
+    last = {k[1:]: float(x[2].min()) for k, x in lead.items() if k[0] == 2.}
+    verdict("Q2482", min(last.values()) >= .01 if len(last) == 8 else None, "dear electron, up to three seams, the closest rival lies higher by", {" ".join(map(str, k)): f"{v:.4f}" for k, v in last.items()})
+    # one skewed voxel in full
+    box, flip = collections.defaultdict(dict), {}
+    for _, d in gather("uneven_box_*.json"):
+        flip[d["draw"], d["tie"]] = min(d["flip"].values())
+        for r in d["rows"]:
+            box[d["draw"], d["tie"]][d["way"], d["mirror"], r["walls"]] = r["level"]
+    for k, v in sorted(box.items()):
+        print(f"   skewed voxel {k[0]}, tie by {k[1]}: flip rule {flip[k]:.4f};", {words(*r): {x[2]: round(E - flip[k], 4) for x, E in sorted(v.items(), key=lambda y: y[1]) if x[:2] == r} for r in RIVALS})
+    ask = [(d, t) for d in (1, 2, 3) for t in ("area", "length")]
+    verdict("Q2483", min(min(box[k].values()) - flip[k] for k in ask) > 0 if all(len({x[:2] for x in box.get(k, {})}) == 4 for k in ask) else None, "it decides: the lowest rival at any set of ring signs tried lies higher by", {f"{k[0]} {k[1]}": round(min(box[k].values()) - flip[k], 4) for k in ask if k in box})
+    # ports that can give way
+    port = {(d["kind"], d["seed"], d["tie"], d["draw"]): d for _, d in gather("uneven_ports_*.json")}
+    off = lambda d: (np.array(d["overlap"]) < .05).mean()
+    verdict("Q2484", all(off(d) == 1 and d["level"] - d["exact"] < 1e-4 for d in port.values()) if len(port) >= 8 else None, "it decides: ports from nearly no turn, corners at right angles, and the level above the exact rule:",
+            {" ".join(map(str, k)): f"{100 * off(d):.0f} in 100, {d['level'] - d['exact']:.1e}" for k, d in port.items()})
+    third = {k: (min(d["third"]) - d["exact"]) * JOULE for k, d in port.items()}
+    verdict("Q2485", all(5 <= v <= 120 for v in third.values()) if len(port) >= 8 else None, "held at a third about their own crooked seams, J a corner and kind higher:", {" ".join(map(str, k)): round(v, 1) for k, v in third.items()})
+    gives = {k: d["start"] - d["level"] for k, d in port.items()}
+    verdict("Q2486", all(.6 <= v <= 1.4 for v in gives.values()) if len(port) >= 8 else None, "energy: in 0. From nearly no turn to right angles the ports give off so many pairs a corner and kind:", {" ".join(map(str, k)): f"{v:.3f}, {v * JOULE:.0f} J" for k, v in gives.items()})
+    return dict(big=big, sign=sign, lead=lead, box=box, flip=flip, port=port)
+
+
 if __name__ == "__main__":
     if sys.argv[1:] == ["more"]:
         smallest(), settle(), angle(), room(), windings(), flip(), gate(), signs()
@@ -1025,5 +1091,7 @@ if __name__ == "__main__":
         five()
     elif sys.argv[1:] == ["pair"]:
         pair()
+    elif sys.argv[1:] == ["uneven"]:
+        uneven()
     else:
         rule(), few(draws()), vacuum(), third(), electron()

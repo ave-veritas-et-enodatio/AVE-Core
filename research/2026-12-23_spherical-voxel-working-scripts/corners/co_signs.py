@@ -67,7 +67,7 @@ class Ends:
         for q, (one, two, _, name, _, _) in enumerate(self.moves):
             i = np.flatnonzero((st >> one & 1 == (name != "pair")) & (st >> two & 1 == 0)).astype(np.int32)
             x = st[i]
-            odd = np.bitwise_count((x & later(one)) ^ (x ^ 1 << one) & later(two)) & 1
+            odd = (np.bitwise_count((x & later(one)) ^ (x ^ 1 << one) & later(two)) & 1).astype(np.int16)      # until 27 December 2026 an eight-bit number: wrong with more than 128 moves, which no stored run had
             rows.append(where[x ^ (1 << one | 1 << two)]), cols.append(i), code.append((q + len(self.moves) * odd).astype(np.int16))
         r, c, d = map(np.concatenate, (rows, cols, code))
         o = np.argsort(r, kind="stable")
