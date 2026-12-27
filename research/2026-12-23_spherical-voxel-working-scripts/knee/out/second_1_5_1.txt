@@ -1,0 +1,3 @@
+tied part 1, 1 pushed alike with 58.092 charges in all; block of 250 voxels, voltages from 3.607 down to 0.192 hops; 8 s
+  charge given off, from the filled levels: 57.906 on the pushed ones (the push is 58.092 there); shell by shell on each voxel, electron charges: ['57.906', '-0.039', '-0.020', '-0.016', '-0.017', '-0.030']; 20 s
+  the wave t = pi of charge one: uppermost filled level +0.0113, lowest empty +1.1791 hops; 21 s

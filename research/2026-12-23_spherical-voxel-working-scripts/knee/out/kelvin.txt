@@ -1,0 +1,10 @@
+Kelvin's foam, tie 0.812 by area: store of one voxel, others neutral, 0.1025 charges a beat for one wave; long waves [0.0368 0.0368 0.0368 0.0368], worked along four ways; 9 s
+  bent on  27 voxels, edge on 113: first pair at 0.5886 charges for one share of the mix, 1.8762 beats; near for five places along the row [1.    0.967 0.89  0.788 0.61 ]; share of one over light's strength 0.478; the store has grown to 1.148; 11 s
+  bent on  59 voxels, edge on 169: first pair at 0.5820 charges for one share of the mix, 1.8741 beats; near for five places along the row [1.    0.967 0.89  0.789 0.609]; share of one over light's strength 0.472; the store has grown to 1.136; 15 s
+  with one over the strength at 111.3 that is 90.3 shares of the mix, 52.5 electron charges and 52.2 beats of energy
+Kelvin's foam, tie 0.500 by area: store of one voxel, others neutral, 0.2281 charges a beat for one wave; long waves [0.0732 0.0732 0.0732 0.0732], worked along four ways; 27 s
+  bent on  27 voxels, edge on 113: first pair at 0.7720 charges for one share of the mix, 1.2173 beats; near for five places along the row [1.    0.944 0.822 0.688 0.506]; share of one over light's strength 0.315; the store has grown to 1.043; 29 s
+  with one over the strength at 111.3 that is 45.4 shares of the mix, 35.0 electron charges and 21.7 beats of energy
+Kelvin's foam, tie 1.200 by area: store of one voxel, others neutral, 0.0517 charges a beat for one wave; long waves [0.0267 0.0267 0.0267 0.0267], worked along four ways; 41 s
+  bent on  27 voxels, edge on 113: first pair at 0.5122 charges for one share of the mix, 2.6984 beats; near for five places along the row [1.    0.981 0.931 0.854 0.687]; share of one over light's strength 0.572; the store has grown to 1.376; 43 s
+  with one over the strength at 111.3 that is 124.4 shares of the mix, 63.7 electron charges and 98.7 beats of energy

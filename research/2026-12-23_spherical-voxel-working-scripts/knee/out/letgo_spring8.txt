@@ -1,0 +1,10 @@
+spring8    push  10.00: at rest; room of the pushed voxel 1.1197, least 0.9853, most of the others 1.0041; 14 walls; field 1.14 beats; lowest stiffness nan beats, nan of it on the pushed voxel; 7 s
+spring8    push  20.00: at rest; room of the pushed voxel 1.3767, least 0.9553, most of the others 1.0120; 14 walls; field 3.98 beats; lowest stiffness nan beats, nan of it on the pushed voxel; 23 s
+spring8    push  30.00: at rest; room of the pushed voxel 1.6753, least 0.9246, most of the others 1.0203; 14 walls; field 7.90 beats; lowest stiffness nan beats, nan of it on the pushed voxel; 37 s
+spring8    push  40.00: at rest; room of the pushed voxel 1.9900, least 0.8978, most of the others 1.0286; 14 walls; field 12.59 beats; lowest stiffness nan beats, nan of it on the pushed voxel; 50 s
+spring8    push  45.00: at rest; room of the pushed voxel 2.1511, least 0.8862, most of the others 1.0331; 14 walls; field 15.17 beats; lowest stiffness nan beats, nan of it on the pushed voxel; 56 s
+spring8    push  50.00: at rest; room of the pushed voxel 2.3143, least 0.8757, most of the others 1.0387; 14 walls; field 17.90 beats; lowest stiffness nan beats, nan of it on the pushed voxel; 62 s
+spring8    push  55.00: at rest; room of the pushed voxel 2.4794, least 0.8665, most of the others 1.0449; 14 walls; field 20.75 beats; lowest stiffness nan beats, nan of it on the pushed voxel; 69 s
+spring8    push  60.00: at rest; room of the pushed voxel 2.6463, least 0.8521, most of the others 1.0509; 14 walls; field 23.72 beats; lowest stiffness nan beats, nan of it on the pushed voxel; 77 s
+spring8    push  65.00: at rest; room of the pushed voxel 2.8149, least 0.8370, most of the others 1.0567; 14 walls; field 26.80 beats; lowest stiffness nan beats, nan of it on the pushed voxel; 83 s
+spring8    push  70.00: at rest; room of the pushed voxel 2.9851, least 0.8218, most of the others 1.0624; 14 walls; field 29.98 beats; lowest stiffness nan beats, nan of it on the pushed voxel; 90 s

@@ -1,0 +1,10 @@
+Kelvin's foam, tie 0.812: 90.3 shares of the mix make 1/111.3; 9 s
+ 1 voxels: heavy loads give way at 52.54 charges, voltage in the middle 1.874 beats
+   push  31.53 charges: near of the light wave on blocks of (16, 24, 32) cells a side [0.5177 0.518  0.5181]
+   push  42.04 charges: near of the light wave on blocks of (16, 24, 32) cells a side [0.6683 0.6688 0.6689]
+   push  52.54 charges: near of the light wave on blocks of (16, 24, 32) cells a side [0.8057 0.8062 0.8065]
+15 voxels: heavy loads give way at 150.48 charges, voltage in the middle 1.431 beats
+   push  75.24 charges: near of the light wave on blocks of (16, 24, 32) cells a side [0.5734 0.59   0.5992]
+   push 105.33 charges: near of the light wave on blocks of (16, 24, 32) cells a side [0.7867 0.8092 0.8217]
+   push 127.91 charges: near of the light wave on blocks of (16, 24, 32) cells a side [0.938  0.9645 0.9792]
+22 s

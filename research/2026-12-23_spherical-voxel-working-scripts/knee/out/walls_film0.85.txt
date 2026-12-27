@@ -1,0 +1,10 @@
+film0.85   push   0: room of the pushed voxel 1.000, next 8 1.000, next 6 1.000, least 1.000; 14 walls; beats: field 0.00, law +0.00, light's noise +0.00; 1 steps, slope left 9e-14; 1 s
+film0.85   push  15: room of the pushed voxel 1.178, next 8 1.008, next 6 0.999, least 0.992; 14 walls; beats: field 2.47, law +0.05, light's noise +0.08; 20 steps, slope left 9e-05; 3 s
+film0.85   push  30: room of the pushed voxel 1.573, next 8 1.023, next 6 0.997, least 0.976; 14 walls; beats: field 8.09, law +0.44, light's noise +0.72; 21 steps, slope left 1e-04; 7 s
+film0.85   push  45: room of the pushed voxel 2.046, next 8 1.041, next 6 0.994, least 0.957; 14 walls; beats: field 15.12, law +1.26, light's noise +2.02; 22 steps, slope left 3e-05; 10 s
+film0.85   push  60: room of the pushed voxel 2.547, next 8 1.059, next 6 0.992, least 0.937; 14 walls; beats: field 22.98, law +2.41, light's noise +3.82; 24 steps, slope left 1e-04; 13 s
+film0.85   push  75: room of the pushed voxel 3.054, next 8 1.078, next 6 0.990, least 0.917; 14 walls; beats: field 31.43, law +3.83, light's noise +6.01; 26 steps, slope left 2e-04; 17 s
+film0.85   push  90: room of the pushed voxel 3.558, next 8 1.097, next 6 0.988, least 0.898; 14 walls; beats: field 40.35, law +5.44, light's noise +8.51; 31 steps, slope left 1e-04; 21 s
+film0.85   push 120: room of the pushed voxel 4.538, next 8 1.134, next 6 0.983, least 0.861; 14 walls; beats: field 59.33, law +9.09, light's noise +14.23; 39 steps, slope left 1e-04; 27 s
+film0.85   push  60: room of the pushed voxel 2.547, next 8 1.059, next 6 0.992, least 0.937; 14 walls; beats: field 22.98, law +2.41, light's noise +3.82; 29 steps, slope left 1e-04; 31 s
+film0.85   push   0: room of the pushed voxel 1.000, next 8 1.000, next 6 1.000, least 1.000; 14 walls; beats: field 0.00, law +0.00, light's noise +0.00; 23 steps, slope left 6e-05; 35 s

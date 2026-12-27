@@ -1,0 +1,23 @@
+four ports, tied 1.39      first pair at 71.1 charges, 94.1 beats: 85032 J at a width of 3.5e-29 m, 3.34e+06 J at 8.9e-31 m; the first charge 0.0195 beats, 17.6 J at 3.5e-29 m
+                           its own offset: 152 times (Planck length over width) squared on the rim, 228 in the middle; 5.0e-08 and 7.5e-08 at 8.9e-31 m; one half at 17.4 and 21.3 Planck lengths
+four ports, tied 1         first pair at 58.0 charges, 95.9 beats: 86656 J at a width of 3.5e-29 m, 3.41e+06 J at 8.9e-31 m; the first charge 0.0304 beats, 27.5 J at 3.5e-29 m
+                           its own offset: 155 times (Planck length over width) squared on the rim, 232 in the middle; 5.1e-08 and 7.7e-08 at 8.9e-31 m; one half at 17.6 and 21.5 Planck lengths
+Kelvin's foam, walls held  first pair at 53.9 charges, 53.5 beats: 48369 J at a width of 3.5e-29 m, 1.9e+06 J at 8.9e-31 m
+                           its own offset: 86 times (Planck length over width) squared on the rim, 129 in the middle; 2.8e-08 and 4.3e-08 at 8.9e-31 m; one half at 13.1 and 16.1 Planck lengths
+seen from far away, energy and voltage at an offset of 0.17: 0.8124 of what they are there; at 0.4: 0.4472; at 0.5: 0.0000
+walls free, foam circuit, beats: law | first pair at so many charges, and there: field, wall law, light's noise, share outside the field | at 60 charges: the push summed over the charge against what is stored | left when let go
+  film0.85     64.8:  25.63   2.84   4.48  22.2 per cent, 29765 J at 3.5e-29 m | 29.24 against 29.22 | +4e-10
+  film1        64.2:  26.30   3.30   3.85  21.4 per cent, 30216 J at 3.5e-29 m | 30.06 against 30.04 | +1e-10
+  film2        61.5:  28.98   4.17   1.84  17.2 per cent, 31605 J at 3.5e-29 m | 33.62 against 33.60 | +2e-11
+  film5        58.0:  31.70   3.37   0.54  11.0 per cent, 32171 J at 3.5e-29 m | 37.86 against 37.84 | +5e-11
+  film7        56.9:  32.42   2.84   0.32   8.9 per cent, 32144 J at 3.5e-29 m | 39.14 against 39.12 | +5e-10
+  room10       55.7:  31.43   1.25   1.76   8.7 per cent, 31112 J at 3.5e-29 m | 39.46 against 39.44 | +2e-09
+  room2.67     57.9:  30.09   2.47   1.82  12.5 per cent, 31052 J at 3.5e-29 m | 36.63 against 36.61 | +7e-10
+  room3        57.6:  30.25   2.36   1.80  12.1 per cent, 31083 J at 3.5e-29 m | 36.94 against 36.92 | +3e-09
+  room30       54.7:  32.27   0.56   1.75   6.7 per cent, 31233 J at 3.5e-29 m | 40.78 against 40.65 | +3e-09
+  room300      54.2:  32.63   0.07   1.79   5.4 per cent, 31156 J at 3.5e-29 m | 41.53 against 41.35 | +3e-09
+  spring10     67.2:  28.70   0.42   6.40  19.2 per cent, 32082 J at 3.5e-29 m | 29.58 against 29.57 | +3e-09
+  spring19     66.7:  29.04   0.01   6.81  19.0 per cent, 32388 J at 3.5e-29 m | 30.17 against 30.16 | +8e-01
+  spring6.25  in this box one voxel lets go at 39 charges, the one that the pushed voxel's eight pictures squeeze; with that one held at its room the foam stands and the first pair comes at 68.7
+  wave1        64.0:  26.64   3.58   3.57  21.2 per cent, 30520 J at 3.5e-29 m | 30.57 against 30.55 | +1e-09
+  spring19 let go in one stride jumps to another rest; in small steps the pushed voxel comes back to a room of 1.0000

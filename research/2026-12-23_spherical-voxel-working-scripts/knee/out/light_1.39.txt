@@ -1,0 +1,25 @@
+tied part 1.39: light's strength on this net, from the loads' own store, 1/111.30; 35 s
+ 1 voxels, heavy loads give way at 71.1 charges
+   push  35.57 charges, times strength 0.320: near on blocks of (16, 24, 32) cells a side [0.4857 0.4859 0.4859]
+   push  49.80 charges, times strength 0.447: near on blocks of (16, 24, 32) cells a side [0.6666 0.6668 0.6669]
+   push  60.47 charges, times strength 0.543: near on blocks of (16, 24, 32) cells a side [0.7946 0.7949 0.795 ]
+   push  69.00 charges, times strength 0.620: near on blocks of (16, 24, 32) cells a side [0.8916 0.8919 0.892 ]
+   45 s
+ 5 voxels, heavy loads give way at 114.4 charges
+   push  57.21 charges, times strength 0.514: near on blocks of (16, 24, 32) cells a side [0.5195 0.522  0.5233]
+   push  80.10 charges, times strength 0.720: near on blocks of (16, 24, 32) cells a side [0.7177 0.7212 0.723 ]
+   push  97.26 charges, times strength 0.874: near on blocks of (16, 24, 32) cells a side [0.8606 0.8647 0.8669]
+   push 110.99 charges, times strength 0.997: near on blocks of (16, 24, 32) cells a side [0.9704 0.9751 0.9775]
+   56 s
+17 voxels, heavy loads give way at 156.3 charges
+   push  78.16 charges, times strength 0.702: near on blocks of (16, 24, 32) cells a side [0.614  0.6247 0.631 ]
+   push 109.43 charges, times strength 0.983: near on blocks of (16, 24, 32) cells a side [0.847  0.8616 0.8701]
+   push 132.87 charges, times strength 1.194: near on blocks of (16, 24, 32) cells a side [1.0143 1.0317 1.0418]
+   push 151.63 charges, times strength 1.362: near on blocks of (16, 24, 32) cells a side [1.1431 1.1624 1.1737]
+   69 s
+35 voxels, heavy loads give way at 178.4 charges
+   push  89.21 charges, times strength 0.802: near on blocks of (16, 24, 32) cells a side [0.6737 0.6895 0.6988]
+   push 124.90 charges, times strength 1.122: near on blocks of (16, 24, 32) cells a side [0.9278 0.9494 0.9621]
+   push 151.66 charges, times strength 1.363: near on blocks of (16, 24, 32) cells a side [1.1097 1.1353 1.1504]
+   push 173.07 charges, times strength 1.555: near on blocks of (16, 24, 32) cells a side [1.2492 1.2779 1.2947]
+   84 s

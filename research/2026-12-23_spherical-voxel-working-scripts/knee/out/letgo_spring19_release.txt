@@ -1,0 +1,1 @@
+spring19   push   0.00: at rest; room of the pushed voxel 1.0000, least 1.0000, most of the others 1.0000; 14 walls; field 0.00 beats; lowest stiffness nan beats, nan of it on the pushed voxel; 55 s

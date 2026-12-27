@@ -1,0 +1,10 @@
+tied part 1.39: store of one voxel with every other neutral 0.06663 charges a hop for one wave; the net's long-wave capacitor on a port 0.04598
+  worked bent on  17 voxels, edge on  99: first pair at 73.55 electron charges, 4.0883 hops; voltages next to it [1.204 0.713 0.588 0.482]
+  worked bent on  35 voxels, edge on  99: first pair at 71.94 electron charges, 4.0804 hops; voltages next to it [1.215 0.722 0.601 0.492]
+  worked bent on  47 voxels, edge on  99: first pair at 71.66 electron charges, 4.0775 hops; voltages next to it [1.219 0.726 0.604 0.494]
+  worked bent on  87 voxels, edge on  99: first pair at 71.27 electron charges, 4.0742 hops; voltages next to it [1.224 0.73  0.608 0.498]
+  worked bent on  87 voxels, edge on 191: first pair at 71.14 electron charges, 4.0678 hops; voltages next to it [1.222 0.729 0.607 0.497]
+  energy up to there: from the push 151.0884, from the levels 151.0887 hops; as a straight line 158.2369; the store has grown to 1.094 of a straight line's charge
+  one electron charge: 0.0625 hops, 1.54 per cent of the ceiling, 0.03127 hops of energy
+  the cage of section 9TC, 34 neutral neighbors and nought beyond: first pair at 86.048 electron charges, 4.2881 hops
+  29 s

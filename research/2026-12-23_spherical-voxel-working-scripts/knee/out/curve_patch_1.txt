@@ -1,0 +1,8 @@
+tied part 1, voxels pushed alike, every other voxel neutral
+   5 voxels, worked bent on  47: first pair of the heavy loads at 95.01 charges in all, 19.00 on each; voltage in the middle 2.5236 hops, orbit by orbit [2.524 2.165 0.972 0.802 0.671 0.645 0.566 0.555]; energy 109.88 hops
+   5 voxels, worked bent on  87: first pair of the heavy loads at 93.34 charges in all, 18.67 on each; voltage in the middle 2.5199 hops, orbit by orbit [2.52  2.162 0.979 0.808 0.675 0.648 0.568 0.557]; energy 106.96 hops
+  17 voxels, worked bent on  87: first pair of the heavy loads at 129.28 charges in all, 7.60 on each; voltage in the middle 1.9890 hops, orbit by orbit [1.989 1.823 1.548 1.076 0.895 0.872 0.759 0.755]; energy 108.89 hops
+  17 voxels, worked bent on  99: first pair of the heavy loads at 128.26 charges in all, 7.54 on each; voltage in the middle 1.9867 hops, orbit by orbit [1.987 1.822 1.548 1.078 0.897 0.874 0.76  0.756]; energy 107.62 hops
+  35 voxels, worked bent on  99: first pair of the heavy loads at 148.99 charges in all, 4.26 on each; voltage in the middle 1.7362 hops, orbit by orbit [1.736 1.63  1.463 1.388 1.261 0.94  0.839 0.875]; energy 109.98 hops
+  35 voxels, worked bent on 147: first pair of the heavy loads at 146.84 charges in all, 4.20 on each; voltage in the middle 1.7338 hops, orbit by orbit [1.734 1.628 1.463 1.39  1.264 0.941 0.839 0.876]; energy 107.71 hops
+  91 s

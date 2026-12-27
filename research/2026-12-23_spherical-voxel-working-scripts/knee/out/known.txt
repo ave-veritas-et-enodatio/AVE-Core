@@ -1,0 +1,20 @@
+effective weight of u, d and s 43 MeV
+one over light's strength at 1/M_Z 129.56, at 1e-18 m 128.59, 3.5e-29 m 114.17, 8.9e-31 m 112.03, a Planck length 105.66
+a bare nucleus with 2.5 parts for each charge, radius 9.02 fm: 169.7 charges, with running strength 169.4
+ball of radius  8.9e-31 m:     117.5 charges with running strength,     137.4 with 1/137 throughout; one over the strength there 112.03
+ball of radius  3.5e-29 m:     119.7 charges with running strength,     137.5 with 1/137 throughout; one over the strength there 114.17
+ball of radius  1.0e-27 m:     121.7 charges with running strength,     137.6 with 1/137 throughout; one over the strength there 116.13
+ball of radius  1.0e-24 m:     125.8 charges with running strength,     138.0 with 1/137 throughout; one over the strength there 120.16
+ball of radius  1.0e-21 m:     130.5 charges with running strength,     138.8 with 1/137 throughout; one over the strength there 124.19
+ball of radius  1.0e-19 m:     134.9 charges with running strength,     139.9 with 1/137 throughout; one over the strength there 126.87
+ball of radius  1.0e-18 m:     137.7 charges with running strength,     141.0 with 1/137 throughout; one over the strength there 128.59
+ball of radius  1.0e-17 m:     140.8 charges with running strength,     142.8 with 1/137 throughout; one over the strength there 131.64
+ball of radius  1.0e-16 m:     145.0 charges with running strength,     146.1 with 1/137 throughout; one over the strength there 134.20
+ball of radius  1.0e-15 m:     152.5 charges with running strength,     153.1 with 1/137 throughout; one over the strength there 135.88
+ball of radius  3.0e-15 m:     158.9 charges with running strength,     159.4 with 1/137 throughout; one over the strength there 136.27
+ball of radius  7.0e-15 m:     166.4 charges with running strength,     166.8 with 1/137 throughout; one over the strength there 136.48
+ball of radius  1.0e-14 m:     170.7 charges with running strength,     171.0 with 1/137 throughout; one over the strength there 136.56
+ball of radius  3.0e-14 m:     190.2 charges with running strength,     190.4 with 1/137 throughout; one over the strength there 136.78
+ball of radius  1.0e-13 m:     234.5 charges with running strength,     234.6 with 1/137 throughout; one over the strength there 136.97
+ball of radius  1.0e-12 m:     651.5 charges with running strength,     651.5 with 1/137 throughout; one over the strength there 137.04
+ball of radius  3.0e-12 m:    1585.1 charges with running strength,    1585.1 with 1/137 throughout; one over the strength there 137.04

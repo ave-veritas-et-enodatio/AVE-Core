@@ -1,0 +1,12 @@
+tied part 1, two neighbors pushed up and down alike, bent loads on 32 voxels
+    1 charges on each: voltages 0.0520 and -0.0520 hops; distance of 1 - V G from singular, three waves [0.9859 0.987  0.9877]; levels next to nought in a closed block [-0.972  0.972 -1.128  1.128 -0.915  0.915]   10 s
+   25 charges on each: voltages 1.2440 and -1.2440 hops; distance of 1 - V G from singular, three waves [0.6717 0.6976 0.7231]; levels next to nought in a closed block [-0.963  0.963 -1.119  1.119 -0.911  0.911]   14 s
+   50 charges on each: voltages 2.2325 and -2.2325 hops; distance of 1 - V G from singular, three waves [0.4324 0.4737 0.5333]; levels next to nought in a closed block [-0.926  0.926 -1.082  1.082 -0.906  0.906]   20 s
+   75 charges on each: voltages 2.9287 and -2.9287 hops; distance of 1 - V G from singular, three waves [0.2882 0.3296 0.4216]; levels next to nought in a closed block [-0.793  0.793 -0.927  0.927 -0.895  0.895]   26 s
+  100 charges on each: voltages 3.4141 and -3.4141 hops; distance of 1 - V G from singular, three waves [0.2152 0.2408 0.3579]; levels next to nought in a closed block [-0.649  0.649 -0.73   0.73  -0.871  0.871]   31 s
+  125 charges on each: voltages 3.7767 and -3.7767 hops; distance of 1 - V G from singular, three waves [0.188  0.185  0.3195]; levels next to nought in a closed block [-0.594  0.594 -0.583  0.583 -0.831  0.831]   36 s
+  150 charges on each: voltages 4.0794 and -4.0794 hops; distance of 1 - V G from singular, three waves [0.1882 0.1496 0.294 ]; levels next to nought in a closed block [-0.612  0.612 -0.483  0.483 -0.789  0.789]   42 s
+  175 charges on each: voltages 4.3604 and -4.3604 hops; distance of 1 - V G from singular, three waves [0.2046 0.1299 0.2758]; levels next to nought in a closed block [-0.678  0.678 -0.427  0.427 -0.752  0.752]   47 s
+  200 charges on each: voltages 4.6420 and -4.6420 hops; distance of 1 - V G from singular, three waves [0.2316 0.1263 0.2629]; levels next to nought in a closed block [-0.776  0.776 -0.42   0.42  -0.721  0.721]   52 s
+  250 charges on each: voltages 5.2323 and -5.2323 hops; distance of 1 - V G from singular, three waves [0.3036 0.1625 0.2514]; levels next to nought in a closed block [-0.953  0.953 -0.543  0.543 -0.682  0.682]   58 s
+  300 charges on each: voltages 5.8137 and -5.8137 hops; distance of 1 - V G from singular, three waves [0.376  0.2201 0.2566]; levels next to nought in a closed block [-0.97   0.97  -0.724  0.724 -0.677  0.677]   63 s

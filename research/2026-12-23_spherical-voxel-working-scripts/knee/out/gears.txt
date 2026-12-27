@@ -1,0 +1,14 @@
+as it is       one over light's strength 111.376, light's own speed 1.8530 hops; first pair at 71.661 charges, 4.0776 hops; store, others neutral, 0.06663
+tied +0.01     one over light's strength 112.086, light's own speed 1.8611 hops; first pair at 72.111 charges, 4.0957 hops; store, others neutral, 0.06681
+tied -0.01     one over light's strength 110.662, light's own speed 1.8449 hops; first pair at 71.208 charges, 4.0595 hops; store, others neutral, 0.06644
+ports +0.01    one over light's strength 111.271, light's own speed 1.8543 hops; first pair at 71.561 charges, 4.0758 hops; store, others neutral, 0.06659
+ports -0.01    one over light's strength 111.483, light's own speed 1.8518 hops; first pair at 71.761 charges, 4.0794 hops; store, others neutral, 0.06667
+wound +0.01    one over light's strength 111.020, light's own speed 1.8524 hops; first pair at 71.525 charges, 4.0769 hops; store, others neutral, 0.06653
+wound -0.01    one over light's strength 111.733, light's own speed 1.8537 hops; first pair at 71.796 charges, 4.0782 hops; store, others neutral, 0.06672
+store +0.01    one over light's strength 109.379, light's own speed 1.8572 hops; first pair at 70.765 charges, 4.1117 hops; store, others neutral, 0.06516
+store -0.01    one over light's strength 113.420, light's own speed 1.8486 hops; first pair at 72.568 charges, 4.0439 hops; store, others neutral, 0.06812
+tied   moved alone by one per cent: one over light's strength +0.639, light's speed +0.437, count +0.630 per cent; count over strength +0.986
+ports  moved alone by one per cent: one over light's strength -0.095, light's speed +0.068, count -0.139 per cent; count over strength +1.464
+wound  moved alone by one per cent: one over light's strength -0.320, light's speed -0.036, count -0.189 per cent; count over strength +0.590
+store  moved alone by one per cent: one over light's strength -1.814, light's speed +0.232, count -1.257 per cent; count over strength +0.693
+43 s
