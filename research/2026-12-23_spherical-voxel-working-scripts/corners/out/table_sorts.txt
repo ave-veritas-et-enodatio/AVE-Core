@@ -1,0 +1,20 @@
+Q2800  S=0.5: -1, twice -1; S=1: +1, twice +1; S=1.5: -1, twice -1; S=2: +1, twice +1
+Q2801  speeds off by 6.8e-05 at the most; the fastest at 0.594 to 0.594 pairs a seam's length
+Q2802  least weight, tie by area: S=0.5: 1.632 to 1.871 pairs; S=1: 1.488 to 1.676 pairs; S=1.5: 1.236 to 1.486 pairs
+Q2802  least weight, tie by length: S=0.5: 1.038 to 1.174 pairs; S=1: 0.877 to 0.960 pairs; S=1.5: 0.779 to 0.820 pairs
+Q2803  Kelvin: S=0.5: 1.013 pairs, 1793 J, 2.2e+16 electrons; S=1: 0.949 pairs, 1680 J, 2.1e+16 electrons; S=1.5: 0.767 pairs, 1357 J, 1.7e+16 electrons
+Q2804  even wave, plain pull, ends that exclude: Kelvin 4.000000, without order 4.404 to 4.566 pairs
+Q2805  whole ends that share: even wave at 7.9e-14 at the most, next 0.384 to 0.977, a thousandth too low: -0.001 to -0.001; half ones that exclude, a thousandth too low: 0.001 to 0.001, next 0.751 to 1.159
+Q2806  the wave that gives way first, in seams: S=0.5: 3.45; S=1: 3.27; S=1.5: 5.73
+Q2807  steps' push over their sum: by the triangle, nine corners of ten above 0.122, middle 0.339 to 0.363; over the length at the most 7.8e-14
+check  older script off by 3.0e-14; a hundredth of a pair too low: levels not real by 0.165 to 0.220, a hundredth above: 1.5e-14
+by head  an electron's weight in pairs 4.63e-17; the price of an end as light that shares has to fit to 2.7e-34 pairs; the W's 1.288e-08 J are 7.3e-12 pairs, its price 6.6e-24; an error of one electron's weight in it gives 1.9e-08 pairs
+after  least weight times step over pull squared: step 0.25: 0.428 to 0.509; step 0.75: 0.575 to 0.760; step 2.25: 0.653 to 0.656; step 6.75: 0.665 to 0.665; step 20.25: 0.666 to 0.666; as light as an electron with a step of 1.4e+16 pulls
+after  a law with a hand, plain part 0.1: at rest 0.403 pairs; lowest along three ways 0.0000, 0.0005, 0.0004 pairs, at waves of 21.006 to 21.118 seams
+after  a law with a hand, plain part 0.3: at rest 1.261 pairs; lowest along three ways 0.0000, 0.0390, 0.0262 pairs, at waves of 7.244 to 7.493 seams
+after  half, excludes, directed, price 3.000: the price takes 0.903, the pulls give 2.233, net -1.330 pairs a corner and kind = 1597, 3951, -2353 J
+after  no unit, shares, plain, price 7.000: the price takes 0.473, the pulls give 0.821, net -0.349 pairs a corner and kind = 836, 1453, -617 J
+after  0.5, shares, directed, price 4.013: the price takes 3.095, the pulls give 4.485, net -1.390 pairs a corner and kind = 5475, 7934, -2459 J
+after  1, shares, directed, price 3.949: the price takes 2.198, the pulls give 3.528, net -1.330 pairs a corner and kind = 3888, 6240, -2353 J
+after  1.5, shares, directed, price 3.767: the price takes 3.235, the pulls give 4.836, net -1.601 pairs a corner and kind = 5723, 8556, -2833 J
+after  half, excludes, plain, price 3.000: the price takes 0.679, the pulls give 2.070, net -1.391 pairs a corner and kind = 1201, 3662, -2460 J

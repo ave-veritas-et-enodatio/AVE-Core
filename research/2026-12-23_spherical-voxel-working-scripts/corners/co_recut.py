@@ -372,11 +372,11 @@ def weight():
             else:
                 rows.append((a, b, STEP, STEP, 1))
         if swap:
+            for k in range(3):                                  # each new corner has one seam from either old one, beside each other and not straight across;
+                rows.append((n + k, new[place[0]][k], STEP, STEP, 1))
+                rows.append((n + k, new[place[1]][(k + 1) % 3], STEP, STEP, turn[3 + k]))            # a way that passed both corners passes one now
             for k in range(3):
-                for x in place:
-                    rows.append((n + k, new[x][k], STEP, STEP, 1))
-            for k in range(3):
-                rows.append((n + k, n + (k + 1) % 3, STEP, STEP, turn))
+                rows.append((n + k, n + (k + 1) % 3, STEP, STEP, turn[k]))
             size = n + 3
         else:
             for k, y in enumerate(new[0]):
@@ -420,10 +420,13 @@ def weight():
             print(f"{name}: electrons share, outward less inward at the four corners {score}, {len(many)} of 64 ways: level times corners {np.round(y, 4)}, without end {g:.4f} pairs")
         rows[name] = dict(exclude=np.abs(flat).max(), share=res)
         print(f"{name}: with the flip rule at most {np.abs(flat).max():.1e} pairs in any box")
-    flat, _ = endless(1, swap=True)
-    y, g = endless(1j, swap=True)
-    rows["swap, all seams alike"] = dict(exclude=np.abs(flat).max(), share=dict(boxes=y, endless=g))
-    print(f"swap, all seams alike: with the flip rule {np.abs(flat).max():.1e}, if electrons share {np.round(y, 4)}, without end {g:.4f} pairs")
+    flat, _ = endless([1] * 6, swap=True)
+    seen = {}
+    for s in itertools.product((1j, -1j), repeat=6):            # corrected 2026-12-27, 14Z: a quarter on each way that gained or lost a corner, and none on the others but for a sign
+        seen.setdefault(round(lowest(3, s, swap=True), 6), s)
+    found = [endless(s, swap=True) for _, s in sorted(seen.items())]
+    rows["swap, all seams alike"] = dict(exclude=np.abs(flat).max(), share=[dict(boxes=y, endless=g) for y, g in found])
+    print(f"swap, all seams alike: with the flip rule {np.abs(flat).max():.1e}, if electrons share {len(found)} weights without end, {min(g for _, g in found):.4f} to {max(g for _, g in found):.4f} pairs")
     out.update(rows)
     save("recut_weight.json", out)
 
