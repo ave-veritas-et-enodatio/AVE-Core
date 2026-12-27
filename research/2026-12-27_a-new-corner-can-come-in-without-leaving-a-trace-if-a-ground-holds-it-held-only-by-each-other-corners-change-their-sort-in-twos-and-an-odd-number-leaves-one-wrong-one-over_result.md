@@ -1,8 +1,8 @@
-# A new corner can come in without leaving a trace if a ground holds it. Held only by each other, corners change their sort in twos, and an odd number of new ones leaves one wrong one over
+# A new corner can come in without leaving a trace if a ground holds it and a lit seam costs a little. Held only by each other, corners change their sort in twos, and an odd number of new ones leaves one wrong one over
 
 **Date:** 2026-12-27, 02:03Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` · **Lane class:** result note, hypothesis level.
 **Test note:** `research/2026-12-27_can-a-new-corner-come-in-without-leaving-a-trace-and-does-it-need-a-ground-definitions-and-tests_prereg.md` (question 157j, lines Q2447 to Q2453, fixed 01:36Z, `c359f648`, before any run named there).
-**Status:** worked, read by nobody else yet. **Of 7 lines 3 hold and 4 miss. Of the three that decide, Q2448 holds, and Q2449 and Q2452 miss as worded,** the first because I had set numbers of two different states side by side, the second because two levels come somewhat closer than I had asked for. No engine, nothing followed in time, no sampling, no file on `main` edited, no claim minted.
+**Status:** worked, then *read blind by another Claude on 27 December, 09:36Z (12 points, P1 to P12, all taken over, section 12).* **The exact part, the counts and all stored numbers stand. "Without leaving a trace if a ground holds it", as this note first said in its title, does not hold for a corner with four seams, and a foam's corner has four: a second thing is kept there that no ground touches. It takes a lit seam that costs a little as well.** *No person has checked it.* **Of 7 lines 3 hold and 4 miss. Of the three that decide, Q2448 holds, and Q2449 and Q2452 miss as worded,** the first because I had set numbers of two different states side by side, the second because two levels come somewhat closer than I had asked for. No engine, nothing followed in time, no sampling, no file on `main` edited, no claim minted.
 **Whose choice:** mine, not *Grant's* and not the coordinator's, who can both redirect it. It takes up *Grant's* words of 24 December, 19:13Z: "Even if it's slow, that doesn't mean it's not continuous process, right? So even if a new voxel doesn't appear right away, that pressure of another one starting to form could always be there", and of 25 December, 18:39Z: "what if the bonds are fixed orientation/phase, and they remember the twist, but converge with 2 full rotations?"
 **Tags.** *Kind:* what the strings of a foam's corner are tied to. *Where:* one string costs by itself; what is left over is a matter of the whole foam. *How fast:* levels at rest, slowness by hand. *How strong:* in full, one kind of particle on small pieces. *Depends on the net:* the first part doesn't; the numbers do.
 
@@ -12,9 +12,11 @@ Four voxels meet at a corner. For electrons to keep apart the corner has to be o
 
 **What if corners are tied only to each other?** Then nothing in the vacuum could ever notice a full turn of *all* corners at once. So its sign is kept for good, and corners can go from wrong to right only two at a time. If an odd number of corners comes in, one wrong one is left over. It is like a three-phase line without a neutral: what doesn't cancel has nowhere to go. Or like the odd electron on a superconducting island, which stays and costs the gap.
 
-**What if they are tied to the voxels, too?** Then the odd one has somewhere to go. A corner that comes in slowly settles as it comes, nothing is left behind, and no heat is given off. *Slow* here means slower than some $10^{-32}$ seconds. A weak tie will do, if the voxel takes its time.
+**What if they are tied to the voxels, too?** Then the odd one has somewhere to go. A corner that comes in slowly settles as it comes. A weak tie will do, if the voxel takes its time.
 
-**So a voxel's hardware needs a ground:** something that holds each corner, however weakly, and doesn't itself care about a full turn. Voxels with fixed ports that are locked to each other are one. A loose voxel is not.
+**But that is only half of it** (*corrected after the check; I had written "nothing is left behind, and no heat is given off"*). A foam's corner has four seams, and my runs had corners with three. With four, a second thing is kept for good, whatever holds the corner: whether the number of seams that count with the wrong sign is even or odd. It is like the dots on a motor's windings: a new winding goes in with its dots or against them, and if nothing notices, it is a toss. So **every new corner has an even chance of leaving one seam of the wrong sign behind, some 700 J in Kelvin's foam, however slowly it comes in.** What cures it is a footprint that costs a little, for good or only until the corner is in. Then sort and sign both come out right.
+
+**So a voxel's hardware needs two things:** a ground, something that holds each corner, however weakly, and doesn't itself care about a full turn; and something that notices whether a seam carries a footprint. Voxels with fixed ports that are locked to each other give the first. A loose voxel does not. For the second nothing is named.
 
 ## 2. The exact part, by hand
 
@@ -28,7 +30,7 @@ Four voxels meet at a corner. For electrons to keep apart the corner has to be o
 | a voxel starts on a seam | 2 | no |
 | a voxel starts at a corner, one corner becomes four | 3 | **yes** |
 | neighbors swap, two corners become three, or back | 1 more or 1 less | **yes** |
-| a whole voxel, in a foam of good order | 6 | no |
+| a whole voxel, in a foam of good order | 6 | no, *as a mean over a crystal* (P1: one voxel more put into Kelvin's foam leaves it out of order around it, and then what its steps add up to decides) |
 
 And a corner is where a voxel starts most easily (*standard, Clemm and Fisher 1955, for grains in a metal*). With walls that all pull alike the hump to get over is 10 in 100 of that of a voxel that starts away from all walls, on a seam 16, in a wall 31 (their formulas, worked out here).
 
@@ -55,7 +57,7 @@ Four corners have six seams and four walls of three corners, the net of four por
 | net of four ports, square | 0.25 | 0.995 | 0.964 (1705) | | | |
 | net of four ports, square | 0.5 | 0.981 | 0.760 (1344) | | | |
 
-*The new corner comes in, tied to the voxels, on four corners:* how far the next level lies above the lowest, in pairs, while the crossings over its seams grow from nothing to full strength.
+*The new corner comes in, tied to the voxels, on four corners* (three seams at each; for four seams see section 12): how far the next level lies above the lowest, in pairs, while the crossings over its seams grow from nothing to full strength.
 
 | a full turn costs | 0 in 100 | 12 in 100 | 25 in 100 | 38 in 100 | 50 in 100 | 62 in 100 | 75 in 100 | 88 in 100 | 100 in 100 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -85,7 +87,7 @@ Four corners have six seams and four walls of three corners, the net of four por
 
 Without a ground a string between two corners may cost about a quarter to half a pair for a full turn, 440 to 890 J with one kind of particle. On the net of four ports 99 corners in 100 are still right at a quarter of a pair, 93 to 98 at half a pair. On four corners it is 91 to 99 and 60 to 83. Section 9CZ found half a pair for a whole corner, all its strings together, so this is no less. More kinds should bear more, as they did there (*not run*).
 
-**The rule and the one left over go together.** Read off one and the same state, wherever two that trade count a clear minus, the one left over costs something, and where it costs next to nothing, the minus is gone (*added after the lines,* in the table the columns "what one left over costs" and "two of the flicker's own electrons"). *By hand, for an endless net:* if the strings win, all corners sit alike. Then a trail of lit seams costs by its length, because the corners along it sit differently from their neighbors, and an electron isn't free any more. So wherever an electron runs free, one left over is a thing of its own, with a cost. *This is by likeness with Ising's model in a cross field, not a proof.*
+**The rule and the one left over go together,** *for these two laws, and that is no general rule* (P5: a string that is slack up to half a turn and costs only beyond it does without, by a mean field, for a full turn of some 0.77 to 0.85 of a pair; and five corners with at most two ends, cos at 0.08, show a trade of -0.75 beside a cost of 0.026). Read off one and the same state, wherever two that trade count a clear minus, the one left over costs something, and where it costs next to nothing, the minus is gone (*added after the lines,* in the table the columns "what one left over costs" and "two of the flicker's own electrons"). *By hand, for an endless net:* if the strings win, all corners sit alike. Then a trail of lit seams costs by its length, because the corners along it sit differently from their neighbors, and an electron isn't free any more. So wherever an electron runs free, one left over is a thing of its own, with a cost. *This is by likeness with Ising's model in a cross field, not a proof.*
 
 ## 6. How heavy the one left over is
 
@@ -97,13 +99,15 @@ The whole sky weighs some $3\times10^{-95}$ J a voxel. *So at most one voxel in 
 
 ## 7. With a ground: how slow is slow, how weak is weak
 
+*Corrected after the check: all of this is the corner's own sort, on corners with three seams. The sign of its seams is another matter, section 12.*
+
 On four corners tied to the voxels, with a full turn at a quarter and at half a pair, the lowest level and the next one never meet while the last corner comes in. They come closest at 0.042 pairs, 74 J, with the law square at 0.25, when the corner is about half grown. In the other three runs it is 0.099 pairs or more. So a slow corner stays on the lowest level all the way, and that level ends in section 9CZ's vacuum, with the rule at the new corner as at the old ones.
 
-**How slow.** By the standard formula for two levels that pass each other (*Zener 1932*), the share left behind falls off as $\exp(-\frac{\pi}{2}g^2t/\hbar D)$, with g the smallest distance between the two levels, D how far they move past each other, t the time. For less than one in $10^{98}$, with g = 74 J and D up to two pairs, t has to be some $10^{-32}$ s. That is some 80,000 times what light takes across a voxel. *A rough sum,* for one corner of four, and only for its sort. How much light a voxel shakes loose as it comes in is not asked here.
+**How slow.** *This sum holds for a tie of a quarter of a pair and more; for a weak one see section 12 (P6).* By the standard formula for two levels that pass each other (*Zener 1932*), the share left behind falls off as $\exp(-\frac{\pi}{2}g^2t/\hbar D)$, with g the smallest distance between the two levels, D how far they move past each other, t the time. For less than one in $10^{98}$, with g = 74 J and D up to two pairs, t has to be some $10^{-32}$ s. That is some 80,000 times what light takes across a voxel. *A rough sum,* for one corner of four, and only for its sort. How much light a voxel shakes loose as it comes in is not asked here.
 
-**How weak.** *Added after the lines:* strings of a quarter of a pair between the corners, law cos, and besides a tie to the voxels of only 0.05 or 0.01 pairs for a full turn, 90 or 18 J. The even and the odd then no longer start at the same height. All the way in, the next level stays at least 0.097 or 0.036 pairs above the lowest. That is two to four times the tie, since on this piece all four corners are tied. By the same formula the two levels have to stay some 24,000 electron volts apart if a corner takes a second to come in, and some $4\times10^{-5}$ if it takes the age of the universe (*by hand*). So a very weak tie will do, if voxels take their time. *How long a voxel takes to come in, nobody knows here.*
+**How weak.** *Added after the lines:* strings of a quarter of a pair between the corners, law cos, and besides a tie to the voxels of only 0.05 or 0.01 pairs for a full turn, 90 or 18 J. The even and the odd then no longer start at the same height. All the way in, the next level stays at least 0.097 or 0.036 pairs above the lowest. That is two to four times the tie, since on this piece all four corners are tied. *Corrected after the check* (I had 24,000 electron volts for a corner that takes a second, by a formula for levels that pass each other): with a weak tie the two sorts lie one full turn's cost apart at first and then move away from each other, and what counts is how gently that begins. If the corner's strength grows e-fold in a time $\tau$, smoothly, the share left wrong is $\exp(-\pi T_0\tau/\hbar)$, and one in $10^{98}$ asks for $T_0\tau=72\,\hbar$: $5\times10^{-14}$ electron volts for a second, $10^{-31}$ for the age of the universe. If it starts with a jerk, far more. So a very weak tie will do, *if* the corner comes in smoothly, and if nothing shakes the tie. *How long a voxel takes to come in, nobody knows here.*
 
-**What can be a ground?** A body that takes the odd full turn has to spin by half a unit from then on. That costs $\frac38\hbar^2/I$, I its inertia. A single loose voxel that weighs what light's hum in it weighs, 10,200 J, pays some 300 J (*by hand,* as a full ball). *So a loose voxel is no ground.* Voxels that are locked to each other share the turn among all of them, and it costs nothing. It is the chassis of one small box against the earth.
+**What can be a ground?** A body that takes the odd full turn has to spin by half a unit from then on. That costs $\frac38\hbar^2/I$, I its inertia. A single loose voxel that weighs what light's hum in it weighs, 10,200 J, pays some 300 J (*by hand,* as a full ball). *So a loose voxel is no ground.* Voxels that are locked to each other share the turn among all of them, and it costs nothing. It is the chassis of one small box against the earth. *Added after the check* (P7): the locked frame need not be held by anything in its turn, and the lock between voxels need not notice a full turn, only the string from corner to voxel must.
 
 ## 8. What it means for a voxel's hardware
 
@@ -112,7 +116,8 @@ On four corners tied to the voxels, with a full turn at a quarter and at half a 
 | what holds the strings of a corner | the voxels, taken for granted (section 9CZ) | **it has to be a ground:** something locked together that doesn't turn, or new voxels leave wrong corners behind |
 | fixed ports, voxels in a locked frame | *Grant's* working assumptions | they give the ground. *So this speaks for them, if corners are built this way* |
 | corners tied to each other | not asked | harmless if weak, no use alone |
-| a new corner's sort | settles by itself, and gives off 370 to 980 J | with a ground and a slow arrival it settles as it comes and gives off nothing as heat |
+| a new corner's sort | settles by itself, and gives off 370 to 980 J | with a ground and a slow arrival it settles as it comes |
+| the signs of a new corner's seams (*added after the check*) | not asked | **a lit seam has to cost a little,** for good or until the corner is in, or one new corner in two keeps a seam of the wrong sign, 704 J |
 
 *Still put in:* a body at each corner that hangs on strings and remembers a full turn; that a crossing clicks it on by a third of a turn, always the same way round; what a full turn costs; half units with footprints along the seams and their quarter of a cycle; a minus for two different ends at one corner, never two alike there. **No part of a foam is named that does the clicking.**
 
@@ -122,7 +127,9 @@ On four corners tied to the voxels, with a full turn at a quarter and at half a 
 
 - **In:** what brings the corner in, from outside of this sum.
 - **Stored:** the lowest level falls by 1.6 to 2.0 pairs, 2,900 to 3,500 J, as the corner grows in. That is the flicker of its new seams.
-- **Out, with a ground and slowly:** all of that as work, handed back to what brings the corner in. No heat. *Section 9CZ's 370 to 980 J a corner had no taker. With a slow arrival they are part of this work.* So that gap closes, on paper and for the corners.
+- **Out, with a ground, a lit seam that costs a little, and slowly:** all of that as work, handed back to what brings the corner in. No heat. *Section 9CZ's 370 to 980 J a corner had no taker. With such an arrival they are part of this work.* So that gap closes, on paper and for the corners.
+- **Out, with a ground alone** (*corrected after the check,* P10): one new corner in two leaves a seam of the wrong sign, 0.40 pairs, 704 J in Kelvin's foam with one kind of particle. **Not paid by anything.**
+- *One corner with three seams* is what the 1.6 to 2.0 pairs are. Over a whole Kelvin foam, four seams a corner, the flicker lies 1.33 pairs a corner below the dark net.
 - **Out, without a ground, an odd number:** what the one left over costs, 190 to 1,700 J, stays behind for good. **Not paid by anything.**
 - *Not here:* what a new voxel's walls and its share of light's noise cost. Whether the sum of all of it is what the sky allows is as open as before (section 9WC).
 
@@ -138,3 +145,41 @@ That there are corners with strings at all. How a big foam behaves; four corners
 - **Scripts and outputs:** `research/2026-12-23_spherical-voxel-working-scripts/corners/`: co_ground.py, co_ground_picture.py, co_ground.sh (runs it all), co_table.py with the word ground; outputs in `out/ground_*.json` and `out/table_ground.txt`. Picture: a_new_corner_needs_a_ground.png.
 - **Sources.** The odd electron on a superconducting island: Tuominen and others 1992, [Phys. Rev. Lett. 69, 1997](https://scilit.com/publications/a0dd29077ecb4eda3704e491379f19a7), and Schön and Zaikin 1993, [cond-mat/9311051](https://arxiv.org/abs/cond-mat/9311051). Where new grains start: Clemm and Fisher 1955, with the formulas [on this page](https://kawin-org.pages.dev/docs/03-documentation/gbfactors). Slow passage of two levels: [Landau and Zener's formula](https://wikipedia.com/wiki/Landau-Zener_formula).
 - **Next, my own suggestion (question 157k):** what clicks. *One lead I tried by hand and set aside:* that nothing has to push, and the vacuum's flicker winds a corner up by itself, as a column buckles. The stored levels of section 9CX (smallest foam with four seams at every corner, step 0.75, price 3) say that this needs the minus for two unlike ends at one corner to be there first. With it no turn at all is a top (-0.954 pairs a corner at 0 degrees, -1.013 at 30, -1.341 at 120). With a plus, the plain start, it is a hollow of its own (-1.196 at 0 degrees, -1.172 at 30, -0.992 at 120). *One lead still open:* Faraday's motor of 1821, in which a current pushes a magnet's pole round the wire. It is a screw by nature. What the pole would be, and whether the push comes to a third of a turn, is not worked.
+
+## 12. What the check found, and what became of it
+
+Thread "Audit branch results independently", 27 December 2026, 09:36Z, blind from a question sheet: its own answer first, three blind readers, one who tried to refute them, two who tried to refute the list. *Not checked by a person.* Report: `/mnt/project-files/independent-audit/corner-ground-2026-12-27/CHECK.md`. **The exact part of section 2, the counts and all stored numbers stand, to the last digit. The main sentence did not.**
+
+| | weight | the point | what I did |
+|---|---|---|---|
+| P1 | agrees, one word more | what a whole voxel brings, six corners, is a mean over a crystal | taken over, section 2 |
+| **P2** | **high, decides** | with four seams at every corner "all seams changed over, ends and bodies left alone" is kept for good, whatever holds the corners. The way in of section 7 starts as an even mix of its two values. My runs had three seams a corner, where it breaks the even rule, and my search for the next level started where the first had, so it can't see a twin | taken over: title, sections 1, 7, 8 and 9. *Tried again, below* |
+| **P3** | **high, new** | what is left behind is one seam of the wrong sign, a thing at a place: 0.40 pairs in an endless Kelvin foam, 0.25 on the net of four ports. It goes when it meets a second one, and only ties or strings move it | taken over. *Tried again:* 0.398 pairs, 703 J, in Kelvin's foam of 324 and 768 corners |
+| **P4** | **high, new** | a way in that is clean: a lit seam that costs something, for good or only until the corner is in | taken over. *Tried again, below* |
+| P5 | medium | "the rule and the one left over go together" is right for the two laws here, and no general rule | corrected, section 5 |
+| **P6** | medium | how slow and how weak: how gently the start is decides nearly everything, and my formula was for another case | corrected, section 7 |
+| P7 | agrees, more | a locked frame need not be held in its turn, and the lock need not notice a full turn | taken over, section 7 |
+| P8 | low | with nothing for a full turn two wrong neighbors cost about as much as one, 1.23 against 1.11 pairs on four corners, 1.87 if no seam joins them (all in my own stored numbers of section 9CZ) | taken over: they draw each other in, about half comes out before they meet, and an even change can leave a bound pair |
+| P9 | low | one electron alone draws a wrong corner in, two push it off (0.215 and 1.271 instead of 0.772 pairs) | taken over from the check, not tried again |
+| P10 | medium | "no heat" only with the clean way of P4; 1.6 to 2.0 pairs is a corner with three seams | corrected, section 9 |
+| P11 | low | that the four corners have three seams each stood neither in the title nor in section 7 | named there now |
+| P12 | low | the two halves of P2 stood in the check of section 9CZ already (its N1 and N9) | yes, and I had not carried them over |
+
+**The swap, by hand.** Two crossings at a corner turn it by half a turn about one of three axes at right angles, and the other two seams' crossings do the same about the same axis. So with one set of its four seams lit a body sits where it sits with just the others lit, up to a full turn. A crossing asks how many ends a corner has and which way its body sits, never which seams are lit. So "all seams changed over" can be done before or after any crossing, any string and any tie, and nothing can tell. *On a state drawn by lot* the two orders differ by 2e-16; once a lit seam costs something they do differ.
+
+**The way in, tried again** (co_ground_check.py: net of four ports with four corners, four seams at each, at most four ends at once, tie to the voxels 0.02 of a pair, law cos, a new start for every search). In pairs:
+
+| the new corner's seams at so much of their strength | 0 in 100 | 10 in 100 | 20 in 100 | 30 in 100 | 50 in 100 | 75 in 100 | 100 in 100 |
+|---|---|---|---|---|---|---|---|
+| a lit seam costs nothing: the lost half above the good one | 0.0000 | 0.0024 | 0.0253 | 0.0670 | 0.1909 | 0.3882 | 0.6005 |
+| a lit seam costs 0.02 for good: the next level of all | 0.0200 | 0.0198 | 0.0193 | 0.0339 | 0.0887 | 0.1655 | 0.2333 |
+| a lit new seam costs 2 at first, nothing at the end: the next level of all | 0.0200 | 0.0200 | 0.0199 | 0.0199 | 0.0256 | 0.1120 | 0.2339 |
+
+- *With a lit seam that costs nothing* both halves start at the same height, and a corner whose seams grow from nothing is half of each. The new corner's own sort comes out right in either. In the lost half one seam has the wrong sign.
+- *With a lit seam that costs 0.02,* as much as the tie, the next level of all stays at least 0.0193 above the lowest, 0.96 of the tie. At the end 1.0000 of the corner is of the right sort, and the swap reads +0.9964. *With a price that is taken away* it is 0.0199, 0.99 of the tie, and 1.0000 and +1.0000. So the vacuum has one lowest level all the way, and a slow corner ends in it.
+
+**How large may the price be if it stays?** *By hand.* In Kelvin's foam the rings of footprints are worth 0.080 of a pair for each corner (section 9CZ's check, N4), and they need every seam lit half of the time. With two seams for each corner a price y on a lit seam costs y a corner. So up to some 0.08 of a pair, 140 J, the rings win and an electron runs free; beyond that seams stay dark and an electron hangs on a string. On the net of four ports it is 0.036, 60 J, and for an electron twice as dear 18 and 3 J. *By likeness:* the simplest net of this kind changes over with a jump just where a lit seam costs what a wrong wall costs ([Reiss and Schmidt 2019](https://arxiv.org/abs/1902.03908)). *How small it may be:* as small as the tie, by the same law of slowness (section 7).
+
+**What stays open.** What part of a voxel would notice a footprint. Whether a corner that is pinched off from an old one, its new seams short at first, takes over the old seam's value and needs no price (*argued by the check, worked by nobody*). A foam without order, both leftovers together. More than one kind of particle. Anything followed in time.
+
+Script and output: `co_ground_check.py`, `out/table_ground_check.txt`.

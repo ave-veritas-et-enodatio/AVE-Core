@@ -102,8 +102,9 @@ class Wound:
     seams), and the sorts of the corners, the columns: bit c is 1 where corner c is home only after two full turns. A corner wound by a full turn is the difference
     of its two sorts, one at rest their sum."""
 
-    def __init__(self, net, step, pair, price, more=0, kinds=1, odd_ones=0):
+    def __init__(self, net, step, pair, price, more=0, kinds=1, odd_ones=0, most=None):
         n, S, m = net.n, len(net.seams), 4 * kinds
+        self.most = most                                                                    # with a number here no more ends at once than that
         self.net, self.n, self.ends, self.at = net, n, m, [[e for e, x in enumerate(net.seams) if a in x] for a in range(n)]
         self.body = [Body([net.tips[e][0] if net.seams[e][0] == a else -net.tips[e][1] for e in self.at[a]]) for a in range(n)]
         ends = np.zeros(1, np.int64)
@@ -111,6 +112,8 @@ class Wound:
             one = np.arange(1 << 4 * n, dtype=np.int64)
             one = one[sum((1 if s < 2 else -1) * (one >> 4 * a + s & 1).astype(np.int8) for a in range(n) for s in range(4)) == (0 if q else more)]
             ends = (ends[:, None] | sum((one >> 4 * a & 15) << m * a + 4 * q for a in range(n))[None]).ravel()
+            if most is not None:
+                ends = ends[np.bitwise_count(ends) <= most]
         lit = np.arange(1 << S, dtype=np.int64)
         odd = lambda x, bits: sum((x >> k & 1).astype(np.int8) for k in bits) % 2
         need = sum(odd(ends, range(m * a, m * a + m)).astype(np.int64) << a for a in range(n))  # a corner with an odd number of ends has an odd number of lit seams
@@ -147,7 +150,11 @@ class Wound:
         for c, s in (p, q):
             minus ^= np.bitwise_count(x >> m * c + s + 1 & (1 << m - 1 - s) - 1).astype(np.int64) & 1
             wound |= self.body[c].round[self.lit[c][i], self.at[c].index(e)].astype(np.int64) << c
-        j = np.searchsorted(st, x ^ (1 << m * p[0] + p[1] | 1 << m * q[0] + q[1] | 1 << m * self.n + e))
+        to = x ^ (1 << m * p[0] + p[1] | 1 << m * q[0] + q[1] | 1 << m * self.n + e)
+        j = np.searchsorted(st, to)
+        if self.most is not None:
+            here = st[np.minimum(j, len(st) - 1)] == to
+            i, j, minus, wound = i[here], j[here], minus[here], wound[here]
         return i, j, 1 - 2. * minus, wound
 
     def wind(self, T, law):
@@ -180,9 +187,10 @@ class Wound:
         o = np.argsort(E)
         return E[o], V[:, o].T.reshape(many, *self.shape)
 
-    def lowest(self, first=None, close=1e-10, most=1500, level_only=False):
-        """The lowest state, by Lanczos' way with three vectors, gone through twice: first the level, then the state. And by how much it misses."""
-        rng = np.random.default_rng(2440)
+    def lowest(self, first=None, close=1e-10, most=1500, level_only=False, seed=2440):
+        """The lowest state, by Lanczos' way with three vectors, gone through twice: first the level, then the state. And by how much it misses.
+        A search for the next level needs another seed: from the same start a twin of the lowest has no share in it (found by the blind check of section 9MA)."""
+        rng = np.random.default_rng(seed)
         v = rng.normal(size=self.shape) + 1j * rng.normal(size=self.shape)
         if first is not None:
             v = v / np.linalg.norm(v) * .03 + first

@@ -1013,7 +1013,7 @@ def pair():
 
 def uneven():
     """Section 9MF, question 157q: the flip rule at uneven corners, whose seams pull by their triangles. Q2477 to Q2486."""
-    from co_uneven import RIVALS, summed
+    from co_uneven import RIVALS
     words = lambda way, m: f"({way}), positrons {'alike' if m > 0 else 'other'}"
     rows = [r for _, d in gather("uneven_hand.json") for r in d]
     verdict("Q2477", None if len(rows) < 12 else max(abs(a - b) for r in rows for a, b in r["off"].values()) < 1e-9, "the table by hand, twelve sets of pulls, steps and directions drawn by lot, seven ways each: off by at most",
@@ -1035,21 +1035,19 @@ def uneven():
             {" ".join(map(str, k)): f"{len(low[k])} of {len(d['other'])}, by up to {max(0., -min(d['other'])) * d['corners']:.3f} pairs" for k, d in sign.items()}, "shorter than the mean:", {tie: f"{int(sum(x.sum() for x in v))} of {sum(map(len, v))}" for tie, v in short.items() if v})
     for k, d in sign.items():
         print(f"   {k}: flip rule {d['level']:.5f}; positrons other at all seams {d['all_other'] - d['level']:+.4f} a corner; only where it gains, {len(d['turned'])} seams, {d['best'] - d['level']:+.5f} a corner, {(d['level'] - d['best']) * JOULE:.1f} J, and one more end then costs {d['least_best']:.4f} pairs (before {d['least']:.0e})")
-    # against the rivals
-    sets = collections.defaultdict(list)
-    for _, d in gather("uneven_rivals_*.json"):
-        sets[d["times"], d["kind"], d["seed"], d["tie"]].append(d)
-    lead = {}
-    for k, v in sorted(sets.items()):
-        rows, n = [r for d in v for r in d["rows"]], v[0]["corners"]
-        if len(v) < 10:
-            print(f"   {k}: only {len(v)} of 10 parts are there")
-            continue
-        by, _ = summed(rows, n)
-        run = np.cumsum(by, 0)
-        lead[k] = run[:, 1:] - run[:, :1]
-        print(f"   price {k[0]:g} times light's, {k[1]} {k[2]}, tie by {k[3]}, {n} corners, {len(rows)} pieces: flip rule exact {v[0]['exact']:.4f}, by pieces {np.round(run[:, 0], 4).tolist()}; higher by, with up to 1, 2, 3 seams, and half-way:",
-              {words(*r): (np.round(lead[k][:, q], 4).tolist(), round(float(lead[k][1:, q].mean()), 4)) for q, r in enumerate(RIVALS)})
+    # against the rivals, by pieces: uneven_sums.json has the many parts put together (co_uneven.py pack)
+    lead, more = {}, {}
+    for d in [d for _, rows in gather("uneven_sums.json") for d in rows]:
+        run = np.cumsum(d["by"], 0)
+        x = run[:, 1:] - run[:, :1]
+        text = {words(*r): (np.round(x[:, q], 4).tolist(), round(float(x[-2:, q].mean()), 4)) for q, r in enumerate(d["rivals"])}
+        if d["what"] == "rivals":
+            lead[d["times"], d["kind"], d["seed"], d["tie"]] = x
+            print(f"   price {d['times']:g} times light's, {d['kind']} {d['seed']}, tie by {d['tie']}, {d['corners']} corners, {d['pieces']} pieces: flip rule exact {d['exact']:.4f}, by pieces {np.round(run[:, 0], 4).tolist()}; higher by, with up to 1, 2, 3 seams, and half-way:", text)
+        else:
+            name = f"endless net of skewed voxel {d['draw']}" if d["what"] == "net" else f"{d['kind']} {d['seed']}, price {d['times']:g}"
+            more[name, d["tie"], tuple(d["rivals"][0])] = x[:, 0]
+            print(f"   {name}, tie by {d['tie']}, up to four seams (after the lines): flip rule {np.round(run[:, 0], 4).tolist()}, higher by, and the mean of the last two:", text)
     light, dear = ({k[1:]: float(x[1:].mean(0).min()) for k, x in lead.items() if k[0] == t} for t in (1., 2.))
     verdict("Q2481", min(light.values()) >= .05 if len(light) == 8 else None, "it decides: light electron, half-way sums, the closest of the four rivals lies higher by", {" ".join(map(str, k)): f"{v:.4f}, {v * JOULE:.0f} J" for k, v in light.items()})
     last = {k[1:]: float(x[2].min()) for k, x in lead.items() if k[0] == 2.}
@@ -1073,7 +1071,7 @@ def uneven():
     verdict("Q2485", all(5 <= v <= 120 for v in third.values()) if len(port) >= 8 else None, "held at a third about their own crooked seams, J a corner and kind higher:", {" ".join(map(str, k)): round(v, 1) for k, v in third.items()})
     gives = {k: d["start"] - d["level"] for k, d in port.items()}
     verdict("Q2486", all(.6 <= v <= 1.4 for v in gives.values()) if len(port) >= 8 else None, "energy: in 0. From nearly no turn to right angles the ports give off so many pairs a corner and kind:", {" ".join(map(str, k)): f"{v:.3f}, {v * JOULE:.0f} J" for k, v in gives.items()})
-    return dict(big=big, sign=sign, lead=lead, box=box, flip=flip, port=port)
+    return dict(big=big, sign=sign, lead=lead, more=more, box=box, flip=flip, port=port)
 
 
 if __name__ == "__main__":

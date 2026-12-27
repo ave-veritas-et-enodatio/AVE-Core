@@ -9,6 +9,7 @@ Usage: co_uneven.py hand                                  the table worked by ha
        co_uneven.py net draw tie way mirror part of       the skewed voxel many times side by side, an endless net: against one rival, all pieces of up to four seams (after the lines)
        co_uneven.py box draw tie way mirror set ...       one skewed Kelvin voxel closed on itself, in full (Q2483). set: signs of its seven walls, all, or best (the flip rule only)
        co_uneven.py ports kind voxels seed tie draw       very many kinds, ports that can give way, and ports held at a third about their own crooked seams (Q2484, Q2485)
+       co_uneven.py pack                                  the many parts of rivals, four and net put together: what each number of seams adds, for the foam and corner by corner
        co_uneven.py fog voxels boxes                      does a fast electron run as freely with either tie? Test 7's sum, handoff/ho_fog.py (after the lines)
 kind: evened, fell (handoff/ho_net.py), kelvin (good order). seed: which foam. tie: area (a step is 0.75 of the pull) or length (0.75 of the pull on Kelvin's foam and
 larger as the seam is shorter). times: 1, the price at which the longest wave costs nothing at all, or 2, twice that.
@@ -16,6 +17,7 @@ Pull of a seam: half the triangle's area over the root of the rooms of its two c
 Two spins, one kind of particle and its opposite. Way and mirror as in co_signs.py.
 """
 import itertools
+import json
 import os
 import sys
 
@@ -26,7 +28,7 @@ from scipy.sparse.linalg import eigsh
 sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "handoff"))
 import co_wind                                                                                                # noqa: E402
 import ho_net                                                                                                 # noqa: E402
-from co_common import save                                                                                    # noqa: E402
+from co_common import OUT, save                                                                                    # noqa: E402
 from co_settle import Net, kelvin, near                                                                       # noqa: E402
 from co_signs import Ends, fourth                                                                             # noqa: E402
 
@@ -244,10 +246,40 @@ def summed(rows, n, name=tuple):
     return by, share
 
 
+def pack():
+    """The parts of rivals, four and net added up. For each foam: what one, two, three (and four) seams add, for the flip rule and each rival, for the whole and corner by corner."""
+    parts, out = {}, []
+    for f in sorted(OUT.glob("uneven_rivals_*.json")) + sorted(OUT.glob("uneven_four_*.json")) + sorted(OUT.glob("uneven_net_*.json")):
+        d = json.loads(f.read_text())
+        what = f.name.split("_")[1]
+        key = (what, d["draw"], d["tie"], *d["rival"]) if what == "net" else (what, d["kind"], d["seed"], d["tie"], d["times"], *d.get("rival", ()))
+        parts.setdefault(key, [d, []])[1].extend(d["rows"])
+    for key, (d, rows) in parts.items():
+        what, rivals = key[0], RIVALS
+        if what == "four":                                                             # the smaller pieces are among the rivals' parts
+            rivals = [tuple(d["rival"])]
+            pick = [0, 1 + RIVALS.index(rivals[0])]
+            rows = [dict(r, level=[r["level"][k] for k in pick]) for r in parts["rivals", *key[1:5]][1]] + rows
+        if what == "net":
+            rivals = [tuple(d["rival"])]
+        many = d.get("corners", 6)
+        by, share = summed(rows, many, home if what == "net" else tuple)
+        row = dict(what=what, rivals=rivals, corners=many, pieces=len(rows), by=by.tolist(), **{k: d[k] for k in ("kind", "voxels", "seed", "draw", "tie", "times", "exact") if k in d})
+        if what == "rivals":
+            net, _, length = foam(d["kind"], d["voxels"], d["seed"], d["tie"])
+            row.update(share=share.round(6).tolist(), short=[float(min(x for x, c in zip(length, net.seams) if k in c)) for k in range(many)])
+        out.append(row)
+        print({k: v for k, v in row.items() if k not in ("by", "share", "short", "rivals")}, "higher by, with up to so many seams:", {f"({w}) {m:+d}": x.round(4).tolist() for (w, m), x in zip(rivals, (np.cumsum(by, 0)[:, 1:] - np.cumsum(by, 0)[:, :1]).T)}, flush=True)
+    save("uneven_sums.json", out)
+
+
 # ----------------------------------------------------------------
 
 if __name__ == "__main__":
     what, arg = sys.argv[1], sys.argv[2:]
+    if what == "pack":
+        pack()
+        sys.exit()
     name, rows = f"uneven_{'_'.join(sys.argv[1:])}.json".replace("+", "p").replace("---", "mmm").replace("--", "mm"), []
     if what == "hand":
         for draw in range(12):
