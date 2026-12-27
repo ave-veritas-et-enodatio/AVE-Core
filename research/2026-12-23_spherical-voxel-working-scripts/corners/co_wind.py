@@ -11,9 +11,13 @@ Usage: co_wind.py many net price draw [word ...]     very many kinds, one turn f
                  own        the footprints' signs stay as they are and are not let settle on the best ring signs
                  new        all corners start at a third, left or right by lot; one corner by lot and all within two steps of it are new, with nearly no turn
                  seed       the other way about: one corner by lot and all within two steps of it start at a third, all others with nearly no turn
+                 steps=1    with new or seed: all within one step of it, 0: that corner alone
+                 hot        every port starts with any turn at all, by lot, and not with nearly none
                  third      all corners start at a third (nothing may move)
                  stiff=0.2  what a turn costs an end and kind: this many pairs times one less the cosine of half its angle, so half of it for a third of a turn
        co_wind.py one net price own draw [stiff=0.1] ...    one kind alone, worked in full; net: four, ports4; own -1: two different ends at one corner count a minus, 1: a plus
+       co_wind.py curve net price degrees ...    very many kinds, every port held at the same twist about its seam: the level at each angle, for the picture
+       co_wind.py lean degrees ...               one kind alone on the net ports4: two seams that join the same two corners lean towards each other at one end, and away from or towards each other at the other
 A round: the crowd settles once, then every turn moves towards its pull. A level can only fall that way, but for the size of a step.
 Unit: a pair. Energies for one corner and one kind. Step 0.75, two spins.
 """
@@ -124,7 +128,7 @@ class Many:
         return F
 
 
-def wind_many(net, price, best, draw, most=10., turn=3., rounds=1500, seams=False, own=False, each=False, opposite=False, new=None, stiff=0.):
+def wind_many(net, price, best, draw, most=10., turn=3., rounds=1500, seams=False, own=False, each=False, opposite=False, new=None, stiff=0., hot=False):
     """From nearly no turn downhill. best: the best ring signs. new: these corners start with nearly no turn, all others at a third, left or right by lot."""
     rng, m = np.random.default_rng([157, 11, draw]), len(net.seams)
     st, pair, _ = even(net, .75)
@@ -136,6 +140,9 @@ def wind_many(net, price, best, draw, most=10., turn=3., rounds=1500, seams=Fals
         W = make(x)
     else:
         W = nearly_none(rng, (m, 2, 2), most)
+        if hot:                                         # any turn at all, by lot
+            W = rng.normal(size=W.shape)
+            W /= np.linalg.norm(W, axis=-1)[..., None]
         W = W if each else np.repeat(W[:, :, :1], 2, 2)
         if opposite:                                    # electrons a third one way round, positrons a third the other way, and a little off by lot
             third = np.concatenate([np.full((m, 2, 2, 1), .5), np.sqrt(.75) * way[:, :, None] * np.array([1, -1])[:, None]], -1)
@@ -258,6 +265,45 @@ def wind_one(net, price, own, draw, most=10., turn=6., rounds=120, W=None, stiff
     return dict(level=seen[-1], start=seen[0], up=float(max([0.] + list(np.diff(seen)))), rounds=k + 1, W=W, overlap=off, next=float(w[1] - w[0]), left=left, seen=seen)
 
 
+def held(net, best, price, degrees):
+    """Level of very many kinds with every port held at the same twist about its seam, from full strength everywhere and from strengths by lot: the lower of the two."""
+    m, way = len(net.seams), places(net)[1]
+    st, pair, _ = even(net, .75)
+    crowd, x, low = Many(net, st, pair, np.full(net.n, price)), np.radians(degrees) / 2, []
+    W = np.repeat(np.concatenate([np.full((m, 2, 1), np.cos(x)), np.sin(x) * way], -1)[:, :, None], 2, 2)
+    for y in (np.ones(m), np.random.default_rng([157, 17]).uniform(0, 1, m)):
+        y, s, seen = (best * y)[:, None] * np.ones(4), best.copy(), [0., 1.]
+        while len(seen) < 150 and abs(seen[-1] - seen[-2]) > 1e-6:
+            E, pull = crowd.kind(y)
+            v = crowd.strength(crowd.corners(pull * s[:, None], W)[0], W)
+            s = best * np.where(v.sum(1) < 0, -1, 1)
+            y = s[:, None] * v
+            seen.append(E)
+        low.append(float(E))
+    return low
+
+
+def lean(degrees):
+    """One kind alone on the net of four ports with four corners, all turns at right angles, but the two seams between the same two corners lean by so many degrees."""
+    net = NETS["ports4"]()
+    st, pair, _ = even(net, .75)
+    (at, way), one, out = places(net), One(net, -1, np.complex64), {}
+    one.ready(np.ones(len(net.seams)), st, pair, np.full(net.n, 3.))
+    third, X = np.concatenate([np.full((len(net.seams), 2, 1), .5), np.sqrt(.75) * way], -1), None
+    e, f = next((e, f) for e, f in itertools.combinations(range(len(net.seams)), 2) if tuple(net.seams[e]) == tuple(net.seams[f]))
+    for deg in degrees:
+        for far in (1, -1):
+            W, x = third.copy(), np.radians(deg)
+            for k, sign in ((0, 1), (1, far)):
+                W[e, k], W[f, k] = np.cos(x) * third[e, k] + sign * np.sin(x) * third[f, k], np.cos(x) * third[f, k] + sign * np.sin(x) * third[e, k]
+            for _ in range(3):
+                w, X, left = one.lowest(W, X, close=1e-4, most=14 if X is not None else 40)
+            out[f"{deg:g} {far}"] = float(w[0]) / net.n
+            print(f"seams {e} and {f}, both from corner {net.seams[e][0]} to {net.seams[e][1]}, lean by {deg:g} degrees each, overlap {abs(np.sin(2 * x)):.2f}, at the far end "
+                  f"{'the same way' if far > 0 else 'the other way'}: level {out[f'{deg:g} {far}']:.5f}, left {left:.0e}", flush=True)
+    return out
+
+
 def a_net(name):
     """A net, and the best ring signs for ends that exclude."""
     if name[-1].isdigit() and not name[0].isdigit():
@@ -269,31 +315,42 @@ def a_net(name):
     return net, np.ones(len(net.seams))
 
 
-def within_two(net, rng):
-    """One corner by lot and all within two steps of it."""
+def within_two(net, rng, steps=2):
+    """One corner by lot and all within two steps of it (or as many as asked)."""
     got = {int(rng.integers(net.n))}
-    for _ in range(2):
+    for _ in range(steps):
         got |= {x for a, b in net.seams if a in got or b in got for x in (int(a), int(b))}
     return sorted(got)
 
 
 if __name__ == "__main__":
+    if sys.argv[1] == "lean":
+        save("wind_lean.json", lean([float(x) for x in sys.argv[2:]]))
+        sys.exit()
+    if sys.argv[1] == "curve":
+        some, net = {}, a_net(sys.argv[2])
+        for x in sys.argv[4:]:
+            some[x] = held(*net, float(sys.argv[3]), float(x))
+            print(f"{sys.argv[2]}, price {sys.argv[3]}, every port at {x} degrees: from full strength {some[x][0]:.4f}, from strengths by lot {some[x][1]:.4f}", flush=True)
+        save(f"wind_curve_{sys.argv[2]}_{sys.argv[3]}_{sys.argv[4]}.json", some)
+        sys.exit()
     what, name, price, arg = sys.argv[1], sys.argv[2], float(sys.argv[3]), sys.argv[4:]
     stiff, word = float(([0] + [x[6:] for x in arg if x.startswith("stiff=")])[-1]), [x for x in arg if x.isalpha()]
+    steps = int(([2] + [x[6:] for x in arg if x.startswith("steps=")])[-1])
     out = f"wind_{'_'.join(sys.argv[1:]).replace('=', '')}.json"
     if what == "many":
         net, best = a_net(name)
         draw, (at, way) = int(arg[0]), places(net)
         st, pair, _ = even(net, .75)
         exact = exclude(net, best, st, pair, np.full(net.n, price))[0]
-        some = within_two(net, np.random.default_rng([157, 16, draw]))
+        some = within_two(net, np.random.default_rng([157, 16, draw]), steps)
         new = [] if "third" in word else some if "new" in word else [int(c) for c in np.setdiff1d(np.arange(net.n), some)] if "seed" in word else None
-        r = wind_many(net, price, best, draw, new=new, stiff=stiff, **{x: True for x in word if x in ("seams", "own", "each", "opposite")})
+        r = wind_many(net, price, best, draw, new=new, stiff=stiff, **{x: True for x in word if x in ("seams", "own", "each", "opposite", "hot")})
         W = r.pop("W")
         off = np.array([right_angles(W[:, :, k], net, at)[0] for k in (0, 1)]).max(0)
         apart = 1 - abs((W[:, :, 0] * W[:, :, 1]).sum(-1))
         angle = np.degrees(2 * np.arccos(np.clip(abs(W[..., 0]), 0, 1)))
-        r.update(net=name, corners=net.n, exact=float(exact), overlap=off.tolist(), square=float((off < .05).mean()), apart=float(apart.max()), new=new)
+        r.update(net=name, corners=net.n, exact=float(exact), overlap=off.tolist(), square=float((off < .05).mean()), apart=float(apart.max()), new=new, turn=angle[:, :, 0].round(2).tolist())
         text = ""
         if "seams" in word:
             r["hand"] = [float(np.mean([np.sign(W[e, k, 0, 0] * W[e, k, 0, 1:] @ way[e, k]) for e in range(len(W)) for k in (0, 1) if at[e, k, 0] == c])) for c in range(net.n)]
@@ -302,6 +359,13 @@ if __name__ == "__main__":
         if new:
             rest = np.setdiff1d(np.arange(net.n), new)
             text = f", {len(new)} new corners: largest overlap {off[new].max():.3f}, of the others {off[rest].max():.3f}"
+            faces = {True: [], False: []}                                                       # the new corners' ports, by whether they face another new corner or an old one: turn and strength of the seam
+            for e, k in np.argwhere(np.isin(at[:, :, 0], new)):
+                faces[bool(at[e, 1 - k, 0] in new)].append((float(angle[e, k, 0]), float(abs(r["y"][e].mean()))))
+            r["face_new"], r["face_old"] = faces[True], faces[False]
+            for word_, x in (("an old", faces[False]), ("a new", faces[True])):
+                if x:
+                    text += f"; {len(x)} ports that face {word_} corner, {sum(b < .1 for _, b in x)} of them on a dead seam, the others turned by {min([a for a, b in x if b >= .1], default=0):.0f} to {max([a for a, b in x if b >= .1], default=0):.0f} degrees"
         r.pop("x")
         r["sign_apart"] = float((np.sign(r["y"]) != np.sign(r["y"][:, :1])).any(1).mean())         # seams at which the four crossings don't all have the same sign
         r["y"] = r["y"].tolist()

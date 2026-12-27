@@ -11,3 +11,11 @@ for n in ports2 foam2 1 2 3; do for d in 0 1; do echo "many $n 3 $d seams"; done
 for d in 0 1; do for n in four ports4; do echo "one $n 3 1 $d"; echo "one $n 3 -1 $d stiff=0.1"; done; done
 for n in ports2 foam2 1; do for d in 0 1 2; do echo "many $n 3 $d new"; echo "many $n 3 $d new stiff=0.2"; done; for d in 0 1; do echo "many $n 3 $d stiff=0.2"; echo "many $n 3 $d seed stiff=0.2"; done; done
 )"
+# Without a line, added after the runs above were seen: signs that don't settle, other prices, smaller new places, how stiff is too stiff, a hot start
+xargs -P 4 -I{} bash -c 'job {}' <<< "$(
+for n in ports2 foam2 1; do for s in 0 0.2 0.6; do echo "many $n 3 0 hot stiff=$s"; done; for k in 0 1; do echo "many $n 3 0 new steps=$k stiff=0.2"; done; done
+for s in 0.4 0.6 0.8 1.2; do echo "many ports2 3 0 new steps=0 stiff=$s"; done
+for n in ports2 1; do for s in 0.02 0.05 0.1; do echo "many $n 3 0 new stiff=$s"; done; for s in 0.001 0.005 0.02; do echo "many $n 3 0 stiff=$s"; done; done
+for n in ports2 foam2 1; do echo "many $n 3 0 own"; done
+for n in ports2 foam2; do for p in 1.5 6; do echo "many $n $p 0"; done; done
+)"

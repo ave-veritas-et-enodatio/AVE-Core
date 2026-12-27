@@ -689,11 +689,17 @@ def ways():
 
 def wind():
     """Does the vacuum's flicker wind a corner up by itself? (question 157k, Q2454 to Q2463, and what was added after)"""
-    from co_wind import NETS, places
+    from collections import Counter
+
+    import networkx as nx
+
+    from co_wind import NETS, a_net, places
 
     many, one = {}, {}
     for f, r in gather("wind_*.json"):
         w = f.removesuffix(".json").split("_")[1:]
+        if w[0] in ("curve", "lean"):
+            continue
         if w[0] == "many":
             go = next((k for k in range(20, min(200, len(r["seen"]))) if abs(r["seen"][k] - r["seen"][k - 1]) <= 1e-6), min(200, len(r["seen"]) - 1))     # here the first turn is let go
             r["none"], r["up"] = r["seen"][go], max(0., float(np.diff(r["seen"][go:]).max()))
@@ -753,15 +759,31 @@ def wind():
     x, _ = runs("", 15)
     print(f"   one turn for each port, soft: from {span(x, lambda r: r['none'])} with nearly no turn down by {span(x, lambda r: r['none'] - r['level'])} pairs, {min((r['none'] - r['level'] for r in x.values()), default=0) * JOULE:.0f} to "
           f"{max((r['none'] - r['level'] for r in x.values()), default=0) * JOULE:.0f} J a corner and kind; once turns are let go never up by more than {max((r['up'] for r in x.values()), default=0):.0e}")
-    print("   all runs with very many kinds: price, net, draw: with nearly no turn, at the end (of it stiffness), exact rule; corners at right angles; mean overlap; rounds")
+    print("   all runs with very many kinds: price, net, draw: with nearly no turn, at the end (of it stiffness), exact rule; corners at right angles; mean overlap; corners with two ports that overlap by more than a half; rounds")
     for (words, price), x in sorted(many.items()):
         for (n, d), r in x.items():
-            some = f"; largest overlap at a new corner {big(r, True):.3f}, at an old one {big(r, False):.3f}" if r["new"] else ""
-            print(f"      {words or 'soft'}, {price:g}, {n} {d}: {r['none']:.4f}, {r['level']:.4f} ({r['cost']:.4f}), {r['exact']:.4f}; {r['square']:.3f}; {np.mean(r['overlap']):.3f}; {r['rounds']}{some}")
+            bad = [c for c, v in enumerate(r["overlap"]) if v > .5]
+            some = f"; largest overlap at a new corner {big(r, True):.3f}, at an old one {big(r, False):.3f}; {len(set(bad) & set(r['new']))} of {len(r['new'])} new ones over a half" if r["new"] else ""
+            print(f"      {words or 'soft'}, {price:g}, {n} {d}: {r['none']:.4f}, {r['level']:.4f} ({r['cost']:.4f}), {r['exact']:.4f}; {r['square']:.3f}; {np.mean(r['overlap']):.3f}; {len(bad)} of {r['corners']}; {r['rounds']}{some}")
+    for (words, price), x in sorted(many.items()):
+        for (n, d), r in x.items():
+            if r.get("face_old"):
+                dead, faced = sum(b < .1 for _, b in r["face_new"]), [a for a, _ in r["face_old"]]
+                print(f"   {words}, {price:g}, {n} {d}: {len(faced)} ports of new corners face an old one, turned by {min(faced):.0f} to {max(faced):.0f} degrees, {sum(b < .1 for _, b in r['face_old'])} on a dead seam; {len(r['face_new'])} face a new one, {dead} on a dead seam")
+            if words == "stiff0.2" and "turn" in r:
+                y = abs(np.mean(r["y"], 1))
+                G = nx.MultiGraph([tuple(map(int, s)) for s, v in zip(a_net(n)[0].seams, y) if v > .1])
+                parts, turn = Counter(map(len, nx.connected_components(G))), np.array(r["turn"])[y > .1]
+                print(f"   {words}, {price:g}, {n} {d}: corners that hang together over seams that are alive, how many: how often {dict(sorted(parts.items()))}, of {r['corners']}; ports on such seams that have turned by more than a degree: "
+                      f"{(turn > 1).sum()} of {turn.size}, by {turn[turn > 1].min():.0f} to {turn.max():.0f} degrees")
     print("   one kind alone: sign for two unlike ends, stiffness, net, draw: at first, at the end, the lowest levels of the exact rule; next level; what is left of the search; rounds; up")
     for (own, words), x in sorted(one.items()):
         for (n, d), r in x.items():
             print(f"      {own:+d} {words or 'soft'} {n} {d}: {r['start']:.4f}, {r['level']:.5f}, {r['exact'][:4]}; {r['next']:.3f}; {r['left']:.0e}; {r['rounds']}; {r['up']:.0e}")
+    for _, d in gather("wind_lean.json"):
+        print("   one kind alone, ports4: two seams that join the same two corners lean by so many degrees, at the far end the same way (1) or the other (-1): level", {k: round(v, 5) for k, v in d.items()})
+    x = {float(k): round(min(v), 4) for _, d in gather("wind_curve_foam2_3.0_*.json") + gather("wind_curve_foam2_3_*.json") for k, v in d.items()}
+    print("   very many kinds, foam2, every port held at the same twist about its seam, degrees: level", dict(sorted(x.items())))
 
 
 if __name__ == "__main__":
