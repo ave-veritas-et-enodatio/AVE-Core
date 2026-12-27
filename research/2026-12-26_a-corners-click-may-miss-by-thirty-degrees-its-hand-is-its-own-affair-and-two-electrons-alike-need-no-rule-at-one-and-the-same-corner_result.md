@@ -1,7 +1,9 @@
-# A corner's click may miss by thirty degrees, its hand is its own affair, and two electrons alike need no rule at one and the same corner. Two unlike ones do, once many kinds flicker at once
+# A corner's click may miss by thirty degrees, its hand is its own affair, and two electrons keep apart without ever meeting at a corner. A corner still needs its rule for two at once
+
+*(Title put right on 27 December. The file name still says that two alike need no rule. They do, section 11.)*
 
 **Date:** 2026-12-26, 22:43Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
-**Lane class:** result note, hypothesis level, *mine*. *Read by nobody else yet.* Paper only: work by hand, all states of small closed pieces, sums over waves for two ends, and sums for very many kinds of particle. No engine, nothing followed in time, no sampling, no file on `main` edited, no claim minted.
+**Lane class:** result note, hypothesis level, *mine*. *Checked blind by another Claude, 27 December, 03:20Z: the main result holds; 18 points, all taken over (section 11). No person has checked it.* Paper only: work by hand, all states of small closed pieces, sums over waves for two ends, and sums for very many kinds of particle. No engine, nothing followed in time, no sampling, no file on `main` edited, no claim minted.
 
 Test notes, both `research/2026-12-26_…_prereg.md`, with the commits that fixed their lines before the runs:
 
@@ -20,21 +22,22 @@ Test notes, both `research/2026-12-26_…_prereg.md`, with the commits that fixe
 ## 1. In short
 
 - **Two electrons can trade places without ever being at one corner, and that alone gives the minus.** They step past each other by way of an empty corner. The half unit of turning that sits there has then been turned by one full turn on balance, and half a unit comes home only after two. *By hand, exactly, whatever else happens.*
-- **So no rule is needed for two electrons *alike* at one and the same corner.** They get there only with an amplitude of one part in $10^{16}$. Two in one and the same wave would *have* to be there, and that costs some thousands of joules. "Never two alike at one corner" was put in for section 9CX. It falls away if a half unit at each corner is given.
-- **For two *unlike* ones a rule is needed, once many kinds flicker at once.** For one kind alone at price 6 two that trade count a minus without it, too. But 24 kinds get in each other's way on seams that meet, unless two unlike ends at one corner count a minus. Without it 70 in 100 of what the flicker wins is gone, and by hand the vacuum is then of another sort, in which two electrons no longer keep apart (this last I trust less). *That minus is what costs the vacuum least,* as in section 9CX, only by much more. So it comes out by itself if the vacuum may choose, and is put in if it may not. *I had first thought it could go, and saw it only at the end* (section 8).
-- **The click need not be exact.** A passing end should turn the half unit by a third of a turn, 120 degrees. By hand, for a trade through one corner, everything from 75.5 degrees to half a turn counts a minus. For very many kinds of particle nothing changes at any angle but none and exactly half a turn, as long as every seam pulls. For the electron alone, on small pieces, anything from 90 to 150 degrees will do. *That takes in a quarter turn,* 90 degrees.
+- **So for a trade no rule is needed for two electrons *alike* at one and the same corner.** Bare ends get there only with an amplitude of one part in $10^{16}$. Two in one and the same wave would *have* to be there, and that costs some thousands of joules. *I had gone on from there that "never two alike at one corner" falls away. That was wrong* (section 11, J4). With the flicker on, a second one alike out of a pair may stand beside the first and makes an electron 0.2 to 0.3 of a pair cheaper. And two alike let in beside a minus for two unlike single out a direction in space. **The rule stays put in.**
+- **For two *unlike* ones a rule is needed, once many kinds flicker at once.** For one kind alone at price 6 two that trade count a minus without it, too. But 24 kinds get in each other's way on seams that meet, unless two unlike ends at one corner count a minus. Without it 70 in 100 of what the flicker wins is gone, and the vacuum is then of another sort: corners pair off or join in fours, and an electron hardly gets out (J8; I had written that electrons share there, which isn't shown). *That minus is what costs the vacuum least,* as in section 9CX, only by much more. So it comes out by itself if the vacuum may choose, and is put in if it may not. *I had first thought it could go, and saw it only at the end* (section 8).
+- **The click need not be exact.** A passing end should turn the half unit by a third of a turn, 120 degrees. By hand, for a trade through one corner, everything from 75.5 degrees to half a turn counts a minus. For very many kinds of particle nothing changes at any angle but none and exactly half a turn, as long as every seam pulls, which is from some 21 degrees up (J9). For the electron alone, on small pieces, anything from 90 to 150 degrees will do. *That takes in a quarter turn,* 90 degrees. *How far the range goes hangs on the piece* (J11): on mine it is wider, 20 to 160, on others narrower, 107 to 138. *And it isn't free:* at 90 or 150 degrees very many kinds lose 0.17 of a pair a corner and kind (J10), so a full vacuum that can choose the angle holds it.
 - **It need not be the same at every corner.** Each click at each corner off by itself, by up to 30 degrees and tilted by up to 25: 40 small pieces drawn by lot, half of them whole foams, these at two prices and once more with hands drawn by lot. In all 100 runs two that trade count a minus. Each corner may have its own hand, turn one way round or the other, drawn by lot. The vacuum as a whole then has no left or right, as light asks.
-- **What that leaves to put in for exclusion:** *half a unit of turning at each corner, that every passing end turns the same way round for that corner, about its seam, by very roughly a third of a turn.* The minus for two unlike ends is then the vacuum's own choice by energy. And, as before, half units with footprints along the seams. No part of a voxel is named that would hold such a half unit.
+- **What that leaves to put in for exclusion:** *half a unit of turning at each corner, that every passing end turns about its seam by very roughly a third of a turn, forward out of an even corner and back out of an odd one* (J13); and never two alike at one corner. The minus for two unlike ends is then the vacuum's own choice by energy. And, as before, half units with footprints along the seams, and a quarter of a cycle for each crossing. No part of a voxel is named that would hold such a half unit.
 - **What failed.** 5 of 21 lines miss, three of them among the six that decide. All three are at the rim. I had asked for one and the same lowest state from 60 to 165 degrees, and for a clear minus at 75. At 75 every wall still counts a minus, but a weak one, -0.16 on the mean, and at 60 and 165 other states come within reach. *So the range is 90 to 150 degrees, narrower than the lines had asked for, and read off after the runs.* With room for one end only and the lighter price the vacuum itself goes over to another pattern of ring signs between 90 and 105 and between 135 and 150; what two electrons count does not change there.
-- **What it does not show.** That such a half unit is there. For the electron alone the range of angles is known on small pieces only. If the click is *not* given, and the vacuum is to choose it by its energy, the rule for one corner is still needed (section 9CX). And no person and no other Claude has read it.
+- **What it does not show.** That such a half unit is there. For the electron alone the range of angles is known on small pieces only. And no person has read it.
 
 ## 2. What is put in, before and now
 
 | | section 9CW | section 9CX | now, if a half unit sits at each corner |
 |---|---|---|---|
-| never two alike at one corner | put in | **put in** | not needed; two there must only cost more than twice one |
+| never two alike at one corner | put in | **put in** | **put in** (J4; I had "not needed" here, which is right for a trade and wrong for a vacuum) |
 | a minus for two that are unlike at one corner | put in | comes out: lowest energy | **as in 9CX:** comes out by lowest energy; at price 6 one kind alone gets by without it, many kinds don't (section 4) |
-| something at each corner that counts | put in | **put in,** in one of three forms | **put in:** half a unit of turning |
+| something at each corner that counts | put in | **put in,** in one of three forms | **put in:** half a unit of turning, turned forward out of an even corner and back out of an odd one |
+| a quarter of a cycle for each crossing | put in | put in | **put in** |
 | by which angle it is turned | put in: a third of a turn | comes out: lowest energy | **put in, roughly:** 90 to 150 degrees will do |
 | which way round | put in: the same at every corner | put in | **put in for each corner by itself;** two corners need not agree |
 | half units with footprints along the seams, the same from a step and from a pair | put in | put in | **put in** |
@@ -42,9 +45,9 @@ Test notes, both `research/2026-12-26_…_prereg.md`, with the commits that fixe
 | four seams at every corner, evenly spread | put in | put in | **put in,** evenly spread only roughly |
 | the electron is light | match by hand | match by hand | **match by hand** |
 
-**Is that less to put in, or only something else?** *Something else, and of another sort.* "Never two alike at one corner" is Pauli's rule itself, for one place: whoever puts it in puts in what was asked for, only smaller. Half a unit of turning at a corner is a thing. It can be looked for in a voxel, and if it is found there, and the vacuum may choose the rest, exclusion follows. The project's open question asks for a thing. *The price:* the click's rough size is put in with it, which a vacuum with the rule for one corner would choose by itself.
+**Is that less to put in, or only something else?** *Not less.* The half unit is one of the three forms of what section 9CX put in, and the rule for one corner stays beside it (J4). What is gained is that the half unit is a thing. It can be looked for in a voxel. And exclusion over any distance rests on it alone: the rule for one corner is needed for the vacuum and the electron's price, not for the trade. *I had written "something else, and of another sort", with the rule for two alike gone. That was too much.*
 
-*For an electrical engineer:* the part's datasheet got wider. Nominal 120 degrees for each pass, tolerance some 30 degrees either way, axis off by up to 25 degrees, either sense of turn, no rule for two alike at once. It has to be there, one at every node of the foam's wires, and it has to need two full turns to come home.
+*For an electrical engineer:* the part's datasheet got wider. Nominal 120 degrees for each pass, on and off like the button of a ballpoint pen, tolerance some 30 degrees either way, axis off by up to 25 degrees, either sense of turn, never two alike at once. It has to be there, one at every node of the foam's wires, and it has to need two full turns to come home.
 
 ## 3. The trade, by hand
 
@@ -79,7 +82,7 @@ The same six turns were multiplied out by script at every angle (*co_corner.py t
 
 $$\sqrt2\,(E_2-E_1)\,\psi_1(a)\,\psi_2(a).$$
 
-The steps into $a$ add up to the wave's own equation there, and the two orders come with opposite signs. *So two of equal energy never get there,* and for two electrons 1 MeV apart it is $1.6\times10^{-13}$ J against 1,800 J, one part in $10^{16}$. On 20 nets with steps and prices drawn by lot script and formula agree to $4\times10^{-15}$.
+The steps into $a$ add up to the wave's own equation there, and the two orders come with opposite signs. *So two of equal energy never get there,* and for two electrons 1 MeV apart it is $1.6\times10^{-13}$ J against 1,800 J, one part in $10^{16}$. *All of this is for bare ends in a dark vacuum. With the flicker on it is otherwise* (J4a, section 11). On 20 nets with steps and prices drawn by lot script and formula agree to $4\times10^{-15}$.
 
 *By numbers,* both at one corner allowed for nothing at all: the two win back this part of what exclusion costs them:
 
@@ -109,11 +112,11 @@ For very many kinds the hand gives the end of it, too. So many pass each corner 
 
 - *With a minus for two unlike* nobody gets in anybody's way, seams that meet don't mind each other, and all of the win is there. That minus is worth some 22 pairs a corner to 24 kinds at price 3, 40,000 J at the widest voxel. *It is the last thing such a vacuum would do without.*
 - *Room for one end only, of any kind,* is no way out: by hand at most half of that same ratio is left, 0.31 for 24 kinds at price 3.
-- *What the vacuum without it is like* (*by hand, no sum behind it, and I trust it less than the rest*): if two electrons trade places at leisure while all others flicker, the corner has long forgotten who came first. What is left is a product of means, each seam crossed forth and back, and that is a plus. The minus has not gone. It sits in something without charge that can part from the electron. So two electrons then share.
-- *For two alike* nothing changes: both orders lead to one and the same state and cancel, as for ends that exclude.
+- *What the vacuum without it is like* (*by hand, no sum behind it, and I trust it less than the rest*): if two electrons trade places at leisure while all others flicker, the corner has long forgotten who came first. What is left is a product of means, each seam crossed forth and back, and that is a plus. The minus has not gone. It sits in something without charge that can part from the electron. *Not so on our nets* (J8): the means would have to be one half on all four seams, and that can't be had where two corners share just one neighbor. Corners pair off or join in fours instead, at most two of the three seams of a trade then have a mean, and the product is nought. An electron hardly gets out of its two or four.
+- *For two alike* something changes, too (J4a): a pair made at a corner where an end already stands may put a second one alike beside it, with root two, where exclusion leaves that pair out.
 - *A way round that I see:* a half unit for each kind by itself at every corner. Then no kind minds another, and no rule for unlike kinds is needed. It is 24 parts at a corner in place of one.
 
-**What a corner still has to do with two alike:** charge for them. What ends can win from steps and pairs grows at the most in proportion to their number, so any cost that grows faster keeps corners from filling up without end. *Two like charges in one place have such a cost:* over a tenth of a seam 0.1 pairs, some 170 J.
+**What a corner still has to do with two alike:** charge for them. What ends can win from steps and pairs grows at the most in proportion to their number, so any cost that grows faster keeps corners from filling up without end. *Two like charges in one place have such a cost:* over a tenth of a seam 0.1 pairs, some 170 J. *That isn't enough* (J4a): even at 3 pairs an electron is still 0.14 to 0.25 of a pair cheaper than with exclusion.
 
 ## 5. How far the click may be off
 
@@ -157,11 +160,11 @@ For very many kinds the hand gives the end of it, too. So many pass each corner 
 
 ## 6. Energy, in, stored and out
 
-*In:* nothing. *Out:* nothing. States and vacua at rest are compared. *Stored:* what a click that is off costs the vacuum is in section 9CX: for a dear electron $(18+4t^2)g^2/x^3$ for each corner, by numbers 0.03 pairs at 150 degrees and 0.05 at 90 for a light one, some 50 to 90 J. *An electron held at one corner* costs what it did, 4,000 to 7,700 J. Two held at one and the same corner cost twice that and their push. No gap that I know of. *Between two vacua, nobody pays:* with 24 kinds at price 3 the one with a minus for two unlike ends lies some 40,000 J a corner under the one without (section 4).
+*In:* nothing. *Out:* nothing. States and vacua at rest are compared. *Stored:* what a click that is off costs the vacuum is in section 9CX: for a dear electron $(18+4t^2)g^2/x^3$ for each corner, by numbers 0.03 pairs at 150 degrees and 0.05 at 90 for a light one, some 50 to 90 J. *That is for one kind on five corners.* Very many kinds lose 0.17 a corner and kind there, and 0.16 on the net of four ports, at most some 7,000 J a corner for 24 kinds. The electron itself then costs 0.20 of a pair more, and its price has to be matched anew (J10). *An electron held at one corner* costs what it did, 4,000 to 7,700 J. Two held at one and the same corner cost twice that and their push. No gap that I know of. *Between two vacua, nobody pays:* with 24 kinds at price 3 the one with a minus for two unlike ends lies some 40,000 J a corner under the one without (section 4).
 
 ## 7. What it asks of a voxel, and what I do not know
 
-**The part's datasheet, as it stands.** Half a unit of turning at every corner where four voxels meet. A line's end that comes in by a seam turns it about that seam, one that goes out turns it back. That makes a *screw:* as seen along its way the end always turns it the same way round. 120 degrees nominal, 90 to 150 will do. Left-handed or right-handed, each corner by itself. No rule for two alike at once; two unlike ones count a minus, which is what the vacuum's flicker wants. Not firm, not a flywheel (section 9PP, another lane's).
+**The part's datasheet, as it stands.** Half a unit of turning at every corner where four voxels meet. A line's end that passes by a seam turns it about that seam, *forward if the corner held an even number of ends, back if it held an odd one.* (I had written "in" and "out" here, a screw. That is the same as long as no corner ever holds two, and wrong for two, J13: two pairs made in the two orders then have nothing in common, where they should differ by a minus. The scripts and section 5 had it right.) So the corner has to tell odd from even; the lit seams there say it. 120 degrees nominal, 90 to 150 will do. Left-handed or right-handed, each corner by itself. Never two alike at once; two unlike ones count a minus, which is what the vacuum's flicker wants. Not firm, not a flywheel (section 9PP, another lane's).
 
 **It needs a hand.** By symmetry, if all four seams of a corner are alike, whatever a crossing does to half a unit is a strength times a turn about its own seam. A mirror would turn that angle round. *So a corner that looks like its mirror image can turn it by nought or by half a turn only,* and at nought electrons share. What does the work is that each corner is left- or right-handed. It need not be the same hand everywhere (section 5), so the vacuum as a whole can look like its mirror image. *Or a corner has both hands at once:* if its half unit comes with two level states, one round and one that points, a corner can look like its mirror image and still turn it (section 9CX). *Would a corner pick a hand by itself?* If how far it is turned is left to the vacuum, yes, with what section 9CX puts in: a third of a turn costs less than none and less than half a turn, and left and right cost the same.
 
@@ -218,7 +221,7 @@ For very many kinds the hand gives the end of it, too. So many pass each corner 
 
 **Slips of mine.** The first stood on the list that *Grant* sees for almost an hour. The others were seen before a number was used.
 
-1. *"No rule is needed for two at one and the same corner" was too wide.* I had worked it for two ends alike, and for one kind of particle alone, and then said it for all. With many kinds at once the minus for two unlike ends is needed (section 4). Found by hand at 22:29Z, after the runs, when I went over the places where I trusted myself least; put right on the list at 22:31Z; test note of question 157h, section 10. *The lesson: a rule that one kind doesn't miss may be the one that many kinds live on.*
+1. *"No rule is needed for two at one and the same corner" was too wide.* I had worked it for two ends alike, and for one kind of particle alone, and then said it for all. With many kinds at once the minus for two unlike ends is needed (section 4). Found by hand at 22:29Z, after the runs, when I went over the places where I trusted myself least; put right on the list at 22:31Z; test note of question 157h, section 10. *The lesson: a rule that one kind doesn't miss may be the one that many kinds live on.* **It was too wide for two alike as well,** which I saw only through the check (J4): I had worked it for bare ends and not with the flicker on.
 2. *My first yardstick was wrong* (test note of question 157g, section 7). At 120 degrees, where the answer is known, it gave -0.54 to 0.09 in place of -1. At price 3 the lowest level is ten states alike, my solver had found two, and a mean over states that count a ring with opposite signs blurs. An old lesson of mine that I had to learn again: *a search for lowest states drops copies of equal levels.*
 3. *A shortcut that isn't one:* for a larger foam I kept only states with a fixed number of ends up and down. Pairs do not keep that number, since a pair is made turned about its seam. Taken out again. Nothing in this note used it.
 4. *A label that did not tell a pattern from its mirror image.* For the larger foam I sorted patterns of ring signs by the closed ways out from a corner and back. On the smallest whole foam that throws six patterns and their six mirror images together, which do not lie level. Seen by laying the new count beside the stored one, and replaced by all levels of one free end.
@@ -257,3 +260,41 @@ For very many kinds the hand gives the end of it, too. So many pass each corner 
 **Scripts,** in `research/2026-12-23_spherical-voxel-working-scripts/corners/`: co_loose.py (the trades, the levels, crooked corners, hands, levels without parts, very many kinds), co_corner.py (the trade through one corner by hand, the worst crooked corner, two alike and two unlike at one corner), co_kinds.py (very many kinds and no word on two unlike ends), co_gear.py (the leads of section 7), co_table.py with the word *click* (all lines of this note), co_click_picture.py. co_click.sh runs all of it. Outputs in `corners/out/`, the table in `corners/out/table_click.txt`. Picture: two_electrons_trade_places_and_never_meet.png.
 
 **For a second reader, weak places in the order I would try them:** (1) section 3: is a trade by way of an empty corner enough to say that two ends are things that exclude, with all that flickers round them? (2) section 4, many kinds at once: is two *alike* at a cost really harmless there, and is a vacuum without the minus for unlike ones of another sort, with electrons that share, as my hand says? (3) the range of 90 to 150 degrees for the light electron was read off after the runs, the lines had asked for more; and the yardstick: a trade round a small wall beside the lone trip, and what its sign means off 120 degrees; (4) one kind on small pieces only, so a gap that closes on a large net would not be seen; (5) section 5's claim that hands don't matter, on a net without footprints; (6) whether "half a unit sits at the corner" is less to put in than "never two alike at one corner", or only something else.
+
+## 11. What the check found, and what became of it
+
+Thread "Audit branch results independently", 27 December 2026, 03:20Z, blind from a question sheet: an answer of its own on disk first, three blind readers, one who tried to refute them, two who tried to refute the list. Short lists had shown it parts of my answers by accident, the blind readers never saw them. *Not checked by a person.* **The main result holds:** with half a unit of turning at each corner two electrons trade places without meeting, and the trade counts exactly minus one at a third of a turn, on every net and for both hands. I agree with all 18 points. The three heaviest I worked again by a road of my own (`corners/co_half_check.py`).
+
+| | weight | the point | where taken over |
+|---|---|---|---|
+| J1, J6, J15, J16 | agree | the trade by way of an empty corner; a plus for two unlike; crooked corners; the leads. *Added:* off 120 degrees the formula is the *mean* over the half unit, which is left turned | sections 3, 4, 7 stand |
+| J2 | low, more | where the flicker of very many kinds holds the half units, a *slow* trade counts -1.000 at every angle tried from 120 to 30 degrees | a better reason than mine for section 5's "smoothly to 30 degrees" |
+| J3 | agree, with a limit | two alike need no rule for *exclusion*, also with many kinds, if only two alike pay a cost; right at 120 degrees, not at 90 | section 4 |
+| **J4a** | **high** | with the flicker on, two alike let in at one corner make an electron 0.18 to 0.30 of a pair cheaper, from 4 to 128 corners | sections 1, 2, 4; *worked again, below* |
+| **J4b** | **high** | two alike let in beside a minus for two unlike single out a direction in space: up-up and down-down come without the third state that belongs to them | sections 1 and 2; *worked again, below* |
+| J5 | low | the fifth power of the box is for bare ends | section 4 |
+| J7 | agree, one number | the minus is needed for *all* unlike ends, every kind and both charges; very many kinds keep 0.25 | section 4 |
+| **J8** | medium | that electrons *share* without that minus isn't shown; corners pair off or join in fours | sections 1 and 4. *One addition:* on the smallest whole foam, closed on itself, all four seams at one half can be had, and there it lies lowest, -0.338 against -0.325 in twos. So that small box misleads |
+| J9 | low | below some 17 to 21 degrees corners pair off, with very many kinds | section 1 |
+| **J10** | medium | what a click that is off costs, with very many kinds | sections 1 and 6 |
+| J11, J12 | low, in my favor | the range is wider on my piece, 20 to 160 degrees, and hangs on the piece; the other half of the ring signs has a lower state, alone, with a minus from 75 to 165 | section 1 |
+| **J13** | **high** | forward and back go by even and odd, not by in and out | sections 1, 2 and 7; *worked again:* the two orders laid side by side give -1 by even and odd and 0 by in and out |
+| J14 | agree, more | hands by lot change nothing at a third of a turn, and nothing at any angle for very many kinds | section 5 |
+| J17 | low | the yardstick, a trade beside one alone, flatters by 0.1 at 90 degrees and by 0.2 to 0.3 at 60 to 75 | section 5 |
+| J18 | low | a quarter of a cycle for each crossing, and even or odd, belong in the table of what is put in | section 2 |
+
+*Also taken over:* of the "100 runs" in section 1 eighty have room for one end only, which section 4 calls no proposal, and the other twenty have the rule of section 9CX. None lets two alike stand at one corner, the case that the title was about.
+
+**J4 worked again.** Net of four ports, four corners in two cells, half units written out at every corner, all states with at most two pairs, price 3.25. The check had used up the half units by hand first, and kept all ring signs at plus; here the ring signs are free, so the levels are others and the finding is the same.
+
+| axis of up and down laid | never two alike: vacuum | one electron more | two alike let in: vacuum | one electron more |
+|---|---|---|---|---|
+| as the net has it | -5.422112 | 2.755 | -5.531 | 2.144 |
+| along a seam | -5.422112 | 2.755 | -5.593 | 2.148 |
+| askew | -5.422112 | 2.755 | -5.570 | 2.147 |
+
+With exclusion the vacuum doesn't care how the axis lies. With two alike let in it does, by up to 0.06 of a pair, some 30 J a corner. And one electron comes 0.61 of a pair cheaper.
+
+**What it leaves open.** (1) *The whole threefold state let in.* Then nothing singles out a direction, and a corner has no rule for two unlike in spin at all. Nobody has worked it. (2) *What tells a corner odd from even.* (3) *What turns the half unit, and by how much:* question 157k.
+
+*Two rules that may be one:* never two alike whatever direction up and down are taken along, *that already is* never two alike and a minus for up beside down. A corner that takes two half units only as a closed pair has both at once. For an electron beside a positron, and for two kinds, it says nothing.

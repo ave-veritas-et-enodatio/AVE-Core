@@ -1,0 +1,10 @@
+{
+ "never two alike at a corner": {
+  "vacuum": -5.422112248792209,
+  "one_electron": 2.7553775113530414
+ },
+ "two alike may stand at a corner": {
+  "vacuum": -5.57030721104203,
+  "one_electron": 2.1474422037914533
+ }
+}
