@@ -7,9 +7,13 @@ Usage: co_uneven.py hand                                  the table worked by ha
        co_uneven.py rivals kind voxels seed tie times part of      against the rivals (--+) and (+-+), all connected pieces of up to three seams (Q2481, Q2482)
        co_uneven.py four kind voxels seed tie times way mirror part of     the same against one rival, the pieces of four seams alone (after the lines)
        co_uneven.py net draw tie way mirror part of       the skewed voxel many times side by side, an endless net: against one rival, all pieces of up to four seams (after the lines)
+       co_uneven.py along kind voxels seed tie way mirror short part of    against one rival, the pieces of four seams with one below this length among them: short seams come along for
+                                                          free, and the sum goes by the number of the others (after the lines)
+       co_uneven.py swap step way mirror                  one seam of the even net of four ports passes an end on this much more strongly, as where two voxels are about to swap
+                                                          neighbors: how far does the rival lie above the flip rule at its two corners? (after the lines)
        co_uneven.py box draw tie way mirror set ...       one skewed Kelvin voxel closed on itself, in full (Q2483). set: signs of its seven walls, all, or best (the flip rule only)
        co_uneven.py ports kind voxels seed tie draw       very many kinds, ports that can give way, and ports held at a third about their own crooked seams (Q2484, Q2485)
-       co_uneven.py pack                                  the many parts of rivals, four and net put together: what each number of seams adds, for the foam and corner by corner
+       co_uneven.py pack                                  the many parts of rivals, four, along and net put together: what each number of seams adds, for the foam and corner by corner
        co_uneven.py fog voxels boxes                      does a fast electron run as freely with either tie? Test 7's sum, handoff/ho_fog.py (after the lines)
 kind: evened, fell (handoff/ho_net.py), kelvin (good order). seed: which foam. tie: area (a step is 0.75 of the pull) or length (0.75 of the pull on Kelvin's foam and
 larger as the seam is shorter). times: 1, the price at which the longest wave costs nothing at all, or 2, twice that.
@@ -30,7 +34,7 @@ import co_wind                                                                  
 import ho_net                                                                                                 # noqa: E402
 from co_common import OUT, save                                                                                    # noqa: E402
 from co_settle import Net, kelvin, near                                                                       # noqa: E402
-from co_signs import Ends, fourth                                                                             # noqa: E402
+from co_signs import PORTS, Ends, fourth                                                                             # noqa: E402
 
 LONG, AREA = 2 ** (1 / 3) * np.sqrt(2) / 4, 2 ** (2 / 3) * np.sqrt(2) / 4             # seam and triangle of Kelvin's foam, voxels of room 1
 PAIR = .5 * AREA * 6                                                                  # its pull, in beats
@@ -233,38 +237,105 @@ def all_levels(net, step, pair, price, part, of, rivals=RIVALS, sizes=(1, 2, 3),
     return out
 
 
-def summed(rows, n, name=tuple):
+def summed(rows, n, name=tuple, short=frozenset()):
     """What each number of seams adds, for one corner: [flip, rivals ...] for one, two, three seams and so on, and how that is shared out among the corners.
-    In the endless net (n = 6, name = home) each piece stands for all its copies, and only the first is of use."""
-    level, most, wide = {tuple(r["seams"]): np.array(r["level"]) for r in rows}, max(len(r["seams"]) for r in rows), len(rows[0]["level"])
+    In the endless net (n = 6, name = home) each piece stands for all its copies, and only the first is of use.
+    short: seams that come along for free. Then the pieces go by the number of their other seams, from none on."""
+    level, wide = {tuple(r["seams"]): np.array(r["level"]) for r in rows}, len(rows[0]["level"])
+    most = max(len(x) for x in level) + (1 if short else 0)
     own, by, share = {}, np.zeros((most, wide)), np.zeros((most, wide, n))
     for r in sorted(rows, key=lambda r: len(r["seams"])):
         x = tuple(r["seams"])
         own[x] = level[x] - sum((own[name(y)] for size in range(1, len(x)) for y in itertools.combinations(x, size) if name(y) in own), np.zeros(wide))
-        by[len(x) - 1] += own[x] / n
-        share[len(x) - 1][:, np.array(r["corners"]) % n] += own[x][:, None] / len(r["corners"])
+        k = len(set(x) - short) - (0 if short else 1)
+        by[k] += own[x] / n
+        share[k][:, np.array(r["corners"]) % n] += own[x][:, None] / len(r["corners"])
     return by, share
+
+
+# ---------------------------------------------------------------- a seam that is all but gone (after the lines)
+
+def two_corners(most=3, deep=4):
+    """The net of four ports round one seam, number 0: its two corners, all that lies up to four seams away, all pieces that touch one of the two with up to so many
+    other seams, and the twelve ways to turn and mirror the net that leave that seam in its place."""
+    def round_about(p):
+        return [tuple(int(x) for x in np.array(p) + (d if sum(p) % 2 == 0 else -d)) for d in PORTS]
+    first, places = ((0, 0, 0), (1, 1, 1)), {(0, 0, 0): 0, (1, 1, 1): 1}
+    edge = list(places)
+    for _ in range(deep):
+        edge = list(dict.fromkeys(q for p in edge for q in round_about(p) if q not in places))
+        places.update({q: len(places) + k for k, q in enumerate(edge)})
+    seams = [first] + sorted({(p, q) for p in places if sum(p) % 2 == 0 for q in round_about(p) if q in places} - {first})
+    net = Net(len(places), [(places[p], places[q]) for p, q in seams], [np.subtract(q, p) / 3 ** .5 for p, q in seams])
+    number, turns = {frozenset(x): e for e, x in enumerate(seams)}, []
+    for order in itertools.permutations(range(3)):
+        for over in (False, True):
+            turns.append(np.array([number[frozenset(tuple(1 - p[k] if over else p[k] for k in order) for p in x)] for x in seams]))
+    at = [[] for _ in range(net.n)]
+    for e, (a, b) in enumerate(net.seams):
+        at[a].append(e), at[b].append(e)
+    now = {frozenset([e]) for e in at[0] + at[1]}
+    pieces = set(now)
+    while now:
+        now = {y for x in now for e in x for c in net.seams[e] for f in at[c] if f not in x for y in [x | {f}] if len(y - {0}) <= most} - pieces
+        pieces |= now
+    return net, turns, pieces
+
+
+def hangs_together(net, seams):
+    reach, left = set(net.seams[seams[0]]), set(seams[1:])
+    while True:
+        more = {e for e in left if reach & set(net.seams[e])}
+        if not more:
+            return not left
+        left -= more
+        reach |= {c for e in more for c in net.seams[e]}
+
+
+def swap(strong, way, mirror, most=3):
+    """Flip rule, rival, and the flip rule with positrons that step the other way at the strong seam alone: levels at a corner of that seam, by how many other
+    seams the pieces have (the strong one comes along for free)."""
+    net, turns, pieces = two_corners(most)
+    step, pair, price = np.full(len(net.seams), STEP), np.ones(len(net.seams)), np.full(net.n, 4 * STEP)
+    step[0], price[:2] = strong, 3 * STEP + strong
+    P, own = Pieces(), {}
+
+    def adds(x):
+        x = min(tuple(sorted(t[list(x)].tolist())) for t in turns)
+        if x not in own:
+            name, order, use, sign = named(net, x)
+            level = np.array([min(P.level(name, order, use, sign, net, step, pair, price, w, m)) for w, m in (("---", 1), (way, mirror), ("---", np.where(np.array(use) == 0, -1., 1.)))])
+            own[x] = level - sum((adds(y) for size in range(1, len(x)) for y in itertools.combinations(x, size) if hangs_together(net, y)), np.zeros(3))
+        return own[x]
+    by = np.zeros((most + 1, 3))
+    for x in pieces:
+        corners = {c for e in x for c in net.seams[e]}
+        by[len(x - {0})] += adds(x) * len(corners & {0, 1}) / len(corners) / 2
+    return np.cumsum(by, 0), len(pieces), len(own)
 
 
 def pack():
     """The parts of rivals, four and net added up. For each foam: what one, two, three (and four) seams add, for the flip rule and each rival, for the whole and corner by corner."""
     parts, out = {}, []
-    for f in sorted(OUT.glob("uneven_rivals_*.json")) + sorted(OUT.glob("uneven_four_*.json")) + sorted(OUT.glob("uneven_net_*.json")):
+    for f in sorted(OUT.glob("uneven_rivals_*.json")) + sorted(OUT.glob("uneven_four_*.json")) + sorted(OUT.glob("uneven_along_*.json")) + sorted(OUT.glob("uneven_net_*.json")):
         d = json.loads(f.read_text())
         what = f.name.split("_")[1]
-        key = (what, d["draw"], d["tie"], *d["rival"]) if what == "net" else (what, d["kind"], d["seed"], d["tie"], d["times"], *d.get("rival", ()))
+        key = (what, d["draw"], d["tie"], *d["rival"]) if what == "net" else (what, d["kind"], d["seed"], d["tie"], d["times"], *d.get("rival", ()), d.get("short"))
         parts.setdefault(key, [d, []])[1].extend(d["rows"])
     for key, (d, rows) in parts.items():
-        what, rivals = key[0], RIVALS
-        if what == "four":                                                             # the smaller pieces are among the rivals' parts
+        what, rivals, short = key[0], RIVALS, frozenset()
+        if what in ("four", "along"):                                                  # the smaller pieces are among the rivals' parts
             rivals = [tuple(d["rival"])]
             pick = [0, 1 + RIVALS.index(rivals[0])]
-            rows = [dict(r, level=[r["level"][k] for k in pick]) for r in parts["rivals", *key[1:5]][1]] + rows
+            rows = [dict(r, level=[r["level"][k] for k in pick]) for r in parts["rivals", *key[1:5], None][1]] + rows
+        if what == "along":
+            short = frozenset(np.flatnonzero(foam(d["kind"], d["voxels"], d["seed"], d["tie"])[2] < d["short"]).tolist())
         if what == "net":
             rivals = [tuple(d["rival"])]
         many = d.get("corners", 6)
-        by, share = summed(rows, many, home if what == "net" else tuple)
-        row = dict(what=what, rivals=rivals, corners=many, pieces=len(rows), by=by.tolist(), **{k: d[k] for k in ("kind", "voxels", "seed", "draw", "tie", "times", "exact") if k in d})
+        by, share = summed(rows, many, home if what == "net" else tuple, short)
+        by = by[:-1] if what == "along" else by                                        # four long seams are not among the pieces
+        row = dict(what=what, rivals=rivals, corners=many, pieces=len(rows), by=by.tolist(), **{k: d[k] for k in ("kind", "voxels", "seed", "draw", "tie", "times", "short", "exact") if k in d})
         if what == "rivals":
             net, _, length = foam(d["kind"], d["voxels"], d["seed"], d["tie"])
             row.update(share=share.round(6).tolist(), short=[float(min(x for x, c in zip(length, net.seams) if k in c)) for k in range(many)])
@@ -336,6 +407,19 @@ if __name__ == "__main__":
         rival, part, of = (arg[5], int(arg[6])), int(arg[7]), int(arg[8])
         rows = dict(kind=arg[0], voxels=int(arg[1]), seed=int(arg[2]), tie=arg[3], times=float(arg[4]), rival=rival, corners=net.n, rows=all_levels(net, step, pair, price, part, of, [rival], (4,)))
         print(f"{' '.join(arg)}: {net.n} corners, {len(rows['rows'])} pieces done", flush=True)
+    elif what == "along":
+        net, (step, pair, price), length = foam(arg[0], int(arg[1]), int(arg[2]), arg[3])
+        rival, short, part, of = (arg[4], int(arg[5])), float(arg[6]), int(arg[7]), int(arg[8])
+        pieces = [x for x in connected_pieces(net, 4) if len(x) == 4 and (length[list(x)] < short).any()]
+        rows = dict(kind=arg[0], voxels=int(arg[1]), seed=int(arg[2]), tie=arg[3], times=1., rival=rival, short=short, corners=net.n, exact=free(net, np.ones(len(net.seams)), step, pair, price)[0],
+                    rows=all_levels(net, step, pair, price, part, of, [rival], (4,), pieces))
+        print(f"{' '.join(arg)}: {net.n} corners, {(length < short).sum()} short seams, {len(rows['rows'])} of {len(pieces)} pieces done", flush=True)
+    elif what == "swap":
+        t, pieces, sorts = swap(float(arg[0]), arg[1], int(arg[2]))
+        lead, free_there = t[:, 1] - t[:, 0], t[:, 1] - t[:, 2]
+        rows = dict(step=float(arg[0]), way=arg[1], mirror=int(arg[2]), flip=t[:, 0].tolist(), rival=t[:, 1].tolist(), flip_over_there=t[:, 2].tolist())
+        print(f"step {arg[0]} on one seam, ({arg[1]}) positrons {int(arg[2]):+d}: {pieces} pieces of {sorts} sorts; at its corners higher by, with that seam and up to 0, 1, 2, 3 others: {lead.round(4).tolist()}, "
+              f"half-way {lead[-2:].mean():+.4f}; and over the flip rule whose positrons step the other way at that seam alone, half-way {free_there[-2:].mean():+.4f}", flush=True)
     elif what == "net":
         draw, tie, rival, part, of = int(arg[0]), arg[1], (arg[2], int(arg[3])), int(arg[4]), int(arg[5])
         net, (step, pair, price), length = endless(draw, tie)
