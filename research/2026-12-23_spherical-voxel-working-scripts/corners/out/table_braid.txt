@@ -1,0 +1,23 @@
+two electrons trade places at a corner, rule (---): one order over the other has the eigenvalues [-1.0, -1.0, -1.0, 1.0], imaginary parts under 0e+00
+two electrons trade places at a corner, rule (+++): one order over the other has the eigenvalues [-1.0, 1.0, 1.0, 1.0], imaginary parts under 0e+00
+two electrons trade places at a corner, rule (+-+): one order over the other has the eigenvalues [-1.0, 1.0, 1.0, 1.0], imaginary parts under 0e+00
+   -1, -1, -1, 1 is a minus times trading the two spins, Levin and Wen's rule for ends that exclude; -1, 1, 1, 1 is trading them and no minus
+four ports, 109.4712 to 109.4712 degrees apart, a third of a turn each
+   in by i, out by j, in by k is minus the same the other way round, for all 24 orders: off by 3e-16
+   aba = bab for all 12 pairs: off by 2e-16
+   aaa = -1: off by 2e-16; (aba)(aba) = -1 = (ab)(ab)(ab): off by 4e-16
+   port y seen past port x is a port again: [[0, 2, 3, 1], [3, 1, 0, 2], [1, 3, 2, 0], [2, 0, 1, 3]]
+   the four clicks make 24 turns in all, a full turn counted as one of them
+   clicks by any angle obey it if the ports stand arccos((cot^2(half the click) - 1)/2) apart: off by 9e-16; {'72 degrees': 63.43, '90 degrees': 90.0, '120 degrees': 109.47, '144 degrees': 116.57, '180 degrees': 120.0}
+   at a foam's corner a click by so many degrees is off the braid rule by {60: 0.385, 90: 0.272, 120: 0.0, 144: 0.226, 180: 0.385, 240: 0.0}
+   the rules in print, by what a loop is worth: a crossing turns by, and two axes stand apart by
+      1.4142 (square root of two): 90.00 and 90.00 degrees; the braid rule is off by 3e-16, and at 90.00 degrees my formula has 90.00 for the click: True
+      1.6180 (the golden ratio): 108.00 and 103.65 degrees; the braid rule is off by 3e-16, and at 103.65 degrees my formula has 108.00 for the click: True
+      1.7321 (square root of three): 120.00 and 109.47 degrees; the braid rule is off by 3e-16, and at 109.47 degrees my formula has 120.00 for the click: True
+      2.0000 (two): 180.00 and 120.00 degrees; the braid rule is off by 3e-16, and at 120.00 degrees my formula has 180.00 for the click: True
+lines that carry half units: {'loop': -2.0, 'rule': 0.0, 'twice': 0.0, 'braid': 0.0, 'ring_with_a_curl': -2.0, 'linked_rings': 4.0, 'trefoil': -2.0, 'figure_of_ten': 4.0}
+three numbers of a corner's half unit that no click changes: off by 2e-15; the third squared is the second cubed less 108 times the first to the fourth: off by 4e-16
+   each is nought where the half unit points one of so many ways: [6, 8, 12] sizes of the three parts of these ways: [[(np.float64(0.0), np.float64(0.0), np.float64(1.0))], [(np.float64(0.577), np.float64(0.577), np.float64(0.577))], [(np.float64(0.0), np.float64(0.707), np.float64(0.707))]]
+   in by one port and out by another, the second and the third number go round so often, by how far off the axis the half unit points: {0: (2.0, 3.0), 10: (2.0, 3.0), 30: (2.0, 3.0), 44: (2.0, 3.0), 46: (2.0, 1.0), 54: (2.0, 1.0), 56: (0.0, 1.0), 90: (0.0, 1.0)}
+   that is for a passage in one go. Click by click, with a stop at the corner, each click is a closed run of its own: rounds of the two numbers, the same way round: [(1, 1, True)] for all 48 clicks; neither number gets smaller than 0.48. So 2 and 2 for in and out, two plain rings and no trefoil
+   drawn against each other: crossings and Alexander's number, from six sides [(4, np.float64(3.0)), (5, np.float64(3.0)), (6, np.float64(3.0)), (4, np.float64(3.0)), (4, np.float64(3.0)), (4, np.float64(3.0))] ; for a ring that goes round once and three times [(2, np.float64(1.0)), (1, 1.0), (2, np.float64(1.0))]
