@@ -88,10 +88,12 @@ def strengths(seams, U, V, X1, X2, T, s, step, m, quarter):
 
 class Switches:
     """All states with as many electrons as positrons (and `more` electrons), at most `pairs` pairs. The moves are listed once, forward and back.
-    way: what a trade counts, (two ends at two corners, two of one charge at one corner, an electron with a positron at one corner). Plain switches: (1, 1, 1)."""
+    way: what a trade counts, (two ends at two corners, two of one charge at one corner, an electron with a positron at one corner). Plain switches: (1, 1, 1).
+    One for all corners, or a list with one for each (co_both.py)."""
 
     def __init__(self, n, seams, pairs=None, more=0, way=PLAIN):
         self.n, self.seams, pairs = n, seams, 2 * n if pairs is None else pairs
+        ways = [way] * n if np.ndim(way) == 1 else way
         half = np.arange(1 << 2 * n, dtype=np.int64)
         many = np.zeros(len(half), int)
         for k in range(2 * n):
@@ -103,8 +105,8 @@ class Switches:
         row, col, kind, sign = [], [], [], []
         before = {}                                     # the ends that count a minus with this one and stand before it in the list: lower corners, then electrons up, down, positrons up, down
         for c, k, sort in itertools.product(range(n), (0, 1), (0, 1)):
-            low = sum(1 << at(d, i, j) for d in range(c) for i in (0, 1) for j in (0, 1)) if way[0] < 0 else 0
-            low |= (1 << at(c, 0, sort) if k and way[1] < 0 else 0) | (sum(1 << at(c, i, 0) for i in (0, 1)) if sort and way[2] < 0 else 0)
+            low = sum(1 << at(d, i, j) for d in range(c) for i in (0, 1) for j in (0, 1)) if ways[c][0] < 0 else 0
+            low |= (1 << at(c, 0, sort) if k and ways[c][1] < 0 else 0) | (sum(1 << at(c, i, 0) for i in (0, 1)) if sort and ways[c][2] < 0 else 0)
             before[at(c, k, sort)] = low
         odd = lambda x: (np.bitwise_count(x) & 1).astype(np.int8)
 

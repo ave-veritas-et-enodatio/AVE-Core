@@ -19,7 +19,7 @@ Usage: co_sheet.py once net T y ...          a closed net on which a full turn o
                                              In new, straight and half a net's name can go on: whole-3 has no more than three pairs at once, which is quicker, and in whole-3-plain the other
                                              corners have no turn, with the signs of the rings that suit them best
        co_sheet.py wrong                     what one lit seam of the wrong sign costs on three small nets where all corners are right (after the lines)
-       co_sheet.py line way wide ...         Kelvin's foam without end: what a straight line of wrong walls weighs, along a cube's edge (edge) or from voxel to voxel over six-sided walls
+       co_sheet.py line way wide ...         Kelvin's foam without end: what a straight line of wrong walls weighs, along a cube's edge (edge, or zigzag: to and fro through six-sided walls) or from voxel to voxel over six-sided walls
                                              (six), in boxes this many voxels wide (Q2813)
        co_sheet.py check                     the body with 24 places against co_twist.py, and its ties by hand
        co_sheet.py table                     all lines, put together from the outputs
@@ -604,10 +604,11 @@ FAR = 1.1635                                                         # mean dist
 
 
 class Box:
-    """Kelvin's foam in a long box that repeats: thin along the lines (one voxel's step), wide across. way: edge, the lines run through four-sided walls; six, through six-sided ones."""
+    """Kelvin's foam in a long box that repeats: thin along the lines (one voxel's step), wide across. way: edge, the lines run through four-sided walls; six, through six-sided ones;
+    zigzag, along the cube's edge as well, but to and fro through six-sided walls (found by the independent check of 27 December)."""
 
     def __init__(self, way, wide):
-        along, u, w = dict(edge=((4, 0, 0), (0, 4, 0), (0, 0, 4)), six=((2, 2, 2), (4, -4, 0), (0, 4, -4)))[way]
+        along, u, w = dict(edge=((4, 0, 0), (0, 4, 0), (0, 0, 4)), six=((2, 2, 2), (4, -4, 0), (0, 4, -4)), zigzag=((4, 0, 0), (0, 4, 0), (0, 0, 4)))[way]
         self.box = np.array([along, wide * np.array(u), wide * np.array(w)])
         into, r = np.linalg.inv(self.box), 4 * wide + 4
         half = np.array([wide // 2, wide - wide // 2]) if way == "edge" else np.array([wide // 2, 0])
@@ -627,6 +628,9 @@ class Box:
                     a.append(i), b.append(j), d.append(x), hop.append(np.floor(s + 1e-9))
         self.a, self.b, self.d, self.hop = np.array(a), np.array(b), np.array(d, float), np.array(hop)
         assert len(a) == 4 * self.n and self.n == round(6 * abs(np.linalg.det(self.box)) / 32)
+        if way == "zigzag":
+            self.sign = self.folded(inside, wide)
+            return
         flat = (inside @ into)[:, 1:]                                                  # looked at along the lines
         bend = self.second / 2 + np.array([.0137, -.0211]) / wide                      # the sheet between the two lines goes over a bend, so that it meets no corner
         self.sign = np.ones(len(a))
@@ -634,6 +638,18 @@ class Box:
             for t in itertools.product((-1, 0, 1), repeat=2):
                 for one, two in ((np.zeros(2), bend), (bend, self.second)):
                     self.sign[i] *= -1 if self.meet(p, p + x, one + t, two + t) else 1
+
+    def folded(self, inside, wide):
+        """A folded sheet hung between two zigzag lines half a box apart: a minus for each time a seam goes through it. It bends half way, so that it meets no corner."""
+        sign, far = np.ones(len(self.a)), np.array([0., 4 * (wide // 2), 4 * (wide - wide // 2)])
+        mid = far / 2 + np.array([.031, .0137, -.0211])
+        for start, step in (((0, 0, 0), (2, 2, 2)), ((2, 2, 2), (2, -2, -2))):
+            for foot, over in ((np.zeros(3), mid), (mid, far - mid)):
+                M = np.stack([self.d, -np.broadcast_to(np.array(step, float), self.d.shape), -np.broadcast_to(over, self.d.shape)], 2)
+                for t in itertools.product((-1, 0, 1), repeat=3):
+                    x = np.linalg.solve(M, (np.array(start) + foot + np.array(t) @ self.box - inside[self.a])[..., None])[..., 0]
+                    sign[((x > 0) & (x < 1)).all(1)] *= -1
+        return sign
 
     @staticmethod
     def meet(p, q, r, s):
@@ -665,7 +681,7 @@ def line_at(job):
 
 def line(way, wides, along=8, across=2):
     """Two straight lines, half a box apart, every wall they go through wrong. What one of them weighs for each voxel of way, less the same box with none."""
-    step = EDGE if way == "edge" else EDGE * np.sqrt(3) / 2
+    step = EDGE * np.sqrt(3) / 2 if way == "six" else EDGE
     out = []
     ks = [(2 * np.pi * (i + .5) / along, 2 * np.pi * (j + .5) / across, 2 * np.pi * (l + .5) / across) for i in range(along // 2) for j in range(across) for l in range(across)]
     with ProcessPoolExecutor(4) as pool:
