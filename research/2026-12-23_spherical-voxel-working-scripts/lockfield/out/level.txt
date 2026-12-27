@@ -1,0 +1,4 @@
+64 200 {'level': {'mean': -1.31e-08, 'a_voxel': 4.001e-06, 'pm': 2.005e-07}, 'steady': {'mean': 1.146e-08, 'a_voxel': 2.979e-06, 'pm': 1.493e-07}, 'moving': {'mean': -2.456e-08, 'a_voxel': 6.51e-06, 'pm': 3.263e-07}, 'weight': {'mean': 0.0002323, 'a_voxel': 1.785e-05, 'pm': 8.948e-07}} 17 s
+125 80 {'level': {'mean': -2.74e-09, 'a_voxel': 2.388e-06, 'pm': 1.9e-07}, 'steady': {'mean': -2.444e-08, 'a_voxel': 1.911e-06, 'pm': 1.52e-07}, 'moving': {'mean': 2.17e-08, 'a_voxel': 3.639e-06, 'pm': 2.895e-07}, 'weight': {'mean': 0.0002342, 'a_voxel': 1.764e-05, 'pm': 1.403e-06}} 56 s
+216 32 {'level': {'mean': 1.09e-08, 'a_voxel': 1.967e-06, 'pm': 2.499e-07}, 'steady': {'mean': -1.777e-08, 'a_voxel': 1.393e-06, 'pm': 1.769e-07}, 'moving': {'mean': 2.867e-08, 'a_voxel': 2.764e-06, 'pm': 3.51e-07}, 'weight': {'mean': 0.000234, 'a_voxel': 1.968e-05, 'pm': 2.5e-06}} 126 s
+126 s

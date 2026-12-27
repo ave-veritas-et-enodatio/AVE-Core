@@ -1,0 +1,4 @@
+64 bubbles, 48 boxes: one voxel moved by a quarter changes the box's sum by 6.63e-06 +- 5e-07 beats (root of the mean square); two that are 3.1 s apart miss the sum of the two changes by 1.1e-07
+125 bubbles, 24 boxes: one voxel moved by a quarter changes the box's sum by 4.90e-06 +- 5e-07 beats (root of the mean square); two that are 3.9 s apart miss the sum of the two changes by 7.2e-09
+216 bubbles, 12 boxes: one voxel moved by a quarter changes the box's sum by 3.36e-06 +- 5e-07 beats (root of the mean square); two that are 4.8 s apart miss the sum of the two changes by 1.8e-09
+63 s

@@ -1,0 +1,34 @@
+one cell, 1 stages, against lf_box.py: weight 0.0457816038 0.0457816038, level 3.533413e-07 3.533413e-07
+one cell, 3 stages, against lf_box.py: weight 0.0006684845 0.0006684845, level 1.930557e-07 1.930557e-07
+    27 voxels: push on the level (root of the mean square over 24 patterns) 1.839e-06, times root 27 9.558e-06; on the weight 0.04597
+   216 voxels: push on the level (root of the mean square over 24 patterns) 3.264e-07, times root 27 1.696e-06; on the weight 0.04943
+   729 voxels: push on the level (root of the mean square over 24 patterns) 3.481e-07, times root 27 1.809e-06; on the weight 0.05008
+  1728 voxels: push on the level (root of the mean square over 24 patterns) 3.628e-07, times root 27 1.885e-06; on the weight 0.05030
+  5832 voxels: push on the level (root of the mean square over 24 patterns) 3.738e-07, times root 27 1.942e-06; on the weight 0.05047
+ 19683 voxels: push on the level (root of the mean square over 24 patterns) 3.787e-07, times root 27 1.968e-06; on the weight 0.05054
+pattern by pattern, in 1e-7 beats, boxes growing:
+   0 +3.53 -1.12 -1.17 -0.96 -0.73 -0.60 ; three stages, M = 4: -0.76
+   1 -10.19 -2.16 -1.58 -1.49 -1.46 -1.47 ; three stages, M = 4: -0.63
+   2 +3.38 -3.31 -3.17 -3.02 -2.89 -2.82 ; three stages, M = 4: -3.52
+   3 -25.62 -1.07 +0.54 +0.81 +0.92 +0.94 ; three stages, M = 4: +0.69
+   4 -12.25 +6.49 +8.56 +9.19 +9.61 +9.78 ; three stages, M = 4: +13.12
+   5 -2.26 -8.69 -7.72 -7.40 -7.17 -7.08 ; three stages, M = 4: -7.05
+   6 -19.47 +1.00 +2.74 +3.15 +3.37 +3.45 ; three stages, M = 4: +4.96
+   7 +0.14 +2.67 +3.00 +3.16 +3.28 +3.34 ; three stages, M = 4: +4.11
+   8 -4.46 -3.59 -1.07 -0.18 +0.42 +0.68 ; three stages, M = 4: +0.55
+   9 -12.04 +1.71 +1.83 +1.78 +1.72 +1.69 ; three stages, M = 4: +2.17
+   10 +19.05 +0.97 +1.46 +1.74 +1.95 +2.04 ; three stages, M = 4: +2.38
+   11 +42.12 -0.23 -2.44 -2.96 -3.26 -3.38 ; three stages, M = 4: -4.92
+   12 -20.21 -1.91 -0.16 +0.29 +0.59 +0.71 ; three stages, M = 4: +0.94
+   13 +15.37 +0.17 -0.58 -0.68 -0.70 -0.69 ; three stages, M = 4: -0.39
+   14 +4.33 -1.07 -1.58 -1.70 -1.77 -1.79 ; three stages, M = 4: -1.83
+   15 -20.81 +0.80 +1.80 +2.03 +2.18 +2.24 ; three stages, M = 4: +1.75
+   16 +3.95 +2.58 +4.08 +4.68 +5.12 +5.32 ; three stages, M = 4: +6.03
+   17 +9.12 +0.58 +0.87 +0.96 +1.02 +1.05 ; three stages, M = 4: +3.47
+   18 +6.32 +2.57 +3.24 +3.42 +3.52 +3.56 ; three stages, M = 4: +3.48
+   19 +22.89 +5.86 +5.39 +5.34 +5.34 +5.34 ; three stages, M = 4: +4.36
+   20 +28.12 +3.49 +1.33 +0.77 +0.42 +0.28 ; three stages, M = 4: +0.30
+   21 +11.38 -3.12 -3.80 -3.88 -3.90 -3.90 ; three stages, M = 4: -4.58
+   22 -16.04 +3.69 +5.91 +6.52 +6.90 +7.05 ; three stages, M = 4: +8.73
+   23 +39.53 +2.49 +0.67 +0.45 +0.41 +0.43 ; three stages, M = 4: +0.95
+68 s

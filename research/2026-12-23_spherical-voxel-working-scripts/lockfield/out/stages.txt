@@ -1,0 +1,17 @@
+64 bubbles,  1 stages: push on the weight 4.7878e-02, uneven by 1.94e-03 +- 3e-04 a voxel; on the level +1.14e-07, uneven by 4.298e-06 +- 6e-07; c 9.03e-01; next level 1.446
+64 bubbles,  2 stages: push on the weight 2.6126e-03, uneven by 1.42e-04 +- 2e-05 a voxel; on the level +1.22e-07, uneven by 4.353e-06 +- 6e-07; c 1.42e-01; next level 1.000
+64 bubbles,  3 stages: push on the weight 7.3685e-04, uneven by 4.80e-05 +- 7e-06 a voxel; on the level +1.22e-07, uneven by 4.310e-06 +- 6e-07; c 3.49e-02; next level 1.000
+64 bubbles,  4 stages: push on the weight 2.3299e-04, uneven by 1.93e-05 +- 3e-06 a voxel; on the level +1.22e-07, uneven by 4.299e-06 +- 6e-07; c 9.98e-03; next level 1.000
+64 bubbles,  5 stages: push on the weight 7.8992e-05, uneven by 9.19e-06 +- 1e-06 a voxel; on the level +1.22e-07, uneven by 4.297e-06 +- 6e-07; c 3.13e-03; next level 1.000
+64 bubbles,  6 stages: push on the weight 2.8155e-05, uneven by 4.69e-06 +- 7e-07 a voxel; on the level +1.22e-07, uneven by 4.296e-06 +- 6e-07; c 1.05e-03; next level 0.982
+64 bubbles,  8 stages: push on the weight 3.9835e-06, uneven by 1.22e-06 +- 2e-07 a voxel; on the level +1.22e-07, uneven by 4.296e-06 +- 6e-07; c 1.35e-04; next level 0.952
+64 bubbles, 10 stages: push on the weight 6.2422e-07, uneven by 3.05e-07 +- 4e-08 a voxel; on the level +1.22e-07, uneven by 4.296e-06 +- 6e-07; c 2.00e-05; next level 0.934
+64 bubbles, 12 stages: push on the weight 1.0510e-07, uneven by 7.39e-08 +- 1e-08 a voxel; on the level +1.22e-07, uneven by 4.296e-06 +- 6e-07; c 3.23e-06; next level 0.923
+   checks: off 2e-15 left 3e-19 still 3e-14
+125 bubbles,  5 stages: push on the weight 7.8314e-05, uneven by 4.68e-06 +- 8e-07 a voxel; on the level +1.15e-08, uneven by 2.345e-06 +- 4e-07; c 3.09e-03; next level 0.967
+125 bubbles,  8 stages: push on the weight 3.7986e-06, uneven by 6.89e-07 +- 1e-07 a voxel; on the level +1.15e-08, uneven by 2.345e-06 +- 4e-07; c 1.31e-04; next level 0.951
+   checks: off 1e-15 left 2e-19 still 2e-14
+dB a stage: 1-2: 25.26 (uneven 22.70) 2-3: 10.99 (uneven 9.41) 3-4: 10.00 (uneven 7.92) 4-5: 9.40 (uneven 6.44) 5-6: 8.96 (uneven 5.84) 6-8: 8.49 (uneven 5.84) 8-10: 8.05 (uneven 6.03) 10-12: 7.74 (uneven 6.15)
+mirror: weight off by 1.141309269314661e-13  level sum over difference 4.4410837969093704e-10
+level at 8 stages over 5: [0.9999, 0.9995, 1.005, 0.9996, 1.001, 1.0008, 1.0006, 0.9997, 0.9997, 1.0006, 0.9995, 0.9987, 0.9997, 1.0007, 1.0024, 1.0003, 0.9994, 0.9986, 0.9988, 1.0003, 1.0004, 0.9998, 0.9952, 0.9997, 0.9984, 1.0, 0.9989, 1.0011, 1.0, 0.9994, 0.9988, 0.9994, 1.0, 1.0005, 1.0002, 0.9992, 0.9999, 1.0001, 0.999, 0.9965, 1.0002, 0.9996, 0.9998, 1.0002]
+120 s

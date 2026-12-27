@@ -1,0 +1,13 @@
+cubes 4: 1 stages: push 3.5160773061e-01 (steady, link, moving 8.463885e-02 2.140387e-01 5.293022e-02), sums 3.5160773061e-01 (8.463885e-02 2.140387e-01 5.293022e-02); level -1e-18 left 7e-20 off 1e-15 still 7e-15 next 1.414 c 0.8836  0.0 s
+cubes 4: 2 stages: push 2.7180752502e-02 (steady, link, moving 1.320450e-02 0.000000e+00 1.397625e-02), sums 2.7180752502e-02 (1.320450e-02 0.000000e+00 1.397625e-02); level 2e-18 left 1e-19 off 7e-16 still 2e-14 next 1.000 c 0.1239  0.0 s
+cubes 4: 3 stages: push 7.4240694628e-03 (steady, link, moving 3.246317e-03 0.000000e+00 4.177752e-03), sums 7.4240694628e-03 (3.246317e-03 0.000000e+00 4.177752e-03); level -3e-18 left 1e-19 off 5e-16 still 2e-14 next 1.000 c 0.0277  0.1 s
+cubes 4: 4 stages: push 2.2992712303e-03 (steady, link, moving 9.389016e-04 0.000000e+00 1.360370e-03), sums 2.2992712303e-03 (9.389016e-04 0.000000e+00 1.360370e-03); level -3e-18 left 6e-20 off 7e-16 still 2e-14 next 1.000 c 0.0074  0.2 s
+cubes 4: 6 stages: push 2.7994476385e-04 (steady, link, moving 1.048727e-04 0.000000e+00 1.750721e-04), sums 2.7994476385e-04 (1.048727e-04 0.000000e+00 1.750721e-04); level -5e-19 left 3e-20 off 2e-15 still 4e-15 next 1.000 c 0.0008  0.5 s
+cubes 3: 1 stages: push 3.3978764124e-01 (steady, link, moving 8.198083e-02 2.042546e-01 5.355222e-02), sums 3.3978764124e-01 (8.198083e-02 2.042546e-01 5.355222e-02); level -3e-18 left 3e-19 off 9e-16 still 3e-14 next 1.732 c 0.8850  0.0 s
+cubes 3: 2 stages: push 2.9206179024e-02 (steady, link, moving 1.368256e-02 0.000000e+00 1.552362e-02), sums 2.9206179024e-02 (1.368256e-02 0.000000e+00 1.552362e-02); level -4e-19 left 8e-20 off 2e-15 still 4e-14 next 1.000 c 0.1295  0.0 s
+cubes 3: 5 stages: push 1.1477725647e-03 (steady, link, moving 4.278762e-04 0.000000e+00 7.198963e-04), sums 1.1477725647e-03 (4.278762e-04 0.000000e+00 7.198963e-04); level -7e-18 left 4e-20 off 5e-16 still 2e-14 next 1.000 c 0.0030  0.0 s
+one stage on a foam, against test 6's program: weight 0.52061352 0.52061352, level -1.17863874e-06 -1.17863874e-06
+bubbles 64: 2 stages: weight 2.600e-03 level -1.242e-07, in the mirror 2.600e-03 +1.242e-07; a_i rms 0.0001 c_i mean 1.41e-01 off 7e-16 still 1e-15 next 1.000  0.2 s
+bubbles 64: 4 stages: weight 2.334e-04 level -1.285e-07, in the mirror 2.334e-04 +1.285e-07; a_i rms 0.0001 c_i mean 9.92e-03 off 7e-16 still 1e-15 next 1.000  0.6 s
+bubbles 64: 8 stages: weight 4.149e-06 level -1.287e-07, in the mirror 4.149e-06 +1.287e-07; a_i rms 0.0001 c_i mean 1.37e-04 off 7e-16 still 2e-14 next 0.960  2.7 s
+{'a': (0.01562499999999999, 0.023849612628694172), 'off': 1.5378323614534395e-14, 'square': (0.9991870553524612, 0.0013030431056071494), 'field': 0.09294432346599711, 'next': 0.0006094995840091244}

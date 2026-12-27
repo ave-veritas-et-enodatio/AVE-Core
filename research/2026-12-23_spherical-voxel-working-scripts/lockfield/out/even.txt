@@ -1,0 +1,22 @@
+zone 1.000000000000; a held count's bill 0.12636550 e^2 = 0.011588 beats; mean of 1/2w 0.227672
+no exclusion: weight 0.2503 beats
+definiteness on cubes {'0.25': 0.5124226312329401, '0.5': 0.7304648797140059, '1.0': 0.8835146461686573, '1.5': 0.9352014391807405}
+flicker {'L': 64, 'own': 1.0, 'whole': 0.0, 'field': 0.08472366529479272, 'field_own': 0.12460164194690246} {'L': 128, 'own': 1.0, 'whole': -2.220446049250313e-16, 'field': 0.08472410567331284, 'field_own': 0.1254835426654961}
+row of  1: push 3.432807e-02 beats, finer sums change it by 1e-06; from the levels 3.743475e-01
+row of  2: push 2.418148e-03 beats, finer sums change it by 3e-06; from the levels 2.636993e-02
+row of  4: push 1.668435e-04 beats, finer sums change it by 4e-06; from the levels 1.819433e-03
+row of  8: push 1.890424e-06 beats, finer sums change it by 6e-06; from the levels 2.061517e-05
+row of 12: push 3.985060e-08 beats, finer sums change it by 7e-06; from the levels 4.345736e-07
+row of 37: push 8.398647e-17 beats, finer sums change it by 1e-05
+row of 40: push 8.871648e-18 beats, finer sums change it by 1e-05
+row of 64: push 1.951661e-25 beats, finer sums change it by 2e-05
+dB a stage: 1-2: 23.04 2-3: 12.13 3-4: 11.10 4-5: 10.43 5-6: 9.91 6-7: 9.48 7-8: 9.10 8-9: 8.77 9-10: 8.49 10-11: 8.24 11-12: 8.02 12-13: 7.83 13-14: 7.67 14-15: 7.53 15-16: 7.41 16-20: 7.19 20-24: 6.93 24-28: 6.77 28-32: 6.66 32-34: 6.60 34-35: 6.57 35-36: 6.55 36-37: 6.54 37-38: 6.52 38-39: 6.51 39-40: 6.49 40-42: 6.48 42-44: 6.45 44-48: 6.42 48-56: 6.37 56-64: 6.33
+against 0.0134 / N^2 / 2^N: 8: 2.31 16: 1.50 32: 1.21 64: 1.10
+the trial's row (two-way steps): {6: '3.261e-04', 10: '8.633e-05', 14: '1.913e-05', 20: '1.277e-06', 28: '3.400e-08'}
+N 16 m 0.04: share 0.016226 (steady 0.012037, moving 0.004189, own voxel 0.002855); share/unit - ln(1/m) = 1.4381; finer 4.1e-15
+N 16 m 0.02: share 0.018642 (steady 0.013648, moving 0.004994, own voxel 0.002857); share/unit - ln(1/m) = 1.4385; finer 6.2e-15
+N 16 m 0.01: share 0.021058 (steady 0.015258, moving 0.005800, own voxel 0.002857); share/unit - ln(1/m) = 1.4386; finer 1.0e-14
+N 16 m 0.005: share 0.023473 (steady 0.016869, moving 0.006605, own voxel 0.002857); share/unit - ln(1/m) = 1.4387; finer 1.9e-14
+N 16 m 0.0025: share 0.025888 (steady 0.018479, moving 0.007410, own voxel 0.002857); share/unit - ln(1/m) = 1.4387; finer 3.6e-14
+N 16 m 0.001: share 0.029081 (steady 0.020607, moving 0.008475, own voxel 0.002858); share/unit - ln(1/m) = 1.4387; finer 8.6e-14
+52 s
