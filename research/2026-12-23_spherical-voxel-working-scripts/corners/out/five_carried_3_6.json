@@ -1,0 +1,482 @@
+[
+ {
+  "way": "---",
+  "price": 3.0,
+  "mirror": 1,
+  "plain": false,
+  "sign": 1,
+  "level": -3.269210646307915,
+  "off": 8.43769498715119e-15,
+  "exact": -3.2692106463079327
+ },
+ {
+  "way": "---",
+  "price": 3.0,
+  "mirror": 1,
+  "plain": false,
+  "sign": -1,
+  "level": -3.147629568302874,
+  "off": -2.0872192862952943e-14,
+  "exact": -3.147629568302861
+ },
+ {
+  "way": "---",
+  "price": 3.0,
+  "mirror": -1,
+  "plain": false,
+  "sign": 1,
+  "level": -3.2323972828401093,
+  "off": 7.72715225139109e-14,
+  "exact": -3.2323972828401537
+ },
+ {
+  "way": "---",
+  "price": 3.0,
+  "mirror": -1,
+  "plain": false,
+  "sign": -1,
+  "level": -3.232397282840168,
+  "off": -3.108624468950438e-14,
+  "exact": -3.232397282840168
+ },
+ {
+  "way": "---",
+  "price": 6.0,
+  "mirror": 1,
+  "plain": false,
+  "sign": 1,
+  "level": -1.6546743285384637,
+  "off": -3.097522238704187e-13,
+  "exact": -1.6546743285383343
+ },
+ {
+  "way": "---",
+  "price": 6.0,
+  "mirror": 1,
+  "plain": false,
+  "sign": -1,
+  "level": -1.644940752886944,
+  "off": -1.3100631690576847e-14,
+  "exact": -1.6449407528870097
+ },
+ {
+  "way": "---",
+  "price": 6.0,
+  "mirror": -1,
+  "plain": false,
+  "sign": 1,
+  "level": -1.6566027307705136,
+  "off": -4.6629367034256575e-14,
+  "exact": -1.6566027307704019
+ },
+ {
+  "way": "---",
+  "price": 6.0,
+  "mirror": -1,
+  "plain": false,
+  "sign": -1,
+  "level": -1.6566027307703135,
+  "off": -4.440892098500626e-16,
+  "exact": -1.656602730770416
+ },
+ {
+  "way": "--+",
+  "price": 3.0,
+  "mirror": 1,
+  "plain": false,
+  "sign": 1,
+  "level": -3.053516867065156,
+  "off": 4.529709940470639e-14,
+  "exact": null
+ },
+ {
+  "way": "--+",
+  "price": 3.0,
+  "mirror": 1,
+  "plain": false,
+  "sign": -1,
+  "level": -2.983208589600388,
+  "off": 2.6645352591003757e-15,
+  "exact": null
+ },
+ {
+  "way": "--+",
+  "price": 3.0,
+  "mirror": -1,
+  "plain": false,
+  "sign": 1,
+  "level": -2.90893324585989,
+  "off": -1.4210854715202004e-14,
+  "exact": null
+ },
+ {
+  "way": "--+",
+  "price": 3.0,
+  "mirror": -1,
+  "plain": false,
+  "sign": -1,
+  "level": -2.9089332458598607,
+  "off": 9.769962616701378e-15,
+  "exact": null
+ },
+ {
+  "way": "--+",
+  "price": 6.0,
+  "mirror": 1,
+  "plain": false,
+  "sign": 1,
+  "level": -1.6263209444693192,
+  "off": -2.1538326677728037e-14,
+  "exact": null
+ },
+ {
+  "way": "--+",
+  "price": 6.0,
+  "mirror": 1,
+  "plain": false,
+  "sign": -1,
+  "level": -1.6180893989682879,
+  "off": 7.038813976123492e-14,
+  "exact": null
+ },
+ {
+  "way": "--+",
+  "price": 6.0,
+  "mirror": -1,
+  "plain": false,
+  "sign": 1,
+  "level": -1.6006885793702645,
+  "off": 1.2212453270876722e-13,
+  "exact": null
+ },
+ {
+  "way": "--+",
+  "price": 6.0,
+  "mirror": -1,
+  "plain": false,
+  "sign": -1,
+  "level": -1.6006885793703112,
+  "off": -7.549516567451064e-14,
+  "exact": null
+ },
+ {
+  "way": "+--",
+  "price": 3.0,
+  "mirror": 1,
+  "plain": false,
+  "sign": 1,
+  "level": -2.8219587179212935,
+  "off": -8.881784197001252e-16,
+  "exact": null
+ },
+ {
+  "way": "+--",
+  "price": 3.0,
+  "mirror": 1,
+  "plain": false,
+  "sign": -1,
+  "level": -2.821958717921321,
+  "off": -3.552713678800501e-15,
+  "exact": null
+ },
+ {
+  "way": "+--",
+  "price": 3.0,
+  "mirror": -1,
+  "plain": false,
+  "sign": 1,
+  "level": -2.923689118936128,
+  "off": 6.88338275267597e-14,
+  "exact": null
+ },
+ {
+  "way": "+--",
+  "price": 3.0,
+  "mirror": -1,
+  "plain": false,
+  "sign": -1,
+  "level": -2.923689118936217,
+  "off": -2.398081733190338e-14,
+  "exact": null
+ },
+ {
+  "way": "+--",
+  "price": 6.0,
+  "mirror": 1,
+  "plain": false,
+  "sign": 1,
+  "level": -1.5824215039623017,
+  "off": -6.061817714453355e-14,
+  "exact": null
+ },
+ {
+  "way": "+--",
+  "price": 6.0,
+  "mirror": 1,
+  "plain": false,
+  "sign": -1,
+  "level": -1.582421503962241,
+  "off": 6.306066779870889e-14,
+  "exact": null
+ },
+ {
+  "way": "+--",
+  "price": 6.0,
+  "mirror": -1,
+  "plain": false,
+  "sign": 1,
+  "level": -1.6031284302072515,
+  "off": 1.2212453270876722e-14,
+  "exact": null
+ },
+ {
+  "way": "+--",
+  "price": 6.0,
+  "mirror": -1,
+  "plain": false,
+  "sign": -1,
+  "level": -1.6031284302073519,
+  "off": -4.796163466380676e-14,
+  "exact": null
+ },
+ {
+  "way": "+--",
+  "price": 3.0,
+  "mirror": 1,
+  "plain": true,
+  "sign": 1,
+  "level": -2.91047465321786,
+  "off": -2.886579864025407e-14,
+  "exact": null
+ },
+ {
+  "way": "+--",
+  "price": 3.0,
+  "mirror": 1,
+  "plain": true,
+  "sign": -1,
+  "level": -2.9368022991557434,
+  "off": 2.1316282072803006e-14,
+  "exact": null
+ },
+ {
+  "way": "+--",
+  "price": 3.0,
+  "mirror": -1,
+  "plain": true,
+  "sign": 1,
+  "level": -2.821968500982217,
+  "off": 3.597122599785507e-14,
+  "exact": null
+ },
+ {
+  "way": "+--",
+  "price": 3.0,
+  "mirror": -1,
+  "plain": true,
+  "sign": -1,
+  "level": -2.821968500982266,
+  "off": -1.3322676295501878e-14,
+  "exact": null
+ },
+ {
+  "way": "+--",
+  "price": 6.0,
+  "mirror": 1,
+  "plain": true,
+  "sign": 1,
+  "level": -1.6017168104825932,
+  "off": 8.038014698286133e-14,
+  "exact": null
+ },
+ {
+  "way": "+--",
+  "price": 6.0,
+  "mirror": 1,
+  "plain": true,
+  "sign": -1,
+  "level": -1.6045394273220568,
+  "off": 1.4299672557172016e-13,
+  "exact": null
+ },
+ {
+  "way": "+--",
+  "price": 6.0,
+  "mirror": -1,
+  "plain": true,
+  "sign": 1,
+  "level": -1.5824215725620574,
+  "off": 5.329070518200751e-15,
+  "exact": null
+ },
+ {
+  "way": "+--",
+  "price": 6.0,
+  "mirror": -1,
+  "plain": true,
+  "sign": -1,
+  "level": -1.5824215725619766,
+  "off": 7.638334409421077e-14,
+  "exact": null
+ },
+ {
+  "way": "+-+",
+  "price": 3.0,
+  "mirror": 1,
+  "plain": false,
+  "sign": 1,
+  "level": -3.103776423168383,
+  "off": 1.1102230246251565e-14,
+  "exact": null
+ },
+ {
+  "way": "+-+",
+  "price": 3.0,
+  "mirror": 1,
+  "plain": false,
+  "sign": -1,
+  "level": -3.1037764231683864,
+  "off": 5.329070518200751e-15,
+  "exact": null
+ },
+ {
+  "way": "+-+",
+  "price": 3.0,
+  "mirror": -1,
+  "plain": false,
+  "sign": 1,
+  "level": -3.050485544083638,
+  "off": -2.4868995751603507e-14,
+  "exact": null
+ },
+ {
+  "way": "+-+",
+  "price": 3.0,
+  "mirror": -1,
+  "plain": false,
+  "sign": -1,
+  "level": -3.0504855440836027,
+  "off": -4.796163466380676e-14,
+  "exact": null
+ },
+ {
+  "way": "+-+",
+  "price": 6.0,
+  "mirror": 1,
+  "plain": false,
+  "sign": 1,
+  "level": -1.6355936136197387,
+  "off": 1.7985612998927536e-14,
+  "exact": null
+ },
+ {
+  "way": "+-+",
+  "price": 6.0,
+  "mirror": 1,
+  "plain": false,
+  "sign": -1,
+  "level": -1.6355936136197524,
+  "off": -4.9960036108132044e-14,
+  "exact": null
+ },
+ {
+  "way": "+-+",
+  "price": 6.0,
+  "mirror": -1,
+  "plain": false,
+  "sign": 1,
+  "level": -1.6274386067758169,
+  "off": -7.105427357601002e-15,
+  "exact": null
+ },
+ {
+  "way": "+-+",
+  "price": 6.0,
+  "mirror": -1,
+  "plain": false,
+  "sign": -1,
+  "level": -1.6274386067758768,
+  "off": -5.773159728050814e-14,
+  "exact": null
+ },
+ {
+  "way": "+-+",
+  "price": 3.0,
+  "mirror": 1,
+  "plain": true,
+  "sign": 1,
+  "level": -3.032935951668426,
+  "off": -7.549516567451064e-15,
+  "exact": null
+ },
+ {
+  "way": "+-+",
+  "price": 3.0,
+  "mirror": 1,
+  "plain": true,
+  "sign": -1,
+  "level": -3.067816598844759,
+  "off": -2.5757174171303632e-14,
+  "exact": null
+ },
+ {
+  "way": "+-+",
+  "price": 3.0,
+  "mirror": -1,
+  "plain": true,
+  "sign": 1,
+  "level": -3.1036715636529664,
+  "off": -5.773159728050814e-15,
+  "exact": null
+ },
+ {
+  "way": "+-+",
+  "price": 3.0,
+  "mirror": -1,
+  "plain": true,
+  "sign": -1,
+  "level": -3.103671563652953,
+  "off": -3.241851231905457e-14,
+  "exact": null
+ },
+ {
+  "way": "+-+",
+  "price": 6.0,
+  "mirror": 1,
+  "plain": true,
+  "sign": 1,
+  "level": -1.6258721008555184,
+  "off": -1.1235457009206584e-13,
+  "exact": null
+ },
+ {
+  "way": "+-+",
+  "price": 6.0,
+  "mirror": 1,
+  "plain": true,
+  "sign": -1,
+  "level": -1.629004198649254,
+  "off": -7.216449660063518e-14,
+  "exact": null
+ },
+ {
+  "way": "+-+",
+  "price": 6.0,
+  "mirror": -1,
+  "plain": true,
+  "sign": 1,
+  "level": -1.6355931174166867,
+  "off": 3.4994229736184934e-13,
+  "exact": null
+ },
+ {
+  "way": "+-+",
+  "price": 6.0,
+  "mirror": -1,
+  "plain": true,
+  "sign": -1,
+  "level": -1.635593117416805,
+  "off": -1.0103029524088925e-13,
+  "exact": null
+ }
+]

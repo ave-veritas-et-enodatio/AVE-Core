@@ -1,0 +1,70 @@
+Q2464 MISSES: a costly electron, one five-sided wall. With the quarter the formula stands, off by at most 7.1e-15. Without it I had said that all four ways win the same. They don't: the two ways with a plus between corners win 5/4 |3 gold t - gold^3 t^3|, off by 1.8e-15; {'step 0.25': (1.4342, 'for', 1.5996), 'step 0.75': (2.3169, 'for', 6.7846), 'step 1.5': (8.7695, 'for', 26.9724)}
+Q2465 HOLDS: one five-sided wall at price 3 brings the flip rule -0.0592 pairs, 105 J, the ways with a plus {'+-- +1': -0.00225, '+-- -1': -0.0031, '+-+ +1': -0.00071, '+-+ -1': -3e-05}
+   what one flat, even wall brings by its number of sides, pairs, each at its best ring sign:
+      price 3, (---): {3: -0.20136, 4: -0.11769, 5: -0.05923, 6: -0.0311}
+      price 3, (+-+): {3: -0.02271, 4: -0.10677, 5: -0.00071, 6: -0.00903}
+      price 3, (+-+), positrons with the other sign: {3: -0.01378, 4: -0.00582, 5: -3e-05, 6: -0.0064}
+      price 3, (+-+), no quarter: {3: -0.17347, 4: -0.00582, 5: -0.0174, 6: -0.0064}
+      price 3, (+-+), positrons with the other sign, no quarter: {3: -0.00953, 4: -0.10677, 5: -0.0006, 6: -0.00903}
+      price 3, (--+): {3: -0.18701, 4: -0.07882, 5: -0.03546, 6: -0.01487}
+      price 3, (+--): {3: -0.02997, 4: -0.06284, 5: -0.00225, 6: -0.00449}
+      price 3, (+--), positrons with the other sign: {3: -0.03959, 4: 0.00508, 5: -0.0031, 6: -0.0038}
+      price 6, (---): {3: -0.05897, 4: -0.01826, 5: -0.00479, 6: -0.0013}
+      price 6, (+-+): {3: -0.00095, 4: -0.01808, 5: -0.0, 6: -0.00046}
+      price 6, (+-+), positrons with the other sign: {3: -0.00064, 4: -0.00034, 5: -0.0, 6: -0.00039}
+      price 6, (+-+), no quarter: {3: -0.05566, 4: -0.00034, 5: -0.00158, 6: -0.00039}
+      price 6, (+-+), positrons with the other sign, no quarter: {3: -0.00027, 4: -0.01808, 5: -0.0, 6: -0.00046}
+      price 6, (--+): {3: -0.05651, 4: -0.01645, 5: -0.00406, 6: -0.00104}
+      price 6, (+--): {3: -0.00157, 4: -0.01518, 5: -1e-05, 6: -0.00037}
+      price 6, (+--), positrons with the other sign: {3: -0.00172, 4: -9e-05, 5: -1e-05, 6: -0.00035}
+   the ring of six on the net of four ports, bent like a chair, two of them for each corner, price and positrons: {'3 +1': -0.00052, '3 -1': -0.00661, '6 +1': -5e-05, '6 -1': -0.00037}
+      its end by the last three steps: -1.1119, higher by 0.2095, 371 J; the same for the flip rule -1.3273 for -1.3214; the closed walls bring -0.0000 and -0.0723
+   five-sided walls only, price 3, (+-+), positrons with the other sign: up to 1, 2, ... seams, then with the closed wall [-1.2982, -1.051, -1.1348, -1.102, -1.1161, -1.1162]; the flip rule exact -1.3214, from the same pieces -1.3274; higher by 0.2052, 363 J
+      its end by the last three steps: -0.6311, higher by 0.0300, 53 J; the same for the flip rule -0.6615 for -0.6612; the closed walls bring -0.0000 and -0.0058
+   five-sided walls only, price 6, (+-+), positrons with the other sign: up to 1, 2, ... seams, then with the closed wall [-0.6621, -0.6283, -0.6314, -0.6311, -0.6311, -0.6311]; the flip rule exact -0.6612, from the same pieces -0.6615; higher by 0.0300, 53 J
+      its end by the last three steps: -1.0836, higher by 0.2378, 421 J; the same for the flip rule -1.3273 for -1.3214; the closed walls bring -0.0007 and -0.0723
+   five-sided walls only, price 3, (+-+), positrons with the other sign, no quarter: up to 1, 2, ... seams, then with the closed wall [-1.3651, -0.945, -1.1608, -1.0323, -1.1157, -1.1164]; the flip rule exact -1.3214, from the same pieces -1.3274; higher by 0.2050, 363 J
+      its end by the last three steps: -0.6237, higher by 0.0374, 66 J; the same for the flip rule -0.6615 for -0.6612; the closed walls bring -0.0000 and -0.0058
+   five-sided walls only, price 6, (+-+), positrons with the other sign, no quarter: up to 1, 2, ... seams, then with the closed wall [-0.672, -0.6167, -0.625, -0.6235, -0.6238, -0.6238]; the flip rule exact -0.6612, from the same pieces -0.6615; higher by 0.0374, 66 J
+      its end by the last three steps: -1.0837, higher by 0.2376, 420 J; the same for the flip rule -1.3273 for -1.3214; the closed walls bring -0.0009 and -0.0723
+   five-sided walls only, price 3, (+-+): up to 1, 2, ... seams, then with the closed wall [-1.3651, -0.945, -1.1608, -1.0323, -1.1157, -1.1165]; the flip rule exact -1.3214, from the same pieces -1.3274; higher by 0.2049, 362 J
+      its end by the last three steps: -0.6237, higher by 0.0374, 66 J; the same for the flip rule -0.6615 for -0.6612; the closed walls bring -0.0000 and -0.0058
+   five-sided walls only, price 6, (+-+): up to 1, 2, ... seams, then with the closed wall [-0.672, -0.6167, -0.625, -0.6235, -0.6238, -0.6238]; the flip rule exact -0.6612, from the same pieces -0.6615; higher by 0.0374, 66 J
+      its end by the last three steps: -1.1327, higher by 0.1887, 334 J; the same for the flip rule -1.3273 for -1.3214; the closed walls bring -0.0208 and -0.0723
+   five-sided walls only, price 3, (+-+), no quarter: up to 1, 2, ... seams, then with the closed wall [-1.2982, -1.051, -1.1348, -1.102, -1.1161, -1.137]; the flip rule exact -1.3214, from the same pieces -1.3274; higher by 0.1844, 326 J
+      its end by the last three steps: -0.6330, higher by 0.0282, 50 J; the same for the flip rule -0.6615 for -0.6612; the closed walls bring -0.0019 and -0.0058
+   five-sided walls only, price 6, (+-+), no quarter: up to 1, 2, ... seams, then with the closed wall [-0.6621, -0.6283, -0.6314, -0.6311, -0.6311, -0.633]; the flip rule exact -0.6612, from the same pieces -0.6615; higher by 0.0282, 50 J
+      its end by the last three steps: -0.9653, higher by 0.3561, 630 J; the same for the flip rule -1.3273 for -1.3214; the closed walls bring -0.0037 and -0.0723
+   five-sided walls only, price 3, (+--), positrons with the other sign: up to 1, 2, ... seams, then with the closed wall [-1.373, -0.6529, -1.2584, -0.676, -0.6797]; the flip rule exact -1.3214, from the same pieces -1.3272; higher by 0.6417, 1135 J
+      its end by the last three steps: -0.5940, higher by 0.0672, 119 J; the same for the flip rule -0.6615 for -0.6612; the closed walls bring -0.0000 and -0.0058
+   five-sided walls only, price 6, (+--), positrons with the other sign: up to 1, 2, ... seams, then with the closed wall [-0.6722, -0.5741, -0.6003, -0.592, -0.592]; the flip rule exact -0.6612, from the same pieces -0.6615; higher by 0.0691, 122 J
+      its end by the last three steps: -0.9462, higher by 0.3752, 664 J; the same for the flip rule -1.3273 for -1.3214; the closed walls bring -0.0027 and -0.0723
+   five-sided walls only, price 3, (+--), positrons with the other sign, no quarter: up to 1, 2, ... seams, then with the closed wall [-1.2982, -0.7017, -1.1562, -0.7564, -0.7592]; the flip rule exact -1.3214, from the same pieces -1.3272; higher by 0.5622, 994 J
+      its end by the last three steps: -0.5880, higher by 0.0732, 129 J; the same for the flip rule -0.6615 for -0.6612; the closed walls bring -0.0000 and -0.0058
+   five-sided walls only, price 6, (+--), positrons with the other sign, no quarter: up to 1, 2, ... seams, then with the closed wall [-0.6621, -0.5696, -0.5937, -0.5862, -0.5862]; the flip rule exact -0.6612, from the same pieces -0.6615; higher by 0.0750, 133 J
+      its end by the last three steps: -0.9462, higher by 0.3752, 664 J; the same for the flip rule -1.3273 for -1.3214; the closed walls bring -0.0027 and -0.0723
+   five-sided walls only, price 3, (+--): up to 1, 2, ... seams, then with the closed wall [-1.2982, -0.7017, -1.1562, -0.7564, -0.7591]; the flip rule exact -1.3214, from the same pieces -1.3272; higher by 0.5622, 995 J
+      its end by the last three steps: -0.5880, higher by 0.0732, 129 J; the same for the flip rule -0.6615 for -0.6612; the closed walls bring -0.0000 and -0.0058
+   five-sided walls only, price 6, (+--): up to 1, 2, ... seams, then with the closed wall [-0.6621, -0.5696, -0.5937, -0.5862, -0.5862]; the flip rule exact -0.6612, from the same pieces -0.6615; higher by 0.0750, 133 J
+      its end by the last three steps: -0.9810, higher by 0.3404, 602 J; the same for the flip rule -1.3273 for -1.3214; the closed walls bring -0.0195 and -0.0723
+   five-sided walls only, price 3, (+--), no quarter: up to 1, 2, ... seams, then with the closed wall [-1.373, -0.6529, -1.2584, -0.676, -0.6955]; the flip rule exact -1.3214, from the same pieces -1.3272; higher by 0.6259, 1107 J
+      its end by the last three steps: -0.5957, higher by 0.0655, 116 J; the same for the flip rule -0.6615 for -0.6612; the closed walls bring -0.0017 and -0.0058
+   five-sided walls only, price 6, (+--), no quarter: up to 1, 2, ... seams, then with the closed wall [-0.6722, -0.5741, -0.6003, -0.592, -0.5937]; the flip rule exact -0.6612, from the same pieces -0.6615; higher by 0.0674, 119 J
+      its end by the last three steps: -1.0080, higher by 0.3134, 554 J; the same for the flip rule -1.3273 for -1.3214; the closed walls bring -0.0009 and -0.0723
+   five-sided walls only, price 3, (--+), positrons with the other sign: up to 1, 2, ... seams, then with the closed wall [-1.2982, -0.8422, -1.1269, -0.9202, -0.921]; the flip rule exact -1.3214, from the same pieces -1.3272; higher by 0.4003, 708 J
+      its end by the last three steps: -0.6051, higher by 0.0561, 99 J; the same for the flip rule -0.6615 for -0.6612; the closed walls bring -0.0000 and -0.0058
+   five-sided walls only, price 6, (--+), positrons with the other sign: up to 1, 2, ... seams, then with the closed wall [-0.6621, -0.594, -0.6078, -0.6044, -0.6044]; the flip rule exact -0.6612, from the same pieces -0.6615; higher by 0.0567, 100 J
+      its end by the last three steps: -1.0717, higher by 0.2497, 442 J; the same for the flip rule -1.3273 for -1.3214; the closed walls bring -0.0431 and -0.0723
+   five-sided walls only, price 3, (--+): up to 1, 2, ... seams, then with the closed wall [-1.3651, -0.8239, -1.1839, -0.9109, -0.954]; the flip rule exact -1.3214, from the same pieces -1.3272; higher by 0.3674, 650 J
+      its end by the last three steps: -0.6165, higher by 0.0447, 79 J; the same for the flip rule -0.6615 for -0.6612; the closed walls bring -0.0049 and -0.0058
+   five-sided walls only, price 6, (--+): up to 1, 2, ... seams, then with the closed wall [-0.672, -0.5998, -0.6144, -0.6109, -0.6158]; the flip rule exact -0.6612, from the same pieces -0.6615; higher by 0.0453, 80 J
+Q2466 HOLDS: it decides: endless foam with five-sided walls only, the next one lies higher by {3.0: (np.float64(0.2049), '(+-+)'), 6.0: (np.float64(0.03), '(+-+), positrons with the other sign')}
+Q2467 MISSES: against 0.210 on Kelvin's foam
+Q2468 HOLDS: but it tests nothing new. This voxel closed on itself is the same small net as the smallest whole foam: flip rule -1.3407 ; eight levels of (+-+) worked again lie within 3e-15 of the stored ones of Q2413, which are {'(+-+), positrons with the other sign': (-1.1285, 64), '(+-+)': (-1.0954, 64), '(+--), positrons with the other sign': (-0.9763, 64), '(+--)': (-0.9551, 64), '(--+), positrons with the other sign': (-1.0322, 64), '(--+)': (-1.0717, 64)}
+Q2469 HOLDS: it decides: no quarter, the same foam, higher by {3.0: (np.float64(0.1844), '(+-+), no quarter'), 6.0: (np.float64(0.0282), '(+-+), no quarter')}
+   Weaire and Phelan's foam, price 3, (+-+), positrons with the other sign: up to 1, 2, 3, 4 seams, then with the closed five-sided walls [-1.2982, -1.0509, -1.1348, -1.1019, -1.102]; the flip rule exact -1.3145, from the same pieces -1.3162; higher by 0.2125, 376 J; its end by the last three steps -1.1112, higher by 359 J
+   Weaire and Phelan's foam, price 6, (+-+), positrons with the other sign: up to 1, 2, 3, 4 seams, then with the closed five-sided walls [-0.6621, -0.6283, -0.6314, -0.6311, -0.6311]; the flip rule exact -0.6605, from the same pieces -0.6606; higher by 0.0294, 52 J; its end by the last three steps -0.6311, higher by 52 J
+   Weaire and Phelan's foam, price 3, (+-+): up to 1, 2, 3, 4 seams, then with the closed five-sided walls [-1.3651, -0.9452, -1.161, -1.0325, -1.0332]; the flip rule exact -1.3145, from the same pieces -1.3162; higher by 0.2812, 497 J; its end by the last three steps -1.0812, higher by 413 J
+   Weaire and Phelan's foam, price 6, (+-+): up to 1, 2, 3, 4 seams, then with the closed five-sided walls [-0.672, -0.6168, -0.625, -0.6235, -0.6235]; the flip rule exact -0.6605, from the same pieces -0.6606; higher by 0.0369, 65 J; its end by the last three steps -0.6238, higher by 65 J
+Q2470 HOLDS: Weaire and Phelan's foam, price 3: higher by {'positrons -1': np.float64(0.2125), 'positrons +1': np.float64(0.2812)}
+   the flip rule, exact: five-sided walls only, spins not carried straight, Weaire and Phelan's foam on three grids: {(3.0, -1): (-1.20266, -1.20251, [-1.20406, -1.20306, -1.20305]), (3.0, 1): (-1.32139, -1.30966, [-1.32126, -1.31473, -1.31445]), (6.0, -1): (-0.64659, -0.64659, [-0.6467, -0.64663, -0.64663]), (6.0, 1): (-0.66117, -0.66034, [-0.66109, -0.66047, -0.66047])}

@@ -73,10 +73,10 @@ Q2408 HOLDS: it decides, a crossing counts nothing beside the gate, smallest who
 Q2409 HOLDS: uneven seams, crossings count nothing, draw, lowest pattern, all minus, all plus: {0: ((0, 1, 2, 3), -1.4007, -1.4612), 1: ((0, 1, 2, 3), -1.3557, -1.4349), 2: ((0, 1, 2, 3), -1.1588, -1.2258)}
 Q2410 HOLDS: even rings only, quarter cycles and none: {0: -1.5719, 1: -1.353, 2: -1.2722, 3: -1.3204, 4: -1.493} {0: -1.5719, 4: -1.493}
    crossings count nothing, four corners: {0: -0.9873, 4: -1.0616} ; positrons with the other sign: {0: -0.985, 4: -0.9454}
-   kelvin, price 3: (+-+), squares -, up to 1, 2, ... seams [-1.3651, -0.9447, -1.1612, -1.0868, -1.1207]; exclusion -1.3303, by the same pieces [-1.302, -1.207]; higher by 0.2096, the last pieces bring 0.0339
-   kelvin, price 6: (+-+), squares -, up to 1, 2, ... seams [-0.672, -0.6167, -0.625, -0.6326, -0.6198]; exclusion -0.6652, by the same pieces [-0.6643, -0.6469]; higher by 0.0454, the last pieces bring 0.0127
-   ports, price 3: (+-+), squares +, up to 1, 2, ... seams [-1.3651, -0.945, -1.1608, -1.0323, -1.1162]; exclusion -1.2901, by the same pieces [-1.2552]; higher by 0.1739, the last pieces bring 0.0839
-   ports, price 6: (+-+), squares +, up to 1, 2, ... seams [-0.672, -0.6167, -0.625, -0.6235, -0.6114]; exclusion -0.6572, by the same pieces [-0.6556]; higher by 0.0458, the last pieces bring 0.0121
+   kelvin, price 3: (+-+), squares -, up to 1, 2, ... seams [-1.3651, -0.9447, -1.1612, -1.0868, -1.1223]; exclusion -1.3303, by the same pieces [-1.302, -1.207]; higher by 0.2080, the last pieces bring 0.0355
+   kelvin, price 6: (+-+), squares -, up to 1, 2, ... seams [-0.672, -0.6167, -0.625, -0.6326, -0.63]; exclusion -0.6652, by the same pieces [-0.6643, -0.6469]; higher by 0.0353, the last pieces bring 0.0026
+   ports, price 3: (+-+), squares +, up to 1, 2, ... seams [-1.3651, -0.945, -1.1608, -1.0323, -1.1165]; exclusion -1.2901, by the same pieces [-1.2552]; higher by 0.1736, the last pieces bring 0.0842
+   ports, price 6: (+-+), squares +, up to 1, 2, ... seams [-0.672, -0.6167, -0.625, -0.6235, -0.6238]; exclusion -0.6572, by the same pieces [-0.6556]; higher by 0.0334, the last pieces bring 0.0003
    kelvin, price 3: (--+), squares +, up to 1, 2, ... seams [-1.3651, -0.8239, -1.184, -0.9541]; exclusion -1.3303, by the same pieces [-1.3137, -1.1942]; higher by 0.3761, the last pieces bring 0.2298
    kelvin, price 6: (--+), squares +, up to 1, 2, ... seams [-0.672, -0.5998, -0.6144, -0.6192]; exclusion -0.6652, by the same pieces [-0.6648, -0.6465]; higher by 0.0461, the last pieces bring 0.0048
    kelvin, price 3: (+--), squares -, up to 1, 2, ... seams [-1.2982, -0.7016, -1.1562, -0.7934]; exclusion -1.3303, by the same pieces [-1.3137, -1.1942]; higher by 0.5369, the last pieces bring 0.3628
@@ -85,10 +85,10 @@ Q2410 HOLDS: even rings only, quarter cycles and none: {0: -1.5719, 1: -1.353, 2
    ports, price 6: (--+), squares +, up to 1, 2, ... seams [-0.672, -0.5998, -0.6144, -0.6109]; exclusion -0.6572, by the same pieces [-0.6556]; higher by 0.0463, the last pieces bring 0.0035
    ports, price 3: (+--), squares +, up to 1, 2, ... seams [-1.2982, -0.7017, -1.1562, -0.7564]; exclusion -1.2901, by the same pieces [-1.2549]; higher by 0.5337, the last pieces bring 0.3998
    ports, price 6: (+--), squares +, up to 1, 2, ... seams [-0.6621, -0.5696, -0.5937, -0.5862]; exclusion -0.6572, by the same pieces [-0.6556]; higher by 0.0710, the last pieces bring 0.0075
-   kelvin, price 3: (+-+), positrons with the other sign, squares -, up to 1, 2, ... seams [-1.2982, -1.051, -1.1348, -1.1052, -1.115]; exclusion -1.3303, by the same pieces [-1.302, -1.207]; higher by 0.2153, the last pieces bring 0.0098
-   kelvin, price 6: (+-+), positrons with the other sign, squares +, up to 1, 2, ... seams [-0.6621, -0.6283, -0.6314, -0.6313, -0.6221]; exclusion -0.6652, by the same pieces [-0.6643, -0.6469]; higher by 0.0432, the last pieces bring 0.0092
-   ports, price 3: (+-+), positrons with the other sign, squares +, up to 1, 2, ... seams [-1.2982, -1.051, -1.1348, -1.102, -1.1156]; exclusion -1.2901, by the same pieces [-1.2552]; higher by 0.1746, the last pieces bring 0.0135
-   ports, price 6: (+-+), positrons with the other sign, squares +, up to 1, 2, ... seams [-0.6621, -0.6283, -0.6314, -0.6311, -0.6195]; exclusion -0.6572, by the same pieces [-0.6556]; higher by 0.0376, the last pieces bring 0.0115
+   kelvin, price 3: (+-+), positrons with the other sign, squares -, up to 1, 2, ... seams [-1.2982, -1.051, -1.1348, -1.1052, -1.1165]; exclusion -1.3303, by the same pieces [-1.302, -1.207]; higher by 0.2137, the last pieces bring 0.0113
+   kelvin, price 6: (+-+), positrons with the other sign, squares +, up to 1, 2, ... seams [-0.6621, -0.6283, -0.6314, -0.6313, -0.6313]; exclusion -0.6652, by the same pieces [-0.6643, -0.6469]; higher by 0.0340, the last pieces bring 0.0000
+   ports, price 3: (+-+), positrons with the other sign, squares +, up to 1, 2, ... seams [-1.2982, -1.051, -1.1348, -1.102, -1.1161]; exclusion -1.2901, by the same pieces [-1.2552]; higher by 0.1741, the last pieces bring 0.0140
+   ports, price 6: (+-+), positrons with the other sign, squares +, up to 1, 2, ... seams [-0.6621, -0.6283, -0.6314, -0.6311, -0.6311]; exclusion -0.6572, by the same pieces [-0.6556]; higher by 0.0260, the last pieces bring 0.0000
 Q2411 HOLDS: it decides: the endless Kelvin foam, a light electron
 Q2412 HOLDS: the same, twice the price
 Q2413 HOLDS: smallest whole foam, exclusion -1.3407, lowest of so many sets of ring signs: {'--+': (-1.0717, 64), '+--': (-0.9551, 64), '+-+': (-1.0954, 64)}

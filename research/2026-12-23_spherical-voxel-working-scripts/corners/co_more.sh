@@ -54,7 +54,7 @@ $(for f in "" " plain" " other"; do echo "co_signs.py eight four .75 3$f"; done)
 co_signs.py eight ports4 .75 3
 co_signs.py turned four
 co_signs.py turned ports4
-$(for f in "" " other"; do for w in --+ +-- +-+; do echo "co_signs.py ends whole $w 0 1$f"; done; for k in 0 1 2; do echo "co_signs.py pieces kelvin +-+ 5 $k 3 3 6$f"; done; echo "co_signs.py pieces ports +-+ 5 0 1 3 6$f"; done)
+$(for f in "" " other"; do for w in --+ +-- +-+; do echo "co_signs.py ends whole $w 0 1$f"; done; for k in 0 1 2; do for n in kelvin ports; do echo "co_signs.py pieces $n +-+ 5 $k 3 3 6$f"; done; done; done)
 $(for n in kelvin ports; do for w in --+ +--; do echo "co_signs.py pieces $n $w 4 0 1 3 6"; done; done)
 co_signs.py ends kelvin +-+ 0 2
 co_signs.py ends kelvin +-+ 1 2

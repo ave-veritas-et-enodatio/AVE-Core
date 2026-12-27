@@ -813,8 +813,14 @@ def five():
     for x in (3., 6.):
         for way, m, q in (("---", 1, False), ("+-+", 1, False), ("+-+", -1, False), ("+-+", 1, True), ("+-+", -1, True), ("--+", 1, False), ("+--", 1, False), ("+--", -1, False)):
             print(f"      price {x:g}, {words(way, m < 0, q)}:", {n: round(best[n, x, way, m, q], 5) for n in (3, 4, 5, 6) if (n, x, way, m, q) in best})
+    print("   the ring of six on the net of four ports, bent like a chair, two of them for each corner, price and positrons:", {f"{k[1]:g} {k[3]:+d}": round(v, 5) for k, v in best.items() if k[0] == "chair"})
     # the endless foam with five-sided walls only
     exact = {(r["price"], r["mirror"]): r for _, d in gather("five_exact_*.json") for r in d}
+    lies = {}                                           # the closed wall as it lies on the closed space; the runs over pieces have it drawn flat, which does not go with their open pieces
+    for _, d in gather("five_carried_*.json"):
+        for r in d:
+            k = r["way"], r["mirror"], r["plain"], f"{r['price']:g}"
+            lies[k] = min(lies.get(k, np.inf), r["level"])
     level = {}
     for _, d in gather("five_pieces_*.json"):
         for r in d:
@@ -831,6 +837,8 @@ def five():
             brings, total = {}, collections.defaultdict(lambda: np.zeros(3))
             for name, r in sorted(pieces.items(), key=lambda p: p[1]["seams"]):
                 own = np.array(r["energy"][x], float)
+                if r["seams"] == r["corners"]:
+                    own = np.array([lies.get(k, np.nan) for k in ((way, m, q, x), ("---", 1, False, x), ("---", -1, False, x))])
                 for part, many in r["smaller"]:
                     own = own - many * brings.get(tuple(part), np.full(3, np.nan))
                 brings[name] = own

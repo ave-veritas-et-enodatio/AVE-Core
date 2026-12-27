@@ -3,6 +3,8 @@
 Usage: co_five.py nets                                        the nets with five-sided walls: corners, seams, walls, angles
        co_five.py hand step ...                               an electron that costs much to make: what one five-sided wall brings at 1/x^4, against the formula (Q2464)
        co_five.py wall sides [=way] price ...                 one flat, even wall by itself, all ways (or one, like =pmp), both ring signs, with the quarter of a cycle and without (Q2465)
+       co_five.py wall 6 =way chair price ...                 the same for the ring of six on the net of four ports, which is bent like a chair (added after: the sums of section 9CX stop before it)
+       co_five.py carried price ...                           one five-sided wall as it lies on the closed space, seams at 109.47 degrees, spins carried along straight, all ways (added after)
        co_five.py exact price ...                             the flip rule on 120 voxels with twelve five-sided walls each, and on Weaire and Phelan's foam
        co_five.py pieces way most part of price ...           all connected pieces of the foam with five-sided walls only (Q2466, Q2467, Q2469)
        co_five.py real way 4 part of price ...                the same for Weaire and Phelan's foam as it stands, up to four seams and the closed five-sided walls (Q2470)
@@ -288,6 +290,11 @@ def flat(sides):
     return ring(np.c_[np.cos(a), np.sin(a), 0 * a])
 
 
+def chair():
+    a, b, c = np.array([(1, 1, 1), (1, -1, -1), (-1, 1, -1)])
+    return ring(np.cumsum([0 * a, a, -b, c, -a, b], 0))
+
+
 class Bare(Ends):
     """Two ends at two corners trade places with a plus, and a crossing counts no quarter of a cycle beside that. What is left looks alike whichever way a seam's
     arrow is drawn: turned about, the arrow gives a pair a minus, and so does the place of the electron at its other end."""
@@ -295,6 +302,29 @@ class Bare(Ends):
     def crossings(self, s, step, pair, mirror=1):
         amp = np.array([s[e] * (pair[e] * self.net.turn[e][k, l] * (1 if forward else -1) if name == "pair" else -step[e] * (mirror if name == "positron" else 1)) for _, _, e, name, forward, (k, l) in self.moves])
         amp = np.r_[amp, -amp].astype(self.kind)
+        half = sp.csr_matrix((amp[self.code], self.place, self.start), shape=(len(self.states),) * 2)
+        return half + half.getH().tocsr()
+
+
+class Carried(Ends):
+    """One five-sided wall of the closed space. Up and down are told apart along the wall's own middle line, so an end keeps its spin on the way round. The corners'
+    frames are carried along straight from the first one; each seam is turned by 180 less 109.47 degrees against the one before. After a round a frame has turned by what is
+    left to 360, 7.36 degrees. The seam at `last` has it: an end that crosses it forward gets half of it as a phase, up one way and down the other."""
+
+    def __init__(self, way, plain=False, last=4):
+        bend = np.arccos(1 / 3)
+        self.gap, self.last, self.plain = 2 * np.pi - 5 * bend, last, plain
+        at = bend * np.arange(5) + self.gap * (np.arange(5) > last) + self.gap / 2 * (np.arange(5) == last)
+        super().__init__(Net(5, [(k, (k + 1) % 5) for k in range(5)], list(np.c_[np.cos(at), np.sin(at), 0 * at])), way)
+
+    def crossings(self, s, step, pair, mirror=1):
+        plus, amp = self.way[0] == "+" and not self.plain, []
+        for one, _, e, name, forward, (k, l) in self.moves:
+            x = pair[e] * self.net.turn[e][k, l] * (1 if plus or forward else -1) if name == "pair" else -step[e] * (mirror if name == "positron" else 1)
+            if name != "pair" and e == self.last:
+                x = x * np.exp(-.5j * self.gap * (1 - 2 * (one % 2)))
+            amp.append(s[e] * (1j if plus else 1) * x)
+        amp = np.r_[amp, -np.array(amp)].astype(self.kind)
         half = sp.csr_matrix((amp[self.code], self.place, self.start), shape=(len(self.states),) * 2)
         return half + half.getH().tocsr()
 
@@ -319,7 +349,7 @@ def fifth(net, step, way, s, mirror=1, plain=False):
 
 
 if __name__ == "__main__":
-    words = [a for a in sys.argv[1:] if a not in ("plain", "other")]
+    words = [a for a in sys.argv[1:] if a not in ("plain", "other", "chair")]
     what, arg, mirror, plain = words[0], words[1:], -1 if "other" in sys.argv else 1, "plain" in sys.argv
     said = (", positrons step with the other sign" if mirror < 0 else "") + (", no quarter" if plain else "")
     name, rows = f"five_{'_'.join(sys.argv[1:])}.json".replace("+", "p").replace("---", "mmm").replace("--", "mm"), []
@@ -361,11 +391,12 @@ if __name__ == "__main__":
                 rows.append(dict(step=t, way=way, mirror=m, plain=bare, got=[x.real for x in got], imaginary=max(abs(x.imag) for x in got), told=told))
                 print(f"step {t:g}, ({way}), positrons {m:+d}{', no quarter' if bare else ''}: {got[0].real:.10f} and {got[1].real:.10f}; the formula {told:.10f}", flush=True)
     elif what == "wall":
-        sides, net = int(arg[0]), flat(int(arg[0]))
+        bent = "chair" in sys.argv
+        sides, net = int(arg[0]), chair() if bent else flat(int(arg[0]))
         step, pair, _ = even(net, .75)
         ways = [w for w in FAIR if len(arg) < 2 or "=" not in arg[1] or w == arg[1][1:].replace("p", "+").replace("m", "-")]
         for way, bare in itertools.product(ways, (False, True)):
-            if bare and way[0] == "-":
+            if bare and (way[0] == "-" or bent):
                 continue
             table, paths = table_of(net, way, bare), {}
             for x, m, s in itertools.product([float(a) for a in arg[1:] if "=" not in a], (1, -1), (1, -1)):
@@ -379,8 +410,23 @@ if __name__ == "__main__":
                         paths[k, x, m] = full - sum((k + 1 - j) * paths[j, x, m] for j in range(1, k))
                     open_ += sides * paths[k, x, m]
                 check = float(exclude(net, signs, step, pair, price, m)[0] * sides)
-                rows.append(dict(sides=sides, way=way, price=x, mirror=m, plain=bare, sign=s, level=level, open=open_, brings=level - open_, exclude=check))
-                print(f"{sides} sides, price {x:g}, ({way}), positrons {m:+d}{', no quarter' if bare else ''}, ring {s:+d}: level {level:.5f}, open pieces {open_:.5f}, the wall brings {level - open_:.5f}" + (f"; exact {check:.5f}" if way == "---" else ""), flush=True)
+                rows.append(dict(sides="chair" if bent else sides, way=way, price=x, mirror=m, plain=bare, sign=s, level=level, open=open_, brings=level - open_, exclude=check))
+                print(f"{sides} sides{', a chair' if bent else ''}, price {x:g}, ({way}), positrons {m:+d}{', no quarter' if bare else ''}, ring {s:+d}: level {level:.5f}, open pieces {open_:.5f}, the wall brings {level - open_:.5f}" + (f"; exact {check:.5f}" if way == "---" else ""), flush=True)
+            save(name, rows)
+    elif what == "carried":
+        foam = Foam()
+        w = foam.walls[0]                                   # the same wall out of the foam itself, for the flip rule
+        at = [foam.seams[e][0 if d > 0 else 1] for e, d in w]
+        for way, bare in itertools.product(FAIR, (False, True)):
+            if bare and way[0] == "-":
+                continue
+            table, again = Carried(way, bare), Carried(way, bare, last=1)
+            for x, m, s in itertools.product(map(float, arg), (1, -1), (1, -1)):
+                told = lambda t: t.energy(np.r_[1, 1, 1, 1, s], np.full(5, .75), np.ones(5), np.full(5, x), m) * 5
+                level = told(table)
+                own = free(5, [(at.index(foam.seams[e][0]), at.index(foam.seams[e][1]), foam.ways[e], foam.straight(foam.ways[e]), s if k == 0 else 1) for k, (e, _) in enumerate(w)], .75, x, m) * 5 if way == "---" else None
+                rows.append(dict(way=way, price=x, mirror=m, plain=bare, sign=s, level=level, off=level - told(again), exact=own))
+                print(f"on the closed space, price {x:g}, ({way}), positrons {m:+d}{', no quarter' if bare else ''}, ring {s:+d}: level {level:.6f}, frames cut at another seam {rows[-1]['off']:.0e}" + (f", out of the foam itself {own:.6f}" if own is not None else ""), flush=True)
             save(name, rows)
     elif what == "exact":
         foam = Foam()
