@@ -87,3 +87,15 @@ $$g\left(\frac{T}{4J}\right)^2>\frac{\kappa}2,\qquad\text{that is}\qquad J<J_*=\
 - **Q2818.** A corner among plain ones: on the net of four ports one corner alone climbs from the first step, while all four together fall all the way.
 
 **What Q2817 and Q2818 are for.** If both hold, a plain body will do for a voxel that comes into a vacuum which is wound up already, and not for a vacuum that starts with plain corners everywhere.
+
+## 8. Added at 14:55Z, one more line
+
+**Seen since.** Q2817 and Q2818 hold on the net of four ports. Among corners of the right sort a new one's level falls *in a straight line* from the first degree, by $s=0.56$ pairs for each radian, and by 1.11 pairs in all. Among plain ones a lone corner climbs, by 0.54 pairs in all, *also when the rings of footprints may settle on their best signs* (tried for all 32 ways; the 0.51 in section 7 was with the signs held). There, half a unit stood at the corner in each case.
+
+**By hand, for a plain body among right corners.** Its share of half units is $(T/4)^2/(J-s\varphi)^2$, so the flicker pulls with $s$ times that, and the ports push back with $\kappa\varphi$. The two never balance, and it runs away, if
+
+$$J^3<\frac{27}4\,\frac{s^2}{\kappa}\Bigl(\frac T4\Bigr)^2,$$
+
+which is $J<0.40$ pairs at $T=0.05$, $\kappa=0.005$.
+
+- **Q2819, it decides.** The net of four ports, one kind in full, corners 1 to 3 of the right sort, *a plain body on its ties at corner 0,* every port turned by 2 degrees about an axis by lot, $T=0.05$, $\kappa=0.005$: it runs down to half a unit (at least 97 in 100, every two ports at least 170 degrees apart, no climb above 0.002 pairs) for $J=0.1,\ 0.2$ and 0.3 pairs, and stays plain for 0.5.
