@@ -1,0 +1,102 @@
+{
+ "Q1463": {
+  "holds": true,
+  "why": "light 0.0220 to 0.0304, plain 0.0337 to 0.0419, 60 foams"
+ },
+ "Q1464": {
+  "holds": true,
+  "why": "0.39 in the mean, 0.33 to 0.45 by foam"
+ },
+ "Q1465": {
+  "holds": false,
+  "why": "plain 0.37, light 3.23, electron 0.056 to 0.086"
+ },
+ "Q1466": {
+  "holds": true,
+  "why": "light 3.23, plain 0.37, electron 0.086 at most"
+ },
+ "Q1467": {
+  "holds": false,
+  "why": "slowing goes from 0.0266 to 0.0408: more, not less"
+ },
+ "Q1468": {
+  "holds": true,
+  "why": "gravity 12.2 and 207; ray 0.34 to 2.55"
+ },
+ "Q1469": {
+  "holds": true,
+  "why": "1 in 94 to 728 at 12, 1 in 26782 to 208058 at 206; a proton 1e+06 times closer"
+ },
+ "Q1470": {
+  "holds": false,
+  "why": "falling into a pair leaves 1.5e-31 m, but splitting into three 8.1e-33 m"
+ },
+ "Q1471": {
+  "holds": true,
+  "why": "an electron may be faster than light by 2.5e-20 at most, light than an electron by 5.6e-20 (section 2 of the test note)"
+ },
+ "Q2553": {
+  "holds": true,
+  "why": "light 2e-07 at the most from wave number 0.01, plain 5e-06"
+ },
+ "Q2554": {
+  "holds": false,
+  "why": "least change in energy -0.216 at 0.9 and -0.075 at 3; counted alike -14 and -4, no steady mean"
+ },
+ "Q2555": {
+  "holds": false,
+  "why": "under nought both ways; best rule -0.125 (near reach) or +0.0064 (wide)"
+ },
+ "Q2556": {
+  "holds": false,
+  "why": "Kelvin's foam: held 0.91, handed on 2.58 to 3.26"
+ },
+ "Q2557": {
+  "holds": false,
+  "why": "-0.0024 at 0.9, 0.0084 at 1.5, 0.0190 at 3"
+ },
+ "Q2558": {
+  "holds": false,
+  "why": "the least change is past nought by itself; beside the best rule of wide reach 0.06 of it is enough (0 to 0.25)"
+ },
+ "Q2559": {
+  "holds": true,
+  "why": "iron 0.34 to 2.55, 5.1 one error lower, proton 0.0026"
+ },
+ "Q2560": {
+  "holds": true,
+  "why": "4.5 to 34, 67 one error lower"
+ },
+ "Q2561": {
+  "holds": true,
+  "why": "iron 3.4 to 26, proton 0.026"
+ },
+ "Q2562": {
+  "holds": true,
+  "why": "12.2, 56.4, 206.5"
+ },
+ "Q2563": {
+  "holds": false,
+  "why": "so where light falls behind (lead 34, iron 2.6); where it runs ahead iron leaves up to 16 to 28"
+ },
+ "Q2564": {
+  "holds": true,
+  "why": "1 in 94, 1994, 26782 of the slowing at rest; of the least found a quarter of that"
+ },
+ "Q2565": {
+  "holds": true,
+  "why": "443 for a proton, 29658 for iron"
+ },
+ "Q2566": {
+  "holds": true,
+  "why": "499; the ray itself leaves 20 to 56 if iron"
+ },
+ "Q2567": {
+  "holds": true,
+  "why": "9889 to 26873"
+ },
+ "Q2568": {
+  "holds": false,
+  "why": "0.47 to 0.78 of it is left after a metre, 0.19 to 0.46 at the end of its way: the less it has the more slowly it sheds"
+ }
+}
