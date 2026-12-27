@@ -4,6 +4,7 @@ Without a word: section 9CW as first written. co_table.py more: the smallest who
 co_table.py twist: question 157i, first part, what a corner may cost that is wound up by a full turn (section 9CZ).
 co_table.py ground: question 157j, can a new corner come in without leaving a trace, and does it need a ground.
 co_table.py wind: question 157k, does the vacuum's flicker wind a corner up by itself.
+co_table.py five: question 157m, does the flip rule still win where walls have five sides (section 9MC).
 A line that is judged on less than its test note asks for says UNDECIDED and what is missing."""
 import collections
 import glob
@@ -786,6 +787,107 @@ def wind():
     print("   very many kinds, foam2, every port held at the same twist about its seam, degrees: level", dict(sorted(x.items())))
 
 
+def five():
+    """Q2464 to Q2470, question 157m."""
+    gold = (1 + 5 ** .5) / 2
+    sign = lambda f: "".join({"p": "+", "m": "-"}[c] for c in f)
+    words = lambda way, other, plain: f"({way})" + (", positrons with the other sign" if other else "") + (", no quarter" if plain else "")
+    # one wall that costs much
+    rows = [r for _, d in gather("five_hand_*.json") for r in d]
+    t = lambda r: 5 / 4 * (3 * gold * r["step"] + (gold ** 3 * r["step"] ** 3) * (-1 if r["plain"] else 1))
+    says = lambda r: abs(t(r)) if r["mirror"] == 1 and (r["way"][0] == "-" or r["plain"]) else 0.
+    off = {q: max(abs(max(map(abs, r["got"])) - says(r)) for r in rows if r["plain"] == q) for q in (False, True)}
+    verdict("Q2464", False if rows else None, "a costly electron, one five-sided wall. With the quarter the formula stands, off by at most", f"{off[False]:.1e}.",
+            "Without it I had said that all four ways win the same. They don't: the two ways with a plus between corners win 5/4 |3 gold t - gold^3 t^3|, off by", f"{off[True]:.1e};",
+            {f"step {r['step']:g}": (round(max(r["got"]), 4), "for", round(5 / 4 * (3 * gold * r["step"] + gold ** 3 * r["step"] ** 3), 4)) for r in rows if r["plain"] and r["mirror"] == 1 and r["way"] == "+-+"})
+    # one wall in full
+    wall = collections.defaultdict(dict)
+    for _, d in gather("five_wall_*.json"):
+        for r in d:
+            wall[r["sides"], r["price"], r["way"], r["mirror"], r["plain"]][r["sign"]] = r["brings"]
+    best = {k: min(v.values()) for k, v in wall.items()}
+    a, b = best.get((5, 3., "---", 1, False)), {k: v for k, v in best.items() if k[:2] == (5, 3.) and k[2][0] == "+" and not k[4]}
+    verdict("Q2465", None if a is None or len(b) < 4 else .03 <= -a <= .10 and all(abs(v) < .01 for v in b.values()), f"one five-sided wall at price 3 brings the flip rule {a:.4f} pairs, {-a * JOULE:.0f} J, the ways with a plus", {f"{k[2]} {k[3]:+d}": round(v, 5) for k, v in b.items()})
+    walls, ends = best, {}
+    print("   what one flat, even wall brings by its number of sides, pairs, each at its best ring sign:")
+    for x in (3., 6.):
+        for way, m, q in (("---", 1, False), ("+-+", 1, False), ("+-+", -1, False), ("+-+", 1, True), ("+-+", -1, True), ("--+", 1, False), ("+--", 1, False), ("+--", -1, False)):
+            print(f"      price {x:g}, {words(way, m < 0, q)}:", {n: round(best[n, x, way, m, q], 5) for n in (3, 4, 5, 6) if (n, x, way, m, q) in best})
+    # the endless foam with five-sided walls only
+    exact = {(r["price"], r["mirror"]): r for _, d in gather("five_exact_*.json") for r in d}
+    level = {}
+    for _, d in gather("five_pieces_*.json"):
+        for r in d:
+            level.setdefault((r["way"], r["mirror"], r["plain"]), {})[tuple(r["name"])] = r
+    for (way, m, q), pieces in level.items():           # on open pieces the quarter does the same as turning the sign of a positron's step: tried on all with up to four seams
+        twin = level.get((way, -m, False), {})
+        if q and len(twin) == 36:
+            most = max(abs(r["energy"][x][0] - twin[name]["energy"][x][0]) for name, r in pieces.items() if r["seams"] < r["corners"] for x in ("3", "6"))
+            assert most < 1e-9
+            pieces.update({name: r for name, r in twin.items() if name not in pieces})
+    lead = {}
+    for (way, m, q), pieces in sorted(level.items()):
+        for x in ("3", "6"):
+            brings, total = {}, collections.defaultdict(lambda: np.zeros(3))
+            for name, r in sorted(pieces.items(), key=lambda p: p[1]["seams"]):
+                own = np.array(r["energy"][x], float)
+                for part, many in r["smaller"]:
+                    own = own - many * brings.get(tuple(part), np.full(3, np.nan))
+                brings[name] = own
+                total[r["seams"] + (.5 if r["seams"] == r["corners"] else 0)] += r["many"] * own
+            keys = sorted(total)
+            run = np.cumsum([total[k] for k in keys], 0)
+            if len(pieces) not in (13, 36):
+                print(f"   {words(way, m < 0, q)}: only {len(pieces)} pieces are there")
+                continue
+            low = exact.get((float(x), 1), {}).get("five", np.nan)
+            lead[way, m, q, float(x), int(keys[-1])] = run[-1, 0] - low
+            tree = np.cumsum([total[k] for k in keys if k == int(k)], 0)
+            a, b = tree[-2] - tree[-3], tree[-1] - tree[-2]                                  # open pieces run to their end like a series whose steps shrink by the same share
+            end = tree[-1] - b * b / (b - a) + total[5.5]
+            ends["five", way, m, q, float(x)] = end[0] - low
+            print(f"      its end by the last three steps: {end[0]:.4f}, higher by {end[0] - low:.4f}, {(end[0] - low) * JOULE:.0f} J; the same for the flip rule {end[1]:.4f} for {low:.4f}; the closed walls bring {total[5.5][0]:.4f} and {total[5.5][1]:.4f}")
+            print(f"   five-sided walls only, price {x}, {words(way, m < 0, q)}: up to 1, 2, ... seams, then with the closed wall {np.round(run[:, 0], 4).tolist()}; the flip rule exact {low:.4f}, from the same pieces {run[-1, 1]:.4f}; higher by {run[-1, 0] - low:.4f}, {(run[-1, 0] - low) * JOULE:.0f} J")
+    best = lambda q, x: min((v, k) for k, v in lead.items() if k[2] == q and k[3] == x) if any(k[2] == q and k[3] == x for k in lead) else None
+    full = [k for k in level if not k[2]]
+    ok = None if len(full) < 6 or any(len(level.get(("+-+", m, False), {})) < 36 for m in (1, -1)) or None in (best(False, 3.), best(False, 6.)) else best(False, 3.)[0] >= .15 and best(False, 6.)[0] > 0
+    verdict("Q2466", ok, "it decides: endless foam with five-sided walls only, the next one lies higher by", {x: (round(best(False, x)[0], 4), words(best(False, x)[1][0], best(False, x)[1][1] < 0, False)) for x in (3., 6.) if best(False, x)})
+    verdict("Q2467", None if ok is None else best(False, 3.)[0] >= .210, "against 0.210 on Kelvin's foam")
+    # one voxel closed on itself
+    box = {(r["way"], r["mirror"]): d for _, d in gather("five_closed_*.json") for r in d[:1]}
+    known = {(d[0]["way"], -1 if name.endswith("_other.json") else 1): [r["level"] for r in d] for name, d in gather("signs_ends_whole_*.json")}
+    own = min((r["level"] for r in box.get(("---", 1), [])), default=None)
+    twin = [min(abs(r["level"] - x) for x in known[k]) for k, d in box.items() if k in known for r in d]
+    others = {words(w, m < 0, False): (round(min(v), 4), len(v)) for (w, m), v in sorted(known.items())}
+    verdict("Q2468", None if own is None or not twin or len(others) < 6 else min(v[0] for v in others.values()) - own >= .05, "but it tests nothing new. This voxel closed on itself is the same small net as the smallest whole foam: flip rule", own and round(own, 4),
+            "; eight levels of (+-+) worked again lie within", f"{max(twin, default=np.nan):.0e}", "of the stored ones of Q2413, which are", others)
+    ok = None if len([k for k in level if k[2]]) < 4 or any(len(level.get(("+-+", m, True), {})) < 36 for m in (1, -1)) or None in (best(True, 3.), best(True, 6.)) else best(True, 3.)[0] > 0 and best(True, 6.)[0] > 0
+    verdict("Q2469", ok, "it decides: no quarter, the same foam, higher by", {x: (round(best(True, x)[0], 4), words(best(True, x)[1][0], best(True, x)[1][1] < 0, True)) for x in (3., 6.) if best(True, x)})
+    real, wins = {}, {}
+    for _, d in gather("five_real_*.json"):
+        for r in d:
+            real.setdefault((r["way"], r["mirror"]), {})[tuple(r["name"])] = r
+    for (way, m), pieces in sorted(real.items()):
+        for x in ("3", "6") if len(pieces) == 131 else ():
+            brings, total = {}, collections.defaultdict(lambda: np.zeros(3))
+            for name, r in sorted(pieces.items(), key=lambda p: p[1]["seams"]):
+                own = np.array(r["energy"][x], float)
+                for part, many in r["smaller"]:
+                    own = own - many * brings[tuple(part)]
+                brings[name] = own
+                total[r["seams"]] += r["many"] * own
+            run, low = np.cumsum([total[k] for k in sorted(total)], 0), exact[float(x), 1]["weaire_phelan"][-1]
+            a, b = total[3], total[4]
+            end = run[-2] - b * b / (b - a) + total[5]
+            wins[float(x), m], ends["real", way, m, False, float(x)] = run[-1, 0] - low, end[0] - low
+            print(f"   Weaire and Phelan's foam, price {x}, {words(way, m < 0, False)}: up to 1, 2, 3, 4 seams, then with the closed five-sided walls {np.round(run[:, 0], 4).tolist()}; the flip rule exact {low:.4f}, from the same pieces {run[-1, 1]:.4f}; higher by {run[-1, 0] - low:.4f}, {(run[-1, 0] - low) * JOULE:.0f} J; its end by the last three steps {end[0]:.4f}, higher by {(end[0] - low) * JOULE:.0f} J")
+    verdict("Q2470", None if len(wins) < 4 else min(wins[3., m] for m in (1, -1)) >= .15 and abs(exact[3., 1]["weaire_phelan"][-1] - exact[3., 1]["five"]) <= .02, "Weaire and Phelan's foam, price 3: higher by", {f"positrons {m:+d}": round(v, 4) for (x, m), v in wins.items() if x == 3.})
+    wp = exact.get((3., 1))
+    if wp:
+        print("   the flip rule, exact: five-sided walls only, spins not carried straight, Weaire and Phelan's foam on three grids:", {k: (round(r["five"], 5), round(r["five_left"], 5), np.round(r["weaire_phelan"], 5).tolist()) for k, r in sorted(exact.items())})
+    return dict(walls=walls, lead=lead, real=wins, ends=ends)            # for co_five_picture.py
+
+
 if __name__ == "__main__":
     if sys.argv[1:] == ["more"]:
         smallest(), settle(), angle(), room(), windings(), flip(), gate(), signs()
@@ -797,5 +899,7 @@ if __name__ == "__main__":
         ground()
     elif sys.argv[1:] == ["wind"]:
         wind()
+    elif sys.argv[1:] == ["five"]:
+        five()
     else:
         rule(), few(draws()), vacuum(), third(), electron()

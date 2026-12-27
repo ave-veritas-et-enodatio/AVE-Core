@@ -209,11 +209,11 @@ class Share:
         return lowest(H, still, self.kind) / self.net.n
 
 
-def lowest(H, still, kind, most=400):
-    """Lanczos' way with three vectors. The level is off by the square of what is left over, divided by the next gap."""
+def lowest(H, still, kind, most=400, close=None):
+    """Lanczos' way with three vectors. The level is off by the square of what is left over (close), divided by the next gap."""
     if H.shape[0] < 1000:
         return float(np.linalg.eigvalsh(H.toarray() + np.diag(still))[0])
-    close = 1e-3 if kind == np.complex64 else 1e-6
+    close = close or (1e-3 if kind == np.complex64 else 1e-6)
     rng = np.random.default_rng(5)
     v = (rng.normal(size=H.shape[0]) + 1j * rng.normal(size=H.shape[0])).astype(kind)
     v /= np.linalg.norm(v)

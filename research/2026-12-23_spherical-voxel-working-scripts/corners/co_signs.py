@@ -72,7 +72,7 @@ class Ends:
         r, c, d = map(np.concatenate, (rows, cols, code))
         o = np.argsort(r, kind="stable")
         self.start, self.place, self.code = np.r_[0, np.cumsum(np.bincount(r, minlength=len(st)))].astype(np.int32), c[o], d[o]
-        self.kind = np.complex64 if n > 5 else np.complex128
+        self.kind, self.close = np.complex64 if n > 5 else np.complex128, None
 
     def crossings(self, s, step, pair, mirror=1):
         """All steps and pairs as a table. s: a sign for each seam. Ends that trade with a plus between corners count a quarter of a cycle for a crossing,
@@ -86,7 +86,7 @@ class Ends:
 
     def energy(self, s, step, pair, price, mirror=1):
         still = sum(p * a for p, a in zip(price, self.at)).astype(np.float32 if self.kind == np.complex64 else float)
-        return lowest(self.crossings(s, step, pair, mirror), still, self.kind) / self.net.n
+        return lowest(self.crossings(s, step, pair, mirror), still, self.kind, close=self.close) / self.net.n
 
 
 # ---------------------------------------------------------------- endless nets
@@ -226,6 +226,7 @@ if __name__ == "__main__":
             net = as_net(piece)
             step, pair, _ = even(net, .75)
             table, got = Ends(net, way), {}
+            table.kind, table.close = np.complex128, 1e-4      # since 27 December 2026. In short numbers a piece with six corners is off by 1e-5, and there are hundreds a corner
             for (signs, s), (_, t) in zip(sorted((a, b[0]) for a, b in net.sorted(1j).items()), sorted((a, b[0]) for a, b in net.sorted(1).items())):
                 for x in prices:
                     price = np.full(net.n, x)
