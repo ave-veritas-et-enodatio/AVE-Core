@@ -1,0 +1,109 @@
+flip     swap  net 0, wire     100: level before -4.45937, jump -0.01060 pairs
+flip     swap  net 0, wire   10000: level before -4.37209, jump -0.00010 pairs
+flip     voxel net 0, wire   10000: level before -1.02196, jump -0.00184 pairs
+flip     swap  net 1, wire     100: level before -3.29524, jump -0.02100 pairs
+flip     swap  net 1, wire   10000: level before -3.24878, jump -0.00021 pairs
+flip     voxel net 1, wire   10000: level before -1.88650, jump -0.00160 pairs
+flip     swap  net 2, wire     100: level before -4.20089, jump -0.14919 pairs
+flip     swap  net 2, wire   10000: level before -4.17510, jump -0.00153 pairs
+one      swap  net 0, wire     100: level before -3.50978, jump -0.01086 pairs
+one      swap  net 0, wire   10000: level before -3.43570, jump -0.00010 pairs
+one      voxel net 0, wire   10000: level before -0.92337, jump -0.00170 pairs
+one      swap  net 1, wire     100: level before -1.94707, jump -0.03183 pairs
+one      swap  net 1, wire   10000: level before -1.90495, jump -0.00032 pairs
+one      voxel net 1, wire   10000: level before -1.60529, jump -0.00143 pairs
+one      swap  net 2, wire     100: level before -3.32418, jump -0.12777 pairs
+one      swap  net 2, wire   10000: level before -3.30226, jump -0.00131 pairs
+oneeach  swap  net 0, wire     100: level before -4.04685, jump -0.01231 pairs
+oneeach  swap  net 0, wire   10000: level before -3.96261, jump -0.00012 pairs
+oneeach  voxel net 0, wire   10000: level before -0.98468, jump -0.00178 pairs
+oneeach  swap  net 1, wire     100: level before -2.14230, jump -0.03403 pairs
+oneeach  swap  net 1, wire   10000: level before -2.09589, jump -0.00034 pairs
+oneeach  voxel net 1, wire   10000: level before -1.77287, jump -0.00153 pairs
+oneeach  swap  net 2, wire     100: level before -3.82278, jump -0.13979 pairs
+oneeach  swap  net 2, wire   10000: level before -3.79573, jump -0.00144 pairs
+plus_all swap  net 0, wire     100: level before -4.64660, jump +0.15238 pairs
+plus_all swap  net 0, wire   10000: level before -4.50693, jump +0.14277 pairs
+plus_all voxel net 0, wire   10000: level before -2.35650, jump +1.02108 pairs
+plus_all swap  net 1, wire     100: level before -2.95572, jump +0.12659 pairs
+plus_all swap  net 1, wire   10000: level before -2.89208, jump +0.17278 pairs
+plus_all voxel net 1, wire   10000: level before -3.38389, jump +1.26639 pairs
+plus_all swap  net 2, wire     100: level before -4.45335, jump +0.03155 pairs
+plus_all swap  net 2, wire   10000: level before -4.37668, jump +0.14355 pairs
+plus_ep  swap  net 0, wire     100: level before -4.86824, jump +0.12891 pairs
+plus_ep  swap  net 0, wire   10000: level before -4.72758, jump +0.11674 pairs
+plus_ep  voxel net 0, wire   10000: level before -2.13711, jump +0.76492 pairs
+plus_ep  swap  net 1, wire     100: level before -3.02817, jump +0.10327 pairs
+plus_ep  swap  net 1, wire   10000: level before -2.96728, jump +0.15056 pairs
+plus_ep  voxel net 1, wire   10000: level before -3.14634, jump +0.94352 pairs
+plus_ep  swap  net 2, wire     100: level before -4.64594, jump +0.00189 pairs
+plus_ep  swap  net 2, wire   10000: level before -4.57643, jump +0.11772 pairs
+plus_ud  swap  net 0, wire     100: level before -4.08725, jump -0.00863 pairs
+plus_ud  swap  net 0, wire   10000: level before -3.99681, jump -0.00007 pairs
+plus_ud  voxel net 0, wire   10000: level before -0.99666, jump +0.00605 pairs
+plus_ud  swap  net 1, wire     100: level before -2.16757, jump -0.03212 pairs
+plus_ud  swap  net 1, wire   10000: level before -2.11825, jump -0.00032 pairs
+plus_ud  voxel net 1, wire   10000: level before -1.80386, jump +0.01953 pairs
+plus_ud  swap  net 2, wire     100: level before -3.86898, jump -0.14475 pairs
+plus_ud  swap  net 2, wire   10000: level before -3.83561, jump -0.00149 pairs
+foam 0, new quarters best: 24 voxels, 6.25 corners a voxel, even walls right 1.00, odd walls 0.53, level 0.286 pairs
+foam 0, new quarters best: 32 voxels, 6.22 corners a voxel, even walls right 0.85, odd walls 0.49, level 0.324 pairs
+foam 0, new quarters best: 40 voxels, 6.17 corners a voxel, even walls right 0.73, odd walls 0.41, level 0.346 pairs
+foam 0, new quarters best: 48 voxels, 6.23 corners a voxel, even walls right 0.82, odd walls 0.51, level 0.350 pairs
+foam 0, new quarters best: 56 voxels, 6.29 corners a voxel, even walls right 0.88, odd walls 0.53, level 0.337 pairs
+foam 0, new quarters best: 64 voxels, 6.19 corners a voxel, even walls right 0.85, odd walls 0.53, level 0.320 pairs
+foam 0, new quarters best: 72 voxels, 6.11 corners a voxel, even walls right 0.89, odd walls 0.54, level 0.313 pairs
+foam 0, new quarters lot: 24 voxels, 6.25 corners a voxel, even walls right 1.00, odd walls 0.53, level 0.286 pairs
+foam 0, new quarters lot: 32 voxels, 6.31 corners a voxel, even walls right 0.59, odd walls 0.45, level 0.401 pairs
+foam 0, new quarters lot: 40 voxels, 6.28 corners a voxel, even walls right 0.53, odd walls 0.50, level 0.408 pairs
+foam 0, new quarters lot: 48 voxels, 5.98 corners a voxel, even walls right 0.47, odd walls 0.61, level 0.436 pairs
+foam 0, new quarters lot: 56 voxels, 6.09 corners a voxel, even walls right 0.50, odd walls 0.60, level 0.437 pairs
+foam 0, new quarters lot: 64 voxels, 6.08 corners a voxel, even walls right 0.51, odd walls 0.57, level 0.414 pairs
+foam 0, new quarters lot: 72 voxels, 6.07 corners a voxel, even walls right 0.51, odd walls 0.54, level 0.401 pairs
+foam 1, new quarters best: 24 voxels, 6.17 corners a voxel, even walls right 1.00, odd walls 0.50, level 0.281 pairs
+foam 1, new quarters best: 32 voxels, 6.25 corners a voxel, even walls right 0.93, odd walls 0.50, level 0.300 pairs
+foam 1, new quarters best: 40 voxels, 6.33 corners a voxel, even walls right 0.83, odd walls 0.55, level 0.348 pairs
+foam 1, new quarters best: 48 voxels, 6.04 corners a voxel, even walls right 0.78, odd walls 0.56, level 0.357 pairs
+foam 1, new quarters best: 56 voxels, 6.14 corners a voxel, even walls right 0.80, odd walls 0.52, level 0.338 pairs
+foam 1, new quarters best: 64 voxels, 6.09 corners a voxel, even walls right 0.76, odd walls 0.54, level 0.351 pairs
+foam 1, new quarters best: 72 voxels, 6.19 corners a voxel, even walls right 0.75, odd walls 0.54, level 0.346 pairs
+foam 1, new quarters lot: 24 voxels, 6.17 corners a voxel, even walls right 1.00, odd walls 0.50, level 0.281 pairs
+foam 1, new quarters lot: 32 voxels, 6.25 corners a voxel, even walls right 0.62, odd walls 0.49, level 0.391 pairs
+foam 1, new quarters lot: 40 voxels, 6.22 corners a voxel, even walls right 0.50, odd walls 0.51, level 0.454 pairs
+foam 1, new quarters lot: 48 voxels, 6.15 corners a voxel, even walls right 0.41, odd walls 0.51, level 0.483 pairs
+foam 1, new quarters lot: 56 voxels, 6.16 corners a voxel, even walls right 0.48, odd walls 0.51, level 0.443 pairs
+foam 1, new quarters lot: 64 voxels, 6.16 corners a voxel, even walls right 0.54, odd walls 0.48, level 0.406 pairs
+foam 1, new quarters lot: 72 voxels, 6.21 corners a voxel, even walls right 0.48, odd walls 0.54, level 0.431 pairs
+foam 2, new quarters best: 24 voxels, 6.29 corners a voxel, even walls right 1.00, odd walls 0.48, level 0.258 pairs
+foam 2, new quarters best: 32 voxels, 6.16 corners a voxel, even walls right 0.81, odd walls 0.52, level 0.333 pairs
+foam 2, new quarters best: 40 voxels, 6.08 corners a voxel, even walls right 0.87, odd walls 0.61, level 0.342 pairs
+foam 2, new quarters best: 48 voxels, 6.12 corners a voxel, even walls right 0.81, odd walls 0.53, level 0.319 pairs
+foam 2, new quarters best: 56 voxels, 6.20 corners a voxel, even walls right 0.87, odd walls 0.51, level 0.333 pairs
+foam 2, new quarters best: 64 voxels, 6.16 corners a voxel, even walls right 0.79, odd walls 0.51, level 0.324 pairs
+foam 2, new quarters best: 72 voxels, 6.15 corners a voxel, even walls right 0.80, odd walls 0.48, level 0.294 pairs
+foam 2, new quarters lot: 24 voxels, 6.29 corners a voxel, even walls right 1.00, odd walls 0.48, level 0.258 pairs
+foam 2, new quarters lot: 32 voxels, 6.16 corners a voxel, even walls right 0.51, odd walls 0.51, level 0.425 pairs
+foam 2, new quarters lot: 40 voxels, 6.30 corners a voxel, even walls right 0.46, odd walls 0.45, level 0.465 pairs
+foam 2, new quarters lot: 48 voxels, 6.12 corners a voxel, even walls right 0.47, odd walls 0.53, level 0.454 pairs
+foam 2, new quarters lot: 56 voxels, 6.12 corners a voxel, even walls right 0.51, odd walls 0.48, level 0.430 pairs
+foam 2, new quarters lot: 64 voxels, 6.22 corners a voxel, even walls right 0.51, odd walls 0.50, level 0.438 pairs
+foam 2, new quarters lot: 72 voxels, 6.17 corners a voxel, even walls right 0.50, odd walls 0.54, level 0.424 pairs
+Kelvin's foam, 768 corners, one new voxel bare, 8 times: 3.0 corners more, level times corners 1.39 pairs (1.29 to 1.45)
+Kelvin's foam, 768 corners, one new voxel swell, 8 times: 5.0 corners more, level times corners 3.93 pairs (3.60 to 4.12)
+Kelvin's foam, 1500 corners, one new voxel bare, 8 times: 3.0 corners more, level times corners 1.36 pairs (1.26 to 1.42)
+Kelvin's foam, 1500 corners, one new voxel swell, 8 times: 5.0 corners more, level times corners 3.60 pairs (3.16 to 3.83)
+Kelvin's foam, 2592 corners, one new voxel bare, 8 times: 3.0 corners more, level times corners 1.31 pairs (1.24 to 1.40)
+Kelvin's foam, 2592 corners, one new voxel swell, 8 times: 5.0 corners more, level times corners 3.60 pairs (3.41 to 3.79)
+foam 0, 200 voxels, 1302 corners, quarters best, even walls right 1.00: lowest levels [0.261 0.273 0.279 0.293], over [397 444 366 344] corners; under the flip rule over 1302
+foam 0, 200 voxels, 1302 corners, quarters lot, even walls right 0.48: lowest levels [0.411 0.426 0.436 0.441], over [ 80 207 174 344] corners; under the flip rule over 1302
+foam 1, 200 voxels, 1307 corners, quarters lot, even walls right 0.49: lowest levels [0.413 0.437 0.443 0.446], over [ 71 238 187 253] corners; under the flip rule over 1307
+foam 0, 400 voxels, 2580 corners, quarters lot, even walls right 0.49: lowest levels [0.416 0.421 0.423 0.429], over [296 260 181 265] corners; under the flip rule over 2580
+foam 1, 400 voxels, 2593 corners, quarters lot, even walls right 0.49: lowest levels [0.407 0.411 0.416 0.422], over [154 106  68 180] corners; under the flip rule over 2593
+foam 0, 60 voxels, 395 corners, quarters best, even walls right 1.00: lowest levels [0.298 0.326 0.348 0.362], over [149 181 205 195] corners; under the flip rule over 395
+foam 0, 60 voxels, 395 corners, quarters lot, even walls right 0.53: lowest levels [0.421 0.452 0.469 0.487], over [120 136 116 186] corners; under the flip rule over 395
+foam 1, 60 voxels, 394 corners, quarters lot, even walls right 0.51: lowest levels [0.42  0.438 0.454 0.479], over [146 174 148 163] corners; under the flip rule over 394
+a foam of 150 corners, all seams alike, level -1.3182 pairs a corner
+new voxel at corner 3: the positron's step turned over at one new seam costs 0.09, 0.68, 1.25, 1.36 pairs at 1, 10, 100, 10,000 times the step
+new voxel at corner 40: the positron's step turned over at one new seam costs 0.03, 0.66, 1.28, 1.40 pairs at 1, 10, 100, 10,000 times the step
+swap at corner 3: the positron's step turned over at one new seam costs 0.05, 0.88, 1.86, 2.04 pairs at 1, 10, 100, 10,000 times the step
+swap at corner 40: the positron's step turned over at one new seam costs 0.08, 0.95, 1.90, 2.09 pairs at 1, 10, 100, 10,000 times the step
