@@ -1,0 +1,14 @@
+R2  a crossing costs 0.004: ports stop at 119.6 degrees, overlap 0.004, 179.5 degrees apart, a trade turns by 179.2
+R2  a crossing costs 0.04: ports stop at 116.1 degrees, overlap 0.040, 175.4 degrees apart, a trade turns by 172.2
+R2  a crossing costs 0.08: ports stop at 112.4 degrees, overlap 0.080, 170.9 degrees apart, a trade turns by 164.6
+R2  a crossing costs 0.16: ports stop at 105.4 degrees, overlap 0.157, 162.0 degrees apart, a trade turns by 150.3
+R2  a crossing costs 0.32: ports stop at 93.1 degrees, overlap 0.297, 145.4 degrees apart, a trade turns by 125.1
+R2  a crossing loses 0.05: ports stop at 114.6 degrees, overlap 0.056, 173.6 degrees apart, a trade turns by 169.1
+R2  a crossing loses 0.1: ports stop at 108.4 degrees, overlap 0.123, 165.9 degrees apart, a trade turns by 156.5
+R2  a crossing loses 0.2: ports stop at 94.8 degrees, overlap 0.278, 147.8 degrees apart, a trade turns by 128.6
+R8  four: one set of ring signs for both -1.02679, one for each -1.02679, all 2048 sets tried
+R8  ports4: one set of ring signs for both -1.57188, one for each -1.81178, all 131072 sets tried
+R8  whole: one set of ring signs for both -1.34071, one for each -1.37257, all 2097152 sets tried
+R6  four, no half unit at a corner, dials let go at 340 degrees, start 1: rule -1.02679 (a full turn at each lit seam -1.02679); from -1.0368 to -1.1178
+R6  ports4, no half unit at a corner, dials let go at 10 degrees, start 1: rule -1.57188 (a full turn at each lit seam -1.57188); from -1.3479 to -2.0595
+R6  ports4, no half unit at a corner, dials let go at 340 degrees, start 1: rule -1.57188 (a full turn at each lit seam -1.57188); from -1.4409 to -2.3065

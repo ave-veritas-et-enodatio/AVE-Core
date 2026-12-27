@@ -6,3 +6,8 @@ job() { L="$CO_OUT/log/sorts_$1"; [ -e "$L.done" ] || { "$PY" -B co_sorts.py "$1
 xargs -P 4 -I{} bash -c 'job {}' <<< "$(printf '%s\n' ties kelvin even price wire check hand energy)"
 for x in speeds least steps; do job $x; done                    # these take four cores each by themselves
 "$PY" -B co_sorts.py table
+# After the independent check, its points tried again: two minutes more
+again() { L="$CO_OUT/log/sorts_check_$1"; [ -e "$L.done" ] || { "$PY" -B co_sorts_check.py "$1" > "$L.txt" 2>&1 && touch "$L.done" || echo "failed: check $1"; }; }
+for x in moving one; do again $x; done                         # four cores each
+for x in three nought squares ledger; do again $x & done; wait
+"$PY" -B co_sorts_check.py table

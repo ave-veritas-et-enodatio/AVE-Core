@@ -1,5 +1,6 @@
-"""What one wall of a foam brings by its number of sides, and how far the next best way to count lies above the flip rule on five nets. Writes
-the_flip_rule_wins_whatever_the_walls.png from the stored runs of co_five.py and co_signs.py. Usage: co_five_picture.py [folder to write to]"""
+"""What one wall of a foam brings by its number of sides, and how far the next best way to count lies above the flip rule on four nets. Writes
+the_flip_rule_wins_whatever_the_walls.png from the stored runs of co_five.py and co_signs.py. Usage: co_five_picture.py [folder to write to]
+The smallest whole foam was the fifth until the independent check: its walls bend a spin by 148 degrees, so it stands for no foam in flat space (its lead: co_five_check.py closed whole)."""
 import contextlib
 import io
 import sys
@@ -8,7 +9,6 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-import numpy as np
 
 from co_common import HERE, OUT, load
 from co_picture import BLUE, INK, ORANGE, PALE, RIM, SOFT
@@ -32,12 +32,10 @@ def older(net, squares, low, ring, many, walls):
 def leads():
     exact = {(r["net"], r["price"]): r["level"][-1] for f in OUT.glob("signs_exact_*.json") for r in load(f.name)}
     ways = [(way, m) for way in ("+-+", "--+", "+--") for m in (1, -1)]
-    whole = min(r["level"] for f in OUT.glob("signs_ends_whole_*.json") for r in load(f.name)) - min(r["exclude"] for f in OUT.glob("flip_gate_whole_.75_3_*.json") for r in load(f.name))
     direct = lambda five_, w, m: min(v for k, v in five_["lead"].items() if k[:4] == (w, m, False, PRICE))
     with contextlib.redirect_stdout(io.StringIO()):
         got = five()
-    return got, [("three-sided walls only", "smallest whole foam", (whole, whole)),
-                 ("rings of six only", "net of four ports", older("ports", "+", exact["ports", PRICE], "chair", 2, got["walls"])),
+    return got, [("rings of six only", "net of four ports", older("ports", "+", exact["ports", PRICE], "chair", 2, got["walls"])),
                  ("four- and six-sided", "Kelvin's foam", older("kelvin", "+-", exact["kelvin", PRICE], 6, 2 / 3, got["walls"])),
                  ("five-sided walls only", "on a closed space", (min(direct(got, *w) for w in ways), min(got["ends"][("five", *w, False, PRICE)] for w in ways))),
                  ("eight in nine five-sided", "Weaire and Phelan's", (min(got["real"][PRICE, m] for m in (1, -1)), min(got["ends"]["real", "+-+", m, False, PRICE] for m in (1, -1))))]
@@ -80,7 +78,7 @@ if __name__ == "__main__":
         ax.text(k, -.075, name.replace(" walls only", "\nwalls only").replace(" only", " only").replace("eight in nine five-sided", "mostly\nfive-sided").replace("rings of six only", "rings of six\nonly").replace("four- and six-sided", "four- and\nsix-sided"),
                 transform=ax.get_xaxis_transform(), ha="center", va="top", color=INK, fontsize=9.5)
         ax.text(k, -.205, below, transform=ax.get_xaxis_transform(), ha="center", va="top", color=SOFT, fontsize=8.5)
-    ax.set_xticks([]), ax.set_xlim(-.5, 4.5), ax.set_ylim(-14, 450), ax.set_yticks([0, 100, 200, 300, 400])
+    ax.set_xticks([]), ax.set_xlim(-.5, 3.5), ax.set_ylim(-14, 450), ax.set_yticks([0, 100, 200, 300, 400])
     bare(ax)
     fig.text(.045, .03, "Each corner and kind of particle, a voxel distance of 3.5e-29 m, a pair costs 1,769 J, step 0.75, price 3. A range: with the sum over pieces cut off at the last one, and run on to its end.",
              color=SOFT, fontsize=8.2, va="center")

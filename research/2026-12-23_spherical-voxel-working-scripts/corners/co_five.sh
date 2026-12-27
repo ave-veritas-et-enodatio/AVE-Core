@@ -12,3 +12,6 @@ echo "closed --- 0 1 3"; echo "closed +-+ 0 8 3 other"       # the smallest whol
 for s in "" other; do for w in --+ +--; do echo "pieces $w 4 0 1 3 6 $s"; done; done
 for w in mmm mmp pmm pmp; do echo "wall 6 =$w 3 6"; done; echo "wall 6 =pmp chair 3 6"
 )"
+# After the independent check, its points tried again: eight minutes more on four cores
+again() { L="$CO_OUT/log/five_check_$(echo "$*" | sed 's/ /_/g')"; [ -e "$L.done" ] || { "$PY" -B co_five_check.py "$@" > "$L.txt" 2>&1 && touch "$L.done" || echo "failed: check $*"; }; }; export -f again
+xargs -P "${2:-4}" -I{} bash -c 'again {}' <<< "$(echo "closed whole 3 6"; echo "closed voxel 3 6"; echo "nobody 3 0"; echo "nobody 3 1")"

@@ -45,6 +45,7 @@ beside  whole-3, four ports turned alike, first half unit 0.2: highest +0.00064 
 beside  whole-3-plain, half a unit from the start: -4.7718, -0.0031 at 3, -0.0070 at 6, -0.0167 at 12, -0.0337 at 20, -0.0603 at 30, -0.1076 at 45, -0.1570 at 60, -0.2315 at 90, -0.2422 at 120, -0.0617 at -30, -0.1626 at -60, -0.2429 at -90, -0.2582 at -120
 beside  whole-3, half a unit from the start: -6.0531, -0.0009 at 3, -0.0029 at 6, -0.0102 at 12, -0.0266 at 20, -0.0561 at 30, -0.1136 at 45, -0.2264 at 60, -0.3951 at 90, -0.4471 at 120, -0.2060 at -60, -0.3798 at -120
 beside  whole-4, half a unit from the start: -6.1115, -0.5609 at 120, -0.4018 at -120
+beside  whole, half a unit from the start: -6.1166, -0.5869 at 120
 beside  four, all corners right, level -4.1072: one seam of the wrong sign costs 0.249 to 0.249 pairs (441 J, 154 kJ at 1e-31 m the least)
 beside  ports4, all corners right, level -6.2875: one seam of the wrong sign costs 0.819 to 0.819 pairs (1449 J, 507 kJ at 1e-31 m the least)
 beside  whole, all corners right, level -6.7035: one seam of the wrong sign costs 0.173 to 0.608 pairs (307 J, 107 kJ at 1e-31 m the least)

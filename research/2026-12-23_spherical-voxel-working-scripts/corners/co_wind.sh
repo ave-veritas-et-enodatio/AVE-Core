@@ -19,3 +19,8 @@ for n in ports2 1; do for s in 0.02 0.05 0.1; do echo "many $n 3 0 new stiff=$s"
 for n in ports2 foam2 1; do echo "many $n 3 0 own"; done
 for n in ports2 foam2; do for p in 1.5 6; do echo "many $n $p 0"; done; done
 )"
+# After the independent check, its points tried again: ten minutes more
+again() { L="$CO_OUT/log/wind_check_$(echo "$*" | sed 's/ /_/g')"; [ -e "$L.done" ] || { "$PY" -B co_wind_check.py "$@" > "$L.txt" 2>&1 && touch "$L.done" || echo "failed: check $*"; }; }; export -f again
+again two whole                                                 # four cores by itself
+xargs -P 3 -I{} bash -c 'again {}' <<< "$(echo tilt; echo "two four"; echo "two ports4"; echo "own four 340 1"; echo "own ports4 340 1"; echo "own ports4 10 1")"
+"$PY" -B co_wind_check.py table
