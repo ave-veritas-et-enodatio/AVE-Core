@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "evened",
+  "bubbles": 64,
+  "corners": 430,
+  "levels": 428,
+  "off": 5.745968639794772e-14,
+  "corners_a_bubble": 6.71875
+ },
+ {
+  "kind": "evened",
+  "bubbles": 64,
+  "corners": 414,
+  "levels": 412,
+  "off": 6.977548645968597e-14,
+  "corners_a_bubble": 6.46875
+ },
+ {
+  "kind": "evened",
+  "bubbles": 64,
+  "corners": 422,
+  "levels": 420,
+  "off": 2.2827060277310573e-14,
+  "corners_a_bubble": 6.59375
+ },
+ {
+  "kind": "fell",
+  "bubbles": 64,
+  "corners": 419,
+  "levels": 417,
+  "off": 6.289870598746564e-14,
+  "corners_a_bubble": 6.546875
+ },
+ {
+  "kind": "fell",
+  "bubbles": 64,
+  "corners": 422,
+  "levels": 420,
+  "off": 4.007720950998617e-14,
+  "corners_a_bubble": 6.59375
+ },
+ {
+  "kind": "fell",
+  "bubbles": 64,
+  "corners": 413,
+  "levels": 411,
+  "off": 2.0082135742891082e-14,
+  "corners_a_bubble": 6.453125
+ }
+]

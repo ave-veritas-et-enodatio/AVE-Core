@@ -1,0 +1,63 @@
+ONE 1.9061e-32 m, y at the widest voxel 1836.2; checks of the golden rule (all should be nought): [5.192307401813423e-07, -2.731123037724714e-07, 9.43435605194054e-08, 0.0]
+as they fell, area over gap                b 0.0367  perfect handoff 2.584e-31 m (198 TeV at the widest)  any law 3.654e-31 (235 TeV)  any with T=10 8.57e-31  kindest reading 1.82e-30
+evened, area over gap                      b 0.0344  perfect handoff 2.672e-31 m (201 TeV at the widest)  any law 3.778e-31 (239 TeV)  any with T=10 8.86e-31  kindest reading 1.88e-30
+as they fell, in the walls                 b 0.0134  perfect handoff 4.275e-31 m (254 TeV at the widest)  any law 6.045e-31 (302 TeV)  any with T=10 1.42e-30  kindest reading 3.01e-30
+evened, in the walls                       b 0.0125  perfect handoff 4.437e-31 m (259 TeV at the widest)  any law 6.275e-31 (308 TeV)  any with T=10 1.47e-30  kindest reading 3.13e-30
+Weaire and Phelan, in the walls            b 0.0093  perfect handoff 5.133e-31 m (279 TeV at the widest)  any law 7.259e-31 (331 TeV)  any with T=10 1.70e-30  kindest reading 3.62e-30
+Weaire and Phelan, area over gap           b 0.0234  perfect handoff 3.241e-31 m (221 TeV at the widest)  any law 4.583e-31 (263 TeV)  any with T=10 1.07e-30  kindest reading 2.29e-30
+Kelvin, in the walls                       b 0.0118  perfect handoff 4.561e-31 m (263 TeV at the widest)  any law 6.450e-31 (312 TeV)  any with T=10 1.51e-30  kindest reading 3.22e-30
+rhombic dodecahedra, in the walls          b 0.0151  perfect handoff 4.035e-31 m (247 TeV at the widest)  any law 5.707e-31 (294 TeV)  any with T=10 1.34e-30  kindest reading 2.85e-30
+cubes, in the walls                        b 0.0284  perfect handoff 2.939e-31 m (211 TeV at the widest)  any law 4.156e-31 (251 TeV)  any with T=10 9.75e-31  kindest reading 2.07e-30
+cubes, area over gap                       b 0.0417  perfect handoff 2.426e-31 m (191 TeV at the widest)  any law 3.431e-31 (228 TeV)  any with T=10 8.05e-31  kindest reading 1.71e-30
+Kelvin, area over gap                      b 0.0278  perfect handoff 2.972e-31 m (212 TeV at the widest)  any law 4.203e-31 (252 TeV)  any with T=10 9.86e-31  kindest reading 2.10e-30
+rhombic dodecahedra, area over gap         b 0.0262  perfect handoff 3.057e-31 m (215 TeV at the widest)  any law 4.323e-31 (256 TeV)  any with T=10 1.01e-30  kindest reading 2.16e-30
+four ports, area over gap                  b 0.1042  perfect handoff 1.534e-31 m (152 TeV at the widest)  any law 2.170e-31 (181 TeV)  any with T=10 5.09e-31  kindest reading 1.08e-30
+kindest of all 3.619e-30 m, 9.7 times under the widest
+search over all laws, T = 0, grid 120: b u up to 6.7500, formula 6.7500, ratio 1.00000; slope of the best law in the textbook's lag from 0.000 to 0.000
+search over all laws, T = 0, grid 220: b u up to 6.7500, formula 6.7500, ratio 1.00000; slope of the best law in the textbook's lag from 0.000 to 0.000
+search over all laws, T = 1, grid 120: b u up to 13.5000, formula 13.5000, ratio 1.00000; slope of the best law in the textbook's lag from -1.000 to -1.000
+search over all laws, T = 1, grid 220: b u up to 13.5000, formula 13.5000, ratio 1.00000; slope of the best law in the textbook's lag from -1.000 to -1.000
+search over all laws, T = 3, grid 120: b u up to 27.0000, formula 27.0000, ratio 1.00000; slope of the best law in the textbook's lag from -3.000 to -3.000
+search over all laws, T = 3, grid 220: b u up to 27.0000, formula 27.0000, ratio 1.00000; slope of the best law in the textbook's lag from -3.000 to -3.000
+the electron's own lag set by one number: {'b': 0.0015500000000000002, 'm': 2.764345514129092e-31, 'at_nought': 2.583745114865424e-31, 'finer': {'0.003': 2.009229523953411e-31, '0.002': 2.460793554910504e-31, '0.0015': 2.7583909519299194e-31, '0.001': 2.6993656021455064e-31, '0.0005': 2.6411965347554372e-31, '-0.0005': 2.526851952866284e-31, '-0.001': 2.470325266908316e-31, '-0.002': 2.3573033676971333e-31, '-0.003': 2.009229523953411e-31}, 'two_numbers': {'m': 3.3143839418096987e-31, 'b': -0.00525, 'p': -0.25}}
+simplest hop, foam as it fell, strength 1                  9UB  1.853e-32 (lags, 53 TeV)  to 1.927e-32 (outruns, 54 TeV);  hard light alone 9.92e-31, 1.93e-32; splitting 3.81e-31, inf
+simplest hop, four ports as they fell, strength 1          9UB  1.565e-32 (lags, 49 TeV)  to 1.709e-32 (outruns, 51 TeV);  hard light alone 3.87e-31, 1.71e-32; splitting inf, inf
+the same, strength set to 0.87                             9UB  1.776e-32 (lags, 52 TeV)  to 9.884e-32 (lags, 122 TeV);  hard light alone inf, inf; splitting 4.12e-31, 4.46e-30
+four ports as they fell, strength set to 0.83              9UB  1.523e-32 (lags, 48 TeV)  to 8.174e-32 (lags, 111 TeV);  hard light alone 1.35e-30, 9.39e-32; splitting inf, inf
+simplest hop, four ports in good order, least b            9UB  1.390e-32 (outruns, 46 TeV)  to 5.228e-32 (outruns, 89 TeV);  hard light alone 1.39e-32, 5.23e-32; splitting inf, inf
+simplest hop, four ports in good order, most b             9UB  1.655e-32 (outruns, 50 TeV)  to 2.389e-32 (lags, 60 TeV);  hard light alone 1.66e-32, 1.32e-31; splitting inf, inf
+simplest hop, cubes, along edge                            9UB  1.579e-32 (lags, 49 TeV)  to 9.204e-32 (lags, 118 TeV);  hard light alone inf, inf; splitting inf, inf
+simplest hop, cubes, along face                            9UB  1.579e-32 (outruns, 49 TeV)  to 9.204e-32 (outruns, 118 TeV);  hard light alone 1.58e-32, 9.20e-32; splitting inf, inf
+simplest hop, cubes, along body                            9UB  1.448e-32 (outruns, 47 TeV)  to 6.023e-32 (outruns, 95 TeV);  hard light alone 1.45e-32, 6.02e-32; splitting inf, inf
+tie over the neighbors' neighbors, set to 1 per cent, b +  9UB  1.956e-31 (lags, 172 TeV)  to 2.366e-31 (lags, 189 TeV);  hard light alone 3.00e-31, 2.79e-31; splitting inf, inf
+tie over the neighbors' neighbors, set to 1 per cent, b -  9UB  1.956e-31 (outruns, 172 TeV)  to 2.366e-31 (outruns, 189 TeV);  hard light alone 1.96e-31, 2.37e-31; splitting inf, inf
+row of 28 stages, foam as it fell, tie by area             9UC  2.189e-32 (lags, 58 TeV)  to 2.189e-32 (lags, 58 TeV);  hard light alone inf, inf; splitting 6.48e-31, 6.48e-31
+row of 28 stages, foam as it fell, tie by area over gap    9UC  2.154e-32 (lags, 57 TeV)  to 2.154e-32 (lags, 57 TeV);  hard light alone inf, inf; splitting 6.34e-31, 6.34e-31
+row of 28 stages, four ports as it fell, tie by area       9UC  2.311e-32 (lags, 59 TeV)  to 2.311e-32 (lags, 59 TeV);  hard light alone inf, inf; splitting 1.35e-30, 1.35e-30
+row of 28 stages, four ports as it fell, tie by area over gap 9UC  1.868e-32 (lags, 53 TeV)  to 1.868e-32 (lags, 53 TeV);  hard light alone inf, inf; splitting 7.50e-31, 7.50e-31
+test 7, stop, foam evened out                              9QB  3.031e-32 (lags, 68 TeV)  to 3.232e-32 (outruns, 70 TeV);  hard light alone 7.14e-31, 3.23e-32; splitting inf, inf
+test 7, through, foam evened out                           9QB  3.485e-32 (lags, 73 TeV)  to 1.055e-31 (lags, 126 TeV);  hard light alone 1.36e-29, 3.68e-30; splitting inf, inf
+test 7, stop, foam as it fell                              9QB  2.985e-32 (lags, 67 TeV)  to 3.141e-32 (outruns, 69 TeV);  hard light alone 6.63e-31, 3.14e-32; splitting inf, inf
+test 7, through, foam as it fell                           9QB  3.412e-32 (lags, 72 TeV)  to 9.826e-32 (lags, 122 TeV);  hard light alone 3.20e-29, 9.27e-30; splitting inf, inf
+test 7, stop, Kelvin's foam along edge                     9QB  2.579e-32 (outruns, 62 TeV)  to 1.110e-31 (outruns, 130 TeV);  hard light alone 2.58e-32, 1.11e-31; splitting inf, inf
+test 7, stop, Kelvin's foam along face                     9QB  2.689e-32 (outruns, 64 TeV)  to 1.347e-31 (outruns, 143 TeV);  hard light alone 2.69e-32, 1.35e-31; splitting inf, inf
+test 7, stop, Kelvin's foam along body                     9QB  2.729e-32 (outruns, 64 TeV)  to 1.456e-31 (outruns, 148 TeV);  hard light alone 2.73e-32, 1.46e-31; splitting inf, inf
+test 7, through, Kelvin's foam along edge                  9QB  5.516e-32 (lags, 91 TeV)  to 6.838e-32 (outruns, 102 TeV);  hard light alone 8.07e-31, 6.84e-32; splitting inf, inf
+test 7, through, Kelvin's foam along face                  9QB  4.467e-32 (lags, 82 TeV)  to 1.717e-31 (lags, 161 TeV);  hard light alone 1.24e-30, 3.13e-31; splitting inf, inf
+test 7, through, Kelvin's foam along body                  9QB  4.247e-32 (lags, 80 TeV)  to 1.432e-31 (lags, 147 TeV);  hard light alone 2.59e-30, 6.67e-31; splitting inf, inf
+a perfect handoff, foam as it fell                              2.584e-31 (hard, 198 TeV)  to 2.584e-31 (hard, 198 TeV);  hard light alone 2.58e-31, 2.58e-31; splitting inf, inf
+our rules from {'least': 1.390030739345964e-32, 'most': 2.365573322400227e-31, 'bound_by_light': ['a perfect handoff, foam as it fell', 'a perfect handoff, foam as it fell']} TeV at the widest: 45.83592667996876 189.0871520565296
+quoted: {'simplest hop with its own field, strength 1': (2.42e-32, 60.5), 'simplest hop with its own field, strength set': (1.305e-31, 140.4), 'weight a quarter turn from the tie, set to 1 per cent': (1.5e-31, 150.6), 'one lossless voxel with four ports (9ZA)': (3.3e-32, 70.6), "the block run's rule, foam (9ZC)": (4e-32, 77.8), 'six ports in step with their own past (9PC)': (1.4e-32, 46.0)}
+a perfect handoff 1 per cent over its top: one hard quantum in 2.17 m, with 0.675 of the energy on the mean
+a perfect handoff 3 per cent over its top: one hard quantum in 1.11 m, with 0.688 of the energy on the mean
+a perfect handoff 10 per cent over its top: one hard quantum in 0.435 m, with 0.713 of the energy on the mean
+a perfect handoff 30 per cent over its top: one hard quantum in 0.139 m, with 0.730 of the energy on the mean
+a perfect handoff 100 per cent over its top: one hard quantum in 0.0259 m, with 0.730 of the energy on the mean
+the simplest hop at the widest voxel, 10 per cent over its top: one quantum in 0.325 m, with 0.062 of the energy
+the simplest hop at the widest voxel, 100 per cent over its top: one quantum in 0.008 m, with 0.331 of the energy
+light of 1.12 PeV on the widest voxel, electrons by the simplest hop, foam as it fell, strength 1: splits within inf m
+light of 1.12 PeV on the widest voxel, electrons by the row of 28 stages, foam as it fell, tie by area: splits within 1.79e-05 m
+synchrotron light at the widest voxel ends at (eV): {'simplest hop, foam as it fell, strength 1': '7.9e+03', 'simplest hop, four ports as they fell, strength 1': '6.58e+03', 'the same, strength set to 0.87': '7.14e+03', 'four ports as they fell, strength set to 0.83': '6.12e+03', 'simplest hop, cubes, along edge': '6.36e+03', "tie over the neighbors' neighbors, set to 1 per cent, b +": '8.2e+04', 'row of 28 stages, foam as it fell, tie by area': '9.48e+03', 'row of 28 stages, foam as it fell, tie by area over gap': '9.33e+03', 'row of 28 stages, four ports as it fell, tie by area': '1e+04', 'row of 28 stages, four ports as it fell, tie by area over gap': '8.09e+03', 'test 7, stop, foam evened out': '1.28e+04', 'test 7, through, foam evened out': '1.39e+04', 'test 7, stop, foam as it fell': '1.27e+04', 'test 7, through, foam as it fell': '1.36e+04', "test 7, through, Kelvin's foam along edge": '2.27e+04', "test 7, through, Kelvin's foam along face": '1.78e+04', "test 7, through, Kelvin's foam along body": '1.69e+04'} ; a perfect handoff 2.91e+05; 2.3 PeV 3.94e+07; the flare asks for 1289 times the field
+needed at the widest voxel: {'light': 4.0040481511103286e-06, 'light_perfect': 2.0020240755551643e-06, 'light_ahead': -2.1099140674388986e-05, 'electron': 9.88653864471686e-08, 'pull': 0.0005446064260927389, 'light_too_large': 9175.014500090707, 'electron_too_large': 66785.42760463664, 'pull_too_large': 1853.3860953474987}
+energy, J: {'beat_widest': 903.2933635847312, 'beat_cap': 86523.12549299098, 'times': 95.78629599316754, 'weight': 8.187105776885342e-14, 'motion': 0.00036850062582, 'taken': 0.00028882206070050077, 'light': 0.000179443783008}
+light alone, by showers (published limit): {'s_root_b': 1.1607469435294117e-29, 'fell': 6.055981270957406e-29}
