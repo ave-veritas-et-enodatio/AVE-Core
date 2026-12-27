@@ -1,0 +1,1846 @@
+{
+ "net": "cubic",
+ "one step in joules": 451.65,
+ "waves in the zone": [
+  1728,
+  5832
+ ],
+ "one level: opposite below alike (Q2614)": {
+  "settings": 80,
+  "lower in": 80,
+  "by, joules a voxel: least, middle, most": [
+   0.0453342709372885,
+   24.77253123031833,
+   668.1211939086156
+  ],
+  "least and most at (thread, tie, level)": [
+   [
+    75,
+    0.3,
+    8.0
+   ],
+   [
+    45,
+    2.0,
+    1.0
+   ]
+  ],
+  "largest change from the coarser grid, of the gap itself": 0.003288584950763789,
+  "not lower at": []
+ },
+ "both levels: plus against minus, all alike, below one way with neighbors opposite (Q2616)": {
+  "settings": 80,
+  "lower in": 80,
+  "by, joules a voxel: least, middle, most": [
+   0.16195441405879443,
+   47.84744898399714,
+   2764.1217700889924
+  ],
+  "least and most at (thread, tie, level)": [
+   [
+    75,
+    0.3,
+    8.0
+   ],
+   [
+    45,
+    2.0,
+    1.0
+   ]
+  ],
+  "largest change from the coarser grid, of the gap itself": 0.00021005518312958182,
+  "not lower at": []
+ },
+ "both levels: plus against minus, all alike, below one way with neighbors alike (Q2616)": {
+  "settings": 80,
+  "lower in": 80,
+  "by, joules a voxel: least, middle, most": [
+   0.19958765257285832,
+   70.99497974578145,
+   3683.7691180406828
+  ],
+  "least and most at (thread, tie, level)": [
+   [
+    75,
+    0.3,
+    8.0
+   ],
+   [
+    45,
+    2.0,
+    1.0
+   ]
+  ],
+  "largest change from the coarser grid, of the gap itself": 0.00010960145908871123,
+  "not lower at": []
+ },
+ "both levels: one way with neighbors opposite below one way with neighbors alike": {
+  "settings": 80,
+  "lower in": 80,
+  "by, joules a voxel: least, middle, most": [
+   0.0376332385140639,
+   21.000219307498547,
+   980.3925247718738
+  ],
+  "least and most at (thread, tie, level)": [
+   [
+    75,
+    0.3,
+    8.0
+   ],
+   [
+    30,
+    2.0,
+    1.0
+   ]
+  ],
+  "largest change from the coarser grid, of the gap itself": 3.835169673395161e-05,
+  "not lower at": []
+ },
+ "no hand below plus against minus, away from 45 degrees (Q2619)": {
+  "settings": 64,
+  "lower in": 64,
+  "by, joules a voxel: least, middle, most": [
+   0.33840771631383326,
+   85.65246736035874,
+   1478.8730552329118
+  ],
+  "least and most at (thread, tie, level)": [
+   [
+    30,
+    0.3,
+    8.0
+   ],
+   [
+    75,
+    2.0,
+    8.0
+   ]
+  ],
+  "largest change from the coarser grid, of the gap itself": 0.0025026696158798,
+  "not lower at": []
+ },
+ "no hand below one way with neighbors opposite, away from 45 degrees (Q2619)": {
+  "settings": 64,
+  "lower in": 64,
+  "by, joules a voxel: least, middle, most": [
+   0.8390251923538798,
+   154.71386863662326,
+   2322.6556499411704
+  ],
+  "least and most at (thread, tie, level)": [
+   [
+    30,
+    0.3,
+    8.0
+   ],
+   [
+    30,
+    2.0,
+    1.0
+   ]
+  ],
+  "largest change from the coarser grid, of the gap itself": 0.0009818585860522828,
+  "not lower at": []
+ },
+ "at 45 degrees, no hand less plus against minus, joules": [
+  -20.83739432186927,
+  -10.656547964456013,
+  -4.033789936762296,
+  -1.1977807882178737,
+  -104.12241954372328,
+  -82.92296164137825,
+  -44.34877780432859,
+  -16.276713886188556,
+  -151.27435475608002,
+  -194.01757400889028,
+  -168.0141138025267,
+  -87.57146329011326,
+  -83.52272034931914,
+  -153.4717892219659,
+  -254.17165167420214,
+  -326.78472652566063
+ ],
+ "rows": [
+  {
+   "thread": 15,
+   "tie": 0.3,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -3.5426705404288636,
+    "one alike": -3.541621451186084,
+    "both, plus and minus against each other": -4.7066792823675945,
+    "both, one way as a whole, neighbors opposite": -4.704806048817415,
+    "both, one way as a whole, neighbors alike": -4.702165011431526,
+    "no hand, even and odd in turn": -4.709243445746636
+   },
+   "coarser grid": {
+    "one opposite": -3.542680508576459,
+    "one alike": -3.541631157814823,
+    "both, plus and minus against each other": -4.706694064458592,
+    "both, one way as a whole, neighbors opposite": -4.704820437425996,
+    "both, one way as a whole, neighbors alike": -4.702179298751842,
+    "no hand, even and odd in turn": -4.709255026728098
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 0.3,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -4.508434376480932,
+    "one alike": -4.507842516468325,
+    "both, plus and minus against each other": -6.637407007890229,
+    "both, one way as a whole, neighbors opposite": -6.635962695082661,
+    "both, one way as a whole, neighbors alike": -6.634706967245861,
+    "no hand, even and odd in turn": -6.6399318879393485
+   },
+   "coarser grid": {
+    "one opposite": -4.508448351708156,
+    "one alike": -4.507856408028381,
+    "both, plus and minus against each other": -6.63742259200473,
+    "both, one way as a whole, neighbors opposite": -6.635978071959429,
+    "both, one way as a whole, neighbors alike": -6.634722328834677,
+    "no hand, even and odd in turn": -6.639945454861017
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 0.3,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -6.472355624788558,
+    "one alike": -6.472082121654945,
+    "both, plus and minus against each other": -10.561436244746707,
+    "both, one way as a whole, neighbors opposite": -10.560584939552047,
+    "both, one way as a whole, neighbors alike": -10.560169749462208,
+    "no hand, even and odd in turn": -10.564047426420617
+   },
+   "coarser grid": {
+    "one opposite": -6.472370957297465,
+    "one alike": -6.472097430811385,
+    "both, plus and minus against each other": -10.561452016534554,
+    "both, one way as a whole, neighbors opposite": -10.560600644718841,
+    "both, one way as a whole, neighbors alike": -10.56018545329032,
+    "no hand, even and odd in turn": -10.564062484929954
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 0.3,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -10.440624772326338,
+    "one alike": -10.440523260785229,
+    "both, plus and minus against each other": -18.495417805760034,
+    "both, one way as a whole, neighbors opposite": -18.49504515323641,
+    "both, one way as a whole, neighbors alike": -18.494948287027732,
+    "no hand, even and odd in turn": -18.497658937421704
+   },
+   "coarser grid": {
+    "one opposite": -10.440640472854485,
+    "one alike": -10.440538955281019,
+    "both, plus and minus against each other": -18.495433618736595,
+    "both, one way as a whole, neighbors opposite": -18.495060948365534,
+    "both, one way as a whole, neighbors alike": -18.494964082064588,
+    "no hand, even and odd in turn": -18.497674553479815
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 0.6,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -4.04178154203662,
+    "one alike": -4.014735421006104,
+    "both, plus and minus against each other": -5.769034224772206,
+    "both, one way as a whole, neighbors opposite": -5.740898017846274,
+    "both, one way as a whole, neighbors alike": -5.704520555006947,
+    "no hand, even and odd in turn": -5.7983486820968135
+   },
+   "coarser grid": {
+    "one opposite": -4.041784382008211,
+    "one alike": -4.014737204399266,
+    "both, plus and minus against each other": -5.769048631373937,
+    "both, one way as a whole, neighbors opposite": -5.740910227155597,
+    "both, one way as a whole, neighbors alike": -5.704532026494599,
+    "no hand, even and odd in turn": -5.798355917505551
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 0.6,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -4.889332969829552,
+    "one alike": -4.878942454549089,
+    "both, plus and minus against each other": -7.50142829583959,
+    "both, one way as a whole, neighbors opposite": -7.479219744042725,
+    "both, one way as a whole, neighbors alike": -7.458299433698991,
+    "no hand, even and odd in turn": -7.532449633651237
+   },
+   "coarser grid": {
+    "one opposite": -4.889338035176184,
+    "one alike": -4.878946440257141,
+    "both, plus and minus against each other": -7.501444635406869,
+    "both, one way as a whole, neighbors opposite": -7.479234089748694,
+    "both, one way as a whole, neighbors alike": -7.458313647884274,
+    "no hand, even and odd in turn": -7.5324600482741175
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 0.6,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -6.751871264079405,
+    "one alike": -6.7472039918565985,
+    "both, plus and minus against each other": -11.181158904299155,
+    "both, one way as a whole, neighbors opposite": -11.166868113953843,
+    "both, one way as a whole, neighbors alike": -11.158759035958633,
+    "no hand, even and odd in turn": -11.216330348340717
+   },
+   "coarser grid": {
+    "one opposite": -6.751881784333319,
+    "one alike": -6.747214144122278,
+    "both, plus and minus against each other": -11.181175220987997,
+    "both, one way as a whole, neighbors opposite": -11.166883484500788,
+    "both, one way as a whole, neighbors alike": -11.158774389551528,
+    "no hand, even and odd in turn": -11.216342224459451
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 0.6,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -10.621561329676886,
+    "one alike": -10.619821394131865,
+    "both, plus and minus against each other": -18.883584848369292,
+    "both, one way as a whole, neighbors opposite": -18.877074401757394,
+    "both, one way as a whole, neighbors alike": -18.875026941403053,
+    "no hand, even and odd in turn": -18.9167818215777
+   },
+   "coarser grid": {
+    "one opposite": -10.621575477448108,
+    "one alike": -10.61983544717208,
+    "both, plus and minus against each other": -18.88360083130166,
+    "both, one way as a whole, neighbors opposite": -18.877090106395407,
+    "both, one way as a whole, neighbors alike": -18.87504264465552,
+    "no hand, even and odd in turn": -18.916795576644155
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 1.0,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -6.252172375151651,
+    "one alike": -6.077134226078878,
+    "both, plus and minus against each other": -8.653504408597012,
+    "both, one way as a whole, neighbors opposite": -8.46074643616854,
+    "both, one way as a whole, neighbors alike": -8.257544951525846,
+    "no hand, even and odd in turn": -8.766536254267569
+   },
+   "coarser grid": {
+    "one opposite": -6.252176360141551,
+    "one alike": -6.077134228147355,
+    "both, plus and minus against each other": -8.653519820522103,
+    "both, one way as a whole, neighbors opposite": -8.46075662127356,
+    "both, one way as a whole, neighbors alike": -8.2575529521201,
+    "no hand, even and odd in turn": -8.766537920556367
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 1.0,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -5.981172063225359,
+    "one alike": -5.875140490722777,
+    "both, plus and minus against each other": -10.002602035791915,
+    "both, one way as a whole, neighbors opposite": -9.854508754340204,
+    "both, one way as a whole, neighbors alike": -9.706125806961795,
+    "no hand, even and odd in turn": -10.144693851438237
+   },
+   "coarser grid": {
+    "one opposite": -5.981176034299166,
+    "one alike": -5.875140490846539,
+    "both, plus and minus against each other": -10.002622179419602,
+    "both, one way as a whole, neighbors opposite": -9.854521639199973,
+    "both, one way as a whole, neighbors alike": -9.706138085187247,
+    "no hand, even and odd in turn": -10.144699909812617
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 1.0,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -7.549575827557773,
+    "one alike": -7.507292032193861,
+    "both, plus and minus against each other": -13.123602048791417,
+    "both, one way as a whole, neighbors opposite": -13.013468133355232,
+    "both, one way as a whole, neighbors alike": -12.9361468469846,
+    "no hand, even and odd in turn": -13.304554944083135
+   },
+   "coarser grid": {
+    "one opposite": -7.549580137426781,
+    "one alike": -7.507292967929398,
+    "both, plus and minus against each other": -13.1236220997399,
+    "both, one way as a whole, neighbors opposite": -13.013482843287303,
+    "both, one way as a whole, neighbors alike": -12.936161471525027,
+    "no hand, even and odd in turn": -13.304564597118508
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 1.0,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -11.172487678314898,
+    "one alike": -11.156758991055396,
+    "both, plus and minus against each other": -20.164786771576487,
+    "both, one way as a whole, neighbors opposite": -20.10606315151938,
+    "both, one way as a whole, neighbors alike": -20.081292018079345,
+    "no hand, even and odd in turn": -20.370379006652126
+   },
+   "coarser grid": {
+    "one opposite": -11.172495754525404,
+    "one alike": -11.156766307602473,
+    "both, plus and minus against each other": -20.16480445277958,
+    "both, one way as a whole, neighbors opposite": -20.106078652434082,
+    "both, one way as a whole, neighbors alike": -20.081307509749983,
+    "no hand, even and odd in turn": -20.370390336041616
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 2.0,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -20.465425772772484,
+    "one alike": -19.551645042863473,
+    "both, plus and minus against each other": -24.1476684403999,
+    "both, one way as a whole, neighbors opposite": -22.325459024520892,
+    "both, one way as a whole, neighbors alike": -20.954238952590078,
+    "no hand, even and odd in turn": -24.320358227353424
+   },
+   "coarser grid": {
+    "one opposite": -20.46546293022488,
+    "one alike": -19.551893172037293,
+    "both, plus and minus against each other": -24.147669722283148,
+    "both, one way as a whole, neighbors opposite": -22.325481706474985,
+    "both, one way as a whole, neighbors alike": -20.954219456179953,
+    "no hand, even and odd in turn": -24.320358456446936
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 2.0,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -16.02285470541378,
+    "one alike": -15.18377625014877,
+    "both, plus and minus against each other": -24.618439362830983,
+    "both, one way as a whole, neighbors opposite": -23.091275681394396,
+    "both, one way as a whole, neighbors alike": -21.81795975381725,
+    "no hand, even and odd in turn": -25.00417906324281
+   },
+   "coarser grid": {
+    "one opposite": -16.022870726756466,
+    "one alike": -15.183747226120213,
+    "both, plus and minus against each other": -24.618448217979026,
+    "both, one way as a whole, neighbors opposite": -23.091291726861797,
+    "both, one way as a whole, neighbors alike": -21.817961900448996,
+    "no hand, even and odd in turn": -25.004179874472705
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 2.0,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -14.207801178507564,
+    "one alike": -13.575916061347119,
+    "both, plus and minus against each other": -26.16326304028114,
+    "both, one way as a whole, neighbors opposite": -24.9479989254914,
+    "both, one way as a whole, neighbors alike": -23.905242704141155,
+    "no hand, even and odd in turn": -26.906690537556806
+   },
+   "coarser grid": {
+    "one opposite": -14.207809864843444,
+    "one alike": -13.575916066401321,
+    "both, plus and minus against each other": -26.163313087704378,
+    "both, one way as a whole, neighbors opposite": -24.94801213743501,
+    "both, one way as a whole, neighbors alike": -23.905254776808697,
+    "no hand, even and odd in turn": -26.906699672056508
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 2.0,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -15.494521196115041,
+    "one alike": -15.13508870700368,
+    "both, plus and minus against each other": -30.60916528962609,
+    "both, one way as a whole, neighbors opposite": -29.670163383817197,
+    "both, one way as a whole, neighbors alike": -29.024209565193907,
+    "no hand, even and odd in turn": -31.801120945497704
+   },
+   "coarser grid": {
+    "one opposite": -15.494526853704837,
+    "one alike": -15.13508870723582,
+    "both, plus and minus against each other": -30.609196610198396,
+    "both, one way as a whole, neighbors opposite": -29.670178092178602,
+    "both, one way as a whole, neighbors alike": -29.024224184874054,
+    "no hand, even and odd in turn": -31.801128570904908
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 0.3,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -3.6454779939647097,
+    "one alike": -3.6408600278965095,
+    "both, plus and minus against each other": -4.724639771425052,
+    "both, one way as a whole, neighbors opposite": -4.718651964239039,
+    "both, one way as a whole, neighbors alike": -4.711801010015464,
+    "no hand, even and odd in turn": -4.738153119504822
+   },
+   "coarser grid": {
+    "one opposite": -3.6454804453983205,
+    "one alike": -3.6408472927564053,
+    "both, plus and minus against each other": -4.7246520238776135,
+    "both, one way as a whole, neighbors opposite": -4.718663777827908,
+    "both, one way as a whole, neighbors alike": -4.711812713026323,
+    "no hand, even and odd in turn": -4.738159805197399
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 0.3,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -4.532084259079034,
+    "one alike": -4.530231921079569,
+    "both, plus and minus against each other": -6.646753887419098,
+    "both, one way as a whole, neighbors opposite": -6.642451846354859,
+    "both, one way as a whole, neighbors alike": -6.639009722394872,
+    "no hand, even and odd in turn": -6.652192289387618
+   },
+   "coarser grid": {
+    "one opposite": -4.532089794841383,
+    "one alike": -4.530237229562188,
+    "both, plus and minus against each other": -6.646768494028827,
+    "both, one way as a whole, neighbors opposite": -6.642466082603625,
+    "both, one way as a whole, neighbors alike": -6.639023935629637,
+    "no hand, even and odd in turn": -6.652202443728549
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 0.3,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -6.477880918408575,
+    "one alike": -6.477068390372391,
+    "both, plus and minus against each other": -10.56574391788583,
+    "both, one way as a whole, neighbors opposite": -10.563226015708944,
+    "both, one way as a whole, neighbors alike": -10.56204486757343,
+    "no hand, even and odd in turn": -10.567531264661058
+   },
+   "coarser grid": {
+    "one opposite": -6.477891987358475,
+    "one alike": -6.4770793897013395,
+    "both, plus and minus against each other": -10.565759430434692,
+    "both, one way as a whole, neighbors opposite": -10.563241359230297,
+    "both, one way as a whole, neighbors alike": -10.56206020798475,
+    "no hand, even and odd in turn": -10.56754314531022
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 0.3,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -10.441977533844831,
+    "one alike": -10.441675770440668,
+    "both, plus and minus against each other": -18.49706704351801,
+    "both, one way as a whole, neighbors opposite": -18.4959586244412,
+    "both, one way as a whole, neighbors alike": -18.4956775212429,
+    "no hand, even and odd in turn": -18.497816313342682
+   },
+   "coarser grid": {
+    "one opposite": -10.441991889261468,
+    "one alike": -10.441690108008343,
+    "both, plus and minus against each other": -18.49708279261418,
+    "both, one way as a whole, neighbors opposite": -18.495974322350346,
+    "both, one way as a whole, neighbors alike": -18.495693218894417,
+    "no hand, even and odd in turn": -18.49783018726403
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 0.6,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -5.4634152069157675,
+    "one alike": -5.398866138507126,
+    "both, plus and minus against each other": -5.924913857192595,
+    "both, one way as a whole, neighbors opposite": -5.8231693314287485,
+    "both, one way as a whole, neighbors alike": -5.747557895979743,
+    "no hand, even and odd in turn": -6.023289299436005
+   },
+   "coarser grid": {
+    "one opposite": -5.46341723792192,
+    "one alike": -5.398866138507123,
+    "both, plus and minus against each other": -5.924923314760825,
+    "both, one way as a whole, neighbors opposite": -5.82317709066768,
+    "both, one way as a whole, neighbors alike": -5.747565297315744,
+    "no hand, even and odd in turn": -6.023289519109439
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 0.6,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -5.237395876057991,
+    "one alike": -5.188545304384568,
+    "both, plus and minus against each other": -7.584927837089523,
+    "both, one way as a whole, neighbors opposite": -7.5171955622113495,
+    "both, one way as a whole, neighbors alike": -7.469336761426096,
+    "no hand, even and odd in turn": -7.643233222333066
+   },
+   "coarser grid": {
+    "one opposite": -5.237398699542239,
+    "one alike": -5.188546010441214,
+    "both, plus and minus against each other": -7.584941662951118,
+    "both, one way as a whole, neighbors opposite": -7.517207281459054,
+    "both, one way as a whole, neighbors alike": -7.469348345183465,
+    "no hand, even and odd in turn": -7.643235598832409
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 0.6,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -6.82738377753672,
+    "one alike": -6.811989755802951,
+    "both, plus and minus against each other": -11.22259720020791,
+    "both, one way as a whole, neighbors opposite": -11.181439744226273,
+    "both, one way as a whole, neighbors alike": -11.161125819753604,
+    "no hand, even and odd in turn": -11.246529517254272
+   },
+   "coarser grid": {
+    "one opposite": -6.827387392637126,
+    "one alike": -6.811970569804481,
+    "both, plus and minus against each other": -11.222613019818978,
+    "both, one way as a whole, neighbors opposite": -11.18145396267471,
+    "both, one way as a whole, neighbors alike": -11.161140013562491,
+    "no hand, even and odd in turn": -11.246536828786487
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 0.6,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -10.638303750117537,
+    "one alike": -10.633143230029557,
+    "both, plus and minus against each other": -18.90069811517088,
+    "both, one way as a whole, neighbors opposite": -18.88172398062024,
+    "both, one way as a whole, neighbors alike": -18.876264929686567,
+    "no hand, even and odd in turn": -18.91138151079088
+   },
+   "coarser grid": {
+    "one opposite": -10.638309796095553,
+    "one alike": -10.63314898046017,
+    "both, plus and minus against each other": -18.90071417268914,
+    "both, one way as a whole, neighbors opposite": -18.881739321976752,
+    "both, one way as a whole, neighbors alike": -18.876280267850873,
+    "no hand, even and odd in turn": -18.91139195916939
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 1.0,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -12.210130277994109,
+    "one alike": -11.920916234775628,
+    "both, plus and minus against each other": -9.412783581275942,
+    "both, one way as a whole, neighbors opposite": -8.708890315156337,
+    "both, one way as a whole, neighbors alike": -8.35155644127202,
+    "no hand, even and odd in turn": -9.616034331942334
+   },
+   "coarser grid": {
+    "one opposite": -12.21013425523441,
+    "one alike": -11.920916350851295,
+    "both, plus and minus against each other": -9.41278695651233,
+    "both, one way as a whole, neighbors opposite": -8.708894693191906,
+    "both, one way as a whole, neighbors alike": -8.351560595573401,
+    "no hand, even and odd in turn": -9.6160343474137
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 1.0,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -8.460635525586472,
+    "one alike": -8.274028790241124,
+    "both, plus and minus against each other": -10.491948699013623,
+    "both, one way as a whole, neighbors opposite": -9.989380878077663,
+    "both, one way as a whole, neighbors alike": -9.707334502236677,
+    "no hand, even and odd in turn": -10.698936275046693
+   },
+   "coarser grid": {
+    "one opposite": -8.460639482397701,
+    "one alike": -8.274028790240049,
+    "both, plus and minus against each other": -10.491962667539067,
+    "both, one way as a whole, neighbors opposite": -9.989389737843933,
+    "both, one way as a whole, neighbors alike": -9.707343042585046,
+    "no hand, even and odd in turn": -10.698936372142098
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 1.0,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -8.17221211115265,
+    "one alike": -8.037701791402991,
+    "both, plus and minus against each other": -13.391946117619968,
+    "both, one way as a whole, neighbors opposite": -13.071709276455984,
+    "both, one way as a whole, neighbors alike": -12.909318802865466,
+    "no hand, even and odd in turn": -13.526075176563257
+   },
+   "coarser grid": {
+    "one opposite": -8.172216066322383,
+    "one alike": -8.037701791658023,
+    "both, plus and minus against each other": -13.391964244368477,
+    "both, one way as a whole, neighbors opposite": -13.071721786288048,
+    "both, one way as a whole, neighbors alike": -12.909331220797995,
+    "no hand, even and odd in turn": -13.526076211954024
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 1.0,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -11.299937353535311,
+    "one alike": -11.249517752437137,
+    "both, plus and minus against each other": -20.291644384810528,
+    "both, one way as a whole, neighbors opposite": -20.125218987618066,
+    "both, one way as a whole, neighbors alike": -20.067745889611196,
+    "no hand, even and odd in turn": -20.356471487682516
+   },
+   "coarser grid": {
+    "one opposite": -11.299941320344045,
+    "one alike": -11.249512529806477,
+    "both, plus and minus against each other": -20.29166313756709,
+    "both, one way as a whole, neighbors opposite": -20.12523361408618,
+    "both, one way as a whole, neighbors alike": -20.067760500731715,
+    "no hand, even and odd in turn": -20.356476672059266
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 2.0,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -46.14948924224095,
+    "one alike": -44.692095752472895,
+    "both, plus and minus against each other": -27.94947066890351,
+    "both, one way as a whole, neighbors opposite": -22.940479930782256,
+    "both, one way as a whole, neighbors alike": -20.769789075536217,
+    "no hand, even and odd in turn": -28.083080727729385
+   },
+   "coarser grid": {
+    "one opposite": -46.149527918575856,
+    "one alike": -44.69218870553442,
+    "both, plus and minus against each other": -27.949470913928955,
+    "both, one way as a whole, neighbors opposite": -22.94048289885675,
+    "both, one way as a whole, neighbors alike": -20.769788786306393,
+    "no hand, even and odd in turn": -28.08308073433516
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 2.0,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -28.583970250550003,
+    "one alike": -27.219867174356054,
+    "both, plus and minus against each other": -28.197837866146507,
+    "both, one way as a whole, neighbors opposite": -23.531872950624457,
+    "both, one way as a whole, neighbors alike": -21.46314325881746,
+    "no hand, even and odd in turn": -28.445925844123735
+   },
+   "coarser grid": {
+    "one opposite": -28.583989276253767,
+    "one alike": -27.21983050085481,
+    "both, plus and minus against each other": -28.197838982272152,
+    "both, one way as a whole, neighbors opposite": -23.531877975843194,
+    "both, one way as a whole, neighbors alike": -21.4631468910879,
+    "no hand, even and odd in turn": -28.445925858760347
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 2.0,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -20.3804215932786,
+    "one alike": -19.27843162600357,
+    "both, plus and minus against each other": -29.162808426988402,
+    "both, one way as a whole, neighbors opposite": -25.2162215367335,
+    "both, one way as a whole, neighbors alike": -23.440577725563553,
+    "no hand, even and odd in turn": -29.575837676978136
+   },
+   "coarser grid": {
+    "one opposite": -20.380433836274666,
+    "one alike": -19.278432021409706,
+    "both, plus and minus against each other": -29.1628163336376,
+    "both, one way as a whole, neighbors opposite": -25.21623042633403,
+    "both, one way as a whole, neighbors alike": -23.440586231370176,
+    "no hand, even and odd in turn": -29.57583776556223
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 2.0,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -18.032906272531502,
+    "one alike": -17.389984220106502,
+    "both, plus and minus against each other": -32.63963919235845,
+    "both, one way as a whole, neighbors opposite": -29.801701341046236,
+    "both, one way as a whole, neighbors alike": -28.621768889810568,
+    "no hand, even and odd in turn": -33.159556332444254
+   },
+   "coarser grid": {
+    "one opposite": -18.0329145420734,
+    "one alike": -17.389984220104,
+    "both, plus and minus against each other": -32.639682833022775,
+    "both, one way as a whole, neighbors opposite": -29.801713845111387,
+    "both, one way as a whole, neighbors alike": -28.621781300212028,
+    "no hand, even and odd in turn": -33.15955674471564
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 0.3,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -3.994200950630313,
+    "one alike": -3.9843458612940594,
+    "both, plus and minus against each other": -4.753289951092232,
+    "both, one way as a whole, neighbors opposite": -4.744730054813699,
+    "both, one way as a whole, neighbors alike": -4.737005764682579,
+    "no hand, even and odd in turn": -4.7994261059065115
+   },
+   "coarser grid": {
+    "one opposite": -3.99420269128381,
+    "one alike": -3.9843291621362598,
+    "both, plus and minus against each other": -4.753300148491072,
+    "both, one way as a whole, neighbors opposite": -4.7447399131897665,
+    "both, one way as a whole, neighbors alike": -4.737015545182692,
+    "no hand, even and odd in turn": -4.799428151180147
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 0.3,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -4.624567496331806,
+    "one alike": -4.621649867455526,
+    "both, plus and minus against each other": -6.659172294639693,
+    "both, one way as a whole, neighbors opposite": -6.653448750399634,
+    "both, one way as a whole, neighbors alike": -6.64934464532477,
+    "no hand, even and odd in turn": -6.682766998424606
+   },
+   "coarser grid": {
+    "one opposite": -4.6245705170928275,
+    "one alike": -4.621652757764164,
+    "both, plus and minus against each other": -6.659185716223459,
+    "both, one way as a whole, neighbors opposite": -6.653461868507758,
+    "both, one way as a whole, neighbors alike": -6.649357745369024,
+    "no hand, even and odd in turn": -6.682773919014237
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 0.3,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -6.501210123255562,
+    "one alike": -6.500110665745394,
+    "both, plus and minus against each other": -10.57058175555262,
+    "both, one way as a whole, neighbors opposite": -10.567280200341393,
+    "both, one way as a whole, neighbors alike": -10.565810292684512,
+    "no hand, even and odd in turn": -10.57951298534729
+   },
+   "coarser grid": {
+    "one opposite": -6.501216000744163,
+    "one alike": -6.500116452137244,
+    "both, plus and minus against each other": -10.5705968426603,
+    "both, one way as a whole, neighbors opposite": -10.567295105002001,
+    "both, one way as a whole, neighbors alike": -10.565825194256048,
+    "no hand, even and odd in turn": -10.579523272847208
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 0.3,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -10.447826860857361,
+    "one alike": -10.447427120502065,
+    "both, plus and minus against each other": -18.49873939630396,
+    "both, one way as a whole, neighbors opposite": -18.497278135151088,
+    "both, one way as a whole, neighbors alike": -18.496919540557226,
+    "no hand, even and odd in turn": -18.501391407348393
+   },
+   "coarser grid": {
+    "one opposite": -10.447838054388493,
+    "one alike": -10.447438289312762,
+    "both, plus and minus against each other": -18.49875502989727,
+    "both, one way as a whole, neighbors opposite": -18.497293704596906,
+    "both, one way as a whole, neighbors alike": -18.49693510969028,
+    "no hand, even and odd in turn": -18.501403345097312
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 0.6,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -8.34184766238134,
+    "one alike": -8.280031067954042,
+    "both, plus and minus against each other": -6.132451407507681,
+    "both, one way as a whole, neighbors opposite": -5.982047057925917,
+    "both, one way as a whole, neighbors alike": -5.908987049541599,
+    "no hand, even and odd in turn": -6.3629892566026065
+   },
+   "coarser grid": {
+    "one opposite": -8.34184942756469,
+    "one alike": -8.280031067953871,
+    "both, plus and minus against each other": -6.13245712086568,
+    "both, one way as a whole, neighbors opposite": -5.982052343725292,
+    "both, one way as a whole, neighbors alike": -5.9089922464474816,
+    "no hand, even and odd in turn": -6.3629892728256054
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 0.6,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -6.33610659858597,
+    "one alike": -6.27558409389264,
+    "both, plus and minus against each other": -7.685078792171524,
+    "both, one way as a whole, neighbors opposite": -7.590439106664686,
+    "both, one way as a whole, neighbors alike": -7.541524757459675,
+    "no hand, even and odd in turn": -7.8686788400877825
+   },
+   "coarser grid": {
+    "one opposite": -6.336108988843478,
+    "one alike": -6.2755840937428715,
+    "both, plus and minus against each other": -7.685090085815767,
+    "both, one way as a whole, neighbors opposite": -7.590448852986993,
+    "both, one way as a whole, neighbors alike": -7.541534420266952,
+    "no hand, even and odd in turn": -7.868679042003409
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 0.6,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -7.150267280697034,
+    "one alike": -7.124112553766756,
+    "both, plus and minus against each other": -11.260768902902788,
+    "both, one way as a whole, neighbors opposite": -11.207270978746646,
+    "both, one way as a whole, neighbors alike": -11.185097360599809,
+    "no hand, even and odd in turn": -11.358961702203858
+   },
+   "coarser grid": {
+    "one opposite": -7.1502705035256815,
+    "one alike": -7.1240814773223615,
+    "both, plus and minus against each other": -11.260783260836897,
+    "both, one way as a whole, neighbors opposite": -11.207284073860746,
+    "both, one way as a whole, neighbors alike": -11.185110436440812,
+    "no hand, even and odd in turn": -11.3589640660166
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 0.6,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -10.722388433736198,
+    "one alike": -10.715102023941883,
+    "both, plus and minus against each other": -18.913620544079073,
+    "both, one way as a whole, neighbors opposite": -18.889161439413304,
+    "both, one way as a whole, neighbors alike": -18.882856430566974,
+    "no hand, even and odd in turn": -18.949658878820994
+   },
+   "coarser grid": {
+    "one opposite": -10.722392257300502,
+    "one alike": -10.715105603207597,
+    "both, plus and minus against each other": -18.913636209890605,
+    "both, one way as a whole, neighbors opposite": -18.88917634052438,
+    "both, one way as a whole, neighbors alike": -18.882871328525813,
+    "no hand, even and odd in turn": -18.949666196864563
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 1.0,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -20.955980313331565,
+    "one alike": -20.668067466419306,
+    "both, plus and minus against each other": -10.087746103778441,
+    "both, one way as a whole, neighbors opposite": -9.144316116788202,
+    "both, one way as a whole, neighbors alike": -8.81545246368423,
+    "no hand, even and odd in turn": -10.422683233759798
+   },
+   "coarser grid": {
+    "one opposite": -20.955984292179338,
+    "one alike": -20.668067276434627,
+    "both, plus and minus against each other": -10.087747883504377,
+    "both, one way as a whole, neighbors opposite": -9.144318663249882,
+    "both, one way as a whole, neighbors alike": -8.815454984846728,
+    "no hand, even and odd in turn": -10.42268323639588
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 1.0,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -12.668905987011984,
+    "one alike": -12.474093060959532,
+    "both, plus and minus against each other": -10.965579836417922,
+    "both, one way as a whole, neighbors opposite": -10.24828770712022,
+    "both, one way as a whole, neighbors alike": -9.979643056546008,
+    "no hand, even and odd in turn": -11.395154892343728
+   },
+   "coarser grid": {
+    "one opposite": -12.668909942026646,
+    "one alike": -12.474093060926899,
+    "both, plus and minus against each other": -10.965587524898622,
+    "both, one way as a whole, neighbors opposite": -10.248294132402659,
+    "both, one way as a whole, neighbors alike": -9.979649381225787,
+    "no hand, even and odd in turn": -11.395154902111367
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 1.0,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -9.968807803991302,
+    "one alike": -9.83743836656253,
+    "both, plus and minus against each other": -13.623191045782868,
+    "both, one way as a whole, neighbors opposite": -13.182634908504122,
+    "both, one way as a whole, neighbors alike": -13.021601759356702,
+    "no hand, even and odd in turn": -13.995191740574247
+   },
+   "coarser grid": {
+    "one opposite": -9.968811753547858,
+    "one alike": -9.837438366560248,
+    "both, plus and minus against each other": -13.623206299166384,
+    "both, one way as a whole, neighbors opposite": -13.182645666641864,
+    "both, one way as a whole, neighbors alike": -13.021612454700458,
+    "no hand, even and odd in turn": -13.99519180788155
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 1.0,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -11.86942961742481,
+    "one alike": -11.791629080408203,
+    "both, plus and minus against each other": -20.372490915427555,
+    "both, one way as a whole, neighbors opposite": -20.15880751769543,
+    "both, one way as a whole, neighbors alike": -20.09918442183252,
+    "no hand, even and odd in turn": -20.56638322870136
+   },
+   "coarser grid": {
+    "one opposite": -11.869433571514673,
+    "one alike": -11.791627420978068,
+    "both, plus and minus against each other": -20.372507813351056,
+    "both, one way as a whole, neighbors opposite": -20.158821230176997,
+    "both, one way as a whole, neighbors alike": -20.099198121894734,
+    "no hand, even and odd in turn": -20.566384163783002
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 2.0,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -81.91502798121661,
+    "one alike": -80.43573827921591,
+    "both, plus and minus against each other": -29.99172645987774,
+    "both, one way as a whole, neighbors opposite": -23.87167383043239,
+    "both, one way as a whole, neighbors alike": -21.835479104534702,
+    "no hand, even and odd in turn": -30.176654435853205
+   },
+   "coarser grid": {
+    "one opposite": -81.91506698168541,
+    "one alike": -80.4361451945715,
+    "both, plus and minus against each other": -29.991726625391284,
+    "both, one way as a whole, neighbors opposite": -23.871674763756,
+    "both, one way as a whole, neighbors alike": -21.835479803214167,
+    "no hand, even and odd in turn": -30.176654438297746
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 2.0,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -46.28114357365199,
+    "one alike": -44.902596682226765,
+    "both, plus and minus against each other": -30.19019266495674,
+    "both, one way as a whole, neighbors opposite": -24.297070153566544,
+    "both, one way as a whole, neighbors alike": -22.335749477351143,
+    "no hand, even and odd in turn": -30.529995143030394
+   },
+   "coarser grid": {
+    "one opposite": -46.28116338040403,
+    "one alike": -44.90265860357689,
+    "both, plus and minus against each other": -30.19019338151201,
+    "both, one way as a whole, neighbors opposite": -24.29707278712743,
+    "both, one way as a whole, neighbors alike": -22.335751974418613,
+    "no hand, even and odd in turn": -30.529995147692798
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 2.0,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -29.10467463027971,
+    "one alike": -27.974947502939717,
+    "both, plus and minus against each other": -30.974847379544755,
+    "both, one way as a whole, neighbors opposite": -25.724313723555284,
+    "both, one way as a whole, neighbors alike": -24.007131493328586,
+    "no hand, even and odd in turn": -31.537609809909423
+   },
+   "coarser grid": {
+    "one opposite": -29.104688375372827,
+    "one alike": -27.97494681168516,
+    "both, plus and minus against each other": -30.97485134306676,
+    "both, one way as a whole, neighbors opposite": -25.724320141742187,
+    "both, one way as a whole, neighbors alike": -24.007137801770483,
+    "no hand, even and odd in turn": -31.53760982659617
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 2.0,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -22.325274724188358,
+    "one alike": -21.62763331014988,
+    "both, plus and minus against each other": -33.96069849811064,
+    "both, one way as a whole, neighbors opposite": -30.048020854181576,
+    "both, one way as a whole, neighbors alike": -28.88109459347951,
+    "no hand, even and odd in turn": -34.68423381644488
+   },
+   "coarser grid": {
+    "one opposite": -22.325284959785417,
+    "one alike": -21.627633310035975,
+    "both, plus and minus against each other": -33.96072487138934,
+    "both, one way as a whole, neighbors opposite": -30.0480316050578,
+    "both, one way as a whole, neighbors alike": -28.88110528107398,
+    "no hand, even and odd in turn": -34.68423385811521
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 0.3,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -4.506814523354056,
+    "one alike": -4.497655515887116,
+    "both, plus and minus against each other": -4.783904688223513,
+    "both, one way as a whole, neighbors opposite": -4.777130626699588,
+    "both, one way as a whole, neighbors alike": -4.772091814835476,
+    "no hand, even and odd in turn": -4.87263278502558
+   },
+   "coarser grid": {
+    "one opposite": -4.506815933061609,
+    "one alike": -4.497658082097441,
+    "both, plus and minus against each other": -4.78391340099627,
+    "both, one way as a whole, neighbors opposite": -4.777139169201837,
+    "both, one way as a whole, neighbors alike": -4.772100323329,
+    "no hand, even and odd in turn": -4.87263332937727
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 0.3,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -4.7780781804486505,
+    "one alike": -4.775419391349461,
+    "both, plus and minus against each other": -6.6709271452941525,
+    "both, one way as a whole, neighbors opposite": -6.666620227375281,
+    "both, one way as a whole, neighbors alike": -6.663834345361354,
+    "no hand, even and odd in turn": -6.724145398875056
+   },
+   "coarser grid": {
+    "one opposite": -4.77808078300584,
+    "one alike": -4.77542190195481,
+    "both, plus and minus against each other": -6.670939584905342,
+    "both, one way as a whole, neighbors opposite": -6.666632501246686,
+    "both, one way as a whole, neighbors alike": -6.66384660939403,
+    "no hand, even and odd in turn": -6.724149438607402
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 0.3,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -6.5420401812514335,
+    "one alike": -6.541180848242837,
+    "both, plus and minus against each other": -10.574267057289148,
+    "both, one way as a whole, neighbors opposite": -10.571825394871782,
+    "both, one way as a whole, neighbors alike": -10.570792217875955,
+    "no hand, even and odd in turn": -10.598547787344327
+   },
+   "coarser grid": {
+    "one opposite": -6.542044178803082,
+    "one alike": -6.541184794718491,
+    "both, plus and minus against each other": -10.574281687269071,
+    "both, one way as a whole, neighbors opposite": -10.571839911471288,
+    "both, one way as a whole, neighbors alike": -10.570806732656353,
+    "no hand, even and odd in turn": -10.598556544262753
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 0.3,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -10.4582417040619,
+    "one alike": -10.457941836910255,
+    "both, plus and minus against each other": -18.4997631460208,
+    "both, one way as a whole, neighbors opposite": -18.49867906746521,
+    "both, one way as a whole, neighbors alike": -18.49842138691242,
+    "no hand, even and odd in turn": -18.508644213737597
+   },
+   "coarser grid": {
+    "one opposite": -10.458249865065135,
+    "one alike": -10.457949978457258,
+    "both, plus and minus against each other": -18.49977863692133,
+    "both, one way as a whole, neighbors opposite": -18.498694513145786,
+    "both, one way as a whole, neighbors alike": -18.498436832378406,
+    "no hand, even and odd in turn": -18.508655262687004
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 0.6,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -11.427616182513734,
+    "one alike": -11.368337870491933,
+    "both, plus and minus against each other": -6.2855304114120685,
+    "both, one way as a whole, neighbors opposite": -6.167994740666809,
+    "both, one way as a whole, neighbors alike": -6.122860208971166,
+    "no hand, even and odd in turn": -6.650823957595659
+   },
+   "coarser grid": {
+    "one opposite": -11.427617842573737,
+    "one alike": -11.368337870495926,
+    "both, plus and minus against each other": -6.285534506888321,
+    "both, one way as a whole, neighbors opposite": -6.167998771590008,
+    "both, one way as a whole, neighbors alike": -6.122864220688065,
+    "no hand, even and odd in turn": -6.650823962325133
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 0.6,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -7.7118382649421475,
+    "one alike": -7.664893229373989,
+    "both, plus and minus against each other": -7.755057907984995,
+    "both, one way as a whole, neighbors opposite": -7.681115940955915,
+    "both, one way as a whole, neighbors alike": -7.650234570121997,
+    "no hand, even and odd in turn": -8.105349968048511
+   },
+   "coarser grid": {
+    "one opposite": -7.711840424671973,
+    "one alike": -7.664893233210876,
+    "both, plus and minus against each other": -7.755067067394399,
+    "both, one way as a whole, neighbors opposite": -7.681124378256476,
+    "both, one way as a whole, neighbors alike": -7.650242973676956,
+    "no hand, even and odd in turn": -8.105350007982949
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 0.6,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -7.649161498620443,
+    "one alike": -7.625729890933472,
+    "both, plus and minus against each other": -11.27875865613711,
+    "both, one way as a whole, neighbors opposite": -11.238943252809975,
+    "both, one way as a whole, neighbors alike": -11.224618102924873,
+    "no hand, even and odd in turn": -11.515050739894415
+   },
+   "coarser grid": {
+    "one opposite": -7.649164492220739,
+    "one alike": -7.625735534395639,
+    "both, plus and minus against each other": -11.278771596211827,
+    "both, one way as a whole, neighbors opposite": -11.238955500856243,
+    "both, one way as a whole, neighbors alike": -11.224630340558338,
+    "no hand, even and odd in turn": -11.515051385128585
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 0.6,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -10.869131346527809,
+    "one alike": -10.863062130089844,
+    "both, plus and minus against each other": -18.915609731183803,
+    "both, one way as a whole, neighbors opposite": -18.89777964702477,
+    "both, one way as a whole, neighbors alike": -18.893588444571,
+    "no hand, even and odd in turn": -19.029472589364254
+   },
+   "coarser grid": {
+    "one opposite": -10.869134970520829,
+    "one alike": -10.863065556034291,
+    "both, plus and minus against each other": -18.915624709944,
+    "both, one way as a whole, neighbors opposite": -18.897794159228127,
+    "both, one way as a whole, neighbors alike": -18.893602954922684,
+    "no hand, even and odd in turn": -19.029476960168697
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 1.0,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -29.850430163975048,
+    "one alike": -29.567028043294915,
+    "both, plus and minus against each other": -10.298137196012316,
+    "both, one way as a whole, neighbors opposite": -9.603467359037097,
+    "both, one way as a whole, neighbors alike": -9.38980742824516,
+    "no hand, even and odd in turn": -10.798528324450766
+   },
+   "coarser grid": {
+    "one opposite": -29.850434144143733,
+    "one alike": -29.56702833405744,
+    "both, plus and minus against each other": -10.298138641066314,
+    "both, one way as a whole, neighbors opposite": -9.603469166386095,
+    "both, one way as a whole, neighbors alike": -9.389809231589833,
+    "no hand, even and odd in turn": -10.798528325718992
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 1.0,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -17.03085192047048,
+    "one alike": -16.83610582578804,
+    "both, plus and minus against each other": -11.104560797683353,
+    "both, one way as a whole, neighbors opposite": -10.551975882762255,
+    "both, one way as a whole, neighbors alike": -10.373513903493889,
+    "no hand, even and odd in turn": -11.830025473416859
+   },
+   "coarser grid": {
+    "one opposite": -17.030855873385196,
+    "one alike": -16.836105825966413,
+    "both, plus and minus against each other": -11.1045662303054,
+    "both, one way as a whole, neighbors opposite": -10.551980961560334,
+    "both, one way as a whole, neighbors alike": -10.3735189566061,
+    "no hand, even and odd in turn": -11.830025476699394
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 1.0,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -12.028241876386355,
+    "one alike": -11.90969011725277,
+    "both, plus and minus against each other": -13.660476213035897,
+    "both, one way as a whole, neighbors opposite": -13.319996627081258,
+    "both, one way as a whole, neighbors alike": -13.212133708065549,
+    "no hand, even and odd in turn": -14.436072018320305
+   },
+   "coarser grid": {
+    "one opposite": -12.028245823335284,
+    "one alike": -11.909690117383953,
+    "both, plus and minus against each other": -13.660487973253,
+    "both, one way as a whole, neighbors opposite": -13.320006183703482,
+    "both, one way as a whole, neighbors alike": -13.212143236376049,
+    "no hand, even and odd in turn": -14.4360720347114
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 1.0,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -12.694895899431822,
+    "one alike": -12.629351347910715,
+    "both, plus and minus against each other": -20.35687130217377,
+    "both, one way as a whole, neighbors opposite": -20.19986467125375,
+    "both, one way as a whole, neighbors alike": -20.16040791688176,
+    "no hand, even and odd in turn": -20.911237052751932
+   },
+   "coarser grid": {
+    "one opposite": -12.694899847773545,
+    "one alike": -12.629351302077541,
+    "both, plus and minus against each other": -20.35688606475228,
+    "both, one way as a whole, neighbors opposite": -20.199877664827792,
+    "both, one way as a whole, neighbors alike": -20.160420903682187,
+    "no hand, even and odd in turn": -20.911237240124827
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 2.0,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -117.82184008103934,
+    "one alike": -116.37855741215661,
+    "both, plus and minus against each other": -29.330657941144125,
+    "both, one way as a whole, neighbors opposite": -24.7689468493311,
+    "both, one way as a whole, neighbors alike": -23.229883610431965,
+    "no hand, even and odd in turn": -29.651941230838574
+   },
+   "coarser grid": {
+    "one opposite": -117.82187919324645,
+    "one alike": -116.37882921790913,
+    "both, plus and minus against each other": -29.330658124403357,
+    "both, one way as a whole, neighbors opposite": -24.768947405926934,
+    "both, one way as a whole, neighbors alike": -23.229884114403678,
+    "no hand, even and odd in turn": -29.65194123381327
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 2.0,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -64.14234811634101,
+    "one alike": -62.79770508057574,
+    "both, plus and minus against each other": -29.532192631251977,
+    "both, one way as a whole, neighbors opposite": -25.098819650300637,
+    "both, one way as a whole, neighbors alike": -23.605666905222495,
+    "no hand, even and odd in turn": -30.147309356249
+   },
+   "coarser grid": {
+    "one opposite": -64.1423682049233,
+    "one alike": -62.797751408155634,
+    "both, plus and minus against each other": -29.532193409523458,
+    "both, one way as a whole, neighbors opposite": -25.098821481354054,
+    "both, one way as a whole, neighbors alike": -23.605668704451777,
+    "no hand, even and odd in turn": -30.14730936096693
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 2.0,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -37.94942404629752,
+    "one alike": -36.8400014712511,
+    "both, plus and minus against each other": -30.32887903945191,
+    "both, one way as a whole, neighbors opposite": -26.312530981546942,
+    "both, one way as a whole, neighbors alike": -24.98147694411552,
+    "no hand, even and odd in turn": -31.435084446818113
+   },
+   "coarser grid": {
+    "one opposite": -37.949438425363546,
+    "one alike": -36.840002593669674,
+    "both, plus and minus against each other": -30.328882926367942,
+    "both, one way as a whole, neighbors opposite": -26.312536052713565,
+    "both, one way as a whole, neighbors alike": -24.98148198666499,
+    "no hand, even and odd in turn": -31.435084457229603
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 2.0,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -26.70663512759418,
+    "one alike": -26.001968460727618,
+    "both, plus and minus against each other": -33.36082337599078,
+    "both, one way as a whole, neighbors opposite": -30.349369482752696,
+    "both, one way as a whole, neighbors alike": -29.428870917191585,
+    "no hand, even and odd in turn": -35.05032286223064
+   },
+   "coarser grid": {
+    "one opposite": -26.706646519333407,
+    "one alike": -26.001968461311545,
+    "both, plus and minus against each other": -33.360840597866435,
+    "both, one way as a whole, neighbors opposite": -30.349379032095992,
+    "both, one way as a whole, neighbors alike": -29.428880438167102,
+    "no hand, even and odd in turn": -35.050322873778974
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 0.3,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -4.947036591064994,
+    "one alike": -4.943631232623767,
+    "both, plus and minus against each other": -4.806328528760354,
+    "both, one way as a whole, neighbors opposite": -4.8039979101598185,
+    "both, one way as a whole, neighbors alike": -4.802458931089514,
+    "no hand, even and odd in turn": -4.929541996778044
+   },
+   "coarser grid": {
+    "one opposite": -4.947037843272891,
+    "one alike": -4.943640910046009,
+    "both, plus and minus against each other": -4.806336371063737,
+    "both, one way as a whole, neighbors opposite": -4.804005709141988,
+    "both, one way as a whole, neighbors alike": -4.8024667222067885,
+    "no hand, even and odd in turn": -4.9295422212197995
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 0.3,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -4.922736365074262,
+    "one alike": -4.921729862550979,
+    "both, plus and minus against each other": -6.678931600923713,
+    "both, one way as a whole, neighbors opposite": -6.677489418662724,
+    "both, one way as a whole, neighbors alike": -6.676620067743729,
+    "no hand, even and odd in turn": -6.759129970780187
+   },
+   "coarser grid": {
+    "one opposite": -4.92273877347433,
+    "one alike": -4.921732254964532,
+    "both, plus and minus against each other": -6.678943408610866,
+    "both, one way as a whole, neighbors opposite": -6.677501179852062,
+    "both, one way as a whole, neighbors alike": -6.676631826193206,
+    "no hand, even and odd in turn": -6.759132535308065
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 0.3,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -6.582393026536916,
+    "one alike": -6.582094246641537,
+    "both, plus and minus against each other": -10.576256383306736,
+    "both, one way as a whole, neighbors opposite": -10.575449637304125,
+    "both, one way as a whole, neighbors alike": -10.575120367153282,
+    "no hand, even and odd in turn": -10.61625724145663
+   },
+   "coarser grid": {
+    "one opposite": -6.5823965746054345,
+    "one alike": -6.582097781269306,
+    "both, plus and minus against each other": -10.576270675323872,
+    "both, one way as a whole, neighbors opposite": -10.575463895897572,
+    "both, one way as a whole, neighbors alike": -10.575134625224674,
+    "no hand, even and odd in turn": -10.616264790080047
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 0.3,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -10.46870958232227,
+    "one alike": -10.468609207538837,
+    "both, plus and minus against each other": -18.500113987963857,
+    "both, one way as a whole, neighbors opposite": -18.499755404073547,
+    "both, one way as a whole, neighbors alike": -18.499672080175586,
+    "no hand, even and odd in turn": -18.516153870991804
+   },
+   "coarser grid": {
+    "one opposite": -10.468716118249361,
+    "one alike": -10.468615737042152,
+    "both, plus and minus against each other": -18.500129360246653,
+    "both, one way as a whole, neighbors opposite": -18.499770761946483,
+    "both, one way as a whole, neighbors alike": -18.499687437981315,
+    "no hand, even and odd in turn": -18.51616442486822
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 0.6,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -13.73283328743715,
+    "one alike": -13.695104003704344,
+    "both, plus and minus against each other": -6.352836675588154,
+    "both, one way as a whole, neighbors opposite": -6.313106438620162,
+    "both, one way as a whole, neighbors alike": -6.299312191218102,
+    "no hand, even and odd in turn": -6.820462241765716
+   },
+   "coarser grid": {
+    "one opposite": -13.732834903531282,
+    "one alike": -13.695104045313391,
+    "both, plus and minus against each other": -6.352840120403171,
+    "both, one way as a whole, neighbors opposite": -6.313109877980292,
+    "both, one way as a whole, neighbors alike": -6.299315627530884,
+    "no hand, even and odd in turn": -6.8204622444206775
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 0.6,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -8.788675886651623,
+    "one alike": -8.766700768513138,
+    "both, plus and minus against each other": -7.780955243844259,
+    "both, one way as a whole, neighbors opposite": -7.755716843121011,
+    "both, one way as a whole, neighbors alike": -7.746188387805834,
+    "no hand, even and odd in turn": -8.269952964009075
+   },
+   "coarser grid": {
+    "one opposite": -8.788677935860584,
+    "one alike": -8.766699743932316,
+    "both, plus and minus against each other": -7.780963126439442,
+    "both, one way as a whole, neighbors opposite": -7.75572454682348,
+    "both, one way as a whole, neighbors alike": -7.746196083966328,
+    "no hand, even and odd in turn": -8.269952982525918
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 0.6,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -8.083933408132012,
+    "one alike": -8.07506828341395,
+    "both, plus and minus against each other": -11.278601256584437,
+    "both, one way as a whole, neighbors opposite": -11.265339355114227,
+    "both, one way as a whole, neighbors alike": -11.26091824536367,
+    "no hand, even and odd in turn": -11.644654678769314
+   },
+   "coarser grid": {
+    "one opposite": -8.083936267400981,
+    "one alike": -8.075090408072839,
+    "both, plus and minus against each other": -11.278613185362179,
+    "both, one way as a whole, neighbors opposite": -11.265351089066582,
+    "both, one way as a whole, neighbors alike": -11.26092997643927,
+    "no hand, even and odd in turn": -11.644654946755306
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 0.6,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -11.009938164256369,
+    "one alike": -11.007730806213795,
+    "both, plus and minus against each other": -18.910630258112434,
+    "both, one way as a whole, neighbors opposite": -18.90479507148408,
+    "both, one way as a whole, neighbors alike": -18.90349451160206,
+    "no hand, even and odd in turn": -19.108964276848653
+   },
+   "coarser grid": {
+    "one opposite": -11.009941714135174,
+    "one alike": -11.007734308180716,
+    "both, plus and minus against each other": -18.910644647914495,
+    "both, one way as a whole, neighbors opposite": -18.90480932525174,
+    "both, one way as a whole, neighbors alike": -18.903508764838737,
+    "no hand, even and odd in turn": -19.108967090841478
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 1.0,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -36.394047767470276,
+    "one alike": -36.2111076084764,
+    "both, plus and minus against each other": -10.167103025092926,
+    "both, one way as a whole, neighbors opposite": -9.936528635905047,
+    "both, one way as a whole, neighbors alike": -9.865915616105829,
+    "no hand, even and odd in turn": -10.84830476753587
+   },
+   "coarser grid": {
+    "one opposite": -36.39405174830449,
+    "one alike": -36.21110588739994,
+    "both, plus and minus against each other": -10.16710442410174,
+    "both, one way as a whole, neighbors opposite": -9.93653012819904,
+    "both, one way as a whole, neighbors alike": -9.865917107788425,
+    "no hand, even and odd in turn": -10.848304768544473
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 1.0,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -20.262112252738397,
+    "one alike": -20.13445266080068,
+    "both, plus and minus against each other": -10.976399357394344,
+    "both, one way as a whole, neighbors opposite": -10.789651064628282,
+    "both, one way as a whole, neighbors alike": -10.729653425320603,
+    "no hand, even and odd in turn": -11.999986738749213
+   },
+   "coarser grid": {
+    "one opposite": -20.26211620454091,
+    "one alike": -20.134452710850972,
+    "both, plus and minus against each other": -10.976403868427438,
+    "both, one way as a whole, neighbors opposite": -10.789655475781244,
+    "both, one way as a whole, neighbors alike": -10.729657832025623,
+    "no hand, even and odd in turn": -11.999986740760232
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 1.0,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -13.589698902903423,
+    "one alike": -13.521469272975427,
+    "both, plus and minus against each other": -13.54853683163809,
+    "both, one way as a whole, neighbors opposite": -13.43345096491837,
+    "both, one way as a whole, neighbors alike": -13.39682651931853,
+    "no hand, even and odd in turn": -14.721061634313559
+   },
+   "coarser grid": {
+    "one opposite": -13.589702848078028,
+    "one alike": -13.521469221716991,
+    "both, plus and minus against each other": -13.548546265866628,
+    "both, one way as a whole, neighbors opposite": -13.43345982964709,
+    "both, one way as a whole, neighbors alike": -13.39683537724593,
+    "no hand, even and odd in turn": -14.72106164267342
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 1.0,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -13.380072669520313,
+    "one alike": -13.353083779086763,
+    "both, plus and minus against each other": -20.285617820501454,
+    "both, one way as a whole, neighbors opposite": -20.234104255976852,
+    "both, one way as a whole, neighbors alike": -20.22100912729415,
+    "no hand, even and odd in turn": -21.218209542531355
+   },
+   "coarser grid": {
+    "one opposite": -13.380076614297195,
+    "one alike": -13.353090870085216,
+    "both, plus and minus against each other": -20.28563087540878,
+    "both, one way as a whole, neighbors opposite": -20.234116804141088,
+    "both, one way as a whole, neighbors alike": -20.22102167356417,
+    "no hand, even and odd in turn": -21.21820961972588
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 2.0,
+   "level": 1.0,
+   "steps a voxel": {
+    "one opposite": -144.1366467788403,
+    "one alike": -143.2339476457518,
+    "both, plus and minus against each other": -26.99934191783023,
+    "both, one way as a whole, neighbors opposite": -25.395252795529892,
+    "both, one way as a whole, neighbors alike": -24.776455986084134,
+    "no hand, even and odd in turn": -27.63197323700035
+   },
+   "coarser grid": {
+    "one opposite": -144.1366859354064,
+    "one alike": -143.23422812246613,
+    "both, plus and minus against each other": -26.999342205779392,
+    "both, one way as a whole, neighbors opposite": -25.39525323065398,
+    "both, one way as a whole, neighbors alike": -24.776456393690296,
+    "no hand, even and odd in turn": -27.631973246319426
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 2.0,
+   "level": 2.0,
+   "steps a voxel": {
+    "one opposite": -77.25752612330271,
+    "one alike": -76.40979203141877,
+    "both, plus and minus against each other": -27.237922022425153,
+    "both, one way as a whole, neighbors opposite": -25.679789311688353,
+    "both, one way as a whole, neighbors alike": -25.07670885141082,
+    "no hand, even and odd in turn": -28.45068515740821
+   },
+   "coarser grid": {
+    "one opposite": -77.25754632567202,
+    "one alike": -76.40985643722925,
+    "both, plus and minus against each other": -27.237923166772337,
+    "both, one way as a whole, neighbors opposite": -25.67979081554336,
+    "both, one way as a whole, neighbors alike": -25.076710339903634,
+    "no hand, even and odd in turn": -28.45068516830497
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 2.0,
+   "level": 4.0,
+   "steps a voxel": {
+    "one opposite": -44.46128803340056,
+    "one alike": -43.75146725452169,
+    "both, plus and minus against each other": -28.171630792322404,
+    "both, one way as a whole, neighbors opposite": -26.76826227504429,
+    "both, one way as a whole, neighbors alike": -26.22258090015156,
+    "no hand, even and odd in turn": -30.33974999294275
+   },
+   "coarser grid": {
+    "one opposite": -44.46130268460015,
+    "one alike": -43.75146083184471,
+    "both, plus and minus against each other": -28.171635243757084,
+    "both, one way as a whole, neighbors opposite": -26.768266679873253,
+    "both, one way as a whole, neighbors alike": -26.222585298814213,
+    "no hand, even and odd in turn": -30.339750004939635
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 2.0,
+   "level": 8.0,
+   "steps a voxel": {
+    "one opposite": -29.93666458114564,
+    "one alike": -29.482473678386775,
+    "both, plus and minus against each other": -31.617370274922628,
+    "both, one way as a whole, neighbors opposite": -30.596323375219193,
+    "both, one way as a whole, neighbors alike": -30.209417063739362,
+    "no hand, even and odd in turn": -34.89174878756054
+   },
+   "coarser grid": {
+    "one opposite": -29.936676555071788,
+    "one alike": -29.48247384507127,
+    "both, plus and minus against each other": -31.617381372384678,
+    "both, one way as a whole, neighbors opposite": -30.59633223302375,
+    "both, one way as a whole, neighbors alike": -30.20942591474395,
+    "no hand, even and odd in turn": -34.89174879389587
+   }
+  }
+ ]
+}

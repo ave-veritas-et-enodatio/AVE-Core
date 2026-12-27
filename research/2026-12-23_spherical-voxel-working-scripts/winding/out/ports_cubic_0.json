@@ -1,0 +1,152 @@
+{
+ "net": "cubic",
+ "voxels": 64,
+ "ports": 384,
+ "rows": [
+  {
+   "tie": 0.3,
+   "level": 4.0,
+   "hand with all ports alike": -8.640681637728603e-05,
+   "each port for itself": [
+    {
+     "start": "from random ports",
+     "rounds": 39,
+     "below all ports alike, joules a voxel": 3.7032545643598582,
+     "hand of a port, by its strength: mean, mean size": [
+      0.00927655846928598,
+      0.5717671863314072
+     ],
+     "voxels whose two levels are both wound the way of the most": 64,
+     "share of ports (by strength) wound that way": 0.3333333333333333
+    },
+    {
+     "start": "from the state with all ports alike",
+     "rounds": 0,
+     "below all ports alike, joules a voxel": -8.02807520221549e-06,
+     "hand of a port, by its strength: mean, mean size": [
+      3.3437128558401485e-05,
+      0.0015750384852253492
+     ],
+     "voxels whose two levels are both wound the way of the most": 18,
+     "share of ports (by strength) wound that way": 0.0
+    }
+   ]
+  },
+  {
+   "tie": 0.6,
+   "level": 2.0,
+   "hand with all ports alike": -2.5140215069265336e-07,
+   "each port for itself": [
+    {
+     "start": "from random ports",
+     "rounds": 37,
+     "below all ports alike, joules a voxel": 155.3084681385222,
+     "hand of a port, by its strength: mean, mean size": [
+      -0.00012575277973970677,
+      0.00025302731618976135
+     ],
+     "voxels whose two levels are both wound the way of the most": 55,
+     "share of ports (by strength) wound that way": 0.0
+    },
+    {
+     "start": "from the state with all ports alike",
+     "rounds": 2,
+     "below all ports alike, joules a voxel": -1.91485190642382e-05,
+     "hand of a port, by its strength: mean, mean size": [
+      2.4355843457660805e-05,
+      0.0008157250909754068
+     ],
+     "voxels whose two levels are both wound the way of the most": 20,
+     "share of ports (by strength) wound that way": 0.0
+    }
+   ]
+  },
+  {
+   "tie": 1.0,
+   "level": 1.0,
+   "hand with all ports alike": -5.7299171198977176e-05,
+   "each port for itself": [
+    {
+     "start": "from random ports",
+     "rounds": 267,
+     "below all ports alike, joules a voxel": 875.4906141830319,
+     "hand of a port, by its strength: mean, mean size": [
+      -0.028381733508844136,
+      0.40596917668614196
+     ],
+     "voxels whose two levels are both wound the way of the most": 27,
+     "share of ports (by strength) wound that way": 0.3515625
+    },
+    {
+     "start": "from the state with all ports alike",
+     "rounds": 188,
+     "below all ports alike, joules a voxel": 882.7582197380431,
+     "hand of a port, by its strength: mean, mean size": [
+      0.05230077625289541,
+      0.3817102002497617
+     ],
+     "voxels whose two levels are both wound the way of the most": 33,
+     "share of ports (by strength) wound that way": 0.2760416666666667
+    }
+   ]
+  },
+  {
+   "tie": 1.0,
+   "level": 4.0,
+   "hand with all ports alike": -0.00011107104143425134,
+   "each port for itself": [
+    {
+     "start": "from random ports",
+     "rounds": 67,
+     "below all ports alike, joules a voxel": 434.6745207097603,
+     "hand of a port, by its strength: mean, mean size": [
+      -3.2982632443024394e-05,
+      0.4832900226299702
+     ],
+     "voxels whose two levels are both wound the way of the most": 60,
+     "share of ports (by strength) wound that way": 0.3333333333333333
+    },
+    {
+     "start": "from the state with all ports alike",
+     "rounds": 95,
+     "below all ports alike, joules a voxel": 417.521017071592,
+     "hand of a port, by its strength: mean, mean size": [
+      -0.3432522373882154,
+      0.5313524872491086
+     ],
+     "voxels whose two levels are both wound the way of the most": 64,
+     "share of ports (by strength) wound that way": 0.6666666666666666
+    }
+   ]
+  },
+  {
+   "tie": 2.0,
+   "level": 4.0,
+   "hand with all ports alike": -4.484138265000719e-05,
+   "each port for itself": [
+    {
+     "start": "from random ports",
+     "rounds": 267,
+     "below all ports alike, joules a voxel": 1714.060156229992,
+     "hand of a port, by its strength: mean, mean size": [
+      -0.04763382753883788,
+      0.6093339864958868
+     ],
+     "voxels whose two levels are both wound the way of the most": 19,
+     "share of ports (by strength) wound that way": 0.4388020833333333
+    },
+    {
+     "start": "from the state with all ports alike",
+     "rounds": 177,
+     "below all ports alike, joules a voxel": 1647.828702779327,
+     "hand of a port, by its strength: mean, mean size": [
+      0.0017083210883411977,
+      0.2360296329137385
+     ],
+     "voxels whose two levels are both wound the way of the most": 32,
+     "share of ports (by strength) wound that way": 0.16666666666666666
+    }
+   ]
+  }
+ ]
+}

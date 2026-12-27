@@ -1,0 +1,433 @@
+{
+ "gyroid, three ports and mirror image": {
+  "cell in contacts, voxels a cell": [
+   2.8284271247461903,
+   16
+  ],
+  "plane waves": [
+   369,
+   201
+  ],
+  "grows as this power of the voltage, from one row to the next, where it is over 1e-12": [
+   7.044890898781955,
+   7.129016903685184,
+   7.251918071264812,
+   7.488090212975642
+  ],
+  "rows": [
+   {
+    "voltage at a voxel, hops": 0.1,
+    "speed left, right, against light": [
+     0.9995497216567797,
+     0.999549721656781
+    ],
+    "left over right less one": -1.3322676295501878e-15,
+    "the same with fewer waves": 2.220446049250313e-16,
+    "level left, right, hops": [
+     5.194816284316272e-16,
+     2.682872734228881e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 0.2,
+    "speed left, right, against light": [
+     0.9981993432750556,
+     0.9981993432750611
+    ],
+    "left over right less one": -5.551115123125783e-15,
+    "the same with fewer waves": -7.105427357601002e-15,
+    "level left, right, hops": [
+     -4.01360665117845e-15,
+     5.205945559876383e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 0.5,
+    "speed left, right, against light": [
+     0.9887659540562749,
+     0.988765954060218
+    ],
+    "left over right less one": -3.988032126756025e-12,
+    "the same with fewer waves": -4.003131159890927e-12,
+    "level left, right, hops": [
+     3.595781395276493e-15,
+     1.1518197318783968e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 1.0,
+    "speed left, right, against light": [
+     0.9553549538970212,
+     0.9553549544001125
+    ],
+    "left over right less one": -5.266015401517166e-10,
+    "the same with fewer waves": -5.35160027403947e-10,
+    "level left, right, hops": [
+     -3.11194893308299e-17,
+     -1.9669593359263345e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 1.5,
+    "speed left, right, against light": [
+     0.9006762407961248,
+     0.9006762493351521
+    ],
+    "left over right less one": -9.480684348694979e-09,
+    "the same with fewer waves": -9.824406510539063e-09,
+    "level left, right, hops": [
+     -1.2978079279526386e-15,
+     -5.242880449216661e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 2.0,
+    "speed left, right, against light": [
+     0.8263643185593907,
+     0.8263643816633719
+    ],
+    "left over right less one": -7.636338461569636e-08,
+    "the same with fewer waves": -8.122230643614614e-08,
+    "level left, right, hops": [
+     -4.609353650616198e-15,
+     -1.1724974301514655e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 3.0,
+    "speed left, right, against light": [
+     0.6301161957702999,
+     0.6301171978303213
+    ],
+    "left over right less one": -1.5902756262953233e-06,
+    "the same with fewer waves": -1.808077093823357e-06,
+    "level left, right, hops": [
+     1.1272090952267074e-15,
+     -2.967034506240904e-16
+    ]
+   }
+  ],
+  "voltage of a plane wave of the pattern, its length 2 pi over": 3.141592653589793
+ },
+ "the same with sharp edges (added after the lines)": {
+  "cell in contacts, voxels a cell": [
+   2.8284271247461903,
+   16
+  ],
+  "plane waves": [
+   531,
+   321
+  ],
+  "grows as this power of the voltage, from one row to the next, where it is over 1e-12": [
+   4.989138206530926,
+   4.939650649746388,
+   4.765239950881961,
+   4.283770826322195,
+   0.3006741195826322
+  ],
+  "rows": [
+   {
+    "voltage at a voxel, hops": 0.1,
+    "speed left, right, against light": [
+     0.9990001487550828,
+     0.9990001487547256
+    ],
+    "left over right less one": 3.574918139293004e-13,
+    "the same with fewer waves": 6.061817714453355e-13,
+    "level left, right, hops": [
+     -4.62711580012731e-15,
+     6.602036547852422e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 0.2,
+    "speed left, right, against light": [
+     0.9960047824958681,
+     0.9960047824844958
+    ],
+    "left over right less one": 1.141797767445496e-11,
+    "the same with fewer waves": 1.9359847058808555e-11,
+    "level left, right, hops": [
+     -8.215232878447954e-15,
+     1.6754402547979721e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 0.5,
+    "speed left, right, against light": [
+     0.9752130455055406,
+     0.9752130444289107
+    ],
+    "left over right less one": 1.1039944514124045e-09,
+    "the same with fewer waves": 1.8558323766626472e-09,
+    "level left, right, hops": [
+     -8.413727019132671e-15,
+     -2.4756473495586075e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 1.0,
+    "speed left, right, against light": [
+     0.9034653015312408,
+     0.9034652709213792
+    ],
+    "left over right less one": 3.388050728858616e-08,
+    "the same with fewer waves": 5.512623446612963e-08,
+    "level left, right, hops": [
+     6.2141782248387985e-15,
+     -2.0712209695568633e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 1.5,
+    "speed left, right, against light": [
+     0.7925575168470872,
+     0.792557331452225
+    ],
+    "left over right less one": 2.339198124090558e-07,
+    "the same with fewer waves": 3.5781295171233296e-07,
+    "level left, right, hops": [
+     4.401705927494886e-15,
+     -1.0207339016426641e-14
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 2.0,
+    "speed left, right, against light": [
+     0.6552812084188542,
+     0.6552806827608432
+    ],
+    "left over right less one": 8.021875583796856e-07,
+    "the same with fewer waves": 1.0986977465599068e-06,
+    "level left, right, hops": [
+     -3.64590526052229e-16,
+     -1.4709368423618925e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 3.0,
+    "speed left, right, against light": [
+     0.37320714317384396,
+     0.3732068049754349
+    ],
+    "left over right less one": 9.061957191303094e-07,
+    "the same with fewer waves": 6.935161045440452e-08,
+    "level left, right, hops": [
+     3.966101260812507e-15,
+     -1.5837637379795009e-15
+    ]
+   }
+  ],
+  "voltage of a plane wave of the pattern, its length 2 pi over": 3.141592653589793
+ },
+ "diamond, four ports and the same again": {
+  "cell in contacts, voxels a cell": [
+   2.3094010767585034,
+   16
+  ],
+  "plane waves": [
+   169,
+   113
+  ],
+  "grows as this power of the voltage, from one row to the next, where it is over 1e-12": [],
+  "rows": [
+   {
+    "voltage at a voxel, hops": 0.1,
+    "speed left, right, against light": [
+     0.9998498966553448,
+     0.9998498966553461
+    ],
+    "left over right less one": -1.2212453270876722e-15,
+    "the same with fewer waves": -7.771561172376096e-16,
+    "level left, right, hops": [
+     -5.761143633722049e-16,
+     -8.843411223344926e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 0.2,
+    "speed left, right, against light": [
+     0.9993996119845712,
+     0.9993996119845695
+    ],
+    "left over right less one": 1.7763568394002505e-15,
+    "the same with fewer waves": 2.220446049250313e-16,
+    "level left, right, hops": [
+     -1.7435694574353179e-15,
+     -1.757193708124021e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 0.5,
+    "speed left, right, against light": [
+     0.9962486877158738,
+     0.9962486877158738
+    ],
+    "left over right less one": 0.0,
+    "the same with fewer waves": 6.661338147750939e-16,
+    "level left, right, hops": [
+     -7.022848938495211e-17,
+     5.444165144985016e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 1.0,
+    "speed left, right, against light": [
+     0.9850108306267911,
+     0.98501083062679
+    ],
+    "left over right less one": 1.1102230246251565e-15,
+    "the same with fewer waves": 6.661338147750939e-16,
+    "level left, right, hops": [
+     -3.589942236548918e-15,
+     1.7616910003538732e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 1.5,
+    "speed left, right, against light": [
+     0.9663361134420456,
+     0.9663361134420456
+    ],
+    "left over right less one": 0.0,
+    "the same with fewer waves": -1.3322676295501878e-15,
+    "level left, right, hops": [
+     9.097032811647188e-16,
+     -1.3605078952644073e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 2.0,
+    "speed left, right, against light": [
+     0.9403122912426685,
+     0.9403122912426687
+    ],
+    "left over right less one": -2.220446049250313e-16,
+    "the same with fewer waves": -1.1102230246251565e-16,
+    "level left, right, hops": [
+     3.933181471157838e-15,
+     -6.1709642886853306e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 3.0,
+    "speed left, right, against light": [
+     0.8668101357720132,
+     0.8668101357720146
+    ],
+    "left over right less one": -1.6653345369377348e-15,
+    "the same with fewer waves": 4.440892098500626e-16,
+    "level left, right, hops": [
+     1.7555318277819251e-15,
+     2.1937063989160394e-15
+    ]
+   }
+  ],
+  "voltage of a plane wave of the pattern, its length 2 pi over": 4.712388980384689
+ },
+ "the same with sharp edges, four ports (added after the lines)": {
+  "cell in contacts, voxels a cell": [
+   2.3094010767585034,
+   16
+  ],
+  "plane waves": [
+   259,
+   137
+  ],
+  "grows as this power of the voltage, from one row to the next, where it is over 1e-12": [],
+  "rows": [
+   {
+    "voltage at a voxel, hops": 0.1,
+    "speed left, right, against light": [
+     0.9996056511864744,
+     0.9996056511864748
+    ],
+    "left over right less one": -4.440892098500626e-16,
+    "the same with fewer waves": 0.0,
+    "level left, right, hops": [
+     -5.133521529170618e-15,
+     -1.2362171159636254e-14
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 0.2,
+    "speed left, right, against light": [
+     0.9984231468754381,
+     0.9984231468754378
+    ],
+    "left over right less one": 4.440892098500626e-16,
+    "the same with fewer waves": 2.220446049250313e-16,
+    "level left, right, hops": [
+     -1.0552767155655204e-15,
+     -8.534184686502756e-16
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 0.5,
+    "speed left, right, against light": [
+     0.9901684122161515,
+     0.9901684122161508
+    ],
+    "left over right less one": 6.661338147750939e-16,
+    "the same with fewer waves": -2.220446049250313e-16,
+    "level left, right, hops": [
+     -1.7111718701409207e-15,
+     -5.97836835795787e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 1.0,
+    "speed left, right, against light": [
+     0.9610143237374471,
+     0.9610143237374497
+    ],
+    "left over right less one": -2.6645352591003757e-15,
+    "the same with fewer waves": 2.220446049250313e-16,
+    "level left, right, hops": [
+     8.166502651298276e-16,
+     4.412362873964371e-16
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 1.5,
+    "speed left, right, against light": [
+     0.913570922866437,
+     0.9135709228664372
+    ],
+    "left over right less one": -1.1102230246251565e-16,
+    "the same with fewer waves": 0.0,
+    "level left, right, hops": [
+     -8.561591468175515e-16,
+     -1.0190509522914868e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 2.0,
+    "speed left, right, against light": [
+     0.8495952505456181,
+     0.8495952505456179
+    ],
+    "left over right less one": 2.220446049250313e-16,
+    "the same with fewer waves": 8.881784197001252e-16,
+    "level left, right, hops": [
+     3.812864560017942e-15,
+     -5.968040406801429e-15
+    ]
+   },
+   {
+    "voltage at a voxel, hops": 3.0,
+    "speed left, right, against light": [
+     0.6829644117990563,
+     0.6829644117990561
+    ],
+    "left over right less one": 2.220446049250313e-16,
+    "the same with fewer waves": 0.0,
+    "level left, right, hops": [
+     -3.274787213659411e-15,
+     -9.364908179505431e-16
+    ]
+   }
+  ],
+  "voltage of a plane wave of the pattern, its length 2 pi over": 4.712388980384689
+ }
+}

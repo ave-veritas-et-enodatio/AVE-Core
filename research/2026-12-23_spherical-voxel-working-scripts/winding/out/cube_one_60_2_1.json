@@ -1,0 +1,46 @@
+{
+ "thread in degrees, tie, level": [
+  60.0,
+  2.0,
+  1.0
+ ],
+ "ways": 65536,
+ "voxels of the cube, plus or minus by place": [
+  1,
+  -1,
+  -1,
+  1,
+  -1,
+  1,
+  1,
+  -1
+ ],
+ "ways at the lowest level": 4,
+ "they are": [
+  "+L -R -R +L -R +L +L -R",
+  "+R -L -L +R -L +R +R -L",
+  "-L +R +R -L +R -L -L +R",
+  "-R +L +L -R +L -R -R +L"
+ ],
+ "all of them kaleidoscopes, every voxel the mirror image of its neighbors": true,
+ "energies of the four kaleidoscopes, steps a voxel": [
+  [
+   "+L -R -R +L -R +L +L -R",
+   -122.0365191191116
+  ],
+  [
+   "+R -L -L +R -L +R +R -L",
+   -122.03651911911166
+  ],
+  [
+   "-L +R +R -L +R -L -L +R",
+   -122.03651911911166
+  ],
+  [
+   "-R +L +L -R +L -R -R +L",
+   -122.0365191191116
+  ]
+ ],
+ "the next level above the lowest, steps a voxel": 0.01992203511166224,
+ "the highest, steps a voxel": 7.007891369111661
+}

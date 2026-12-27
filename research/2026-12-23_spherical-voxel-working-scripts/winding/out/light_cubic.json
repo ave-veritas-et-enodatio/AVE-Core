@@ -1,0 +1,273 @@
+{
+ "net": "cubic",
+ "waves in the zone": 512,
+ "rings a voxel, and round each voxel": [
+  3.0,
+  12
+ ],
+ "long waves: speed, and turn of the plane a voxel at one radian a voxel, for w = 0.05 (should be 0.1)": [
+  0.9999833334166678,
+  0.09999166691926874
+ ],
+ "light's flicker without any turning, joules a voxel": 2156.7266183836437,
+ "the term w (E.curl E + B.curl B)": {
+  "rows": [
+   {
+    "w": 0.005,
+    "turn a voxel": 0.01,
+    "opposite, joules a voxel gained": 0.0010647708045839366,
+    "alike, joules a voxel gained": 0.0
+   },
+   {
+    "w": 0.01,
+    "turn a voxel": 0.02,
+    "opposite, joules a voxel gained": 0.0042591351266001,
+    "alike, joules a voxel gained": 0.0
+   },
+   {
+    "w": 0.02,
+    "turn a voxel": 0.04,
+    "opposite, joules a voxel gained": 0.017037371171810454,
+    "alike, joules a voxel gained": 0.0
+   },
+   {
+    "w": 0.03,
+    "turn a voxel": 0.06,
+    "opposite, joules a voxel gained": 0.038337201063321745,
+    "alike, joules a voxel gained": 0.0
+   },
+   {
+    "w": 0.05,
+    "turn a voxel": 0.1,
+    "opposite, joules a voxel gained": 0.1065199440574827,
+    "alike, joules a voxel gained": 0.0
+   },
+   {
+    "w": 0.07,
+    "turn a voxel": 0.14,
+    "opposite, joules a voxel gained": 0.20886070596777828,
+    "alike, joules a voxel gained": 0.0
+   },
+   {
+    "w": 0.1,
+    "turn a voxel": 0.2,
+    "opposite, joules a voxel gained": 0.4266012815910172,
+    "alike, joules a voxel gained": 0.0
+   },
+   {
+    "w": 0.12,
+    "turn a voxel": 0.24,
+    "opposite, joules a voxel gained": 0.6147483895379763,
+    "alike, joules a voxel gained": 0.0
+   },
+   {
+    "w": 0.14,
+    "turn a voxel": 0.28,
+    "opposite, joules a voxel gained": 0.8374553214365341,
+    "alike, joules a voxel gained": 0.0
+   },
+   {
+    "w": 0.16,
+    "turn a voxel": 0.32,
+    "opposite, joules a voxel gained": 1.0949005170836823,
+    "alike, joules a voxel gained": 0.0
+   },
+   {
+    "w": 0.2,
+    "turn a voxel": 0.4,
+    "opposite, joules a voxel gained": 1.7148687810224312,
+    "alike, joules a voxel gained": 0.0
+   },
+   {
+    "w": 0.25,
+    "turn a voxel": 0.5,
+    "opposite, joules a voxel gained": 2.689603395086479,
+    "alike, joules a voxel gained": 0.0
+   },
+   {
+    "w": 0.3,
+    "turn a voxel": 0.6,
+    "opposite, joules a voxel gained": 3.891196451673152,
+    "alike, joules a voxel gained": 0.0
+   },
+   {
+    "w": 0.4,
+    "turn a voxel": 0.8,
+    "opposite, joules a voxel gained": null,
+    "alike, joules a voxel gained": 0.0
+   }
+  ],
+  "opposite below alike": [
+   13,
+   "of",
+   13
+  ],
+  "alike gains, as a share of what opposite gains": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "a coil in each voxel (added after the lines)": {
+  "rows": [
+   {
+    "own rate of the coil": 0.5,
+    "tie": 0.1,
+    "each in its own half of the wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.04005782212592442,
+     "alike less opposite, joules a voxel": 0.001505599709407468
+    },
+    "both in the whole wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.04005782212592358,
+     "alike less opposite, joules a voxel": 0.000421019861519456
+    }
+   },
+   {
+    "own rate of the coil": 0.5,
+    "tie": 0.3,
+    "each in its own half of the wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.3602658829705645,
+     "alike less opposite, joules a voxel": 0.10512210951919666
+    },
+    "both in the whole wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.3602658829698912,
+     "alike less opposite, joules a voxel": 0.028329974105336397
+    }
+   },
+   {
+    "own rate of the coil": 0.5,
+    "tie": 1.0,
+    "each in its own half of the wall": {
+     "turn a voxel at one radian a voxel, from long waves": 3.999313694635311,
+     "alike less opposite, joules a voxel": 3.563256752136016
+    },
+    "both in the whole wall": {
+     "turn a voxel at one radian a voxel, from long waves": 3.999313694664873,
+     "alike less opposite, joules a voxel": 0.25624394167811443
+    }
+   },
+   {
+    "own rate of the coil": 1.0,
+    "tie": 0.1,
+    "each in its own half of the wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.010003510986641028,
+     "alike less opposite, joules a voxel": 0.00036657823277685964
+    },
+    "both in the whole wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.010003510986779663,
+     "alike less opposite, joules a voxel": 6.631944025601299e-05
+    }
+   },
+   {
+    "own rate of the coil": 1.0,
+    "tie": 0.3,
+    "each in its own half of the wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.0900220933510881,
+     "alike less opposite, joules a voxel": 0.02666967560100266
+    },
+    "both in the whole wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.09002209335123572,
+     "alike less opposite, joules a voxel": 0.0045030314671762545
+    }
+   },
+   {
+    "own rate of the coil": 1.0,
+    "tie": 1.0,
+    "each in its own half of the wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.9999416718544655,
+     "alike less opposite, joules a voxel": 1.1783645593099108
+    },
+    "both in the whole wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.9999416718586397,
+     "alike less opposite, joules a voxel": -0.021399946562000415
+    }
+   },
+   {
+    "own rate of the coil": 2.0,
+    "tie": 0.1,
+    "each in its own half of the wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.0025001617231851076,
+     "alike less opposite, joules a voxel": 6.266235220149241e-05
+    },
+    "both in the whole wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.0025001617232595554,
+     "alike less opposite, joules a voxel": 1.2916412845953573e-06
+    }
+   },
+   {
+    "own rate of the coil": 2.0,
+    "tie": 0.3,
+    "each in its own half of the wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.022501129136818208,
+     "alike less opposite, joules a voxel": 0.004704326010040471
+    },
+    "both in the whole wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.02250112913698136,
+     "alike less opposite, joules a voxel": 3.7215723996375515e-05
+    }
+   },
+   {
+    "own rate of the coil": 2.0,
+    "tie": 1.0,
+    "each in its own half of the wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.24999413590223565,
+     "alike less opposite, joules a voxel": 0.27040545195896115
+    },
+    "both in the whole wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.24999413590168457,
+     "alike less opposite, joules a voxel": -0.04317841877310169
+    }
+   },
+   {
+    "own rate of the coil": 4.0,
+    "tie": 0.1,
+    "each in its own half of the wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.0006249946354472539,
+     "alike less opposite, joules a voxel": 7.406547146260323e-06
+    },
+    "both in the whole wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.0006249946353707821,
+     "alike less opposite, joules a voxel": -1.590682629348805e-06
+    }
+   },
+   {
+    "own rate of the coil": 4.0,
+    "tie": 0.3,
+    "each in its own half of the wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.00562494101309071,
+     "alike less opposite, joules a voxel": 0.0005707591691789915
+    },
+    "both in the whole wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.005624941013056118,
+     "alike less opposite, joules a voxel": -0.00012905046460414126
+    }
+   },
+   {
+    "own rate of the coil": 4.0,
+    "tie": 1.0,
+    "each in its own half of the wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.062498476645043106,
+     "alike less opposite, joules a voxel": 0.04198554203375195
+    },
+    "both in the whole wall": {
+     "turn a voxel at one radian a voxel, from long waves": 0.062498476644778055,
+     "alike less opposite, joules a voxel": -0.015136437060055918
+    }
+   }
+  ],
+  "opposite below alike, of 12": {
+   "each in its own half of the wall": 12,
+   "both in the whole wall": 7
+  }
+ }
+}

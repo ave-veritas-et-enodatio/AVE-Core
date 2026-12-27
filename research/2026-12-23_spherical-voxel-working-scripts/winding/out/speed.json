@@ -1,0 +1,136 @@
+{
+ "cubic": {
+  "settings": 80,
+  "weightless levels at the long-wave point": {
+   "one": [
+    4
+   ],
+   "both": [
+    4
+   ]
+  },
+  "largest miss of the closed form, as a share: one level, both levels": [
+   7.450350987765112e-15,
+   8.522522965126456e-14
+  ],
+  "slow over fast, one level: least, middle, most": [
+   0.03315806429308893,
+   0.5812439136933416,
+   0.9563965622145617
+  ],
+  "slow over fast, both levels: least, middle, most": [
+   0.0841712054622791,
+   0.5881507089996538,
+   0.8903377651571281
+  ],
+  "one level: least of (slow over fast) over tan^2(x/2)": 1.0004959044271686,
+  "more weightless waves there, speed against a bare wave": {
+   "one": [],
+   "both": []
+  },
+  "spin along the way, fast and slow wave: signs found": {
+   "one": [
+    [
+     1,
+     -1
+    ]
+   ],
+   "both": [
+    [
+     1,
+     -1
+    ]
+   ]
+  }
+ },
+ "mirror": {
+  "settings": 80,
+  "weightless levels at the long-wave point": {
+   "one": [
+    4
+   ],
+   "both": [
+    8
+   ]
+  },
+  "largest miss of the closed form, as a share: one level, both levels": [
+   2.63826282285029e-10,
+   2.6388327585393947e-10
+  ],
+  "slow over fast, one level: least, middle, most": [
+   0.017632699710930847,
+   0.584090150649722,
+   0.956071390269417
+  ],
+  "slow over fast, both levels: least, middle, most": [
+   0.03240818081906147,
+   0.530067565295441,
+   0.9172407569292653
+  ],
+  "one level: least of (slow over fast) over tan^2(x/2)": 1.0000000000000013,
+  "more weightless waves there, speed against a bare wave": {
+   "one": [],
+   "both": [
+    1.0
+   ]
+  },
+  "spin along the way, fast and slow wave: signs found": {
+   "one": [
+    [
+     1,
+     -1
+    ]
+   ],
+   "both": [
+    [
+     1,
+     -1
+    ]
+   ]
+  }
+ },
+ "plain": {
+  "settings": 80,
+  "weightless levels at the long-wave point": {
+   "one": [
+    4
+   ],
+   "both": [
+    4
+   ]
+  },
+  "largest miss of the closed form, as a share: one level, both levels": [
+   3.284494609543773e-10,
+   3.284641287556058e-10
+  ],
+  "slow over fast, one level: least, middle, most": [
+   0.01763269971093085,
+   0.5840901506497223,
+   0.9560713902694196
+  ],
+  "slow over fast, both levels: least, middle, most": [
+   0.03240818081906171,
+   0.530067565295441,
+   0.9172407569292679
+  ],
+  "one level: least of (slow over fast) over tan^2(x/2)": 1.0000000000000013,
+  "more weightless waves there, speed against a bare wave": {
+   "one": [],
+   "both": []
+  },
+  "spin along the way, fast and slow wave: signs found": {
+   "one": [
+    [
+     1,
+     -1
+    ]
+   ],
+   "both": [
+    [
+     1,
+     -1
+    ]
+   ]
+  }
+ }
+}

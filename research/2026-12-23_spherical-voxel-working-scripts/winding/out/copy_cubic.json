@@ -1,0 +1,1864 @@
+{
+ "net": "cubic",
+ "voxels in the block and in the slab": [
+  64,
+  32
+ ],
+ "contacts through the two walls": 8,
+ "one": {
+  "one wrong voxel, wound the other way": {
+   "least, middle, most, joules": [
+    0.15629349151980704,
+    62.69895818765937,
+    4637.952302456848
+   ],
+   "costs in": 80,
+   "of": 80,
+   "least and most at": [
+    [
+     15,
+     0.3,
+     8.0
+    ],
+    [
+     45,
+     2.0,
+     1.0
+    ]
+   ]
+  },
+  "one wrong voxel, of the other sign": {
+   "least, middle, most, joules": [
+    1.1099203655689365,
+    204.56952274885128,
+    1832.2672637746377
+   ],
+   "costs in": 80,
+   "of": 80,
+   "least and most at": [
+    [
+     15,
+     0.3,
+     4.0
+    ],
+    [
+     75,
+     2.0,
+     8.0
+    ]
+   ]
+  },
+  "one wrong voxel, both of these": {
+   "least, middle, most, joules": [
+    0.8745965440226854,
+    334.2886222531082,
+    4565.235943967388
+   ],
+   "costs in": 80,
+   "of": 80,
+   "least and most at": [
+    [
+     15,
+     0.3,
+     4.0
+    ],
+    [
+     45,
+     2.0,
+     1.0
+    ]
+   ]
+  },
+  "a wall, a contact": {
+   "least, middle, most, joules": [
+    0.025369723789645346,
+    3.111647192253622,
+    45.185632481444486
+   ],
+   "costs in": 80,
+   "of": 80,
+   "least and most at": [
+    [
+     15,
+     0.3,
+     8.0
+    ],
+    [
+     30,
+     2.0,
+     8.0
+    ]
+   ]
+  },
+  "least cost of a voxel wound the other way, against 15 meV": 6.5033801517063774e+19
+ },
+ "both": {
+  "one wrong voxel, wound the other way": {
+   "least, middle, most, joules": [
+    0.5194600881109409,
+    28.497890306977517,
+    1112.5216560212614
+   ],
+   "costs in": 80,
+   "of": 80,
+   "least and most at": [
+    [
+     75,
+     0.3,
+     8.0
+    ],
+    [
+     30,
+     2.0,
+     8.0
+    ]
+   ]
+  },
+  "one wrong voxel, one way as a whole": {
+   "least, middle, most, joules": [
+    0.3274965682328229,
+    65.06517773980187,
+    3839.8498353323857
+   ],
+   "costs in": 80,
+   "of": 80,
+   "least and most at": [
+    [
+     75,
+     0.3,
+     8.0
+    ],
+    [
+     45,
+     2.0,
+     1.0
+    ]
+   ]
+  },
+  "one wrong voxel, the other way as a whole": {
+   "least, middle, most, joules": [
+    0.32749656854090287,
+    65.06517773980185,
+    3839.8498353322834
+   ],
+   "costs in": 80,
+   "of": 80,
+   "least and most at": [
+    [
+     75,
+     0.3,
+     8.0
+    ],
+    [
+     45,
+     2.0,
+     1.0
+    ]
+   ]
+  },
+  "a wall, a contact": {
+   "least, middle, most, joules": [
+    0.09352563493502827,
+    5.339744066968841,
+    171.38718292221046
+   ],
+   "costs in": 80,
+   "of": 80,
+   "least and most at": [
+    [
+     75,
+     0.3,
+     8.0
+    ],
+    [
+     30,
+     2.0,
+     8.0
+    ]
+   ]
+  },
+  "least cost of a voxel wound the other way, against 15 meV": 2.1614760754104815e+20
+ },
+ "rows": [
+  {
+   "thread": 15,
+   "tie": 0.3,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 0.9987687167453628,
+     "of the other sign": 5.049414215219789,
+     "both of these": 4.8109290549987005
+    },
+    "a wall costs, joules a contact through it": 0.16456435353949397
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 1.7237409676474327,
+     "one way as a whole": 1.4702555566367266,
+     "the other way as a whole": 1.4702555566880733
+    },
+    "a wall costs, joules a contact through it": 0.4331058504258596
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 0.3,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 0.6534867920736189,
+     "of the other sign": 1.2881119089515891,
+     "both of these": 1.0124749745733452
+    },
+    "a wall costs, joules a contact through it": 0.1048423469098413
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 1.7411722111250383,
+     "one way as a whole": 1.2320265869827238,
+     "the other way as a whole": 1.2320265869827238
+    },
+    "a wall costs, joules a contact through it": 0.386466212564555
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 0.3,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 0.3622552111375171,
+     "of the other sign": 1.1099203655689365,
+     "both of these": 0.8745965440226854
+    },
+    "a wall costs, joules a contact through it": 0.0584821268710856
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 1.208410187094063,
+     "one way as a whole": 0.7767988229501895,
+     "the other way as a whole": 0.7767988230015361
+    },
+    "a wall costs, joules a contact through it": 0.2372563061589588
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 0.3,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 0.15629349151980704,
+     "of the other sign": 1.1284935498876847,
+     "both of these": 1.0014851431300997
+    },
+    "a wall costs, joules a contact through it": 0.025369723789645346
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 0.5794979769643532,
+     "one way as a whole": 0.35490803590345193,
+     "the other way as a whole": 0.3549080362115319
+    },
+    "a wall costs, joules a contact through it": 0.1045545109884749
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 0.6,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 27.621592420853037,
+     "of the other sign": 84.37812727912728,
+     "both of these": 71.51239111532719
+    },
+    "a wall costs, joules a contact through it": 4.470253341111188
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 17.911971602300365,
+     "one way as a whole": 20.31357523408457,
+     "the other way as a whole": 20.31357523408457
+    },
+    "a wall costs, joules a contact through it": 3.914824886119036
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 0.6,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 11.358021132547833,
+     "of the other sign": 20.92014890082907,
+     "both of these": 16.146390096826483
+    },
+    "a wall costs, joules a contact through it": 1.7978831791118968
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 22.850770616164453,
+     "one way as a whole": 17.970797595802413,
+     "the other way as a whole": 17.97079759577674
+    },
+    "a wall costs, joules a contact through it": 4.8414916423125876
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 0.6,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 5.843042793724589,
+     "of the other sign": 16.438207010177784,
+     "both of these": 12.889563807058215
+    },
+    "a wall costs, joules a contact through it": 0.9005666534525014
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 19.0346733905765,
+     "one way as a whole": 12.730147117496562,
+     "the other way as a whole": 12.73014711739387
+    },
+    "a wall costs, joules a contact through it": 3.689661068511263
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 0.6,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 2.530123961491722,
+     "of the other sign": 17.28880606006689,
+     "both of these": 15.264071294606696
+    },
+    "a wall costs, joules a contact through it": 0.3946791917901798
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 9.913799297824562,
+     "one way as a whole": 6.175826780189641,
+     "the other way as a whole": 6.1758267803950275
+    },
+    "a wall costs, joules a contact through it": 1.7705727624532948
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 1.0,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 200.2721206266942,
+     "of the other sign": 152.54619283463853,
+     "both of these": 206.50669154993275
+    },
+    "a wall costs, joules a contact through it": 12.95243197094197
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 48.34668125514346,
+     "one way as a whole": 126.9866705279826,
+     "the other way as a whole": 126.98667052793125
+    },
+    "a wall costs, joules a contact through it": 9.721183144083705
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 1.0,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 126.63167032125538,
+     "of the other sign": 211.43922241436678,
+     "both of these": 118.84379608696213
+    },
+    "a wall costs, joules a contact through it": 15.412632151748157
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 96.96181832265621,
+     "one way as a whole": 107.41580747418118,
+     "the other way as a whole": 107.41580747407849
+    },
+    "a wall costs, joules a contact through it": 18.30314375265866
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 1.0,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 47.4421845924934,
+     "of the other sign": 108.72871334347724,
+     "both of these": 85.7084944441256
+    },
+    "a wall costs, joules a contact through it": 6.354151348427255
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 121.79311051242978,
+     "one way as a whole": 90.7583513184927,
+     "the other way as a whole": 90.75835131839
+    },
+    "a wall costs, joules a contact through it": 22.436683970276796
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 1.0,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 20.226256292686184,
+     "of the other sign": 118.79713861968389,
+     "both of these": 103.87100856850671
+    },
+    "a wall costs, joules a contact through it": 2.8047626678868767
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 84.2179438769729,
+     "one way as a whole": 54.448299217910005,
+     "the other way as a whole": 54.44829921780731
+    },
+    "a wall costs, joules a contact through it": 14.656269940819799
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 2.0,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 606.0623728343691,
+     "of the other sign": 33.76045738837365,
+     "both of these": 611.0037425047356
+    },
+    "a wall costs, joules a contact through it": 3.09750983450348
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 39.20456049269462,
+     "one way as a whole": 1239.2240650165968,
+     "the other way as a whole": 1239.2240650165968
+    },
+    "a wall costs, joules a contact through it": 7.800124783770944
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 2.0,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 595.0705290834676,
+     "of the other sign": 100.69073480728042,
+     "both of these": 631.8784395481647
+    },
+    "a wall costs, joules a contact through it": 6.34363557075985
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 141.94201261985756,
+     "one way as a whole": 1054.38308406206,
+     "the other way as a whole": 1054.38308406206
+    },
+    "a wall costs, joules a contact through it": 27.910418233783417
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 2.0,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 589.0196537653417,
+     "of the other sign": 506.27764168602783,
+     "both of these": 846.5909819741805
+    },
+    "a wall costs, joules a contact through it": 19.04836419054055
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 410.47610092973497,
+     "one way as a whole": 854.5917844255276,
+     "the other way as a whole": 854.591784425425
+    },
+    "a wall costs, joules a contact through it": 73.48774779414329
+   }
+  },
+  {
+   "thread": 15,
+   "tie": 2.0,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 376.6406406519451,
+     "of the other sign": 1014.1926359346763,
+     "both of these": 887.5993255908992
+    },
+    "a wall costs, joules a contact through it": 28.297709826683196
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 814.9777111110579,
+     "one way as a whole": 714.8166575585133,
+     "the other way as a whole": 714.8166575585133
+    },
+    "a wall costs, joules a contact through it": 124.3861894806428
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 0.3,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 4.962313236440499,
+     "of the other sign": 89.91767785297979,
+     "both of these": 87.40048003487273
+    },
+    "a wall costs, joules a contact through it": 0.8784693925752374
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 4.465991029538981,
+     "one way as a whole": 4.459384913721081,
+     "the other way as a whole": 4.459384913746754
+    },
+    "a wall costs, joules a contact through it": 0.965276576413353
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 0.3,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 2.236720561187886,
+     "of the other sign": 20.349714286328766,
+     "both of these": 19.21179690286147
+    },
+    "a wall costs, joules a contact through it": 0.3800380925647204
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 4.796049295437342,
+     "one way as a whole": 3.5773772391181806,
+     "the other way as a whole": 3.5773772390925074
+    },
+    "a wall costs, joules a contact through it": 0.9992068578133814
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 0.3,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 1.117016813443547,
+     "of the other sign": 5.1460646514447825,
+     "both of these": 4.407679090379048
+    },
+    "a wall costs, joules a contact through it": 0.18379053133293224
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 3.459978841664747,
+     "one way as a whole": 2.2625479136082163,
+     "the other way as a whole": 2.2625479136082163
+    },
+    "a wall costs, joules a contact through it": 0.6678568409154483
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 0.3,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 0.47070579688220276,
+     "of the other sign": 1.9835073224179438,
+     "both of these": 1.6020514627889326
+    },
+    "a wall costs, joules a contact through it": 0.07691531992969303
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 1.6987086624216885,
+     "one way as a whole": 1.046450717876337,
+     "the other way as a whole": 1.0464507180817235
+    },
+    "a wall costs, joules a contact through it": 0.30597738810038205
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 0.6,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 149.77509421747047,
+     "of the other sign": 310.47768531688973,
+     "both of these": 228.50087161888655
+    },
+    "a wall costs, joules a contact through it": 14.888025739061879
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 29.47936537960308,
+     "one way as a whole": 64.57175438309632,
+     "the other way as a whole": 64.57175438317333
+    },
+    "a wall costs, joules a contact through it": 5.630221817708699
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 0.6,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 56.90099589642162,
+     "of the other sign": 309.58603102769183,
+     "both of these": 270.96217080240666
+    },
+    "a wall costs, joules a contact through it": 7.892595197531373
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 48.640986591215594,
+     "one way as a whole": 49.442779179486905,
+     "the other way as a whole": 49.442779179486905
+    },
+    "a wall costs, joules a contact through it": 8.822767440302917
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 0.6,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 20.213599424781936,
+     "of the other sign": 82.60507093372888,
+     "both of these": 69.65252489695777
+    },
+    "a wall costs, joules a contact through it": 3.1257845500037638
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 47.72658602358368,
+     "one way as a whole": 34.48197023503523,
+     "the other way as a whole": 34.48197023503523
+    },
+    "a wall costs, joules a contact through it": 8.619212001090483
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 0.6,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 7.7732903038680945,
+     "of the other sign": 31.369402642451806,
+     "both of these": 25.23613136099863
+    },
+    "a wall costs, joules a contact through it": 1.2299732718783272
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 27.317919713837384,
+     "one way as a whole": 17.420422440066773,
+     "the other way as a whole": 17.420422439861387
+    },
+    "a wall costs, joules a contact through it": 4.809926788767659
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 1.0,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 572.8046429388331,
+     "of the other sign": 209.7424949602638,
+     "both of these": 697.9209354625741
+    },
+    "a wall costs, joules a contact through it": 10.662774425084534
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 51.26637191764229,
+     "one way as a whole": 432.5952793313703,
+     "the other way as a whole": 432.5952793312676
+    },
+    "a wall costs, joules a contact through it": 9.436253368875757
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 1.0,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 443.503618055524,
+     "of the other sign": 468.5413306688156,
+     "both of these": 236.2233940568913
+    },
+    "a wall costs, joules a contact through it": 24.861127869998242
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 134.5326139502727,
+     "one way as a whole": 328.866187787546,
+     "the other way as a whole": 328.866187787546
+    },
+    "a wall costs, joules a contact through it": 23.949721477271222
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 1.0,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 200.51987030043435,
+     "of the other sign": 393.20763839623135,
+     "both of these": 212.68262124084467
+    },
+    "a wall costs, joules a contact through it": 22.185867765516267
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 231.21520452398354,
+     "one way as a whole": 234.4970418062112,
+     "the other way as a whole": 234.4970418061085
+    },
+    "a wall costs, joules a contact through it": 37.334875219911225
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 1.0,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 67.2607451657431,
+     "of the other sign": 238.27571526644957,
+     "both of these": 190.02365826269585
+    },
+    "a wall costs, joules a contact through it": 9.094505991855666
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 204.67237711015503,
+     "one way as a whole": 142.77316421737103,
+     "the other way as a whole": 142.77316421726835
+    },
+    "a wall costs, joules a contact through it": 33.0712464683046
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 2.0,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 2356.7477963219876,
+     "of the other sign": 53.859668440621476,
+     "both of these": 2394.1457310557485
+    },
+    "a wall costs, joules a contact through it": 2.876432747752851
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 25.185926750745807,
+     "one way as a whole": 3282.004031566025,
+     "the other way as a whole": 3282.00403156623
+    },
+    "a wall costs, joules a contact through it": 4.683617008141848
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 2.0,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 2286.0782169368194,
+     "of the other sign": 130.35055610709801,
+     "both of these": 2365.9150870296735
+    },
+    "a wall costs, joules a contact through it": 8.084588427309177
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 100.4280020492485,
+     "one way as a whole": 3145.0540995507095,
+     "the other way as a whole": 3145.054099550504
+    },
+    "a wall costs, joules a contact through it": 18.349074874041026
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 2.0,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 2009.1436637490349,
+     "of the other sign": 481.35290481146006,
+     "both of these": 2299.939974019095
+    },
+    "a wall costs, joules a contact through it": 20.852242680944556
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 382.5953822150833,
+     "one way as a whole": 2760.2775862923368,
+     "the other way as a whole": 2760.2775862923368
+    },
+    "a wall costs, joules a contact through it": 66.8056152694206
+   }
+  },
+  {
+   "thread": 30,
+   "tie": 2.0,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 1276.7582857691418,
+     "of the other sign": 1663.3460839460463,
+     "both of these": 1110.674039241491
+    },
+    "a wall costs, joules a contact through it": 45.185632481444486
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 1112.5216560212614,
+     "one way as a whole": 2099.2539120922656,
+     "the other way as a whole": 2099.2539120926763
+    },
+    "a wall costs, joules a contact through it": 171.38718292221046
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 0.3,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 10.154725299562216,
+     "of the other sign": 345.2291184112973,
+     "both of these": 337.6035573281535
+    },
+    "a wall costs, joules a contact through it": 1.5586426177787944
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 4.829425676954173,
+     "one way as a whole": 5.940118298526954,
+     "the other way as a whole": 5.940118298526954
+    },
+    "a wall costs, joules a contact through it": 0.9488595964647892
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 0.3,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 3.5625551261442125,
+     "of the other sign": 87.1138086266474,
+     "both of these": 85.06302425544114
+    },
+    "a wall costs, joules a contact through it": 0.5997994934921044
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 5.700212772099306,
+     "one way as a whole": 4.5766605687546305,
+     "the other way as a whole": 4.5766605687546305
+    },
+    "a wall costs, joules a contact through it": 1.1201838149024614
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 0.3,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 1.5498118517617,
+     "of the other sign": 21.002893119387902,
+     "both of these": 19.962834247279766
+    },
+    "a wall costs, joules a contact through it": 0.25805587572467786
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 4.3347218553476745,
+     "one way as a whole": 2.903811328670622,
+     "the other way as a whole": 2.903811328670622
+    },
+    "a wall costs, joules a contact through it": 0.8219577793342466
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 0.3,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 0.631237486770641,
+     "of the other sign": 5.704807423630314,
+     "both of these": 5.195378774129329
+    },
+    "a wall costs, joules a contact through it": 0.10386379415504336
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 2.1945265949794703,
+     "one way as a whole": 1.3630679495723141,
+     "the other way as a whole": 1.3630679495723141
+    },
+    "a wall costs, joules a contact through it": 0.3948033068474963
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 0.6,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 165.9115195233439,
+     "of the other sign": 374.51570086106966,
+     "both of these": 306.20481287689756
+    },
+    "a wall costs, joules a contact through it": 10.736959752870732
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 24.9060573058482,
+     "one way as a whole": 88.37740216921105,
+     "the other way as a whole": 88.37740216918537
+    },
+    "a wall costs, joules a contact through it": 4.651080026052241
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 0.6,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 84.86173859915303,
+     "of the other sign": 405.79331067077413,
+     "both of these": 330.97368717806285
+    },
+    "a wall costs, joules a contact through it": 9.9325462926261
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 45.744537366563776,
+     "one way as a whole": 62.67795539934874,
+     "the other way as a whole": 62.67795539932307
+    },
+    "a wall costs, joules a contact through it": 8.207388210668423
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 0.6,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 31.09195679853102,
+     "of the other sign": 312.04231381253857,
+     "both of these": 290.33654328896716
+    },
+    "a wall costs, joules a contact through it": 4.446069903365644
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 51.52023597597282,
+     "one way as a whole": 41.58591066432216,
+     "the other way as a whole": 41.58591066432216
+    },
+    "a wall costs, joules a contact through it": 9.036630334982558
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 0.6,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 10.73284698619048,
+     "of the other sign": 89.85639651177229,
+     "both of these": 81.5476901028601
+    },
+    "a wall costs, joules a contact through it": 1.6851121544055099
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 32.531710993515276,
+     "one way as a whole": 21.49460953664087,
+     "the other way as a whole": 21.494609536743564
+    },
+    "a wall costs, joules a contact through it": 5.699135410556091
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 1.0,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 835.1680227045396,
+     "of the other sign": 199.39655053743877,
+     "both of these": 833.4986314138141
+    },
+    "a wall costs, joules a contact through it": 7.137069966740878
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 35.71405977777299,
+     "one way as a whole": 547.0248572320301,
+     "the other way as a whole": 547.0248572319273
+    },
+    "a wall costs, joules a contact through it": 6.6901359659667
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 1.0,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 540.124370141681,
+     "of the other sign": 535.5884029401002,
+     "both of these": 488.1669340048285
+    },
+    "a wall costs, joules a contact through it": 17.9722040812192
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 112.4165550109016,
+     "one way as a whole": 440.70923470788034,
+     "the other way as a whole": 440.7092347079317
+    },
+    "a wall costs, joules a contact through it": 20.226442561749323
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 1.0,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 260.6643001602232,
+     "of the other sign": 392.56201506400174,
+     "both of these": 231.13346650608077
+    },
+    "a wall costs, joules a contact through it": 22.65161038657059
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 216.5010738806107,
+     "one way as a whole": 299.4373869018285,
+     "the other way as a whole": 299.4373869018285
+    },
+    "a wall costs, joules a contact through it": 36.215416674580766
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 1.0,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 95.81928037279309,
+     "of the other sign": 639.1099562429965,
+     "both of these": 548.0995415728045
+    },
+    "a wall costs, joules a contact through it": 11.840573437760106
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 216.19227380136243,
+     "one way as a whole": 169.45561997939717,
+     "the other way as a whole": 169.45561997960257
+    },
+    "a wall costs, joules a contact through it": 34.6730193943893
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 2.0,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 4637.952302456848,
+     "of the other sign": 50.85917423513697,
+     "both of these": 4565.235943967388
+    },
+    "a wall costs, joules a contact through it": 1.9992087467177526
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 18.604358692218987,
+     "one way as a whole": 3839.8498353323857,
+     "the other way as a whole": 3839.8498353322834
+    },
+    "a wall costs, joules a contact through it": 3.679582184075711
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 2.0,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 4106.910864638437,
+     "of the other sign": 143.19856227126792,
+     "both of these": 3958.873778163427
+    },
+    "a wall costs, joules a contact through it": 6.760940076942919
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 74.6358628557185,
+     "one way as a whole": 3766.146978328958,
+     "the other way as a whole": 3766.1469783291636
+    },
+    "a wall costs, joules a contact through it": 14.483189834798557
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 2.0,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 3138.0907044589453,
+     "of the other sign": 498.92206469894376,
+     "both of these": 2906.631698260076
+    },
+    "a wall costs, joules a contact through it": 19.660349407496525
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 297.22611866675896,
+     "one way as a whole": 3506.5723559369185,
+     "the other way as a whole": 3506.5723559370213
+    },
+    "a wall costs, joules a contact through it": 54.283939221107445
+   }
+  },
+  {
+   "thread": 45,
+   "tie": 2.0,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 1752.4761240221599,
+     "of the other sign": 1830.889844723016,
+     "both of these": 1679.7499358447199
+    },
+    "a wall costs, joules a contact through it": 40.49506626727786
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 1024.7600029169246,
+     "one way as a whole": 2829.5308780098003,
+     "the other way as a whole": 2829.5308780098003
+    },
+    "a wall costs, joules a contact through it": 162.80837581716298
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 0.3,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 8.837443583208414,
+     "of the other sign": 657.7945890816567,
+     "both of these": 647.0993210348132
+    },
+    "a wall costs, joules a contact through it": 1.220858310779912
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 2.991072809767303,
+     "one way as a whole": 4.434659216476495,
+     "the other way as a whole": 4.434659216476495
+    },
+    "a wall costs, joules a contact through it": 0.5745315517513292
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 0.3,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 3.085146017836183,
+     "of the other sign": 194.44783384790634,
+     "both of these": 192.50353186868165
+    },
+    "a wall costs, joules a contact through it": 0.49510483354666285
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 3.828879080274606,
+     "one way as a whole": 3.308985305845243,
+     "the other way as a whole": 3.308985305845243
+    },
+    "a wall costs, joules a contact through it": 0.7285069105006738
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 0.3,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 1.2101404906249058,
+     "of the other sign": 48.33575467644434,
+     "both of these": 47.515897906326856
+    },
+    "a wall costs, joules a contact through it": 0.20132767617250502
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 3.0598135161583797,
+     "one way as a whole": 2.1012560243482086,
+     "the other way as a whole": 2.1012560243482086
+    },
+    "a wall costs, joules a contact through it": 0.5732937034375301
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 0.3,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 0.47637476809041457,
+     "of the other sign": 12.339402510239562,
+     "both of these": 11.956660435204565
+    },
+    "a wall costs, joules a contact through it": 0.0787418875405617
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 1.5947749888765883,
+     "one way as a whole": 0.9990208862271174,
+     "the other way as a whole": 0.9990208862271174
+    },
+    "a wall costs, joules a contact through it": 0.28690572818311605
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 0.6,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 104.42077209959005,
+     "of the other sign": 391.2336044999743,
+     "both of these": 341.2833110650283
+    },
+    "a wall costs, joules a contact through it": 5.360373542360174
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 14.217737848343306,
+     "one way as a whole": 65.5586010965074,
+     "the other way as a whole": 65.55860109643038
+    },
+    "a wall costs, joules a contact through it": 2.6576079808038506
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 0.6,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 58.13717120957565,
+     "of the other sign": 369.7288857529153,
+     "both of these": 338.3141831503996
+    },
+    "a wall costs, joules a contact through it": 6.0124634829293235
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 27.516415234351953,
+     "one way as a whole": 45.92055667582605,
+     "the other way as a whole": 45.92055667580037
+    },
+    "a wall costs, joules a contact through it": 5.049266316228984
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 0.6,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 24.52436259408426,
+     "of the other sign": 632.5071888407584,
+     "both of these": 611.7776647850078
+    },
+    "a wall costs, joules a contact through it": 3.271390798202054
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 32.447388472738574,
+     "one way as a whole": 29.03099787776797,
+     "the other way as a whole": 29.03099787787066
+    },
+    "a wall costs, joules a contact through it": 5.784463475788152
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 0.6,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 8.294860201962024,
+     "of the other sign": 188.16935172429666,
+     "both of these": 181.79339243850887
+    },
+    "a wall costs, joules a contact through it": 1.270851089047625
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 21.85418611656631,
+     "one way as a whole": 15.000184740251903,
+     "the other way as a whole": 15.000184740046517
+    },
+    "a wall costs, joules a contact through it": 3.872546295635495
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 1.0,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 495.2430164649242,
+     "of the other sign": 185.5317821299411,
+     "both of these": 767.8355853162866
+    },
+    "a wall costs, joules a contact through it": 3.8688359872939215
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 21.642378188416796,
+     "one way as a whole": 380.60689436741393,
+     "the other way as a whole": 380.60689436741393
+    },
+    "a wall costs, joules a contact through it": 4.22972147639864
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 1.0,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 346.8151369277382,
+     "of the other sign": 531.1154677010414,
+     "both of these": 699.6895701799244
+    },
+    "a wall costs, joules a contact through it": 9.707595375862798
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 69.96840212949478,
+     "one way as a whole": 319.46881713011084,
+     "the other way as a whole": 319.4688171300081
+    },
+    "a wall costs, joules a contact through it": 13.131170512035709
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 1.0,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 177.9414226540539,
+     "of the other sign": 475.562565479909,
+     "both of these": 374.0514439362241
+    },
+    "a wall costs, joules a contact through it": 13.096484895124641
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 137.84543461375006,
+     "one way as a whole": 218.2352925542479,
+     "the other way as a whole": 218.23529255429926
+    },
+    "a wall costs, joules a contact through it": 24.370565283817
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 1.0,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 70.67664087800789,
+     "of the other sign": 554.0687846021681,
+     "both of these": 477.2436207103268
+    },
+    "a wall costs, joules a contact through it": 8.12846594911381
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 134.7434219944323,
+     "one way as a whole": 116.46749425745776,
+     "the other way as a whole": 116.46749425745776
+    },
+    "a wall costs, joules a contact through it": 22.924353201413734
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 2.0,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 2335.3899844496727,
+     "of the other sign": 47.42883694117836,
+     "both of these": 2410.2168120419465
+    },
+    "a wall costs, joules a contact through it": 1.1302908527744109
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 16.697183847660654,
+     "one way as a whole": 2677.8146773015196,
+     "the other way as a whole": 2677.8146773017247
+    },
+    "a wall costs, joules a contact through it": 3.219525109069527
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 2.0,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 2233.1632112105576,
+     "of the other sign": 145.44990884963318,
+     "both of these": 2481.9839505335353
+    },
+    "a wall costs, joules a contact through it": 4.067019799653425
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 66.34495083052725,
+     "one way as a whole": 2638.388438460006,
+     "the other way as a whole": 2638.388438460109
+    },
+    "a wall costs, joules a contact through it": 12.61590288188615
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 2.0,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 1902.8142945213956,
+     "of the other sign": 510.3195835266252,
+     "both of these": 2753.283377119326
+    },
+    "a wall costs, joules a contact through it": 12.530747396980011
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 256.1182435469831,
+     "one way as a whole": 2494.304132668513,
+     "the other way as a whole": 2494.304132668513
+    },
+    "a wall costs, joules a contact through it": 46.43939432956755
+   }
+  },
+  {
+   "thread": 60,
+   "tie": 2.0,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 1195.309886209321,
+     "of the other sign": 1830.21478201311,
+     "both of these": 2400.80782242208
+    },
+    "a wall costs, joules a contact through it": 25.864216738233004
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 821.4589709112984,
+     "one way as a whole": 2065.7878757127705,
+     "the other way as a whole": 2065.7878757127705
+    },
+    "a wall costs, joules a contact through it": 132.36256130014496
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 0.3,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 2.992003239235089,
+     "of the other sign": 653.3892983865709,
+     "both of these": 647.6456944727413
+    },
+    "a wall costs, joules a contact through it": 0.39185048085452345
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 0.8836191185739807,
+     "one way as a whole": 1.4737076447226627,
+     "the other way as a whole": 1.473707644748336
+    },
+    "a wall costs, joules a contact through it": 0.169507728640626
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 0.3,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 1.1109454731178972,
+     "of the other sign": 293.02241249271196,
+     "both of these": 292.26700983518305
+    },
+    "a wall costs, joules a contact through it": 0.17154713177017644
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 1.1824174734475548,
+     "one way as a whole": 1.0771143743324358,
+     "the other way as a whole": 1.077114374358109
+    },
+    "a wall costs, joules a contact through it": 0.22238827462408606
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 0.3,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 0.41505979870995585,
+     "of the other sign": 75.1905032650199,
+     "both of these": 74.90765617435558
+    },
+    "a wall costs, joules a contact through it": 0.06860913215307818
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 0.9767034488352578,
+     "one way as a whole": 0.6832244742319289,
+     "the other way as a whole": 0.6832244742319289
+    },
+    "a wall costs, joules a contact through it": 0.1820041012972748
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 0.3,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 0.15954825320940244,
+     "of the other sign": 19.012200772948585,
+     "both of these": 18.88444002927678
+    },
+    "a wall costs, joules a contact through it": 0.02642424232691951
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 0.5194600881109409,
+     "one way as a whole": 0.3274965682328229,
+     "the other way as a whole": 0.32749656854090287
+    },
+    "a wall costs, joules a contact through it": 0.09352563493502827
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 0.6,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 30.68533960716969,
+     "of the other sign": 395.78603718210513,
+     "both of these": 378.04733708658665
+    },
+    "a wall costs, joules a contact through it": 1.451086185331122
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 4.137898536357355,
+     "one way as a whole": 21.422051351370737,
+     "the other way as a whole": 21.422051351422084
+    },
+    "a wall costs, joules a contact through it": 0.7895809548414131
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 0.6,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 17.82537182463883,
+     "of the other sign": 356.0450568473231,
+     "both of these": 348.1731726948542
+    },
+    "a wall costs, joules a contact through it": 1.7110328298526047
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 8.22265344989668,
+     "one way as a whole": 15.06294182838942,
+     "the other way as a whole": 15.062941828415093
+    },
+    "a wall costs, joules a contact through it": 1.5424909278462584
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 0.6,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 8.148489453461115,
+     "of the other sign": 614.9077918160162,
+     "both of these": 602.0161680419997
+    },
+    "a wall costs, joules a contact through it": 1.044576667524834
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 9.712668218551954,
+     "one way as a whole": 9.272556755436284,
+     "the other way as a whole": 9.272556755436284
+    },
+    "a wall costs, joules a contact through it": 1.7793978019899779
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 0.6,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 2.8083813119074077,
+     "of the other sign": 280.73640425298555,
+     "both of these": 278.5622007060835
+    },
+    "a wall costs, joules a contact through it": 0.42123788646698124
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 6.728991234260456,
+     "one way as a whole": 4.753033096391027,
+     "the other way as a whole": 4.75303309618564
+    },
+    "a wall costs, joules a contact through it": 1.2142931987682188
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 1.0,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 133.0760779609804,
+     "of the other sign": 177.90711325987013,
+     "both of these": 327.98221743221956
+    },
+    "a wall costs, joules a contact through it": 1.12020275528142
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 7.75218447836836,
+     "one way as a whole": 120.74669032527763,
+     "the other way as a whole": 120.74669032522628
+    },
+    "a wall costs, joules a contact through it": 1.518342900710406
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 1.0,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 100.23251605666894,
+     "of the other sign": 525.9940926220781,
+     "both of these": 677.1557513455194
+    },
+    "a wall costs, joules a contact through it": 2.758822746380124
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 23.68725069935414,
+     "one way as a whole": 102.7564879391141,
+     "the other way as a whole": 102.75648793926814
+    },
+    "a wall costs, joules a contact through it": 4.573227487472581
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 1.0,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 54.999852909533956,
+     "of the other sign": 530.930047982546,
+     "both of these": 499.0972250073597
+    },
+    "a wall costs, joules a contact through it": 3.758530659092017
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 43.42469032299791,
+     "one way as a whole": 70.19228383790663,
+     "the other way as a whole": 70.19228383785529
+    },
+    "a wall costs, joules a contact through it": 8.129730019716115
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 1.0,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 22.803896381797074,
+     "of the other sign": 510.3286514429475,
+     "both of these": 488.4993646865286
+    },
+    "a wall costs, joules a contact through it": 2.5100505822174375
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 39.71448875346672,
+     "one way as a whole": 36.2277844890156,
+     "the other way as a whole": 36.227784489118285
+    },
+    "a wall costs, joules a contact through it": 7.276282554156385
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 2.0,
+   "level": 1.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 596.8386370195128,
+     "of the other sign": 45.580728446072314,
+     "both of these": 647.2265539231619
+    },
+    "a wall costs, joules a contact through it": 0.3362460755453924
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 11.239273523703263,
+     "one way as a whole": 864.523570648423,
+     "the other way as a whole": 864.5235706482175
+    },
+    "a wall costs, joules a contact through it": 2.0888320871472463
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 2.0,
+   "level": 2.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 578.5815757685052,
+     "of the other sign": 145.47146054760555,
+     "both of these": 742.6531235377875
+    },
+    "a wall costs, joules a contact through it": 1.232750378363005
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 43.43595715408953,
+     "one way as a whole": 852.4990596623367,
+     "the other way as a whole": 852.4990596627474
+    },
+    "a wall costs, joules a contact through it": 7.998259861667349
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 2.0,
+   "level": 4.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 514.9840045871971,
+     "of the other sign": 515.2377064896937,
+     "both of these": 1096.4497130443783
+    },
+    "a wall costs, joules a contact through it": 3.866529985098134
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 151.5523536986057,
+     "one way as a whole": 806.958339571084,
+     "the other way as a whole": 806.9583395709814
+    },
+    "a wall costs, joules a contact through it": 27.073194616884702
+   }
+  },
+  {
+   "thread": 75,
+   "tie": 2.0,
+   "level": 8.0,
+   "one": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 354.1396292181397,
+     "of the other sign": 1832.2672637746377,
+     "both of these": 2375.6589434386206
+    },
+    "a wall costs, joules a contact through it": 8.005956508387793
+   },
+   "both": {
+    "one wrong voxel costs, joules": {
+     "wound the other way": 366.1766491134938,
+     "one way as a whole": 658.6167237917236,
+     "the other way as a whole": 658.6167237916209
+    },
+    "a wall costs, joules a contact through it": 61.79774385004184
+   }
+  }
+ ]
+}

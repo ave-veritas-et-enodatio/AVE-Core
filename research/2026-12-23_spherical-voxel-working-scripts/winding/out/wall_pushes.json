@@ -1,0 +1,29 @@
+{
+ "mirror image with plus and minus traded": {
+  "pairs": 300,
+  "exceptions beyond 1e-9": 0,
+  "least, middle and most of what the mirror images gain, against the energy": [
+   0.0006634557067970667,
+   0.053692547032121125,
+   0.16768376322266318
+  ]
+ },
+ "mirror image without the trade": {
+  "pairs": 60,
+  "exceptions beyond 1e-9": 18,
+  "least, middle and most of what the mirror images gain, against the energy": [
+   -0.028302661416953284,
+   0.009008659694014185,
+   0.16177396059841118
+  ]
+ },
+ "traded, but pairs on the two sides out of step": {
+  "pairs": 300,
+  "exceptions beyond 1e-9": 20,
+  "least, middle and most of what the mirror images gain, against the energy": [
+   -0.015828296737145836,
+   0.023522769727466843,
+   0.16227413676986335
+  ]
+ }
+}

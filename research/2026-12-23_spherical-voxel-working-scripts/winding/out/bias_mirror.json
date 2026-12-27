@@ -1,0 +1,135 @@
+{
+ "net": "mirror",
+ "waves in the zone": [
+  8,
+  27
+ ],
+ "one hop in GeV, tie in GeV": [
+  5638000000000.0,
+  174.0
+ ],
+ "one": {
+  "tied by the plain waves": {
+   "opposite gains more in": 73,
+   "of": 80,
+   "eV a voxel: least, middle, most": [
+    -2.5291117104078607e-05,
+    0.0206920364982644,
+    5.741825132063137
+   ],
+   "over 15 meV in": 46,
+   "least and most at (thread, tie, level)": [
+    [
+     45,
+     2.0,
+     1.0
+    ],
+    [
+     15,
+     2.0,
+     4.0
+    ]
+   ],
+   "change from the coarser grid, share: middle, largest": [
+    0.05159462241388907,
+    3.6118347944313687
+   ],
+   "gained at all, eV a voxel: least, most": [
+    0.000928037249960654,
+    12.435447093887467
+   ]
+  },
+  "tied by all levels": {
+   "opposite gains more in": 80,
+   "of": 80,
+   "eV a voxel: least, middle, most": [
+    0.007000603605615822,
+    0.43828351613230976,
+    16.58770496487065
+   ],
+   "over 15 meV in": 79,
+   "least and most at (thread, tie, level)": [
+    [
+     15,
+     0.3,
+     8.0
+    ],
+    [
+     15,
+     1.0,
+     1.0
+    ]
+   ],
+   "change from the coarser grid, share: middle, largest": [
+    0.058436616893480064,
+    0.12642338284175048
+   ],
+   "gained at all, eV a voxel: least, most": [
+    0.7425716530947397,
+    32.26175136673122
+   ]
+  }
+ },
+ "both": {
+  "tied by the plain waves": {
+   "opposite gains more in": 80,
+   "of": 80,
+   "eV a voxel: least, middle, most": [
+    0.0025357721318908736,
+    0.9567808068097654,
+    8.746779829166064
+   ],
+   "over 15 meV in": 73,
+   "least and most at (thread, tie, level)": [
+    [
+     75,
+     0.3,
+     8.0
+    ],
+    [
+     30,
+     2.0,
+     1.0
+    ]
+   ],
+   "change from the coarser grid, share: middle, largest": [
+    0.03777558887667215,
+    0.0660011897838163
+   ],
+   "gained at all, eV a voxel: least, most": [
+    3.7821298913396517,
+    434.2123117344356
+   ]
+  },
+  "tied by all levels": {
+   "opposite gains more in": 80,
+   "of": 80,
+   "eV a voxel: least, middle, most": [
+    0.015295965395583208,
+    2.7206951020797994,
+    9.871781473189866
+   ],
+   "over 15 meV in": 80,
+   "least and most at (thread, tie, level)": [
+    [
+     15,
+     0.3,
+     8.0
+    ],
+    [
+     75,
+     2.0,
+     1.0
+    ]
+   ],
+   "change from the coarser grid, share: middle, largest": [
+    0.04492364561966855,
+    0.11390819768404914
+   ],
+   "gained at all, eV a voxel: least, most": [
+    4.456988197242222,
+    673.9748029649726
+   ]
+  }
+ }
+}

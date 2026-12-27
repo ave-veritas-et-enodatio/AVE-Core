@@ -3,6 +3,7 @@
 **Date:** 2026-12-27, 05:21Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` · **Lane class:** result note, hypothesis level, *mine*.
 **Test note:** `research/2026-12-27_can-unlike-ports-be-the-weak-forces-twist-which-kind-of-hand-it-takes-what-light-feels-what-a-push-adds-and-the-walls-between-left-and-right-patches-definitions-and-tests_prereg.md` (question 310, lines Q2600 to Q2611, fixed 04:35Z, `5573887b`, before any run named there).
 **Status:** worked, read by nobody else yet. **Of 12 lines eight hold, one holds but for its last number, and three miss in a part. Of the five that decide, Q2603, Q2604 and Q2607 hold, Q2602 holds but for its last number, and Q2609 holds on one of its two nets.** No engine, nothing followed in time, no file on `main` edited, no claim minted.
+**Corrected 2026-12-27, 07:44Z,** in the places marked below, after the next step (`research/2026-12-27_the-vacuums-own-flicker-winds-minus-voxels-as-mirror-images-of-plus-ones-if-they-meet-only-at-the-wall-they-share-nobody-has-to-pay-and-in-a-foam-new-voxels-copy-it-it-follows-the-half-turn-at-the-walls-and-the-unseen-twin-stays_result.md`): what the flicker wants, that the slow wave can stop, and the voxels of section 9XB. Unread as well.
 **Whose choice:** *Grant's.* Typed 2026-12-27, 03:55Z: "Is the twist in the bias of each voxel? As in the bias isn’t symmetric across ports within a voxel?" And 03:56Z, to the coordinator's offer to test it on paper: "Yes test it". The check on walls is the coordinator's proposal; *Grant,* 04:00Z: "Sure add that check". The change to plus and minus voxels wound opposite ways is mine.
 **Tags.** *Kind:* which likeness of the vacuum a pattern of ports breaks. *Where:* a port and its thread belong to one voxel; left and right waves, their count, and walls exist only in the bulk. *How fast:* at rest, and light slower than twice the electron's rest rate. *How strong:* small signal for the waves, large signal for the push. *Depends on the net:* the first two answers don't, the numbers do.
 
@@ -14,13 +15,13 @@
 
 **Four unlike ports by themselves: no. They have the wrong kind of hand.** Look at the weak force in a mirror, and it is wrong. Trade plus for minus, and it is wrong. Do both, and it is right again, because it takes hold of left-handed electrons and of right-handed *positrons*. Four unlike ports are like four unlike resistors. A resistor doesn't know plus from minus, so trading them changes nothing. In such a vacuum the twin has the same level and the same weight as the wave it copies, however hard waves push on each other.
 
-**Plus and minus voxels wound opposite ways: that is the right kind.** It is like an NPN beside a PNP: every minus voxel is the mirror image of a plus voxel. This is *Grant's* idea with one change: a voxel whose ports are biased plus on the whole is wound one way, one that is minus on the whole the other. It goes with *Grant's* voxels that are plus and minus in turn (section 9XB). Light's polarization is not turned at all, whatever its color. The twin runs slower than the left wave and can be brought to a stop. But it does not get heavy and it does not go away.
+**Plus and minus voxels wound opposite ways: that is the right kind.** It is like an NPN beside a PNP: every minus voxel is the mirror image of a plus voxel. This is *Grant's* idea with one change: a voxel whose ports are biased plus on the whole is wound one way, one that is minus on the whole the other. (*Taken back:* I had said here that it goes with the plus and minus voxels of section 9XB. There plus and minus is the sign of a bias that turns left into right. Here it is like a voltage, which trading plus for minus turns over.) Light's polarization is not turned at all, whatever its color. The twin runs slower than the left wave and can be brought to a stop (*corrected:* only if voxels reach past the wall they share). But it does not get heavy and it does not go away.
 
 **With waves that push on each other.** As long as each voxel answers for itself, what is left over is a net again, with as many lefts as rights. Only an answer that several voxels give together is left. Whether that works in three dimensions is open in print, for any medium. *It would still need a twist of the right kind,* since without one nothing tells the left wave from its twin. **So the twist is needed, and it is not enough.** The weak force stays the scorecard's one conflict.
 
 **The walls.** If a left-wound voxel costs anything at all beside a right-wound one, the wall between two patches is too heavy for our sky, by more than 43 powers of ten. Then one such wall is too many, and all we can see has to have one hand. If it costs nothing, each voxel chooses by lot and there is no common hand. So the hand is built into every voxel, or it was chosen once and every new voxel copies it. Copying is easy: it is enough if a miss costs 15 thousandths of an electron volt.
 
-**And the vacuum winds them the other way** (*added after the lines*). If the threads lead through the voxel, its own flicker would rather have plus and minus voxels wound alike, the wrong kind, by 0.04 to 83 J a voxel. What holds the right winding, and what pays for it, is open.
+**And the vacuum winds them the other way** (*added after the lines*). If the threads lead through the voxel, its own flicker would rather have plus and minus voxels wound alike, the wrong kind, by 0.04 to 83 J a voxel. What holds the right winding, and what pays for it, is open. ***Corrected:*** *that goes for voxels whose inner levels reach past the wall, as I had them here. If two voxels meet only at the wall they share, the flicker winds them the right way, and nobody has to pay.*
 
 ![Which twist fits the weak force: what changes under a mirror, under trading plus and minus, and under both](2026-12-23_spherical-voxel-working-scripts/uneven/which_twist_fits_the_weak_force.png)
 
@@ -90,7 +91,7 @@
 
 **Why it costs nothing across a cube's face** (*by hand*). Contacts of a cubic net stand at right angles. Turn all spins on one side by 45 degrees about the wall's normal, opposite ways on the two sorts of column, and the wall is gone. It was only a matter of names. On a slant, and on four ports, that can't be done.
 
-**The first three rows are not about the weak force's twist.** Where threads meet at a contact and are opposite, they cancel there, and the wave feels nothing. That this order lies lower says only that the vacuum likes it best untwisted. In the last row the wave does feel the twist, and there the right order lies *higher*: in all 80 settings I tried, by 0.044 to 83 J a voxel, 9 J in the example of section 3 and 39 J where the twin stops. Walls in it even give energy off. *Why* (*by hand*): what one hand gains in speed the other loses, so the filled levels gain nothing from it. Threads alike push the levels apart, and that wins.
+**The first three rows are not about the weak force's twist.** Where threads meet at a contact and are opposite, they cancel there, and the wave feels nothing. That this order lies lower says only that the vacuum likes it best untwisted. In the last row the wave does feel the twist, and there the right order lies *higher*: in all 80 settings I tried, by 0.044 to 83 J a voxel, 9 J in the example of section 3 and 39 J where the twin stops. Walls in it even give energy off. *Why* (*by hand*): what one hand gains in speed the other loses, so the filled levels gain nothing from it. Threads alike push the levels apart, and that wins. ***Corrected:*** *only because an inner level here is tied to the neighbor's wave and not to the neighbor's inner level. Through a wall that both share the one brings the other along, and then opposite wins, in 74 of 80 settings on this net and in 80 of 80 on the cubic one.*
 
 **What makes every voxel choose alike?**
 
@@ -125,7 +126,7 @@ If hands had frozen by themselves as the early vacuum cooled, patches would be 2
 | | in | stored | out | gap, and who pays |
 |---|---|---|---|---|
 | a wave that passes unlike ports or threads | its own energy | the same while it is there | the same | none, the levels are steady |
-| the right winding, threads through the voxel, against the wrong one | 0.044 to 83 J a voxel; 9 J in the example, 39 J where the twin stops | in the vacuum's filled levels | the same, if it unwinds | **open:** the flicker pulls the other way |
+| the right winding, threads through the voxel, against the wrong one | 0.044 to 83 J a voxel; 9 J in the example, 39 J where the twin stops | in the vacuum's filled levels | the same, if it unwinds | open: the flicker pulls the other way (*corrected:* nobody has to pay, if voxels meet only at their walls) |
 | threads that meet at a contact, from alike to opposite | nothing | nothing | 27 J a voxel on four ports, as heat or as work | none |
 | a wall, where it costs anything | 0.17 to 45 J a contact, from the heat of the early vacuum | in the wall | the same, when it goes | none, but the sky does not bear it |
 | keeping the left wave from pairing with its twin | 390 to 8,600 J a voxel have to cancel to one part in $10^{22}$ | | | **unpaid,** set by hand |
@@ -147,7 +148,7 @@ Scripts and outputs: `research/2026-12-23_spherical-voxel-working-scripts/uneven
 
 ## 11. What could come next
 
-*What would wind a minus voxel as the mirror image of a plus one, against the flicker, and does the sponge of section 9XB do it by itself?* My recommendation, and *Grant's* to choose. It needs no new engine and no new input.
+*What would wind a minus voxel as the mirror image of a plus one, against the flicker, and does the sponge of section 9XB do it by itself?* My recommendation, and *Grant's* to choose. It needs no new engine and no new input. *Worked since,* on *Grant's* yes of 05:48Z: the flicker does it itself, and the sponge does it too, but far too weakly.
 
 ## Sources
 

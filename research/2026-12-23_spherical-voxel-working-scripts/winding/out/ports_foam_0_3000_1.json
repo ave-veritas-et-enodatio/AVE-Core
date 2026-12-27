@@ -1,0 +1,36 @@
+{
+ "net": "foam",
+ "voxels": 48,
+ "ports": 670,
+ "rows": [
+  {
+   "tie": 0.6,
+   "level": 2.0,
+   "hand with all ports alike": -0.6428252897051072,
+   "each port for itself": [
+    {
+     "start": "from random ports",
+     "rounds": 951,
+     "below all ports alike, joules a voxel": 261.02327956389115,
+     "hand of a port, by its strength: mean, mean size": [
+      0.05982789141676745,
+      0.6344400465200926
+     ],
+     "voxels whose two levels are both wound the way of the most": 19,
+     "share of ports (by strength) wound that way": 0.5238940420074272
+    },
+    {
+     "start": "from the state with all ports alike",
+     "rounds": 358,
+     "below all ports alike, joules a voxel": 265.25928588627767,
+     "hand of a port, by its strength: mean, mean size": [
+      -0.14464549823999115,
+      0.6259169771843673
+     ],
+     "voxels whose two levels are both wound the way of the most": 30,
+     "share of ports (by strength) wound that way": 0.5700935192540378
+    }
+   ]
+  }
+ ]
+}

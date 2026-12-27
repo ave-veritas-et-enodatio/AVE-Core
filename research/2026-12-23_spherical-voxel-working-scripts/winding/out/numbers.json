@@ -1,0 +1,798 @@
+{
+ "one hop": {
+  "joules": 903.2934285714288,
+  "GeV": 5637912843408.866
+ },
+ "one step, joules": {
+  "cubic": 451.65,
+  "mirror": 677.4749999999999,
+  "plain": 677.4749999999999
+ },
+ "warmth at 2.7 K in meV": 0.23266794492743315,
+ "15 meV in joules": 2.4032655000000002e-21,
+ "growth since the choice, if one patch is to fill all we see": {
+  "in length": [
+   3.666666666666667e+22,
+   3.6666666666666666e+24
+  ],
+  "factors of e": [
+   51.956155029999266,
+   56.56132521598736
+  ],
+  "doublings": [
+   74.95688720543811,
+   81.60074339521283
+  ]
+ },
+ "warmth at which a miss of one joule is likely, kelvin": 7.24297051603992e+22,
+ "one voxel wound the wrong way costs, joules: least, middle, most": {
+  "cubic": {
+   "one": [
+    0.15629349151980704,
+    62.69895818765937,
+    4637.952302456848
+   ],
+   "both": [
+    0.5194600881109409,
+    28.497890306977517,
+    1112.5216560212614
+   ]
+  },
+  "mirror": {
+   "one": [
+    0.05347889906447988,
+    25.17565499173675,
+    2738.9715963382905
+   ],
+   "both": [
+    0.19277131169887976,
+    23.321292442609828,
+    975.2384111092663
+   ]
+  },
+  "plain": {
+   "one": [
+    0.051077368820577354,
+    21.39298699036859,
+    695.1653984799893
+   ],
+   "both": [
+    0.1917782045438912,
+    26.37965338159502,
+    916.7203011957934
+   ]
+  }
+ },
+ "least of all against 15 meV": 2.125331921112226e+19,
+ "tally of the runs where every voxel chooses for itself": {
+  "both: foam without order, even": {
+   "runs": 64,
+   "every level wound, minus opposite to plus, all voxels one way": 62,
+   "nearly: none against the rest, some hardly wound": 0,
+   "some wound against the rest": 2,
+   "levels against the rest, of all levels, in all runs": [
+    6,
+    6144
+   ],
+   "no hand anywhere": 0,
+   "the way": [
+    "the other"
+   ],
+   "joules a voxel below the best tried without a hand: least, middle, most": [
+    1.0022815077858387,
+    48.20465549562125,
+    415.3663038830823
+   ],
+   "new voxels that take the winding, of": [
+    256,
+    256
+   ],
+   "walls of the other sense that cost less than nought, of": [
+    11,
+    192
+   ],
+   "cost of a wall of the other sense, joules: least, middle, most": [
+    -23.69732565190308,
+    122.14710993565072,
+    2628.633824151788
+   ],
+   "pull on a level without a hand, joules a radian, size: least, most": [
+    0.37050662049868066,
+    22.01239136329025
+   ]
+  },
+  "both: foam without order, rough": {
+   "runs": 32,
+   "every level wound, minus opposite to plus, all voxels one way": 30,
+   "nearly: none against the rest, some hardly wound": 0,
+   "some wound against the rest": 2,
+   "levels against the rest, of all levels, in all runs": [
+    26,
+    3072
+   ],
+   "no hand anywhere": 0,
+   "the way": [
+    "the other"
+   ],
+   "joules a voxel below the best tried without a hand: least, middle, most": [
+    0.6701510790336287,
+    42.94604770001938,
+    362.57552371563435
+   ],
+   "new voxels that take the winding, of": [
+    126,
+    128
+   ],
+   "walls of the other sense that cost less than nought, of": [
+    7,
+    96
+   ],
+   "cost of a wall of the other sense, joules: least, middle, most": [
+    -4.764379323939544,
+    95.97538265279168,
+    2314.042729103806
+   ],
+   "pull on a level without a hand, joules a radian, size: least, most": [
+    0.27428412311496214,
+    20.084626680452544
+   ]
+  },
+  "both: Kelvin's foam": {
+   "runs": 16,
+   "every level wound, minus opposite to plus, all voxels one way": 16,
+   "nearly: none against the rest, some hardly wound": 0,
+   "some wound against the rest": 0,
+   "levels against the rest, of all levels, in all runs": [
+    0,
+    1728
+   ],
+   "no hand anywhere": 0,
+   "the way": [
+    "the other"
+   ],
+   "joules a voxel below the best tried without a hand: least, middle, most": [
+    0.9131244885469824,
+    46.61423194727223,
+    443.6955641690119
+   ],
+   "new voxels that take the winding, of": [
+    64,
+    64
+   ],
+   "walls of the other sense that cost less than nought, of": [
+    0,
+    48
+   ],
+   "cost of a wall of the other sense, joules: least, middle, most": [
+    1.647426494365979,
+    164.4703029086777,
+    1364.0193755835635
+   ],
+   "pull on a level without a hand, joules a radian, size: least, most": [
+    0.2149642645807368,
+    18.969383709286973
+   ]
+  },
+  "both: evenly stacked nets": {
+   "runs": 48,
+   "every level wound, minus opposite to plus, all voxels one way": 0,
+   "nearly: none against the rest, some hardly wound": 0,
+   "some wound against the rest": 7,
+   "levels against the rest, of all levels, in all runs": [
+    126,
+    5312
+   ],
+   "no hand anywhere": 41,
+   "the way": [
+    "one",
+    "the other"
+   ],
+   "joules a voxel below the best tried without a hand: least, middle, most": [
+    -270.99909611872243,
+    -3.6563754943693993,
+    -3.489968314340786e-11
+   ],
+   "new voxels that take the winding, of": [
+    0,
+    0
+   ],
+   "walls of the other sense that cost less than nought, of": [
+    0,
+    0
+   ],
+   "cost of a wall of the other sense, joules: least, middle, most": null,
+   "pull on a level without a hand, joules a radian, size: least, most": [
+    1.7397845385086033e-15,
+    6.431066084634759e-13
+   ]
+  },
+  "one: foam without order, even": {
+   "runs": 64,
+   "every level wound, minus opposite to plus, all voxels one way": 46,
+   "nearly: none against the rest, some hardly wound": 18,
+   "some wound against the rest": 0,
+   "levels against the rest, of all levels, in all runs": [
+    0,
+    3072
+   ],
+   "no hand anywhere": 0,
+   "the way": [
+    "the other"
+   ],
+   "joules a voxel below the best tried without a hand: least, middle, most": [
+    0.2506284242450314,
+    2.129405964375257,
+    19.840714608380853
+   ],
+   "new voxels that take the winding, of": [
+    256,
+    256
+   ],
+   "walls of the other sense that cost less than nought, of": [
+    15,
+    192
+   ],
+   "cost of a wall of the other sense, joules: least, middle, most": [
+    -30.47615275372658,
+    58.299679876755775,
+    1118.337380684527
+   ],
+   "pull on a level without a hand, joules a radian, size: least, most": [
+    8.308421077815131,
+    259.77563153077597
+   ]
+  },
+  "one: foam without order, rough": {
+   "runs": 32,
+   "every level wound, minus opposite to plus, all voxels one way": 21,
+   "nearly: none against the rest, some hardly wound": 11,
+   "some wound against the rest": 0,
+   "levels against the rest, of all levels, in all runs": [
+    0,
+    1536
+   ],
+   "no hand anywhere": 0,
+   "the way": [
+    "the other"
+   ],
+   "joules a voxel below the best tried without a hand: least, middle, most": [
+    0.17187101950209427,
+    1.5943721495058463,
+    15.650251402015785
+   ],
+   "new voxels that take the winding, of": [
+    128,
+    128
+   ],
+   "walls of the other sense that cost less than nought, of": [
+    15,
+    96
+   ],
+   "cost of a wall of the other sense, joules: least, middle, most": [
+    -11.239920319490407,
+    42.85488548430878,
+    1051.0407581178622
+   ],
+   "pull on a level without a hand, joules a radian, size: least, most": [
+    7.375512945302117,
+    221.38980745144627
+   ]
+  },
+  "one: Kelvin's foam": {
+   "runs": 16,
+   "every level wound, minus opposite to plus, all voxels one way": 13,
+   "nearly: none against the rest, some hardly wound": 2,
+   "some wound against the rest": 0,
+   "levels against the rest, of all levels, in all runs": [
+    0,
+    864
+   ],
+   "no hand anywhere": 1,
+   "the way": [
+    "the other"
+   ],
+   "joules a voxel below the best tried without a hand: least, middle, most": [
+    0.249001207507028,
+    2.22192982839719,
+    24.0608630973103
+   ],
+   "new voxels that take the winding, of": [
+    64,
+    64
+   ],
+   "walls of the other sense that cost less than nought, of": [
+    1,
+    48
+   ],
+   "cost of a wall of the other sense, joules: least, middle, most": [
+    -3.121043865221842,
+    84.93848666073345,
+    585.9106808113775
+   ],
+   "pull on a level without a hand, joules a radian, size: least, most": [
+    6.942916469941883,
+    231.65089657220466
+   ]
+  },
+  "one: evenly stacked nets": {
+   "runs": 48,
+   "every level wound, minus opposite to plus, all voxels one way": 0,
+   "nearly: none against the rest, some hardly wound": 0,
+   "some wound against the rest": 0,
+   "levels against the rest, of all levels, in all runs": [
+    0,
+    2656
+   ],
+   "no hand anywhere": 48,
+   "the way": [],
+   "joules a voxel below the best tried without a hand: least, middle, most": [
+    -1.696605975709531e-08,
+    -1.1959158663366054e-10,
+    1.2034373497726847e-12
+   ],
+   "new voxels that take the winding, of": [
+    0,
+    0
+   ],
+   "walls of the other sense that cost less than nought, of": [
+    0,
+    0
+   ],
+   "cost of a wall of the other sense, joules: least, middle, most": null,
+   "pull on a level without a hand, joules a radian, size: least, most": [
+    7.948212321872125e-17,
+    1.16235121217176e-13
+   ]
+  }
+ },
+ "foam: one voxel wound the other way costs, joules: least, middle, most": [
+  7.67750259903925,
+  97.99264141885047,
+  680.1908363012165
+ ],
+ "if every new voxel came unwound and wound up afterwards": {
+  "new voxels a second out to 14.5 billion light-years": 1.652464678572001e+147,
+  "watts given off: least, most": [
+   2.840107889973703e+146,
+   7.331912478283688e+149
+  ]
+ },
+ "every port for itself": {
+  "foam_0": [
+   {
+    "tie, level": [
+     0.3,
+     4.0
+    ],
+    "hand with ports alike": -0.83,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     35,
+     0.36,
+     46,
+     48,
+     243
+    ]
+   },
+   {
+    "tie, level": [
+     0.6,
+     2.0
+    ],
+    "hand with ports alike": -0.64,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     265,
+     -0.13,
+     31,
+     48,
+     285
+    ]
+   },
+   {
+    "tie, level": [
+     1.0,
+     1.0
+    ],
+    "hand with ports alike": -0.84,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     820,
+     -0.01,
+     19,
+     48,
+     300
+    ]
+   },
+   {
+    "tie, level": [
+     1.0,
+     4.0
+    ],
+    "hand with ports alike": -0.85,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     549,
+     0.01,
+     12,
+     48,
+     300
+    ]
+   },
+   {
+    "tie, level": [
+     2.0,
+     4.0
+    ],
+    "hand with ports alike": -0.93,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     1560,
+     0.01,
+     12,
+     48,
+     300
+    ]
+   }
+  ],
+  "foam_1": [
+   {
+    "tie, level": [
+     0.3,
+     4.0
+    ],
+    "hand with ports alike": -0.83,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     34,
+     0.36,
+     43,
+     48,
+     151
+    ]
+   },
+   {
+    "tie, level": [
+     0.6,
+     2.0
+    ],
+    "hand with ports alike": -0.64,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     261,
+     -0.15,
+     33,
+     48,
+     300
+    ]
+   },
+   {
+    "tie, level": [
+     1.0,
+     1.0
+    ],
+    "hand with ports alike": -0.81,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     813,
+     0.02,
+     15,
+     48,
+     300
+    ]
+   },
+   {
+    "tie, level": [
+     1.0,
+     4.0
+    ],
+    "hand with ports alike": -0.85,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     539,
+     0.01,
+     9,
+     48,
+     300
+    ]
+   },
+   {
+    "tie, level": [
+     2.0,
+     4.0
+    ],
+    "hand with ports alike": -0.93,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     1563,
+     0.01,
+     13,
+     48,
+     300
+    ]
+   }
+  ],
+  "kelvin_0": [
+   {
+    "tie, level": [
+     0.3,
+     4.0
+    ],
+    "hand with ports alike": -0.89,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     33,
+     0.77,
+     54,
+     54,
+     190
+    ]
+   },
+   {
+    "tie, level": [
+     0.6,
+     2.0
+    ],
+    "hand with ports alike": -0.67,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     249,
+     0.68,
+     54,
+     54,
+     46
+    ]
+   },
+   {
+    "tie, level": [
+     1.0,
+     1.0
+    ],
+    "hand with ports alike": -0.84,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     752,
+     0.0,
+     16,
+     54,
+     300
+    ]
+   },
+   {
+    "tie, level": [
+     1.0,
+     4.0
+    ],
+    "hand with ports alike": -0.69,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     497,
+     -0.86,
+     54,
+     54,
+     93
+    ]
+   },
+   {
+    "tie, level": [
+     2.0,
+     4.0
+    ],
+    "hand with ports alike": -0.93,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     1415,
+     0.0,
+     15,
+     54,
+     300
+    ]
+   }
+  ],
+  "cubic_0": [
+   {
+    "tie, level": [
+     0.3,
+     4.0
+    ],
+    "hand with ports alike": -0.0,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     4,
+     0.01,
+     64,
+     64,
+     39
+    ]
+   },
+   {
+    "tie, level": [
+     0.6,
+     2.0
+    ],
+    "hand with ports alike": -0.0,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     155,
+     -0.0,
+     55,
+     64,
+     37
+    ]
+   },
+   {
+    "tie, level": [
+     1.0,
+     1.0
+    ],
+    "hand with ports alike": -0.0,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     883,
+     0.05,
+     33,
+     64,
+     188
+    ]
+   },
+   {
+    "tie, level": [
+     1.0,
+     4.0
+    ],
+    "hand with ports alike": -0.0,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     435,
+     -0.0,
+     60,
+     64,
+     67
+    ]
+   },
+   {
+    "tie, level": [
+     2.0,
+     4.0
+    ],
+    "hand with ports alike": -0.0,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     1714,
+     -0.05,
+     19,
+     64,
+     267
+    ]
+   }
+  ],
+  "foam_0, up to 3000 rounds": [
+   {
+    "tie, level": [
+     0.6,
+     2.0
+    ],
+    "hand with ports alike": -0.64,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     265,
+     -0.14,
+     30,
+     48,
+     358
+    ]
+   },
+   {
+    "tie, level": [
+     1.0,
+     1.0
+    ],
+    "hand with ports alike": -0.84,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     822,
+     0.03,
+     14,
+     48,
+     1147
+    ]
+   },
+   {
+    "tie, level": [
+     1.0,
+     4.0
+    ],
+    "hand with ports alike": -0.84,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     549,
+     -0.07,
+     24,
+     48,
+     790
+    ]
+   },
+   {
+    "tie, level": [
+     2.0,
+     4.0
+    ],
+    "hand with ports alike": -0.93,
+    "lowest found: joules below ports alike, mean hand, voxels wound the way of the most, of, rounds": [
+     1577,
+     -0.03,
+     20,
+     48,
+     2583
+    ]
+   }
+  ]
+ },
+ "every wall may choose the way round of its half turn": {
+  "foams without order, bare or a tie up to 0.6": {
+   "walls that gain by being turned over, of": [
+    78,
+    510
+   ],
+   "by lot and settled, joules a voxel above the common half turn: least, most": [
+    -7.3374166432485,
+    -0.9050807733916784
+   ],
+   "a new voxel, all walls at once: takes the winding, of; the common half turn at all its walls, of (wound settings only)": [
+    44,
+    48,
+    14,
+    48
+   ],
+   "a new voxel, walls opening one after another: takes the winding, of; the common half turn at all its walls, of (wound settings only)": [
+    45,
+    48,
+    14,
+    48
+   ]
+  },
+  "foams without order, ties of 1 and 2": {
+   "walls that gain by being turned over, of": [
+    2,
+    510
+   ],
+   "by lot and settled, joules a voxel above the common half turn: least, most": [
+    11.687533144694536,
+    168.37427552423048
+   ],
+   "a new voxel, all walls at once: takes the winding, of; the common half turn at all its walls, of (wound settings only)": [
+    63,
+    72,
+    62,
+    72
+   ],
+   "a new voxel, walls opening one after another: takes the winding, of; the common half turn at all its walls, of (wound settings only)": [
+    68,
+    72,
+    65,
+    72
+   ]
+  },
+  "Kelvin's foam, bare": {
+   "walls that gain by being turned over, of": [
+    44,
+    95
+   ],
+   "by lot and settled, joules a voxel above the common half turn: least, most": [
+    -14.260663131933814,
+    -0.011041661667969367
+   ],
+   "a new voxel, all walls at once: takes the winding, of; the common half turn at all its walls, of (wound settings only)": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "a new voxel, walls opening one after another: takes the winding, of; the common half turn at all its walls, of (wound settings only)": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "Kelvin's foam, wound": {
+   "walls that gain by being turned over, of": [
+    0,
+    475
+   ],
+   "by lot and settled, joules a voxel above the common half turn: least, most": [
+    -190.61258204027604,
+    -8.928097500148903
+   ],
+   "a new voxel, all walls at once: takes the winding, of; the common half turn at all its walls, of (wound settings only)": [
+    50,
+    60,
+    50,
+    60
+   ],
+   "a new voxel, walls opening one after another: takes the winding, of; the common half turn at all its walls, of (wound settings only)": [
+    55,
+    60,
+    55,
+    60
+   ]
+  }
+ }
+}

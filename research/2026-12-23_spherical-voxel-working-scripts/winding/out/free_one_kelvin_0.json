@@ -1,0 +1,1572 @@
+{
+ "net": "kelvin",
+ "voxels": 54,
+ "levels a voxel": 1,
+ "one step in joules": 199.48463231491633,
+ "pairs of tie and level": 16,
+ "all levels wound, minus opposite to plus, all voxels one way, in": 13,
+ "no level wound in": 1,
+ "the rest": [
+  [
+   1.0,
+   1.0,
+   0,
+   25,
+   29
+  ],
+  [
+   2.0,
+   2.0,
+   0,
+   50,
+   4
+  ]
+ ],
+ "the hand is": [
+  "the other"
+ ],
+ "mean size of the hand, least and most": [
+  0.0321902515156041,
+  0.9859974831622252
+ ],
+ "below the best tried without a hand, joules a voxel: least, most": [
+  0.249001207507028,
+  24.0608630973103
+ ],
+ "one wall of the other sense costs, joules: least, most": [
+  -3.121043865221842,
+  585.9106808113775
+ ],
+ "tries where it costs less than nought, of": [
+  1,
+  48
+ ],
+ "new voxels that take the winding of the rest, of": [
+  64,
+  64
+ ],
+ "pull on levels without a hand, joules a radian, mean of all levels: least and most size": [
+  6.942916469941883,
+  231.65089657220466
+ ],
+ "for the picture": {
+  "tie, level": [
+   1.0,
+   4.0
+  ],
+  "at the start": [
+   [
+    0.4758
+   ],
+   [
+    -0.3387
+   ],
+   [
+    -0.5214
+   ],
+   [
+    -0.7568
+   ],
+   [
+    0.9989
+   ],
+   [
+    0.9976
+   ],
+   [
+    0.9984
+   ],
+   [
+    -0.3701
+   ],
+   [
+    -0.1686
+   ],
+   [
+    -0.6776
+   ],
+   [
+    -0.9765
+   ],
+   [
+    -0.9809
+   ],
+   [
+    -0.9674
+   ],
+   [
+    0.9997
+   ],
+   [
+    -0.9499
+   ],
+   [
+    -0.7655
+   ],
+   [
+    0.4502
+   ],
+   [
+    0.9374
+   ],
+   [
+    0.8215
+   ],
+   [
+    -0.0549
+   ],
+   [
+    -0.7644
+   ],
+   [
+    -0.8357
+   ],
+   [
+    -0.902
+   ],
+   [
+    0.9195
+   ],
+   [
+    -0.9703
+   ],
+   [
+    -0.0317
+   ],
+   [
+    0.7981
+   ],
+   [
+    0.6068
+   ],
+   [
+    -0.6717
+   ],
+   [
+    0.0839
+   ],
+   [
+    -1.0
+   ],
+   [
+    -0.9677
+   ],
+   [
+    0.6782
+   ],
+   [
+    0.4954
+   ],
+   [
+    0.9883
+   ],
+   [
+    0.0948
+   ],
+   [
+    0.9776
+   ],
+   [
+    -0.9639
+   ],
+   [
+    0.7935
+   ],
+   [
+    0.3185
+   ],
+   [
+    0.9238
+   ],
+   [
+    0.9163
+   ],
+   [
+    -0.8673
+   ],
+   [
+    0.717
+   ],
+   [
+    0.9156
+   ],
+   [
+    0.8654
+   ],
+   [
+    -0.138
+   ],
+   [
+    -0.9484
+   ],
+   [
+    -0.5034
+   ],
+   [
+    -0.6018
+   ],
+   [
+    0.7177
+   ],
+   [
+    0.8692
+   ],
+   [
+    -0.5495
+   ],
+   [
+    -0.1277
+   ]
+  ],
+  "at rest": [
+   [
+    0.227
+   ],
+   [
+    -0.2032
+   ],
+   [
+    -0.2486
+   ],
+   [
+    0.1999
+   ],
+   [
+    -0.1996
+   ],
+   [
+    0.2441
+   ],
+   [
+    -0.2104
+   ],
+   [
+    0.2339
+   ],
+   [
+    0.2492
+   ],
+   [
+    -0.1821
+   ],
+   [
+    0.2032
+   ],
+   [
+    -0.222
+   ],
+   [
+    -0.1933
+   ],
+   [
+    0.21
+   ],
+   [
+    0.1979
+   ],
+   [
+    -0.2075
+   ],
+   [
+    -0.2152
+   ],
+   [
+    0.2282
+   ],
+   [
+    -0.1784
+   ],
+   [
+    -0.2348
+   ],
+   [
+    -0.2404
+   ],
+   [
+    -0.2309
+   ],
+   [
+    0.2414
+   ],
+   [
+    0.175
+   ],
+   [
+    0.2103
+   ],
+   [
+    0.2214
+   ],
+   [
+    0.2262
+   ],
+   [
+    0.2262
+   ],
+   [
+    -0.203
+   ],
+   [
+    -0.2127
+   ],
+   [
+    0.2383
+   ],
+   [
+    -0.231
+   ],
+   [
+    0.2429
+   ],
+   [
+    0.1988
+   ],
+   [
+    0.211
+   ],
+   [
+    0.2305
+   ],
+   [
+    -0.2471
+   ],
+   [
+    0.1829
+   ],
+   [
+    -0.2536
+   ],
+   [
+    -0.2212
+   ],
+   [
+    -0.2121
+   ],
+   [
+    -0.2365
+   ],
+   [
+    -0.2268
+   ],
+   [
+    0.2309
+   ],
+   [
+    0.2249
+   ],
+   [
+    0.2512
+   ],
+   [
+    -0.2164
+   ],
+   [
+    0.1867
+   ],
+   [
+    -0.2157
+   ],
+   [
+    -0.2421
+   ],
+   [
+    -0.1853
+   ],
+   [
+    -0.2524
+   ],
+   [
+    0.2376
+   ],
+   [
+    0.1913
+   ]
+  ]
+ },
+ "rows": [
+  {
+   "tie": 0.3,
+   "level": 1.0,
+   "slope against a small step, share off": 1.2095314135492252e-07,
+   "rounds": 11,
+   "energy, steps a voxel: at the start, at rest": [
+    -5.024147518738897,
+    -5.1138004009259665
+   ],
+   "below the best tried without a hand, joules a voxel": 0.31242218865574223,
+   "without a hand": {
+    "plus even, minus odd": -5.0070739915696,
+    "plus odd, minus even": -5.007478009839978,
+    "all odd": -5.11223425427582,
+    "all even": -4.97872709979503
+   },
+   "hand, mean and mean size": [
+    -0.1765844318506222,
+    0.1765844318506222
+   ],
+   "levels wound one way, the other way, hardly (under 0.05)": [
+    0,
+    54,
+    0
+   ],
+   "one wall of the other sense costs, joules, three tries": [
+    1.8413872405364462,
+    77.04799293893471,
+    -3.121043865221842
+   ],
+   "a new voxel among them takes their winding, and what it lacks to its old place in joules": [
+    [
+     true,
+     4.0595010869276415e-09
+    ],
+    [
+     true,
+     -4.5357554043884267e-11
+    ],
+    [
+     true,
+     2.1306711012114633e-08
+    ],
+    [
+     true,
+     1.6714258665171353e-08
+    ]
+   ],
+   "pull on levels without a hand, joules a radian: mean, least, most": [
+    -6.942916469941883,
+    -7.977826662586088,
+    -6.079434244404326
+   ],
+   "angles of the first six voxels, degrees": [
+    [
+     83.9
+    ],
+    [
+     -85.5
+    ],
+    [
+     -84.3
+    ],
+    [
+     85.5
+    ],
+    [
+     -85.7
+    ],
+    [
+     85.2
+    ]
+   ]
+  },
+  {
+   "tie": 0.3,
+   "level": 2.0,
+   "slope against a small step, share off": 6.131712217257153e-09,
+   "rounds": 13,
+   "energy, steps a voxel: at the start, at rest": [
+    -5.96163709621597,
+    -6.003363967246567
+   ],
+   "below the best tried without a hand, joules a voxel": 1.2870833595446425,
+   "without a hand": {
+    "plus even, minus odd": -5.941882232307954,
+    "plus odd, minus even": -5.941889499632745,
+    "all odd": -5.996911924577371,
+    "all even": -5.9365922281074575
+   },
+   "hand, mean and mean size": [
+    -0.5188863917698792,
+    0.5188863917698792
+   ],
+   "levels wound one way, the other way, hardly (under 0.05)": [
+    0,
+    54,
+    0
+   ],
+   "one wall of the other sense costs, joules, three tries": [
+    80.80661184138467,
+    0.18458945601353585,
+    129.50343084633082
+   ],
+   "a new voxel among them takes their winding, and what it lacks to its old place in joules": [
+    [
+     true,
+     -1.70090827664566e-10
+    ],
+    [
+     true,
+     3.3224408337145225e-09
+    ],
+    [
+     true,
+     3.175255570842118e-06
+    ],
+    [
+     true,
+     -1.70090827664566e-10
+    ]
+   ],
+   "pull on levels without a hand, joules a radian: mean, least, most": [
+    -9.11530099993587,
+    -9.754271242207363,
+    -8.506060898167455
+   ],
+   "angles of the first six voxels, degrees": [
+    [
+     70.1
+    ],
+    [
+     -75.9
+    ],
+    [
+     -74.8
+    ],
+    [
+     77.5
+    ],
+    [
+     -77.3
+    ],
+    [
+     76.5
+    ]
+   ]
+  },
+  {
+   "tie": 0.3,
+   "level": 4.0,
+   "slope against a small step, share off": 1.691575378918055e-08,
+   "rounds": 15,
+   "energy, steps a voxel: at the start, at rest": [
+    -7.896923924383628,
+    -7.922660523468658
+   ],
+   "below the best tried without a hand, joules a voxel": 3.1567762972497384,
+   "without a hand": {
+    "plus even, minus odd": -7.884313012782309,
+    "plus odd, minus even": -7.884315212707725,
+    "all odd": -7.906835864392834,
+    "all even": -7.883090464602852
+   },
+   "hand, mean and mean size": [
+    -0.8938005726388228,
+    0.8938005726388228
+   ],
+   "levels wound one way, the other way, hardly (under 0.05)": [
+    0,
+    54,
+    0
+   ],
+   "one wall of the other sense costs, joules, three tries": [
+    1.0559920423826121,
+    92.32484019342036,
+    93.3316936017987
+   ],
+   "a new voxel among them takes their winding, and what it lacks to its old place in joules": [
+    [
+     true,
+     3.3909307403207876e-07
+    ],
+    [
+     true,
+     -7.268548035532453e-09
+    ],
+    [
+     true,
+     -1.4741205064262387e-10
+    ],
+    [
+     true,
+     7.938819290415954e-07
+    ]
+   ],
+   "pull on levels without a hand, joules a radian: mean, least, most": [
+    -10.037706365126713,
+    -10.333665348016838,
+    -9.72411951621495
+   ],
+   "angles of the first six voxels, degrees": [
+    [
+     53.0
+    ],
+    [
+     -57.3
+    ],
+    [
+     -58.4
+    ],
+    [
+     61.4
+    ],
+    [
+     -60.7
+    ],
+    [
+     60.2
+    ]
+   ]
+  },
+  {
+   "tie": 0.3,
+   "level": 8.0,
+   "slope against a small step, share off": 4.973353797629181e-08,
+   "rounds": 12,
+   "energy, steps a voxel: at the start, at rest": [
+    -11.830030876471833,
+    -11.855167335911691
+   ],
+   "below the best tried without a hand, joules a voxel": 3.8312106839412,
+   "without a hand": {
+    "plus even, minus odd": -11.828300981919037,
+    "plus odd, minus even": -11.828301348811053,
+    "all odd": -11.8359617929108,
+    "all even": -11.827778565568208
+   },
+   "hand, mean and mean size": [
+    -0.9859974831622252,
+    0.9859974831622252
+   ],
+   "levels wound one way, the other way, hardly (under 0.05)": [
+    0,
+    54,
+    0
+   ],
+   "one wall of the other sense costs, joules, three tries": [
+    172.87333414463288,
+    96.87625778030066,
+    1.657624671144045
+   ],
+   "a new voxel among them takes their winding, and what it lacks to its old place in joules": [
+    [
+     true,
+     0.0
+    ],
+    [
+     true,
+     1.3153690672726436e-09
+    ],
+    [
+     true,
+     0.0
+    ],
+    [
+     true,
+     -2.2678777021942133e-11
+    ]
+   ],
+   "pull on levels without a hand, joules a radian: mean, least, most": [
+    -8.876934573510026,
+    -8.992842807441184,
+    -8.743594316428599
+   ],
+   "angles of the first six voxels, degrees": [
+    [
+     48.1
+    ],
+    [
+     -49.8
+    ],
+    [
+     -49.2
+    ],
+    [
+     50.8
+    ],
+    [
+     -50.3
+    ],
+    [
+     50.2
+    ]
+   ]
+  },
+  {
+   "tie": 0.6,
+   "level": 1.0,
+   "slope against a small step, share off": 3.621240573814839e-10,
+   "rounds": 17,
+   "energy, steps a voxel: at the start, at rest": [
+    -6.24993583325578,
+    -6.830891531177456
+   ],
+   "below the best tried without a hand, joules a voxel": 0.2862528715466097,
+   "without a hand": {
+    "plus even, minus odd": -6.1636286488803345,
+    "plus odd, minus even": -6.16094022860021,
+    "all odd": -6.829456569154443,
+    "all even": -5.825129951933319
+   },
+   "hand, mean and mean size": [
+    -0.06797144206467519,
+    0.06797144206467519
+   ],
+   "levels wound one way, the other way, hardly (under 0.05)": [
+    0,
+    54,
+    0
+   ],
+   "one wall of the other sense costs, joules, three tries": [
+    24.174734603012595,
+    21.624864418078786,
+    130.2511870097322
+   ],
+   "a new voxel among them takes their winding, and what it lacks to its old place in joules": [
+    [
+     true,
+     0.0
+    ],
+    [
+     true,
+     2.5173442494355766e-09
+    ],
+    [
+     true,
+     -1.1339388510971067e-11
+    ],
+    [
+     true,
+     0.0
+    ]
+   ],
+   "pull on levels without a hand, joules a radian: mean, least, most": [
+    -16.674808600560315,
+    -21.47926669408514,
+    -13.127152406200358
+   ],
+   "angles of the first six voxels, degrees": [
+    [
+     88.2
+    ],
+    [
+     -88.3
+    ],
+    [
+     -87.9
+    ],
+    [
+     88.3
+    ],
+    [
+     -88.1
+    ],
+    [
+     88.0
+    ]
+   ]
+  },
+  {
+   "tie": 0.6,
+   "level": 2.0,
+   "slope against a small step, share off": 8.227353055815224e-09,
+   "rounds": 12,
+   "energy, steps a voxel: at the start, at rest": [
+    -6.852498313858333,
+    -7.21026642782141
+   ],
+   "below the best tried without a hand, joules a voxel": 1.231862142383434,
+   "without a hand": {
+    "plus even, minus odd": -6.805053998000377,
+    "plus odd, minus even": -6.808149326097619,
+    "all odd": -7.204091204556899,
+    "all even": -6.6675729341570324
+   },
+   "hand, mean and mean size": [
+    -0.1640442796135661,
+    0.1640442796135661
+   ],
+   "levels wound one way, the other way, hardly (under 0.05)": [
+    0,
+    54,
+    0
+   ],
+   "one wall of the other sense costs, joules, three tries": [
+    85.71355463103139,
+    129.60037590048674,
+    8.465495025745517
+   ],
+   "a new voxel among them takes their winding, and what it lacks to its old place in joules": [
+    [
+     true,
+     0.0
+    ],
+    [
+     true,
+     -1.1339388510971067e-11
+    ],
+    [
+     true,
+     -5.442906485266112e-10
+    ],
+    [
+     true,
+     1.462270845432274e-06
+    ]
+   ],
+   "pull on levels without a hand, joules a radian: mean, least, most": [
+    -29.616336166468862,
+    -37.402253887914235,
+    -22.941567749264976
+   ],
+   "angles of the first six voxels, degrees": [
+    [
+     84.6
+    ],
+    [
+     -85.7
+    ],
+    [
+     -84.6
+    ],
+    [
+     85.6
+    ],
+    [
+     -85.9
+    ],
+    [
+     84.7
+    ]
+   ]
+  },
+  {
+   "tie": 0.6,
+   "level": 4.0,
+   "slope against a small step, share off": 1.4636532866868864e-08,
+   "rounds": 18,
+   "energy, steps a voxel: at the start, at rest": [
+    -8.538858017627339,
+    -8.67689729172213
+   ],
+   "below the best tried without a hand, joules a voxel": 6.750584706127741,
+   "without a hand": {
+    "plus even, minus odd": -8.46226479916271,
+    "plus odd, minus even": -8.463530119336143,
+    "all odd": -8.643057167659485,
+    "all even": -8.454680179176547
+   },
+   "hand, mean and mean size": [
+    -0.6227672239133013,
+    0.6227672239133013
+   ],
+   "levels wound one way, the other way, hardly (under 0.05)": [
+    0,
+    54,
+    0
+   ],
+   "one wall of the other sense costs, joules, three tries": [
+    123.01458105755724,
+    66.71206148765567,
+    83.07357306387613
+   ],
+   "a new voxel among them takes their winding, and what it lacks to its old place in joules": [
+    [
+     true,
+     2.188501982617416e-09
+    ],
+    [
+     true,
+     7.937571957679747e-11
+    ],
+    [
+     true,
+     0.0
+    ],
+    [
+     true,
+     2.8348471277427666e-09
+    ]
+   ],
+   "pull on levels without a hand, joules a radian: mean, least, most": [
+    -36.82316001727216,
+    -43.38628154237766,
+    -30.858844640377484
+   ],
+   "angles of the first six voxels, degrees": [
+    [
+     55.6
+    ],
+    [
+     -71.8
+    ],
+    [
+     -70.4
+    ],
+    [
+     74.1
+    ],
+    [
+     -76.4
+    ],
+    [
+     73.8
+    ]
+   ]
+  },
+  {
+   "tie": 0.6,
+   "level": 8.0,
+   "slope against a small step, share off": 2.51597956928952e-09,
+   "rounds": 15,
+   "energy, steps a voxel: at the start, at rest": [
+    -12.229253677690432,
+    -12.348786495895
+   ],
+   "below the best tried without a hand, joules a voxel": 14.173126643789274,
+   "without a hand": {
+    "plus even, minus odd": -12.204322443240816,
+    "plus odd, minus even": -12.204343942175866,
+    "all odd": -12.277737781619031,
+    "all even": -12.222647998664927
+   },
+   "hand, mean and mean size": [
+    -0.925450345844781,
+    0.925450345844781
+   ],
+   "levels wound one way, the other way, hardly (under 0.05)": [
+    0,
+    54,
+    0
+   ],
+   "one wall of the other sense costs, joules, three tries": [
+    8.459335734379875,
+    109.47845490937704,
+    8.033949018031398
+   ],
+   "a new voxel among them takes their winding, and what it lacks to its old place in joules": [
+    [
+     true,
+     -2.2678777021942133e-11
+    ],
+    [
+     true,
+     6.950818369455044e-07
+    ],
+    [
+     true,
+     2.2678777021942133e-11
+    ],
+    [
+     true,
+     -2.2678777021942133e-11
+    ]
+   ],
+   "pull on levels without a hand, joules a radian: mean, least, most": [
+    -34.46713696386509,
+    -37.152754581144634,
+    -31.230180790123516
+   ],
+   "angles of the first six voxels, degrees": [
+    [
+     42.3
+    ],
+    [
+     -48.7
+    ],
+    [
+     -54.7
+    ],
+    [
+     58.9
+    ],
+    [
+     -58.9
+    ],
+    [
+     57.8
+    ]
+   ]
+  },
+  {
+   "tie": 1.0,
+   "level": 1.0,
+   "slope against a small step, share off": 2.1551980671249e-11,
+   "rounds": 10,
+   "energy, steps a voxel: at the start, at rest": [
+    -8.770458777642014,
+    -10.443219367495384
+   ],
+   "below the best tried without a hand, joules a voxel": 0.2822935793653798,
+   "without a hand": {
+    "plus even, minus odd": -8.87161879095385,
+    "plus odd, minus even": -8.865089346836536,
+    "all odd": -10.441804253077349,
+    "all even": -7.969655146748484
+   },
+   "hand, mean and mean size": [
+    -0.04934449270473705,
+    0.04934449270473705
+   ],
+   "levels wound one way, the other way, hardly (under 0.05)": [
+    0,
+    25,
+    29
+   ],
+   "one wall of the other sense costs, joules, three tries": [
+    50.47146277028406,
+    277.4826266863433,
+    282.50159580466334
+   ],
+   "a new voxel among them takes their winding, and what it lacks to its old place in joules": [
+    [
+     true,
+     7.075778430845946e-09
+    ],
+    [
+     true,
+     0.0
+    ],
+    [
+     true,
+     2.2678777021942133e-11
+    ],
+    [
+     true,
+     2.2678777021942133e-11
+    ]
+   ],
+   "pull on levels without a hand, joules a radian: mean, least, most": [
+    -22.517775983144947,
+    -31.412305540154634,
+    -15.708566121709719
+   ],
+   "angles of the first six voxels, degrees": [
+    [
+     88.8
+    ],
+    [
+     -88.8
+    ],
+    [
+     -88.5
+    ],
+    [
+     88.8
+    ],
+    [
+     -88.6
+    ],
+    [
+     88.5
+    ]
+   ]
+  },
+  {
+   "tie": 1.0,
+   "level": 2.0,
+   "slope against a small step, share off": 5.016037645227936e-12,
+   "rounds": 11,
+   "energy, steps a voxel: at the start, at rest": [
+    -9.28509720671566,
+    -10.60414495349007
+   ],
+   "below the best tried without a hand, joules a voxel": 1.124100330045303,
+   "without a hand": {
+    "plus even, minus odd": -9.282034896047628,
+    "plus odd, minus even": -9.275091405895811,
+    "all odd": -10.598509931298132,
+    "all even": -8.604434824943489
+   },
+   "hand, mean and mean size": [
+    -0.10047514062197838,
+    0.10047514062197838
+   ],
+   "levels wound one way, the other way, hardly (under 0.05)": [
+    0,
+    54,
+    0
+   ],
+   "one wall of the other sense costs, joules, three tries": [
+    49.600272721251,
+    50.25387111950519,
+    246.5990244623209
+   ],
+   "a new voxel among them takes their winding, and what it lacks to its old place in joules": [
+    [
+     true,
+     0.0
+    ],
+    [
+     true,
+     0.0
+    ],
+    [
+     true,
+     9.525086349215695e-10
+    ],
+    [
+     true,
+     0.0
+    ]
+   ],
+   "pull on levels without a hand, joules a radian: mean, least, most": [
+    -44.02193780405329,
+    -61.19387341361075,
+    -30.74826577964617
+   ],
+   "angles of the first six voxels, degrees": [
+    [
+     87.5
+    ],
+    [
+     -87.5
+    ],
+    [
+     -86.9
+    ],
+    [
+     87.5
+    ],
+    [
+     -87.2
+    ],
+    [
+     87.0
+    ]
+   ]
+  },
+  {
+   "tie": 1.0,
+   "level": 4.0,
+   "slope against a small step, share off": 1.2806159059725828e-09,
+   "rounds": 13,
+   "energy, steps a voxel: at the start, at rest": [
+    -10.359830591882247,
+    -11.250481338215334
+   ],
+   "below the best tried without a hand, joules a voxel": 4.463198136442668,
+   "without a hand": {
+    "plus even, minus odd": -10.369930519236927,
+    "plus odd, minus even": -10.368669700176781,
+    "all odd": -11.22810769426768,
+    "all even": -10.05109377300612
+   },
+   "hand, mean and mean size": [
+    -0.21932005679410163,
+    0.21932005679410163
+   ],
+   "levels wound one way, the other way, hardly (under 0.05)": [
+    0,
+    54,
+    0
+   ],
+   "one wall of the other sense costs, joules, three tries": [
+    251.67645196874204,
+    151.92625563948235,
+    231.66244331490384
+   ],
+   "a new voxel among them takes their winding, and what it lacks to its old place in joules": [
+    [
+     true,
+     -4.5357554043884267e-11
+    ],
+    [
+     true,
+     -4.5357554043884267e-11
+    ],
+    [
+     true,
+     -2.2678777021942133e-11
+    ],
+    [
+     true,
+     -2.2678777021942133e-11
+    ]
+   ],
+   "pull on levels without a hand, joules a radian: mean, least, most": [
+    -79.72195270654247,
+    -108.95343796365499,
+    -55.607947988644106
+   ],
+   "angles of the first six voxels, degrees": [
+    [
+     83.4
+    ],
+    [
+     -84.1
+    ],
+    [
+     -82.8
+    ],
+    [
+     84.2
+    ],
+    [
+     -84.2
+    ],
+    [
+     82.9
+    ]
+   ]
+  },
+  {
+   "tie": 1.0,
+   "level": 8.0,
+   "slope against a small step, share off": 1.1128398783237883e-09,
+   "rounds": 22,
+   "energy, steps a voxel: at the start, at rest": [
+    -13.499739624124556,
+    -13.84307651582544
+   ],
+   "below the best tried without a hand, joules a voxel": 24.0608630973103,
+   "without a hand": {
+    "plus even, minus odd": -13.381786321803109,
+    "plus odd, minus even": -13.38282781907446,
+    "all odd": -13.722461394659982,
+    "all even": -13.370533683129302
+   },
+   "hand, mean and mean size": [
+    -0.7646259805307226,
+    0.7646259805307226
+   ],
+   "levels wound one way, the other way, hardly (under 0.05)": [
+    0,
+    54,
+    0
+   ],
+   "one wall of the other sense costs, joules, three tries": [
+    24.425080861059993,
+    25.896241031676773,
+    21.41344670482847
+   ],
+   "a new voxel among them takes their winding, and what it lacks to its old place in joules": [
+    [
+     true,
+     -9.071510808776853e-11
+    ],
+    [
+     true,
+     -9.071510808776853e-11
+    ],
+    [
+     true,
+     -1.0659025200312803e-09
+    ],
+    [
+     true,
+     -1.1112600740751645e-09
+    ]
+   ],
+   "pull on levels without a hand, joules a radian: mean, least, most": [
+    -99.1474891874958,
+    -131.21900117579418,
+    -70.76699183292003
+   ],
+   "angles of the first six voxels, degrees": [
+    [
+     41.8
+    ],
+    [
+     -61.8
+    ],
+    [
+     -62.4
+    ],
+    [
+     67.6
+    ],
+    [
+     -71.9
+    ],
+    [
+     67.2
+    ]
+   ]
+  },
+  {
+   "tie": 2.0,
+   "level": 1.0,
+   "slope against a small step, share off": 4.32248486977562e-09,
+   "rounds": 14,
+   "energy, steps a voxel: at the start, at rest": [
+    -20.000755825629962,
+    -23.80588742117408
+   ],
+   "below the best tried without a hand, joules a voxel": 0.249001207507028,
+   "without a hand": {
+    "plus even, minus odd": -20.41977114659066,
+    "plus odd, minus even": -20.409016276811684,
+    "all odd": -23.80463919866883,
+    "all even": -18.76694396869364
+   },
+   "hand, mean and mean size": [
+    -0.0321902515156041,
+    0.0321902515156041
+   ],
+   "levels wound one way, the other way, hardly (under 0.05)": [
+    0,
+    0,
+    54
+   ],
+   "one wall of the other sense costs, joules, three tries": [
+    585.9106808113775,
+    83.42360856319118,
+    584.374454758209
+   ],
+   "a new voxel among them takes their winding, and what it lacks to its old place in joules": [
+    [
+     true,
+     -4.5357554043884267e-11
+    ],
+    [
+     true,
+     9.071510808776853e-11
+    ],
+    [
+     true,
+     4.5357554043884267e-11
+    ],
+    [
+     true,
+     4.5357554043884267e-11
+    ]
+   ],
+   "pull on levels without a hand, joules a radian: mean, least, most": [
+    -30.460744853216607,
+    -47.91787772935922,
+    -15.63509069938603
+   ],
+   "angles of the first six voxels, degrees": [
+    [
+     89.3
+    ],
+    [
+     -89.1
+    ],
+    [
+     -89.1
+    ],
+    [
+     89.1
+    ],
+    [
+     -89.1
+    ],
+    [
+     89.0
+    ]
+   ]
+  },
+  {
+   "tie": 2.0,
+   "level": 2.0,
+   "slope against a small step, share off": 8.471957183440115e-09,
+   "rounds": 13,
+   "energy, steps a voxel: at the start, at rest": [
+    -21.000116659339145,
+    -23.85975664830002
+   ],
+   "below the best tried without a hand, joules a voxel": 0.9982164662860269,
+   "without a hand": {
+    "plus even, minus odd": -20.589660360095124,
+    "plus odd, minus even": -20.581415436180595,
+    "all odd": -23.854752671528967,
+    "all even": -19.033135959996006
+   },
+   "hand, mean and mean size": [
+    -0.0646648199971873,
+    0.0646648199971873
+   ],
+   "levels wound one way, the other way, hardly (under 0.05)": [
+    0,
+    50,
+    4
+   ],
+   "one wall of the other sense costs, joules, three tries": [
+    578.5903703825562,
+    85.15021757070909,
+    84.79283516861761
+   ],
+   "a new voxel among them takes their winding, and what it lacks to its old place in joules": [
+    [
+     true,
+     0.0
+    ],
+    [
+     true,
+     0.0
+    ],
+    [
+     true,
+     0.0
+    ],
+    [
+     true,
+     2.222520148150329e-09
+    ]
+   ],
+   "pull on levels without a hand, joules a radian: mean, least, most": [
+    -60.792962685713874,
+    -95.65180476814832,
+    -31.234083658241925
+   ],
+   "angles of the first six voxels, degrees": [
+    [
+     88.5
+    ],
+    [
+     -88.2
+    ],
+    [
+     -88.1
+    ],
+    [
+     88.2
+    ],
+    [
+     -88.1
+    ],
+    [
+     88.0
+    ]
+   ]
+  },
+  {
+   "tie": 2.0,
+   "level": 4.0,
+   "slope against a small step, share off": 6.65951922951151e-10,
+   "rounds": 13,
+   "energy, steps a voxel: at the start, at rest": [
+    -21.431370905877017,
+    -24.075530697116847
+   ],
+   "below the best tried without a hand, joules a voxel": 4.024780577398785,
+   "without a hand": {
+    "plus even, minus odd": -21.058044062555,
+    "plus odd, minus even": -21.043286455000512,
+    "all odd": -24.055354804213753,
+    "all even": -19.687022208751742
+   },
+   "hand, mean and mean size": [
+    -0.13153922878891805,
+    0.13153922878891805
+   ],
+   "levels wound one way, the other way, hardly (under 0.05)": [
+    0,
+    54,
+    0
+   ],
+   "one wall of the other sense costs, joules, three tries": [
+    83.6323996974802,
+    82.61658420377597,
+    85.08413815284928
+   ],
+   "a new voxel among them takes their winding, and what it lacks to its old place in joules": [
+    [
+     true,
+     0.0
+    ],
+    [
+     true,
+     0.0
+    ],
+    [
+     true,
+     -9.071510808776853e-11
+    ],
+    [
+     true,
+     0.0
+    ]
+   ],
+   "pull on levels without a hand, joules a radian: mean, least, most": [
+    -120.5131952348873,
+    -189.83290702126908,
+    -62.118505436778605
+   ],
+   "angles of the first six voxels, degrees": [
+    [
+     86.9
+    ],
+    [
+     -86.4
+    ],
+    [
+     -86.2
+    ],
+    [
+     86.4
+    ],
+    [
+     -86.3
+    ],
+    [
+     86.0
+    ]
+   ]
+  },
+  {
+   "tie": 2.0,
+   "level": 8.0,
+   "slope against a small step, share off": 4.330378450975049e-10,
+   "rounds": 12,
+   "energy, steps a voxel: at the start, at rest": [
+    -22.803047554138065,
+    -24.94236608524918
+   ],
+   "below the best tried without a hand, joules a voxel": 16.50463934081337,
+   "without a hand": {
+    "plus even, minus odd": -22.432153871793414,
+    "plus odd, minus even": -22.413123658309296,
+    "all odd": -24.85962969022323,
+    "all even": -21.442898535094315
+   },
+   "hand, mean and mean size": [
+    -0.2795873991359431,
+    0.2795873991359431
+   ],
+   "levels wound one way, the other way, hardly (under 0.05)": [
+    0,
+    54,
+    0
+   ],
+   "one wall of the other sense costs, joules, three tries": [
+    503.9809162193902,
+    494.82607048670496,
+    500.68559472508787
+   ],
+   "a new voxel among them takes their winding, and what it lacks to its old place in joules": [
+    [
+     true,
+     3.6503759494518056e-07
+    ],
+    [
+     true,
+     9.071510808776853e-11
+    ],
+    [
+     true,
+     0.0
+    ],
+    [
+     true,
+     -4.5357554043884267e-11
+    ]
+   ],
+   "pull on levels without a hand, joules a radian: mean, least, most": [
+    -231.65089657220466,
+    -366.3297701367844,
+    -117.29777757001213
+   ],
+   "angles of the first six voxels, degrees": [
+    [
+     82.5
+    ],
+    [
+     -82.1
+    ],
+    [
+     -81.4
+    ],
+    [
+     82.5
+    ],
+    [
+     -82.5
+    ],
+    [
+     81.3
+    ]
+   ]
+  }
+ ]
+}

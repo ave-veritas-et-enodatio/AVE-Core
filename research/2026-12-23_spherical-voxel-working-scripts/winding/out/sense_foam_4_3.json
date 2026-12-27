@@ -1,0 +1,71 @@
+{
+ "net": "foam",
+ "voxels": 48,
+ "walls": 341,
+ "seams": 588,
+ "one step in joules": 201.67269430308798,
+ "tie": 1.0,
+ "level": 1.0,
+ "one wall turned costs, joules: least, middle, most": [
+  -0.302186041247058,
+  219.2503010040981,
+  634.368892211632
+ ],
+ "walls that gain by it, of, and the largest of them in mean areas": [
+  2,
+  86,
+  0.36903461129215115
+ ],
+ "every wall and voxel by lot, two starts": [
+  {
+   "above the common sense, joules a voxel": 11.527613439351185,
+   "the same over four closings": 11.687533144694536,
+   "share of seams of one sense": 0.5085034013605443,
+   "hand of the voxels there, mean and mean size": [
+    -0.12919823089421364,
+    0.8175135392333047
+   ]
+  },
+  {
+   "above the common sense, joules a voxel": 25.638990715710086,
+   "the same over four closings": 25.98256308992535,
+   "share of seams of one sense": 0.5238095238095238,
+   "hand of the voxels there, mean and mean size": [
+    -0.07412951357127555,
+    0.8157179182345823
+   ]
+  }
+ ],
+ "a new voxel, all walls at once": {
+  "takes the common sense at all its walls in, the winding in, of": [
+   8,
+   9,
+   12
+  ],
+  "share of its walls, by area, with the common sense: least, middle": [
+   0.505586822769479,
+   1.0
+  ],
+  "energy above its old place, joules: least, middle, most": [
+   -66.80306530271484,
+   -1.1440335528455126,
+   533.7050776926958
+  ]
+ },
+ "a new voxel, walls opening one after another": {
+  "takes the common sense at all its walls in, the winding in, of": [
+   10,
+   12,
+   12
+  ],
+  "share of its walls, by area, with the common sense: least, middle": [
+   0.9972135006926005,
+   1.0
+  ],
+  "energy above its old place, joules: least, middle, most": [
+   -80.67046588549618,
+   -3.1808326361254786,
+   5.848739542220325
+  ]
+ }
+}

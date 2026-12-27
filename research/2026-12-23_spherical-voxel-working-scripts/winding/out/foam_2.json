@@ -1,0 +1,1132 @@
+{
+ "voxels": 48,
+ "walls a voxel: least, mean, most": [
+  11,
+  14.0,
+  18
+ ],
+ "share of wall between plus and minus: in turn, strewn": [
+  0.6278024424826256,
+  0.5537407553177385
+ ],
+ "which way lies lowest, in how many of 18 settings": {
+  "one level, in turn as far as it goes": {
+   "opposite": 18,
+   "alike": 0,
+   "at random": 0
+  },
+  "one level, strewn": {
+   "opposite": 18,
+   "alike": 0,
+   "at random": 0
+  },
+  "both levels": {
+   "plus against minus, all alike": 18,
+   "plus against minus, hands at random": 0,
+   "one way as a whole, all alike": 0,
+   "one way as a whole, hands at random": 0
+  }
+ },
+ "one voxel wound the other way in the better vacuum costs, steps: over nought in, least, middle, most": [
+  18.0,
+  0.040701324983842824,
+  0.4510729060682195,
+  2.7817441651321815
+ ],
+ "left all through less right all through, steps a voxel, both levels: least and most": [
+  0.04336759397287793,
+  2.7031599165479108
+ ],
+ "from random hands by single turns": [
+  {
+   "thread, tie, level": [
+    45,
+    1.0,
+    4.0
+   ],
+   "all left, all right, and from random hands by single turns, steps a voxel": [
+    -18.397554796442794,
+    -19.711603315771065,
+    -19.711603315771065
+   ],
+   "voxels of one hand at the end": 0
+  },
+  {
+   "thread, tie, level": [
+    75,
+    0.3,
+    1.0
+   ],
+   "all left, all right, and from random hands by single turns, steps a voxel": [
+    -6.795637823351626,
+    -6.839005417324504,
+    -6.839005417324504
+   ],
+   "voxels of one hand at the end": 0
+  }
+ ],
+ "rows": [
+  {
+   "thread": 15,
+   "tie": 0.3,
+   "level": 1.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -5.136320872981703,
+     -5.164779536503604
+    ],
+    "alike": [
+     -5.149157964539835,
+     -5.149216012201317
+    ],
+    "at random": [
+     -5.150716399659891,
+     -5.1471705017551495,
+     -5.149040886165426
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -5.136206947823581,
+     -5.164720289122406
+    ],
+    "alike": [
+     -5.149177811471476,
+     -5.149290973056135
+    ],
+    "at random": [
+     -5.149691983014679,
+     -5.1483549596168245,
+     -5.150235038903264
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -6.423553217593562,
+     -6.480690359991836
+    ],
+    "plus against minus, hands at random": [
+     -6.44868455513603,
+     -6.460113660149957,
+     -6.447987587740102
+    ],
+    "one way as a whole, all alike": [
+     -6.443637152783836,
+     -6.444062396341329
+    ],
+    "one way as a whole, hands at random": [
+     -6.447403074414784,
+     -6.447364692689638,
+     -6.4471718652641
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 0.053605753507568465
+  },
+  {
+   "thread": 15,
+   "tie": 0.3,
+   "level": 4.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -8.031783156463183,
+     -8.06497959930661
+    ],
+    "alike": [
+     -8.047749592589938,
+     -8.047713691116067
+    ],
+    "at random": [
+     -8.049100488470243,
+     -8.045792681976684,
+     -8.048595486586832
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -8.031507903933905,
+     -8.06485421859512
+    ],
+    "alike": [
+     -8.047652826702578,
+     -8.047520200067893
+    ],
+    "at random": [
+     -8.05153821417826,
+     -8.045405920428434,
+     -8.04540053910147
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -12.212753750257496,
+     -12.2814792614921
+    ],
+    "plus against minus, hands at random": [
+     -12.242529306986313,
+     -12.24691641975393,
+     -12.243013242976218
+    ],
+    "one way as a whole, all alike": [
+     -12.243661086534575,
+     -12.24374241695831
+    ],
+    "one way as a whole, hands at random": [
+     -12.244991098737856,
+     -12.24500684074006,
+     -12.245033635058993
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 0.06878323079183701
+  },
+  {
+   "thread": 15,
+   "tie": 1.0,
+   "level": 1.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -8.35370833890408,
+     -8.51116223792049
+    ],
+    "alike": [
+     -8.342192975027858,
+     -8.341135657247206
+    ],
+    "at random": [
+     -8.41515516493737,
+     -8.444053059666922,
+     -8.429830014644626
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -8.333087481116584,
+     -8.497420983863346
+    ],
+    "alike": [
+     -8.33338381920148,
+     -8.335387089275406
+    ],
+    "at random": [
+     -8.41803089967799,
+     -8.42977546613345,
+     -8.389629301326092
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -13.309819357571286,
+     -13.682929125391022
+    ],
+    "plus against minus, hands at random": [
+     -13.543313621756221,
+     -13.47947473494566,
+     -13.449565240713133
+    ],
+    "one way as a whole, all alike": [
+     -12.798327093479893,
+     -12.80247800576393
+    ],
+    "one way as a whole, hands at random": [
+     -13.00537968777357,
+     -12.99941551183801,
+     -12.994963716397551
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 0.37324602829650644
+  },
+  {
+   "thread": 15,
+   "tie": 1.0,
+   "level": 4.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -10.293098865839099,
+     -10.60580422581085
+    ],
+    "alike": [
+     -10.383709607847223,
+     -10.379848730812219
+    ],
+    "at random": [
+     -10.440327511349624,
+     -10.466191519815224,
+     -10.431167713067753
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -10.268505399684548,
+     -10.596124481208989
+    ],
+    "alike": [
+     -10.370938748065917,
+     -10.370685118669451
+    ],
+    "at random": [
+     -10.384087239366151,
+     -10.430159331756451,
+     -10.42165289076277
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -17.13947119246974,
+     -17.908460668577973
+    ],
+    "plus against minus, hands at random": [
+     -17.47661608700797,
+     -17.574869606281403,
+     -17.436513042058653
+    ],
+    "one way as a whole, all alike": [
+     -17.143326769374173,
+     -17.144844574953247
+    ],
+    "one way as a whole, hands at random": [
+     -17.278542075042594,
+     -17.263719339296898,
+     -17.280508678109943
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 0.9284159186361762
+  },
+  {
+   "thread": 15,
+   "tie": 2.0,
+   "level": 1.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -19.95493249462125,
+     -20.148726077693837
+    ],
+    "alike": [
+     -19.445256731402452,
+     -19.442095656638273
+    ],
+    "at random": [
+     -19.958663539843158,
+     -19.974270126450474,
+     -19.92285984034623
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -19.87080719810281,
+     -20.076140063267044
+    ],
+    "alike": [
+     -19.43523444421688,
+     -19.43990239829045
+    ],
+    "at random": [
+     -19.94641052381971,
+     -19.940463975413245,
+     -19.9798655823549
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -39.30891145526111,
+     -39.90346663714299
+    ],
+    "plus against minus, hands at random": [
+     -39.65811675222937,
+     -39.58968598056803,
+     -39.53416535201288
+    ],
+    "one way as a whole, all alike": [
+     -34.59153767767557,
+     -34.60018192534804
+    ],
+    "one way as a whole, hands at random": [
+     -35.77191227369147,
+     -35.67769933914361,
+     -35.839123296274785
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 0.5488621779496725
+  },
+  {
+   "thread": 15,
+   "tie": 2.0,
+   "level": 4.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -20.500509786856266,
+     -21.132445819753617
+    ],
+    "alike": [
+     -20.249452310252835,
+     -20.22918345658179
+    ],
+    "at random": [
+     -20.7685016955763,
+     -20.653677703234496,
+     -20.712912884919064
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -20.378496565321306,
+     -21.066422261427658
+    ],
+    "alike": [
+     -20.206884081251456,
+     -20.210802845073765
+    ],
+    "at random": [
+     -20.70982268940659,
+     -20.708193352776544,
+     -20.616711157767355
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -40.06359336608144,
+     -42.03191069338514
+    ],
+    "plus against minus, hands at random": [
+     -41.08872280194907,
+     -41.45693200791713,
+     -41.122340761910415
+    ],
+    "one way as a whole, all alike": [
+     -37.13953385939758,
+     -37.147884709151874
+    ],
+    "one way as a whole, hands at random": [
+     -38.15161709760696,
+     -38.24724772225284,
+     -38.24849399283591
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 2.172406033167931
+  },
+  {
+   "thread": 45,
+   "tie": 0.3,
+   "level": 1.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -5.215681016990655,
+     -5.261912831444234
+    ],
+    "alike": [
+     -5.234674096706425,
+     -5.234598074536265
+    ],
+    "at random": [
+     -5.234763712264868,
+     -5.238804558527131,
+     -5.239468864569661
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -5.20908108283387,
+     -5.25643465436889
+    ],
+    "alike": [
+     -5.229001293095515,
+     -5.229056921394345
+    ],
+    "at random": [
+     -5.2360588322563535,
+     -5.232339577900791,
+     -5.233948255451472
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -6.586592319339189,
+     -6.679661620400251
+    ],
+    "plus against minus, hands at random": [
+     -6.608879750499088,
+     -6.640241950210591,
+     -6.626507730574176
+    ],
+    "one way as a whole, all alike": [
+     -6.600847188275618,
+     -6.601228589988197
+    ],
+    "one way as a whole, hands at random": [
+     -6.6110516328351965,
+     -6.610093380947678,
+     -6.610942534018657
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 0.08990067902253429
+  },
+  {
+   "thread": 45,
+   "tie": 0.3,
+   "level": 4.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -8.036704253444798,
+     -8.099560122597191
+    ],
+    "alike": [
+     -8.065859236160525,
+     -8.065769290391904
+    ],
+    "at random": [
+     -8.064757394906676,
+     -8.07379651089848,
+     -8.070974471804787
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -8.035250508150076,
+     -8.098570724712694
+    ],
+    "alike": [
+     -8.064926389983492,
+     -8.064663684720776
+    ],
+    "at random": [
+     -8.07133864891409,
+     -8.058291554105159,
+     -8.067248095289921
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -12.227027828074114,
+     -12.353134574311452
+    ],
+    "plus against minus, hands at random": [
+     -12.279214126960264,
+     -12.281823528536918,
+     -12.279737515085884
+    ],
+    "one way as a whole, all alike": [
+     -12.2774412061623,
+     -12.277575005023854
+    ],
+    "one way as a whole, hands at random": [
+     -12.281585866513419,
+     -12.282140144596651,
+     -12.281867381695056
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 0.13249532369530925
+  },
+  {
+   "thread": 45,
+   "tie": 1.0,
+   "level": 1.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -9.74256958398027,
+     -9.890367092983476
+    ],
+    "alike": [
+     -9.641355427177501,
+     -9.636158906146834
+    ],
+    "at random": [
+     -9.768228331197626,
+     -9.796948928588089,
+     -9.781685042435742
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -9.710884611158528,
+     -9.866344095533458
+    ],
+    "alike": [
+     -9.63157668871859,
+     -9.62908382598303
+    ],
+    "at random": [
+     -9.781958247760004,
+     -9.789553337774871,
+     -9.785478349383519
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -16.12416821211467,
+     -16.642621802484722
+    ],
+    "plus against minus, hands at random": [
+     -16.34475821407887,
+     -16.323380175474302,
+     -16.35725294215183
+    ],
+    "one way as a whole, all alike": [
+     -14.269411776715586,
+     -14.268953201335393
+    ],
+    "one way as a whole, hands at random": [
+     -14.620777952216079,
+     -14.618939979233419,
+     -14.648137639335166
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 0.5068261558549807
+  },
+  {
+   "thread": 45,
+   "tie": 1.0,
+   "level": 4.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -10.838709266471689,
+     -11.284184632329689
+    ],
+    "alike": [
+     -10.916520940825626,
+     -10.908894587643735
+    ],
+    "at random": [
+     -11.025110265442791,
+     -11.019240234849846,
+     -11.007875193244866
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -10.745528431775126,
+     -11.217813068131806
+    ],
+    "alike": [
+     -10.85074615795714,
+     -10.84429867169329
+    ],
+    "at random": [
+     -10.956051660216772,
+     -10.992784471171937,
+     -10.972617376744452
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -18.397554796442794,
+     -19.711603315771065
+    ],
+    "plus against minus, hands at random": [
+     -19.140204564730215,
+     -18.91586886445561,
+     -18.846492414684395
+    ],
+    "one way as a whole, all alike": [
+     -17.690004234100456,
+     -17.69022260406118
+    ],
+    "one way as a whole, hands at random": [
+     -17.948669360000583,
+     -17.98397641223514,
+     -17.95544119101532
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 1.6591356799706318
+  },
+  {
+   "thread": 45,
+   "tie": 2.0,
+   "level": 1.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -22.90196480957421,
+     -23.087526729031612
+    ],
+    "alike": [
+     -21.858081833910987,
+     -21.849770189505307
+    ],
+    "at random": [
+     -22.81087196808112,
+     -22.757837212670427,
+     -22.716482184402707
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -22.75042814024958,
+     -22.94794467882346
+    ],
+    "alike": [
+     -21.85393919148004,
+     -21.849869004231063
+    ],
+    "at random": [
+     -22.710995821981072,
+     -22.74421707450544,
+     -22.685842811111858
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -49.264118513878124,
+     -49.96871585347824
+    ],
+    "plus against minus, hands at random": [
+     -49.61133279344568,
+     -49.60674138937029,
+     -49.659665226923984
+    ],
+    "one way as a whole, all alike": [
+     -36.84977545098234,
+     -36.84964312076664
+    ],
+    "one way as a whole, hands at random": [
+     -38.770897631969326,
+     -38.931964183796566,
+     -38.94293839246332
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 0.6519905724999262
+  },
+  {
+   "thread": 45,
+   "tie": 2.0,
+   "level": 4.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -22.992462178019395,
+     -23.702398944141738
+    ],
+    "alike": [
+     -22.25168122872657,
+     -22.22193573584848
+    ],
+    "at random": [
+     -23.067081200697288,
+     -23.07320321050231,
+     -23.127696368221383
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -22.798992795107065,
+     -23.563329324050873
+    ],
+    "alike": [
+     -22.212702998101502,
+     -22.197026861704227
+    ],
+    "at random": [
+     -22.904829547648024,
+     -22.94043362811965,
+     -22.957291136437547
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -48.88843060817158,
+     -51.59159052471949
+    ],
+    "plus against minus, hands at random": [
+     -50.5196849933016,
+     -50.09627629319258,
+     -50.27577018643324
+    ],
+    "one way as a whole, all alike": [
+     -38.39231238808134,
+     -38.39218869845366
+    ],
+    "one way as a whole, hands at random": [
+     -40.456064473450766,
+     -40.32053180954065,
+     -40.38896726368799
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 2.7817441651321815
+  },
+  {
+   "thread": 75,
+   "tie": 0.3,
+   "level": 1.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -5.350802001609267,
+     -5.370700197871714
+    ],
+    "alike": [
+     -5.35996724099022,
+     -5.359813888160331
+    ],
+    "at random": [
+     -5.360072113177659,
+     -5.360808913928672,
+     -5.3596345962297525
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -5.335730171784789,
+     -5.356252248169956
+    ],
+    "alike": [
+     -5.345242763338341,
+     -5.345195633716789
+    ],
+    "at random": [
+     -5.34349444968349,
+     -5.347040056926727,
+     -5.345003332914242
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -6.795637823351626,
+     -6.839005417324504
+    ],
+    "plus against minus, hands at random": [
+     -6.82110881238546,
+     -6.81872715992187,
+     -6.8171144783810504
+    ],
+    "one way as a whole, all alike": [
+     -6.80947035088914,
+     -6.809545432995981
+    ],
+    "one way as a whole, hands at random": [
+     -6.811090242071156,
+     -6.811513199331036,
+     -6.811464044628383
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 0.040701324983842824
+  },
+  {
+   "thread": 75,
+   "tie": 0.3,
+   "level": 4.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -8.077982924377165,
+     -8.107847404727929
+    ],
+    "alike": [
+     -8.092416183318525,
+     -8.092367724388069
+    ],
+    "at random": [
+     -8.089064929047547,
+     -8.095094304470436,
+     -8.091616862953218
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -8.07383239719685,
+     -8.104047367553695
+    ],
+    "alike": [
+     -8.088529436260309,
+     -8.088397008831484
+    ],
+    "at random": [
+     -8.091770238968271,
+     -8.090016529458415,
+     -8.088704615676955
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -12.300126369708662,
+     -12.359654690433842
+    ],
+    "plus against minus, hands at random": [
+     -12.332445988412276,
+     -12.32548451035555,
+     -12.33189728824383
+    ],
+    "one way as a whole, all alike": [
+     -12.32687224848407,
+     -12.326927348440199
+    ],
+    "one way as a whole, hands at random": [
+     -12.327857971332444,
+     -12.327815371206983,
+     -12.327789111521446
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 0.05957367523868129
+  },
+  {
+   "thread": 75,
+   "tie": 1.0,
+   "level": 1.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -10.923899691005966,
+     -10.975438895354058
+    ],
+    "alike": [
+     -10.915014129932493,
+     -10.913021625291307
+    ],
+    "at random": [
+     -10.947186841892394,
+     -10.947493042766176,
+     -10.946335665536614
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -10.913457174016637,
+     -10.967895208071397
+    ],
+    "alike": [
+     -10.908993819747415,
+     -10.90823845169426
+    ],
+    "at random": [
+     -10.940813484937612,
+     -10.945535212777848,
+     -10.941345807323513
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -16.433441555599586,
+     -16.688439376603803
+    ],
+    "plus against minus, hands at random": [
+     -16.564319352845104,
+     -16.55402855587541,
+     -16.571792374549855
+    ],
+    "one way as a whole, all alike": [
+     -16.075881004586762,
+     -16.075979378883517
+    ],
+    "one way as a whole, hands at random": [
+     -16.153895604019965,
+     -16.1585931324007,
+     -16.154601856332242
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 0.2384701566380727
+  },
+  {
+   "thread": 75,
+   "tie": 1.0,
+   "level": 4.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -11.759340237189411,
+     -11.937418722853389
+    ],
+    "alike": [
+     -11.819503390040097,
+     -11.813930840720474
+    ],
+    "at random": [
+     -11.83373111676543,
+     -11.828955271561767,
+     -11.840530089091134
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -11.681656647695739,
+     -11.870079235435725
+    ],
+    "alike": [
+     -11.74852811486337,
+     -11.745403206227444
+    ],
+    "at random": [
+     -11.76627513937433,
+     -11.76221194417103,
+     -11.74816345265724
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -18.783376078594276,
+     -19.431957978242384
+    ],
+    "plus against minus, hands at random": [
+     -19.091033372998805,
+     -19.078565325079456,
+     -19.134257610496523
+    ],
+    "one way as a whole, all alike": [
+     -18.764669790687194,
+     -18.764665197168068
+    ],
+    "one way as a whole, hands at random": [
+     -18.827487325536367,
+     -18.832362090126843,
+     -18.827173306454274
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 0.7093865002749453
+  },
+  {
+   "thread": 75,
+   "tie": 2.0,
+   "level": 1.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -25.001480213124022,
+     -25.064765921131045
+    ],
+    "alike": [
+     -24.75875247931984,
+     -24.755755748346065
+    ],
+    "at random": [
+     -24.97957066023153,
+     -24.990580456126306,
+     -25.00235204722053
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -24.96597655683372,
+     -25.037828774506355
+    ],
+    "alike": [
+     -24.756050897398676,
+     -24.755649927846264
+    ],
+    "at random": [
+     -24.993743443226396,
+     -25.00835860714703,
+     -24.986342644791595
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -44.393177435793625,
+     -44.82722763981116
+    ],
+    "plus against minus, hands at random": [
+     -44.62345298380719,
+     -44.60579490990313,
+     -44.63123802955946
+    ],
+    "one way as a whole, all alike": [
+     -41.21368661565216,
+     -41.215044327698386
+    ],
+    "one way as a whole, hands at random": [
+     -41.802335106110114,
+     -41.78701837291814,
+     -41.8162860724519
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 0.39531965628145826
+  },
+  {
+   "thread": 75,
+   "tie": 2.0,
+   "level": 4.0,
+   "one level, in turn as far as it goes": {
+    "opposite": [
+     -25.19065422904781,
+     -25.448569307603318
+    ],
+    "alike": [
+     -25.055383790008932,
+     -25.041741980625474
+    ],
+    "at random": [
+     -25.28447154179355,
+     -25.273652975009743,
+     -25.27195857699923
+    ],
+    "lowest": "opposite"
+   },
+   "one level, strewn": {
+    "opposite": [
+     -25.123902272450888,
+     -25.411038984093334
+    ],
+    "alike": [
+     -25.026539778535778,
+     -25.022719199509748
+    ],
+    "at random": [
+     -25.228881907693207,
+     -25.26994650800201,
+     -25.276421649245634
+    ],
+    "lowest": "opposite"
+   },
+   "both levels": {
+    "plus against minus, all alike": [
+     -44.637025042955,
+     -46.23998931940366
+    ],
+    "plus against minus, hands at random": [
+     -45.181402958480255,
+     -45.216626969876096,
+     -45.26359008600363
+    ],
+    "one way as a whole, all alike": [
+     -42.26268950689981,
+     -42.263340695936506
+    ],
+    "one way as a whole, hands at random": [
+     -42.77064458142595,
+     -42.80522180608623,
+     -42.8336167967587
+    ],
+    "lowest": "plus against minus, all alike"
+   },
+   "both levels: one voxel wound the other way in the better of the two, steps in all": 1.604492078213866
+  }
+ ]
+}

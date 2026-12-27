@@ -1,0 +1,20 @@
+{
+ "plain mirror image": {
+  "pairs": 2000,
+  "exceptions beyond 1e-9": 0,
+  "least, middle and most of what the mirror images gain, against the energy": [
+   0.0007735289578195931,
+   0.025808216413116,
+   0.1563738576574565
+  ]
+ },
+ "the same half again, not mirrored": {
+  "pairs": 2000,
+  "exceptions beyond 1e-9": 40,
+  "least, middle and most of what the mirror images gain, against the energy": [
+   -0.030087353150701296,
+   0.01721873536835744,
+   0.18865441703812458
+  ]
+ }
+}

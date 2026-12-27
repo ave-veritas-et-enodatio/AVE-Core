@@ -1,0 +1,490 @@
+{
+ "net": "cubic",
+ "bare net": {
+  "search whole": true,
+  "left waves": 4,
+  "right waves": 4,
+  "speed of the long left wave": 0.9999999999454757,
+  "speeds of the other left waves": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "speeds of the right waves": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "largest level at a light point": 8.228841697086217e-16
+ },
+ "wound": {
+  "settings with a hand": 10,
+  "as many lefts as rights in": 10,
+  "search whole in": 10,
+  "fewest and most of each": [
+   4,
+   4
+  ],
+  "fastest right wave over the long left wave: least, most": [
+   2.2564809891670836,
+   16.61777343210188
+  ],
+  "long left wave faster than every right one: in the hand of least energy, in the other hand": [
+   0,
+   1
+  ],
+  "against the other hand the left wave is faster and the fastest right one slower, in": 0,
+  "the other hand at the same angle costs, joules a voxel: least, middle, most": [
+   0.0,
+   0.0,
+   8.022915665151231e-13
+  ],
+  "rows": [
+   {
+    "tie": 0.3,
+    "level": 1.0,
+    "angle and hand of least energy": [
+     90,
+     1
+    ],
+    "no hand": true
+   },
+   {
+    "tie": 0.3,
+    "level": 2.0,
+    "angle and hand of least energy": [
+     90,
+     1
+    ],
+    "no hand": true
+   },
+   {
+    "tie": 0.3,
+    "level": 4.0,
+    "angle and hand of least energy": [
+     90,
+     1
+    ],
+    "no hand": true
+   },
+   {
+    "tie": 0.3,
+    "level": 8.0,
+    "angle and hand of least energy": [
+     90,
+     1
+    ],
+    "no hand": true
+   },
+   {
+    "tie": 0.6,
+    "level": 1.0,
+    "angle and hand of least energy": [
+     90,
+     1
+    ],
+    "no hand": true
+   },
+   {
+    "tie": 0.6,
+    "level": 2.0,
+    "angle and hand of least energy": [
+     90,
+     1
+    ],
+    "no hand": true
+   },
+   {
+    "tie": 0.6,
+    "level": 4.0,
+    "angle and hand of least energy": [
+     66,
+     1
+    ],
+    "search whole": true,
+    "left waves": 4,
+    "right waves": 4,
+    "speed of the long left wave": 0.30160158408265264,
+    "speeds of the other left waves": [
+     1.1104,
+     1.1104,
+     1.1104
+    ],
+    "speeds of the right waves": [
+     0.5846,
+     0.6965,
+     0.6965,
+     0.6965
+    ],
+    "largest level at a light point": 1.4794415142513593e-15,
+    "wound the other way at this angle": {
+     "costs, joules a voxel": 0.0,
+     "search whole": true,
+     "lefts, rights": [
+      4,
+      4
+     ],
+     "speed of the long left wave": 0.5846450132777774,
+     "speeds of the right waves": [
+      0.3016,
+      1.1104,
+      1.1104,
+      1.1104
+     ]
+    }
+   },
+   {
+    "tie": 0.6,
+    "level": 8.0,
+    "angle and hand of least energy": [
+     54,
+     1
+    ],
+    "search whole": true,
+    "left waves": 4,
+    "right waves": 4,
+    "speed of the long left wave": 0.5421273238608346,
+    "speeds of the other left waves": [
+     1.1553,
+     1.1553,
+     1.1553
+    ],
+    "speeds of the right waves": [
+     0.8278,
+     0.8278,
+     0.8278,
+     1.2233
+    ],
+    "largest level at a light point": 1.2127850201527507e-15,
+    "wound the other way at this angle": {
+     "costs, joules a voxel": 0.0,
+     "search whole": true,
+     "lefts, rights": [
+      4,
+      4
+     ],
+     "speed of the long left wave": 1.2233252521172944,
+     "speeds of the right waves": [
+      0.5421,
+      1.1553,
+      1.1553,
+      1.1553
+     ]
+    }
+   },
+   {
+    "tie": 1.0,
+    "level": 1.0,
+    "angle and hand of least energy": [
+     60,
+     1
+    ],
+    "search whole": true,
+    "left waves": 4,
+    "right waves": 4,
+    "speed of the long left wave": 0.010823412201649733,
+    "speeds of the other left waves": [
+     0.153,
+     0.153,
+     0.153
+    ],
+    "speeds of the right waves": [
+     0.014,
+     0.0743,
+     0.0743,
+     0.0743
+    ],
+    "largest level at a light point": 2.7929126606388402e-15,
+    "wound the other way at this angle": {
+     "costs, joules a voxel": 0.0,
+     "search whole": true,
+     "lefts, rights": [
+      4,
+      4
+     ],
+     "speed of the long left wave": 0.01396497956741442,
+     "speeds of the right waves": [
+      0.0108,
+      0.153,
+      0.153,
+      0.153
+     ]
+    }
+   },
+   {
+    "tie": 1.0,
+    "level": 2.0,
+    "angle and hand of least energy": [
+     57,
+     1
+    ],
+    "search whole": true,
+    "left waves": 4,
+    "right waves": 4,
+    "speed of the long left wave": 0.03751924231585818,
+    "speeds of the other left waves": [
+     0.7071,
+     0.7071,
+     0.7071
+    ],
+    "speeds of the right waves": [
+     0.0637,
+     0.1973,
+     0.1973,
+     0.1973
+    ],
+    "largest level at a light point": 1.0824714153185714e-15,
+    "wound the other way at this angle": {
+     "costs, joules a voxel": 0.0,
+     "search whole": true,
+     "lefts, rights": [
+      4,
+      4
+     ],
+     "speed of the long left wave": 0.06373305630487351,
+     "speeds of the right waves": [
+      0.0375,
+      0.7071,
+      0.7071,
+      0.7071
+     ]
+    }
+   },
+   {
+    "tie": 1.0,
+    "level": 4.0,
+    "angle and hand of least energy": [
+     54,
+     1
+    ],
+    "search whole": true,
+    "left waves": 4,
+    "right waves": 4,
+    "speed of the long left wave": 0.11320410526014582,
+    "speeds of the other left waves": [
+     1.6602,
+     1.6602,
+     1.6602
+    ],
+    "speeds of the right waves": [
+     0.3198,
+     0.3993,
+     0.3993,
+     0.3993
+    ],
+    "largest level at a light point": 3.690086150038361e-15,
+    "wound the other way at this angle": {
+     "costs, joules a voxel": 0.0,
+     "search whole": true,
+     "lefts, rights": [
+      4,
+      4
+     ],
+     "speed of the long left wave": 0.31976845618954125,
+     "speeds of the right waves": [
+      0.1132,
+      1.6602,
+      1.6602,
+      1.6602
+     ]
+    }
+   },
+   {
+    "tie": 1.0,
+    "level": 8.0,
+    "angle and hand of least energy": [
+     51,
+     1
+    ],
+    "search whole": true,
+    "left waves": 4,
+    "right waves": 4,
+    "speed of the long left wave": 0.27138099694675144,
+    "speeds of the other left waves": [
+     1.5475,
+     1.5475,
+     1.5475
+    ],
+    "speeds of the right waves": [
+     0.6156,
+     0.6156,
+     0.6156,
+     1.3326
+    ],
+    "largest level at a light point": 3.205773311567712e-15,
+    "wound the other way at this angle": {
+     "costs, joules a voxel": 0.0,
+     "search whole": true,
+     "lefts, rights": [
+      4,
+      4
+     ],
+     "speed of the long left wave": 1.3325984763701764,
+     "speeds of the right waves": [
+      0.2714,
+      1.5475,
+      1.5475,
+      1.5475
+     ]
+    }
+   },
+   {
+    "tie": 2.0,
+    "level": 1.0,
+    "angle and hand of least energy": [
+     48,
+     1
+    ],
+    "search whole": true,
+    "left waves": 4,
+    "right waves": 4,
+    "speed of the long left wave": 0.0012861808109001184,
+    "speeds of the other left waves": [
+     0.0151,
+     0.0151,
+     0.0151
+    ],
+    "speeds of the right waves": [
+     0.0015,
+     0.0102,
+     0.0102,
+     0.0102
+    ],
+    "largest level at a light point": 9.029560293034995e-15,
+    "wound the other way at this angle": {
+     "costs, joules a voxel": 0.0,
+     "search whole": true,
+     "lefts, rights": [
+      4,
+      4
+     ],
+     "speed of the long left wave": 0.0014662293214153738,
+     "speeds of the right waves": [
+      0.0013,
+      0.0151,
+      0.0151,
+      0.0151
+     ]
+    }
+   },
+   {
+    "tie": 2.0,
+    "level": 2.0,
+    "angle and hand of least energy": [
+     48,
+     -1
+    ],
+    "search whole": true,
+    "left waves": 4,
+    "right waves": 4,
+    "speed of the long left wave": 0.006276631502649461,
+    "speeds of the other left waves": [
+     0.0342,
+     0.0342,
+     0.0342
+    ],
+    "speeds of the right waves": [
+     0.0048,
+     0.0753,
+     0.0753,
+     0.0753
+    ],
+    "largest level at a light point": 1.3861742515926143e-14,
+    "wound the other way at this angle": {
+     "costs, joules a voxel": 8.022915665151231e-13,
+     "search whole": true,
+     "lefts, rights": [
+      4,
+      4
+     ],
+     "speed of the long left wave": 0.004829560532394553,
+     "speeds of the right waves": [
+      0.0063,
+      0.0342,
+      0.0342,
+      0.0342
+     ]
+    }
+   },
+   {
+    "tie": 2.0,
+    "level": 4.0,
+    "angle and hand of least energy": [
+     48,
+     -1
+    ],
+    "search whole": true,
+    "left waves": 4,
+    "right waves": 4,
+    "speed of the long left wave": 0.028890753743973457,
+    "speeds of the other left waves": [
+     0.0996,
+     0.0996,
+     0.0996
+    ],
+    "speeds of the right waves": [
+     0.0171,
+     0.4801,
+     0.4801,
+     0.4801
+    ],
+    "largest level at a light point": 4.538403157948634e-15,
+    "wound the other way at this angle": {
+     "costs, joules a voxel": 8.022915665151231e-13,
+     "search whole": true,
+     "lefts, rights": [
+      4,
+      4
+     ],
+     "speed of the long left wave": 0.017099373225540806,
+     "speeds of the right waves": [
+      0.0289,
+      0.0996,
+      0.0996,
+      0.0996
+     ]
+    }
+   },
+   {
+    "tie": 2.0,
+    "level": 8.0,
+    "angle and hand of least energy": [
+     48,
+     1
+    ],
+    "search whole": true,
+    "left waves": 4,
+    "right waves": 4,
+    "speed of the long left wave": 0.0544840818424567,
+    "speeds of the other left waves": [
+     3.6211,
+     3.6211,
+     3.6211
+    ],
+    "speeds of the right waves": [
+     0.1558,
+     0.2351,
+     0.2351,
+     0.2351
+    ],
+    "largest level at a light point": 3.8059851616204325e-15,
+    "wound the other way at this angle": {
+     "costs, joules a voxel": 0.0,
+     "search whole": true,
+     "lefts, rights": [
+      4,
+      4
+     ],
+     "speed of the long left wave": 0.15576998811153858,
+     "speeds of the right waves": [
+      0.0545,
+      3.6211,
+      3.6211,
+      3.6211
+     ]
+    }
+   }
+  ]
+ }
+}
