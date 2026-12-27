@@ -1,0 +1,82 @@
+{
+ "Q2569": {
+  "holds": true,
+  "found": "slope under 3.5e-12, 10200 times under the clocks' limit"
+ },
+ "Q2570": {
+  "holds": true,
+  "found": "straight 6e-13, square 3e-08, cube 2e-03, fourth power nothing"
+ },
+ "Q2571": {
+  "holds": true,
+  "found": "slope under 0.023 (0.008 to 0.070); at the ground 2.0e-03 for a square, 6e-03 at the worst"
+ },
+ "Q2572": {
+  "holds": true,
+  "found": "slope under 1.5e-05"
+ },
+ "Q2573": {
+  "holds": true,
+  "found": "none found; one dip at 3.8 keV read as iron (arXiv 2511.20499) is contested, and one line alone can not part 1/137 from the offset"
+ },
+ "Q2574": {
+  "holds": false,
+  "found": "clean readings: yes, white dwarf 4 in 100,000 and the galaxy's middle 1 in 100,000. But iron light from gas round black holes gives a rough one at an offset of 0.1, 3 in 100 (arXiv 1308.2470)"
+ },
+ "Q2575": {
+  "holds": false,
+  "found": "1/137 held: yes, -0.020 to +0.031 by the clocklike source, -0.014 to +0.016 by helium. The times: that source to 1.2, but helium's 16.5 h against 3.2 h seen, unless 1.5 to 2 times more falls than its x-rays tell"
+ },
+ "Q2576": {
+  "holds": true,
+  "found": "120 to 160 seen, 136 asked at 0.17, so the offset is 0.155 to 0.191"
+ },
+ "Q2577": {
+  "holds": false,
+  "found": "scattering at the ground 0.91 to 1.09 of that far out: yes. But most flashes show 1.0 to 1.2, and clocks with hot electrons ask 1.06 to 1.26"
+ },
+ "Q2578": {
+  "holds": true,
+  "found": "1.07 at 0.17, 0.95 at 0.18, 1.05 at 0.25; each to 0.08 or 0.11"
+ },
+ "Q2579": {
+  "holds": true,
+  "found": "along 13 to 33, across 1.9 to 2.6"
+ },
+ "Q2580": {
+  "holds": true,
+  "found": "apart by some 4e-32 on the widest voxel, 9e-45 at a Planck length"
+ },
+ "Q2581": {
+  "holds": false,
+  "found": "patch 0.77 to 0.85, whole star 0.23 from the side and 0.10 from 30 degrees; slowed 1.00 or more"
+ },
+ "Q2582": {
+  "holds": false,
+  "found": "not forced: yes, from the side 25.4 without and 25.8 with. But it rests first on where we look from: from the radio's place, within its errors, a patch of 6 degrees fits 56 without and 26 with (28 numbers)"
+ },
+ "Q2583": {
+  "holds": true,
+  "found": "the plane would follow the magnet with anything from 2e-08 to 3e+04 times the known slowing; in the laboratory 4.8 +- 6.8 times"
+ },
+ "Q2584": {
+  "holds": true,
+  "found": "beat 0.812, closer by 1.218, light 0.667"
+ },
+ "Q2585": {
+  "holds": true,
+  "found": "to 1 part in 5e+05 and 3e+08; left alone 3e-07 to 2e-04 on the star"
+ },
+ "Q2586": {
+  "holds": false,
+  "found": "it does not sink: yes. But the metals win by 7e+09 for a straight law and 7e+04 for a square; from the cube on (0.7) the falling star is the stricter witness"
+ },
+ "Q2587": {
+  "holds": true,
+  "found": "0.1876, 1.686e+16 J"
+ },
+ "Q2588": {
+  "holds": false,
+  "found": "paid by its magnet: yes, 8e+39 J against 2e+27 W for the disputed one. But that is enough for 1e+05 years, and its braking makes it some 700 to 1,600 years old"
+ }
+}
