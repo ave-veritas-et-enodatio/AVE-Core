@@ -4,9 +4,9 @@
 cd "$(dirname "$0")"; export PY="${1:-python3}" OMP_NUM_THREADS=1 CO_OUT="${CO_OUT:-$PWD/out}"; mkdir -p "$CO_OUT/log"
 job() { L="$CO_OUT/log/wind_$(echo "$*" | sed 's/ /_/g; s/=//g')"; [ -e "$L.done" ] || { "$PY" -B co_wind.py "$@" > "$L.txt" 2>&1 && touch "$L.done" || echo "failed: $*"; }; }; export -f job
 xargs -P 4 -I{} bash -c 'job {}' <<< "$(
-for n in ports2 foam2 1 2 3; do for d in 0 1 2; do echo "many $n 3 $d"; done; done
+for n in ports2 foam2 1 2 3; do for d in 0 1 2; do echo "many $n 3 $d each"; echo "many $n 3 $d"; done; done
 for d in 0 1 2 3; do for n in four ports4; do echo "one $n 3 -1 $d"; done; done
-for n in ports2 foam2 1; do for d in 0 1; do echo "many $n 3 $d opposite"; done; done
+for n in ports2 foam2 1; do for d in 0 1; do echo "many $n 3 $d each opposite"; done; done
 for n in ports2 foam2 1 2 3; do for d in 0 1; do echo "many $n 3 $d seams"; done; done
 for d in 0 1; do for n in four ports4; do echo "one $n 3 1 $d"; echo "one $n 3 -1 $d stiff=0.1"; done; done
 for n in ports2 foam2 1; do for d in 0 1 2; do echo "many $n 3 $d new"; echo "many $n 3 $d new stiff=0.2"; done; for d in 0 1; do echo "many $n 3 $d stiff=0.2"; echo "many $n 3 $d seed stiff=0.2"; done; done

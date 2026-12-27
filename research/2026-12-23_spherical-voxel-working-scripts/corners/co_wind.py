@@ -4,9 +4,10 @@ What an end that passes can do to half a unit, and looks the same with time run 
 Here every end of every seam has a turn of its own, nearly none at first, and all of them are soft: each gives way to its pull, by a few degrees a round.
 At a third of a turn about the seams the four turns of a corner stand at right angles in the space of four, and that is the rule of section 9CX.
 
-Usage: co_wind.py many net price draw [word ...]     very many kinds, electrons and positrons with turns of their own. net: foam1, foam2, ports2, or 1, 2, 3 for a foam without order
+Usage: co_wind.py many net price draw [word ...]     very many kinds, one turn for each port, the same for whatever passes. net: foam1, foam2, ports2, or 1, 2, 3 for a foam without order
+                 each       electrons and positrons with turns of their own at every port (Q2454, Q2456)
                  seams      turns about the seams themselves only, one angle for each end and sort
-                 opposite   start with electrons near a third one way round, positrons near a third the other way
+                 opposite   with each: start with electrons near a third one way round, positrons near a third the other way
                  own        the footprints' signs stay as they are and are not let settle on the best ring signs
                  new        all corners start at a third, left or right by lot; one corner by lot and all within two steps of it are new, with nearly no turn
                  seed       the other way about: one corner by lot and all within two steps of it start at a third, all others with nearly no turn
@@ -123,17 +124,19 @@ class Many:
         return F
 
 
-def wind_many(net, price, best, draw, most=10., turn=3., rounds=1500, seams=False, own=False, opposite=False, new=None, stiff=0.):
+def wind_many(net, price, best, draw, most=10., turn=3., rounds=1500, seams=False, own=False, each=False, opposite=False, new=None, stiff=0.):
     """From nearly no turn downhill. best: the best ring signs. new: these corners start with nearly no turn, all others at a third, left or right by lot."""
     rng, m = np.random.default_rng([157, 11, draw]), len(net.seams)
     st, pair, _ = even(net, .75)
     crowd, (at, way) = Many(net, st, pair, np.full(net.n, price)), places(net)
     if seams:                                           # turns about the seams themselves, an angle for each end and sort
         x = np.radians(rng.uniform(-most, most, (m, 2, 2)))
+        x = x if each else np.repeat(x[:, :, :1], 2, 2)
         make = lambda x: np.concatenate([np.cos(x / 2)[..., None], np.sin(x / 2)[..., None] * way[:, :, None]], -1)
         W = make(x)
     else:
         W = nearly_none(rng, (m, 2, 2), most)
+        W = W if each else np.repeat(W[:, :, :1], 2, 2)
         if opposite:                                    # electrons a third one way round, positrons a third the other way, and a little off by lot
             third = np.concatenate([np.full((m, 2, 2, 1), .5), np.sqrt(.75) * way[:, :, None] * np.array([1, -1])[:, None]], -1)
             W = third + .1 * (W - np.array([1, 0, 0, 0]))
@@ -144,14 +147,16 @@ def wind_many(net, price, best, draw, most=10., turn=3., rounds=1500, seams=Fals
             W[old] = np.concatenate([np.full((m, 2, 1), .5), np.sqrt(.75) * hand], -1)[old][:, None]
     y = (rng.choice([1, -1], m) if own else best)[:, None] * rng.uniform(0, 1, m)[:, None] * np.ones(4)
     s = np.ones(m) if own else best * rng.choice([1, -1], m)
-    seen, still = [], 0
+    seen, still, low, held = [], 0, (0., 0), own
     for k in range(rounds):
         E, pull = crowd.kind(y)
         cost = stiff / 2 * (1 - W[..., 0]).sum() / net.n                            # half of it for the electron's turn, half for the positron's
         E += cost
         C, w = crowd.corners(pull * s[:, None], W)
         x_ = crowd.strength(C, W)
-        if not own:                                     # a footprint's sign gives way at once, so that the ring signs stay the best ones
+        low = (E, k) if E < low[0] - 1e-6 else low
+        held = held or (k > 260 and k > low[1] + 60)    # they keep hopping: from now on the signs stay as they are
+        if not held:                                    # a footprint's sign gives way at once, so that the ring signs stay the best ones
             s = best * np.where(x_.sum(1) < 0, -1, 1)
         y = s[:, None] * x_
         if k < 200 and (k < 20 or abs(seen[-1] - E) > 1e-6):
@@ -161,6 +166,7 @@ def wind_many(net, price, best, draw, most=10., turn=3., rounds=1500, seams=Fals
         seen.append(E)
         _, pull = crowd.kind(y)
         F = crowd.pulls(pull * s[:, None], C, W) + stiff / 2 * np.array([1, 0, 0, 0])
+        F = F if each else np.repeat(F.sum(2, keepdims=True), 2, 2)
         if seams:
             slope = (F * np.concatenate([-np.sin(x / 2)[..., None], np.cos(x / 2)[..., None] * way[:, :, None]], -1)).sum(-1)
             size = np.abs((F * W).sum(-1)) + np.abs(slope) + 1e-300
@@ -172,7 +178,7 @@ def wind_many(net, price, best, draw, most=10., turn=3., rounds=1500, seams=Fals
         still = still + 1 if abs(seen[-1] - seen[-2]) < 1e-9 else 0
         if still > 20:
             break
-    return dict(level=E, cost=float(cost), start=seen[settled], rounds=k + 1, up=float(np.max(np.diff(seen))), W=W, y=y, loose=float(np.sort(abs(w))[0]), x=x if seams else None, seen=seen)
+    return dict(level=E, cost=float(cost), start=seen[settled], rounds=k + 1, up=float(np.max(np.diff(seen))), W=W, y=y, loose=float(np.sort(abs(w))[0]), hopped=bool(held and not own), x=x if seams else None, seen=seen)
 
 
 PARTS = np.array([[np.eye(2)] + [-1j * way * s for s in SIGMA] for way in (1, -1)])          # what the four numbers of a turn stand for: at a corner with an even number of ends, odd
@@ -282,7 +288,7 @@ if __name__ == "__main__":
         exact = exclude(net, best, st, pair, np.full(net.n, price))[0]
         some = within_two(net, np.random.default_rng([157, 16, draw]))
         new = [] if "third" in word else some if "new" in word else [int(c) for c in np.setdiff1d(np.arange(net.n), some)] if "seed" in word else None
-        r = wind_many(net, price, best, draw, new=new, stiff=stiff, **{x: True for x in word if x in ("seams", "own", "opposite")})
+        r = wind_many(net, price, best, draw, new=new, stiff=stiff, **{x: True for x in word if x in ("seams", "own", "each", "opposite")})
         W = r.pop("W")
         off = np.array([right_angles(W[:, :, k], net, at)[0] for k in (0, 1)]).max(0)
         apart = 1 - abs((W[:, :, 0] * W[:, :, 1]).sum(-1))
@@ -297,9 +303,10 @@ if __name__ == "__main__":
             rest = np.setdiff1d(np.arange(net.n), new)
             text = f", {len(new)} new corners: largest overlap {off[new].max():.3f}, of the others {off[rest].max():.3f}"
         r.pop("x")
+        r["sign_apart"] = float((np.sign(r["y"]) != np.sign(r["y"][:, :1])).any(1).mean())         # seams at which the four crossings don't all have the same sign
         r["y"] = r["y"].tolist()
         print(f"{name}, price {price:g}, {' '.join(arg)}: {net.n} corners, from {r['start']:.4f} to {r['level']:.4f} (of it stiffness {r['cost']:.4f}) in {r['rounds']} rounds, exact rule {exact:.4f}, never up by more than "
-              f"{r['up']:.1e}; corners at right angles {r['square']:.3f}, mean overlap {off.mean():.3f}, electron and positron apart at most {r['apart']:.1e}{text}", flush=True)
+              f"{r['up']:.1e}; corners at right angles {r['square']:.3f}, mean overlap {off.mean():.3f}, electron and positron apart at most {r['apart']:.1e}{', signs held at the end' if r['hopped'] else ''}{text}", flush=True)
     else:                                               # one kind alone
         net, own, draw = NETS[name](), int(arg[0]), int(arg[1])
         st, pair, _ = even(net, .75)

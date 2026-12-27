@@ -66,3 +66,17 @@ And with it goes Grant's idea of 24 December, 19:13Z, that new voxels "could pot
 **What would change.** *If Q2454 and Q2455 hold:* no part has to click by a third of a turn. Half a unit at each corner that a passing end turns at all, softly, is enough, and the flicker does the rest. *If Q2459 holds, too:* a new voxel's corners take on the rule from the vacuum they come into, which is Grant's idea of 24 December in one more form. *If Q2454 misses:* the net gets stuck where one corner alone does not. *If Q2455 misses:* it is a matter of many kinds. *Either way:* the half unit, the soft turn and the minus for two different ends stay put in, no part of a foam is named for them, it is no support for voxels, and a second reader goes over it.
 
 *Energy.* In: nothing from outside. Stored: at $\kappa$ above nought what the turns hold. Out: what the flicker wins as it winds up, about one pair, 1,770 J, a corner and kind, against a vacuum with no turn. Two vacua compared, the gap is the win itself. If a corner winds up fast it comes out as heat, if slowly as work. *What takes it is not asked here.*
+
+## 7. Changed at 03:17Z, after the first three runs of Q2454 and before all others
+
+*What the three showed* (net of four ports, all three draws). All corners stood at right angles, and at every end electrons and positrons had the same turn, a sign apart. But the level stayed 0.03 to 0.04 pairs above the exact rule's, and the runs kept hopping instead of settling, up by as much as 0.19 pairs in a round. The sign is why. At one seam in seven the positrons had ended a full turn away from the electrons. At one corner that changes nothing. But then the two sorts see different ring signs, and a footprint's sign can't suit both. **So Q2454 misses.** I stopped the batch there.
+
+*What it says.* The turn should not belong to the end that passes but to the port it passes through, like the twist of a rifled barrel, the same for whatever goes through. That puts in less and not more: one dial for a port instead of one for each sort of end.
+
+*What is changed, before the runs it is about:*
+
+- The script. A port now has one turn for all; the word `each` gives electrons and positrons turns of their own again. A run that finds no new lowest level for 60 rounds has its footprints' signs held from then on, so that it can settle.
+- The other twelve runs of Q2454 and the runs of Q2456 go on as planned, with `each`.
+- Q2457, Q2459, Q2460 and Q2461 are run with one turn for each port. Their words stay as they are.
+- **Q2463, it decides now, in the place of Q2454.** One turn for each port, very many kinds, soft, five nets, three draws each: each of the 15 runs ends within 0.002 of the exact rule's level, and at 95 of 100 corners all overlaps are below 0.05.
+- Q2455, Q2458 and Q2462 had one turn for each port from the start.
