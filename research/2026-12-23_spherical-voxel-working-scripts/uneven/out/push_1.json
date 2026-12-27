@@ -1,0 +1,65 @@
+{
+ "twin frozen": null,
+ "random nets": [
+  {
+   "net": 1,
+   "boxes a side": 40,
+   "light points": 40,
+   "of one hand": 20,
+   "of the other": 20,
+   "surplus": 0,
+   "worst miss of a whole number": 2.220446049250313e-16,
+   "every box has its own point": true,
+   "every point has its partner at -k": true,
+   "nearest two": 0.49271198645633696
+  },
+  {
+   "net": 5,
+   "boxes a side": 40,
+   "light points": 36,
+   "of one hand": 18,
+   "of the other": 18,
+   "surplus": 0,
+   "worst miss of a whole number": 2.220446049250313e-16,
+   "every box has its own point": true,
+   "every point has its partner at -k": true,
+   "nearest two": 0.27842871261842816
+  },
+  {
+   "net": 9,
+   "boxes a side": 40,
+   "light points": 40,
+   "of one hand": 20,
+   "of the other": 20,
+   "surplus": 0,
+   "worst miss of a whole number": 2.220446049250313e-16,
+   "every box has its own point": true,
+   "every point has its partner at -k": true,
+   "nearest two": 0.7196131914566211
+  },
+  {
+   "net": 13,
+   "boxes a side": 40,
+   "light points": 44,
+   "of one hand": 22,
+   "of the other": 22,
+   "surplus": 0,
+   "worst miss of a whole number": 2.220446049250313e-16,
+   "every box has its own point": true,
+   "every point has its partner at -k": true,
+   "nearest two": 0.444361982973708
+  },
+  {
+   "net": 17,
+   "boxes a side": 40,
+   "light points": 40,
+   "of one hand": 20,
+   "of the other": 20,
+   "surplus": 0,
+   "worst miss of a whole number": 2.220446049250313e-16,
+   "every box has its own point": true,
+   "every point has its partner at -k": true,
+   "nearest two": 0.30786287419000313
+  }
+ ]
+}

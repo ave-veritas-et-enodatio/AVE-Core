@@ -1,0 +1,80 @@
+{
+ "points a side": 48,
+ "m": 0.04,
+ "b": 0.0032,
+ "screw kind, a field that hardly runs, q = 0.08 m": [
+  {
+   "rate over m": 0.0,
+   "odd part over b q": 4.998802737419723e-05,
+   "closed form": 5.3968890739621726e-05,
+   "ratio": 0.9262378138429681
+  },
+  {
+   "rate over m": 0.4,
+   "odd part over b q": 0.0012486049839476195,
+   "closed form": 0.0013381099833208307,
+   "ratio": 0.9331108799060869
+  },
+  {
+   "rate over m": 0.8,
+   "odd part over b q": 0.005726095260866992,
+   "closed form": 0.006134868271398101,
+   "ratio": 0.9333689017518297
+  },
+  {
+   "rate over m": 1.2,
+   "odd part over b q": 0.016014850548149478,
+   "closed form": 0.017146723293830563,
+   "ratio": 0.9339889770024844
+  },
+  {
+   "rate over m": 1.6,
+   "odd part over b q": 0.0438466732973192,
+   "closed form": 0.04693871412667161,
+   "ratio": 0.9341260005332049
+  }
+ ],
+ "screw kind, light that runs": [
+  {
+   "rate over m": 0.4,
+   "speed": "1",
+   "over a field that hardly runs": 0.006971329225897132
+  },
+  {
+   "rate over m": 0.4,
+   "speed": "the electron's own",
+   "over a field that hardly runs": 0.045542524588352624
+  },
+  {
+   "rate over m": 0.8,
+   "speed": "1",
+   "over a field that hardly runs": 0.006093132286151802
+  },
+  {
+   "rate over m": 0.8,
+   "speed": "the electron's own",
+   "over a field that hardly runs": 0.039800916938063854
+  },
+  {
+   "rate over m": 1.2,
+   "speed": "1",
+   "over a field that hardly runs": 0.004921906438059375
+  },
+  {
+   "rate over m": 1.2,
+   "speed": "the electron's own",
+   "over a field that hardly runs": 0.03212666404051515
+  },
+  {
+   "rate over m": 1.6,
+   "speed": "1",
+   "over a field that hardly runs": 0.003215741391265187
+  },
+  {
+   "rate over m": 1.6,
+   "speed": "the electron's own",
+   "over a field that hardly runs": 0.020961142491881378
+  }
+ ],
+ "turnbuckle kind, w = 0.5: largest odd part over even part": 2.7815270681918943e-18
+}

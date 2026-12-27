@@ -1,0 +1,505 @@
+{
+ "the same table as in un_thread, to": 0.0,
+ "settings": 80,
+ "opposite lies lower in": 0.0,
+ "least and most": [
+  6.480317171764227e-05,
+  0.12223071550401521
+ ],
+ "speeds of the four levels at long waves, 45 degrees, g 0.6, E0 4": {
+  "alike": [
+   1.200931361080903,
+   1.2009313611316448,
+   1.2009362557335121,
+   1.200936255780714
+  ],
+  "opposite": [
+   0.7231638417988475,
+   0.7231638419137056,
+   1.5367231637183254,
+   1.5367231639568812
+  ]
+ },
+ "rows": [
+  {
+   "E0": 1.0,
+   "thread in degrees": 15,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.001429246783165361
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 15,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.0018709826303204835
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 15,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.0006253511107807697
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 15,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 6.559979806297633e-05
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 30,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.0051782719526412
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 30,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.011234911903542866
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 30,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.004401408276990537
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 30,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.0005402629148036908
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 45,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.008609670221146004
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 45,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.033636488753111315
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 45,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.01577615154779899
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 45,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.0023459930631517523
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 60,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.0075336217111448
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 60,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.05708823509889216
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 60,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.030813028460877412
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 60,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.0034021742846910286
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 75,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.002635274749962946
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 75,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.028253053063284295
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 75,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.05598744020907542
+  },
+  {
+   "E0": 1.0,
+   "thread in degrees": 75,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.01987515133323292
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 15,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.000718024253975269
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 15,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.003448206747931337
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 15,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.0025490659653044645
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 15,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.00041627026595847383
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 30,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.002288145954961074
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 30,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.015029303455394327
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 30,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.01609325938259687
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 30,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.003136083057984962
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 45,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.00325966702041125
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 45,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.03144022689704684
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 45,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.04789155474805895
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 45,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.012187070359196639
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 60,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.0025534978909340644
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 60,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.032743454163250085
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 60,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.08022961454697519
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 60,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.01856669154570767
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 75,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.0008638479465128412
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 75,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.011816352997334079
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 75,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.05352131038653063
+  },
+  {
+   "E0": 2.0,
+   "thread in degrees": 75,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.05247773989912119
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 15,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.00023577104931060688
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 15,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.002452933781500022
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 15,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.005194250952763824
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 15,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.002096399414273975
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 30,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.0007191728477318193
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 30,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.008507377605837974
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 30,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.024972167820802582
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 30,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.014126961083345435
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 45,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.0009760921975132675
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 45,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.013326928592666043
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 45,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.05808760421308001
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 45,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.04510183296403092
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 60,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.0007406051471283703
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 60,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.011060975763696135
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 60,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.06552868667409317
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 60,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.06546999736733028
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 75,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.0002479525145817618
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 75,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.003764289207102145
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 75,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.023701436156162714
+  },
+  {
+   "E0": 4.0,
+   "thread in degrees": 75,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.08507076341884456
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 15,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 6.480317171764227e-05
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 15,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.0009112431821165501
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 15,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.004133304903318091
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 15,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.0060419433639484765
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 30,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.00019523972636292797
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 30,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.002862086346970827
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 30,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.015222918368351657
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 30,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.035385915765923315
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 45,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.0002614909904252727
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 45,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.004003222861904021
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 45,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.025538371105922053
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 45,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.0905852053082814
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 60,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 0.0001966945693592237
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 60,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.003086602103353542
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 60,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.022096241095665548
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 60,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.12223071550401521
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 75,
+   "g": 0.3,
+   "opposite less alike, steps a voxel": 6.564363723882138e-05
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 75,
+   "g": 0.6,
+   "opposite less alike, steps a voxel": 0.0010343430662107522
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 75,
+   "g": 1.0,
+   "opposite less alike, steps a voxel": 0.007501556021120237
+  },
+  {
+   "E0": 8.0,
+   "thread in degrees": 75,
+   "g": 2.0,
+   "opposite less alike, steps a voxel": 0.06888367637398041
+  }
+ ]
+}

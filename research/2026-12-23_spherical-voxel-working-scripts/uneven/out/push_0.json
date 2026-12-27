@@ -1,0 +1,366 @@
+{
+ "twin frozen": [
+  {
+   "speed of the twin": 1.0,
+   "Delta over r": 0.1,
+   "light points": 8,
+   "hands": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "share on the strand": [
+    1.0,
+    0.00249,
+    0.00249,
+    0.00062,
+    0.00249,
+    0.00062,
+    0.00062,
+    0.00028
+   ]
+  },
+  {
+   "speed of the twin": 1.0,
+   "Delta over r": 1.0,
+   "light points": 8,
+   "hands": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "share on the strand": [
+    1.0,
+    0.2,
+    0.2,
+    0.05882,
+    0.2,
+    0.05882,
+    0.05882,
+    0.02703
+   ]
+  },
+  {
+   "speed of the twin": 1.0,
+   "Delta over r": 10.0,
+   "light points": 8,
+   "hands": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "share on the strand": [
+    1.0,
+    0.96154,
+    0.96154,
+    0.86207,
+    0.96154,
+    0.86207,
+    0.86207,
+    0.73529
+   ]
+  },
+  {
+   "speed of the twin": 0.1,
+   "Delta over r": 0.1,
+   "light points": 8,
+   "hands": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "share on the strand": [
+    1.0,
+    0.00249,
+    0.00249,
+    0.00062,
+    0.00249,
+    0.00062,
+    0.00062,
+    0.00028
+   ]
+  },
+  {
+   "speed of the twin": 0.1,
+   "Delta over r": 1.0,
+   "light points": 8,
+   "hands": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "share on the strand": [
+    1.0,
+    0.2,
+    0.2,
+    0.05882,
+    0.2,
+    0.05882,
+    0.05882,
+    0.02703
+   ]
+  },
+  {
+   "speed of the twin": 0.1,
+   "Delta over r": 10.0,
+   "light points": 8,
+   "hands": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "share on the strand": [
+    1.0,
+    0.96154,
+    0.96154,
+    0.86207,
+    0.96154,
+    0.86207,
+    0.86207,
+    0.73529
+   ]
+  },
+  {
+   "speed of the twin": 0.01,
+   "Delta over r": 0.1,
+   "light points": 8,
+   "hands": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "share on the strand": [
+    1.0,
+    0.00249,
+    0.00249,
+    0.00062,
+    0.00249,
+    0.00062,
+    0.00062,
+    0.00028
+   ]
+  },
+  {
+   "speed of the twin": 0.01,
+   "Delta over r": 1.0,
+   "light points": 8,
+   "hands": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "share on the strand": [
+    1.0,
+    0.2,
+    0.2,
+    0.05882,
+    0.2,
+    0.05882,
+    0.05882,
+    0.02703
+   ]
+  },
+  {
+   "speed of the twin": 0.01,
+   "Delta over r": 10.0,
+   "light points": 8,
+   "hands": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "share on the strand": [
+    1.0,
+    0.96154,
+    0.96154,
+    0.86207,
+    0.96154,
+    0.86207,
+    0.86207,
+    0.73529
+   ]
+  },
+  {
+   "speed of the twin": 0.0,
+   "Delta over r": 0.1,
+   "light points": 8,
+   "hands": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "share on the strand": [
+    1.0,
+    0.00249,
+    0.00249,
+    0.00062,
+    0.00249,
+    0.00062,
+    0.00062,
+    0.00028
+   ]
+  },
+  {
+   "speed of the twin": 0.0,
+   "Delta over r": 1.0,
+   "light points": 8,
+   "hands": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "share on the strand": [
+    1.0,
+    0.2,
+    0.2,
+    0.05882,
+    0.2,
+    0.05882,
+    0.05882,
+    0.02703
+   ]
+  },
+  {
+   "speed of the twin": 0.0,
+   "Delta over r": 10.0,
+   "light points": 8,
+   "hands": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "share on the strand": [
+    1.0,
+    0.96154,
+    0.96154,
+    0.86207,
+    0.96154,
+    0.86207,
+    0.86207,
+    0.73529
+   ]
+  }
+ ],
+ "random nets": [
+  {
+   "net": 0,
+   "boxes a side": 40,
+   "light points": 44,
+   "of one hand": 22,
+   "of the other": 22,
+   "surplus": 0,
+   "worst miss of a whole number": 2.220446049250313e-16,
+   "every box has its own point": true,
+   "every point has its partner at -k": true,
+   "nearest two": 0.323506114747532
+  },
+  {
+   "net": 4,
+   "boxes a side": 40,
+   "light points": 44,
+   "of one hand": 22,
+   "of the other": 22,
+   "surplus": 0,
+   "worst miss of a whole number": 2.220446049250313e-16,
+   "every box has its own point": true,
+   "every point has its partner at -k": true,
+   "nearest two": 0.18163405883964634
+  },
+  {
+   "net": 8,
+   "boxes a side": 72,
+   "light points": 36,
+   "of one hand": 18,
+   "of the other": 18,
+   "surplus": 0,
+   "worst miss of a whole number": 2.220446049250313e-16,
+   "every box has its own point": true,
+   "every point has its partner at -k": true,
+   "nearest two": 0.08708014503438744
+  },
+  {
+   "net": 12,
+   "boxes a side": 40,
+   "light points": 40,
+   "of one hand": 20,
+   "of the other": 20,
+   "surplus": 0,
+   "worst miss of a whole number": 2.220446049250313e-16,
+   "every box has its own point": true,
+   "every point has its partner at -k": true,
+   "nearest two": 0.32599751325197834
+  },
+  {
+   "net": 16,
+   "boxes a side": 40,
+   "light points": 44,
+   "of one hand": 22,
+   "of the other": 22,
+   "surplus": 0,
+   "worst miss of a whole number": 2.220446049250313e-16,
+   "every box has its own point": true,
+   "every point has its partner at -k": true,
+   "nearest two": 0.3869469025875518
+  }
+ ]
+}

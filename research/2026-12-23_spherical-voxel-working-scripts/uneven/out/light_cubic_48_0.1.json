@@ -1,0 +1,80 @@
+{
+ "points a side": 48,
+ "m": 0.1,
+ "b": 0.008,
+ "screw kind, a field that hardly runs, q = 0.08 m": [
+  {
+   "rate over m": 0.0,
+   "odd part over b q": 4.460326521721715e-05,
+   "closed form": 5.3968890739621726e-05,
+   "ratio": 0.8264625158299072
+  },
+  {
+   "rate over m": 0.4000000000000001,
+   "odd part over b q": 0.0011152181943288116,
+   "closed form": 0.0013381099833208194,
+   "ratio": 0.8334279007179575
+  },
+  {
+   "rate over m": 0.8000000000000002,
+   "odd part over b q": 0.0051258357010316325,
+   "closed form": 0.006134868271398112,
+   "ratio": 0.835524981836892
+  },
+  {
+   "rate over m": 1.2,
+   "odd part over b q": 0.014393084278098532,
+   "closed form": 0.017146723293830563,
+   "ratio": 0.8394072751659323
+  },
+  {
+   "rate over m": 1.6000000000000003,
+   "odd part over b q": 0.039654816947723624,
+   "closed form": 0.04693871412667165,
+   "ratio": 0.8448211180372078
+  }
+ ],
+ "screw kind, light that runs": [
+  {
+   "rate over m": 0.4000000000000001,
+   "speed": "1",
+   "over a field that hardly runs": 0.007311001229735357
+  },
+  {
+   "rate over m": 0.4000000000000001,
+   "speed": "the electron's own",
+   "over a field that hardly runs": 0.09837147005105827
+  },
+  {
+   "rate over m": 0.8000000000000002,
+   "speed": "1",
+   "over a field that hardly runs": 0.0065856297940320475
+  },
+  {
+   "rate over m": 0.8000000000000002,
+   "speed": "the electron's own",
+   "over a field that hardly runs": 0.085919387136994
+  },
+  {
+   "rate over m": 1.2,
+   "speed": "1",
+   "over a field that hardly runs": 0.005569867097710699
+  },
+  {
+   "rate over m": 1.2,
+   "speed": "the electron's own",
+   "over a field that hardly runs": 0.06926461509669449
+  },
+  {
+   "rate over m": 1.6000000000000003,
+   "speed": "1",
+   "over a field that hardly runs": 0.0038517199992003206
+  },
+  {
+   "rate over m": 1.6000000000000003,
+   "speed": "the electron's own",
+   "over a field that hardly runs": 0.04507715321358007
+  }
+ ],
+ "turnbuckle kind, w = 0.5: largest odd part over even part": 1.658493566288231e-18
+}

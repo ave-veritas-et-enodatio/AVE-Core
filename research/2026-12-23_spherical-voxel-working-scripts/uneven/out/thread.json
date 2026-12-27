@@ -1,0 +1,221 @@
+{
+ "opposite threads, 45 degrees, g 0.6, E0 4": {
+  "levels": [
+   -9.21954600878827e-16,
+   0.0,
+   1.1583004463470274e-16,
+   1.8053252784068384e-15
+  ],
+  "first hand": -0.72316384180791,
+  "second hand": 1.5367231638418088,
+  "uneven by direction": 4.440892098500626e-16,
+  "by hand, w and a before the share of the inner state": [
+   0.48,
+   -1.3333333333333333
+  ],
+  "share of the wave that is not on the inner state": 0.8474576271186441
+ },
+ "stops": [
+  {
+   "thread in degrees": 33.94389612318567,
+   "E0": 1.9244178673829988,
+   "g at the stop": 0.7206245694877937,
+   "g^2 sin 2chi / (E0 u / 4)": 1.0000000000000566,
+   "largest of the four levels at long waves": 6.60997081135827e-16,
+   "speed of the fast hand": 1.0481981651097696,
+   "slow over fast, from the levels": 2.0800890639477236e-09,
+   "fast hand, spread over 20 directions": 3.7423965680844714e-10,
+   "trim that keeps left wave and twin from pairing, in steps": 2.9713939652495576
+  },
+  {
+   "thread in degrees": 28.691075867843637,
+   "E0": 2.346647756630696,
+   "g at the stop": 0.834573415125122,
+   "g^2 sin 2chi / (E0 u / 4)": 0.9999999999999998,
+   "largest of the four levels at long waves": 5.323124438462177e-16,
+   "speed of the fast hand": 1.0427679611443033,
+   "slow over fast, from the levels": 2.779601580547692e-09,
+   "fast hand, spread over 20 directions": 4.1506070769665517e-10,
+   "trim that keeps left wave and twin from pairing, in steps": 3.654425909027522
+  },
+  {
+   "thread in degrees": 20.51606823125343,
+   "E0": 2.4700146455771526,
+   "g at the stop": 0.9698582852272073,
+   "g^2 sin 2chi / (E0 u / 4)": 1.0000000000000002,
+   "largest of the four levels at long waves": 1.3322676295501878e-15,
+   "speed of the fast hand": 0.8428622972460156,
+   "slow over fast, from the levels": 5.171871341358854e-09,
+   "fast hand, spread over 20 directions": 4.367821164535957e-10,
+   "trim that keeps left wave and twin from pairing, in steps": 5.344673166489664
+  },
+  {
+   "thread in degrees": 66.4439427268741,
+   "E0": 1.3521929868809202,
+   "g at the stop": 0.6792507964268115,
+   "g^2 sin 2chi / (E0 u / 4)": 1.0000000000000002,
+   "largest of the four levels at long waves": 1.1102230246251565e-16,
+   "speed of the fast hand": 1.6212284910462185,
+   "slow over fast, from the levels": 1.1511007010846026e-09,
+   "fast hand, spread over 20 directions": 4.1230090592012626e-10,
+   "trim that keeps left wave and twin from pairing, in steps": 0.8719524589524718
+  },
+  {
+   "thread in degrees": 51.494736628780394,
+   "E0": 2.533367556805474,
+   "g at the stop": 0.8062095409012374,
+   "g^2 sin 2chi / (E0 u / 4)": 0.9999999999999998,
+   "largest of the four levels at long waves": 1.1102230246251565e-16,
+   "speed of the fast hand": 1.6379154584134423,
+   "slow over fast, from the levels": 1.202447265516434e-09,
+   "fast hand, spread over 20 directions": 4.178718288754784e-10,
+   "trim that keeps left wave and twin from pairing, in steps": 1.5911718285738867
+  },
+  {
+   "thread in degrees": 8.981567416170053,
+   "E0": 5.545072348338145,
+   "g at the stop": 2.1201320213512833,
+   "g^2 sin 2chi / (E0 u / 4)": 1.0000000000000002,
+   "largest of the four levels at long waves": 0.0,
+   "speed of the fast hand": 0.8125129744601651,
+   "slow over fast, from the levels": 2.571372444913627e-08,
+   "fast hand, spread over 20 directions": 4.1127619104249426e-10,
+   "trim that keeps left wave and twin from pairing, in steps": 12.65384885091139
+  },
+  {
+   "thread in degrees": 74.10637651838324,
+   "E0": 6.142218297169247,
+   "g at the stop": 1.7073537320331076,
+   "g^2 sin 2chi / (E0 u / 4)": 0.999999999999999,
+   "largest of the four levels at long waves": 8.947863540824766e-16,
+   "speed of the fast hand": 2.440405073932139,
+   "slow over fast, from the levels": 1.5701366945139917e-09,
+   "fast hand, spread over 20 directions": 3.9847988887852877e-10,
+   "trim that keeps left wave and twin from pairing, in steps": 0.5694743506664726
+  },
+  {
+   "thread in degrees": 69.44748349049692,
+   "E0": 7.007703234157965,
+   "g at the stop": 1.6324102693414673,
+   "g^2 sin 2chi / (E0 u / 4)": 1.0,
+   "largest of the four levels at long waves": 2.220446049250314e-16,
+   "speed of the fast hand": 2.4089020287846057,
+   "slow over fast, from the levels": 1.2751017438869566e-09,
+   "fast hand, spread over 20 directions": 4.5589169245912193e-10,
+   "trim that keeps left wave and twin from pairing, in steps": 0.7498595065109651
+  },
+  {
+   "thread in degrees": 74.03919620131636,
+   "E0": 3.3091110649681736,
+   "g at the stop": 1.2508263163656719,
+   "g^2 sin 2chi / (E0 u / 4)": 1.0000000000000004,
+   "largest of the four levels at long waves": 9.43983861256207e-16,
+   "speed of the fast hand": 2.273645993225451,
+   "slow over fast, from the levels": 1.5813112374846663e-09,
+   "fast hand, spread over 20 directions": 3.738166800928771e-10,
+   "trim that keeps left wave and twin from pairing, in steps": 0.5720103583058617
+  },
+  {
+   "thread in degrees": 30.354243906208122,
+   "E0": 3.0352932018601644,
+   "g at the stop": 0.9327747642394729,
+   "g^2 sin 2chi / (E0 u / 4)": 1.0000000000000002,
+   "largest of the four levels at long waves": 0.0,
+   "speed of the fast hand": 1.2548127757398977,
+   "slow over fast, from the levels": 2.5432163587865014e-09,
+   "fast hand, spread over 20 directions": 4.3415294689208097e-10,
+   "trim that keeps left wave and twin from pairing, in steps": 3.415163281727807
+  },
+  {
+   "thread in degrees": 61.82258196782634,
+   "E0": 4.352803395633089,
+   "g at the stop": 1.1433162673009427,
+   "g^2 sin 2chi / (E0 u / 4)": 1.0000000000000002,
+   "largest of the four levels at long waves": 0.0,
+   "speed of the fast hand": 2.139950590213055,
+   "slow over fast, from the levels": 1.095019804753354e-09,
+   "fast hand, spread over 20 directions": 3.4447778551893237e-10,
+   "trim that keeps left wave and twin from pairing, in steps": 1.0713759170923465
+  },
+  {
+   "thread in degrees": 58.32108304814055,
+   "E0": 2.3939798017895537,
+   "g at the stop": 0.8182841230150579,
+   "g^2 sin 2chi / (E0 u / 4)": 1.0000000000000027,
+   "largest of the four levels at long waves": 1.1102230246251565e-16,
+   "speed of the fast hand": 1.7595408969451478,
+   "slow over fast, from the levels": 1.1057100246275525e-09,
+   "fast hand, spread over 20 directions": 4.3618049268540474e-10,
+   "trim that keeps left wave and twin from pairing, in steps": 1.2342087496610368
+  }
+ ],
+ "contact screw alike everywhere": [
+  {
+   "screw": 0.05,
+   "levels apart": 0.39983335416542676,
+   "8 sin": 0.39983335416542665,
+   "speed of the one hand": 1.3316670138513453,
+   "of the other": 1.3316670138527331
+  },
+  {
+   "screw": 0.2,
+   "levels apart": 1.58935464636049,
+   "8 sin": 1.5893546463604897,
+   "speed of the one hand": 1.3067554371026802,
+   "of the other": 1.306755437097129
+  },
+  {
+   "screw": 0.5,
+   "levels apart": 3.835404308833624,
+   "8 sin": 3.835404308833624,
+   "speed of the one hand": 1.170110082571174,
+   "of the other": 1.1701100825378674
+  }
+ ],
+ "threads alike on plus and minus, for comparison": {
+  "levels": [
+   -9.21954600878827e-16,
+   0.0,
+   1.1583004463470274e-16,
+   1.8053252784068384e-15
+  ],
+  "first hand": -1.129943502824859,
+  "second hand": 1.12994350282486,
+  "uneven by direction": 0.4067796610169495
+ },
+ "unlike strengths, plus and minus in turn, no thread (added)": [
+  {
+   "unevenness": 0.4,
+   "speeds of the two hands differ by, at most": 0.11029335882327404,
+   "mean over directions": 1.6510227151573243e-05,
+   "levels": [
+    -5.180954955624656e-16,
+    -4.651463682582616e-16,
+    5.070635331327555e-17,
+    5.578352396964632e-16
+   ]
+  },
+  {
+   "unevenness": 0.2,
+   "speeds of the two hands differ by, at most": 0.02826586765858354,
+   "mean over directions": -5.887458791827988e-07,
+   "levels": [
+    -2.220446049250313e-16,
+    -1.4901405041062795e-16,
+    6.938893903907228e-18,
+    3.799174794811231e-17
+   ]
+  },
+  {
+   "unevenness": 0.1,
+   "speeds of the two hands differ by, at most": 0.007134280501578898,
+   "mean over directions": 1.7418787248516903e-08,
+   "levels": [
+    -9.770553100004786e-16,
+    -4.797974028644099e-17,
+    -1.765444068104984e-18,
+    1.0250657708794327e-15
+   ]
+  }
+ ]
+}

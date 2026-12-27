@@ -1,0 +1,140 @@
+{
+ "Q2600": {
+  "numbers left alone by turns, by order": [
+   1,
+   1,
+   2,
+   3,
+   5,
+   6,
+   10,
+   12,
+   17
+  ],
+  "by turns and mirrors": [
+   1,
+   1,
+   2,
+   3,
+   5,
+   6,
+   9,
+   11,
+   15
+  ],
+  "reversed by mirrors": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   2
+  ],
+  "product of six differences: kept by turns, reversed by mirrors": true
+ },
+ "Q2601 like meets like, the mirror misses by": 0,
+ "Q2601 cells": {
+  "2 voxels in a cell": {
+   "ways tried": 24,
+   "one hand throughout": 0
+  },
+  "4 voxels in a cell": {
+   "ways tried": 4032,
+   "one hand throughout": 72
+  }
+ },
+ "Q2601 levels": [
+  {
+   "x": 0.05,
+   "y": 0.05,
+   "levels at long waves": [
+    -0.005759140656029157,
+    -0.005759140656029102,
+    0.0057591406560290595,
+    0.005759140656029155
+   ],
+   "apart, by the part that has a hand": 0.011547005383792518,
+   "over xy": 4.618802153517006
+  },
+  {
+   "x": 0.02,
+   "y": 0.02,
+   "levels at long waves": [
+    -0.0009233912218391954,
+    -0.0009233912218391847,
+    0.0009233912218391848,
+    0.0009233912218392019
+   ],
+   "apart, by the part that has a hand": 0.001847520861406803,
+   "over xy": 4.618802153517007
+  },
+  {
+   "x": 0.01,
+   "y": 0.01,
+   "levels at long waves": [
+    -0.00023091701828274055,
+    -0.00023091701828272947,
+    0.00023091701828273175,
+    0.0002309170182827336
+   ],
+   "apart, by the part that has a hand": 0.00046188021535170074,
+   "over xy": 4.618802153517007
+  },
+  {
+   "x": 0.05,
+   "y": 0.02,
+   "levels at long waves": [
+    -0.0033437900756945224,
+    -0.0033437900756944014,
+    0.0033437900756943754,
+    0.003343790075694495
+   ],
+   "apart, by the part that has a hand": 0.0046188021535170055,
+   "over xy": 4.618802153517006
+  },
+  {
+   "x": 0.05,
+   "y": 0.01,
+   "levels at long waves": [
+    -0.0029983286266148435,
+    -0.002998328626614809,
+    0.0029983286266148153,
+    0.002998328626614842
+   ],
+   "apart, by the part that has a hand": 0.002309401076758503,
+   "over xy": 4.618802153517006
+  },
+  {
+   "x": 0.03,
+   "y": -0.04,
+   "levels at long waves": [
+    -0.0028831518997710194,
+    -0.002883151899770983,
+    0.0028831518997710285,
+    0.002883151899771075
+   ],
+   "apart, by the part that has a hand": -0.005542562584220407,
+   "over xy": 4.618802153517007
+  },
+  {
+   "x": 0.05,
+   "y": 0,
+   "levels at long waves": [
+    -0.002883151899771096,
+    -0.0028831518997709947,
+    0.0028831518997710134,
+    0.0028831518997710537
+   ],
+   "apart, by the part that has a hand": 0.0,
+   "over xy": null
+  }
+ ],
+ "Q2601 hands of the two pairs at x = y = 0.05": {
+  "upper pair": 1.0000000000000002,
+  "lower pair": -1.0000000000000002
+ },
+ "by hand, 8 / sqrt 3": 4.618802153517007
+}

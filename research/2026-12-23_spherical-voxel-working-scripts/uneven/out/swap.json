@@ -1,0 +1,1132 @@
+{
+ "summary": {
+  "blind to plus and minus, one cell, swap misses by": {
+   "least": 1.6737371037744975e-17,
+   "median": 1.9465833567440527e-16,
+   "most": 8.699369720511456e-15,
+   "draws": 40
+  },
+  "blind to plus and minus, one cell, mirror misses by": {
+   "least": 7.616588945115205e-05,
+   "median": 0.020434547764607063,
+   "most": 0.9755407601095598,
+   "draws": 40
+  },
+  "blind to plus and minus, one hand, swap misses by": {
+   "least": 1.5167988393072207e-16,
+   "median": 2.569040764626926e-15,
+   "most": 9.036369742754236e-14,
+   "draws": 40
+  },
+  "knows plus from minus only, one cell, swap misses by": {
+   "least": 1.277371191135676e-05,
+   "median": 0.10929349789381738,
+   "most": 0.48214732226865864,
+   "draws": 24
+  },
+  "knows plus from minus only, one cell, mirror misses by": {
+   "least": 3.800897995422386e-18,
+   "median": 6.162968816742781e-17,
+   "most": 2.2301825219878386e-16,
+   "draws": 24
+  },
+  "knows plus from minus only, one cell, both misses by": {
+   "least": 1.5247974618737994e-06,
+   "median": 0.09119156809449976,
+   "most": 0.4650229193407417,
+   "draws": 24
+  },
+  "screw follows the charge, one cell, swap misses by": {
+   "least": 3.4835353990476337e-06,
+   "median": 0.017981962508916715,
+   "most": 0.2601507910127572,
+   "draws": 24
+  },
+  "screw follows the charge, one cell, mirror misses by": {
+   "least": 6.9670707980801496e-06,
+   "median": 0.03596392501783313,
+   "most": 0.5203015820254926,
+   "draws": 24
+  },
+  "screw follows the charge, one cell, both misses by": {
+   "least": 2.5231005912709762e-18,
+   "median": 2.3127406963286977e-16,
+   "most": 2.1787624114136274e-14,
+   "draws": 24
+  }
+ },
+ "rows": [
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 0,
+   "swap": 1.063837380394208e-15,
+   "mirror": 0.1303745987660178,
+   "size": 0.36823959333902795
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 0,
+   "swap": 6.1350497221410405e-15,
+   "mirror": null,
+   "size": 0.9072690544559721
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 1,
+   "swap": 1.1909960864753266e-15,
+   "mirror": 0.3381398351135806,
+   "size": 0.5902296839616972
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 1,
+   "swap": 3.1625906320859043e-15,
+   "mirror": null,
+   "size": 0.4825279577871973
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 3,
+   "swap": 7.37257477290143e-17,
+   "mirror": 0.010770956844891339,
+   "size": 0.04019457160588352
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 3,
+   "swap": 8.020060310309773e-15,
+   "mirror": null,
+   "size": 0.17347522758400877
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 10,
+   "swap": 2.095559511507139e-17,
+   "mirror": 7.616588945115205e-05,
+   "size": 0.001284218453549495
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 10,
+   "swap": 5.915678103624034e-16,
+   "mirror": null,
+   "size": 0.1624074612074866
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 0,
+   "swap": 1.7787003591140203e-15,
+   "mirror": 0.24730004160777713,
+   "size": 0.643086699283347
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 0,
+   "swap": 1.1546054793537561e-15,
+   "mirror": null,
+   "size": 0.19575833304033402
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 1,
+   "swap": 2.614553538948794e-16,
+   "mirror": 0.03915444708279539,
+   "size": 0.15540149767369243
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 1,
+   "swap": 2.279528291387195e-15,
+   "mirror": null,
+   "size": 0.4527294562346959
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 3,
+   "swap": 6.991748759815897e-17,
+   "mirror": 0.002925556116031916,
+   "size": 0.025164286063854208
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 3,
+   "swap": 1.4259426972529354e-14,
+   "mirror": null,
+   "size": 0.4391993275196788
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 10,
+   "swap": 2.034302088761708e-16,
+   "mirror": 0.0004336291222981044,
+   "size": 0.003898757029931049
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 10,
+   "swap": 3.349100510807723e-16,
+   "mirror": null,
+   "size": 0.07034209024357033
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 0,
+   "swap": 1.5868292963309871e-15,
+   "mirror": 0.16606045066821878,
+   "size": 0.31072037220554
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 0,
+   "swap": 1.9538035062661258e-15,
+   "mirror": null,
+   "size": 0.32428520247172543
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 1,
+   "swap": 5.799939521711206e-16,
+   "mirror": 0.07339419712531364,
+   "size": 0.17971748299182314
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 1,
+   "swap": 1.2118940833499847e-15,
+   "mirror": null,
+   "size": 0.25774547497789957
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 3,
+   "swap": 1.0657707355532509e-16,
+   "mirror": 0.009674268449753373,
+   "size": 0.07467581187482221
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 3,
+   "swap": 1.3115593680557147e-14,
+   "mirror": null,
+   "size": 0.4258486624570357
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 10,
+   "swap": 1.6737371037744975e-17,
+   "mirror": 0.00017518856087568634,
+   "size": 0.0010910610920883944
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 10,
+   "swap": 3.731769667586482e-15,
+   "mirror": null,
+   "size": 0.014947286841511373
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 0,
+   "swap": 4.385277815756336e-16,
+   "mirror": 0.03500451891104461,
+   "size": 0.3915312690392103
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 0,
+   "swap": 7.970204869636845e-16,
+   "mirror": null,
+   "size": 0.23956613269799978
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 1,
+   "swap": 7.752045533271357e-17,
+   "mirror": 0.004465472616455524,
+   "size": 0.08311565313083813
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 1,
+   "swap": 4.247036750060218e-15,
+   "mirror": null,
+   "size": 0.5987147988589375
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 3,
+   "swap": 8.655660281402244e-17,
+   "mirror": 0.08266337597005186,
+   "size": 0.1593858868533799
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 3,
+   "swap": 5.351990552127095e-14,
+   "mirror": null,
+   "size": 2.851496345103171
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 10,
+   "swap": 3.9946073792512804e-17,
+   "mirror": 0.0005931924937133603,
+   "size": 0.0022055871257869323
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 10,
+   "swap": 1.6317242695906842e-16,
+   "mirror": null,
+   "size": 0.044769320142775966
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 0,
+   "swap": 3.3261637623220535e-16,
+   "mirror": 0.12816846503162577,
+   "size": 0.46623322457795424
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 0,
+   "swap": 1.6386716849112434e-15,
+   "mirror": null,
+   "size": 0.46487123225281524
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 1,
+   "swap": 4.812908968934715e-16,
+   "mirror": 0.06073140373555916,
+   "size": 0.23258215053493353
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 1,
+   "swap": 2.8585532378666567e-15,
+   "mirror": null,
+   "size": 0.42220241291994354
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 3,
+   "swap": 2.5400146395904155e-16,
+   "mirror": 0.003072269784602278,
+   "size": 0.016101029047485692
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 3,
+   "swap": 9.220705796120221e-15,
+   "mirror": null,
+   "size": 0.895296855791888
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 10,
+   "swap": 9.823549309076474e-17,
+   "mirror": 0.0004797379984830658,
+   "size": 0.0019101994710897427
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 10,
+   "swap": 5.9806760238645396e-15,
+   "mirror": null,
+   "size": 0.35777212482217446
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 0,
+   "swap": 3.2017517516577376e-15,
+   "mirror": 0.1565885333455294,
+   "size": 0.40100319333202783
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 0,
+   "swap": 1.755267325782819e-15,
+   "mirror": null,
+   "size": 0.3597347614821347
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 1,
+   "swap": 5.926181312169987e-17,
+   "mirror": 0.019030622470114902,
+   "size": 0.08299132084949369
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 1,
+   "swap": 9.036369742754236e-14,
+   "mirror": null,
+   "size": 3.879997347669887
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 3,
+   "swap": 1.233822072288504e-16,
+   "mirror": 0.000735433333197831,
+   "size": 0.034825349853673915
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 3,
+   "swap": 6.851073527935903e-16,
+   "mirror": null,
+   "size": 0.14871724855551013
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 10,
+   "swap": 6.304635633003208e-17,
+   "mirror": 0.001123329479501005,
+   "size": 0.007247665975526868
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 10,
+   "swap": 8.295772922772837e-15,
+   "mirror": null,
+   "size": 0.13732881759555632
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 0,
+   "swap": 1.4111913775492755e-15,
+   "mirror": 0.37950319226080986,
+   "size": 0.9837675872126737
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 0,
+   "swap": 9.333040431730743e-16,
+   "mirror": null,
+   "size": 0.3215537625478859
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 1,
+   "swap": 2.0468381763810717e-16,
+   "mirror": 0.021838473059099223,
+   "size": 0.07312239670465516
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 1,
+   "swap": 9.782756202336707e-16,
+   "mirror": null,
+   "size": 0.226901784139545
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 3,
+   "swap": 6.722053469410127e-17,
+   "mirror": 0.012914787884830713,
+   "size": 0.08311910336454859
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 3,
+   "swap": 1.3693473438491921e-15,
+   "mirror": null,
+   "size": 0.2245476157675909
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 10,
+   "swap": 4.4301517207294416e-17,
+   "mirror": 0.005604081898655689,
+   "size": 0.007609772579828545
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 10,
+   "swap": 1.7715863498413142e-16,
+   "mirror": null,
+   "size": 0.008188966568991879
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 0,
+   "swap": 2.370558791034056e-15,
+   "mirror": 0.165222093636369,
+   "size": 0.38425823623737493
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 0,
+   "swap": 1.2199712789739392e-15,
+   "mirror": null,
+   "size": 0.2425575800318567
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 1,
+   "swap": 5.227155513987114e-15,
+   "mirror": 0.5714519955831558,
+   "size": 0.8581561004199643
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 1,
+   "swap": 1.217160595402833e-14,
+   "mirror": null,
+   "size": 0.7599394968896583
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 3,
+   "swap": 1.8588646247263974e-16,
+   "mirror": 0.0015128577816636568,
+   "size": 0.0767827882627623
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 3,
+   "swap": 1.112434797057027e-14,
+   "mirror": null,
+   "size": 2.133623465960747
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 10,
+   "swap": 3.7730235596948494e-17,
+   "mirror": 0.016139273056624506,
+   "size": 0.020381913467365717
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 10,
+   "swap": 2.8210940528072825e-16,
+   "mirror": null,
+   "size": 0.09922751327047459
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 0,
+   "swap": 1.1518681963914361e-15,
+   "mirror": 0.1934451302768299,
+   "size": 0.3192638998826917
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 0,
+   "swap": 2.977637834843058e-15,
+   "mirror": null,
+   "size": 0.7478143844321298
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 1,
+   "swap": 1.3828456608966366e-15,
+   "mirror": 0.07535749584009765,
+   "size": 0.4488093252846411
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 1,
+   "swap": 9.324897624896078e-15,
+   "mirror": null,
+   "size": 0.6551510657303637
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 3,
+   "swap": 9.340401715962621e-17,
+   "mirror": 0.024836651352884036,
+   "size": 0.04874818515630049
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 3,
+   "swap": 8.278967789099312e-16,
+   "mirror": null,
+   "size": 0.40267559542276815
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 10,
+   "swap": 3.394908052595236e-17,
+   "mirror": 0.0027131879209190673,
+   "size": 0.008684885623298447
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 10,
+   "swap": 1.5167988393072207e-16,
+   "mirror": null,
+   "size": 0.038346927796548816
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 0,
+   "swap": 8.699369720511456e-15,
+   "mirror": 0.9755407601095598,
+   "size": 2.103658185193113
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 0,
+   "swap": 4.6192159752583055e-15,
+   "mirror": null,
+   "size": 0.7929893506677993
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 1,
+   "swap": 2.0531265489814876e-15,
+   "mirror": 0.2708273810378044,
+   "size": 0.5305449194794654
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 1,
+   "swap": 1.0040471058736511e-14,
+   "mirror": null,
+   "size": 1.010017764278454
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 3,
+   "swap": 9.996344030316351e-17,
+   "mirror": 0.002367062579256358,
+   "size": 0.036982275476962985
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 3,
+   "swap": 3.049687238854126e-14,
+   "mirror": null,
+   "size": 0.5521760900514131
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one cell",
+   "push": 10,
+   "swap": 1.9244588561617704e-17,
+   "mirror": 0.001033395689532055,
+   "size": 0.0030621120141045045
+  },
+  {
+   "kind": "blind to plus and minus",
+   "net": "one hand",
+   "push": 10,
+   "swap": 6.29704621779581e-16,
+   "mirror": null,
+   "size": 0.12248340876959528
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 0,
+   "swap": 0.1827156294101522,
+   "mirror": 8.333897564733124e-17,
+   "both": 0.36543125882030436,
+   "size": 0.18316412790820022
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 0,
+   "swap": 0.07786622836781816,
+   "mirror": 0.15573245673562486,
+   "both": 1.1477175746356325e-14,
+   "size": 0.08782015772985438
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 1,
+   "swap": 0.15054616864664,
+   "mirror": 2.7755575615628914e-17,
+   "both": 0.30109233729328,
+   "size": 0.15065810930559023
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 1,
+   "swap": 0.056957535010688815,
+   "mirror": 0.11391507002137699,
+   "both": 6.466587501728238e-16,
+   "size": 0.13827233089556898
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 3,
+   "swap": 0.025234826083544527,
+   "mirror": 1.2383544396570542e-16,
+   "both": 0.04640312030872085,
+   "size": 0.0672006061499232
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 3,
+   "swap": 0.007737623912531057,
+   "mirror": 0.015475247825062086,
+   "both": 3.5561831257524545e-17,
+   "size": 0.05241500841760401
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 10,
+   "swap": 0.0021356894248932357,
+   "mirror": 6.087001062749908e-18,
+   "both": 0.003198146391984478,
+   "size": 0.003077125624929191
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 10,
+   "swap": 0.0008070609262516724,
+   "mirror": 0.001614121852503332,
+   "both": 1.2793614348277995e-17,
+   "size": 0.0023601102877975335
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 0,
+   "swap": 0.48214732226865864,
+   "mirror": 8.441528768080323e-17,
+   "both": 0.16980412810091763,
+   "size": 0.4827992546421484
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 0,
+   "swap": 0.018705691668075758,
+   "mirror": 0.037411383336151155,
+   "both": 1.300117091939649e-16,
+   "size": 0.07667030940546639
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 1,
+   "swap": 0.16802142965918104,
+   "mirror": 1.1107649934270853e-16,
+   "both": 0.336042859318362,
+   "size": 0.16810052940503975
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 1,
+   "swap": 0.07961110537260066,
+   "mirror": 0.1559912705047395,
+   "both": 7.355227538141662e-16,
+   "size": 0.11025604585624632
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 3,
+   "swap": 0.018255950246285048,
+   "mirror": 5.204170427930421e-17,
+   "both": 0.012540802648746605,
+   "size": 0.049656949685609866
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 3,
+   "swap": 0.012749280170744639,
+   "mirror": 0.02549856034148923,
+   "both": 4.860322466063819e-17,
+   "size": 0.06932899106752263
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 10,
+   "swap": 1.277371191135676e-05,
+   "mirror": 7.407936313130061e-18,
+   "both": 2.5547423822707853e-05,
+   "size": 0.0013449843308257481
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 10,
+   "swap": 5.315341713980604e-06,
+   "mirror": 1.0630683427936522e-05,
+   "both": 2.5477287683122536e-17,
+   "size": 0.0013586685347615913
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 0,
+   "swap": 0.1567147476051125,
+   "mirror": 4.1635622116700063e-17,
+   "both": 0.0710423472362996,
+   "size": 0.15676710798633478
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 0,
+   "swap": 0.2601507910127572,
+   "mirror": 0.5203015820254926,
+   "both": 2.1787624114136274e-14,
+   "size": 0.26126698956029365
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 1,
+   "swap": 0.19756619870363284,
+   "mirror": 1.1123893155135927e-16,
+   "both": 0.19980483003404062,
+   "size": 0.19798415955019552
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 1,
+   "swap": 0.24063648003650878,
+   "mirror": 0.47217453911238727,
+   "both": 1.873614428913671e-14,
+   "size": 0.24171838785896288
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 3,
+   "swap": 0.12074580739723592,
+   "mirror": 6.397344083151129e-17,
+   "both": 0.24149161479447181,
+   "size": 0.12169555138631939
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 3,
+   "swap": 0.017258233349757672,
+   "mirror": 0.03451646669951511,
+   "both": 2.813048149363872e-16,
+   "size": 0.12748642958266676
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 10,
+   "swap": 0.0009436625274310507,
+   "mirror": 8.998878031629687e-18,
+   "both": 0.000548090149588009,
+   "size": 0.002755671093541665
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 10,
+   "swap": 3.4835353990476337e-06,
+   "mirror": 6.9670707980801496e-06,
+   "both": 1.7578710479612376e-17,
+   "size": 0.002512225122228475
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 0,
+   "swap": 0.16872008922699203,
+   "mirror": 3.122502256758253e-17,
+   "both": 0.037701211962781214,
+   "size": 0.16878562077447518
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 0,
+   "swap": 0.00043064833286317263,
+   "mirror": 0.0008612966657160143,
+   "both": 1.3990763851968178e-14,
+   "size": 0.07816616269047277
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 1,
+   "swap": 0.21541904403594409,
+   "mirror": 2.2301825219878386e-16,
+   "both": 0.43083808807188795,
+   "size": 0.21562307996287797
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 1,
+   "swap": 0.04838514496630632,
+   "mirror": 0.09677028993260992,
+   "both": 2.7206127916829737e-15,
+   "size": 0.27432281002899356
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 3,
+   "swap": 0.05481700253348062,
+   "mirror": 4.16423974613979e-17,
+   "both": 0.10963400506696122,
+   "size": 0.05483954886215536
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 3,
+   "swap": 0.001734307951731785,
+   "mirror": 0.0034670069604522662,
+   "both": 2.363958574892791e-17,
+   "size": 0.01540122490435344
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 10,
+   "swap": 8.972486224299606e-05,
+   "mirror": 1.0116970599380497e-17,
+   "both": 1.5247974618737994e-06,
+   "size": 0.002487271129853047
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 10,
+   "swap": 1.8078304509198285e-05,
+   "mirror": 3.615660901838797e-05,
+   "both": 1.446095291861289e-17,
+   "size": 0.002525857139668342
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 0,
+   "swap": 0.09751065198919315,
+   "mirror": 1.9441289864255276e-16,
+   "both": 0.012253445973423632,
+   "size": 0.10003552375378957
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 0,
+   "swap": 0.13382583954988408,
+   "mirror": 0.26765167909975784,
+   "both": 8.995504720729232e-15,
+   "size": 0.13389381569687306
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 1,
+   "swap": 0.05931069564682624,
+   "mirror": 2.8609792490763984e-17,
+   "both": 0.11862139129365246,
+   "size": 0.08508700753775643
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 1,
+   "swap": 0.11596659162271361,
+   "mirror": 0.2229021630686135,
+   "both": 1.1021200517572823e-14,
+   "size": 0.3443292262433113
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 3,
+   "swap": 0.11682206084300661,
+   "mirror": 5.928593550334434e-17,
+   "both": 0.23364412168601323,
+   "size": 0.11794977415779201
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 3,
+   "swap": 0.06005904964471569,
+   "mirror": 0.11974679970779567,
+   "both": 1.812433243293523e-16,
+   "size": 0.09440875982473558
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 10,
+   "swap": 0.0006642752433532022,
+   "mirror": 3.800897995422386e-18,
+   "both": 0.0003356627907209097,
+   "size": 0.0037050580616938434
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 10,
+   "swap": 0.00022089580465471399,
+   "mirror": 0.000298753582866974,
+   "both": 2.5231005912709762e-18,
+   "size": 0.0042132677897775755
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 0,
+   "swap": 0.14195051357443744,
+   "mirror": 1.3194165808393402e-16,
+   "both": 0.07274913112203829,
+   "size": 0.14200799608092596
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 0,
+   "swap": 0.046858386111801965,
+   "mirror": 0.0937167722235873,
+   "both": 2.1110665293429444e-15,
+   "size": 0.36456563268032416
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 1,
+   "swap": 0.10176493494462815,
+   "mirror": 8.441528768080323e-17,
+   "both": 0.20352986988925625,
+   "size": 0.10884293516862772
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 1,
+   "swap": 0.034800060437810844,
+   "mirror": 0.06927393914059633,
+   "both": 3.471007851958477e-16,
+   "size": 0.1619884351130495
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 3,
+   "swap": 0.2325114596703709,
+   "mirror": 1.962615573354719e-16,
+   "both": 0.4650229193407417,
+   "size": 0.23301734374313068
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 3,
+   "swap": 0.006113927004906563,
+   "mirror": 0.01187812294288109,
+   "both": 5.648516430688581e-17,
+   "size": 0.09640744210550424
+  },
+  {
+   "kind": "knows plus from minus only",
+   "net": "one cell",
+   "push": 10,
+   "swap": 0.00037356353684627494,
+   "mirror": 8.551754601395272e-17,
+   "both": 0.00022889115233927629,
+   "size": 0.0033057950812120773
+  },
+  {
+   "kind": "screw follows the charge",
+   "net": "one cell",
+   "push": 10,
+   "swap": 0.00015380759248959035,
+   "mirror": 0.0002969417572399642,
+   "both": 1.539567681431376e-17,
+   "size": 0.0032971892154658464
+  }
+ ]
+}

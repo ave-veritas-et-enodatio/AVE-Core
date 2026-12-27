@@ -1,0 +1,155 @@
+{
+ "a hop": {
+  "J": 903.293363302732,
+  "GeV": 5637913723954.185
+ },
+ "Q2605: unevenness allowed by": {
+  "atoms, b0 < 7e-15 GeV": 2.6773767857023943e-14,
+  "a spinning pendulum, 1.2e-19 eV": 3.5055090812567954e-21
+ },
+ "Q2606": {
+  "ports": {
+   "E'' over eps^1 = start + slope ln(1/eps)": [
+    -0.09747644293861626,
+    0.08813174533564767
+   ],
+   "largest miss of the fit": 0.01124135373994295,
+   "unevenness at which the W has its weight": 2.2788864056089633e-22,
+   "its cube, the hand at third order": 1.1834993753604423e-65
+  },
+  "cubic": {
+   "E'' over eps^2 = start + slope ln(1/eps)": [
+    -0.0023576930031159126,
+    0.10097924651271847
+   ],
+   "largest miss of the fit": 0.0010526187389683361,
+   "unevenness at which the W has its weight": 1.3745703467100706e-11,
+   "its cube, the hand at third order": 2.597173196649909e-33,
+   "what the light wave would weigh then, root 3 eps hop, in GeV": 134.22889770424342
+  }
+ },
+ "Q2609": {
+  "the sky, J per m^2": 3309682239162.858,
+  "the same in kg per m^2": 3.682518128924219e-05,
+  "walls": {
+   "four ports, 11.25 degrees a port": {
+    "steps": 0.014433648094708929,
+    "J a contact": 9.778363899148273,
+    "J per m^2": 3.4564536914739025e+57,
+    "times what the sky allows": 1.0443460857282084e+45,
+    "the sky allows, in hops a contact": 1.0365563886308249e-47
+   },
+   "four ports, 22.5 degrees a port": {
+    "steps": 0.055574078344925226,
+    "J a contact": 37.64977210547777,
+    "J per m^2": 1.330843228164836e+58,
+    "times what the sky allows": 4.0210604281499115e+45,
+    "the sky allows, in hops a contact": 1.0365563886308249e-47
+   },
+   "four ports, 33.75 degrees a port": {
+    "steps": 0.11689080159833054,
+    "J a contact": 79.19001398618127,
+    "J per m^2": 2.7992066872684885e+58,
+    "times what the sky allows": 8.457629720901884e+45,
+    "the sky allows, in hops a contact": 1.0365563886308249e-47
+   },
+   "cubic, across (1, 1, 0)": {
+    "steps": 0.04878638985066708,
+    "J a contact": 22.03421108580367,
+    "J per m^2": 2.54376164520287e+58,
+    "times what the sky allows": 7.685818339606772e+45,
+    "the sky allows, in hops a contact": 3.173792802209474e-48
+   },
+   "cubic, across (1, 1, 1)": {
+    "steps": 0.10058489927893177,
+    "J a contact": 45.428835983566415,
+    "J per m^2": 6.423269555285736e+58,
+    "times what the sky allows": 1.9407511329276193e+46,
+    "the sky allows, in hops a contact": 2.5913909715770623e-48
+   },
+   "through the voxel, thread 22.5 degrees, g = 0.3, alike": {
+    "steps": 0.0002493347462575457,
+    "J a contact": 0.1689168161514088,
+    "J per m^2": 5.970867506673697e+55,
+    "times what the sky allows": 1.8040606545309778e+43,
+    "the sky allows, in hops a contact": 1.0365563886308249e-47
+   },
+   "through the voxel, thread 22.5 degrees, g = 0.6, alike": {
+    "steps": 0.0028215500302621876,
+    "J a contact": 1.9115155624218425,
+    "J per m^2": 6.756820558312711e+56,
+    "times what the sky allows": 2.0415315036472395e+44,
+    "the sky allows, in hops a contact": 1.0365563886308249e-47
+   },
+   "through the voxel, thread 22.5 degrees, g = 1, alike": {
+    "steps": 0.006522608376201333,
+    "J a contact": 4.418871643234105,
+    "J per m^2": 1.5619816731034374e+57,
+    "times what the sky allows": 4.719430930923812e+44,
+    "the sky allows, in hops a contact": 1.0365563886308249e-47
+   },
+   "through the voxel, thread 45 degrees, g = 0.3, alike": {
+    "steps": 0.0005080189144024416,
+    "J a contact": 0.34416758535898817,
+    "J per m^2": 1.2165627431838081e+56,
+    "times what the sky allows": 3.6757690173045803e+43,
+    "the sky allows, in hops a contact": 1.0365563886308249e-47
+   },
+   "through the voxel, thread 45 degrees, g = 0.6, alike": {
+    "steps": 0.007198295035266256,
+    "J a contact": 4.876629099338261,
+    "J per m^2": 1.7237896672903512e+57,
+    "times what the sky allows": 5.2083237686478386e+44,
+    "the sky allows, in hops a contact": 1.0365563886308249e-47
+   },
+   "through the voxel, thread 45 degrees, g = 1, alike": {
+    "steps": 0.030472993434656814,
+    "J a contact": 20.64453954711992,
+    "J per m^2": 7.297426815199322e+57,
+    "times what the sky allows": 2.2048723375465535e+45,
+    "the sky allows, in hops a contact": 1.0365563886308249e-47
+   }
+  }
+ },
+ "which winding the filled levels want, threads through the voxel: opposite less alike, J a voxel": {
+  "thread 22.5 degrees, g = 0.3": 0.32188633765758506,
+  "thread 22.5 degrees, g = 0.6": 3.547999641735809,
+  "thread 22.5 degrees, g = 1": 8.681146948303708,
+  "thread 45 degrees, g = 0.3": 0.661282726604492,
+  "thread 45 degrees, g = 0.6": 9.028588550584134,
+  "thread 45 degrees, g = 1": 39.35254845173502
+ },
+ "the same for contact screws at 22.5 degrees: alike less opposite, J a voxel": {
+  "four ports": 27.38959713304427,
+  "cubic": 151.66941105680326
+ },
+ "over the 80 settings of order.json: opposite less alike, J a voxel": [
+  0.04390220620013518,
+  82.80764557989097
+ ],
+ "Q2610": {
+  "a mismatch costs 1 hop": {
+   "freezes at, GeV": 7622459354786.058,
+   "patch today, m": 236.09962431036666,
+   "patches in sight": 2.7111949738619234e+73,
+   "lean that clears the walls away, hops a voxel": 2.062869051057647e-12
+  },
+  "a mismatch costs 0.1 hop": {
+   "freezes at, GeV": 762245935478.6058,
+   "patch today, m": 2360.9962431036665,
+   "patches in sight": 2.7111949738619244e+70,
+   "lean that clears the walls away, hops a voxel": 2.0628690510576468e-14
+  },
+  "a mismatch costs 0.01 hop": {
+   "freezes at, GeV": 76224593547.86058,
+   "patch today, m": 23609.962431036667,
+   "patches in sight": 2.7111949738619234e+67,
+   "lean that clears the walls away, hops a voxel": 2.0628690510576476e-16
+  }
+ },
+ "Q2611": {
+  "voxels in an electron's own size": 3.6540814934180434e+48,
+  "mean hand by lot": 5.231315169348732e-25,
+  "a miss in 1e28 at 2.7255 K, meV": 15.142333093558541
+ }
+}
