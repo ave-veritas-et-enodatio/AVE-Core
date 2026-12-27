@@ -202,34 +202,34 @@ class One(Turning):
             self.seam(e, one, two, psi, out)
         return out
 
-    def lowest(self, W, start, close=2e-4, most=10):
-        """Davidson's way with four states at a time, from the ones before. Near no turn dozens of states lie together: then it goes on with the best one after so many steps."""
-        rng, size, many = np.random.default_rng([157, 13]), len(self.states) << self.net.n, 4
-        shape = len(self.states), 1 << self.net.n
-        still = np.repeat(self.still.real, shape[1])
-        new = (rng.normal(size=(many, size)) + 1j * rng.normal(size=(many, size))).astype(self.kind) / (1 + still)
-        new /= np.linalg.norm(new, axis=1)[:, None]
-        if start is not None:
-            new = start + .02 * new
-        V, H = np.zeros((0, size), self.kind), np.zeros((0, size), self.kind)
-        for _ in range(most):
-            for _ in range(2):
+    def lowest(self, W, start, close=3e-4, most=10, many=2):
+        """Davidson's way with two states at a time, from the ones before. Near no turn dozens of states lie together: then it goes on with the best one after so many steps."""
+        rng, size = np.random.default_rng([157, 13]), len(self.states) << self.net.n
+        shape, V = (len(self.states), 1 << self.net.n), None
+        still = np.repeat(self.still.real, shape[1]).astype(np.float32)
+        new = (rng.normal(size=(many, size)) + 1j * rng.normal(size=(many, size))).astype(self.kind) / (1 + still) if start is None else start
+        for step in range(most + 1):
+            new = new.copy()
+            for _ in range(2 * (V is not None)):
                 new = new - (new @ V.conj().T) @ V
-                new = np.linalg.qr(new.T)[0].T
-            V, H = np.vstack([V, new]), np.vstack([H, [self.times(x.reshape(shape).copy(), W).ravel() for x in new]])
+            for i in range(many):
+                for j in range(i):
+                    new[i] -= np.vdot(new[j], new[i]) * new[j]
+                new[i] /= np.linalg.norm(new[i])
+            H_new = np.array([self.times(x.reshape(shape).copy(), W).ravel() for x in new])
+            V, H = (new, H_new) if V is None else (np.vstack([V, new]), np.vstack([H, H_new]))
             G = V.conj() @ H.T
             w, u = np.linalg.eigh((G + G.conj().T) / 2)
-            X, HX = u[:, :many].T @ V, u[:, :many].T @ H
-            rest = HX - w[:many, None] * X
+            X, HX = ((u[:, :many].T @ A).astype(self.kind) for A in (V, H))
+            rest = HX - w[:many, None].astype(np.float32) * X
             left = float(np.linalg.norm(rest[0]))
             if left < close:
                 break
-            if len(V) > 40:
-                V, H = np.linalg.qr(X.T)[0].T.astype(self.kind), None
-                H = np.array([self.times(x.reshape(shape).copy(), W).ravel() for x in V])
-            new = (rest / np.where(abs(still - w[0]) < .1, .1, still - w[0])).astype(self.kind)
-            new /= np.linalg.norm(new, axis=1)[:, None]
-        return w[:many], X, left
+            if len(V) >= 16:
+                V, H = X, HX
+            far = still - np.float32(w[0])
+            new = (rest / np.where(abs(far) < .1, .1, far)).astype(self.kind)
+        return w[:many].astype(float), X, left
 
     def pulls(self, psi, W):
         """For every turn (seam, end) which way it is pulled."""
@@ -242,7 +242,7 @@ class One(Turning):
 
 def wind_one(net, price, own, draw, most=10., turn=6., rounds=120, W=None, stiff=0.):
     step, pair, _ = even(net, .75)
-    rng, (at, _), one = np.random.default_rng([157, 14, draw]), places(net), One(net, own, np.complex128)
+    rng, (at, _), one = np.random.default_rng([157, 14, draw]), places(net), One(net, own, np.complex64)
     one.ready(np.ones(len(net.seams)), step, pair, np.full(net.n, price))
     W = nearly_none(rng, (len(net.seams), 2), most) if W is None else W
     X, seen = None, []
@@ -252,7 +252,7 @@ def wind_one(net, price, own, draw, most=10., turn=6., rounds=120, W=None, stiff
         F = one.pulls(X[0].reshape(len(one.states), -1).copy(), W) + stiff * np.array([1, 0, 0, 0])
         off = right_angles(W, net, at)[0]
         lean = np.degrees(np.arccos(np.clip((W * F).sum(-1) / np.linalg.norm(F, axis=-1), -1, 1)))
-        if left < 2e-4 and (lean.max() < .3 or (k > 5 and abs(seen[-1] - seen[-6]) < 1e-6)):
+        if left < 3e-4 and (lean.max() < .3 or (k > 5 and abs(seen[-1] - seen[-6]) < 1e-6)):
             break
         W = towards(W, F, turn)
     return dict(level=seen[-1], start=seen[0], up=float(max([0.] + list(np.diff(seen)))), rounds=k + 1, W=W, overlap=off, next=float(w[1] - w[0]), left=left, seen=seen)

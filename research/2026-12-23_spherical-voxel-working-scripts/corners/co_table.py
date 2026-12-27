@@ -3,6 +3,7 @@ Without a word: section 9CW as first written. co_table.py more: the smallest who
 (section 9CX). co_table.py click: questions 157g and 157h, how exact a corner's click has to be and what two ends do at one corner (section 9CY).
 co_table.py twist: question 157i, first part, what a corner may cost that is wound up by a full turn (section 9CZ).
 co_table.py ground: question 157j, can a new corner come in without leaving a trace, and does it need a ground.
+co_table.py wind: question 157k, does the vacuum's flicker wind a corner up by itself.
 A line that is judged on less than its test note asks for says UNDECIDED and what is missing."""
 import collections
 import glob
@@ -686,6 +687,83 @@ def ways():
         yield dict(held=held, law=law, cost=float(T), rows=d)
 
 
+def wind():
+    """Does the vacuum's flicker wind a corner up by itself? (question 157k, Q2454 to Q2463, and what was added after)"""
+    from co_wind import NETS, places
+
+    many, one = {}, {}
+    for f, r in gather("wind_*.json"):
+        w = f.removesuffix(".json").split("_")[1:]
+        if w[0] == "many":
+            go = next((k for k in range(20, min(200, len(r["seen"]))) if abs(r["seen"][k] - r["seen"][k - 1]) <= 1e-6), min(200, len(r["seen"]) - 1))     # here the first turn is let go
+            r["none"], r["up"] = r["seen"][go], max(0., float(np.diff(r["seen"][go:]).max()))
+            many.setdefault((" ".join(w[4:]), float(w[2])), {})[w[1], int(w[3])] = r
+        else:
+            one.setdefault((int(w[3]), " ".join(w[5:])), {})[w[1], int(w[4])] = r
+
+    def runs(words, wanted, price=3.):
+        x = many.get((words, price), {})
+        return x, len(x) >= wanted
+
+    def judge(line, x, enough, ok, *words):
+        verdict(line, all(ok(r) for r in x.values()) if enough else None, *words)
+
+    off = lambda r: r["level"] - r["exact"]
+    span = lambda x, f: f"{min(map(f, x.values())):.4f} to {max(map(f, x.values())):.4f}" if x else "no run"
+    for line, words, text in (("Q2454", "each", "electrons and positrons with turns of their own"), ("Q2463", "", "one turn for each port")):
+        x, enough = runs(words, 15)
+        judge(line, x, enough, lambda r: off(r) <= .002 and r["square"] >= .95, f"it decides: {len(x)} runs, {text}: over the exact rule's level {span(x, off)}, corners at right angles {span(x, lambda r: r['square'])}, "
+              f"seams at which the four crossings don't agree on a sign {span(x, lambda r: r['sign_apart'])}")
+    x = one.get((-1, ""), {})
+    judge("Q2455", x, len(x) >= 8, lambda r: min(abs(r["level"] - e) for e in r["exact"]) <= .002 and max(r["overlap"]) < .05,
+          "it decides: one kind alone, how far from the nearest level of the exact rule, and the largest overlap:", {f"{n} {d}": (round(min(abs(r["level"] - e) for e in r["exact"]), 5), round(max(r["overlap"]), 4)) for (n, d), r in x.items()})
+    x, enough = runs("each", 15)
+    z, more = runs("each opposite", 6)
+    judge("Q2456", {**x, **{("o", *k): r for k, r in z.items()}}, enough and more, lambda r: r["apart"] < .01 and (r["none"] - r["exact"] >= .3 or r in x.values()),
+          f"electron's and positron's turn, one less their overlap, at the most {max([r['apart'] for r in [*x.values(), *z.values()]], default=0):.1e}; held near opposite thirds the level lies over the exact rule's by {span(z, lambda r: r['none'] - r['exact'])}, "
+          f"at the end by {span(z, off)}")
+    x, enough = runs("seams", 10)
+    left = {k: np.array(r["hand"]) > .99 for k, r in x.items()}
+    whole = {k: np.abs(r["hand"]) > .99 for k, r in x.items()}
+    share = {k: float(left[k][whole[k]].mean()) for k in x}
+    judge("Q2457", x, enough, lambda r: r["square"] >= .95 and .3 <= np.mean(np.array(r["hand"])[np.abs(r["hand"]) > .99] > 0) <= .7,
+          f"turns about the seams only: corners at right angles {span(x, lambda r: r['square'])}, farthest from a third of a turn {span(x, lambda r: r['off_a_third'])} degrees, over the exact rule's level {span(x, off)}; left ones", {f"{n} {d}": round(v, 2) for (n, d), v in share.items()})
+
+    def six(r):
+        net, W = NETS[r["net"]](), np.array(r["W"])
+        at, _ = places(net)
+        return [float(np.mean(abs(w @ w.T)[np.triu_indices(len(w), 1)])) for w in (np.array([W[e, k] for e in range(len(W)) for k in (0, 1) if at[e, k, 0] == c]) for c in range(net.n))]
+    x = one.get((1, ""), {})
+    judge("Q2458", x, len(x) >= 4, lambda r: min(six(r)) > .8, "a plus for two unlike ends, one kind alone: the mean of the six overlaps at each corner", {f"{n} {d}": np.round(six(r), 3).tolist() for (n, d), r in x.items()},
+          "; level from and to", {f"{n} {d}": (round(r["start"], 4), round(r["level"], 4)) for (n, d), r in x.items()})
+    big = lambda r, new: max(r["overlap"][c] for c in range(r["corners"]) if (c in r["new"]) == new)
+    x, enough = runs("new", 9)
+    z, more = runs("new stiff0.2", 9)
+    judge("Q2459", {**{("s", *k): r for k, r in x.items()}, **z}, enough and more, lambda r: off(r) <= .002 and big(r, True) < .05 if not r["cost"] else abs(big(r, True) - big(r, False)) <= .05,
+          f"it decides: new corners in a wound-up vacuum: soft, over the exact rule's level {span(x, off)}, largest overlap at a new corner {span(x, lambda r: big(r, True))}; stiff by 0.2, the largest overlap at a new corner and at an old one",
+          {f"{n} {d}": (round(big(r, True), 3), round(big(r, False), 3)) for (n, d), r in z.items()})
+    low = {n: min(r["level"] for (m, _), r in z.items() if m == n) for n in {k[0] for k in z}}
+    over = lambda x: {f"{n} {d}": round(r["level"] - low[n], 4) for (n, d), r in x.items() if n in low}
+    x, enough = runs("stiff0.2", 6)
+    verdict("Q2460", min(over(x).values()) >= .3 if enough and more else None, "stiff by 0.2, nearly no turn anywhere: stays over the wound-up vacuum by", over(x), "; mean of the largest overlaps", {f"{n} {d}": round(float(np.mean(r["overlap"])), 2) for (n, d), r in x.items()})
+    x, enough = runs("seed stiff0.2", 6)
+    verdict("Q2461", max(over(x).values()) <= .02 if enough and more else None, "the same with a seed: over the wound-up vacuum by", over(x), "; share of corners with every overlap under a half", {f"{n} {d}": round(float(np.mean(np.array(r["overlap"]) < .5)), 2) for (n, d), r in x.items()})
+    x = one.get((-1, "stiff0.1"), {})
+    judge("Q2462", x, len(x) >= 4, lambda r: max(r["overlap"]) < .3, "one kind alone, stiff by 0.1: the largest overlap at each corner", {f"{n} {d}": np.round(r["overlap"], 3).tolist() for (n, d), r in x.items()})
+    x, _ = runs("", 15)
+    print(f"   one turn for each port, soft: from {span(x, lambda r: r['none'])} with nearly no turn down by {span(x, lambda r: r['none'] - r['level'])} pairs, {min((r['none'] - r['level'] for r in x.values()), default=0) * JOULE:.0f} to "
+          f"{max((r['none'] - r['level'] for r in x.values()), default=0) * JOULE:.0f} J a corner and kind; once turns are let go never up by more than {max((r['up'] for r in x.values()), default=0):.0e}")
+    print("   all runs with very many kinds: price, net, draw: with nearly no turn, at the end (of it stiffness), exact rule; corners at right angles; mean overlap; rounds")
+    for (words, price), x in sorted(many.items()):
+        for (n, d), r in x.items():
+            some = f"; largest overlap at a new corner {big(r, True):.3f}, at an old one {big(r, False):.3f}" if r["new"] else ""
+            print(f"      {words or 'soft'}, {price:g}, {n} {d}: {r['none']:.4f}, {r['level']:.4f} ({r['cost']:.4f}), {r['exact']:.4f}; {r['square']:.3f}; {np.mean(r['overlap']):.3f}; {r['rounds']}{some}")
+    print("   one kind alone: sign for two unlike ends, stiffness, net, draw: at first, at the end, the lowest levels of the exact rule; next level; what is left of the search; rounds; up")
+    for (own, words), x in sorted(one.items()):
+        for (n, d), r in x.items():
+            print(f"      {own:+d} {words or 'soft'} {n} {d}: {r['start']:.4f}, {r['level']:.5f}, {r['exact'][:4]}; {r['next']:.3f}; {r['left']:.0e}; {r['rounds']}; {r['up']:.0e}")
+
+
 if __name__ == "__main__":
     if sys.argv[1:] == ["more"]:
         smallest(), settle(), angle(), room(), windings(), flip(), gate(), signs()
@@ -695,5 +773,7 @@ if __name__ == "__main__":
         twist()
     elif sys.argv[1:] == ["ground"]:
         ground()
+    elif sys.argv[1:] == ["wind"]:
+        wind()
     else:
         rule(), few(draws()), vacuum(), third(), electron()
