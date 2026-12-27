@@ -2,6 +2,7 @@
 Without a word: section 9CW as first written. co_table.py more: the smallest whole foam, and questions 156 to 159 and 157b to 157f with the flip rule
 (section 9CX). co_table.py click: questions 157g and 157h, how exact a corner's click has to be and what two ends do at one corner (section 9CY).
 co_table.py twist: question 157i, first part, what a corner may cost that is wound up by a full turn (section 9CZ).
+co_table.py ground: question 157j, can a new corner come in without leaving a trace, and does it need a ground.
 A line that is judged on less than its test note asks for says UNDECIDED and what is missing."""
 import collections
 import glob
@@ -648,6 +649,43 @@ def twist():
                         print(f"         {key} pushed by {push:g}, again from noise alone: the lowest level is the same to {abs(min(again) - min(levels)):.0e}", *(["; lower elsewhere:"] + lower if lower else []))
 
 
+def ground():
+    """Can a new corner come in without leaving a trace, and does it need a ground? (question 157j, Q2447 to Q2453, and what was added after)"""
+    rows = {(r["what"], r["law"], r["net"], r["cost"]): r for what in ("cost", "trade") for _, d in gather(f"ground_{what}_*.json") for r in d}
+    laws, costs = ("cos", "square"), (.25, .5, 1., 2., 4., 8.)
+    both = lambda f: {law: f(law) for law in laws}
+    over = lambda *key: rows[key]["level"]["one over"] - rows[key]["level"]["all"]
+    mean = lambda law, T, key="all", what="trade": float(np.mean([t[4] for t in rows[what, law, "four", T]["trades"][key]]))
+    x = {f.split("_")[2]: {law: d[law][0] for law in laws} for f, d in gather("ground_lot_*.json")}
+    verdict("Q2447", len(x) == 2 and max(v for r in x.values() for v in r.values()) < 1e-12, "it can hardly fail: what the strings move between even and odd, at the most:", x)
+    x = both(lambda law: {net: round(min(rows["cost", law, net, .25]["two"]["all"]), 4) for net in ("four", "ports4")})
+    verdict("Q2448", min(v for r in x.values() for v in r.values()) >= .9, "it decides: no ground, a quarter of a pair a string, all can be right: of the second sort", x)
+    x = both(lambda law: {T: (round(mean(law, T), 3), round(over("cost", law, "four", T), 4)) for T in costs})
+    verdict("Q2449", all(b >= .05 for r in x.values() for a, b in r.values() if -a >= .5), "it decides: no ground, four corners, by the cost of a string: two that trade, and what one left over costs the empty vacuum:", x)
+    x = both(lambda law: {net: round(over("cost", law, net, .25), 4) for net in ("four", "ports4")})
+    verdict("Q2450", all(r["four"] >= .15 and r["ports4"] >= .5 for r in x.values()), "a quarter of a pair a string, one left over costs", x)
+    x = both(lambda law: round(mean(law, .25, "one over"), 3))
+    verdict("Q2451", all(-.8 <= v <= -.2 for v in x.values()), "one left over, two that trade, the mean:", x)
+    way = {(d["held"], d["law"], d["cost"]): d["rows"] for d in ways()}
+    x = {f"{law} {T:g}": [round(r["next"] - r["level"], 3) for r in way["voxels", law, T]] for law in laws for T in (.25, .5) if ("voxels", law, T) in way}
+    verdict("Q2452", len(x) == 4 and all(len(r) == 9 and min(r) >= .05 for r in x.values()), "it decides: with a ground, how far the next level is, in nine steps:", x)
+    x = both(lambda law: [round(r["levels"]["one over"] - r["levels"]["all"], 6) for r in way["corners", law, .25]])
+    verdict("Q2453", all(abs(r[0]) <= 1e-6 and abs(r[-1] - over("cost", law, "four", .25)) < 1e-5 for law, r in x.items()), "it can hardly fail: no ground, one left over lies higher, in nine steps:", x)
+    print("   no ground, by the cost of a string: of the second sort, one left over costs, the same two for one left over; two that trade and one alone")
+    for (what, law, net, T), r in sorted(rows.items()):
+        some = "".join(f"; {np.mean([t[4] for t in r['trades'][key]]):.3f}, {np.mean([t[3] for t in r['trades'][key]]):.3f}" for key in ("all", "one over") if r["trades"])
+        print(f"      {what} {net} {law} {T:g}: {min(r['two']['all']):.4f}; {over(what, law, net, T):.4f}; {min(r['two']['one over']):.4f}{some}")
+    for f, d in gather("ground_weak_*.json"):
+        print("   a weak tie to the voxels besides,", f.removesuffix(".json")[12:], ": share, how far the next level is, with one left over", [(r["share"], round(r["next"] - r["level"], 6), round(r["over"], 4)) for r in d])
+
+
+def ways():
+    """The runs in which the last corner comes in little by little."""
+    for f, d in gather("ground_grow_*.json"):
+        held, law, _, T = f.removesuffix(".json").split("_")[2:]
+        yield dict(held=held, law=law, cost=float(T), rows=d)
+
+
 if __name__ == "__main__":
     if sys.argv[1:] == ["more"]:
         smallest(), settle(), angle(), room(), windings(), flip(), gate(), signs()
@@ -655,5 +693,7 @@ if __name__ == "__main__":
         click()
     elif sys.argv[1:] == ["twist"]:
         twist()
+    elif sys.argv[1:] == ["ground"]:
+        ground()
     else:
         rule(), few(draws()), vacuum(), third(), electron()

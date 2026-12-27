@@ -11,7 +11,8 @@ Usage: co_ground.py none net                       nothing for a full turn: the 
        co_ground.py cost law net T ...             the vacuum with an even and with an odd number: levels, sorts, rings (Q2448, Q2450)
        co_ground.py trade law net T ...            the same with two electrons more, and what two that trade places count beside one alone (Q2449, Q2451)
        co_ground.py grow held law net T            the last corner comes in little by little: the crossings over its seams grow from nothing to full strength.
-                                                   held by voxels: the lowest three levels all the way (Q2452); by each other: the lowest even and odd one (Q2453)
+                                                   held by voxels: the lowest level and the next one all the way (Q2452); by each other: the lowest even and odd one (Q2453)
+       co_ground.py weak law net T ground         the same way in with strings from corner to corner and a weak tie to the voxels as well (added after the lines)
        co_ground.py plain net T                    against sums that know nothing of sorts: each corner as the 2 by 2 matrix it is, turned by the clicks one by one
 Unit: a pair, three quarters of hbar c over a seam. Step 0.75, price 3, one kind of particle and its opposite, two spins. Put in as in co_twist.py.
 """
@@ -76,6 +77,29 @@ class Axles(Wound):
         self.fast(*map(ctypes.c_int, self.shape), *far(self.start, self.place, self.val, self.wound, self.sign, psi, out))
         if self.half.any():
             self.pull(*map(ctypes.c_int, self.shape + (len(self.half),)), *far(self.to, self.half, psi, out))
+        if self.push is not None:
+            out += self.push(psi)
+        return out.ravel()
+
+
+class Grounded(Axles):
+    """Strings from corner to corner, and each corner tied to the voxels as well: a full turn against them costs so much more."""
+
+    def wind(self, T, law, ground=0.):
+        super().wind(T, law)
+        self.own = []
+        for c in range(self.n):
+            near, far = ground * self.body[c].cost(law)[self.lit[c]].T
+            self.mean += (near + far) / 2
+            self.own.append((far - near) / 2)
+
+    def times(self, psi):
+        out = super().times(psi).reshape(self.shape)
+        psi = np.asarray(psi).reshape(self.shape)
+        for c, half in enumerate(self.own):
+            if half.any():
+                x, o = (y.reshape(len(y), -1, 2, 1 << c) for y in (psi, out))
+                o -= half[:, None, None, None] * x[:, :, ::-1]
         return out.ravel()
 
 
@@ -143,7 +167,7 @@ if __name__ == "__main__":
     elif what == "lot":
         net, *rest = pieces(arg[0])
         w = Axles(net, *rest)
-        odd = np.array([bin(q).count("1") % 2 == 1 for q in w.sorts])
+        odd, out = np.array([bin(q).count("1") % 2 == 1 for q in w.sorts]), {}
         for law in ("cos", "square"):
             w.wind(float(arg[1]), law)
             v = np.random.default_rng(2447).normal(size=w.shape) + 0j
@@ -151,6 +175,8 @@ if __name__ == "__main__":
             a, b = (w.times(np.where(want, v, 0)).reshape(w.shape) for want in (odd, ~odd))
             print(f"{arg[0]}, {law}, {arg[1]} a string: from the odd to the even at the most {abs(a[:, ~odd]).max():.0e}, from the even to the odd {abs(b[:, odd]).max():.0e};"
                   f" the strings themselves are up to {abs(w.half).max():.3f}", flush=True)
+            out[law] = max(abs(a[:, ~odd]).max(), abs(b[:, odd]).max()), abs(w.half).max()
+        save(f"ground_lot_{arg[0]}_{arg[1]}.json", out)
     elif what in ("cost", "trade"):
         law, name, costs = arg[0], arg[1], [float(x) for x in arg[2:]]
         net, *rest = pieces(name)
@@ -166,25 +192,27 @@ if __name__ == "__main__":
                 row["rings"][key] = [float(abs(np.vdot(psi[right], w.ring(t, psi[right])))) for t in w.rings()]
                 text = (f"{name}, {law}, {T:g} a string, {'all can be right' if key == 'all' else 'one is left over'}: level {E:.6f} for the piece (misses by {miss:.0e}); of the second sort "
                         f"{np.round(row['two'][key], 4)}; rings definite {np.round(row['rings'][key], 4)}")
-                if what == "trade":
+                if w.walls():
                     row["trades"][key] = w.trades(psi[right][None])
                     lone, two = np.array([r[3:] for r in row["trades"][key]]).T
-                    text += f"; two electrons more, all {len(two)} ways: one alone definite {lone.min():.4f} to {lone.max():.4f}, two that trade {two.min():.4f} to {two.max():.4f}, mean {two.mean():.4f}"
+                    text += f"; two electrons {'more' if what == 'trade' else 'of the flicker itself (added after the lines)'}, all {len(two)} ways: one alone definite {lone.min():.4f} to {lone.max():.4f}, two that trade {two.min():.4f} to {two.max():.4f}, mean {two.mean():.4f}"
                 print(text, flush=True)
             print(f"   the one left over costs {row['level']['one over'] - row['level']['all']:.6f}", flush=True)
             rows.append(row)
             save(f"ground_{what}_{law}_{name}.json", rows)
     elif what == "grow":
         held, law, name, T = arg[0], arg[1], arg[2], float(arg[3])
-        rows = []
+        rows, psi = [], None
         for share in np.linspace(0, 1, 9):
             net, *rest = pieces(name, share)
             if held == "voxels":
                 w = Wound(net, *rest)
                 w.wind(T, law)
-                E, V = w.low(3, tol=1e-7)
-                rows.append(dict(share=share, levels=E, two=[[w.two(v, c) for c in range(net.n)] for v in V]))
-                text = f"levels {np.round(E, 5)}, the next one lies {E[1] - E[0]:.5f} higher; of the second sort {np.round(rows[-1]['two'][0], 4)}"
+                E, psi, miss = w.lowest(psi, close=1e-9)
+                w.push = lambda v: 9 * psi * np.vdot(psi, v)                                # the lowest state out of the way
+                nxt = w.lowest(level_only=True, close=1e-7)
+                rows.append(dict(share=share, level=E, miss=miss, next=nxt, two=[w.two(psi, c) for c in range(net.n)]))
+                text = f"level {E:.6f} (misses by {miss:.0e}), the next one lies {nxt - E:.5f} higher; of the second sort {np.round(rows[-1]['two'], 4)}"
             else:
                 E = {}
                 for right in (net.n % 2, 1 - net.n % 2):
@@ -195,6 +223,21 @@ if __name__ == "__main__":
                 text = f"all can be right {E['all']:.6f}, one is left over {E['one over']:.6f}, apart by {E['one over'] - E['all']:.6f}"
             print(f"{name}, held by {held}, {law}, {T:g}, the last corner's seams at {share:g} of their strength: {text}", flush=True)
             save(f"ground_grow_{held}_{law}_{name}_{T:g}.json", rows)
+    elif what == "weak":
+        law, name, T, ground = arg[0], arg[1], float(arg[2]), float(arg[3])
+        rows, psi = [], None
+        for share in np.linspace(0, 1, 9)[[0, 1, 2, 4, 6, 8]]:
+            net, *rest = pieces(name, share)
+            w = Grounded(net, *rest)
+            w.wind(T, law, ground)
+            E, psi, miss = w.lowest(psi, close=1e-10, most=6000)
+            w.push = lambda v: 9 * psi * np.vdot(psi, v)
+            nxt = w.lowest(level_only=True, close=1e-9, most=6000)
+            odd = np.array([bin(q).count("1") % 2 != net.n % 2 for q in w.sorts])
+            rows.append(dict(share=share, level=E, miss=miss, next=nxt, two=[w.two(psi, c) for c in range(net.n)], over=float((abs(psi[:, odd]) ** 2).sum())))
+            print(f"{name}, {law}, {T:g} a string, {ground:g} to the voxels, the last corner's seams at {share:g} of their strength: level {E:.6f} (misses by {miss:.0e}), the next one lies {nxt - E:.6f} higher;"
+                  f" with one over {rows[-1]['over']:.4f}; of the second sort {np.round(rows[-1]['two'], 4)}", flush=True)
+            save(f"ground_weak_{law}_{name}_{T:g}_{ground:g}.json", rows)
     elif what == "plain":
         parts, T = pieces(arg[0]), float(arg[1])
         for law in ("cos", "square"):

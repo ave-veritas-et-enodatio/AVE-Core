@@ -1,0 +1,43 @@
+Q2447 HOLDS: it can hardly fail: what the strings move between even and odd, at the most: {'four': {'cos': 0.0, 'square': 0.0}, 'ports4': {'cos': 0.0, 'square': 0.0}}
+Q2448 HOLDS: it decides: no ground, a quarter of a pair a string, all can be right: of the second sort {'cos': {'four': 0.9122, 'ports4': 0.9926}, 'square': {'four': 0.9863, 'ports4': 0.9954}}
+Q2449 MISSES: it decides: no ground, four corners, by the cost of a string: two that trade, and what one left over costs the empty vacuum: {'cos': {0.25: (-0.995, 0.1078), 0.5: (-0.977, 0.0111), 1.0: (-0.853, 0.002), 2.0: (-0.083, 0.0004), 4.0: (-0.009, 0.0), 8.0: (-0.002, 0.0)}, 'square': {0.25: (-0.997, 0.2793), 0.5: (-0.987, 0.0659), 1.0: (-0.952, 0.0056), 2.0: (-0.738, 0.0013), 4.0: (-0.059, 0.0002), 8.0: (-0.007, 0.0)}}
+Q2450 MISSES: a quarter of a pair a string, one left over costs {'cos': {'four': 0.1078, 'ports4': 0.8425}, 'square': {'four': 0.2793, 'ports4': 0.9636}}
+Q2451 MISSES: one left over, two that trade, the mean: {'cos': -0.123, 'square': -0.126}
+Q2452 MISSES: it decides: with a ground, how far the next level is, in nine steps: {'cos 0.25': [0.182, 0.182, 0.183, 0.182, 0.159, 0.131, 0.114, 0.128, 0.163], 'cos 0.5': [0.416, 0.415, 0.414, 0.411, 0.407, 0.399, 0.377, 0.331, 0.28], 'square 0.25': [0.062, 0.059, 0.052, 0.042, 0.042, 0.069, 0.117, 0.178, 0.23], 'square 0.5': [0.223, 0.219, 0.207, 0.187, 0.159, 0.125, 0.099, 0.108, 0.154]}
+Q2453 HOLDS: it can hardly fail: no ground, one left over lies higher, in nine steps: {'cos': [0.0, 6e-06, 0.000109, 0.000604, 0.002182, 0.006411, 0.017224, 0.045591, 0.107781], 'square': [0.0, 2.5e-05, 0.000462, 0.003129, 0.016262, 0.055822, 0.118223, 0.195572, 0.279314]}
+   no ground, by the cost of a string: of the second sort, one left over costs, the same two for one left over; two that trade and one alone
+      cost four cos 0.25: 0.9122; 0.1078; 0.6401; -0.883, 0.811; -0.004, 0.076
+      cost four cos 0.5: 0.6003; 0.0111; 0.5714; -0.126, 0.065; -0.002, 0.029
+      cost four cos 1: 0.5355; 0.0020; 0.5314; -0.033, 0.012; -0.001, 0.009
+      cost four cos 2: 0.5121; 0.0004; 0.5116; -0.012, 0.003; -0.001, 0.003
+      cost four cos 4: 0.5032; 0.0000; 0.5031; -0.004, 0.001; -0.000, 0.001
+      cost four cos 8: 0.5006; 0.0000; 0.5006; -0.001, 0.000; -0.000, 0.000
+      cost ports4 cos 0.25: 0.9926; 0.8425; 0.6946
+      cost ports4 cos 0.5: 0.9276; 0.3756; 0.5928
+      cost four square 0.25: 0.9863; 0.2793; 0.6684; -0.982, 0.970; -0.006, 0.142
+      cost four square 0.5: 0.8277; 0.0659; 0.5904; -0.845, 0.714; -0.004, 0.066
+      cost four square 1: 0.5555; 0.0056; 0.5437; -0.099, 0.046; -0.002, 0.025
+      cost four square 2: 0.5221; 0.0013; 0.5200; -0.030, 0.011; -0.001, 0.008
+      cost four square 4: 0.5082; 0.0002; 0.5079; -0.010, 0.003; -0.001, 0.002
+      cost four square 8: 0.5023; 0.0000; 0.5022; -0.003, 0.001; -0.000, 0.001
+      cost ports4 square 0.25: 0.9954; 0.9636; 0.7257
+      cost ports4 square 0.5: 0.9809; 0.7598; 0.6577
+      trade four cos 0.25: 0.9968; 0.9098; 0.7427; -0.995, 0.995; -0.123, 0.176
+      trade four cos 0.5: 0.9851; 0.7427; 0.7170; -0.977, 0.978; -0.111, 0.158
+      trade four cos 1: 0.8942; 0.2832; 0.6307; -0.853, 0.848; -0.071, 0.095
+      trade four cos 2: 0.5490; 0.0061; 0.5402; -0.083, 0.065; -0.024, 0.025
+      trade four cos 4: 0.5080; 0.0002; 0.5078; -0.009, 0.005; -0.007, 0.004
+      trade four cos 8: 0.5010; 0.0000; 0.5010; -0.002, 0.000; -0.002, 0.000
+      trade four square 0.25: 0.9983; 0.9634; 0.7456; -0.997, 0.997; -0.126, 0.180
+      trade four square 0.5: 0.9929; 0.8789; 0.7331; -0.987, 0.988; -0.123, 0.175
+      trade four square 1: 0.9683; 0.6682; 0.6890; -0.952, 0.952; -0.108, 0.152
+      trade four square 2: 0.8008; 0.1740; 0.5960; -0.738, 0.724; -0.062, 0.082
+      trade four square 4: 0.5331; 0.0035; 0.5285; -0.059, 0.048; -0.020, 0.021
+      trade four square 8: 0.5058; 0.0001; 0.5057; -0.007, 0.004; -0.006, 0.003
+   a weak tie to the voxels besides, cos_four_0.25_0.01 : share, how far the next level is, with one left over [(0.0, 0.037136, 0.5), (0.125, 0.037078, 0.4999), (0.25, 0.036898, 0.4985), (0.5, 0.036157, 0.4699), (0.75, 0.037684, 0.2737), (1.0, 0.103132, 0.0092)]
+   a weak tie to the voxels besides, cos_four_0.25_0.05 : share, how far the next level is, with one left over [(0.0, 0.185618, 0.5), (0.125, 0.185322, 0.5), (0.25, 0.184414, 0.4997), (0.5, 0.180297, 0.4943), (0.75, 0.164927, 0.4549), (1.0, 0.09711, 0.1846)]
+   checks
+ports4, nothing for a full turn, an even number of corners of the second sort: -6.287511 for the piece
+ports4, nothing for a full turn, an odd number of corners of the second sort: -5.174071 for the piece
+wall, cos, 1 a string: by matrices, 14784 states, -1.55787061; by sorts, 1848 by 8 states, -1.55787061
+wall, square, 1 a string: by matrices, 14784 states, -1.67447715; by sorts, 1848 by 8 states, -1.67447715
