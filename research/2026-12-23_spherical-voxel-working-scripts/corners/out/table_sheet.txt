@@ -1,0 +1,60 @@
+Q2808  four, both costs: home only after two 0.99904, a ring keeps 0.99096 to 0.99096 of its sign, a seam is lit 0.471 of the time
+Q2808  ports4, both costs: home only after two 0.99990, a ring keeps 0.99902 to 0.99951 of its sign, a seam is lit 0.492 of the time
+Q2808  four corners, two electrons that trade count -0.99916 in the mean, one alone 0.99929
+Q2809  four: a ring loses 0.009042 with both, 0.002205 and 0.005064 with one at a time, over their sum 1.244
+Q2809  ports4: a ring loses 0.000589 with both, 0.000238 and 0.000346 with one at a time, over their sum 1.008
+Q2810  first half unit .003, ports about their seams: falls by 0.338 pairs, lowest at 120 degrees
+Q2811  half units there 0.998, at no turn 0.494
+Q2810  gears, first half unit 0.003: best 0.5 units at 117.5 degrees; the lowest gear at each angle climbs by 0.045 pairs on the way (79 J, 27.6 kJ at 1e-31 m), from 3.5 units at 45 degrees
+Q2810  gears, first half unit 0.1: best 0.5 units at 117.5 degrees; the lowest gear at each angle climbs by 0.000 pairs on the way (0 J, 0 kJ at 1e-31 m), from 0.5 units at 0 degrees
+Q2812  up to 4 ends: a plain body stays the lowest from 0.368 pairs on (650 J, 228 kJ at 1e-31 m); at .1 the wound one lies 0.255 lower (451 J, 158 kJ at 1e-31 m)
+Q2812  up to 6 ends: a plain body stays the lowest from 0.412 pairs on (729 J, 255 kJ at 1e-31 m); at .1 the wound one lies 0.300 lower (531 J, 186 kJ at 1e-31 m)
+Q2813  a line of wrong walls, edge: 0.2572, 0.2600, 0.2603, 0.2603 pairs a voxel distance, by width; G mu/c^2 1.1e-13 at 3.5e-29 m; G mu/c^2 9.7e-10 at 3.7e-31 m; G mu/c^2 1.3e-08 at 1e-31 m for one kind
+Q2813  a line of wrong walls, six: 0.1062, 0.1081, 0.1083 pairs a voxel distance, by width; G mu/c^2 4.5e-14 at 3.5e-29 m; G mu/c^2 4.0e-10 at 3.7e-31 m; G mu/c^2 5.5e-09 at 1e-31 m for one kind
+Q2814  first half unit 0.1, start 1, up to 6 ends: half units 0.9985, ports 178.1 to 178.4 degrees apart, climbs by 8e-05, level -2.0990 to -2.3990
+Q2814  first half unit 0.1, start 2, up to 6 ends: half units 0.9985, ports 177.9 to 178.1 degrees apart, climbs by 1e-04, level -2.0990 to -2.3990
+Q2814  first half unit 0.1, start 3, up to 6 ends: half units 0.9985, ports 178.0 to 178.3 degrees apart, climbs by 9e-05, level -2.0990 to -2.3990
+Q2815  first step downhill up to J over the hand sum: 0.968 (T 0.03, k 0.002), 0.968 (T 0.03, k 0.01), 0.938 (T 0.03, k 0.03), 0.909 (T 0.1, k 0.002), 0.938 (T 0.1, k 0.01), 0.917 (T 0.1, k 0.03), 0.780 (T 0.3, k 0.002), 0.869 (T 0.3, k 0.01), 0.873 (T 0.3, k 0.03)
+Q2816  first half unit 0.05: of 8 starts 8 end at 1, level -2.25746 to -2.25745, climb at the most 0.0019
+Q2816  first half unit 0.08: of 8 starts 8 end at 0.5, level -2.36994 to -2.36992, climb at the most 0.0004
+beside  one start each, up to 4 ends: 0.06 -> 1; 0.07 -> 0.5; 0.08 -> 0.5; 0.09 -> 0.5; 0.11 -> 0.5; 0.125 -> 0; 0.15 -> 0; 0.2 -> 0
+Q2817  four_old: +0.0000 at 0, -0.0021 at 1, -0.0043 at 2, -0.0117 at 5, -0.0259 at 10, -0.0616 at 20, -0.1049 at 30, -0.1789 at 45, -0.2547 at 60, -0.3742 at 90, -0.4151 at 120
+Q2817  ports4_old: +0.0000 at 0, -0.0090 at 1, -0.0181 at 2, -0.0468 at 5, -0.0984 at 10, -0.2132 at 20, -0.3391 at 30, -0.5359 at 45, -0.7246 at 60, -1.0118 at 90, -1.1135 at 120
+Q2818  ports4_plain: +0.0000 at 0, +0.0001 at 1, +0.0002 at 2, +0.0010 at 5, +0.0041 at 10, +0.0165 at 20, +0.0371 at 30, +0.0839 at 45, +0.1494 at 60, +0.3297 at 90, +0.5434 at 120
+Q2818  ports4_all: +0.0000 at 0, +0.0002 at 1, +0.0001 at 2, -0.0022 at 5, -0.0089 at 10, -0.0372 at 20, -0.0878 at 30, -0.2127 at 45, -0.3980 at 60, -0.8503 at 90, -1.0788 at 120
+Q2818  signs of the rings, one corner among plain ones at 0: lowest -5.2087 of 32 ways, next -4.9093, highest -2.8018
+Q2818  signs of the rings, one corner among plain ones at 120: lowest -4.6653 of 32 ways, next -4.6653, highest -3.6381
+Q2819  a new corner on ports4, up to 1 units, first half unit 0.03, start 4: half units 0.9999, one unit 0.000, ports 178.9 to 179.2 degrees apart, climbs by 0.00306, level -5.1548 to -6.2227
+Q2819  a new corner on ports4, up to 1 units, first half unit 0.05, start 3: half units 0.9999, one unit 0.000, ports 178.6 to 179.5 degrees apart, climbs by 0.00649, level -5.1522 to -6.2027
+Q2819  a new corner on ports4, up to 1 units, first half unit 0.1, start 1: half units 0.9999, one unit 0.000, ports 178.9 to 179.3 degrees apart, climbs by 0.00101, level -5.1506 to -6.1527
+Q2819  a new corner on ports4, up to 1 units, first half unit 0.2, start 0: half units 0.9999, one unit 0.000, ports 178.8 to 179.0 degrees apart, climbs by 0.00013, level -5.1499 to -6.0527
+Q2819  a new corner on ports4, up to 1 units, first half unit 0.25, start 5: half units 0.9999, one unit 0.000, ports 179.1 to 179.2 degrees apart, climbs by 0.00058, level -5.1497 to -6.0027
+Q2819  a new corner on ports4, up to 1 units, first half unit 0.3, start 1: half units 0.0017, one unit 0.000, ports 0.0 to 0.0 degrees apart, climbs by 0.00005, level -5.1496 to -5.1496
+Q2819  a new corner on ports4, up to 1 units, first half unit 0.5, start 2: half units 0.0006, one unit 0.000, ports 0.1 to 0.3 degrees apart, climbs by 0.00002, level -5.1494 to -5.1494
+beside a new corner on ports4, up to 1.5 units, first half unit 0.05, start 3: half units 0.9999, one unit 0.000, ports 178.9 to 179.2 degrees apart, climbs by 0.00818, level -5.1522 to -6.2027
+beside a new corner on whole-3, up to 1 units, first half unit 0.05, start 1: half units 0.9997, one unit 0.000, ports 175.0 to 179.0 degrees apart, climbs by 0.00029, level -6.0311 to -6.4155
+beside a new corner on whole-3, up to 1 units, first half unit 0.08, start 1: half units 0.9998, one unit 0.000, ports 174.8 to 178.6 degrees apart, climbs by 0.00026, level -6.0300 to -6.3855
+beside a new corner on whole-3, up to 0.5 units, first half unit 0.1, start 1: half units 0.9999, one unit 0.000, ports 175.1 to 178.8 degrees apart, climbs by 0.00005, level -6.0297 to -6.3654
+beside a new corner on whole-3, up to 0.5 units, first half unit 0.15, start 1: half units 0.0068, one unit 0.000, ports 0.0 to 0.0 degrees apart, climbs by 0.00001, level -6.0291 to -6.0291
+beside a new corner on whole-3-plain, up to 1 units, first half unit 0.05, start 1: half units 0.9979, one unit 0.001, ports 138.3 to 178.2 degrees apart, climbs by 0.00023, level -4.7498 to -4.9656
+beside a new corner on whole-3-plain, up to 1 units, first half unit 0.1, start 1: half units 0.9974, one unit 0.001, ports 138.0 to 177.2 degrees apart, climbs by 0.00008, level -4.7483 to -4.9157
+beside a new corner on whole-3-plain, up to 1 units, first half unit 0.15, start 1: half units 0.0068, one unit 0.000, ports 0.0 to 0.1 degrees apart, climbs by 0.00001, level -4.7478 to -4.7478
+beside  whole-3-plain, four ports turned alike, first half unit 0.1: highest +0.00000 at 5 degrees, lowest -0.1311 at 120, -0.1471 at -120
+beside  whole-3, four ports turned alike, first half unit 0.1: highest +0.00000 at 0 degrees, lowest -0.3356 at 120, -0.2684 at -120
+beside  whole-3, four ports turned alike, first half unit 0.2: highest +0.00064 at 40 degrees, lowest -0.2363 at 120, -0.1692 at -120
+beside  whole-3-plain, half a unit from the start: -4.7718, -0.0031 at 3, -0.0070 at 6, -0.0167 at 12, -0.0337 at 20, -0.0603 at 30, -0.1076 at 45, -0.1570 at 60, -0.2315 at 90, -0.2422 at 120, -0.0617 at -30, -0.1626 at -60, -0.2429 at -90, -0.2582 at -120
+beside  whole-3, half a unit from the start: -6.0531, -0.0009 at 3, -0.0029 at 6, -0.0102 at 12, -0.0266 at 20, -0.0561 at 30, -0.1136 at 45, -0.2264 at 60, -0.3951 at 90, -0.4471 at 120, -0.2060 at -60, -0.3798 at -120
+beside  whole-4, half a unit from the start: -6.1115, -0.5609 at 120, -0.4018 at -120
+beside  four, all corners right, level -4.1072: one seam of the wrong sign costs 0.249 to 0.249 pairs (441 J, 154 kJ at 1e-31 m the least)
+beside  ports4, all corners right, level -6.2875: one seam of the wrong sign costs 0.819 to 0.819 pairs (1449 J, 507 kJ at 1e-31 m the least)
+beside  whole, all corners right, level -6.7035: one seam of the wrong sign costs 0.173 to 0.608 pairs (307 J, 107 kJ at 1e-31 m the least)
+beside  0.5 units for good, ports free, four starts: -2.48416, -2.48416, -2.48416, -2.48416
+beside  1 units for good, ports free, four starts: -2.41645, -2.41645, -2.41645, -2.41645
+beside  1.5 units for good, ports free, four starts: -2.48416, -2.48416, -2.48416, -2.44228
+beside  2 units for good, ports free, four starts: -2.42103, -2.40307, -2.42103, -2.43798
+check  body with 24 places, a full turn costs 0: level -2.539264, home only after two 1.0000
+check  body with 24 places, a full turn costs 0.25: level -2.439925, home only after two 0.9448
+check  body with 24 places, a full turn costs 0.5: level -2.378996, home only after two 0.8486
+check  half a unit on four-2, all by a third: -3.90811 here, -3.90811 in co_wind.py
+check  half a unit on ports4-2, all by a third: -5.70150 here, -5.70151 in co_wind.py
+check  half a unit on whole-2, all by a third: -5.87070 here, -5.87069 in co_wind.py

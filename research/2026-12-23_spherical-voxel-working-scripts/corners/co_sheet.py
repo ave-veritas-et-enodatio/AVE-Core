@@ -13,6 +13,12 @@ Usage: co_sheet.py once net T y ...          a closed net on which a full turn o
        co_sheet.py corner degrees ...        closed nets, half a unit at each corner: one corner turned among right ones and among plain ones, and all together (Q2817, Q2818)
        co_sheet.py signs degrees ...         for that, the signs on which the rings of footprints settle
        co_sheet.py new net T kappa j degrees seed J ...        the plain body on its ties as a new corner among right ones on a closed net (Q2819)
+       co_sheet.py straight net T J kappa j degrees ...        the same with all ports turned alike, each about its own seam; also on the smallest whole foam, five corners, where no two
+                                             seams run between the same two corners (after the lines)
+       co_sheet.py half net degrees ...      half a unit there from the start and nothing to pay for a turn: the level over the angle of its four ports (after the lines)
+                                             In new, straight and half a net's name can go on: whole-3 has no more than three pairs at once, which is quicker, and in whole-3-plain the other
+                                             corners have no turn, with the signs of the rings that suit them best
+       co_sheet.py wrong                     what one lit seam of the wrong sign costs on three small nets where all corners are right (after the lines)
        co_sheet.py line way wide ...         Kelvin's foam without end: what a straight line of wrong walls weighs, along a cube's edge (edge) or from voxel to voxel over six-sided walls
                                              (six), in boxes this many voxels wide (Q2813)
        co_sheet.py check                     the body with 24 places against co_twist.py, and its ties by hand
@@ -352,31 +358,41 @@ void seam(int N, int d, int k, const int *ptr, const int *col, const real *val, 
 
 class Among:
     """A plain body on ties at corner 0 of a closed net whose other corners are all of the right sort already (half a unit, a third of a turn at each port). One kind in full, every state of the
-    ends, nothing for a lit seam."""
+    ends, nothing for a lit seam. In whole-3 no more than three pairs are there at once, in whole-3-plain the other corners have no turn, and their half units nothing to do."""
 
     def __init__(self, name, step=.75):
         from co_wind import PARTS, One, places
+        name, *how = name.split("-")
+        pairs, plain = min((int(x) for x in how if x.isdigit()), default=99), "plain" in how
         self.net = net = NETS[name]()
         st, pair, _ = even(net, step)
         one, (at, way) = One(net, -1, np.complex64), places(net)
         one.ready(np.ones(len(net.seams)), st, pair, np.full(net.n, 3.))
-        self.over, self.still, self.rows, self.k = one.over, one.still.real.ravel(), len(one.states), 1 << net.n - 1
+        keep = np.flatnonzero(one.at.sum(0) <= 2 * pairs)
+        self.over, self.still, self.rows, self.k = [h[keep][:, keep] for h in one.over], one.still.real.ravel()[keep], len(keep), 1 if plain else 1 << net.n - 1
         third = np.concatenate([np.full((len(net.seams), 2, 1), .5), np.sqrt(.75) * way], -1)
         T = np.einsum("eki,wixy->ekwxy", third, PARTS)               # by seam, end, parity of the corner
-        odd, self.cls, self.B, self.mine, self.ways = one.at % 2, [], [], [], []
+        odd, self.cls, self.B, self.mine, self.ways = one.at[:, keep] % 2, [], [], [], []
 
         def put(c, t):
-            return np.kron(np.kron(np.eye(1 << c - 1), t), np.eye(1 << net.n - 1 - c)) if c else np.eye(self.k)
+            return np.kron(np.kron(np.eye(1 << c - 1), t), np.eye(1 << net.n - 1 - c)) if c and not plain else np.eye(self.k)
         for e, (a, b) in enumerate(net.seams):
             assert b
             self.cls.append((2 * odd[a] + odd[b]).astype(np.uint8))
             self.B.append(np.array([put(a, T[e, 0, i]) @ put(b, T[e, 1, j]) for i in (0, 1) for j in (0, 1)]).astype(np.complex64))
             if a == 0:
                 self.mine.append(e), self.ways.append(way[e, 0])
+        if plain:
+            self.B = [np.complex64(x) * b for x, b in zip(min(net.choices(), key=self.bare), self.B)]
         where = pathlib.Path(tempfile.mkdtemp())
         (where / "seam.c").write_text(AMONG)
         subprocess.run(["cc", "-O3", "-march=native", "-ffast-math", "-shared", "-fPIC", "-o", where / "seam.so", where / "seam.c"], check=True)
         self.fast = ctypes.CDLL(str(where / "seam.so")).seam
+
+    def bare(self, signs):
+        """The level where no corner has any turn, with these signs of the seams."""
+        H = sp.diags(self.still.astype(np.complex64)) + sum(x * h for x, h in zip(signs, self.over))
+        return eigsh(H, k=1, which="SA", v0=np.random.default_rng(157).normal(size=self.rows).astype(np.complex64), tol=1e-5, return_eigenvectors=False)[0]
 
     def seam(self, e, d, A, psi, out, cls=None, B=None):
         H, ptr = self.over[e], lambda x: x.ctypes.data_as(ctypes.c_void_p)
@@ -454,6 +470,50 @@ def new_corner(job):
     levels = np.array([p[0] for p in path])
     return dict(net=name, T=T, J=J, kappa=kappa, units=units, small=small, seed=seed, start=float(levels[0]), end=float(levels[-1]), climb=float((levels - np.minimum.accumulate(levels)).max()),
                 half=path[-1][2], share=path[-1][3], degrees=np.degrees(np.linalg.norm(v, axis=1)).round(1).tolist(), between=between.round(1).tolist(), rounds=len(path), slope=float(size), path=path)
+
+
+def straight(job):
+    """The same new corner, but its four ports turned all alike, each about its own seam: the level over the angle. The net "whole" is the smallest whole foam, five corners, each joined
+    to each other once, so that no two seams run between the same two corners."""
+    name, T, J, kappa, units, degrees = job
+    net, body = Among(name), Plain(units)
+    rows = []
+    noise = np.random.default_rng(157).normal(size=(net.rows, len(body.names), net.k)).astype(np.float32) / (1 + net.still[:, None, None].astype(np.float32)) ** 2
+    last = (noise + 0j).astype(np.complex64)
+    for x in degrees:                                   # ports turned alike keep the net's own likeness, so the next search has to start with a bit of everything
+        turns = [sp.csr_matrix(sp.block_diag([np.kron(scipy.linalg.expm(-1j * np.radians(x) * np.tensordot(way, spin(k)[0], 1)), np.eye(round(2 * k) + 1)) for k in body.js])) for way in net.ways]
+        E, _, last, _ = net.lowest(body, turns, T, J / .75, last / np.linalg.norm(last) + .1 * noise / np.linalg.norm(noise), 1e-4)
+        share = [round(float((abs(last[:, [i for i, n in enumerate(body.names) if n[0] == k]]) ** 2).sum()), 4) for k in body.js]
+        rows.append((x, E + len(net.ways) * kappa * (1 - np.cos(np.radians(x) / 2)), *share))
+        print(name, T, J, kappa, units, "degrees, level, share of no turning, half a unit, a whole one ...:", np.round(rows[-1], 5).tolist(), flush=True)
+    return dict(net=name, T=T, J=J, kappa=kappa, units=units, rows=rows)
+
+
+def half(job):
+    """Half a unit at corner 0 from the start and nothing to pay for a turn, its four ports turned alike: the level over the angle."""
+    name, degrees = job
+    net, body, rows = Among(name), Unit(.5), []
+    for x in degrees:
+        rows.append((x, net.lowest(body, [body.turn(way, np.radians(x)) for way in net.ways], 0., 0.)[0]))
+        print(name, "degrees, level:", np.round(rows[-1], 5).tolist(), flush=True)
+    return dict(net=name, rows=rows)
+
+
+def wrong():
+    """Every corner right: the level, and how much higher it is with one seam's sign the other way, each seam in turn."""
+    from co_settle import exclude
+    out = []
+    for name in ("four", "ports4", "whole"):
+        net = NETS[name]()
+        step, pair, _ = even(net, .75)
+
+        def level(signs):
+            return exclude(net, signs, step, pair, np.full(net.n, 3.))[0] * net.n
+        best = min(net.choices(), key=level)
+        up = [level([-x if i == e else x for i, x in enumerate(best)]) - level(best) for e in range(len(net.seams))]
+        out.append(dict(net=name, level=float(level(best)), up=[float(min(up)), float(max(up))]))
+        print(out[-1], flush=True)
+    return out
 
 
 SETTLED = np.array([1, -1, 1, -1, 1, -1, -1, 1.])                    # signs of the eight seams of ports4 on which plain corners lie lowest (found by signs(), all 32 ways tried)
@@ -642,11 +702,12 @@ def table():
     gear = load("sheet_gear_4.json")
     for B in (WORK["B"], .1 / .75):                                    # each unit of turning by itself, its own cost and the ports' on top: where a body with nothing for a full turn would sit
         best = min((r["level"] + B * r["j"] * (r["j"] + 1) + ports(r["deg"]), r["j"], r["deg"]) for r in gear)
-        half = min((r["level"] + B * .75 + ports(r["deg"]), r["deg"]) for r in gear if r["j"] == .5)
         path = [min((r["level"] + B * r["j"] * (r["j"] + 1) + ports(r["deg"]), r["j"]) for r in gear if r["deg"] == d) for d in sorted({r["deg"] for r in gear})]
-        lev = np.array([p[0] for p in path])
-        climb = (lev - np.minimum.accumulate(lev)).max()
-        out.append(f"Q2810  gears, first half unit {B * .75:g}: best {best[1]:g} units at {best[2]:g} degrees, half a unit at {half[1]:g}; the lowest gear at each angle climbs by {climb:.3f} pairs on the way ({J(climb)})")
+        lev = np.array([p[0] for p in path])[: sorted({r["deg"] for r in gear}).index(best[2]) + 1]             # up to the lowest point of all
+        climb = lev - np.minimum.accumulate(lev)
+        stuck = int(np.argmin(lev[: climb.argmax() + 1]))
+        out.append(f"Q2810  gears, first half unit {B * .75:g}: best {best[1]:g} units at {best[2]:g} degrees; the lowest gear at each angle climbs by {climb.max():.3f} pairs on the way ({J(climb.max())}), "
+                   f"from {path[stuck][1]:g} units at {sorted({r['deg'] for r in gear})[stuck]:g} degrees")
     for x in load("sheet_dear.json"):
         out.append(f"Q2812  up to {x['ends']} ends: a plain body stays the lowest from {x['J']:.3f} pairs on ({J(x['J'])}); at .1 the wound one lies {x['wins']:.3f} lower ({J(x['wins'])})")
     for way in ("edge_2_4_6_8", "six_2_4_6"):
@@ -670,15 +731,27 @@ def table():
     for deg in (0, 120):
         x = sorted([r for r in load("sheet_signs.json") if r["deg"] == deg], key=lambda r: r["level"])
         out.append(f"Q2818  signs of the rings, one corner among plain ones at {deg}: lowest {x[0]['level']:.4f} of {len(x)} ways, next {x[1]['level']:.4f}, highest {x[-1]['level']:.4f}")
-    for p in sorted(OUT.glob("sheet_new_*.json"), key=lambda p: load(p.name)[0]["J"]):
-        for r in load(p.name):
-            out.append(f"Q2819  among right corners, first half unit {r['J']:g}, start {r['seed']}: half units {r['half']:.4f}, one unit {r['share']['1']:.3f}, ports {min(r['between'])} to {max(r['between'])} degrees apart, "
-                       f"climbs by {r['climb']:.4f}, level {r['start']:.4f} to {r['end']:.4f}")
+    new = [r for p in OUT.glob("sheet_new_*.json") for r in load(p.name)]
+    for r in sorted(new, key=lambda r: (r["net"], r["units"] != 1, r["J"])):
+        out.append(f"{'Q2819 ' if r['net'] == 'ports4' and r['units'] == 1 else 'beside'} a new corner on {r['net']}, up to {r['units']:g} units, first half unit {r['J']:g}, start {r['seed']}: "
+                   f"half units {r['half']:.4f}, one unit {r['share'].get('1', 0):.3f}, ports {min(r['between'])} to {max(r['between'])} degrees apart, climbs by {r['climb']:.5f}, level {r['start']:.4f} to {r['end']:.4f}")
+    for p in sorted(OUT.glob("sheet_straight_*.json")):
+        x = load(p.name)
+        rows = sorted(r[:2] for r in x["rows"] if r[0] >= 0)
+        low, top = min(rows, key=lambda r: r[1]), max(rows, key=lambda r: r[1])
+        out.append(f"beside  {x['net']}, four ports turned alike, first half unit {x['J']:g}: highest {top[1] - rows[0][1]:+.5f} at {top[0]:g} degrees, lowest {low[1] - rows[0][1]:+.4f} at {low[0]:g}"
+                   + "".join(f", {r[1] - rows[0][1]:+.4f} at {r[0]:g}" for r in x["rows"] if r[0] == -120))
+    for p in sorted(OUT.glob("sheet_half_*.json")):
+        x = load(p.name)
+        out.append(f"beside  {x['net']}, half a unit from the start: {x['rows'][0][1]:.4f}, " + ", ".join(f"{r[1] - x['rows'][0][1]:+.4f} at {r[0]:g}" for r in x["rows"][1:]))
+    for r in load("sheet_wrong.json"):
+        out.append(f"beside  {r['net']}, all corners right, level {r['level']:.4f}: one seam of the wrong sign costs {few(r['up'])} pairs ({J(r['up'][0])} the least)")
     for j in (.5, 1., 1.5, 2.):
         x = [r for r in load("sheet_ports_4_4_.5_1_1.5_2.json") if r["j"] == j]
         out.append(f"beside  {j:g} units for good, ports free, four starts: " + ", ".join("%.5f" % r["level"] for r in x))
     for r in load("sheet_check.json"):
-        out.append(f"check  body with 24 places, a full turn costs {r['T']:g}: level {r['level']:.6f}, home only after two {r['two']:.4f}")
+        out.append(f"check  body with 24 places, a full turn costs {r['T']:g}: level {r['level']:.6f}, home only after two {r['two']:.4f}" if "T" in r else
+                   f"check  half a unit on {r['net']}, all by a third: {r['among']:.5f} here, {r['one']:.5f} in co_wind.py")
     print("\n".join(out))
     (OUT / "table_sheet.txt").write_text("\n".join(out) + "\n")
 
@@ -702,6 +775,22 @@ def check():
         two_ = float((abs(x - x[:, other]) ** 2).sum()) / 4          # odd under one full turn
         rows.append(dict(T=T, level=E, two=two_))
         print(f"24 places, full turn {T}: level {E:.6f}, home only after two {two_:.4f} (a full turn is place {full})", flush=True)
+    from co_wind import One, places                                   # the closed net against co_wind.py, few pairs at once
+    for name in ("four-2", "ports4-2", "whole-2"):
+        net = NETS[name[:-2]]()
+        step, pair, _ = even(net, .75)
+        one, way = One(net, -1, np.complex64), places(net)[1]
+        one.ready(np.ones(len(net.seams)), step, pair, np.full(net.n, 3.))
+        keep, W = one.at.sum(0) <= 4, np.concatenate([np.full((len(net.seams), 2, 1), .5), np.sqrt(.75) * way], -1)
+
+        def act(v):
+            x = np.zeros((len(keep), 1 << net.n), np.complex64)
+            x[keep] = v.reshape(-1, 1 << net.n)
+            return one.times(x, W)[keep].ravel()
+        n = int(keep.sum()) << net.n
+        E = eigsh(LinearOperator((n, n), act, dtype=np.complex64), k=1, which="SA", v0=np.random.default_rng(1).normal(size=n).astype(np.complex64), tol=1e-5, ncv=20, return_eigenvectors=False)[0]
+        rows.append(dict(net=name, one=float(E), among=half((name, [120.]))["rows"][0][1]))
+        print(rows[-1], flush=True)
     save("sheet_check.json", rows)
 
 
@@ -742,6 +831,12 @@ if __name__ == "__main__":
     elif what == "new":
         T, kappa, units, small, seed = float(arg[1]), float(arg[2]), float(arg[3]), float(arg[4]), int(arg[5])
         many(new_corner, [(arg[0], T, float(J), kappa, units, small, seed) for J in arg[6:]], f"sheet_new_{'_'.join(arg)}.json")
+    elif what == "straight":
+        save(f"sheet_straight_{'_'.join(arg)}.json", straight((arg[0], *map(float, arg[1:5]), list(map(float, arg[5:])))))
+    elif what == "half":
+        save(f"sheet_half_{arg[0]}.json", half((arg[0], list(map(float, arg[1:])))))
+    elif what == "wrong":
+        save("sheet_wrong.json", wrong())
     elif what == "line":
         save(f"sheet_line_{'_'.join(arg)}.json", line(arg[0], [int(x) for x in arg[1:]]))
     elif what == "check":
