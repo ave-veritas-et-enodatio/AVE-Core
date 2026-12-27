@@ -39,13 +39,13 @@ def turned(net, seed):
 class Ends:
     """All states with as many electrons as positrons, ends only. The lit seams follow from them but for the ring signs. The moves are listed once.
     Bits: four for each corner, electron up, down, positron up, down. An end that goes or comes counts a minus for every end after it in this row that it
-    trades with by a minus."""
+    trades with by a minus. most: leave out states with more pairs than that, for a quick look (levels come out a little too high)."""
 
-    def __init__(self, net, way):
+    def __init__(self, net, way, most=None):
         self.net, n, self.way = net, net.n, way
         st = np.arange(1 << 4 * n, dtype=np.int64)
         charge = sum((1 if k % 4 < 2 else -1) * (st >> k & 1).astype(np.int8) for k in range(4 * n))
-        self.states = st = st[charge == 0]
+        self.states = st = st[(charge == 0) & (np.bitwise_count(st) <= 2 * (most or 4 * n))]
         where = np.full(1 << 4 * n, -1, np.int32)
         where[st] = np.arange(len(st), dtype=np.int32)
         self.at = [sum((st >> 4 * c + k & 1).astype(np.int8) for k in range(4)) for c in range(n)]
@@ -68,19 +68,24 @@ class Ends:
             i = np.flatnonzero((st >> one & 1 == (name != "pair")) & (st >> two & 1 == 0)).astype(np.int32)
             x = st[i]
             odd = (np.bitwise_count((x & later(one)) ^ (x ^ 1 << one) & later(two)) & 1).astype(np.int16)      # until 27 December 2026 an eight-bit number: wrong with more than 128 moves, which no stored run had
-            rows.append(where[x ^ (1 << one | 1 << two)]), cols.append(i), code.append((q + len(self.moves) * odd).astype(np.int16))
+            to = where[x ^ (1 << one | 1 << two)]
+            rows.append(to[to >= 0]), cols.append(i[to >= 0]), code.append((q + len(self.moves) * odd).astype(np.int16)[to >= 0])
         r, c, d = map(np.concatenate, (rows, cols, code))
         o = np.argsort(r, kind="stable")
         self.start, self.place, self.code = np.r_[0, np.cumsum(np.bincount(r, minlength=len(st)))].astype(np.int32), c[o], d[o]
         self.kind, self.close = np.complex64 if n > 5 else np.complex128, None
 
-    def crossings(self, s, step, pair, mirror=1):
-        """All steps and pairs as a table. s: a sign for each seam. Ends that trade with a plus between corners count a quarter of a cycle for a crossing,
-        forward one way and back the other. mirror -1: a positron steps with the other sign."""
+    def numbers(self, s, step, pair, mirror=1):
+        """What the codes stand for: first all moves with a plus, then with a minus."""
         plus, amp = self.way[0] == "+", []
         for _, _, e, name, forward, (k, l) in self.moves:
             amp.append(s[e] * (1j if plus else 1) * (pair[e] * self.net.turn[e][k, l] * (1 if plus or forward else -1) if name == "pair" else -step[e] * (mirror if name == "positron" else 1)))
-        amp = np.array(amp + [-x for x in amp]).astype(self.kind)
+        return np.array(amp + [-x for x in amp]).astype(self.kind)
+
+    def crossings(self, s, step, pair, mirror=1):
+        """All steps and pairs as a table. s: a sign for each seam. Ends that trade with a plus between corners count a quarter of a cycle for a crossing,
+        forward one way and back the other. mirror -1: a positron steps with the other sign."""
+        amp = self.numbers(s, step, pair, mirror)
         half = sp.csr_matrix((amp[self.code], self.place, self.start), shape=(len(self.states),) * 2)
         return half + half.getH().tocsr()
 

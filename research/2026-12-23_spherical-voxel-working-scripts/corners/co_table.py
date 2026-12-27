@@ -1013,7 +1013,7 @@ def pair():
 
 def uneven():
     """Section 9MF, question 157q: the flip rule at uneven corners, whose seams pull by their triangles. Q2477 to Q2486."""
-    from co_uneven import RIVALS
+    from co_uneven import RIVALS, free, skewed, tidy
     words = lambda way, m: f"({way}), positrons {'alike' if m > 0 else 'other'}"
     rows = [r for _, d in gather("uneven_hand.json") for r in d]
     verdict("Q2477", None if len(rows) < 12 else max(abs(a - b) for r in rows for a, b in r["off"].values()) < 1e-9, "the table by hand, twelve sets of pulls, steps and directions drawn by lot, seven ways each: off by at most",
@@ -1045,9 +1045,8 @@ def uneven():
             lead[d["times"], d["kind"], d["seed"], d["tie"]] = x
             print(f"   price {d['times']:g} times light's, {d['kind']} {d['seed']}, tie by {d['tie']}, {d['corners']} corners, {d['pieces']} pieces: flip rule exact {d['exact']:.4f}, by pieces {np.round(run[:, 0], 4).tolist()}; higher by, with up to 1, 2, 3 seams, and half-way:", text)
         else:
-            name = f"endless net of skewed voxel {d['draw']}" if d["what"] == "net" else f"{d['kind']} {d['seed']}, price {d['times']:g}" + (f", seams below {d['short']:g} for free" if d["what"] == "along" else "")
-            more[name, d["tie"], tuple(d["rivals"][0])] = x[:, 0]
-            print(f"   {name}, tie by {d['tie']}, {'none to three other seams' if d['what'] == 'along' else 'up to four seams'} (after the lines): flip rule {np.round(run[:, 0], 4).tolist()}, higher by, and the mean of the last two:", text)
+            more[d["draw"], d["tie"], tuple(d["rivals"][0])] = x[:, 0]
+            print(f"   endless net of skewed voxel {d['draw']}, tie by {d['tie']}, up to four seams (after the lines): flip rule {np.round(run[:, 0], 4).tolist()}, higher by, and the mean of the last two:", text)
     light, dear = ({k[1:]: float(x[1:].mean(0).min()) for k, x in lead.items() if k[0] == t} for t in (1., 2.))
     verdict("Q2481", min(light.values()) >= .05 if len(light) == 8 else None, "it decides: light electron, half-way sums, the closest of the four rivals lies higher by", {" ".join(map(str, k)): f"{v:.4f}, {v * JOULE:.0f} J" for k, v in light.items()})
     last = {k[1:]: float(x[2].min()) for k, x in lead.items() if k[0] == 2.}
@@ -1071,18 +1070,26 @@ def uneven():
         F, E, there = (np.array(d[k]) for k in ("flip", "rival", "flip_over_there"))
         print(f"   a step of {d['step']:g} on one seam, {words(d['way'], d['mirror'])}: with it and up to 0, 1, 2, 3 other seams above the flip rule {np.round(E - F, 3).tolist()}, half-way {(E - F)[2:].mean():.3f}; positrons the other way there "
               f"change the flip rule by {(there - F)[2:].mean():+.3f}")
-    # one skewed voxel in full
-    box, flip = collections.defaultdict(dict), {}
+    # one skewed voxel in full, every rival at all 128 sets of ring signs, as the flip rule
+    best, mean, off = collections.defaultdict(dict), collections.defaultdict(dict), []
     for _, d in gather("uneven_box_*.json"):
-        flip[d["draw"], d["tie"]] = min(d["flip"].values())
-        if "there" in d:
-            print(f"   {d['draw']}: with positrons the other way at that seam alone the flip rule lies {d['there'] - flip[d['draw'], d['tie']]:+.4f} (even voxel, one seam with that step)")
-        for r in d["rows"]:
-            box[d["draw"], d["tie"]][d["way"], d["mirror"], r["walls"]] = r["level"]
-    for k, v in sorted(box.items(), key=str):
-        print(f"   {'skewed voxel ' if k[0] != 0 and isinstance(k[0], int) else 'even voxel ' if k[0] == 0 else ''}{k[0]}, tie by {k[1]}: flip rule {flip[k]:.4f};", {words(*r): {x[2]: round(E - flip[k], 4) for x, E in sorted(v.items(), key=lambda y: y[1]) if x[:2] == r} for r in RIVALS})
+        k, r = (d["draw"], d["tie"]), (d["way"], d["mirror"])
+        net = skewed(k[0] if isinstance(k[0], int) else 0, k[1])[0]
+        flip = {tidy(net, s): free(net, np.array(s, float), *(np.array(d[x]) for x in ("step", "pair", "price")))[0] for s in net.choices()}
+        full = {tuple(s): x["level"] for x in d["rows"] for s in x["like"]}
+        every = {tuple(s): x for s, x in d.get("quick", [])} or full                    # the quick look at all 128, or the full levels where they are there for all
+        off += [every[s] - x for s, x in full.items() if "quick" in d]
+        middle = lambda level, unit: min(np.mean([level[tidy(net, s)] for s in v]) for v in net.sorted(unit).values())     # walls as this side likes them best, mean over the eight ways to close the voxel on itself
+        if len(every) == 128:
+            best[k][r], mean[k][r] = min(full.values()) - min(flip.values()), float(middle(every, 1j if r[0][0] == "+" else 1) - middle(flip, 1))
+        if len(best[k]) == 1:
+            print(f"   {f'skewed voxel {k[0]}' if k[0] in (1, 2, 3) else f'even voxel, {k[0]}'}, tie by {k[1]}: flip rule at its best {min(flip.values()):.5f}, mean over the eight ways to close {middle(flip, 1):.5f}"
+                  + (f"; with positrons the other way at the strong seam alone {d['there'] - min(flip.values()):+.4f}" if "there" in d else ""))
+    for k in best:
+        print(f"   {k}: best against best", {words(*r): round(x, 4) for r, x in best[k].items()}, "mean against mean", {words(*r): round(x, 4) for r, x in mean[k].items()})
+    print(f"   a quick look lies above the full level by {np.min(off or [np.nan]):.4f} to {np.max(off or [np.nan]):.4f}")
     ask = [(d, t) for d in (1, 2, 3) for t in ("area", "length")]
-    verdict("Q2483", min(min(box[k].values()) - flip[k] for k in ask) > 0 if all(len({x[:2] for x in box.get(k, {})}) == 4 for k in ask) else None, "it decides: the lowest rival at any set of ring signs tried lies higher by", {f"{k[0]} {k[1]}": round(min(box[k].values()) - flip[k], 4) for k in ask if k in box})
+    verdict("Q2483", min(min(best[k].values()) for k in ask) > 0 if all(len(best[k]) >= 4 for k in ask) else None, "it decides: the lowest rival at any of all 128 sets of ring signs lies higher by", {f"{k[0]} {k[1]}": round(min(best[k].values()), 4) for k in ask if best[k]})
     for _, d in gather("uneven_rooms_*.json"):
         print(f"   {d['corners']} corners by the triangle: the triangles' areas cancel to {d['areas']:.0e}, the pulls miss by {d['miss']:.3f} of their sum in the middle, {d['miss_A']:.2f} where (A) breaks; own room over the smallest neighbor's "
               f"{d['room']:.1f}, {d['room_A']:.1f} where (A) breaks; angles between two seams of a corner, 1, 5, 50, 95, 99 of 100 lie below {np.round(d['angle']).tolist()}")
@@ -1097,7 +1104,7 @@ def uneven():
     verdict("Q2485", all(5 <= v <= 120 for v in third.values()) if len(port) >= 8 else None, "held at a third about their own crooked seams, J a corner and kind higher:", {" ".join(map(str, k)): round(v, 1) for k, v in third.items()})
     gives = {k: d["start"] - d["level"] for k, d in port.items()}
     verdict("Q2486", all(.6 <= v <= 1.4 for v in gives.values()) if len(port) >= 8 else None, "energy: in 0. From nearly no turn to right angles the ports give off so many pairs a corner and kind:", {" ".join(map(str, k)): f"{v:.3f}, {v * JOULE:.0f} J" for k, v in gives.items()})
-    return dict(big=big, sign=sign, lead=lead, more=more, box=box, flip=flip, port=port)
+    return dict(big=big, sign=sign, lead=lead, more=more, best=best, mean=mean, port=port)
 
 
 if __name__ == "__main__":
