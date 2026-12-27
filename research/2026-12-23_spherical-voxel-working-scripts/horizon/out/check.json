@@ -1,0 +1,366 @@
+{
+ "rows": [
+  {
+   "set": "None",
+   "what": "leaves ",
+   "first": 1.572662654753561,
+   "second": 1.564105778060643,
+   "own lowest": 1.3711113183930355,
+   "same ruler": 1.9419646787548785,
+   "seconds": 18.186506986618042
+  },
+  {
+   "set": "Pantheon+",
+   "what": "leaves ",
+   "first": 3.664330514858648,
+   "second": 3.402004102595356,
+   "same ruler": 3.733173271036094,
+   "seconds": 1.7314891815185547
+  },
+  {
+   "set": "Union3.1",
+   "what": "leaves ",
+   "first": 2.960260881794703,
+   "second": 2.7504644855852405,
+   "own lowest": 2.7089636916163187,
+   "same ruler": 3.1057426689177348,
+   "seconds": 20.506109476089478
+  },
+  {
+   "set": "DES-Dovekie",
+   "what": "leaves ",
+   "first": 3.7009784951007987,
+   "second": 3.435662880129712,
+   "same ruler": 3.7618817248192045,
+   "seconds": 1.0044586658477783
+  },
+  {
+   "set": "None",
+   "what": "holes ",
+   "first": 1.000863114473912,
+   "second": 0.6528497576916195,
+   "same ruler": 1.0018507713193543,
+   "seconds": 0.3072359561920166
+  },
+  {
+   "set": "Pantheon+",
+   "what": "holes ",
+   "first": 11.434973040344403,
+   "second": 10.92642197149894,
+   "same ruler": 11.437203408870573,
+   "seconds": 1.2022132873535156
+  },
+  {
+   "set": "Union3.1",
+   "what": "holes ",
+   "first": 6.259198037984838,
+   "second": 5.836951522824911,
+   "same ruler": 6.260832284480401,
+   "seconds": 0.3216128349304199
+  },
+  {
+   "set": "DES-Dovekie",
+   "what": "holes ",
+   "first": 12.812652474228344,
+   "second": 12.270852116990227,
+   "same ruler": 12.81512327368364,
+   "seconds": 0.49959254264831543
+  },
+  {
+   "set": "None",
+   "what": "limit ('light, from outside', 0.5)",
+   "share": 0.10064750000000001,
+   "first": 4.000000000002645,
+   "second": 3.9885163661081506,
+   "own lowest": 3.9925052710108826,
+   "same ruler": 3.9921991428543855,
+   "seconds": 0.7447514533996582
+  },
+  {
+   "set": "Pantheon+",
+   "what": "limit ('light, from outside', 0.5)",
+   "share": 0.09314900854969496,
+   "first": 0.04344678008101255,
+   "second": -0.06250966035645433,
+   "same ruler": 0.022148078753161826,
+   "seconds": 0.8732795715332031
+  },
+  {
+   "set": "Union3.1",
+   "what": "limit ('light, from outside', 0.5)",
+   "share": 0.08306752464769113,
+   "first": 3.4003749395631075,
+   "second": 3.376973147227652,
+   "own lowest": 3.3782191940345356,
+   "same ruler": 3.4173590303800694,
+   "seconds": 0.9135434627532959
+  },
+  {
+   "set": "DES-Dovekie",
+   "what": "limit ('light, from outside', 0.5)",
+   "share": 0.08139002320325256,
+   "first": 1.0574036351172253,
+   "second": 0.9599250486310211,
+   "same ruler": 1.047860262499853,
+   "seconds": 0.1752309799194336
+  },
+  {
+   "set": "None",
+   "what": "limit ('light, from outside', 1.0)",
+   "share": 0.0299356689453125,
+   "first": 3.1953196229125975,
+   "second": 3.0104288224386337,
+   "own lowest": 3.008577720794092,
+   "same ruler": 3.199238635861171,
+   "seconds": 0.7877330780029297
+  },
+  {
+   "set": "Pantheon+",
+   "what": "limit ('light, from outside', 1.0)",
+   "share": 0.03442610885677264,
+   "first": -0.026301654666212926,
+   "second": -0.26665877294408347,
+   "same ruler": 0.005397331598942401,
+   "seconds": 0.8895034790039062
+  },
+  {
+   "set": "Union3.1",
+   "what": "limit ('light, from outside', 1.0)",
+   "share": 0.030854646732993506,
+   "first": 2.082419724223996,
+   "second": 1.9332166850332726,
+   "own lowest": 1.929398512759306,
+   "same ruler": 2.162940581062813,
+   "seconds": 0.9119982719421387
+  },
+  {
+   "set": "DES-Dovekie",
+   "what": "limit ('light, from outside', 1.0)",
+   "share": 0.03017901082825389,
+   "first": 0.4580992863755,
+   "second": 0.18416913676219338,
+   "same ruler": 0.4613926090921723,
+   "seconds": 0.18575620651245117
+  },
+  {
+   "set": "None",
+   "what": "limit ('light, from outside', 2.0)",
+   "share": 0.0063653564453125,
+   "first": 4.000000000003578,
+   "second": 4.132548327583361,
+   "own lowest": 4.126817731823186,
+   "same ruler": 4.0011276121174255,
+   "seconds": 0.9724295139312744
+  },
+  {
+   "set": "Pantheon+",
+   "what": "limit ('light, from outside', 2.0)",
+   "share": 0.0092230224609375,
+   "first": 3.99999999999136,
+   "second": 4.205483505493703,
+   "same ruler": 4.002680187839587,
+   "seconds": 0.8973846435546875
+  },
+  {
+   "set": "Union3.1",
+   "what": "limit ('light, from outside', 2.0)",
+   "share": 0.007521362304687539,
+   "first": 4.000000000002679,
+   "second": 4.158088176906141,
+   "own lowest": 4.151637015845722,
+   "same ruler": 4.001376627107533,
+   "seconds": 1.112088680267334
+  },
+  {
+   "set": "DES-Dovekie",
+   "what": "limit ('light, from outside', 2.0)",
+   "share": 0.0092242431640625,
+   "first": 3.9999999999929514,
+   "second": 4.195071280937327,
+   "same ruler": 4.0020762600549915,
+   "seconds": 0.17391109466552734
+  },
+  {
+   "set": "None",
+   "what": "limit ('light, from outside', 'edge')",
+   "share": 0.009210693359375,
+   "first": 3.999999999997474,
+   "second": 4.023696331274369,
+   "own lowest": 4.0178271854733065,
+   "same ruler": 3.999869422055113,
+   "seconds": 0.9113461971282959
+  },
+  {
+   "set": "Pantheon+",
+   "what": "limit ('light, from outside', 'edge')",
+   "share": 0.013702578125000002,
+   "first": 3.9239054049130573,
+   "second": 3.9453817077912845,
+   "same ruler": 3.9181263984808083,
+   "seconds": 0.8937695026397705
+  },
+  {
+   "set": "Union3.1",
+   "what": "limit ('light, from outside', 'edge')",
+   "share": 0.011089208984375,
+   "first": 4.000000000004576,
+   "second": 4.018654255846307,
+   "own lowest": 4.011220925142304,
+   "same ruler": 3.9975193199817767,
+   "seconds": 0.9264750480651855
+  },
+  {
+   "set": "DES-Dovekie",
+   "what": "limit ('light, from outside', 'edge')",
+   "share": 0.013493046875,
+   "first": 3.881677407007828,
+   "second": 3.8860070735397585,
+   "same ruler": 3.8754662440335323,
+   "seconds": 0.1723487377166748
+  },
+  {
+   "set": "None",
+   "what": "limit ('light, out of matter', 0.5)",
+   "share": 0.1923764137076071,
+   "first": 3.5630182869698306,
+   "second": 3.5907910009809996,
+   "own lowest": 3.578759754260263,
+   "same ruler": 3.5630623222645674,
+   "seconds": 0.7744297981262207
+  },
+  {
+   "set": "Pantheon+",
+   "what": "limit ('light, out of matter', 0.5)",
+   "share": 0.1911331491880825,
+   "first": -1.067921650347671,
+   "second": -1.1567660338459973,
+   "same ruler": -1.0692821501224898,
+   "seconds": 1.0169708728790283
+  },
+  {
+   "set": "Union3.1",
+   "what": "limit ('light, out of matter', 0.5)",
+   "share": 0.1687333131921797,
+   "first": 2.40586940420728,
+   "second": 2.3696718693296575,
+   "own lowest": 2.3564100097680125,
+   "same ruler": 2.40564424774778,
+   "seconds": 0.8173339366912842
+  },
+  {
+   "set": "DES-Dovekie",
+   "what": "limit ('light, out of matter', 0.5)",
+   "share": 0.14639691377703856,
+   "first": 1.118889481752376,
+   "second": 1.0172885474021314,
+   "same ruler": 1.1178713174540462,
+   "seconds": 0.23221182823181152
+  },
+  {
+   "set": "None",
+   "what": "limit ('slow, out of matter', 0.5)",
+   "share": 0.28700317486060445,
+   "first": 3.5606014768684844,
+   "second": 3.587734961167879,
+   "own lowest": 3.5758277538013186,
+   "same ruler": 3.5607347166897156,
+   "seconds": 0.7379546165466309
+  },
+  {
+   "set": "Pantheon+",
+   "what": "limit ('slow, out of matter', 0.5)",
+   "share": 0.23655450938492098,
+   "first": -1.8051208271847372,
+   "second": -1.9184304554335085,
+   "same ruler": -1.8054618431806375,
+   "seconds": 0.8874127864837646
+  },
+  {
+   "set": "Union3.1",
+   "what": "limit ('slow, out of matter', 0.5)",
+   "share": 0.23642384133290234,
+   "first": 1.6110706411161573,
+   "second": 1.5558603885227953,
+   "own lowest": 1.542248079522338,
+   "same ruler": 1.6109020950271784,
+   "seconds": 0.8511209487915039
+  },
+  {
+   "set": "DES-Dovekie",
+   "what": "limit ('slow, out of matter', 0.5)",
+   "share": 0.19278837207671873,
+   "first": 0.03418517696354684,
+   "second": -0.09476583688297069,
+   "same ruler": 0.03359101041269241,
+   "seconds": 0.17708849906921387
+  },
+  {
+   "set": "None",
+   "what": "drift light, from outside",
+   "first": -8.366435292109855,
+   "second": -8.513543473441118,
+   "same ruler": -8.365808820107649,
+   "seconds": 0.012918949127197266
+  },
+  {
+   "set": "Pantheon+",
+   "what": "drift light, from outside",
+   "first": -14.612506597087759,
+   "second": -14.819766836787494,
+   "same ruler": -14.612373372535785,
+   "seconds": 0.9278440475463867
+  },
+  {
+   "set": "Union3.1",
+   "what": "drift light, from outside",
+   "first": -10.193785530826368,
+   "second": -10.355726828468342,
+   "same ruler": -10.185173194432245,
+   "seconds": 0.01461029052734375
+  },
+  {
+   "set": "DES-Dovekie",
+   "what": "drift light, from outside",
+   "first": -8.807073097921602,
+   "second": -8.973422973499964,
+   "same ruler": -8.804167686389746,
+   "seconds": 0.2341294288635254
+  },
+  {
+   "set": "None",
+   "what": "event ",
+   "first": 22.896869633484553,
+   "second": 23.819225523204512,
+   "same ruler": 22.896651535123578,
+   "seconds": 0.03939104080200195
+  },
+  {
+   "set": "Pantheon+",
+   "what": "event ",
+   "first": 48.168060759348464,
+   "second": 50.290157110100836,
+   "same ruler": 48.16716146877138,
+   "seconds": 1.28645658493042
+  },
+  {
+   "set": "Union3.1",
+   "what": "event ",
+   "first": 42.89948330725879,
+   "second": 44.64116317728796,
+   "same ruler": 42.89870919141843,
+   "seconds": 0.024384737014770508
+  },
+  {
+   "set": "DES-Dovekie",
+   "what": "event ",
+   "first": 48.07085491880821,
+   "second": 50.18297484899881,
+   "same ruler": 48.06994821533749,
+   "seconds": 0.17925119400024414
+  }
+ ],
+ "worst": {
+  "second": 2.122096350752372,
+  "same ruler": 0.3693020240013176
+ }
+}

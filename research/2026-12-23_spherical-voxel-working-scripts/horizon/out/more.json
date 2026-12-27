@@ -1,0 +1,834 @@
+{
+ "None": {
+  "edge": {
+   "redshift": 1.6046987313829364,
+   "light, from outside": {
+    "best": 5.996124621497176e-15,
+    "gain": 2.525979425627156e-12,
+    "at most": 0.009210693359375,
+    "p there": [
+     0.6775338464609763,
+     0.13932005662533525,
+     0.022448187222369617
+    ]
+   },
+   "light, out of matter": {
+    "best": 0.0,
+    "gain": -9.324097050011915e-12,
+    "at most": 0.03150987500000001,
+    "p there": [
+     0.6912749048011658,
+     0.1396114778899282,
+     0.022420613379150172
+    ]
+   },
+   "slow, out of matter": {
+    "best": 2.906163904553414e-24,
+    "gain": 1.9095836023552692e-12,
+    "at most": 0.14556938240000006,
+    "p there": [
+     0.6784304785467842,
+     0.13905635787914675,
+     0.02246822578864977
+    ]
+   }
+  },
+  "keeps coming": {
+   "best": 4.490606527951777e-24,
+   "gain": -5.419664717010164e-12,
+   "at most": 4.523575000000002e-05,
+   "under way over share x level at redshift 0, .5, 1, 2, 100": [
+    7140.692775895934,
+    311.57183640343834,
+    78.71604113314937,
+    30.182972543634833,
+    18.257677792842863
+   ]
+  },
+  "counted": {
+   "light | 0.5": {
+    "DES six years": {
+     "at most": 0.061089687499999996,
+     "best": 1.3652473900346913e-23,
+     "matter today there": 0.266520782901862
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.12086309779746038,
+     "best": 0.04407641272093821,
+     "matter today there": 0.22817253264785145
+    },
+    "clusters, eROSITA": {
+     "at most": 0.08633379347372125,
+     "best": 0.024363746842315882,
+     "matter today there": 0.2511884860443946
+    },
+    "no count": {
+     "at most": 0.1923764137076071,
+     "best": 0.05143351478477874,
+     "matter today there": 0.1757926775766893
+    }
+   },
+   "light | 1.0": {
+    "DES six years": {
+     "at most": 0.0215809326171875,
+     "best": 1.39412629213218e-17,
+     "matter today there": 0.2789700654232991
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.04603261718749999,
+     "best": 6.376009944494806e-20,
+     "matter today there": 0.251233877970127
+    },
+    "clusters, eROSITA": {
+     "at most": 0.034240039062500005,
+     "best": 0.0,
+     "matter today there": 0.2650633113332629
+    },
+    "no count": {
+     "at most": 0.0477341796875,
+     "best": 0.0,
+     "matter today there": 0.2487216530722891
+    }
+   },
+   "light | 2.0": {
+    "DES six years": {
+     "at most": 0.013010864257812501,
+     "best": 4.2978182777850656e-20,
+     "matter today there": 0.27628367094582235
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.026255981445312507,
+     "best": 0.00412104606101215,
+     "matter today there": 0.2482177313604346
+    },
+    "clusters, eROSITA": {
+     "at most": 0.01993077699191954,
+     "best": 0.001853603769756821,
+     "matter today there": 0.26213592054425605
+    },
+    "no count": {
+     "at most": 0.0283953857421875,
+     "best": 0.0,
+     "matter today there": 0.24297788493814348
+    }
+   },
+   "slow | 0.5": {
+    "DES six years": {
+     "at most": 0.08079781250000002,
+     "best": 5.371687243727903e-22,
+     "matter today there": 0.26642450526122874
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.16388583572136078,
+     "best": 0.05962105000996475,
+     "matter today there": 0.22595060492293584
+    },
+    "clusters, eROSITA": {
+     "at most": 0.11526472109087796,
+     "best": 0.03197720852782613,
+     "matter today there": 0.2505591330193403
+    },
+    "no count": {
+     "at most": 0.28700317486060445,
+     "best": 0.07704904414846578,
+     "matter today there": 0.1559870287133952
+    }
+   },
+   "slow | 1.0": {
+    "DES six years": {
+     "at most": 0.04667597656249999,
+     "best": 3.416702522671488e-14,
+     "matter today there": 0.2739147463996008
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.10240795396329515,
+     "best": 0.021098983308132545,
+     "matter today there": 0.23762696427266883
+    },
+    "clusters, eROSITA": {
+     "at most": 0.0727559375,
+     "best": 0.009342121684739406,
+     "matter today there": 0.2576639589398958
+    },
+    "no count": {
+     "at most": 0.13915280000000002,
+     "best": 1.1663333569469446e-22,
+     "matter today there": 0.21100844789365913
+    }
+   },
+   "slow | 2.0": {
+    "DES six years": {
+     "at most": 0.0411001953125,
+     "best": 1.562853360100418e-24,
+     "matter today there": 0.27324881925777067
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.09500720679620486,
+     "best": 0.020199945135254155,
+     "matter today there": 0.23227408526769183
+    },
+    "clusters, eROSITA": {
+     "at most": 0.06500843749999999,
+     "best": 0.008215354944927797,
+     "matter today there": 0.2559211945281614
+    },
+    "no count": {
+     "at most": 0.1701416,
+     "best": 2.0355559153810157e-16,
+     "matter today there": 0.16617729830043826
+    }
+   }
+  },
+  "drift": {
+   "as before": {
+    "gain": 8.366435292109855,
+    "two gain": 7.862873879254444,
+    "zs": 0.7199999999999999,
+    "share": 0.056591635514872944
+   },
+   "spread 0.1": {
+    "gain": 8.0916131182397,
+    "two gain": 7.862873879254444,
+    "zs": 0.7199999999999999,
+    "share": 0.08276287715743741
+   },
+   "spread 0.2": {
+    "gain": 9.395614228666945,
+    "two gain": 7.862873879254444,
+    "zs": 0.40000000000000013,
+    "share": 0.2955067876175754
+   },
+   "without 0.706": {
+    "gain": 2.3658485580014688,
+    "two gain": 3.761129726310674,
+    "zs": 0.7199999999999999,
+    "share": 0.05788399248128693,
+    "left out": 2
+   }
+  }
+ },
+ "Pantheon+": {
+  "edge": {
+   "redshift": 1.6025587192769295,
+   "light, from outside": {
+    "best": 0.0015978307615010315,
+    "gain": 0.07609459508694272,
+    "at most": 0.013702578125000002,
+    "p there": [
+     0.6738608141770032,
+     0.13924096323495927,
+     0.022453387186822243
+    ]
+   },
+   "light, out of matter": {
+    "best": 0.0,
+    "gain": 4.320099833421409e-12,
+    "at most": 0.013302734375000002,
+    "p there": [
+     0.6851146852833284,
+     0.14007789671626322,
+     0.022379214564120103
+    ]
+   },
+   "slow, out of matter": {
+    "best": 1.6896561211538659e-18,
+    "gain": 7.048583938740194e-12,
+    "at most": 0.20864122880000013,
+    "p there": [
+     0.6747447138107694,
+     0.13883060754196322,
+     0.022484424941547582
+    ]
+   }
+  },
+  "keeps coming": {
+   "best": 6.356032975150539e-19,
+   "gain": 5.4569682106375694e-12,
+   "at most": 5.948181152344007e-06,
+   "under way over share x level at redshift 0, .5, 1, 2, 100": [
+    3928.413560707413,
+    213.26745129496157,
+    62.97176686343859,
+    27.758937221767454,
+    18.257211318145863
+   ]
+  },
+  "counted": {
+   "light | 0.5": {
+    "DES six years": {
+     "at most": 0.09315797170145652,
+     "best": 0.02821248972935872,
+     "matter today there": 0.24758894306526086
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.13578391174579185,
+     "best": 0.0745424989543485,
+     "matter today there": 0.2181904313205233
+    },
+    "clusters, eROSITA": {
+     "at most": 0.10318699159061695,
+     "best": 0.05067762394172301,
+     "matter today there": 0.2412404103985683
+    },
+    "no count": {
+     "at most": 0.1911331491880825,
+     "best": 0.10655977937209847,
+     "matter today there": 0.17575635983685764
+    }
+   },
+   "light | 1.0": {
+    "DES six years": {
+     "at most": 0.0182952880859375,
+     "best": 1.4224153546374395e-18,
+     "matter today there": 0.2842930099246557
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.0362205078125,
+     "best": 4.94352220833954e-16,
+     "matter today there": 0.26424069793022276
+    },
+    "clusters, eROSITA": {
+     "at most": 0.0291475830078125,
+     "best": 2.315328590146466e-13,
+     "matter today there": 0.2724299760316964
+    },
+    "no count": {
+     "at most": 0.032279492187499995,
+     "best": 0.0,
+     "matter today there": 0.26833732581835273
+    }
+   },
+   "light | 2.0": {
+    "DES six years": {
+     "at most": 0.0075604248046875,
+     "best": 1.100667693644286e-21,
+     "matter today there": 0.28895837123329415
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.012346801757813514,
+     "best": 2.651029476333026e-15,
+     "matter today there": 0.27895382072577557
+    },
+    "clusters, eROSITA": {
+     "at most": 0.011052856445312502,
+     "best": 2.968958475878445e-21,
+     "matter today there": 0.2817894119147136
+    },
+    "no count": {
+     "at most": 0.010656127929687498,
+     "best": 0.0,
+     "matter today there": 0.2822486220437444
+    }
+   },
+   "slow | 0.5": {
+    "DES six years": {
+     "at most": 0.1254605053901236,
+     "best": 0.04503014183060415,
+     "matter today there": 0.2460315618574957
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.17597125670120062,
+     "best": 0.09953954219104322,
+     "matter today there": 0.2193562720593128
+    },
+    "clusters, eROSITA": {
+     "at most": 0.13629266258006772,
+     "best": 0.06995563928233672,
+     "matter today there": 0.24082250963822993
+    },
+    "no count": {
+     "at most": 0.23655450938492098,
+     "best": 0.1353652125024028,
+     "matter today there": 0.18416581885281885
+    }
+   },
+   "slow | 1.0": {
+    "DES six years": {
+     "at most": 0.0621940625,
+     "best": 1.2471312504528992e-20,
+     "matter today there": 0.26586980817147504
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.12221142905876783,
+     "best": 0.04823337397198112,
+     "matter today there": 0.2253458882071578
+    },
+    "clusters, eROSITA": {
+     "at most": 0.08723838038449999,
+     "best": 0.027694616608079235,
+     "matter today there": 0.24986918396250118
+    },
+    "no count": {
+     "at most": 0.20427062864995865,
+     "best": 0.06577435075646533,
+     "matter today there": 0.1613286247883375
+    }
+   },
+   "slow | 2.0": {
+    "DES six years": {
+     "at most": 0.045417382812500004,
+     "best": 8.46760559263526e-21,
+     "matter today there": 0.27192630530536155
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.10329894617047569,
+     "best": 0.030151507282487163,
+     "matter today there": 0.2274457279885978
+    },
+    "clusters, eROSITA": {
+     "at most": 0.07089265925161622,
+     "best": 0.01493514882333015,
+     "matter today there": 0.2533283499951151
+    },
+    "no count": {
+     "at most": 0.22864256000000005,
+     "best": 3.2869737785658085e-14,
+     "matter today there": 0.10896738815357998
+    }
+   }
+  },
+  "drift": {
+   "as before": {
+    "gain": 14.612506597087759,
+    "two gain": 10.116872217610762,
+    "zs": 0.7199999999999999,
+    "share": 0.049453769999749986
+   },
+   "spread 0.1": {
+    "gain": 13.16360279605965,
+    "two gain": 10.116872217610762,
+    "zs": 0.7199999999999999,
+    "share": 0.05571331580028412
+   },
+   "spread 0.2": {
+    "gain": 10.953687834540915,
+    "two gain": 10.116872217610762,
+    "zs": 0.4,
+    "share": 0.10268796202645598
+   },
+   "without 0.706": {
+    "gain": 7.8149319834874404,
+    "two gain": 7.404067290595549,
+    "zs": 0.7199999999999999,
+    "share": 0.046163554674219544,
+    "left out": 2
+   }
+  }
+ },
+ "Union3.1": {
+  "edge": {
+   "redshift": 1.6036730775552788,
+   "light, from outside": {
+    "best": 0.0,
+    "gain": -4.575895218295045e-12,
+    "at most": 0.011089208984375,
+    "p there": [
+     0.6759462139387051,
+     0.13929378203640436,
+     0.02244970515010413
+    ]
+   },
+   "light, out of matter": {
+    "best": 0.0,
+    "gain": -4.575895218295045e-12,
+    "at most": 0.018874765625000005,
+    "p there": [
+     0.6872114615932271,
+     0.13988357896635464,
+     0.02239684255370571
+    ]
+   },
+   "slow, out of matter": {
+    "best": 4.979354106299926e-20,
+    "gain": -4.46931380793103e-12,
+    "at most": 0.17220485120000012,
+    "p there": [
+     0.6768576480947479,
+     0.1389780175453059,
+     0.022473529746964975
+    ]
+   }
+  },
+  "keeps coming": {
+   "best": 0.0,
+   "gain": -4.575895218295045e-12,
+   "at most": 9.968566894531252e-06,
+   "under way over share x level at redshift 0, .5, 1, 2, 100": [
+    4141.548824739817,
+    220.355172254729,
+    64.17392653341794,
+    27.953366694688917,
+    18.25703123077255
+   ]
+  },
+  "counted": {
+   "light | 0.5": {
+    "DES six years": {
+     "at most": 0.07176593750000002,
+     "best": 0.00018787973607778565,
+     "matter today there": 0.26043636980792095
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.12080700080494616,
+     "best": 0.05382662532669704,
+     "matter today there": 0.2280842099423553
+    },
+    "clusters, eROSITA": {
+     "at most": 0.09042590053468405,
+     "best": 0.03425853965842379,
+     "matter today there": 0.24883073271165726
+    },
+    "no count": {
+     "at most": 0.1687333131921797,
+     "best": 0.06905550373789567,
+     "matter today there": 0.19292794751229278
+    }
+   },
+   "light | 1.0": {
+    "DES six years": {
+     "at most": 0.019762573242187505,
+     "best": 3.2700804446668774e-25,
+     "matter today there": 0.281769687768293
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.040630273437499996,
+     "best": 0.0,
+     "matter today there": 0.2582810916906256
+    },
+    "clusters, eROSITA": {
+     "at most": 0.031470825195312496,
+     "best": 0.0,
+     "matter today there": 0.26893996716362856
+    },
+    "no count": {
+     "at most": 0.0384505859375,
+     "best": 0.0,
+     "matter today there": 0.2603578159774432
+    }
+   },
+   "light | 2.0": {
+    "DES six years": {
+     "at most": 0.009695434570312501,
+     "best": 0.0,
+     "matter today there": 0.28383939738008446
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.017611694335937497,
+     "best": 0.0,
+     "matter today there": 0.26744259597873793
+    },
+    "clusters, eROSITA": {
+     "at most": 0.014703979492187498,
+     "best": 0.0,
+     "matter today there": 0.2737000044888925
+    },
+    "no count": {
+     "at most": 0.015863647460937498,
+     "best": 0.0,
+     "matter today there": 0.2707696222430742
+    }
+   },
+   "slow | 0.5": {
+    "DES six years": {
+     "at most": 0.10271140026126035,
+     "best": 0.01020901815067915,
+     "matter today there": 0.2566097982312751
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.16583097012850279,
+     "best": 0.07899973292157493,
+     "matter today there": 0.2246508924674182
+    },
+    "clusters, eROSITA": {
+     "at most": 0.12402366029750295,
+     "best": 0.050917966349957364,
+     "matter today there": 0.24650234237212382
+    },
+    "no count": {
+     "at most": 0.23642384133290234,
+     "best": 0.10861588246637331,
+     "matter today there": 0.18477507813694047
+    }
+   },
+   "slow | 1.0": {
+    "DES six years": {
+     "at most": 0.0531396875,
+     "best": 0.0,
+     "matter today there": 0.27066733462888715
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.11163132414914434,
+     "best": 0.03440910145050534,
+     "matter today there": 0.2319359175429143
+    },
+    "clusters, eROSITA": {
+     "at most": 0.07954994752763941,
+     "best": 0.01826806895299561,
+     "matter today there": 0.2540141304039121
+    },
+    "no count": {
+     "at most": 0.1714482388028235,
+     "best": 0.011726644879950171,
+     "matter today there": 0.18714549032773797
+    }
+   },
+   "slow | 2.0": {
+    "DES six years": {
+     "at most": 0.0430724609375,
+     "best": 0.0,
+     "matter today there": 0.2726718898622982
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.09895664039465743,
+     "best": 0.02499854440955451,
+     "matter today there": 0.2299685836594363
+    },
+    "clusters, eROSITA": {
+     "at most": 0.06781147464799074,
+     "best": 0.011451799800174701,
+     "matter today there": 0.2546776656600067
+    },
+    "no count": {
+     "at most": 0.19522160000000005,
+     "best": 0.0,
+     "matter today there": 0.1426816404848925
+    }
+   }
+  },
+  "drift": {
+   "as before": {
+    "gain": 10.193785530826368,
+    "two gain": 9.917650706949352,
+    "zs": 0.7199999999999999,
+    "share": 0.047057257650893886
+   },
+   "spread 0.1": {
+    "gain": 8.715251913802284,
+    "two gain": 9.917650706949352,
+    "zs": 0.7199999999999999,
+    "share": 0.05434511013050707
+   },
+   "spread 0.2": {
+    "gain": 8.617781990833038,
+    "two gain": 9.917650706949352,
+    "zs": 0.40000000000000013,
+    "share": 0.12597755496153862
+   },
+   "without 0.706": {
+    "gain": 7.1514151061438795,
+    "two gain": 7.0337925975091835,
+    "zs": 0.25000000000000006,
+    "share": 0.1938719775105881,
+    "left out": 2
+   }
+  }
+ },
+ "DES-Dovekie": {
+  "edge": {
+   "redshift": 1.6024576483934352,
+   "light, from outside": {
+    "best": 0.0019118589426445668,
+    "gain": 0.11832259299217185,
+    "at most": 0.013493046875,
+    "p there": [
+     0.6741830099211231,
+     0.13921229381970363,
+     0.022456217986093024
+    ]
+   },
+   "light, out of matter": {
+    "best": 6.813020631329381e-18,
+    "gain": 4.547473508864641e-13,
+    "at most": 0.013094609375,
+    "p there": [
+     0.6848877065303016,
+     0.14011477582248066,
+     0.022375732355644284
+    ]
+   },
+   "slow, out of matter": {
+    "best": 0.0,
+    "gain": -3.637978807091713e-12,
+    "at most": 0.2061197312000001,
+    "p there": [
+     0.6749932001094785,
+     0.13881990235750638,
+     0.02248565534868439
+    ]
+   }
+  },
+  "keeps coming": {
+   "best": 2.672281957876221e-25,
+   "gain": 3.865352482534945e-12,
+   "at most": 5.655212402343751e-06,
+   "under way over share x level at redshift 0, .5, 1, 2, 100": [
+    3910.8277813535697,
+    212.67792404002705,
+    62.87120813235402,
+    27.742603478415056,
+    18.25723639481105
+   ]
+  },
+  "counted": {
+   "light | 0.5": {
+    "DES six years": {
+     "at most": 0.07891635369496461,
+     "best": 0.01818177334723275,
+     "matter today there": 0.25610290087097987
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.11623056037720783,
+     "best": 0.0583780598464209,
+     "matter today there": 0.23069407643375653
+    },
+    "clusters, eROSITA": {
+     "at most": 0.09142237160982428,
+     "best": 0.04126461159964079,
+     "matter today there": 0.24810450488387154
+    },
+    "no count": {
+     "at most": 0.14639691377703856,
+     "best": 0.07031075504115636,
+     "matter today there": 0.20835309281184566
+    }
+   },
+   "light | 1.0": {
+    "DES six years": {
+     "at most": 0.018964233398437502,
+     "best": 1.5795340339171566e-18,
+     "matter today there": 0.2836839476082252
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.03807089843749999,
+     "best": 2.869886912685711e-14,
+     "matter today there": 0.262332392737104
+    },
+    "clusters, eROSITA": {
+     "at most": 0.030338500976562502,
+     "best": 0.0,
+     "matter today there": 0.2712766409293743
+    },
+    "no count": {
+     "at most": 0.0343912109375,
+     "best": 1.92714754696615e-19,
+     "matter today there": 0.26612722641379516
+    }
+   },
+   "light | 2.0": {
+    "DES six years": {
+     "at most": 0.0074468994140624994,
+     "best": 9.052530104063333e-22,
+     "matter today there": 0.28937373548389606
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.011908569335937858,
+     "best": 8.793779322715854e-16,
+     "matter today there": 0.2800974757833928
+    },
+    "clusters, eROSITA": {
+     "at most": 0.010762329101562499,
+     "best": 5.088438175186971e-21,
+     "matter today there": 0.2826043870393732
+    },
+    "no count": {
+     "at most": 0.010304565429687499,
+     "best": 3.827881278268921e-24,
+     "matter today there": 0.2832052189813265
+    }
+   },
+   "slow | 0.5": {
+    "DES six years": {
+     "at most": 0.1102702864391227,
+     "best": 0.03458572541930851,
+     "matter today there": 0.25288234768734463
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.15514453088709404,
+     "best": 0.08263212112719304,
+     "matter today there": 0.2293656063466285
+    },
+    "clusters, eROSITA": {
+     "at most": 0.12352032780790334,
+     "best": 0.0599926793861481,
+     "matter today there": 0.24641131538531308
+    },
+    "no count": {
+     "at most": 0.19278837207671873,
+     "best": 0.10020603994432241,
+     "matter today there": 0.20798968986743718
+    }
+   },
+   "slow | 1.0": {
+    "DES six years": {
+     "at most": 0.0621453125,
+     "best": 9.512415485646429e-23,
+     "matter today there": 0.2657942452331771
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.12018337066207244,
+     "best": 0.04774764775742117,
+     "matter today there": 0.22646436251641294
+    },
+    "clusters, eROSITA": {
+     "at most": 0.08653941661394302,
+     "best": 0.02791011597808788,
+     "matter today there": 0.25013360194683565
+    },
+    "no count": {
+     "at most": 0.19178701845357446,
+     "best": 0.06188456923068398,
+     "matter today there": 0.17100382216995036
+    }
+   },
+   "slow | 2.0": {
+    "DES six years": {
+     "at most": 0.045555664062499994,
+     "best": 1.5813948477909285e-20,
+     "matter today there": 0.2718585092806338
+    },
+    "KiDS-Legacy and DES three years": {
+     "at most": 0.1034218923450275,
+     "best": 0.030508811717159804,
+     "matter today there": 0.22733197756524917
+    },
+    "clusters, eROSITA": {
+     "at most": 0.07102818868280186,
+     "best": 0.015216144253990413,
+     "matter today there": 0.2532340920299671
+    },
+    "no count": {
+     "at most": 0.22789760000000003,
+     "best": 8.428459916381042e-21,
+     "matter today there": 0.10962073468903125
+    }
+   }
+  },
+  "drift": {
+   "as before": {
+    "gain": 8.807073097921602,
+    "two gain": 10.732134380135221,
+    "zs": 0.7199999999999999,
+    "share": 0.03298795714791424
+   },
+   "spread 0.1": {
+    "gain": 8.545145141628836,
+    "two gain": 10.732134380135221,
+    "zs": 0.7199999999999999,
+    "share": 0.03853182257428984
+   },
+   "spread 0.2": {
+    "gain": 9.395399588058126,
+    "two gain": 10.732134380135221,
+    "zs": 0.4,
+    "share": 0.08909250700060155
+   },
+   "without 0.706": {
+    "gain": 4.745963113655762,
+    "two gain": 7.892612061431919,
+    "zs": 0.52,
+    "share": 0.03724225296544853,
+    "left out": 2
+   }
+  }
+ }
+}

@@ -1,0 +1,55 @@
+THE BILL (Q2772)
+  level 5.253e-10 J/m^3, everything together 7.669e-10; bill 3Hu = 3.442e-27 W for each cubic meter; in a room as large as the Earth 3.73e-06 W
+  out to c/H = 14.51 billion light-years: 3.728e+52 W = 1.027 c^5/G (1.5 times 0.685); for each square meter of that edge 0.1575 W
+  the pull's work inward over that edge 3.728e+52 W, what the voxels carry out 3.728e+52 W: left over, nought
+  event horizon 16.68 billion light-years, farthest light in view 46.1
+  matter that leaves over the event horizon, over the bill inside it: 0.400 at redshift 0, 1.109 at redshift 0.5, 2.147 at redshift 1, 5.241 at redshift 2
+  today that is 2.27e+52 W, against a bill of 5.66e+52 W inside the event horizon
+
+FROM A HORIZON TO HERE (Q2773)
+  what sets out today from c/H gets here in 35.4 billion years, space having grown 8.07 times, with 1/8.1 of its energy; from beyond 16.68 never
+  ADDED AFTER: what gets here today and came over the place where space recedes at light's speed was there at redshift 1.59, 9.7 billion years ago
+  the oldest light from one side 3.129e-06 W/m^2, 50326 times too little
+  under way since the early sky, with 0.107 (READ: 95 per cent, arXiv 2603.13226) kinds of neutrino to spare: at most 2.58e-06 of the bill
+  under way since the early sky, with 0.3 (test note) kinds of neutrino to spare: at most 7.22e-06 of the bill
+  the room since redshift 0.5 is 0.7037 of today's; without the pull it would have used up 1.53 times all the matter there is today
+  ADDED AFTER: a flow like light that is to go on has tomorrow's pay under way today, over (share x level): 0 for 0.0 billion years more, 0.234 for 1.0 billion years more, 8.39 for 10.0 billion years more, 3.18e+03 for 35.4 billion years more
+  with the numbers that the fits prefer: matter 0.300: 35.5 billion years, 1/8.5, matter 0.302: 35.5 billion years, 1/8.4, matter 0.301: 35.5 billion years, 1/8.5, matter 0.302: 35.5 billion years, 1/8.4
+
+MATTER THAT PAYS (Q2775): distances see (rho_m + phi u) a^-3 + (1 - phi) u
+  matter that pays phi of the bill at all times, stepped by itself: the total is that of a steady level (1 - phi) u to 1e-10, for phi = 0.05, 0.3, 0.9 out to redshift 1000
+  counts of matter today (READ), and the most of the bill that matter could have paid at all times, at two sigma of the count:
+    lensing and clustering, DES six years (2601.14559): 0.333 - 2 x 0.028: 3.5 to 5.3 per cent
+    lensing, KiDS-Legacy with DES three years (2503.19442): 0.277 - 2 x 0.028: 10.4 to 12.1 per cent
+    clusters of galaxies, eROSITA (2402.08458): 0.29 - 2 x 0.02: 6.9 to 8.7 per cent
+  ADDED AFTER: if it pays on the spot it has to be where the new room is, and that is in the voids
+    in a void with 20 per cent of the mean density all matter is used up if it pays 8.4 per cent at all times, or 10.0 since redshift 0.5 (its room grew 5.9 times since)
+    in a void with 10 per cent of the mean density all matter is used up if it pays 4.4 per cent at all times, or 5.1 since redshift 0.5 (its room grew 6.8 times since)
+
+BLACK HOLES (Q2778, Q2779)
+  holes left by stars, 5e+07 suns for each cubic megaparsec: 3.97e-04 of everything; empty after 2.80 million years
+  ADDED AFTER: all their energy is 8.2e-04 of the bill since redshift 0.5
+  ADDED AFTER: a tenth of that bill is 0.98 times all the atoms there are
+  a hole of ten suns would give off 2.02e+34 W, 5.3e+07 Suns; what it glows by itself 9.0e-31 W; the same as a flow over its edge 1.8e+24 W/m^2
+  orbits (READ: arXiv 1311.5412, 1609.02961); a steady loss from the hole alone, alike to all sides, widens the orbit by 2 x loss / whole mass:
+    A0620-00: 18.8 ms a year wider; seen -0.6 +- 0.08: off by 243 times the error
+    XTE J1118+480: 10.2 ms a year wider; seen -1.9 +- 0.57: off by 21 times the error
+    Nova Muscae 1991: 24.7 ms a year wider; seen -20.7 +- 12.7: off by 4 times the error
+  voxels that run into holes over those that form: 8.5e-26 if stars' holes weigh ten suns, 8.5e-21 to 8.5e-20 if the big ones hold 5e+05 suns for each cubic megaparsec and weigh 1e8 to 1e9
+  voxels that come out of holes and fill all new room outrun light within 2.39e+05 light-years of the hole in each big galaxy (one in 100 cubic megaparsecs), 10.7 light-years of each hole of ten suns
+
+LIGHT'S NOISE (Q2782 to Q2784)
+  most that a flow can bring into any ball: 2 c^5/G = 7.257e+52 W
+  voxels of 3.5e-29 m: 1.02e+04 J each, 2.38e+89 J/m^3, bill out to c/H 1.69e+151 W = 4.65e+98 c^5/G; largest ball a flow can feed 2.23e-07 m; over gravity's purse 3.1e+98; room of one cubic meter since redshift 0.5 1.67e+89 J
+  voxels of 3.65e-31 m: 9.78e+05 J each, 2.01e+97 J/m^3, bill out to c/H 1.43e+159 W = 3.93e+106 c^5/G; largest ball a flow can feed 5.08e-10 m; over gravity's purse 2.62e+106; room of one cubic meter since redshift 0.5 1.42e+97 J
+  voxels of 1.62e-35 m: 2.21e+10 J each, 5.23e+114 J/m^3, bill out to c/H 3.71e+176 W = 1.02e+124 c^5/G; largest ball a flow can feed 7.97e-16 m; over gravity's purse 6.82e+123; room of one cubic meter since redshift 0.5 3.68e+114 J
+  a supply that does not answer to the pull has to match the growth of room to 1 part in 4.5e+100 to 1.8e+99 for a tenth of the level (spring 10 to 0.4 times the noise)
+  gravity's purse -7.669e-10 J/m^3 against +7.669e-10 of all that gravity reads
+  ADDED AFTER: to feed light's noise out to c/H without closing it off a push would have to run at 2.3e+98 times light's speed
+  a horizon at c/H glows by itself at 2.66e-30 K, 1.8e-125 of what would be needed
+  light's noise shifted by a box of that size 8.9e-131 J/m^3, 1.7e-121 of the level
+
+ENERGY FOR ONE CUBIC METER OF TODAY'S ROOM SINCE REDSHIFT 0.5 (Q2785)
+  in, from the pull, with no flow 3.696e-10 J; stored 5.253e-10 J, of which 1.556e-10 was there; out nothing
+  with the largest flow like light since then: share 8.1 per cent: pull 3.395e-10, flow 3.008e-11 (it set out with 3.859e-11, the stretch of space took 8.51e-12); share 10.1 per cent: pull 3.324e-10, flow 3.720e-11 (it set out with 4.773e-11, the stretch of space took 1.05e-11)
+  one new voxel of 3.5e-29 m: dark energy's part 2.25e-95 J, from the pull; light's noise 10,200 J; the walls of one voxel do 1.5e-112 W

@@ -1,0 +1,64 @@
+chi squared of a steady level: None 15.01, Pantheon+ 1424.51, Union3.1 45.69, DES-Dovekie 1650.18 | two numbers gain 7.86, 10.12, 9.92, 10.73
+
+MOST THAT A FLOW MAY PAY, in per cent of dark energy's bill since it set in, at two sigma (best share and its gain in brackets)
+                                                  None               Pantheon+                Union3.1             DES-Dovekie
+light, from outside | 0.1         95.00 ( 0.00, -0.00)    27.51 ( 0.00, 0.00)    16.29 ( 0.00, -0.00)    49.31 ( 0.00, 0.00)
+light, from outside | 0.2         53.70 ( 0.00, -0.00)    20.09 ( 6.21, 0.88)    29.53 (10.72, 1.49)    35.91 (17.19, 3.99)
+light, from outside | 0.3         11.29 ( 0.00, -0.00)     9.56 ( 2.73, 0.69)    16.19 ( 6.97, 2.66)    14.37 ( 6.47, 3.04)
+light, from outside | 0.5         10.06 ( 0.00, -0.00)     9.31 ( 4.50, 3.96)     8.31 ( 2.21, 0.60)     8.14 ( 3.64, 2.94)
+light, from outside | 1.0          2.99 ( 0.87, 0.80)     3.44 ( 1.65, 4.03)     3.09 ( 1.20, 1.92)     3.02 ( 1.41, 3.54)
+light, from outside | 2.0          0.64 ( 0.00, -0.00)     0.92 ( 0.00, 0.00)     0.75 ( 0.00, -0.00)     0.92 ( 0.00, 0.00)
+slow, from outside | 0.1          95.00 ( 0.00, -0.00)    28.18 ( 0.00, 0.00)    16.78 ( 0.00, -0.00)    49.39 ( 0.00, 0.00)
+slow, from outside | 0.2          57.31 ( 0.00, 0.00)    21.53 ( 6.59, 0.85)    31.43 (11.15, 1.38)    38.50 (18.34, 3.90)
+slow, from outside | 0.3          12.81 ( 0.00, -0.00)    10.77 ( 3.10, 0.71)    18.43 ( 7.98, 2.72)    16.22 ( 7.34, 3.10)
+slow, from outside | 0.5          11.66 ( 0.00, -0.00)    10.81 ( 5.18, 3.84)    10.18 ( 2.89, 0.72)     9.82 ( 4.47, 3.13)
+slow, from outside | 1.0           5.07 ( 1.66, 1.16)     5.40 ( 2.77, 5.31)     5.02 ( 2.16, 2.70)     4.62 ( 2.29, 4.47)
+slow, from outside | 2.0           1.34 ( 0.00, -0.00)     2.17 ( 0.28, 0.09)     1.69 ( 0.00, -0.00)     2.08 ( 0.29, 0.12)
+light, out of matter | 0.1        60.00 (60.00, 0.42)    36.81 (19.64, 4.86)    71.95 (40.63, 5.95)    44.82 (26.48, 7.63)
+light, out of matter | 0.2        60.00 (29.70, 0.52)    22.84 (12.36, 5.04)    34.48 (18.95, 5.24)    24.17 (13.67, 6.11)
+light, out of matter | 0.3        60.00 (14.27, 0.50)    20.45 (11.40, 5.52)    23.50 (11.20, 2.89)    18.51 ( 9.98, 4.84)
+light, out of matter | 0.5        19.24 ( 5.14, 0.44)    19.11 (10.66, 5.07)    16.87 ( 6.91, 1.59)    14.64 ( 7.03, 2.88)
+light, out of matter | 1.0         4.77 ( 0.00, -0.00)     3.23 ( 0.00, 0.00)     3.85 ( 0.00, -0.00)     3.44 ( 0.00, 0.00)
+light, out of matter | 2.0         2.84 ( 0.00, -0.00)     1.07 ( 0.00, 0.00)     1.59 ( 0.00, -0.00)     1.03 ( 0.00, 0.00)
+slow, out of matter | 0.1         60.00 (60.00, 0.40)    38.96 (20.78, 4.86)    76.60 (43.21, 5.92)    47.57 (28.12, 7.64)
+slow, out of matter | 0.2         60.00 (34.34, 0.52)    25.30 (13.70, 5.07)    39.01 (21.54, 5.35)    27.02 (15.36, 6.26)
+slow, out of matter | 0.3         60.00 (17.97, 0.51)    23.32 (12.99, 5.55)    28.56 (14.12, 3.32)    21.79 (11.95, 5.21)
+slow, out of matter | 0.5         28.70 ( 7.70, 0.44)    23.66 (13.54, 5.81)    23.64 (10.86, 2.39)    19.28 (10.02, 3.97)
+slow, out of matter | 1.0         13.92 ( 0.00, -0.00)    20.43 ( 6.58, 0.67)    17.14 ( 1.17, 0.02)    19.18 ( 6.19, 0.69)
+slow, out of matter | 2.0         17.01 ( 0.00, 0.00)    22.86 ( 0.00, 0.00)    19.52 ( 0.00, -0.00)    22.79 ( 0.00, 0.00)
+
+IF THE DRIFT IS REAL: a flow with two dials, its share and when it set in
+  light, from outside    None         gain  8.37, behind the two numbers -0.50; set in at redshift 0.72, pays 5.7 %, takes 13.9 % of all matter then; level just after 1.326, at redshift .2 1.046
+  light, from outside    Pantheon+    gain 14.61, behind the two numbers -4.50; set in at redshift 0.72, pays 4.9 %, takes 12.3 % of all matter then; level just after 1.285, at redshift .2 1.040
+  light, from outside    Union3.1     gain 10.19, behind the two numbers -0.28; set in at redshift 0.72, pays 4.7 %, takes 11.7 % of all matter then; level just after 1.271, at redshift .2 1.038
+  light, from outside    DES-Dovekie  gain  8.81, behind the two numbers  1.93; set in at redshift 0.72, pays 3.3 %, takes 8.4 % of all matter then; level just after 1.190, at redshift .2 1.027
+  slow, from outside     None         gain  8.47, behind the two numbers -0.61; set in at redshift 0.72, pays 8.1 %, takes 13.8 % of all matter then; level just after 1.328, at redshift .2 1.059
+  slow, from outside     Pantheon+    gain 14.40, behind the two numbers -4.29; set in at redshift 0.72, pays 6.4 %, takes 11.2 % of all matter then; level just after 1.259, at redshift .2 1.046
+  slow, from outside     Union3.1     gain 10.29, behind the two numbers -0.37; set in at redshift 0.72, pays 6.4 %, takes 11.1 % of all matter then; level just after 1.258, at redshift .2 1.046
+  slow, from outside     DES-Dovekie  gain  8.92, behind the two numbers  1.81; set in at redshift 0.72, pays 4.4 %, takes 7.8 % of all matter then; level just after 1.177, at redshift .2 1.032
+  light, out of matter   None         gain  0.52, behind the two numbers  7.34; set in at redshift 0.28, pays 16.6 %, takes 24.0 % of all matter then; level just after 1.110, at redshift .2 1.068
+  light, out of matter   Pantheon+    gain  5.85, behind the two numbers  4.27; set in at redshift 0.38, pays 11.4 %, takes 20.7 % of all matter then; level just after 1.093, at redshift .2 1.032
+  light, out of matter   Union3.1     gain  6.28, behind the two numbers  3.64; set in at redshift 0.12, pays 33.5 %, takes 24.2 % of all matter then; level just after 1.112, at redshift .2 1.114
+  light, out of matter   DES-Dovekie  gain  7.92, behind the two numbers  2.81; set in at redshift 0.06, pays 48.1 %, takes 18.6 % of all matter then; level just after 1.083, at redshift .2 1.086
+
+MATTER THAT RECEDES OVER THE EVENT HORIZON TURNS INTO LEVEL
+  None         gain 2.43 with 1.22 % of it (covers 0.43 % of the bill); at most 3.69 %, covers 1.18 % of the bill today, begins at redshift 4.9, takes 10.0 % of all matter
+  Pantheon+    gain 0.34 with 0.27 % of it (covers 0.10 % of the bill); at most 1.78 %, covers 0.62 % of the bill today, begins at redshift 6.9, takes 5.3 % of all matter
+  Union3.1     gain 1.04 with 0.62 % of it (covers 0.23 % of the bill); at most 2.48 %, covers 0.84 % of the bill today, begins at redshift 5.9, takes 7.1 % of all matter
+  DES-Dovekie  gain 0.30 with 0.25 % of it (covers 0.09 % of the bill); at most 1.67 %, covers 0.59 % of the bill today, begins at redshift 7.1, takes 5.0 % of all matter
+
+HOLES WHOSE INSIDE PULLS, no dial
+  Madau and Dickinson  None         against steady +1.00; level at redshift .5, 1, 2: 98.9, 95.3, 77.6 %; took 50 % of all atoms, 3.87 suns for each sun of stars; weigh 9.96e+10 suns per Mpc3; stars ever made 7.96e+08
+  Madau and Dickinson  Pantheon+    against steady +11.43; level at redshift .5, 1, 2: 98.9, 95.3, 77.6 %; took 50 % of all atoms, 3.82 suns for each sun of stars; weigh 9.84e+10 suns per Mpc3; stars ever made 7.96e+08
+  Madau and Dickinson  Union3.1     against steady +6.26; level at redshift .5, 1, 2: 98.9, 95.3, 77.6 %; took 50 % of all atoms, 3.85 suns for each sun of stars; weigh 9.9e+10 suns per Mpc3; stars ever made 7.96e+08
+  Madau and Dickinson  DES-Dovekie  against steady +12.81; level at redshift .5, 1, 2: 98.9, 95.3, 77.6 %; took 49 % of all atoms, 3.81 suns for each sun of stars; weigh 9.81e+10 suns per Mpc3; stars ever made 7.96e+08
+  Madau and Fragos     None         against steady +2.46; level at redshift .5, 1, 2: 98.9, 95.3, 75.6 %; took 55 % of all atoms, 5.98 suns for each sun of stars; weigh 1.01e+11 suns per Mpc3; stars ever made 5.65e+08
+  Madau and Fragos     Pantheon+    against steady +14.21; level at redshift .5, 1, 2: 98.9, 95.3, 75.6 %; took 54 % of all atoms, 5.91 suns for each sun of stars; weigh 9.92e+10 suns per Mpc3; stars ever made 5.65e+08
+  Madau and Fragos     Union3.1     against steady +8.41; level at redshift .5, 1, 2: 98.9, 95.3, 75.6 %; took 55 % of all atoms, 5.94 suns for each sun of stars; weigh 9.99e+10 suns per Mpc3; stars ever made 5.65e+08
+  Madau and Fragos     DES-Dovekie  against steady +15.86; level at redshift .5, 1, 2: 98.9, 95.3, 75.6 %; took 54 % of all atoms, 5.89 suns for each sun of stars; weigh 9.89e+10 suns per Mpc3; stars ever made 5.65e+08
+
+THE HORIZON SETS THE LEVEL, chi squared against steady (plus is worse)
+  None         event horizon +22.9 (dial 0.563, w today -1.35, h 0.726, level at .5, 1, 2: 0.77, 0.79, 1.02); farthest light +1011; light's speed +3295 | without the early sky -0.3 (dial 0.93), +80, +1410
+  Pantheon+    event horizon +48.2 (dial 0.731, w today -1.10, h 0.675, level at .5, 1, 2: 0.99, 1.13, 1.59); farthest light +1322; light's speed +3962 | without the early sky -5.2 (dial 1.02), +237, +2077
+  Union3.1     event horizon +42.9 (dial 0.682, w today -1.16, h 0.687, level at .5, 1, 2: 0.93, 1.03, 1.43); farthest light +1168; light's speed +3638 | without the early sky -2.6 (dial 1.01), +155, +1752
+  DES-Dovekie  event horizon +48.1 (dial 0.729, w today -1.10, h 0.675, level at .5, 1, 2: 0.99, 1.12, 1.59); farthest light +1445; light's speed +4219 | without the early sky -4.1 (dial 1.00), +299, +2334
