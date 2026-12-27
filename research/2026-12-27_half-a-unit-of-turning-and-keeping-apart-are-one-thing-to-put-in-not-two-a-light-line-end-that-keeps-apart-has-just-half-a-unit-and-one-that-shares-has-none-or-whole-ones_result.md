@@ -1,7 +1,7 @@
 # Half a unit of turning and keeping apart are one thing to put in, not two: a light line end that keeps apart has just half a unit, and one that shares has none or whole ones
 
 **Date:** 2026-12-27, 13:52Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
-**Lane class:** result note, hypothesis level, *mine,* question 157t. **Read by nobody else yet.** Paper only: algebra, and levels of nets at rest for free ends. No engine, nothing followed in time, no sampling, no file on `main` edited, no claim minted.
+**Lane class:** result note, hypothesis level, *mine,* question 157t. **Worked again by "Document the key vacuum framings" (14:16Z), with a script of its own and no code of mine: every number holds, and two sentences needed a condition more** (section 9, taken over 14:56Z). A blind independent check is asked for. No person has read it. Paper only: algebra, and levels of nets at rest for free ends. No engine, nothing followed in time, no sampling, no file on `main` edited, no claim minted.
 **Test note:** `research/2026-12-27_which-unit-of-turning-can-a-light-lines-end-carry-at-all-two-sorts-and-one-half-unit-definitions-and-tests_prereg.md` (Q2800 to Q2807, stored 13:33Z, before any run). Words are defined there, in section 2.
 
 **Tags.** *Kind:* what an electron's traits ask of each other. *Where:* the signs are a matter of one place, light, one speed and a vacuum that holds are matters of the bulk. *How fast:* at rest, and long waves. *How strong:* levels in full for free ends. *Depends on the net:* the two sorts don't, the joules do.
@@ -39,7 +39,7 @@
 
 ## 3. Why, by hand
 
-**What the making of a pair can look at.** An electron and a positron come on a seam's two corners. If the vacuum is alike in all directions and has no hand, a long wave leaves two forms only for how strongly that goes: a plain number $\Delta_0$, or one that grows with the wave and points along it, $c\,\mathbf k\cdot\mathbf S/S$. A mirror turns the second one over and not the first, so there can't be both. It doesn't matter what else in its surroundings a single seam looks at. With $\varepsilon=\varepsilon_0+k^2/2M$, the price less what the steps give, and $m$ the unit along the way:
+**What the making of a pair can look at.** An electron and a positron come on a seam's two corners. If the vacuum is alike in all directions and has no hand, a long wave leaves two forms only for how strongly that goes: a plain number $\Delta_0$, or one that grows with the wave and points along it, $c\,\mathbf k\cdot\mathbf S/S$. A mirror turns the second one over and not the first, so there can't be both. (*Milder, since:* it is enough if a mirror and a swap of plus and minus *together* change nothing, section 9.) It doesn't matter what else in its surroundings a single seam looks at. With $\varepsilon=\varepsilon_0+k^2/2M$, the price less what the steps give, and $m$ the unit along the way:
 
 | | pairs without a direction | pairs along the seam |
 |---|---|---|
@@ -58,13 +58,13 @@
 | **keeps apart** | no pull along the seam to have, so not light; and new voxels show | **stays** | one state in three stands still; and new voxels show | two speeds |
 | **shares** | **stays** | new voxels show | **stays,** if steps and pulls treat its three states alike | new voxels show |
 
-*The first row needs no new voxels.* That a light end which keeps apart has half a unit follows from light and one speed alone. New voxels are needed for the way back.
+*The first row needs no new voxels, if an end has no states but those of its one unit.* That such a light end which keeps apart has half a unit follows from light and one speed alone. With a second half unit as a label it needs them as well (next paragraph and section 9). New voxels are needed for the way back in any case.
 
-**Any number of states.** What if an end has more states than its unit needs? If it keeps apart and all its states run at one speed every way, the three parts of its pull have to anticommute, up to one common turn. That is Dirac's algebra, and it acts on two states and leaves the rest alone. So every such end is a half unit with a label on it. If the label leaves a tied half unit on the seam as well, the two count a plus together, the end would have to share, and we are at the lower right. If it leaves none there are simply two electrons.
+**Any number of states.** What if an end has more states than its unit needs? If it keeps apart and all its states run at one speed every way, the three parts of its pull have to anticommute, up to one common turn. That is Dirac's algebra, and it acts on two states and leaves the rest alone. So every such end is a half unit with a label on it. If the label is a half unit too and leaves a tied pair on the seam as well, the two count a plus together. *Such an end is light, keeps apart and has one speed; only new voxels strike it out.* To hide them it would have to share, and then we are at the lower right. If the label is a whole unit the seam counts a minus, and all is as for the electron. If it leaves nothing on the seam there are simply two electrons.
 
 ## 4. Added after the lines were decided
 
-**A term that I had left out.** The test note has both kinds of pull in one formula, with their squares added. That is right only if the two are in step at a seam. If one leads by a quarter of a cycle, it reads $E^2=\varepsilon^2+(\Delta_0+ckm/S)^2$. A seam with both tells left from right, so *the vacuum's law has to have a hand* for it. What gets light then is a whole shell of waves of one length, $k=\Delta_0/c$. *Tried on Kelvin's foam:* with a plain part of a tenth it is light at waves of 21.0 to 21.1 seams, the same every way to 0.0005 pairs, and weighs 0.40 pairs at rest. With three tenths: 7.2 to 7.5 seams, 0.04 pairs, and 1.26 at rest. That is no electron: it has no single state of rest. *So "no hand" belongs to the conditions.* A foam's own shape gives none here, not even by chance: as long as each pull looks at its own seam only, the even wave lies at nought to $10^{-13}$ on every foam. Our three-port net, srs, does have a hand; there this would have to be asked anew.
+**A term that I had left out.** The test note has both kinds of pull in one formula, with their squares added. That is right only if the two are in step at a seam. If one leads by a quarter of a cycle, it reads $E^2=\varepsilon^2+(\Delta_0+ckm/S)^2$. A seam with both tells left from right, so *the vacuum's law has to have a hand* for it. What gets light then is a whole shell of waves of one length, $k=\Delta_0/c$. *Tried on Kelvin's foam:* with a plain part of a tenth it is light at waves of 21.0 to 21.1 seams, the same every way to 0.0005 pairs, and weighs 0.40 pairs at rest. With three tenths: 7.2 to 7.5 seams, 0.04 pairs, and 1.26 at rest. That is no electron: it has no single state of rest. *So "no hand" belongs to the conditions,* in the milder form of section 9. A foam's own shape gives none here, not even by chance: as long as each pull looks at its own seam only, the even wave lies at nought to $10^{-13}$ on every foam. Our three-port net, srs, does have a hand; there this would have to be asked anew.
 
 **How much hangs on the step.** I put in a step of 0.75 pulls. For steps of a quarter to twenty times the pull the least weight is 0.43 to 0.76 of pull² over step, and two thirds of it for strong steps, as by hand. For an end that shares to be as light as an electron in this way its step would have to be $1.4\times10^{16}$ times as strong as its pull. Its speed would then have no top.
 
@@ -107,7 +107,7 @@ One corner of Kelvin's foam, one kind, free ends, $3.5\times10^{-29}$ m. What th
 
 **What it doesn't show:** that there are voxels; what in a corner makes the minus, which stays question 154; why there is a light charge at all.
 
-**What would sink it:** a light end with one speed that keeps apart and has anything but half a unit, in a vacuum without a hand; or a half unit that shares and lets new voxels in unnoticed.
+**What would sink it:** a light single end with one speed that keeps apart, lets new voxels in unnoticed and has anything but half a unit (a label aside), in a vacuum without a hand; or a half unit that shares and lets new voxels in unnoticed. *A single end:* the Omega minus has one and a half units, keeps apart and is light beside a pair, but it is three quarks.
 
 ## 7. Not new, with sources
 
@@ -128,3 +128,12 @@ One corner of Kelvin's foam, one kind, free ends, $3.5\times10^{-29}$ m. What th
 - A blind check by "Audit branch results independently", asked for today.
 - *If it stands,* the electron's page can put in one of its two rows and let the other follow.
 - Question 154 stays: what in a corner makes the minus. New, as question 157u: does the rule "each half unit on a line flips the count" hold at one corner for an electron and a W at once, so that both sorts come from one gate?
+
+## 9. What the second look changed (14:56Z)
+
+"Document the key vacuum framings" worked the whole note again (14:16Z; `/mnt/project-files/key-framings/one-input-or-two/`, not on this branch). Its numbers for the sorts between, 0.78 to 1.82 pairs on six foams of its own, agree with section 2. *Two sentences were too strong, and both points are that thread's:*
+
+1. **A label of half a unit.** An end with two half units, one that is tied to its motion and one that only rides along, has four states that all run at one speed. It keeps apart and can be light. So "half a unit from light and one speed alone" holds for ends without a label. With one it takes new voxels: the seam then counts a plus and the corner a minus. *The way back is not touched.*
+2. **"No hand" can be milder.** It is enough that a mirror and a swap of plus and minus together change nothing. *Tried by hand:* the mirror turns the sign between the two pulls over, the swap leaves it, so only one pull is allowed. A hand in the steps, which turn an end a little about its way, gives the two states of half a unit two speeds (0.85 and 1.15 for a hand of 0.2), so one speed rules it out. How little of a plain pull there can be beside the other is known from atoms: under $7\times10^{-15}$ GeV, $1.4\times10^{-11}$ of the electron's weight ([Roberts and others 2014](https://arxiv.org/abs/1404.2723)).
+
+*And a remark on the energy:* the 2,350 J a corner here are the 14,100 J of a new voxel with its six corners in section 9MG. It is one bill and not two.
