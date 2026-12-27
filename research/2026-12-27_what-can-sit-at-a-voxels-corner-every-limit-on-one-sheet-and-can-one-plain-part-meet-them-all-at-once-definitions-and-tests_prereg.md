@@ -65,3 +65,25 @@ To be stated: in, stored, out, and who pays, for one corner that comes in and wi
 ## 6. How it will be run
 
 `corners/co_sheet.py`, and `co_twist.py` for the closed nets with a price on lit seams added in the new script. The body on the cross by its turning states up to $j=3$ and higher until nothing changes; pairs up to three at once, tried against two. Lowest levels by Lanczos. Minutes, on four cores. Nothing drawn by lot.
+
+## 7. Added at 14:45Z, after the first runs and before the ones named here
+
+**Seen so far.** Q2808 and Q2809 hold. Q2813 misses: such a line weighs 0.11 (through six-sided walls) to 0.26 pairs. *Q2810 misses by its last clause:* at the working point, where the first half unit is nearly free (5 J), a plain body doesn't run down in one go. It turns by many units at a small twist of the ports and sticks in a high gear, some three and a half units at 45 degrees, with a climb of 0.04 to 0.06 pairs (80 to 100 J) before it. So *my working point was too cheap,* and a price that is too low has to go on the sheet as well.
+
+**My hand sum in section 3 was wrong.** With half a unit at the corner the flicker wins as $\varphi^2$ and not as $\varphi^4$, at a rate $g\approx0.25$ pairs for each square of an angle in radians, all four ports alike. A plain body on its ties carries a small share of half units, $(T/4J)^2$, with $J=\tfrac34B$ the price of the first half unit. So the first step goes downhill, with no hump at all, as long as
+
+$$g\left(\frac{T}{4J}\right)^2>\frac{\kappa}2,\qquad\text{that is}\qquad J<J_*=\frac T4\sqrt{\frac{2g}\kappa}.$$
+
+**Seen as well, with ports that may turn any way** and up to four ends at once, one start by lot each, $T=0.05$, $\kappa=0.005$: a plain body runs down to half a unit for $J=0.07,\ 0.08,\ 0.1$ and 0.11 pairs, sticks at a whole unit for 0.06, and stays plain for 0.125, 0.15 and 0.2. For each unit by itself, four starts: half a unit always ends at the exact rule; a whole unit always ends 0.068 pairs (120 J) above it, and lets go of its own accord only if the first half unit costs more than 0.082 pairs (145 J).
+
+**One more thing seen, and it is a warning.** The cross has no closed ring. On the net of four ports with four corners a lone corner of the right sort among three plain ones lies 0.51 pairs *higher* than none; with the three others of the right sort the fourth wins 1.08.
+
+**New working point:** $J=0.10$ (177 J), all else as before. **Lines, fixed now:**
+
+- **Q2814, it decides.** At the new working point, with up to six ends at once, three new starts with every port turned by 2 degrees about an axis by lot: the body runs down to half a unit each time. At the end it is home only after two turns to at least 97 in 100, every two ports stand at least 170 degrees apart, and on the way the level is never more than 0.002 pairs (3.5 J) above one reached before.
+- **Q2815.** The first step from a plain body turns from downhill to uphill within 15 in 100 of $J_*$, for nine pairs of $T$ (0.03, 0.1, 0.3) and $\kappa$ (0.002, 0.01, 0.03).
+- **Q2816.** The gear that is one too high: with $J=0.05$ at least six of eight new starts end at a whole unit, with $J=0.08$ all eight at half a unit.
+- **Q2817, it decides.** A new corner among old ones: on the net of four ports and on the four corners, one kind in full, one corner with half a unit whose ports turn by $\varphi$ about their seams, all the others of the right sort. The level falls all the way from 0 to 120 degrees on both, and on the net of four ports at small angles at least as fast as on the cross.
+- **Q2818.** A corner among plain ones: on the net of four ports one corner alone climbs from the first step, while all four together fall all the way.
+
+**What Q2817 and Q2818 are for.** If both hold, a plain body will do for a voxel that comes into a vacuum which is wound up already, and not for a vacuum that starts with plain corners everywhere.
