@@ -1,0 +1,68 @@
+AGES: today 13.80 billion years; as old as the Sun is redshift 0.417; younger than the Sun 64.9 % of the voxels between the galaxies; since redshift 0.5 (5.21 billion years ago) 70.4 %
+
+NEW BESIDE OLD (Q2761), with the early sky
+  None         one number: a new voxel costs 0.944 to 1.108 of what one holds (2 sigma); two numbers (7.9, 2.33 sigma): now 0.451, at redshift 1 1.263, alike at 0.51, the level peaks 5.3 billion years ago; a new one cost most at redshift 0.92, 7.6 billion years ago, 1.55 of what one holds today
+  Pantheon+    one number: a new voxel costs 0.919 to 1.018 of what one holds (2 sigma); two numbers (10.1, 2.73 sigma): now 0.828, at redshift 1 1.119, alike at 0.42, the level peaks 4.6 billion years ago; a new one cost most at redshift 0.85, 7.3 billion years ago, 1.15 of what one holds today
+  Union3.1     one number: a new voxel costs 0.926 to 1.044 of what one holds (2 sigma); two numbers (9.9, 2.70 sigma): now 0.756, at redshift 1 1.162, alike at 0.43, the level peaks 4.7 billion years ago; a new one cost most at redshift 0.85, 7.3 billion years ago, 1.21 of what one holds today
+  DES-Dovekie  one number: a new voxel costs 0.926 to 1.017 of what one holds (2 sigma); two numbers (10.7, 2.83 sigma): now 0.821, at redshift 1 1.139, alike at 0.39, the level peaks 4.4 billion years ago; a new one cost most at redshift 0.81, 7.1 billion years ago, 1.15 of what one holds today
+  two numbers without the early sky: None 1.66 sigma, Pantheon+ 2.19 sigma, Union3.1 2.06 sigma, DES-Dovekie 2.21 sigma
+  first-told sets: Pantheon+ 2022 2.27 / 1.72, Union3 2023 3.27 / 2.72, DES 2024 3.83 / 3.26
+  dates of the best 'young unlike old': Pantheon+ z 0.416 = 4.56 billion years ago, ratio 0.87, Union3.1 z 0.127 = 1.69 billion years ago, ratio 0.66, DES-Dovekie z 0.067 = 0.92 billion years ago, ratio 0.56
+
+BEHIND THE TWO NUMBERS (a make lives if it is within 4 for two of the three sets)
+  late   Pantheon+  9.75  Union3.1  9.92  DES-Dovekie 10.38
+  inner  Pantheon+ 10.12  Union3.1  9.92  DES-Dovekie 10.73
+  leak   Pantheon+  6.76  Union3.1  8.73  DES-Dovekie  7.67
+  swing  Pantheon+  5.68  Union3.1  7.80  DES-Dovekie  6.63
+  young  Pantheon+  4.13  Union3.1  3.66  DES-Dovekie  2.80   LIVES by the letter
+  fed    Pantheon+  6.96  Union3.1  6.06  DES-Dovekie  7.66
+  added after, any history that only falls: Pantheon+  3.26  Union3.1  3.20  DES-Dovekie  2.37
+  added after, matter fills an empty vacuum that leaks: Pantheon+ -1.41  Union3.1  0.16  DES-Dovekie -0.33
+  the rise alone, as the root of what the swing or the leak lacks: Pantheon+ 2.38, Union3.1 2.79, DES-Dovekie 2.57; against the best history that only falls: 1.81, 1.79, 1.54
+
+RARE MEANS SHARP (Q2766): once in 1e54 beats is a steepness of 124; the level since redshift 0.5 moves by 0.22 % (coming in late) or 0.38 % (old ones that slip)
+  a swing of the whole vacuum: Pantheon+ beat 1.06e-33 eV (1 sigma 7.67e-34 to 1.30e-33, at most 1.50e-33 at 2 sigma), 54.7 powers of ten under a voxel's 5.64e+21 eV
+  a swing of the whole vacuum: Union3.1 beat 1.02e-33 eV (1 sigma 5.68e-34 to 1.34e-33, at most 1.61e-33 at 2 sigma), 54.7 powers of ten under a voxel's 5.64e+21 eV
+  a swing of the whole vacuum: DES-Dovekie beat 1.01e-33 eV (1 sigma 7.15e-34 to 1.24e-33, at most 1.44e-33 at 2 sigma), 54.7 powers of ten under a voxel's 5.64e+21 eV
+  check, a slow swing: 1 + w today over (m/H0)^2 = 0.1436 stepped, 0.1436 by the closed formula
+
+IF THE VOXELS' SIZE CARRIED IT (Q2767)
+  Pantheon+    size up by 2.1 to 2.8 % since redshift 0.5; gravity's strength too fast by 331 to 442 times (mean pace), 739 to 986 (today's pace); 1/137 by 7.2e+04 to 9.7e+04 (mean), 1.6e+05 to 2.2e+05 (today)
+  Union3.1     size up by 3.1 to 4.1 % since redshift 0.5; gravity's strength too fast by 484 to 645 times (mean pace), 1051 to 1402 (today's pace); 1/137 by 1.1e+05 to 1.4e+05 (mean), 2.3e+05 to 3.1e+05 (today)
+  DES-Dovekie  size up by 2.0 to 2.7 % since redshift 0.5; gravity's strength too fast by 319 to 425 times (mean pace), 770 to 1027 (today's pace); 1/137 by 7.0e+04 to 9.3e+04 (mean), 1.7e+05 to 2.2e+05 (today)
+  light's noise holds 2.38e+89 J/m^3, the level is 2.2e-99 of it; if the level is what is left of it, 10 per cent of the level are 1 part in 2e+100 in size
+
+NOT AT REST YET (Q2768)
+  None         leak time without end, at least 37 billion years at 2 sigma; no level at all 7774 worse
+  Pantheon+    leak time 67, at least 31 billion years at 2 sigma; no level at all 8440 worse
+  Union3.1     leak time 89, at least 30 billion years at 2 sigma; no level at all 8116 worse
+  DES-Dovekie  leak time 75, at least 34 billion years at 2 sigma; no level at all 8697 worse
+
+ENERGY per cubic meter of today's room since redshift 0.5, in 1e-10 J (Q2771)
+  steady                             there before 1.556 + the pull 3.694 + matter 0.000 = stored 5.250 (of it heat 0.000); gap +0.0000
+  two numbers, Pantheon+             there before 1.690 + the pull 3.560 + matter 0.000 = stored 5.250 (of it heat 0.000); gap +0.0000
+  two numbers, Union3.1              there before 1.756 + the pull 3.494 + matter 0.000 = stored 5.250 (of it heat 0.000); gap +0.0000
+  two numbers, DES-Dovekie           there before 1.685 + the pull 3.565 + matter 0.000 = stored 5.250 (of it heat 0.000); gap +0.0000
+  leak, Pantheon+                    there before 1.649 + the pull 3.601 + matter 0.000 = stored 5.250 (of it heat 0.298); gap -0.0000
+      heat 5.7 % of the level, 713 times the oldest light
+  swing, Pantheon+                   there before 1.667 + the pull 3.583 + matter 0.000 = stored 5.250 (of it heat 0.000); gap -0.0000
+  matter feeds, Pantheon+            there before 1.555 + the pull 3.694 + matter 0.002 = stored 5.250 (of it heat 0.000); gap -0.0000
+      1.6 % of that matter's energy since the oldest light; swing: 4.0 % of the level is motion today
+  leak, Union3.1                     there before 1.625 + the pull 3.625 + matter 0.000 = stored 5.250 (of it heat 0.224); gap -0.0000
+      heat 4.3 % of the level, 537 times the oldest light
+  swing, Union3.1                    there before 1.658 + the pull 3.592 + matter 0.000 = stored 5.250 (of it heat 0.000); gap -0.0000
+  matter feeds, Union3.1             there before 1.554 + the pull 3.694 + matter 0.002 = stored 5.250 (of it heat 0.000); gap -0.0000
+      1.8 % of that matter's energy since the oldest light; swing: 3.7 % of the level is motion today
+  leak, DES-Dovekie                  there before 1.638 + the pull 3.612 + matter 0.000 = stored 5.250 (of it heat 0.264); gap -0.0000
+      heat 5.0 % of the level, 632 times the oldest light
+  swing, DES-Dovekie                 there before 1.655 + the pull 3.595 + matter 0.000 = stored 5.250 (of it heat 0.000); gap -0.0000
+  matter feeds, DES-Dovekie          there before 1.555 + the pull 3.694 + matter 0.002 = stored 5.250 (of it heat 0.000); gap -0.0000
+      1.6 % of that matter's energy since the oldest light; swing: 3.6 % of the level is motion today
+  added after, matter fills an empty vacuum that leaks, Pantheon+, since redshift 0.5: there before 1.801 + the pull 3.397 + matter 0.053 = stored 5.250 (of it heat 0.846, 2028 times the oldest light); gap -0.0000
+  added after, matter fills an empty vacuum that leaks, Pantheon+, since it began: there before 0.000 + the pull 5.021 + matter 0.229 = stored 5.250 (of it heat 0.846, 2028 times the oldest light); gap -0.0000
+  added after, matter fills an empty vacuum that leaks, Union3.1, since redshift 0.5: there before 1.849 + the pull 3.337 + matter 0.064 = stored 5.250 (of it heat 1.003, 2404 times the oldest light); gap -0.0000
+  added after, matter fills an empty vacuum that leaks, Union3.1, since it began: there before 0.000 + the pull 4.977 + matter 0.273 = stored 5.250 (of it heat 1.003, 2404 times the oldest light); gap -0.0000
+  added after, matter fills an empty vacuum that leaks, DES-Dovekie, since redshift 0.5: there before 1.785 + the pull 3.413 + matter 0.052 = stored 5.250 (of it heat 0.801, 1918 times the oldest light); gap -0.0000
+  added after, matter fills an empty vacuum that leaks, DES-Dovekie, since it began: there before 0.000 + the pull 5.023 + matter 0.227 = stored 5.250 (of it heat 0.801, 1918 times the oldest light); gap -0.0000
+  'matter feeds' at one share for all times has the level under nought before redshift 13.5 (None), 14.4 (Pantheon+), 13.9 (Union3.1), 14.5 (DES-Dovekie)
+  the oldest light holds 4.17e-14 J/m^3; light's noise in the voxels that came in since redshift 0.5: 1.7e+89 J for each cubic meter at the old ceiling, unpaid

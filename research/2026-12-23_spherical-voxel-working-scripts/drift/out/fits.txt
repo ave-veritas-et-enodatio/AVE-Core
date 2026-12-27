@@ -1,0 +1,99 @@
+
+== no supernovae, with the early sky: 16 numbers, steady 15.01, h 0.6839, matter 0.3003  (24 s)
+   one number  w -1.026 +- 0.041  gain 0.46
+   two numbers w0 -0.451 +- 0.238  wa -1.62 +- 0.69  gain 7.86; peak 37.3 % at z 0.51, z 0.5 1.372, z 1 1.223, z 1.5 0.969 (+- 12 %), z 2 0.745; new over old now 0.451, z 1 1.263
+   late   dial -0.1298  1 sigma [-0.2682, -0.0035]  2 sigma [-0.4206, 0.1119]  gain 1.06  z 0.5 0.9669  ten per cent: dial 0.320, worse by 15.4
+   inner  dial -0.1128  1 sigma [-0.1804, -0.0445]  2 sigma [-0.2475, 0.0244]  gain 2.71  z 0.5 0.9666  ten per cent: dial 0.289, worse by 30.1
+   leak   dial 0.0000  1 sigma [none, 0.1688]  2 sigma [none, 0.3917]  gain 0.00  z 0.5 1.0000
+   swing  dial 0.0000  1 sigma [none, 0.6047]  2 sigma [none, 1.2399]  gain 0.00  z 0.5 1.0000
+   fed    dial 0.0028  1 sigma [0.0015, 0.0041]  2 sigma [0.0002, 0.0054]  gain 4.59  z 0.5 0.9992
+   young  since z 2.218, ratio 1.510, gain 2.40, z 0.5 0.9757; gain (ratio) by date 0.02:0.5(-15.12) 0.04:0.5(-4.22) 0.05:0.5(-2.57) 0.06:0.5(-1.61) 0.07:0.5(-1.00) 0.08:0.5(-0.59) 0.10:0.5(-0.08) 0.12:0.5(0.20) 0.14:0.5(0.39) 0.17:0.5(0.55) 0.20:0.5(0.66) 0.25:0.5(0.76) 0.30:0.5(0.82) 0.35:0.4(0.88) 0.40:0.4(0.90) 0.45:0.4(0.92) 0.50:0.4(0.92) 0.60:0.3(0.95) 0.70:0.1(0.96) 0.80:0.0(1.00) 1.00:0.4(1.07) 1.30:1.2(1.15) 1.70:2.0(1.30) 2.30:2.4(1.54)
+   no level: flat 7774 worse, curved 7221 worse
+
+== Pantheon+, with the early sky: 1606 numbers, steady 1424.51, h 0.6825, matter 0.3021  (22 s)
+   one number  w -0.968 +- 0.025  gain 1.75
+   two numbers w0 -0.828 +- 0.057  wa -0.58 +- 0.23  gain 10.12; peak 8.8 % at z 0.42, z 0.5 1.086, z 1 1.020, z 1.5 0.923 (+- 11 %), z 2 0.829; new over old now 0.828, z 1 1.119
+   late   dial 0.0557  1 sigma [-0.0372, 0.1429]  2 sigma [-0.1363, 0.2249]  gain 0.37  z 0.5 1.0154  ten per cent: dial 0.320, worse by 10.2
+   inner  dial -0.0293  1 sigma [-0.0922, 0.0338]  2 sigma [-0.1551, 0.0970]  gain 0.22  z 0.5 0.9910  ten per cent: dial 0.289, worse by 25.0
+   leak   dial 0.2151  1 sigma [0.0966, 0.3365]  2 sigma [none, 0.4611]  gain 3.36  z 0.5 1.0600
+   swing  dial 0.5521  1 sigma [0.2865, 0.8241]  2 sigma [0.0272, 1.1029]  gain 4.44  z 0.5 1.0715
+   fed    dial 0.0023  1 sigma [0.0010, 0.0036]  2 sigma [-0.0003, 0.0049]  gain 3.16  z 0.5 0.9994
+   young  since z 0.416, ratio 0.866, gain 5.98, z 0.5 1.0954; gain (ratio) by date 0.02:4.7(-0.60) 0.04:4.2(0.48) 0.05:4.4(0.60) 0.06:4.4(0.67) 0.07:4.5(0.72) 0.08:4.6(0.75) 0.10:4.9(0.79) 0.12:5.0(0.82) 0.14:5.1(0.83) 0.17:5.1(0.85) 0.20:5.1(0.86) 0.25:5.2(0.87) 0.30:5.6(0.87) 0.35:5.9(0.87) 0.40:6.0(0.87) 0.45:6.0(0.86) 0.50:5.8(0.86) 0.60:4.9(0.87) 0.70:3.9(0.88) 0.80:2.4(0.90) 1.00:0.7(0.93) 1.30:0.0(0.98) 1.70:0.1(1.05) 2.30:0.5(1.18)
+   no level: flat 8440 worse, curved 7845 worse
+   630 of 1590 nearer than z 0.1 with a brightness of their own: gain 6.86 (left out 8.03), offset 0.0204 +- 0.0105 mag with a steady level, -0.0117 with two numbers; worth 3.72; young unlike old then gains 2.53 (since z 0.46, ratio 0.89)
+
+== Union3.1, with the early sky: 38 numbers, steady 45.69, h 0.6832, matter 0.3012  (20 s)
+   one number  w -0.985 +- 0.030  gain 0.28
+   two numbers w0 -0.756 +- 0.084  wa -0.81 +- 0.30  gain 9.92; peak 13.1 % at z 0.43, z 0.5 1.129, z 1 1.037, z 1.5 0.905 (+- 11 %), z 2 0.780; new over old now 0.756, z 1 1.162
+   late   dial -0.0140  1 sigma [-0.1224, 0.0869]  2 sigma [-0.2393, 0.1809]  gain 0.02  z 0.5 0.9963  ten per cent: dial 0.320, worse by 13.1
+   inner  dial -0.0683  1 sigma [-0.1332, -0.0029]  2 sigma [-0.1979, 0.0628]  gain 1.09  z 0.5 0.9794  ten per cent: dial 0.289, worse by 28.0
+   leak   dial 0.1609  1 sigma [0.0130, 0.3130]  2 sigma [none, 0.4694]  gain 1.19  z 0.5 1.0449
+   swing  dial 0.5101  1 sigma [0.1569, 0.8754]  2 sigma [none, 1.2533]  gain 2.12  z 0.5 1.0661
+   fed    dial 0.0026  1 sigma [0.0013, 0.0038]  2 sigma [-0.0000, 0.0051]  gain 3.85  z 0.5 0.9993
+   young  since z 0.127, ratio 0.661, gain 6.26, z 0.5 1.1142; gain (ratio) by date 0.02:4.6(-4.73) 0.04:4.6(-0.59) 0.05:4.6(-0.05) 0.06:4.8(0.22) 0.07:5.0(0.37) 0.08:5.3(0.46) 0.10:5.9(0.57) 0.12:6.2(0.64) 0.14:6.2(0.69) 0.17:5.8(0.75) 0.20:5.3(0.78) 0.25:4.2(0.83) 0.30:3.3(0.86) 0.35:2.8(0.88) 0.40:2.6(0.88) 0.45:2.5(0.89) 0.50:2.4(0.89) 0.60:2.0(0.90) 0.70:1.5(0.91) 0.80:0.6(0.94) 1.00:0.0(0.99) 1.30:0.2(1.05) 1.70:0.7(1.15) 2.30:1.3(1.33)
+   no level: flat 8116 worse, curved 7540 worse
+   1 of 22 nearer than z 0.1 with a brightness of their own: gain 9.02 (left out 9.02), offset 0.0213 +- 0.0215 mag with a steady level, -0.0069 with two numbers; worth 0.98; young unlike old then gains 6.24 (since z 0.10, ratio 0.36)
+
+== DES-Dovekie, with the early sky: 1836 numbers, steady 1650.18, h 0.6825, matter 0.3022  (19 s)
+   one number  w -0.972 +- 0.023  gain 1.62
+   two numbers w0 -0.821 +- 0.058  wa -0.64 +- 0.24  gain 10.73; peak 8.7 % at z 0.39, z 0.5 1.083, z 1 1.003, z 1.5 0.894 (+- 11 %), z 2 0.791; new over old now 0.821, z 1 1.139
+   late   dial 0.0516  1 sigma [-0.0359, 0.1341]  2 sigma [-0.1287, 0.2121]  gain 0.36  z 0.5 1.0143  ten per cent: dial 0.321, worse by 11.8
+   inner  dial -0.0253  1 sigma [-0.0860, 0.0354]  2 sigma [-0.1466, 0.0961]  gain 0.17  z 0.5 0.9922  ten per cent: dial 0.289, worse by 26.7
+   leak   dial 0.1902  1 sigma [0.0806, 0.3023]  2 sigma [none, 0.4170]  gain 3.06  z 0.5 1.0530
+   swing  dial 0.4953  1 sigma [0.2483, 0.7477]  2 sigma [0.0064, 1.0056]  gain 4.11  z 0.5 1.0641
+   fed    dial 0.0023  1 sigma [0.0010, 0.0035]  2 sigma [-0.0003, 0.0048]  gain 3.07  z 0.5 0.9994
+   young  since z 0.067, ratio 0.560, gain 7.93, z 0.5 1.0839; gain (ratio) by date 0.02:6.6(-1.86) 0.04:7.3(0.15) 0.05:7.7(0.37) 0.06:7.9(0.50) 0.07:7.9(0.58) 0.08:7.9(0.64) 0.10:7.6(0.72) 0.12:7.4(0.76) 0.14:7.1(0.80) 0.17:6.7(0.83) 0.20:6.3(0.85) 0.25:5.7(0.87) 0.30:5.2(0.88) 0.35:4.8(0.89) 0.40:4.4(0.90) 0.45:4.1(0.90) 0.50:4.0(0.90) 0.60:3.4(0.90) 0.70:3.0(0.90) 0.80:2.0(0.91) 1.00:0.7(0.94) 1.30:0.0(0.98) 1.70:0.1(1.04) 2.30:0.4(1.16)
+   no level: flat 8697 worse, curved 8085 worse
+   201 of 1820 nearer than z 0.1 with a brightness of their own: gain 2.98 (left out 2.74), offset 0.0349 +- 0.0120 mag with a steady level, 0.0159 with two numbers; worth 8.28; young unlike old then gains 2.12 (since z 2.32, ratio 1.47)
+
+== Pantheon+ 2022, with the early sky: 1606 numbers, steady 1420.84, h 0.6828, matter 0.3017  (5 s)
+   one number  w -0.977 +- 0.025  gain 0.88
+   two numbers w0 -0.854 +- 0.057  wa -0.52 +- 0.23  gain 7.52; peak 7.2 % at z 0.40, z 0.5 1.069, z 1 1.005, z 1.5 0.916 (+- 10 %), z 2 0.829; new over old now 0.854, z 1 1.112
+   fed    dial 0.0024  1 sigma [0.0011, 0.0037]  2 sigma [-0.0002, 0.0049]  gain 3.43  z 0.5 0.9993
+   630 of 1590 nearer than z 0.1 with a brightness of their own: gain 5.27 (left out 6.16), offset 0.0170 +- 0.0105 mag with a steady level, -0.0097 with two numbers; worth 2.57
+
+== Union3 2023, with the early sky: 38 numbers, steady 43.48, h 0.6830, matter 0.3016  (3 s)
+   one number  w -0.973 +- 0.030  gain 0.84
+   two numbers w0 -0.687 +- 0.091  wa -0.99 +- 0.31  gain 13.70; peak 18.3 % at z 0.47, z 0.5 1.182, z 1 1.083, z 1.5 0.928 (+- 11 %), z 2 0.783; new over old now 0.687, z 1 1.180
+   fed    dial 0.0025  1 sigma [0.0012, 0.0038]  2 sigma [-0.0001, 0.0050]  gain 3.58  z 0.5 0.9993
+   1 of 22 nearer than z 0.1 with a brightness of their own: gain 13.95 (left out 13.95), offset 0.0141 +- 0.0231 mag with a steady level, -0.0197 with two numbers; worth 0.37
+
+== DES 2024, with the early sky: 1845 numbers, steady 1664.60, h 0.6818, matter 0.3032  (7 s)
+   one number  w -0.952 +- 0.023  gain 4.46
+   two numbers w0 -0.767 +- 0.059  wa -0.77 +- 0.24  gain 17.95; peak 12.6 % at z 0.43, z 0.5 1.124, z 1 1.039, z 1.5 0.913 (+- 11 %), z 2 0.794; new over old now 0.767, z 1 1.153
+   fed    dial 0.0021  1 sigma [0.0008, 0.0033]  2 sigma [-0.0005, 0.0046]  gain 2.50  z 0.5 0.9994
+   197 of 1829 nearer than z 0.1 with a brightness of their own: gain 4.08 (left out 3.79), offset 0.0447 +- 0.0117 mag with a steady level, 0.0137 with two numbers; worth 14.22
+
+== no supernovae, WITHOUT the early sky: 14 numbers, steady 10.28, h 0.6861, matter 0.2972  (0 s)
+   one number  w -0.911 +- 0.080  gain 1.25
+   two numbers w0 -0.180 +- 0.423  wa -2.71 +- 1.46  gain 4.66; peak 51.7 % at z 0.43, z 0.5 1.508, z 1 1.144, z 1.5 0.727 (+- 31 %), z 2 0.445; new over old now 0.180, z 1 1.536
+
+== Pantheon+, WITHOUT the early sky: 1604 numbers, steady 1419.68, h 0.6870, matter 0.3058  (3 s)
+   one number  w -0.896 +- 0.040  gain 6.61
+   two numbers w0 -0.863 +- 0.063  wa -0.31 +- 0.44  gain 7.14; peak 11.4 % at z 0.79, z 0.5 1.105, z 1 1.111, z 1.5 1.085 (+- 30 %), z 2 1.050; new over old now 0.863, z 1 1.019
+   630 of 1590 nearer than z 0.1 with a brightness of their own: gain 3.77 (left out 4.76), offset 0.0203 +- 0.0105 mag with a steady level, -0.0054 with two numbers; worth 3.45
+
+== Union3.1, WITHOUT the early sky: 36 numbers, steady 41.12, h 0.6866, matter 0.3016  (0 s)
+   one number  w -0.895 +- 0.051  gain 4.36
+   two numbers w0 -0.773 +- 0.103  wa -0.77 +- 0.54  gain 6.45; peak 11.7 % at z 0.41, z 0.5 1.114, z 1 1.023, z 1.5 0.894 (+- 29 %), z 2 0.774; new over old now 0.773, z 1 1.161
+   1 of 22 nearer than z 0.1 with a brightness of their own: gain 5.52 (left out 5.52), offset 0.0213 +- 0.0215 mag with a steady level, -0.0058 with two numbers; worth 0.98
+
+== DES-Dovekie, WITHOUT the early sky: 1834 numbers, steady 1645.32, h 0.6870, matter 0.3058  (0 s)
+   one number  w -0.907 +- 0.038  gain 5.83
+   two numbers w0 -0.843 +- 0.071  wa -0.53 +- 0.46  gain 7.20; peak 8.0 % at z 0.42, z 0.5 1.078, z 1 1.017, z 1.5 0.927 (+- 29 %), z 2 0.839; new over old now 0.843, z 1 1.110
+   201 of 1820 nearer than z 0.1 with a brightness of their own: gain 0.45 (left out 0.64), offset 0.0363 +- 0.0120 mag with a steady level, 0.0306 with two numbers; worth 8.11
+
+== Pantheon+ 2022, WITHOUT the early sky: 1604 numbers, steady 1416.18, h 0.6868, matter 0.3040  (3 s)
+   one number  w -0.913 +- 0.040  gain 4.66
+   two numbers w0 -0.890 +- 0.062  wa -0.21 +- 0.45  gain 4.90; peak 11.0 % at z 1.06, z 0.5 1.091, z 1 1.110, z 1.5 1.104 (+- 31 %), z 2 1.089; new over old now 0.890, z 1 0.997
+   630 of 1590 nearer than z 0.1 with a brightness of their own: gain 2.44 (left out 3.24), offset 0.0172 +- 0.0105 mag with a steady level, -0.0020 with two numbers; worth 2.47
+
+== Union3 2023, WITHOUT the early sky: 36 numbers, steady 38.85, h 0.6868, matter 0.3035  (0 s)
+   one number  w -0.864 +- 0.053  gain 6.72
+   two numbers w0 -0.696 +- 0.112  wa -1.00 +- 0.55  gain 10.07; peak 16.7 % at z 0.43, z 0.5 1.165, z 1 1.052, z 1.5 0.890 (+- 28 %), z 2 0.742; new over old now 0.696, z 1 1.198
+   1 of 22 nearer than z 0.1 with a brightness of their own: gain 10.34 (left out 10.34), offset 0.0138 +- 0.0231 mag with a steady level, -0.0204 with two numbers; worth 0.36
+
+== DES 2024, WITHOUT the early sky: 1843 numbers, steady 1659.02, h 0.6874, matter 0.3101  (5 s)
+   one number  w -0.870 +- 0.039  gain 10.95
+   two numbers w0 -0.782 +- 0.071  wa -0.72 +- 0.45  gain 13.57; peak 11.6 % at z 0.43, z 0.5 1.114, z 1 1.034, z 1.5 0.915 (+- 28 %), z 2 0.802; new over old now 0.782, z 1 1.144
+   197 of 1829 nearer than z 0.1 with a brightness of their own: gain 1.22 (left out 1.20), offset 0.0454 +- 0.0117 mag with a steady level, 0.0261 with two numbers; worth 13.24
