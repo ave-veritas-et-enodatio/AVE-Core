@@ -75,6 +75,7 @@ Q2446 HOLDS: one wall, of the first sort, one kind and two: {'cos': {'0.25 for e
          rings pushed by 0.2, again from noise alone: the lowest level is the same to 8e-09
       ports4 cos 0.5 for each kind: 0.917 0.446
          first pushed by 0.2, again from noise alone: the lowest level is the same to 6e-11
+         rings pushed by 0.1, again from noise alone: the lowest level is the same to 2e-10
       four square 0.25 for each kind: 0.939 0.793
          first pushed by 0.2, again from noise alone: the lowest level is the same to 6e-10
          first pushed by 0.1, again from noise alone: the lowest level is the same to 5e-10
@@ -83,6 +84,7 @@ Q2446 HOLDS: one wall, of the first sort, one kind and two: {'cos': {'0.25 for e
          rings pushed by 0.2, again from noise alone: the lowest level is the same to 7e-11
       ports4 square 0.5 for each kind: 0.928 0.464
          first pushed by 0.2, again from noise alone: the lowest level is the same to 1e-12
+         rings pushed by 0.1, again from noise alone: the lowest level is the same to 1e-10
    checks
 four, 0 more, 102960 by 16 states: -4.10717330, ends that exclude -4.10717330; home after two full turns: [1.0, 1.0, 1.0, 1.0] ; a ring move changes the level by 5.3568122698857946e-08
 four, 2 more, 64064 by 16 states: -1.34624247, ends that exclude -1.34624247; home after two full turns: [1.0, 1.0, 1.0, 1.0] ; a ring move changes the level by 3.829397913430135e-09
