@@ -11,7 +11,13 @@ Usage: co_uneven.py hand                                  the table worked by ha
                                                           free, and the sum goes by the number of the others (after the lines)
        co_uneven.py swap step way mirror                  one seam of the even net of four ports passes an end on this much more strongly, as where two voxels are about to swap
                                                           neighbors: how far does the rival lie above the flip rule at its two corners? (after the lines)
-       co_uneven.py box draw tie way mirror set ...       one skewed Kelvin voxel closed on itself, in full (Q2483). set: signs of its seven walls, all, or best (the flip rule only)
+       co_uneven.py gone step ...                         the same seam in closed nets of four ports: what the flip rule gains, exact, if positrons step the other way at it alone,
+                                                          and that number in a net without end (after the lines)
+       co_uneven.py rooms voxels                          why some corners break the first condition by the triangle, and the angles between a corner's seams (after the lines)
+       co_uneven.py creep kind voxels seed tie            how an electron and a positron run if positrons step the other way at all seams that gain by it; asks for the outputs
+                                                          of signs (after the lines)
+       co_uneven.py box draw tie way mirror set ...       one skewed Kelvin voxel closed on itself, in full (Q2483). set: signs of its seven walls, all, or best (the flip rule only).
+                                                          draw strong100: the even voxel, and one seam passes an end on with a step of 100 (after the lines)
        co_uneven.py ports kind voxels seed tie draw       very many kinds, ports that can give way, and ports held at a third about their own crooked seams (Q2484, Q2485)
        co_uneven.py pack                                  the many parts of rivals, four, along and net put together: what each number of seams adds, for the foam and corner by corner
        co_uneven.py fog voxels boxes                      does a fast electron run as freely with either tie? Test 7's sum, handoff/ho_fog.py (after the lines)
@@ -32,7 +38,7 @@ from scipy.sparse.linalg import eigsh
 sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "handoff"))
 import co_wind                                                                                                # noqa: E402
 import ho_net                                                                                                 # noqa: E402
-from co_common import OUT, save                                                                                    # noqa: E402
+from co_common import OUT, load, save                                                                              # noqa: E402
 from co_settle import Net, kelvin, near                                                                       # noqa: E402
 from co_signs import PORTS, Ends, fourth                                                                             # noqa: E402
 
@@ -119,21 +125,28 @@ def home(piece):
     return min(out)
 
 
-def free(net, s, step, pair, price, mirror=1):
-    """Lowest level of ends that exclude, and the least that one more costs. mirror: a positron's sign, for all seams or for each one."""
+def matrix(net, s, step, pair, price, mirror=1, on=None):
+    """Ends that exclude, as one matrix: electrons up and down at each corner, then positrons as holes. mirror: a positron's sign, for all seams or for each one.
+    on: what a wave gains on its way along each seam."""
     n, (a, b), m = net.n, np.array(net.seams).T, np.arange(2)
+    on = np.ones(len(a)) if on is None else on
     h = np.diag(np.r_[np.repeat(price, 2), -np.repeat(price, 2)]).astype(complex)
     x = (s * pair)[:, None, None] * np.array(net.turn)
     for k in m:
         for f, t in ((0, -s * step), (2 * n, mirror * s * step)):
-            np.add.at(h, (f + 2 * b + k, f + 2 * a + k), t)
-            np.add.at(h, (f + 2 * a + k, f + 2 * b + k), t)
+            np.add.at(h, (f + 2 * b + k, f + 2 * a + k), t * on)
+            np.add.at(h, (f + 2 * a + k, f + 2 * b + k), t * np.conj(on))
         for l in m:
-            for i, j, sign in ((a, b, 1), (b, a, -1)):
-                np.add.at(h, (2 * i + k, 2 * n + 2 * j + l), sign * x[:, k, l])
-                np.add.at(h, (2 * n + 2 * j + l, 2 * i + k), sign * x[:, k, l].conj())
-    w = np.linalg.eigvalsh(h)
-    return float((w[w < 0].sum() + 2 * np.sum(price)) / n), float(np.abs(w).min())
+            for i, j, sign, w in ((a, b, 1, np.conj(on)), (b, a, -1, on)):
+                np.add.at(h, (2 * i + k, 2 * n + 2 * j + l), sign * x[:, k, l] * w)
+                np.add.at(h, (2 * n + 2 * j + l, 2 * i + k), sign * x[:, k, l].conj() * np.conj(w))
+    return h
+
+
+def free(net, s, step, pair, price, mirror=1):
+    """Lowest level of ends that exclude, and the least that one more costs."""
+    w = np.linalg.eigvalsh(matrix(net, s, step, pair, price, mirror))
+    return float((w[w < 0].sum() + 2 * np.sum(price)) / net.n), float(np.abs(w).min())
 
 
 # ---------------------------------------------------------------- by hand
@@ -314,6 +327,24 @@ def swap(strong, way, mirror, most=3):
     return np.cumsum(by, 0), len(pieces), len(own)
 
 
+def one_strong(strong, side):
+    """The same seam in a closed net of four ports, side cells each way: the flip rule's exact level in all, positrons alike, and stepping the other way at that seam."""
+    number = lambda cell, half: 2 * int(np.dot(np.mod(cell, side), (side ** 2, side, 1))) + half
+    seams = [(number(c, 0), number(np.array(c) - s, 1)) for c in itertools.product(range(side), repeat=3) for s in ((0, 0, 0), (1, 0, 0), (0, 1, 0), (0, 0, 1))]
+    net = Net(2 * side ** 3, seams, [d / 3 ** .5 for d in np.array([(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)])] * side ** 3)
+    one, step, price = np.ones(len(seams)), np.full(len(seams), STEP), np.full(net.n, 4 * STEP)
+    step[0], price[list(seams[0])] = strong, 3 * STEP + strong
+    there = one.copy()
+    there[0] = -1
+    return [free(net, one, step, one, price, x)[0] * net.n for x in (one, there)]
+
+
+def wave(net, step, pair, price, length, mirror, k):
+    """What a wave of ends that exclude costs, wave vector k: the electron's lowest and the positron's."""
+    w = np.linalg.eigvalsh(matrix(net, np.ones(len(step)), step, pair, price, mirror, np.exp(1j * (np.array(net.way) * length[:, None]) @ k)))
+    return [float(w[w > -1e-12].min()), float(-w[w < 1e-12].max())]
+
+
 def pack():
     """The parts of rivals, four and net added up. For each foam: what one, two, three (and four) seams add, for the flip rule and each rival, for the whole and corner by corner."""
     parts, out = {}, []
@@ -337,8 +368,8 @@ def pack():
         by = by[:-1] if what == "along" else by                                        # four long seams are not among the pieces
         row = dict(what=what, rivals=rivals, corners=many, pieces=len(rows), by=by.tolist(), **{k: d[k] for k in ("kind", "voxels", "seed", "draw", "tie", "times", "short", "exact") if k in d})
         if what == "rivals":
-            net, _, length = foam(d["kind"], d["voxels"], d["seed"], d["tie"])
-            row.update(share=share.round(6).tolist(), short=[float(min(x for x, c in zip(length, net.seams) if k in c)) for k in range(many)])
+            net, (_, _, price), length = foam(d["kind"], d["voxels"], d["seed"], d["tie"], d["times"])
+            row.update(share=share.round(6).tolist(), prices=np.percentile(price, [25, 50, 75]).tolist(), short=[float(min(x for x, c in zip(length, net.seams) if k in c)) for k in range(many)])
         out.append(row)
         print({k: v for k, v in row.items() if k not in ("by", "share", "short", "rivals")}, "higher by, with up to so many seams:", {f"({w}) {m:+d}": x.round(4).tolist() for (w, m), x in zip(rivals, (np.cumsum(by, 0)[:, 1:] - np.cumsum(by, 0)[:, :1]).T)}, flush=True)
     save("uneven_sums.json", out)
@@ -420,6 +451,40 @@ if __name__ == "__main__":
         rows = dict(step=float(arg[0]), way=arg[1], mirror=int(arg[2]), flip=t[:, 0].tolist(), rival=t[:, 1].tolist(), flip_over_there=t[:, 2].tolist())
         print(f"step {arg[0]} on one seam, ({arg[1]}) positrons {int(arg[2]):+d}: {pieces} pieces of {sorts} sorts; at its corners higher by, with that seam and up to 0, 1, 2, 3 others: {lead.round(4).tolist()}, "
               f"half-way {lead[-2:].mean():+.4f}; and over the flip rule whose positrons step the other way at that seam alone, half-way {free_there[-2:].mean():+.4f}", flush=True)
+    elif what == "gone":
+        for x in map(float, arg):
+            over = {side: float(np.diff(one_strong(x, side))[0]) for side in (5, 6, 7)}
+            a, b = 1 / 6 ** 3, 1 / 7 ** 3                                              # what a closed net adds falls as one over its room
+            rows.append(dict(step=x, over=over, endless=(over[7] * a - over[6] * b) / (a - b)))
+            print(f"step {x:g} on one seam: positrons the other way there cost, in all, { {k: round(v, 4) for k, v in over.items()} } pairs in closed nets of so many cells each way, {rows[-1]['endless']:+.4f} in one without end", flush=True)
+    elif what == "rooms":
+        f = ho_net.foam("evened", int(arg[0]), 7)
+        net, (step, pair, price), length = foam("evened", int(arg[0]), 7, "area")
+        (a, b), n, room = np.array(net.seams).T, np.array(net.way), np.array(f["room"])
+        P, R, _, _ = table(net, step, pair)
+        bad, out, least, own = 2 * P > R, {}, np.full(net.n, np.inf), np.zeros(net.n)
+        np.minimum.at(least, a, room[b]), np.minimum.at(least, b, room[a])
+        np.add.at(own, a, pair), np.add.at(own, b, pair)
+        for word, x in (("areas", f["w"]), ("pulls", pair)):
+            out[word] = np.zeros((net.n, 3))
+            np.add.at(out[word], a, x[:, None] * n), np.add.at(out[word], b, -x[:, None] * n)
+        miss = np.linalg.norm(out["pulls"], axis=1) / own
+        at = [[] for _ in range(net.n)]
+        for e, (i, j) in enumerate(net.seams):
+            at[i].append(n[e]), at[j].append(-n[e])
+        angle = np.concatenate([np.degrees(np.arccos(np.clip((np.array(x) @ np.array(x).T)[np.triu_indices(4, 1)], -1, 1))) for x in at])
+        rows = dict(corners=net.n, break_A=int(bad.sum()), areas=float(np.abs(out["areas"]).max()), miss=float(np.median(miss)), miss_A=float(np.median(miss[bad])), room=float(np.median(room / least)), room_A=float(np.median((room / least)[bad])),
+                    angle=np.percentile(angle, [1, 5, 50, 95, 99]).tolist())
+        print(rows, flush=True)
+    elif what == "creep":
+        net, (step, pair, price), length = foam(arg[0], int(arg[1]), int(arg[2]), arg[3])
+        turned, way = load(f"uneven_signs_{'_'.join(arg)}.json")["turned"], np.array([.36, .48, .8])
+        over = np.ones(len(length))
+        over[turned] = -1
+        rows = dict(kind=arg[0], voxels=int(arg[1]), seed=int(arg[2]), tie=arg[3], turned=len(turned), k=[1e-6, .05, .1, .2, .4])
+        for word, m in (("alike", 1.), ("over", over)):
+            rows[word] = [wave(net, step, pair, price, length, m, k * way) for k in rows["k"]]
+            print(f"{' '.join(arg)}, positrons {word}" + (f" at {len(turned)} seams" if word == "over" else ""), ": k, electron, positron", [(k, *np.round(x, 5).tolist()) for k, x in zip(rows["k"], rows[word])], flush=True)
     elif what == "net":
         draw, tie, rival, part, of = int(arg[0]), arg[1], (arg[2], int(arg[3])), int(arg[4]), int(arg[5])
         net, (step, pair, price), length = endless(draw, tie)
@@ -427,12 +492,19 @@ if __name__ == "__main__":
         rows = dict(draw=draw, tie=tie, rival=rival, rows=all_levels(net, step, pair, price, part, of, [rival], (1, 2, 3, 4), pieces))
         print(f"{' '.join(arg)}: {len(rows['rows'])} of {len(pieces)} pieces done", flush=True)
     elif what == "box":
-        draw, tie, way, mirror, sets = int(arg[0]), arg[1], arg[2], int(arg[3]), arg[4:]
-        net, (step, pair, price), length = skewed(draw, tie)
+        draw, tie, way, mirror, sets = arg[0], arg[1], arg[2], int(arg[3]), arg[4:]
+        strong, draw = float(draw[6:]) if draw[:6] == "strong" else None, draw if draw[:6] == "strong" else int(draw)
+        net, (step, pair, price), length = skewed(0 if strong else draw, tie)
+        if strong:                                                                     # the even voxel, and one seam hands an end on so much more strongly
+            step[0], price[list(net.seams[0])] = strong, 3 * STEP + strong
+            there = min(free(net, np.array(s, float), step, pair, price, np.r_[-1., np.ones(len(step) - 1)])[0] for v in net.sorted(1).values() for s in v)
         flip = {k: min(free(net, np.array(s, float), step, pair, price)[0] for s in v) for k, v in net.sorted(1).items()}
         low = min(flip, key=flip.get)
         print(f"draw {draw}, tie by {tie}: seams {np.round(length, 3).tolist()}, pulls {np.round(pair, 3).tolist()}, steps {np.round(step, 3).tolist()}, prices {np.round(price, 3).tolist()}; flip rule lowest with walls {low}: {flip[low]:.5f}", flush=True)
         rows = dict(draw=draw, tie=tie, way=way, mirror=mirror, length=length.tolist(), pair=pair.tolist(), step=step.tolist(), price=price.tolist(), flip=flip, rows=[])
+        if strong:
+            rows["there"] = there
+            print(f"with positrons the other way at that seam alone the flip rule lies at {there:.5f}, {there - flip[low]:+.5f}", flush=True)
         if sets != ["best"]:
             t, by = Ends(net, way), net.sorted(1j if way[0] == "+" else 1)
             t.close = 1e-2                                                             # a level is off by the square of that
