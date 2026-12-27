@@ -52,4 +52,11 @@ for k, (au, d) in rho.items():
 # ---- Q2535, Q2536
 say(out, 'Q2535 cost plus pull is nought at rest with a free number; if the level itself were what is left, a mass would pack voxels closer by sag times %.1e over S' % (lev / N))
 say(out, 'Q2536 a new voxel: in %.2e J; stored %.0f J of noise, %.0f J in the grip; out 0' % (lev, N, -N))
+# ---- added after, on Grant's two answers of 05:48Z (gravity reads only changes from the resting level; new voxels can form): what a flow in at the horizon could pay
+H = 67.4e3 / 3.0856776e22; c = 299792458.; top = c ** 5 / 6.6743e-11; room = 4 * np.pi * c ** 3 / H ** 2; NL = KEL['F'].lightw(hd.grid(10, KEL['F'].L), tol=1e-10) / 2 * BEAT
+say(out, 'added after: new room, out to where space runs off at light\'s pace, %.2e m^3/s; at the measured level %.2e W, %.2f times c^5/G (%.2e W); with light\'s noise of %.0f J in each new voxel and nothing given back %.1e W, %.1e times c^5/G' % (room, room * LEVEL, room * LEVEL / top, top, NL, room * NL / v, room * NL / v / top))
+F = KEL['F']; r = np.random.default_rng(301); X = r.uniform(0, 1, (3, 4)); w = []
+for e in (0., 1., -3.):                                                          # so much for each room, whatever the law: the level moves, the difference between two foams in the same room does not
+    E = lambda V: N0 * (-1 + (V - 1) / 3 + 5 * (V - 1) ** 2 + e * V).sum(); w.append((E(np.ones(4)) / 4, E(4 * X[0] / X[0].sum()) - E(np.ones(4))))
+say(out, '      favorite size 10 N with e N more for each room, e = 0, 1, -3: law at rest %s beats a voxel; four uneven voxels in the same room cost %s beats more' % (' '.join('%+.2f' % a for a, _ in w), ' '.join('%.6f' % b for _, b in w)))
 keep(out, 'wl_sums.txt')
