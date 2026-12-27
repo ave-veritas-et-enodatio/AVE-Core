@@ -1,6 +1,7 @@
 """Puts the stored numbers of all runs side by side, one block for each line of the test notes, and says which lines hold.
 Without a word: section 9CW as first written. co_table.py more: the smallest whole foam, and questions 156 to 159 and 157b to 157f with the flip rule
 (section 9CX). co_table.py click: questions 157g and 157h, how exact a corner's click has to be and what two ends do at one corner (section 9CY).
+co_table.py twist: question 157i, first part, what a corner may cost that is wound up by a full turn (section 9CZ).
 A line that is judged on less than its test note asks for says UNDECIDED and what is missing."""
 import collections
 import glob
@@ -602,10 +603,57 @@ def click():
         print("   ", *k, {f"{x:g}": (round(q["level"], 4), None if q["kept"] is None else round(q["kept"], 2), round(q["next"], 3)) for x, q in sorted(r.items())}, "(level, kept, next)")
 
 
+def twist():
+    """What may a corner cost that is wound up by a full turn? (question 157i, Q2440 to Q2446, and what was added after)"""
+    rows = {(r["what"], r["law"], r["net"], r["kinds"], r["cost"]): r for pattern in ("cost", "trade", "kinds") for _, d in gather(f"twist_{pattern}_*.json") for r in d}
+    laws = "cos", "square"
+    share = lambda law, net, T, what="cost", many=1: min(rows[what, law, net, many, T]["two"])
+    side = lambda law, T: np.array([t[3:] for t in rows["trade", law, "four", 1, T]["trades"]]).T
+    both = lambda f: {law: f(law) for law in laws}
+    x = both(lambda law: {T: round(share(law, "four", T), 3) for T in (.25, .5)})
+    verdict("Q2440", min(v for r in x.values() for v in r.values()) >= .9, "it decides: four corners, home only after two full turns, by what one full turn costs (pairs):", x)
+    x = both(lambda law: {T: round(share(law, "four", T), 3) for T in (1., 8.)})
+    verdict("Q2441", all(r[1.] >= .75 > r[8.] for r in x.values()), x)
+    costs = .25, .5, 1., 2., 4., 8.
+    verdict("Q2442", all((side(law, T)[1] < 0).all() for law in laws for T in costs), "it decides: two that trade, the ways round that count a minus, of 24; the largest; one alone:",
+            both(lambda law: {T: (int((side(law, T)[1] < 0).sum()), round(float(side(law, T)[1].max()), 4), round(float(side(law, T)[0].min()), 4)) for T in costs}))
+    x = both(lambda law: {T: (round(float(side(law, T)[1].mean()), 3), round(min(rows["trade", law, "four", 1, T]["rings"]), 3)) for T in (.25, .5)})
+    verdict("Q2443", all(-r[.25][0] >= .9 and r[.25][1] >= .85 and -r[.5][0] >= .8 and r[.5][1] >= .6 for r in x.values()), "two that trade, the mean, and the ring:", x)
+    x = both(lambda law: [round(share(law, "ports4", T), 4) for T in (.25, 1., 4.)])
+    verdict("Q2444", all(r[0] >= .9 and r[0] > r[1] > r[2] > .5 for r in x.values()), "net of four ports, a full turn at 0.25, 1 and 4:", x)
+    wrong = {name: dict(rings=d["rings"], corners={(k, sorts): E for k, sorts, E in d["corners"]}) for f, d in gather("twist_wrong_*.json") for name in [f.split("_")[-1].removesuffix(".json")]}
+    n = {"wall": 3, "four": 4, "ports4": 4}
+    most = lambda net: (max(E for (k, _), E in wrong[net]["corners"].items() if k == n[net]) - wrong[net]["corners"][0, (1 << n[net]) - 1]) / n[net]
+    good = [(1 - share(law, net, T), T / 2 / most(net), law, net, T) for w, law, net, many, T in rows if w == "cost" and law in laws and T / 2 / most(net) < 1]
+    verdict("Q2445", all(p < q for p, q, *_ in good), "it can hardly fail: of the first sort, and the most by hand:", [(law, net, T, round(p, 3), round(q, 2)) for p, q, law, net, T in sorted(good, key=lambda r: r[2:])])
+    x = both(lambda law: {f"{T:g} for each kind": [round(1 - share(law, "wall", T * many, "kinds", many), 3) for many in (1, 2)] for T in (.25, .5)})
+    verdict("Q2446", all(b <= 1.1 * a for r in x.values() for a, b in [r["0.5 for each kind"]]), "one wall, of the first sort, one kind and two:", x)
+    print("   by the cost of a full turn: level a corner; home only after two; ring definite (last the ring of four); what sits in wound-up corners, a corner")
+    for (w, law, net, many, T), r in sorted(rows.items()):
+        print(f"      {w} {net} {law} {many} {T:g}: {r['level']:.5f}; {min(r['two']):.4f}; {min(r['rings']):.4f}" + (f"; {r['corners']:.4f}" if "corners" in r else ""))
+    for net, d in wrong.items():
+        first = d["corners"][0, (1 << n[net]) - 1]
+        print(f"   {net}, no cost: corners of the first sort lift the level by", {f"{k} ({sorts:0{n[net]}b})": round(E - first, 3) for (k, sorts), E in d["corners"].items()},
+              "; the cheapest wrong ring by", round(d["rings"][1][1] - d["rings"][0][1], 3))
+    print("   any number of kinds, a strict limit: at least so many corners home only after two full turns, mean ring at least")
+    blind = {(d["law"], d["net"], d["cost"], key, push): levels for _, d in gather("twist_blind_*.json") for key in ("first", "rings") for push, levels, _ in d[key]}
+    for f, d in gather("twist_bound_*.json"):
+        if d["net"] != "wall":
+            print(f"      {d['net']} {d['law']} {d['cost']:g} for each kind: {1 - min(q[2] for q in d['first']):.3f}", f"{max(q[2] for q in d['rings']):.3f}" if d["rings"] else "")
+            for key in ("first", "rings"):
+                for push, levels, _ in d[key]:
+                    again = blind.get((d["law"], d["net"], d["cost"], key, push))           # the same search from noise alone: a lower level anywhere, and does it touch the limit?
+                    if again:
+                        lower = [f"others at pattern {k}: {b:.4f}, not {a:.4f}" for k, (a, b) in enumerate(zip(levels, again)) if b < a - 1e-6]
+                        print(f"         {key} pushed by {push:g}, again from noise alone: the lowest level is the same to {abs(min(again) - min(levels)):.0e}", *(["; lower elsewhere:"] + lower if lower else []))
+
+
 if __name__ == "__main__":
     if sys.argv[1:] == ["more"]:
         smallest(), settle(), angle(), room(), windings(), flip(), gate(), signs()
     elif sys.argv[1:] == ["click"]:
         click()
+    elif sys.argv[1:] == ["twist"]:
+        twist()
     else:
         rule(), few(draws()), vacuum(), third(), electron()
