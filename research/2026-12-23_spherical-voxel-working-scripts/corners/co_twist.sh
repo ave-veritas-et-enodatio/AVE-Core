@@ -12,3 +12,5 @@ $(for l in cos square; do echo "cost $l four 0.25 0.5 1 2 4 8"; echo "trade $l f
 kinds long wall 1 0.25 1 4 16 64"
 side 2 <<< "$(for l in cos square; do echo "kinds $l wall 2 1 0.5"; echo "bound $l four 0.25 blind"; echo "bound $l ports4 0.5"; echo "bound $l ports4 0.5 blind"; done)"
 "$PY" -B co_twist_picture.py; { "$PY" -B co_table.py twist; echo "   checks"; cat "$CO_OUT"/log/twist_{check,ties}_*.txt; } | tee "$CO_OUT/table_twist.txt"
+# points of the blind check, tried again (27 December): three minutes, up to 3 GB
+{ for a in corner "rings ports 3" "rings kelvin 2" kinds; do "$PY" -B co_twist_check.py $a; done; } | tee "$CO_OUT/table_twist_check.txt"

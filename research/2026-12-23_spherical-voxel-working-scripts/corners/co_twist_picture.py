@@ -1,5 +1,6 @@
 """A new corner that comes in undecided and settles, and what a full turn may cost it. Writes a_new_corner_falls_into_the_rule_by_itself.png from the stored runs of
-co_twist.py on the net of four ports (question 157i). The left end of the curve is by hand (result note, section 6)."""
+co_twist.py on the net of four ports (question 157i). The left end of the curve is by hand (result note, section 6), and so are both ends of the shaded part: where a new ring
+settles too, and where the rings of a wide foam let go (section 12, after the blind check)."""
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -48,7 +49,7 @@ def main():
                                         ("3  It settles", "home only after two full turns:\nthen electrons keep apart"))):
         cartoon(fig.add_axes([.02 + .325 * k, .655, .31, .245]), k, title, words)
 
-    ax = fig.add_axes([.115, .085, .86, .43])
+    ax = fig.add_axes([.115, .105, .86, .41])
     low = 4 * np.sqrt(HBAR * FIRST * PAIR / (2 * np.pi * FITS * AGE))
     x = np.logspace(-30.6, -19.5, 300)
     ax.plot(x, 100 - 50 * np.exp(-(x / low) ** 2), color=BLUE, lw=2.2, ls=(0, (4, 2.5)), zorder=3)
@@ -63,15 +64,16 @@ def main():
     for c, m in zip(t, mean):
         ax.plot([c, c], [min(runs[c]), max(runs[c])], color=BLUE, lw=2, solid_capstyle="round", zorder=4), ax.plot(c, m, "o", ms=8, color=BLUE, mec="white", mew=1.4, zorder=5)
     ax.axhline(50, color=RIM, lw=1.2, zorder=1)
-    ax.axvspan(1.6e-19, 900, color=PALE, lw=0, zorder=0)
-    ax.text(1.2e-8, 79, "anything in here will do:\nfrom an electron volt\nto about a thousand joules,\nand more if more kinds\nof particle flicker", ha="center", va="center", linespacing=1.4)
+    ax.axvspan(1e-10, 620, color=PALE, lw=0, zorder=0)
+    ax.text(2.5e-4, 79, "anything in here\nwill do: up to some\n600 joules, and more\nif more kinds of\nparticle flicker", ha="center", va="center", linespacing=1.4)
+    ax.text(1e-15, 79, "a corner settles,\nthe new ring that\ncomes with it\nperhaps not", ha="center", va="center", color=SOFT, linespacing=1.35)
     ax.text(3e-31, 79, "too little:\na corner never\nsettles\n(by hand,\nroughly)", ha="left", va="center", color=SOFT, linespacing=1.35)
-    ax.text(3e5, 79, "too much:\nnothing is\ndefinite\nany more", ha="left", va="center", color=SOFT, linespacing=1.35)
-    ax.text(1.2e-8, 51, "50: undecided", ha="center", va="bottom", color=SOFT, fontsize=10.5)
+    ax.text(3e5, 79, "too much:\nan electron\nhangs on a\nstring and\ncan't leave", ha="left", va="center", color=SOFT, linespacing=1.35)
+    ax.text(2.5e-4, 51, "50: undecided", ha="center", va="bottom", color=SOFT, fontsize=10.5)
     ax.set_xscale("log"), ax.set_xlim(5e-32, 1e12), ax.set_ylim(46, 104)
     ax.set_xticks([1e-30, 1e-24, 1e-18, 1e-12, 1e-6, 1, 1e4], ["$10^{-30}$", "$10^{-24}$", "$10^{-18}$", "$10^{-12}$", "$10^{-6}$", "1", "10,000"]), ax.minorticks_off()
     ax.set_yticks([50, 75, 100])
-    ax.set_xlabel("what being wound up by one full turn costs a corner, joules (widest voxel, one kind of particle)")
+    ax.set_xlabel("what being wound up by one full turn costs a corner, joules (widest voxel, one kind of particle)\ndots: a small net of four corners; both ends of the shaded part by hand")
     ax.set_title("How much may a full turn cost? Corners that keep the rule, in 100", fontsize=13.5, fontweight="bold", loc="left", pad=10)
     for s in ("top", "right"):
         ax.spines[s].set_visible(False)

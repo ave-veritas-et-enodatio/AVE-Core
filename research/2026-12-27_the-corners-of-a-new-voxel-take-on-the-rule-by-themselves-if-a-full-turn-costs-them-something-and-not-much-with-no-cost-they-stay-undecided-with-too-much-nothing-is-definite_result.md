@@ -1,7 +1,7 @@
 # The corners of a new voxel take on the rule by themselves, if a full turn costs them something and not much. With no cost a new corner stays undecided for good, with too much nothing is definite any more
 
 **Date:** 2026-12-27, 01:17Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
-**Lane class:** result note, hypothesis level, *mine*. *Read by nobody else yet.* Paper only: work by hand and the lowest states of small closed pieces, all their states taken along. No engine, nothing followed in time, no sampling, no file on `main` edited, no claim minted.
+**Lane class:** result note, hypothesis level, *mine*. *Read blind by another Claude on 27 December, 07:24Z (15 points, N1 to N15, all taken over, section 12): the main result stands, some numbers don't. No person has checked it.* Paper only: work by hand and the lowest states of small closed pieces, all their states taken along. No engine, nothing followed in time, no sampling, no file on `main` edited, no claim minted.
 
 **Test note:** `research/2026-12-27_do-the-corners-of-a-new-voxel-take-on-the-rule-by-themselves-…_prereg.md`, lines Q2440 to Q2446, fixed in commit `4db582f3`, 00:18Z, before any run with a cost.
 
@@ -15,9 +15,9 @@
 ## 1. In short
 
 - **A corner that hangs on its four seams is of one of two sorts:** home after one full turn, then electrons share, or home only after two, then they keep apart (section 9CX). A new corner comes in at rest and is an even mix of both. *If being wound up by a full turn costs nothing, it stays that way for good.*
-- **If it costs a little, the vacuum's own flicker pushes every corner to the second sort,** the one that comes home only after two full turns. That is *Grant's* "converge with 2 full rotations", and the flip rule comes with it. Nobody has to build the sort in. *Whether corners copy their neighbors hangs on the net:* where walls have three corners each one turns right by itself, whatever the others are; where all rings are even they like to be alike, so a vacuum all of the wrong sort would first have to get over a hump.
-- **It must not cost much.** Where four seams meet, as in a foam, a full turn may cost half a pair, 885 J at the widest voxel, if one kind of particle flickers: 99 corners in 100 then keep the rule. At a whole pair it is 86 to 97, at four pairs 52 to 55, as good as undecided. More kinds bear more. For 24 kinds there is a strict limit, good on this piece: at 21,200 J at least 91 corners in 100 keep the rule.
-- **It may cost very little.** By a rough sum by hand anything above an electron volt or so is enough for a corner to settle within the age of the universe. *Between too little and too much lie more than twenty powers of ten.*
+- **If it costs a little, the vacuum's own flicker pushes every corner to the second sort,** the one that comes home only after two full turns. That is *Grant's* "converge with 2 full rotations", and the flip rule comes with it. Nobody has to build the sort in. *Corrected after the check (N7, N8):* each corner turns right by itself, whatever its neighbors are. The hump that I had found for a vacuum all of the wrong sort comes from two seams between the same two corners, which my net of four ports has and no foam does. *And what the flicker copies is the minus that two unlike ends at one corner count, which is put in.* With a plus there the first sort would win. It has to hold between ends of different kinds of particle, too.
+- **It must not cost much** (*corrected after the check, N3 to N6*). On the small net of four ports, with one kind of particle, 99 corners in 100 keep the rule at half a pair for a full turn, 885 J at the widest voxel, 86 to 97 at a whole pair, 52 to 55 at four. Its doubled seams help: a corner with four different neighbors and no rings keeps 85 to 86 in 100 at half a pair. *In a wide foam the rings of footprints give way before the corners do, and all at once:* by hand at some 0.35 of a pair on the net of four ports, 620 J, and at half a pair in Kelvin's foam, 940 J; for an electron that is twice as dear to make at 50 and 120 J. **Beyond that an electron alone hangs on a string of lit seams, some 80 J for each corner it passes, and can't get away from its positron.** Electrons run free, so that is the limit. More kinds bear more. For 24 kinds my strict limit, 21,200 J, is good on the small net only. In a wide foam it looks safe for a light electron and not for a dear one (*a rough sum of the check*).
+- **It may cost very little.** By a rough sum by hand anything above an electron volt or so is enough for a corner to settle within the age of the universe. *Added after the check (N9):* a new corner also closes a new ring, whose sign comes in as undecided, and that asks for more, some $10^{-10}$ J with the law cos and $10^{-23}$ J with the law square. *Between too little and too much lie some 13 powers of ten at the least* (I had written more than twenty).
 - **Two electrons that trade places count a minus all the while.** With the cost the minus does not turn weaker by itself. It fades only together with everything else, when even one electron alone no longer comes back with a definite sign.
 - **My bets were too bold.** 3 of 7 lines miss, both that decide among them. I had asked for nine corners in ten at half a pair, on a piece with three seams at each corner: there it is 75 in 100 with one of the two laws. And I had asked for a minus at every cost up to 8 pairs, where one electron alone is definite to 4 parts in 1,000 only and the count is noise.
 - **What stays put in:** that a crossing clicks a corner on by a third of a turn. No part of a voxel is named that does it. *It is no support for voxels.*
@@ -47,7 +47,7 @@ $$\cos\tfrac\theta2=x\,\frac{s_1+s_2+s_3+s_4}{4},\qquad\text{cost}=\frac T8\sum_
 | four | -3.076 | -5.038 | **-5.209** |
 | five | | -4.776 | |
 
-*On the two pieces with walls of three corners it goes downhill all the way:* each corner that turns right lowers the level, whatever the others are. *On the net of four ports corners like to be alike.* If all are of the first sort, the first one to turn right costs 0.54 pairs. A vacuum all of the wrong sort would sit behind that hump and get over it by patches, as cold water freezes. *I had first written "downhill all the way" for every net and saw this only when I ran it.* An ordinary foam has even walls and odd ones; what it does is not worked. **For a new corner in a vacuum that has the rule all this makes no difference:** there the wrong sort lies 0.42 to 1.11 pairs higher.
+*Corrected after the check (N7): the hump of the last column comes from that net's doubled seams, two between the same two corners. A pair made over one of them can be unmade over its twin, and that is lost if just one of the two corners is wrong. On every net without them that the check tried, with my signs, it goes downhill at every step, eight corners with even rings among them. By hand each corner then gains $(18+4t^2)/x^3$ for itself.* On the two pieces with walls of three corners it goes downhill all the way: each corner that turns right lowers the level, whatever the others are. *On the net of four ports corners like to be alike.* If all are of the first sort, the first one to turn right costs 0.54 pairs. A vacuum all of the wrong sort would sit behind that hump and get over it by patches, as cold water freezes. *I had first written "downhill all the way" for every net and saw this only when I ran it.* ~~An ordinary foam has even walls and odd ones; what it does is not worked.~~ **For a new corner in a vacuum that has the rule all this makes no difference:** there the wrong sort lies 0.42 to 1.11 pairs higher.
 
 ## 3. The runs
 
@@ -63,7 +63,7 @@ One kind of particle and its opposite, two spins, step 0.75, price 3. The lowest
 | 4, 7,080 J | 0.518, 0.002 | 0.528, 0.007 | 0.524, 0.003 | 0.546, 0.015 |
 | 8, 14,200 J | 0.506, 0.000 | 0.512, 0.002 | | |
 
-*Four corners* have three seams each, and each wall three corners. *The net of four ports* has four seams at each of its four corners, as a foam has, and only even rings; the ring given is the one of four corners, the shorter ones hold better. **So where four seams meet, a full turn may cost about half a pair, 885 J, and 99 corners in 100 keep the rule; at a pair 86 or 97 do.**
+*Four corners* have three seams each, and each wall three corners. *The net of four ports* has four seams at each of its four corners, as a foam has, and only even rings; the ring given is the one of four corners, the shorter ones hold better. **So on this net a full turn may cost about half a pair, 885 J, and 99 corners in 100 keep the rule; at a pair 86 or 97 do.** *Corrected after the check (N3):* I had written "where four seams meet", as if it held for any foam. It leans on the doubled seams, which make a wrong corner cost 1.11 pairs. One corner with four different neighbors and no rings: a wrong one costs 0.415, and 85 (cos) or 86 (square) in 100 are right at half a pair (*tried again by me*). Five corners with four seams each, by the check, at most eight ends at a time: 88 and rising with the law cos, some 98 with the law square. *In all runs a positron steps with the electron's own sign, as the flip rule's vacuum wants it (N15).*
 
 **Two electrons more.** Four corners, two electrons up beside the vacuum's flicker. Two that trade places by way of three crossings round a wall, beside one alone that goes round it, for all four walls and all ways round, 24 in all:
 
@@ -119,7 +119,7 @@ for every $\lambda$, with $n$ corners. The same goes for the rings, if a ring th
 | net of four ports | 0.5 | cos | **0.917** | 0.45 |
 | net of four ports | 0.5 | square | **0.928** | 0.46 |
 
-*With 24 kinds half a pair for each is 12 pairs, 21,200 J at the widest voxel.* The runs' one kind does much better than the limit, 0.986 and 0.994 on the net of four ports (section 3), and two kinds, by the table above, better still. *So I read 21,200 J as a cost that corners with four seams bear, and not as the most that they do.* The limit for the rings is weaker: at least 45 in 100 of their value is left there, where one kind alone keeps 94 to 96.
+*With 24 kinds half a pair for each is 12 pairs, 21,200 J at the widest voxel.* The runs' one kind does much better than the limit, 0.986 and 0.994 on the net of four ports (section 3), and two kinds, by the table above, better still. *So I read 21,200 J as a cost that corners with four seams bear, and not as the most that they do.* (*After the check, N6:* on this small net. In a wide foam it looks safe at price 3, since the flicker of 24 kinds is left alike to two parts in 100,000 only when two seams change their sign, and that makes the change rare. At price 6 it is left alike to 7 parts in 100, and the rings let go near 0.3 pairs a kind, some 13,000 J, good to a factor of two.) The limit for the rings is weaker: at least 45 in 100 of their value is left there, where one kind alone keeps 94 to 96.
 
 ## 6. How little will do, and how long it takes, by hand
 
@@ -127,7 +127,9 @@ for every $\lambda$, with $n$ corners. The same goes for the rings, if a ring th
 $$\frac{2\pi}{\hbar}\,\frac{T^2}{16}\,\frac{w}{N\Delta},$$
 where $T^2/16$ is the four ties together and $w\le1$ the part of the changed vacuum that fits. For a corner to change over once within the age of the universe, $4.35\times10^{17}$ s, a full turn has to cost at least $7\times10^{-25}$ J with one kind and $w=1$, and $3\times10^{-21}$ J with 24 kinds, if $w$ is as small as one part in a million (*a guess: 24 kinds have to rearrange at once*). *So an electron volt, $1.6\times10^{-19}$ J, is plenty.* From there to the 21,200 J of section 5 it is 23 powers of ten.
 
-**Where that does not help.** In a foam whose voxels swap every few beats a corner lasts some $10^{-37}$ s. To settle in that time a full turn would have to cost as much as the flicker itself wins, and that it must not. *So the rule spreads by itself only among corners that last much longer than a beat.*
+*Added after the check (N9).* A new corner also closes a new ring. Its sign comes in as undecided as the corner's sort, and an electron that goes round it alone has no definite sign until it settles. With the law cos a ring is turned only by two ties one after the other, $T^2/32D$ with $D=0.415$ pairs, and the same rule then asks for some $10^{-10}$ J, a few hundred million electron volts; with the law square one is enough, some $10^{-23}$ J. *What it does to the claims above:* sort and exclusion settle whatever that sign is. *Who takes the energy:* loose ends at price 3, only light at price 6.
+
+**Where that does not help.** In a foam whose voxels swap every few beats a corner lasts some $10^{-37}$ s. To settle in that time a full turn would have to cost as much as the flicker itself wins, and that it must not. *So the rule spreads by itself only among corners that last much longer than a beat.* (*The check, N10, has numbers:* with one kind some 3 to 20 beats at price 3 and 20 to 400 at price 6, rough; many kinds are faster.)
 
 ## 7. The lines
 
@@ -151,11 +153,11 @@ where $T^2/16$ is the four ties together and $w\le1$ the part of the changed vac
 | what a full turn costs a corner | nothing | **put in,** anywhere between about an electron volt and some 20,000 J at the widest voxel, if all 24 kinds flicker |
 | a crossing clicks a corner on by a third of a turn, always the same way round | put in (9CX: of all angles the one that costs least) | **put in** |
 | something at each corner that remembers a full turn | put in; any body that hangs on strings does (*standard,* Dirac's belt) | **put in** |
-| a minus for two different ends at one corner | the vacuum's choice by energy, if it may choose | **put in** here |
-| never two alike at one corner | put in, unless a half unit sits at each corner | **put in** |
+| a minus for two different ends at one corner, of one kind or of two | the vacuum's choice by energy, if it may choose | **put in** here, *and it is what the vacuum copies when it picks the sort* (N8) |
+| never two alike at one corner | put in (*the "unless a half unit sits at each corner" that stood here fell with the check of section 9CY; N14*) | **put in** |
 | half units with footprints along the seams, the same from a step and from a pair, and with them a quarter of a cycle a crossing | put in | **put in** |
 
-*What is won:* a voxel need not be built with the right sort of corner. It is enough that its corners are a little springy.
+*What is won:* a voxel need not be built with the right sort of corner. It is enough that its corners are a little springy. *After the check:* that is something else to put in than a half unit at each corner, and not less. Out goes the half unit as a thing. In come a body that remembers a full turn, a cost, something fixed to be wound up against, and time to settle.
 
 ## 9. Energy
 
@@ -169,7 +171,7 @@ where $T^2/16$ is the four ties together and $w\le1$ the part of the changed vac
 ## 10. What it does not show
 
 - **What clicks.** No wall, seam or corner of a foam is named that turns by a third as an end goes by. That is the next thing to look for.
-- **How a big foam behaves.** The pieces have three or four corners. On such small ones nothing can change at a stroke. In a big foam the rings should hold up to some cost and then let go all at once, as in the usual lattice models (*from memory, not worked here*). Where that happens is not known, only that a quarter of a pair for each kind lies on the good side on both pieces of four corners. On one wall by itself it does not, there a corner has two seams only.
+- **How a big foam behaves** (*by hand since, N5, section 12*). The pieces have three or four corners. On such small ones nothing can change at a stroke. In a big foam the rings should hold up to some cost and then let go all at once, as in the usual lattice models (*from memory, not worked here*). Where that happens is not known, only that a quarter of a pair for each kind lies on the good side on both pieces of four corners. On one wall by itself it does not, there a corner has two seams only.
 - **The trade where four seams meet.** The two that trade were followed on four corners with three seams each. The smallest foam with four seams at each corner and walls of three has some 12 million states times 32 sorts, too many here.
 - **What a corner hangs on.** Here a wound-up corner pays for its angle against the net around it, and so each corner can change its sort by itself. *If its strings run on to the bodies at the next corners instead, that is not so* (*by hand, seen only while writing this*): then two neighbors change over together or not at all, and the number of corners of the second sort stays even or odd for good. One wrong corner can only wander until it meets another. *A new voxel that opens at a corner makes four corners out of one, and a swap of neighbors three out of two,* so one wrong corner would be left over each time. Which of the two a foam would do is not known, and the second is not worked.
 - **Whether it goes with a half unit at each corner** (section 9CY). If one sits there from the start, a corner is of the second sort for good, and none of this is needed.
@@ -177,8 +179,42 @@ where $T^2/16$ is the four ties together and $w\le1$ the part of the changed vac
 
 ## 11. Where it could be wrong, and where things are
 
-- **Weak places, in the order I would try them:** (1) the strict limit of section 5: may the other kinds' ends really be taken as standing still in each part, and does the level of the all-right vacuum add up over the kinds? (2) the click itself: `Body` in the script, which crossing brings a full turn and which does not; (3) that a corner "comes in at rest and is an even mix": a new corner that is made out of others in a swap may take a sort along, which nobody has worked; (4) the hump on the net of four ports: the piece has two seams between the same two corners, which no foam has; (5) the golden rule of section 6, and the guess in it; (6) the cost as a function of the angle alone.
+- **Weak places, in the order I would try them:** (1) the strict limit of section 5: may the other kinds' ends really be taken as standing still in each part, and does the level of the all-right vacuum add up over the kinds? (2) the click itself: `Body` in the script, which crossing brings a full turn and which does not; (3) that a corner "comes in at rest and is an even mix": a new corner that is made out of others in a swap may take a sort along, which nobody has worked (*the check, N13: if two of its seams are lit, plus and minus half a turn cost the same, "at rest" picks no state, and the corner may well come in with a sort of its own*); (4) the hump on the net of four ports: the piece has two seams between the same two corners, which no foam has (*and that is where it came from, N7*); (5) the golden rule of section 6, and the guess in it; (6) the cost as a function of the angle alone.
 - **Checks the script passed.** At no cost, four corners and two electrons more give the levels of ends that exclude, -4.107173 and -1.346242, to eight digits. One electron alone then comes back with 1.0 and two that trade with -1.0. With others standing at two or four corners the levels at no cost are the same, as they have to be. The numbers with corners of the first sort are those of section 9CX. *The strict limit stands on the lowest level of each part, and a search that starts from the all-right vacuum could miss a lower one.* So it was searched again from noise alone (the word blind in the script): On four corners all main runs, at every cost and with both laws, come out the same, and so do all limits. *One level came out lower:* law cos, corners of the first sort favored by 0.3, ends of other kinds at all four corners, -3.8582 and not -3.8517. It is not the lowest of its set, so no limit hangs on it. On the net of four ports all four limits, and the main runs at one, two and four pairs with both laws, come out the same, too (01:36Z).
 - **Changed on the way.** The first runs on the net of four ports did not read its rings, so I ran them again with a script that does; the shares agree to all four digits printed.
 - **Scripts and outputs:** `research/2026-12-23_spherical-voxel-working-scripts/corners/`: co_twist.py, co_twist_picture.py, co_twist.sh (runs it all, some three quarters of an hour), co_table.py with the word twist; outputs in `out/twist_*.json` and `out/table_twist.txt`. Picture: a_new_corner_falls_into_the_rule_by_itself.png.
 - **Next, my own suggestion:** what clicks. Of all that is still put in, that is the one thing that asks for a part. *A first place to look, by hand, not worked and no line fixed:* *Grant* asked on 25 December, 18:59Z, whether a voxel "can only be opposite of it's neighbors". Round a corner four voxels can't all be opposite to each other. If each has a direction, the best they can do is to point apart like the four corners of a tetrahedron. Then the three round any seam stand a third of a turn apart, the four together have a hand, and what follows them once round a seam picks up a quarter of a cycle. So the third of a turn, the hand and *Grant's* 90 degrees would come from one wish, "be opposite to your neighbors". What an electron that passes does to such a corner is open, and it bends the working assumption that no voxel has a state of its own.
+
+## 12. What the check found, and what became of it
+
+Thread "Audit branch results independently", 27 December 2026, 07:24Z, blind from a question sheet: its own answer first, three blind readers, one who tried to refute them, two who tried to refute the list. *Not checked by a person.* Report: `/mnt/project-files/independent-audit/new-corners-2026-12-27/CHECK.md`. **The main result stands,** and with other programs the numbers for one kind (0.986 and 0.864) and the strict limit come out the same.
+
+| | weight | the point | what I did |
+|---|---|---|---|
+| N1 | agrees, more | four equal ties; besides, all seams of a closed foam flipped at once cost nothing, and how a body sits against its seams, up to a full turn, is kept | taken over, here |
+| N2 | agrees | one kind on the net of four ports, the limit and its conditions | taken over; the conditions: a minus between unlike ends of different kinds too, the same ring signs for all |
+| **N3** | medium | "99 in 100, as in a foam" leans on the doubled seams and on the law | corrected, sections 1 and 3; *one corner with four neighbors tried again:* 0.415 pairs, 0.849 and 0.864 |
+| N4 | low | all ring signs together are worth little in a wide net | taken over; *tried again:* 0.036 of a pair a corner on the net of four ports, 0.080 on Kelvin's (96 corners), 0.0016 and 0.0104 at price 6 |
+| **N5** | **high** | in a wide foam the rings let go all at once, and by hand one can say where | corrected, section 1; *worked again, below* |
+| N6 | medium | 24 kinds: safe at price 3, not at price 6 | corrected, sections 1 and 5 |
+| **N7** | medium | the hump comes from the doubled seams | corrected, sections 1 and 2 |
+| **N8** | medium | the winner copies the minus for unlike ends, between kinds too | corrected, sections 1 and 8 |
+| N9 | low, more | a new corner's ring comes in undecided as well | taken over, sections 1 and 6 |
+| N10 | low, more | how many beats a corner has to last | taken over, section 6 |
+| N11, N12 | agree | the count of a trade; strings from body to body | nothing to change |
+| N13 | low | "at rest" picks no state where two seams are lit | taken over, section 11 |
+| N14 | low | an old line in the table of section 8 | mended |
+| N15 | low | the sign of a positron's step is not named | named, section 3: the electron's own |
+
+**Where the rings let go, by hand** (*N5, worked again*). Two ties at one corner, one after the other, leave its sort alone and turn the signs of two of its seams. That wins $2(T/8)^2/D$ for each of the six pairs of seams, with $D$ what a wrong corner costs, if all seams are lit or dark for good, but it needs rings that have no value. The rings win $K$ a corner if they have one. So they let go where $\frac{3}{16}T^2/D=K$, at $T=2.3\sqrt{KD}$, and somewhat later, since the two flickers are alike only to $g=0.64$ at price 3 and 0.90 at price 6: $T=2.3\sqrt{KD/g}$.
+
+| net, one kind | K | D | the rings let go at a full turn's cost of | |
+|---|---|---|---|---|
+| net of four ports, 216 corners, price 3 | 0.036 | 0.415 | 0.35 pairs | 620 J |
+| Kelvin's foam, 96 corners, price 3 | 0.080 | 0.415 | 0.53 | 940 J |
+| net of four ports, price 6 | 0.0016 | 0.078 | 0.03 | 50 J |
+| Kelvin's foam, price 6 | 0.0104 | 0.078 | 0.07 | 120 J |
+
+*Good to some 1.0 to 1.7 times, mostly on the high side,* by what runs on closed pieces say (the check). *What it means:* below, an electron runs free and two that trade count a minus. Above, a lit seam costs, and an electron alone is tied to a partner. So how stiff a corner may be is a hard demand on a voxel, and it comes from electrons that run free, not from exclusion.
+
+Script and output: `co_twist_check.py`, `out/table_twist_check.txt`.
