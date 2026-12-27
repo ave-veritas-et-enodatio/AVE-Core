@@ -1,6 +1,6 @@
 # At how much charge do one voxel, a patch and all of them give way, do the wall laws hold until then, and does a shared offset move that limit? Definitions and tests
 
-**Date:** 2026-12-27, 06:30Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-27, 06:11Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** test note, hypothesis level, *mine*. Sixteen lines, Q2537 to Q2552. **No script of this step has run at this commit.** What I know already comes from section 9TC and from sums by hand (section 3). Levels of fixed nets, sums over them, and small foams that stand still; nothing is stepped in time. Not the AVE engine. No file on `main` edited, no claim minted.
 
 **Whose choice.** *The coordinator's*, 05:55Z, in the order of the plan that *Grant* was told of at 05:20Z; *Grant* can redirect it. It is test 8 of the plan: "The knee, again and at a deeper offset. First a second look at the curve itself: one voxel pushed, then a patch of them, then all. After that an offset goes in, with each wall law that survives test 1. Sunk if the limit moves more than clocks allow, 4 parts in 100 million for each unit of offset." The cut into tests is mine.
