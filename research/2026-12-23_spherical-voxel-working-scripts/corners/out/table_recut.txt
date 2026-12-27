@@ -1,0 +1,7 @@
+24 swaps, the flicker lies lower once the wall is open, by 3.088 to 5.379 pairs, 4.090 in the middle; within 0.8 to 3: 0.00
+40 new voxels at corners: lower by 8.537 to 19.260 pairs, 10.099 in the middle; within 3 to 10: 0.47
+with steps by the triangle over the length, at the swap itself the level jumps by 1.0e-05 pairs at the most, at a new voxel by 1.0e-05
+24 swaps, each by itself, the two voxels up to 0.1 closer or farther: on the way to the swap the level climbs by -0.000 to 5.381 pairs, 1.529 in the middle; once the wall is open it falls by 0.127 to 5.721 pairs, 2.158 in the middle
+swaps at once, no end in the place: one kind's flicker is found at rest with a chance of 0.295 to 0.490, 0.388 in the middle, that of 24 kinds with 1.3e-10; chance that no end of one kind is in the place 0.389 to 0.483, 0.432 in the middle
+one new seam of the wrong sign costs 0.226 to 0.729 pairs, 0.487 in the middle
+joules, one kind, voxels 3.5e-29 m apart, a pair 1769 J: swap 5463 to 9516, 7235 in the middle; new voxel 15101 to 34070, 17865 in the middle; wrong seam 400 to 1289, 862 in the middle
