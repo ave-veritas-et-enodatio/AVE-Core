@@ -4,8 +4,10 @@ Two ends of the same charge at one corner bring two half units of turning. They 
 whichever way is up, bars the open ones and nothing else. Here nothing is barred: a closed pair costs so much more than two single ends, an open pair so much more.
 
 Usage: co_pair.py known                                 against what is known: free ends, ends that share, half units written out, a net that is turned
+       co_pair.py inside                                what a corner with four ports has to hold inside, by numbers (question 157l)
        co_pair.py hand seams price ...                  one corner with two, three or four seams, dear ends: against the formula worked by hand
        co_pair.py pieces net seams most way mirror weight part of price:closed:open ...    all connected pieces of the endless net with so many seams (open: inf bars it)
+       co_pair.py map seams                             what the stored pieces add up to on the two endless nets
        co_pair.py closed net most way mirror weight part of price:closed:open ...          a small net closed on itself, every set of ring signs
        co_pair.py electron net most way mirror weight more signs price:closed:open ...     so many electrons more than positrons, for one set of ring signs, like ++- or all
 way: two signs, for two ends that trade at two corners and for an electron with a positron at one corner. --: all flip, ++: share, +-, -+.
@@ -16,14 +18,15 @@ most: at most so many corners at once hold an open pair; no more than two alike 
 One kind of particle and its opposite, step 0.75. Unit: a pair. Levels for one corner.
 """
 import itertools
+import json
 import sys
 
 import numpy as np
 import scipy.sparse as sp
 
 from co_angle import NETS
-from co_common import save
-from co_settle import FOUR, SIGMA, Net, as_net, even, exclude, lowest, pieces
+from co_common import OUT, save
+from co_settle import FOUR, SIGMA, Net, as_net, connected, even, exclude, lowest, pieces, shape
 from co_room import Ends
 from co_signs import pieces_of_ports
 
@@ -41,6 +44,31 @@ def put(weight):
     return out
 
 
+def crossing(net, e, way, step, pair, mirror=1, weight=1.):
+    """What can happen at one seam, as a table for the states of its two corners, without the ends that stand at corners between them."""
+    trade, unlike = (-1 if x == "-" else 1 for x in way)
+    a, b = net.seams[e]
+    one, sign, come = np.eye(7), np.diag((-1.) ** MANY), put(weight)
+    E = [np.kron(m, one) for m in come]                                                             # an electron comes, a positron comes
+    P = [np.kron(sign if unlike < 0 else one, m) for m in come]
+    odd = np.kron(sign, sign) if trade < 0 else np.eye(49)
+    W, unit = np.zeros((2401, 2401), complex), 1 if trade < 0 else 1j                               # corner a by corner b
+
+    def two(i, first, second):
+        """First operator at corner a if i = 0, else at b; the second one, at the other corner, acts before it."""
+        if i == 0:                                                                                  # the second one, further on, has counted the ends at a
+            return np.kron(first @ odd, second) if a < b else np.kron(odd @ first, second)
+        return np.kron(second, first @ odd) if b < a else np.kron(odd @ second, first)
+    for m, sort in ((E, 1), (P, mirror)):
+        for k in (0, 1):
+            W += -sort * step * unit * two(1, m[k], m[k].T)                                         # a step from a to b
+    for i in (0, 1):                                                                                # an electron at a (or b) and a positron at the other
+        for k, l in itertools.product((0, 1), repeat=2):
+            first = (1 if i == 0 else -1) if trade < 0 else 1
+            W += pair * unit * first * net.turn[e][k, l] * two(i, E[k], P[l])
+    return W + W.conj().T
+
+
 class Corners:
     """All states with so many electrons more than positrons, listed once for a net and a way to count. Ring signs, prices and costs are filled in later."""
 
@@ -48,7 +76,6 @@ class Corners:
         self.net, self.way, n = net, way, net.n
         st, pr, _ = even(net, .75)
         step, pair = st if step is None else step, pr if pair is None else pair
-        trade, unlike = (-1 if x == "-" else 1 for x in way)
         state = [np.zeros(1, np.int64), np.zeros(1, np.int8), np.zeros(1, np.int8)]                 # name, charge, corners with an open pair
         for c in range(n):
             digit = np.arange(49)
@@ -59,35 +86,16 @@ class Corners:
             keep = (state[2] <= most) & (abs(state[1] - more) <= left)
             state = [x[keep] for x in state]
         names = np.sort(state[0])
-        self.names, N = names, len(names)
+        self.names = names
+        self.N = N = len(names)
         self.kind = np.complex64 if N > 3000000 else np.complex128
         self.digit = d = np.array([(names >> 6 * c & 63) for c in range(n)], np.int16)
         self.ends = (MANY[d // 7] + MANY[d % 7]).astype(np.int16)
         self.closed, self.open = ((d // 7 == 3) * 1 + (d % 7 == 3)).sum(0).astype(np.int16), ((d // 7 > 3) * 1 + (d % 7 > 3)).sum(0).astype(np.int16)
-        one, sign = np.eye(7), np.diag((-1.) ** MANY)
-        come = put(weight)
-        E = [np.kron(m, one) for m in come]                                                         # an electron comes, a positron comes
-        P = [np.kron(sign if unlike < 0 else one, m) for m in come]
-        odd = np.kron(sign, sign) if trade < 0 else np.eye(49)
-        parity = self.ends % 2
+        parity, trade = self.ends % 2, -1 if way[0] == "-" else 1
         rows, cols, data, seam = [], [], [], []
         for e, (a, b) in enumerate(net.seams):
-            W = np.zeros((2401, 2401), complex)                                                     # corner a by corner b
-
-            def two(i, first, second):
-                """First operator at corner a if i = 0, else at b; the second one, at the other corner, acts before it."""
-                if i == 0:                                                                          # the second one, further on, has counted the ends at a
-                    return np.kron(first @ odd, second) if a < b else np.kron(odd @ first, second)
-                return np.kron(second, first @ odd) if b < a else np.kron(odd @ second, first)
-            unit = 1 if trade < 0 else 1j
-            for m, sort in ((E, 1), (P, mirror)):
-                for k in (0, 1):
-                    W += -sort * step[e] * unit * two(1, m[k], m[k].T)                              # a step from a to b
-            for i in (0, 1):                                                                        # an electron at a (or b) and a positron at the other
-                for k, l in itertools.product((0, 1), repeat=2):
-                    first = (1 if i == 0 else -1) if trade < 0 else 1
-                    W += pair[e] * unit * first * net.turn[e][k, l] * two(i, E[k], P[l])
-            W = sp.csc_matrix(W + W.conj().T)
+            W = sp.csc_matrix(crossing(net, e, way, step[e], pair[e], mirror, weight))
             lo, hi = min(a, b), max(a, b)
             between = parity[lo + 1:hi].sum(0) % 2 if trade < 0 else np.zeros(N, int)
             key = d[a].astype(np.int32) * 49 + d[b]
@@ -115,7 +123,7 @@ class Corners:
         N = len(self.names)
         H = sp.csr_matrix((self.data * np.asarray(s, np.float32)[self.seam], self.place, self.start), shape=(N, N)).astype(self.kind)
         still = (np.asarray(price, float) @ self.ends + closed * self.closed + open_ * self.open).astype(np.float32 if self.kind == np.complex64 else float)
-        return lowest(H, still, self.kind, close=close)
+        return lowest(H, still, self.kind, close=close or (1e-4 if N > 300000 else None))               # off by its square over the next gap, 1e-8
 
 
 def written_out(net, step, pair, price, closed, open_, degrees=120.):
@@ -175,18 +183,42 @@ def by_hand(way, price, closed, open_, weight=1.):
     return -win / 16 / price ** 3
 
 
+def read(net, seams, most, way, mirror, weight="1"):
+    """Stored levels of all pieces with so many seams: shape -> (how often at each corner, case -> level)."""
+    got = {}
+    for f in sorted(OUT.glob(f"pair_pieces_{net}_{seams}_{most}_{way.replace('+', 'p').replace('-', 'm')}_{mirror}_{weight}_*.json")):
+        x = json.loads(f.read_text())
+        for row in x["rows"].values():
+            key = tuple(tuple(tuple(p) for p in b) for b in row["shape"])
+            got.setdefault(key, (row["often"], {}))[1].update({tuple(c): v for c, v in zip(x["cases"], row["level"])})
+    return got
+
+
+def endless(net, most, way, mirror, case, last=4, weight="1"):
+    """The level at one corner of the endless net, from pieces of up to 1, 2, ... seams: what each piece brings beyond the pieces it is made of."""
+    bring, sums, total = {}, [], 0.
+    for size in range(1, last + 1):
+        got = read(net, size, most, way, mirror, weight)
+        if len(got) != len(PIECES[net][size - 1]) or any(case not in v for _, v in got.values()):
+            return sums
+        for key, (often, level) in got.items():
+            less = sum(bring[shape(sorted(sub))] for k in range(1, size) for sub in itertools.combinations(key, k) if connected(list(sub)))
+            bring[key] = level[case] - less
+            total += often * bring[key]
+        sums.append(total)
+    return sums
+
+
 def many(net, way, most, mirror, weight, cases, choices, more=0):
     """Levels of the whole net for each case (price, closed, open) and each set of ring signs."""
-    table, out = {}, []
+    from co_pair_box import Box
+    E = np.zeros((len(cases), len(choices)))
     for bar in (True, False):
         here = [k for k, c in enumerate(cases) if np.isinf(c[2]) == bar]
         if here:
-            table = Corners(net, way, 0 if bar else most, more, weight, step=np.full(len(net.seams), .75), pair=np.ones(len(net.seams)), mirror=mirror)
-            out += [(k, i, table.level(s, np.full(net.n, cases[k][0]), cases[k][1], 0. if bar else cases[k][2])) for k in here for i, s in enumerate(choices)]
-            del table
-    E = np.zeros((len(cases), len(choices)))
-    for k, i, x in out:
-        E[k, i] = x
+            box = Box(net, way, 0 if bar else most, more, weight, mirror)
+            for k, (i, s) in itertools.product(here, enumerate(choices)):
+                E[k, i] = box.level(s, cases[k][0], cases[k][1], 0. if bar else cases[k][2])
     return E
 
 
@@ -207,6 +239,16 @@ if __name__ == "__main__":
             rows[i] = dict(shape=key, often=often, level=E.min(1).tolist(), signs=E.argmin(1).tolist())
             print(name, seams, "seams", way, mirror, "piece", i, "of", len(shapes), f"{often:g} a corner,", net.n, "corners:", np.round(E.min(1), 6).tolist(), flush=True)
         save(save_as, dict(cases=cases, rows=rows))
+    elif what == "map":
+        last, PIECES = int(arg[0]), dict(kelvin=pieces(int(arg[0])), ports=pieces_of_ports(int(arg[0])))
+        for net in PIECES:
+            for x in (3., 6.):
+                for most in (1, 8):
+                    for way, mirror in (("--", 1), ("++", 1), ("++", -1), ("+-", 1), ("+-", -1)):
+                        for closed, open_ in ((0., np.inf), (0., 12.), (0., 24.), (0., 36.), (0., 48.), (0., 72.), (6., np.inf), (6., 24.), (6., 48.), (6., 96.), (0., 0.), (.1, .1)):
+                            got = endless(net, most, way, mirror, (x, closed, open_), last)
+                            if len(got) > 1:
+                                print(net, f"price {x:g}, {way} {mirror:+d}, at most {most} open, closed {closed:g}, open {open_:g}:", np.round(got, 5).tolist(), flush=True)
     elif what == "closed":
         most, way, mirror, weight, part, of = int(rest[0]), rest[1], int(rest[2]), float(rest[3]), int(rest[4]), int(rest[5])
         net = NETS[name]()
@@ -223,15 +265,33 @@ if __name__ == "__main__":
         for c, a, b in zip(cases, *E):
             print(name, way, mirror, f"price {c[0]:g}, closed {c[1]:g}, open {c[2]:g}: vacuum {a / net.n:.5f} a corner, {more} electron(s) more cost {b - a:.5f}", flush=True)
         save(save_as, dict(cases=cases, vacuum=E[0].tolist(), more=E[1].tolist()))
+    elif what == "inside":
+        V = [np.cos(np.pi / 3) * np.eye(2) - 1j * np.sin(np.pi / 3) * np.tensordot(v, SIGMA, 1) for v in FOUR]                # a third of a turn about each seam
+        A = [V[0].conj().T @ v for v in V]                                                          # each port seen from the first one
+        print("ports 2, 3, 4 seen from port 1: two in the other order add up to", max(abs(a @ b + b @ a).max() for a, b in itertools.combinations(A[1:], 2)))
+        axes = np.array([[np.trace(1j * a @ x).real / 2 for x in SIGMA] for a in A[1:]])
+        print("their axes against each other:", np.round(axes @ axes.T, 12).tolist())
+        trades = [(A[j].conj().T @ A[k] @ A[i].conj().T @ A[j] @ A[k].conj().T @ A[i]) for i, j, k in itertools.permutations(range(4), 3)]
+        print("a trade by any three ports counts -1, off by at most", max(abs(t + np.eye(2)).max() for t in trades))
+        swaps = {}                                      # turns of the corner that swap its ports: what they do to the two states, up to a phase
+        for g in itertools.permutations(range(4)):
+            if sum(g[i] > g[j] for i, j in itertools.combinations(range(4), 2)) % 2 == 0:
+                rows = np.concatenate([np.kron(np.eye(2), V[i].T) - np.kron(V[g[i]], np.eye(2)) for i in range(4)])            # R V_i = V_g(i) R
+                w, v = np.linalg.eigh(rows.conj().T @ rows)
+                R = v[:, 0].reshape(2, 2) * np.sqrt(2)
+                swaps[g] = (w[0], w[1], R)
+        print(f"turns of the corner: {len(swaps)}, each is one thing done to the two states, off by at most {max(x[0] for x in swaps.values()):.1e}, the next best by {min(x[1] for x in swaps.values()):.2f}")
+        a, b = swaps[1, 0, 3, 2][2], swaps[2, 3, 0, 1][2]
+        print("two of its half turns, one after the other and in the other order, differ by", np.round(np.trace(a @ b @ np.linalg.inv(a) @ np.linalg.inv(b)) / 2, 12))
     elif what == "known":
         rng = np.random.default_rng(1571)
         net = NETS["wall"]()
         step, pair, price = rng.uniform(.5, 1, 3), rng.uniform(.7, 1.3, 3), rng.uniform(1.5, 3, 3)
-        flip, share = (Corners(net, way, 0, step=step, pair=pair) for way in ("--", "++"))
+        flip, share, other = (Corners(net, way, 0, step=step, pair=pair, mirror=m) for way, m in (("--", 1), ("++", 1), ("++", -1)))
         old = Ends(net, "halves", turned=False)
         for s in net.choices():
-            print(f"three corners, ring signs {s}, open pairs barred: all flip against free ends {flip.level(s, price) / 3 - exclude(net, s, step, pair, price)[0]:+.1e}, "
-                  f"share against the older script {share.level(s, price) / 3 - old.lowest(s, step, pair, price) / 3:+.1e}", flush=True)
+            print(f"three corners, ring signs {s}, open pairs barred: all flip against free ends {flip.level(s, price) / 3 - exclude(net, s, step, pair, price)[0]:+.1e}, share against the older "
+                  f"script {share.level(s, price) / 3 - old.lowest(s, step, pair, price) / 3:+.1e}, positrons the other way {other.level(s, price) / 3 - old.lowest(s, step, pair, price, -1) / 3:+.1e}", flush=True)
         full = {way: Corners(net, way, 6, step=step, pair=pair) for way in ("--", "++", "+-")}
         for closed, open_ in ((0., .7), (.4, 5.)):
             for way, deg in (("--", 120.), ("+-", 0.)):
