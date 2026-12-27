@@ -1,0 +1,131 @@
+{
+ "T2": {
+  "all_forward_differ_by": 2.355138688025663e-16,
+  "as_ends_go_is_minus_one_click_through_the_middle_port": 2.7755575615628914e-16,
+  "as_ends_go_the_two_orders_differ_by_at_least": 1.0000000000000004,
+  "turns_reached_from_rest": {
+   "even": 8,
+   "odd": 8,
+   "of": 24
+  },
+  "pairs_of_different_even_ones_that_obey_the_rule": 0
+ },
+ "T3_two_halves_less_three_thirds": 8.92176735896286e-16,
+ "T4": {
+  "0": {
+   "in_one_go": {
+    "(2, 3)": 300
+   },
+   "with_a_stop": {
+    "(2, 2)": 300
+   }
+  },
+  "10": {
+   "in_one_go": {
+    "(2, 3)": 300
+   },
+   "with_a_stop": {
+    "(2, 2)": 300
+   }
+  },
+  "15": {
+   "in_one_go": {
+    "(2, 3)": 300
+   },
+   "with_a_stop": {
+    "(2, 2)": 300
+   }
+  },
+  "15.7": {
+   "in_one_go": {
+    "(2, 3)": 300
+   },
+   "with_a_stop": {
+    "(2, 2)": 295,
+    "(None, 2)": 5
+   }
+  },
+  "16.5": {
+   "in_one_go": {
+    "(2, 3)": 300
+   },
+   "with_a_stop": {
+    "(None, 2)": 11,
+    "(2, 2)": 239,
+    "(1, 2)": 50
+   }
+  },
+  "20": {
+   "in_one_go": {
+    "(2, 3)": 300
+   },
+   "with_a_stop": {
+    "(2, 3)": 38,
+    "(1, 2)": 141,
+    "(2, None)": 5,
+    "(2, 2)": 114,
+    "(None, 2)": 2
+   }
+  },
+  "30": {
+   "in_one_go": {
+    "(2, 3)": 300
+   },
+   "with_a_stop": {
+    "(1, 2)": 122,
+    "(1, 3)": 22,
+    "(2, 3)": 108,
+    "(0, 2)": 36,
+    "(2, 2)": 9,
+    "(None, 3)": 3
+   }
+  },
+  "44": {
+   "in_one_go": {
+    "(2, 3)": 300
+   },
+   "with_a_stop": {
+    "(1, 0)": 98,
+    "(2, 3)": 82,
+    "(1, 3)": 58,
+    "(0, 2)": 7,
+    "(0, 0)": 51,
+    "(1, 2)": 2,
+    "(None, 0)": 1,
+    "(1, None)": 1
+   }
+  }
+ },
+ "T5": {
+  "independent_things_kept": 8,
+  "of_these_even_or_odd_lit_seams_and_ends": 2,
+  "left_for_a_half_unit_of_its_own": 4
+ },
+ "T16": {
+  "half_a_cycle_of_its_own_phase": {
+   "table": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ]
+   ],
+   "crossings": 6
+  },
+  "with a sixth of a cycle a click": {
+   "left out, too near the trefoil": 77,
+   "trace -2, turns round it +0": 40,
+   "trace -2, turns round it -3": 101,
+   "trace -2, turns round it +3": 32
+  },
+  "without": {
+   "trace -2, turns round it +0": 65,
+   "trace -2, turns round it -3": 120,
+   "left out, too near the trefoil": 30,
+   "trace -2, turns round it +3": 35
+  }
+ }
+}
