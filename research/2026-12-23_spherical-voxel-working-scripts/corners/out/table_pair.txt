@@ -1,0 +1,195 @@
+What an open pair has to cost, in pairs, before all flip lies as low as sharing. By hand 8 x + 3 C. The lower of the two sharing vacua counts, positrons alike or with the other sign, so the higher cost.
+   kelvin, price 3, closed 0, by hand 24. Pieces of up to four seams, at most one open pair, positrons alike and with the other sign: as the lines were fixed 15.4, 10.3 ; with each one's own lead 15.4, 9.4 ; run on to the end 7.2, 8.9
+      positrons +1: sharing's win with 1, 2, 3, 4 seams at 12: 0.0056, 0.3130, 0.0711, 0.2248; at 24: 0.0037, 0.2057, 0.0472, 0.1605; the lead it has to make up 0.2020
+      positrons -1: sharing's win with 1, 2, 3, 4 seams at 12: -0.0000, 0.2816, 0.1568, 0.1890; at 24: -0.0000, 0.1869, 0.1008, 0.1304; the lead it has to make up 0.2020
+      box with every twist, at most 1 open; barred, 12, 24: all flip -1.3333, -1.3431, -1.3396 ; sharing -1, ring signs 13 -1.1584, -1.3605, -1.2957 ; level at 14.6
+      box with every twist, at most 1 open; barred, 12, 24: all flip -1.3333, -1.3431, -1.3396 ; sharing +1, ring signs 14 -1.1101, -1.2950, -1.2352 ; level at 6.5
+   ports, price 3, closed 0, by hand 24. Pieces of up to four seams, at most one open pair, positrons alike and with the other sign: as the lines were fixed 21.4, 17.2 ; with each one's own lead 18.8, 17.2 ; run on to the end 10.0, 15.5
+      positrons +1: sharing's win with 1, 2, 3, 4 seams at 12: 0.0056, 0.3131, 0.0712, 0.2098; at 24: 0.0037, 0.2058, 0.0472, 0.1512; the lead it has to make up 0.1610
+      positrons -1: sharing's win with 1, 2, 3, 4 seams at 12: -0.0000, 0.2816, 0.1568, 0.1903; at 24: -0.0000, 0.1869, 0.1008, 0.1337; the lead it has to make up 0.1610
+      box with every twist, at most 8 open; barred, 12, 24: all flip -1.2909, -1.3626, -1.3352 ; sharing -1, ring signs 0 -1.1481, -1.3687, -1.2837 ; level at 12.8
+      box with every twist, at most 8 open; barred, 12, 24: all flip -1.2909, -1.3626, -1.3352 ; sharing -1, ring signs 5 -1.1474, -1.3927, -1.2947 ; level at 15.7
+      box with every twist, at most 8 open; barred, 12, 24: all flip -1.2909, -1.3626, -1.3352 ; sharing +1, ring signs 5 -1.1104, -1.3084, -1.2336 ; level at 6.0
+      box with every twist, at most 1 open; barred, 12, 24: all flip -1.2909, -1.3010, -1.2974 ; sharing -1, ring signs 5 -1.1474, -1.3017, -1.2491 ; level at 12.1
+   kelvin, price 3, closed 6, by hand 42. Pieces of up to four seams, at most one open pair, positrons alike and with the other sign: as the lines were fixed 27.5, 20.7 ; with each one's own lead 27.5, 19.6 ; run on to the end 16.0, 18.0
+      positrons +1: sharing's win with 1, 2, 3, 4 seams at 24: 0.0036, 0.2021, 0.0499, 0.1557; at 48: 0.0022, 0.1199, 0.0298, 0.0967; the lead it has to make up 0.1430
+      positrons -1: sharing's win with 1, 2, 3, 4 seams at 24: -0.0000, 0.1836, 0.1019, 0.1296; at 48: -0.0000, 0.1098, 0.0594, 0.0791; the lead it has to make up 0.1420
+   ports, price 3, closed 6, by hand 42. Pieces of up to four seams, at most one open pair, positrons alike and with the other sign: as the lines were fixed 33.9, 34.8 ; with each one's own lead 30.8, 34.8 ; run on to the end 19.2, 31.4
+      positrons +1: sharing's win with 1, 2, 3, 4 seams at 24: 0.0036, 0.2021, 0.0500, 0.1466; at 48: 0.0022, 0.1199, 0.0298, 0.0915; the lead it has to make up 0.1173
+      positrons -1: sharing's win with 1, 2, 3, 4 seams at 24: -0.0000, 0.1836, 0.1020, 0.1315; at 48: -0.0000, 0.1098, 0.0594, 0.0809; the lead it has to make up 0.1027
+      box with every twist, at most 8 open; barred, 24, 48: all flip -1.2254, -1.2660, -1.2484 ; sharing -1, ring signs 5 -1.1364, -1.2820, -1.2180 ; level at 29.5
+      box with every twist, at most 8 open; barred, 24, 48: all flip -1.2254, -1.2660, -1.2484 ; sharing +1, ring signs 5 -1.0992, -1.2206, -1.1687 ; level at 12.3
+   kelvin, price 6, closed 0, by hand 48. Pieces of up to four seams, at most one open pair, positrons alike and with the other sign: as the lines were fixed 24.9, 26.8 ; with each one's own lead 24.9, 26.8 ; run on to the end 24.2, 26.7
+      positrons +1: sharing's win with 1, 2, 3, 4 seams at 36: 0.0002, 0.0331, 0.0257, 0.0277; at 72: 0.0001, 0.0206, 0.0159, 0.0172; the lead it has to make up 0.0340
+      positrons -1: sharing's win with 1, 2, 3, 4 seams at 36: -0.0000, 0.0319, 0.0281, 0.0287; at 72: -0.0000, 0.0199, 0.0174, 0.0178; the lead it has to make up 0.0340
+   ports, price 6, closed 0, by hand 48. Pieces of up to four seams, at most one open pair, positrons alike and with the other sign: as the lines were fixed 41.0, 44.2 ; with each one's own lead 25.3, 44.2 ; run on to the end 24.9, 44.1
+      positrons +1: sharing's win with 1, 2, 3, 4 seams at 36: 0.0002, 0.0331, 0.0257, 0.0271; at 72: 0.0001, 0.0206, 0.0159, 0.0169; the lead it has to make up 0.0250
+      positrons -1: sharing's win with 1, 2, 3, 4 seams at 36: -0.0000, 0.0319, 0.0281, 0.0285; at 72: -0.0000, 0.0199, 0.0174, 0.0177; the lead it has to make up 0.0250
+      box with every twist, at most 8 open; barred, 36, 72: all flip -0.6572, -0.6650, -0.6617 ; sharing -1, ring signs 5 -0.6385, -0.6668, -0.6555 ; level at 41.5
+      box with every twist, at most 8 open; barred, 36, 72: all flip -0.6572, -0.6650, -0.6617 ; sharing +1, ring signs 5 -0.6304, -0.6570, -0.6464 ; level at 18.8
+Closed and open pairs at the electric push, 0.1: sums with 1, 2, 3, 4 seams, and where they run
+   kelvin, price 3, at most 1 open, -- +1: -1.2991, -1.2515, -1.2700, -1.3289; runs to -1.2430
+   kelvin, price 3, at most 1 open, +- +1: -1.2991, -1.1372, -1.0770; runs to -1.0413
+   kelvin, price 3, at most 1 open, +- -1: -1.3738, -1.1294, -1.1336, -1.1994; runs to -1.1292
+   kelvin, price 3, at most 2 open, -- +1: -1.4002, -1.2938, -1.3520; runs to -1.3314
+   kelvin, price 3, at most 2 open, +- +1: -1.4002, -1.1354, -1.2794; runs to -1.2287
+   kelvin, price 3, at most 2 open, +- -1: -1.4852, -1.1192, -1.3694; runs to -1.2678
+   kelvin, price 3, at most 8 open, -- +1: -1.4004, -1.2948, -1.3598; runs to -1.3350
+   kelvin, price 3, at most 8 open, ++ +1: -1.5067, -1.7088, -1.6967; runs to -1.6974
+   kelvin, price 3, at most 8 open, ++ -1: -1.4004, -1.7392, -1.8388; runs to -1.8803
+   kelvin, price 3, at most 8 open, +- +1: -1.4004, -1.1357, -1.2876; runs to -1.2322
+   kelvin, price 3, at most 8 open, +- -1: -1.4854, -1.1195, -1.3794; runs to -1.2715
+   kelvin, price 6, at most 1 open, -- +1: -0.6621, -0.6554, -0.6561, -0.6652; runs to -0.6554
+   kelvin, price 6, at most 1 open, +- +1: -0.6621, -0.6435, -0.6389; runs to -0.6373
+   kelvin, price 6, at most 1 open, +- -1: -0.6723, -0.6506, -0.6471, -0.6490; runs to -0.6483
+   kelvin, price 6, at most 2 open, -- +1: -0.6756, -0.6669, -0.6686; runs to -0.6683
+   kelvin, price 6, at most 2 open, +- +1: -0.6756, -0.6534, -0.6559; runs to -0.6557
+   kelvin, price 6, at most 2 open, +- -1: -0.6862, -0.6609, -0.6649; runs to -0.6644
+   kelvin, price 6, at most 8 open, -- +1: -0.6756, -0.6669, -0.6686; runs to -0.6684
+   kelvin, price 6, at most 8 open, ++ +1: -0.6868, -0.7142, -0.7139; runs to -0.7139
+   kelvin, price 6, at most 8 open, ++ -1: -0.6756, -0.7229, -0.7276; runs to -0.7281
+   kelvin, price 6, at most 8 open, +- +1: -0.6756, -0.6534, -0.6560; runs to -0.6557
+   kelvin, price 6, at most 8 open, +- -1: -0.6862, -0.6609, -0.6650; runs to -0.6645
+   ports, price 3, at most 1 open, -- +1: -1.2991, -1.2515, -1.2700, -1.2697; runs to -1.2697
+   ports, price 3, at most 1 open, +- +1: -1.2991, -1.1373, -1.0770, -1.1774; runs to -1.1147
+   ports, price 3, at most 1 open, +- -1: -1.3738, -1.1295, -1.1335, -1.1994; runs to -1.1292
+   ports, price 3, at most 2 open, -- +1: -1.4002, -1.2938, -1.3520, -1.3157; runs to -1.3297
+   ports, price 3, at most 2 open, +- +1: -1.4002, -1.1354, -1.2793; runs to -1.2287
+   ports, price 3, at most 2 open, +- -1: -1.4852, -1.1192, -1.3693, -1.0299; runs to -1.2253
+   ports, price 3, at most 8 open, -- +1: -1.4004, -1.2949, -1.3598; runs to -1.3350
+   ports, price 3, at most 8 open, ++ +1: -1.5067, -1.7088, -1.6971; runs to -1.6977
+   ports, price 3, at most 8 open, ++ -1: -1.4004, -1.7392, -1.8389; runs to -1.8803
+   ports, price 3, at most 8 open, +- +1: -1.4004, -1.1358, -1.2876; runs to -1.2322
+   ports, price 3, at most 8 open, +- -1: -1.4854, -1.1196, -1.3793; runs to -1.2715
+   ports, price 6, at most 1 open, -- +1: -0.6621, -0.6554, -0.6561, -0.6561; runs to -0.6561
+   ports, price 6, at most 1 open, +- +1: -0.6621, -0.6435, -0.6389, -0.6407; runs to -0.6402
+   ports, price 6, at most 1 open, +- -1: -0.6723, -0.6506, -0.6471, -0.6486; runs to -0.6482
+   ports, price 6, at most 2 open, -- +1: -0.6756, -0.6669, -0.6686, -0.6683; runs to -0.6683
+   ports, price 6, at most 2 open, +- +1: -0.6756, -0.6534, -0.6559; runs to -0.6557
+   ports, price 6, at most 2 open, +- -1: -0.6862, -0.6609, -0.6649, -0.6624; runs to -0.6634
+   ports, price 6, at most 8 open, -- +1: -0.6756, -0.6669, -0.6686; runs to -0.6684
+   ports, price 6, at most 8 open, ++ +1: -0.6868, -0.7142, -0.7139; runs to -0.7139
+   ports, price 6, at most 8 open, ++ -1: -0.6756, -0.7229, -0.7276; runs to -0.7281
+   ports, price 6, at most 8 open, +- +1: -0.6756, -0.6534, -0.6560; runs to -0.6557
+   ports, price 6, at most 8 open, +- -1: -0.6862, -0.6609, -0.6650; runs to -0.6645
+   box ports4 with every twist, at most 8 open, price 3, ('mm', 1, 0): -1.4819
+   box ports4 with every twist, at most 8 open, price 6, ('mm', 1, 0): -0.6875
+   box ports4 with every twist, at most 8 open, price 3, ('mm', 1, 5): -1.4132
+   box ports4 with every twist, at most 8 open, price 6, ('mm', 1, 5): -0.6842
+   box ports4 with every twist, at most 8 open, price 3, ('pm', -1, 0): -1.3361
+   box ports4 with every twist, at most 8 open, price 6, ('pm', -1, 0): -0.6779
+   box ports4 with every twist, at most 8 open, price 3, ('pm', -1, 5): -1.3374
+   box ports4 with every twist, at most 8 open, price 6, ('pm', -1, 5): -0.6782
+   box ports4 with every twist, at most 8 open, price 3, ('pm', 1, 0): -1.3287
+   box ports4 with every twist, at most 8 open, price 6, ('pm', 1, 0): -0.6749
+   box ports4 with every twist, at most 8 open, price 3, ('pm', 1, 5): -1.3195
+   box ports4 with every twist, at most 8 open, price 6, ('pm', 1, 5): -0.6747
+   box ports4 with every twist, at most 8 open, price 3, ('pp', -1, 0): -1.7642
+   box ports4 with every twist, at most 8 open, price 3, ('pp', -1, 5): -1.9245
+   box ports4 with every twist, at most 8 open, price 6, ('pp', -1, 5): -0.7298
+   box ports4 with every twist, at most 8 open, price 3, ('pp', 1, 5): -1.6329
+   box ports4 with every twist, at most 8 open, price 6, ('pp', 1, 5): -0.7135
+A price that does not ask how the half units stand, closed and open alike, price 3: all flip less sharing, sums with 1, 2, 3, 4 seams; for Kelvin's foam the last one by the shorter way
+   kelvin, 24 pairs, positrons +1: 0.0683, 0.0321, 0.0311, 0.0470
+   kelvin, 48 pairs, positrons +1: 0.0666, -0.0247, 0.0232, 0.0091
+   kelvin, 96 pairs, positrons +1: 0.0655, -0.0614, 0.0183, -0.0187
+      kelvin, positrons +1: level at 57 pairs, 101561 J
+   kelvin, 24 pairs, positrons -1: -0.0000, 0.1148, 0.0625, 0.0344
+   kelvin, 48 pairs, positrons -1: -0.0000, 0.0658, 0.0331, 0.0029
+   kelvin, 96 pairs, positrons -1: -0.0000, 0.0335, 0.0150, -0.0184
+      kelvin, positrons -1: level at 51 pairs, 91081 J
+   ports, 24 pairs, positrons +1: 0.0683, 0.0323, 0.0308, 0.0326
+   ports, 48 pairs, positrons +1: 0.0666, -0.0245, 0.0229, -0.0026
+   ports, 96 pairs, positrons +1: 0.0655, -0.0613, 0.0179, -0.0288
+      ports, positrons +1: level below 48 pairs
+   ports, 24 pairs, positrons -1: -0.0000, 0.1148, 0.0625, 0.0804
+   ports, 48 pairs, positrons -1: -0.0000, 0.0658, 0.0331, 0.0485
+   ports, 96 pairs, positrons -1: -0.0000, 0.0335, 0.0149, 0.0257
+      ports, positrons -1: no such price up to 96 pairs
+      the shorter way against all of Kelvin's pieces, -- +1: off by 0.00008, 0.00010, 0.00009, 0.00010, 0.00000
+      the shorter way against all of Kelvin's pieces, ++ +1: off by -0.00115, -0.00025, -0.00064, -0.00056, -0.00000
+      the shorter way against all of Kelvin's pieces, ++ -1: off by -0.00017, -0.00025, -0.00023, -0.00023, -0.00000
+   small net ports4 closed on itself, at most 1 open, mm 1, ring signs 29: C 0 O 12: -1.5719, C 0 O 24: -1.5719
+   small net ports4 closed on itself, at most 1 open, pp -1, ring signs 30: C 0 O 12: -1.6219, C 0 O 24: -1.5682
+   small net ports4 closed on itself, at most 8 open, mm 1, ring signs 29: C 0 O 12: -1.6589, C 0 O 24: -1.6244, C 0 O 48: -1.6012, C 6 O 24: -1.5472, C 6 O 48: -1.5254, C 0.1 O 0.1: -1.8178, C 0 O 0: -1.8243, C 0 O 0 strength 0.5: -1.6283, C 0 O 0 strength 0.3333: -1.5965, C 0 O 0 strength 0.2: -1.5806, C 0 O 0 strength 0.1: -1.5741
+   small net ports4 closed on itself, at most 8 open, pm -1, ring signs 30: C 0.1 O 0.1: -1.7122
+   small net ports4 closed on itself, at most 8 open, pm 1, ring signs 30: C 0.1 O 0.1: -1.7122
+   small net ports4 closed on itself, at most 8 open, pp -1, ring signs 30: C 0 O 12: -1.7397, C 0 O 24: -1.6311, C 0 O 48: -1.5539, C 6 O 24: -1.5968, C 6 O 48: -1.5216, C 0.1 O 0.1: -2.1907, C 0 O 0: -2.2020, C 0 O 0 strength 0.5: -1.6903, C 0 O 0 strength 0.3333: -1.5871, C 0 O 0 strength 0.2: -1.5222, C 0 O 0 strength 0.1: -1.4824
+   small net whole closed on itself, at most 1 open, mm 1, ring signs 12: C 0.1 O 0.1: -1.3174
+   small net whole closed on itself, at most 1 open, mm 1, ring signs 13: C 0.1 O 0.1: -1.3566
+   small net whole closed on itself, at most 1 open, mm 1, ring signs 13: C 0 O 6: -1.3527, C 0 O 12: -1.3495
+   small net whole closed on itself, at most 1 open, pm -1, ring signs 0: C 0.1 O 0.1: -1.1786
+   small net whole closed on itself, at most 1 open, pm -1, ring signs 1: C 0.1 O 0.1: -1.1727
+   small net whole closed on itself, at most 1 open, pm 1, ring signs 0: C 0.1 O 0.1: -1.1436
+   small net whole closed on itself, at most 1 open, pm 1, ring signs 1: C 0.1 O 0.1: -1.1475
+   small net whole closed on itself, at most 1 open, pp -1, ring signs 0: C 0 O 6: -1.3864, C 0 O 12: -1.3247
+   small net whole closed on itself, at most 2 open, mm 1, ring signs 13: C 0.1 O 0.1: -1.4474
+   small net whole closed on itself, at most 2 open, pm -1, ring signs 0: C 0.1 O 0.1: -1.2776
+   small net whole closed on itself, at most 2 open, pm 1, ring signs 1: C 0.1 O 0.1: -1.2332
+   one corner, 2 seams, price 12, C 0, O inf, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -0.4698 (hand +1.0000), +- +3.2976 (hand +3.0000), -+ +0.1523 (hand +2.0000)
+   one corner, 2 seams, price 12, C 0, O 0, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -3.5557 (hand -2.0000), +- +0.4028 (hand +0.0000), -+ +0.1199 (hand +2.0000)
+   one corner, 2 seams, price 12, C 0, O 96, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -1.4796 (hand +0.0000), +- +2.3338 (hand +2.0000), -+ +0.1439 (hand +2.0000)
+   one corner, 2 seams, price 12, C 48, O 48, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -2.4812 (hand -1.0000), +- +1.3489 (hand +1.0000), -+ +0.1284 (hand +2.0000)
+   one corner, 2 seams, price 12, C 48, O 240, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -1.4660 (hand +0.0000), +- +2.3117 (hand +2.0000), -+ +0.1374 (hand +2.0000)
+   one corner, 2 seams, price 24, C 0, O inf, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -0.4923 (hand +1.0000), +- +3.3553 (hand +3.0000), -+ +0.1320 (hand +2.0000)
+   one corner, 2 seams, price 24, C 0, O 0, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -3.5140 (hand -2.0000), +- +0.3820 (hand +0.0000), -+ +0.1237 (hand +2.0000)
+   one corner, 2 seams, price 24, C 0, O 192, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -1.4949 (hand +0.0000), +- +2.3646 (hand +2.0000), -+ +0.1298 (hand +2.0000)
+   one corner, 2 seams, price 24, C 96, O 96, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -2.4953 (hand -1.0000), +- +1.3684 (hand +1.0000), -+ +0.1259 (hand +2.0000)
+   one corner, 2 seams, price 24, C 96, O 480, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -1.4914 (hand +0.0000), +- +2.3589 (hand +2.0000), -+ +0.1282 (hand +2.0000)
+   one corner, 2 seams, price 48, C 0, O inf, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -0.4981 (hand +1.0000), +- +3.3701 (hand +3.0000), -+ +0.1268 (hand +2.0000)
+   one corner, 2 seams, price 48, C 0, O 0, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -3.5035 (hand -2.0000), +- +0.3768 (hand +0.0000), -+ +0.1247 (hand +2.0000)
+   one corner, 2 seams, price 48, C 0, O 384, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -1.4987 (hand +0.0000), +- +2.3724 (hand +2.0000), -+ +0.1262 (hand +2.0000)
+   one corner, 2 seams, price 48, C 192, O 192, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -2.4988 (hand -1.0000), +- +1.3733 (hand +1.0000), -+ +0.1252 (hand +2.0000)
+   one corner, 2 seams, price 48, C 192, O 960, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -1.4978 (hand +0.0000), +- +2.3709 (hand +2.0000), -+ +0.1258 (hand +2.0000)
+   one corner, 3 seams, price 24, C 0, O inf, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ +0.6251 (hand +1.0000), +- +3.3436 (hand +3.0000), -+ +1.2460 (hand +2.0000)
+   one corner, 3 seams, price 24, C 0, O 0, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -2.3813 (hand -2.0000), +- +0.3822 (hand +0.0000), -+ +1.2468 (hand +2.0000)
+   one corner, 3 seams, price 24, C 0, O 192, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -0.3731 (hand +0.0000), +- +2.3573 (hand +2.0000), -+ +1.2457 (hand +2.0000)
+   one corner, 3 seams, price 24, C 96, O 96, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -1.3713 (hand -1.0000), +- +1.3638 (hand +1.0000), -+ +1.2407 (hand +2.0000)
+   one corner, 3 seams, price 24, C 96, O 480, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -0.3718 (hand +0.0000), +- +2.3501 (hand +2.0000), -+ +1.2408 (hand +2.0000)
+   one corner, 4 seams, price 24, C 0, O inf, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ +0.9950 (hand +1.0000), +- +3.3321 (hand +3.0000), -+ +1.6126 (hand +2.0000)
+   one corner, 4 seams, price 24, C 0, O 0, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -1.9951 (hand -2.0000), +- +0.3787 (hand +0.0000), -+ +1.6100 (hand +2.0000)
+   one corner, 4 seams, price 24, C 0, O 192, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ +0.0001 (hand +0.0000), +- +2.3483 (hand +2.0000), -+ +1.6116 (hand +2.0000)
+   one corner, 4 seams, price 24, C 96, O 96, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ -0.9950 (hand -1.0000), +- +1.3573 (hand +1.0000), -+ +1.6043 (hand +2.0000)
+   one corner, 4 seams, price 24, C 96, O 480, above all flip for each two seams, times price cubed: -- +0.0000 (hand +0.0000), ++ +0.0002 (hand +0.0000), +- +2.3407 (hand +2.0000), -+ +1.6052 (hand +2.0000)
+Q2471 HOLDS: it decides: price 3, no cost for a closed pair, an open one has to cost {'kelvin': '15.4 pairs, 27204 J', 'ports': '21.4 pairs, 37839 J'} ; run on to the end {'kelvin': '8.9 pairs, 15658 J', 'ports': '15.5 pairs, 27445 J'} ; the box with every twist {"kelvin, at most 1 open, ('pp', -1, 13)": '14.6 pairs, 25740 J', "kelvin, at most 1 open, ('pp', 1, 14)": '6.5 pairs, 11560 J', "ports, at most 8 open, ('pp', -1, 0)": '12.8 pairs, 22642 J', "ports, at most 8 open, ('pp', -1, 5)": '15.7 pairs, 27711 J', "ports, at most 8 open, ('pp', 1, 5)": '6.0 pairs, 10585 J', "ports, at most 1 open, ('pp', -1, 5)": '12.1 pairs, 21424 J'}
+Q2472 MISSES: price 3: {'kelvin': 15.4, 'ports': 21.4} price 6: {'kelvin': 26.8, 'ports': 44.2}
+Q2473 HOLDS: it decides: at the electric push sharing lies lower than all flip by {('kelvin', 3.0): 0.479, ('kelvin', 6.0): 0.0589, ('ports', 3.0): 0.4791, ('ports', 6.0): 0.0589}
+   With the minus for two unlike put in by hand, how far all flip lies below no turn (net, price, open pairs at most, seams): last sum, run on: {('kelvin', 3.0, 1, 4): (np.float64(0.1294), np.float64(0.1138)), ('kelvin', 3.0, 2, 3): (np.float64(-0.0174), np.float64(0.0636)), ('kelvin', 3.0, 8, 3): (np.float64(-0.0196), np.float64(0.0636)), ('kelvin', 6.0, 1, 4): (np.float64(0.0162), np.float64(0.007)), ('kelvin', 6.0, 2, 3): (np.float64(0.0036), np.float64(0.0039)), ('kelvin', 6.0, 8, 3): (np.float64(0.0036), np.float64(0.0039)), ('ports', 3.0, 1, 4): (np.float64(0.0703), np.float64(0.1404)), ('ports', 3.0, 2, 4): (np.float64(0.2858), np.float64(0.1043)), ('ports', 3.0, 8, 3): (np.float64(-0.0195), np.float64(0.0636)), ('ports', 6.0, 1, 4): (np.float64(0.0075), np.float64(0.0079)), ('ports', 6.0, 2, 4): (np.float64(0.0058), np.float64(0.0049)), ('ports', 6.0, 8, 3): (np.float64(0.0036), np.float64(0.0039))}
+Q2474 UNDECIDED: it decides: with this minus and the electric push all flip lies lower by (four seams with one open pair at a time, then three seams with any number; undecided where the two don't agree) {('kelvin', 3.0): [0.1294, -0.0196], ('kelvin', 6.0): [0.0162, 0.0036], ('ports', 3.0): [0.0703, -0.0195], ('ports', 6.0): [0.0075, 0.0036]}
+Q2475 HOLDS: price 3, a closed pair at 6: {'kelvin': 27.5, 'ports': 34.8}
+Q2476 HOLDS: one electron more costs, by what an open pair costs: {('mm', '1'): {'inf': 0.25, '26': 0.1828, '52': 0.2113}, ('pp', '-1'): {'inf': 1.523, '26': 1.229, '52': 1.355}, ('pp', '1'): {'inf': 1.523, '26': 1.229, '52': 1.355}} all flip saves 0.0672 pairs, 119 J
+   One pair is 1769 J; two like charges a tenth of a seam apart push with 1/137/0.75 x 10 = 0.0973 pairs, 172 J
+
+co_pair.py known
+three corners, ring signs (1, 1, 1), open pairs barred: all flip against free ends -7.8e-16, share against the older script +3.3e-16, positrons the other way +0.0e+00
+three corners, ring signs (1, 1, -1), open pairs barred: all flip against free ends +6.7e-16, share against the older script +0.0e+00, positrons the other way +0.0e+00
+closed pairs cost 0.0, open ones 0.7: -- -0.6462386, half units written out, 120 degrees, -0.6462386
+closed pairs cost 0.0, open ones 0.7: +- -0.5690065, half units written out, 0 degrees, -0.5690065
+closed pairs cost 0.4, open ones 5.0: -- -0.6255579, half units written out, 120 degrees, -0.6255579
+closed pairs cost 0.4, open ones 5.0: +- -0.5406241, half units written out, 0 degrees, -0.5406241
+--, the net turned against up and down: levels move by at most 2.0e-14
+++, the net turned against up and down: levels move by at most 4.3e-14
+
+co_pair.py inside
+ports 2, 3, 4 seen from port 1: two in the other order add up to 4.0029660424867215e-16
+their axes against each other: [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
+a trade by any three ports counts -1, off by at most 4.965068306494547e-16
+turns of the corner: 12, each is one thing done to the two states, off by at most 1.8e-15, the next best by 8.00
+two of its half turns, one after the other and in the other order, differ by (-1+0j)
+
+co_pair_box.py check
+net of four ports, four corners, --, at most 1 open, 0 electrons more, 84942 states: -4.4649596 and -4.4649596
+net of four ports, four corners, ++, at most 1 open, 0 electrons more, 84942 states: -4.5160002 and -4.5160002
+net of four ports, four corners, +-, at most 1 open, 1 electrons more, 76648 states: -2.5035666 and -2.5035666
+net of four ports, four corners, --, at most 2 open, 1 electrons more, 245344 states: -3.7492279 and -3.7492279
+
+co_pair.py ends 24
+four seams, price 24, open 0, a minus for two unlike only, positrons +1: above all flip, for each two seams, times price cubed: +0.3787, without what the far ends do +0.0037 (hand +0.0000)
+four seams, price 24, open 192, a minus for two unlike only, positrons +1: above all flip, for each two seams, times price cubed: +2.3483, without what the far ends do +1.9733 (hand +2.0000)
+four seams, price 24, open 0, a minus for two unlike only, positrons -1: above all flip, for each two seams, times price cubed: -0.3645, without what the far ends do +0.0105 (hand +0.0000)
+four seams, price 24, open 192, a minus for two unlike only, positrons -1: above all flip, for each two seams, times price cubed: +1.6104, without what the far ends do +1.9854 (hand +2.0000)
+
+co_pair.py room 24
+four seams, price 24, a corner has room for half a unit and no more, -+: above all flip, for each two seams, times price cubed: +0.4927 (hand +0.5000)
+four seams, price 24, a corner has room for half a unit and no more, ++: above all flip, for each two seams, times price cubed: +0.9832 (hand +1.0000)
+four seams, price 24, a corner has room for half a unit and no more, +-: above all flip, for each two seams, times price cubed: +1.4739 (hand +1.5000)

@@ -2,7 +2,8 @@
 
 Usage: co_pair_box.py check                                            against co_pair.py on four corners
        co_pair_box.py net most way mirror more signs price:closed:open ...   the level at one corner; signs: like ++- one for each seam, or a number: that place in the list of
-                                                                       net.choices(); more: so many electrons more than positrons
+                                                                       net.choices(); more: so many electrons more than positrons; a fourth number, price:closed:open:weight, is the
+                                                                       strength, squared, with which open pairs are reached (else 1)
 The states are listed as pairs of a left and a right half of the corners, so that the place of a state is two looks into short tables. The crossings are worked out on the way.
 Meaning of all words: co_pair.py. Unit: a pair.
 """
@@ -20,6 +21,7 @@ from co_angle import NETS
 from co_common import save
 from co_pair import MANY, Corners, crossing
 
+CHARGE = MANY[np.arange(49) // 7] - MANY[np.arange(49) % 7]
 KERNEL = """
 #include <stdint.h>
 typedef double real;
@@ -105,13 +107,15 @@ class Box:
         self.tables = [sp.csr_matrix(crossing(net, e, way, .75, 1., mirror, weight)) for e in range(len(net.seams))]
         self.go = compiled()
 
-    def level(self, s, price, closed, open_, close=1e-4, most=400):
+    def acting(self, s, price, closed, open_):
+        """H as a thing to be done to a state, and what the ends cost in each state."""
         net, tables, m = self.net, [], len(self.net.seams)
         between = [[c for c in range(min(x) + 1, max(x))] if self.way[0] == "-" else [] for x in net.seams]
         mask_l = np.array([sum(1 << c for c in b if c < self.half) for b in between], np.uint8)
         mask_r = np.array([sum(1 << c - self.half for c in b if c >= self.half) for b in between], np.uint8)
         for W, sign in zip(self.tables, s):
-            tables.append((W.indptr.astype(np.int32), W.indices.astype(np.int32), W.data * complex(sign)))
+            come = CHARGE[np.repeat(np.arange(2401), np.diff(W.indptr)) % 49] - CHARGE[W.indices % 49]                    # charge that goes from the seam's first corner to its second: +1 or -1
+            tables.append((W.indptr.astype(np.int32), W.indices.astype(np.int32), W.data * np.where(come > 0, complex(sign), np.conj(complex(sign)))))
 
         def many(arrays):
             return (ctypes.c_void_p * len(arrays))(*[x.ctypes.data for x in arrays])
@@ -124,24 +128,40 @@ class Box:
             self.go(ctypes.c_int64(len(self.many)), ptr(self.start), ptr(self.many), ptr(self.room), *fixed[0], self.half, self.right, ptr(self.digit_l), ptr(self.digit_r),
                     ptr(self.odd_l), ptr(self.odd_r), ptr(self.power), m, ptr(ends), *fixed[1], ptr(mask_l), ptr(mask_r), ptr(v), ptr(out))
             return out
-        rng = np.random.default_rng(5)
-        v = np.exp(-still / 6) * (1 + .3 * rng.normal(size=self.N) + .3j * rng.normal(size=self.N))      # few ends to begin with
-        v /= np.linalg.norm(v)
-        old, a, b = None, [], []
-        for k in range(most):                           # Lanczos' way with three vectors
+        times.tables = tables                           # the kernel reads them as long as this lives
+        return times, still
+
+    def level(self, s, price, closed, open_, close=1e-4, most=400, start=None, state=False):
+        """The lowest level by Lanczos' way with three vectors. start: a state to begin with, else few ends drawn by lot. state: hand back the state as well."""
+        times, still = self.acting(s, price, closed, open_)
+        if start is None:
+            rng = np.random.default_rng(5)
+            start = np.exp(-still / 6) * (1 + .3 * rng.normal(size=self.N) + .3j * rng.normal(size=self.N))
+        v = start / np.linalg.norm(start)
+        old, a, b, all_ = None, [], [], []
+        for k in range(most):
+            if state:
+                all_.append(v.astype(np.complex64))
             u = times(v)
             a.append(float(np.vdot(v, u).real))
             u -= a[-1] * v
             if old is not None:
                 u -= b[-1] * old
             b.append(float(np.linalg.norm(u)))
-            if k > 12 and k % 3 == 0:
+            if k > 12 and k % 3 == 0 or close > 1e-3 and k > 2:
                 w, x = np.linalg.eigh(np.diag(a) + np.diag(b[:-1], 1) + np.diag(b[:-1], -1))
-                if b[-1] * abs(x[-1, 0]) < close:
-                    return float(w[0])
+                if b[-1] * abs(x[-1, 0]) < close:                                               # so far H psi is from E psi; the level is off by about the square of that
+                    return (float(w[0]), sum(c * y for c, y in zip(x[:, 0], all_))) if state else float(w[0])
             u /= b[-1]
             old, v = v, u
         raise RuntimeError("no level found")
+
+    def taken_over(self, small, v):
+        """A state of the same net with fewer open pairs let in, as one of this box."""
+        out = np.zeros(self.N, complex)
+        for l in np.flatnonzero(small.many):
+            out[self.start[l] + self.rank[self.room[l]][small.list[small.room[l]]]] = v[small.start[l]:small.start[l] + small.many[l]]
+        return out
 
 
 if __name__ == "__main__":
@@ -156,10 +176,11 @@ if __name__ == "__main__":
         name, most, way, mirror, more, signs = sys.argv[1], int(sys.argv[2]), sys.argv[3], int(sys.argv[4]), int(sys.argv[5]), sys.argv[6]
         net, rows = NETS[name](), []
         s = next(itertools.islice(net.choices(), int(signs), None)) if signs.isdigit() else tuple(1 if x == "+" else -1 for x in signs)
-        box = Box(net, way, most, more, mirror=mirror)
+        boxes = {}
         for case in sys.argv[7:]:
-            price, closed, open_ = map(float, case.split(":"))
-            rows.append(dict(price=price, closed=closed, open=open_, level=box.level(s, price, closed, open_) / net.n))
+            price, closed, open_, weight = map(float, (case + ":1").split(":")[:4])
+            box = boxes[weight] = boxes.get(weight) or Box(net, way, most, more, weight, mirror)
+            rows.append(dict(price=price, closed=closed, open=open_, weight=weight, level=box.level(s, price, closed, open_) / net.n))
             print(f"{name}, {way} {mirror:+d}, ring signs {''.join('+' if x > 0 else '-' for x in s)}, {more} electrons more, at most {most} open, {box.N} states: price {price:g}, "
-                  f"closed {closed:g}, open {open_:g}: {rows[-1]['level']:.6f} a corner", flush=True)
+                  f"closed {closed:g}, open {open_:g}, weight {weight:g}: {rows[-1]['level']:.6f} a corner", flush=True)
         save("pairbox_" + "_".join(sys.argv[1:]).replace(":", "-").replace("+", "p").replace("_--_", "_mm_").replace("_-p_", "_mp_").replace("_p-_", "_pm_") + ".json", rows)

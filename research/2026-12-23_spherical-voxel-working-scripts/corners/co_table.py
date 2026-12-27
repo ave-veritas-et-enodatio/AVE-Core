@@ -5,6 +5,7 @@ co_table.py twist: question 157i, first part, what a corner may cost that is wou
 co_table.py ground: question 157j, can a new corner come in without leaving a trace, and does it need a ground.
 co_table.py wind: question 157k, does the vacuum's flicker wind a corner up by itself.
 co_table.py five: question 157m, does the flip rule still win where walls have five sides (section 9MC).
+co_table.py pair: question 157p, what two alike ends at one corner would have to cost before the vacuum picks exclusion (section 9ME).
 A line that is judged on less than its test note asks for says UNDECIDED and what is missing."""
 import collections
 import glob
@@ -896,6 +897,119 @@ def five():
     return dict(walls=walls, lead=lead, real=wins, ends=ends)            # for co_five_picture.py
 
 
+def pair():
+    """Section 9ME, question 157p: what would two alike ends at one corner have to cost before the vacuum picks exclusion?"""
+    import co_pair
+    from co_settle import pieces
+    from co_signs import pieces_of_ports
+    co_pair.PIECES = dict(kelvin=pieces(4), ports=pieces_of_ports(4))
+    inf, need, run_on, by_box = np.inf, {}, {}, {}
+    asked = [(3., 0., (12., 24.)), (3., 6., (24., 48.)), (6., 0., (36., 72.))]
+    out = lambda values, digits=1: ", ".join(f"{v:.{digits}f}" for v in values)
+
+    def end(sums):
+        """Where a sum over pieces runs whose steps swing to and fro and shrink, from its last three."""
+        x, y, z = sums[-3:]
+        return z - (z - y) ** 2 / (z - 2 * y + x)
+
+    def crossing_at(flip, share, x, c, costs):
+        """Where two sets of levels, (price, closed, open) -> level, lie alike: sharing's win beyond all flip's is taken to run as one over a straight line, as by hand."""
+        def win(o):
+            return (share[x, c, inf] - share[x, c, o]) - (flip[x, c, inf] - flip[x, c, o])
+        lead, a, b = share[x, c, inf] - flip[x, c, inf], win(costs[0]), win(costs[1])
+        return costs[0] + (1 / lead - 1 / a) * (costs[1] - costs[0]) / (1 / b - 1 / a)
+
+    # the box with every twist: (way, mirror, ring signs) -> (price, closed, open) -> level at one corner
+    box = {}
+    for net, grid, most in (("ports4", 4, 8), ("ports4", 4, 1), ("kelvin", 2, 1)):
+        here = box[net, most] = collections.defaultdict(dict)
+        for name, rows in gather(f"pairtwist_*{net}_*.json"):
+            apart = re.fullmatch(rf"pairtwist_apart_{net}_(mm|pp|pm)_(-?1)_(\d+)_{grid}\.json", name)
+            run = re.match(rf"pairtwist_{net}_({most}|0)_(mm|pp|pm)_(-?1)_(\d+)_{grid}_", name)
+            if apart:
+                here[apart[1], int(apart[2]), int(apart[3])][3., 0., inf] = sum(E * w for E, _, w in rows)
+            elif run:
+                here[run[2], int(run[3]), int(run[4])].update({(r["price"], r["closed"], inf if run[1] == "0" else r["open"]): r["level"] for r in rows})
+    print("What an open pair has to cost, in pairs, before all flip lies as low as sharing. By hand 8 x + 3 C. The lower of the two sharing vacua counts, positrons alike or with the other sign, so the higher cost.")
+    for x, c, costs in asked:
+        for net, small in (("kelvin", "kelvin"), ("ports", "ports4")):
+            got = {m: co_pair.rim(net, x, c, 1, m, costs, 4) for m in (1, -1)}
+            if None not in got.values():
+                need[x, c, net], run_on[x, c, net] = (max(g["level_at"][k] for g in got.values()) for k in (0, 2))
+                print(f"   {net}, price {x:g}, closed {c:g}, by hand {8 * x + 3 * c:g}. Pieces of up to four seams, at most one open pair, positrons alike and with the other sign: as the lines were fixed",
+                      out(g["level_at"][0] for g in got.values()), "; with each one's own lead", out(g["level_at"][1] for g in got.values()), "; run on to the end", out(g["level_at"][2] for g in got.values()))
+                for m, g in got.items():
+                    print(f"      positrons {m:+d}: sharing's win with 1, 2, 3, 4 seams at {costs[0]:g}: {out(g['wins'][0], 4)}; at {costs[1]:g}: {out(g['wins'][1], 4)}; the lead it has to make up {g['lead']:.4f}")
+            for most in (8, 1):
+                levels = box.get((small, most), {})
+                for way in [k for k in levels if k[0] == "pp"]:
+                    flip, share = levels.get(("mm", 1, 0), {}), levels[way]
+                    if all((x, c, o) in y for y in (flip, share) for o in (inf,) + costs):
+                        o = by_box[x, c, net, most, way] = crossing_at(flip, share, x, c, costs)
+                        print(f"      box with every twist, at most {most} open; barred, {costs[0]:g}, {costs[1]:g}: all flip", out((flip[x, c, o] for o in (inf,) + costs), 4), f"; sharing {way[1]:+d}, ring signs {way[2]}",
+                              out((share[x, c, o] for o in (inf,) + costs), 4), f"; level at {o:.1f}")
+    print("Closed and open pairs at the electric push, 0.1: sums with 1, 2, 3, 4 seams, and where they run")
+    sums = {}
+    for net, x, most, (way, m) in itertools.product(("kelvin", "ports"), (3., 6.), (1, 2, 8), (("--", 1), ("++", 1), ("++", -1), ("+-", 1), ("+-", -1))):
+        s = co_pair.endless(net, most, way, m, (x, .1, .1), 4)
+        if len(s) > 2:
+            sums[net, x, most, way, m] = s
+            print(f"   {net}, price {x:g}, at most {most} open, {way} {m:+d}: {out(s, 4)}; runs to {end(s):.4f}")
+    for (net, most), levels in box.items():
+        for way, v in sorted(levels.items()):
+            for x in (3., 6.):
+                if (x, .1, .1) in v:
+                    print(f"   box {net} with every twist, at most {most} open, price {x:g}, {way}: {v[x, .1, .1]:.4f}")
+    print("A price that does not ask how the half units stand, closed and open alike, price 3: all flip less sharing, sums with 1, 2, 3, 4 seams; for Kelvin's foam the last one by the shorter way")
+    blind = {}
+    for net, m in itertools.product(("kelvin", "ports"), (1, -1)):
+        for o in (24., 48., 96.):
+            a, b = ((co_pair.short(1, way, mirror, (3., o, o)) if net == "kelvin" else co_pair.endless(net, 1, way, mirror, (3., o, o), 4)) for way, mirror in (("--", 1), ("++", m)))
+            if len(a) == len(b) == 4:
+                blind[net, m, o] = a[-1] - b[-1]
+                print(f"   {net}, {o:g} pairs, positrons {m:+d}: {out(np.array(a) - np.array(b), 4)}")
+        a, b = blind.get((net, m, 48.)), blind.get((net, m, 96.))
+        if a and b:                                     # taken to run straight in one over the price
+            print(f"      {net}, positrons {m:+d}:", f"level at {1 / (1 / 48 - a * (1 / 48 - 1 / 96) / (a - b)):.0f} pairs, {JOULE / (1 / 48 - a * (1 / 48 - 1 / 96) / (a - b)):.0f} J" if a > 0 > b else "no such price up to 96 pairs" if b > 0 else "level below 48 pairs")
+    for way, m in (("--", 1), ("++", 1), ("++", -1)):
+        off = [co_pair.short(1, way, m, case)[-1] - co_pair.endless("kelvin", 1, way, m, case, 4)[-1] for case in ((3., 0., inf), (3., 0., 12.), (3., 0., 24.), (3., 6., 24.), (6., 0., 36.)) if len(co_pair.endless("kelvin", 1, way, m, case, 4)) == 4]
+        print(f"      the shorter way against all of Kelvin's pieces, {way} {m:+d}: off by {out(off, 5)}")
+    for name, rows in gather("pairbox_*.json"):
+        net, most, way, m, rings = re.match(r"pairbox_(\w+?)_(\d)_(mm|pp|pm)_(-?1)_0_(\d+)_", name).groups()
+        print(f"   small net {net} closed on itself, at most {most} open, {way} {m}, ring signs {rings}:", ", ".join(f"C {r['closed']:g} O {r['open']:g}" + (f" strength {r['weight']:g}" if r["weight"] != 1 else "") + f": {r['level']:.4f}" for r in rows))
+    for name, rows in gather("pair_hand_*.json"):
+        for r in rows:
+            print(f"   one corner, {r['arms']} seams, price {r['price']:g}, C {r['closed']:g}, O {r['open']:g}, above all flip for each two seams, times price cubed: " + ", ".join(f"{k} {v:+.4f} (hand {r['hand'][k]:+.4f})" for k, v in r["got"].items()))
+
+    joule = lambda o: f"{o:.1f} pairs, {o * JOULE:.0f} J"
+    low = {net: need.get((3., 0., net)) for net in ("kelvin", "ports")}
+    ok = None if None in low.values() else min(low.values()) >= 12
+    verdict("Q2471", ok, "it decides: price 3, no cost for a closed pair, an open one has to cost", {k: v and joule(v) for k, v in low.items()}, "; run on to the end", {n: joule(v) for (x, c, n), v in run_on.items() if (x, c) == (3., 0.)},
+            "; the box with every twist", {f"{n}, at most {most} open, {way}": joule(v) for (x, c, n, most, way), v in by_box.items() if (x, c) == (3., 0.)})
+    dear = {net: need.get((6., 0., net)) for net in ("kelvin", "ports")}
+    verdict("Q2472", None if None in (*low.values(), *dear.values()) else all(18 <= v <= 60 for v in low.values()) and all(36 <= v <= 72 for v in dear.values()), "price 3:", {k: v and round(float(v), 1) for k, v in low.items()}, "price 6:", {k: v and round(float(v), 1) for k, v in dear.items()})
+    push = {(net, x): min(sums[net, x, 8, "++", m][-1] for m in (1, -1)) - sums[net, x, 8, "--", 1][-1] for net in ("kelvin", "ports") for x in (3., 6.) if all((net, x, 8, w, m) in sums for w, m in (("--", 1), ("++", 1), ("++", -1)))}
+    verdict("Q2473", None if len(push) < 4 else max(push.values()) < 0 and max(v for (n, x), v in push.items() if x == 3.) <= -.1, "it decides: at the electric push sharing lies lower than all flip by", {k: round(-v, 4) for k, v in push.items()})
+    seed = {}
+    for net, x, most in itertools.product(("kelvin", "ports"), (3., 6.), (1, 2, 8)):
+        got = [sums.get((net, x, most, "+-", m)) for m in (1, -1)]
+        flip = sums.get((net, x, most, "--", 1))
+        rest = [s for s in got if s and flip and len(s) == len(flip)]
+        if rest:
+            seed[net, x, most, len(flip)] = min(s[-1] for s in rest) - flip[-1], min(end(s) for s in rest) - end(flip)
+    print("   With the minus for two unlike put in by hand, how far all flip lies below no turn (net, price, open pairs at most, seams): last sum, run on:", {k: tuple(np.round(v, 4)) for k, v in seed.items()})
+    both = {(net, x): [v[0] for (n, y, most, size), v in seed.items() if (n, y) == (net, x) and (most, size) in ((1, 4), (8, 3))] for net in ("kelvin", "ports") for x in (3., 6.)}
+    verdict("Q2474", None if min(map(len, both.values())) < 2 or any(min(v) < 0 < max(v) for v in both.values()) else all(min(v) > 0 for v in both.values()),
+            "it decides: with this minus and the electric push all flip lies lower by (four seams with one open pair at a time, then three seams with any number; undecided where the two don't agree)", {k: np.round(v, 4).tolist() for k, v in both.items()})
+    rim6 = {net: need.get((3., 6., net)) for net in ("kelvin", "ports")}
+    verdict("Q2475", None if None in rim6.values() else all(24 <= v <= 80 for v in rim6.values()), "price 3, a closed pair at 6:", {k: v and round(float(v), 1) for k, v in rim6.items()})
+    e = {(name.split("_")[4], name.split("_")[5]): dict(zip([c[2] for c in d["cases"]], d["more"])) | {"vacuum": dict(zip([c[2] for c in d["cases"]], d["vacuum"]))} for name, d in gather("pair_electron_ports4_*.json")}
+    cost = {k: {o: v[o] - v["vacuum"][o] for o in v if o != "vacuum"} for k, v in e.items()}
+    own = cost.get(("mm", "1"), {})
+    verdict("Q2476", None if not own else 0 <= own[inf] - own[26.] <= .1, "one electron more costs, by what an open pair costs:", {k: {f"{o:g}": round(v, 4) for o, v in c.items()} for k, c in cost.items()}, "all flip saves", own and f"{own[inf] - own[26.]:.4f} pairs, {(own[inf] - own[26.]) * JOULE:.0f} J")
+    print(f"   One pair is {JOULE:.0f} J; two like charges a tenth of a seam apart push with 1/137/0.75 x 10 = {10 / 137.036 / .75:.4f} pairs, {10 / 137.036 / .75 * JOULE:.0f} J")
+
+
 if __name__ == "__main__":
     if sys.argv[1:] == ["more"]:
         smallest(), settle(), angle(), room(), windings(), flip(), gate(), signs()
@@ -909,5 +1023,7 @@ if __name__ == "__main__":
         wind()
     elif sys.argv[1:] == ["five"]:
         five()
+    elif sys.argv[1:] == ["pair"]:
+        pair()
     else:
         rule(), few(draws()), vacuum(), third(), electron()
