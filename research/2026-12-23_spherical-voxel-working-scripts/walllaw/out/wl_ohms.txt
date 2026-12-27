@@ -1,0 +1,2 @@
+20 foams of 24 voxels thrown at random, ten of them drawn out: epsilon is one in every direction to 1e-15, mu to 2e-15, so ohms and pace are alike on all of them
+the same foams with gaps that differ by chance by 10 per cent from wall to wall: the ohms of the foams spread by 0.56 per cent, mean 0.9993

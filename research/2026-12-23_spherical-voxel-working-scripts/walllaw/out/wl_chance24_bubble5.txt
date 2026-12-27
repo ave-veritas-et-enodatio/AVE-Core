@@ -1,0 +1,5 @@
+bubble5 seed  0: level +2.911 beats a room after 359 steps; with more waves +2.825; 13.92 walls over 0.02 a voxel, noise 12.19, rooms 0.72 to 1.55, room a voxel 1.104
+bubble5 seed  1: level +2.023 beats a room after 361 steps; with more waves +1.934; 13.75 walls over 0.02 a voxel, noise 11.76, rooms 0.69 to 1.59, room a voxel 1.063
+bubble5 seed  2: level +2.241 beats a room after 187 steps; with more waves +2.151; 13.92 walls over 0.02 a voxel, noise 11.95, rooms 0.73 to 1.70, room a voxel 1.077
+bubble5 seed  3: level +2.482 beats a room after 70 steps; with more waves +2.394; 13.92 walls over 0.02 a voxel, noise 11.99, rooms 0.63 to 1.60, room a voxel 1.085
+bubble5 seed  4: level +2.249 beats a room after 94 steps; with more waves +2.159; 13.92 walls over 0.02 a voxel, noise 11.96, rooms 0.80 to 1.56, room a voxel 1.070

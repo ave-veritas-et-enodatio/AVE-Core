@@ -1,0 +1,26 @@
+Kelvin: walls 2.65737, seams 5.34539, noise 11.8192 beats a voxel, 7 walls and 12 seams a voxel
+Q2521 softest pattern of the gaps by energies alone -0.5420 beats a wall, -490 J; one wall 10 per cent thicker 2.45 J; stiffest -0.0000; the pattern: hexagons [-0.35 -0.35  0.35 -0.35  0.35  0.35  0.35 -0.35], squares [-0. -0. -0.  0. -0.  0.]
+spring on one voxel moved by 0.02 in a box of 54, light alone             41.8 beats; strays by 0.452
+spring on one voxel moved by 0.02 in a box of 54, grip (8, 6)             24.2 beats; strays by 0.518
+spring on one voxel moved by 0.02 in a box of 54, grip (12, 6)           104.0 beats; strays by 0.360
+spring on one voxel moved by 0.02 in a box of 54, springy wall k = 5      32.9 beats; strays by 0.480
+spring on one voxel moved by 0.02 in a box of 54, springy wall k = 10     68.5 beats; strays by 0.400
+spring on one voxel moved by 0.02 in a box of 54, springy wall k = 19    132.5 beats; strays by 0.339
+spring on one voxel moved by 0.02 in a box of 54, liquid and vapor a = 1    53.7 beats; strays by 0.425
+spring on one voxel moved by 0.02 in a box of 54, liquid and vapor a = 5   104.4 beats; strays by 0.360
+small even shears of 3 per cent, twice the cost over the strain squared, beats a voxel: along the edge, along the corner line
+   light alone             51.28    25.96
+   grip (8, 6)             26.30     3.19
+   grip (12, 6)            18.50    56.36
+   springy wall k = 5      24.87     7.08
+   springy wall k = 10     20.73    29.81
+   springy wall k = 19     13.26    70.74
+   liquid and vapor a = 1    56.84    36.37
+   liquid and vapor a = 5    79.09    77.99
+drawn or pressed along the corner line, each at its best size, beats a room (soap film: at one size; liquid and vapor: beats a voxel, the same number of voxels):
+   f  0.1000 walls 9.7752 seams 11.4846 noise 73.742 | seams push +84.52, walls push -64.71 |  grip (8, 6) +26047.86 (3.90); springy wall k = 5 +54.16 (1.25); springy wall k = 10 +181.50 (1.28); liquid and vapor a = 1 +93.58 (0.99)
+   f  0.2000 walls 5.4345 seams 8.3898 noise 37.153 | seams push +29.84, walls push -24.07 |  grip (8, 6) +1.07 (3.90); springy wall k = 5 +25.98 (1.17); springy wall k = 10 +79.30 (1.18); liquid and vapor a = 1 +37.68 (1.00)
+   f  2.5198 walls 2.6727 seams 5.4989 noise 9.375 | seams push -3.33, walls push -2.72 |  grip (8, 6) -3.12 (0.94); springy wall k = 5 -3.10 (0.95); springy wall k = 10 -3.16 (0.97); liquid and vapor a = 1 -2.44 (0.95)
+   f  4.0000 walls 2.8337 seams 5.8618 noise 10.495 | seams push -3.18, walls push -4.46 |  grip (8, 6) -4.59 (1.14); springy wall k = 5 -1.97 (0.97); springy wall k = 10 +0.68 (0.99); liquid and vapor a = 1 -0.61 (0.95)
+   f  7.0000 walls 3.3325 seams 7.3722 noise 13.454 | seams push -5.81, walls push -10.38 |  grip (8, 6) -8.59 (1.47); springy wall k = 5 +5.52 (0.99); springy wall k = 10 +21.43 (1.00); liquid and vapor a = 1 +4.50 (0.94)
+   f 20.0000 walls 5.1548 seams 15.9213 noise 22.580 | seams push -37.18, walls push -33.67 |  grip (8, 6) -11.08 (2.45); springy wall k = 5 +53.56 (0.96); springy wall k = 10 +140.55 (0.95); liquid and vapor a = 1 +21.27 (0.90)

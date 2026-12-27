@@ -1,0 +1,4 @@
+grip126 seed  0: level -2.078 beats a room after 254 steps; with more waves -1.056; 13.88 walls over 0.02 a voxel, noise 11.47, rooms 1.27 to 2.42, room a voxel 1.797
+grip126 seed  1: level -2.222 beats a room after 529 steps; with more waves -2.272; 14.00 walls over 0.02 a voxel, noise 12.04, rooms 1.61 to 2.99, room a voxel 2.246
+grip126 seed  2: level -2.452 beats a room after 610 steps; with more waves -2.484; 14.25 walls over 0.02 a voxel, noise 12.67, rooms 1.41 to 3.05, room a voxel 2.100
+grip126 seed  3: level -1.561 beats a room after 368 steps; with more waves -1.627; 13.88 walls over 0.02 a voxel, noise 12.05, rooms 1.28 to 1.87, room a voxel 1.587

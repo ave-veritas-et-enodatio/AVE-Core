@@ -1,0 +1,41 @@
+boxes: ['16', '54', 'edge', 'face', 'corner', 'edge24', 'face24', 'corner24']
+law                        | springs: size (low) softest in 54,  softest of all              | one voxel: place, place with sizes free, size | stray: rule, rule with sizes free, all swaying
+light alone                |      0.0     17.7      16.2 in corner24  q (0.08 0.08 0.08) |    41.8    34.7    50.5 | 0.452  0.473  0.492 | HOLDS
+grip (4.5, 3.5) S = 0.75   |      0.0   -152.4    -167.7 in corner24  q (0.08 0.08 0.08) |   -68.4   -83.0    59.7 |   nan    nan    nan | gives way in 16 54 edge face corner edge24 face24 corner24
+grip (5, 3.5) S = 1.00     |      0.0   -149.0    -163.8 in corner24  q (0.08 0.08 0.08) |   -66.8   -81.4    59.8 |   nan    nan    nan | gives way in 16 54 edge face corner edge24 face24 corner24
+grip (5, 4) S = 2.00       |      0.0   -135.8    -148.4 in corner24  q (0.08 0.08 0.08) |   -60.5   -74.9    59.8 |   nan    nan    nan | gives way in 16 54 edge face corner edge24 face24 corner24
+grip (6, 4) S = 3.00       |      0.0   -122.6    -132.7 in corner24  q (0.08 0.08 0.08) |   -54.0   -68.3    59.9 |   nan    nan    nan | gives way in 16 54 edge face corner edge24 face24 corner24
+grip (8, 4) S = 5.00       |      0.0    -96.1    -101.3 in corner24  q (0.08 0.08 0.08) |   -41.0   -55.1    60.1 |   nan    nan    nan | gives way in 16 54 edge face corner edge24 face24 corner24
+grip (7, 5) S = 8.00       |      0.0    -67.5     -77.1 in edge24    q (0.00 0.00 1.92) |   -21.7   -35.4    60.3 |   nan    nan    nan | gives way in 16 54 edge face corner edge24 face24 corner24
+grip (8, 5) S = 10.00      |      0.0    -55.0     -65.0 in edge24    q (0.00 0.00 1.92) |    -8.6   -22.1    60.5 |   nan    nan    nan | gives way in 16 54 edge face corner edge24 face24 corner24
+grip (8, 6) S = 15.00      |      0.0    -23.7     -34.8 in edge24    q (0.00 0.00 1.92) |    24.0    11.0    60.9 | 0.519  0.631    nan | gives way in 16 54 edge face corner edge24 face24 corner24
+grip (9, 6) S = 18.00      |      0.0     -7.8     -17.2 in edge24    q (0.00 0.00 1.92) |    43.8    30.9    61.1 | 0.447  0.487    nan | gives way in 54 edge face edge24 face24 corner24
+grip (10, 6) S = 21.00     |      0.0     -0.8      -1.6 in face24    q (0.62 0.62 1.00) |    63.7    50.9    61.3 | 0.407  0.430    nan | gives way in 54 face face24
+grip (9, 7) S = 24.00      |      0.0      6.2       1.6 in face24    q (0.62 0.62 1.00) |    83.3    70.8    61.5 | 0.380  0.396  0.446 | HOLDS
+grip (12, 6) S = 27.00     |      0.0     13.4       5.5 in face24    q (0.62 0.62 1.00) |   103.5    91.0    61.6 | 0.360  0.372  0.411 | HOLDS
+grip (12, 7) S = 36.00     |      0.0     19.4       8.8 in face      q (0.58 0.58 1.00) |   163.0   150.9    62.2 | 0.322  0.328  0.369 | HOLDS
+grip (12, 8) S = 45.00     |      0.0     10.0       7.3 in face24    q (1.46 1.46 1.00) |   222.8   211.0    62.7 | 0.297  0.302  0.358 | HOLDS
+grip (14, 8) S = 55.00     |      0.0      3.1       3.0 in 16        q (0.00 0.50 1.50) |   289.6   277.8    63.2 | 0.279  0.281  0.380 | HOLDS
+grip (14, 9) S = 66.00     |      0.0     -6.2      -6.3 in 16        q (0.50 0.50 1.00) |   362.9   351.3    63.8 | 0.263  0.265    nan | gives way in 16 54 face face24
+added after the fixed lines: a wall that is a spring with one favorite length and never lets go, sigma = c0 + c1 l + k N l^2 / (2 A1)
+springy wall k = 0, S = 12.0 |      0.0    -26.3     -26.3 in 16        q (0.00 0.50 0.50) |    -2.7   -13.9    60.9 |   nan    nan    nan | gives way in 16 54 edge face corner edge24 face24 corner24
+springy wall k = 2, S = 14.6 |      0.0    -11.0     -13.5 in face      q (0.75 0.75 1.00) |    11.6     1.1    61.1 | 0.623  1.120    nan | gives way in 16 54 edge face corner edge24 face24 corner24
+springy wall k = 5, S = 18.4 |      0.0      1.6       0.9 in face24    q (1.29 1.29 1.00) |    32.9    23.6    61.5 | 0.480  0.522  0.588 | HOLDS
+springy wall k = 10, S = 24.8 |      0.0     18.8      17.6 in face24    q (0.62 0.62 1.00) |    68.5    60.8    62.1 | 0.400  0.412  0.432 | HOLDS
+springy wall k = 15, S = 31.2 |      0.0     26.5      23.8 in face      q (0.58 0.58 1.00) |   104.0    97.6    62.7 | 0.360  0.366  0.390 | HOLDS
+springy wall k = 20, S = 37.6 |      0.0     19.5      19.4 in 16        q (0.00 0.50 0.50) |   139.6   134.2    63.3 | 0.334  0.338  0.369 | HOLDS
+springy wall k = 30, S = 50.4 |      0.0      5.4       5.3 in 16        q (0.00 0.50 0.50) |   210.7   206.5    64.6 | 0.302  0.303  0.371 | HOLDS
+springy wall k = 40, S = 63.2 |      0.0     -8.7      -8.8 in 16        q (0.00 0.50 0.50) |   281.9   277.7    65.8 | 0.280  0.282    nan | gives way in 16 54 face face24
+springy wall k = 60, S = 88.8 |      0.0    -36.9     -37.0 in 16        q (0.00 0.50 0.50) |   424.1   416.7    68.3 | 0.253  0.254    nan | gives way in 16 54 face face24
+springy wall k = 100, S = 139.9 |      0.0    -93.3     -93.4 in 16        q (0.50 0.00 1.50) |   708.7   681.2    73.2 | 0.223  0.225    nan | gives way in 16 54 face face24
+favorite room, 0.00 N      |      0.0     17.7      16.2 in corner24  q (0.08 0.08 0.08) |    41.8    34.7    50.5 | 0.452  0.473  0.492 | HOLDS
+favorite room, 2.67 N      |      0.1     18.1      17.8 in face24    q (0.75 0.75 1.00) |    48.0    36.5   241.6 | 0.437  0.467  0.482 | HOLDS
+favorite room, 3.00 N      |      0.1     18.1      17.8 in face24    q (0.75 0.75 1.00) |    48.8    36.6   265.5 | 0.435  0.467  0.482 | HOLDS
+favorite room, 10.00 N     |      0.2     18.1      17.8 in face24    q (0.75 0.75 1.00) |    65.1    36.9   767.2 | 0.405  0.466  0.481 | HOLDS
+favorite room, 30.00 N     |      0.7     18.1      17.8 in face24    q (0.75 0.75 1.00) |   111.6    37.0  2200.7 | 0.354  0.466  0.481 | HOLDS
+favorite room, 100.00 N    |      2.2     18.1      17.8 in face24    q (0.75 0.75 1.00) |   274.5    37.0  7218.1 | 0.282  0.466  0.481 | HOLDS
+favorite room, 300.00 N    |      6.5     18.1      17.8 in face24    q (0.75 0.75 1.00) |   739.8    37.0 21553.3 | 0.220  0.466  0.480 | HOLDS
+skin 2 N, seams -3 N       |      0.0      7.0       7.0 in 54        q (0.33 0.33 0.33) |    26.8    21.3    45.3 | 0.505  0.535  0.567 | HOLDS
+skin 1.5 N, seams -2 N     |      0.0     12.4      12.2 in corner24  q (1.75 1.75 1.75) |    33.7    27.8    46.6 | 0.477  0.500  0.522 | HOLDS
+skin 3 N, seams -5 N       |      0.0     -3.7      -6.2 in corner24  q (1.58 1.58 1.58) |    13.1     8.3    42.7 | 0.604  0.678    nan | gives way in 16 54 edge face corner edge24 face24 corner24
+skin -4 N                  |      0.0    -26.3     -26.3 in 16        q (0.50 0.00 0.50) |    -2.7   -13.9    60.9 |   nan    nan    nan | gives way in 16 54 edge face corner edge24 face24 corner24

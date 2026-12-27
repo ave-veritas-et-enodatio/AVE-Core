@@ -1,0 +1,30 @@
+light's noise N 10676 J a voxel; a voxel's share of the measured level 2.251e-95 J, 2.11e-99 of it, 98.7 digits; noise per room 2.49e+89 J/m^3
+Q2523 stiffness S = 1: a stretch of 6.5e-50 changes the level by as much as all of it; 1e-48 by 237 times
+Q2523 stiffness S = 3: a stretch of 3.7e-50 changes the level by as much as all of it; 1e-48 by 711 times
+Q2523 stiffness S = 15: a stretch of 1.7e-50 changes the level by as much as all of it; 1e-48 by 3557 times
+Q2523 stiffness S = 27: a stretch of 1.2e-50 changes the level by as much as all of it; 1e-48 by 6403 times
+      space stretches by 6.89e-11 a year, so in one year such a voxel would take up 3.8e-16 J (S = 15), 2e+79 times its share of the level
+      without any rest, light's noise alone changes by 4 times the stretch: in a year by 1e+89 times the level
+      at one size new voxels have to come at 3 H0 = 2.07e-10 a year, one for each voxel in 4.84 billion years
+Q2524 level in units of N with one more part of power q of the room: skin (2/3) -3.000, seam (1/3) -1.000, price a voxel (0) -0.333; q = 2: 2.333, q = 5: 1.333, q = 50: 1.027
+      powers with a rest that holds and a level between -N/10 and N: from -0.3333 to -0.2121, that is within 0.121 of -1/3
+      skin of +0.5 N: no rest, cost per room falls all the way as voxels grow
+      skin of +2.0 N: no rest, cost per room falls all the way as voxels grow
+      skin of -2.0 N: rest at width 1.260, level -2.999 of the noise there
+Q2525 of 1e6 laws with a rest at level nought (room and skin between -20 N and 20 N): 0 escape "paid at least 4N/3" with no push, 0 escape "walls push by 4N" with no pay and no push of seams
+      least pay without any push 1.3673 N (at room 0.312 N, skin 0.008 N)
+      check of the two conditions on 5 of them: cost at rest 2e-15 0e+00 0e+00 0e+00 0e+00 ; slope 2e-10 1e-09 2e-10 1e-09 -2e-09
+Q2527 grip (4.5, 3.5): S = 0.75, by numbers 0.750000; cost at rest -4e-15, slope -1e-06; p 3.686, q 9.933 beats
+Q2527 grip (6, 4): S = 3.00, by numbers 3.000000; cost at rest -4e-15, slope -5e-06; p 4.311, q 10.484 beats
+Q2527 grip (8, 6): S = 15.00, by numbers 15.000000; cost at rest -5e-15, slope -4e-05; p 15.827, q 21.555 beats
+Q2527 grip (12, 6): S = 27.00, by numbers 27.000000; cost at rest -2e-15, slope -8e-05; p 7.762, q 12.933 beats
+Q2527 grip (14, 9): S = 66.00, by numbers 66.000000; cost at rest 9e-15, slope -3e-04; p 22.453, q 25.616 beats
+      worst miss 1.6e-09
+      n under 3, grip (8, 2.5): S = -2.50, cost a voxel at widths [ 0.7  1.   1.5  3.  10. ]: [-5.09 -0.   -0.99 -2.27 -2.22] beats
+      n under 3, grip (6, 2.9): S = -0.30, cost a voxel at widths [ 0.7  1.   1.5  3.  10. ]: [-0.47  0.   -0.14 -0.32 -0.26] beats
+      n under 3, grip (3.5, 2): S = -0.50, cost a voxel at widths [ 0.7  1.   1.5  3.  10. ]: [-0.51 -0.   -0.35 -1.52 -3.01] beats
+Q2534 Saturn: sag 1.03e-09, allowed unseen weight 0.99 J/m^3; the grip may miss light's share by 3.9e-81 at most
+Q2534 Mars: sag 6.48e-09, allowed unseen weight 1.26 J/m^3; the grip may miss light's share by 7.8e-82 at most
+Q2534 Earth: sag 9.87e-09, allowed unseen weight 12.58 J/m^3; the grip may miss light's share by 5.1e-81 at most
+Q2535 cost plus pull is nought at rest with a free number; if the level itself were what is left, a mass would pack voxels closer by sag times 2.1e-99 over S
+Q2536 a new voxel: in 2.25e-95 J; stored 10676 J of noise, -10676 J in the grip; out 0

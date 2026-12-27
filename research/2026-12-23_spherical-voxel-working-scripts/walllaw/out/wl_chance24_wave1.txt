@@ -1,0 +1,5 @@
+wave1 seed  0: level +2.961 beats a room after 134 steps; with more waves +3.033; 13.83 walls over 0.02 a voxel, noise 9.52, rooms 0.56 to 7.80, room a voxel 3.760
+wave1 seed  1: level -0.171 beats a room after 199 steps; with more waves +1.236; 13.75 walls over 0.02 a voxel, noise 11.53, rooms 0.43 to 2.07, room a voxel 1.255
+wave1 seed  2: level +2.675 beats a room after 255 steps; with more waves +2.551; 13.75 walls over 0.02 a voxel, noise 10.28, rooms 0.50 to 5.27, room a voxel 2.379
+wave1 seed  3: level +1.991 beats a room after 242 steps; with more waves +1.934; 13.58 walls over 0.02 a voxel, noise 10.99, rooms 0.29 to 3.18, room a voxel 1.632
+wave1 seed  4: level +1.920 beats a room after 164 steps; with more waves +1.850; 14.25 walls over 0.02 a voxel, noise 11.85, rooms 0.77 to 2.10, room a voxel 1.418

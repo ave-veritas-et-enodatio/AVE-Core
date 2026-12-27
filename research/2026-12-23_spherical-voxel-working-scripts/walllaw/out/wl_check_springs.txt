@@ -1,0 +1,9 @@
+box of 16, 15 waves, sizes held: softest and stiffest spring on places, beats; this program, and the first one
+   light alone             19.69    85.13 |    19.67    85.09
+   grip (8, 6)              3.49    76.79 |     3.28    76.54
+   grip (12, 6)            29.28   200.78 |    29.73   199.05
+   springy wall k = 5      10.69    85.75 |    10.71    85.70
+   springy wall k = 10     33.57   146.65 |    33.49   146.68
+   springy wall k = 19     20.92   287.42 |    20.81   287.49
+   liquid and vapor a = 1    27.06    94.50 |    27.03    94.46
+   liquid and vapor a = 5    56.52   146.03 |    56.47   145.96

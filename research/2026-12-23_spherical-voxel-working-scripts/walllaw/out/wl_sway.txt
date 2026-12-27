@@ -1,0 +1,14 @@
+speeds of the longest wave in each row over the pace of light: two sideways, one pushing; and the lowest beat of all waves with a wave number under 1/12 of a turn a layer
+light alone            | q 0.416:  1.94  3.06   3.06  | q 0.294:  1.90  3.07   4.30  | q 0.720:  1.84  3.83   3.83  | slowest 1.84
+grip (9, 7)            | q 0.416:  1.98  3.85   3.85  | q 0.294:  2.62  3.84   5.81  | q 0.720:  3.01  3.01   6.44  | slowest 1.98
+grip (12, 6)           | q 0.416:  2.77  4.40   4.40  | q 0.294:  2.55  4.40   6.52  | q 0.720:  3.22  3.22   7.17  | slowest 2.55
+springy wall k = 5     | q 0.416:  1.60  1.60   2.77  | q 0.294:  1.61  2.98   3.76  | q 0.720:  2.52  2.52   3.93  | slowest 1.60
+springy wall k = 10    | q 0.416:  3.29  3.29   4.50  | q 0.294:  2.71  3.30   5.58  | q 0.720:  2.86  2.86   5.71  | slowest 2.71
+springy wall k = 15    | q 0.416:  4.37  4.37   5.67  | q 0.294:  2.41  4.38   6.93  | q 0.720:  3.16  3.16   7.05  | slowest 2.41
+springy wall k = 20    | q 0.416:  5.23  5.23   6.59  | q 0.294:  2.07  5.24   8.07  | q 0.720:  3.43  3.43   8.15  | slowest 2.07
+favorite room, 3 N     | q 0.416:  2.78  3.06   3.06  | q 0.294:  2.45  3.07   4.30  | q 0.720:  2.27  3.83   3.83  | slowest 2.27
+favorite room, 10 N    | q 0.416:  2.88  3.06   3.06  | q 0.294:  2.50  3.07   4.30  | q 0.720:  2.31  3.83   3.83  | slowest 2.31
+film 1, sealed vapor   | q 0.416:  2.77  3.62   3.62  | q 0.294:  2.51  3.64   4.53  | q 0.720:  2.37  4.15   4.15  | slowest 2.37
+film 2, sealed vapor   | q 0.416:  3.33  4.11   4.11  | q 0.294:  2.94  4.13   4.75  | q 0.720:  2.76  4.44   4.44  | slowest 2.76
+film 5, sealed vapor   | q 0.416:  4.24  5.31   5.31  | q 0.294:  3.74  5.33   5.36  | q 0.720:  3.51  5.23   5.23  | slowest 3.51
+film 7, sealed vapor   | q 0.416:  4.69  5.97   5.97  | q 0.294:  4.15  5.72   6.00  | q 0.720:  3.92  5.69   5.69  | slowest 3.92

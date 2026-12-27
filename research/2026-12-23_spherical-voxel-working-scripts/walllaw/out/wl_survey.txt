@@ -1,0 +1,6 @@
+steady level: chi2 14.73 for 16 numbers and 3 dials; matter 0.3026, h 0.6855
+Q2522 stretched walls, w = -2/3: chi2 165.16, worse by 150.4; matter 0.3702, h 0.6055
+one constant w: -1.031 +- 0.040, chi2 less steady's -0.70; w = -2/3 is 9.2 errors away
+steady level with a share f of stretched walls today: f = -0.083 +- 0.061, chi2 less steady's -1.74
+Q2522 largest share of today's level, chi2 four above a steady level: 0.072
+Q2522 largest share of today's level, chi2 four above the best share: 0.045

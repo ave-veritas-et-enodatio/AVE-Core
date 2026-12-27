@@ -1,0 +1,16 @@
+film a, vapor: two voxels that pool their vapor, cost against the two, beats and J; if the price goes with the vapor, and if it goes with the voxel
+0.85 at one temperature: at 1.155 times the width  -18.39 beats,  -16611 J; and   +3.16 beats,   +2856 J
+1.00 at one temperature: at 1.191 times the width  -18.98 beats,  -17146 J; and   +4.32 beats,   +3900 J
+2.00 at one temperature: at 1.301 times the width  -23.75 beats,  -21453 J; and  +11.20 beats,  +10116 J
+5.00 at one temperature: at 1.369 times the width  -39.53 beats,  -35707 J; and  +30.37 beats,  +27430 J
+7.00 at one temperature: at 1.382 times the width  -50.23 beats,  -45369 J; and  +42.97 beats,  +38814 J
+0.85 a trapped wave    : at 1.176 times the width  -18.34 beats,  -16565 J; and   +3.21 beats,   +2902 J
+1.00 a trapped wave    : at 1.207 times the width  -18.95 beats,  -17120 J; and   +4.35 beats,   +3925 J
+2.00 a trapped wave    : at 1.289 times the width  -23.72 beats,  -21430 J; and  +11.22 beats,  +10139 J
+5.00 a trapped wave    : at 1.333 times the width  -39.05 beats,  -35275 J; and  +30.85 beats,  +27863 J
+7.00 a trapped wave    : at 1.341 times the width  -49.37 beats,  -44599 J; and  +43.82 beats,  +39584 J
+0.85 a cold gas        : at 1.190 times the width  -18.30 beats,  -16535 J; and   +3.25 beats,   +2933 J
+1.00 a cold gas        : at 1.217 times the width  -18.94 beats,  -17104 J; and   +4.36 beats,   +3941 J
+2.00 a cold gas        : at 1.282 times the width  -23.71 beats,  -21418 J; and  +11.24 beats,  +10151 J
+5.00 a cold gas        : at 1.315 times the width  -38.81 beats,  -35058 J; and  +31.09 beats,  +28080 J
+7.00 a cold gas        : at 1.321 times the width  -48.95 beats,  -44218 J; and  +44.24 beats,  +39965 J

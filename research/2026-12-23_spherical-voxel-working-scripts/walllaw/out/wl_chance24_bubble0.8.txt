@@ -1,0 +1,10 @@
+bubble0.8 seed  0: level +3.343 beats a room after 130 steps; with more waves +2.823; 13.67 walls over 0.02 a voxel, noise 12.04, rooms 0.01 to 7.29, room a voxel 3.015
+bubble0.8 seed  1: level +0.703 beats a room after 105 steps; with more waves +0.624; 13.83 walls over 0.02 a voxel, noise 11.41, rooms 0.40 to 2.26, room a voxel 1.194
+bubble0.8 seed  2: level +2.000 beats a room after 203 steps; with more waves +1.926; 13.75 walls over 0.02 a voxel, noise 10.23, rooms 0.17 to 5.41, room a voxel 2.399
+bubble0.8 seed  3: level +0.951 beats a room after 160 steps; with more waves +0.881; 13.50 walls over 0.02 a voxel, noise 11.17, rooms 0.14 to 2.86, room a voxel 1.317
+bubble0.8 seed  4: level +1.114 beats a room after 284 steps; with more waves +1.031; 13.75 walls over 0.02 a voxel, noise 11.08, rooms 0.51 to 2.43, room a voxel 1.430
+bubble0.8 seed  5: level +0.891 beats a room after 203 steps; with more waves +0.817; 13.58 walls over 0.02 a voxel, noise 11.36, rooms 0.44 to 2.42, room a voxel 1.250
+bubble0.8 seed  6: level +0.925 beats a room after 89 steps; with more waves +0.850; 14.08 walls over 0.02 a voxel, noise 11.46, rooms 0.66 to 2.23, room a voxel 1.281
+bubble0.8 seed  7: level +0.673 beats a room after 391 steps; with more waves +0.578; 13.58 walls over 0.02 a voxel, noise 11.12, rooms 0.65 to 1.95, room a voxel 1.264
+bubble0.8 seed  8: level +1.169 beats a room after 104 steps; with more waves +1.101; 14.08 walls over 0.02 a voxel, noise 11.39, rooms 0.34 to 2.33, room a voxel 1.396
+bubble0.8 seed  9: level +2.487 beats a room after 96 steps; with more waves +2.463; 13.83 walls over 0.02 a voxel, noise 10.23, rooms 0.28 to 5.57, room a voxel 3.103

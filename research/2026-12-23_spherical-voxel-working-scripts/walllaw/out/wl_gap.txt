@@ -1,0 +1,14 @@
+one beat 903.29 J; light's noise on Kelvin's foam 11.8192 beats a voxel, 10676 J
+Q2520 all gaps by the factor e^-0.5, e^0.3, e^1: noise changes by 0.0e+00 0.0e+00 2.2e-16
+push on ln gap at rest, beats a wall: squares 0.4072, hexagons -0.3054, sum a voxel -6.9e-16
+Q2533 a gap wider by 1 per cent: ln C -0.009950, ln L +0.009950 (sum 0.0e+00): the pace stays, ohms +0.009950
+Q2533 all lengths by 1.1: C a wall x 1.100000000, L a seam x 1.100000000; both by 1.1, as a meter of space now holds 1/1.1 as many: ohms and pace as they were, misses 6.7e-16 and 6.7e-16
+Q2521 box of 16 voxels, 13 wave numbers for the noise: softest pattern -0.5423 beats a wall for each (ln gap)^2, -490 J, at q = (1.00 0.00 0.00) turns a cube; its walls [0.  0.  0.5 0.5 0.5 0.5 0. ]; stiffest -0.0000
+      one wall alone: hexagon -0.2227, square -0.0695; squares are kinds [0 1 6]
+      one wall 10 per cent thicker has to cost more than 2.45 J (half the spring times 0.1 squared), 2.23 J by ln 1.1
+Q2521 box of 54 voxels, 4 wave numbers for the noise: softest pattern -0.5421 beats a wall for each (ln gap)^2, -490 J, at q = (1.00 0.00 0.00) turns a cube; its walls [0.  0.  0.5 0.5 0.5 0.5 0. ]; stiffest 0.0012
+      one wall alone: hexagon -0.2226, square -0.0694; squares are kinds [0 1 6]
+      one wall 10 per cent thicker has to cost more than 2.45 J (half the spring times 0.1 squared), 2.22 J by ln 1.1
+Q2521 box of 128 voxels, 4 wave numbers for the noise: softest pattern -0.5421 beats a wall for each (ln gap)^2, -490 J, at q = (1.00 0.00 0.00) turns a cube; its walls [0.  0.  0.5 0.5 0.5 0.5 0. ]; stiffest 0.0018
+      one wall alone: hexagon -0.2226, square -0.0694; squares are kinds [0 1 6]
+      one wall 10 per cent thicker has to cost more than 2.45 J (half the spring times 0.1 squared), 2.22 J by ln 1.1
