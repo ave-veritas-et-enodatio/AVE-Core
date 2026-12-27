@@ -1,6 +1,6 @@
 # What can sit at a voxel's corner? Every limit on one sheet, and can one plain part meet them all at once? Definitions and tests
 
-**Date:** 2026-12-27, 14:22Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-27, 14:17Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** test note, hypothesis level, *mine,* written before any of its scripts was run. Paper only: levels of small pieces at rest, and numbers by hand. No engine, nothing followed in time, no sampling, no file on `main` edited, no claim minted.
 
 **Tags.** *Kind:* what the thing at a corner has to do, and what it may cost. *Where:* one corner; whether an electron runs free is a matter of the bulk. *How fast:* at rest. *How strong:* levels in full. *Depends on the net:* the numbers do, the kinds of limit don't.
