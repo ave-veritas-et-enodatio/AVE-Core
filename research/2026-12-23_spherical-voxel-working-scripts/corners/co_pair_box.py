@@ -102,6 +102,7 @@ class Box:
         self.odd_l = (el % 2 * (1 << np.arange(self.half))).sum(1).astype(np.uint8)
         self.odd_r = (er % 2 * (1 << np.arange(self.right))).sum(1).astype(np.uint8)
         self.power = np.array([49 ** (self.half - 1 - c) for c in range(self.half)] + [49 ** (self.right - 1 - c) for c in range(self.right)], np.int32)
+        self.tables = [sp.csr_matrix(crossing(net, e, way, .75, 1., mirror, weight)) for e in range(len(net.seams))]
         self.go = compiled()
 
     def level(self, s, price, closed, open_, close=1e-4, most=400):
@@ -109,9 +110,8 @@ class Box:
         between = [[c for c in range(min(x) + 1, max(x))] if self.way[0] == "-" else [] for x in net.seams]
         mask_l = np.array([sum(1 << c for c in b if c < self.half) for b in between], np.uint8)
         mask_r = np.array([sum(1 << c - self.half for c in b if c >= self.half) for b in between], np.uint8)
-        for e in range(m):
-            W = sp.csr_matrix(crossing(net, e, self.way, .75, 1., self.mirror, self.weight) * s[e])
-            tables.append((W.indptr.astype(np.int32), W.indices.astype(np.int32), W.data.astype(complex)))
+        for W, sign in zip(self.tables, s):
+            tables.append((W.indptr.astype(np.int32), W.indices.astype(np.int32), W.data * complex(sign)))
 
         def many(arrays):
             return (ctypes.c_void_p * len(arrays))(*[x.ctypes.data for x in arrays])

@@ -8,6 +8,7 @@ Usage: co_pair.py known                                 against what is known: f
        co_pair.py hand seams price ...                  one corner with two, three or four seams, dear ends: against the formula worked by hand
        co_pair.py pieces net seams most way mirror weight part of price:closed:open ...    all connected pieces of the endless net with so many seams (open: inf bars it)
        co_pair.py map seams                             what the stored pieces add up to on the two endless nets
+       co_pair.py rim                                   from these sums: what an open pair has to cost before all flip lies as low as sharing
        co_pair.py closed net most way mirror weight part of price:closed:open ...          a small net closed on itself, every set of ring signs
        co_pair.py electron net most way mirror weight more signs price:closed:open ...     so many electrons more than positrons, for one set of ring signs, like ++- or all
 way: two signs, for two ends that trade at two corners and for an electron with a positron at one corner. --: all flip, ++: share, +-, -+.
@@ -52,21 +53,23 @@ def crossing(net, e, way, step, pair, mirror=1, weight=1.):
     E = [np.kron(m, one) for m in come]                                                             # an electron comes, a positron comes
     P = [np.kron(sign if unlike < 0 else one, m) for m in come]
     odd = np.kron(sign, sign) if trade < 0 else np.eye(49)
-    W, unit = np.zeros((2401, 2401), complex), 1 if trade < 0 else 1j                               # corner a by corner b
+    W, unit = sp.csr_matrix((2401, 2401), dtype=complex), 1 if trade < 0 else 1j                    # corner a by corner b
 
     def two(i, first, second):
         """First operator at corner a if i = 0, else at b; the second one, at the other corner, acts before it."""
         if i == 0:                                                                                  # the second one, further on, has counted the ends at a
-            return np.kron(first @ odd, second) if a < b else np.kron(odd @ first, second)
-        return np.kron(second, first @ odd) if b < a else np.kron(odd @ second, first)
+            return sp.kron(first @ odd if a < b else odd @ first, second, "csr")
+        return sp.kron(second, first @ odd, "csr") if b < a else sp.kron(odd @ second, first, "csr")
     for m, sort in ((E, 1), (P, mirror)):
         for k in (0, 1):
-            W += -sort * step * unit * two(1, m[k], m[k].T)                                         # a step from a to b
+            W = W - sort * step * unit * two(1, m[k], m[k].T)                                       # a step from a to b
     for i in (0, 1):                                                                                # an electron at a (or b) and a positron at the other
         for k, l in itertools.product((0, 1), repeat=2):
             first = (1 if i == 0 else -1) if trade < 0 else 1
-            W += pair * unit * first * net.turn[e][k, l] * two(i, E[k], P[l])
-    return W + W.conj().T
+            W = W + pair * unit * first * net.turn[e][k, l] * two(i, E[k], P[l])
+    W = sp.csr_matrix(W + W.conj().T)
+    W.eliminate_zeros()
+    return W
 
 
 class Corners:
@@ -209,6 +212,24 @@ def endless(net, most, way, mirror, case, last=4, weight="1"):
     return sums
 
 
+LEAD = dict(kelvin={3.: .202, 6.: .034}, ports={3.: .161, 6.: .025})                               # of all flip without open pairs, section 9MC
+
+
+def rim(net, price, closed, most, mirror, costs, last):
+    """What sharing wins from open pairs beyond what all flip does, by the number of seams, and the cost at which that makes up for the lead. Between two costs the win is taken to
+    run as one over a straight line, as by hand; the lead at another cost of a closed pair is what the pieces say, times what the pieces are off without it."""
+    def over(c, o):
+        a, b = (endless(net, most, way, m, (price, c, o), last) for way, m in (("++", mirror), ("--", 1)))
+        return np.array(a) - np.array(b) if len(a) == len(b) == last else None
+    bar, zero, wins = over(closed, np.inf), over(0., np.inf), [over(closed, o) for o in costs]
+    if bar is None or zero is None or any(w is None for w in wins):
+        return None
+    lead = LEAD[net][price] * bar[-1] / zero[-1]
+    wins = np.array([bar - w for w in wins])
+    slope = (1 / wins[1, -1] - 1 / wins[0, -1]) / (costs[1] - costs[0])
+    return dict(lead=lead, wins=wins.tolist(), level_at=costs[0] + (1 / lead - 1 / wins[0, -1]) / slope)
+
+
 def many(net, way, most, mirror, weight, cases, choices, more=0):
     """Levels of the whole net for each case (price, closed, open) and each set of ring signs."""
     from co_pair_box import Box
@@ -249,6 +270,13 @@ if __name__ == "__main__":
                             got = endless(net, most, way, mirror, (x, closed, open_), last)
                             if len(got) > 1:
                                 print(net, f"price {x:g}, {way} {mirror:+d}, at most {most} open, closed {closed:g}, open {open_:g}:", np.round(got, 5).tolist(), flush=True)
+    elif what == "rim":
+        PIECES = dict(kelvin=pieces(4), ports=pieces_of_ports(4))
+        for net, (price, closed, costs), (most, last), mirror in itertools.product(PIECES, ((3., 0., (12., 24.)), (3., 6., (24., 48.)), (6., 0., (36., 72.))), ((1, 3), (8, 3), (1, 4)), (1, -1)):
+            got = rim(net, price, closed, most, mirror, costs, last)
+            if got:
+                print(f"{net}, price {price:g}, closed {closed:g}, up to {last} seams, at most {most} open, positrons {mirror:+d}: sharing wins", "; ".join(
+                    f"at {o:g} " + ", ".join(f"{x:.4f}" for x in w) for o, w in zip(costs, got["wins"])), f"against a lead of {got['lead']:.4f}: level at {got['level_at']:.1f} pairs", flush=True)
     elif what == "closed":
         most, way, mirror, weight, part, of = int(rest[0]), rest[1], int(rest[2]), float(rest[3]), int(rest[4]), int(rest[5])
         net = NETS[name]()
