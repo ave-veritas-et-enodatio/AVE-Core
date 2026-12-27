@@ -15,7 +15,7 @@ from co_picture import BLUE, INK, RIM, SOFT, corner
 PANELS = [("One switch for everybody", ["any line's end"], [1], "No.", "Even at the best price an\nelectron keeps 400 kJ at rest,\nonce there are three kinds."),
           ("One for each kind", ["electron", "muon", "tau"], [1, 0, 0], "No.", "Two electrons just keep apart,\nbut one alone stays heavy:\n400 to 1,100 kJ."),
           ("Four for each kind", ["electron, spin up", "electron, spin down", "positron, spin up", "positron, spin down"], [1, 0, 0, 0], "Yes.",
-           "The vacuum settles on the flip\nrule by itself. That is its cheapest\nway, by 20 to 55 kJ a corner.")]
+           "The vacuum settles on the flip\nrule by itself. That is its cheapest\nway, by 20 to 56 kJ a corner.")]
 
 
 def switch(ax, x, y, on, size=.36):
