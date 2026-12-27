@@ -1013,7 +1013,7 @@ def pair():
 
 def uneven():
     """Section 9MF, question 157q: the flip rule at uneven corners, whose seams pull by their triangles. Q2477 to Q2486."""
-    from co_uneven import RIVALS, free, skewed, tidy
+    from co_uneven import RIVALS, free, signs, skewed, tidy
     words = lambda way, m: f"({way}), positrons {'alike' if m > 0 else 'other'}"
     rows = [r for _, d in gather("uneven_hand.json") for r in d]
     verdict("Q2477", None if len(rows) < 12 else max(abs(a - b) for r in rows for a, b in r["off"].values()) < 1e-9, "the table by hand, twelve sets of pulls, steps and directions drawn by lot, seven ways each: off by at most",
@@ -1075,16 +1075,16 @@ def uneven():
     for _, d in gather("uneven_box_*.json"):
         k, r = (d["draw"], d["tie"]), (d["way"], d["mirror"])
         net = skewed(k[0] if isinstance(k[0], int) else 0, k[1])[0]
-        flip = {tidy(net, s): free(net, np.array(s, float), *(np.array(d[x]) for x in ("step", "pair", "price")))[0] for s in net.choices()}
-        full = {tuple(s): x["level"] for x in d["rows"] for s in x["like"]}
-        every = {tuple(s): x for s, x in d.get("quick", [])} or full                    # the quick look at all 128, or the full levels where they are there for all
+        flip, over = ({tidy(net, s): free(net, np.array(s, float), *(np.array(d[x]) for x in ("step", "pair", "price")), np.r_[m, np.ones(len(d["step"]) - 1)])[0] for s in net.choices()} for m in (1., -1.))
+        full = {signs(s): x["level"] for x in d["rows"] for s in x["sets"]}
+        every = {signs(s): x for s, x in d.get("quick", {}).items()} or full                    # the quick look at all 128, or the full levels where they are there for all
         off += [every[s] - x for s, x in full.items() if "quick" in d]
         middle = lambda level, unit: min(np.mean([level[tidy(net, s)] for s in v]) for v in net.sorted(unit).values())     # walls as this side likes them best, mean over the eight ways to close the voxel on itself
         if len(every) == 128:
             best[k][r], mean[k][r] = min(full.values()) - min(flip.values()), float(middle(every, 1j if r[0][0] == "+" else 1) - middle(flip, 1))
         if len(best[k]) == 1:
             print(f"   {f'skewed voxel {k[0]}' if k[0] in (1, 2, 3) else f'even voxel, {k[0]}'}, tie by {k[1]}: flip rule at its best {min(flip.values()):.5f}, mean over the eight ways to close {middle(flip, 1):.5f}"
-                  + (f"; with positrons the other way at the strong seam alone {d['there'] - min(flip.values()):+.4f}" if "there" in d else ""))
+                  + (f"; with positrons the other way at the strong seam alone {d['there'] - min(flip.values()):+.4f}, {middle(over, 1) - middle(flip, 1):+.4f}" if "there" in d else ""))
     for k in best:
         print(f"   {k}: best against best", {words(*r): round(x, 4) for r, x in best[k].items()}, "mean against mean", {words(*r): round(x, 4) for r, x in mean[k].items()})
     print(f"   a quick look lies above the full level by {np.min(off or [np.nan]):.4f} to {np.max(off or [np.nan]):.4f}")

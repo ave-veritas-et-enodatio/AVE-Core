@@ -391,6 +391,10 @@ class Whole(Ends):
         raise RuntimeError("no level found")
 
 
+def text(s):
+    return "".join("+" if x > 0 else "-" for x in s)
+
+
 def tidy(net, s):
     """The same ring signs, with a plus on every seam of a tree that reaches all corners: one name for all sets that differ by signs at corners only."""
     sign, s = {0: 1}, np.array(s)
@@ -400,6 +404,10 @@ def tidy(net, s):
                 k, m = (a, b) if a in sign else (b, a)
                 sign[m] = sign[k] * s[e]
     return tuple(int(sign[a] * x * sign[b]) for x, (a, b) in zip(s, net.seams))
+
+
+def signs(t):
+    return tuple(1 if x == "+" else -1 for x in t)
 
 
 def alike(net, quarter):
@@ -567,7 +575,7 @@ if __name__ == "__main__":
             step[0], price[list(net.seams[0])] = strong, 3 * STEP + strong
         flip = {tidy(net, s): free(net, np.array(s, float), step, pair, price)[0] for s in net.choices()}
         low = min(flip, key=flip.get)
-        rows = dict(draw=draw, tie=tie, way=way, mirror=mirror, length=length.tolist(), pair=pair.tolist(), step=step.tolist(), price=price.tolist(), flip=sorted(flip.values()), signs=low, rows=[])
+        rows = dict(draw=draw, tie=tie, way=way, mirror=mirror, length=length.tolist(), pair=pair.tolist(), step=step.tolist(), price=price.tolist(), flip=flip[low], signs=text(low), rows=[])
         print(f"draw {draw}, tie by {tie}: seams {np.round(length, 3).tolist()}, pulls {np.round(pair, 3).tolist()}, steps {np.round(step, 3).tolist()}, prices {np.round(price, 3).tolist()}; flip rule at its best {flip[low]:.5f}", flush=True)
         if strong:
             over = np.r_[-1., np.ones(len(step) - 1)]
@@ -577,12 +585,12 @@ if __name__ == "__main__":
         if sets == ["every"]:
             groups = alike(net, way[0] == "+")
         elif sets[0] == "low":
-            rows["quick"] = quick_look(net, way, mirror, step, pair, price)
-            groups = [[s] for s, _ in rows["quick"][:int(sets[1])]]
+            look = quick_look(net, way, mirror, step, pair, price)
+            rows["quick"], groups = {text(s): round(x, 6) for s, x in look}, [[s] for s, _ in look[:int(sets[1])]]
         t = Whole(net, way) if groups else None
         for like in groups:
-            rows["rows"].append(dict(signs=like[0], like=like, level=t.energy(like[0], step, pair, price, mirror)))
-            print(f"draw {draw}, tie by {tie}, ({way}) positrons {mirror:+d}, {len(like)} such sets of ring signs, {''.join('+' if x > 0 else '-' for x in like[0])}: {rows['rows'][-1]['level']:.4f}, "
+            rows["rows"].append(dict(sets=[text(s) for s in like], level=t.energy(like[0], step, pair, price, mirror)))
+            print(f"draw {draw}, tie by {tie}, ({way}) positrons {mirror:+d}, {len(like)} such sets of ring signs, {text(like[0])}: {rows['rows'][-1]['level']:.4f}, "
                   f"above the flip rule by {rows['rows'][-1]['level'] - flip[low]:.4f}", flush=True)
             save(name, rows)
     elif what == "ports":

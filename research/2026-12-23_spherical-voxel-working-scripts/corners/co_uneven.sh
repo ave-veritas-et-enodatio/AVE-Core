@@ -12,11 +12,11 @@ while read -r f; do for x in 1 2; do for p in 0 1 2 3 4 5 6 7 8 9; do echo "riva
 )"
 RIVALS=("--+ 1" "--+ -1" "+-+ 1" "+-+ -1")
 xargs -P 4 -I{} bash -c 'job {}' <<< "$(for t in length area; do for d in 2 1 3; do for w in "${RIVALS[@]}"; do echo "box $d $t $w low 4"; done; done; done)"
-# Without a line, added after the first runs were seen: the even voxel, one with a strong seam, the third rival; the endless nets of the stretched voxels,
+# Without a line, added after the first runs were seen: the even voxel, the same with one strong seam, the third rival; the endless nets of the stretched voxels,
 # a seam that is all but gone, why some corners break the first condition, how ends run if positrons step the other way at some seams, fast electrons
 xargs -P 4 -I{} bash -c 'job {}' <<< "$(
 for w in "${RIVALS[@]}" "+-- 1" "+-- -1"; do echo "box 0 area $w every"; done
-for w in "${RIVALS[@]}"; do echo "box strong100 area $w low 4"; done
+for w in "${RIVALS[@]}"; do echo "box strong100 area $w low 4"; for t in 3 10 30; do echo "box strong$t area $w low 1"; done; done
 for t in length area; do for d in 2 1 3; do for m in 1 -1; do echo "box $d $t +-- $m low 2"; done; done; done
 )"
 xargs -P 4 -I{} bash -c 'job {}' <<< "$(
