@@ -1,6 +1,6 @@
 """How dear two alike ends at one corner would have to be, beside every price that is to be had. Writes a_mere_price_wont_do.png.
-The range that is needed comes from the stored runs of co_pair.py (command rim), all else is written in here with where it comes from.
-Usage: co_pair_picture.py low high [folder to write to]      low, high: the needed cost in pairs, as co_pair.py rim prints it"""
+The range that is needed is the one of the independent check, 12 to 19 pairs, with any number of open pairs (co_pair.py rim, with one at a time, had said 9 to 21). All else is written in here with where it comes from.
+Usage: co_pair_picture.py low high [folder to write to]      low, high: the needed cost in pairs"""
 import sys
 from pathlib import Path
 

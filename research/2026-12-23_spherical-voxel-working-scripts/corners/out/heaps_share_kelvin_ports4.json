@@ -1,0 +1,58 @@
+[
+ {
+  "net": "kelvin",
+  "mirror": 1,
+  "quarter": true,
+  "level": -3.1493988935044257,
+  "ends": 7.926431070737369
+ },
+ {
+  "net": "kelvin",
+  "mirror": 1,
+  "quarter": false,
+  "level": -5.754693789508816,
+  "ends": 10.641585777210262
+ },
+ {
+  "net": "kelvin",
+  "mirror": -1,
+  "quarter": true,
+  "level": -6.89165742991285,
+  "ends": 11.71420917012812
+ },
+ {
+  "net": "kelvin",
+  "mirror": -1,
+  "quarter": false,
+  "level": -3.272511315342674,
+  "ends": 8.079091202165849
+ },
+ {
+  "net": "ports4",
+  "mirror": 1,
+  "quarter": true,
+  "level": -3.0024834704147914,
+  "ends": 7.74919626251387
+ },
+ {
+  "net": "ports4",
+  "mirror": 1,
+  "quarter": false,
+  "level": -19.28847577256485,
+  "ends": 19.641014855947173
+ },
+ {
+  "net": "ports4",
+  "mirror": -1,
+  "quarter": true,
+  "level": -19.288475772462107,
+  "ends": 19.641003517732877
+ },
+ {
+  "net": "ports4",
+  "mirror": -1,
+  "quarter": false,
+  "level": -1.8875546526439422,
+  "ends": 5.95334592067711
+ }
+]

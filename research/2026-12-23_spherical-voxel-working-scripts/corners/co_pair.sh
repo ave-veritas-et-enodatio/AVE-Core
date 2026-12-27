@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Questions 157p and 157l: is "never two alike at one corner" a rule or only a price, and what must a corner hold inside? (section 9ME): bash co_pair.sh [python] [runs at a time]
-# About two hours on four cores, up to 4 GB a run. A run that is there already is left out, so it can be started again after a stop. Then: python co_table.py pair; python co_pair_picture.py low high
+# About two hours on four cores, up to 4 GB a run. A run that is there already is left out, so it can be started again after a stop. Then: python co_table.py pair; python co_pair_picture.py 12 19 (the independent check)
 cd "$(dirname "$0")"; export PY="${1:-python3}" OMP_NUM_THREADS=1 CO_OUT="${CO_OUT:-$PWD/out}"; mkdir -p "$CO_OUT/log"
 job() { L="$CO_OUT/log/$(echo "$*" | sed 's/\.py//; s/ /_/g; s/:/-/g')"; [ -e "$L.done" ] || { "$PY" -B "$@" > "$L.txt" 2>&1 && touch "$L.done" || echo "failed: $*"; }; }; export -f job
 xargs -P "${2:-4}" -I{} bash -c 'job {}' <<< "$(

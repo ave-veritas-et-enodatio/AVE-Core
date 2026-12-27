@@ -36,7 +36,7 @@ One kind of particle, the electron's, unless said otherwise. *Old size* is $3.5\
 | be left- or right-handed as it likes | corner by corner, if the sign of one of its seams goes with it (*this note,* section 4) | section 9CY |
 | have nothing over when three corners come of two or four of one | in full | sections 9CY and 9MG |
 | count a minus for two *unlike* ends at the corner | in full, if short seams act as short wires | section 9MG, checked |
-| **never take two alike** | in full, or for a price of 16,000 to 38,000 J (old size) | section 9ME; **put in, no hardware named** |
+| **never take two alike** | in full, or for a price of 21,000 to 34,000 J (old size) | section 9ME; **put in, no hardware named** |
 
 **What its steps may cost**
 

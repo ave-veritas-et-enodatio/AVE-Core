@@ -1,0 +1,37 @@
+[
+ {
+  "net": "ports10",
+  "corners": 10,
+  "price": 3.0,
+  "electron": 1.4522373657927758,
+  "vacuum": -0.8864321104187706
+ },
+ {
+  "net": "ports10",
+  "corners": 10,
+  "price": 2.0,
+  "electron": 0.7352698625928831,
+  "vacuum": -1.0606878511888185
+ },
+ {
+  "net": "ports10",
+  "corners": 10,
+  "price": 1.377,
+  "electron": 0.3334832920483439,
+  "vacuum": -1.1974607339188892
+ },
+ {
+  "net": "ports10",
+  "corners": 10,
+  "price": 0.5,
+  "electron": -0.1515373455463127,
+  "vacuum": -1.4387236282886722
+ },
+ {
+  "net": "ports10",
+  "corners": 10,
+  "price": 0.0,
+  "electron": -0.2639411342088209,
+  "vacuum": -1.6191337660070786
+ }
+]
