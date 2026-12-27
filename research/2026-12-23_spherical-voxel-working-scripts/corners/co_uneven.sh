@@ -24,4 +24,5 @@ echo "fog 64 24"; echo "rooms 1000"; echo "creep evened 12 0 area"; echo "creep 
 for x in "1 length +-+ -1" "2 length --+ 1" "3 length --+ 1" "1 length --+ 1" "2 length +-+ -1"; do for p in 0 1; do echo "net $x $p 2"; done; done
 for w in "+-+ 1" "--+ 1" "+-+ -1" "--+ -1"; do for t in .75 3 10 30 100; do echo "swap $t $w"; done; done
 )"
+"$PY" -B co_uneven_ports.py term > /dev/null; "$PY" -B co_uneven_ports.py corners 1000 > /dev/null    # what two ports of one corner lose, added after
 "$PY" -B co_uneven.py pack > /dev/null; "$PY" -B co_table.py uneven > "$CO_OUT/table_uneven.txt"; "$PY" -B co_uneven_picture.py

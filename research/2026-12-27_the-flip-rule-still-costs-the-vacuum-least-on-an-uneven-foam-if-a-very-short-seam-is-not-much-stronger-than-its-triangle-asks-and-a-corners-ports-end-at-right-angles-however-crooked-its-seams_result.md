@@ -1,7 +1,7 @@
 # The flip rule still costs the vacuum least on an uneven foam, by as much as on an even one, if a very short seam is not much stronger than its triangle asks. And a corner's four ports end at right angles to each other however crooked its seams are
 
 **Date:** 2026-12-27, 11:26Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
-**Lane class:** result note, hypothesis level. *Read by nobody else yet.* Paper only: algebra at one corner, and linear algebra on small boxes of voxels at rest. No engine, nothing followed in time, no sampling, no file on `main` edited, no claim minted.
+**Lane class:** result note, hypothesis level. *The part worked by hand has been worked again by another Claude, with a script of its own (told 11:45Z): it holds, with one term missing in section 5, now put in. The rest has been read by nobody else yet.* Paper only: algebra at one corner, and linear algebra on small boxes of voxels at rest. No engine, nothing followed in time, no sampling, no file on `main` edited, no claim minted.
 
 Test note: `research/2026-12-27_does-the-flip-rule-still-cost-the-vacuum-least-at-uneven-corners-whose-seams-pull-by-their-triangles-definitions-and-tests_prereg.md`, lines Q2477 to Q2486, fixed at 08:55Z (`a1225c92`), before any level on an uneven foam with these pulls was worked.
 
@@ -18,13 +18,13 @@ Test note: `research/2026-12-27_does-the-flip-rule-still-cost-the-vacuum-least-a
 
 ## 1. In short
 
-- **The ports square themselves up.** Left free, with nearly no turn to begin with, the four ports of every corner end at right angles to each other, on all four foams, with either law for the steps: 100 corners in 100, eight runs of eight. The level is the flip rule's own to $10^{-8}$. *The crooked seams don't matter for it.* Held at a third of a turn about their crooked seams instead, they cost 279 to 482 J more.
+- **The ports square themselves up.** Left free, with nearly no turn to begin with, the four ports of every corner end at right angles to each other, on all four foams, with either law for the steps: 100 corners in 100, eight runs of eight. The level is the flip rule's own to $10^{-8}$. *The crooked seams don't matter for it* (*put right 11:51Z:* with very many kinds of particle, as here, or if a step goes by the triangle; section 5). Held at a third of a turn about their crooked seams instead, they cost 279 to 482 J more.
 - **So the flip rule needs no even corner.** Section 9QB had found that with clicks about a corner's own seams only 54 corners in 100 keep the minus. With ports that give way all of them do.
 - **Its lead is as large as on an even foam, if a step goes by the triangle.** The next best way to count costs 325 to 341 J more for each corner and kind, on four foams (285 to 376 J on even nets). Three stretched voxels, worked in full, say 344 to 359.
 - **If a step goes by the triangle over the length, the lead is 31 to 139 J.** Short seams are strong then, and that makes every end dearer. The stretched voxel with the shortest seams, in full, keeps 60 J. *So this is a condition on the step, and nobody knows what the step goes by.* At one single seam that passes an electron on four times as strongly as the others, its two corners lose a fifth to six tenths of their lead, at thirteen times half of it to all.
 - **What a strong seam puts at risk first is the positron's sign.** There the vacuum would rather have positrons step the other way round than electrons. Then the positron alone would weigh. If the turn is the port's own (section 9MB), positrons have no choice and nothing happens. *That is a condition, too.*
 - **Four of ten lines hold and six miss as worded.** Of the three that were to decide two hold, and the third holds with one of the two laws. By the rule fixed beforehand the flip rule stands on an uneven foam, with that condition on the step.
-- Nobody else has read this. It rests on the same things put in as before: half units with footprints, never two alike at one corner, ports that give way.
+- Nobody else has read all of this. It rests on the same things put in as before: half units with footprints, never two alike at one corner, ports that give way.
 
 ## 2. By hand: a dear electron at one uneven corner
 
@@ -150,7 +150,14 @@ As in section 9MB, with uneven pulls and prices: very many kinds of particle, on
 | as it fell 2, over the length | 78 | -0.86605 | -0.86605 | $2\times10^{-7}$ | 1,050 | 316 |
 
 - **All corners of all eight runs end at right angles.** *For an electrical engineer:* the four ports are four windings on one core that can turn. Any crosstalk between two of them costs flicker, whatever their strengths, so they turn until there is none.
-- *Why, by hand, for a dear electron:* each two ports lose with the square of their overlap times the squares of both pulls. Four ports have room for no overlap at all among four channels, so the lowest state has none, whatever the pulls. The seams' own directions don't come into it.
+- *Why, by hand, for a dear electron* (*put right 11:51Z, one term was missing*): two ports that overlap by $s$, on seams at an angle $\theta$ to each other, with pulls $g,g'$ and steps $t,t'$, lose for each of $K$ kinds of particle
+
+$$s^2\Big[(4K-1)\,g^2g'^2-2\,g\,t\,g'\,t'\cos\theta\Big].$$
+
+  I had written only the first part, and that the seams' own directions don't come into it. That is so for very many kinds, as in the table, where the first part outgrows the second. Four ports have room for no overlap at all among four channels. So as long as every bracket is above nought the lowest state has none.
+  - *By the triangle* it always is: with $t=\frac34g$ it is never below $1.875\,g^2g'^2$. So right angles win at every corner, whatever its seams do and however few the kinds.
+  - *Over the length* it is not. On two foams of 1,000 voxels some two ports would rather share a channel at 20 corners in 100 with one kind of particle, 14 with two, 11 with three, 5 with twelve and 4 with twenty-four. *So the first condition of section 8, that a very short seam stays tame, covers the ports as well.*
+  - *Who found it:* another Claude (thread "Document the key vacuum framings"), by operators at one corner with one and two kinds of particle, 20 corners in 100 on a foam of its own. *Tried again by me another way,* with the half unit written out as two states and exact levels at two high prices: eight cases, off by $4\times10^{-5}$ at the most (`co_uneven_ports.py`).
 - **It answers the minus of section 9QB.** There a click by a third of a turn about each crooked seam left the minus at only 54 corners in 100. That is the state in the last column: it is 279 to 482 J a corner and kind dearer. *I had said 5 to 120 J* (Q2485, misses by much).
 - *At a third about their own seams* two ports overlap by $\frac14(1+3\cos\theta)$, with $\theta$ the angle between the seams, nought at 109.47 degrees only. On an uneven foam nine angles in ten lie between 56 and 152 degrees.
 
@@ -194,15 +201,18 @@ By the rule fixed beforehand: *"The flip rule stands on an uneven foam if Q2481,
 
 - That there are voxels. What makes a seam pull by its triangle. What the law of the step is.
 - A foam that moves.
+- Where the ports of a light electron of one kind end if short seams are strong. The runs have very many kinds, and the formula of section 5 is for a dear one.
 - Many kinds of particle against the rivals; there the lead is by much larger on even nets (section 9CX).
 - Rivals that choose the positron's sign seam by seam, but for the one seam of section 4.
 - *The sums over pieces leave out* all closed rings of four seams and more. The three stretched voxels in full have them, but each is one voxel closed on itself, and six corners are few.
 
-## 10. Two slips of mine, found on the way
+## 10. Three slips of mine
 
 **An unfair comparison.** My first runs on whole voxels gave the flip rule its best of all 128 sets of ring signs, and each rival only five to sixteen of them, all at one way to close the voxel on itself. That way the lead came out at 0.185 to 0.352, on the voxel with the shortest seams at more than twice what it is. Found at 10:47Z, before this note was stored; everything on whole voxels was worked again with the same freedom for all. The line holds either way. *The rule to keep:* a rival has to be free to choose whatever my own candidate may choose.
 
 **A number too short.** `co_signs.py` kept the minus of a move in a number of eight bits. With more than 128 moves it ran over, and a rival came out *below* the flip rule by 0.30 pairs on the first stretched voxel, which has 192. Found because the same foam's pieces said the opposite; mended at 09:47Z (`ec308f9a`). *No stored result before had more than 128 moves* (at most 120 on the smallest whole foam, exactly 128 on Kelvin's closed voxel).
+
+**A term left out.** Section 5 had half of what two ports lose. Found by another Claude and told at 11:45Z, after this note was stored; put in there at 11:51Z. No line, no run and neither condition changes; the first condition now covers the ports, too.
 
 ## 11. Where it goes from here
 
@@ -210,4 +220,4 @@ Question 157q is answered on paper, with one condition on the step and one on th
 
 ## 12. Scripts
 
-In `research/2026-12-23_spherical-voxel-working-scripts/corners/`: `co_uneven.py`, `co_uneven_picture.py`; `co_uneven.sh` runs it all, some two hours on four cores. Outputs in `out/`: `uneven_*.json`, `table_uneven.txt`; for the pieces of the foams only their sums are stored. The foams are test 7's own (`handoff/ho_net.py`).
+In `research/2026-12-23_spherical-voxel-working-scripts/corners/`: `co_uneven.py`, `co_uneven_ports.py` (the term put in afterwards), `co_uneven_picture.py`; `co_uneven.sh` runs it all, some two hours on four cores. Outputs in `out/`: `uneven_*.json`, `table_uneven.txt`; for the pieces of the foams only their sums are stored. The foams are test 7's own (`handoff/ho_net.py`).
