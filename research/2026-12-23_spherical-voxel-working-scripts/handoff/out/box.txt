@@ -1,0 +1,21 @@
+evened price set off by {'alike': 0.046234420919360114, 'length': 1.6352361844358565}
+evened   54 alike   push on the weight +0.0461 +- 0.0003, S 0.0272 +- 0.0015; level S 0.0043 +- 0.0002; at the longest waves [0.031  0.0065] [0.0489 0.01  ]; unbalanced pull 0.534 beats; the even wave's share 0.984
+evened   54 length  push on the weight +1.5547 +- 0.0126, S 1.1752 +- 0.0659; level S 0.1458 +- 0.0082; at the longest waves [1.5405 0.117 ] [1.6761 0.118 ]; unbalanced pull 591.704 beats; the even wave's share 0.591
+evened   54 plain wave, seams alike: S 0.2991; triangle's strengths: even wave off by 1.4e-12, plain wave's stiffness by 2.0e-15   (6 s)
+evened  125 alike   push on the weight +0.0461 +- 0.0003, S 0.0296 +- 0.0021; level S 0.0044 +- 0.0003; at the longest waves [0.0275 0.0054] [0.0362 0.0073]; unbalanced pull 0.534 beats; the even wave's share 0.983
+evened  125 length  push on the weight +1.5497 +- 0.0114, S 1.2528 +- 0.0909; level S 0.1531 +- 0.0111; at the longest waves [1.364  0.1295] [1.3694 0.1208]; unbalanced pull 583.450 beats; the even wave's share 0.583
+evened  125 plain wave, seams alike: S 0.2863; triangle's strengths: even wave off by 1.0e-12, plain wave's stiffness by 2.7e-15   (12 s)
+evened  216 alike   push on the weight +0.0466 +- 0.0003, S 0.0320 +- 0.0033; level S 0.0041 +- 0.0004; at the longest waves [0.0294 0.0051] [0.0325 0.0064]; unbalanced pull 0.536 beats; the even wave's share 0.982
+evened  216 length  push on the weight +1.5390 +- 0.0125, S 1.2738 +- 0.1314; level S 0.1375 +- 0.0142; at the longest waves [1.3694 0.1294] [1.3145 0.1278]; unbalanced pull 483.799 beats; the even wave's share 0.578
+evened  216 plain wave, seams alike: S 0.2938; triangle's strengths: even wave off by 4.5e-13, plain wave's stiffness by 3.6e-15   (20 s)
+fell price set off by {'alike': 0.05234928752293753, 'length': 1.8139622405987879}
+fell   54 alike   push on the weight +0.0513 +- 0.0003, S 0.0254 +- 0.0014; level S 0.0052 +- 0.0003; at the longest waves [0.033  0.0071] [0.0531 0.0114]; unbalanced pull 0.571 beats; the even wave's share 0.982
+fell   54 length  push on the weight +1.6630 +- 0.0145, S 1.3522 +- 0.0758; level S 0.1668 +- 0.0094; at the longest waves [1.5985 0.1418] [1.7092 0.1378]; unbalanced pull 4489.158 beats; the even wave's share 0.558
+fell   54 plain wave, seams alike: S 0.2818; triangle's strengths: even wave off by 5.8e-11, plain wave's stiffness by 2.4e-15   (24 s)
+fell  125 alike   push on the weight +0.0513 +- 0.0002, S 0.0262 +- 0.0019; level S 0.0050 +- 0.0004; at the longest waves [0.0277 0.0064] [0.0372 0.0084]; unbalanced pull 0.569 beats; the even wave's share 0.982
+fell  125 length  push on the weight +1.6468 +- 0.0101, S 1.1088 +- 0.0804; level S 0.1431 +- 0.0104; at the longest waves [1.3093 0.1363] [1.3818 0.1348]; unbalanced pull 450.658 beats; the even wave's share 0.553
+fell  125 plain wave, seams alike: S 0.2817; triangle's strengths: even wave off by 9.1e-13, plain wave's stiffness by 3.6e-15   (28 s)
+fell  216 alike   push on the weight +0.0511 +- 0.0002, S 0.0198 +- 0.0020; level S 0.0035 +- 0.0004; at the longest waves [0.024  0.0054] [0.032  0.0068]; unbalanced pull 0.569 beats; the even wave's share 0.982
+fell  216 length  push on the weight +1.6458 +- 0.0114, S 1.1580 +- 0.1194; level S 0.1711 +- 0.0177; at the longest waves [1.3477 0.1559] [1.3983 0.1593]; unbalanced pull 1016.842 beats; the even wave's share 0.542
+fell  216 plain wave, seams alike: S 0.2756; triangle's strengths: even wave off by 1.8e-12, plain wave's stiffness by 4.8e-15   (36 s)
+kelvin {'alike': np.float64(1.1404012923577409e-15), 'length': np.float64(3.0159794475298008e-16)}
