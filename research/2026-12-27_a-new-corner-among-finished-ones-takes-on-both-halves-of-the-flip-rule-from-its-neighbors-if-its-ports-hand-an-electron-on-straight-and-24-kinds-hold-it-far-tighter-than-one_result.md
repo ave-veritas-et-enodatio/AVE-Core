@@ -144,7 +144,7 @@ Minus given, ports free to turn any way, twist of the ties 0.05, a port 0.005 (a
 |---|---|---|
 | 1. the foam: four voxels and four seams at a corner, an end of a line sits there | the pull of a seam, that is, the voxel distance | **two electrons never share a place,** exact, whichever way is up |
 | 2. what an end can be: electron or positron, up or down; a seam makes them in opposite pairs | the price of an end | **an electron has half a unit of turning** (section 9MH: the same thing to put in as the line above) |
-| 3. room: four on/off switches for each kind at each corner | the step. *Price and step have to match to 19 digits, or the electron isn't light* | no direction in space is favored, though the switches have a painted axis |
+| 3. room: four on/off switches for each kind at each corner (*since 28 December, 01:17Z, the check of section 9MJ, K1:* or two seats for each kind, one for the electron and one for the positron, each empty, up or down; the count stays the same) | the step. *Price and step have to match to 19 digits, or the electron isn't light* | no direction in space is favored, though the switches have a painted axis |
 | 4. a body at each corner, on ties that are home after two full turns only | the first half unit | new corners take on the rule |
 | 5. a port turns that body about its own seam and hands electron and positron on straight and alike | the twist of the ties | |
 | 6. a crossing counts a quarter of a cycle | the stiffness of a port | |
