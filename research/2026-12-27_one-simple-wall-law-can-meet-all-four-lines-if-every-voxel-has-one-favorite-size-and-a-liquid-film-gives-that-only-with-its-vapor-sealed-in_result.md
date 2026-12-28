@@ -171,7 +171,7 @@ Nothing here waits on an answer.
 
 ## 13. Scripts and sources
 
-`research/2026-12-23_spherical-voxel-working-scripts/walllaw/`: `wl_all.sh` runs all, some 18 minutes on four cores. `wl_lib.py` laws and slopes; `wl_gap.py` Q2520, Q2521, Q2533; `wl_survey.py` Q2522; `wl_sums.py` Q2523 to Q2525, Q2527, Q2534 to Q2536 and the sums of section 11; `wl_run.py`, `wl_run2.py`, `wl_dust.py` Q2526; `wl_grip.py` Q2528, Q2530, Q2531; `wl_other.py` Q2529 and the laws; `wl_birth.py` Q2532 and section 6; `wl_bubble.py` section 5; `wl_ohms.py`, `wl_sway.py` section 7; `wl_far.py`, `wl_spring.py` section 4; `wl_check.py` the second program; `wl_picture.py`. Outputs in `out/`. The tables of second slopes (`hess_*.npz`) are not kept; `wl_grip.py make` writes them again in seconds.
+`research/2026-12-23_spherical-voxel-working-scripts/walllaw/`: `wl_all.sh` runs all, some 18 minutes on four cores. `wl_lib.py` laws and slopes; `wl_gap.py` Q2520, Q2521, Q2533; `wl_survey.py` Q2522; `wl_sums.py` Q2523 to Q2525, Q2527, Q2534 to Q2536 and the sums of section 11; `wl_run.py`, `wl_run2.py`, `wl_dust.py` Q2526; `wl_grip.py` Q2528, Q2530, Q2531; `wl_other.py` Q2529 and the laws; `wl_birth.py` Q2532 and section 6; `wl_bubble.py` section 5; `wl_ohms.py`, `wl_sway.py` section 7; `wl_far.py`, `wl_spring.py` section 4; `wl_check.py` the second program; `wl_picture.py`. Outputs in `out/`. The tables of second slopes (`hess_*.npz`) are there too (*kept since 2026-12-28*); `wl_grip.py make` writes them again in seconds.
 
 Branch sections 9A, 9DU, 9LA, 9PN, 9UA, 9UE, 9WA, 9WB, 9WC and 9YC.
 
