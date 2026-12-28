@@ -1,0 +1,6 @@
+Weaire and Phelan's foam, 8 voxels, straight seams: walls 2.6595 a voxel, rooms 0.940 to 1.034, walls lean by 2.41 degrees on the mean and 2.96 at most with all pulls alike, shortest seam 0.350, sum of area by way less the room 4e-16, slope left 6e-04
+   light's pace less c, per cent, all pulls alike: along x -0.042 -0.042; along y -0.042 -0.042; along z -0.042 -0.042
+   1 per cent harder along x: along it +0.338 +0.338; across it -0.175 -0.162 -0.175 -0.162  (slope left 2e-04)
+Weaire and Phelan's foam, 8 voxels, seams may bow: walls 2.6587 a voxel, rooms 0.940 to 1.034, walls lean by 2.33 degrees on the mean and 2.76 at most with all pulls alike, shortest seam 0.349, sum of area by way less the room 2e-16, slope left 4e-04
+   light's pace less c, per cent, all pulls alike: along x -0.034 -0.034; along y -0.034 -0.034; along z -0.034 -0.034
+   1 per cent harder along x: along it +0.338 +0.338; across it -0.176 -0.161 -0.176 -0.162  (slope left 3e-03)

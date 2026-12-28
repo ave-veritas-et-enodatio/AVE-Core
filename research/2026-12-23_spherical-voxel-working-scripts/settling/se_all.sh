@@ -1,6 +1,6 @@
 #!/bin/sh
-# All runs of the settling test, two and a half minutes on four cores; stops at the first script that fails. Needs numpy, scipy and matplotlib; the first argument is the interpreter.
-# Uses hold/hd_lib.py and walllaw/wl_lib.py beside this folder, and walllaw's tables for boxes of 16 and 54 voxels, which it makes if they are missing (they are too big to keep in the repository).
+# All runs of the settling test, some four and a half minutes on four cores; stops at the first script that fails. Needs numpy, scipy and matplotlib; the first argument is the interpreter.
+# Uses hold/hd_lib.py, walllaw/wl_lib.py and, for se_lean2.py, gravitysize/gs_lib.py and bending/bd_lib.py beside this folder, and walllaw's tables for boxes of 16 and 54 voxels, which it makes if they are missing (they are too big to keep in the repository).
 P=${1:-python3}
 cd "$(dirname "$0")" || exit 1
 mkdir -p out
@@ -43,6 +43,12 @@ se_check.py ports
 se_check.py ohms
 se_check.py echo
 RUNS
+many <<'RUNS'
+se_lean.py
+se_lean2.py kelvin
+se_lean2.py a15
+RUNS
+"$P" se_lean2.py loose 0 1 2 3 4 5 6 7                                        # its own four at a time
 "$P" se_ledger.py
 "$P" se_picture.py
 ) > out/all.log 2>&1

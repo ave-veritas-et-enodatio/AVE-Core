@@ -1,0 +1,41 @@
+23 voxels without order, seed 0: walls 2.6579 a voxel, rooms 0.903 to 1.113, walls lean by 2.91 degrees on the mean and 8.06 at most with all pulls alike, shortest seam 0.019, sum of area by way less the room 7e-16, slope left 5e-04
+   light's pace less c, per cent, all pulls alike: along x -0.064 -0.042; along y -0.132 -0.098; along z -0.271 -0.227
+   1 per cent harder along x: along it +0.390 +0.388; across it -0.225 -0.227 -0.159 -0.163  (slope left 1e-03)
+   1 per cent harder along y: along it +0.423 +0.434; across it -0.224 -0.229 -0.209 -0.196  (slope left 2e-03)
+   1 per cent harder along z: along it +0.368 +0.359; across it -0.166 -0.154 -0.199 -0.205  (slope left 5e-05)
+23 voxels without order, seed 1: walls 2.6579 a voxel, rooms 0.908 to 1.111, walls lean by 3.09 degrees on the mean and 9.42 at most with all pulls alike, shortest seam 0.020, sum of area by way less the room 4e-16, slope left 1e-01
+   light's pace less c, per cent, all pulls alike: along x -0.118 +0.047; along y -0.300 -0.194; along z -0.274 -0.233
+   1 per cent harder along x: along it +0.401 +0.405; across it -0.213 -0.216 -0.191 -0.189  (slope left 1e-01)
+   1 per cent harder along y: along it +0.392 +0.389; across it -0.211 -0.216 -0.177 -0.175  (slope left 6e-05)
+   1 per cent harder along z: along it +0.368 +0.365; across it -0.188 -0.188 -0.178 -0.172  (slope left 1e-04)
+23 voxels without order, seed 2: walls 2.6579 a voxel, rooms 0.897 to 1.079, walls lean by 2.21 degrees on the mean and 4.98 at most with all pulls alike, shortest seam 0.009, sum of area by way less the room 7e-16, slope left 3e-04
+   light's pace less c, per cent, all pulls alike: along x -0.166 -0.074; along y -0.224 -0.087; along z -0.106 -0.083
+   1 per cent harder along x: along it +0.361 +0.358; across it -0.161 -0.161 -0.193 -0.202  (slope left 7e-04)
+   1 per cent harder along y: along it +0.365 +0.361; across it -0.162 -0.158 -0.204 -0.197  (slope left 7e-03)
+   1 per cent harder along z: along it +0.398 +0.402; across it -0.199 -0.198 -0.205 -0.201  (slope left 1e-03)
+23 voxels without order, seed 3: walls 2.6580 a voxel, rooms 0.865 to 1.145, walls lean by 2.84 degrees on the mean and 6.19 at most with all pulls alike, shortest seam 0.020, sum of area by way less the room 7e-16, slope left 2e-03
+   light's pace less c, per cent, all pulls alike: along x -0.238 -0.180; along y -0.109 -0.025; along z -0.192 -0.117
+   1 per cent harder along x: along it +0.407 +0.406; across it -0.214 -0.222 -0.187 -0.186  (slope left 9e-04)
+   1 per cent harder along y: along it +0.401 +0.405; across it -0.218 -0.220 -0.183 -0.187  (slope left 3e-03)
+   1 per cent harder along z: along it +0.370 +0.373; across it -0.187 -0.184 -0.185 -0.182  (slope left 4e-03)
+23 voxels without order, seed 4: walls 2.6577 a voxel, rooms 0.873 to 1.131, walls lean by 3.12 degrees on the mean and 7.81 at most with all pulls alike, shortest seam 0.014, sum of area by way less the room 4e-16, slope left 1e-03
+   light's pace less c, per cent, all pulls alike: along x -0.088 -0.026; along y -0.197 -0.162; along z -0.278 -0.193
+   1 per cent harder along x: along it +0.375 +0.373; across it -0.203 -0.193 -0.178 -0.173  (slope left 2e-03)
+   1 per cent harder along y: along it +0.426 +0.421; across it -0.205 -0.195 -0.226 -0.223  (slope left 2e-03)
+   1 per cent harder along z: along it +0.403 +0.397; across it -0.172 -0.178 -0.222 -0.225  (slope left 1e-03)
+23 voxels without order, seed 5: walls 2.6583 a voxel, rooms 0.907 to 1.102, walls lean by 2.97 degrees on the mean and 7.93 at most with all pulls alike, shortest seam 0.012, sum of area by way less the room 4e-16, slope left 3e-04
+   light's pace less c, per cent, all pulls alike: along x -0.109 -0.010; along y -0.283 -0.261; along z -0.158 -0.091
+   1 per cent harder along x: along it +0.366 +0.361; across it -0.192 -0.181 -0.180 -0.179  (slope left 6e-04)
+   1 per cent harder along y: along it +0.414 +0.407; across it -0.188 -0.182 -0.226 -0.221  (slope left 9e-04)
+   1 per cent harder along z: along it +0.406 +0.402; across it -0.178 -0.178 -0.221 -0.224  (slope left 2e-04)
+23 voxels without order, seed 6: walls 2.6585 a voxel, rooms 0.935 to 1.097, walls lean by 2.67 degrees on the mean and 6.66 at most with all pulls alike, shortest seam 0.021, sum of area by way less the room 4e-16, slope left 4e-04
+   light's pace less c, per cent, all pulls alike: along x -0.338 -0.236; along y -0.001 +0.043; along z -0.170 -0.048
+   1 per cent harder along x: along it +0.422 +0.411; across it -0.222 -0.230 -0.185 -0.188  (slope left 2e-04)
+   1 per cent harder along y: along it +0.399 +0.410; across it -0.230 -0.224 -0.180 -0.175  (slope left 2e-05)
+   1 per cent harder along z: along it +0.366 +0.364; across it -0.191 -0.185 -0.179 -0.176  (slope left 1e-03)
+23 voxels without order, seed 7: walls 2.6578 a voxel, rooms 0.898 to 1.094, walls lean by 2.84 degrees on the mean and 6.87 at most with all pulls alike, shortest seam 0.011, sum of area by way less the room 4e-16, slope left 6e-05
+   light's pace less c, per cent, all pulls alike: along x -0.230 -0.202; along y -0.290 -0.276; along z +0.002 +0.068
+   1 per cent harder along x: along it +0.370 +0.375; across it -0.197 -0.187 -0.177 -0.179  (slope left 3e-03)
+   1 per cent harder along y: along it +0.404 +0.407; across it -0.196 -0.189 -0.211 -0.210  (slope left 2e-04)
+   1 per cent harder along z: along it +0.388 +0.389; across it -0.174 -0.185 -0.209 -0.213  (slope left 3e-01)
+mean over 8 foams and three axes: along +0.391 +- 0.004, across -0.195 +- 0.002 per cent; single ones along +0.360 to +0.429; the two paces across part by 0.006
