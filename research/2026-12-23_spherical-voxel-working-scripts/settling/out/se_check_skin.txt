@@ -1,0 +1,5 @@
+cut square to the cube's edge, springs in place of whole lines: second program -4.37767 beats/s^2, first program -4.37767; film 0.774519 s^2 for each s^2
+settled pile 2_heat_9: film by planes 0.22421 s^2 more for each s^2, first program 0.22464; rooms differ by 4.4e-13 at most
+settled pile 7_heat_9: film by planes 0.39800 s^2 more for each s^2, first program 0.39816; rooms differ by 2.4e-14 at most
+settled pile 2_heat_6: film by planes 0.22955 s^2 more for each s^2, first program 0.22995; rooms differ by 4.9e-14 at most
+settled pile 7_heat_6: film by planes 0.40950 s^2 more for each s^2, first program 0.40961; rooms differ by 4.3e-15 at most

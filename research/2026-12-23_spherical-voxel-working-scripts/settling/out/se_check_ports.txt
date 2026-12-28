@@ -1,0 +1,2 @@
+film 1 N, vapor at one temperature   settled anew with +1 and -1 per cent on one six-sided wall: area -0.4228 and +0.4253%, span +0.1436 and -0.1442%, capacity -0.5656 and +0.5703%; epsilon misses one by 4e-16; steepest slope left 3e-06
+favorite size 3 N                    settled anew with +1 and -1 per cent on one six-sided wall: area -0.4246 and +0.4267%, span +0.1929 and -0.1937%, capacity -0.6164 and +0.6216%; epsilon misses one by 4e-16; steepest slope left 8e-07

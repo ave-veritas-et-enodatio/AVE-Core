@@ -1,0 +1,53 @@
+
+four ports each, 64 voxels (ports 4.0 on the mean)
+  even offset of 1 on all paces: the currents change by 1.8e-13 of the largest
+  even load: the best standing answer misses it by 1.000000000000 of the load; all currents of any answer add up to -8.9e-16, the load adds up to 64
+  a load with its mean taken off: missed by 5.5e-15
+  voxel-beats given, even level 0e+00: price of a voxel-beat -0.000173361, the paces miss those of level 0 by 7.5e-15
+  voxel-beats given, even level 1e+00: price of a voxel-beat 0.999826639, the paces miss those of level 0 by 1.7e-12
+  voxel-beats given, even level 1e+06: price of a voxel-beat 999999.999826640, the paces miss those of level 0 by 2.1e-06
+  each voxel gives back 1.000 of the even load, set by hand: missed by 1.73e-04 of the load
+  each voxel gives back 1.001 of the even load, set by hand: missed by 1.17e-03 of the load
+
+a foam without order, 64 voxels (ports 15.2 on the mean)
+  even offset of 1 on all paces: the currents change by 2.5e-13 of the largest
+  even load: the best standing answer misses it by 1.000000000000 of the load; all currents of any answer add up to 6.7e-15, the load adds up to 64
+  a load with its mean taken off: missed by 1.8e-15
+  voxel-beats given, even level 0e+00: price of a voxel-beat 0.000016965, the paces miss those of level 0 by 2.2e-15
+  voxel-beats given, even level 1e+00: price of a voxel-beat 1.000016965, the paces miss those of level 0 by 6.0e-12
+  voxel-beats given, even level 1e+06: price of a voxel-beat 1000000.000016965, the paces miss those of level 0 by 6.0e-06
+  each voxel gives back 1.000 of the even load, set by hand: missed by 1.70e-05 of the load
+  each voxel gives back 1.001 of the even load, set by hand: missed by 9.83e-04 of the load
+
+another (ports 15.3 on the mean)
+  even offset of 1 on all paces: the currents change by 3.2e-13 of the largest
+  even load: the best standing answer misses it by 1.000000000000 of the load; all currents of any answer add up to -2.2e-15, the load adds up to 64
+  a load with its mean taken off: missed by 1.9e-15
+  voxel-beats given, even level 0e+00: price of a voxel-beat -0.000064959, the paces miss those of level 0 by 1.3e-15
+  voxel-beats given, even level 1e+00: price of a voxel-beat 0.999935041, the paces miss those of level 0 by 9.9e-13
+  voxel-beats given, even level 1e+06: price of a voxel-beat 999999.999935041, the paces miss those of level 0 by 3.6e-06
+  each voxel gives back 1.000 of the even load, set by hand: missed by 6.50e-05 of the load
+  each voxel gives back 1.001 of the even load, set by hand: missed by 1.06e-03 of the load
+
+Q2638 at rest (p = 0), nothing taken off: what gravity's law reads there. Standing pull goes with level + 3 p, growth with the level
+  favorite size 2.67 N                           at p = 0 (v = 1) holds 1.021 N, 3.76e+99 J/m^3; the pull at v = 1 is +7.4e-13 N; standing pull nought at v = 1.102; e = 0 at none
+  favorite size 3 N                              at p = 0 (v = 1) holds 1.019 N, 3.75e+99 J/m^3; the pull at v = 1 is +3.7e-13 N; standing pull nought at v = 1.093; e = 0 at none
+  favorite size 10 N                             at p = 0 (v = 1) holds 1.006 N, 3.70e+99 J/m^3; the pull at v = 1 is -0.0e+00 N; standing pull nought at v = 1.031; e = 0 at none
+  favorite size 300 N                            at p = 0 (v = 1) holds 1.000 N, 3.68e+99 J/m^3; the pull at v = 1 is +1.9e-13 N; standing pull nought at v = 1.001; e = 0 at none
+  sealed film 0.85 N, vapor at one temperature   at p = 0 (v = 1) holds 1.850 N, 6.81e+99 J/m^3; the pull at v = 1 is -1.1e-12 N; standing pull nought at v = 3.101; e = 0 at none
+  sealed film 0.85 N, a trapped wave             at p = 0 (v = 1) holds 2.550 N, 9.39e+99 J/m^3; the pull at v = 1 is +1.5e-12 N; standing pull nought at v = 4.000; e = 0 at none
+  sealed film 1 N, vapor at one temperature      at p = 0 (v = 1) holds 2.000 N, 7.37e+99 J/m^3; the pull at v = 1 is -1.1e-12 N; standing pull nought at v = 2.919; e = 0 at none
+  sealed film 1 N, a trapped wave                at p = 0 (v = 1) holds 3.000 N, 1.10e+100 J/m^3; the pull at v = 1 is -1.1e-12 N; standing pull nought at v = 4.000; e = 0 at none
+  sealed film 2 N, vapor at one temperature      at p = 0 (v = 1) holds 3.000 N, 1.10e+100 J/m^3; the pull at v = 1 is -2.2e-12 N; standing pull nought at v = 2.421; e = 0 at none
+  sealed film 2 N, a trapped wave                at p = 0 (v = 1) holds 6.000 N, 2.21e+100 J/m^3; the pull at v = 1 is +3.7e-12 N; standing pull nought at v = 4.000; e = 0 at none
+  sealed film 5 N, vapor at one temperature      at p = 0 (v = 1) holds 6.000 N, 2.21e+100 J/m^3; the pull at v = 1 is +7.4e-13 N; standing pull nought at v = 2.132; e = 0 at none
+  sealed film 5 N, a trapped wave                at p = 0 (v = 1) holds 15.000 N, 5.52e+100 J/m^3; the pull at v = 1 is +2.2e-11 N; standing pull nought at v = 4.000; e = 0 at none
+  sealed film 7 N, vapor at one temperature      at p = 0 (v = 1) holds 8.000 N, 2.95e+100 J/m^3; the pull at v = 1 is -5.9e-12 N; standing pull nought at v = 2.078; e = 0 at none
+  sealed film 7 N, a trapped wave                at p = 0 (v = 1) holds 21.000 N, 7.73e+100 J/m^3; the pull at v = 1 is -2.4e-11 N; standing pull nought at v = 4.000; e = 0 at none
+  springy wall k = 6.25                          at p = 0 (v = 1) holds 1.569 N, 5.78e+99 J/m^3; the pull at v = 1 is -1.0e+00 N (sticking part left out, so p is not nought); standing pull nought at v = 0.784; e = 0 at none
+  springy wall k = 10                            at p = 0 (v = 1) holds 1.366 N, 5.03e+99 J/m^3; the pull at v = 1 is -9.1e-01 N (sticking part left out, so p is not nought); standing pull nought at v = 0.842; e = 0 at none
+  springy wall k = 19                            at p = 0 (v = 1) holds 1.221 N, 4.50e+99 J/m^3; the pull at v = 1 is -8.1e-01 N (sticking part left out, so p is not nought); standing pull nought at v = 0.900; e = 0 at none
+
+Q2639 read from the price in force, (e - mu)/v with mu = e + p v worked by itself: what is left is -p, for every law and size
+  largest misfit of what is left against -p: 3.0e-10 of the level; at the resting size what is left is at most 6.0e-10 N
+  a pull as big as the measured level needs a size of (1 + level v/K): one part in 4.7e+108 for a film of 1 N, one in 7.3e+109 for a favorite size of 10 N

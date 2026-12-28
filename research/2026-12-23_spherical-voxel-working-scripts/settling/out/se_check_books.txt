@@ -1,0 +1,25 @@
+noise read whole, in Planck's units: 7.9496e-15; doubling 1.4480e-37 s
+measured level 1.1332e-123, digits 108.846
+  favorite size 2.67 N                           K by formula 3.111111, by slopes 3.111111
+  favorite size 3 N                              K by formula 3.444444, by slopes 3.444444
+  favorite size 10 N                             K by formula 10.444444, by slopes 10.444444
+  favorite size 300 N                            K by formula 300.444444, by slopes 300.444444
+  sealed film 0.85 N, vapor at one temperature   K by formula 0.488889, by slopes 0.488889
+  sealed film 0.85 N, a trapped wave             K by formula 0.566667, by slopes 0.566667
+  sealed film 1 N, vapor at one temperature      K by formula 0.555556, by slopes 0.555556
+  sealed film 1 N, a trapped wave                K by formula 0.666667, by slopes 0.666667
+  sealed film 2 N, vapor at one temperature      K by formula 1.000000, by slopes 1.000000
+  sealed film 2 N, a trapped wave                K by formula 1.333333, by slopes 1.333333
+  sealed film 5 N, vapor at one temperature      K by formula 2.333333, by slopes 2.333333
+  sealed film 5 N, a trapped wave                K by formula 3.333333, by slopes 3.333333
+  sealed film 7 N, vapor at one temperature      K by formula 3.222222, by slopes 3.222222
+  sealed film 7 N, a trapped wave                K by formula 4.666667, by slopes 4.666667
+  springy wall k = 6.25                          K by formula 2.221840, by slopes 2.221840
+  springy wall k = 10                            K by formula 2.754943, by slopes 2.754943
+  springy wall k = 19                            K by formula 4.034392, by slopes 4.034392
+how long a stretched foam takes from today's growth to a tenth more room: the whole law, by one integral, against the spring's formula
+  favorite size 3 N                              6.557e-36 s; spring's formula 6.566e-36 s
+  sealed film 1 N, vapor at one temperature      1.627e-35 s; spring's formula 1.623e-35 s
+  sealed film 5 N, a trapped wave                6.667e-36 s; spring's formula 6.674e-36 s
+outer skin of a film of 2 N on a ball of 14.5 billion light-years: a voxel's width changes by 1.0e-58
+outer skin of a film of 7 N on a ball of 14.5 billion light-years: a voxel's width changes by 2.5e-58

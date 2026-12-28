@@ -1,0 +1,14 @@
+level goes as the growth rate to the power  0.00: chi squared     14.73,     +0.00 against a steady level (matter 0.3026, h 0.6855)
+level goes as the growth rate to the power  0.05: chi squared     15.97,     +1.23 against a steady level (matter 0.3046, h 0.6826)
+level goes as the growth rate to the power  0.10: chi squared     17.66,     +2.93 against a steady level (matter 0.3067, h 0.6796)
+level goes as the growth rate to the power  0.15: chi squared     19.88,     +5.14 against a steady level (matter 0.3089, h 0.6766)
+level goes as the growth rate to the power  0.20: chi squared     22.66,     +7.93 against a steady level (matter 0.3111, h 0.6734)
+level goes as the growth rate to the power  0.25: chi squared     26.10,    +11.36 against a steady level (matter 0.3135, h 0.6701)
+level goes as the growth rate to the power  0.50: chi squared     56.10,    +41.37 against a steady level (matter 0.3268, h 0.6517)
+level goes as the growth rate to the power  1.00: chi squared    251.89,   +237.16 against a steady level (matter 0.3663, h 0.6025)
+level goes as the growth rate to the power  1.50: chi squared   1182.80,  +1168.07 against a steady level (matter 0.4475, h 0.5240)
+level goes as the growth rate to the power  2.00: chi squared   6660.47,  +6645.74 against a steady level (matter 0.8105, h 0.5302)
+level goes as the growth rate to the power -0.10: chi squared     13.47,     -1.26 against a steady level (matter 0.2989, h 0.6911)
+level goes as the growth rate to the power -0.20: chi squared     13.55,     -1.19 against a steady level (matter 0.2954, h 0.6963)
+best at the power -0.143; over that by 4 at 0.093
+section 9QE's fits as saved, upper end at two sigma: no supernovae 0.112, Pantheon+ 0.225, Union3.1 0.181, Dark Energy Survey 0.212

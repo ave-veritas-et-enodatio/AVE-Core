@@ -1,0 +1,7 @@
+second program, 12 foams without order before and after a third of their voxels are pulled aside by a twelfth of a width: epsilon misses one by 1e-15, 1/mu by 1e-15
+  foam 100: every wall pulls as strongly as its two voxels are apart; what is left over at a seam is at most 3.7e-14 of the pulls (324 seams)
+  foam 103: every wall pulls as strongly as its two voxels are apart; what is left over at a seam is at most 3.1e-13 of the pulls (317 seams)
+  foam 107: every wall pulls as strongly as its two voxels are apart; what is left over at a seam is at most 3.8e-13 of the pulls (315 seams)
+  walls tilted by 5.8 degrees, wave along [1, 0, 0]: pace from the levels [0.999803, 1.00059], from epsilon and mu [0.999804, 1.000591]
+  walls tilted by 5.8 degrees, wave along [0, 1, 0]: pace from the levels [1.000716, 1.001002], from epsilon and mu [1.000717, 1.001003]
+  walls tilted by 5.8 degrees, wave along [0, 0, 1]: pace from the levels [0.99968, 1.000235], from epsilon and mu [0.999681, 1.000236]

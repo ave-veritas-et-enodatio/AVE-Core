@@ -1,0 +1,15 @@
+square to the cube's face diagonal, outer walls flat, all layers settled; beats for each s^2 of surface
+film  1.5 N, heat,  6 layers:   -0.861 in all = noise  -4.030 + film   1.135 (0.1726 s^2 more film for each s^2) + vapor   2.035; rooms from the outside in [0.84, 0.944, 0.94]; steepest slope left 1e-06
+film  1.5 N, heat,  9 layers:   -0.892 in all = noise  -4.026 + film   1.115 (0.1695 s^2 more film for each s^2) + vapor   2.019; rooms from the outside in [0.855, 0.965, 0.961, 0.961, 0.961]; steepest slope left 2e-06
+film    2 N, heat,  6 layers:    0.525 in all = noise  -4.113 + film   2.016 (0.2299 s^2 more film for each s^2) + vapor   2.621; rooms from the outside in [0.871, 0.946, 0.943]; steepest slope left 4e-06
+film    2 N, heat,  9 layers:    0.480 in all = noise  -4.109 + film   1.970 (0.2246 s^2 more film for each s^2) + vapor   2.619; rooms from the outside in [0.886, 0.965, 0.962, 0.962, 0.962]; steepest slope left 2e-06
+film    3 N, heat,  6 layers:    3.263 in all = noise  -4.214 + film   3.965 (0.3015 s^2 more film for each s^2) + vapor   3.512; rooms from the outside in [0.905, 0.951, 0.949]; steepest slope left 1e-05
+film    5 N, heat,  6 layers:    8.694 in all = noise  -4.311 + film   8.182 (0.3733 s^2 more film for each s^2) + vapor   4.824; rooms from the outside in [0.933, 0.959, 0.958]; steepest slope left 1e-06
+film    7 N, heat,  6 layers:   14.104 in all = noise  -4.356 + film  12.570 (0.4096 s^2 more film for each s^2) + vapor   5.890; rooms from the outside in [0.945, 0.963, 0.963]; steepest slope left 3e-06
+film    7 N, heat,  9 layers:   13.974 in all = noise  -4.371 + film  12.218 (0.3982 s^2 more film for each s^2) + vapor   6.127; rooms from the outside in [0.955, 0.975, 0.974, 0.974, 0.974]; steepest slope left 6e-05
+film    7 N, heat, 12 layers:   13.909 in all = noise  -4.377 + film  12.056 (0.3929 s^2 more film for each s^2) + vapor   6.230; rooms from the outside in [0.96, 0.981, 0.98, 0.981, 0.981, 0.981]; steepest slope left 7e-05
+film  1.5 N, wave,  6 layers:   -0.823 in all = noise  -4.103 + film   1.462 (0.2224 s^2 more film for each s^2) + vapor   1.817; rooms from the outside in [0.866, 0.946, 0.943]; steepest slope left 1e-05
+film    2 N, wave,  6 layers:    0.562 in all = noise  -4.188 + film   2.473 (0.2820 s^2 more film for each s^2) + vapor   2.278; rooms from the outside in [0.895, 0.95, 0.948]; steepest slope left 3e-05
+film    3 N, wave,  6 layers:    3.300 in all = noise  -4.287 + film   4.636 (0.3525 s^2 more film for each s^2) + vapor   2.951; rooms from the outside in [0.923, 0.957, 0.956]; steepest slope left 3e-05
+film    5 N, wave,  6 layers:    8.730 in all = noise  -4.375 + film   9.182 (0.4189 s^2 more film for each s^2) + vapor   3.923; rooms from the outside in [0.947, 0.966, 0.965]; steepest slope left 6e-06
+film    7 N, wave,  6 layers:   14.139 in all = noise  -4.412 + film  13.840 (0.4510 s^2 more film for each s^2) + vapor   4.711; rooms from the outside in [0.957, 0.97, 0.97]; steepest slope left 3e-05

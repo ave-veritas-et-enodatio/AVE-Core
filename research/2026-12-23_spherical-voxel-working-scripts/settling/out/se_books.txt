@@ -1,0 +1,92 @@
+a voxel of 1e-31 m: beat 3.1615e+05 J, one beat takes 3.3356e-40 s; light's noise N = 11.6494 beats = 3.6830e+06 J; noise for each room 3.6830e+99 J/m^3
+a voxel's share of the measured level 5.250e-103 J, 1 part in 7.02e+108 of N, 108.85 digits
+edge 1.3725e+26 m, voxel over edge 7.286e-58, 57.14 powers of ten
+growth's own account today 3 c^2 H^2/(8 pi G) = 7.669e-10 J/m^3; the level is 0.685 of it
+
+Q2630 e + p v = mu. mu is worked by itself, as the slope of N e(V/N) by N at a given room V
+  17 laws at five sizes, with and without a price: largest misfit 6.0e-10 of what a voxel holds
+
+Q2631 at a held size the pull on one more voxel's room is e/v times v, one voxel's worth: noise alone 3.683e+06 J; with a film of 1 N and a trapped wave 1.105e+07 J (3 N); share of the level 5.250e-103 J
+Q2632 read whole, light's noise alone                 : 3.683e+99 J/m^3, space grows at 4.787e+36 a second and doubles its width every 1.448e-37 s
+Q2632 read whole, film of 1 N, trapped wave and noise : 1.105e+100 J/m^3, space grows at 8.291e+36 a second and doubles its width every 8.360e-38 s
+Q2632 not read: the stretch pays 5.250e-103 J of 3.683e+06 J, 1 part in 7.02e+108; in one cubic meter of new room 3.683e+99 J have to come from elsewhere, and growth's own account holds 7.7e-10 J there
+Q2633 light's noise when the same voxels are stretched: p = +0.333333 of its level, a push of 1.228e+99 N/m^2
+
+Q2634 a given number of voxels, nothing outside: where is p = 0, does it hold, does a price move it; K = room squared times the second slope, in N
+  favorite size 2.67 N                           rests 1, at v = 1.000000000; moved by a price of -10 and +10 N by 7e-13; K =    3.111 N; holds   1.021 N in all
+  favorite size 3 N                              rests 1, at v = 1.000000000; moved by a price of -10 and +10 N by 9e-13; K =    3.444 N; holds   1.019 N in all
+  favorite size 10 N                             rests 1, at v = 1.000000000; moved by a price of -10 and +10 N by 4e-13; K =   10.444 N; holds   1.006 N in all
+  favorite size 300 N                            rests 1, at v = 1.000000000; moved by a price of -10 and +10 N by 2e-14; K =  300.444 N; holds   1.000 N in all
+  sealed film 0.85 N, vapor at one temperature   rests 1, at v = 1.000000000; moved by a price of -10 and +10 N by 7e-12; K =    0.489 N; holds   1.850 N in all (the vapor's own heat left out)
+  sealed film 0.85 N, a trapped wave             rests 1, at v = 1.000000000; moved by a price of -10 and +10 N by 1e-11; K =    0.567 N; holds   2.550 N in all
+  sealed film 1 N, vapor at one temperature      rests 1, at v = 1.000000000; moved by a price of -10 and +10 N by 2e-11; K =    0.556 N; holds   2.000 N in all (the vapor's own heat left out)
+  sealed film 1 N, a trapped wave                rests 1, at v = 1.000000000; moved by a price of -10 and +10 N by 8e-12; K =    0.667 N; holds   3.000 N in all
+  sealed film 2 N, vapor at one temperature      rests 1, at v = 1.000000000; moved by a price of -10 and +10 N by 5e-12; K =    1.000 N; holds   3.000 N in all (the vapor's own heat left out)
+  sealed film 2 N, a trapped wave                rests 1, at v = 1.000000000; moved by a price of -10 and +10 N by 1e-11; K =    1.333 N; holds   6.000 N in all
+  sealed film 5 N, vapor at one temperature      rests 1, at v = 1.000000000; moved by a price of -10 and +10 N by 1e-12; K =    2.333 N; holds   6.000 N in all (the vapor's own heat left out)
+  sealed film 5 N, a trapped wave                rests 1, at v = 1.000000000; moved by a price of -10 and +10 N by 3e-12; K =    3.333 N; holds  15.000 N in all
+  sealed film 7 N, vapor at one temperature      rests 1, at v = 1.000000000; moved by a price of -10 and +10 N by 2e-12; K =    3.222 N; holds   8.000 N in all (the vapor's own heat left out)
+  sealed film 7 N, a trapped wave                rests 1, at v = 1.000000000; moved by a price of -10 and +10 N by 3e-12; K =    4.667 N; holds  21.000 N in all
+  springy wall k = 6.25                          rests 1, at v = 1.000000000; moved by a price of -10 and +10 N by 2e-12; K =    2.222 N; holds  -0.000 N in all
+  springy wall k = 10                            rests 1, at v = 1.000000000; moved by a price of -10 and +10 N by 5e-13; K =    2.755 N; holds  -0.000 N in all
+  springy wall k = 19                            rests 1, at v = 1.000000000; moved by a price of -10 and +10 N by 5e-12; K =    4.034 N; holds  -0.000 N in all
+
+Q2635 voxels free, no price paid: the least level e/v, in N for each resting room
+  favorite size 2.67 N                           rests at v = 1.2971, level 0.8901 N for each resting room, 3.278e+99 J/m^3, 108.80 digits over the measured one
+  favorite size 3 N                              rests at v = 1.2693, level 0.8987 N for each resting room, 3.310e+99 J/m^3, 108.80 digits over the measured one
+  favorite size 10 N                             rests at v = 1.0924, level 0.9612 N for each resting room, 3.540e+99 J/m^3, 108.83 digits over the measured one
+  favorite size 300 N                            rests at v = 1.0033, level 0.9985 N for each resting room, 3.678e+99 J/m^3, 108.85 digits over the measured one
+  sealed film 0.85 N, a trapped wave             no rest: 2.5500 N at v = 1, 4.1e-03 at v = 9e+06, and falling: fewer and wider voxels without end
+  sealed film 1 N, a trapped wave                no rest: 3.0000 N at v = 1, 4.8e-03 at v = 9e+06, and falling: fewer and wider voxels without end
+  sealed film 2 N, a trapped wave                no rest: 6.0000 N at v = 1, 9.7e-03 at v = 9e+06, and falling: fewer and wider voxels without end
+  sealed film 5 N, a trapped wave                no rest: 15.0000 N at v = 1, 2.4e-02 at v = 9e+06, and falling: fewer and wider voxels without end
+  sealed film 7 N, a trapped wave                no rest: 21.0000 N at v = 1, 3.4e-02 at v = 9e+06, and falling: fewer and wider voxels without end
+  springy wall k = 6.25                          rests at v = 1.2756, level 1.5075 N for each resting room, 5.552e+99 J/m^3, 109.02 digits over the measured one
+  springy wall k = 10                            rests at v = 1.1814, level 1.3291 N for each resting room, 4.895e+99 J/m^3, 108.97 digits over the measured one
+  springy wall k = 19                            rests at v = 1.1054, level 1.2012 N for each resting room, 4.424e+99 J/m^3, 108.93 digits over the measured one
+  the price that brings the level to the measured one has to be right to 1 part in 7.0e+108 to 1.5e+110: 108.8 to 110.2 digits
+
+Q2636 a given number in gravity's own books, reading e(v) less its value at rest, and the pull. In a flat space 3 c^2 H^2/(8 pi G) = (e - e_rest)/v and dv/dt = 3 H v.
+  near rest: d(ln v)/dt = +- g |ln v| while space grows, g = sqrt(12 pi G K/(c^2 v)): a squeezed foam comes to rest, a stretched one runs off
+  favorite size 2.67 N                           factor e in 5.58e-38 s; from today's rate of growth to a tenth more room in 6.9e-36 s; level changed by all of the measured one at a stretch of 3.0e-55 by energy, 4.6e-110 by pull
+  favorite size 3 N                              factor e in 5.31e-38 s; from today's rate of growth to a tenth more room in 6.6e-36 s; level changed by all of the measured one at a stretch of 2.9e-55 by energy, 4.1e-110 by pull
+  favorite size 10 N                             factor e in 3.05e-38 s; from today's rate of growth to a tenth more room in 3.8e-36 s; level changed by all of the measured one at a stretch of 1.7e-55 by energy, 1.4e-110 by pull
+  favorite size 300 N                            factor e in 5.68e-39 s; from today's rate of growth to a tenth more room in 7.2e-37 s; level changed by all of the measured one at a stretch of 3.1e-56 by energy, 4.7e-112 by pull
+  sealed film 0.85 N, vapor at one temperature   factor e in 1.41e-37 s; from today's rate of growth to a tenth more room in 1.7e-35 s; level changed by all of the measured one at a stretch of 7.6e-55 by energy, 2.9e-109 by pull
+  sealed film 0.85 N, a trapped wave             factor e in 1.31e-37 s; from today's rate of growth to a tenth more room in 1.6e-35 s; level changed by all of the measured one at a stretch of 7.1e-55 by energy, 2.5e-109 by pull
+  sealed film 1 N, vapor at one temperature      factor e in 1.32e-37 s; from today's rate of growth to a tenth more room in 1.6e-35 s; level changed by all of the measured one at a stretch of 7.2e-55 by energy, 2.6e-109 by pull
+  sealed film 1 N, a trapped wave                factor e in 1.21e-37 s; from today's rate of growth to a tenth more room in 1.5e-35 s; level changed by all of the measured one at a stretch of 6.5e-55 by energy, 2.1e-109 by pull
+  sealed film 2 N, vapor at one temperature      factor e in 9.85e-38 s; from today's rate of growth to a tenth more room in 1.2e-35 s; level changed by all of the measured one at a stretch of 5.3e-55 by energy, 1.4e-109 by pull
+  sealed film 2 N, a trapped wave                factor e in 8.53e-38 s; from today's rate of growth to a tenth more room in 1.1e-35 s; level changed by all of the measured one at a stretch of 4.6e-55 by energy, 1.1e-109 by pull
+  sealed film 5 N, vapor at one temperature      factor e in 6.45e-38 s; from today's rate of growth to a tenth more room in 8.0e-36 s; level changed by all of the measured one at a stretch of 3.5e-55 by energy, 6.1e-110 by pull
+  sealed film 5 N, a trapped wave                factor e in 5.39e-38 s; from today's rate of growth to a tenth more room in 6.7e-36 s; level changed by all of the measured one at a stretch of 2.9e-55 by energy, 4.3e-110 by pull
+  sealed film 7 N, vapor at one temperature      factor e in 5.49e-38 s; from today's rate of growth to a tenth more room in 6.8e-36 s; level changed by all of the measured one at a stretch of 3.0e-55 by energy, 4.4e-110 by pull
+  sealed film 7 N, a trapped wave                factor e in 4.56e-38 s; from today's rate of growth to a tenth more room in 5.7e-36 s; level changed by all of the measured one at a stretch of 2.5e-55 by energy, 3.1e-110 by pull
+  springy wall k = 6.25                          factor e in 6.61e-38 s; from today's rate of growth to a tenth more room in 8.2e-36 s; level changed by all of the measured one at a stretch of 3.6e-55 by energy, 6.4e-110 by pull
+  springy wall k = 10                            factor e in 5.93e-38 s; from today's rate of growth to a tenth more room in 7.3e-36 s; level changed by all of the measured one at a stretch of 3.2e-55 by energy, 5.2e-110 by pull
+  springy wall k = 19                            factor e in 4.90e-38 s; from today's rate of growth to a tenth more room in 6.1e-36 s; level changed by all of the measured one at a stretch of 2.7e-55 by energy, 3.5e-110 by pull
+  space grows by 6.553e-18 of its room in a second
+
+Q2643 a new voxel waits for a pull, one beat of waiting: stretch 3 H tau, pull K 3 H tau/v
+  favorite size 2.67 N                           pull 2.50e+43 J/m^3, 4.77e+52 times the measured level; heat 1.6e+26 W/m^3, which would use up growth's own account in 5e-36 s
+  favorite size 3 N                              pull 2.77e+43 J/m^3, 5.28e+52 times the measured level; heat 1.8e+26 W/m^3, which would use up growth's own account in 4e-36 s
+  favorite size 10 N                             pull 8.41e+43 J/m^3, 1.60e+53 times the measured level; heat 5.5e+26 W/m^3, which would use up growth's own account in 1e-36 s
+  favorite size 300 N                            pull 2.42e+45 J/m^3, 4.61e+54 times the measured level; heat 1.6e+28 W/m^3, which would use up growth's own account in 5e-38 s
+  sealed film 0.85 N, vapor at one temperature   pull 3.94e+42 J/m^3, 7.50e+51 times the measured level; heat 2.6e+25 W/m^3, which would use up growth's own account in 3e-35 s
+  sealed film 0.85 N, a trapped wave             pull 4.56e+42 J/m^3, 8.69e+51 times the measured level; heat 3.0e+25 W/m^3, which would use up growth's own account in 3e-35 s
+  sealed film 1 N, vapor at one temperature      pull 4.47e+42 J/m^3, 8.52e+51 times the measured level; heat 2.9e+25 W/m^3, which would use up growth's own account in 3e-35 s
+  sealed film 1 N, a trapped wave                pull 5.37e+42 J/m^3, 1.02e+52 times the measured level; heat 3.5e+25 W/m^3, which would use up growth's own account in 2e-35 s
+  sealed film 2 N, vapor at one temperature      pull 8.05e+42 J/m^3, 1.53e+52 times the measured level; heat 5.3e+25 W/m^3, which would use up growth's own account in 1e-35 s
+  sealed film 2 N, a trapped wave                pull 1.07e+43 J/m^3, 2.04e+52 times the measured level; heat 7.0e+25 W/m^3, which would use up growth's own account in 1e-35 s
+  sealed film 5 N, vapor at one temperature      pull 1.88e+43 J/m^3, 3.58e+52 times the measured level; heat 1.2e+26 W/m^3, which would use up growth's own account in 6e-36 s
+  sealed film 5 N, a trapped wave                pull 2.68e+43 J/m^3, 5.11e+52 times the measured level; heat 1.8e+26 W/m^3, which would use up growth's own account in 4e-36 s
+  sealed film 7 N, vapor at one temperature      pull 2.59e+43 J/m^3, 4.94e+52 times the measured level; heat 1.7e+26 W/m^3, which would use up growth's own account in 5e-36 s
+  sealed film 7 N, a trapped wave                pull 3.76e+43 J/m^3, 7.16e+52 times the measured level; heat 2.5e+26 W/m^3, which would use up growth's own account in 3e-36 s
+  springy wall k = 6.25                          pull 1.79e+43 J/m^3, 3.41e+52 times the measured level; heat 1.2e+26 W/m^3, which would use up growth's own account in 7e-36 s
+  springy wall k = 10                            pull 2.22e+43 J/m^3, 4.22e+52 times the measured level; heat 1.5e+26 W/m^3, which would use up growth's own account in 5e-36 s
+  springy wall k = 19                            pull 3.25e+43 J/m^3, 6.19e+52 times the measured level; heat 2.1e+26 W/m^3, which would use up growth's own account in 4e-36 s
+Q2644 second power of size over radius: hbar H^2/(c s^2) = 1.68e-16 J/m^3, 3.20e-07 of the measured level; times N in beats 3.72e-06 of it
+  the size at which N beats of the second power make the measured level: 1.93e-34 m, 11.9 Planck lengths
+  power of size over radius that would give the measured level from N: 1.9050
+  the push of the light that fills space, u/3 = 1.390e-14 J/m^3, 2.65e-05 of the measured level
+  noise of a horizon, hbar c/R^4 = 8.9e-131 J/m^3, 1.7e-121 of it

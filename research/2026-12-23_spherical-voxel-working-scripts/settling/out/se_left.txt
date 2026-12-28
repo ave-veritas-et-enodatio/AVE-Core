@@ -1,0 +1,29 @@
+one beat for each s^2 is 3.162e+67 N/m; a skin of tension t on a ball of radius R = 1.372e+26 m leaves 2 t/R
+  cut square to the cube's edge  , film 1 N: tension  -0.929 beats/s^2 = -2.94e+67 N/m, leftover -4.28e+41 J/m^3 of outside push on the inside, 8.2e+50 times the measured level
+  cut square to the cube's edge  , film 2 N: tension  +2.466 beats/s^2 = +7.80e+67 N/m, leftover +1.14e+42 J/m^3 of outside push on the inside, 2.2e+51 times the measured level
+  cut square to the cube's edge  , film 5 N: tension +12.652 beats/s^2 = +4.00e+68 N/m, leftover +5.83e+42 J/m^3 of outside push on the inside, 1.1e+52 times the measured level
+  cut square to the cube's edge  , film 7 N: tension +19.443 beats/s^2 = +6.15e+68 N/m, leftover +8.96e+42 J/m^3 of outside push on the inside, 1.7e+52 times the measured level
+  cut square to the cube's face  , film 1 N: tension  -1.158 beats/s^2 = -3.66e+67 N/m, leftover -5.33e+41 J/m^3 of outside push on the inside, 1.0e+51 times the measured level
+  cut square to the cube's face  , film 2 N: tension  +1.630 beats/s^2 = +5.15e+67 N/m, leftover +7.51e+41 J/m^3 of outside push on the inside, 1.4e+51 times the measured level
+  cut square to the cube's face  , film 5 N: tension  +9.996 beats/s^2 = +3.16e+68 N/m, leftover +4.60e+42 J/m^3 of outside push on the inside, 8.8e+51 times the measured level
+  cut square to the cube's face  , film 7 N: tension +15.572 beats/s^2 = +4.92e+68 N/m, leftover +7.17e+42 J/m^3 of outside push on the inside, 1.4e+52 times the measured level
+  cut square to the cube's corner, film 1 N: tension  -1.430 beats/s^2 = -4.52e+67 N/m, leftover -6.59e+41 J/m^3 of outside push on the inside, 1.3e+51 times the measured level
+  cut square to the cube's corner, film 2 N: tension  +1.985 beats/s^2 = +6.28e+67 N/m, leftover +9.14e+41 J/m^3 of outside push on the inside, 1.7e+51 times the measured level
+  cut square to the cube's corner, film 5 N: tension +12.230 beats/s^2 = +3.87e+68 N/m, leftover +5.63e+42 J/m^3 of outside push on the inside, 1.1e+52 times the measured level
+  cut square to the cube's corner, film 7 N: tension +19.060 beats/s^2 = +6.03e+68 N/m, leftover +8.78e+42 J/m^3 of outside push on the inside, 1.7e+52 times the measured level
+  settled, film 1.5 N, heat: 6 layers -0.861, 9 layers -0.892; without end in depth -0.955 beats/s^2; leftover -4.40e+41 J/m^3, 8.4e+50 times the measured level
+  settled, film 2 N, heat: 6 layers 0.525, 9 layers 0.480; without end in depth 0.390 beats/s^2; leftover +1.80e+41 J/m^3, 3.4e+50 times the measured level
+  settled, film 3 N, heat: 6 layers 3.263; without end in depth not worked; leftover +1.50e+42 J/m^3, 2.9e+51 times the measured level
+  settled, film 5 N, heat: 6 layers 8.694; without end in depth not worked; leftover +4.01e+42 J/m^3, 7.6e+51 times the measured level
+  settled, film 7 N, heat: 6 layers 14.104, 9 layers 13.974, 12 layers 13.909; without end in depth 13.714 beats/s^2; leftover +6.32e+42 J/m^3, 1.2e+52 times the measured level
+  settled, film 1.5 N, wave: 6 layers -0.823; without end in depth not worked; leftover -3.79e+41 J/m^3, 7.2e+50 times the measured level
+  settled, film 2 N, wave: 6 layers 0.562; without end in depth not worked; leftover +2.59e+41 J/m^3, 4.9e+50 times the measured level
+  settled, film 3 N, wave: 6 layers 3.300; without end in depth not worked; leftover +1.52e+42 J/m^3, 2.9e+51 times the measured level
+  settled, film 5 N, wave: 6 layers 8.730; without end in depth not worked; leftover +4.02e+42 J/m^3, 7.7e+51 times the measured level
+  settled, film 7 N, wave: 6 layers 14.139; without end in depth not worked; leftover +6.51e+42 J/m^3, 1.2e+52 times the measured level
+  a settled skin holds a drop together over a film of 1.85 N (six layers 1.81)
+
+what strews by chance: voxel-beats in all that can have reached us
+  space times time of our past 4.364e+103 m^4, voxel-beats 4.36e+227; the root of that number times one beat, spread over it: 4.79e-16 J/m^3, 9.1e-07 of the measured level, either sign; times N in beats 1.1e-05
+  second power of size over radius: 1.68e-16 J/m^3, 3.2e-07 of the measured level; times N 3.7e-06; times K of the laws (0.5 to 10.4 N) 1.9e-06 to 3.9e-05
+  the light that fills space pushes with 1.39e-14 J/m^3; a settled drop answers with as much pull: 2.65e-05 of the measured level; it fades as 1/width^4, so at redshift 1 it was 4.2e-04 and at 1,100 3.9e+07 of it

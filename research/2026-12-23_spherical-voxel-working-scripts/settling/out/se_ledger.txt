@@ -1,0 +1,16 @@
+1. one new voxel in a vacuum that grows: in from the pull that is measured 5.250e-103 J; it holds 3.683e+06 J of light's noise alone, 7.37e+06 to 1.10e+07 J with a film of 1 N; out nothing; not paid 3.683e+06 J, all but 1 part in 7.0e+108
+   had gravity read the noise: in 3.683e+06 J from growth's own account, stored the same, no gap; that account holds 7.7e-10 J in a cubic meter today and would have to give 3.7e+99 J for each new one
+2. a foam of a given number, squeezed by 1 per cent of its room (film 1 N, vapor at one temperature): in 102 J a voxel by whoever squeezed it, stored the same on top of 7.37e+06 J, given off as it settles, 102 J, no gap
+2. a foam of a given number, squeezed by 1 per cent of its room (film 1 N, a trapped wave): in 123 J a voxel by whoever squeezed it, stored the same on top of 1.10e+07 J, given off as it settles, 123 J, no gap
+2. a foam of a given number, squeezed by 1 per cent of its room (favorite size 3 N): in 634 J a voxel by whoever squeezed it, stored the same on top of 3.75e+06 J, given off as it settles, 634 J, no gap
+3. skin of a ball of 14.5 billion light-years (film 2 N, settled): it holds 2.9e+120 J; the measured level in the same ball 5.7e+69 J, 5e+50 times less; the skin's push on the inside 1.8e+41 J/m^3 is paid by the skin as it shrinks
+3. skin of a ball of 14.5 billion light-years (film 2 N, cut square to the edge): it holds 1.8e+121 J; the measured level in the same ball 5.7e+69 J, 3e+51 times less; the skin's push on the inside 1.1e+42 J/m^3 is paid by the skin as it shrinks
+3. skin of a ball of 14.5 billion light-years (film 7 N, settled): it holds 1.0e+122 J; the measured level in the same ball 5.7e+69 J, 2e+52 times less; the skin's push on the inside 6.3e+42 J/m^3 is paid by the skin as it shrinks
+3. skin of a ball of 14.5 billion light-years (film 7 N, cut square to the edge): it holds 1.5e+122 J; the measured level in the same ball 5.7e+69 J, 3e+52 times less; the skin's push on the inside 9.0e+42 J/m^3 is paid by the skin as it shrinks
+4. one six-sided wall pulls one per cent harder (film 1 N, vapor at one temperature): in 7249 J by whatever makes it pull harder, stored 7233 J, given off as the foam settles 15.7 J, no gap
+4. one six-sided wall pulls one per cent harder (favorite size 3 N): in 7249 J by whatever makes it pull harder, stored 7234 J, given off as the foam settles 15.0 J, no gap
+5. all walls one per cent harder (film 1 N, vapor at one temperature): in 36830 J a voxel, stored 36683 J, given off 147 J, no gap
+5. all walls one per cent harder (film 1 N, a trapped wave): in 36830 J a voxel, stored 36707 J, given off 123 J, no gap
+6. violet light at a step of one per cent in width: of 1 J there come back 1e-101 J and the rest goes on; with a gap of its own that is one per cent wider 2.5e-05 J come back
+   an x-ray of 10 keV: 1e-87 J; the hardest photon seen, 1.4e15 eV: 5e-43 J
+7. the settled vacuum's answer to the push of the light that fills space: 1.39e-14 J in each cubic meter, taken from that light as its own push does its work; 2.6e-05 of the measured level

@@ -1,0 +1,78 @@
+box of 16 voxels; one per cent more tension is 0.0445 beats/s^2; six-sided walls 0.5155 s^2 and 1.0911 s apart, four-sided 0.1984 and 1.2599
+
+film 1 N, vapor at one temperature: the four lowest of the second slopes [-0.0, -0.0, 0.0, 0.0], then 15.409
+  one six-sided wall                   area -0.424%, span +0.144%, capacity -0.568%; the largest of the others [0.135, 0.135, 0.135]%; epsilon, 1/mu and the step sum miss one by 8e-16
+                                       of what its area times span loses (-1.58e-03) the others give back 0.999999
+  one four-sided wall                  area -0.471%, span +0.065%, capacity -0.536%; the largest of the others [0.21, 0.194, 0.194]%; epsilon, 1/mu and the step sum miss one by 9e-16
+                                       of what its area times span loses (-1.01e-03) the others give back 1.000000
+  all walls of one half                capacities change by -0.844% to +0.908%; epsilon, 1/mu and the step sum miss one by 7e-16
+  all walls                            capacities change by +0.000% to +0.000%; epsilon, 1/mu and the step sum miss one by 2e-16
+  all walls, by (their way along z)^2  capacities change by +0.000% to +0.000%; epsilon, 1/mu and the step sum miss one by 2e-16
+
+film 1 N, a trapped wave: the four lowest of the second slopes [-0.0, -0.0, 0.0, 0.0], then 16.492
+  one six-sided wall                   area -0.406%, span +0.143%, capacity -0.549%; the largest of the others [0.13, 0.13, 0.13]%; epsilon, 1/mu and the step sum miss one by 7e-16
+                                       of what its area times span loses (-1.48e-03) the others give back 0.999999
+  one four-sided wall                  area -0.453%, span +0.066%, capacity -0.519%; the largest of the others [0.224, 0.186, 0.186]%; epsilon, 1/mu and the step sum miss one by 4e-16
+                                       of what its area times span loses (-9.69e-04) the others give back 1.000000
+  all walls of one half                capacities change by -0.762% to +0.810%; epsilon, 1/mu and the step sum miss one by 4e-16
+  all walls                            capacities change by +0.000% to +0.000%; epsilon, 1/mu and the step sum miss one by 2e-16
+  all walls, by (their way along z)^2  capacities change by +0.000% to +0.000%; epsilon, 1/mu and the step sum miss one by 2e-16
+
+film 2 N, vapor at one temperature: the four lowest of the second slopes [-0.0, -0.0, 0.0, 0.0], then 25.649
+  one six-sided wall                   area -0.291%, span +0.107%, capacity -0.398%; the largest of the others [0.095, 0.095, 0.095]%; epsilon, 1/mu and the step sum miss one by 8e-16
+                                       of what its area times span loses (-1.04e-03) the others give back 1.000000
+  one four-sided wall                  area -0.369%, span +0.056%, capacity -0.425%; the largest of the others [0.211, 0.161, 0.161]%; epsilon, 1/mu and the step sum miss one by 7e-16
+                                       of what its area times span loses (-7.83e-04) the others give back 1.000000
+  all walls of one half                capacities change by -0.572% to +0.680%; epsilon, 1/mu and the step sum miss one by 8e-16
+  all walls                            capacities change by +0.000% to +0.000%; epsilon, 1/mu and the step sum miss one by 2e-16
+  all walls, by (their way along z)^2  capacities change by +0.000% to +0.000%; epsilon, 1/mu and the step sum miss one by 2e-16
+
+film 5 N, vapor at one temperature: the four lowest of the second slopes [-0.0, -0.0, -0.0, 0.0], then 51.127
+  one six-sided wall                   area -0.157%, span +0.062%, capacity -0.218%; the largest of the others [0.059, 0.059, 0.052]%; epsilon, 1/mu and the step sum miss one by 7e-16
+                                       of what its area times span loses (-5.34e-04) the others give back 1.000000
+  one four-sided wall                  area -0.244%, span +0.039%, capacity -0.283%; the largest of the others [0.167, 0.113, 0.113]%; epsilon, 1/mu and the step sum miss one by 1e-15
+                                       of what its area times span loses (-5.12e-04) the others give back 1.000000
+  all walls of one half                capacities change by -0.369% to +0.451%; epsilon, 1/mu and the step sum miss one by 9e-16
+  all walls                            capacities change by +0.000% to +0.000%; epsilon, 1/mu and the step sum miss one by 2e-16
+  all walls, by (their way along z)^2  capacities change by +0.000% to +0.000%; epsilon, 1/mu and the step sum miss one by 2e-16
+
+favorite size 3 N: the four lowest of the second slopes [-0.0, 0.0, 0.0, 0.0], then 19.262
+  one six-sided wall                   area -0.426%, span +0.193%, capacity -0.619%; the largest of the others [0.227, 0.227, 0.142]%; epsilon, 1/mu and the step sum miss one by 6e-16
+                                       of what its area times span loses (-1.31e-03) the others give back 1.000000
+  one four-sided wall                  area -0.416%, span +0.089%, capacity -0.504%; the largest of the others [0.382, 0.155, 0.155]%; epsilon, 1/mu and the step sum miss one by 1e-15
+                                       of what its area times span loses (-8.17e-04) the others give back 1.000000
+  all walls of one half                capacities change by -0.842% to +0.848%; epsilon, 1/mu and the step sum miss one by 6e-16
+  all walls                            capacities change by +0.000% to +0.000%; epsilon, 1/mu and the step sum miss one by 2e-16
+  all walls, by (their way along z)^2  capacities change by +0.000% to +0.000%; epsilon, 1/mu and the step sum miss one by 2e-16
+
+favorite size 10 N: the four lowest of the second slopes [-0.0, 0.0, 0.0, 0.0], then 19.675
+  one six-sided wall                   area -0.398%, span +0.190%, capacity -0.588%; the largest of the others [0.239, 0.239, 0.135]%; epsilon, 1/mu and the step sum miss one by 1e-15
+                                       of what its area times span loses (-1.17e-03) the others give back 1.000001
+  one four-sided wall                  area -0.393%, span +0.090%, capacity -0.483%; the largest of the others [0.402, 0.146, 0.146]%; epsilon, 1/mu and the step sum miss one by 1e-15
+                                       of what its area times span loses (-7.59e-04) the others give back 1.000000
+  all walls of one half                capacities change by -0.845% to +0.788%; epsilon, 1/mu and the step sum miss one by 1e-15
+  all walls                            capacities change by +0.000% to +0.000%; epsilon, 1/mu and the step sum miss one by 2e-16
+  all walls, by (their way along z)^2  capacities change by +0.000% to +0.000%; epsilon, 1/mu and the step sum miss one by 2e-16
+
+springy wall k = 10: the four lowest of the second slopes [-0.0, -0.0, 0.0, 0.0], then 30.088
+  one six-sided wall                   area -0.506%, span +0.112%, capacity -0.619%; the largest of the others [0.232, 0.232, 0.232]%; epsilon, 1/mu and the step sum miss one by 1e-15
+                                       of what its area times span loses (-2.22e-03) the others give back 1.000000
+  one four-sided wall                  area -0.702%, span +0.083%, capacity -0.785%; the largest of the others [0.434, -0.343, 0.335]%; epsilon, 1/mu and the step sum miss one by 9e-16
+                                       of what its area times span loses (-1.55e-03) the others give back 1.000000
+  all walls of one half                capacities change by -0.958% to +1.092%; epsilon, 1/mu and the step sum miss one by 1e-15
+  all walls                            capacities change by +0.000% to +0.000%; epsilon, 1/mu and the step sum miss one by 2e-16
+  all walls, by (their way along z)^2  capacities change by +0.000% to +0.000%; epsilon, 1/mu and the step sum miss one by 2e-16
+
+Q2646 largest miss over the change in capacity: 4.7e-13
+
+Q2648 all walls one per cent harder and the size free: an even foam of a given number
+  film 1 N, vapor at one temperature   width -0.397%; capacities -0.397% to -0.397%, coils -0.397% to -0.397%; ohms of wall and seam off by 3e-15, of the foam by 3e-16; highest rates times width off by 4e-16
+  film 1 N, a trapped wave             width -0.331%; capacities -0.331% to -0.331%, coils -0.331% to -0.331%; ohms of wall and seam off by 6e-15, of the foam by 1e-15; highest rates times width off by 9e-16
+  film 2 N, vapor at one temperature   width -0.221%; capacities -0.221% to -0.221%, coils -0.221% to -0.221%; ohms of wall and seam off by 5e-15, of the foam by 2e-15; highest rates times width off by 7e-16
+  film 5 N, vapor at one temperature   width -0.095%; capacities -0.095% to -0.095%, coils -0.095% to -0.095%; ohms of wall and seam off by 3e-15, of the foam by 2e-15; highest rates times width off by 4e-16
+  favorite size 3 N                    width -0.065%; capacities -0.065% to -0.065%, coils -0.065% to -0.065%; ohms of wall and seam off by 3e-15, of the foam by 4e-16; highest rates times width off by 7e-16
+  favorite size 10 N                   width -0.021%; capacities -0.021% to -0.021%, coils -0.021% to -0.021%; ohms of wall and seam off by 2e-15, of the foam by 0e+00; highest rates times width off by 8e-16
+  springy wall k = 10                  width -0.081%; capacities -0.081% to -0.081%, coils -0.081% to -0.081%; ohms of wall and seam off by 2e-15, of the foam by 3e-15; highest rates times width off by 9e-16
+
+tension by direction, box free to change its shape: every wall pulls harder by one per cent times (its way along z)^2, film of 1 N with vapor at one temperature
+  the foam gets -0.132% in length along z and -0.134% across; capacities change by -0.142% to -0.129%; epsilon, 1/mu and the step sum miss one by 4e-16
