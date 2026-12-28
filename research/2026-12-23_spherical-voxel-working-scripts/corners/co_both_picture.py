@@ -1,5 +1,6 @@
 """A new corner among finished ones, and how neighbors vote (question 157y). Writes a_corner_goes_along_with_its_neighbors.png.
-Left: odd_deep_*.json and odd_finished_*.json of co_odd.py, one kind, a wide foam, all pairs. Right: both_among_*.json of co_both.py, 24 kinds. One pair is 619 kJ at voxels of 1e-31 m.
+Left: odd_deep_*.json and odd_finished_*.json of co_odd.py, one kind, a wide foam, all pairs. Right: both_among_*.json of co_both.py, 24 kinds.
+One pair is 619 kJ at voxels of 1e-31 m. Timing: whether a crossing counts a quarter of a cycle.
 Usage: co_both_picture.py [folder to write to]"""
 import sys
 from pathlib import Path
@@ -48,7 +49,7 @@ if __name__ == "__main__":
     fig = plt.figure(figsize=(10.4, 4.9), dpi=200)
     fig.text(.045, .945, "A new corner goes along with its neighbors", fontsize=13.5, fontweight="bold", color=INK, va="center")
     fig.text(.045, .885, "A corner is where four voxels meet. Finished: it follows the flip rule, which keeps two electrons apart. Plain: it doesn't yet.", fontsize=9.6, color=SOFT, va="center")
-    left, right = fig.add_axes([.085, .19, .405, .5]), fig.add_axes([.605, .19, .36, .5])
+    left, right = fig.add_axes([.085, .215, .405, .485]), fig.add_axes([.605, .215, .36, .485])
     for ax, head, sub in ((left, "One kind of particle, all four neighbors finished", "kJ above a finished corner, in a wide foam"),
                           (right, "All 24 known kinds at once", "MJ it takes to finish the corner; below the line it finishes by itself")):
         ax.text(0, 1.2, head, transform=ax.transAxes, fontsize=11, fontweight="bold", color=INK)
@@ -65,9 +66,9 @@ if __name__ == "__main__":
     left.plot([0, 0, 120], [a[0], b[0], a[-1]], ls="", marker="o", ms=8, mfc=INK, mec="white", mew=1.5, zorder=5, clip_on=False)
     left.set_xlim(-3, 126), left.set_ylim(0, 440), left.set_yticks([0, 100, 200, 300, 400]), left.set_xticks([0, 30, 60, 90, 120]), left.set_xticklabels(["0°", "30°", "60°", "90°", "120°"])
     left.set_xlabel("how far each of its ports has turned", fontsize=9, color=SOFT)
-    left.text(44, a[np.searchsorted(d, 44)] + 30, "if a port keeps its quarter of a cycle:\ndownhill all the way", fontsize=9, color=INK, va="bottom", linespacing=1.35)
-    left.text(3, b[0] - 36, f"if a plain corner may drop it:\na low hump, {max(b[d <= meet]) - b[0]:.0f} kJ", fontsize=9, color=INK, va="top", linespacing=1.35)
-    left.text(118, 33, "finished", fontsize=9, color=INK, ha="right")
+    left.text(44, a[np.searchsorted(d, 44)] + 30, "if it keeps its neighbors' timing:\ndownhill all the way", fontsize=9, color=INK, va="bottom", linespacing=1.35)
+    left.text(3, b[0] - 24, f"if it may start\nwith its own timing:\na low hump, some {round(max(b[d <= meet]) - b[0], -1):.0f} kJ", fontsize=9, color=INK, va="top", linespacing=1.35)
+    left.text(121, 44, "finished", fontsize=9, color=INK, ha="right")
     E = votes()
     right.bar(range(5), E, width=.56, color=[ORANGE if x > 1 else BLUE for x in E], zorder=3)
     right.axhline(0, color=INK, lw=.8, zorder=4)
@@ -75,6 +76,6 @@ if __name__ == "__main__":
         right.text(i, x + (1.4 if x >= -1 else -1.4), f"{x:+.0f}".replace("-", "\u2212") if abs(x) > 1 else "0", fontsize=9.5, color=INK, ha="center", va="bottom" if x >= -1 else "top")
     right.set_xticks(range(5)), right.set_xticklabels(["none", "one", "two", "three", "four"]), right.set_ylim(-27, 27), right.set_yticks([-20, -10, 0, 10, 20])
     right.set_xlabel("how many of its four neighbors are finished", fontsize=9, color=SOFT)
-    fig.text(.045, .045, "Calculated, not measured. Voxels 1e-31 m apart. The part at a corner that has to turn costs 69 kJ (one kind) to some 900 kJ (24 kinds) and isn't counted here.", fontsize=8.4, color=SOFT, va="center")
+    fig.text(.045, .052, "Timing: each crossing of a port in a finished vacuum counts a quarter of a cycle.\nCalculated, not measured. Voxels 1e-31 m apart. The part at a corner that has to turn costs 69 kJ (one kind) to some 900 kJ (24 kinds) and isn't counted here.", fontsize=8.4, color=SOFT, va="center", linespacing=1.5)
     fig.savefig(where / "a_corner_goes_along_with_its_neighbors.png", facecolor="white")
     print("hump", round(max(b[d <= meet]) - b[0], 1), "kJ at", round(float(meet), 1), "degrees; ends", a[0].round(1), b[0].round(1), a[-1].round(1), "votes", np.round(E, 2).tolist())

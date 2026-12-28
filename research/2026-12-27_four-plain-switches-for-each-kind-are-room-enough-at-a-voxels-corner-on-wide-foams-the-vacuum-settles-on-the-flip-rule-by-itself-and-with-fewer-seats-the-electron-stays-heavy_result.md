@@ -4,6 +4,14 @@
 **Lane class:** result note, hypothesis level, *mine,* question 157w. **Read by nobody else yet.** Paper only: lowest levels of small closed nets, of small pieces and of sums over pieces, at rest; axes sought downhill. No engine, nothing followed in time, no sampling of states, no file on `main` edited, no claim minted.
 **Test note:** `research/2026-12-27_how-little-must-a-corner-hold-to-keep-two-electrons-apart-one-seat-for-all-one-for-each-kind-or-four-plain-switches-definitions-and-tests_prereg.md` (Q2820 to Q2831, stored before the runs, `97c0235c`). Words are defined there, in section 2.
 
+***Put right by myself, 2026-12-28, 00:12Z, with question 157y*** (`research/2026-12-27_a-new-corner-among-finished-ones-takes-on-both-halves-of-the-flip-rule-from-its-neighbors-if-its-ports-hand-an-electron-on-straight-and-24-kinds-hold-it-far-tighter-than-one_result.md`). *Marked "since" below:*
+
+1. **Half a unit of turning is taken for granted here,** at every corner. Section 9MI gets it from a plain body, but with the minus put in. Whether both come together is what 157y asks.
+2. **Ports have to hand electron and positron on straight and alike.** I had held the plain switches to that without a word. If a port may turn the spin of what passes, shift its phase one way, or flip the sign of electron or positron alone, plain switches win, the last one in a wide foam only.
+3. **The part that turns has a price of its own,** 69 kJ a corner for one kind, more than the lead of 20 to 56 kJ. With one kind alone a whole vacuum of such corners isn't paid for.
+4. *"Best way to close it against best"* in section 6 held for ways that count plus or minus. With any phase allowed the closest rival comes lower than the flip rule on that one voxel, by 0.05 pairs in all with at most four pairs at once. The mean over all ways to close it, which stands for the wide foam, has the flip rule ahead by 0.022, 0.051 and 0.071 pairs a corner with up to two, three and four.
+5. *In that mean another rule comes closer than the "closest rival" below:* positrons with the other sign and a quarter for each crossing. It is level with two pairs, 0.011 to 0.035 behind with three (by how finely the closings are spread), 0.026 with four. If positrons step like electrons, as section 9MF asks for anyway, it is out.
+
 **Tags.** *Kind:* what a corner of the foam can hold, and what the vacuum's flicker makes of it. *Where:* the seat is a matter of one corner, exclusion one of the bulk. *How fast:* at rest, and one slow wave. *How strong:* in full. *Depends on the net:* the sizes do. Which corner fails doesn't for (A) and (B) on the nets tried; for (C) one small net says otherwise (section 6).
 **Inputs.** Planck's constant; light's speed; the voxel distance. **One pair is 619 kJ at $10^{-31}$ m,** *Grant's* working size since 27 December, 14:50Z, and 1,769 J at $3.5\times10^{-29}$ m. All joules here go as one over the distance. Price of an end 3 and step 0.75, those of a light electron, where none is named.
 
@@ -17,10 +25,10 @@ So far one line had to be put in at every corner and had no hardware: **never tw
 
 - **One seat for everybody: no.** It would come for nothing, since an end is a corner where an odd number of lit seams meet, and odd or even has no third value. But with three kinds of particle, as many as a quark has colors, an electron at rest never comes nearer to the vacuum than 0.64 pairs, 400 kJ, at any price.
 - **One seat for each kind: no.** Electrons do keep apart then, on all three endless nets, but by a hair: 2 to 22 kJ a corner. And the electron is heavy, 0.4 to 1.1 MJ. *By hand:* alone on the only seat it silences the flicker of all four seams at its corner, and gets a quarter of that back. What had looked like a light electron (section 9CX) was a matter of the small box.
-- **Four plain switches for each kind** (electron up, electron down, positron up, positron down), each on or off by itself, "up" painted along any axis at any corner: **on wide foams the vacuum doesn't leave them plain.** On both endless foams that I tried, and on Kelvin's voxel closed on itself, *Grant's* flip rule lies lower, by 20 to 56 kJ a corner, with axes and signs sought for the plain switches' best. The three other ways to count that need an axis lose by 87 to 190 kJ.
+- **Four plain switches for each kind** (electron up, electron down, positron up, positron down) *on a corner that has half a unit of turning and straight ports* (since), each on or off by itself, "up" painted along any axis at any corner: **on wide foams the vacuum doesn't leave them plain.** On both endless foams that I tried, and on Kelvin's voxel closed on itself, *Grant's* flip rule lies lower, by 20 to 56 kJ a corner, with axes and signs sought for the plain switches' best. The three other ways to count that need an axis lose by 87 to 190 kJ.
 - *One net says no.* On the smallest whole foam there is, five corners on a closed space, plain switches win by 89 kJ if no crossing counts a quarter of a cycle. All its walls have three sides, so it stands for no wide foam.
 
-**So on foams like these "whichever way is up", and the minus that goes with it, need not be put in. What has to be put in is the room, four on/off switches for each kind at each corner,** beside what a corner needed already to let a trade count a minus at all, half a unit of turning (sections 9MB and 9MI). That is a smaller thing than before, and it has a price of its own: 96 switches a corner for the 24 known kinds.
+**So on foams like these "whichever way is up", and the minus that goes with it, need not be put in. What has to be put in is the room, four on/off switches for each kind at each corner,** beside what a corner needed already to let a trade count a minus at all, half a unit of turning (sections 9MB and 9MI), *and, since, ports that hand electron and positron on straight and alike.* That is a smaller thing than before, and it has a price of its own: 96 switches a corner for the 24 known kinds.
 
 **One thing I told *Grant* gets smaller.** The flip rule's lead over the next best way was given as 100 to 130 kJ a corner. That holds among ways that favor no direction. With an axis painted on, the next best is 20 to 56 kJ away.
 
@@ -156,13 +164,13 @@ Said plainly, since the lines were fixed before.
 
 For one corner and one kind, on the foam with five-sided walls, at $10^{-31}$ m (in brackets at $3.5\times10^{-29}$ m).
 
-- **From plain switches to the flip rule.** In: nothing. Stored: nothing, the switches are the same ones, only what a trade counts has changed. Out: **some 20 to 41 kJ** (57 to 117 J). The flicker gives it. *Nobody known takes it.*
+- **From plain switches to the flip rule.** In: nothing. Stored: nothing, the switches are the same ones, only what a trade counts has changed. (*Since:* with the body of section 9MI at the corner 69 kJ are stored in it, and nothing is left over.) Out: **some 20 to 41 kJ** (57 to 117 J). The flicker gives it. *Nobody known takes it.*
 - **From one seat to four.** Out: some 230 kJ (670 J), if the price of an end stays as it is. More room means more flicker. So the vacuum has no reason of its own to keep a corner narrow, and nothing here says why it should stop at four: room for a second one alike would let it fall much further (section 9ME and its check). *That a switch has no third position stays put in.*
 - **A lone electron on a single seat:** 0.4 to 1.1 MJ to put it there and hold it at rest, where the electron has $8.2\times10^{-14}$ J.
 
 ## 9. What it does not show, and where to look first
 
-- *Most open:* the plain switches' level in a wide foam. It rests on pieces of three seams, a sample with four, and closed nets of five and six corners. A state with a longer pattern could lie lower, and on the smallest whole foam one does. If it turned over on wide foams, "whichever way is up" would have to be put back in.
+- *Most open:* the plain switches' level in a wide foam. (*Since:* the mean over all ways to close Kelvin's voxel says the same as the sums here, see 4 and 5 at the top.) It rests on pieces of three seams, a sample with four, and closed nets of five and six corners. A state with a longer pattern could lie lower, and on the smallest whole foam one does. If it turned over on wide foams, "whichever way is up" would have to be put back in.
 - One price and one step for (C), the light electron's: 3 and 0.75.
 - (B)'s heavy electron in a wide foam is read on from two boxes. By hand it is sure for ends that cost much.
 - Foams without order were tried for the loss only.

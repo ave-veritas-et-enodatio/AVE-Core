@@ -88,7 +88,7 @@ for x in "whole 0 4" "whole 0 4 n+ n+" "whole 2 4" "whole 2 4 n+ n+" "whole 2 4 
 
 # the wide foam: one odd corner, then no corner or a few finished
 job co_odd.py finished kelvin 3 0 2 4
-for x in "3 2 free" "4 2 free" "4 0 2" "0 2 4" "0 2 4 free" "2 2 3 4" "3 3"; do job co_odd.py finished kelvin $x; done
+for x in "3 2 free" "4 2 free" "4 0 2" "0 2 4" "0 2 4 free" "2 2 3 4" "3 3" "3 3 free"; do job co_odd.py finished kelvin $x; done
 for x in "n+ 3 0 20 3 +:0 -:0 +:120" "n+ 3 2 20 4 +:0 +:20 +:40 +:120" "n+ 3 2 20 4 -:40 -:50 -:60 -:90" "q+ 3 2 20 4 +:0 +:20 +:40 +:60" "q+ 3 2 20 4 -:0 -:30 -:60 -:90 +:120" "q+ 3 2 20 4 -:40 -:50 +:50 +:30" \
          "n+ 4 2 6 3 p3 +:0 +:40 +:20" "q+ 4 2 6 4 p3 +:40 +:60 -:60 -:90"; do job co_odd.py path kelvin $x; done
 all 3 <<< "$(for r in 'n+ none 2 2 25 0 1 2 3 4 5' 'q+ none 2 2 25 0 1 2' 'q+ none 2 2 25 0 3 4 5' 'q+ none 2 2 25 - 17 18 14 16' 'q+ none 2 2 25 01 1 2' 'q+ light 2 2 40 - 12 14 15 19'; do echo "co_odd.py some n+ $r"; done)"
@@ -100,6 +100,6 @@ all 3 <<< "$(for r in 'n- q+ none 3 2 10 - p2' 'q- q+ none 3 2 10 - p2' 'q- q+ n
 all 2 <<< "$(for r in 'q- q+ none 4 2 6 - p3' 'q+ q+ signs 4 2 4 - p3'; do echo "co_odd.py some $r"; done)"
 all 3 <<< "$(for r in 'n+_q+_none_2_2_25_-_17_18_14_16.json 0 3 4' 'n+_q+_none_3_2_25_-_p2_p2a_p2b.json 0 3' 'q-_q+_none_2_2_25_-_0_1_2_3_4_5.json 0 3 4' 'q-_q+_none_3_2_10_-_p2.json 0 3' 'q+_q+_signs_3_2_10_-_p2.json 0 3'
 do echo "co_odd.py again odd_some_$r"; done)"
-# all pairs, mounts as found with fewer
-for x in "n+ 4 2 2 p3 +:0" "n+ 0 2 4 p4 +:0" "q+ 0 2 4 p4 +:40" "q+ 0 2 4 p3 -:40 -:60 -:90 +:20" "n+ 0 2 4 p4 +:40 +:20" "q+ 0 2 4 p3 +:0"; do job co_odd.py deep kelvin $x; done
+# mounts as found with fewer pairs: 27 ways to close, a test of what seeking them anew is worth, then all pairs
+for x in "n+ 3 3 2 p3 +:0 +:40" "n+ 4 2 2 p3 +:0" "n+ 0 2 4 p4 +:0" "q+ 0 2 4 p4 +:40" "q+ 0 2 4 p3 -:40 -:60 -:90 +:20" "n+ 0 2 4 p4 +:40 +:20" "q+ 0 2 4 p3 +:0"; do job co_odd.py deep kelvin $x; done
 "$PY" -B co_both_picture.py
