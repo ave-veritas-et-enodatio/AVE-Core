@@ -203,4 +203,6 @@ One corner, at $10^{-31}$ m (at $3.5\times10^{-29}$ m divide by 350).
 
 *Grant* agreed at 23:09Z to pause new parts and rules until a top-down spec and a stop rule are on the plan. Both are there as a draft since 23:49Z, and how many tries the stop rule allows is *Grant's* to say. So I start nothing. **What I would do next, if it is wanted** (question 157z): take the table of section 9 from the other end. Write down what a corner has to do at its four ports (lossless, straight, alike in all directions, a minus for two that trade), ask for the smallest thing that does it, and strike every rule that this doesn't need. One piece is there already: such a corner has two inner states at least, and they turn as half a unit (section 9ME, question 157l). *By the draft's own measure that is no try:* it can strike rules, and it turns no number into a calculated one.
 
+*Since, 28 December, 00:30Z:* *Grant* typed "5 works, yes to rest spin work", which is five tries for the stop rule and this lane at rest. So question 157z waits for a new yes. Where the lane stands and how to pick it up: living document, section 9ML (00:33Z).
+
 *Scripts:* `corners/co_both.py`, `co_both_hand.py`, `co_odd.py`, `co_both.sh` (the list of all runs), `co_both_picture.py`; outputs in `corners/out/`.
