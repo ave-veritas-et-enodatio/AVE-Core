@@ -5,8 +5,8 @@ spread of rooms | of widths | nine voxels in ten between | plain mean, rms | ave
   evened by 10                                 0.064 | 0.0213 | 0.964 to 1.035 | 0.9995 0.9998 | 1.0002 1.0009
   evened by 60                                 0.049 | 0.0162 | 0.973 to 1.027 | 0.9997 0.9999 | 1.0001 1.0005
   evened by 200                                0.044 | 0.0145 | 0.977 to 1.025 | 0.9998 0.9999 | 1.0001 1.0004
-what a real spread does to the share, at a given mean room. Pure chance (widths by 14 to 15 per cent): noise 21.43 beats, kappa 1.98 +- 0.08 (without the strongest bending 1.89 +- 0.11), a film 0.217 +- 0.005 f (closed formula 0.216): 10.0 Planck lengths with a favorite size, 13.3 with a film of 7 N
-  the nets of this step: 0: 1.70 and 0.182 f, 10: 1.46 and 0.177 f, 60: 1.38 and 0.174 f, 200: 1.43 and 0.184 f
+what a real spread does to the share, at a given mean room. Pure chance (widths by 14 to 15 per cent): noise 21.18 beats, kappa 1.88 +- 0.04 (without the strongest bending 1.88 +- 0.05), a film 0.217 +- 0.005 f (closed formula 0.216): 9.7 Planck lengths with a favorite size, 13.1 with a film of 7 N
+  the nets of this step: 0: 1.67 and 0.182 f, 10: 1.50 and 0.177 f, 60: 1.37 and 0.174 f, 200: 1.39 and 0.176 f
 foams of 48 voxels, settled under a wall law with light's noise, from a throw; and from evened foams
   favorite size 2.6667 N                       0.109 | 0.0371 | 0.933 to 1.050 | 0.9986 0.9993 | 1.0007 1.0027 | one foam 0.019 to 0.055; mean room 1.018 as wide as Kelvin's; walls 2.775 and noise 13.27 at a mean room of 1; within a foam noise goes as width^+3.1; it holds 1.2 to 2.5 beats a room more than Kelvin's; 8 foams
   favorite size 10 N                           0.035 | 0.0116 | 0.981 to 1.018 | 0.9999 0.9999 | 1.0001 1.0003 | one foam 0.008 to 0.017; mean room 1.007 as wide as Kelvin's; walls 2.795 and noise 13.61 at a mean room of 1; within a foam noise goes as width^+8.6; it holds 1.4 to 2.8 beats a room more than Kelvin's; 8 foams
@@ -27,9 +27,9 @@ trembling, a guide: a voxel's room strays because its neighbors do, each by itse
   favorite size 2.67 N     inertia    12: a voxel strays by 0.145 of its width in each direction, rooms by 0.117, widths by 0.039
   sealed film 2 N          inertia    12: a voxel strays by 0.134 of its width in each direction, rooms by 0.108, widths by 0.036
   sealed film 7 N          inertia    12: a voxel strays by 0.113 of its width in each direction, rooms by 0.091, widths by 0.030
-rms over plain mean is the root of 1 + spread squared, for any foam: a factor of 1.68 would need widths that differ by 135 per cent
+rms over plain mean is the root of 1 + spread squared, for any foam: a factor of 1.67 would need widths that differ by 133 per cent
 what the range is made of (light alone, whole lines): sizes in Planck lengths
-  all together                               7.29 to 12.24, a factor of 1.68
-  the law of the wall, foams evened by 60    7.29 to 11.42, a factor of 1.57
-  how voxels lie, favorite size              8.31 to 9.26, a factor of 1.11
+  all together                               7.30 to 12.16, a factor of 1.67
+  the law of the wall, foams evened by 60    7.30 to 11.41, a factor of 1.56
+  how voxels lie, favorite size              8.30 to 9.15, a factor of 1.10
   a foam thrown by pure chance whose mean room is 9.8 wide has nine voxels in ten between 7.3 and 11.8: as wide as the range, and it means nothing

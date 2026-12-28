@@ -1,0 +1,97 @@
+T3. HOW A WALL LAW COUPLES TO BENDING
+  evened by   0: area x span 3.000000 on flat nets; loses 0.0389 for each x = 1 on the bent nets, 0.0390 +- 0.0001 by the formula from the flat nets alone; so a price of one beat for each s^3 of it moves the share by as much; 48 beside a favorite size give 13.3 Planck lengths, no gravity is left at -43
+  evened by  10: area x span 3.000000 on flat nets; loses 0.0345 for each x = 1 on the bent nets, 0.0345 +- 0.0000 by the formula from the flat nets alone; so a price of one beat for each s^3 of it moves the share by as much; 48 beside a favorite size give 12.6 Planck lengths, no gravity is left at -44
+  evened by  35: area x span 3.000000 on flat nets; loses 0.0335 for each x = 1 on the bent nets, 0.0336 +- 0.0000 by the formula from the flat nets alone; so a price of one beat for each s^3 of it moves the share by as much; 48 beside a favorite size give 12.3 Planck lengths, no gravity is left at -41
+  evened by  60: area x span 3.000000 on flat nets; loses 0.0332 for each x = 1 on the bent nets, 0.0333 +- 0.0000 by the formula from the flat nets alone; so a price of one beat for each s^3 of it moves the share by as much; 48 beside a favorite size give 12.2 Planck lengths, no gravity is left at -41
+  evened by 200: area x span 3.000000 on flat nets; loses 0.0329 for each x = 1 on the bent nets, 0.0330 +- 0.0000 by the formula from the flat nets alone; so a price of one beat for each s^3 of it moves the share by as much; 48 beside a favorite size give 12.2 Planck lengths, no gravity is left at -42
+  the springy wall, set to rest at level nought on each foam, booked three ways: all of it on the walls; a bare spring with a favorite gap on the walls and the rest on the room; the whole middle term on the room
+  evened by   0: stiffness 10: c0 2.0, c1 -31.8, c2 21.9; -0.38, +0.34, +0.86 beats: 8.1, 10.0, 11.3 Planck lengths, the wall's part 34 per cent the third way; the room gives back 55 beats the second way and the springs hold 39; stiffness 19: c0 25.5, c1 -75.5, c2 41.6; -0.40, +0.00, +2.54 beats: 8.0, 9.2, 14.5 Planck lengths, the wall's part 60 per cent the third way; the room gives back 31 beats the second way and the springs hold 14
+      T10: at stiffness 6.25 c0 = -7.7, so a wall squeezed flat would give energy back; the softest that doesn't is 9.2
+  evened by  10: stiffness 10: c0 5.9, c1 -34.6, c2 21.9; -0.34, +0.07, +0.85 beats: 7.6, 8.9, 10.9 Planck lengths, the wall's part 36 per cent the third way; the room gives back 36 beats the second way and the springs hold 21; stiffness 19: c0 30.1, c1 -78.6, c2 41.6; -0.32, -0.06, +2.39 beats: 7.7, 8.5, 14.0 Planck lengths, the wall's part 61 per cent the third way; the room gives back 23 beats the second way and the springs hold 9
+      T10: at stiffness 6.25 c0 = -4.2, so a wall squeezed flat would give energy back; the softest that doesn't is 7.8
+  evened by  35: stiffness 10: c0 7.7, c1 -35.9, c2 21.9; -0.31, +0.02, +0.89 beats: 7.3, 8.4, 10.7 Planck lengths, the wall's part 39 per cent the third way; the room gives back 30 beats the second way and the springs hold 17; stiffness 19: c0 32.3, c1 -80.2, c2 41.6; -0.29, -0.06, +2.40 beats: 7.4, 8.1, 13.8 Planck lengths, the wall's part 63 per cent the third way; the room gives back 20 beats the second way and the springs hold 7
+      T10: at stiffness 6.25 c0 = -2.6, so a wall squeezed flat would give energy back; the softest that doesn't is 7.2
+  evened by  60: stiffness 10: c0 8.3, c1 -36.4, c2 21.9; -0.31, +0.00, +0.90 beats: 7.3, 8.3, 10.7 Planck lengths, the wall's part 40 per cent the third way; the room gives back 28 beats the second way and the springs hold 15; stiffness 19: c0 33.0, c1 -80.7, c2 41.6; -0.29, -0.07, +2.39 beats: 7.4, 8.1, 13.8 Planck lengths, the wall's part 64 per cent the third way; the room gives back 20 beats the second way and the springs hold 7
+      T10: at stiffness 6.25 c0 = -2.0, so a wall squeezed flat would give energy back; the softest that doesn't is 7.0
+  evened by 200: stiffness 10: c0 9.1, c1 -36.9, c2 21.9; -0.32, -0.03, +0.90 beats: 7.4, 8.3, 10.7 Planck lengths, the wall's part 39 per cent the third way; the room gives back 26 beats the second way and the springs hold 14; stiffness 19: c0 34.0, c1 -81.4, c2 41.6; -0.30, -0.10, +2.38 beats: 7.4, 8.1, 13.8 Planck lengths, the wall's part 63 per cent the third way; the room gives back 19 beats the second way and the springs hold 6
+      T10: at stiffness 6.25 c0 = -1.3, so a wall squeezed flat would give energy back; the softest that doesn't is 6.7
+  all on the walls: 7.3 to 8.1 Planck lengths on the four kinds of foam
+  a bare spring: 8.1 to 10.0 Planck lengths on the four kinds of foam
+  the middle term on the room: 10.7 to 14.5 Planck lengths on the four kinds of foam
+  at 1e-31 m gravity's strength takes 7.616e+05 beats, so the tie would have to be 7.62e+05 beats less the 1 to 3 of walls and noise: one number for the other
+  if the tie is set so that gravity's waves keep light's pace (and costs nothing in sliding), bending equals sliding, and the size follows from sliding alone:
+    evened by   0: sliding 3.340 + 0.303 f: 13.0 Planck lengths with a favorite size, 16.6 with a film of 7 N; the tie is then +1.67 and +2.52 beats
+    evened by  10: sliding 1.940 + 0.221 f: 9.9 Planck lengths with a favorite size, 13.2 with a film of 7 N; the tie is then +0.44 and +0.74 beats
+    evened by  35: sliding 1.371 + 0.200 f: 8.3 Planck lengths with a favorite size, 11.8 with a film of 7 N; the tie is then -0.01 and +0.18 beats
+    evened by  60: sliding 1.120 + 0.194 f: 7.5 Planck lengths with a favorite size, 11.2 with a film of 7 N; the tie is then -0.25 and -0.11 beats
+    evened by 200: sliding 0.906 + 0.186 f: 6.7 Planck lengths with a favorite size, 10.5 with a film of 7 N; the tie is then -0.49 and -0.41 beats
+
+T1. WHERE GRAVITY'S WAVES WOULD KEEP LIGHT'S PACE
+  evened by  10: bending 1.503(0.028), sliding 1.940(0.048): 0.77(0.02); film of 0.85 N 0.78, film of 2 N 0.78, film of 4 N 0.78, film of 7 N 0.79
+  evened by  35: bending 1.379(0.025), sliding 1.371(0.041): 1.01(0.03); film of 0.85 N 0.99, film of 2 N 0.97, film of 4 N 0.95, film of 7 N 0.93
+  evened by  60: bending 1.371(0.018), sliding 1.120(0.032): 1.22(0.04); film of 0.85 N 1.18, film of 2 N 1.14, film of 4 N 1.09, film of 7 N 1.04
+  evened by 200: bending 1.393(0.035), sliding 0.906(0.036): 1.54(0.07); film of 0.85 N 1.45, film of 2 N 1.36, film of 4 N 1.27, film of 7 N 1.19
+  film of 0 N: equal near 34 moves, 1.38 beats, 8.3 Planck lengths
+  film of 0.85 N: equal near 36 moves, 1.53 beats, 8.8 Planck lengths
+  film of 2 N: equal near 39 moves, 1.72 beats, 9.3 Planck lengths
+  film of 4 N: equal near 43 moves, 2.07 beats, 10.2 Planck lengths
+  film of 7 N: equal near 49 moves, 2.59 beats, 11.4 Planck lengths
+  the springy walls as booked, on foams evened by 35 and 60: 7.3 to 7.4 (what they pay for sliding is not worked)
+
+T4. THE FITS, WITH AND WITHOUT THE STRONGEST BENDING
+  evened by   0, walls             : -0.0416 +- 0.0004, chi^2 11.5 on 8 points; without -0.0418 +- 0.0005, chi^2 10.9 on 7
+  evened by  10, walls             : -0.0405 +- 0.0004, chi^2 7.8 on 8 points; without -0.0403 +- 0.0006, chi^2 7.7 on 7
+  evened by  10, noise, whole lines: -1.5032 +- 0.0276, chi^2 7.9 on 8 points; without -1.4875 +- 0.0367, chi^2 7.5 on 7
+  evened by  35, walls             : -0.0395 +- 0.0004, chi^2 3.5 on 8 points; without -0.0398 +- 0.0005, chi^2 2.4 on 7
+  evened by  35, noise, whole lines: -1.3790 +- 0.0247, chi^2 3.7 on 8 points; without -1.3871 +- 0.0324, chi^2 3.5 on 7
+  evened by  60, walls             : -0.0397 +- 0.0003, chi^2 3.4 on 8 points; without -0.0396 +- 0.0004, chi^2 3.2 on 7
+  evened by  60, noise, whole lines: -1.3705 +- 0.0183, chi^2 7.1 on 8 points; without -1.3736 +- 0.0245, chi^2 7.1 on 7
+  evened by 200, walls             : -0.0419 +- 0.0004, chi^2 46.2 on 8 points; without -0.0401 +- 0.0005, chi^2 4.8 on 7
+  evened by 200, noise, whole lines: -1.4771 +- 0.0271, chi^2 19.6 on 8 points; without -1.3933 +- 0.0353, chi^2 6.0 on 7
+  a film's share, in per cent of Kelvin's walls: 0: 1.56, 10: 1.52, 35: 1.49, 60: 1.49, 200: 1.51
+
+T5. A FAVORITE SIZE ON ROOMS THAT ARE NOT ALL ALIKE
+  evened by   0: the rooms' spread squared 0.02071, +0.00097 +- 0.00017 for each x = 1; the share under a favorite size of 10 N -0.056, of 300 N -1.69 beats
+  evened by  10: the rooms' spread squared 0.00415, +0.00001 +- 0.00005 for each x = 1; the share under a favorite size of 10 N -0.001, of 300 N -0.02 beats
+  evened by  35: the rooms' spread squared 0.00271, -0.00011 +- 0.00004 for each x = 1; the share under a favorite size of 10 N +0.007, of 300 N +0.20 beats
+  evened by  60: the rooms' spread squared 0.00237, -0.00013 +- 0.00004 for each x = 1; the share under a favorite size of 10 N +0.007, of 300 N +0.22 beats
+  evened by 200: the rooms' spread squared 0.00192, -0.00015 +- 0.00004 for each x = 1; the share under a favorite size of 10 N +0.009, of 300 N +0.26 beats
+
+T6. CLOSED FOAMS WITH ALL VOXELS ALIKE, AGAINST KELVIN'S
+    5: x = 14.99, 4 neighbors, noise 1.49 against 11.74: share +0.68; walls 1.46 per cent
+    8: x = 10.96, 6 neighbors, noise 2.96 against 11.74: share +0.80; walls 1.46 per cent
+   10: x = 9.44, 8 neighbors, noise 5.94 against 11.74: share +0.61; walls 1.10 per cent
+   48: x = 3.32, 14 neighbors, noise 15.20 against 11.74: share -1.04; walls 0.25 per cent
+  120: x = 1.80, 12 neighbors, noise 8.83 against 11.74: share +1.62; walls 1.91 per cent
+
+T8. SMOOTH SPACE, BEATS A VOXEL THAT BENDING BY x = 1 SAVES (closed formulas, and the levels of a closed space added up)
+  each voxel keeps its number of waves: light, two waves a voxel, -0.0641 (-0.0637); six -0.1334 (-0.1324); a plain wave, one a voxel, +0.0160 (+0.0161)
+  waves above a rate cut off, as one observer at rest sees it, the same rate in flat and in bent space: light, two a voxel, +0.0641 (+0.0639); a plain wave -0.0160 (-0.0160): every sign the other way round
+
+T2. WHAT A FILM SEALS IN, AND THE TREMBLING
+  evened by   0, film of 4 N: light 1.67, film 0.73, a plain wave shut in 0.61: 12.3 Planck lengths, light 55 per cent; light shut in 0.12 to 0.26: light's noise 63 to 66 per cent
+  evened by   0, film of 5 N: light 1.67, film 0.91, a plain wave shut in 0.79: 13.0 Planck lengths, light 49 per cent; light shut in 0.15 to 0.34: light's noise 57 to 61 per cent
+  evened by   0, film of 7 N: light 1.67, film 1.28, a plain wave shut in 1.14: 14.3 Planck lengths, light 41 per cent; light shut in 0.22 to 0.49: light's noise 49 to 53 per cent
+  evened by  10, film of 4 N: light 1.50, film 0.71, a plain wave shut in 0.61: 11.9 Planck lengths, light 53 per cent; light shut in 0.12 to 0.26: light's noise 61 to 65 per cent
+  evened by  10, film of 5 N: light 1.50, film 0.89, a plain wave shut in 0.79: 12.6 Planck lengths, light 47 per cent; light shut in 0.15 to 0.34: light's noise 55 to 59 per cent
+  evened by  10, film of 7 N: light 1.50, film 1.24, a plain wave shut in 1.14: 14.0 Planck lengths, light 39 per cent; light shut in 0.22 to 0.49: light's noise 47 to 51 per cent
+  evened by  60, film of 4 N: light 1.37, film 0.70, a plain wave shut in 0.61: 11.6 Planck lengths, light 51 per cent; light shut in 0.12 to 0.26: light's noise 59 to 63 per cent
+  evened by  60, film of 5 N: light 1.37, film 0.87, a plain wave shut in 0.79: 12.3 Planck lengths, light 45 per cent; light shut in 0.15 to 0.34: light's noise 53 to 57 per cent
+  evened by  60, film of 7 N: light 1.37, film 1.22, a plain wave shut in 1.14: 13.7 Planck lengths, light 37 per cent; light shut in 0.22 to 0.49: light's noise 45 to 49 per cent
+  evened by 200, film of 4 N: light 1.39, film 0.70, a plain wave shut in 0.61: 11.7 Planck lengths, light 51 per cent; light shut in 0.12 to 0.26: light's noise 59 to 63 per cent
+  evened by 200, film of 5 N: light 1.39, film 0.88, a plain wave shut in 0.79: 12.4 Planck lengths, light 46 per cent; light shut in 0.15 to 0.34: light's noise 53 to 58 per cent
+  evened by 200, film of 7 N: light 1.39, film 1.23, a plain wave shut in 1.14: 13.8 Planck lengths, light 37 per cent; light shut in 0.22 to 0.49: light's noise 45 to 49 per cent
+  evened by   0: light under half from 4.9 N up, if a plain wave is shut in
+  evened by  10: light under half from 4.5 N up, if a plain wave is shut in
+  evened by  60: light under half from 4.2 N up, if a plain wave is shut in
+  evened by 200: light under half from 4.2 N up, if a plain wave is shut in
+  with the trembling, favorite size 2.67 N, inertia 0.91, evened by 60: light 53 per cent
+  with the trembling, favorite size 10 N, inertia 0.91, evened by 60: light 61 per cent
+  with the trembling, sealed film 0.85 N, inertia 0.91, evened by 60: light 49 per cent
+  with the trembling, sealed film 2 N, inertia 0.91, evened by 60: light 49 per cent
+  with the trembling, sealed film 7 N, inertia 0.91, evened by 60: light 37 per cent
+  a voxel at rest, film of 1 N, evened by 60: 8.81 Planck lengths; what is sealed in 2.59e+09 J if it is a wave; with it the share is 1.632 beats, 9.06 Planck lengths
+
+T10. AT 1e-31 m
+  whole lines: walls and light's noise 1.06 to 2.94 beats, gravity 2.59e+05 to 7.18e+05 times too strong; with a plain wave shut in up to 4.08 beats, 1.87e+05 times; 7.3 to 12.2, 14.3 Planck lengths
+  springs: walls and light's noise 1.12 to 3.48 beats, gravity 2.19e+05 to 6.81e+05 times too strong; with a plain wave shut in up to 4.62 beats, 1.65e+05 times; 7.5 to 13.2, 15.2 Planck lengths

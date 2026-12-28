@@ -4,7 +4,7 @@ N = 11.6494 beats, Kelvin's walls 2.65737, so a film of 1 N pulls with 4.3838 be
   as they fell         walls 2.7969, less 0.0416 +- 0.0004 for each x: 1.486 per cent of itself, 1.564 of Kelvin's; a film of f N: kappa = 0.1822 f; k of the hand estimate 32.0
   evened, 10 moves     walls 2.7216, less 0.0405 +- 0.0004 for each x: 1.486 per cent of itself, 1.522 of Kelvin's; a film of f N: kappa = 0.1773 f; k of the hand estimate 32.8
   evened, 60 moves     walls 2.6889, less 0.0397 +- 0.0003 for each x: 1.476 per cent of itself, 1.493 of Kelvin's; a film of f N: kappa = 0.1740 f; k of the hand estimate 33.5
-  evened, 200 moves    walls 2.6794, less 0.0419 +- 0.0004 for each x: 1.563 per cent of itself, 1.576 of Kelvin's; a film of f N: kappa = 0.1836 f; k of the hand estimate 31.7
+  evened, 200 moves    walls 2.6791, less 0.0401 +- 0.0005 for each x: 1.495 per cent of itself, 1.508 of Kelvin's; a film of f N: kappa = 0.1756 f; k of the hand estimate 33.2
   ball                             1.167 per cent of Kelvin's, kappa = 0.1360 f
   chance                           1.853 per cent of Kelvin's, kappa = 0.2159 f
   Kelvin to the 120                1.910 per cent of Kelvin's, kappa = 0.2225 f
@@ -13,64 +13,60 @@ N = 11.6494 beats, Kelvin's walls 2.65737, so a film of 1 N pulls with 4.3838 be
   twelve walls to the 120          2.231 per cent of Kelvin's, kappa = 0.2598 f
   soap without order to the 120    2.070 per cent of Kelvin's, kappa = 0.2411 f
   all: 1.167 to 2.231 per cent; kappa = 0.136 to 0.260 f; k = 22.4 to 42.8
-  the film alone at 0.85 N: 2.41 to 3.33 Planck lengths; on foams without order 2.73 to 2.80
-  the film alone at 1.0 N: 2.61 to 3.61 Planck lengths; on foams without order 2.96 to 3.04
-  the film alone at 7.0 N: 6.92 to 9.56 Planck lengths; on foams without order 7.82 to 8.04
+  the film alone at 0.85 N: 2.41 to 3.33 Planck lengths; on foams without order 2.73 to 2.79
+  the film alone at 1.0 N: 2.61 to 3.61 Planck lengths; on foams without order 2.96 to 3.03
+  the film alone at 7.0 N: 6.92 to 9.56 Planck lengths; on foams without order 7.82 to 8.01
   the hand estimate with k = 1: 15.8 to 45.3
 
 2. LIGHT'S NOISE (Q2661)
-  as they fell         noise 16.929, kappa 1.705 +- 0.041 with whole lines: 9.26 Planck lengths; 2.205 +- 0.070 with springs: 10.53
-  evened, 10 moves     noise 14.364, kappa 1.463 +- 0.045 with whole lines: 8.57 Planck lengths; 1.847 +- 0.092 with springs: 9.64; whole lines at charge 1/50 1.272 +- 0.043
-  evened, 60 moves     noise 12.912, kappa 1.375 +- 0.030 with whole lines: 8.31 Planck lengths; 1.715 +- 0.081 with springs: 9.28; whole lines at charge 1/50 1.219 +- 0.034
-  evened, 200 moves    noise 12.446, kappa 1.427 +- 0.033 with whole lines: 8.47 Planck lengths; 1.661 +- 0.099 with springs: 9.14; whole lines at charge 1/50 1.270 +- 0.026
+  as they fell         noise 16.802, kappa 1.666 +- 0.019 with whole lines: 9.15 Planck lengths; 2.205 +- 0.070 with springs: 10.53
+  evened, 10 moves     noise 14.348, kappa 1.503 +- 0.028 with whole lines: 8.69 Planck lengths; 1.847 +- 0.092 with springs: 9.64; whole lines at charge 1/50 1.327 +- 0.017
+  evened, 60 moves     noise 12.899, kappa 1.371 +- 0.018 with whole lines: 8.30 Planck lengths; 1.715 +- 0.081 with springs: 9.28; whole lines at charge 1/50 1.229 +- 0.013
+  evened, 200 moves    noise 12.451, kappa 1.393 +- 0.035 with whole lines: 8.37 Planck lengths; 1.437 +- 0.153 with springs: 8.50; whole lines at charge 1/50 1.230 +- 0.023
 
 3. WALLS AND NOISE TOGETHER, LIGHT ALONE (Q2659, Q2660, Q2662, Q2663)
   as they fell
-    favorite size    the wall +0.000, with the noise 1.705 beats:   9.26 Planck lengths; the wall's part   0.0 per cent
-    film 0.85 N      the wall +0.155, with the noise 1.860 beats:   9.67 Planck lengths; the wall's part   8.3 per cent
-    film 1 N         the wall +0.182, with the noise 1.887 beats:   9.74 Planck lengths; the wall's part   9.7 per cent
-    film 2 N         the wall +0.364, with the noise 2.069 beats:  10.20 Planck lengths; the wall's part  17.6 per cent
-    film 4 N         the wall +0.729, with the noise 2.434 beats:  11.06 Planck lengths; the wall's part  30.0 per cent
-    film 5 N         the wall +0.911, with the noise 2.616 beats:  11.47 Planck lengths; the wall's part  34.8 per cent
-    film 7 N         the wall +1.276, with the noise 2.980 beats:  12.24 Planck lengths; the wall's part  42.8 per cent
-    springy 6.25     the wall -0.367, with the noise 1.338 beats:   8.20 Planck lengths; the wall's part -27.4 per cent
-    springy 10       the wall -0.378, with the noise 1.327 beats:   8.17 Planck lengths; the wall's part -28.5 per cent
-    springy 19       the wall -0.405, with the noise 1.300 beats:   8.08 Planck lengths; the wall's part -31.2 per cent
+    favorite size    the wall +0.000, with the noise 1.666 beats:   9.15 Planck lengths; the wall's part   0.0 per cent
+    film 0.85 N      the wall +0.155, with the noise 1.821 beats:   9.57 Planck lengths; the wall's part   8.5 per cent
+    film 1 N         the wall +0.182, with the noise 1.848 beats:   9.64 Planck lengths; the wall's part   9.9 per cent
+    film 2 N         the wall +0.364, with the noise 2.031 beats:  10.10 Planck lengths; the wall's part  17.9 per cent
+    film 4 N         the wall +0.729, with the noise 2.395 beats:  10.97 Planck lengths; the wall's part  30.4 per cent
+    film 5 N         the wall +0.911, with the noise 2.577 beats:  11.38 Planck lengths; the wall's part  35.4 per cent
+    film 7 N         the wall +1.276, with the noise 2.942 beats:  12.16 Planck lengths; the wall's part  43.4 per cent
+    springy 10       the wall -0.375, with the noise 1.291 beats:   8.06 Planck lengths; the wall's part -29.1 per cent
+    springy 19       the wall -0.402, with the noise 1.264 beats:   7.97 Planck lengths; the wall's part -31.8 per cent
   evened, 10 moves
-    favorite size    the wall +0.000, with the noise 1.463 beats:   8.57 Planck lengths; the wall's part   0.0 per cent
-    film 0.85 N      the wall +0.151, with the noise 1.614 beats:   9.01 Planck lengths; the wall's part   9.3 per cent
-    film 1 N         the wall +0.177, with the noise 1.640 beats:   9.08 Planck lengths; the wall's part  10.8 per cent
-    film 2 N         the wall +0.355, with the noise 1.817 beats:   9.56 Planck lengths; the wall's part  19.5 per cent
-    film 4 N         the wall +0.709, with the noise 2.172 beats:  10.45 Planck lengths; the wall's part  32.7 per cent
-    film 5 N         the wall +0.887, with the noise 2.350 beats:  10.87 Planck lengths; the wall's part  37.7 per cent
-    film 7 N         the wall +1.241, with the noise 2.704 beats:  11.66 Planck lengths; the wall's part  45.9 per cent
-    springy 6.25     the wall -0.347, with the noise 1.116 beats:   7.49 Planck lengths; the wall's part -31.1 per cent
-    springy 10       the wall -0.340, with the noise 1.123 beats:   7.51 Planck lengths; the wall's part -30.2 per cent
-    springy 19       the wall -0.322, with the noise 1.141 beats:   7.57 Planck lengths; the wall's part -28.2 per cent
+    favorite size    the wall +0.000, with the noise 1.503 beats:   8.69 Planck lengths; the wall's part   0.0 per cent
+    film 0.85 N      the wall +0.151, with the noise 1.654 beats:   9.12 Planck lengths; the wall's part   9.1 per cent
+    film 1 N         the wall +0.177, with the noise 1.681 beats:   9.19 Planck lengths; the wall's part  10.6 per cent
+    film 2 N         the wall +0.355, with the noise 1.858 beats:   9.66 Planck lengths; the wall's part  19.1 per cent
+    film 4 N         the wall +0.709, with the noise 2.213 beats:  10.55 Planck lengths; the wall's part  32.1 per cent
+    film 5 N         the wall +0.887, with the noise 2.390 beats:  10.96 Planck lengths; the wall's part  37.1 per cent
+    film 7 N         the wall +1.241, with the noise 2.745 beats:  11.75 Planck lengths; the wall's part  45.2 per cent
+    springy 10       the wall -0.339, with the noise 1.164 beats:   7.65 Planck lengths; the wall's part -29.1 per cent
+    springy 19       the wall -0.322, with the noise 1.182 beats:   7.71 Planck lengths; the wall's part -27.2 per cent
   evened, 60 moves
-    favorite size    the wall +0.000, with the noise 1.375 beats:   8.31 Planck lengths; the wall's part   0.0 per cent
-    film 0.85 N      the wall +0.148, with the noise 1.523 beats:   8.75 Planck lengths; the wall's part   9.7 per cent
-    film 1 N         the wall +0.174, with the noise 1.549 beats:   8.82 Planck lengths; the wall's part  11.2 per cent
-    film 2 N         the wall +0.348, with the noise 1.723 beats:   9.31 Planck lengths; the wall's part  20.2 per cent
-    film 4 N         the wall +0.696, with the noise 2.071 beats:  10.20 Planck lengths; the wall's part  33.6 per cent
-    film 5 N         the wall +0.870, with the noise 2.245 beats:  10.62 Planck lengths; the wall's part  38.7 per cent
-    film 7 N         the wall +1.218, with the noise 2.593 beats:  11.42 Planck lengths; the wall's part  47.0 per cent
-    springy 6.25     the wall -0.319, with the noise 1.057 beats:   7.29 Planck lengths; the wall's part -30.2 per cent
-    springy 10       the wall -0.310, with the noise 1.065 beats:   7.32 Planck lengths; the wall's part -29.1 per cent
-    springy 19       the wall -0.289, with the noise 1.086 beats:   7.39 Planck lengths; the wall's part -26.6 per cent
+    favorite size    the wall +0.000, with the noise 1.371 beats:   8.30 Planck lengths; the wall's part   0.0 per cent
+    film 0.85 N      the wall +0.148, with the noise 1.518 beats:   8.74 Planck lengths; the wall's part   9.7 per cent
+    film 1 N         the wall +0.174, with the noise 1.545 beats:   8.81 Planck lengths; the wall's part  11.3 per cent
+    film 2 N         the wall +0.348, with the noise 1.718 beats:   9.29 Planck lengths; the wall's part  20.2 per cent
+    film 4 N         the wall +0.696, with the noise 2.066 beats:  10.19 Planck lengths; the wall's part  33.7 per cent
+    film 5 N         the wall +0.870, with the noise 2.240 beats:  10.61 Planck lengths; the wall's part  38.8 per cent
+    film 7 N         the wall +1.218, with the noise 2.588 beats:  11.41 Planck lengths; the wall's part  47.1 per cent
+    springy 10       the wall -0.310, with the noise 1.061 beats:   7.30 Planck lengths; the wall's part -29.2 per cent
+    springy 19       the wall -0.289, with the noise 1.082 beats:   7.37 Planck lengths; the wall's part -26.7 per cent
   evened, 200 moves
-    favorite size    the wall +0.000, with the noise 1.427 beats:   8.47 Planck lengths; the wall's part   0.0 per cent
-    film 0.85 N      the wall +0.156, with the noise 1.583 beats:   8.92 Planck lengths; the wall's part   9.9 per cent
-    film 1 N         the wall +0.184, with the noise 1.610 beats:   9.00 Planck lengths; the wall's part  11.4 per cent
-    film 2 N         the wall +0.367, with the noise 1.794 beats:   9.50 Planck lengths; the wall's part  20.5 per cent
-    film 4 N         the wall +0.734, with the noise 2.161 beats:  10.42 Planck lengths; the wall's part  34.0 per cent
-    film 5 N         the wall +0.918, with the noise 2.345 beats:  10.86 Planck lengths; the wall's part  39.2 per cent
-    film 7 N         the wall +1.285, with the noise 2.712 beats:  11.68 Planck lengths; the wall's part  47.4 per cent
-    springy 6.25     the wall -0.354, with the noise 1.072 beats:   7.34 Planck lengths; the wall's part -33.0 per cent
-    springy 10       the wall -0.345, with the noise 1.081 beats:   7.37 Planck lengths; the wall's part -31.9 per cent
-    springy 19       the wall -0.324, with the noise 1.103 beats:   7.44 Planck lengths; the wall's part -29.4 per cent
-  whole lines: 7.29 to 12.24 Planck lengths, a factor of 1.68; with springs too 7.29 to 13.23, 1.81
-  noise and film give the same at f = 7.8 to 9.4
+    favorite size    the wall +0.000, with the noise 1.393 beats:   8.37 Planck lengths; the wall's part   0.0 per cent
+    film 0.85 N      the wall +0.149, with the noise 1.543 beats:   8.81 Planck lengths; the wall's part   9.7 per cent
+    film 1 N         the wall +0.176, with the noise 1.569 beats:   8.88 Planck lengths; the wall's part  11.2 per cent
+    film 2 N         the wall +0.351, with the noise 1.745 beats:   9.36 Planck lengths; the wall's part  20.1 per cent
+    film 4 N         the wall +0.703, with the noise 2.096 beats:  10.26 Planck lengths; the wall's part  33.5 per cent
+    film 5 N         the wall +0.878, with the noise 2.271 beats:  10.69 Planck lengths; the wall's part  38.7 per cent
+    film 7 N         the wall +1.229, with the noise 2.623 beats:  11.48 Planck lengths; the wall's part  46.9 per cent
+    springy 10       the wall -0.318, with the noise 1.076 beats:   7.35 Planck lengths; the wall's part -29.5 per cent
+    springy 19       the wall -0.303, with the noise 1.091 beats:   7.40 Planck lengths; the wall's part -27.7 per cent
+  whole lines: 7.30 to 12.16 Planck lengths, a factor of 1.67; with springs too 7.30 to 13.23, 1.81
+  noise and film give the same at f = 7.9 to 9.1
   a guide: from foams in good order in flat space to the foam of 120
     Kelvin         noise 1.62, a film 0.223 f: 9.0 Planck lengths with a favorite size, 9.5 to 12.6 with films; the film's part at 7 N 49 per cent
     A15            noise 1.08, a film 0.199 f: 7.4 Planck lengths with a favorite size, 7.9 to 11.1 with films; the film's part at 7 N 56 per cent
@@ -79,61 +75,64 @@ N = 11.6494 beats, Kelvin's walls 2.65737, so a film of 1 N pulls with 4.3838 be
   not counted above: if what a film seals in is a wave, it feels the bending too. In a ball with hard walls a plain wave loses 0.753 per cent of its rate for each x = 1; a film of f N shuts in (2f - 1) N: f = 0.85: 0.06 beats, evened by 60 8.9 Planck lengths in place of 8.7, f = 2: 0.26 beats, evened by 60 10.0 Planck lengths in place of 9.3, f = 7: 1.14 beats, evened by 60 13.7 Planck lengths in place of 11.4
 
 4. WHAT ELSE RIDES ON THE WALLS (Q2664 to Q2666)
-  as they fell         a plain wave 1.1430 beats, kappa 0.0102 +- 0.0002: 167 times less than light
-  evened, 10 moves     a plain wave 1.0993 beats, kappa 0.0111 +- 0.0002: 132 times less than light
-  evened, 60 moves     a plain wave 1.0846 beats, kappa 0.0111 +- 0.0001: 124 times less than light
-  evened, 200 moves    a plain wave 1.0804 beats, kappa 0.0119 +- 0.0002: 120 times less than light
-  the Higgs's four waves with a tie xi: kappa shifts by -xi x (mean of 1/rate) = 0.461 to 0.481 xi; as much as light's whole share at |xi| = 2.9 to 3.7; measured: under 2.6e15 (arXiv 1211.0281)
-  light and eleven kinds like it at charge 1/50, evened by 10: 15.5 beats, 27.9 Planck lengths; all twelve at 1/137: 17.6, 29.7
-  light and eleven kinds like it at charge 1/50, evened by 60: 14.8 beats, 27.3 Planck lengths; all twelve at 1/137: 16.5, 28.8
-  light and eleven kinds like it at charge 1/50, evened by 200: 15.4 beats, 27.8 Planck lengths; all twelve at 1/137: 17.1, 29.3
+  as they fell         a plain wave 1.1430 beats, kappa 0.0102 +- 0.0002: 163 times less than light
+  evened, 10 moves     a plain wave 1.0993 beats, kappa 0.0111 +- 0.0002: 135 times less than light
+  evened, 60 moves     a plain wave 1.0846 beats, kappa 0.0111 +- 0.0001: 123 times less than light
+  evened, 200 moves    a plain wave 1.0802 beats, kappa 0.0110 +- 0.0002: 127 times less than light
+  the Higgs's four waves with a tie xi: kappa shifts by -xi x (mean of 1/rate) = 0.461 to 0.480 xi; as much as light's whole share at |xi| = 2.9 to 3.6; measured: under 2.6e15 (arXiv 1211.0281)
+  light and eleven kinds like it at charge 1/50, evened by 10: 16.1 beats, 28.5 Planck lengths; all twelve at 1/137: 18.0, 30.1
+  light and eleven kinds like it at charge 1/50, evened by 60: 14.9 beats, 27.4 Planck lengths; all twelve at 1/137: 16.4, 28.8
+  light and eleven kinds like it at charge 1/50, evened by 200: 14.9 beats, 27.4 Planck lengths; all twelve at 1/137: 16.7, 29.0
   as they fell, with the strengths of the independent check (1.63, 1.50, 1.37, 1.32 beats for 1/137, 1/71, 1/42, 1/36): 16.2 beats, 28.5 Planck lengths
   one electron beside light, in the row that keeps its halves apart, by how strongly it steps (the check's shares for each place, sums2.py):
     14 places: step 1: -0.79 beats, step 0.5: -0.20 beats, step 0.3: +0.01 beats, step 0.1: +0.15 beats
     28 places: step 1: -1.58 beats, step 0.5: -0.41 beats, step 0.3: +0.03 beats, step 0.1: +0.31 beats
-    with every wall law and all four kinds of foam: -0.53 to 3.29 beats, so from the wrong sign to 12.9 Planck lengths; evened by 60 with a favorite size -0.21 to 1.68 beats, up to 9.2
+    with every wall law and all four kinds of foam: -0.52 to 3.25 beats, so from the wrong sign to 12.8 Planck lengths; evened by 60 with a favorite size -0.21 to 1.68 beats, up to 9.2
   the independent check's sums for all known waves on the voxels (challenge-kinds/sums2.out): twelve kinds and 24 electrons that step with 0.1 to 1: on one place 14.8 to 16.6 beats, 27.3 to 28.9 Planck lengths; in rows of 14 places -2.8 to 19.9; in rows of 28 -21.8 to 23.6
   so from the wrong sign to 34.4 Planck lengths, by how an electron is put on the voxels
-  so if all twelve force waves ride on the walls and nothing else counts, every wall law and all four kinds of foam give 27.0 to 29.6 Planck lengths; the wall's part is -3 to 8 per cent
+  so if all twelve force waves ride on the walls and nothing else counts, every wall law and all four kinds of foam give 27.1 to 29.6 Planck lengths; the wall's part is -3 to 8 per cent
 
 5. THE VOXELS' OWN TREMBLING, A GUIDE
-  favorite size 2.67 N   inertia 0.91  share +1.19 +- 0.32 (Kelvin to the 120 +1.40); with walls and noise (evened by 60) 2.56 beats, 11.4 Planck lengths in place of 8.3
+  favorite size 2.67 N   inertia 0.91  share +1.21 +- 0.31 (Kelvin to the 120 +1.40); with walls and noise (evened by 60) 2.58 beats, 11.4 Planck lengths in place of 8.3
   favorite size 2.67 N   inertia 12    share +0.33 +- 0.09 (Kelvin to the 120 +0.39); with walls and noise (evened by 60) 1.70 beats, 9.3 Planck lengths in place of 8.3
-  favorite size 10 N     inertia 0.91  share +0.84 +- 0.32 (Kelvin to the 120 +1.25); with walls and noise (evened by 60) 2.22 beats, 10.6 Planck lengths in place of 8.3
-  favorite size 10 N     inertia 12    share +0.23 +- 0.09 (Kelvin to the 120 +0.35); with walls and noise (evened by 60) 1.61 beats, 9.0 Planck lengths in place of 8.3
-  sealed film 0.85 N     inertia 0.91  share +1.25 +- 0.32 (Kelvin to the 120 +1.33); with walls and noise (evened by 60) 2.77 beats, 11.8 Planck lengths in place of 8.7
-  sealed film 0.85 N     inertia 12    share +0.34 +- 0.09 (Kelvin to the 120 +0.37); with walls and noise (evened by 60) 1.87 beats, 9.7 Planck lengths in place of 8.7
-  sealed film 2 N        inertia 0.91  share +1.03 +- 0.34 (Kelvin to the 120 +1.20); with walls and noise (evened by 60) 2.75 beats, 11.8 Planck lengths in place of 9.3
-  sealed film 2 N        inertia 12    share +0.28 +- 0.09 (Kelvin to the 120 +0.33); with walls and noise (evened by 60) 2.01 beats, 10.0 Planck lengths in place of 9.3
-  sealed film 7 N        inertia 0.91  share +1.05 +- 0.25 (Kelvin to the 120 +0.98); with walls and noise (evened by 60) 3.64 beats, 13.5 Planck lengths in place of 11.4
-  sealed film 7 N        inertia 12    share +0.29 +- 0.07 (Kelvin to the 120 +0.27); with walls and noise (evened by 60) 2.88 beats, 12.0 Planck lengths in place of 11.4
+  favorite size 10 N     inertia 0.91  share +0.86 +- 0.33 (Kelvin to the 120 +1.25); with walls and noise (evened by 60) 2.23 beats, 10.6 Planck lengths in place of 8.3
+  favorite size 10 N     inertia 12    share +0.24 +- 0.09 (Kelvin to the 120 +0.35); with walls and noise (evened by 60) 1.61 beats, 9.0 Planck lengths in place of 8.3
+  sealed film 0.85 N     inertia 0.91  share +1.28 +- 0.31 (Kelvin to the 120 +1.33); with walls and noise (evened by 60) 2.80 beats, 11.9 Planck lengths in place of 8.7
+  sealed film 0.85 N     inertia 12    share +0.35 +- 0.09 (Kelvin to the 120 +0.37); with walls and noise (evened by 60) 1.87 beats, 9.7 Planck lengths in place of 8.7
+  sealed film 2 N        inertia 0.91  share +1.07 +- 0.34 (Kelvin to the 120 +1.20); with walls and noise (evened by 60) 2.79 beats, 11.8 Planck lengths in place of 9.3
+  sealed film 2 N        inertia 12    share +0.29 +- 0.09 (Kelvin to the 120 +0.33); with walls and noise (evened by 60) 2.01 beats, 10.1 Planck lengths in place of 9.3
+  sealed film 7 N        inertia 0.91  share +1.09 +- 0.25 (Kelvin to the 120 +0.98); with walls and noise (evened by 60) 3.68 beats, 13.6 Planck lengths in place of 11.4
+  sealed film 7 N        inertia 12    share +0.30 +- 0.07 (Kelvin to the 120 +0.27); with walls and noise (evened by 60) 2.89 beats, 12.0 Planck lengths in place of 11.4
   on all four kinds of foam, with the share as it is on the ones evened by 60: 9.0 to 14.2 Planck lengths
 
 6. GRAVITY'S OTHER TWO TERMS (Q2668, Q2669)
-  as they fell         a film pays 0.303 f for sliding, 0.182 f for bending, bending over sliding 0.60; with light's noise (sliding 3.34) f = 0: 0.51, f = 0.85: 0.52, f = 7: 0.55; pace of gravity's waves over light's 0.71 to 0.74
-  evened, 10 moves     a film pays 0.221 f for sliding, 0.177 f for bending, bending over sliding 0.80; with light's noise (sliding 1.956) f = 0: 0.75, f = 0.85: 0.75, f = 7: 0.77; pace of gravity's waves over light's 0.86 to 0.88
-  evened, 60 moves     a film pays 0.194 f for sliding, 0.174 f for bending, bending over sliding 0.90; with light's noise (sliding 1.173) f = 0: 1.17, f = 0.85: 1.14, f = 7: 1.02; pace of gravity's waves over light's 1.08 to 1.01
-  evened, 200 moves    a film pays 0.186 f for sliding, 0.184 f for bending, bending over sliding 0.99; with light's noise (sliding 0.9) f = 0: 1.59, f = 0.85: 1.50, f = 7: 1.23; pace of gravity's waves over light's 1.26 to 1.11
-  light's noise, sliding, worked again here on 32 foams evened by 60: 1.120 +- 0.032; the check had 1.173
-  light's noise, sliding, worked again here on 24 foams evened by 200: 0.906 +- 0.036; the check had 0.9
+  light's noise, sliding, on 32 foams evened by 10: 1.940 +- 0.048; the independent check had 1.956
+  light's noise, sliding, on 48 foams evened by 20: 1.608 +- 0.046; the independent check had 1.666
+  light's noise, sliding, on 48 foams evened by 35: 1.371 +- 0.041; the independent check had 1.424
+  light's noise, sliding, on 32 foams evened by 60: 1.120 +- 0.032; the independent check had 1.173
+  light's noise, sliding, on 24 foams evened by 200: 0.906 +- 0.036; the independent check had 0.9
+  as they fell         a film pays 0.303 f for sliding, 0.182 f for bending, bending over sliding 0.60; with light's noise (sliding 3.34) f = 0: 0.50, f = 0.85: 0.51, f = 7: 0.54; pace of gravity's waves over light's 0.71 to 0.73
+  evened, 10 moves     a film pays 0.221 f for sliding, 0.177 f for bending, bending over sliding 0.80; with light's noise (sliding 1.94) f = 0: 0.77, f = 0.85: 0.78, f = 7: 0.79; pace of gravity's waves over light's 0.88 to 0.89
+  evened, 60 moves     a film pays 0.194 f for sliding, 0.174 f for bending, bending over sliding 0.90; with light's noise (sliding 1.12) f = 0: 1.22, f = 0.85: 1.18, f = 7: 1.04; pace of gravity's waves over light's 1.11 to 1.02
+  evened, 200 moves    a film pays 0.186 f for sliding, 0.176 f for bending, bending over sliding 0.94; with light's noise (sliding 0.91) f = 0: 1.54, f = 0.85: 1.45, f = 7: 1.19; pace of gravity's waves over light's 1.24 to 1.09
   if gravity's waves are to keep light's pace, bending has to equal sliding, and that asks for a film of
-    as they fell         none, at any pull (missing without a film -1.635 +- 0.041, each N of film gives back +0.1204 +- 0.0015)
-    evened, 10 moves     none, at any pull (missing without a film -0.493 +- 0.045, each N of film gives back +0.0438 +- 0.0018)
-    evened, 60 moves     10 N, 12.5 Planck lengths (missing without a film +0.202 +- 0.030, each N of film gives back +0.0202 +- 0.0013)
-    evened, 200 moves    191 N, 42.8 Planck lengths (missing without a film +0.527 +- 0.033, each N of film gives back +0.0028 +- 0.0017)
+    as they fell         none, at any pull (missing without a film -1.674 +- 0.019, each N of film gives back +0.1204 +- 0.0015)
+    evened, 10 moves     none, at any pull (missing without a film -0.437 +- 0.028, each N of film gives back +0.0438 +- 0.0018)
+    evened, 60 moves     12 N, 13.3 Planck lengths (missing without a film +0.251 +- 0.018, each N of film gives back +0.0202 +- 0.0013)
+    evened, 200 moves    45 N, 21.7 Planck lengths (missing without a film +0.487 +- 0.035, each N of film gives back +0.0107 +- 0.0021)
   Kelvin's foam: a film pays 0.1667 f for sliding (by formula 0.2 x 4.3838 x 0.19018 = 0.1667)
 
 7. AT THE SIZE WE QUOTE (Q2673)
-  1e-31 m is 6187 Planck lengths and would take kappa = 7.616e+05; walls and light's noise give 1.06 to 2.98, 1.39 to 3.91 millionths
+  1e-31 m is 6187 Planck lengths and would take kappa = 7.616e+05; walls and light's noise give 1.06 to 2.94, 1.39 to 3.86 millionths
   so gravity from them alone would be 2.6e+05 to 7.2e+05 times too strong there
-  a voxel at 8.82 Planck lengths (1.426e-34 m): beat 2.217e+08 J, light's noise on evened foams 2.862e+09 J, a film of 1 N 2.613e+09 J
+  a voxel at 8.81 Planck lengths (1.424e-34 m): beat 2.22e+08 J, light's noise on evened foams 2.864e+09 J, a film of 1 N 2.617e+09 J
 
 8. WHAT A VOXEL OF THAT SIZE FEELS OF THE LIST (Q2667)
   the electron's weight: 4.2e-22 of a beat at 10 Planck lengths
   the heaviest particle's weight, the top quark: 1.4e-16 of a beat at 10 Planck lengths
   the bias: 1.4e-16 of a beat at 10 Planck lengths
   dark energy's level: 1.1e-119 of a beat a voxel
-  as they fell         1/137 by way of whole lines: kappa 2.205 without, 1.705 with, 23 per cent less; the size 12 per cent less
-  evened, 10 moves     1/137 by way of whole lines: kappa 1.847 without, 1.463 with, 21 per cent less; the size 11 per cent less
-  evened, 60 moves     1/137 by way of whole lines: kappa 1.715 without, 1.375 with, 20 per cent less; the size 10 per cent less
-  evened, 200 moves    1/137 by way of whole lines: kappa 1.661 without, 1.427 with, 14 per cent less; the size 7 per cent less
+  as they fell         1/137 by way of whole lines: kappa 2.205 without, 1.666 with, 24 per cent less; the size 13 per cent less
+  evened, 10 moves     1/137 by way of whole lines: kappa 1.847 without, 1.503 with, 19 per cent less; the size 10 per cent less
+  evened, 60 moves     1/137 by way of whole lines: kappa 1.715 without, 1.371 with, 20 per cent less; the size 11 per cent less
+  evened, 200 moves    1/137 by way of whole lines: kappa 1.437 without, 1.393 with, 3 per cent less; the size 2 per cent less

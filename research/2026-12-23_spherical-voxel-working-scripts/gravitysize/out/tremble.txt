@@ -1,13 +1,13 @@
 springs of one voxel, mean of the three ways, beats for each s^2: noise, walls (for 1 beat a unit of wall), rooms (for 1 beat a unit)
   Kelvin          40.466     2.502     0.197
   the 120         21.711     2.358     0.179
-  flat  125     -791.762(1193.640)     2.362(0.031)     0.201(0.003)   240 voxels
-  bent  200       10.547(699.311)     2.171(0.031)     0.202(0.003)   192 voxels
-  bent  100      570.148(529.350)     2.067(0.021)     0.202(0.002)   480 voxels
+  flat  125       31.581(38.916)     2.362(0.031)     0.201(0.003)   240 voxels
+  bent  200       66.649(42.187)     2.171(0.031)     0.202(0.003)   192 voxels
+  bent  100       40.689(23.532)     2.067(0.021)     0.202(0.002)   480 voxels
 what a trembling voxel holds, beats, and its share for each x = 1; on evened foams the middle voxel
-  favorite size 2.67 N   Kelvin  10.73, the 120   8.21: share +1.40 | evened foams, x = 0.00: 14.47(0.57), 1.28: 13.24(0.39), 2.03: 12.11(0.32): share +1.19 +- 0.32 (chi^2 0.3 on 3 points); means 19.4(1.5), 22.2(4.3), 17.0(1.4); ways without a spring 31 per cent
-  favorite size 10 N     Kelvin  12.52, the 120  10.26: share +1.25 | evened foams, x = 0.00: 15.52(0.63), 1.28: 14.78(0.33), 2.03: 13.93(0.29): share +0.84 +- 0.32 (chi^2 0.3 on 3 points); means 20.3(1.5), 23.2(4.3), 18.2(1.4); ways without a spring 30 per cent
-  sealed film 0.85 N     Kelvin  11.15, the 120   8.75: share +1.33 | evened foams, x = 0.00: 14.86(0.58), 1.28: 13.52(0.41), 2.03: 12.39(0.31): share +1.25 +- 0.32 (chi^2 0.2 on 3 points); means 19.6(1.5), 22.4(4.3), 17.2(1.4); ways without a spring 30 per cent
-  sealed film 2 N        Kelvin  12.65, the 120  10.49: share +1.20 | evened foams, x = 0.00: 15.68(0.65), 1.28: 14.75(0.39), 2.03: 13.72(0.29): share +1.03 +- 0.34 (chi^2 0.4 on 3 points); means 20.4(1.5), 23.2(4.3), 18.2(1.4); ways without a spring 29 per cent
-  sealed film 7 N        Kelvin  17.73, the 120  15.97: share +0.98 | evened foams, x = 0.00: 19.80(0.53), 1.28: 19.28(0.33), 2.03: 18.01(0.16): share +1.05 +- 0.25 (chi^2 2.3 on 3 points); means 23.5(1.5), 26.5(4.3), 21.6(1.4); ways without a spring 24 per cent
+  favorite size 2.67 N   Kelvin  10.73, the 120   8.21: share +1.40 | evened foams, x = 0.00: 14.47(0.56), 1.28: 13.28(0.42), 2.03: 12.09(0.31): share +1.21 +- 0.31 (chi^2 0.4 on 3 points); means 17.0(0.7), 16.7(0.9), 14.8(0.5); ways without a spring 30 per cent
+  favorite size 10 N     Kelvin  12.52, the 120  10.26: share +1.25 | evened foams, x = 0.00: 15.52(0.63), 1.28: 14.81(0.35), 2.03: 13.91(0.29): share +0.86 +- 0.33 (chi^2 0.4 on 3 points); means 17.9(0.7), 17.7(0.8), 16.0(0.5); ways without a spring 29 per cent
+  sealed film 0.85 N     Kelvin  11.15, the 120   8.75: share +1.33 | evened foams, x = 0.00: 14.86(0.57), 1.28: 13.54(0.43), 2.03: 12.32(0.30): share +1.28 +- 0.31 (chi^2 0.3 on 3 points); means 17.2(0.7), 16.9(0.9), 15.1(0.5); ways without a spring 30 per cent
+  sealed film 2 N        Kelvin  12.65, the 120  10.49: share +1.20 | evened foams, x = 0.00: 15.68(0.65), 1.28: 14.75(0.40), 2.03: 13.65(0.29): share +1.07 +- 0.34 (chi^2 0.5 on 3 points); means 18.0(0.7), 17.8(0.8), 16.0(0.5); ways without a spring 29 per cent
+  sealed film 7 N        Kelvin  17.73, the 120  15.97: share +0.98 | evened foams, x = 0.00: 19.80(0.53), 1.28: 19.39(0.33), 2.03: 17.99(0.16): share +1.09 +- 0.25 (chi^2 3.3 on 3 points); means 21.1(0.7), 21.1(0.8), 19.5(0.5); ways without a spring 24 per cent
   with an inertia of 3 or 12 in place of 0.91 all of these are 0.55 or 0.28 times as large

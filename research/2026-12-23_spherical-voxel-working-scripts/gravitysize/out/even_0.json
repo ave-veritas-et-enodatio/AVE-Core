@@ -244,7 +244,9 @@
    "chi": 4.605640717157035,
    "points": 8,
    "slope_without_strongest": -0.49272352814855086,
-   "slope_without_strongest_error": 0.004040239647548041
+   "slope_without_strongest_error": 0.004040239647548041,
+   "flat_without_strongest": 6.5379125418620845,
+   "chi_without_strongest": 4.54361775925499
   },
   "walls": {
    "flat": 2.796905888023822,
@@ -255,7 +257,9 @@
    "chi": 11.450892739986323,
    "points": 8,
    "slope_without_strongest": -0.04178605800483938,
-   "slope_without_strongest_error": 0.0004686872351592502
+   "slope_without_strongest_error": 0.0004686872351592502,
+   "flat_without_strongest": 2.796935676006258,
+   "chi_without_strongest": 10.944276173432469
   },
   "walls x span": {
    "flat": 2.9999999998558935,
@@ -266,7 +270,9 @@
    "chi": 5.379250670104053,
    "points": 8,
    "slope_without_strongest": -0.038920397767883766,
-   "slope_without_strongest_error": 1.8653505728382954e-05
+   "slope_without_strongest_error": 1.8653505728382954e-05,
+   "flat_without_strongest": 3.000000000005287,
+   "chi_without_strongest": 2.7858012857028647
   },
   "walls x span^2": {
    "flat": 3.325702934832041,
@@ -277,7 +283,9 @@
    "chi": 13.629369344086761,
    "points": 8,
    "slope_without_strongest": -0.03529042146524752,
-   "slope_without_strongest_error": 0.0004865657920863306
+   "slope_without_strongest_error": 0.0004865657920863306,
+   "flat_without_strongest": 3.325682362034333,
+   "chi_without_strongest": 13.355797970860898
   },
   "plain wave": {
    "flat": 1.142954365129102,
@@ -288,7 +296,9 @@
    "chi": 10.672225936619766,
    "points": 8,
    "slope_without_strongest": -0.01006916023140294,
-   "slope_without_strongest_error": 0.0002059763587994875
+   "slope_without_strongest_error": 0.0002059763587994875,
+   "flat_without_strongest": 1.142932918749513,
+   "chi_without_strongest": 9.208382401816717
   },
   "plain wave, mean of 1/rate": {
    "flat": 0.4611406932250254,
@@ -299,7 +309,9 @@
    "chi": 23854.122249098305,
    "points": 8,
    "slope_without_strongest": 0.017138481248229642,
-   "slope_without_strongest_error": 6.167274005102341e-05
+   "slope_without_strongest_error": 6.167274005102341e-05,
+   "flat_without_strongest": 0.46065478650507835,
+   "chi_without_strongest": 15133.257666281374
   },
   "spread of rooms": {
    "flat": 0.14372564581837186,
@@ -310,7 +322,9 @@
    "chi": 11.46146977607227,
    "points": 8,
    "slope_without_strongest": 0.004249089205638773,
-   "slope_without_strongest_error": 0.0007535820053724673
+   "slope_without_strongest_error": 0.0007535820053724673,
+   "flat_without_strongest": 0.14362264645523404,
+   "chi_without_strongest": 8.901233418390847
   },
   "slide of a film": {
    "flat": 0.3451923287914397,

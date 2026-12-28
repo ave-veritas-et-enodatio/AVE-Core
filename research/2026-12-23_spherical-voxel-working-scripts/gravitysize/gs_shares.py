@@ -1,6 +1,9 @@
 """Q2657 to Q2673 put together: every share in beats for each x = R s^2 = 1, and the size s = sqrt(16 pi kappa) Planck lengths that gravity's strength then gives.
 
-Reads out/even_K.json, out/exact.json, out/tremble.json and section 9UD's bending/out/bend_thrown.json. Writes out/shares.json and out/shares.txt."""
+Reads out/even_K.json, out/exact.json, out/tremble.json, out/slide.json and section 9UD's bending/out/bend_thrown.json. Writes out/shares.json and out/shares.txt.
+
+After the independent check (2026-12-28): the foams evened by 200 are read without the strongest bending, for with it the fits for walls and noise are poor (its point
+T4); the springy wall of stiffness 6.25 is out, for on these foams a wall squeezed flat would give energy back (T10); light's sliding is worked by gs_slide.py on every kind."""
 import json
 import os
 
@@ -11,6 +14,9 @@ say = gs.Say("shares.txt")
 read = lambda p: json.load(open(p))
 KINDS = [("as they fell", 0), ("evened, 10 moves", 10), ("evened, 60 moves", 60), ("evened, 200 moves", 200)]
 even = {k: read(f"{gs.OUT}/even_{k}.json")["fits"] for _, k in KINDS}
+for q in even[200].values():
+    if "slope" in q:
+        q.update(slope=q["slope_without_strongest"], slope_error=q["slope_without_strongest_error"], flat=q["flat_without_strongest"])
 old = read(os.path.join(gs.HERE, "..", "bending", "out", "bend_thrown.json"))["fits"]
 exact = read(f"{gs.OUT}/exact.json")
 N, A1, X = gs.N, gs.A1, gs.planck
@@ -73,7 +79,7 @@ for nm, k in KINDS:
     row = {"favorite size": (0.0, noise[k])}
     for f in (0.85, 1, 2, 4, 5, 7):
         row[f"film {f:g} N"] = (film[k] * f, noise[k] + film[k] * f)
-    for s in (6.25, 10, 19):
+    for s in (10, 19):
         q = springy(k, s)
         row[f"springy {s:g}"] = (q, noise[k] + q)
     table[k] = row
@@ -147,15 +153,16 @@ if os.path.exists(f"{gs.OUT}/tremble.json"):
     say(f"  on all four kinds of foam, with the share as it is on the ones evened by 60: {min(span):.1f} to {max(span):.1f} Planck lengths")
 
 say("\n6. GRAVITY'S OTHER TWO TERMS (Q2668, Q2669)")
-slide = {0: 3.34, 10: 1.956, 60: 1.173, 200: 0.900}                           # light's noise, voxels carried along evenly: section 9UD, and the independent check (challenge-bend/c1.log)
+mine = read(f"{gs.OUT}/slide.json")
+slide = {0: 3.34, **{int(k): v["sliding"] for k, v in mine.items()}}          # light's noise, voxels carried along evenly: section 9UD as they fell, gs_slide.py the others
+for k, v in sorted(mine.items(), key=lambda q: int(q[0])):
+    there = {"10": 1.956, "20": 1.666, "35": 1.424, "60": 1.173, "200": 0.900}
+    say(f"  light's noise, sliding, on {v['foams']} foams evened by {k}: {v['sliding']:.3f} +- {v['error']:.3f}; the independent check had {there[k]}")
 for nm, k in KINDS:
     s = 0.2 * N / A1 * even[k]["slide of a film"]["flat"]
-    say(f"  {nm:20s} a film pays {s:.3f} f for sliding, {film[k]:.3f} f for bending, bending over sliding {film[k] / s:.2f}; with light's noise (sliding {slide[k]}) " +
+    say(f"  {nm:20s} a film pays {s:.3f} f for sliding, {film[k]:.3f} f for bending, bending over sliding {film[k] / s:.2f}; with light's noise (sliding {slide[k]:.2f}) " +
         ", ".join(f"f = {f:g}: {(noise[k] + film[k] * f) / (slide[k] + s * f):.2f}" for f in (0, .85, 7)) + "; pace of gravity's waves over light's " +
         " to ".join(f"{np.sqrt((noise[k] + film[k] * f) / (slide[k] + s * f)):.2f}" for f in (0, 7)))
-mine = read(f"{gs.OUT}/slide.json") if os.path.exists(f"{gs.OUT}/slide.json") else {}
-for k, v in mine.items():
-    say(f"  light's noise, sliding, worked again here on {v['foams']} foams evened by {k}: {v['sliding']:.3f} +- {v['error']:.3f}; the check had {slide[int(k)]}")
 say("  if gravity's waves are to keep light's pace, bending has to equal sliding, and that asks for a film of")
 for nm, k in KINDS:
     s = 0.2 * N / A1 * even[k]["slide of a film"]["flat"]

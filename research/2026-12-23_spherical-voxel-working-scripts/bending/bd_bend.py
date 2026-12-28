@@ -31,10 +31,11 @@ LOGR, GAIN = table()
 
 
 def alone(C, around):
-    """what whole lines add to a wall's noise, for each wall"""
+    """what whole lines add to a wall's noise, for each wall. Past r = 1e6 by the closed form, 1 - 1/r less half the plain rate. (Mended 2026-12-28: the table was
+    used there too, and it stops at r = 1e9, so a wall under about 1e-4 across kept noise that it doesn't have; one such wall made a whole foam up to 40 beats a voxel too loud.)"""
     k = around / bd.E2
     r = bd.E2 / C / k
-    return k * np.where(r < 1e-4, -r / 32, np.interp(np.log(r), LOGR, GAIN))
+    return k * np.where(r < 1e-4, -r / 32, np.where(r > 1e6, 1 - 1 / r - 0.5 * np.sqrt(r), np.interp(np.log(r), LOGR, GAIN)))
 
 
 def look(space, pts):

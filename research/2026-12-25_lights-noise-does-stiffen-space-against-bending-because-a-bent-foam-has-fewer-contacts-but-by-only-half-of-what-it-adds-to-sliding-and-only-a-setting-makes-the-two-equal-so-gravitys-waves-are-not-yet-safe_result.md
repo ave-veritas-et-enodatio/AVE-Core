@@ -19,6 +19,15 @@ Prereg-commit: `6b62644bc` (Q1442 to Q1451, none worked by a script before it)
 
 **Words.** *Sliding:* neighboring voxels pass each other, as in one half of each swing of a gravity wave. *Bending:* space is curved, as in the other half. *Foam that flows:* its voxels keep no neighbors and lie as they would have fallen there anyway. *Whole lines:* a wall holds a whole number of field lines, which matters on very small walls. *Beat:* $\hbar c/s$, with $s$ the side of a cube of one voxel's room; 903 J at $3.5\times10^{-29}$ m. *$Rs^2$:* how strongly space is bent over one voxel. *Sliding number $C$, bending number $-\kappa$:* what light's noise adds to each of the two, in units that make them equal if gravity's waves are to keep light's speed.
 
+**Mended 2026-12-28, 04:47Z: a slip in `bd_bend.py`.** Its table of what whole lines take off a wall's noise stopped too early, and a wall under about a ten-thousandth of a voxel's width kept noise that it does not have. One such wall made a whole foam up to 40 beats a voxel too loud. *Found while going through the check of the voxel-size test (section 9LG).* All foams run again, `out/` holds the new figures, and the text below keeps the old ones. Bending with whole lines, and over sliding, in place of the table of section 4:
+
+| | as they fell | a liquid of balls, 0.6 | 0.8 | 0.9 | 0.95 |
+|---|---|---|---|---|---|
+| old | 1.70 ± 0.04, 0.51 | 1.98 ± 0.18, 0.49 | 1.66 ± 0.09, 0.48 | 1.47 ± 0.08, 0.53 | 1.63 ± 0.10, 0.64 |
+| mended | 1.67 ± 0.02, 0.50 | 1.72 ± 0.05, 0.42 | 1.62 ± 0.05, 0.47 | 1.49 ± 0.04, 0.54 | 1.55 ± 0.03, 0.61 |
+
+So bending makes up at most 0.56 of sliding in place of 0.57, and gravity's waves lag by 2.0 to 3.0 thousand times what is allowed at $3.5\times10^{-29}$ m, where 2.0 to 2.9 stood (by the floor still at least 1,400 to 2,300 times). The tick that makes the two equal is 0.215 of a voxel's width in place of 0.214, and the noise as they fell 16.8 beats in place of 16.9. **No line and no verdict changes.**
+
 ## 1. In short
 
 - **The sign is right.** Where space is bent like a ball's surface, voxels that lie as they fell touch fewer neighbors, one less out of fifteen for $Rs^2=1$. Then light has fewer waves and trembles less. So the noise stiffens space against bending, as gravity's own law does. The ordered net of the independent check had the wrong sign. It keeps its neighbors, and then the sign hangs on the pattern.

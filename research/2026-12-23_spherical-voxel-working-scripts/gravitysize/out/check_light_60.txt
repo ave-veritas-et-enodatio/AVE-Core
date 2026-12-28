@@ -1,0 +1,6 @@
+evened by 60, bent 250, x = 1.104, 16 foams: area x span 0.987625 and seam x triangle 0.991150 of three rooms; noise 11.473, the second way -0.0153(0.0002); springs -0.0227
+evened by 60, bent 150, x = 1.552, 32 foams: area x span 0.982545 and seam x triangle 0.987467 of three rooms; noise 10.909, the second way -0.0208(0.0002); springs -0.0299
+evened by 60, bent 100, x = 2.034, 48 foams: area x span 0.977006 and seam x triangle 0.983396 of three rooms; noise 10.345, the second way -0.0256(0.0002); springs -0.0371
+evened by 60, bent 70, x = 2.580, 64 foams: area x span 0.970666 and seam x triangle 0.978625 of three rooms; noise 9.749, the second way -0.0297(0.0003); springs -0.0431
+evened by 60, flat 125, x = 0.000, 8 foams: area x span 1.000000 and seam x triangle 1.000000 of three rooms; noise 12.890, the second way +0.0000(0.0000); springs +0.0000
+  light's share the second way less the first: +0.0158 +- 0.0003 beats (chi^2 3.1 on 4 points)

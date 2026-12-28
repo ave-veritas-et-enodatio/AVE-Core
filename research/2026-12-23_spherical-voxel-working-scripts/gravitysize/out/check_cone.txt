@@ -1,0 +1,9 @@
+one block, h = 0.02, wall 0.03 by 0.01: area x span over three rooms less one -1.033e-04, by formula -1.033e-04
+one block, h = 0.05, wall 0.02 by 0.06: area x span over three rooms less one -5.332e-04, by formula -5.334e-04
+one block, h = 0.2, wall 0.3 by 0.1: area x span over three rooms less one -1.030e-02, by formula -1.036e-02
+nets evened by 0: area x span 3.0000000000 rooms' worth on the flat nets (off by 2e-15 at most), loses 0.0390 +- 0.0001 for each R s^2 = 1 by formula
+nets evened by 10: area x span 3.0000000000 rooms' worth on the flat nets (off by 2e-15 at most), loses 0.0345 +- 0.0000 for each R s^2 = 1 by formula
+nets evened by 35: area x span 3.0000000000 rooms' worth on the flat nets (off by 2e-15 at most), loses 0.0336 +- 0.0000 for each R s^2 = 1 by formula
+nets evened by 60: area x span 3.0000000000 rooms' worth on the flat nets (off by 2e-15 at most), loses 0.0333 +- 0.0000 for each R s^2 = 1 by formula
+nets evened by 200: area x span 3.0000000000 rooms' worth on the flat nets (off by 2e-15 at most), loses 0.0330 +- 0.0000 for each R s^2 = 1 by formula
+Kelvin's foam by formula: 0.0320, area x span 3.000000
