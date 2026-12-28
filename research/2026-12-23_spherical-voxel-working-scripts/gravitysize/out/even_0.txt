@@ -1,0 +1,18 @@
+corners moved 0 times to the middle of their rooms
+  bent   700  x 0.556     48 foams: 6.2646(0.0033) 2.7730(0.0004) 2.9782(0.0000) 3.3067(0.0004) nan(nan) nan(nan) nan(nan) 1.1372(0.0002) 0.4715(0.0001) 0.1471(0.0005) nan(nan)
+  bent   400  x 0.807    160 foams: 6.1475(0.0028) 2.7639(0.0003) 2.9682(0.0000) 3.2957(0.0003) nan(nan) nan(nan) nan(nan) 1.1348(0.0001) 0.4707(0.0000) 0.1462(0.0006) nan(nan)
+  bent   250  x 1.104    400 foams: 6.0010(0.0021) 2.7505(0.0002) 2.9564(0.0000) 3.2856(0.0003) nan(nan) nan(nan) nan(nan) 1.1310(0.0001) 0.4699(0.0000) 0.1465(0.0004) nan(nan)
+  bent   150  x 1.552    800 foams: 5.7947(0.0018) 2.7326(0.0002) 2.9383(0.0000) 3.2679(0.0002) nan(nan) nan(nan) nan(nan) 1.1261(0.0001) 0.4681(0.0000) 0.1473(0.0004) nan(nan)
+  bent   100  x 2.034   1200 foams: 5.5683(0.0018) 2.7123(0.0002) 2.9187(0.0000) 3.2491(0.0003) nan(nan) nan(nan) nan(nan) 1.1204(0.0001) 0.4658(0.0000) 0.1477(0.0004) nan(nan)
+  bent    70  x 2.580   1600 foams: 5.3193(0.0018) 2.6894(0.0002) 2.8960(0.0000) 3.2271(0.0003) nan(nan) nan(nan) nan(nan) 1.1139(0.0001) 0.4629(0.0000) 0.1485(0.0004) nan(nan)
+  flat   216  x 0.000    480 foams: 6.5373(0.0022) 2.7970(0.0003) 3.0000(0.0000) 3.3257(0.0002) nan(nan) nan(nan) nan(nan) 1.1429(0.0001) 0.4587(0.0000) 0.1435(0.0004) 0.3452(0.0003)
+  flat   400  x 0.000    120 foams: 6.5401(0.0033) 2.7969(0.0004) 3.0000(0.0000) 3.3253(0.0004) nan(nan) nan(nan) nan(nan) 1.1430(0.0002) 0.4630(0.0000) 0.1432(0.0006) 0.3451(0.0004)
+  corners                          flat 6.5378  for each x = 1 -0.4921 +- 0.0030  (second +0.0077, chi^2 4.6 on 8 points; without the strongest bending -0.4927 +- 0.0040)
+  walls                            flat 2.7969  for each x = 1 -0.0416 +- 0.0004  (second -0.0000, chi^2 11.5 on 8 points; without the strongest bending -0.0418 +- 0.0005)
+  walls x span                     flat 3.0000  for each x = 1 -0.0389 +- 0.0000  (second -0.0005, chi^2 5.4 on 8 points; without the strongest bending -0.0389 +- 0.0000)
+  walls x span^2                   flat 3.3257  for each x = 1 -0.0355 +- 0.0004  (second -0.0011, chi^2 13.6 on 8 points; without the strongest bending -0.0353 +- 0.0005)
+  plain wave                       flat 1.1430  for each x = 1 -0.0102 +- 0.0002  (second -0.0004, chi^2 10.7 on 8 points; without the strongest bending -0.0101 +- 0.0002)
+  plain wave, mean of 1/rate       flat 0.4611  for each x = 1 +0.0134 +- 0.0000  (second -0.0051, chi^2 23854.1 on 8 points; without the strongest bending +0.0171 +- 0.0001)
+  spread of rooms                  flat 0.1437  for each x = 1 +0.0035 +- 0.0006  (second -0.0007, chi^2 11.5 on 8 points; without the strongest bending +0.0042 +- 0.0008)
+  slide of a film                  flat 0.3452(0.0002)
+  38 s

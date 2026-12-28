@@ -1,0 +1,32 @@
+PART 1. Pace and rulers round an even ball of radius 1 from the balance alone
+  load 1e-06, r = 1.500: (1 - pace) r = 9.999847e-07, (rulers - 1) r = 9.999696e-07, mass from the rulers 9.999694e-07, pace over (1 - m/2r)/(1 + m/2r) = 1.00000000
+  load 1e-06, r = 4.997: (1 - pace) r = 9.999657e-07, (rulers - 1) r = 9.999303e-07, mass from the rulers 9.999303e-07, pace over (1 - m/2r)/(1 + m/2r) = 1.00000000
+  load 1e-06, r = 50.007: (1 - pace) r = 9.997836e-07, (rulers - 1) r = 9.995412e-07, mass from the rulers 9.995412e-07, pace over (1 - m/2r)/(1 + m/2r) = 1.00000000
+  load 0.001, r = 1.500: (1 - pace) r = 9.984670e-04, (rulers - 1) r = 9.995648e-04, mass from the rulers 9.993983e-04, pace over (1 - m/2r)/(1 + m/2r) = 1.00000040
+  load 0.001, r = 4.997: (1 - pace) r = 9.986875e-04, (rulers - 1) r = 9.994358e-04, mass from the rulers 9.993859e-04, pace over (1 - m/2r)/(1 + m/2r) = 1.00000012
+  load 0.001, r = 50.007: (1 - pace) r = 9.986282e-04, (rulers - 1) r = 9.992414e-04, mass from the rulers 9.992364e-04, pace over (1 - m/2r)/(1 + m/2r) = 1.00000001
+  load 0.1, r = 1.500: (1 - pace) r = 8.707134e-02, (rulers - 1) r = 9.612635e-02, mass from the rulers 9.463328e-02, pace over (1 - m/2r)/(1 + m/2r) = 1.00331529
+  load 0.1, r = 4.997: (1 - pace) r = 8.897530e-02, (rulers - 1) r = 9.508011e-02, mass from the rulers 9.463210e-02, pace over (1 - m/2r)/(1 + m/2r) = 1.00097261
+  load 0.1, r = 50.007: (1 - pace) r = 8.971946e-02, (rulers - 1) r = 9.466273e-02, mass from the rulers 9.461797e-02, pace over (1 - m/2r)/(1 + m/2r) = 1.00009635
+  so both shift by m/r with m = M c^2 s^2/(16 pi kappa hbar c), which is G M/c^2 if s = sqrt(16 pi kappa) Planck lengths
+  kappa = 1.0: s = 7.090 Planck lengths; back: c^4 s^2/(16 pi kappa hbar c) = 6.674300e-11, G = 6.674300e-11
+  kappa = 1.7047: s = 9.257 Planck lengths; back: c^4 s^2/(16 pi kappa hbar c) = 6.674300e-11, G = 6.674300e-11
+PART 2. How much the room matters once a voxel's size is settled
+  favorite size 2.67 N                         slope at the settled room -4.3e-12, second slope     36.24 beats; a side 2.5 per cent shorter for each x: kappa shifts by -0.0010 (number given), -0.0010 (at a price), at x = 0.01
+  favorite size 3 N                            slope at the settled room -4.3e-12, second slope     40.13 beats; a side 2.5 per cent shorter for each x: kappa shifts by -0.0011 (number given), -0.0011 (at a price), at x = 0.01
+  favorite size 10 N                           slope at the settled room -2.2e-12, second slope    121.67 beats; a side 2.5 per cent shorter for each x: kappa shifts by -0.0034 (number given), -0.0034 (at a price), at x = 0.01
+  favorite size 300 N                          slope at the settled room -2.2e-12, second slope   3500.01 beats; a side 2.5 per cent shorter for each x: kappa shifts by -0.0984 (number given), -0.0985 (at a price), at x = 0.01
+  sealed film 0.85 N, vapor at one temperature slope at the settled room +2.2e-11, second slope      5.70 beats; a side 2.5 per cent shorter for each x: kappa shifts by -0.0002 (number given), -0.0002 (at a price), at x = 0.01
+  sealed film 0.85 N, a trapped wave           slope at the settled room -2.6e-11, second slope      6.60 beats; a side 2.5 per cent shorter for each x: kappa shifts by -0.0002 (number given), -0.0002 (at a price), at x = 0.01
+  sealed film 1 N, vapor at one temperature    slope at the settled room +1.3e-11, second slope      6.47 beats; a side 2.5 per cent shorter for each x: kappa shifts by -0.0002 (number given), -0.0002 (at a price), at x = 0.01
+  sealed film 1 N, a trapped wave              slope at the settled room +1.3e-11, second slope      7.77 beats; a side 2.5 per cent shorter for each x: kappa shifts by -0.0002 (number given), -0.0002 (at a price), at x = 0.01
+  sealed film 2 N, vapor at one temperature    slope at the settled room +2.6e-11, second slope     11.65 beats; a side 2.5 per cent shorter for each x: kappa shifts by -0.0003 (number given), -0.0003 (at a price), at x = 0.01
+  sealed film 2 N, a trapped wave              slope at the settled room -4.3e-11, second slope     15.53 beats; a side 2.5 per cent shorter for each x: kappa shifts by -0.0004 (number given), -0.0004 (at a price), at x = 0.01
+  sealed film 5 N, vapor at one temperature    slope at the settled room -8.6e-12, second slope     27.18 beats; a side 2.5 per cent shorter for each x: kappa shifts by -0.0008 (number given), -0.0008 (at a price), at x = 0.01
+  sealed film 5 N, a trapped wave              slope at the settled room -2.9e-10, second slope     38.83 beats; a side 2.5 per cent shorter for each x: kappa shifts by -0.0011 (number given), -0.0011 (at a price), at x = 0.01
+  sealed film 7 N, vapor at one temperature    slope at the settled room +8.6e-11, second slope     37.54 beats; a side 2.5 per cent shorter for each x: kappa shifts by -0.0011 (number given), -0.0011 (at a price), at x = 0.01
+  sealed film 7 N, a trapped wave              slope at the settled room +1.4e-10, second slope     54.36 beats; a side 2.5 per cent shorter for each x: kappa shifts by -0.0015 (number given), -0.0015 (at a price), at x = 0.01
+  springy wall k = 6.25                        slope at the settled room +8.7e-11, second slope     25.88 beats; a side 2.5 per cent shorter for each x: kappa shifts by -0.0007 (number given), -0.0007 (at a price), at x = 0.01
+  springy wall k = 10                          slope at the settled room -1.3e-10, second slope     32.09 beats; a side 2.5 per cent shorter for each x: kappa shifts by -0.0009 (number given), -0.0009 (at a price), at x = 0.01
+  springy wall k = 19                          slope at the settled room -6.4e-11, second slope     47.00 beats; a side 2.5 per cent shorter for each x: kappa shifts by -0.0013 (number given), -0.0013 (at a price), at x = 0.01
+  at x = 0.01 at most 0.0985, and it falls with x. With the noise alone, as in section 9UD, it was 0.291 for each x at Kelvin's noise, at any x

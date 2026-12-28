@@ -1,0 +1,25 @@
+PART 1. Foams in good order, a voxel
+  foam                          x  corners    walls  walls l^2  springs    whole    finer    plain
+  Kelvin                    0.000    6.000   2.6574     3.4000  11.8192  11.7398  11.6494   1.0706   rooms differ by 0.000
+  A15                       0.000    5.750   2.6475     3.4152  10.8319  10.7701  10.6877   1.0686   rooms differ by 0.014
+  C15                       0.000    5.667   2.6624     3.4023  10.6562  10.5968  10.5166   1.0743   rooms differ by 0.007
+  twelve walls              0.000    6.000   2.6727     3.3674      nan      nan   9.2865   1.0751   rooms differ by 0.000
+  120 alike, closed         1.801    5.000   2.5659     3.3742   8.8731   8.8268            1.0397   rooms differ by 0.000
+  48 alike, closed          3.318    6.000   2.6353     3.1770  15.4491  15.1968            1.0724   rooms differ by 0.000
+  10 alike, closed          9.441    3.000   2.3820     2.9404   5.9972   5.9365            0.9869   rooms differ by 0.000
+  8 alike, closed          10.956    2.000   2.2334     3.0179   2.9711   2.9576            0.9231   rooms differ by 0.000
+  5 alike, closed          14.987    1.000   2.0740     2.7608   1.4927   1.4863            0.9021   rooms differ by 0.000
+  the 120 by formula: a wall's angle at each corner is arccos(-1/3), so it covers 5 x 1.910633 - 3 pi = 0.128388; six walls a voxel in units of s^2: 2.565926, by the net 2.565926
+PART 2. From a settled flat foam to the foam of 120, for each x = 1
+  Kelvin                               walls 1.910 per cent of Kelvin's; light's noise 1.617 beats with whole lines, 1.636 with springs; a plain wave 0.0172
+  A15                                  walls 1.704 per cent of Kelvin's; light's noise 1.079 beats with whole lines, 1.087 with springs; a plain wave 0.0160
+  C15                                  walls 2.016 per cent of Kelvin's; light's noise 0.983 beats with whole lines, 0.990 with springs; a plain wave 0.0192
+  twelve walls                         walls 2.231 per cent of Kelvin's; light's noise about 0.3 (from the finer sum); a plain wave 0.0196
+  no order, soap (published 5.330/2)   walls 2.070 per cent of Kelvin's
+  (Only a guide: a foam in good order does not turn into the 120 when space bends a little. It would keep its neighbors or tear.)
+PART 3. Closed formulas
+  one ball of given room: its skin shrinks by r^2/30 = 1.2828 per cent for each x = 1; as a share of Kelvin's walls 1.167
+  pure chance: 2.91044 walls a voxel in flat space, and 0.04924 less for each x = 1, 1.692 per cent of itself, 1.853 of Kelvin's
+  n = 70, x = 2.580: formula 2.7852, 1500 foams 2.7848(0.0007), flat less slope 2.7834
+  n = 150, x = 1.552: formula 2.8351, 500 foams 2.8353(0.0008), flat less slope 2.8340
+  n = 400, x = 0.807: formula 2.8712, 100 foams 2.8709(0.0012), flat less slope 2.8707
