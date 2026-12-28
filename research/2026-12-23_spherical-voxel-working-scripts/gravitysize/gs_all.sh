@@ -1,6 +1,6 @@
 #!/bin/sh
-# All runs of lines Q2655 to Q2673, some 25 minutes on four cores; stops at the first script that fails. Needs numpy, scipy and matplotlib; the first argument is the interpreter.
-# Uses bending/bd_lib.py, bd_bend.py, bd_slide.py and bending/out/bend_thrown.json, walllaw/wl_lib.py, settling/se_lib.py and hold/hd_lib.py beside this folder.
+# All runs of lines Q2655 to Q2673, some 25 minutes on four cores, and of section 17, some 25 more; stops at the first script that fails. Needs numpy, scipy and matplotlib; the first argument is the interpreter.
+# Uses bending/bd_lib.py, bd_bend.py, bd_slide.py and bending/out/bend_thrown.json, walllaw/wl_lib.py and wl_other.py, settling/se_lib.py and hold/hd_lib.py beside this folder.
 P=${1:-python3}
 cd "$(dirname "$0")" || exit 1
 mkdir -p out
@@ -17,3 +17,9 @@ for k in 0 60 10 200; do "$P" gs_even.py $k; done                             # 
 "$P" gs_slide.py 200 24
 "$P" gs_shares.py                                                             # everything together
 "$P" gs_picture.py
+"$P" gs_spread.py chance                                                      # section 17, asked after the result: how much voxels in one foam differ in width, some 25 minutes more
+"$P" gs_spread.py loose
+for w in room:2.6667 room:10 film:0.85 film:1 film:2 film:4 film:7 spring:6.25 spring:10; do "$P" gs_spread.py settle $w 8; done
+for w in film:1 film:7 spring:10; do "$P" gs_spread.py even $w 8; done
+"$P" gs_spread.py read
+"$P" gs_spread_picture.py

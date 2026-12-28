@@ -1,6 +1,6 @@
 # Gravity's strength gives a range of voxel sizes and not one. The wall's pull gives less than half of that strength, light's own noise gives most of it, and how hard a wall pulls and how voxels lie stay owed
 
-**Date:** 2026-12-28, 01:25Z by the clock · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
+**Date:** 2026-12-28, 01:25Z by the clock; section 17 added at 02:09Z · **Branch:** `analysis/voxel-pitch-kill-tests` (off `main` @ `73e324b5ab`) ·
 **Lane class:** result note, hypothesis level, *mine* and read by nobody else yet. Paper: areas of foams that stand still, levels of their circuits, closed formulas. Nothing is stepped in time. Not the AVE engine. No file on `main` edited, no claim minted.
 
 Prereg-file: `research/2026-12-28_can-a-voxels-size-be-calculated-from-gravitys-strength-and-is-it-the-pull-of-its-wall-that-sets-it-definitions-and-tests_prereg.md`
@@ -38,6 +38,7 @@ Prereg-commit: `000407ea` (Q2655 to Q2673)
 - **Light's noise gives most.** Alone it comes closest to one number: 8.3 to 9.3 Planck lengths. That is Sakharov's thought of 1967, and it has the same trouble in print: the answer hangs on every kind of wave there is, and on where the shortest one is cut.
 - **What is missing** is how hard a wall pulls, how voxels lie, and most of all how an electron sits on them and how strongly it steps. The list has all of that as owed. Nothing on the list fixes any of it.
 - **No second line of the spec is met by the same size** (section 9).
+- *Added 02:09Z:* **the range is what we don't know, and no spread of sizes in one foam.** That spread is real, 1 to 17 per cent of a voxel's width, and comes on top. No choice of average closes the range (section 17).
 - **No number comes off the list. The score stays 27.** Two of five tries are used.
 - *Of 19 lines 14 hold in full, five miss in a number or a clause, and none fails (section 13).*
 - **No support for voxels.** Any medium with a shortest length has some factor like this one.
@@ -235,3 +236,64 @@ Planck lengths, light alone, whole lines:
 `research/2026-12-23_spherical-voxel-working-scripts/gravitysize/`: `gs_all.sh`, some 25 minutes on four cores. `out/shares.txt` holds every number of sections 4 to 9.
 
 - `gs_even.py` walls, light's noise and a plain wave on foams without order; `gs_exact.py` foams in good order, one ball, pure chance; `gs_rest.py` the balance round a ball and the settled room; `gs_tremble.py` one voxel moved; `gs_slide.py` light's sliding share once more; `gs_shares.py` everything together; `gs_picture.py`.
+
+## 17. Added 2026-12-28, 02:09Z: a typical width with a spread, or what we don't know?
+
+*Asked by Grant* (typed, 2026-12-28, 01:30Z, on the summary of this result): "Range might make sense, rms average". The question behind it, whether the line could be a typical size with a spread, is *the coordinator's* reading. **No lines were fixed before these sums, so this section describes and tests nothing.**
+
+**In short.** Voxels in one foam do differ in width, and a typical width with a spread is a fair way to write that line of the datasheet. **But 7 to 12 Planck lengths is not that spread.** Each size in it is already one average over a whole foam. It moves because we don't know the wall's law and how voxels lie, and no choice of average closes it.
+
+![Two different ranges](2026-12-23_spherical-voxel-working-scripts/gravitysize/out/spread.png)
+
+**What 7.3 to 12.2 is made of**
+
+| what changes | sizes, Planck lengths | factor | what it is |
+|---|---|---|---|
+| the wall's law, on one and the same net (evened by 60) | 7.3 to 11.4 | 1.57 | *not known:* how hard a wall pulls |
+| how voxels lie, under one and the same law (favorite size) | 8.3 to 9.3 | 1.11 | *not known:* how the foam came to rest |
+| both | 7.3 to 12.2 | 1.68 | |
+| which average of the widths is taken | | 1.03 at most | *real, and small* |
+
+- *More disorder than in section 6.* A foam thrown by pure chance, with no least distance, loses 1.98 ± 0.08 beats of light's noise and 0.217 ± 0.005 $f$ of its walls (closed formula: 0.216). That asks for 10.0 Planck lengths with a favorite size. **So how voxels lie can do 1.2 and not only 1.1.** With a film of 7 $N$ it would be 13.3, but such a film doesn't leave a foam like that alone.
+
+**How much voxels really differ.** A voxel's width is the cube root of its room. All against the width of the mean room.
+
+| foam | spread of widths | from an even start | nine voxels in ten lie between | plain mean | RMS |
+|---|---|---|---|---|---|
+| favorite size, 10 $N$ | 1.2 per cent |  | 0.98 to 1.02 | 1.000 | 1.000 |
+| favorite size, 2.67 $N$ | 3.7 per cent |  | 0.93 to 1.05 | 0.999 | 0.999 |
+| springy wall, 10 | 5.3 per cent | 3.6 per cent | 0.91 to 1.08 | 0.997 | 0.999 |
+| film of 7 $N$ | 6.4 per cent | 3.1 per cent | 0.89 to 1.10 | 0.996 | 0.998 |
+| film of 4 $N$ | 7.3 per cent |  | 0.88 to 1.12 | 0.995 | 0.997 |
+| film of 2 $N$ | 12.5 per cent |  | 0.77 to 1.18 | 0.985 | 0.993 |
+| film of 1 $N$ | 16.9 per cent | 5.3 per cent | 0.69 to 1.23 | 0.973 | 0.987 |
+| film of 0.85 $N$ | 17.4 per cent |  | 0.70 to 1.23 | 0.972 | 0.986 |
+| *thrown by pure chance, not settled* | 14.4 per cent |  | 0.74 to 1.21 | 0.980 | 0.990 |
+| *the nets of this note:* as they fell | 4.8 per cent |  | 0.92 to 1.08 | 0.998 | 0.999 |
+| evened by 60 | 1.6 per cent |  | 0.97 to 1.03 | 1.000 | 1.000 |
+
+- *Settled* means: 48 voxels, eight foams, thrown, then slid downhill in places, sizes and box under that wall law with light's noise, until they rest (the search of section 9LB). *From an even start* the foams were evened by 60 first. The last three columns are for the throw. *Single foams* of a 1 $N$ film differ among themselves, from 10 to 26 per cent.
+- **The evener foam is the cheaper one.** A film foam from an even start lies about 1 beat a voxel lower with 1 $N$ and 3 lower with 7 $N$. *So a wide spread is disorder that got stuck, and not what the wall asks for.* A foam that keeps on settling should come nearer to the lower figures. Nobody has let one run.
+- **The coordinator's figures from memory hold for pure chance:** about 15 per cent, and RMS and plain mean 1 per cent apart. *Under our own wall laws the spread at rest is anything from 1 to 17 per cent.*
+- *At rest.* In time each voxel strays as well: by the guide of section 8 its width by some 3 to 8 per cent.
+
+**Which average gravity reads**
+
+- **The cube root of the mean room.** Gravity's strength counts beats for each cubic meter, so it counts how many voxels fit into one. That is a root mean cube. It lies above the plain mean by about the spread squared, and RMS lies half-way: 2.0 and 1.0 per cent for pure chance, 2.8 and 1.4 for the softest film.
+- **RMS can't close the range.** For any foam at all RMS over plain mean is the root of 1 plus the spread squared (*identity*). A factor of 1.68 would need widths that differ by 135 per cent.
+- *Where an RMS would come in.* If whole regions were finer and others wider, and all of them bent alike, gravity's strength would read the RMS of fineness, one over the width, counted by room. For spreads like these that is less than 1.5 per cent more.
+- *A guess of mine that failed.* I first took each voxel to hold its own part of light's noise, the finer ones more. In a settled film it's the other way round: the wider voxel holds more, about in step with its width, because it has more neighbors. So what a spread does to the share has to be worked foam by foam, as above.
+
+**Is the spread a pure number of geometry?**
+
+- **For pure chance, yes.** The spread of the rooms squared is 0.1790, by a double integral with nothing in it to set. Mine gives 0.17903, *published* is 0.1790 ([Lazar and others, 2014](https://arxiv.org/pdf/1401.1736)).
+- **For a settled foam it has no unit and no number to set by hand, but the wall's pull alone doesn't fix it.** The same film of 1 $N$ leaves 17 per cent from a throw and 5 from an even start; a film of 7 $N$ 6 and 3. *So it also remembers how the voxels came to lie.* That is already on the list as owed. With both known the spread could be calculated.
+- *It takes no line of its own on the list, and none away.* The score is not touched.
+
+**For the datasheet and the stop rule** (*my suggestion, not ruled*). "Voxel size: a typical width, the cube root of the mean room. Owed. By light's noise alone 7 to 12 Planck lengths. Real spread on top: 1 to 17 per cent, by the wall's pull and by how the voxels came to lie." A pass would need that one typical width. A spread around it would be no obstacle. *It isn't what kept this try from passing.*
+
+**A coincidence to beware of.** A foam thrown by pure chance with a typical width of 9.8 Planck lengths has nine voxels in ten between 7.3 and 11.8. That looks just like the range above. The two have nothing to do with each other.
+
+**Energy.** *Choosing an average:* in nothing, stored nothing, out nothing. *An uneven foam at rest:* in nothing; stored more than in Kelvin's even one, after a rough start 1 to 5 beats for each voxel's room, 0.2 to 1.1 billion J at 8.8 Planck lengths, after an even one 0 to 1 beat; out nothing. **Nothing found pays for it.** It's part of the resting level that gravity is taken not to read, by a rule put in by hand.
+
+**Put in by hand here:** boxes of 48 voxels, eight foams for each law, a throw or an even start, the wall laws of section 9LB. The level counts light's noise once more with finer waves after the slide. For springy walls it's a rougher count with one wave, −1 to 2 beats. **Read by nobody else.** `gs_spread.py`, `gs_spread_picture.py`; `out/spread.txt`.

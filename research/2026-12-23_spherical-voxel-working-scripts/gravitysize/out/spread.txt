@@ -1,0 +1,35 @@
+spread of rooms squared for pure chance: closed formula 0.1790, foams 0.1750
+spread of rooms | of widths | nine voxels in ten between | plain mean, rms | average that light's noise reads, a film reads  (all against the width of the mean room)
+  pure chance                                  0.418 | 0.1439 | 0.745 to 1.208 | 0.9802 0.9903 | 1.0101 1.0381
+  as they fell                                 0.143 | 0.0475 | 0.922 to 1.078 | 0.9977 0.9989 | 1.0011 1.0045
+  evened by 10                                 0.064 | 0.0213 | 0.964 to 1.035 | 0.9995 0.9998 | 1.0002 1.0009
+  evened by 60                                 0.049 | 0.0162 | 0.973 to 1.027 | 0.9997 0.9999 | 1.0001 1.0005
+  evened by 200                                0.044 | 0.0145 | 0.977 to 1.025 | 0.9998 0.9999 | 1.0001 1.0004
+what a real spread does to the share, at a given mean room. Pure chance (widths by 14 to 15 per cent): noise 21.43 beats, kappa 1.98 +- 0.08 (without the strongest bending 1.89 +- 0.11), a film 0.217 +- 0.005 f (closed formula 0.216): 10.0 Planck lengths with a favorite size, 13.3 with a film of 7 N
+  the nets of this step: 0: 1.70 and 0.182 f, 10: 1.46 and 0.177 f, 60: 1.38 and 0.174 f, 200: 1.43 and 0.184 f
+foams of 48 voxels, settled under a wall law with light's noise, from a throw; and from evened foams
+  favorite size 2.6667 N                       0.109 | 0.0371 | 0.933 to 1.050 | 0.9986 0.9993 | 1.0007 1.0027 | one foam 0.019 to 0.055; mean room 1.018 as wide as Kelvin's; walls 2.775 and noise 13.27 at a mean room of 1; within a foam noise goes as width^+3.1; it holds 1.2 to 2.5 beats a room more than Kelvin's; 8 foams
+  favorite size 10 N                           0.035 | 0.0116 | 0.981 to 1.018 | 0.9999 0.9999 | 1.0001 1.0003 | one foam 0.008 to 0.017; mean room 1.007 as wide as Kelvin's; walls 2.795 and noise 13.61 at a mean room of 1; within a foam noise goes as width^+8.6; it holds 1.4 to 2.8 beats a room more than Kelvin's; 8 foams
+  film 0.85 N, vapor at one temperature        0.494 | 0.1736 | 0.697 to 1.226 | 0.9718 0.9863 | 1.0144 1.0527 | one foam 0.104 to 0.249; mean room 1.120 as wide as Kelvin's; walls 2.663 and noise 12.61 at a mean room of 1; within a foam noise goes as width^+1.0; it holds 0.9 to 1.6 beats a room more than Kelvin's; 8 foams
+  film 1 N, vapor at one temperature           0.490 | 0.1687 | 0.685 to 1.230 | 0.9732 0.9869 | 1.0137 1.0511 | one foam 0.104 to 0.261; mean room 1.130 as wide as Kelvin's; walls 2.677 and noise 12.75 at a mean room of 1; within a foam noise goes as width^+1.0; it holds 0.8 to 1.8 beats a room more than Kelvin's; 8 foams
+  film 2 N, vapor at one temperature           0.363 | 0.1246 | 0.772 to 1.183 | 0.9850 0.9926 | 1.0076 1.0289 | one foam 0.085 to 0.178; mean room 1.080 as wide as Kelvin's; walls 2.703 and noise 12.77 at a mean room of 1; within a foam noise goes as width^+1.3; it holds 1.2 to 2.9 beats a room more than Kelvin's; 8 foams
+  film 4 N, vapor at one temperature           0.218 | 0.0729 | 0.876 to 1.117 | 0.9947 0.9974 | 1.0026 1.0105 | one foam 0.060 to 0.082; mean room 1.040 as wide as Kelvin's; walls 2.714 and noise 12.62 at a mean room of 1; within a foam noise goes as width^+1.8; it holds 1.8 to 3.3 beats a room more than Kelvin's; 8 foams
+  film 7 N, vapor at one temperature           0.192 | 0.0642 | 0.890 to 1.099 | 0.9959 0.9980 | 1.0021 1.0081 | one foam 0.050 to 0.078; mean room 1.026 as wide as Kelvin's; walls 2.716 and noise 12.54 at a mean room of 1; within a foam noise goes as width^+1.9; it holds 2.5 to 4.8 beats a room more than Kelvin's; 8 foams
+  springy wall 6.25                            0.161 | 0.0546 | 0.909 to 1.082 | 0.9971 0.9985 | 1.0015 1.0058 | one foam 0.040 to 0.085; mean room 1.042 as wide as Kelvin's; walls 2.801 and noise 13.87 at a mean room of 1; within a foam noise goes as width^+1.8; it holds -1.1 to 1.5 beats a room more than Kelvin's; 8 foams
+  springy wall 10                              0.155 | 0.0533 | 0.908 to 1.076 | 0.9972 0.9986 | 1.0014 1.0054 | one foam 0.038 to 0.076; mean room 1.038 as wide as Kelvin's; walls 2.785 and noise 13.63 at a mean room of 1; within a foam noise goes as width^+1.5; it holds -1.1 to 1.7 beats a room more than Kelvin's; 8 foams
+  from even: film 1 N, vapor at one temperature 0.162 | 0.0534 | 0.915 to 1.085 | 0.9971 0.9986 | 1.0014 1.0057 | one foam 0.043 to 0.066; mean room 1.009 as wide as Kelvin's; walls 2.671 and noise 11.67 at a mean room of 1; within a foam noise goes as width^+1.2; it holds -0.2 to 0.4 beats a room more than Kelvin's; 8 foams
+  from even: film 7 N, vapor at one temperature 0.094 | 0.0311 | 0.947 to 1.047 | 0.9990 0.9995 | 1.0005 1.0019 | one foam 0.022 to 0.036; mean room 1.006 as wide as Kelvin's; walls 2.676 and noise 11.68 at a mean room of 1; within a foam noise goes as width^+2.2; it holds 0.5 to 1.1 beats a room more than Kelvin's; 8 foams
+  from even: springy wall 10                   0.108 | 0.0361 | 0.943 to 1.064 | 0.9987 0.9994 | 1.0006 1.0026 | one foam 0.024 to 0.053; mean room 1.009 as wide as Kelvin's; walls 2.696 and noise 11.96 at a mean room of 1; within a foam noise goes as width^-0.4; it holds -0.2 to 0.2 beats a room more than Kelvin's; 8 foams
+trembling, a guide: a voxel's room strays because its neighbors do, each by itself
+  favorite size 2.67 N     inertia  0.91: a voxel strays by 0.277 of its width in each direction, rooms by 0.223, widths by 0.074
+  sealed film 2 N          inertia  0.91: a voxel strays by 0.255 of its width in each direction, rooms by 0.205, widths by 0.068
+  sealed film 7 N          inertia  0.91: a voxel strays by 0.216 of its width in each direction, rooms by 0.173, widths by 0.058
+  favorite size 2.67 N     inertia    12: a voxel strays by 0.145 of its width in each direction, rooms by 0.117, widths by 0.039
+  sealed film 2 N          inertia    12: a voxel strays by 0.134 of its width in each direction, rooms by 0.108, widths by 0.036
+  sealed film 7 N          inertia    12: a voxel strays by 0.113 of its width in each direction, rooms by 0.091, widths by 0.030
+rms over plain mean is the root of 1 + spread squared, for any foam: a factor of 1.68 would need widths that differ by 135 per cent
+what the range is made of (light alone, whole lines): sizes in Planck lengths
+  all together                               7.29 to 12.24, a factor of 1.68
+  the law of the wall, foams evened by 60    7.29 to 11.42, a factor of 1.57
+  how voxels lie, favorite size              8.31 to 9.26, a factor of 1.11
+  a foam thrown by pure chance whose mean room is 9.8 wide has nine voxels in ten between 7.3 and 11.8: as wide as the range, and it means nothing
