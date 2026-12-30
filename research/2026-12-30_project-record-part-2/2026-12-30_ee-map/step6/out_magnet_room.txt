@@ -1,0 +1,8 @@
+extra share of the magnet: 3.21e-09 times (fade rate / electron's rest rate)^4
+  directions by dice: first bracket 0.000 (sum says 0), second 9.333 (sum says 9.333)
+  the electron's own four-light loop in print: 0.371 (alpha/pi)^3 = 4.65e-09, which this sum gives at a stop of 1.10 rest rates
+  room 1.0e-12 (the two values of 1/137 differ by this much): the share has to fade below 0.133 rest rates = 68 keV, a length of 2.9e-12 m
+  room 1.3e-13 (the meter alone): the share has to fade below 0.080 rest rates = 41 keV, a length of 4.8e-12 m
+  fades at 0.1 MeV: 4.7e-12, over the room of 1e-12 4.7 times
+  fades at 1.0 MeV: 4.7e-08, over the room of 1e-12 4.7e+04 times
+  fades at 3.0 MeV: 3.8e-06, over the room of 1e-12 3.8e+06 times

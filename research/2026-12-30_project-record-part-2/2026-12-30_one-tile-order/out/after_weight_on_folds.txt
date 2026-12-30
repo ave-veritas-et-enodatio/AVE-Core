@@ -1,0 +1,39 @@
+1. the short formula against the matrices themselves
+   p 0.3 m 0.1 L 5.0 c 0.0103: 0.316889560743, off by 3.9e-62
+   p 0.01 m -0.002 L 5.0 c 0.0103: 0.0100003567833, off by 0.0
+   p 1.1 m 0.4 L 2.0 c 0.5: 1.30449674146, off by 0.0
+2. long waves of an electron with no weight left (the net's own weight set to -c/L): its speed over light's, less 1
+   L 3.0      1.76818e-5   (sinh c / c - 1 = 1.76818e-5)
+   L 100.0    1.76818e-5   (sinh c / c - 1 = 1.76818e-5)
+   L 1000000.0 1.76818e-5   (sinh c / c - 1 = 1.76818e-5)
+3. other arrangements of folds, all with no weight left on the average: speed^2 = <exp 2W><exp -2W>, W the weight added up along time. Never under 1
+   even, all alike 1.768e-05; alike in weight, uneven places 2.173e-05 to 4.337e-04; every second fold with the opposite weight 5.305e-05; of two kinds, c and c/3 1.375e-05; random weights of size c, 1,000 draws of 6: least 2.2e-06
+4. a real electron, with its rest beat: how far its top speed is off light's, by how many of its own lengths (3.862e-13 m) lie from fold to fold
+   M L 0.001    off by 1.7682e-5     c^2/6 = 1.768e-5, c^2/(2 M L) = 0.05304
+   M L 0.0466   off by 1.7678e-5     c^2/6 = 1.768e-5, c^2/(2 M L) = 0.001138
+   M L 0.3      off by 1.7569e-5     c^2/6 = 1.768e-5, c^2/(2 M L) = 0.0001768
+   M L 1.0      off by 1.6583e-5     c^2/6 = 1.768e-5, c^2/(2 M L) = 5.304e-5
+   M L 3.0      off by 1.1836e-5     c^2/6 = 1.768e-5, c^2/(2 M L) = 1.768e-5
+   M L 10.0     off by 4.7476e-6     c^2/6 = 1.768e-5, c^2/(2 M L) = 5.304e-6
+   M L 100.0    off by 5.2163e-7     c^2/6 = 1.768e-5, c^2/(2 M L) = 5.304e-7
+   M L 10000.0  off by 5.2677e-9     c^2/6 = 1.768e-5, c^2/(2 M L) = 5.304e-9
+   M L 1.0e+8   off by 5.2683e-13    c^2/6 = 1.768e-5, c^2/(2 M L) = 5.304e-13
+   M L 1.0e+11  off by 5.2683e-16    c^2/6 = 1.768e-5, c^2/(2 M L) = 5.304e-16
+   check by differences at M L = 3: 1.18359e-5
+5. fast electrons, from M L = 0.0466 (folds 1.8e17 layers of 1e-31 m apart): E less sqrt(p^2 + M^2), over p
+   momentum 0.1      of the electron's weight: 1.759e-6
+   momentum 1.0      of the electron's weight: 1.25e-5
+   momentum 10.0     of the electron's weight: 1.734e-5
+   momentum 21.5     of the electron's weight: 1.658e-5
+   momentum 100.0    of the electron's weight: 8.941e-6
+   momentum 1000.0   of the electron's weight: 1.114e-6
+   momentum 1.0e+6   of the electron's weight: 1.138e-9
+   momentum 1.0e+9   of the electron's weight: 1.138e-12
+6. so how far apart, with nothing set on the folds? Limit: ions whose electrons stand at right angles agree to some 1e-20 to 1e-21 (arXiv 1809.10742). A top speed off by d (alike in all directions where the net rests)
+   shows them d times the square of our speed through the net: 1e-4 of light's is the least (the Earth's own way round the Sun), 1.23e-3 if the net rests where the sky's old glow looks alike all round
+   ions to 1e-20, our speed 1.00e-04: off by at most 1.0e-12; folds 2.0e-05 m of light's way apart (6.8e-14 s), 2.0e+26 layers of 1e-31 m or 9.8e+21 of 2.1e-27 m; or 1.8e17 layers and the weight on the fold set to 3.6 digits
+   ions to 1e-20, our speed 1.23e-03: off by at most 6.6e-15; folds 3.1e-03 m of light's way apart (1.0e-11 s), 3.1e+28 layers of 1e-31 m or 1.5e+24 of 2.1e-27 m; or 1.8e17 layers and the weight on the fold set to 4.7 digits
+   ions to 1e-21, our speed 1.00e-04: off by at most 1.0e-13; folds 2.0e-04 m of light's way apart (6.8e-13 s), 2.0e+27 layers of 1e-31 m or 9.8e+22 of 2.1e-27 m; or 1.8e17 layers and the weight on the fold set to 4.1 digits
+   ions to 1e-21, our speed 1.23e-03: off by at most 6.6e-16; folds 3.1e-02 m of light's way apart (1.0e-10 s), 3.1e+29 layers of 1e-31 m or 1.5e+25 of 2.1e-27 m; or 1.8e17 layers and the weight on the fold set to 5.2 digits
+7. the same weight on a fold in SPACE is a wall, c (hbar c) delta(x): it lifts a hydrogen atom's electron by c (hbar c)/(2 a0) = 19.2 eV, wherever a fold is, however far the next one. The atom is held by 13.6 eV
+   a fast electron is thrown back at each by tanh(c)^2 = 1.06e-04, whatever its wavelength (waves far longer than the stretch between even folds aside)

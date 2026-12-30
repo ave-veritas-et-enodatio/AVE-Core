@@ -1,0 +1,10 @@
+shift of the lowest level for a share as big as the electron's own: 770 Hz times (fade rate / electron's rest rate)^2
+  fades at    0.5 MeV: 0.77 kHz
+  fades at    1.0 MeV: 2.95 kHz
+  fades at    3.0 MeV: 26.6 kHz
+  fades at   10.0 MeV: 295 kHz
+  fades at   30.0 MeV: 2.66e+03 kHz
+  fades at  200.0 MeV: 1.18e+05 kHz
+  held to 3 kHz (a few kHz, today's quarrel over the proton's radius and the best lines): room below 1.0 MeV
+  held to 27 kHz (27 kHz, older lines): room below 3.0 MeV
+  held to 2700 kHz (2.7 MHz, the ionization energy alone): room below 30.2 MeV

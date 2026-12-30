@@ -1,0 +1,13 @@
+A. hydrogen's lowest level (sees the first bracket only)
+   same size, fades at   0.5 MeV: shift 0.77 kHz
+   same size, fades at   1.0 MeV: shift 2.95 kHz
+   same size, fades at   3.0 MeV: shift 26.6 kHz
+   same size, fades at   5.0 MeV: shift 73.8 kHz
+   same size, fades at  10.0 MeV: shift 295 kHz
+   same size, fades at  30.0 MeV: shift 2.66e+03 kHz
+B. light of 2.754 MeV scattered by the field of a plutonium nucleus, Z = 94 (sees both brackets: 4 and 7)
+   the electron's own, low-rate law carried up to 2.754 MeV, straight ahead: 1.22 fm (real one is smaller, its loop fades)
+   same size, fades at  1.000 MeV: 0 deg 1.95 fm = 38.2 mb/sr, 60 deg -0.08 fm = 0.0694 mb/sr, 90 deg -0.10 fm = 0.0962 mb/sr, 120 deg -0.03 fm = 0.00883 mb/sr; along only, 90 deg 0.039 mb/sr
+   same size, fades at  2.754 MeV: 0 deg 5.38 fm = 290 mb/sr, 60 deg 2.04 fm = 41.5 mb/sr, 90 deg 1.14 fm = 13 mb/sr, 120 deg 0.62 fm = 3.88 mb/sr; along only, 90 deg 5.27 mb/sr
+   same size, fades at  5.000 MeV: 0 deg 9.77 fm = 955 mb/sr, 60 deg 6.04 fm = 365 mb/sr, 90 deg 4.77 fm = 228 mb/sr, 120 deg 3.91 fm = 153 mb/sr; along only, 90 deg 92.2 mb/sr
+   same size, fades at 10.000 MeV: 0 deg 19.55 fm = 3.82e+03 mb/sr, 60 deg 15.57 fm = 2.42e+03 mb/sr, 90 deg 14.06 fm = 1.98e+03 mb/sr, 120 deg 12.96 fm = 1.68e+03 mb/sr; along only, 90 deg 801 mb/sr
